@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_GlobalTheory_T_divisor_boundary_potentials_exist
 -- name    : GlobalTheory.T.divisor_boundary_potentials_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:05.235844+00:00
 -- url     : https://prove2.me/theorems/9a593219-369a-553d-b103-b4e6edffe0e7

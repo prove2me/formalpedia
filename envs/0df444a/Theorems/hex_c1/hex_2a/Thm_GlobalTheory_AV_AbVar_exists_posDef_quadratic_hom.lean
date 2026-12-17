@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2a.Thm_GlobalTheory_AV_AbVar_exists_posDef_quadratic_hom
 -- name    : GlobalTheory.AV.AbVar.exists_posDef_quadratic_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:59.128198+00:00
 -- url     : https://prove2.me/theorems/c12a9144-6bb8-5f57-ac37-c659d610f3db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9d.Thm_GlobalTheory_LineFormModel_integral_omF_line
 -- name    : GlobalTheory.LineFormModel.integral_omF_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:38.591146+00:00
 -- url     : https://prove2.me/theorems/d69d3c84-3952-562e-8f99-951a535be190

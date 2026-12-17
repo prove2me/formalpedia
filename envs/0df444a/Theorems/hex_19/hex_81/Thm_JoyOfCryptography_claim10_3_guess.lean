@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_81.Thm_JoyOfCryptography_claim10_3_guess
 -- name    : JoyOfCryptography.claim10_3_guess
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T00:54:41.607351+00:00
 -- url     : https://prove2.me/theorems/1981eed9-58d8-5a3f-93e7-5fb3715784ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_75.Thm_UpperTheory_Gal_Spc_tyEx
 -- name    : UpperTheory.Gal.Spc.tyEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:16.932028+00:00
 -- url     : https://prove2.me/theorems/c4758073-0185-5226-ad03-a80d200bb7d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_26.Thm_GlobalTheory_PairCov_FinLine_grNorm_core
 -- name    : GlobalTheory.PairCov.FinLine.grNorm_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:25.959486+00:00
 -- url     : https://prove2.me/theorems/e426bdc2-0db7-5ebf-bf92-3dc7f66bf444

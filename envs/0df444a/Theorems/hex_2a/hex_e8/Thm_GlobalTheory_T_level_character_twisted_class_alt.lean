@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_e8.Thm_GlobalTheory_T_level_character_twisted_class_alt
 -- name    : GlobalTheory.T.level_character_twisted_class_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:55.561882+00:00
 -- url     : https://prove2.me/theorems/2ae88807-a746-5c55-a1b4-1c62cc3e531f

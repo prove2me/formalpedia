@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1c.Thm_Young_Hybrid_logRatio_eq_mOne_mTwo
 -- name    : Young.Hybrid.logRatio_eq_mOne_mTwo
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:44:05.300328+00:00
 -- url     : https://prove2.me/theorems/451c426e-0fab-5489-9d44-47a6d70f7f22

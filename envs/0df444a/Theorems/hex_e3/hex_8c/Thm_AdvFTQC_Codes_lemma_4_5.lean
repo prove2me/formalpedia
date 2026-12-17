@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_AdvFTQC_Codes_lemma_4_5
 -- name    : AdvFTQC.Codes.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:26:38.94473+00:00
 -- url     : https://prove2.me/theorems/e38c1fcf-343a-5e8e-bafe-32b6f818a527

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b6.Thm_GlobalTheory_ShFam_IsBdOf_kae_unique
 -- name    : GlobalTheory.ShFam.IsBdOf.kae_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:17.943514+00:00
 -- url     : https://prove2.me/theorems/a6b6e3d2-0d35-51b5-9916-8ee9242d9f20

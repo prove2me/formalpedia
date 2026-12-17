@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_59.Thm_GlobalTheory_ThetaRatPair_theta_rat
 -- name    : GlobalTheory.ThetaRatPair.theta_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:48.682292+00:00
 -- url     : https://prove2.me/theorems/c85992a1-5d81-50de-9a84-9794ca0865c5

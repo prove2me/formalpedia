@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_17.Thm_GlobalTheory_AbCohRing_fp_and_bc
 -- name    : GlobalTheory.AbCohRing.fp_and_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:12.655319+00:00
 -- url     : https://prove2.me/theorems/cd17418a-08b1-501c-b2a3-89425d84dfe3

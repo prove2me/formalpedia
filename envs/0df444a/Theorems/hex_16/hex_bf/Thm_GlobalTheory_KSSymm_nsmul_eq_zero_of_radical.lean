@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bf.Thm_GlobalTheory_KSSymm_nsmul_eq_zero_of_radical
 -- name    : GlobalTheory.KSSymm.nsmul_eq_zero_of_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:59:39.30227+00:00
 -- url     : https://prove2.me/theorems/16bfe362-e7a0-5084-bd2e-7639abf8662f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_bd.Thm_GlobalTheory_MetricIndep_upd_cons
 -- name    : GlobalTheory.MetricIndep.upd_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:44.772813+00:00
 -- url     : https://prove2.me/theorems/fabdac6f-a14f-5dc5-b283-c31df68ecd3b

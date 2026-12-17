@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_4c.Thm_UpperTheory_congruenceSubgroup_isLattice_statement
 -- name    : UpperTheory.congruenceSubgroup_isLattice_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:34.507001+00:00
 -- url     : https://prove2.me/theorems/284c404f-1416-5177-89c0-aa97b950b145

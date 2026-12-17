@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_30.Thm_TeleDriving_ScarceFleet_appC1_dichotomy
 -- name    : TeleDriving.ScarceFleet.appC1_dichotomy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T05:14:33.625515+00:00
 -- url     : https://prove2.me/theorems/4230b216-9220-4d13-9bdb-2d6967005172

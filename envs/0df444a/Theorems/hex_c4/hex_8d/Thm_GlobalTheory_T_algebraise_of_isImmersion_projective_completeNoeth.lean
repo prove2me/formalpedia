@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8d.Thm_GlobalTheory_T_algebraise_of_isImmersion_projective_completeNoeth
 -- name    : GlobalTheory.T.algebraise_of_isImmersion_projective_completeNoeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:47.893004+00:00
 -- url     : https://prove2.me/theorems/c48dd0d4-34d2-560a-9134-b6d7dfa025af

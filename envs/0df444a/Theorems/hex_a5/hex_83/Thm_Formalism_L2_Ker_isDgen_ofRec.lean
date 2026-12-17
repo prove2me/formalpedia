@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_83.Thm_Formalism_L2_Ker_isDgen_ofRec
 -- name    : Formalism.L2.Ker.isDgen_ofRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:30.725652+00:00
 -- url     : https://prove2.me/theorems/a5830bf8-ebc4-5005-a3ec-1481d32291c5

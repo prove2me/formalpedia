@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_04.Thm_PositivityTheory_Xgn_full_torsion_packing
 -- name    : PositivityTheory.Xgn.full_torsion_packing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:00.922954+00:00
 -- url     : https://prove2.me/theorems/f204fc59-a6d5-596a-a58b-b661c6caf3c7

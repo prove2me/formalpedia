@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d4.Thm_GlobalTheory_T_exists_smooth_conjugate_invariant_weight
 -- name    : GlobalTheory.T.exists_smooth_conjugate_invariant_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:10.521904+00:00
 -- url     : https://prove2.me/theorems/98d41660-c7d8-50b8-889c-8b431fa636e2

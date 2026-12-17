@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_71.Thm_GlobalTheory_EigLetters_letters_basis
 -- name    : GlobalTheory.EigLetters.letters_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:02.116869+00:00
 -- url     : https://prove2.me/theorems/b171a419-2f93-5541-9493-6a419e28fb65

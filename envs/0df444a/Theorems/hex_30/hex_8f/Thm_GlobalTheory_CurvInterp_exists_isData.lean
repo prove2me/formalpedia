@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8f.Thm_GlobalTheory_CurvInterp_exists_isData
 -- name    : GlobalTheory.CurvInterp.exists_isData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:38.863026+00:00
 -- url     : https://prove2.me/theorems/308f6b7e-0f52-5322-816e-35b1e85f8f15

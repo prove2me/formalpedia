@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_54.Thm_GlobalTheory_T_flag_torus_eigen_frame_compat
 -- name    : GlobalTheory.T.flag_torus_eigen_frame_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:22.070223+00:00
 -- url     : https://prove2.me/theorems/3654703a-9ed5-5b69-b3d9-14d64fca1612

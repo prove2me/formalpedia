@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8a.Thm_Young_Hybrid_hasDerivAt_gammaFac
 -- name    : Young.Hybrid.hasDerivAt_gammaFac
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:49.953072+00:00
 -- url     : https://prove2.me/theorems/c28a9234-c399-51b1-983a-4be02c0a6ed7

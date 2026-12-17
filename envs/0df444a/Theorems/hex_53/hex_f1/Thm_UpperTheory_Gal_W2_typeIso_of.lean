@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f1.Thm_UpperTheory_Gal_W2_typeIso_of
 -- name    : UpperTheory.Gal.W2.typeIso_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:16.921623+00:00
 -- url     : https://prove2.me/theorems/53f1c556-143e-534f-8ddf-f69e254864c0

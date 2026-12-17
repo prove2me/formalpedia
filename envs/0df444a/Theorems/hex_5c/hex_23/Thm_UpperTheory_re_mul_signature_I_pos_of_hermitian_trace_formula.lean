@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_23.Thm_UpperTheory_re_mul_signature_I_pos_of_hermitian_trace_formula
 -- name    : UpperTheory.re_mul_signature_I_pos_of_hermitian_trace_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:11.261315+00:00
 -- url     : https://prove2.me/theorems/5c238814-194d-5364-8afa-358d4298b9ed

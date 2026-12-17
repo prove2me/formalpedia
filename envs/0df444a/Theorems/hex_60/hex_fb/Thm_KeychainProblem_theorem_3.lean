@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fb.Thm_KeychainProblem_theorem_3
 -- name    : KeychainProblem.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:55:45.795922+00:00
 -- url     : https://prove2.me/theorems/60fbbfe3-2ff3-544f-95d0-fe92d7f3971a

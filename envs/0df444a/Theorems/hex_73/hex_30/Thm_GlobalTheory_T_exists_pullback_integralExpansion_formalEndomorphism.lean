@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_30.Thm_GlobalTheory_T_exists_pullback_integralExpansion_formalEndomorphism
 -- name    : GlobalTheory.T.exists_pullback_integralExpansion_formalEndomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:08.31949+00:00
 -- url     : https://prove2.me/theorems/7330c481-c286-5014-9a6f-b1a75152b143

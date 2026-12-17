@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_59.Thm_GlobalTheory_SmoothNormalise_normalise_at_smooth_point
 -- name    : GlobalTheory.SmoothNormalise.normalise_at_smooth_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:57.967146+00:00
 -- url     : https://prove2.me/theorems/e3597a59-b1c2-57dd-a7eb-31b380e082ad

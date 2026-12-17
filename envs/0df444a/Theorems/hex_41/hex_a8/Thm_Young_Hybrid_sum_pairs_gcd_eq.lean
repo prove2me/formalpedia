@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a8.Thm_Young_Hybrid_sum_pairs_gcd_eq
 -- name    : Young.Hybrid.sum_pairs_gcd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:05.502138+00:00
 -- url     : https://prove2.me/theorems/41a88a8c-917f-56d1-a1f6-76f3df0f4d4e

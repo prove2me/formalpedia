@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0a.Thm_GlobalTheory_ConstLat_CramerFrame_MaxFun_minor_pow_div
 -- name    : GlobalTheory.ConstLat.CramerFrame.MaxFun.minor_pow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:25:02.881927+00:00
 -- url     : https://prove2.me/theorems/1d0aecd2-49c0-52ae-bf10-93bb7eb83c99

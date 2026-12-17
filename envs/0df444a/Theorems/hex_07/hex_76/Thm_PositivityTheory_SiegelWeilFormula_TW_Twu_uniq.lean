@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_76.Thm_PositivityTheory_SiegelWeilFormula_TW_Twu_uniq
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twu.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:52.912005+00:00
 -- url     : https://prove2.me/theorems/077680ca-8789-5a27-bd3a-3a93a0c1d24a

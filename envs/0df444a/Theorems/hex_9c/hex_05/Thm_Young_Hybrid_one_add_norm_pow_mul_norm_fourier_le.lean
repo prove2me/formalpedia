@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_05.Thm_Young_Hybrid_one_add_norm_pow_mul_norm_fourier_le
 -- name    : Young.Hybrid.one_add_norm_pow_mul_norm_fourier_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:44.317408+00:00
 -- url     : https://prove2.me/theorems/9c0530f9-5eea-5900-a36e-7a4d35d6c9fb

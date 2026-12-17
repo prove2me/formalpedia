@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ee.Thm_UpperTheory_Gal_G1_pBlockMat
 -- name    : UpperTheory.Gal.G1.pBlockMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:08.500455+00:00
 -- url     : https://prove2.me/theorems/53eedb60-b20b-5daf-87ea-133cf5c89fb8

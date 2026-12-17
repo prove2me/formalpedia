@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a1.Thm_GlobalTheory_ArLieBase_cand_isEigBasis
 -- name    : GlobalTheory.ArLieBase.cand_isEigBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:49:16.285087+00:00
 -- url     : https://prove2.me/theorems/49a1d157-ccf7-5993-acfd-7cc018ad1410

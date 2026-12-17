@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2c.Thm_UpperTheory_grSq_transpose_inverse
 -- name    : UpperTheory.grSq_transpose_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:13.993356+00:00
 -- url     : https://prove2.me/theorems/a42ca61b-ef3c-5a0d-ab68-9e4262624382

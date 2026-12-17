@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_05.Thm_GlobalTheory_HomFixLocBasis_exists_basicOpen_secBasis
 -- name    : GlobalTheory.HomFixLocBasis.exists_basicOpen_secBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:43.837045+00:00
 -- url     : https://prove2.me/theorems/e3054960-f594-569b-8354-6716f9e69005

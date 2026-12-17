@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3d.Thm_GlobalTheory_T_gradedLine_potential_hessian_det_own_row
 -- name    : GlobalTheory.T.gradedLine_potential_hessian_det_own_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:33.25526+00:00
 -- url     : https://prove2.me/theorems/753df9f0-f606-58e6-a115-de3bdd28d81c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d3.Thm_GlobalTheory_FlatTw_TwSec_degLo_ofConst
 -- name    : GlobalTheory.FlatTw.TwSec.degLo_ofConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:24.451562+00:00
 -- url     : https://prove2.me/theorems/8cd3adec-0eb9-57ae-9819-1b1c2971ffe0

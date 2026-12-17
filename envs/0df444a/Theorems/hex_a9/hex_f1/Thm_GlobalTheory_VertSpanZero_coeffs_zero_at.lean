@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f1.Thm_GlobalTheory_VertSpanZero_coeffs_zero_at
 -- name    : GlobalTheory.VertSpanZero.coeffs_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:21.400115+00:00
 -- url     : https://prove2.me/theorems/a9f14b0e-00d3-5324-a005-b36d3bb748d5

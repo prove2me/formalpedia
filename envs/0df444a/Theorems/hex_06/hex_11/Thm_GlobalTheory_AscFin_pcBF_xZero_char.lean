@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_11.Thm_GlobalTheory_AscFin_pcBF_xZero_char
 -- name    : GlobalTheory.AscFin.pcBF_xZero_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:50:49.662024+00:00
 -- url     : https://prove2.me/theorems/061123fe-33b2-526b-8d52-00be35fcd6d3

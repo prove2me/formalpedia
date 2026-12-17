@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f7.Thm_GlobalTheory_TwoLat_exists_grBundle
 -- name    : GlobalTheory.TwoLat.exists_grBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:37.43886+00:00
 -- url     : https://prove2.me/theorems/e1f72acf-c7c5-5653-a921-b5715a3b6f17

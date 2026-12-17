@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_45.Thm_GlobalTheory_T_exists_invariant_simplicial_labelled_fan_refinement
 -- name    : GlobalTheory.T.exists_invariant_simplicial_labelled_fan_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:29.245156+00:00
 -- url     : https://prove2.me/theorems/ac450e50-a38f-54e4-b055-02be3256d33b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_f5.Thm_PositivityTheory_Rg_Sw_Glob_awayAct_of
 -- name    : PositivityTheory.Rg.Sw.Glob.awayAct_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:59:50.378426+00:00
 -- url     : https://prove2.me/theorems/37f5a3fa-b8a2-5914-b57b-6f85e3257f3e

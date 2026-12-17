@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4a.Thm_OptDQI_eq_A9
 -- name    : OptDQI.eq_A9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:10.709528+00:00
 -- url     : https://prove2.me/theorems/aa4abc6b-b878-5687-a034-d8a8265578c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1f.Thm_UpperTheory_exists_open_complex_points_algebra
 -- name    : UpperTheory.exists_open_complex_points_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:35.714418+00:00
 -- url     : https://prove2.me/theorems/431f0b72-7df8-5d2e-9f18-e88db4a9de8e

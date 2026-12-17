@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5e.Thm_PositivityTheory_Member_SiegelModularCharts_K6_exists_sab_extension
 -- name    : PositivityTheory.Member.SiegelModularCharts.K6.exists_sab_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:55:06.547934+00:00
 -- url     : https://prove2.me/theorems/a85e255e-718a-5541-bc28-c13817a3f9d5

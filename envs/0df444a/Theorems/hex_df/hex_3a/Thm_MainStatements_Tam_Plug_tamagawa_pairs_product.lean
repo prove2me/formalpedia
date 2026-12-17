@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3a.Thm_MainStatements_Tam_Plug_tamagawa_pairs_product
 -- name    : MainStatements.Tam.Plug.tamagawa_pairs_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:47.975624+00:00
 -- url     : https://prove2.me/theorems/df3aa14f-5a85-53d4-b4eb-6727a6cb0ad2

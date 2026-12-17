@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a0.Thm_GlobalTheory_T_tautological_coords_eq_of_matching_data
 -- name    : GlobalTheory.T.tautological_coords_eq_of_matching_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:00.694215+00:00
 -- url     : https://prove2.me/theorems/81a0c6a3-2ac3-587a-8c40-0f183dfaedd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_43.Thm_UpperTheory_Gal_Spc_vanPairs
 -- name    : UpperTheory.Gal.Spc.vanPairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:29.579982+00:00
 -- url     : https://prove2.me/theorems/fc436817-4fce-531f-bfb7-73735d0415da

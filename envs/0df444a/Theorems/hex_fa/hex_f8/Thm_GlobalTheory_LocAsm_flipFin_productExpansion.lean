@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f8.Thm_GlobalTheory_LocAsm_flipFin_productExpansion
 -- name    : GlobalTheory.LocAsm.flipFin_productExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:31:10.230353+00:00
 -- url     : https://prove2.me/theorems/faf8fa61-26cc-50d2-aa6b-4f5dc0611856

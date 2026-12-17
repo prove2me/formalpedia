@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0d.Thm_GlobalTheory_ArLieBase_exists_lieFrames
 -- name    : GlobalTheory.ArLieBase.exists_lieFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:40.419733+00:00
 -- url     : https://prove2.me/theorems/8e0d58a8-a7a1-59b7-ba4e-486e738ce1b3

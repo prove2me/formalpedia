@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_30.Thm_GlobalTheory_T_toricTorsionSection_of_spread_through_latticeMap
 -- name    : GlobalTheory.T.toricTorsionSection_of_spread_through_latticeMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:50:46.087088+00:00
 -- url     : https://prove2.me/theorems/8830689f-47d6-549d-98f8-8fe7a943cd6f

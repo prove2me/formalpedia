@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cf.Thm_UpperTheory_Cb_exists_finite_etale_representing_clopen_subschemes
 -- name    : UpperTheory.Cb.exists_finite_etale_representing_clopen_subschemes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:21.211003+00:00
 -- url     : https://prove2.me/theorems/7acf8f5c-6779-579e-906b-20d3a06cf97c

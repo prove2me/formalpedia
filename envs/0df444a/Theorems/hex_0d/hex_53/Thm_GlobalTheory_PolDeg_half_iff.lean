@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_53.Thm_GlobalTheory_PolDeg_half_iff
 -- name    : GlobalTheory.PolDeg.half_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:01.622831+00:00
 -- url     : https://prove2.me/theorems/0d5363f4-198a-5863-9f7b-1eb919238567

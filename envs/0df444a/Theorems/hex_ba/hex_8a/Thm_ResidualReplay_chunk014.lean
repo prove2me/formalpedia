@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8a.Thm_ResidualReplay_chunk014
 -- name    : ResidualReplay.chunk014
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T15:03:31.706639+00:00
 -- url     : https://prove2.me/theorems/ba8a573e-2e20-5651-a9f5-ea27893077c2

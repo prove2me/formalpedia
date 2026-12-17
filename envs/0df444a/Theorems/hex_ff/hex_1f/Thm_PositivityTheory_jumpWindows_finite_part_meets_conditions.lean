@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1f.Thm_PositivityTheory_jumpWindows_finite_part_meets_conditions
 -- name    : PositivityTheory.jumpWindows.finite_part_meets_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:07:00.294883+00:00
 -- url     : https://prove2.me/theorems/ff1f66dc-b611-5059-aa0e-c9ae98fa4eca

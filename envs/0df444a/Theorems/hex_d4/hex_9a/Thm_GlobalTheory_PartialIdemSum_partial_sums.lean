@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_9a.Thm_GlobalTheory_PartialIdemSum_partial_sums
 -- name    : GlobalTheory.PartialIdemSum.partial_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:27.517092+00:00
 -- url     : https://prove2.me/theorems/d49a08af-c82f-52a9-9eaf-9b45dea79c15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_93.Thm_P2M_GlobalTheory_Poinc_Sep_Spz_torAt_of_spread__4d4800f4a0c3
 -- name    : P2M_GlobalTheory_Poinc_Sep_Spz_torAt_of_spread__4d4800f4a0c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:27:35.039586+00:00
 -- url     : https://prove2.me/theorems/5b93667f-e051-5f8f-a89f-9582c37cf986

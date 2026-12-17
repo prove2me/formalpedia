@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_48.Thm_GlobalTheory_T_relAmple_diagonal_extendedBundle_of_generic
 -- name    : GlobalTheory.T.relAmple_diagonal_extendedBundle_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:49.123849+00:00
 -- url     : https://prove2.me/theorems/bd487d7a-46ac-5a08-9643-e6a98bc3600c

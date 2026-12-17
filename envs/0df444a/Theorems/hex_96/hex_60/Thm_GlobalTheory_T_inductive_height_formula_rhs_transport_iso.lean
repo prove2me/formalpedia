@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_60.Thm_GlobalTheory_T_inductive_height_formula_rhs_transport_iso
 -- name    : GlobalTheory.T.inductive_height_formula_rhs_transport_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:03.43642+00:00
 -- url     : https://prove2.me/theorems/96602957-1e0c-56b7-9829-31cce0f3cbda

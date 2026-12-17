@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_13.Thm_DisjointSubsys_eq_3_25
 -- name    : DisjointSubsys.eq_3_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:09.339458+00:00
 -- url     : https://prove2.me/theorems/ed138747-3232-52c0-adce-2e5bb19ee52b

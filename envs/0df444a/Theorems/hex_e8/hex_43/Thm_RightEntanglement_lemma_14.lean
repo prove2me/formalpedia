@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_43.Thm_RightEntanglement_lemma_14
 -- name    : RightEntanglement.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:09.254905+00:00
 -- url     : https://prove2.me/theorems/e8430ca5-9006-5ef5-abd8-a1560fe7a53e

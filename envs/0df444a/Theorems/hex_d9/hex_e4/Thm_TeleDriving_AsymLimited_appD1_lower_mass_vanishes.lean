@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_TeleDriving_AsymLimited_appD1_lower_mass_vanishes
 -- name    : TeleDriving.AsymLimited.appD1_lower_mass_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:29:36.845075+00:00
 -- url     : https://prove2.me/theorems/d9e4d35d-5937-499f-9886-b43d3f1c3d42

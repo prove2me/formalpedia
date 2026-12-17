@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_80.Thm_GlobalTheory_GeneralLift_exists_lift_klt
 -- name    : GlobalTheory.GeneralLift.exists_lift_klt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:46.274189+00:00
 -- url     : https://prove2.me/theorems/8f808a55-4148-5bec-a990-e3949cb5bf60

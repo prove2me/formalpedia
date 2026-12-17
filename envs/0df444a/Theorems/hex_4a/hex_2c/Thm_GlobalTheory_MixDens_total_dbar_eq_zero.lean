@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2c.Thm_GlobalTheory_MixDens_total_dbar_eq_zero
 -- name    : GlobalTheory.MixDens.total_dbar_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:13.77576+00:00
 -- url     : https://prove2.me/theorems/4a2cb4b1-90ab-596c-967d-d563fdb60b75

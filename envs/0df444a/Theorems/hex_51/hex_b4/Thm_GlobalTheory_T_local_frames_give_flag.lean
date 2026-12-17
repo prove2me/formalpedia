@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b4.Thm_GlobalTheory_T_local_frames_give_flag
 -- name    : GlobalTheory.T.local_frames_give_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:43.716487+00:00
 -- url     : https://prove2.me/theorems/51b4fb23-29df-5e4b-8932-0ba9d203e3a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6b.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_isSncBlowupSeq_of_principalizing
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.isSncBlowupSeq_of_principalizing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:49:29.441977+00:00
 -- url     : https://prove2.me/theorems/106b59d5-6b8e-55aa-b785-649bab08fcf7

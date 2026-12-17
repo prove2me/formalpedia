@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b5.Thm_P2M_PositivityTheory_Rg_Rsw_Kplug_res_killed__bb2ddd1d4d7d
 -- name    : P2M_PositivityTheory_Rg_Rsw_Kplug_res_killed__bb2ddd1d4d7d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:02.303598+00:00
 -- url     : https://prove2.me/theorems/92b5b2a2-b66f-50c4-9cae-31f6b9e7f937

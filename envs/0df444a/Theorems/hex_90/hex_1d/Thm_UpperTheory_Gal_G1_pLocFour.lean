@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1d.Thm_UpperTheory_Gal_G1_pLocFour
 -- name    : UpperTheory.Gal.G1.pLocFour
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:13.465733+00:00
 -- url     : https://prove2.me/theorems/901dfa58-2499-5940-b619-1b64ac70707f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_7e.Thm_GlobalTheory_CubeModel_cube_ell
 -- name    : GlobalTheory.CubeModel.cube_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:30.646741+00:00
 -- url     : https://prove2.me/theorems/927e5802-cbe2-5b5e-93bd-0ce554b61023

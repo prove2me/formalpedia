@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_52.Thm_P2M_PositivityTheory_Rg_BcB_F_RS_ordL_div__62a4a6625378
 -- name    : P2M_PositivityTheory_Rg_BcB_F_RS_ordL_div__62a4a6625378
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:19.139336+00:00
 -- url     : https://prove2.me/theorems/ae52e9a4-e01c-533c-b654-30f1a0ef9c56

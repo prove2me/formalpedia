@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5f.Thm_UpperTheory_local_theta_functional
 -- name    : UpperTheory.local_theta_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:23.618985+00:00
 -- url     : https://prove2.me/theorems/5a5fb617-7e39-59e6-b2ca-76ffe7f06c2f

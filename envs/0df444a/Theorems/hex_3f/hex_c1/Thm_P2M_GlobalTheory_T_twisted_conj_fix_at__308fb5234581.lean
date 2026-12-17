@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c1.Thm_P2M_GlobalTheory_T_twisted_conj_fix_at__308fb5234581
 -- name    : P2M_GlobalTheory_T_twisted_conj_fix_at__308fb5234581
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:11.44686+00:00
 -- url     : https://prove2.me/theorems/3fc1ab10-2286-53c6-899f-d0ebce692f4e

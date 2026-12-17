@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0d.Thm_P2M_GlobalTheory_T_trace_upper_bound_all_members__a138142cdd33
 -- name    : P2M_GlobalTheory_T_trace_upper_bound_all_members__a138142cdd33
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:18.24878+00:00
 -- url     : https://prove2.me/theorems/360db7af-e1bf-5c61-b56a-e3074044f444

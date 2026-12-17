@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_25.Thm_GlobalTheory_CoreOnto_StageProof_stageOK
 -- name    : GlobalTheory.CoreOnto.StageProof.stageOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:07.378855+00:00
 -- url     : https://prove2.me/theorems/b425da0d-363e-5cd7-86ca-d84daf18606f

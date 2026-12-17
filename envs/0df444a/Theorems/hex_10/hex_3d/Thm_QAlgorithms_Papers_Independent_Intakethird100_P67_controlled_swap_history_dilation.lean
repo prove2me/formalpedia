@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3d.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_controlled_swap_history_dilation
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.controlled_swap_history_dilation
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T04:07:30.910526+00:00
 -- url     : https://prove2.me/theorems/103daa58-d22d-5385-9179-1ce141a69f93

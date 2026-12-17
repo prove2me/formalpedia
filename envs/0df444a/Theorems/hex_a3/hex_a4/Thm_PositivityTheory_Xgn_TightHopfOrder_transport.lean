@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a4.Thm_PositivityTheory_Xgn_TightHopfOrder_transport
 -- name    : PositivityTheory.Xgn.TightHopfOrder.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:41.530833+00:00
 -- url     : https://prove2.me/theorems/a3a48c5c-2be3-5fe7-ac7d-f3549a544b25

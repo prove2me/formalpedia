@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_05.Thm_GlobalTheory_Poinc_PreModel_not_lam
 -- name    : GlobalTheory.Poinc.PreModel.not_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:26.507742+00:00
 -- url     : https://prove2.me/theorems/ca058704-bbff-5a11-8f68-3a1619e99842

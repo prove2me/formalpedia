@@ -33918,7 +33918,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4824", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "ExtComplexityCore.fooling_set_injective_witness", "child": "ExtComplexityCore_8C4VPT", "via": ["solution", "statement"]}
 {"parent": "GeneralizedQuadrangleSNFCore.t15_t2_star_o4_dual_pair_orders", "child": "GeneralizedQuadrangleSNFCore_98YA0X", "via": ["solution", "statement"]}
-{"parent": "BoundInfo.lemma_B_3", "child": "BoundInfo_InfoTheory", "via": ["statement"]}
+{"parent": "BoundInfo.lemma_B_3", "child": "BoundInfo_InfoTheory", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4769", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.fundedDividendIntegrableBV", "child": "Renaud2019_Parisian_Model", "via": ["solution", "statement"]}
 {"parent": "BoundInfo.corollary_3", "child": "BoundInfo_PauwelsSecretKeyRate", "via": ["statement"]}
@@ -34176,8 +34176,8 @@
 {"parent": "Renaud2019.Parisian.Bridges.m4DelayedPolicyValueFatou", "child": "AvramDividend.Classical.chat04_levy_joint_time_state_measurable", "via": ["solution", "statement"]}
 {"parent": "Renaud2019.Parisian.Bridges.m4DelayedPolicyValueFatou", "child": "AvramDividend.Classical.dividendStrategy_rightLimit_adapted_rightCont", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp20_k2277", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "BoundInfo.eq_D_10", "child": "BoundInfo_InfoTheory", "via": ["statement"]}
-{"parent": "BoundInfo.eq_D_10", "child": "BoundInfo_PauwelsTableI", "via": ["statement"]}
+{"parent": "BoundInfo.eq_D_10", "child": "BoundInfo_InfoTheory", "via": ["solution", "statement"]}
+{"parent": "BoundInfo.eq_D_10", "child": "BoundInfo_PauwelsTableI", "via": ["solution", "statement"]}
 {"parent": "TwistedBcQcdCerts.ym55_table1_ok", "child": "TwistedBcQcdCerts_91NRJ4", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k4745", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "BaryonKurtosisCerts.thm_table1_1d_su3_kurtosis", "child": "BaryonKurtosisCerts_9Z1B4R", "via": ["solution", "statement"]}
@@ -36876,8 +36876,8 @@
 {"parent": "RamanujanLostNotebook.PartI.entry_1_7_1_p02", "child": "RamanujanLostNotebook_PartI_shared_thetaPhi", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartI.entry_1_7_1_p02", "child": "RamanujanLostNotebook_PartI_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "Cycbp.K3", "child": "Cycbp_ChordP", "via": ["solution", "statement"]}
-{"parent": "AdvFTQC.Codes.theorem_4_2", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.theorem_4_2", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["statement"]}
+{"parent": "AdvFTQC.Codes.theorem_4_2", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.Codes.theorem_4_2", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0636", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0755", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0548", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -38189,9 +38189,9 @@
 {"parent": "RPLib_FX_EtArtinVan_007", "child": "RPLib_FX_EtArtinVan_005", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0458", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_k0089", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_5", "child": "AdvFTQC_Codes_PolyEvaluation", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_5", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["statement"]}
-{"parent": "AdvFTQC.Codes.lemma_4_5", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_5", "child": "AdvFTQC_Codes_PolyEvaluation", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_5", "child": "AdvFTQC_Codes_PolyEvalProductCode", "via": ["solution", "statement"]}
+{"parent": "AdvFTQC.Codes.lemma_4_5", "child": "AdvFTQC_Codes_CSSSubsystemCode", "via": ["solution", "statement"]}
 {"parent": "DownwardClosedDelegationCore.sumFin_mul_left", "child": "DownwardClosedDelegationCore_84PR9Q", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp01_s62", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "RPLib_FX_EtH2W_016", "child": "RPLib_FX_EtH2W_013", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_be.Thm_GlobalTheory_EqHalf_equi_of_ptData
 -- name    : GlobalTheory.EqHalf.equi_of_ptData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:23.918809+00:00
 -- url     : https://prove2.me/theorems/bcbed2ef-7a4b-5750-b874-752b3fb03636

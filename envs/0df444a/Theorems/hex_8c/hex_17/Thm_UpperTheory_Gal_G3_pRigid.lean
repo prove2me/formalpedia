@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_17.Thm_UpperTheory_Gal_G3_pRigid
 -- name    : UpperTheory.Gal.G3.pRigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:47.573891+00:00
 -- url     : https://prove2.me/theorems/8c1789e3-2930-5b75-8246-39b317159b72

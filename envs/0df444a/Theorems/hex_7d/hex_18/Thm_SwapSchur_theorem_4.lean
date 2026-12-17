@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_18.Thm_SwapSchur_theorem_4
 -- name    : SwapSchur.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:10.502614+00:00
 -- url     : https://prove2.me/theorems/7d18bcd6-9192-5851-96f0-4d72832bf82a

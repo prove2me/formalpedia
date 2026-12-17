@@ -1,0 +1,85 @@
+-- Prove2me | solution 1 for GlobalTheory.ThetaRR.univ_torsion
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T18:25:23.709164+00:00
+-- url     : https://prove2.me/submissions/29286ae1-d795-4d51-bc21-b7380b5b2b60
+
+import Mathlib
+import Definitions.hex_d4.hex_74.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsFlagBundleRankOne
+import Definitions.hex_4e.hex_39.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__RegularAlteration_b78583d90351b40e
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_0c.hex_a3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsL2OnDiagonalOfIsL2Metric_5bf3b6f86442b8ac
+import Definitions.hex_9b.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsTateZero
+import Definitions.hex_99.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegularCoverPullbackThetaDegree
+import Definitions.hex_ca.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullRegCoverIsCInf
+import Definitions.hex_f3.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBcFiniteOfIso
+import Definitions.hex_fd.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernIntegralEqDegree
+import Definitions.hex_c5.hex_b0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SliceContDiff
+import Definitions.hex_48.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneVector
+import Definitions.hex_24.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SuperconnConstSmul
+import Definitions.hex_11.hex_26.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SetIntegralAddRight
+import Definitions.hex_32.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInv
+import Definitions.hex_09.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SetIntegralFinsetSumOfPeriodic
+import Definitions.hex_04.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatAcyclic
+import Definitions.hex_c7.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsThetaLineBundleStatement
+import Definitions.hex_0e.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeArithVarietyStatement
+import Definitions.hex_60.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DoublingMapGenericDegreeStatement
+import Definitions.hex_ef.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPullbackDoublingFourthPowerStatement
+import Definitions.hex_45.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHermitianMetricLineBundleStatement
+import Definitions.hex_ee.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTateWeightDoublingStatement
+import Definitions.hex_98.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualRiemannFramedChartsStatement
+import Definitions.hex_99.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodChartFramedThetaStatement
+import Definitions.hex_48.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateWeightPeriodChartStatement
+import Definitions.hex_38.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothOnPeriodChartCoverStatement
+import Definitions.hex_58.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPushforwardLineBundleStatement
+import Definitions.hex_e3.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaPushforwardMetricWeightsStatement
+import Definitions.hex_43.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniversalTorsionHermitianFunctionStatement
+import Definitions.hex_51.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneChainDescentFirstStatement
+import Definitions.hex_f1.hex_31.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvarianceRationalToRealSymplecticStatement
+import Definitions.hex_fa.hex_38.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticInvariantHermitianFunctionStatement
+import Definitions.hex_b6.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionFormUniversalFlatChernStatement
+import Definitions.hex_41.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernDensitySiegelPeriodStatement
+import Definitions.hex_cf.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TopFormIntegralDegreeStatement
+import Definitions.hex_15.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagChernScalingDegreeStatement
+import Definitions.hex_02.hex_04.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticFunctionalDoublingIsometryStatement
+import Definitions.hex_a0.hex_51.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticFunctionalQuadraticRelationsStatement
+import Definitions.hex_69.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticRiemannRochAbelianPrintedStatement
+import Definitions.hex_d0.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaChernClassBound
+import Theorems.hex_68.hex_73.Thm_GlobalTheory_ThetaRR_naturality
+import Theorems.hex_05.hex_b0.Thm_GlobalTheory_FrameBiextId_hF
+import Theorems.hex_1c.hex_15.Thm_GlobalTheory_T_invariance_rational_to_real_symplectic
+import Theorems.hex_34.hex_8d.Thm_GlobalTheory_T_symplectic_invariant_hermitian_function
+import Theorems.hex_fd.hex_9c.Thm_GlobalTheory_T_universal_torsion_hermitian_function
+import Theorems.hex_4f.hex_7b.Thm_GlobalTheory_T_universal_torsion_rational_symplectic_invariance
+import Theorems.hex_e1.hex_c4.Thm_ReciprocityTheory_L2DbarEstimates_I_cov
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry Set Matrix ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.CxPts GlobalTheory.ArInt GlobalTheory.TorsionForm GlobalTheory.ThetaRR
+open GlobalTheory.LB (toMod)
+open GlobalTheory.LieVB (omega)
+open GlobalTheory.IndefiniteRowSideFullHecke.SiegelReframe (Fl Pt stdLat symMat tauU siegel symPart ChernIsFlat IsMetric InducesPolarisation cov)
+open ReciprocityTheory.L2DbarEstimates (V)
+open Filter Topology
+open scoped ContDiff
+open GlobalTheory GlobalTheory.ThetaRR
+namespace GlobalTheory.ThetaRR
+theorem _root_.solution (HB : Published.BismutKoehlerTorsion) (g : ℕ) : ∃ t l : ℝ, ∀ s ∈ siegel g,
+    ∀ (v : symMat g) (T : Ext (1 + 1)), IsUnivTorsion g s v T →
+      T ∅ = t ∧ T Finset.univ = Complex.I * (l * sdens (tauU s) (tauU v) : ℝ) := by
+  obtain ⟨F, hF, hU⟩ := GlobalTheory.T.universal_torsion_hermitian_function HB naturality g
+  obtain ⟨t, l, h⟩ := GlobalTheory.T.symplectic_invariant_hermitian_function g F hF (GlobalTheory.T.invariance_rational_to_real_symplectic g F hF fun γ hγ s hs v => by
+    obtain ⟨h₁, h₂⟩ := GlobalTheory.T.universal_torsion_rational_symplectic_invariance HB naturality g γ hγ s hs
+    exact (hU s hs v _).1 (h₂ v _ ((hU _ h₁ _ _).2 rfl)))
+  exact ⟨t, l, fun s hs v T hT => (hU s hs v T).1 hT ▸ h s hs v⟩
+end GlobalTheory.ThetaRR

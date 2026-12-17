@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f9.Thm_GlobalTheory_T_thetaConstant_pow_eq_unit_mul_symmetricFunction
 -- name    : GlobalTheory.T.thetaConstant_pow_eq_unit_mul_symmetricFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:06:36.563223+00:00
 -- url     : https://prove2.me/theorems/76f931ef-07cc-55c9-99f3-4018bb9c5352

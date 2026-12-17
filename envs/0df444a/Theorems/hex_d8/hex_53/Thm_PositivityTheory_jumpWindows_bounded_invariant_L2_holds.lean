@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_53.Thm_PositivityTheory_jumpWindows_bounded_invariant_L2_holds
 -- name    : PositivityTheory.jumpWindows.bounded_invariant_L2_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:41.071942+00:00
 -- url     : https://prove2.me/theorems/d8536a32-27ba-5ce8-96a1-d3ed4583c6ff

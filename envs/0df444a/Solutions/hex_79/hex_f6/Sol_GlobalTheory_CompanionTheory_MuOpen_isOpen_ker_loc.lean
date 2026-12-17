@@ -1,0 +1,74 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.MuOpen.isOpen_ker_loc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T19:27:06.273082+00:00
+-- url     : https://prove2.me/submissions/78940240-7f7f-447e-bd90-17916d0e30f2
+
+import Mathlib
+import Definitions.hex_6d.hex_3b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_IsPairLevel
+import Definitions.hex_cc.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeCharacterUnramifiedAeAndExistsLevel
+import Definitions.hex_7c.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsFixedIff
+import Definitions.hex_23.hex_d0.Def_GroundTheory_GlobalFields_TateThesis_LocalConductor
+import Definitions.hex_3a.hex_5c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MuCharacterExists
+import Theorems.hex_fa.hex_fd.Thm_Formalism_FourierDecayAlt_P_EtaleIntegralityFacts_DB_comp
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_9e.hex_93.Thm_Formalism_FourierDecayAlt_P_NFx1_TC_CD_comp
+import Theorems.hex_93.hex_38.Thm_Formalism_FourierDecayAlt_P_Qx2_Good_comp
+import Theorems.hex_58.hex_ec.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Good_comp
+import Theorems.hex_9f.hex_89.Thm_Formalism_FourierDecayAlt_P_Ux11_loc
+import Theorems.hex_f6.hex_73.Thm_Formalism_HermitianLatticeCounting_P_GoodMap_comp
+import Theorems.hex_57.hex_e8.Thm_GlobalTheory_AbLaw_CubeGen_TrivAt_comp
+import Theorems.hex_38.hex_69.Thm_GlobalTheory_AdelicU_IsModerate_comp
+import Theorems.hex_be.hex_82.Thm_GlobalTheory_AmpleLocal_Gen_loc
+import Theorems.hex_b2.hex_db.Thm_GlobalTheory_Core_Rk_MITower_ker
+import Theorems.hex_69.hex_73.Thm_GlobalTheory_CuspRep_CG_IsLoc_loc
+import Theorems.hex_a7.hex_85.Thm_GlobalTheory_GaugeEx_HermMod_Scales_comp
+import Theorems.hex_e0.hex_2d.Thm_GlobalTheory_IntegralExpansion_SecIsMul_comp
+import Theorems.hex_25.hex_3e.Thm_GlobalTheory_IsAdicFamily_comp
+import Theorems.hex_68.hex_4a.Thm_GlobalTheory_IsGradedMap_comp
+import Theorems.hex_a2.hex_2e.Thm_GlobalTheory_KuennethOne_loc
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_35.hex_34.Thm_GlobalTheory_MemKL_comp
+import Theorems.hex_48.hex_75.Thm_GlobalTheory_Mem_Chr_Determ_continuous_localIdele
+import Theorems.hex_0c.hex_15.Thm_GlobalTheory_Mem_UnrAe_continuous_localIdele
+import Theorems.hex_a6.hex_10.Thm_GlobalTheory_RootEx_UniformLattices_isOpen_ker_of_continuous
+import Theorems.hex_87.hex_75.Thm_GlobalTheory_SecRingIso_Corresp_comp
+import Theorems.hex_92.hex_f3.Thm_GlobalTheory_SepPoints_SameGerms_comp
+import Theorems.hex_97.hex_17.Thm_GlobalTheory_SmGL_IsSmoothChar_comp
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_UU_CubWeil_comp
+import Theorems.hex_e9.hex_35.Thm_GlobalTheory_UU_InK_comp
+import Theorems.hex_5e.hex_67.Thm_GlobalTheory_UU_IsCPMap_comp
+import Theorems.hex_bc.hex_b1.Thm_GlobalTheory_WeilCube_IsRatio_comp
+import Theorems.hex_55.hex_b0.Thm_GroundTheory_Automorphic_Sobolev_HasOrder_comp
+import Theorems.hex_9a.hex_48.Thm_GroundTheory_Automorphic_Sobolev_IsLocal_comp
+import Theorems.hex_a5.hex_9a.Thm_GroundTheory_Automorphic_Sobolev_OpBound_comp
+import Theorems.hex_fe.hex_ff.Thm_GroundTheory_Global_Complex_units_noSmallSubgroups
+import Theorems.hex_88.hex_54.Thm_GroundTheory_Global_IdeleGroup_isOpen_ker_of_continuous
+import Theorems.hex_48.hex_b4.Thm_GroundTheory_Global_isOpen_ker_of_continuous
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_9f.hex_8f.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_ker
+import Theorems.hex_0f.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsGrpPullback_comp
+import Theorems.hex_55.hex_af.Thm_ReciprocityTheory_L2DbarEstimates_CkR_comp
+import Theorems.hex_fd.hex_89.Thm_ReciprocityTheory_L2DbarEstimates_SmoothR_comp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Filter
+open GlobalTheory.BCT Formalism.L2.Host PositivityTheory.Rg.BcB.F.Ex0 PositivityTheory.Rg.Bc.ArchbcB.B
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.MuOpen
+namespace GlobalTheory.CompanionTheory.MuOpen
+theorem _root_.solution {L : Type} [Field L] [NumberField L] (χ : HChar L) (w : HeightOneSpectrum (𝓞 L)) :
+    IsOpen ((χ.loc w).ker : Set (w.adicCompletion L)ˣ) :=
+  GroundTheory.Global.isOpen_ker_of_continuous w GroundTheory.Global.Complex.units_noSmallSubgroups (χ.loc w)
+    (χ.2.1.comp (GlobalTheory.Mem.UnrAe.continuous_localIdele w))
+end GlobalTheory.CompanionTheory.MuOpen

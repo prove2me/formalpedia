@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0c.Thm_PositivityTheory_SiegelWeilFormula_KAway_awayAct_of_tAll
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.awayAct_of_tAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:51:31.281145+00:00
 -- url     : https://prove2.me/theorems/900ca0f8-663e-50da-8a40-3a39f3eb8c1c

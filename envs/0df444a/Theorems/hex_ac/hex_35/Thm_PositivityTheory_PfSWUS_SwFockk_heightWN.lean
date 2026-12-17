@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_35.Thm_PositivityTheory_PfSWUS_SwFockk_heightWN
 -- name    : PositivityTheory.PfSWUS.SwFockk.heightWN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:01.290331+00:00
 -- url     : https://prove2.me/theorems/ac351b1c-2733-5eae-97eb-704b78c16c44

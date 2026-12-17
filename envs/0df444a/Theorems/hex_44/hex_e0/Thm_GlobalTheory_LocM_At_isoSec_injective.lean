@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e0.Thm_GlobalTheory_LocM_At_isoSec_injective
 -- name    : GlobalTheory.LocM.At.isoSec_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:24.60739+00:00
 -- url     : https://prove2.me/theorems/44e073dd-98cc-5906-862b-9f513e94b9dc

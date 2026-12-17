@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2d.Thm_GlobalTheory_ArchLim_CurvFam_eq_zero_of_snd
 -- name    : GlobalTheory.ArchLim.CurvFam.eq_zero_of_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:50.645983+00:00
 -- url     : https://prove2.me/theorems/012d5b58-ce6d-533c-a3ae-e2ca20f58e2b

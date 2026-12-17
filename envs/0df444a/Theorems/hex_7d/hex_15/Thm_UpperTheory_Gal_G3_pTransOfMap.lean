@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_15.Thm_UpperTheory_Gal_G3_pTransOfMap
 -- name    : UpperTheory.Gal.G3.pTransOfMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:19.748807+00:00
 -- url     : https://prove2.me/theorems/7d158439-2140-57f3-86f3-147764f2e64e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_9b.Thm_PositivityTheory_Rg_Sw_Glob_GenUnitH_tensAt_mem_idAt
 -- name    : PositivityTheory.Rg.Sw.Glob.GenUnitH.tensAt_mem_idAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:52:52.880989+00:00
 -- url     : https://prove2.me/theorems/be9b55cd-53e5-58bc-8bf1-29de039bb65f

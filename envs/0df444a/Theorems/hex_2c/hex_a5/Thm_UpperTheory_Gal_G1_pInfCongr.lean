@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a5.Thm_UpperTheory_Gal_G1_pInfCongr
 -- name    : UpperTheory.Gal.G1.pInfCongr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:41.922701+00:00
 -- url     : https://prove2.me/theorems/2ca5c572-ef3f-531e-b8d0-b26b05b3ee79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e7.Thm_GlobalTheory_LogCanonicalReflexive_logCanonical_refl_of_boundary
 -- name    : GlobalTheory.LogCanonicalReflexive.logCanonical_refl_of_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:39.687192+00:00
 -- url     : https://prove2.me/theorems/05e76986-6b28-5526-8c17-54dda058ac87

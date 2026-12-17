@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_27.Thm_GlobalTheory_PolPrimeTo_perfect_of_primeTo
 -- name    : GlobalTheory.PolPrimeTo.perfect_of_primeTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:35:07.859484+00:00
 -- url     : https://prove2.me/theorems/d727a1f6-8763-5b0b-a977-2467d016dff2

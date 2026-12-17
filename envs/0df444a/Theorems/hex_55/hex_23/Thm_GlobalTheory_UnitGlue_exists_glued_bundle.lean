@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_23.Thm_GlobalTheory_UnitGlue_exists_glued_bundle
 -- name    : GlobalTheory.UnitGlue.exists_glued_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:53.102409+00:00
 -- url     : https://prove2.me/theorems/552345d1-e2bf-58d0-bb1e-ef29b0468717

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_5d.Thm_GlobalTheory_ChrMatch_star_character_square_eq
 -- name    : GlobalTheory.ChrMatch.star_character_square_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:12.754262+00:00
 -- url     : https://prove2.me/theorems/845d6830-96e7-578c-ac59-c9be74441792

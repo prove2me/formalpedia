@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d7.Thm_UpperTheory_exists_complex_embedding_extension
 -- name    : UpperTheory.exists_complex_embedding_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:37.627469+00:00
 -- url     : https://prove2.me/theorems/4bd70e3a-02ac-51a6-be58-a38704ca8fda

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_5d.Thm_GlobalTheory_SelfCont_tendsto_selfInter
 -- name    : GlobalTheory.SelfCont.tendsto_selfInter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:55.216324+00:00
 -- url     : https://prove2.me/theorems/b95d2720-8fe9-58fb-b6df-a760b639dbd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ee.Thm_GlobalTheory_T_exists_periodGroup_point_lifting_rowGroup_localElements
 -- name    : GlobalTheory.T.exists_periodGroup_point_lifting_rowGroup_localElements
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:42.054544+00:00
 -- url     : https://prove2.me/theorems/1bee5db7-7e8a-5f0e-96fe-84e0ae8215c9

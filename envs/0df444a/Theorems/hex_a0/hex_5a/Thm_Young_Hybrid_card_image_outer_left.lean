@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5a.Thm_Young_Hybrid_card_image_outer_left
 -- name    : Young.Hybrid.card_image_outer_left
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:54.140882+00:00
 -- url     : https://prove2.me/theorems/a05a471e-1049-5253-85d4-197247f16753

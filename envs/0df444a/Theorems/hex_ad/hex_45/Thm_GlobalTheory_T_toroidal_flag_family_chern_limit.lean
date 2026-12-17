@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_45.Thm_GlobalTheory_T_toroidal_flag_family_chern_limit
 -- name    : GlobalTheory.T.toroidal_flag_family_chern_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:01:21.363462+00:00
 -- url     : https://prove2.me/theorems/ad4528bb-8413-5b98-8451-fe3507616f0e

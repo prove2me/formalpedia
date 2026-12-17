@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_43.Thm_PositivityTheory_Rg_Sw_Glob_schDeriv
 -- name    : PositivityTheory.Rg.Sw.Glob.schDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:41.067134+00:00
 -- url     : https://prove2.me/theorems/8b4366c9-f4ae-5faf-b989-a45edf754904

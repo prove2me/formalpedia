@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_06.Thm_GlobalTheory_MixXChar_levi_scalar_one
 -- name    : GlobalTheory.MixXChar.levi_scalar_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:21.916315+00:00
 -- url     : https://prove2.me/theorems/5c066de3-1776-5da3-87e1-1985841f0cea

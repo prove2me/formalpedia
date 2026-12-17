@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f0.Thm_UpperTheory_Gal_FiniteEtaleModels_exists_wit
 -- name    : UpperTheory.Gal.FiniteEtaleModels.exists_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:49.705029+00:00
 -- url     : https://prove2.me/theorems/b7f0bcc9-b949-50d4-bb6b-1a1e3d960c70

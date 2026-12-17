@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_08.Thm_GlobalTheory_T_polarization_form_over_dvr_prime_to_l
 -- name    : GlobalTheory.T.polarization_form_over_dvr_prime_to_l
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:41.292878+00:00
 -- url     : https://prove2.me/theorems/260893c7-e830-5500-b0b6-443a92c5eb6f

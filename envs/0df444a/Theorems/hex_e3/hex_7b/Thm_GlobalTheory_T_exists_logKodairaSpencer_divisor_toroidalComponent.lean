@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7b.Thm_GlobalTheory_T_exists_logKodairaSpencer_divisor_toroidalComponent
 -- name    : GlobalTheory.T.exists_logKodairaSpencer_divisor_toroidalComponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:21.050566+00:00
 -- url     : https://prove2.me/theorems/e37b5efe-ac6b-5db9-a944-f30c520e1a7d

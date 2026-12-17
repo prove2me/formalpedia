@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7d.Thm_GlobalTheory_T_flag_point_number_field_model
 -- name    : GlobalTheory.T.flag_point_number_field_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:18.97848+00:00
 -- url     : https://prove2.me/theorems/a17d5104-a103-5b4f-8c7f-06f8ead9323a

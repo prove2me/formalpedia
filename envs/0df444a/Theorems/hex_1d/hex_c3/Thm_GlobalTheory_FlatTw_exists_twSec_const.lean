@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c3.Thm_GlobalTheory_FlatTw_exists_twSec_const
 -- name    : GlobalTheory.FlatTw.exists_twSec_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:33.043925+00:00
 -- url     : https://prove2.me/theorems/1dc3a7c4-c199-5677-bf47-9f7495d290f9

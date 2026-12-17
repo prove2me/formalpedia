@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9e.Thm_SwitchbackFLD_theorem_4
 -- name    : SwitchbackFLD.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:03.087198+00:00
 -- url     : https://prove2.me/theorems/719eaeb1-0bf4-5231-8106-27ba0eea6366

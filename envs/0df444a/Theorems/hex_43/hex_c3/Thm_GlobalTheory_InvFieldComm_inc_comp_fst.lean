@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c3.Thm_GlobalTheory_InvFieldComm_inc_comp_fst
 -- name    : GlobalTheory.InvFieldComm.inc_comp_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:49.291851+00:00
 -- url     : https://prove2.me/theorems/43c36cc8-b1c9-5d0c-90f4-f61620401482

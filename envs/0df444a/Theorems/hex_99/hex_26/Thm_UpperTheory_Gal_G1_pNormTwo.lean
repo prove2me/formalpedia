@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_26.Thm_UpperTheory_Gal_G1_pNormTwo
 -- name    : UpperTheory.Gal.G1.pNormTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:13.277851+00:00
 -- url     : https://prove2.me/theorems/9926a1a0-e5e8-54cb-917f-b7ac00030045

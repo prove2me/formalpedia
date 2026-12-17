@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_eb.Thm_GlobalTheory_T_adapted_frame_base_change_field_point
 -- name    : GlobalTheory.T.adapted_frame_base_change_field_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:45.839759+00:00
 -- url     : https://prove2.me/theorems/b7eb9a29-8812-5b3c-8184-5cc794c38ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_23.Thm_GlobalTheory_T_pairDet_norm_le_attained_and_sub_norm_lt
 -- name    : GlobalTheory.T.pairDet_norm_le_attained_and_sub_norm_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:48.595772+00:00
 -- url     : https://prove2.me/theorems/a123c75e-3616-5252-a80f-c84c1c84a1e8

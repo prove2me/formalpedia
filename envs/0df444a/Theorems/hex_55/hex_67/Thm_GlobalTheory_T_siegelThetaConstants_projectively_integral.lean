@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_67.Thm_GlobalTheory_T_siegelThetaConstants_projectively_integral
 -- name    : GlobalTheory.T.siegelThetaConstants_projectively_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:05.298714+00:00
 -- url     : https://prove2.me/theorems/5567f2a2-c288-551a-b12e-5c5fdd22bcfc

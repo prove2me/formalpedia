@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1f.Thm_GlobalTheory_InterpChgCover_smooth_cInf_conj
 -- name    : GlobalTheory.InterpChgCover.smooth_cInf_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:46:46.419478+00:00
 -- url     : https://prove2.me/theorems/251f3707-f94b-5557-b031-332ac0d43e0c

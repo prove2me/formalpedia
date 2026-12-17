@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c3.Thm_GlobalTheory_T_flag_bundle_pullback_base_change
 -- name    : GlobalTheory.T.flag_bundle_pullback_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:37.389346+00:00
 -- url     : https://prove2.me/theorems/c3c3b8f7-60bb-5368-beea-58bdbef5762b

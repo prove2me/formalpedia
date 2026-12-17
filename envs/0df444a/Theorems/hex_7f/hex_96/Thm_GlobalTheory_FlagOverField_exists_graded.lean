@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_96.Thm_GlobalTheory_FlagOverField_exists_graded
 -- name    : GlobalTheory.FlagOverField.exists_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:49:42.915106+00:00
 -- url     : https://prove2.me/theorems/7f967891-032f-5d33-9307-9494e46c18f1

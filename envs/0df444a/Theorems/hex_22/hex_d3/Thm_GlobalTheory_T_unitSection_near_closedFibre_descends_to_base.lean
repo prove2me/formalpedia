@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d3.Thm_GlobalTheory_T_unitSection_near_closedFibre_descends_to_base
 -- name    : GlobalTheory.T.unitSection_near_closedFibre_descends_to_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:05.030564+00:00
 -- url     : https://prove2.me/theorems/22d3edc0-68ab-5a25-b907-1548898c72c7

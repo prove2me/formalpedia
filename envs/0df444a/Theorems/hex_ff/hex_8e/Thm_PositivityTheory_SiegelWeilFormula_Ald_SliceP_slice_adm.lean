@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8e.Thm_PositivityTheory_SiegelWeilFormula_Ald_SliceP_slice_adm
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:02.634479+00:00
 -- url     : https://prove2.me/theorems/ff8ea31b-7cbd-5062-858f-eba33c929bfb

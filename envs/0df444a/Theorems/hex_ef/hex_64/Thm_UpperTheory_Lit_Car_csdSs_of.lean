@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_64.Thm_UpperTheory_Lit_Car_csdSs_of
 -- name    : UpperTheory.Lit.Car.csdSs_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:00:27.527747+00:00
 -- url     : https://prove2.me/theorems/ef646e39-9820-5c86-a65d-7743b9546123

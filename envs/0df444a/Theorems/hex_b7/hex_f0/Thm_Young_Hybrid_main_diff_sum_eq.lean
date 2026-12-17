@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f0.Thm_Young_Hybrid_main_diff_sum_eq
 -- name    : Young.Hybrid.main_diff_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:44:30.296511+00:00
 -- url     : https://prove2.me/theorems/b7f07ad5-6a39-5492-907b-cfce7e578d2f

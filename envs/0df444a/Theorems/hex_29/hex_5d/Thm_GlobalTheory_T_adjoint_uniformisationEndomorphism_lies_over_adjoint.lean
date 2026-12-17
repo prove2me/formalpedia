@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5d.Thm_GlobalTheory_T_adjoint_uniformisationEndomorphism_lies_over_adjoint
 -- name    : GlobalTheory.T.adjoint_uniformisationEndomorphism_lies_over_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:37.775727+00:00
 -- url     : https://prove2.me/theorems/295d71ab-a506-5f15-bd2c-97f831179d86

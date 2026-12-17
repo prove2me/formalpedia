@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b3.Thm_UpperTheory_heckeCorrespondence_isogeny_of_trace_crt
 -- name    : UpperTheory.heckeCorrespondence_isogeny_of_trace_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:53.507705+00:00
 -- url     : https://prove2.me/theorems/cfb3719f-52c7-5edc-94b8-e0b054fc7a78

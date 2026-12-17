@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f9.Thm_UpperTheory_split_eigen_tangent_coordinates
 -- name    : UpperTheory.split_eigen_tangent_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:37.286793+00:00
 -- url     : https://prove2.me/theorems/41f903fb-1f7a-5e62-b8dc-8a17008fd9d2

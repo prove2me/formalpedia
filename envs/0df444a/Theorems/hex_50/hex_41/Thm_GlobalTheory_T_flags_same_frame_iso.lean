@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_41.Thm_GlobalTheory_T_flags_same_frame_iso
 -- name    : GlobalTheory.T.flags_same_frame_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:39.22136+00:00
 -- url     : https://prove2.me/theorems/50410970-4ab4-578a-aa10-0b0aa8774ab0

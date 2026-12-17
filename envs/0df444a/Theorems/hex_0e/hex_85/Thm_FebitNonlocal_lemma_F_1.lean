@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_85.Thm_FebitNonlocal_lemma_F_1
 -- name    : FebitNonlocal.lemma_F_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:11:26.546213+00:00
 -- url     : https://prove2.me/theorems/0e8542b2-078e-53f9-a8b5-09cd4b9344f3

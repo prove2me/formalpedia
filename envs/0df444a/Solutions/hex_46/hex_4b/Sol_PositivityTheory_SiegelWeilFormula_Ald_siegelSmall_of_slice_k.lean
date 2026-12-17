@@ -1,0 +1,29 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Ald.siegelSmall_of_slice_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:02:33.461812+00:00
+-- url     : https://prove2.me/submissions/9dc5b885-fd2f-4017-baff-c7905e6e538a
+
+import Definitions.hex_ce.hex_a3.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_SiegelP
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_a7.hex_7c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelSmallK
+import Definitions.hex_5e.hex_c7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldSiegel
+import Definitions.hex_3d.hex_60.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldSiegelP
+import Theorems.hex_00.hex_3a.Thm_PositivityTheory_SiegelWeilFormula_Ald_Ldx_adaptedChar
+import Theorems.hex_f2.hex_e1.Thm_PositivityTheory_SiegelWeilFormula_Ald_siegelSmall_of_k
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Ald
+namespace PositivityTheory.SiegelWeilFormula.Ald
+theorem _root_.solution (hF : SliceFacts) : _root_.PositivityTheory.SiegelWeilFormula.Ald.SiegelSmall_k := _root_.PositivityTheory.SiegelWeilFormula.Ald.siegelSmall_of_k hF Ldx.adaptedChar
+end PositivityTheory.SiegelWeilFormula.Ald

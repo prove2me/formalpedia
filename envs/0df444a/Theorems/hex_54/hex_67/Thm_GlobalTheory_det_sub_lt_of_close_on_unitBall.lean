@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_67.Thm_GlobalTheory_det_sub_lt_of_close_on_unitBall
 -- name    : GlobalTheory.det_sub_lt_of_close_on_unitBall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:49.058622+00:00
 -- url     : https://prove2.me/theorems/54672c9b-0501-5e2e-a13e-75424e49ae17

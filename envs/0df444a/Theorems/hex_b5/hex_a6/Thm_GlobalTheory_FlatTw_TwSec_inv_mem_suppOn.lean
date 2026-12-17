@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a6.Thm_GlobalTheory_FlatTw_TwSec_inv_mem_suppOn
 -- name    : GlobalTheory.FlatTw.TwSec.inv_mem_suppOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:59.269276+00:00
 -- url     : https://prove2.me/theorems/b5a6ace0-a4c5-5b75-a212-a7aae3a0a00e

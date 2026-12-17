@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b7.Thm_GlobalTheory_T_hodge_chart_section_divisor
 -- name    : GlobalTheory.T.hodge_chart_section_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:57:34.11073+00:00
 -- url     : https://prove2.me/theorems/c4b7c946-fbef-53d0-a84f-7b3ee3aa99b9

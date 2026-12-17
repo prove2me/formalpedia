@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_95.Thm_GlobalTheory_UPel_HT_LieLin_lieMod_matAct_iff_lieIdeal_le_ker
 -- name    : GlobalTheory.UPel.HT.LieLin.lieMod_matAct_iff_lieIdeal_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:56:30.590948+00:00
 -- url     : https://prove2.me/theorems/f9958246-778d-5722-837e-0f2fc4cb0384

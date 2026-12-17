@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_be.Thm_GlobalTheory_TorusSpread_near_rkAt_of_maps
 -- name    : GlobalTheory.TorusSpread.near_rkAt_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:02.083503+00:00
 -- url     : https://prove2.me/theorems/f8be445a-b165-5874-892b-37f44bba132b

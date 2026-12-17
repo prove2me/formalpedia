@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_23.Thm_GlobalTheory_BcRead_FinPl_grNorm_of_tri
 -- name    : GlobalTheory.BcRead.FinPl.grNorm_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:55:18.93949+00:00
 -- url     : https://prove2.me/theorems/8723f2da-3647-5470-88c2-cfd37ac5cc2c

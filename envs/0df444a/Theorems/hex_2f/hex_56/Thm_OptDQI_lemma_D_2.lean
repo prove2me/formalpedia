@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_56.Thm_OptDQI_lemma_D_2
 -- name    : OptDQI.lemma_D_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:34.45749+00:00
 -- url     : https://prove2.me/theorems/2f5661a0-57d3-5fe5-9718-9ad111acae8c

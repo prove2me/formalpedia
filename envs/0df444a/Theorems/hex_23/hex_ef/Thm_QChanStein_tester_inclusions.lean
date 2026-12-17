@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ef.Thm_QChanStein_tester_inclusions
 -- name    : QChanStein.tester_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:39:53.309249+00:00
 -- url     : https://prove2.me/theorems/23efa0f9-e2d8-5a91-ac0f-d04eb92725dd

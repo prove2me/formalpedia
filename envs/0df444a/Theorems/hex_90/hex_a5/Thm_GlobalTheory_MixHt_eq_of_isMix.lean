@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a5.Thm_GlobalTheory_MixHt_eq_of_isMix
 -- name    : GlobalTheory.MixHt.eq_of_isMix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:20.809498+00:00
 -- url     : https://prove2.me/theorems/90a50235-988d-5014-9496-e9c9a9799255

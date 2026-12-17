@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9c.Thm_GlobalTheory_T_dual_eigen_hodge_metric
 -- name    : GlobalTheory.T.dual_eigen_hodge_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:53:48.467172+00:00
 -- url     : https://prove2.me/theorems/e99c695f-f191-5e04-b19d-5b72bebbe03e

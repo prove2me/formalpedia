@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_80.Thm_UpperTheory_Gal_W2_Seed_PerfCof_holds
 -- name    : UpperTheory.Gal.W2.Seed.PerfCof_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:05.447858+00:00
 -- url     : https://prove2.me/theorems/8380b3c6-2ab3-5d95-94c1-d1f983bb8a54

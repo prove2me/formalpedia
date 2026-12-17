@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0d.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelExists_of_smallness
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.modelExists_of_smallness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:15.057236+00:00
 -- url     : https://prove2.me/theorems/e50db78c-c0c9-53c6-8cb3-109ed4cd78d0

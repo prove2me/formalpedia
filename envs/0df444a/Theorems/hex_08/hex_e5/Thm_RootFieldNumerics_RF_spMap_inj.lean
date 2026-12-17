@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e5.Thm_RootFieldNumerics_RF_spMap_inj
 -- name    : RootFieldNumerics.RF.spMap_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:50.958998+00:00
 -- url     : https://prove2.me/theorems/08e50ac1-e1f8-5432-8a5c-a2b8fc118e6d

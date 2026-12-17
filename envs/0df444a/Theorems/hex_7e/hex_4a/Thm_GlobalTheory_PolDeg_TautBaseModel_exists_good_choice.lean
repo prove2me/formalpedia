@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4a.Thm_GlobalTheory_PolDeg_TautBaseModel_exists_good_choice
 -- name    : GlobalTheory.PolDeg.TautBaseModel.exists_good_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:50.416118+00:00
 -- url     : https://prove2.me/theorems/7e4a0c01-04b3-51de-88e8-c53e11dfa300

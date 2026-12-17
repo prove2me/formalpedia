@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_11.Thm_GlobalTheory_SemiposObj_semiPos_iff_isPsh
 -- name    : GlobalTheory.SemiposObj.semiPos_iff_isPsh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:55.700863+00:00
 -- url     : https://prove2.me/theorems/e311abbf-1b60-5549-93ee-2e9cfdac7331

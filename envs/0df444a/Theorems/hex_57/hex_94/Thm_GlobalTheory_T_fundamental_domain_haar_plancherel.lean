@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_94.Thm_GlobalTheory_T_fundamental_domain_haar_plancherel
 -- name    : GlobalTheory.T.fundamental_domain_haar_plancherel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:08.598685+00:00
 -- url     : https://prove2.me/theorems/579424d5-bf2f-59e6-ab44-0f647d9ea5b7

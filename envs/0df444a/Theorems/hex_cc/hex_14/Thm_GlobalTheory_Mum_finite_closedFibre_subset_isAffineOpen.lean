@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_14.Thm_GlobalTheory_Mum_finite_closedFibre_subset_isAffineOpen
 -- name    : GlobalTheory.Mum.finite_closedFibre_subset_isAffineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:10:34.970484+00:00
 -- url     : https://prove2.me/theorems/cc144a93-f93d-5799-82db-44028fd9a61b

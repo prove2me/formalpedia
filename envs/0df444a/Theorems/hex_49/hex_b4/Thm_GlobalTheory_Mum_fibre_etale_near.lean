@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b4.Thm_GlobalTheory_Mum_fibre_etale_near
 -- name    : GlobalTheory.Mum.fibre_etale_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:10:46.277578+00:00
 -- url     : https://prove2.me/theorems/49b472ef-66a6-5ab4-8fff-0aa1bfb2331d

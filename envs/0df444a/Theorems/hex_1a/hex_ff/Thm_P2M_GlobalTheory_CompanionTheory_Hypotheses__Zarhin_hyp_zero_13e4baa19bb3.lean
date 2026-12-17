@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ff.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_hyp_zero_13e4baa19bb3
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_hyp_zero_13e4baa19bb3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:37.414351+00:00
 -- url     : https://prove2.me/theorems/1aff5b75-a043-5249-ae91-e1be5bb2d750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d7.Thm_GlobalTheory_ThickBerg_ball_injects
 -- name    : GlobalTheory.ThickBerg.ball_injects
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:11:59.753045+00:00
 -- url     : https://prove2.me/theorems/bfd7e8d5-e49b-509e-9e60-cfeffc679065

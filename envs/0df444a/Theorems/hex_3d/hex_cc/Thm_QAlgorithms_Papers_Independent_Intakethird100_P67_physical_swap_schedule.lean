@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_cc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_physical_swap_schedule
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.physical_swap_schedule
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T06:41:57.115484+00:00
 -- url     : https://prove2.me/theorems/3dcc0d9b-6b5a-5666-aead-586a67f8a43f

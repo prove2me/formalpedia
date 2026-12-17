@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_62.Thm_GlobalTheory_ShFam_MetsTest_isCutoff
 -- name    : GlobalTheory.ShFam.MetsTest.isCutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:53.018915+00:00
 -- url     : https://prove2.me/theorems/b8629996-5198-5178-bf0f-bbeee270ef7f

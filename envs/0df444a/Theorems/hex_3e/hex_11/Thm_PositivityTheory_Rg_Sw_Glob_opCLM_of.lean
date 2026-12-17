@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_11.Thm_PositivityTheory_Rg_Sw_Glob_opCLM_of
 -- name    : PositivityTheory.Rg.Sw.Glob.opCLM_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:45:10.056665+00:00
 -- url     : https://prove2.me/theorems/3e116540-1709-50af-854f-bc5d35d71b5e

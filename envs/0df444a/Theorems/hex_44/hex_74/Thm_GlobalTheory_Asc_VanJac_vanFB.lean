@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_74.Thm_GlobalTheory_Asc_VanJac_vanFB
 -- name    : GlobalTheory.Asc.VanJac.vanFB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:01.858385+00:00
 -- url     : https://prove2.me/theorems/4474c6e8-3dd8-501a-8098-292fd906b800

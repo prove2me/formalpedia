@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_33.Thm_UpperTheory_Gal_W2_Seed_pOrbEx
 -- name    : UpperTheory.Gal.W2.Seed.pOrbEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:37.581952+00:00
 -- url     : https://prove2.me/theorems/d5339e13-aac0-53bd-9aa5-81674014188c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_da.Thm_GlobalTheory_T_heatOperator_symbolZero_eq_connection
 -- name    : GlobalTheory.T.heatOperator_symbolZero_eq_connection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:03.485632+00:00
 -- url     : https://prove2.me/theorems/badaaa04-9d0b-5d7a-a797-68c3717d7c6b

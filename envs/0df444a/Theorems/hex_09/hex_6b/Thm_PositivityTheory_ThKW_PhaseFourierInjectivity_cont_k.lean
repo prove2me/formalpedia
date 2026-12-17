@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_6b.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_cont_k
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.cont_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:20.351027+00:00
 -- url     : https://prove2.me/theorems/096b2842-ebb4-5d50-9458-eeebb2c9689f

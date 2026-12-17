@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_40.Thm_UpperTheory_Gal_Spc_regTr
 -- name    : UpperTheory.Gal.Spc.regTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:45.237213+00:00
 -- url     : https://prove2.me/theorems/d64003cf-33fc-5489-808b-79cb84b7b986

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e0.Thm_Young_Hybrid_norm_gammaFac_le_large
 -- name    : Young.Hybrid.norm_gammaFac_le_large
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:44.227479+00:00
 -- url     : https://prove2.me/theorems/fee001c7-6921-5404-9fcc-6ce20945f514

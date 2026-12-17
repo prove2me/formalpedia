@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_21.Thm_GlobalTheory_T_boundary_setting_restrict_subvariety
 -- name    : GlobalTheory.T.boundary_setting_restrict_subvariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:47:28.053878+00:00
 -- url     : https://prove2.me/theorems/a521009e-cb2b-52ec-a452-cde3fd52b0d7

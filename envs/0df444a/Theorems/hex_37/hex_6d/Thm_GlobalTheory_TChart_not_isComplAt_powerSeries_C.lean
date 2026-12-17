@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6d.Thm_GlobalTheory_TChart_not_isComplAt_powerSeries_C
 -- name    : GlobalTheory.TChart.not_isComplAt_powerSeries_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:57.46049+00:00
 -- url     : https://prove2.me/theorems/376da16c-ce93-5a71-97d3-3456c3e875ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0f.Thm_GlobalTheory_T_weighted_form_chart_transition
 -- name    : GlobalTheory.T.weighted_form_chart_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:50:05.692889+00:00
 -- url     : https://prove2.me/theorems/b70ff683-3a14-50e8-9c4c-32dbffec7785

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d9.Thm_UpperTheory_arithmeticGroup_congruenceSubgroupProperty
 -- name    : UpperTheory.arithmeticGroup_congruenceSubgroupProperty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:24.230033+00:00
 -- url     : https://prove2.me/theorems/afd9e6e7-b987-57b5-85fe-f0193aa891c0

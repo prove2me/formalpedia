@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_be.Thm_UpperTheory_Gal_W2_Seed_Ori_evM_conj
 -- name    : UpperTheory.Gal.W2.Seed.Ori.evM_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:59.951596+00:00
 -- url     : https://prove2.me/theorems/ebbeb783-fc63-5f9f-aa95-9e41bb2fc01f

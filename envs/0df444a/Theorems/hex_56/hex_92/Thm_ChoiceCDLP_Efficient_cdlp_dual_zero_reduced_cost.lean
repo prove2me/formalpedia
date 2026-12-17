@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_92.Thm_ChoiceCDLP_Efficient_cdlp_dual_zero_reduced_cost
 -- name    : ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T07:27:49.990373+00:00
 -- url     : https://prove2.me/theorems/56928854-2ba6-4491-8f62-695646a122c6

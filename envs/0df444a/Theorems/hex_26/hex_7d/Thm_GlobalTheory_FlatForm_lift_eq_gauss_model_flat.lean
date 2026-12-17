@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7d.Thm_GlobalTheory_FlatForm_lift_eq_gauss_model_flat
 -- name    : GlobalTheory.FlatForm.lift_eq_gauss_model_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:13.749305+00:00
 -- url     : https://prove2.me/theorems/267ddeee-d4cf-529e-bd5e-e445571130aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4f.Thm_GlobalTheory_Mem_LocalPack_frobOrder_eq
 -- name    : GlobalTheory.Mem.LocalPack.frobOrder_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:14.474324+00:00
 -- url     : https://prove2.me/theorems/b84fa4c2-7b0f-5027-9a60-a1bb9c4e224b

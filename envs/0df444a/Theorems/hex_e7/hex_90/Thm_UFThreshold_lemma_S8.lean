@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_90.Thm_UFThreshold_lemma_S8
 -- name    : UFThreshold.lemma_S8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T10:08:47.319479+00:00
 -- url     : https://prove2.me/theorems/e790e3d2-eef0-572d-8ee3-bd2fcfff3bf4

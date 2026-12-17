@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b1.Thm_SquareStatements_emb_immersion
 -- name    : SquareStatements.emb_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:17.041094+00:00
 -- url     : https://prove2.me/theorems/abb15178-2570-5195-bfaa-7a7fbfc8aff1

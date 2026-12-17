@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cc.Thm_GlobalTheory_TwFam_trel_cocycle
 -- name    : GlobalTheory.TwFam.trel_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:55.145387+00:00
 -- url     : https://prove2.me/theorems/0bcc94c9-1056-5e27-bb31-8a0afb28dc43

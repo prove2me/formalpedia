@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_f5.Thm_GlobalTheory_T_normalisedTwistedFactor_value_at_latticePoint
 -- name    : GlobalTheory.T.normalisedTwistedFactor_value_at_latticePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:00:27.22231+00:00
 -- url     : https://prove2.me/theorems/34f5e04b-28fa-54ed-bfce-38dcbc0a340b

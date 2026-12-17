@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_f2.Thm_UpperTheory_exists_number_field_point_of_generic
 -- name    : UpperTheory.exists_number_field_point_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:49.901417+00:00
 -- url     : https://prove2.me/theorems/b8f26f2a-7571-598a-9fa3-2abcd60e1c2a

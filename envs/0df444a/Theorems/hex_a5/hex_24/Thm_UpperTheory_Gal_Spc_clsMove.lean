@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_24.Thm_UpperTheory_Gal_Spc_clsMove
 -- name    : UpperTheory.Gal.Spc.clsMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:44.591954+00:00
 -- url     : https://prove2.me/theorems/a5247211-87ad-530c-8729-0c86ddbbe929

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ad.Thm_GlobalTheory_ShFam_IsBdOf_met_eq
 -- name    : GlobalTheory.ShFam.IsBdOf.met_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:19.664262+00:00
 -- url     : https://prove2.me/theorems/b0ad1d66-3f26-5eaf-802f-68d5732ff0f9

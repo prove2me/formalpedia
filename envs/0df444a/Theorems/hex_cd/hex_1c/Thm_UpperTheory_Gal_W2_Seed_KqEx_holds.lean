@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1c.Thm_UpperTheory_Gal_W2_Seed_KqEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.KqEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:16.651384+00:00
 -- url     : https://prove2.me/theorems/cd1c9efe-d021-5ca9-af8c-490d096afbea

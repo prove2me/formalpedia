@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b4.Thm_P2M_PositivityTheory_PrwZar_eMap__comp_eMap_e390e3c232df
 -- name    : P2M_PositivityTheory_PrwZar_eMap__comp_eMap_e390e3c232df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:02.145958+00:00
 -- url     : https://prove2.me/theorems/b1b4429f-731e-5e6a-8492-9e5c29c072ac

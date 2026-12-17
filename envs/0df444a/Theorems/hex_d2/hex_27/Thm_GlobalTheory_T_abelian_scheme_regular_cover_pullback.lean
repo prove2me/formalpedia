@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_27.Thm_GlobalTheory_T_abelian_scheme_regular_cover_pullback
 -- name    : GlobalTheory.T.abelian_scheme_regular_cover_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:47.644935+00:00
 -- url     : https://prove2.me/theorems/d227c448-3b51-5161-8137-c3d87267519a

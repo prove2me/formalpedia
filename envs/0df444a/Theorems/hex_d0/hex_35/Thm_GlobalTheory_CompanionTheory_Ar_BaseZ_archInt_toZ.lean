@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_archInt_toZ
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.archInt_toZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:05:11.110676+00:00
 -- url     : https://prove2.me/theorems/d035bee5-3948-5443-bd1f-c9303ebb1767

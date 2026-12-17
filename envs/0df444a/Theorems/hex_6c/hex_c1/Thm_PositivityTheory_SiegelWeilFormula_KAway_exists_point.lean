@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c1.Thm_PositivityTheory_SiegelWeilFormula_KAway_exists_point
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:47.765387+00:00
 -- url     : https://prove2.me/theorems/6cc1dc19-6468-51e0-af05-0e9929173580

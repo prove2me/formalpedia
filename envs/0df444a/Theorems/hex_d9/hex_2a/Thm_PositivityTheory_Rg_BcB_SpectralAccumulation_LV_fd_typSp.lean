@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_fd_typSp
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.fd_typSp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:37:21.46458+00:00
 -- url     : https://prove2.me/theorems/d92ac445-7866-5528-b158-83b31bd61560

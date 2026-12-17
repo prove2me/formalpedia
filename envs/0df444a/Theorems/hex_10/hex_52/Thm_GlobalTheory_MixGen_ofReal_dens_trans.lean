@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_52.Thm_GlobalTheory_MixGen_ofReal_dens_trans
 -- name    : GlobalTheory.MixGen.ofReal_dens_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:30.907618+00:00
 -- url     : https://prove2.me/theorems/105268a2-b40b-57af-be89-57c93ddf96e5

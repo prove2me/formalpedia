@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_13.Thm_UpperTheory_padic_span_coordinate_lattice
 -- name    : UpperTheory.padic_span_coordinate_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:10.597013+00:00
 -- url     : https://prove2.me/theorems/db13f506-9d4b-5cd9-888c-dd0d3c7a7919

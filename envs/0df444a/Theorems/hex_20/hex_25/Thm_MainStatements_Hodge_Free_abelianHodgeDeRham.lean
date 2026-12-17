@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_25.Thm_MainStatements_Hodge_Free_abelianHodgeDeRham
 -- name    : MainStatements.Hodge.Free.abelianHodgeDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:43.449553+00:00
 -- url     : https://prove2.me/theorems/2025a41e-78a4-563e-80df-1cac499ba7a2

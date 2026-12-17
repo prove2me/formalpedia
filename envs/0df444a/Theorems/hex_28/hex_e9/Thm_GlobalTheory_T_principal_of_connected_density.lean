@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e9.Thm_GlobalTheory_T_principal_of_connected_density
 -- name    : GlobalTheory.T.principal_of_connected_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:22.045494+00:00
 -- url     : https://prove2.me/theorems/28e95a0f-02ca-52c1-b362-b47d2e4df277

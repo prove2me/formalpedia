@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_eb.Thm_GlobalTheory_HorComp_exists_straightening_range_up
 -- name    : GlobalTheory.HorComp.exists_straightening_range_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:51.397661+00:00
 -- url     : https://prove2.me/theorems/42eb1652-c019-5c61-8d79-0b056700fb1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f1.Thm_GlobalTheory_ShFam_Pad_GenId_bdd_step
 -- name    : GlobalTheory.ShFam.Pad.GenId.bdd_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:10:50.746592+00:00
 -- url     : https://prove2.me/theorems/75f14726-2e3d-554c-a161-ba1234f29117

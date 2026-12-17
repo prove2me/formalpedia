@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_3a.Thm_GlobalTheory_Mean4O_Setup_shimXAt_eq
 -- name    : GlobalTheory.Mean4O.Setup.shimXAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:05.746786+00:00
 -- url     : https://prove2.me/theorems/bd3a418c-d9b3-5665-81c5-7e92d9887aee

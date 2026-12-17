@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f3.Thm_PositivityTheory_Xj7N_norm_genVal_le
 -- name    : PositivityTheory.Xj7N.norm_genVal_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:52.367199+00:00
 -- url     : https://prove2.me/theorems/13f343a2-6859-538f-b0fa-ff99c3630248

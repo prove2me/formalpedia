@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4f.Thm_GlobalTheory_T_reduction_regular_functions_good_primes
 -- name    : GlobalTheory.T.reduction_regular_functions_good_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:06.362125+00:00
 -- url     : https://prove2.me/theorems/af4f06be-c287-5101-9943-c15d4af9e164

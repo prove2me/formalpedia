@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_22.Thm_GlobalTheory_FlagZ_Loc_injective_and_exists_frame_mul_upper
 -- name    : GlobalTheory.FlagZ.Loc.injective_and_exists_frame_mul_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:23.399156+00:00
 -- url     : https://prove2.me/theorems/2022667e-21dd-5259-bfaa-0ba0f7aae3e6

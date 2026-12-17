@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_3f.Thm_Young_Hybrid_sum_pairs_lemma411
 -- name    : Young.Hybrid.sum_pairs_lemma411
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:34.080551+00:00
 -- url     : https://prove2.me/theorems/ae3f1f75-0c1d-5274-8305-926907408724

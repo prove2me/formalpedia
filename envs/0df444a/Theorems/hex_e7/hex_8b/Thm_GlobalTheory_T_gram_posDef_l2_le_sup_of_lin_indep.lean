@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8b.Thm_GlobalTheory_T_gram_posDef_l2_le_sup_of_lin_indep
 -- name    : GlobalTheory.T.gram_posDef_l2_le_sup_of_lin_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:30:46.790808+00:00
 -- url     : https://prove2.me/theorems/e78beaa0-0ff8-530d-a752-d53526bf33c6

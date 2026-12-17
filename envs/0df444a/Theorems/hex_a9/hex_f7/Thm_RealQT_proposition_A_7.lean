@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f7.Thm_RealQT_proposition_A_7
 -- name    : RealQT.proposition_A_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:50.43863+00:00
 -- url     : https://prove2.me/theorems/a9f760c7-1fff-5723-ad5e-6a6c5a421dbb

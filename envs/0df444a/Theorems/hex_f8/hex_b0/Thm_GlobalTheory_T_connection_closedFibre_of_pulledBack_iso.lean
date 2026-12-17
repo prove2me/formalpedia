@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_b0.Thm_GlobalTheory_T_connection_closedFibre_of_pulledBack_iso
 -- name    : GlobalTheory.T.connection_closedFibre_of_pulledBack_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:29:14.547702+00:00
 -- url     : https://prove2.me/theorems/f8b00128-f8c3-5d9a-8be5-200f452839c4

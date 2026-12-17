@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1b.Thm_GlobalTheory_FlatTw_TwSec_cInf_eq_of_hasPts
 -- name    : GlobalTheory.FlatTw.TwSec.cInf_eq_of_hasPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:32.580517+00:00
 -- url     : https://prove2.me/theorems/4c1baddb-f5ff-5f6a-8e02-263fba157902

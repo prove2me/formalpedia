@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b7.Thm_GlobalTheory_UMin_QF_finite_thetaData
 -- name    : GlobalTheory.UMin.QF.finite_thetaData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:04.5412+00:00
 -- url     : https://prove2.me/theorems/d3b7c7c8-9e03-5882-82ac-c4b93f34cfbf

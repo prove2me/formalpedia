@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ee.Thm_UpperTheory_Gal_W2_oOnto_of
 -- name    : UpperTheory.Gal.W2.oOnto_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:21.169496+00:00
 -- url     : https://prove2.me/theorems/d6ee9402-0efe-5fac-8de6-3f951bc79670

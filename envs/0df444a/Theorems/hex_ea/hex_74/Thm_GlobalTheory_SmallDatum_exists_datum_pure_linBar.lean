@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_74.Thm_GlobalTheory_SmallDatum_exists_datum_pure_linBar
 -- name    : GlobalTheory.SmallDatum.exists_datum_pure_linBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:57.789851+00:00
 -- url     : https://prove2.me/theorems/ea7438d8-33b3-5efe-af0f-969e93f716c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8d.Thm_ParSparseBlossom_proposition_S36
 -- name    : ParSparseBlossom.proposition_S36
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:02.530605+00:00
 -- url     : https://prove2.me/theorems/fa8d70ab-14f5-5684-9327-171a31740446

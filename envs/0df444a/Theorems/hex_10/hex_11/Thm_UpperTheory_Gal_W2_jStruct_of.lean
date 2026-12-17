@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_11.Thm_UpperTheory_Gal_W2_jStruct_of
 -- name    : UpperTheory.Gal.W2.jStruct_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:51.716023+00:00
 -- url     : https://prove2.me/theorems/10112c87-6301-5cb9-8663-8a4e2c2f058b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_4f.Thm_Young_Hybrid_isCompact_boxSep
 -- name    : Young.Hybrid.isCompact_boxSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:41.012991+00:00
 -- url     : https://prove2.me/theorems/3a4f7280-d140-50bb-8288-94b7b3bb3f0c

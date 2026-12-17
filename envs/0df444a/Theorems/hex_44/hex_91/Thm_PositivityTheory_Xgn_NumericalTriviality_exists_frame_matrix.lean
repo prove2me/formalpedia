@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_91.Thm_PositivityTheory_Xgn_NumericalTriviality_exists_frame_matrix
 -- name    : PositivityTheory.Xgn.NumericalTriviality.exists_frame_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:30.331614+00:00
 -- url     : https://prove2.me/theorems/44917ebb-ef07-540d-9f77-d6ef5146c281

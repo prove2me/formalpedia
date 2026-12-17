@@ -20363,12 +20363,12 @@
 {"parent": "CompPermOracle.proposition_4_8", "child": "CompPermOracle_oneQuery", "via": ["statement"]}
 {"parent": "CompPermOracle.proposition_4_8", "child": "CompPermOracle_opTensor", "via": ["statement"]}
 {"parent": "CompPermOracle.proposition_4_8", "child": "CompPermOracle_swapOp", "via": ["statement"]}
-{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_Alg", "via": ["statement"]}
-{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_Levels", "via": ["statement"]}
-{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
-{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_cpO", "via": ["statement"]}
-{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_opTensor", "via": ["statement"]}
-{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_swapOp", "via": ["statement"]}
+{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_Alg", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_Levels", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_PartialPerm", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_cpO", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_opTensor", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.remark_3_3", "child": "CompPermOracle_swapOp", "via": ["solution", "statement"]}
 {"parent": "CompPermOracle.theorem_4_2", "child": "CompPermOracle_Levels", "via": ["statement"]}
 {"parent": "CompPermOracle.theorem_4_2", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
 {"parent": "CompPermOracle.theorem_4_2", "child": "CompPermOracle_cpO", "via": ["statement"]}
@@ -35197,7 +35197,7 @@
 {"parent": "ConstrainedTrading.polymatroid_face_mnat_integral", "child": "ConstrainedTrading_polymatroid", "via": ["statement"]}
 {"parent": "ConstrainedTrading.polymatroid_face_mnat_integral", "child": "DiscreteConvex_MConvexSetsB_IntEmbed", "via": ["statement"]}
 {"parent": "ConstrainedTrading.polymatroid_face_mnat_integral", "child": "SteinitzExchange_Duality_SetFunction", "via": ["statement"]}
-{"parent": "ConstrainedTrading.theorem_2_2_mnat_intersection_hull", "child": "ConstrainedTrading_MNatConvexSet", "via": ["statement"]}
+{"parent": "ConstrainedTrading.theorem_2_2_mnat_intersection_hull", "child": "ConstrainedTrading_MNatConvexSet", "via": ["solution", "statement"]}
 {"parent": "ConstrainedTrading.theorem_2_2_mnat_intersection_hull", "child": "DiscreteConvex_MConvexSetsB_IntEmbed", "via": ["statement"]}
 {"parent": "ConstrainedTrading.theorem_2_3_integral_optimizer", "child": "ConstrainedTrading_MNatConcave", "via": ["statement"]}
 {"parent": "ConstrainedTrading.theorem_2_3_integral_optimizer", "child": "ConstrainedTrading_concaveExt", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9f.Thm_Young_Hybrid_exists_bound_psiSep
 -- name    : Young.Hybrid.exists_bound_psiSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:40.818566+00:00
 -- url     : https://prove2.me/theorems/b39fd55f-83b4-5c26-bde8-0d641cb12ec8

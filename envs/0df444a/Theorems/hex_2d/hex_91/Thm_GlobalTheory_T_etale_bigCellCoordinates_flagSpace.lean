@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_91.Thm_GlobalTheory_T_etale_bigCellCoordinates_flagSpace
 -- name    : GlobalTheory.T.etale_bigCellCoordinates_flagSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:34.99199+00:00
 -- url     : https://prove2.me/theorems/2d91ec7a-f132-56c2-a3f2-dba80c5109b0

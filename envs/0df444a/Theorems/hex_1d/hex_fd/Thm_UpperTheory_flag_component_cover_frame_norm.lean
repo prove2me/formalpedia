@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_fd.Thm_UpperTheory_flag_component_cover_frame_norm
 -- name    : UpperTheory.flag_component_cover_frame_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:21.026797+00:00
 -- url     : https://prove2.me/theorems/1dfda08f-1cd9-54e9-bb77-49bab38b27bf

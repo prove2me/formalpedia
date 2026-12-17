@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c5.Thm_UpperTheory_smooth_frame_generic
 -- name    : UpperTheory.smooth_frame_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:47.8854+00:00
 -- url     : https://prove2.me/theorems/efc5b550-f41b-5cf8-b286-13ab01860ad0

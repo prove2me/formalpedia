@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_76.Thm_UpperTheory_Gal_Spc_orbK_prod_eq_zero_of_slices
 -- name    : UpperTheory.Gal.Spc.orbK_prod_eq_zero_of_slices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:59.107742+00:00
 -- url     : https://prove2.me/theorems/fa76f0c2-aed9-5f1d-9804-2f8e59ebc362

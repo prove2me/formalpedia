@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_37.Thm_GlobalTheory_UPel_HT_HeckeAd_weilIs_heckeSubA_geom
 -- name    : GlobalTheory.UPel.HT.HeckeAd.weilIs_heckeSubA_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:09.31149+00:00
 -- url     : https://prove2.me/theorems/0b37d538-38ab-5827-b597-4d38889da003

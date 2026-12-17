@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c4.Thm_GlobalTheory_T_frame_statement_of_small_statement
 -- name    : GlobalTheory.T.frame_statement_of_small_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:50.234803+00:00
 -- url     : https://prove2.me/theorems/6cc41717-baff-5f49-a5e0-b7fe6deca15a

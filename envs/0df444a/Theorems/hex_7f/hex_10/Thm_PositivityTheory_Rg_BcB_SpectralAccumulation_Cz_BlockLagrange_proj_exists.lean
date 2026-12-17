@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_10.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockLagrange_proj_exists
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockLagrange.proj_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:00.084488+00:00
 -- url     : https://prove2.me/theorems/7f10b507-28c7-56ab-a7d1-28aea8f98d18

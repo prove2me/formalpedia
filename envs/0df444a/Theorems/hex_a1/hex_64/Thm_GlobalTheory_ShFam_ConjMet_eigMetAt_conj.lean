@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_64.Thm_GlobalTheory_ShFam_ConjMet_eigMetAt_conj
 -- name    : GlobalTheory.ShFam.ConjMet.eigMetAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:16:16.741726+00:00
 -- url     : https://prove2.me/theorems/a1644588-16da-5478-934a-6438b4a0a677

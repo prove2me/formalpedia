@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_75.Thm_GlobalTheory_HSAmp_VolDens_isRatio_ofWeight
 -- name    : GlobalTheory.HSAmp.VolDens.isRatio_ofWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:57.118752+00:00
 -- url     : https://prove2.me/theorems/b875b428-fa2d-56dd-83f2-f9f472fd3ba9

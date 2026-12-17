@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P67.local_history_wiring
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T06:42:09.740622+00:00
 -- url     : https://prove2.me/submissions/e20e4b93-1314-47d2-b8f1-bb0ea7911a16
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_d0.hex_96.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_controlled_reference_block
 import Theorems.hex_3d.hex_cc.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_physical_swap_schedule

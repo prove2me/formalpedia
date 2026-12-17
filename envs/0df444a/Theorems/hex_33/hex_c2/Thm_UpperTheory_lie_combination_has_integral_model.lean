@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c2.Thm_UpperTheory_lie_combination_has_integral_model
 -- name    : UpperTheory.lie_combination_has_integral_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:29.186954+00:00
 -- url     : https://prove2.me/theorems/33c2260e-433f-5306-b169-31c14e943474

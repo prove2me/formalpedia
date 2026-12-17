@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_80.Thm_GlobalTheory_Mum_EndModel_linEnd_of_oLinear
 -- name    : GlobalTheory.Mum.EndModel.linEnd_of_oLinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:40.42363+00:00
 -- url     : https://prove2.me/theorems/6e80c7e7-e193-562b-8192-5e3e07096bd8

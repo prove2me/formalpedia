@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a2.Thm_GlobalTheory_ShFam_Pad_Test_phi_bounds
 -- name    : GlobalTheory.ShFam.Pad.Test.phi_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:20.422626+00:00
 -- url     : https://prove2.me/theorems/a1a219f2-dae5-5f6e-b16d-cfeb18f4631e

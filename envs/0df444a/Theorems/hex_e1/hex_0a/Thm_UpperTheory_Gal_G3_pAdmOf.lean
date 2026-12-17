@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0a.Thm_UpperTheory_Gal_G3_pAdmOf
 -- name    : UpperTheory.Gal.G3.pAdmOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:03.861204+00:00
 -- url     : https://prove2.me/theorems/e10af39b-67d8-5020-8d37-efdc2a2671ff

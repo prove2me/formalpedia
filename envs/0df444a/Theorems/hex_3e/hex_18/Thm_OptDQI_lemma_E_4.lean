@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_18.Thm_OptDQI_lemma_E_4
 -- name    : OptDQI.lemma_E_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:59.979813+00:00
 -- url     : https://prove2.me/theorems/3e182002-f56c-5dd6-96a2-9b05bbf39950

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9c.Thm_GlobalTheory_FlagZ_exists_classifying
 -- name    : GlobalTheory.FlagZ.exists_classifying
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:08.231312+00:00
 -- url     : https://prove2.me/theorems/e79ce70a-5f88-59de-961a-f0d26083f73c

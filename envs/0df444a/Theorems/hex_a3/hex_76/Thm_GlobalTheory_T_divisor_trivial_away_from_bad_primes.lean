@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_76.Thm_GlobalTheory_T_divisor_trivial_away_from_bad_primes
 -- name    : GlobalTheory.T.divisor_trivial_away_from_bad_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:30.490094+00:00
 -- url     : https://prove2.me/theorems/a3764f13-b809-5dec-9768-00dae44e253b

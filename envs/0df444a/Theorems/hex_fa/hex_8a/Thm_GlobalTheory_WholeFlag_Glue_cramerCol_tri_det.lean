@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8a.Thm_GlobalTheory_WholeFlag_Glue_cramerCol_tri_det
 -- name    : GlobalTheory.WholeFlag.Glue.cramerCol_tri_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:53.691616+00:00
 -- url     : https://prove2.me/theorems/fa8a1fe9-bb87-5dc3-9432-48fb557c61ed

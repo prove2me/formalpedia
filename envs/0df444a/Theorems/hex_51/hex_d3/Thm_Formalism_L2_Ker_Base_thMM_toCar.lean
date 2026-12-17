@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d3.Thm_Formalism_L2_Ker_Base_thMM_toCar
 -- name    : Formalism.L2.Ker.Base.thMM_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:50.173815+00:00
 -- url     : https://prove2.me/theorems/51d36148-bdaf-5c77-b175-2f1ce53642bc

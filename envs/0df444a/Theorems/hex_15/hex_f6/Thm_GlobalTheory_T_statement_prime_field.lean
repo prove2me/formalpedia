@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f6.Thm_GlobalTheory_T_statement_prime_field
 -- name    : GlobalTheory.T.statement_prime_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:59.429709+00:00
 -- url     : https://prove2.me/theorems/15f683d6-d3a8-5f17-bd79-43a9e70a610b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_84.Thm_UpperTheory_congruenceCRT_of_latticeGen
 -- name    : UpperTheory.congruenceCRT_of_latticeGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:26.16466+00:00
 -- url     : https://prove2.me/theorems/e6840f8b-973a-546f-9bbe-49f82e2b3358

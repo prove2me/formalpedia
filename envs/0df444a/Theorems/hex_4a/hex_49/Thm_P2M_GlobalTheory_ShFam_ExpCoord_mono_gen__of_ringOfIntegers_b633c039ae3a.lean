@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_49.Thm_P2M_GlobalTheory_ShFam_ExpCoord_mono_gen__of_ringOfIntegers_b633c039ae3a
 -- name    : P2M_GlobalTheory_ShFam_ExpCoord_mono_gen__of_ringOfIntegers_b633c039ae3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:08.944769+00:00
 -- url     : https://prove2.me/theorems/4a49013e-73fa-5c36-b243-18701aca0c30

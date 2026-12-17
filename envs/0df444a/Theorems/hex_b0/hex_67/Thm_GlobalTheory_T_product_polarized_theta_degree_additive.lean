@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_67.Thm_GlobalTheory_T_product_polarized_theta_degree_additive
 -- name    : GlobalTheory.T.product_polarized_theta_degree_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:26:29.041331+00:00
 -- url     : https://prove2.me/theorems/b0671881-923c-5c3c-a612-f752f51d0881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_PrivPrivSPA_theorem_3_1
 -- name    : PrivPrivSPA.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:25:45.579956+00:00
 -- url     : https://prove2.me/theorems/95b84fc1-6e1c-59b1-a9c4-caf693349dac

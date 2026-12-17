@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_69.Thm_Young_Hybrid_mainInf_eq
 -- name    : Young.Hybrid.mainInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:43:14.934894+00:00
 -- url     : https://prove2.me/theorems/6c691a33-57b2-553a-b876-7dc464057c88

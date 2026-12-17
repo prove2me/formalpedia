@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_5b.Thm_GlobalTheory_LocM_Cht_nonempty_dvp
 -- name    : GlobalTheory.LocM.Cht.nonempty_dvp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:58.922617+00:00
 -- url     : https://prove2.me/theorems/555b1b14-2901-5d2b-b6ab-3ed83487002f

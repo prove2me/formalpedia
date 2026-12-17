@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6e.Thm_UpperTheory_Gal_LocalSmoothExtension_powComp_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.powComp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:36.005134+00:00
 -- url     : https://prove2.me/theorems/066e096f-610f-5dbd-8f16-84d40fda3931

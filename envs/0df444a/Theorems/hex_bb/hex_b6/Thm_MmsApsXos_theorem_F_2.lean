@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b6.Thm_MmsApsXos_theorem_F_2
 -- name    : MmsApsXos.theorem_F_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:03.291101+00:00
 -- url     : https://prove2.me/theorems/bbb64800-57e3-5173-8486-8f3aa1e4b573

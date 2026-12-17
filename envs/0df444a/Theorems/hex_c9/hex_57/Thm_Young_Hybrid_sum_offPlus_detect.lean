@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_57.Thm_Young_Hybrid_sum_offPlus_detect
 -- name    : Young.Hybrid.sum_offPlus_detect
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:33.452138+00:00
 -- url     : https://prove2.me/theorems/c957d6f1-c868-584f-9267-21280d8c1be2

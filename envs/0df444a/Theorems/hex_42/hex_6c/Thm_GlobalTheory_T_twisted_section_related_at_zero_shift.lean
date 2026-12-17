@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_6c.Thm_GlobalTheory_T_twisted_section_related_at_zero_shift
 -- name    : GlobalTheory.T.twisted_section_related_at_zero_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:08.953951+00:00
 -- url     : https://prove2.me/theorems/426cf732-7745-5a77-ac5d-cbbdde75d1b7

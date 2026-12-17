@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_14.Thm_GlobalTheory_RelAmpleComp_exists_weight_isAmpleLB
 -- name    : GlobalTheory.RelAmpleComp.exists_weight_isAmpleLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:46:20.935486+00:00
 -- url     : https://prove2.me/theorems/d1145698-2df8-5322-8404-633d943ece65

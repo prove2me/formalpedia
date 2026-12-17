@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_df.Thm_GlobalTheory_MixDensPull_isDens_flagDens
 -- name    : GlobalTheory.MixDensPull.isDens_flagDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:38:39.385781+00:00
 -- url     : https://prove2.me/theorems/97df3a45-c772-5dc3-a1c6-7faa4dd318af

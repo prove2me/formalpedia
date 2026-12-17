@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_74.Thm_GlobalTheory_TwFacVal_val_fac_at_point
 -- name    : GlobalTheory.TwFacVal.val_fac_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:53.002568+00:00
 -- url     : https://prove2.me/theorems/83749900-a031-51f6-ac42-cb01e4d68bc2

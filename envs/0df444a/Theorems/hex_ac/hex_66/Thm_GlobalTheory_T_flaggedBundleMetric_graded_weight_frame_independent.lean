@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_66.Thm_GlobalTheory_T_flaggedBundleMetric_graded_weight_frame_independent
 -- name    : GlobalTheory.T.flaggedBundleMetric_graded_weight_frame_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:36.122118+00:00
 -- url     : https://prove2.me/theorems/ac66d919-e307-5a1c-b4f3-e407fc4cf06d

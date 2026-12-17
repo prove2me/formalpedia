@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ba.Thm_UpperTheory_Gal_LocalSmoothExtension_goodConj_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.goodConj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:22.657787+00:00
 -- url     : https://prove2.me/theorems/14baa31a-7fd3-5cec-86ee-c71d7c04a451

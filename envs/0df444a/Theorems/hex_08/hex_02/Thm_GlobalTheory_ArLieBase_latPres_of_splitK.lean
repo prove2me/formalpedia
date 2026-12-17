@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_02.Thm_GlobalTheory_ArLieBase_latPres_of_splitK
 -- name    : GlobalTheory.ArLieBase.latPres_of_splitK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:43:27.057668+00:00
 -- url     : https://prove2.me/theorems/08029e81-eca2-524b-b66e-280e27cc69e2

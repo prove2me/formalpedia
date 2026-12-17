@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_36.Thm_GlobalTheory_ZmPow_pow_mul_small
 -- name    : GlobalTheory.ZmPow.pow_mul_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:24.335468+00:00
 -- url     : https://prove2.me/theorems/e2362509-3de9-5e7f-bfb2-d0e5e3b52643

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ae.Thm_PositivityTheory_UnitarySelfGeneration_UnitProductCombination_exists_pt
 -- name    : PositivityTheory.UnitarySelfGeneration.UnitProductCombination.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:21.999966+00:00
 -- url     : https://prove2.me/theorems/80ae55f5-6ceb-510d-8493-2603ca423eee

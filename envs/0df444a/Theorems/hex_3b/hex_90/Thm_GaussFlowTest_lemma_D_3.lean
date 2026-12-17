@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_90.Thm_GaussFlowTest_lemma_D_3
 -- name    : GaussFlowTest.lemma_D_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:25:29.364947+00:00
 -- url     : https://prove2.me/theorems/3b90079a-c45f-528f-91ee-2763333c63b3

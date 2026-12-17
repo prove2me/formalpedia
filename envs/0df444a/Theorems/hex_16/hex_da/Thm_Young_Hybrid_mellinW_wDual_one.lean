@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_da.Thm_Young_Hybrid_mellinW_wDual_one
 -- name    : Young.Hybrid.mellinW_wDual_one
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:44:17.693245+00:00
 -- url     : https://prove2.me/theorems/16da14c5-4f4a-5dd9-8e54-f706599f5c91

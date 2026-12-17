@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d8.Thm_GlobalTheory_HSNef_height_generic_nonneg_of_ample
 -- name    : GlobalTheory.HSNef.height_generic_nonneg_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:46:32.582934+00:00
 -- url     : https://prove2.me/theorems/03d85c40-b5c5-5490-993b-d8f595ed522b

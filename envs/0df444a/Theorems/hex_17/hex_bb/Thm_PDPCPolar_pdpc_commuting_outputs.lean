@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_PDPCPolar_pdpc_commuting_outputs
 -- name    : PDPCPolar.pdpc_commuting_outputs
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:13.690515+00:00
 -- url     : https://prove2.me/theorems/17bb6ad8-c98a-5dee-9596-8821d5955adc

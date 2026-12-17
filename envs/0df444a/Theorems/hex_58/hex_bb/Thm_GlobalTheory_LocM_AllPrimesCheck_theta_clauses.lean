@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_bb.Thm_GlobalTheory_LocM_AllPrimesCheck_theta_clauses
 -- name    : GlobalTheory.LocM.AllPrimesCheck.theta_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:38.127124+00:00
 -- url     : https://prove2.me/theorems/58bbd0c0-4e24-5b51-b3aa-ce9ed0dacba7

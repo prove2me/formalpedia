@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_67.Thm_GlobalTheory_TwCoef_twPart_coef
 -- name    : GlobalTheory.TwCoef.twPart_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:20.221868+00:00
 -- url     : https://prove2.me/theorems/77679e31-c66c-5d4b-892d-56ad4a77d9d6

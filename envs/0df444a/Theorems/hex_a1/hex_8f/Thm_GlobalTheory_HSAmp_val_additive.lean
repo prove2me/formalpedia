@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8f.Thm_GlobalTheory_HSAmp_val_additive
 -- name    : GlobalTheory.HSAmp.val_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:05.480599+00:00
 -- url     : https://prove2.me/theorems/a18f4042-a0dd-5088-85c3-b6d5b6894830

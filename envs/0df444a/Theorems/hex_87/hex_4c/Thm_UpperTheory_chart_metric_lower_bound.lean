@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4c.Thm_UpperTheory_chart_metric_lower_bound
 -- name    : UpperTheory.chart_metric_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:20.846053+00:00
 -- url     : https://prove2.me/theorems/874c2b68-d9d5-5980-a6ec-7531ef618ae5

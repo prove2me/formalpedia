@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_66.Thm_PositivityTheory_Xgn_TestGroupPoint_Par_chart_facts
 -- name    : PositivityTheory.Xgn.TestGroupPoint.Par.chart_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:42:31.102797+00:00
 -- url     : https://prove2.me/theorems/2566bfe8-559d-5c31-9260-adeccb675294

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_35.Thm_GlobalTheory_LiftFlatModel_exists_reps_pairing
 -- name    : GlobalTheory.LiftFlatModel.exists_reps_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:05:06.938955+00:00
 -- url     : https://prove2.me/theorems/ef352172-cf22-5be8-ae71-7cd12b85d62e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_49.Thm_GlobalTheory_MixHtDiag_exists_isArithHeight
 -- name    : GlobalTheory.MixHtDiag.exists_isArithHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:47:36.36795+00:00
 -- url     : https://prove2.me/theorems/7149f5fb-e5e4-5d60-86df-b81651774aa4

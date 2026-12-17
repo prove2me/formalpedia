@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_58.Thm_UpperTheory_Lit_Nos_C3_spMap_tower
 -- name    : UpperTheory.Lit.Nos.C3.spMap_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:25.498322+00:00
 -- url     : https://prove2.me/theorems/9158ae6d-16e9-5dbb-92a8-ae5c7863a408

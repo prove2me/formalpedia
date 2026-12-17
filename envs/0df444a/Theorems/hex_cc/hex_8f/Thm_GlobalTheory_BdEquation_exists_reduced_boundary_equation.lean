@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8f.Thm_GlobalTheory_BdEquation_exists_reduced_boundary_equation
 -- name    : GlobalTheory.BdEquation.exists_reduced_boundary_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:03.832486+00:00
 -- url     : https://prove2.me/theorems/cc8fa75d-02ff-54fc-b442-be95842d7229

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4c.Thm_GlobalTheory_HSAmp_isCan_int
 -- name    : GlobalTheory.HSAmp.isCan_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:38.602945+00:00
 -- url     : https://prove2.me/theorems/9f4cc0cc-ed5a-5997-9f5c-2d4d3cad3616

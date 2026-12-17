@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_85.Thm_Young_Hybrid_local_factor_eq
 -- name    : Young.Hybrid.local_factor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:47.125804+00:00
 -- url     : https://prove2.me/theorems/f385521c-5887-50cf-ad9f-4f44f985a9ad

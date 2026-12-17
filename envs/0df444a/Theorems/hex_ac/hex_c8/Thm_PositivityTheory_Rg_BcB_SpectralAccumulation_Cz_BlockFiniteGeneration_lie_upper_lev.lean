@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c8.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_lie_upper_lev
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.lie_upper_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:53:22.529769+00:00
 -- url     : https://prove2.me/theorems/acc8402d-02da-588a-9cf4-ea43b518d509

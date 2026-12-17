@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_GlobalTheory_T_rosatiAdj_tensorPowerIntMatrixEndomorphism
 -- name    : GlobalTheory.T.rosatiAdj_tensorPowerIntMatrixEndomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:16.926193+00:00
 -- url     : https://prove2.me/theorems/5c653a95-cd32-56f7-8e5c-87e49056bd36

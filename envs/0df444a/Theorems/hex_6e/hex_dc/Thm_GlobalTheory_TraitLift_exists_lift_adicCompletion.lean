@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_dc.Thm_GlobalTheory_TraitLift_exists_lift_adicCompletion
 -- name    : GlobalTheory.TraitLift.exists_lift_adicCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:20.778764+00:00
 -- url     : https://prove2.me/theorems/6edc59d8-6ec0-5bb1-a74e-9465352e22e9

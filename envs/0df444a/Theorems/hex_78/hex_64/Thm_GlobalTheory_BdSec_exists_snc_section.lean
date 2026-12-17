@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_64.Thm_GlobalTheory_BdSec_exists_snc_section
 -- name    : GlobalTheory.BdSec.exists_snc_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:50:08.527001+00:00
 -- url     : https://prove2.me/theorems/7864ea66-1a5e-5c8a-acc9-50527323de0a

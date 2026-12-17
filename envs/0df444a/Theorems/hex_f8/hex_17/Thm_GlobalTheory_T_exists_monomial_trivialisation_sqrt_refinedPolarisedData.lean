@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_17.Thm_GlobalTheory_T_exists_monomial_trivialisation_sqrt_refinedPolarisedData
 -- name    : GlobalTheory.T.exists_monomial_trivialisation_sqrt_refinedPolarisedData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:30:20.38809+00:00
 -- url     : https://prove2.me/theorems/f817de43-7f90-52d7-9075-9970982e228c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_8f.Thm_GlobalTheory_T_polynomial_point_factors_through_chart
 -- name    : GlobalTheory.T.polynomial_point_factors_through_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:07.524527+00:00
 -- url     : https://prove2.me/theorems/298fd1de-2e84-5013-bd13-023735c28845

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_69.Thm_PositivityTheory_Rg_Rsw_Kplug_theta_continuation
 -- name    : PositivityTheory.Rg.Rsw.Kplug.theta_continuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:01.941722+00:00
 -- url     : https://prove2.me/theorems/2569e663-eff1-5e09-9f8d-13c7006de699

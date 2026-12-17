@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_27.Thm_GlobalTheory_T_isMarkedBalancedIntForm_pullback_iff_splitSurjection
 -- name    : GlobalTheory.T.isMarkedBalancedIntForm_pullback_iff_splitSurjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:23.121563+00:00
 -- url     : https://prove2.me/theorems/4327ecea-b5bf-55d5-bcba-0810971b1f41

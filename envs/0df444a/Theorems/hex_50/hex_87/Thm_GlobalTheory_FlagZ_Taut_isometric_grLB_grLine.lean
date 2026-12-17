@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_87.Thm_GlobalTheory_FlagZ_Taut_isometric_grLB_grLine
 -- name    : GlobalTheory.FlagZ.Taut.isometric_grLB_grLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:12.488123+00:00
 -- url     : https://prove2.me/theorems/508752bf-fcd6-5cfc-8b45-8d85a6e7f0d4

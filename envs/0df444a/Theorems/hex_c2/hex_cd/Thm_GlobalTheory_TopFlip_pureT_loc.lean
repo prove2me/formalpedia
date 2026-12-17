@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cd.Thm_GlobalTheory_TopFlip_pureT_loc
 -- name    : GlobalTheory.TopFlip.pureT_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:06.201903+00:00
 -- url     : https://prove2.me/theorems/c2cd42d2-0a4c-5a8d-954e-abb3d95b6a31

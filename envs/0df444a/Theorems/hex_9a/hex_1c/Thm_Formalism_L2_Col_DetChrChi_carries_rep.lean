@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1c.Thm_Formalism_L2_Col_DetChrChi_carries_rep
 -- name    : Formalism.L2.Col.DetChrChi.carries_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:35.836107+00:00
 -- url     : https://prove2.me/theorems/9a1c29b3-d28f-5085-ad27-7fae3f42d7e3

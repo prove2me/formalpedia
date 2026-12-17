@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cc.Thm_UpperTheory_Gal_W2_isogForm_of
 -- name    : UpperTheory.Gal.W2.isogForm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:20.535104+00:00
 -- url     : https://prove2.me/theorems/cacc0383-3d7f-5e8f-96eb-d7ad57b162c0

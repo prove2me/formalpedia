@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_3b.Thm_GlobalTheory_TwoLat_GrGlue_frame_span_le
 -- name    : GlobalTheory.TwoLat.GrGlue.frame_span_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:01.547248+00:00
 -- url     : https://prove2.me/theorems/473b76e8-3ea4-5a63-b5aa-41f30629611e

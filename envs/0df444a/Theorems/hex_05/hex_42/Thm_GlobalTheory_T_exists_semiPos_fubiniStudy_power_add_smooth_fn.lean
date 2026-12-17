@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_42.Thm_GlobalTheory_T_exists_semiPos_fubiniStudy_power_add_smooth_fn
 -- name    : GlobalTheory.T.exists_semiPos_fubiniStudy_power_add_smooth_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:17.946895+00:00
 -- url     : https://prove2.me/theorems/0542410b-b240-5515-8579-539a6cdea597

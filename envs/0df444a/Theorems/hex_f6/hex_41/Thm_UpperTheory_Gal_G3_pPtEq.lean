@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_41.Thm_UpperTheory_Gal_G3_pPtEq
 -- name    : UpperTheory.Gal.G3.pPtEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:34.345577+00:00
 -- url     : https://prove2.me/theorems/f641162c-d1ab-5963-8de7-8fb4b3c6be29

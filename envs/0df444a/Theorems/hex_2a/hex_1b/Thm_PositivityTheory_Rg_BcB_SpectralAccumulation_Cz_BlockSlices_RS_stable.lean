@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1b.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockSlices_RS_stable
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.RS_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:04:07.941771+00:00
 -- url     : https://prove2.me/theorems/2a1b004a-e046-551a-bf09-fe3d8a599309

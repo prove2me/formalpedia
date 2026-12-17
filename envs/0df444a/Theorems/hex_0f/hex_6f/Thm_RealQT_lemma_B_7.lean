@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6f.Thm_RealQT_lemma_B_7
 -- name    : RealQT.lemma_B_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:24:44.985005+00:00
 -- url     : https://prove2.me/theorems/0f6f1ceb-2591-536e-8c99-29ebe9a804b6

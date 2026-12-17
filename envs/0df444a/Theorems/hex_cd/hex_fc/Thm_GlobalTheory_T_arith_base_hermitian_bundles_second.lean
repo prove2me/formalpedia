@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_fc.Thm_GlobalTheory_T_arith_base_hermitian_bundles_second
 -- name    : GlobalTheory.T.arith_base_hermitian_bundles_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:20.843819+00:00
 -- url     : https://prove2.me/theorems/cdfc184a-56bf-5393-bff9-9c4caf260284

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_08.Thm_PositivityTheory_Xgn_TeichmullerTest_sum_unit
 -- name    : PositivityTheory.Xgn.TeichmullerTest.sum_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:14.181074+00:00
 -- url     : https://prove2.me/theorems/73087533-6f0c-59eb-9aee-658b3f0f0a0b

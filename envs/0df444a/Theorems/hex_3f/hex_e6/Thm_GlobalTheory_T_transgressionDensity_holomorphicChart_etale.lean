@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_e6.Thm_GlobalTheory_T_transgressionDensity_holomorphicChart_etale
 -- name    : GlobalTheory.T.transgressionDensity_holomorphicChart_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:15:08.4968+00:00
 -- url     : https://prove2.me/theorems/3fe6de8a-db5c-50c9-bb93-a2f88c6ba39e

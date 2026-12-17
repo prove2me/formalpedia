@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b8.Thm_GlobalTheory_MemMatch_mem_K_two_iff_reduction_tuple
 -- name    : GlobalTheory.MemMatch.mem_K_two_iff_reduction_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:48.10649+00:00
 -- url     : https://prove2.me/theorems/8bb877ad-5aef-5e4a-b8e6-c3b57e3d1e68

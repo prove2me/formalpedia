@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_45.Thm_GlobalTheory_ResW_SatWordAt_Eig_card
 -- name    : GlobalTheory.ResW.SatWordAt.Eig.card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:26.891394+00:00
 -- url     : https://prove2.me/theorems/8c45ade5-803a-5a03-a9d4-349dc318b19e

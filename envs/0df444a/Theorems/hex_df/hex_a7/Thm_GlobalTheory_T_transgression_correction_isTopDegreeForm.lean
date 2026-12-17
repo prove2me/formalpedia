@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a7.Thm_GlobalTheory_T_transgression_correction_isTopDegreeForm
 -- name    : GlobalTheory.T.transgression_correction_isTopDegreeForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:45.653854+00:00
 -- url     : https://prove2.me/theorems/dfa791b7-cfed-53b9-b5d4-a1f29dbec829

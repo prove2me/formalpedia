@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3a.Thm_GlobalTheory_ShFam_PerPoly_periods_le_of_mem_lattice
 -- name    : GlobalTheory.ShFam.PerPoly.periods_le_of_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:34.116818+00:00
 -- url     : https://prove2.me/theorems/e33abc53-afd9-506e-add9-05ab620d4bba

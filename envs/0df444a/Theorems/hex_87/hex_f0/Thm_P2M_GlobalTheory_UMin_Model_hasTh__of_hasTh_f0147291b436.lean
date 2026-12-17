@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f0.Thm_P2M_GlobalTheory_UMin_Model_hasTh__of_hasTh_f0147291b436
 -- name    : P2M_GlobalTheory_UMin_Model_hasTh__of_hasTh_f0147291b436
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:33.486497+00:00
 -- url     : https://prove2.me/theorems/87f04c05-80b3-5a38-9305-d09a2c5205d1

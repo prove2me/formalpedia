@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_60.Thm_UpperTheory_WildA_realRow
 -- name    : UpperTheory.WildA.realRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:01.906481+00:00
 -- url     : https://prove2.me/theorems/41602fe9-a495-5380-9d1e-2eef84226b9b

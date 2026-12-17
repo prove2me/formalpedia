@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_01.Thm_UpperTheory_Gal_W2_archSpan_of
 -- name    : UpperTheory.Gal.W2.archSpan_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:13.983015+00:00
 -- url     : https://prove2.me/theorems/e501de16-5284-5454-8b9f-1f84e25d1da7

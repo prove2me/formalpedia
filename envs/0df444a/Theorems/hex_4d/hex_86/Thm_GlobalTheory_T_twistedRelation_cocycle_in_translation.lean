@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_86.Thm_GlobalTheory_T_twistedRelation_cocycle_in_translation
 -- name    : GlobalTheory.T.twistedRelation_cocycle_in_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:11.417916+00:00
 -- url     : https://prove2.me/theorems/4d86231d-334e-5883-99c6-6e692e35a013

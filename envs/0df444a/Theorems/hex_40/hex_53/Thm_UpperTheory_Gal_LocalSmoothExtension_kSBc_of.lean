@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_53.Thm_UpperTheory_Gal_LocalSmoothExtension_kSBc_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.kSBc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:38.254095+00:00
 -- url     : https://prove2.me/theorems/4053e4f0-bbbc-5fe4-a313-9f5338147144

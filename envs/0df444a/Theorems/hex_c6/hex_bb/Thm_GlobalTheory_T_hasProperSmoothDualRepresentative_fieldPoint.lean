@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_bb.Thm_GlobalTheory_T_hasProperSmoothDualRepresentative_fieldPoint
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentative_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:18:15.107181+00:00
 -- url     : https://prove2.me/theorems/c6bbd4a4-2a77-582a-b928-b22f5f41e3d5

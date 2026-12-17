@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_44.Thm_GlobalTheory_T_exists_primePower_galois_ext_symplecticLevel
 -- name    : GlobalTheory.T.exists_primePower_galois_ext_symplecticLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:34.848053+00:00
 -- url     : https://prove2.me/theorems/3444071c-8303-5cd4-b117-06627420d58b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ca.Thm_PositivityTheory_SiegelWeilFormula_Ald_SliceP_exists_one
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.SliceP.exists_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:00.366755+00:00
 -- url     : https://prove2.me/theorems/a0ca9dec-2fdc-5327-88a6-2dbd77cad470

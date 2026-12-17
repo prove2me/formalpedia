@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_48.Thm_GlobalTheory_T_thetaRealisation_labels_injective_of_grpPullback
 -- name    : GlobalTheory.T.thetaRealisation_labels_injective_of_grpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:21.533484+00:00
 -- url     : https://prove2.me/theorems/1e48df88-f1a5-572f-b0f3-fdfd40c42de9

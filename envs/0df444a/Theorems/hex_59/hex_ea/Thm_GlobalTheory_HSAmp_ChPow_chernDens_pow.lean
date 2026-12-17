@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ea.Thm_GlobalTheory_HSAmp_ChPow_chernDens_pow
 -- name    : GlobalTheory.HSAmp.ChPow.chernDens_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:06.483927+00:00
 -- url     : https://prove2.me/theorems/59ead6d6-a666-5768-b21f-403416fcb912

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_25.Thm_GlobalTheory_TripleAssembly_LieInv_thetaLift_der_eq_zero
 -- name    : GlobalTheory.TripleAssembly.LieInv.thetaLift_der_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:59:00.860203+00:00
 -- url     : https://prove2.me/theorems/5725290a-2f8b-5737-868e-0584ac4ac787

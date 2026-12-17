@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a8.Thm_UpperTheory_Gal_Int_Geo_Pl_expOf_of
 -- name    : UpperTheory.Gal.Int.Geo.Pl.expOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:42.878727+00:00
 -- url     : https://prove2.me/theorems/0da81690-e54e-5599-9e7f-938e4d910c4a

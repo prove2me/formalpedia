@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8c.Thm_LatticeLindbladSim_lemma_3_17
 -- name    : LatticeLindbladSim.lemma_3_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:59.965712+00:00
 -- url     : https://prove2.me/theorems/8b8c4ff3-9c28-5f38-aac5-f900ab03386d

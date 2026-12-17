@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a0.Thm_GlobalTheory_BottomRealChar_isAlgebraic_detChar
 -- name    : GlobalTheory.BottomRealChar.isAlgebraic_detChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:46.093635+00:00
 -- url     : https://prove2.me/theorems/c3a032f9-1e5c-553a-b731-53e58245dc6f

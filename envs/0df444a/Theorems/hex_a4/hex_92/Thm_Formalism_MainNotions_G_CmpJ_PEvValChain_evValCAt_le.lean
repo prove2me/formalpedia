@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_92.Thm_Formalism_MainNotions_G_CmpJ_PEvValChain_evValCAt_le
 -- name    : Formalism.MainNotions.G.CmpJ.PEvValChain.evValCAt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:33.881256+00:00
 -- url     : https://prove2.me/theorems/a492bbae-6a11-5164-a287-065397cbe802

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_43.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_open_holoZ
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.open_holoZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:29.970658+00:00
 -- url     : https://prove2.me/theorems/714343c7-1b2a-5949-b6a0-7a006aa3487a

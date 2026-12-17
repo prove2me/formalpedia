@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_be.Thm_GlobalTheory_T_thetaMap_coords_of_symmetric_theta_isomorphic_fibre
 -- name    : GlobalTheory.T.thetaMap_coords_of_symmetric_theta_isomorphic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:58.327628+00:00
 -- url     : https://prove2.me/theorems/b7be15af-4a7f-58c6-a3a7-0dfd9fef6dfa

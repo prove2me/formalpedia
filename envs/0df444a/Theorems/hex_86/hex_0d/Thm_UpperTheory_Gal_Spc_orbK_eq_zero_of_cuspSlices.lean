@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0d.Thm_UpperTheory_Gal_Spc_orbK_eq_zero_of_cuspSlices
 -- name    : UpperTheory.Gal.Spc.orbK_eq_zero_of_cuspSlices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:54:28.679804+00:00
 -- url     : https://prove2.me/theorems/860d2424-8de7-54aa-ad8d-12049a0116c5

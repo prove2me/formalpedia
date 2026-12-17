@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ce.Thm_GlobalTheory_T_exists_torsion_quasi_finite_group
 -- name    : GlobalTheory.T.exists_torsion_quasi_finite_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:52:50.212335+00:00
 -- url     : https://prove2.me/theorems/45ced20f-ca42-5a92-a2e2-42a1555cbb80

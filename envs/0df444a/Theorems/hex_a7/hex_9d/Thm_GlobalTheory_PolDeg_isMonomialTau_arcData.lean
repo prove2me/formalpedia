@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9d.Thm_GlobalTheory_PolDeg_isMonomialTau_arcData
 -- name    : GlobalTheory.PolDeg.isMonomialTau_arcData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:29.951486+00:00
 -- url     : https://prove2.me/theorems/a79d9693-0af0-5c8a-b1bc-d8ce0d661602

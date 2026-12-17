@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_15.Thm_GlobalTheory_Mix_side_bc_eq
 -- name    : GlobalTheory.Mix.side_bc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:13.330326+00:00
 -- url     : https://prove2.me/theorems/6415b941-3978-5a65-bf42-3ef3ff42597a

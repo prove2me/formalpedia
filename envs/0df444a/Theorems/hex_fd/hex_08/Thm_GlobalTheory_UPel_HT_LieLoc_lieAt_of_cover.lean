@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_08.Thm_GlobalTheory_UPel_HT_LieLoc_lieAt_of_cover
 -- name    : GlobalTheory.UPel.HT.LieLoc.lieAt_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:35.150474+00:00
 -- url     : https://prove2.me/theorems/fd080571-afbc-53b2-a002-18af137b8f43

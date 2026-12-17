@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c7.Thm_GlobalTheory_CovTest_SwapLine_mix_dualTaut_tens_quotBase
 -- name    : GlobalTheory.CovTest.SwapLine.mix_dualTaut_tens_quotBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:22.728717+00:00
 -- url     : https://prove2.me/theorems/0cc7ad41-2b18-5346-8dd6-883b4d0fe500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bd.Thm_GlobalTheory_VertSpanZero_isCombAtG_zero
 -- name    : GlobalTheory.VertSpanZero.isCombAtG_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:36.306458+00:00
 -- url     : https://prove2.me/theorems/02bdc2c1-527f-585f-9a32-cd33ba112d07

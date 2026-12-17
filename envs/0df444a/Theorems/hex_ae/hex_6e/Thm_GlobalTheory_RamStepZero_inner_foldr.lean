@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6e.Thm_GlobalTheory_RamStepZero_inner_foldr
 -- name    : GlobalTheory.RamStepZero.inner_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:19.788248+00:00
 -- url     : https://prove2.me/theorems/ae6e9b70-6e2c-5681-97ac-b25d9834c768

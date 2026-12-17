@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_31.Thm_GlobalTheory_ShFam_IsBdOf_nrm_zOf
 -- name    : GlobalTheory.ShFam.IsBdOf.nrm_zOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:38.936784+00:00
 -- url     : https://prove2.me/theorems/3831b61a-800e-5266-b71d-3b4c445e1349

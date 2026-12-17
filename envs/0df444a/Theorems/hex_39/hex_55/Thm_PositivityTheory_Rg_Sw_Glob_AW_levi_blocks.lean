@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_55.Thm_PositivityTheory_Rg_Sw_Glob_AW_levi_blocks
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.levi_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:37:42.263515+00:00
 -- url     : https://prove2.me/theorems/39553978-d8a7-5886-a57c-735d9cec4c2b

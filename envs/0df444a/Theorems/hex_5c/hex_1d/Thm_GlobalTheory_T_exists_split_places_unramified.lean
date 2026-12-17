@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1d.Thm_GlobalTheory_T_exists_split_places_unramified
 -- name    : GlobalTheory.T.exists_split_places_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:09.31809+00:00
 -- url     : https://prove2.me/theorems/5c1d272f-69ae-52df-a974-4bfcc47903dd

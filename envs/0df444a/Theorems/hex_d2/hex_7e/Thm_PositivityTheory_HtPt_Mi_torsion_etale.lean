@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7e.Thm_PositivityTheory_HtPt_Mi_torsion_etale
 -- name    : PositivityTheory.HtPt.Mi.torsion_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:17.115086+00:00
 -- url     : https://prove2.me/theorems/d27e9de7-f442-5425-8392-32a99d5631bb

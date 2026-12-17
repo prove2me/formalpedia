@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fb.Thm_GlobalTheory_UnitGlueTransport_map_map
 -- name    : GlobalTheory.UnitGlueTransport.map_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:32.325339+00:00
 -- url     : https://prove2.me/theorems/88fb0b68-7574-53ad-b8b3-fb52b60f2962

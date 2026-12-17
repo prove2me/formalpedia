@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6a.Thm_PositivityTheory_PrwZar_line_bundle_pairing_first
 -- name    : PositivityTheory.PrwZar.line_bundle_pairing_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:00:53.054709+00:00
 -- url     : https://prove2.me/theorems/cf6a58e0-ce3f-5c90-bb2b-b948fdc59bf7

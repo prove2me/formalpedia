@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a6.Thm_GlobalTheory_CovTest_SwapLine_mix_general
 -- name    : GlobalTheory.CovTest.SwapLine.mix_general
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:10.437417+00:00
 -- url     : https://prove2.me/theorems/94a6af2a-736e-5c27-84f3-203c68678221

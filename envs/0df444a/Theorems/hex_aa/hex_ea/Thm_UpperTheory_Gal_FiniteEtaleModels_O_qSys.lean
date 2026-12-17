@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ea.Thm_UpperTheory_Gal_FiniteEtaleModels_O_qSys
 -- name    : UpperTheory.Gal.FiniteEtaleModels.O.qSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:16.573003+00:00
 -- url     : https://prove2.me/theorems/aaeadcc8-42b8-5580-9348-e7eee2040bf5

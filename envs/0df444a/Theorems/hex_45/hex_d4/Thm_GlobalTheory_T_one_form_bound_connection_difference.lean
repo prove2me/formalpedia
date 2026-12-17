@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d4.Thm_GlobalTheory_T_one_form_bound_connection_difference
 -- name    : GlobalTheory.T.one_form_bound_connection_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:19.230353+00:00
 -- url     : https://prove2.me/theorems/45d44806-844a-5aa2-aed8-fe5656058049

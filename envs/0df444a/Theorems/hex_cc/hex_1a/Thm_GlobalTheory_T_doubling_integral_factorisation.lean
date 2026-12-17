@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_1a.Thm_GlobalTheory_T_doubling_integral_factorisation
 -- name    : GlobalTheory.T.doubling_integral_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:33.677076+00:00
 -- url     : https://prove2.me/theorems/cc1aa287-d271-5965-91be-ffbde651865e

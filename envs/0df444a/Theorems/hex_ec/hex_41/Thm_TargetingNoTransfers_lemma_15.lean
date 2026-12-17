@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_41.Thm_TargetingNoTransfers_lemma_15
 -- name    : TargetingNoTransfers.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:16.808006+00:00
 -- url     : https://prove2.me/theorems/ec412749-81cc-5f01-8f20-624cef4ab7b9

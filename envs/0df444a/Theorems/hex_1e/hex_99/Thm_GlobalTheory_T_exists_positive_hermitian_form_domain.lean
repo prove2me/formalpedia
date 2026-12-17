@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_99.Thm_GlobalTheory_T_exists_positive_hermitian_form_domain
 -- name    : GlobalTheory.T.exists_positive_hermitian_form_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:15.973717+00:00
 -- url     : https://prove2.me/theorems/1e99285c-3b3e-5b01-b732-879c052c817e

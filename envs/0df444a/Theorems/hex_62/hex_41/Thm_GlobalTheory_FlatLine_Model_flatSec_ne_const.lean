@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_41.Thm_GlobalTheory_FlatLine_Model_flatSec_ne_const
 -- name    : GlobalTheory.FlatLine.Model.flatSec_ne_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:08.875028+00:00
 -- url     : https://prove2.me/theorems/6241fbce-83f8-522d-8f7d-0913d6dedf1f

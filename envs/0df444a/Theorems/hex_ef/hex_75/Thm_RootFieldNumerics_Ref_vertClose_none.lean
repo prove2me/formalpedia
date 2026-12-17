@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_75.Thm_RootFieldNumerics_Ref_vertClose_none
 -- name    : RootFieldNumerics.Ref.vertClose_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:10.662713+00:00
 -- url     : https://prove2.me/theorems/ef7517da-ec5c-5daf-915e-eca0e364c72c

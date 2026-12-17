@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_08.Thm_PositivityTheory_SiegelWeilFormula_TW_Twu_translation_invariant_functional_haar
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twu.translation_invariant_functional_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:58:06.39417+00:00
 -- url     : https://prove2.me/theorems/470864c0-9dfa-50e9-a008-3cb14027ae7b

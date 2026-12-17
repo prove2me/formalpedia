@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f3.Thm_PositivityTheory_PrwZar_killedAny_of
 -- name    : PositivityTheory.PrwZar.killedAny_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:12.14524+00:00
 -- url     : https://prove2.me/theorems/fbf3c31a-47e0-5ce4-9076-100ba9c4e4eb

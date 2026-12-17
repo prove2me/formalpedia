@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d7.Thm_PositivityTheory_Rg_Sw_Glob_lIkvac
 -- name    : PositivityTheory.Rg.Sw.Glob.lIkvac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:45:00.286293+00:00
 -- url     : https://prove2.me/theorems/91d7dfc6-0761-5ec9-b235-98b26a9d9250

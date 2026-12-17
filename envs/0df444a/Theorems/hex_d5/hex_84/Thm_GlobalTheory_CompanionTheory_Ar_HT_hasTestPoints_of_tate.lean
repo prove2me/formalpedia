@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_84.Thm_GlobalTheory_CompanionTheory_Ar_HT_hasTestPoints_of_tate
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.hasTestPoints_of_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:09.805556+00:00
 -- url     : https://prove2.me/theorems/d5845522-6995-51fa-bade-894d669cbedc

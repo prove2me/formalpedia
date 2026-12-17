@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_25.Thm_DepolGaussian_lemma_4
 -- name    : DepolGaussian.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:48:14.742658+00:00
 -- url     : https://prove2.me/theorems/9825ea59-5b1e-5d41-a846-32d8dd48cd28

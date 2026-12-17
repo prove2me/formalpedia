@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_61.Thm_GlobalTheory_T_latticeVacuum_eq_smul_indicator_splitPlace
 -- name    : GlobalTheory.T.latticeVacuum_eq_smul_indicator_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:59.46536+00:00
 -- url     : https://prove2.me/theorems/8761ed69-effa-5120-a4d9-7036a06b5000

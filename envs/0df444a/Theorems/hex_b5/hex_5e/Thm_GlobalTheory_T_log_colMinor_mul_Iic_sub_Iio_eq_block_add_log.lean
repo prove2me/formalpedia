@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_5e.Thm_GlobalTheory_T_log_colMinor_mul_Iic_sub_Iio_eq_block_add_log
 -- name    : GlobalTheory.T.log_colMinor_mul_Iic_sub_Iio_eq_block_add_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:59.304944+00:00
 -- url     : https://prove2.me/theorems/b55e52c7-a4ba-563d-850b-b2f09a15fa3b

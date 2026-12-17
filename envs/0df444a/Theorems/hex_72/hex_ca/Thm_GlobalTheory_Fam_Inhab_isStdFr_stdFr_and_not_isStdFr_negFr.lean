@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ca.Thm_GlobalTheory_Fam_Inhab_isStdFr_stdFr_and_not_isStdFr_negFr
 -- name    : GlobalTheory.Fam.Inhab.isStdFr_stdFr_and_not_isStdFr_negFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:04.421302+00:00
 -- url     : https://prove2.me/theorems/72caefba-da91-5de9-93e0-1fe2a270b827

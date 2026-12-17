@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_5c.Thm_GlobalTheory_IrrAn_exists_open_preconnected_locIdent
 -- name    : GlobalTheory.IrrAn.exists_open_preconnected_locIdent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:15.406298+00:00
 -- url     : https://prove2.me/theorems/ff5c06d4-0676-580a-a2ac-8bbd0ef92e2b

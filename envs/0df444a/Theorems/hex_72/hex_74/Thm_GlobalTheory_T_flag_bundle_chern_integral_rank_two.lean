@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_74.Thm_GlobalTheory_T_flag_bundle_chern_integral_rank_two
 -- name    : GlobalTheory.T.flag_bundle_chern_integral_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:54.1235+00:00
 -- url     : https://prove2.me/theorems/72749636-b02a-5d69-83de-c6488c6ed527

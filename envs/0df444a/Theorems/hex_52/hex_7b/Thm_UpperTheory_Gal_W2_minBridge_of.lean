@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_7b.Thm_UpperTheory_Gal_W2_minBridge_of
 -- name    : UpperTheory.Gal.W2.minBridge_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:00.835259+00:00
 -- url     : https://prove2.me/theorems/527b76d4-0ddf-5236-8584-d8ae964b688e

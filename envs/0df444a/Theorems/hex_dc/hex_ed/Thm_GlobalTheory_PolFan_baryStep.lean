@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ed.Thm_GlobalTheory_PolFan_baryStep
 -- name    : GlobalTheory.PolFan.baryStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:29.706477+00:00
 -- url     : https://prove2.me/theorems/dcedfca4-898a-591e-963b-0b03469d7aca

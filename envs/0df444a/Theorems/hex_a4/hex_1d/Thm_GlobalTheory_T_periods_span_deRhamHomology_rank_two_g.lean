@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1d.Thm_GlobalTheory_T_periods_span_deRhamHomology_rank_two_g
 -- name    : GlobalTheory.T.periods_span_deRhamHomology_rank_two_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:31:19.317498+00:00
 -- url     : https://prove2.me/theorems/a41d8e0d-782e-5cb3-8c1a-1964d17dc355

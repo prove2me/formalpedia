@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_07.Thm_SharpQCap_eq_14
 -- name    : SharpQCap.eq_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:12:17.532622+00:00
 -- url     : https://prove2.me/theorems/34074144-a040-582e-9595-f27bb557a32c

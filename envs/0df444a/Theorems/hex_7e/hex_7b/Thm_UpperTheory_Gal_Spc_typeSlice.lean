@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7b.Thm_UpperTheory_Gal_Spc_typeSlice
 -- name    : UpperTheory.Gal.Spc.typeSlice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:36.893907+00:00
 -- url     : https://prove2.me/theorems/7e7b6d39-aeeb-5f97-8711-269c3cf1457c

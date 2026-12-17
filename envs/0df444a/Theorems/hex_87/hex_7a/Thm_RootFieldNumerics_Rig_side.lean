@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7a.Thm_RootFieldNumerics_Rig_side
 -- name    : RootFieldNumerics.Rig.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:18:31.454119+00:00
 -- url     : https://prove2.me/theorems/877ae0bf-9f77-52cb-9bad-6fbcae79e467

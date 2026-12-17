@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5d.Thm_GlobalTheory_T_exists_positive_potential_compact
 -- name    : GlobalTheory.T.exists_positive_potential_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:30.397176+00:00
 -- url     : https://prove2.me/theorems/135d6dfe-3bf1-594e-9fc6-3f4b2dd13ba8

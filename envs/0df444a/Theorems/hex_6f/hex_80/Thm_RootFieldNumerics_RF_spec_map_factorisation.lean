@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_80.Thm_RootFieldNumerics_RF_spec_map_factorisation
 -- name    : RootFieldNumerics.RF.spec_map_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:56.247353+00:00
 -- url     : https://prove2.me/theorems/6f80c1b6-9b06-5ca0-be10-112a9450796f

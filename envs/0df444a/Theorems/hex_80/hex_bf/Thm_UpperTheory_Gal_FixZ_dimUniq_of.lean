@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_bf.Thm_UpperTheory_Gal_FixZ_dimUniq_of
 -- name    : UpperTheory.Gal.FixZ.dimUniq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:30.450864+00:00
 -- url     : https://prove2.me/theorems/80bf70e0-2c63-5cb3-8e1b-397e3a7c784a

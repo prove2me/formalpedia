@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f1.Thm_GlobalTheory_AbCoh_AxesSq_fp_bc1
 -- name    : GlobalTheory.AbCoh.AxesSq.fp_bc1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:49.165574+00:00
 -- url     : https://prove2.me/theorems/aff12d95-a223-5b7d-b681-358409d1e3ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3b.Thm_GlobalTheory_LatJet_An_jetAnalytic_of_periods
 -- name    : GlobalTheory.LatJet.An.jetAnalytic_of_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:49:11.483523+00:00
 -- url     : https://prove2.me/theorems/c33b6f54-b884-5bd5-a0ea-a4b22b064ccb

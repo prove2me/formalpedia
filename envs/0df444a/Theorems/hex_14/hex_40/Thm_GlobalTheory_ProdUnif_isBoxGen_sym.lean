@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_40.Thm_GlobalTheory_ProdUnif_isBoxGen_sym
 -- name    : GlobalTheory.ProdUnif.isBoxGen_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:16.549433+00:00
 -- url     : https://prove2.me/theorems/14402e8f-aa5a-5266-a2d1-793e1641cff0

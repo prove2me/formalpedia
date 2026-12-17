@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5f.Thm_GlobalTheory_TInj_taut_refine
 -- name    : GlobalTheory.TInj.taut_refine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:45.147503+00:00
 -- url     : https://prove2.me/theorems/415f838e-567b-51b7-b6ee-22b2ea5ba3b8

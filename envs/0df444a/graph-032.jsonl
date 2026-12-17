@@ -77275,8 +77275,8 @@
 {"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_logistic", "via": ["statement"]}
 {"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_measChannel", "via": ["statement"]}
 {"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.eq_8", "child": "OnlineShadow_LogRate_measChannel", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.eq_8", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
+{"parent": "OnlineShadow.LogRate.eq_8", "child": "OnlineShadow_LogRate_measChannel", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.eq_8", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
 {"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "OnlineShadow_LogRate_energy", "via": ["statement"]}
 {"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "OnlineShadow_LogRate_spectralInd", "via": ["statement"]}
 {"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_d7.Thm_Young_Hybrid_sum_moduli_eq_tsum
 -- name    : Young.Hybrid.sum_moduli_eq_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:59.690787+00:00
 -- url     : https://prove2.me/theorems/23d7bcf1-8c69-57b5-8664-39844cf886f8

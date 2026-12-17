@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_df.Thm_PositivityTheory_HtPt_Htat_has_test_points
 -- name    : PositivityTheory.HtPt.Htat.has_test_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:08.879754+00:00
 -- url     : https://prove2.me/theorems/65df2024-3463-5eb7-bc4a-f0854bdc9271

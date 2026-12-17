@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4b.Thm_GlobalTheory_FlatTw_twSec_inhabited
 -- name    : GlobalTheory.FlatTw.twSec_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:08.941186+00:00
 -- url     : https://prove2.me/theorems/e24bc388-5b1d-5b46-9908-95fbc1e650eb

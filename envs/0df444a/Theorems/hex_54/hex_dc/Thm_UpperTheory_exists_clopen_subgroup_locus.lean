@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_dc.Thm_UpperTheory_exists_clopen_subgroup_locus
 -- name    : UpperTheory.exists_clopen_subgroup_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:51.889992+00:00
 -- url     : https://prove2.me/theorems/54dcf0cd-a7e3-5044-8d76-1ead7526dda9

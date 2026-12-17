@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f8.Thm_GlobalTheory_UMin_ThNe_th_ne_zero
 -- name    : GlobalTheory.UMin.ThNe.th_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:53.149045+00:00
 -- url     : https://prove2.me/theorems/47f8717d-6f67-5598-98dd-3d186e7c62e6

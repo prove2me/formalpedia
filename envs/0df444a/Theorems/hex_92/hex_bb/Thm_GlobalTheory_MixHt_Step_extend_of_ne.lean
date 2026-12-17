@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bb.Thm_GlobalTheory_MixHt_Step_extend_of_ne
 -- name    : GlobalTheory.MixHt.Step.extend_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:59.00266+00:00
 -- url     : https://prove2.me/theorems/92bb0617-ef99-572b-9ee1-61f89c91836f

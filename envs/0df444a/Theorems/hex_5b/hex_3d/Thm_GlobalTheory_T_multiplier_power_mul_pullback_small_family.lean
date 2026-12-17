@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3d.Thm_GlobalTheory_T_multiplier_power_mul_pullback_small_family
 -- name    : GlobalTheory.T.multiplier_power_mul_pullback_small_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:07.31933+00:00
 -- url     : https://prove2.me/theorems/5b3d0fbd-b52a-5d6f-867e-576fdc6c219b

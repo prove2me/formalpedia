@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_2a.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_conclusion_of_polAV_a86eb1b6b988
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_conclusion_of_polAV_a86eb1b6b988
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:51.566312+00:00
 -- url     : https://prove2.me/theorems/1e2a5e92-87bb-5282-9af3-9ac142e7d4b1

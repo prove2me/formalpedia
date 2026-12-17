@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_84.Thm_UpperTheory_Gal_W2_kpMem_of
 -- name    : UpperTheory.Gal.W2.kpMem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:17.713783+00:00
 -- url     : https://prove2.me/theorems/f7848261-a010-5d68-8184-7d6891fd6a39

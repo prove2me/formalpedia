@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1d.Thm_GlobalTheory_T_exists_fixedPullbackHomScheme_of_sectionBases
 -- name    : GlobalTheory.T.exists_fixedPullbackHomScheme_of_sectionBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:07.083316+00:00
 -- url     : https://prove2.me/theorems/231d1bb0-8dae-50f2-8659-496fc318c906

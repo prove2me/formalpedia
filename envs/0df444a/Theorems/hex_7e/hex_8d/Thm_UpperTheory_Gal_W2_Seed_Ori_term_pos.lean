@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8d.Thm_UpperTheory_Gal_W2_Seed_Ori_term_pos
 -- name    : UpperTheory.Gal.W2.Seed.Ori.term_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:29.012746+00:00
 -- url     : https://prove2.me/theorems/7e8d1334-bb96-588e-8e4b-6944f1b4ace4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_e2.Thm_Young_Hybrid_offPlus_summand_eq
 -- name    : Young.Hybrid.offPlus_summand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:30.82006+00:00
 -- url     : https://prove2.me/theorems/20e21b00-82ba-5362-8949-c9a77097786b

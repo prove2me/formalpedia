@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_99.Thm_GlobalTheory_T_chart_regular_minor_norms
 -- name    : GlobalTheory.T.chart_regular_minor_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:59.975063+00:00
 -- url     : https://prove2.me/theorems/91993e7b-b2e9-5f4f-b6df-900ff3305349

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_9f.Thm_PositivityTheory_PfSWUS_HUnfold_unfold
 -- name    : PositivityTheory.PfSWUS.HUnfold.unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:25.384314+00:00
 -- url     : https://prove2.me/theorems/d99f5da9-64e0-5b37-8b1e-1d7c6ee52c6b

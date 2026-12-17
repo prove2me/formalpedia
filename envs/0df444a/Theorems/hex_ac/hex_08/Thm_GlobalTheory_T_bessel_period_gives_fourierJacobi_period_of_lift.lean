@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_08.Thm_GlobalTheory_T_bessel_period_gives_fourierJacobi_period_of_lift
 -- name    : GlobalTheory.T.bessel_period_gives_fourierJacobi_period_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:52.130762+00:00
 -- url     : https://prove2.me/theorems/ac080ce6-d120-5877-b16e-34a20b89c2e1

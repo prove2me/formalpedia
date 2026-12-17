@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_64.Thm_GlobalTheory_RamStepZero_opsStepZero_norm
 -- name    : GlobalTheory.RamStepZero.opsStepZero_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:32.346821+00:00
 -- url     : https://prove2.me/theorems/866463be-47d3-5520-864a-744473f89c9c

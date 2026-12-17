@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9e.Thm_GlobalTheory_Mum_PreCover_exists_toric_rank_one
 -- name    : GlobalTheory.Mum.PreCover.exists_toric_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:12.915417+00:00
 -- url     : https://prove2.me/theorems/759e8031-fd7b-59c7-96a1-73cff99b8559

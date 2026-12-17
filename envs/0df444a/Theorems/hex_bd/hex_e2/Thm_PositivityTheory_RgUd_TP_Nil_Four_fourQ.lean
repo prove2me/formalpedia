@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e2.Thm_PositivityTheory_RgUd_TP_Nil_Four_fourQ
 -- name    : PositivityTheory.RgUd.TP.Nil.Four.fourQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:56:05.014631+00:00
 -- url     : https://prove2.me/theorems/bde2df0f-6073-5fd1-a057-6d8d07ba71e8

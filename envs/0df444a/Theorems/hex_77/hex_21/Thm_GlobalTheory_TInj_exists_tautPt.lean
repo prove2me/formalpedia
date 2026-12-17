@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_21.Thm_GlobalTheory_TInj_exists_tautPt
 -- name    : GlobalTheory.TInj.exists_tautPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:40:27.94906+00:00
 -- url     : https://prove2.me/theorems/7721ae5d-9ec2-5edb-ac96-5f4caca303ef

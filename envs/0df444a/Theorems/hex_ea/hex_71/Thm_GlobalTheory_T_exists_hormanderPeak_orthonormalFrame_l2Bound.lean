@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_71.Thm_GlobalTheory_T_exists_hormanderPeak_orthonormalFrame_l2Bound
 -- name    : GlobalTheory.T.exists_hormanderPeak_orthonormalFrame_l2Bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:16.256007+00:00
 -- url     : https://prove2.me/theorems/ea71889a-f9df-55cc-8e12-d43d05aa4fc6

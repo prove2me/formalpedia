@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_3f.Thm_GlobalTheory_T_exists_translate_cubicalSymmetricLineBundle_twoTorsion
 -- name    : GlobalTheory.T.exists_translate_cubicalSymmetricLineBundle_twoTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:10.076981+00:00
 -- url     : https://prove2.me/theorems/9d3f43b1-ebdb-5b02-b76f-119b3ac522b3

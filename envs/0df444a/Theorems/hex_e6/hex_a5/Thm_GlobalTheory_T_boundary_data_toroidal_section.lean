@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a5.Thm_GlobalTheory_T_boundary_data_toroidal_section
 -- name    : GlobalTheory.T.boundary_data_toroidal_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:48:29.682554+00:00
 -- url     : https://prove2.me/theorems/e6a59b1c-47b5-5d52-ac13-b5e5fb6c124f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f1.Thm_OptDQI_theorem_IV_4
 -- name    : OptDQI.theorem_IV_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:21.747779+00:00
 -- url     : https://prove2.me/theorems/79f10120-d273-50fa-9854-b935f034ab5d

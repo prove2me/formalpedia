@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_eb.Thm_Young_Hybrid_Gamma_horiz
 -- name    : Young.Hybrid.Gamma_horiz
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:24.829688+00:00
 -- url     : https://prove2.me/theorems/80eb22c7-a03c-5276-a67d-a4d79e8117b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_99.Thm_Young_Hybrid_norm_family_le
 -- name    : Young.Hybrid.norm_family_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:22:21.892258+00:00
 -- url     : https://prove2.me/theorems/fd99f672-4c29-580c-b0ab-9790da1eef57

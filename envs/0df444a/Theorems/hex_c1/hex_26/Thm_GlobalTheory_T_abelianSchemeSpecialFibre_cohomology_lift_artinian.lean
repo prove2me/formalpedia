@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_26.Thm_GlobalTheory_T_abelianSchemeSpecialFibre_cohomology_lift_artinian
 -- name    : GlobalTheory.T.abelianSchemeSpecialFibre_cohomology_lift_artinian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:01:18.575584+00:00
 -- url     : https://prove2.me/theorems/c1260062-8548-5270-b115-a02344a2c836

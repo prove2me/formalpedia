@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_f2.Thm_UpperTheory_Gal_W2_isogAt_of
 -- name    : UpperTheory.Gal.W2.isogAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:11.106092+00:00
 -- url     : https://prove2.me/theorems/cef26edd-b921-5019-81a4-adf7af32b3fe

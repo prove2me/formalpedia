@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8e.Thm_TeleDriving_AmpleFleet_appC3_pi_bound
 -- name    : TeleDriving.AmpleFleet.appC3_pi_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:47.863452+00:00
 -- url     : https://prove2.me/theorems/748e1813-7a23-480f-9fd7-4664d3bd6019

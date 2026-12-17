@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f0.Thm_GlobalTheory_GenericFibreInj_app_injective
 -- name    : GlobalTheory.GenericFibreInj.app_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:11:31.623009+00:00
 -- url     : https://prove2.me/theorems/b3f0d0c4-742a-536b-9100-2dd237b82ed0

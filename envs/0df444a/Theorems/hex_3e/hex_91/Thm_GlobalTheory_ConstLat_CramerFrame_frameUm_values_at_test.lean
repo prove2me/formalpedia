@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_91.Thm_GlobalTheory_ConstLat_CramerFrame_frameUm_values_at_test
 -- name    : GlobalTheory.ConstLat.CramerFrame.frameUm_values_at_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:03.510699+00:00
 -- url     : https://prove2.me/theorems/3e913bf9-1a94-56aa-8376-3248a35c2cc2

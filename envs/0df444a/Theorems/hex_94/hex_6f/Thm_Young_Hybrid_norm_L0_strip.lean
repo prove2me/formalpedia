@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6f.Thm_Young_Hybrid_norm_L0_strip
 -- name    : Young.Hybrid.norm_L0_strip
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:37:24.495775+00:00
 -- url     : https://prove2.me/theorems/946f475a-b3d5-5dd5-8acc-9454e5acd746

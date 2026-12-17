@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1a.Thm_GlobalTheory_T_fibre_integral_density_formula
 -- name    : GlobalTheory.T.fibre_integral_density_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:41.059304+00:00
 -- url     : https://prove2.me/theorems/331a69f5-984a-5563-b59e-007cefa9661c

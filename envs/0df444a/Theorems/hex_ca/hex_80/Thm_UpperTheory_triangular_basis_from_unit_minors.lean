@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_80.Thm_UpperTheory_triangular_basis_from_unit_minors
 -- name    : UpperTheory.triangular_basis_from_unit_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:39.928998+00:00
 -- url     : https://prove2.me/theorems/ca809df1-9609-5e32-b14d-e7cc84f1c2be

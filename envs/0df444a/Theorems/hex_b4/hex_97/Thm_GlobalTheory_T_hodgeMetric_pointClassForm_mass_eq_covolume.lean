@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_97.Thm_GlobalTheory_T_hodgeMetric_pointClassForm_mass_eq_covolume
 -- name    : GlobalTheory.T.hodgeMetric_pointClassForm_mass_eq_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:10.581913+00:00
 -- url     : https://prove2.me/theorems/b4973ce6-4f4a-52e8-970a-6f5bb3464fb0

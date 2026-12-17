@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_da.Thm_UpperTheory_Gal_TP_Skew_spacesEx_holds
 -- name    : UpperTheory.Gal.TP.Skew.spacesEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:25.793272+00:00
 -- url     : https://prove2.me/theorems/80daff9a-cab6-59a4-a48a-4aa7c0a0fbec

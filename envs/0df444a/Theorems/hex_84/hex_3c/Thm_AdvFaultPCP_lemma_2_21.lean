@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3c.Thm_AdvFaultPCP_lemma_2_21
 -- name    : AdvFaultPCP.lemma_2_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:41:48.472712+00:00
 -- url     : https://prove2.me/theorems/843c0dfb-c223-5f7c-a8b9-b8b8eee8a16b

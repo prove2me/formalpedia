@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_59.Thm_GlobalTheory_CechFin_sfCr_congr
 -- name    : GlobalTheory.CechFin.sfCr_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:30.550825+00:00
 -- url     : https://prove2.me/theorems/5559a784-fe73-5984-b55d-1f329ba31d43

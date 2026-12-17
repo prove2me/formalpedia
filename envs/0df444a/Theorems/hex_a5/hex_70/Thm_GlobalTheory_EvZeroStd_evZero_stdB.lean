@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_70.Thm_GlobalTheory_EvZeroStd_evZero_stdB
 -- name    : GlobalTheory.EvZeroStd.evZero_stdB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:58.878078+00:00
 -- url     : https://prove2.me/theorems/a5700db0-14a0-59f3-9e6a-c37e7f55ecac

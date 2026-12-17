@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f9.Thm_GlobalTheory_T_seeSaw_last_two_steps_all_twist_places
 -- name    : GlobalTheory.T.seeSaw_last_two_steps_all_twist_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:11.77758+00:00
 -- url     : https://prove2.me/theorems/72f9baeb-9707-5e30-b1fc-386f02033753

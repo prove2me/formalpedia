@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_04.Thm_UpperTheory_intersection_numbers_agree_model
 -- name    : UpperTheory.intersection_numbers_agree_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:08:31.770903+00:00
 -- url     : https://prove2.me/theorems/6e0422db-da1f-54df-b09b-7bf5fa25de34

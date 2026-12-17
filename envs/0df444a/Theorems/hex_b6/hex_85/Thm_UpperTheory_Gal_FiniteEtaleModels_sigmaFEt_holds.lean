@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_85.Thm_UpperTheory_Gal_FiniteEtaleModels_sigmaFEt_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.sigmaFEt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:56.839067+00:00
 -- url     : https://prove2.me/theorems/b6859f8a-b9c8-55e5-bd2b-61acac4a1cc4

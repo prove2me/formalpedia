@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0a.Thm_UpperTheory_Grass_tr_inv_comp
 -- name    : UpperTheory.Grass.tr_inv_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:31.97946+00:00
 -- url     : https://prove2.me/theorems/180ab4d6-2331-53c1-bbef-92c89119535b

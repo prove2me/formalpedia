@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_84.Thm_UpperTheory_Lit_HoweDuality_sphTri
 -- name    : UpperTheory.Lit.HoweDuality.sphTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:52.25016+00:00
 -- url     : https://prove2.me/theorems/6a84e995-f35b-5bff-8895-ecf6b9e1fff2

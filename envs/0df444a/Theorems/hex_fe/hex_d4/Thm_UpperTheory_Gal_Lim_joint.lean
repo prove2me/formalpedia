@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d4.Thm_UpperTheory_Gal_Lim_joint
 -- name    : UpperTheory.Gal.Lim.joint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:13.840489+00:00
 -- url     : https://prove2.me/theorems/fed44aad-2a3a-5931-bb8a-80a7f94563cf

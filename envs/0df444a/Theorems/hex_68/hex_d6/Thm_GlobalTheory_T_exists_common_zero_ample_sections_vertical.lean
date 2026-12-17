@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d6.Thm_GlobalTheory_T_exists_common_zero_ample_sections_vertical
 -- name    : GlobalTheory.T.exists_common_zero_ample_sections_vertical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:03:13.842273+00:00
 -- url     : https://prove2.me/theorems/68d6ac71-7aea-5f20-8797-3ab83b383711

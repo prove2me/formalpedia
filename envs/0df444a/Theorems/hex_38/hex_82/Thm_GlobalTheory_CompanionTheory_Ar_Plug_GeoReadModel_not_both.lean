@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_82.Thm_GlobalTheory_CompanionTheory_Ar_Plug_GeoReadModel_not_both
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.GeoReadModel.not_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:37.818704+00:00
 -- url     : https://prove2.me/theorems/38827e40-e828-56b2-9b16-a47257b9ad1a

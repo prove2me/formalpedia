@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c1.Thm_GlobalTheory_FlagCell_isCellFrame_of_spans
 -- name    : GlobalTheory.FlagCell.isCellFrame_of_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:24.6334+00:00
 -- url     : https://prove2.me/theorems/c3c15005-1100-5e59-bbab-40326599bf15

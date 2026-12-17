@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d1.Thm_UpperTheory_Gal_W2_Seed_pBarEx
 -- name    : UpperTheory.Gal.W2.Seed.pBarEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:08.856278+00:00
 -- url     : https://prove2.me/theorems/b7d15c95-3120-56c6-8a4f-494b795f6c49

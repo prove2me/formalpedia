@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7b.Thm_Young_Hybrid_conj_mainConst
 -- name    : Young.Hybrid.conj_mainConst
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:43:11.462135+00:00
 -- url     : https://prove2.me/theorems/687b8839-f0e3-5703-a3e1-3cc6a1c28fd4

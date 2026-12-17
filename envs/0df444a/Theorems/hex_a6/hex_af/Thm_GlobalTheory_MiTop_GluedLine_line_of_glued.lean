@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_af.Thm_GlobalTheory_MiTop_GluedLine_line_of_glued
 -- name    : GlobalTheory.MiTop.GluedLine.line_of_glued
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:49.675326+00:00
 -- url     : https://prove2.me/theorems/a6af646d-248c-549d-90bb-14bb927322f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_0b.Thm_GlobalTheory_HSNef_exists_model_total
 -- name    : GlobalTheory.HSNef.exists_model_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:20:21.918306+00:00
 -- url     : https://prove2.me/theorems/380b28dd-21d8-5724-b616-b46336444ede

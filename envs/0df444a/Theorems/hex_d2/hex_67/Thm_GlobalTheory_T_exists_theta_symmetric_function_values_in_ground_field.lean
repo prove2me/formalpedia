@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_67.Thm_GlobalTheory_T_exists_theta_symmetric_function_values_in_ground_field
 -- name    : GlobalTheory.T.exists_theta_symmetric_function_values_in_ground_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:47:20.121173+00:00
 -- url     : https://prove2.me/theorems/d2677b17-76eb-5496-a438-781c07d51930

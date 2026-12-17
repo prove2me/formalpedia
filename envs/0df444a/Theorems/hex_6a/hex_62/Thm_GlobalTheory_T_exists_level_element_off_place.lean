@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_62.Thm_GlobalTheory_T_exists_level_element_off_place
 -- name    : GlobalTheory.T.exists_level_element_off_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:10.270488+00:00
 -- url     : https://prove2.me/theorems/6a624f4d-df0d-522d-8ba0-041edc288a53

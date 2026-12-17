@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_0c.Thm_UpperTheory_Grass_Gr_eq
 -- name    : UpperTheory.Grass.Gr.eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:36.123767+00:00
 -- url     : https://prove2.me/theorems/4d0c35eb-cf91-5e52-88d6-f13902e885e0

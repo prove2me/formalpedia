@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ca.Thm_PositivityTheory_SiegelWeilFormula_Fin_tAll_of_k
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:57.067213+00:00
 -- url     : https://prove2.me/theorems/ccca460f-4778-5847-ad85-d4c611fd5b91

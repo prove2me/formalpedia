@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_43.Thm_GlobalTheory_ScaleSelfDual_scaleLat_twist_selfDual
 -- name    : GlobalTheory.ScaleSelfDual.scaleLat_twist_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:49:56.792487+00:00
 -- url     : https://prove2.me/theorems/9643b407-5d16-5912-a3e5-00ef7308a29b

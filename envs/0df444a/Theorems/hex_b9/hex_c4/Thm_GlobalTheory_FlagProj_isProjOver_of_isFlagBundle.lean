@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c4.Thm_GlobalTheory_FlagProj_isProjOver_of_isFlagBundle
 -- name    : GlobalTheory.FlagProj.isProjOver_of_isFlagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:37:12.774487+00:00
 -- url     : https://prove2.me/theorems/b9c4baec-310f-57e7-b019-c2a160bc3dd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_83.Thm_GlobalTheory_T_exists_ringOfIntegers_module_on_tensor_data
 -- name    : GlobalTheory.T.exists_ringOfIntegers_module_on_tensor_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:25.336573+00:00
 -- url     : https://prove2.me/theorems/c883eb76-7b3c-5427-bca7-9d3514b98ec6

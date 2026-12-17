@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1c.Thm_GlobalTheory_TripleAssembly_LieInv_exists_line_conjU
 -- name    : GlobalTheory.TripleAssembly.LieInv.exists_line_conjU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:23.372743+00:00
 -- url     : https://prove2.me/theorems/241cb5ee-7669-5f55-89cb-b4c87d60a17d

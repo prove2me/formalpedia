@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_78.Thm_UpperTheory_Gal_Int_Geo_Pl_dict_holds
 -- name    : UpperTheory.Gal.Int.Geo.Pl.dict_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:56.417489+00:00
 -- url     : https://prove2.me/theorems/3978052e-0a23-55d4-a33e-69e92bbd8158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f2.Thm_GlobalTheory_Mean4O_CoverInt_potMeas_eq_sum
 -- name    : GlobalTheory.Mean4O.CoverInt.potMeas_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:17.251476+00:00
 -- url     : https://prove2.me/theorems/45f212c8-35c8-558b-8fae-b267cd07fffc

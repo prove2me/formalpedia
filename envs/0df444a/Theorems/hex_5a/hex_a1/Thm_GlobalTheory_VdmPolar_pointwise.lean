@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_a1.Thm_GlobalTheory_VdmPolar_pointwise
 -- name    : GlobalTheory.VdmPolar.pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:19:43.086352+00:00
 -- url     : https://prove2.me/theorems/5aa19ec2-1891-5bb4-a882-06eccb49b63d

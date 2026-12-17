@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_03.Thm_UpperTheory_Grass_mono_of_same
 -- name    : UpperTheory.Grass.mono_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:33.903468+00:00
 -- url     : https://prove2.me/theorems/e403710b-1c1f-5fd9-9d81-570490c83674

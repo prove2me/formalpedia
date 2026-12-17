@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_c7.Thm_GlobalTheory_T_toroidal_model_finite_cover_normal
 -- name    : GlobalTheory.T.toroidal_model_finite_cover_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:16.920805+00:00
 -- url     : https://prove2.me/theorems/55c7a30f-8ac8-5d40-8d6f-52fa80afce16

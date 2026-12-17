@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_46.Thm_GlobalTheory_DivSec_isSNC_compSec
 -- name    : GlobalTheory.DivSec.isSNC_compSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:51.839486+00:00
 -- url     : https://prove2.me/theorems/7646c0a9-0573-5f65-b7c5-6dacbfd94a8b

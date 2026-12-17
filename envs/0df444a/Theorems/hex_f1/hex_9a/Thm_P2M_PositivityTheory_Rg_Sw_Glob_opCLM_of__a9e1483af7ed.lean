@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9a.Thm_P2M_PositivityTheory_Rg_Sw_Glob_opCLM_of__a9e1483af7ed
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_opCLM_of__a9e1483af7ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:34.500587+00:00
 -- url     : https://prove2.me/theorems/f19a3629-2588-5e7c-b42e-a1ef238770bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_1d.Thm_FTQLPhases_proposition_3
 -- name    : FTQLPhases.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:33.706809+00:00
 -- url     : https://prove2.me/theorems/901d3394-2d98-5449-a9f3-506bb6fd1455

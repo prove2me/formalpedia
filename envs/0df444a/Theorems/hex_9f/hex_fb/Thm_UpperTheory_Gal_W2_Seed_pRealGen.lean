@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fb.Thm_UpperTheory_Gal_W2_Seed_pRealGen
 -- name    : UpperTheory.Gal.W2.Seed.pRealGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:31.984143+00:00
 -- url     : https://prove2.me/theorems/9ffb094a-43ce-5dff-9f3a-fa82f024d3ea

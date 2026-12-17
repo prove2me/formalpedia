@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_fd.Thm_GlobalTheory_T_supNormBall_count_asymptotic_gramDeterminant
 -- name    : GlobalTheory.T.supNormBall_count_asymptotic_gramDeterminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:03.22287+00:00
 -- url     : https://prove2.me/theorems/98fd04c6-894f-5ac3-b45e-29a84b4f09b8

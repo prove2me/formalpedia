@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2f.Thm_GlobalTheory_Mum_exists_desc_labels
 -- name    : GlobalTheory.Mum.exists_desc_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:17.723983+00:00
 -- url     : https://prove2.me/theorems/d12ff6a5-7f5f-5226-9ede-1089c959f27b

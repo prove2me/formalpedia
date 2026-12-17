@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5d.Thm_Young_Hybrid_integrable_gwM_mul
 -- name    : Young.Hybrid.integrable_gwM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:18.428946+00:00
 -- url     : https://prove2.me/theorems/4f5d3e04-6b51-5ea4-8cbe-2b06310b85cb

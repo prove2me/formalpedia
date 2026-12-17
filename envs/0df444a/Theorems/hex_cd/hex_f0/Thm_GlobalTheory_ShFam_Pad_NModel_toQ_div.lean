@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f0.Thm_GlobalTheory_ShFam_Pad_NModel_toQ_div
 -- name    : GlobalTheory.ShFam.Pad.NModel.toQ_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:05.457545+00:00
 -- url     : https://prove2.me/theorems/cdf00ba5-6519-5fb6-a5ef-1f0e1e092d5f

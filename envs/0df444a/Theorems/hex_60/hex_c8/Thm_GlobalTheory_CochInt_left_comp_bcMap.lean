@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c8.Thm_GlobalTheory_CochInt_left_comp_bcMap
 -- name    : GlobalTheory.CochInt.left_comp_bcMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:44:05.695605+00:00
 -- url     : https://prove2.me/theorems/60c85944-6af5-59de-b33a-659af1f0bd26

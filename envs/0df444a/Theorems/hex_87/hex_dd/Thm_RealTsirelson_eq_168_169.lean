@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_dd.Thm_RealTsirelson_eq_168_169
 -- name    : RealTsirelson.eq_168_169
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:32.854551+00:00
 -- url     : https://prove2.me/theorems/87ddd893-8e52-55dd-ae4d-2f9bbbe93d1c

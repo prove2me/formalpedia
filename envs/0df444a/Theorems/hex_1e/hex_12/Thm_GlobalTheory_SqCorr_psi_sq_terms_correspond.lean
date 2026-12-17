@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_12.Thm_GlobalTheory_SqCorr_psi_sq_terms_correspond
 -- name    : GlobalTheory.SqCorr.psi_sq_terms_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:55.253646+00:00
 -- url     : https://prove2.me/theorems/1e1220b9-e519-5983-9d75-b2a18d0f64e9

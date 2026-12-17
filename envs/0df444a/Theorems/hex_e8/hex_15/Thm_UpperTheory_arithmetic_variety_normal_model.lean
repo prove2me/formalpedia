@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_15.Thm_UpperTheory_arithmetic_variety_normal_model
 -- name    : UpperTheory.arithmetic_variety_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:12.979484+00:00
 -- url     : https://prove2.me/theorems/e815ac12-8343-511b-a6de-b09c86a11b25

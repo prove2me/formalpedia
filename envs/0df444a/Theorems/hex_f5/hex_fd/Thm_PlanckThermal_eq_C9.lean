@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fd.Thm_PlanckThermal_eq_C9
 -- name    : PlanckThermal.eq_C9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:42.828484+00:00
 -- url     : https://prove2.me/theorems/f5fd1613-50c3-5611-9b8e-63817e3ea959

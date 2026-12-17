@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_8d.Thm_UpperTheory_Gal_G1_pZSqFin
 -- name    : UpperTheory.Gal.G1.pZSqFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:57.275003+00:00
 -- url     : https://prove2.me/theorems/518dfc3c-49a6-5dab-8fb8-3a6679442b39

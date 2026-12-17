@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_92.Thm_GlobalTheory_TwFam_Small_expandsIn_iff
 -- name    : GlobalTheory.TwFam.Small.expandsIn_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:34.751758+00:00
 -- url     : https://prove2.me/theorems/fb928f73-de2c-5382-bd58-0808b1659e09

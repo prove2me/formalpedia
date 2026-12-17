@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2e.Thm_PositivityTheory_ResPlug_needs_of_weak
 -- name    : PositivityTheory.ResPlug.needs_of_weak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:09.973255+00:00
 -- url     : https://prove2.me/theorems/ac2ec455-722c-5994-86c7-def10208d5b2

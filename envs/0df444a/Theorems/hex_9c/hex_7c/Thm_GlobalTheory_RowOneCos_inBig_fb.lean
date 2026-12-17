@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_7c.Thm_GlobalTheory_RowOneCos_inBig_fb
 -- name    : GlobalTheory.RowOneCos.inBig_fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:05:11.445189+00:00
 -- url     : https://prove2.me/theorems/9c7c9de9-6952-5abb-99b1-bf9391a27e87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a9.Thm_GlobalTheory_T_nonvanishingLocus_ample_section_isAffine_model
 -- name    : GlobalTheory.T.nonvanishingLocus_ample_section_isAffine_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:05:37.752438+00:00
 -- url     : https://prove2.me/theorems/43a9dd9a-3e1d-5a52-a0ac-9b462f460f7d

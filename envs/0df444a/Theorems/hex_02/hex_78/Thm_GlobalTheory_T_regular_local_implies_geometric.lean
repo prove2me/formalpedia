@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_78.Thm_GlobalTheory_T_regular_local_implies_geometric
 -- name    : GlobalTheory.T.regular_local_implies_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:10.236706+00:00
 -- url     : https://prove2.me/theorems/0278d8af-c122-5a58-b948-629137456d78

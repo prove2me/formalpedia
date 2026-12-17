@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_4a.Thm_GlobalTheory_CompHS_JacFinAt_of_primes
 -- name    : GlobalTheory.CompHS.JacFinAt.of_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:29.860731+00:00
 -- url     : https://prove2.me/theorems/034a2f7d-2aec-5278-95e6-c2672a80791f

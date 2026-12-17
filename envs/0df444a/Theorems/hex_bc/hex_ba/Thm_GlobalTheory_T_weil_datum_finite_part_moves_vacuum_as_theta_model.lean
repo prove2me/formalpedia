@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ba.Thm_GlobalTheory_T_weil_datum_finite_part_moves_vacuum_as_theta_model
 -- name    : GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:38.432644+00:00
 -- url     : https://prove2.me/theorems/bcbae4df-7fa5-511e-a122-b19810f29021

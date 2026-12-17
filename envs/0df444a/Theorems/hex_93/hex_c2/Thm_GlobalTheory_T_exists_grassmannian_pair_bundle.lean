@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c2.Thm_GlobalTheory_T_exists_grassmannian_pair_bundle
 -- name    : GlobalTheory.T.exists_grassmannian_pair_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:06.037432+00:00
 -- url     : https://prove2.me/theorems/93c2b774-4d63-59c4-8604-54fe25471c36

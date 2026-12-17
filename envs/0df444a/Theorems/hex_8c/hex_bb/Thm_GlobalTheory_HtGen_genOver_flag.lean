@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bb.Thm_GlobalTheory_HtGen_genOver_flag
 -- name    : GlobalTheory.HtGen.genOver_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:24.314485+00:00
 -- url     : https://prove2.me/theorems/8cbbf0a1-f217-5ade-b795-f42c4c57e636

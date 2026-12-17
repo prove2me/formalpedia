@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_cb.Thm_GlobalTheory_BaseKaehler_exists_kaehler
 -- name    : GlobalTheory.BaseKaehler.exists_kaehler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:55.963488+00:00
 -- url     : https://prove2.me/theorems/90cb9b1c-79f5-56f0-8408-08f110465567

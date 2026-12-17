@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_85.Thm_GlobalTheory_HSNef_RankNef_rank_le_gdeg_of_isNef
 -- name    : GlobalTheory.HSNef.RankNef.rank_le_gdeg_of_isNef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:31.915106+00:00
 -- url     : https://prove2.me/theorems/a0853960-c42f-5bc2-8599-0dfc38c9eedb

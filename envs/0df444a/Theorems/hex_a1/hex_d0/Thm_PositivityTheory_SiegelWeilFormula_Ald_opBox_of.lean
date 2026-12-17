@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d0.Thm_PositivityTheory_SiegelWeilFormula_Ald_opBox_of
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.opBox_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:49:36.455706+00:00
 -- url     : https://prove2.me/theorems/a1d06417-bfc3-5e67-a048-872960cb1ac4

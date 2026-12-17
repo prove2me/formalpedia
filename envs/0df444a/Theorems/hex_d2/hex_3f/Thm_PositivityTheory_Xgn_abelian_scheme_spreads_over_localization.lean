@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3f.Thm_PositivityTheory_Xgn_abelian_scheme_spreads_over_localization
 -- name    : PositivityTheory.Xgn.abelian_scheme_spreads_over_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:12.18985+00:00
 -- url     : https://prove2.me/theorems/d23f86d0-a9c7-5bce-829d-898be83b4343

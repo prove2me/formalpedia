@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f7.Thm_GlobalTheory_FibLoc_exists_weight
 -- name    : GlobalTheory.FibLoc.exists_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:19.284715+00:00
 -- url     : https://prove2.me/theorems/9ef7a4bc-1a47-5d3f-934c-4852b39e24c9

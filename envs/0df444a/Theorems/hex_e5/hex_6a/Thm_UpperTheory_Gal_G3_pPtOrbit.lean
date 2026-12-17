@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6a.Thm_UpperTheory_Gal_G3_pPtOrbit
 -- name    : UpperTheory.Gal.G3.pPtOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:25.004396+00:00
 -- url     : https://prove2.me/theorems/e56a9a41-d0ea-54a2-a8cc-7c3b028da9b4

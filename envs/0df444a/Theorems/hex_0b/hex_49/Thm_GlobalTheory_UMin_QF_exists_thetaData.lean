@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_49.Thm_GlobalTheory_UMin_QF_exists_thetaData
 -- name    : GlobalTheory.UMin.QF.exists_thetaData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:55.575555+00:00
 -- url     : https://prove2.me/theorems/0b497a59-47e8-5fd0-a41b-c19baf9ff871

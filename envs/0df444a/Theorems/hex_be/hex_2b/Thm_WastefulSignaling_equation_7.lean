@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_2b.Thm_WastefulSignaling_equation_7
 -- name    : WastefulSignaling.equation_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:23:42.123866+00:00
 -- url     : https://prove2.me/theorems/be2b344e-6e8e-5c6f-8c53-a0977e466f24

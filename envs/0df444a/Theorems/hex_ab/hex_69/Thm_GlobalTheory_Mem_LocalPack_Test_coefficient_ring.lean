@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_69.Thm_GlobalTheory_Mem_LocalPack_Test_coefficient_ring
 -- name    : GlobalTheory.Mem.LocalPack.Test.coefficient_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:19.132155+00:00
 -- url     : https://prove2.me/theorems/ab69e75d-d0f2-5c62-8d36-f3a164ef5aa6

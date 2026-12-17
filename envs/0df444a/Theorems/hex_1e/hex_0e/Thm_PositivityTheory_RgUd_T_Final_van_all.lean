@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0e.Thm_PositivityTheory_RgUd_T_Final_van_all
 -- name    : PositivityTheory.RgUd.T.Final.van_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:40.23869+00:00
 -- url     : https://prove2.me/theorems/1e0eb7eb-b617-51b4-97f6-1af873cf7550

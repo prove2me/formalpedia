@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b6.Thm_LeeYangTensors_theorem_3
 -- name    : LeeYangTensors.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:48.640103+00:00
 -- url     : https://prove2.me/theorems/c0b6fe06-cbd1-52fe-81c1-97a1c4671aae

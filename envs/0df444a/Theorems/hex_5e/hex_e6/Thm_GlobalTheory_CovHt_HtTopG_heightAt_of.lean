@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e6.Thm_GlobalTheory_CovHt_HtTopG_heightAt_of
 -- name    : GlobalTheory.CovHt.HtTopG.heightAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:35.055715+00:00
 -- url     : https://prove2.me/theorems/5ee67b01-b70e-530f-b46f-762eb477dac0

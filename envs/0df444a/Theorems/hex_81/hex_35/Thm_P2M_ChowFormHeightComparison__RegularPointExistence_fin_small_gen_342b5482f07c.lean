@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_35.Thm_P2M_ChowFormHeightComparison__RegularPointExistence_fin_small_gen_342b5482f07c
 -- name    : P2M_ChowFormHeightComparison__RegularPointExistence_fin_small_gen_342b5482f07c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:53.938478+00:00
 -- url     : https://prove2.me/theorems/81351425-b49f-5ce7-8876-0bace43fca77

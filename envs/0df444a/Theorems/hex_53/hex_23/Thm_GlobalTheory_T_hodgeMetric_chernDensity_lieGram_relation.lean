@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_23.Thm_GlobalTheory_T_hodgeMetric_chernDensity_lieGram_relation
 -- name    : GlobalTheory.T.hodgeMetric_chernDensity_lieGram_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:45.912522+00:00
 -- url     : https://prove2.me/theorems/5323a953-180b-5224-851b-37f64585288c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_da.Thm_UpperTheory_Gal_Spc_facEx
 -- name    : UpperTheory.Gal.Spc.facEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:12.856493+00:00
 -- url     : https://prove2.me/theorems/f3da4262-d022-5c22-9883-74df4a808b5e

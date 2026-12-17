@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_e6.Thm_TargetingNoTransfers_corollary_3
 -- name    : TargetingNoTransfers.corollary_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:01:59.878985+00:00
 -- url     : https://prove2.me/theorems/e3e658f7-5eac-5d87-a018-6916641e64dc

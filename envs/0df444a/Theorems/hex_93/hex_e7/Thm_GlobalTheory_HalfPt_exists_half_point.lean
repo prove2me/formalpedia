@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e7.Thm_GlobalTheory_HalfPt_exists_half_point
 -- name    : GlobalTheory.HalfPt.exists_half_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:32:13.098724+00:00
 -- url     : https://prove2.me/theorems/93e777cb-b106-52e8-80db-d0de8773266b

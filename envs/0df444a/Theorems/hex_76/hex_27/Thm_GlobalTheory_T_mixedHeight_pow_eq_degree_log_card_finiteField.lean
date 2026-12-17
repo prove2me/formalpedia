@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_27.Thm_GlobalTheory_T_mixedHeight_pow_eq_degree_log_card_finiteField
 -- name    : GlobalTheory.T.mixedHeight_pow_eq_degree_log_card_finiteField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:45.931811+00:00
 -- url     : https://prove2.me/theorems/7627fbe6-6014-5c3d-ad19-98373c87a3e9

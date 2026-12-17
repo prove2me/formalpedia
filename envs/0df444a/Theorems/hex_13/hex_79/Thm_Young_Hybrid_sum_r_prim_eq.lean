@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_79.Thm_Young_Hybrid_sum_r_prim_eq
 -- name    : Young.Hybrid.sum_r_prim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:45.013232+00:00
 -- url     : https://prove2.me/theorems/1379549d-1e53-5349-9176-5e6e1d32bb95

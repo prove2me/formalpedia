@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_93.Thm_GlobalTheory_LatChain_exists_cover_gen_of_lc
 -- name    : GlobalTheory.LatChain.exists_cover_gen_of_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:01.584476+00:00
 -- url     : https://prove2.me/theorems/d2936cf3-8a20-59a3-9456-d56cfac1cddb

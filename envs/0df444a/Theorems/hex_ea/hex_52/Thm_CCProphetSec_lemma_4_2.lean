@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_52.Thm_CCProphetSec_lemma_4_2
 -- name    : CCProphetSec.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:27:24.778387+00:00
 -- url     : https://prove2.me/theorems/ea52508e-12a3-50d9-b822-f592500722d5

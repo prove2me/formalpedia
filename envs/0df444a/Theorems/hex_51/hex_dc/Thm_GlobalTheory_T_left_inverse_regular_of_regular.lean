@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_dc.Thm_GlobalTheory_T_left_inverse_regular_of_regular
 -- name    : GlobalTheory.T.left_inverse_regular_of_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:28:46.004482+00:00
 -- url     : https://prove2.me/theorems/51dcea6d-f120-5ff4-b88f-9bc440239052

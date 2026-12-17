@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5e.Thm_GlobalTheory_LieBase_hasChernIntegral_pointPoly_covol
 -- name    : GlobalTheory.LieBase.hasChernIntegral_pointPoly_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:48.895621+00:00
 -- url     : https://prove2.me/theorems/d35e81e8-a8fd-52e6-8045-016fa41414e8

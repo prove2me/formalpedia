@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2b.Thm_GlobalTheory_ShFam_GalCarry_regAt_map
 -- name    : GlobalTheory.ShFam.GalCarry.regAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:00.513862+00:00
 -- url     : https://prove2.me/theorems/942bbba5-7b81-5e0e-9c98-46bed71dc226

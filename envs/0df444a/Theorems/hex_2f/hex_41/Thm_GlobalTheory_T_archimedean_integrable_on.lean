@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_41.Thm_GlobalTheory_T_archimedean_integrable_on
 -- name    : GlobalTheory.T.archimedean_integrable_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:50.830616+00:00
 -- url     : https://prove2.me/theorems/2f41107f-a754-59e4-9423-dc6e54404e98

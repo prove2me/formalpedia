@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_61.Thm_GlobalTheory_TorRef_StepCheck_comb_eval
 -- name    : GlobalTheory.TorRef.StepCheck.comb_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:15.432718+00:00
 -- url     : https://prove2.me/theorems/2261c830-6653-5e37-a04b-609bcdc574a4

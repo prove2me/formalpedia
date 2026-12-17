@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_11.Thm_UpperTheory_Gal_W2_oneAt_of
 -- name    : UpperTheory.Gal.W2.oneAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:44.416767+00:00
 -- url     : https://prove2.me/theorems/f411a10d-86a4-52b9-ae4b-5cf6580b5904

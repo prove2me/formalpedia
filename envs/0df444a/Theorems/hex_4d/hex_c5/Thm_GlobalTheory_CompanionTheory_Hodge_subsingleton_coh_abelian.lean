@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c5.Thm_GlobalTheory_CompanionTheory_Hodge_subsingleton_coh_abelian
 -- name    : GlobalTheory.CompanionTheory.Hodge.subsingleton_coh_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:47:03.283727+00:00
 -- url     : https://prove2.me/theorems/4dc58577-07b7-590c-b1cf-595594723b7f

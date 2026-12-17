@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_04.Thm_Formalism_MainNotions_G_KAat_kerLatRec_trivial
 -- name    : Formalism.MainNotions.G.KAat.kerLatRec_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:13.287878+00:00
 -- url     : https://prove2.me/theorems/32049378-279e-5b55-9281-7f9918888603

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1c.Thm_GlobalTheory_T_boundary_integral_off_strata
 -- name    : GlobalTheory.T.boundary_integral_off_strata
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:05.240645+00:00
 -- url     : https://prove2.me/theorems/3d1ca544-76a6-5018-b867-44304ff2011f

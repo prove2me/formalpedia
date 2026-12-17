@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bc.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_glob_law
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.glob_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:15.790677+00:00
 -- url     : https://prove2.me/theorems/cdbc1605-e8f2-5efe-8777-456e0355a213

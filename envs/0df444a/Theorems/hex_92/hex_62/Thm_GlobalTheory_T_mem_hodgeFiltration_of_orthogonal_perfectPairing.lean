@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_62.Thm_GlobalTheory_T_mem_hodgeFiltration_of_orthogonal_perfectPairing
 -- name    : GlobalTheory.T.mem_hodgeFiltration_of_orthogonal_perfectPairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:57.08517+00:00
 -- url     : https://prove2.me/theorems/9262d21f-b318-5f17-a113-5f5b69ede2c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a4.Thm_GlobalTheory_CompanionTheory_Hodge_vanSt
 -- name    : GlobalTheory.CompanionTheory.Hodge.vanSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:31.846557+00:00
 -- url     : https://prove2.me/theorems/50a45b78-8f40-50eb-be83-a041fc18bfd5

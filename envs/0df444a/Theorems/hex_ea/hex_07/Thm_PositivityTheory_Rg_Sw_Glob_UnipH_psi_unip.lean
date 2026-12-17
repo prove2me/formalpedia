@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_07.Thm_PositivityTheory_Rg_Sw_Glob_UnipH_psi_unip
 -- name    : PositivityTheory.Rg.Sw.Glob.UnipH.psi_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:41.832148+00:00
 -- url     : https://prove2.me/theorems/ea076435-b91a-5ea5-9179-f2a0cf1f74fb

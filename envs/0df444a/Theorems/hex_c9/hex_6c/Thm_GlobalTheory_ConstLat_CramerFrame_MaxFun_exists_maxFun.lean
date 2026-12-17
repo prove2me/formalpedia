@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6c.Thm_GlobalTheory_ConstLat_CramerFrame_MaxFun_exists_maxFun
 -- name    : GlobalTheory.ConstLat.CramerFrame.MaxFun.exists_maxFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:31:26.328797+00:00
 -- url     : https://prove2.me/theorems/c96cfbf6-7806-5e86-8740-d8a2bcb774dc

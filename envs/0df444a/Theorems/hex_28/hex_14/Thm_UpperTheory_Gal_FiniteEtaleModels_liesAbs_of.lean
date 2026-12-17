@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_14.Thm_UpperTheory_Gal_FiniteEtaleModels_liesAbs_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.liesAbs_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:02.369859+00:00
 -- url     : https://prove2.me/theorems/28143bd9-6b6c-5726-a909-0ffdba7ff379

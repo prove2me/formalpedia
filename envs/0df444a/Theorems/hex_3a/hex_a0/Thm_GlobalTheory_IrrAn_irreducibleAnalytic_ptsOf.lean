@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a0.Thm_GlobalTheory_IrrAn_irreducibleAnalytic_ptsOf
 -- name    : GlobalTheory.IrrAn.irreducibleAnalytic_ptsOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:17.822494+00:00
 -- url     : https://prove2.me/theorems/3aa06aeb-14af-5f91-8ae3-7cb8fb3b6a93

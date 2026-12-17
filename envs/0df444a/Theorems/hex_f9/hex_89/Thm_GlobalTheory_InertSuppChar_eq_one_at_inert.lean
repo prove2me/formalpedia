@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_89.Thm_GlobalTheory_InertSuppChar_eq_one_at_inert
 -- name    : GlobalTheory.InertSuppChar.eq_one_at_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:04.136807+00:00
 -- url     : https://prove2.me/theorems/f9899187-b960-5c0b-9799-06d38cab49e8

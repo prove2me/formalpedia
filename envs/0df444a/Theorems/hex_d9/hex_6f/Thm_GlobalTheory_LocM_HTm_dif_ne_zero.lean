@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6f.Thm_GlobalTheory_LocM_HTm_dif_ne_zero
 -- name    : GlobalTheory.LocM.HTm.dif_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:18.944087+00:00
 -- url     : https://prove2.me/theorems/d96f7bbc-e163-5433-996f-7dbc113fb4f8

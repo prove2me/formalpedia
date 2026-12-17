@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for P2M_PositivityTheory_Rg_Sw_Glob_gaussLaw_of__4e235263e848
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:44:28.390488+00:00
+-- url     : https://prove2.me/submissions/2ac74098-3070-45b5-9535-572a48f0c181
+
+import Definitions.hex_20.hex_66.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_GaussLawOf
+import Definitions.hex_01.hex_fa.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_TensInjOf
+import Definitions.hex_ea.hex_9e.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_WeightFactorEqAutomorphy
+import Definitions.hex_a0.hex_c7.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocMul
+import Definitions.hex_ff.hex_f6.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_UnipotentPartBlockMatrix
+import Definitions.hex_f4.hex_4f.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_AwayIn
+import Definitions.hex_c4.hex_76.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LNe
+import Definitions.hex_f7.hex_41.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_GaussTop
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_c2.hex_be.Thm_PositivityTheory_Rg_Sw_Glob_awayIn
+import Theorems.hex_5a.hex_aa.Thm_PositivityTheory_Rg_Sw_Glob_gaussLaw_of
+import Theorems.hex_53.hex_5c.Thm_PositivityTheory_Rg_Sw_Glob_lNe
+import Theorems.hex_ee.hex_5b.Thm_PositivityTheory_Rg_Sw_Glob_lawM_of
+import Theorems.hex_7a.hex_e4.Thm_PositivityTheory_Rg_Sw_Glob_lawN_of
+import Theorems.hex_99.hex_3b.Thm_PositivityTheory_Rg_Sw_Glob_locMul_of
+import Theorems.hex_2a.hex_b0.Thm_PositivityTheory_Rg_Sw_Glob_tensInj_of
+import Theorems.hex_f3.hex_a5.Thm_PositivityTheory_Rg_Sw_Glob_unipTau
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.Glob
+namespace PositivityTheory.Rg.Sw.Glob
+theorem _root_.solution (hV : VacK) (hG : GZSch) : GaussLaw := by
+  have hT : TensInj := tensInj_of awayIn
+  exact gaussLaw_of hT (lawN_of unipTau hT) (lawM_of hT) hV (locMul_of hT) hG lNe
+end PositivityTheory.Rg.Sw.Glob

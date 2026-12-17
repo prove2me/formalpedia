@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3c.Thm_GlobalTheory_PoincareL2_poincare_l2_of_orthogonal
 -- name    : GlobalTheory.PoincareL2.poincare_l2_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:07:15.911114+00:00
 -- url     : https://prove2.me/theorems/e63c60b6-2b0d-5e11-b5db-5b56d3e6e390

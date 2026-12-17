@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_64.Thm_GlobalTheory_CompHS_InfFr_nrm_nonneg
 -- name    : GlobalTheory.CompHS.InfFr.nrm_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:17.556419+00:00
 -- url     : https://prove2.me/theorems/6c64cd8e-66b3-5579-8300-b9fb32074396

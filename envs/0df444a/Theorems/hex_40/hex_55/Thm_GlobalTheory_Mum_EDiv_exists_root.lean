@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_55.Thm_GlobalTheory_Mum_EDiv_exists_root
 -- name    : GlobalTheory.Mum.EDiv.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:12.931684+00:00
 -- url     : https://prove2.me/theorems/4055fd00-d47e-57f9-a3f4-b1cca0931e35

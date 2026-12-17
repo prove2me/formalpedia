@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_07.Thm_UpperTheory_Gal_FixZ_tanIso_of
 -- name    : UpperTheory.Gal.FixZ.tanIso_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:19.09136+00:00
 -- url     : https://prove2.me/theorems/cd07c974-0fb5-5966-9e3c-a7a01f17349b

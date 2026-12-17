@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_eb.Thm_QAlgorithms_Papers_Independent_Information100_P56_product_lower_bound
 -- name    : QAlgorithms.Papers.Independent.Information100.P56.product_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:17:01.767203+00:00
 -- url     : https://prove2.me/theorems/9feb1d52-7ab1-445a-8ac4-4935dc8d1afc

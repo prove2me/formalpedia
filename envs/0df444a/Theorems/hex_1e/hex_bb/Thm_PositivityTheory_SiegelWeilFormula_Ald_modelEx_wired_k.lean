@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bb.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelEx_wired_k
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.modelEx_wired_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:53:07.41937+00:00
 -- url     : https://prove2.me/theorems/1ebbf0fe-be94-5d78-8c8d-59f59ef59eda

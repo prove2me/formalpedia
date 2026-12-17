@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ee.Thm_UpperTheory_Gal_crystallineComparison_Mod_congKS_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.congKS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:31.562804+00:00
 -- url     : https://prove2.me/theorems/90ee5611-19b1-50f6-bde7-d0aeffd2b5d1

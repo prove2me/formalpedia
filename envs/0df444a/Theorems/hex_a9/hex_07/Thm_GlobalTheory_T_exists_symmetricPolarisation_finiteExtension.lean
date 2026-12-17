@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_07.Thm_GlobalTheory_T_exists_symmetricPolarisation_finiteExtension
 -- name    : GlobalTheory.T.exists_symmetricPolarisation_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:02.863098+00:00
 -- url     : https://prove2.me/theorems/a907b0b6-8f17-51d7-810b-f59bd19e1421

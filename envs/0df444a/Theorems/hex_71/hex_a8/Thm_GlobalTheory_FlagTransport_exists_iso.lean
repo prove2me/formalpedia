@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a8.Thm_GlobalTheory_FlagTransport_exists_iso
 -- name    : GlobalTheory.FlagTransport.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:56.765136+00:00
 -- url     : https://prove2.me/theorems/71a88f49-790c-5cb2-bb9b-06c03bf6209e

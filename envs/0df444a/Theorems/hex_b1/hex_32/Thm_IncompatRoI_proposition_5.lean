@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_32.Thm_IncompatRoI_proposition_5
 -- name    : IncompatRoI.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:08.042746+00:00
 -- url     : https://prove2.me/theorems/b1328918-4fe6-55fd-8edc-fff66f71f967

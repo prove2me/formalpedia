@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_23.Thm_UpperTheory_Gal_W2_Seed_pDomSt
 -- name    : UpperTheory.Gal.W2.Seed.pDomSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:29.900244+00:00
 -- url     : https://prove2.me/theorems/3a2340bb-2dd9-5ccd-8a11-e59ebfd9c862

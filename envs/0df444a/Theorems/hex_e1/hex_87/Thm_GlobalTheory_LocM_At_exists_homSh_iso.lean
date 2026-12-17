@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_87.Thm_GlobalTheory_LocM_At_exists_homSh_iso
 -- name    : GlobalTheory.LocM.At.exists_homSh_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:30.893642+00:00
 -- url     : https://prove2.me/theorems/e1874afe-f0ee-5dbb-8ca2-39cb9f68363a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b7.Thm_GlobalTheory_BoxPowerProbe_premises_met
 -- name    : GlobalTheory.BoxPowerProbe.premises_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:45.659892+00:00
 -- url     : https://prove2.me/theorems/88b7c521-2a5c-5bea-b4ba-3b1592f7ec0d

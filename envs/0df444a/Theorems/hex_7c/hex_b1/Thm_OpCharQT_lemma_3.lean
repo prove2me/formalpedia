@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b1.Thm_OpCharQT_lemma_3
 -- name    : OpCharQT.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:13.493109+00:00
 -- url     : https://prove2.me/theorems/7cb1f24a-70b3-5b4e-9e01-2db89bb8dd4a

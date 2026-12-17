@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_17.Thm_GlobalTheory_ConstLat_CramerFrame_frameUm_det_regAt
 -- name    : GlobalTheory.ConstLat.CramerFrame.frameUm_det_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:27:07.03359+00:00
 -- url     : https://prove2.me/theorems/6c1743b2-cc4b-5d95-a0b6-3e3f26226911

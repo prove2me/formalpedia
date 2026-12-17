@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a8.Thm_GlobalTheory_DiagAmpleExt_relAmple_diag_of_generic
 -- name    : GlobalTheory.DiagAmpleExt.relAmple_diag_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:22:17.326674+00:00
 -- url     : https://prove2.me/theorems/37a85fc2-1e6a-58c1-b1a5-edef0d91526e

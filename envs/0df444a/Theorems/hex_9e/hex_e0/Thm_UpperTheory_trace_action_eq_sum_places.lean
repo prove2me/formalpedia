@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_e0.Thm_UpperTheory_trace_action_eq_sum_places
 -- name    : UpperTheory.trace_action_eq_sum_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:05.588888+00:00
 -- url     : https://prove2.me/theorems/9ee08341-989b-5d36-8454-6c2da4753779

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_14.Thm_Young_Hybrid_norm_kappa_le
 -- name    : Young.Hybrid.norm_kappa_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:35:43.598268+00:00
 -- url     : https://prove2.me/theorems/84146688-fcc9-59c7-aa82-4673239c0c87

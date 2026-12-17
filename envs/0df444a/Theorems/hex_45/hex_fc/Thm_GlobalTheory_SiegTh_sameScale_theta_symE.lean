@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fc.Thm_GlobalTheory_SiegTh_sameScale_theta_symE
 -- name    : GlobalTheory.SiegTh.sameScale_theta_symE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:49:20.445465+00:00
 -- url     : https://prove2.me/theorems/45fcae78-3f4b-5533-92ac-d8de39a382a4

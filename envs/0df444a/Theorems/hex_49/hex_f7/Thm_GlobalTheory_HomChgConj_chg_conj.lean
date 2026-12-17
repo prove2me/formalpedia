@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f7.Thm_GlobalTheory_HomChgConj_chg_conj
 -- name    : GlobalTheory.HomChgConj.chg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:18:50.910815+00:00
 -- url     : https://prove2.me/theorems/49f79b54-881f-51d9-b75e-e8d9bf139820

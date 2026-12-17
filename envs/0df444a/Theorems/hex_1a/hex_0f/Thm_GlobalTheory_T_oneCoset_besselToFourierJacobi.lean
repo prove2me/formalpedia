@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0f.Thm_GlobalTheory_T_oneCoset_besselToFourierJacobi
 -- name    : GlobalTheory.T.oneCoset_besselToFourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:58.636264+00:00
 -- url     : https://prove2.me/theorems/1a0fc1fb-952a-587b-ab88-8588ff022543

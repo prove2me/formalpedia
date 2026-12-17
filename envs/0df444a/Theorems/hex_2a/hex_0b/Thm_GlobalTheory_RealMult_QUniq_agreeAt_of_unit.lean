@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_0b.Thm_GlobalTheory_RealMult_QUniq_agreeAt_of_unit
 -- name    : GlobalTheory.RealMult.QUniq.agreeAt_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:51:35.273233+00:00
 -- url     : https://prove2.me/theorems/2a0ba83f-be9d-5415-b2e2-644bf4752c2c

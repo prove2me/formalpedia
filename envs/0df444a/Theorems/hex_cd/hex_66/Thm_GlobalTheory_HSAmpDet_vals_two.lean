@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_66.Thm_GlobalTheory_HSAmpDet_vals_two
 -- name    : GlobalTheory.HSAmpDet.vals_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:04.249218+00:00
 -- url     : https://prove2.me/theorems/cd66d598-eac9-54e8-b31c-6bfa8a5e6a73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_89.Thm_GlobalTheory_SecSnc_isSNC_locSec
 -- name    : GlobalTheory.SecSnc.isSNC_locSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:38.647487+00:00
 -- url     : https://prove2.me/theorems/6a890e6a-de29-55f5-b352-4c3171c1e55f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_65.Thm_GlobalTheory_ThKTorus_ScaleBound_norm_scalar_le
 -- name    : GlobalTheory.ThKTorus.ScaleBound.norm_scalar_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:24.095619+00:00
 -- url     : https://prove2.me/theorems/b0652bae-f1a6-5422-8a08-eb0e78a59211

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a0.Thm_GlobalTheory_T_poincare_l2_inequality_fundamental_set
 -- name    : GlobalTheory.T.poincare_l2_inequality_fundamental_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:42.753214+00:00
 -- url     : https://prove2.me/theorems/37a06476-18e6-5374-80f2-b92f09931c4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_14.Thm_UpperTheory_Gal_W2_Seed_pSigSt
 -- name    : UpperTheory.Gal.W2.Seed.pSigSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:25.457857+00:00
 -- url     : https://prove2.me/theorems/381498ed-8171-50fd-b6fa-578b063f42af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ed.Thm_GlobalTheory_T_twistedRelation_mul_of_related_pairs
 -- name    : GlobalTheory.T.twistedRelation_mul_of_related_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:29.620576+00:00
 -- url     : https://prove2.me/theorems/99ed7ef0-722c-5792-9e43-6ac7185d936f

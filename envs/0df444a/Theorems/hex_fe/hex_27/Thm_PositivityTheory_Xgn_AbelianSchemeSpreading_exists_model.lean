@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_27.Thm_PositivityTheory_Xgn_AbelianSchemeSpreading_exists_model
 -- name    : PositivityTheory.Xgn.AbelianSchemeSpreading.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:16.689843+00:00
 -- url     : https://prove2.me/theorems/fe27ec7a-9816-551e-9ea6-94cec417395f

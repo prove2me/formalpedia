@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_74.Thm_GlobalTheory_CompanionTheory_Ar_Ht_CloseGen_genUnit_join
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.CloseGen.genUnit_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:24.404389+00:00
 -- url     : https://prove2.me/theorems/dd749a17-5a44-57e0-9ed4-e7af9beeedc0

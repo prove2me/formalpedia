@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cb.Thm_UpperTheory_trace_conj_dotProduct_eq_sum_infinitePlaces
 -- name    : UpperTheory.trace_conj_dotProduct_eq_sum_infinitePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:31.76005+00:00
 -- url     : https://prove2.me/theorems/dbcb125b-e5d3-5a45-984b-d8190a03384b

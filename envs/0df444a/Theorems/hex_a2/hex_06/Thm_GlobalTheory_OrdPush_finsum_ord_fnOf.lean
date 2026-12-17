@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_06.Thm_GlobalTheory_OrdPush_finsum_ord_fnOf
 -- name    : GlobalTheory.OrdPush.finsum_ord_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:37:41.85357+00:00
 -- url     : https://prove2.me/theorems/a206d0df-16c6-5ed7-aa32-bdb480fb0618

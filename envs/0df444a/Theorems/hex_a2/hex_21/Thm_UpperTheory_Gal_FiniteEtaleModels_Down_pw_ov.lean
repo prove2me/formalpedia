@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_21.Thm_UpperTheory_Gal_FiniteEtaleModels_Down_pw_ov
 -- name    : UpperTheory.Gal.FiniteEtaleModels.Down.pw_ov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:38.102421+00:00
 -- url     : https://prove2.me/theorems/a221a464-7471-5ef2-ad87-8a3438d22eda

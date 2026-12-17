@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_03.Thm_PrivPrivSPA_theorem_5_1
 -- name    : PrivPrivSPA.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:13:01.117163+00:00
 -- url     : https://prove2.me/theorems/50030462-af30-58bf-977b-6977b1179d24

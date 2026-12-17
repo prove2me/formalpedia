@@ -96329,10 +96329,10 @@
 {"parent": "FourierRankQLB.eq_39", "child": "FourierRankQLB_Rs", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.eq_39", "child": "FourierRankQLB_hardBody", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.eq_39", "child": "FourierRankQLB_rs", "via": ["solution", "statement"]}
-{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_Zstat", "via": ["statement"]}
-{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_hardBody", "via": ["statement"]}
-{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_padObj", "via": ["statement"]}
-{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_supportFn", "via": ["statement"]}
+{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_Zstat", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_hardBody", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_padObj", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_supportFn", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_2_7", "child": "FourierRankQLB_approxSuccess", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_3_2", "child": "FourierRankQLB_Wr", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Ar", "via": ["statement"]}
@@ -96614,26 +96614,26 @@
 {"parent": "FracColorLocal_KrFree_Walk", "child": "FracColorLocal_KrFree_Dichotomy", "via": ["statement"]}
 {"parent": "FracColorLocal_KrFree_Walk", "child": "FracColorLocal_KrFree_Entropy", "via": ["statement"]}
 {"parent": "FracColorLocal_KrFree_Walk", "child": "OAI_Combinatorics_CliqueFree_WeightedGraph", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_3", "child": "FracMPGA_Assumption1", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_3", "child": "FracMPGA_Problem", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_3", "child": "FracMPGA_proxSet", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_3", "child": "ProxAlg_FixedPoint_Basic", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_3", "child": "fenchelConjugate", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_Assumption1", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_Problem", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_proxSet", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_setS", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_4", "child": "fenchelConjugate", "via": ["statement"]}
+{"parent": "FracMPGA.lemma_4_3", "child": "FracMPGA_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_3", "child": "FracMPGA_Problem", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_3", "child": "FracMPGA_proxSet", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_3", "child": "ProxAlg_FixedPoint_Basic", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_3", "child": "fenchelConjugate", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_Problem", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_proxSet", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_4", "child": "FracMPGA_setS", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_4", "child": "fenchelConjugate", "via": ["solution", "statement"]}
 {"parent": "FracMPGA.lemma_4_5", "child": "FracMPGA_Assumption1", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_4_5", "child": "FracMPGA_IsMPGARun", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_4_5", "child": "FracMPGA_Problem", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_4_5", "child": "FracMPGA_liftedRatio", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_4_5", "child": "FracMPGA_proxSet", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_4_5", "child": "FracMPGA_setS", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_Assumption1", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_Problem", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_liftedRatio", "via": ["statement"]}
-{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_setS", "via": ["statement"]}
+{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_Assumption1", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_Problem", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_liftedRatio", "via": ["solution", "statement"]}
+{"parent": "FracMPGA.lemma_4_7", "child": "FracMPGA_setS", "via": ["solution", "statement"]}
 {"parent": "FracMPGA.lemma_5_1", "child": "FracMPGA_Assumption1", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_5_1", "child": "FracMPGA_IsMPGARun", "via": ["statement"]}
 {"parent": "FracMPGA.lemma_5_1", "child": "FracMPGA_Problem", "via": ["statement"]}

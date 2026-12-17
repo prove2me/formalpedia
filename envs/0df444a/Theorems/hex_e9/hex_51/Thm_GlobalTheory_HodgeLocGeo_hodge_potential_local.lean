@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_51.Thm_GlobalTheory_HodgeLocGeo_hodge_potential_local
 -- name    : GlobalTheory.HodgeLocGeo.hodge_potential_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:52.103373+00:00
 -- url     : https://prove2.me/theorems/e951d7d2-c515-57cd-ade9-c0681d3ce8b2

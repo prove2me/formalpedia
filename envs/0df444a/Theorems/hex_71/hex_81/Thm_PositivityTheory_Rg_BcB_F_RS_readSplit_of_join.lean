@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_81.Thm_PositivityTheory_Rg_BcB_F_RS_readSplit_of_join
 -- name    : PositivityTheory.Rg.BcB.F.RS.readSplit_of_join
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:30:18.223696+00:00
 -- url     : https://prove2.me/theorems/7181ae32-2f19-5e26-83a3-cb373f4a2038

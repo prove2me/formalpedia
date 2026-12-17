@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_28.Thm_GlobalTheory_LineNorm_Good_change
 -- name    : GlobalTheory.LineNorm.Good.change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:37.308835+00:00
 -- url     : https://prove2.me/theorems/042885eb-e453-5ceb-b9fd-034a230dc8e3

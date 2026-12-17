@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_39.Thm_GlobalTheory_UPel_HT_ES_IsogDVR_exists_obj_extend_of_isPIsog
 -- name    : GlobalTheory.UPel.HT.ES.IsogDVR.exists_obj_extend_of_isPIsog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:20.738736+00:00
 -- url     : https://prove2.me/theorems/733957cf-239c-5e03-a843-b8d98396fcdf

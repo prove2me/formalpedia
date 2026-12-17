@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_de.Thm_AdvFaultPCP_claim_5_6
 -- name    : AdvFaultPCP.claim_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:30.854287+00:00
 -- url     : https://prove2.me/theorems/bbde6a7d-57d0-5b31-904c-c320c54d679b

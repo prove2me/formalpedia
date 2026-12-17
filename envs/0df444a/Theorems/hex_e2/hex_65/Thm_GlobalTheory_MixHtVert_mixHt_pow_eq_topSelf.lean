@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_65.Thm_GlobalTheory_MixHtVert_mixHt_pow_eq_topSelf
 -- name    : GlobalTheory.MixHtVert.mixHt_pow_eq_topSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:53.309551+00:00
 -- url     : https://prove2.me/theorems/e265e777-2fd3-5d69-b554-66971f7892ab

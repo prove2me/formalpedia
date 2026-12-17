@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b1.Thm_Young_Hybrid_continuous_phiLine
 -- name    : Young.Hybrid.continuous_phiLine
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:37:02.989103+00:00
 -- url     : https://prove2.me/theorems/c8b177fa-29b9-5572-9ab8-417c21d9858a

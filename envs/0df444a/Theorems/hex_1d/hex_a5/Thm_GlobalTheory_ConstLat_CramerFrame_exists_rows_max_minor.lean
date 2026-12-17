@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a5.Thm_GlobalTheory_ConstLat_CramerFrame_exists_rows_max_minor
 -- name    : GlobalTheory.ConstLat.CramerFrame.exists_rows_max_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:40:48.2745+00:00
 -- url     : https://prove2.me/theorems/1da5f78a-03bc-5c9c-b811-e9bba7813350

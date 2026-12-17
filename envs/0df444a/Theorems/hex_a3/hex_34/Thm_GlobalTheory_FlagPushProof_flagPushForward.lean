@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_34.Thm_GlobalTheory_FlagPushProof_flagPushForward
 -- name    : GlobalTheory.FlagPushProof.flagPushForward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:36.020681+00:00
 -- url     : https://prove2.me/theorems/a3349ad2-2997-5534-b6bb-e455c6333bf2

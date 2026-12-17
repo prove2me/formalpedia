@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_91.Thm_UpperTheory_unfolding_chart_linear_independence
 -- name    : UpperTheory.unfolding_chart_linear_independence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:20.149732+00:00
 -- url     : https://prove2.me/theorems/8291ff96-cb75-5218-bce4-2d2db6c2c59d

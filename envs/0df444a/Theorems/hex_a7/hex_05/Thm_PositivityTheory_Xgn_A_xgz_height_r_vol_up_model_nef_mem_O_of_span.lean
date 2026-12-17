@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_05.Thm_PositivityTheory_Xgn_A_xgz_height_r_vol_up_model_nef_mem_O_of_span
 -- name    : PositivityTheory.Xgn.A_xgz_height_r_vol_up_model_nef.mem_O_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:48.069644+00:00
 -- url     : https://prove2.me/theorems/a705c85b-9999-550a-ac15-43e112abb1db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a6.Thm_UpperTheory_level_reduction_torsion_character
 -- name    : UpperTheory.level_reduction_torsion_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:55.889132+00:00
 -- url     : https://prove2.me/theorems/45a6cafc-d57d-5fc0-abae-d4e9fdb58e67

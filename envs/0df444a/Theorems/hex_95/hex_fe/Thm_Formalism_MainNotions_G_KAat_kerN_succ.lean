@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fe.Thm_Formalism_MainNotions_G_KAat_kerN_succ
 -- name    : Formalism.MainNotions.G.KAat.kerN_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:16.654997+00:00
 -- url     : https://prove2.me/theorems/95fe0617-16a4-5c08-903b-bc557c1415f7

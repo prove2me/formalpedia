@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_7d.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_const_of_annS
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.const_of_annS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:26.746022+00:00
 -- url     : https://prove2.me/theorems/ea7d353a-fcc2-50fa-911c-f02bcdf6aa0e

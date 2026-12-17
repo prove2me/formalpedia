@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b0.Thm_GlobalTheory_FlagOverField_AdCarr_carries_iff_par
 -- name    : GlobalTheory.FlagOverField.AdCarr.carries_iff_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:01:00.268885+00:00
 -- url     : https://prove2.me/theorems/7db00053-4032-5d2b-91fa-92d83697b4de

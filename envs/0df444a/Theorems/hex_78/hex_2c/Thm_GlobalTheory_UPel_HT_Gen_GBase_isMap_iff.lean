@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2c.Thm_GlobalTheory_UPel_HT_Gen_GBase_isMap_iff
 -- name    : GlobalTheory.UPel.HT.Gen.GBase.isMap_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:46.227916+00:00
 -- url     : https://prove2.me/theorems/782cd2cc-2f2b-5d3e-bd4b-c2e1b666b355

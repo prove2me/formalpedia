@@ -4549,19 +4549,19 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3677", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3954", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2428", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "PI.BiaddZpLinW.t0", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumFinitePartMovesVacuumAsThetaModelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.L2.SG.Pf.Tau.t0", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumFinitePartMovesVacuumAsThetaModel", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.NFRadRedLocSec.pt", "via": ["statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "PI.BiaddZpLinW.t0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumFinitePartMovesVacuumAsThetaModelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.L2.SG.Pf.Tau.t0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilDatumFinitePartMovesVacuumAsThetaModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_datum_finite_part_moves_vacuum_as_theta_model", "child": "Formalism.FourierDecayAlt.P.NFRadRedLocSec.pt", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2361", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2010", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BaseChainStepThetaLiftStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
@@ -37144,41 +37144,41 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2520", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2367", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3225", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTparMain", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilFinCore", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcUExS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoCoef", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitSplitCut", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTweylCommB", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcOrbS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoAuto", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAeisWk", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfockFock", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAstepTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourLB", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRD", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourNA", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitGIinvCut", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKwhitTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdDenseW", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourW", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcFcS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacVacTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilStandard_SiegelWeilStdOf", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAtopField", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacIwaTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourFZ", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKunfMain", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTbijMain", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_LiftedSchrodingerDatum", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKheadSecK", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTparMain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilFinCore", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcUExS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoCoef", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitSplitCut", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTweylCommB", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcOrbS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoAuto", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAeisWk", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfockFock", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAstepTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourLB", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRD", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourNA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitGIinvCut", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKwhitTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdDenseW", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourW", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcFcS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacVacTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilStandard_SiegelWeilStdOf", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAtopField", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacIwaTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourFZ", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKunfMain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTbijMain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_LiftedSchrodingerDatum", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tAll_of_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKheadSecK", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3427", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2637", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3135", "child": "GoldbachSieve", "via": ["solution", "statement"]}

@@ -3771,7 +3771,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_effective_channel", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_mixed_preservation", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_near_optimal_uniform", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_near_optimal_uniform", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_relational_encoding", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_right_covariance", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_sector_weights", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
@@ -3845,19 +3845,19 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P37.fixedPoint_kernel_equivalence", "child": "QAlgorithms_Papers_Independent_Next46_P37", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P38.operatorBlockMatrixNormComparison", "child": "QAlgorithms_Papers_Independent_Next46_P38", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.all_irreps_contribute", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.ancilla_likelihood", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.ancilla_likelihood", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.coherent_distribution_comparison", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.equivalent_representations_necessary", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.external_entanglement_saturation", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.external_entanglement_saturation", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.holevo_maximization", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.likelihood_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.optimal_input_states", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.optimal_povm", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.orbit_projector", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.orbit_span_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.likelihood_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.optimal_input_states", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.optimal_povm", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.orbit_projector", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.orbit_span_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.reference_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.square_root_measurement", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.two_spin_likelihoods", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.square_root_measurement", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.two_spin_likelihoods", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P40.collective_phase_flip_capacity", "child": "QAlgorithms_Papers_Independent_Next46_P40", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P40.dephasing_inputs_maximize_mutual_information", "child": "QAlgorithms_Defs_Channel", "via": ["solution"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P40.dephasing_inputs_maximize_mutual_information", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution"]}

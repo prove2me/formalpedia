@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ba.Thm_GlobalTheory_SqTower_bottom_const_ratio
 -- name    : GlobalTheory.SqTower.bottom_const_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:31.78366+00:00
 -- url     : https://prove2.me/theorems/3dba9bce-9b5f-548a-8ef3-b1392bec30f9

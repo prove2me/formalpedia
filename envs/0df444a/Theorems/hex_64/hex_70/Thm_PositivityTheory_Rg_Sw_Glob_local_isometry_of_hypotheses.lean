@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_70.Thm_PositivityTheory_Rg_Sw_Glob_local_isometry_of_hypotheses
 -- name    : PositivityTheory.Rg.Sw.Glob.local_isometry_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:34.489914+00:00
 -- url     : https://prove2.me/theorems/6470fc48-913e-53ab-b61b-6e18a087b694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c0.Thm_UpperTheory_Gal_TypesAndIwahori_jacOfType
 -- name    : UpperTheory.Gal.TypesAndIwahori.jacOfType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:49.79192+00:00
 -- url     : https://prove2.me/theorems/24c082f8-0ef5-5d11-902e-35e2c4126e6e

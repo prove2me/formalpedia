@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_13.Thm_RealQT_proposition_B_4
 -- name    : RealQT.proposition_B_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:24:07.874576+00:00
 -- url     : https://prove2.me/theorems/6813e249-8f90-57cd-874d-060a1bd9c0ce

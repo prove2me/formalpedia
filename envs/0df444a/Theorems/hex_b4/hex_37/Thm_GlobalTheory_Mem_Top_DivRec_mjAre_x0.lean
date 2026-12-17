@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_37.Thm_GlobalTheory_Mem_Top_DivRec_mjAre_x0
 -- name    : GlobalTheory.Mem.Top.DivRec.mjAre_x0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:57.050408+00:00
 -- url     : https://prove2.me/theorems/b437b672-f7c2-5072-8a11-7e6c41feb025

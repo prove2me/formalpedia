@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6a.Thm_GlobalTheory_ThK_EvFactor_isEv_comp_isoA
 -- name    : GlobalTheory.ThK.EvFactor.isEv_comp_isoA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:35.161258+00:00
 -- url     : https://prove2.me/theorems/056a9671-959a-562f-9127-65c2385c6aad

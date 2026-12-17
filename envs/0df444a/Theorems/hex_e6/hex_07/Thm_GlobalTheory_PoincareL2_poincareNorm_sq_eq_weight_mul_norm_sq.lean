@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_07.Thm_GlobalTheory_PoincareL2_poincareNorm_sq_eq_weight_mul_norm_sq
 -- name    : GlobalTheory.PoincareL2.poincareNorm_sq_eq_weight_mul_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:36.808193+00:00
 -- url     : https://prove2.me/theorems/e60785f2-b04b-5c29-858b-7ada1cc7b7cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_71.Thm_GlobalTheory_OrthFilt_pairBase_iff
 -- name    : GlobalTheory.OrthFilt.pairBase_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:54.501475+00:00
 -- url     : https://prove2.me/theorems/9371aa56-d6d2-5c18-b913-54617ca28850

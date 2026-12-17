@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_00.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Test_exTwo_vals
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Test.exTwo_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:10.170491+00:00
 -- url     : https://prove2.me/theorems/cb00a1ed-f119-5f45-8517-d7033171ac8b

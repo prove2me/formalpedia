@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c7.Thm_GlobalTheory_FlagOverField_exists_chart_gr
 -- name    : GlobalTheory.FlagOverField.exists_chart_gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:54:00.206981+00:00
 -- url     : https://prove2.me/theorems/56c7d9c6-26c8-503a-ae64-2d9fa82a115e

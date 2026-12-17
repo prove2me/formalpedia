@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_12.Thm_GlobalTheory_T_finite_genericFibreClosure_inter_residueCharFibre
 -- name    : GlobalTheory.T.finite_genericFibreClosure_inter_residueCharFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:20.069564+00:00
 -- url     : https://prove2.me/theorems/fc12bcea-39ed-5667-874d-d2469c2b7898

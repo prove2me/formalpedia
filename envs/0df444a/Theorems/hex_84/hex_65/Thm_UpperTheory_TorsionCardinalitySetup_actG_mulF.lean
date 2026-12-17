@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_65.Thm_UpperTheory_TorsionCardinalitySetup_actG_mulF
 -- name    : UpperTheory.TorsionCardinalitySetup.actG_mulF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:33.274461+00:00
 -- url     : https://prove2.me/theorems/8465cffb-0a89-5f7e-80b0-21b37ac3dd1e

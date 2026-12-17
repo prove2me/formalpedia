@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b6.Thm_PositivityTheory_Rg_Rs_satakeAscent_term_eq
 -- name    : PositivityTheory.Rg.Rs.satakeAscent.term_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:33:21.925846+00:00
 -- url     : https://prove2.me/theorems/86b68768-74bb-5ff0-b2ea-eec96ee11545

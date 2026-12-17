@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d0.Thm_GlobalTheory_DecompFixed_mem_satIdeal
 -- name    : GlobalTheory.DecompFixed.mem_satIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:18.359172+00:00
 -- url     : https://prove2.me/theorems/c0d0917d-eeae-5dc5-84d6-bfa8773f0f20

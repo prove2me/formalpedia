@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bf.Thm_UpperTheory_iwahori_doubleCoset_torus_mul_of_strictAnti
 -- name    : UpperTheory.iwahori_doubleCoset_torus_mul_of_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:31.218482+00:00
 -- url     : https://prove2.me/theorems/bdbf20bc-6920-5c98-8b57-9b1d4ef63d4a

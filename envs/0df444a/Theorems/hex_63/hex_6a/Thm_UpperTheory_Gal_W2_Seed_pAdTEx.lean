@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6a.Thm_UpperTheory_Gal_W2_Seed_pAdTEx
 -- name    : UpperTheory.Gal.W2.Seed.pAdTEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:52.667024+00:00
 -- url     : https://prove2.me/theorems/636af81f-40bd-56d0-9d48-f3ca1e548fd7

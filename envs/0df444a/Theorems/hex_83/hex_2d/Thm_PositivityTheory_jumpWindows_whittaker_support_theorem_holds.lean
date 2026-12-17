@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2d.Thm_PositivityTheory_jumpWindows_whittaker_support_theorem_holds
 -- name    : PositivityTheory.jumpWindows.whittaker_support_theorem_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:13.335999+00:00
 -- url     : https://prove2.me/theorems/832db1eb-e3d7-5202-b2bc-e381c8081632

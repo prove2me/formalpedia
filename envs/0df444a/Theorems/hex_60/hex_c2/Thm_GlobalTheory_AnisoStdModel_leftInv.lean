@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c2.Thm_GlobalTheory_AnisoStdModel_leftInv
 -- name    : GlobalTheory.AnisoStdModel.leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:30.040618+00:00
 -- url     : https://prove2.me/theorems/60c20db4-37b8-5313-8bce-a9a5bb36ee2c

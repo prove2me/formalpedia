@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a9.Thm_GlobalTheory_CompHS_SupBdWt_nrm_sq_le
 -- name    : GlobalTheory.CompHS.SupBdWt.nrm_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:24.995865+00:00
 -- url     : https://prove2.me/theorems/39a9c995-4743-578a-8d64-4d12df88568b

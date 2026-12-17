@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_86.Thm_GlobalTheory_LineNorm_good_sym
 -- name    : GlobalTheory.LineNorm.good_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:36.598406+00:00
 -- url     : https://prove2.me/theorems/ee86a79e-77bd-5c0d-ad44-db22d223bd94

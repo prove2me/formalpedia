@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_59.Thm_GlobalTheory_T_integral_tangent_coefficients_integral
 -- name    : GlobalTheory.T.integral_tangent_coefficients_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:25.918492+00:00
 -- url     : https://prove2.me/theorems/8259d190-d589-5db6-a780-a5cfd06c3678

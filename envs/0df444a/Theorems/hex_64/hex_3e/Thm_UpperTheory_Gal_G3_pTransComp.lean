@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3e.Thm_UpperTheory_Gal_G3_pTransComp
 -- name    : UpperTheory.Gal.G3.pTransComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:07.983927+00:00
 -- url     : https://prove2.me/theorems/643ec54f-6649-5f58-8474-b5a76dbfc77a

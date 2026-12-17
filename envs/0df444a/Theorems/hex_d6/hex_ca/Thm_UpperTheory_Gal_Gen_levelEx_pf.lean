@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ca.Thm_UpperTheory_Gal_Gen_levelEx_pf
 -- name    : UpperTheory.Gal.Gen.levelEx_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:09.117581+00:00
 -- url     : https://prove2.me/theorems/d6cabb29-869e-5dbc-bcd1-bda0bb88db19

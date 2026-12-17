@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5b.Thm_Young_Hybrid_contDiff_fSep
 -- name    : Young.Hybrid.contDiff_fSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:22:01.314928+00:00
 -- url     : https://prove2.me/theorems/f65b3d05-1ce4-53f6-bf6e-907709ded0fb

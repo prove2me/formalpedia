@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_66.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_isLogChart
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_isLogChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:24.128416+00:00
 -- url     : https://prove2.me/theorems/80661f29-bb65-5974-a305-0b9b5518edb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_31.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_tr_swap
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.tr_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:35.464741+00:00
 -- url     : https://prove2.me/theorems/4631ecd5-4af4-55d3-97d3-f66fdd2887ea

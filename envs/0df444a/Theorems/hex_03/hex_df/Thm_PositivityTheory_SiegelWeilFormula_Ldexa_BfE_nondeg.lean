@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_df.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_BfE_nondeg
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.BfE_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:32.728077+00:00
 -- url     : https://prove2.me/theorems/03dfdc09-8dbf-5c78-9e83-274da1375e3c

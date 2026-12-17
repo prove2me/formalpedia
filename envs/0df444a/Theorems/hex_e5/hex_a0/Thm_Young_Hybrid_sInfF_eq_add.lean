@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_a0.Thm_Young_Hybrid_sInfF_eq_add
 -- name    : Young.Hybrid.sInfF_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:26.663644+00:00
 -- url     : https://prove2.me/theorems/e5a0a16b-8b22-52b8-9fc0-d9bb53c2cf96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ab.Thm_GlobalTheory_T_de_rham_polarization_form_primitive
 -- name    : GlobalTheory.T.de_rham_polarization_form_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:35.354478+00:00
 -- url     : https://prove2.me/theorems/92ab84c9-63b5-5fc0-ae51-0c3851aa5fe6

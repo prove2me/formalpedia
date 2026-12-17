@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c7.Thm_PositivityTheory_Xgn_TightHopfOrder_mu_eq
 -- name    : PositivityTheory.Xgn.TightHopfOrder.mu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:27.643837+00:00
 -- url     : https://prove2.me/theorems/ebc7603b-2912-5926-a924-6a9ba19d263f

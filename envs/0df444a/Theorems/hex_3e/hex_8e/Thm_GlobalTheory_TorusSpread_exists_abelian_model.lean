@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8e.Thm_GlobalTheory_TorusSpread_exists_abelian_model
 -- name    : GlobalTheory.TorusSpread.exists_abelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:16.142601+00:00
 -- url     : https://prove2.me/theorems/3e8eb7f2-5d2d-5151-82f1-e4025c30abcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b9.Thm_GlobalTheory_T_arith_class_form_properties
 -- name    : GlobalTheory.T.arith_class_form_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:25.979515+00:00
 -- url     : https://prove2.me/theorems/edb95550-08e9-502f-8247-000f934ed8ee

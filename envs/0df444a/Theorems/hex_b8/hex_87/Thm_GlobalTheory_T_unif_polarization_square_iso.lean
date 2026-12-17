@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_87.Thm_GlobalTheory_T_unif_polarization_square_iso
 -- name    : GlobalTheory.T.unif_polarization_square_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:56.290044+00:00
 -- url     : https://prove2.me/theorems/b887719f-b06b-535c-ade4-cf57e1423d2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_63.Thm_BKMultiUnit_lemma_E_4
 -- name    : BKMultiUnit.lemma_E_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:21:15.265488+00:00
 -- url     : https://prove2.me/theorems/1463eae0-4496-531d-b39c-23b22923e407

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_53.Thm_GlobalTheory_MiTop_Placed_levTrace
 -- name    : GlobalTheory.MiTop.Placed.levTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:00.797516+00:00
 -- url     : https://prove2.me/theorems/db53af08-825f-52ae-b44f-641fc837fe8c

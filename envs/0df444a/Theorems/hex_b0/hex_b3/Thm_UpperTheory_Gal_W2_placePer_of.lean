@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b3.Thm_UpperTheory_Gal_W2_placePer_of
 -- name    : UpperTheory.Gal.W2.placePer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:41.691511+00:00
 -- url     : https://prove2.me/theorems/b0b37657-fd57-51e1-b7f7-4cea64b826fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_15.Thm_BKMultiUnit_corollary_4_3
 -- name    : BKMultiUnit.corollary_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:28:10.782477+00:00
 -- url     : https://prove2.me/theorems/6115e84e-6a05-5db5-b487-d447fef561fd

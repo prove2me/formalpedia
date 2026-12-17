@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4b.Thm_GlobalTheory_Mum_RosComp_ros_value
 -- name    : GlobalTheory.Mum.RosComp.ros_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:15.692204+00:00
 -- url     : https://prove2.me/theorems/944b8d77-75f6-514a-a266-d31d95ddcb35

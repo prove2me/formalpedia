@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_02.Thm_Young_Hybrid_fSep_ptSep
 -- name    : Young.Hybrid.fSep_ptSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:06.816826+00:00
 -- url     : https://prove2.me/theorems/9802790e-b89a-5cad-9b56-3c8e140f2bb4

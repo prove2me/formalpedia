@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_80.Thm_GlobalTheory_Mem_LocalPack_Test_exists_embedding_of_ringTie
 -- name    : GlobalTheory.Mem.LocalPack.Test.exists_embedding_of_ringTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:21.154732+00:00
 -- url     : https://prove2.me/theorems/388008b5-fb7b-5d8d-85f3-795495557644

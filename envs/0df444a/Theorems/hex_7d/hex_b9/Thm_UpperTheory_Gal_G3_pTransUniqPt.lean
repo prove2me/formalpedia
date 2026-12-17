@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b9.Thm_UpperTheory_Gal_G3_pTransUniqPt
 -- name    : UpperTheory.Gal.G3.pTransUniqPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:32.275979+00:00
 -- url     : https://prove2.me/theorems/7db97cf8-f4d3-573c-ab11-9448efb347e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8c.Thm_PositivityTheory_Xgn_TightHopfOrder_exists_unif
 -- name    : PositivityTheory.Xgn.TightHopfOrder.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:01.734171+00:00
 -- url     : https://prove2.me/theorems/b78cce2b-828b-52b3-b866-f142a98a195d

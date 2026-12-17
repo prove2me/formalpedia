@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8e.Thm_UpperTheory_Gal_W2_clsScalar_of
 -- name    : UpperTheory.Gal.W2.clsScalar_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:14.454785+00:00
 -- url     : https://prove2.me/theorems/e78e548a-f3b0-545b-8050-8a5c757a810a

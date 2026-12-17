@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ab.Thm_UpperTheory_Gal_W2_Seed_pMemAct
 -- name    : UpperTheory.Gal.W2.Seed.pMemAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:37.069319+00:00
 -- url     : https://prove2.me/theorems/60ab2431-74c4-54a7-8b77-9f231700d7e2

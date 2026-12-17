@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e6.Thm_GlobalTheory_T_exists_posDef_quadraticForm_hom
 -- name    : GlobalTheory.T.exists_posDef_quadraticForm_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:48.941333+00:00
 -- url     : https://prove2.me/theorems/f1e6c8de-98a1-55aa-a521-dc4504acce62

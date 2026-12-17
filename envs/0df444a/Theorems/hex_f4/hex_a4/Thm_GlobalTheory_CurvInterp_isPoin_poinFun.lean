@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_a4.Thm_GlobalTheory_CurvInterp_isPoin_poinFun
 -- name    : GlobalTheory.CurvInterp.isPoin_poinFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:58.548297+00:00
 -- url     : https://prove2.me/theorems/f4a468df-e7ef-5ae5-8f92-fd886ef655fd

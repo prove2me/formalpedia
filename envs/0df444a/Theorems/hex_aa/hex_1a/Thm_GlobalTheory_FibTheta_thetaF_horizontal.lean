@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1a.Thm_GlobalTheory_FibTheta_thetaF_horizontal
 -- name    : GlobalTheory.FibTheta.thetaF_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:01.369846+00:00
 -- url     : https://prove2.me/theorems/aa1a4e57-8819-5d84-9848-f5998131836f

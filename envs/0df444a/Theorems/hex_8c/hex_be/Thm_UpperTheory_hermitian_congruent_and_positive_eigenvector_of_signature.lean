@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_be.Thm_UpperTheory_hermitian_congruent_and_positive_eigenvector_of_signature
 -- name    : UpperTheory.hermitian_congruent_and_positive_eigenvector_of_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:53.30528+00:00
 -- url     : https://prove2.me/theorems/8cbe31b0-bd82-558e-8bc3-784cd344f50b

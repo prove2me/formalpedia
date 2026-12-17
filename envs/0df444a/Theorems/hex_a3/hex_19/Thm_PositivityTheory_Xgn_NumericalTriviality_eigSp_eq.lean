@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_19.Thm_PositivityTheory_Xgn_NumericalTriviality_eigSp_eq
 -- name    : PositivityTheory.Xgn.NumericalTriviality.eigSp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:53.367843+00:00
 -- url     : https://prove2.me/theorems/a31905e7-23e0-53dd-acca-78ea002f3715

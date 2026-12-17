@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_98.Thm_LeeYangTensors_lemma_9
 -- name    : LeeYangTensors.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:04.076761+00:00
 -- url     : https://prove2.me/theorems/7898eaac-edd6-582c-8575-5ab11bdb4187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_53.Thm_GlobalTheory_T_tangent_vectors_chart_independence
 -- name    : GlobalTheory.T.tangent_vectors_chart_independence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:28.708332+00:00
 -- url     : https://prove2.me/theorems/4553282e-72d6-56d6-8726-ec68ebc8df98

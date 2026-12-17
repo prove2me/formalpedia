@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_24.Thm_GlobalTheory_RealMult_QUniq_agreeAt_on_model
 -- name    : GlobalTheory.RealMult.QUniq.agreeAt_on_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:06.282958+00:00
 -- url     : https://prove2.me/theorems/902422d8-cf51-594b-a094-734623a8b880

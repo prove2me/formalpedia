@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_3c.Thm_Young_Hybrid_wsum_eq_bilForm
 -- name    : Young.Hybrid.wsum_eq_bilForm
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:16.836221+00:00
 -- url     : https://prove2.me/theorems/543c281b-55c6-5abb-a3e4-629435b896a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bf.Thm_GlobalTheory_SiegelLawDblTargetF_main_law
 -- name    : GlobalTheory.SiegelLawDblTargetF.main_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:51:18.316429+00:00
 -- url     : https://prove2.me/theorems/f9bf2c92-a447-5371-ac10-9f4304a965dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8b.Thm_GlobalTheory_PushFinite_finite_near_coheight_one
 -- name    : GlobalTheory.PushFinite.finite_near_coheight_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:43.711298+00:00
 -- url     : https://prove2.me/theorems/058b02f6-37a6-59aa-99b7-79f167417989

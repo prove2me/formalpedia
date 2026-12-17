@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c2.Thm_Young_Hybrid_dualFac_expand
 -- name    : Young.Hybrid.dualFac_expand
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:44:05.351529+00:00
 -- url     : https://prove2.me/theorems/23c27ace-259c-5237-bfe1-365d670850bb

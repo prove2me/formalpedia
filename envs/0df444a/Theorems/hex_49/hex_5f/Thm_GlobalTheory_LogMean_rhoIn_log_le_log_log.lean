@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5f.Thm_GlobalTheory_LogMean_rhoIn_log_le_log_log
 -- name    : GlobalTheory.LogMean.rhoIn_log_le_log_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:12.791381+00:00
 -- url     : https://prove2.me/theorems/495f8f4d-75cc-5598-be8d-b613adcafcbc

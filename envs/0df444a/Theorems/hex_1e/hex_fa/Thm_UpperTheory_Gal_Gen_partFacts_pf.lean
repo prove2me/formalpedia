@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fa.Thm_UpperTheory_Gal_Gen_partFacts_pf
 -- name    : UpperTheory.Gal.Gen.partFacts_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:18.891424+00:00
 -- url     : https://prove2.me/theorems/1efa5577-9b24-5466-ad61-cb7bcdb31026

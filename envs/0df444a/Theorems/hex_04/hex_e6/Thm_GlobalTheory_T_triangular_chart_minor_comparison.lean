@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e6.Thm_GlobalTheory_T_triangular_chart_minor_comparison
 -- name    : GlobalTheory.T.triangular_chart_minor_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:11.233609+00:00
 -- url     : https://prove2.me/theorems/04e67ac2-feba-522f-b64e-b03d81ca89bb

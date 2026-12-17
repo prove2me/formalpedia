@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e2.Thm_GlobalTheory_T_cusp_volume_left
 -- name    : GlobalTheory.T.cusp_volume_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:50.972936+00:00
 -- url     : https://prove2.me/theorems/f4e23c52-841d-5cb6-9a5b-be8d7bd41b1a

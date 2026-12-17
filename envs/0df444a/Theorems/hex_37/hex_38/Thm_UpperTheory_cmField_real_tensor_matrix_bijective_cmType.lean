@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_38.Thm_UpperTheory_cmField_real_tensor_matrix_bijective_cmType
 -- name    : UpperTheory.cmField_real_tensor_matrix_bijective_cmType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:28.606766+00:00
 -- url     : https://prove2.me/theorems/3738bf2d-76fd-56bf-81d3-98d86db3040d

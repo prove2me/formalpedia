@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c6.Thm_PositivityTheory_Rg_BcB_F_RS_thetaSat2_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.thetaSat2_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:27:11.985176+00:00
 -- url     : https://prove2.me/theorems/e2c616e5-3603-5b1c-9450-ccb6ee5d70e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c8.Thm_GlobalTheory_SiegTh_ThInt_thetaInt
 -- name    : GlobalTheory.SiegTh.ThInt.thetaInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:01.211734+00:00
 -- url     : https://prove2.me/theorems/61c80ee5-7546-5578-ab03-3ddc0bdd95ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4d.Thm_UpperTheory_isPullback_of_unique_points
 -- name    : UpperTheory.isPullback_of_unique_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:36.72297+00:00
 -- url     : https://prove2.me/theorems/944db9da-b067-5192-87bd-4235bfc50c00

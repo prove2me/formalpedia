@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_74.Thm_ConstTimeSurgeryHGP_proposition_3
 -- name    : ConstTimeSurgeryHGP.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:14.859411+00:00
 -- url     : https://prove2.me/theorems/d574b51b-6265-5cbb-ab60-45e5e794ab94

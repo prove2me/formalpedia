@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_06.Thm_GlobalTheory_T_config_a_stabilizer_integral_finite
 -- name    : GlobalTheory.T.config_a_stabilizer_integral_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:15.45007+00:00
 -- url     : https://prove2.me/theorems/6a067e22-aef8-5035-80a4-63e97cf4d432

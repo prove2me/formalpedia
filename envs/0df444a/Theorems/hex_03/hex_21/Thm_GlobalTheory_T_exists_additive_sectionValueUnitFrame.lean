@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_21.Thm_GlobalTheory_T_exists_additive_sectionValueUnitFrame
 -- name    : GlobalTheory.T.exists_additive_sectionValueUnitFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:36.154737+00:00
 -- url     : https://prove2.me/theorems/0321e791-dca2-5088-ac58-55401ca21d0a

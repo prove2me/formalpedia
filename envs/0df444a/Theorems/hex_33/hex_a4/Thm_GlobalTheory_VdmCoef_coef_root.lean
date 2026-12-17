@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a4.Thm_GlobalTheory_VdmCoef_coef_root
 -- name    : GlobalTheory.VdmCoef.coef_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:14:25.820404+00:00
 -- url     : https://prove2.me/theorems/33a40b2f-8b98-557f-89af-636d18bfd013

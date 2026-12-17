@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_01.Thm_UpperTheory_Top_classSel
 -- name    : UpperTheory.Top.classSel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:20.389546+00:00
 -- url     : https://prove2.me/theorems/7b01a021-617c-563e-a16c-a149209f8729

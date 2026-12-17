@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3f.Thm_GlobalTheory_GoodMetric_Model_not_isGood_bot
 -- name    : GlobalTheory.GoodMetric.Model.not_isGood_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:14.824038+00:00
 -- url     : https://prove2.me/theorems/c73f7c1b-84b2-51ec-a848-a4c9ef441df7

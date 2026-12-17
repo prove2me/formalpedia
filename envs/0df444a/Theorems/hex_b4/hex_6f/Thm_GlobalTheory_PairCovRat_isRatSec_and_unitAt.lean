@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6f.Thm_GlobalTheory_PairCovRat_isRatSec_and_unitAt
 -- name    : GlobalTheory.PairCovRat.isRatSec_and_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:39.901168+00:00
 -- url     : https://prove2.me/theorems/b46ffba8-fdda-50d9-866a-0814b8c35229

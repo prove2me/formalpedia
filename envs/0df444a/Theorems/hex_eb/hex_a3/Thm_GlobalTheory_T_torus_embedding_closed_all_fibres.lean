@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a3.Thm_GlobalTheory_T_torus_embedding_closed_all_fibres
 -- name    : GlobalTheory.T.torus_embedding_closed_all_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:24.740636+00:00
 -- url     : https://prove2.me/theorems/eba3190f-5f29-5891-9b5a-569d7b1b2266

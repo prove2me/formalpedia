@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fa.Thm_UpperTheory_Gal_W2_Seed_pAtPEx
 -- name    : UpperTheory.Gal.W2.Seed.pAtPEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:28.172545+00:00
 -- url     : https://prove2.me/theorems/b5fab8c8-e1d3-5491-b5a9-ca1af32a0b9c

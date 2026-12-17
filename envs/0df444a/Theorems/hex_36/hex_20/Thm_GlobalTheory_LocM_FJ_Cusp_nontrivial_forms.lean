@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_20.Thm_GlobalTheory_LocM_FJ_Cusp_nontrivial_forms
 -- name    : GlobalTheory.LocM.FJ.Cusp.nontrivial_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:42.906104+00:00
 -- url     : https://prove2.me/theorems/36209a76-80ed-5aae-8499-4b7605be9f39

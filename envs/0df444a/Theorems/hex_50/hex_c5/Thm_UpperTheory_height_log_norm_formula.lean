@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c5.Thm_UpperTheory_height_log_norm_formula
 -- name    : UpperTheory.height_log_norm_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:46:11.007319+00:00
 -- url     : https://prove2.me/theorems/50c55823-1327-505c-a233-c7dfb3b1c91c

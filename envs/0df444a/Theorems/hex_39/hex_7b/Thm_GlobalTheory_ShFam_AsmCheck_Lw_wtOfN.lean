@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7b.Thm_GlobalTheory_ShFam_AsmCheck_Lw_wtOfN
 -- name    : GlobalTheory.ShFam.AsmCheck.Lw_wtOfN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:31.772836+00:00
 -- url     : https://prove2.me/theorems/397bf7bb-717c-5aa8-920e-b6d7f4c2ed6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d5.Thm_RealTsirelson_theorem_17
 -- name    : RealTsirelson.theorem_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:09.004115+00:00
 -- url     : https://prove2.me/theorems/12d54a4f-dca2-5ed6-81dc-986db7f5fbd6

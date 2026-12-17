@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9f.Thm_GlobalTheory_ShFam_MetsTest_wt_conj
 -- name    : GlobalTheory.ShFam.MetsTest.wt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:01.885849+00:00
 -- url     : https://prove2.me/theorems/eb9fa95d-d5bb-59d7-a0a8-60ba0762408d

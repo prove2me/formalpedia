@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_04.Thm_GlobalTheory_T_chern_two_degree_zero_hodge_pullback
 -- name    : GlobalTheory.T.chern_two_degree_zero_hodge_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:28.668977+00:00
 -- url     : https://prove2.me/theorems/a704ebf9-ff6c-5bff-8d3d-96ae1980ee9f

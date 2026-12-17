@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_48.Thm_GlobalTheory_AdForm_LiveModel_live_reached
 -- name    : GlobalTheory.AdForm.LiveModel.live_reached
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:45.128324+00:00
 -- url     : https://prove2.me/theorems/54485f1a-4975-5cde-b152-82e6f000d281

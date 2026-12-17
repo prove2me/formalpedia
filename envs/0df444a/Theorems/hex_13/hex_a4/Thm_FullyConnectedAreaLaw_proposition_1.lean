@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a4.Thm_FullyConnectedAreaLaw_proposition_1
 -- name    : FullyConnectedAreaLaw.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:26:26.373603+00:00
 -- url     : https://prove2.me/theorems/13a469d1-c6d6-5cd9-9bbf-367f3b9936db

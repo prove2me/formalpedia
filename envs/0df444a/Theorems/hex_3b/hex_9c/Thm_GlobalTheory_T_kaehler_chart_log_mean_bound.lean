@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9c.Thm_GlobalTheory_T_kaehler_chart_log_mean_bound
 -- name    : GlobalTheory.T.kaehler_chart_log_mean_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:59.243133+00:00
 -- url     : https://prove2.me/theorems/3b9cafd4-dc1b-5085-b7c3-67bd21ccf239

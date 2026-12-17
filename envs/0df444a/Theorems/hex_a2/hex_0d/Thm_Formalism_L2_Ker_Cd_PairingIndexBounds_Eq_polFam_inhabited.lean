@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0d.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_polFam_inhabited
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.polFam_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:16.99798+00:00
 -- url     : https://prove2.me/theorems/a20df64b-bfdf-5cd0-8510-1c5c04cbde0e

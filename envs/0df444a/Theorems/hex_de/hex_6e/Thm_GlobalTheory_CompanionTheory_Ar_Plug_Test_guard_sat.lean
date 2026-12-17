@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_6e.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Test_guard_sat
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Test.guard_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:44.988483+00:00
 -- url     : https://prove2.me/theorems/de6ee387-d21b-5a3d-b960-786de17413ec

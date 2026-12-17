@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_93.Thm_GlobalTheory_Mean4O_Cover_MaxUnit_main
 -- name    : GlobalTheory.Mean4O.Cover.MaxUnit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:58.820117+00:00
 -- url     : https://prove2.me/theorems/d59309b6-e139-567d-9da4-7248dab456e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_52.Thm_MainStatements_Tam_Plug_tamagawa_number_upper_bound
 -- name    : MainStatements.Tam.Plug.tamagawa_number_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:33.434485+00:00
 -- url     : https://prove2.me/theorems/495284e8-6b4d-5f4e-8891-cf68f32a4c1b

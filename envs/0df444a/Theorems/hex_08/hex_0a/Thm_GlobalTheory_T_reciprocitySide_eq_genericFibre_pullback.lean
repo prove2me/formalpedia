@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0a.Thm_GlobalTheory_T_reciprocitySide_eq_genericFibre_pullback
 -- name    : GlobalTheory.T.reciprocitySide_eq_genericFibre_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:03:14.557939+00:00
 -- url     : https://prove2.me/theorems/080a8a22-2382-5229-bd11-3004491541d8

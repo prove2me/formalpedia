@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cb.Thm_P2M_PositivityTheory_Sph_locDataV__eeffec5a5ea0
 -- name    : P2M_PositivityTheory_Sph_locDataV__eeffec5a5ea0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:20.890656+00:00
 -- url     : https://prove2.me/theorems/0fcbc6e4-98d6-5a4f-acd4-6302f6cd386e

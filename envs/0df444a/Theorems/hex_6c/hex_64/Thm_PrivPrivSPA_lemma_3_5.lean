@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_64.Thm_PrivPrivSPA_lemma_3_5
 -- name    : PrivPrivSPA.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:25:27.293994+00:00
 -- url     : https://prove2.me/theorems/6c64d6e3-c7de-580f-8cc1-03a168f1355b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_bd.Thm_PositivityTheory_Xgn_NumericalTriviality_key_dual
 -- name    : PositivityTheory.Xgn.NumericalTriviality.key_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:26.692483+00:00
 -- url     : https://prove2.me/theorems/54bdf22b-301f-579e-bb1c-42b7ba57e2ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5c.Thm_PositivityTheory_Xgn_NumericalTriviality_numTriv_of_degZero
 -- name    : PositivityTheory.Xgn.NumericalTriviality.numTriv_of_degZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:19.751807+00:00
 -- url     : https://prove2.me/theorems/f75c1ec0-fe9e-5dc0-9036-0e72f8789262

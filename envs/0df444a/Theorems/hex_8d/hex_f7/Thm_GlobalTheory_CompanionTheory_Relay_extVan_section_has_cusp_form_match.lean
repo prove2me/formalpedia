@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f7.Thm_GlobalTheory_CompanionTheory_Relay_extVan_section_has_cusp_form_match
 -- name    : GlobalTheory.CompanionTheory.Relay.extVan_section_has_cusp_form_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:09.471474+00:00
 -- url     : https://prove2.me/theorems/8df7a8ae-d475-50ae-9a2b-f09f693c71aa

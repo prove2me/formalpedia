@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d7.Thm_GlobalTheory_UpMeas_lintegral_up_le_regIntegral
 -- name    : GlobalTheory.UpMeas.lintegral_up_le_regIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:03.997383+00:00
 -- url     : https://prove2.me/theorems/8dd75e11-2397-5a31-9f90-8304fd25d1e4

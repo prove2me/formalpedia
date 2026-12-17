@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_39.Thm_PGLandscape_FiniteHorizon_lemma1_minimizer_iff_ae
 -- name    : PGLandscape.FiniteHorizon.lemma1_minimizer_iff_ae
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:27:51.07598+00:00
 -- url     : https://prove2.me/theorems/96394934-dc19-4793-937e-b054a5bff7c5

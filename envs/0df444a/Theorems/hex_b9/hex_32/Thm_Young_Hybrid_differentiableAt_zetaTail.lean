@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_32.Thm_Young_Hybrid_differentiableAt_zetaTail
 -- name    : Young.Hybrid.differentiableAt_zetaTail
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:39.616753+00:00
 -- url     : https://prove2.me/theorems/b932a813-d259-5c4b-8dec-3b81a84eefad

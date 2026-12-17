@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_1e.Thm_GlobalTheory_T_flippedFiniteTensor_sum_prod_local_pure_tensors
 -- name    : GlobalTheory.T.flippedFiniteTensor_sum_prod_local_pure_tensors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:58.497437+00:00
 -- url     : https://prove2.me/theorems/171e4a45-8bff-558e-a0a4-03d04e0a46f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_35.Thm_GlobalTheory_TwCoef_coef_mul_extM
 -- name    : GlobalTheory.TwCoef.coef_mul_extM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:21.257852+00:00
 -- url     : https://prove2.me/theorems/55354074-c13d-5e40-8c9f-433fc4b8d555

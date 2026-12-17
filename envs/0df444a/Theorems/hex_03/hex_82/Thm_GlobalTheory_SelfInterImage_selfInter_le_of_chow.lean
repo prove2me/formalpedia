@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_82.Thm_GlobalTheory_SelfInterImage_selfInter_le_of_chow
 -- name    : GlobalTheory.SelfInterImage.selfInter_le_of_chow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:34.818671+00:00
 -- url     : https://prove2.me/theorems/0382fde9-5af0-5383-b508-57ea20f91c7e

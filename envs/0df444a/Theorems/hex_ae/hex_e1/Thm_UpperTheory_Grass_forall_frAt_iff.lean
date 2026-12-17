@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e1.Thm_UpperTheory_Grass_forall_frAt_iff
 -- name    : UpperTheory.Grass.forall_frAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:58.473968+00:00
 -- url     : https://prove2.me/theorems/aee152fd-7e50-5a0d-9aaa-f2f2bbfadfcf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_34.Thm_PlanckThermal_seminorm_props
 -- name    : PlanckThermal.seminorm_props
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:36.712483+00:00
 -- url     : https://prove2.me/theorems/51348488-d225-525b-94d5-e692fd67aa73

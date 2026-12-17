@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_5f.Thm_GlobalTheory_T_cohomologous_neg_torsor_cocycle_of_orthogonal
 -- name    : GlobalTheory.T.cohomologous_neg_torsor_cocycle_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:58.836406+00:00
 -- url     : https://prove2.me/theorems/4d5f5aa7-718f-5308-ae87-b9e9435b0a71

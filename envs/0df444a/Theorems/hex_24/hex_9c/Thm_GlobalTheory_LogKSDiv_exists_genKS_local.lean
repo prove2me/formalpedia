@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_9c.Thm_GlobalTheory_LogKSDiv_exists_genKS_local
 -- name    : GlobalTheory.LogKSDiv.exists_genKS_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:24.243682+00:00
 -- url     : https://prove2.me/theorems/249c6749-6e0a-590d-bcdb-2c7360382357

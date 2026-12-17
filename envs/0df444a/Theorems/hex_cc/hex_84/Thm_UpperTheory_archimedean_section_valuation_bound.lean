@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_84.Thm_UpperTheory_archimedean_section_valuation_bound
 -- name    : UpperTheory.archimedean_section_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:39.275267+00:00
 -- url     : https://prove2.me/theorems/cc846158-e9fa-5513-ba8d-f8de387a126b

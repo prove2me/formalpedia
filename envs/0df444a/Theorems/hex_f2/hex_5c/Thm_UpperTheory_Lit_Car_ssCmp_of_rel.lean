@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5c.Thm_UpperTheory_Lit_Car_ssCmp_of_rel
 -- name    : UpperTheory.Lit.Car.ssCmp_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:48.441567+00:00
 -- url     : https://prove2.me/theorems/f25ce454-a02e-5fe9-8f20-5db654882ed5

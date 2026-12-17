@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_80.Thm_GlobalTheory_T_tensorData_psi_isEven
 -- name    : GlobalTheory.T.tensorData_psi_isEven
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:54.129496+00:00
 -- url     : https://prove2.me/theorems/60803d45-a640-529f-9ab6-d623c809438d

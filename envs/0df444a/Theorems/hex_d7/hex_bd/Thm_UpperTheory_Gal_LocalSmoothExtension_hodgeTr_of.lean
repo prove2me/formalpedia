@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_bd.Thm_UpperTheory_Gal_LocalSmoothExtension_hodgeTr_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.hodgeTr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:35.288853+00:00
 -- url     : https://prove2.me/theorems/d7bda42a-ae1f-5bc6-a21b-85f82384ba1f

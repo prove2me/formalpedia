@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_82.Thm_GlobalTheory_Poinc_SetupCov_exists_setup_cov
 -- name    : GlobalTheory.Poinc.SetupCov.exists_setup_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:05:11.423479+00:00
 -- url     : https://prove2.me/theorems/11826a0e-dd82-570a-8f48-c056e5f794f4

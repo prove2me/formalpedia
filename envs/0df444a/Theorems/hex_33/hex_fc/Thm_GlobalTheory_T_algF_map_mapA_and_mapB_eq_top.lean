@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fc.Thm_GlobalTheory_T_algF_map_mapA_and_mapB_eq_top
 -- name    : GlobalTheory.T.algF_map_mapA_and_mapB_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:53.818431+00:00
 -- url     : https://prove2.me/theorems/33fce7c9-e68e-57d5-83c8-f79c61b92546

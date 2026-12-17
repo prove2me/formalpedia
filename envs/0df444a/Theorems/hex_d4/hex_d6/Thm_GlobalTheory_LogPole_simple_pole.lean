@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d6.Thm_GlobalTheory_LogPole_simple_pole
 -- name    : GlobalTheory.LogPole.simple_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:32.511483+00:00
 -- url     : https://prove2.me/theorems/d4d642f7-1d73-57d6-921f-a6b9b0ce98c2

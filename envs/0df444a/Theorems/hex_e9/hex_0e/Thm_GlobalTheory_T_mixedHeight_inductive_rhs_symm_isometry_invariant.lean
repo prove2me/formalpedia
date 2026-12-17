@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0e.Thm_GlobalTheory_T_mixedHeight_inductive_rhs_symm_isometry_invariant
 -- name    : GlobalTheory.T.mixedHeight_inductive_rhs_symm_isometry_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:33:25.646609+00:00
 -- url     : https://prove2.me/theorems/e90e8254-f9af-5e1e-a590-23abb8e1a46c

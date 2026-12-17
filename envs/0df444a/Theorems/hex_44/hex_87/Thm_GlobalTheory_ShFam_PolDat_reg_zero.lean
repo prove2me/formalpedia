@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_87.Thm_GlobalTheory_ShFam_PolDat_reg_zero
 -- name    : GlobalTheory.ShFam.PolDat.reg_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:51.052578+00:00
 -- url     : https://prove2.me/theorems/4487801a-8b7f-536e-9138-e7f9c34d5a29

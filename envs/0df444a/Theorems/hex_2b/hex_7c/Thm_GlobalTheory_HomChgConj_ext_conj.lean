@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7c.Thm_GlobalTheory_HomChgConj_ext_conj
 -- name    : GlobalTheory.HomChgConj.ext_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:32.130832+00:00
 -- url     : https://prove2.me/theorems/2b7c243f-2166-5a1c-941e-1fb9697dc32c

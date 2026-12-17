@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e2.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_good_add
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.good_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:03.701598+00:00
 -- url     : https://prove2.me/theorems/18e20726-2b03-593e-8ca4-81f1a94259f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ed.Thm_UpperTheory_generic_point_of_cover_lifts
 -- name    : UpperTheory.generic_point_of_cover_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:14.097125+00:00
 -- url     : https://prove2.me/theorems/12ede693-5e2c-54e6-874d-08074203e3bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3c.Thm_UpperTheory_exists_bounded_denominator_of_local_integrality_conj
 -- name    : UpperTheory.exists_bounded_denominator_of_local_integrality_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:29.989964+00:00
 -- url     : https://prove2.me/theorems/ac3c0707-5253-575b-a81b-fb52f5ce91c0

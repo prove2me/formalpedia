@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_15.Thm_GlobalTheory_TorusRiem_riemannForm_eq_two_trace
 -- name    : GlobalTheory.TorusRiem.riemannForm_eq_two_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:29.87006+00:00
 -- url     : https://prove2.me/theorems/171552e0-0aec-5bfc-98ab-358bc1116594

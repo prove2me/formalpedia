@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for PositivityTheory.PfSWUS.whitGenLt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:18:12.867341+00:00
+-- url     : https://prove2.me/submissions/bc72a28b-fec9-44b3-982e-e597cee556b9
+
+import Definitions.hex_54.hex_1d.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerGlobalFactors_WXMain
+import Definitions.hex_2d.hex_42.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LocalCharacterIntegrals_LocFin2
+import Definitions.hex_30.hex_f2.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnramifiedWhittaker_UnrWhitOf
+import Definitions.hex_ac.hex_8b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RealGaussianTraces_CpowProdOfReal
+import Definitions.hex_96.hex_34.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WhittakerGlobalFactors_FactorCore
+import Definitions.hex_31.hex_07.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_MollifiedIntegrability_Imports
+import Definitions.hex_44.hex_ac.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_LowRankSiegelDensities_ChapterTop
+import Definitions.hex_35.hex_92.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_WhitGenLt
+import Theorems.hex_68.hex_29.Thm_PositivityTheory_PfSWUS_HMass_siegelDensitiesLowA
+import Theorems.hex_6b.hex_cb.Thm_PositivityTheory_Rg_Sw_WR_wr
+import Theorems.hex_20.hex_2f.Thm_PositivityTheory_SiegelWeilFormula_GFac_factorX
+import Theorems.hex_ff.hex_c3.Thm_PositivityTheory_SiegelWeilFormula_GReal_realWhit_of
+import Theorems.hex_d9.hex_d0.Thm_PositivityTheory_SiegelWeilFormula_Gen_W_whitGenLtOf
+import Theorems.hex_26.hex_52.Thm_PositivityTheory_SiegelWeilFormula_Gen_whitGenLtOf
+import Theorems.hex_c6.hex_e3.Thm_PositivityTheory_SiegelWeilFormula_Gunr_unrWhit
+import Theorems.hex_09.hex_3f.Thm_PositivityTheory_SiegelWeilFormula_SwLocFin_locFin2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.PfSWUS
+open PositivityTheory.SiegelWeilFormula
+namespace PositivityTheory.PfSWUS
+theorem _root_.solution : PositivityTheory.SiegelWeilFormula.Gen.WhitGenLt :=
+  Gen.whitGenLtOf SwLocFin.locFin2 Gunr.unrWhit (GReal.realWhit_of PositivityTheory.Rg.Sw.WR.wr) GFac.factorX
+    PositivityTheory.PfSWUS.HMass.siegelDensitiesLowA
+end PositivityTheory.PfSWUS

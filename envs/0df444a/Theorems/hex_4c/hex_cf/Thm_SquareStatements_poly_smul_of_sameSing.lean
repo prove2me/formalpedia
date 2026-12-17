@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_cf.Thm_SquareStatements_poly_smul_of_sameSing
 -- name    : SquareStatements.poly_smul_of_sameSing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:06.132019+00:00
 -- url     : https://prove2.me/theorems/4ccf2e91-ccb3-57f2-be8e-cd5489c160e7

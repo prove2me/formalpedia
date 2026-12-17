@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_16.Thm_GlobalTheory_PairCovRat_unitAt_frameSec
 -- name    : GlobalTheory.PairCovRat.unitAt_frameSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:17.508661+00:00
 -- url     : https://prove2.me/theorems/0e16512b-632a-5386-8ee7-a6fcdfe9b6fc

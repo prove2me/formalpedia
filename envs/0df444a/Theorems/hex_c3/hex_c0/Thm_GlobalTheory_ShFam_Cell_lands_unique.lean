@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_c0.Thm_GlobalTheory_ShFam_Cell_lands_unique
 -- name    : GlobalTheory.ShFam.Cell.lands_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:33.163312+00:00
 -- url     : https://prove2.me/theorems/c3c0944e-88ec-53cc-a524-bd7e162d993c

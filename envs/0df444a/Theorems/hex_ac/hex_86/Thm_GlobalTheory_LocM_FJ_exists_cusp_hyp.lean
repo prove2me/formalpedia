@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_86.Thm_GlobalTheory_LocM_FJ_exists_cusp_hyp
 -- name    : GlobalTheory.LocM.FJ.exists_cusp_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:25.895113+00:00
 -- url     : https://prove2.me/theorems/ac8661f1-e0b7-5504-bf81-70f8d14e1f92

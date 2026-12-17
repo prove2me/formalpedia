@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e7.Thm_PositivityTheory_Rg_Sw_Glob_local_L2_isometry
 -- name    : PositivityTheory.Rg.Sw.Glob.local_L2_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:45:10.532487+00:00
 -- url     : https://prove2.me/theorems/54e7910d-bb0b-5e55-bac7-f843dd891e24

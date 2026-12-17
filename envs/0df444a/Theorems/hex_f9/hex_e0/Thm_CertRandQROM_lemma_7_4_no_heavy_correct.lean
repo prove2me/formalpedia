@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_CertRandQROM_lemma_7_4_no_heavy_correct
 -- name    : CertRandQROM.lemma_7_4_no_heavy_correct
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T22:37:58.525204+00:00
 -- url     : https://prove2.me/theorems/f9e0ff43-0584-4ee7-8dc4-00e82c88ff61

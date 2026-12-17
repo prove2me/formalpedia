@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_12.Thm_PositivityTheory_Rg_BcB_F_RS_JetMatrixAlgebra_saturation_transport_pair
 -- name    : PositivityTheory.Rg.BcB.F.RS.JetMatrixAlgebra.saturation_transport_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:54.244888+00:00
 -- url     : https://prove2.me/theorems/f31264c8-bc7e-5350-b50a-661b03f60692

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_55.Thm_UpperTheory_TP_hgtFst_k
 -- name    : UpperTheory.TP.hgtFst_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:25.477096+00:00
 -- url     : https://prove2.me/theorems/8555df18-d313-5cd1-9c3d-3d936c072fde

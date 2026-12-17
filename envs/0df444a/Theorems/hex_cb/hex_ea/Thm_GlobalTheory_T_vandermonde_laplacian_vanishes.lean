@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ea.Thm_GlobalTheory_T_vandermonde_laplacian_vanishes
 -- name    : GlobalTheory.T.vandermonde_laplacian_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:49:44.789235+00:00
 -- url     : https://prove2.me/theorems/cbea5a87-b0bd-5062-9fdd-c7ccfc054a34

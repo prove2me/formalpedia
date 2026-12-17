@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e5.Thm_GlobalTheory_T_exists_cover_integral_matrix_conjugation
 -- name    : GlobalTheory.T.exists_cover_integral_matrix_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:29.218482+00:00
 -- url     : https://prove2.me/theorems/aee5759d-f54b-52c3-acc4-c962e79b212b

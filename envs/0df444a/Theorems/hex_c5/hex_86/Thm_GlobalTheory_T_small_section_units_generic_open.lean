@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_86.Thm_GlobalTheory_T_small_section_units_generic_open
 -- name    : GlobalTheory.T.small_section_units_generic_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:47.948561+00:00
 -- url     : https://prove2.me/theorems/c5866e1b-9b38-5d41-b0f2-71e650d3f958

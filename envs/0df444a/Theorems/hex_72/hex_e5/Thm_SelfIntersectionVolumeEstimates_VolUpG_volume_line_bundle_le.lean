@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e5.Thm_SelfIntersectionVolumeEstimates_VolUpG_volume_line_bundle_le
 -- name    : SelfIntersectionVolumeEstimates.VolUpG.volume_line_bundle_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:16.805148+00:00
 -- url     : https://prove2.me/theorems/72e5c5b9-7d14-5c91-b2fb-68bed8bf80ba

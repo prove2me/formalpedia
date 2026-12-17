@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_Plug_log_div_pred_le_log_two
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.log_div_pred_le_log_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:06.256962+00:00
 -- url     : https://prove2.me/theorems/0f91017a-1ec0-5b74-84b6-4dba68f6b00e

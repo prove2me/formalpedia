@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a5.Thm_GlobalTheory_LatDRSpan_exists_latC
 -- name    : GlobalTheory.LatDRSpan.exists_latC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:45:00.382556+00:00
 -- url     : https://prove2.me/theorems/82a5668d-6e0c-551b-b6c4-453258301480

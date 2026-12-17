@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_26.Thm_UpperTheory_Grass_tr_rfl
 -- name    : UpperTheory.Grass.tr_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:01.442303+00:00
 -- url     : https://prove2.me/theorems/e826606e-ea7c-593c-9244-9abf22af2fd8

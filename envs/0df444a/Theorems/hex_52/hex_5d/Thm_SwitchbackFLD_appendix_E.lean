@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5d.Thm_SwitchbackFLD_appendix_E
 -- name    : SwitchbackFLD.appendix_E
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:06.12599+00:00
 -- url     : https://prove2.me/theorems/525d1aa1-6a9a-570c-a851-9f3cb5392f0e

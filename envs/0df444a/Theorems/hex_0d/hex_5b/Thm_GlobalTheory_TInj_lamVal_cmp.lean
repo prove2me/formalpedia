@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_5b.Thm_GlobalTheory_TInj_lamVal_cmp
 -- name    : GlobalTheory.TInj.lamVal_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:32.160853+00:00
 -- url     : https://prove2.me/theorems/0d5b640e-cad2-5c40-a249-2a9402b83a1d

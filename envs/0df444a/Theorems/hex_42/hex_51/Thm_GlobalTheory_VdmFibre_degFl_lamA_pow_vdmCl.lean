@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_51.Thm_GlobalTheory_VdmFibre_degFl_lamA_pow_vdmCl
 -- name    : GlobalTheory.VdmFibre.degFl_lamA_pow_vdmCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:19.228262+00:00
 -- url     : https://prove2.me/theorems/4251bfbe-0c5c-516f-897c-fc4841f2a8ad

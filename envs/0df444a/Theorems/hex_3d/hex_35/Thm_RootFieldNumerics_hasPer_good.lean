@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_35.Thm_RootFieldNumerics_hasPer_good
 -- name    : RootFieldNumerics.hasPer_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:01.791471+00:00
 -- url     : https://prove2.me/theorems/3d357137-3f26-5086-b6cd-c0515fd2e1f5

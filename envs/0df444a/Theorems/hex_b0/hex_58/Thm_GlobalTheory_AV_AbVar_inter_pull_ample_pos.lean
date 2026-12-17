@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_GlobalTheory_AV_AbVar_inter_pull_ample_pos
 -- name    : GlobalTheory.AV.AbVar.inter_pull_ample_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:06.883667+00:00
 -- url     : https://prove2.me/theorems/b058af66-7f20-5bfa-902c-eeb84f267c17

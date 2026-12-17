@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_a4.Thm_GlobalTheory_T_inductiveMixedHeight_tensor_additive
 -- name    : GlobalTheory.T.inductiveMixedHeight_tensor_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:53.342776+00:00
 -- url     : https://prove2.me/theorems/eda40609-3f33-5599-b7ee-9aef983dd6f1

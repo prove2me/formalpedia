@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_21.Thm_GlobalTheory_RowRealInt_unfold_of_steps
 -- name    : GlobalTheory.RowRealInt.unfold_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:12:45.644901+00:00
 -- url     : https://prove2.me/theorems/6b2155b5-149d-560f-8cdf-7e4837909ba6

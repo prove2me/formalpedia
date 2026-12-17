@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c6.Thm_PositivityTheory_Rg_Base1_baseOne
 -- name    : PositivityTheory.Rg.Base1.baseOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:03.550477+00:00
 -- url     : https://prove2.me/theorems/66c6f23f-6b80-5b96-88d7-f70557a79dc3

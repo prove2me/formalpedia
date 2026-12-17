@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b3.Thm_GlobalTheory_T_hodge_chart_line_base_regular
 -- name    : GlobalTheory.T.hodge_chart_line_base_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:17:20.659688+00:00
 -- url     : https://prove2.me/theorems/c9b326d7-4cf2-5700-876c-420052795eee

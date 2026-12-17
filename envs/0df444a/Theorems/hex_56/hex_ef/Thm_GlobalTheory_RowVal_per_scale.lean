@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ef.Thm_GlobalTheory_RowVal_per_scale
 -- name    : GlobalTheory.RowVal.per_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:15.879293+00:00
 -- url     : https://prove2.me/theorems/56ef0b4e-c44e-543a-97b1-f8a25d53145f

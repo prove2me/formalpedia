@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7e.Thm_UpperTheory_thetaLift_triple_local_split_places
 -- name    : UpperTheory.thetaLift_triple_local_split_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:32.707541+00:00
 -- url     : https://prove2.me/theorems/b87ea7bc-26e9-5c5a-966e-b0d2460123eb

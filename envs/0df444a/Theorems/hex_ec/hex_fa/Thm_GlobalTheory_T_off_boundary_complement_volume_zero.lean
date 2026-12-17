@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fa.Thm_GlobalTheory_T_off_boundary_complement_volume_zero
 -- name    : GlobalTheory.T.off_boundary_complement_volume_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:03.395583+00:00
 -- url     : https://prove2.me/theorems/ecfa36ca-aeb3-50da-8433-3ec0ec56c170

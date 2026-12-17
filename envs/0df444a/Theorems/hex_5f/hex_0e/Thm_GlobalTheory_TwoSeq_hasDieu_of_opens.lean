@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0e.Thm_GlobalTheory_TwoSeq_hasDieu_of_opens
 -- name    : GlobalTheory.TwoSeq.hasDieu_of_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:09.719189+00:00
 -- url     : https://prove2.me/theorems/5f0ecf7d-a1df-56ed-af5a-16ef0bf2f80d

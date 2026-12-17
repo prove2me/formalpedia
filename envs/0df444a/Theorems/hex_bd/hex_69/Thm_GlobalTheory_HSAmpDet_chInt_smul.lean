@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_69.Thm_GlobalTheory_HSAmpDet_chInt_smul
 -- name    : GlobalTheory.HSAmpDet.chInt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:16.258433+00:00
 -- url     : https://prove2.me/theorems/bd69c84c-e68e-57ed-ab78-52be2d925a9f

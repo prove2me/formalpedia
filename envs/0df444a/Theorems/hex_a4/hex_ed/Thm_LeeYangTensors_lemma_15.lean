@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ed.Thm_LeeYangTensors_lemma_15
 -- name    : LeeYangTensors.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:13.348916+00:00
 -- url     : https://prove2.me/theorems/a4ed2654-9c4e-5a80-9cc9-67f04ac153a1

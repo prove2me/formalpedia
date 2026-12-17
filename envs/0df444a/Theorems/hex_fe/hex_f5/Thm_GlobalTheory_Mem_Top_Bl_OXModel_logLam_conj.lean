@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_GlobalTheory_Mem_Top_Bl_OXModel_logLam_conj
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.logLam_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:19.206331+00:00
 -- url     : https://prove2.me/theorems/fef5f174-0fdb-5b4c-9454-e21220678891

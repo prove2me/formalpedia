@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_64.Thm_GlobalTheory_TInj_tautPt_isAdd
 -- name    : GlobalTheory.TInj.tautPt_isAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:11.731473+00:00
 -- url     : https://prove2.me/theorems/4c6401b6-1b80-56d2-93b7-6b9bb3decdaa

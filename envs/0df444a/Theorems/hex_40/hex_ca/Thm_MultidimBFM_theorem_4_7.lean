@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ca.Thm_MultidimBFM_theorem_4_7
 -- name    : MultidimBFM.theorem_4_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:46:54.90859+00:00
 -- url     : https://prove2.me/theorems/40ca93e9-a6bc-528a-9157-98bb5bbda6d2

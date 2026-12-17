@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e6.Thm_GlobalTheory_T_eigenDecomposition_iff_shiftedProducts_kill_comaximal
 -- name    : GlobalTheory.T.eigenDecomposition_iff_shiftedProducts_kill_comaximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:52.686749+00:00
 -- url     : https://prove2.me/theorems/a3e67120-9fb7-52d6-8d9f-60189ceede0e

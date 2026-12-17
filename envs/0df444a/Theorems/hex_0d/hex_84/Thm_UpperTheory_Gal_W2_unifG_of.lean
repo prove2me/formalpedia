@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_84.Thm_UpperTheory_Gal_W2_unifG_of
 -- name    : UpperTheory.Gal.W2.unifG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:04.940662+00:00
 -- url     : https://prove2.me/theorems/0d8462b0-f882-5102-bc1a-e9c05342c2a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_82.Thm_SparseTCount_proposition_3_3
 -- name    : SparseTCount.proposition_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:36.16387+00:00
 -- url     : https://prove2.me/theorems/8282ab7b-32fb-5120-afe4-d20ebef21263

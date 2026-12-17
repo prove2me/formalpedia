@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_24.Thm_GlobalTheory_Mem_Col2_StdModel_qpIs_of_stdKer
 -- name    : GlobalTheory.Mem.Col2.StdModel.qpIs_of_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:36.29542+00:00
 -- url     : https://prove2.me/theorems/11246da6-2c67-5ebc-948f-954f48a70b1f

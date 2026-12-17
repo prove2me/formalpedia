@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e5.Thm_PositivityTheory_jumpWindows_smooth_vector_orbit_holds
 -- name    : PositivityTheory.jumpWindows.smooth_vector_orbit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:20.002925+00:00
 -- url     : https://prove2.me/theorems/04e54a7d-d325-5274-9b4a-eb3c6e122bcd

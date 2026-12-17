@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_33.Thm_Young_Hybrid_fac_qM
 -- name    : Young.Hybrid.fac_qM
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:33.430868+00:00
 -- url     : https://prove2.me/theorems/aa3349ec-e637-55ff-8946-4c750d65c861

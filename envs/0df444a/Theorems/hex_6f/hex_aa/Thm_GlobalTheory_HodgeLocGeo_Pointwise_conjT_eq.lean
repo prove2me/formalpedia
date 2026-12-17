@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_aa.Thm_GlobalTheory_HodgeLocGeo_Pointwise_conjT_eq
 -- name    : GlobalTheory.HodgeLocGeo.Pointwise.conjT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:25.863092+00:00
 -- url     : https://prove2.me/theorems/6faa38ee-d8be-5112-80fe-8ba353468c03

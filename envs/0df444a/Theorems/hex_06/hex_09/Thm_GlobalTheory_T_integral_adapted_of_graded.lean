@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_09.Thm_GlobalTheory_T_integral_adapted_of_graded
 -- name    : GlobalTheory.T.integral_adapted_of_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:55.577548+00:00
 -- url     : https://prove2.me/theorems/0609a2c8-46c1-5ddc-8a56-e1c2c8f6a31f

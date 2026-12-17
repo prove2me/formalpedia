@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_56.Thm_Young_Hybrid_dual_shift0
 -- name    : Young.Hybrid.dual_shift0
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:43:07.420231+00:00
 -- url     : https://prove2.me/theorems/33568254-5458-51a5-aff2-73822db95ec6

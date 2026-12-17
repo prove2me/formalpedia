@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_af.Thm_GlobalTheory_T_semiAbelian_mul_nat_surjective
 -- name    : GlobalTheory.T.semiAbelian_mul_nat_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:46:44.894023+00:00
 -- url     : https://prove2.me/theorems/bbaf7dbf-e8aa-5f57-9317-07bf34a3ada7

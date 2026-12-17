@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2c.Thm_UpperTheory_Gal_LocalSmoothExtension_polyFnConj_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.polyFnConj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:16.107181+00:00
 -- url     : https://prove2.me/theorems/dc2c4d89-5bab-5766-9451-e2c07238fc84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_41.Thm_GlobalTheory_FlagConnect_exists_irreducible_through
 -- name    : GlobalTheory.FlagConnect.exists_irreducible_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:24.545099+00:00
 -- url     : https://prove2.me/theorems/6d4148a8-943f-5448-af38-c64091ed2475

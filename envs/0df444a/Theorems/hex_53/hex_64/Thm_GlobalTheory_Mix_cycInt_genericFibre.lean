@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_64.Thm_GlobalTheory_Mix_cycInt_genericFibre
 -- name    : GlobalTheory.Mix.cycInt_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:09.871939+00:00
 -- url     : https://prove2.me/theorems/53645f60-d295-57f8-8ceb-93e7ee36ab1c

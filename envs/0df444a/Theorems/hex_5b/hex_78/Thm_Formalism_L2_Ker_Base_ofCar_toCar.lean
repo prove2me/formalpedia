@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_78.Thm_Formalism_L2_Ker_Base_ofCar_toCar
 -- name    : Formalism.L2.Ker.Base.ofCar_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:24.739121+00:00
 -- url     : https://prove2.me/theorems/5b78370b-a2c3-52ef-bf3c-0fc85ebe4347

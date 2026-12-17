@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_16.Thm_ChachaPolyClear_xchacha_seal_clears_key
 -- name    : ChachaPolyClear.xchacha_seal_clears_key
--- status  : Open
+-- status  : Disproved
 -- author  : @dbenbenn
 -- created : 2026-12-17T15:57:34.823482+00:00
 -- url     : https://prove2.me/theorems/9416b2ee-7679-5421-957d-642792f42dd3

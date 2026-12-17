@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_a7.Thm_GlobalTheory_T_thetaMultiplier_eq_of_primitive_adjoint_bundle
 -- name    : GlobalTheory.T.thetaMultiplier_eq_of_primitive_adjoint_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:16.846487+00:00
 -- url     : https://prove2.me/theorems/f5a77532-6eec-5206-acba-17719ace441f

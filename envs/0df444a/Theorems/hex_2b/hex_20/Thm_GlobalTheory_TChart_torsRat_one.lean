@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_20.Thm_GlobalTheory_TChart_torsRat_one
 -- name    : GlobalTheory.TChart.torsRat_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:43.237486+00:00
 -- url     : https://prove2.me/theorems/2b20fa84-36b2-558a-9e7a-f225ad699148

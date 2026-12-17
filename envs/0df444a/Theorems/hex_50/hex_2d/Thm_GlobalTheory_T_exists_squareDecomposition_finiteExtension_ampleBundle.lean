@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2d.Thm_GlobalTheory_T_exists_squareDecomposition_finiteExtension_ampleBundle
 -- name    : GlobalTheory.T.exists_squareDecomposition_finiteExtension_ampleBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:41.998796+00:00
 -- url     : https://prove2.me/theorems/502d9aba-00fa-594f-a0b6-e8b7451995df

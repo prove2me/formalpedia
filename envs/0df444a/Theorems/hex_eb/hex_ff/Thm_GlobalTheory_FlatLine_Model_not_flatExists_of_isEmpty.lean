@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ff.Thm_GlobalTheory_FlatLine_Model_not_flatExists_of_isEmpty
 -- name    : GlobalTheory.FlatLine.Model.not_flatExists_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:09.163488+00:00
 -- url     : https://prove2.me/theorems/ebfffc9e-05dc-550b-a2fb-70fe592ddd9c

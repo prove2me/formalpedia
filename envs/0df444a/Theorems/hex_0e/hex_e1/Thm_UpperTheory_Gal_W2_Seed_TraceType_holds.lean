@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e1.Thm_UpperTheory_Gal_W2_Seed_TraceType_holds
 -- name    : UpperTheory.Gal.W2.Seed.TraceType_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:31.259689+00:00
 -- url     : https://prove2.me/theorems/0ee17af2-f71c-5c1e-a8c6-7f93b8af52cb

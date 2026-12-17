@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ac.Thm_GlobalTheory_LocM_HTm_isSnd_sndMap
 -- name    : GlobalTheory.LocM.HTm.isSnd_sndMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:45.690692+00:00
 -- url     : https://prove2.me/theorems/feac19a5-2f8d-55bd-a8eb-b60d291ea22d

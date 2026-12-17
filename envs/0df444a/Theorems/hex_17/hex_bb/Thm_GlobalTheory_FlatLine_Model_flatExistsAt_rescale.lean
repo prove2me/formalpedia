@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bb.Thm_GlobalTheory_FlatLine_Model_flatExistsAt_rescale
 -- name    : GlobalTheory.FlatLine.Model.flatExistsAt_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:04.944555+00:00
 -- url     : https://prove2.me/theorems/17bbca1f-05a9-55cc-91bf-949562dc36d1

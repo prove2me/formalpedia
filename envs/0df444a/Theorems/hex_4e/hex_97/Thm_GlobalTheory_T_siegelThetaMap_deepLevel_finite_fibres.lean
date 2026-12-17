@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_97.Thm_GlobalTheory_T_siegelThetaMap_deepLevel_finite_fibres
 -- name    : GlobalTheory.T.siegelThetaMap_deepLevel_finite_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:57.780952+00:00
 -- url     : https://prove2.me/theorems/4e97a58f-91cb-572d-b7d0-c17439ea0321

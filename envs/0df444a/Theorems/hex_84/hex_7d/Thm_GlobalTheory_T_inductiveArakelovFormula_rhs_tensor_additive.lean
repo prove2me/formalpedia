@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7d.Thm_GlobalTheory_T_inductiveArakelovFormula_rhs_tensor_additive
 -- name    : GlobalTheory.T.inductiveArakelovFormula_rhs_tensor_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:58.983989+00:00
 -- url     : https://prove2.me/theorems/847d5848-6920-574d-9a27-5a51afee7190

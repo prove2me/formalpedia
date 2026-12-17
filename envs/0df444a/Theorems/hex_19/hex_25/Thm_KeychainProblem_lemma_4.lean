@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_25.Thm_KeychainProblem_lemma_4
 -- name    : KeychainProblem.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:56:00.958603+00:00
 -- url     : https://prove2.me/theorems/19256a0a-0c05-5d5e-898f-a581e7683b46

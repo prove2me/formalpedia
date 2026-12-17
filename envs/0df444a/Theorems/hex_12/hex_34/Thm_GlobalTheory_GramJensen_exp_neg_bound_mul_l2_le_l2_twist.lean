@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_34.Thm_GlobalTheory_GramJensen_exp_neg_bound_mul_l2_le_l2_twist
 -- name    : GlobalTheory.GramJensen.exp_neg_bound_mul_l2_le_l2_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:06.75064+00:00
 -- url     : https://prove2.me/theorems/1234deb7-7ed8-5b12-b605-0901c020bdfc

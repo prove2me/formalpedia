@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_65.Thm_GlobalTheory_PolFan_exists_simpLab_refinement
 -- name    : GlobalTheory.PolFan.exists_simpLab_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:05.892218+00:00
 -- url     : https://prove2.me/theorems/b665e0e8-be81-536d-bb0a-2f8e2fc50ed9

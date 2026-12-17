@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_12.Thm_GlobalTheory_Poinc_SharpIdent_exists_iso_pow
 -- name    : GlobalTheory.Poinc.SharpIdent.exists_iso_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:37.588089+00:00
 -- url     : https://prove2.me/theorems/8b122f7a-cdb9-5c96-bb1e-534627a4a362

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ff.Thm_GeneralQPA_lemma_S5_29
 -- name    : GeneralQPA.lemma_S5_29
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:59.406487+00:00
 -- url     : https://prove2.me/theorems/d7ffe316-0447-5f73-87dc-800dda4efda0

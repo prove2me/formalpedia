@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_25.Thm_UpperTheory_Gal_LocalSmoothExtension_heckeTraceSemi_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.heckeTraceSemi_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:50.042367+00:00
 -- url     : https://prove2.me/theorems/ef250572-c124-52fc-9164-f3446e780ac1

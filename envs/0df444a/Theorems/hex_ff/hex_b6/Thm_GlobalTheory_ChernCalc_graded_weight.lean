@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_b6.Thm_GlobalTheory_ChernCalc_graded_weight
 -- name    : GlobalTheory.ChernCalc.graded_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:10.937558+00:00
 -- url     : https://prove2.me/theorems/ffb6aa5f-4cac-5557-9fc4-52c145694ede

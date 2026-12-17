@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_68.Thm_GlobalTheory_DetLineIntZero_int_sub
 -- name    : GlobalTheory.DetLineIntZero.int_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:23.562532+00:00
 -- url     : https://prove2.me/theorems/2b68a5a5-a6bd-5499-bcd8-eb450fc4e0e2

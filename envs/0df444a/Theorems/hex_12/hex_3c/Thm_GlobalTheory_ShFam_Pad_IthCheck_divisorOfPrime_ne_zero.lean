@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3c.Thm_GlobalTheory_ShFam_Pad_IthCheck_divisorOfPrime_ne_zero
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.divisorOfPrime_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:49.043619+00:00
 -- url     : https://prove2.me/theorems/123c7226-00b1-5efb-b8ea-ed7a62d5fac5

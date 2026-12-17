@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_0e.Thm_SwitchbackFLD_lemma_4
 -- name    : SwitchbackFLD.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:32.132962+00:00
 -- url     : https://prove2.me/theorems/440e4f3d-0c5d-53a3-b858-5ee131d767df

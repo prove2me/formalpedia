@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_98.Thm_GlobalTheory_T_exists_sections_cut_genericFibre_finite
 -- name    : GlobalTheory.T.exists_sections_cut_genericFibre_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:30:03.313521+00:00
 -- url     : https://prove2.me/theorems/5798f058-b888-5fc9-bee5-1677711b7fea

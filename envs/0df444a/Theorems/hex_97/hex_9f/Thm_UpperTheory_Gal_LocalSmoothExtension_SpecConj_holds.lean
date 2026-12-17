@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9f.Thm_UpperTheory_Gal_LocalSmoothExtension_SpecConj_holds
 -- name    : UpperTheory.Gal.LocalSmoothExtension.SpecConj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:44.911208+00:00
 -- url     : https://prove2.me/theorems/979f6356-4050-5eea-ae3d-7fb4f98b39d8

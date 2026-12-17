@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_99.Thm_UpperTheory_Grass_exists_grass
 -- name    : UpperTheory.Grass.exists_grass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:04.251195+00:00
 -- url     : https://prove2.me/theorems/1a999856-8051-5d3b-93c7-3f059b775ccb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_40.Thm_GlobalTheory_T_determinant_perturbation_bound
 -- name    : GlobalTheory.T.determinant_perturbation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:27.234948+00:00
 -- url     : https://prove2.me/theorems/c04091be-946b-5649-a21c-2c1c1d862727

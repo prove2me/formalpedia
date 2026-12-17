@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_90.Thm_UpperTheory_Gal_Int_Geo_Pl_mulF_tmul
 -- name    : UpperTheory.Gal.Int.Geo.Pl.mulF_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:16.621061+00:00
 -- url     : https://prove2.me/theorems/6d9087db-ca7f-5870-addc-c78327c58151

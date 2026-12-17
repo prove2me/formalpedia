@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_43.Thm_UpperTheory_Gal_W2_placeLoc_of
 -- name    : UpperTheory.Gal.W2.placeLoc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:52.298218+00:00
 -- url     : https://prove2.me/theorems/58439b42-e53a-56cc-80b0-8111923b496f

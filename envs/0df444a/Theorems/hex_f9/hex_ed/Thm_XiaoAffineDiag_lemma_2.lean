@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ed.Thm_XiaoAffineDiag_lemma_2
 -- name    : XiaoAffineDiag.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:53.19799+00:00
 -- url     : https://prove2.me/theorems/f9ed3607-a12f-502d-aecd-018d7bbbad4f

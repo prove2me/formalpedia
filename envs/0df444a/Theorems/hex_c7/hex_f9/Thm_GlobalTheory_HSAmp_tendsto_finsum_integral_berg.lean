@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f9.Thm_GlobalTheory_HSAmp_tendsto_finsum_integral_berg
 -- name    : GlobalTheory.HSAmp.tendsto_finsum_integral_berg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:07:35.197722+00:00
 -- url     : https://prove2.me/theorems/c7f9c6dd-9e21-5b51-ae4a-9fff8d9a44fd

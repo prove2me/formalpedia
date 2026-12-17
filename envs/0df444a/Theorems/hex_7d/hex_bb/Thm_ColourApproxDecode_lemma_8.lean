@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bb.Thm_ColourApproxDecode_lemma_8
 -- name    : ColourApproxDecode.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:12.586065+00:00
 -- url     : https://prove2.me/theorems/7dbbf387-3922-5ef8-9b92-1517cee80b61

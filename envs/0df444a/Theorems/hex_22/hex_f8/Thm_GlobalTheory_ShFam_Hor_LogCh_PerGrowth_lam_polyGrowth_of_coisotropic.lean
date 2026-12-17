@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_f8.Thm_GlobalTheory_ShFam_Hor_LogCh_PerGrowth_lam_polyGrowth_of_coisotropic
 -- name    : GlobalTheory.ShFam.Hor.LogCh.PerGrowth.lam_polyGrowth_of_coisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:03:11.518466+00:00
 -- url     : https://prove2.me/theorems/22f88e3d-c255-55fb-a4f1-6111ad668257

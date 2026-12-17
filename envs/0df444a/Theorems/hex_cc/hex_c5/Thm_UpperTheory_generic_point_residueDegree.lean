@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c5.Thm_UpperTheory_generic_point_residueDegree
 -- name    : UpperTheory.generic_point_residueDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:44.809644+00:00
 -- url     : https://prove2.me/theorems/ccc5c491-6dc8-5e5a-a8ae-a1c1b196c981

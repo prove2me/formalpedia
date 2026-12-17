@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bf.Thm_AgriChain_LandAlloc_sym_chain_prices
 -- name    : AgriChain.LandAlloc.sym_chain_prices
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:01.794545+00:00
 -- url     : https://prove2.me/theorems/64bf7e0b-0bfb-4bae-b48b-0260390940eb

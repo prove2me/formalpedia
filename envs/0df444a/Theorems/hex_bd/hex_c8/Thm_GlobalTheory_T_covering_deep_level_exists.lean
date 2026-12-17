@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c8.Thm_GlobalTheory_T_covering_deep_level_exists
 -- name    : GlobalTheory.T.covering_deep_level_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:44.66809+00:00
 -- url     : https://prove2.me/theorems/bdc860ab-57ae-5399-82c7-afdce87e0a33

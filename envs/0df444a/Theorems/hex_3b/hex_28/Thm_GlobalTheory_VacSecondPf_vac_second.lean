@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_28.Thm_GlobalTheory_VacSecondPf_vac_second
 -- name    : GlobalTheory.VacSecondPf.vac_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:28.957692+00:00
 -- url     : https://prove2.me/theorems/3b28324c-b956-581a-808f-63e50e58eb41

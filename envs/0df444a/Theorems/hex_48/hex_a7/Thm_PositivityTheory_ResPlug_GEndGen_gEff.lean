@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a7.Thm_PositivityTheory_ResPlug_GEndGen_gEff
 -- name    : PositivityTheory.ResPlug.GEndGen.gEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:27.427376+00:00
 -- url     : https://prove2.me/theorems/48a7e6d8-abcc-5d3c-a4c3-10ca6312937a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_31.Thm_GlobalTheory_GoodMetric_Model_flagPushForward_line
 -- name    : GlobalTheory.GoodMetric.Model.flagPushForward_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:16.532562+00:00
 -- url     : https://prove2.me/theorems/0b31b795-a0e9-56ae-bed7-0c5b6b3bcc36

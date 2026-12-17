@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fb.Thm_GlobalTheory_T_base_change_tangent_embedding
 -- name    : GlobalTheory.T.base_change_tangent_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:26.157494+00:00
 -- url     : https://prove2.me/theorems/1efbab5d-fb52-5ea3-bc91-bdacf5be5dbc

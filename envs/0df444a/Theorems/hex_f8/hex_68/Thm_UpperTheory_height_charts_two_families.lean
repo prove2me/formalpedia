@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_68.Thm_UpperTheory_height_charts_two_families
 -- name    : UpperTheory.height_charts_two_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:17.527281+00:00
 -- url     : https://prove2.me/theorems/f8682e18-d707-5e1a-9ede-00d2435789ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4d.Thm_GlobalTheory_BallGram_nu_comb_sq
 -- name    : GlobalTheory.BallGram.nu_comb_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:33:14.572589+00:00
 -- url     : https://prove2.me/theorems/a44d70b2-ba4c-5339-8200-2c229fb643bf

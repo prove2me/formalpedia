@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_66.Thm_GlobalTheory_WholeFlag_GlueProof_glue_test
 -- name    : GlobalTheory.WholeFlag.GlueProof.glue_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:28:50.423593+00:00
 -- url     : https://prove2.me/theorems/cb66d49e-57e0-543f-b9cd-d880d3c7737e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_6e.Thm_GlobalTheory_T_jacobian_density_unipotent_product
 -- name    : GlobalTheory.T.jacobian_density_unipotent_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:12:02.68855+00:00
 -- url     : https://prove2.me/theorems/186e4ccb-1d6c-5026-82b2-ba839ca00f34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_54.Thm_RootFieldNumerics_RF_sum_Iic_step
 -- name    : RootFieldNumerics.RF.sum_Iic_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:46.475354+00:00
 -- url     : https://prove2.me/theorems/bd547ae0-6b81-52f4-9f14-74e5e7f41e88

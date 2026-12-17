@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2f.Thm_SheetDecomposition_muLink
 -- name    : SheetDecomposition.muLink
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:24.588999+00:00
 -- url     : https://prove2.me/theorems/112f8667-2296-5838-9aa0-e3d45a763a22

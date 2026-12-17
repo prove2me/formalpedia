@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c2.Thm_PositivityTheory_Rg_Rsw_L_latBound
 -- name    : PositivityTheory.Rg.Rsw.L.latBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:37.635082+00:00
 -- url     : https://prove2.me/theorems/74c2ca65-8abc-5e33-b68d-bc34dbd5a3d0

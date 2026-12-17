@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ae.Thm_GlobalTheory_MixIso_intg_int_pull
 -- name    : GlobalTheory.MixIso.intg_int_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:43:43.110479+00:00
 -- url     : https://prove2.me/theorems/a5ae816d-a846-56ed-a2db-31bf3f2dab06

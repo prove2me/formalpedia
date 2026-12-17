@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_90.Thm_GlobalTheory_T_connection_closedFibre_eq_derivation_identification
 -- name    : GlobalTheory.T.connection_closedFibre_eq_derivation_identification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:58.01914+00:00
 -- url     : https://prove2.me/theorems/bd904e66-1c76-5e38-82d0-5b6d3c9d17d4

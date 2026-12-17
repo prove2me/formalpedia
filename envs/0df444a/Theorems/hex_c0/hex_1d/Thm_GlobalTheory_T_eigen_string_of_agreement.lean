@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1d.Thm_GlobalTheory_T_eigen_string_of_agreement
 -- name    : GlobalTheory.T.eigen_string_of_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:09.90865+00:00
 -- url     : https://prove2.me/theorems/c01d1e13-49c5-5f84-9a86-fd9686d88e1f

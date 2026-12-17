@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_38.Thm_GlobalTheory_OrdPush_ord_fnOf
 -- name    : GlobalTheory.OrdPush.ord_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:59.638592+00:00
 -- url     : https://prove2.me/theorems/7b3883db-01a3-562b-8365-6448e6117224

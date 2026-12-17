@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_59.Thm_GlobalTheory_T_torusInvariant_lifts_sub_eq_sum_invariantFields
 -- name    : GlobalTheory.T.torusInvariant_lifts_sub_eq_sum_invariantFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:45.933643+00:00
 -- url     : https://prove2.me/theorems/455976be-d959-5179-b282-0eae8bd690eb

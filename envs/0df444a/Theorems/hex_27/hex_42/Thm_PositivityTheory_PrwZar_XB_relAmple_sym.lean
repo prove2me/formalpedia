@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_42.Thm_PositivityTheory_PrwZar_XB_relAmple_sym
 -- name    : PositivityTheory.PrwZar.XB.relAmple_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:17.232482+00:00
 -- url     : https://prove2.me/theorems/274253bc-6200-5429-9c35-77c790497373

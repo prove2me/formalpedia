@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3e.Thm_UpperTheory_Gal_W2_pkInj_of
 -- name    : UpperTheory.Gal.W2.pkInj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:05.637431+00:00
 -- url     : https://prove2.me/theorems/c93e1df1-8806-53e9-84d9-517c24c1e475

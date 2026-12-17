@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4d.Thm_GlobalTheory_JSW_Central_main
 -- name    : GlobalTheory.JSW.Central.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:39.134167+00:00
 -- url     : https://prove2.me/theorems/e94db33a-33f4-5ee6-ae8e-80f644db4108

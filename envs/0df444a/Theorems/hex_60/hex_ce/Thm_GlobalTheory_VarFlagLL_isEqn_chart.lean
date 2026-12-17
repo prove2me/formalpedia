@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ce.Thm_GlobalTheory_VarFlagLL_isEqn_chart
 -- name    : GlobalTheory.VarFlagLL.isEqn_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:38.119494+00:00
 -- url     : https://prove2.me/theorems/60ce5f62-df98-5b4a-b133-bada9f6fec51

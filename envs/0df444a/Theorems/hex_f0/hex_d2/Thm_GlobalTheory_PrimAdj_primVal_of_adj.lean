@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d2.Thm_GlobalTheory_PrimAdj_primVal_of_adj
 -- name    : GlobalTheory.PrimAdj.primVal_of_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:21.101797+00:00
 -- url     : https://prove2.me/theorems/f0d2b908-135b-5c24-a947-bc91474b09b6

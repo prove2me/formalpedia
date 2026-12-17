@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_24.Thm_GlobalTheory_Mum_exists_finExt_galEqN
 -- name    : GlobalTheory.Mum.exists_finExt_galEqN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:00:23.657152+00:00
 -- url     : https://prove2.me/theorems/862459df-0452-5ea7-9c3f-38b1c714f8f2

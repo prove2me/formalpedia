@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fd.Thm_GlobalTheory_T_size_bounds_for_family_alt
 -- name    : GlobalTheory.T.size_bounds_for_family_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:41.808212+00:00
 -- url     : https://prove2.me/theorems/35fd7cc2-19d4-54c3-a09f-d4f9c2262bee

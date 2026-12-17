@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d6.Thm_GlobalTheory_KeyValZero_exists_tied_unit
 -- name    : GlobalTheory.KeyValZero.exists_tied_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:17.797621+00:00
 -- url     : https://prove2.me/theorems/1cd6bc6d-2ec3-51e3-8c91-56ddeb9c1d34

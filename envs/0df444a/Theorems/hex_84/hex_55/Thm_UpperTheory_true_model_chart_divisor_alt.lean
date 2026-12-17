@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_55.Thm_UpperTheory_true_model_chart_divisor_alt
 -- name    : UpperTheory.true_model_chart_divisor_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:44.878662+00:00
 -- url     : https://prove2.me/theorems/845550aa-5637-52a5-8d5c-0c6a084c3e13

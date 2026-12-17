@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a9.Thm_GlobalTheory_TwFam_ProdRel_trel_prod
 -- name    : GlobalTheory.TwFam.ProdRel.trel_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:13.607228+00:00
 -- url     : https://prove2.me/theorems/96a9f74b-036b-5423-9160-f9b0851ba11e

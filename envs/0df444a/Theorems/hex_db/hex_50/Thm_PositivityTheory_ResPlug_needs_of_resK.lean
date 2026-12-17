@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_50.Thm_PositivityTheory_ResPlug_needs_of_resK
 -- name    : PositivityTheory.ResPlug.needs_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:08.676941+00:00
 -- url     : https://prove2.me/theorems/db50e6d9-1a16-5d67-9434-f532bf776b38

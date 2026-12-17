@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_93.Thm_UpperTheory_Lit_Nos_C3_secMaps_sum_smul
 -- name    : UpperTheory.Lit.Nos.C3.secMaps_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:20.70205+00:00
 -- url     : https://prove2.me/theorems/ef9397da-0e04-5d48-bcf6-2dba38153780

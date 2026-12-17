@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_5b.Thm_GlobalTheory_Mum_EDiv_exists_rational
 -- name    : GlobalTheory.Mum.EDiv.exists_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:54.868926+00:00
 -- url     : https://prove2.me/theorems/1a5baca8-0d01-5f38-870d-479e9c1e6e21

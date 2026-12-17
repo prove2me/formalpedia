@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8d.Thm_GlobalTheory_T_type_data_unit_shift_relation
 -- name    : GlobalTheory.T.type_data_unit_shift_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:08.803067+00:00
 -- url     : https://prove2.me/theorems/1c8d8f77-e728-5d1b-937b-df350d00aa8c

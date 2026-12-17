@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_57.Thm_PositivityTheory_SiegelWeilFormula_Ald_PCI_partCharInv_of
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.PCI.partCharInv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:53:15.122566+00:00
 -- url     : https://prove2.me/theorems/24577ead-fc33-5947-9245-ef4acd867e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_93.Thm_ContractMechDesigner_corollary_C_1
 -- name    : ContractMechDesigner.corollary_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:21:52.828647+00:00
 -- url     : https://prove2.me/theorems/ec935634-9f1d-5a3f-9bf9-b4bb9e6c2182

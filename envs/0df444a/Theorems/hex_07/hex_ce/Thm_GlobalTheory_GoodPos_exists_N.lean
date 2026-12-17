@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ce.Thm_GlobalTheory_GoodPos_exists_N
 -- name    : GlobalTheory.GoodPos.exists_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:31.29495+00:00
 -- url     : https://prove2.me/theorems/07cee914-870c-5910-8a76-74bfa8944490

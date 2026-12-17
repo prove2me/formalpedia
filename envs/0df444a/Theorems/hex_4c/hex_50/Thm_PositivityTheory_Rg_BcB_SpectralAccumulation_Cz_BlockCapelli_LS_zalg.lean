@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_50.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockCapelli_LS_zalg
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockCapelli.LS_zalg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:05.218494+00:00
 -- url     : https://prove2.me/theorems/4c507670-9d62-5173-9be3-b55067c3bd60

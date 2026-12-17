@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0a.Thm_WernerNondistill_eta_asymptotics
 -- name    : WernerNondistill.eta_asymptotics
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:43:08.048037+00:00
 -- url     : https://prove2.me/theorems/f10a1e39-78b7-52bf-aac2-27dd8cb1b38b

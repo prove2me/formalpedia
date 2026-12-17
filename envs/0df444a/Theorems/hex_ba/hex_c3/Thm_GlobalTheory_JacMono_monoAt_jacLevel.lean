@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c3.Thm_GlobalTheory_JacMono_monoAt_jacLevel
 -- name    : GlobalTheory.JacMono.monoAt_jacLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:29.396525+00:00
 -- url     : https://prove2.me/theorems/bac3f1c1-18a4-54c8-a2fe-d86d0180ec57

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_30.Thm_FairCoreImputations_theorem_10
 -- name    : FairCoreImputations.theorem_10
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:47:50.736516+00:00
 -- url     : https://prove2.me/theorems/d5306c9c-3d21-5453-b562-6a19c17f42ee

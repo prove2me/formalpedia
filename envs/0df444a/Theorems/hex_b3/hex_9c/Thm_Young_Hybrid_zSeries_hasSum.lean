@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_9c.Thm_Young_Hybrid_zSeries_hasSum
 -- name    : Young.Hybrid.zSeries_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:46.828269+00:00
 -- url     : https://prove2.me/theorems/b39cee8d-f331-5d78-8fe4-a5ef1a92c1e5

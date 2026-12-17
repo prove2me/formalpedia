@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e5.Thm_GlobalTheory_ThKOp_weilOp_cone
 -- name    : GlobalTheory.ThKOp.weilOp_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:12.800484+00:00
 -- url     : https://prove2.me/theorems/c6e5d343-936e-53d1-92ea-d8dde5614533

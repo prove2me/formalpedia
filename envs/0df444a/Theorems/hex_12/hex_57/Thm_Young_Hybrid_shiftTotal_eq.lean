@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_57.Thm_Young_Hybrid_shiftTotal_eq
 -- name    : Young.Hybrid.shiftTotal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:43:37.950274+00:00
 -- url     : https://prove2.me/theorems/12575d64-b505-5b65-b0e5-61fccf0bfbeb

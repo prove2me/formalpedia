@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_87.Thm_P2M_PositivityTheory_Rg_Sw_Glob_opGen_of__005b298ffd9e
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_opGen_of__005b298ffd9e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:14.64939+00:00
 -- url     : https://prove2.me/theorems/9c87600d-c705-5c9a-b0a1-380bf4c8164b

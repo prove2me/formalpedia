@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5a.Thm_GlobalTheory_LocM_At_SES_not_exactMod_zero
 -- name    : GlobalTheory.LocM.At.SES.not_exactMod_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:09.352955+00:00
 -- url     : https://prove2.me/theorems/df5af215-089f-56a0-82b2-7c0c83973bb4

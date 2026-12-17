@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_71.Thm_GlobalTheory_FibTheta_pull_omF_fibre
 -- name    : GlobalTheory.FibTheta.pull_omF_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:00.044316+00:00
 -- url     : https://prove2.me/theorems/327192a9-af05-57f2-aff6-eed96ee60ac3

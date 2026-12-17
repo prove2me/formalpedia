@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ea.Thm_GlobalTheory_FormalAlg_isIso_of_isIso_reductions
 -- name    : GlobalTheory.FormalAlg.isIso_of_isIso_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:05.267629+00:00
 -- url     : https://prove2.me/theorems/99ea431b-b5c9-5cd9-8c67-d4c80cabdae3

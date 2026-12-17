@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_0c.Thm_GlobalTheory_CovTest_isFlagBundle_empty
 -- name    : GlobalTheory.CovTest.isFlagBundle_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:51.717953+00:00
 -- url     : https://prove2.me/theorems/ad0cceb7-4541-52ca-8c2b-92901e4c9565

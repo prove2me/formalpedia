@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8f.Thm_GlobalTheory_VdmApolarPair_apolar_psq_vdm
 -- name    : GlobalTheory.VdmApolarPair.apolar_psq_vdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:12:38.850818+00:00
 -- url     : https://prove2.me/theorems/828f5aee-45d9-5aa4-95ed-9ea15124f9d4

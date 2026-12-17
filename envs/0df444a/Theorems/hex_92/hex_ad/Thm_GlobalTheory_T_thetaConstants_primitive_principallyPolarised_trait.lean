@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ad.Thm_GlobalTheory_T_thetaConstants_primitive_principallyPolarised_trait
 -- name    : GlobalTheory.T.thetaConstants_primitive_principallyPolarised_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:10.672221+00:00
 -- url     : https://prove2.me/theorems/92adb161-605d-57de-8bde-da985b6c2f3d

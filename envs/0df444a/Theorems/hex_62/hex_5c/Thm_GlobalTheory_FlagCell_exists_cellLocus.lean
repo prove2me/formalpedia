@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5c.Thm_GlobalTheory_FlagCell_exists_cellLocus
 -- name    : GlobalTheory.FlagCell.exists_cellLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:48:15.435624+00:00
 -- url     : https://prove2.me/theorems/625c9972-494b-505e-b8be-e816f449b06c

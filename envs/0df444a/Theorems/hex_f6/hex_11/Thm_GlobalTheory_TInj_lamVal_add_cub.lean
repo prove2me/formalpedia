@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_TInj_lamVal_add_cub
 -- name    : GlobalTheory.TInj.lamVal_add_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:25.928557+00:00
 -- url     : https://prove2.me/theorems/f61196a5-d5a0-58b7-8747-7bedf725bfec

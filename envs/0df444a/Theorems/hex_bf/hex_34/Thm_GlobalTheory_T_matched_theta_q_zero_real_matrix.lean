@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_34.Thm_GlobalTheory_T_matched_theta_q_zero_real_matrix
 -- name    : GlobalTheory.T.matched_theta_q_zero_real_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:14.045056+00:00
 -- url     : https://prove2.me/theorems/bf340500-a0a9-5d97-9e0c-1f68965d5355

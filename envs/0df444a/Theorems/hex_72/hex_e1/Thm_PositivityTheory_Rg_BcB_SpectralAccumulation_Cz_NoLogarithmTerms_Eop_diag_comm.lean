@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e1.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_Eop_diag_comm
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.Eop_diag_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:24:58.601257+00:00
 -- url     : https://prove2.me/theorems/72e18b91-6a93-5ac1-9227-307a6cbedff8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c0.Thm_Young_Hybrid_smoothSumInf_eq
 -- name    : Young.Hybrid.smoothSumInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:28.478855+00:00
 -- url     : https://prove2.me/theorems/9bc00e96-5216-5525-8647-c95118be448c

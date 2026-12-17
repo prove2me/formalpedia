@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e3.Thm_UpperTheory_Gal_LocalSmoothExtension_altLin_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.altLin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:46.851887+00:00
 -- url     : https://prove2.me/theorems/51e39cb6-4633-566c-84c2-f408df0d6f03

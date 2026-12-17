@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fa.Thm_GlobalTheory_VarFlag_rel_specialise
 -- name    : GlobalTheory.VarFlag.rel_specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:01.849426+00:00
 -- url     : https://prove2.me/theorems/cffafcd0-92ba-5abb-ad89-64c7b8f60566

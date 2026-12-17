@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d2.Thm_GlobalTheory_T_growthOn_le_vol_mul_flagDeg
 -- name    : GlobalTheory.T.growthOn_le_vol_mul_flagDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:25:08.929088+00:00
 -- url     : https://prove2.me/theorems/ccd23423-7c9e-51e8-b2a9-5e20e7de6da4

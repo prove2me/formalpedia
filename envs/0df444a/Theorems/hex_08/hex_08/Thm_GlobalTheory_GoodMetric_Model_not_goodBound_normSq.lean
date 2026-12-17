@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_08.Thm_GlobalTheory_GoodMetric_Model_not_goodBound_normSq
 -- name    : GlobalTheory.GoodMetric.Model.not_goodBound_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:16.113306+00:00
 -- url     : https://prove2.me/theorems/08087e48-7a34-5a27-b3f8-375066fc059b

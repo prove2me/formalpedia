@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Test_degOf_eq_sing
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Test.degOf_eq_sing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:07.65617+00:00
 -- url     : https://prove2.me/theorems/71ea48b1-c3e5-500c-b2ee-986fbe952406

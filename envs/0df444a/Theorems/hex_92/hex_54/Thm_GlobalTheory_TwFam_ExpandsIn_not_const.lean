@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_54.Thm_GlobalTheory_TwFam_ExpandsIn_not_const
 -- name    : GlobalTheory.TwFam.ExpandsIn.not_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:49.583913+00:00
 -- url     : https://prove2.me/theorems/9254ebf2-e68d-58e0-a2e7-8d493f39d0ab

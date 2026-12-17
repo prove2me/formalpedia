@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e6.Thm_PositivityTheory_Rg_Sw_Glob_GenOpsH_gen_nbar
 -- name    : PositivityTheory.Rg.Sw.Glob.GenOpsH.gen_nbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:17.1667+00:00
 -- url     : https://prove2.me/theorems/40e6f1a7-729c-52d6-b3e4-4ee4de41dbe0

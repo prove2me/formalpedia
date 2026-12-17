@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_90.Thm_GlobalTheory_T_uniformisedGroup_closedFibre_finset_in_affineOpen
 -- name    : GlobalTheory.T.uniformisedGroup_closedFibre_finset_in_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:53.201741+00:00
 -- url     : https://prove2.me/theorems/8a906fc8-af08-50bf-9202-32d0ed374384

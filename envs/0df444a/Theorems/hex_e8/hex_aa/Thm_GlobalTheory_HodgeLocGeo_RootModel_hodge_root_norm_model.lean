@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_aa.Thm_GlobalTheory_HodgeLocGeo_RootModel_hodge_root_norm_model
 -- name    : GlobalTheory.HodgeLocGeo.RootModel.hodge_root_norm_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:18:09.045552+00:00
 -- url     : https://prove2.me/theorems/e8aa947a-ebe4-5e41-940e-c449cd869a1e

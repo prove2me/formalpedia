@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ac.Thm_GlobalTheory_UMin_Model_thMap_of_ne
 -- name    : GlobalTheory.UMin.Model.thMap_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:14.702033+00:00
 -- url     : https://prove2.me/theorems/2facb93c-ffec-5d53-9e9a-97d87064009e

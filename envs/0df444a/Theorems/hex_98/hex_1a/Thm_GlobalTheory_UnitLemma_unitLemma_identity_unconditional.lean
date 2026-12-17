@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1a.Thm_GlobalTheory_UnitLemma_unitLemma_identity_unconditional
 -- name    : GlobalTheory.UnitLemma.unitLemma_identity_unconditional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:24.456468+00:00
 -- url     : https://prove2.me/theorems/981afda3-8934-5be8-ae4b-336f07f06273

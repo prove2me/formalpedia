@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ba.Thm_GlobalTheory_T_exists_simple_log_pole_along_boundary
 -- name    : GlobalTheory.T.exists_simple_log_pole_along_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:44.767411+00:00
 -- url     : https://prove2.me/theorems/55ba1c9e-dfef-5ceb-a6fe-526c36f024f4

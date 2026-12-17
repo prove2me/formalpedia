@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_79.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_growthPiJ_holds
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.growthPiJ_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:24.05623+00:00
 -- url     : https://prove2.me/theorems/d279770f-0226-5f06-8d00-15f7ab30b5fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ae.Thm_GlobalTheory_CompanionTheory_Relay_arith_variety_model_prime_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.arith_variety_model_prime_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:21.331018+00:00
 -- url     : https://prove2.me/theorems/93ae475f-c20c-5839-853a-44ebf7779275

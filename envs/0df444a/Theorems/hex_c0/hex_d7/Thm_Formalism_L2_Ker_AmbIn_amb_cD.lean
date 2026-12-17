@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d7.Thm_Formalism_L2_Ker_AmbIn_amb_cD
 -- name    : Formalism.L2.Ker.AmbIn.amb_cD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:37.14469+00:00
 -- url     : https://prove2.me/theorems/c0d74924-08d0-5972-b914-5abf684d2b14

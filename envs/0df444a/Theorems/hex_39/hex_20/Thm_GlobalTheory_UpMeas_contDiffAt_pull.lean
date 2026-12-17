@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_20.Thm_GlobalTheory_UpMeas_contDiffAt_pull
 -- name    : GlobalTheory.UpMeas.contDiffAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:09:50.542487+00:00
 -- url     : https://prove2.me/theorems/392065ea-7d82-510f-bd50-39ddc0218f06

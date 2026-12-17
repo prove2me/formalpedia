@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_94.Thm_StableFairRandom_proposition_3_10
 -- name    : StableFairRandom.proposition_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:56:00.999168+00:00
 -- url     : https://prove2.me/theorems/73942f9e-3336-5004-a473-12b2e22ef2f0

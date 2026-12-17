@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_92.Thm_PGLandscape_ApproxClosure_bellman_error_le_eps
 -- name    : PGLandscape.ApproxClosure.bellman_error_le_eps
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:09.21098+00:00
 -- url     : https://prove2.me/theorems/0092113b-e6e8-4086-b1a4-567c5b4dd14f

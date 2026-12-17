@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_ec.Thm_StableFairRandom_proposition_4_4
 -- name    : StableFairRandom.proposition_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:58:57.310012+00:00
 -- url     : https://prove2.me/theorems/7aec66db-3ecb-5b0f-9cff-f6f56c4670ee

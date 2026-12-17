@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0b.Thm_GlobalTheory_TChart_Taut_monomial_chart
 -- name    : GlobalTheory.TChart.Taut.monomial_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:44:22.344973+00:00
 -- url     : https://prove2.me/theorems/1b0b8850-f3ec-5c37-9526-eb79b246e0cf

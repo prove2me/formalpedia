@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_77.Thm_GlobalTheory_T_exists_raynaudPoint_unitPart_coordinates
 -- name    : GlobalTheory.T.exists_raynaudPoint_unitPart_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:55.685+00:00
 -- url     : https://prove2.me/theorems/20774b9f-1c03-502f-887c-e0e49e287f8d

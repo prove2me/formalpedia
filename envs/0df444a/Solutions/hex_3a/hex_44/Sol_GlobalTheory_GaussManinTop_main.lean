@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.GaussManinTop.main
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:57:10.65349+00:00
+-- url     : https://prove2.me/submissions/8606f4fc-f51f-4d0a-b4fa-389544f37a81
+
+import Mathlib
+import Definitions.hex_4a.hex_61.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GaussManinPeriods_87e8c78d9b49c53c
+import Definitions.hex_02.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussManinPeriodsOfSpanAndTaylorClausesStatement
+import Definitions.hex_43.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodsSpanDeRhamHomologyRankTwoGStatement
+import Definitions.hex_9c.hex_41.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConstantCycleExtensionTaylorPeriodOfThickeningCoStatement
+import Definitions.hex_89.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ImportsSideExtra
+import Theorems.hex_9d.hex_d4.Thm_GlobalTheory_T_constantCycleExtension_taylorPeriod_of_thickeningComparison
+import Theorems.hex_74.hex_aa.Thm_GlobalTheory_T_gaussManinPeriods_of_span_and_taylor_clauses
+import Theorems.hex_a4.hex_1d.Thm_GlobalTheory_T_periods_span_deRhamHomology_rank_two_g
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.GaussManinTop
+namespace GlobalTheory.GaussManinTop
+theorem _root_.solution : GlobalTheory.Published.GaussManinPeriods :=
+  GlobalTheory.T.gaussManinPeriods_of_span_and_taylor_clauses GlobalTheory.T.periods_span_deRhamHomology_rank_two_g GlobalTheory.T.constantCycleExtension_taylorPeriod_of_thickeningComparison
+end GlobalTheory.GaussManinTop

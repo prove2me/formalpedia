@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e4.Thm_GlobalTheory_T_covolume_lower_bound_of_cover
 -- name    : GlobalTheory.T.covolume_lower_bound_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:21.498345+00:00
 -- url     : https://prove2.me/theorems/9de4bcac-90e1-50c0-88f3-a0d1312c7447

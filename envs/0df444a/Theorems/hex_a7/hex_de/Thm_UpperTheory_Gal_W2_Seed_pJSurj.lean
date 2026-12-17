@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_de.Thm_UpperTheory_Gal_W2_Seed_pJSurj
 -- name    : UpperTheory.Gal.W2.Seed.pJSurj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:10.285465+00:00
 -- url     : https://prove2.me/theorems/a7de521c-b89d-538b-8330-4600afc11702

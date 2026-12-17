@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ea.Thm_PositivityTheory_Rg_Rsw_Kplug_simple_pole_rescaling
 -- name    : PositivityTheory.Rg.Rsw.Kplug.simple_pole_rescaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:01.497739+00:00
 -- url     : https://prove2.me/theorems/69ea0a50-c25c-5462-a654-7aabf34bb9e2

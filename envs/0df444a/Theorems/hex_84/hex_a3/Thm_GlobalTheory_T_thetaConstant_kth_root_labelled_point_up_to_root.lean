@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a3.Thm_GlobalTheory_T_thetaConstant_kth_root_labelled_point_up_to_root
 -- name    : GlobalTheory.T.thetaConstant_kth_root_labelled_point_up_to_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:20.26494+00:00
 -- url     : https://prove2.me/theorems/84a3e924-af86-5b34-9f0e-62b3b7d59383

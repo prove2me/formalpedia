@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_8a.Thm_GlobalTheory_T_basePoint_and_exponential_holomorphic_in_periods
 -- name    : GlobalTheory.T.basePoint_and_exponential_holomorphic_in_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:06:24.403775+00:00
 -- url     : https://prove2.me/theorems/c88a01db-51bc-5811-89e2-eafccf4d5c0b

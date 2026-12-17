@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_57.Thm_P2M_GlobalTheory_HSAmp_gens_int__5364b7af19b2
 -- name    : P2M_GlobalTheory_HSAmp_gens_int__5364b7af19b2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:29.080334+00:00
 -- url     : https://prove2.me/theorems/8b57917e-f722-55b6-b46d-c6ac43c16a42

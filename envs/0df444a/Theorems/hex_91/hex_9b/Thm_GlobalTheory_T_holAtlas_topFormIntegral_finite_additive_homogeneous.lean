@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9b.Thm_GlobalTheory_T_holAtlas_topFormIntegral_finite_additive_homogeneous
 -- name    : GlobalTheory.T.holAtlas_topFormIntegral_finite_additive_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:00:21.317727+00:00
 -- url     : https://prove2.me/theorems/919b1616-3b79-5a91-bb98-f6f333b9660f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4c.Thm_GlobalTheory_EigArith_exists_eigBasis
 -- name    : GlobalTheory.EigArith.exists_eigBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:59.458071+00:00
 -- url     : https://prove2.me/theorems/e34c39f8-e5bc-53a9-862e-d42f8b060e97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f4.Thm_GlobalTheory_PsiFourth_main
 -- name    : GlobalTheory.PsiFourth.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:44.730466+00:00
 -- url     : https://prove2.me/theorems/c7f4134a-0d28-5aff-ad30-5fb484df52bd

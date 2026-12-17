@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_88.Thm_QAlgorithms_Papers_Independent_Next46_P39_reference_dimension
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.reference_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:53:04.425994+00:00
 -- url     : https://prove2.me/theorems/038807a9-9533-406d-ba5d-a07cfdeae47b

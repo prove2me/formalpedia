@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6b.Thm_UpperTheory_theta_function_polynomial_growth_bound
 -- name    : UpperTheory.theta_function_polynomial_growth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:42.832339+00:00
 -- url     : https://prove2.me/theorems/8b6babdf-a79e-5dcc-94e9-e6b52dfc69de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_db.Thm_GlobalTheory_T_unitAt_of_cover_unitAt
 -- name    : GlobalTheory.T.unitAt_of_cover_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:02.074369+00:00
 -- url     : https://prove2.me/theorems/59dbdc4f-2682-58b8-9abb-8f341c00d4dc

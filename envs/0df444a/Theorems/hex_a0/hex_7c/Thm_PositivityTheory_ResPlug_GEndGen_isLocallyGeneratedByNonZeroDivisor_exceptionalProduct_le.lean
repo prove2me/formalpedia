@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_7c.Thm_PositivityTheory_ResPlug_GEndGen_isLocallyGeneratedByNonZeroDivisor_exceptionalProduct_le
 -- name    : PositivityTheory.ResPlug.GEndGen.isLocallyGeneratedByNonZeroDivisor_exceptionalProduct_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:08.596968+00:00
 -- url     : https://prove2.me/theorems/a07c65e2-2778-5418-be5f-90f11a2ad6bc

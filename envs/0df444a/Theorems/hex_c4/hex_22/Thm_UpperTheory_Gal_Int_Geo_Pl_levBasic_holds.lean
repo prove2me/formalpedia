@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_22.Thm_UpperTheory_Gal_Int_Geo_Pl_levBasic_holds
 -- name    : UpperTheory.Gal.Int.Geo.Pl.levBasic_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:16:50.712452+00:00
 -- url     : https://prove2.me/theorems/c422732f-92d4-55dd-9fcd-87fcce564423

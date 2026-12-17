@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_69.Thm_GlobalTheory_TwU_Rigid_not_topLev_neg
 -- name    : GlobalTheory.TwU.Rigid.not_topLev_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:25.755493+00:00
 -- url     : https://prove2.me/theorems/d9699516-23f9-5d35-9553-84e266c0608a

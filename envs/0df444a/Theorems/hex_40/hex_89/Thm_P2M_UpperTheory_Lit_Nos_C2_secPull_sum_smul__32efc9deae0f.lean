@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_89.Thm_P2M_UpperTheory_Lit_Nos_C2_secPull_sum_smul__32efc9deae0f
 -- name    : P2M_UpperTheory_Lit_Nos_C2_secPull_sum_smul__32efc9deae0f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:33.658302+00:00
 -- url     : https://prove2.me/theorems/40899a5a-449c-523d-918a-3f96258f1989

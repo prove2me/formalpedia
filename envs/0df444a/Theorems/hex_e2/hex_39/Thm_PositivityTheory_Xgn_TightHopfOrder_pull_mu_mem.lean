@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_39.Thm_PositivityTheory_Xgn_TightHopfOrder_pull_mu_mem
 -- name    : PositivityTheory.Xgn.TightHopfOrder.pull_mu_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:34:12.248546+00:00
 -- url     : https://prove2.me/theorems/e2397220-2a9f-572b-9671-779058b53987

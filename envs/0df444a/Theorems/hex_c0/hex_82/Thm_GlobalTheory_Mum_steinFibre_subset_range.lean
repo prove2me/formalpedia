@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_82.Thm_GlobalTheory_Mum_steinFibre_subset_range
 -- name    : GlobalTheory.Mum.steinFibre_subset_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:55.169974+00:00
 -- url     : https://prove2.me/theorems/c082211c-81a0-5bbc-ac17-b44d4b37c1c6

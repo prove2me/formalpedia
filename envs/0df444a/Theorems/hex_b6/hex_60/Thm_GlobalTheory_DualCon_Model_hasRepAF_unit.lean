@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_60.Thm_GlobalTheory_DualCon_Model_hasRepAF_unit
 -- name    : GlobalTheory.DualCon.Model.hasRepAF_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:17.96546+00:00
 -- url     : https://prove2.me/theorems/b6604ed2-7691-5531-96ca-fee50a4bb1b2

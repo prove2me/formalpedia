@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_20.Thm_LeeYangTensors_theorem_4
 -- name    : LeeYangTensors.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:14.628307+00:00
 -- url     : https://prove2.me/theorems/8420193e-f4be-5351-ac2c-90ffecd69f07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_55.Thm_GlobalTheory_DetLine_exists_framed_chart_snc
 -- name    : GlobalTheory.DetLine.exists_framed_chart_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:43.380785+00:00
 -- url     : https://prove2.me/theorems/23556df2-6791-546f-90fc-156eddd85cf3

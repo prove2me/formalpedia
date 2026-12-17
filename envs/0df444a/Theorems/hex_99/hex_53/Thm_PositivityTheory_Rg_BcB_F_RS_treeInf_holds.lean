@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_53.Thm_PositivityTheory_Rg_BcB_F_RS_treeInf_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.treeInf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:16:02.728944+00:00
 -- url     : https://prove2.me/theorems/995312df-946d-5988-9caf-8a3a404e358d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_86.Thm_UpperTheory_split_action_coordinate_span
 -- name    : UpperTheory.split_action_coordinate_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:46.835229+00:00
 -- url     : https://prove2.me/theorems/1586dfe7-aeea-5c00-9a52-5ad5e8eaccff

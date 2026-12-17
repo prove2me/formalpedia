@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d2.Thm_EqTransfers_lemma_5_1
 -- name    : EqTransfers.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:03:45.518673+00:00
 -- url     : https://prove2.me/theorems/add2c415-ab95-588b-b70c-449f430caa4b

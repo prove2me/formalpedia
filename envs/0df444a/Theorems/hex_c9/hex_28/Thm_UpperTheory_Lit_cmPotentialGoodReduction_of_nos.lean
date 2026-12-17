@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_28.Thm_UpperTheory_Lit_cmPotentialGoodReduction_of_nos
 -- name    : UpperTheory.Lit.cmPotentialGoodReduction_of_nos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:42.029852+00:00
 -- url     : https://prove2.me/theorems/c9288064-0085-51ea-9572-a35d4f63534d

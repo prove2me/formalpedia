@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_07.Thm_GlobalTheory_T_arithmetic_model_flag_height_third
 -- name    : GlobalTheory.T.arithmetic_model_flag_height_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:57.049489+00:00
 -- url     : https://prove2.me/theorems/2707c3cd-b309-559a-8543-303876bb4377

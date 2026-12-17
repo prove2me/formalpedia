@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_fc.Thm_UpperTheory_Gal_W2_Seed_pUEx
 -- name    : UpperTheory.Gal.W2.Seed.pUEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:59.759301+00:00
 -- url     : https://prove2.me/theorems/cefc131b-0c1b-5365-98de-684cf91aea0f

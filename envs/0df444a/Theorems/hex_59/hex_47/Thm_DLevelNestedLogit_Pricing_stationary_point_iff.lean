@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_47.Thm_DLevelNestedLogit_Pricing_stationary_point_iff
 -- name    : DLevelNestedLogit.Pricing.stationary_point_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T05:47:26.177823+00:00
 -- url     : https://prove2.me/theorems/59471cd8-2210-4127-8c27-7820df8e233d

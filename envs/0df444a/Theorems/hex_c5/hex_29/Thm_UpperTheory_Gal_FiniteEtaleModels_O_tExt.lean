@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_29.Thm_UpperTheory_Gal_FiniteEtaleModels_O_tExt
 -- name    : UpperTheory.Gal.FiniteEtaleModels.O.tExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:57.071128+00:00
 -- url     : https://prove2.me/theorems/c52969ed-a2e0-5d43-a962-727348e67805

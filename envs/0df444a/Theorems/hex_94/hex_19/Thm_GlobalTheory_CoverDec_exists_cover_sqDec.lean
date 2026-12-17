@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_19.Thm_GlobalTheory_CoverDec_exists_cover_sqDec
 -- name    : GlobalTheory.CoverDec.exists_cover_sqDec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:55.868487+00:00
 -- url     : https://prove2.me/theorems/9419c29a-9b7c-568e-bcb6-5c9009770fe4

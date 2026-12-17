@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_da.Thm_GlobalTheory_T_integral_iff_selfDual_traceCharacter_splitPlaces
 -- name    : GlobalTheory.T.integral_iff_selfDual_traceCharacter_splitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:01.044016+00:00
 -- url     : https://prove2.me/theorems/99dabbb1-83ab-5412-9a12-15df43e00b3f

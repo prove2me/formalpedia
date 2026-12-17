@@ -17153,8 +17153,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1986", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2064", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0669", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.glueSealOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Glue", "via": ["statement"]}
-{"parent": "ChachaPolyCt.glueSealOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Heap_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.glueSealOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Glue", "via": ["solution", "statement"]}
+{"parent": "ChachaPolyCt.glueSealOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Heap_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1131", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1862", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2233", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -17168,8 +17168,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0212", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0906", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1446", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.exists_ctxOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Ctx", "via": ["statement"]}
-{"parent": "ChachaPolyCt.exists_ctxOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Heap_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.exists_ctxOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Ctx", "via": ["solution", "statement"]}
+{"parent": "ChachaPolyCt.exists_ctxOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Heap_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k0540", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0324", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1449", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -18239,8 +18239,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2336", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2114", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0509", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.glueOpenOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Glue", "via": ["statement"]}
-{"parent": "ChachaPolyCt.glueOpenOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Heap_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.glueOpenOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Glue", "via": ["solution", "statement"]}
+{"parent": "ChachaPolyCt.glueOpenOk_of_heapOk_errOk_v2", "child": "ChachaPolyCt_Heap_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1234", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0406", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0959", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -18790,7 +18790,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1994", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1060", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1645", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.startOk_and_exitOk_v2", "child": "ChachaPolyCt_Sys_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.startOk_and_exitOk_v2", "child": "ChachaPolyCt_Sys_v2", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook_PartI_ch13_ch13FormalTerm", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook_PartI_ch13_ch13FormalTerm", "child": "RamanujanLostNotebook_PartI_ch13_ch13Falling", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook_PartI_ch13_ch13FormalTerm", "child": "RamanujanLostNotebook_PartI_ch13_ch13Partitions", "via": ["statement"]}
@@ -19363,8 +19363,8 @@
 {"parent": "RamanujanLostNotebook.PartI.example_13_7_z2", "child": "RamanujanLostNotebook_PartI_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1341", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0909", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.DrvTok.cmd_gather_v3", "child": "ChachaPolyCt_DrvTok_v2", "via": ["statement"]}
-{"parent": "ChachaPolyCt.DrvTok.cmd_gather_v3", "child": "ChachaPolyCt_Heap_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.DrvTok.cmd_gather_v3", "child": "ChachaPolyCt_DrvTok_v2", "via": ["solution", "statement"]}
+{"parent": "ChachaPolyCt.DrvTok.cmd_gather_v3", "child": "ChachaPolyCt_Heap_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1151", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0743", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0454", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -63517,56 +63517,56 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1986", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1878", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2304", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.FramedBaseChange.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.KeyLine.IsLinePt.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.IsoDesc.IsQuot.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HilbertKodairaSpencer_8676c4eff2219fde", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.LocM.NatCorr.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.FrameGen.Rel.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatAffineOpenUnitsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.KeyRoot.IsVal.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.Reg.Reframe.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Formalism.L2.Pj.IsCoreIso.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.LocalQuad.HermClass.Congr.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SS.ArcInf.Rel.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.KeyRoot.IsValAt.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalFibresCharUnitStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SS.Smoothening.Cov.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RTensorEqZeroOfRestrictAffineInf", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.ShFam.FinalTheorems.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "ReciprocityTheory.AnForm.R.WData.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.UU.TorusCompat.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.GenericFreeness.HasBasisAway.trans", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorRationalInjectivityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.DiffVanish.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalTensorVanishingLocalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.FramedBaseChange.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.KeyLine.IsLinePt.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.IsoDesc.IsQuot.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__HilbertKodairaSpencer_8676c4eff2219fde", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.LocM.NatCorr.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.FrameGen.Rel.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatAffineOpenUnitsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.KeyRoot.IsVal.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.Reg.Reframe.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Formalism.L2.Pj.IsCoreIso.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.UnifPullRig.CompatAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.LocalQuad.HermClass.Congr.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SS.ArcInf.Rel.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.UnifPullRig.RigAlong.stalk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.KeyRoot.IsValAt.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalFibresCharUnitStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SS.Smoothening.Cov.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RTensorEqZeroOfRestrictAffineInf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.ShFam.FinalTheorems.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "ReciprocityTheory.AnForm.R.WData.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.UU.TorusCompat.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.GenericFreeness.HasBasisAway.trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TensorRationalInjectivityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.DiffVanish.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalTensorVanishingLocalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2520", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2556", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2887", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -81060,41 +81060,41 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3370", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3938", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2878", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTparMain", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilFinCore", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcUExS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoCoef", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitSplitCut", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTweylCommB", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcOrbS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoAuto", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAeisWk", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfockFock", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAstepTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourLB", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRD", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourNA", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitGIinvCut", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKwhitTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdDenseW", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourW", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcFcS", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacVacTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilStandard_SiegelWeilStdOf", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAtopField", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacIwaTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourFZ", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKunfMain", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTbijMain", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_LiftedSchrodingerDatum", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayTop", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKheadSecK", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTparMain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilFinCore", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcUExS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoCoef", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitSplitCut", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTweylCommB", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcOrbS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTautoAuto", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAeisWk", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfockFock", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAstepTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourLB", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdRD", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_BaseKnownTheoremsS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourNA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsplitGIinvCut", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKwhitTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKrdDenseW", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourW", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAfcFcS", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacVacTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilStandard_SiegelWeilStdOf", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAtopField", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAvacIwaTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilDatumProperties", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKfourFZ", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKsingTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKunfMain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilTbijMain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKlocopTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_LiftedSchrodingerDatum", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKawayTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Fin.tTheta_k", "child": "Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilKheadSecK", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3898", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "WSubmissionThreeSumLightScaleArray", "child": "WSubmissionThreeSumLightArray", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3186", "child": "GoldbachSieve", "via": ["solution", "statement"]}

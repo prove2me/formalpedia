@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_41.Thm_GlobalTheory_DarbImage_thetaImage
 -- name    : GlobalTheory.DarbImage.thetaImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:17.592627+00:00
 -- url     : https://prove2.me/theorems/dd41b0b7-2c36-5134-988c-25c9bfd651f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_75.Thm_UpperTheory_Gal_W2_Seed_tEig_of_thLoc
 -- name    : UpperTheory.Gal.W2.Seed.tEig_of_thLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:08.036889+00:00
 -- url     : https://prove2.me/theorems/a0755b3e-03f6-5f14-b2d1-fb9c273bbb5a

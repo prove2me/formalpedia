@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_3f.Thm_GlobalTheory_GenPow_gen_pow_ideal
 -- name    : GlobalTheory.GenPow.gen_pow_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:30.198414+00:00
 -- url     : https://prove2.me/theorems/7f3f92dd-f30a-5576-815e-4853fb3eb47e

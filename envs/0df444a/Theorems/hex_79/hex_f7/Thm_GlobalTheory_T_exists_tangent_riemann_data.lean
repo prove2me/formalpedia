@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f7.Thm_GlobalTheory_T_exists_tangent_riemann_data
 -- name    : GlobalTheory.T.exists_tangent_riemann_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:05:06.683486+00:00
 -- url     : https://prove2.me/theorems/79f7b44a-7ce3-5e0c-8723-f6c5e42e9884

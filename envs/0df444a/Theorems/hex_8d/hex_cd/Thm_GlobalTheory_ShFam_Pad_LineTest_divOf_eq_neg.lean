@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_cd.Thm_GlobalTheory_ShFam_Pad_LineTest_divOf_eq_neg
 -- name    : GlobalTheory.ShFam.Pad.LineTest.divOf_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:01.722669+00:00
 -- url     : https://prove2.me/theorems/8dcda6a0-0b7b-58aa-b00b-f76c24ed855b

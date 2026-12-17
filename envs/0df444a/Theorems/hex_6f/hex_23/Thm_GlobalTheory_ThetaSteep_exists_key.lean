@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_23.Thm_GlobalTheory_ThetaSteep_exists_key
 -- name    : GlobalTheory.ThetaSteep.exists_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:09:49.41448+00:00
 -- url     : https://prove2.me/theorems/6f2355d2-c6a6-55c4-be54-95fadd343568

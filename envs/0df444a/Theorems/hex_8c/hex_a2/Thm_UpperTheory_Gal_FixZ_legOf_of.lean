@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a2.Thm_UpperTheory_Gal_FixZ_legOf_of
 -- name    : UpperTheory.Gal.FixZ.legOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:14.548264+00:00
 -- url     : https://prove2.me/theorems/8ca25edc-6db4-5765-9d81-ede710ea9320

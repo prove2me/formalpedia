@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_30.Thm_GlobalTheory_T_sections_adjointNef_separate_etaleFibre
 -- name    : GlobalTheory.T.sections_adjointNef_separate_etaleFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:41.193846+00:00
 -- url     : https://prove2.me/theorems/bf3066e3-6fca-54c4-ba11-fa948302a96f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_52.Thm_GlobalTheory_T_invariant_bilinear_trace_formula
 -- name    : GlobalTheory.T.invariant_bilinear_trace_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:18:59.23761+00:00
 -- url     : https://prove2.me/theorems/825269d9-cb59-569e-8b72-034abd198929

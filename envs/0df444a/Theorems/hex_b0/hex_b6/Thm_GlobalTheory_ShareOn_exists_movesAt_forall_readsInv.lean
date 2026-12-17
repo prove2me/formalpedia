@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b6.Thm_GlobalTheory_ShareOn_exists_movesAt_forall_readsInv
 -- name    : GlobalTheory.ShareOn.exists_movesAt_forall_readsInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:47.296245+00:00
 -- url     : https://prove2.me/theorems/b0b62266-288b-50bb-ac16-ab992e4a9da7

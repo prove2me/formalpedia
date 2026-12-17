@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_eb.Thm_GlobalTheory_T_flag_torus_frame_component
 -- name    : GlobalTheory.T.flag_torus_frame_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:58.187287+00:00
 -- url     : https://prove2.me/theorems/71eb3f22-b8e9-5502-9c47-83a8b521dc1d

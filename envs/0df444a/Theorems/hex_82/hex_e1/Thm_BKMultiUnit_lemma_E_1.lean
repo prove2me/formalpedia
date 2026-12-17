@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e1.Thm_BKMultiUnit_lemma_E_1
 -- name    : BKMultiUnit.lemma_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:20:51.397259+00:00
 -- url     : https://prove2.me/theorems/82e1aab0-77d7-5b5c-b7b1-fed5358570a0

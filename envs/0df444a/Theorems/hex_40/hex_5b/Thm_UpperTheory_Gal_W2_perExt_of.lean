@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_5b.Thm_UpperTheory_Gal_W2_perExt_of
 -- name    : UpperTheory.Gal.W2.perExt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:32.841022+00:00
 -- url     : https://prove2.me/theorems/405b0b85-c0c2-5335-beff-5abd77cd7cb4

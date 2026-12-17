@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b3.Thm_UpperTheory_side_data_good_on_open
 -- name    : UpperTheory.side_data_good_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:51.680948+00:00
 -- url     : https://prove2.me/theorems/9bb33ebe-21f5-530f-bfaa-0923c341875f

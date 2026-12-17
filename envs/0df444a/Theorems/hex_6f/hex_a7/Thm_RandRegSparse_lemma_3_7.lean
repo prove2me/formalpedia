@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a7.Thm_RandRegSparse_lemma_3_7
 -- name    : RandRegSparse.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:47:26.660129+00:00
 -- url     : https://prove2.me/theorems/6fa7fb06-ec02-56d1-a32c-8581b19b4af0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c2.Thm_Young_Hybrid_integrable_phiLine
 -- name    : Young.Hybrid.integrable_phiLine
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:35:54.729045+00:00
 -- url     : https://prove2.me/theorems/68c2fb35-d412-5843-a41d-b1bb58b2dcfc

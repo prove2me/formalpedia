@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_eb.Thm_UpperTheory_Gal_W2_Seed_pIdemEx
 -- name    : UpperTheory.Gal.W2.Seed.pIdemEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:24.346326+00:00
 -- url     : https://prove2.me/theorems/76ebc242-2d39-5f3b-9bbd-c1c546bcf138

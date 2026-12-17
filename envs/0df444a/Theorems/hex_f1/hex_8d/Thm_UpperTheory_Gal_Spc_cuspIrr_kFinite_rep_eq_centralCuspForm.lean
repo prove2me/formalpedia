@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_8d.Thm_UpperTheory_Gal_Spc_cuspIrr_kFinite_rep_eq_centralCuspForm
 -- name    : UpperTheory.Gal.Spc.cuspIrr_kFinite_rep_eq_centralCuspForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:17.410218+00:00
 -- url     : https://prove2.me/theorems/f18d7379-10f9-5131-a521-680ffbe73e5a

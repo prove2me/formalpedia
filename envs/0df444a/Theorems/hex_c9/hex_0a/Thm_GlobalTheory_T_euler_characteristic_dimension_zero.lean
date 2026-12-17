@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_0a.Thm_GlobalTheory_T_euler_characteristic_dimension_zero
 -- name    : GlobalTheory.T.euler_characteristic_dimension_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:52.534931+00:00
 -- url     : https://prove2.me/theorems/c90af276-8dd0-5941-bd5a-ce3f77d68f08

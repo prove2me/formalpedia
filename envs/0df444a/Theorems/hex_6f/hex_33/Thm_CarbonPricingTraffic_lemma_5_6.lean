@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_33.Thm_CarbonPricingTraffic_lemma_5_6
 -- name    : CarbonPricingTraffic.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:27:13.466507+00:00
 -- url     : https://prove2.me/theorems/6f339696-05d8-510e-a774-58c3e88c10c2

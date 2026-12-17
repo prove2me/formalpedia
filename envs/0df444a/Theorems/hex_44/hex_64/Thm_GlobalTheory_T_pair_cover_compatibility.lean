@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_64.Thm_GlobalTheory_T_pair_cover_compatibility
 -- name    : GlobalTheory.T.pair_cover_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:55.613049+00:00
 -- url     : https://prove2.me/theorems/446428e5-26b7-5880-aae6-10e1695abe93

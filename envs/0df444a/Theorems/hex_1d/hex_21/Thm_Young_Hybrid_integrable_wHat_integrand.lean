@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_21.Thm_Young_Hybrid_integrable_wHat_integrand
 -- name    : Young.Hybrid.integrable_wHat_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:33.138544+00:00
 -- url     : https://prove2.me/theorems/1d219cd1-3808-5e9d-a672-1ffa8b2e6c12

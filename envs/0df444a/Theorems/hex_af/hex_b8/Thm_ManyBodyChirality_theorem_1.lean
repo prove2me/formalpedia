@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b8.Thm_ManyBodyChirality_theorem_1
 -- name    : ManyBodyChirality.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:27.537426+00:00
 -- url     : https://prove2.me/theorems/afb86963-9011-5d06-9347-49af4d2e9f46

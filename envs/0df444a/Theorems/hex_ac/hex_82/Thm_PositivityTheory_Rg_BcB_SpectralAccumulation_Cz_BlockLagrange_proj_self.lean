@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_82.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockLagrange_proj_self
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockLagrange.proj_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:37.975834+00:00
 -- url     : https://prove2.me/theorems/ac8232b4-6aa4-5765-a8e8-405b2b8afcb9

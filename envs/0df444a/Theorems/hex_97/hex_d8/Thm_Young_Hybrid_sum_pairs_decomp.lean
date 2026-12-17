@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d8.Thm_Young_Hybrid_sum_pairs_decomp
 -- name    : Young.Hybrid.sum_pairs_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:38.144783+00:00
 -- url     : https://prove2.me/theorems/97d849d8-c268-515d-b51e-f4999cb92376

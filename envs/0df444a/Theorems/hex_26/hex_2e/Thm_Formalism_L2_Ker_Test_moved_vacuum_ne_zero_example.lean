@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2e.Thm_Formalism_L2_Ker_Test_moved_vacuum_ne_zero_example
 -- name    : Formalism.L2.Ker.Test.moved_vacuum_ne_zero_example
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:43.721803+00:00
 -- url     : https://prove2.me/theorems/262e6633-426b-55fe-bdbe-0570a8d5e357

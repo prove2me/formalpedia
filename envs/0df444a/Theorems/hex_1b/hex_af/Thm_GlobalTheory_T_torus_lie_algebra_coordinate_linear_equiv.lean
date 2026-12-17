@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_af.Thm_GlobalTheory_T_torus_lie_algebra_coordinate_linear_equiv
 -- name    : GlobalTheory.T.torus_lie_algebra_coordinate_linear_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:03.452973+00:00
 -- url     : https://prove2.me/theorems/1baf2a7f-6384-56da-8134-461b8b73eef5

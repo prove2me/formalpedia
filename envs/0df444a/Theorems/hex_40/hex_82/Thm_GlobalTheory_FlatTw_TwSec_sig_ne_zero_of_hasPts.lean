@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_82.Thm_GlobalTheory_FlatTw_TwSec_sig_ne_zero_of_hasPts
 -- name    : GlobalTheory.FlatTw.TwSec.sig_ne_zero_of_hasPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:35.896613+00:00
 -- url     : https://prove2.me/theorems/4082e68d-e12a-50a9-b5cd-f2b3377e6a47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8a.Thm_UpperTheory_Gal_W2_Seed_pFormOKSt
 -- name    : UpperTheory.Gal.W2.Seed.pFormOKSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:57.507847+00:00
 -- url     : https://prove2.me/theorems/988aebff-09cd-5220-93ee-06486d56c65f

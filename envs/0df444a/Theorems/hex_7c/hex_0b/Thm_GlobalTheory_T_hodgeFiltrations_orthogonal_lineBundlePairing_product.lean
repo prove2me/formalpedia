@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0b.Thm_GlobalTheory_T_hodgeFiltrations_orthogonal_lineBundlePairing_product
 -- name    : GlobalTheory.T.hodgeFiltrations_orthogonal_lineBundlePairing_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:36.788747+00:00
 -- url     : https://prove2.me/theorems/7c0bd9ca-d18a-5899-8be5-11d4b1848626

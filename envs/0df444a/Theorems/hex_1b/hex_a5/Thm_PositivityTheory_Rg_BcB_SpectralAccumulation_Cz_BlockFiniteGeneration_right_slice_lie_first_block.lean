@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a5.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_right_slice_lie_first_block
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.right_slice_lie_first_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:06.083956+00:00
 -- url     : https://prove2.me/theorems/1ba586b1-d829-50a5-a2f8-bcdae262ed05

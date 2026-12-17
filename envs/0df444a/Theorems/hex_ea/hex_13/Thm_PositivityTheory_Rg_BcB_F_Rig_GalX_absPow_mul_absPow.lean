@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_13.Thm_PositivityTheory_Rg_BcB_F_Rig_GalX_absPow_mul_absPow
 -- name    : PositivityTheory.Rg.BcB.F.Rig.GalX.absPow_mul_absPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:49:01.153677+00:00
 -- url     : https://prove2.me/theorems/ea13bad7-3978-538c-9a58-84814effda17

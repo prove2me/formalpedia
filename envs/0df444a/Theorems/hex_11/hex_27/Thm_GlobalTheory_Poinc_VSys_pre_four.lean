@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_27.Thm_GlobalTheory_Poinc_VSys_pre_four
 -- name    : GlobalTheory.Poinc.VSys.pre_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:12.730424+00:00
 -- url     : https://prove2.me/theorems/11275d76-2961-5722-b786-d0d1f2aba97b

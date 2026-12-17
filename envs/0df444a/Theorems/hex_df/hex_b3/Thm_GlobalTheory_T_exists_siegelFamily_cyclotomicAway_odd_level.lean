@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b3.Thm_GlobalTheory_T_exists_siegelFamily_cyclotomicAway_odd_level
 -- name    : GlobalTheory.T.exists_siegelFamily_cyclotomicAway_odd_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:25.397345+00:00
 -- url     : https://prove2.me/theorems/dfb37398-3c50-584c-a7b7-e6b8426f673c

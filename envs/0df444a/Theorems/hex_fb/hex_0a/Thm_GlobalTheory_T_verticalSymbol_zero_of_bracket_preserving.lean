@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_0a.Thm_GlobalTheory_T_verticalSymbol_zero_of_bracket_preserving
 -- name    : GlobalTheory.T.verticalSymbol_zero_of_bracket_preserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:49:14.594487+00:00
 -- url     : https://prove2.me/theorems/fb0a9c38-6426-5738-a619-708bf98a254e

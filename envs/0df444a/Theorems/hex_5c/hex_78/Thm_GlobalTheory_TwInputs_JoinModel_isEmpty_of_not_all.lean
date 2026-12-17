@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_78.Thm_GlobalTheory_TwInputs_JoinModel_isEmpty_of_not_all
 -- name    : GlobalTheory.TwInputs.JoinModel.isEmpty_of_not_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:17.302421+00:00
 -- url     : https://prove2.me/theorems/5c782b70-044a-58b3-b194-4eb89032aadf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b2.Thm_RealQT_lemma_A_8
 -- name    : RealQT.lemma_A_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:49.195589+00:00
 -- url     : https://prove2.me/theorems/e1b24765-84ad-59df-a884-4faeaaad5cc6

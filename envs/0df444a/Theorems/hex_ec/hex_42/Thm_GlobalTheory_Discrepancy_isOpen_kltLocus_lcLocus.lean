@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_42.Thm_GlobalTheory_Discrepancy_isOpen_kltLocus_lcLocus
 -- name    : GlobalTheory.Discrepancy.isOpen_kltLocus_lcLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:55.892033+00:00
 -- url     : https://prove2.me/theorems/ec426894-88e3-533b-bcf9-c773837f6f1b

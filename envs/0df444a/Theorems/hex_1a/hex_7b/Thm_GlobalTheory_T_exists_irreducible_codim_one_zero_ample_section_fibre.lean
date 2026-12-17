@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7b.Thm_GlobalTheory_T_exists_irreducible_codim_one_zero_ample_section_fibre
 -- name    : GlobalTheory.T.exists_irreducible_codim_one_zero_ample_section_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:07.311494+00:00
 -- url     : https://prove2.me/theorems/1a7bd952-262e-5674-802e-e2b5755559e0

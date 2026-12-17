@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_54.Thm_GlobalTheory_Mem_R3_SelC_mem_iff_XgE
 -- name    : GlobalTheory.Mem.R3.SelC.mem_iff_XgE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:00.049487+00:00
 -- url     : https://prove2.me/theorems/10540dd1-41d1-5b5c-b709-a393317485a5

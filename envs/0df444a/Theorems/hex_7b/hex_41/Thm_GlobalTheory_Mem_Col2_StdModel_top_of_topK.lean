@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_41.Thm_GlobalTheory_Mem_Col2_StdModel_top_of_topK
 -- name    : GlobalTheory.Mem.Col2.StdModel.top_of_topK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:02.831922+00:00
 -- url     : https://prove2.me/theorems/7b41b888-2ef7-535d-8245-bf15eb6c967d

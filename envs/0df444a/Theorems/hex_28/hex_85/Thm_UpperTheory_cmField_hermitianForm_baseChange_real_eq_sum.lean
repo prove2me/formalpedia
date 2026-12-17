@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_85.Thm_UpperTheory_cmField_hermitianForm_baseChange_real_eq_sum
 -- name    : UpperTheory.cmField_hermitianForm_baseChange_real_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:55.553295+00:00
 -- url     : https://prove2.me/theorems/2885a3cb-7f48-5dcf-807c-85140b64b585

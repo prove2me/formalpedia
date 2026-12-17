@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bb.Thm_GlobalTheory_PotIso_conn_of_iso
 -- name    : GlobalTheory.PotIso.conn_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:16.713097+00:00
 -- url     : https://prove2.me/theorems/8dbb7f93-95f6-5154-8537-de41e40a4b1c

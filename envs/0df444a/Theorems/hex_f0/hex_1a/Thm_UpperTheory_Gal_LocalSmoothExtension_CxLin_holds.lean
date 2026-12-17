@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1a.Thm_UpperTheory_Gal_LocalSmoothExtension_CxLin_holds
 -- name    : UpperTheory.Gal.LocalSmoothExtension.CxLin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:06.998694+00:00
 -- url     : https://prove2.me/theorems/f01a507c-ec34-5a36-b45e-00396fa15026

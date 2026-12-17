@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6f.Thm_PositivityTheory_DualRT_surjAll
 -- name    : PositivityTheory.DualRT.surjAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:08.099706+00:00
 -- url     : https://prove2.me/theorems/906f0d36-64a2-5a5e-9cc3-152b2ef603ce

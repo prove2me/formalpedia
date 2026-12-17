@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5a.Thm_RealQT_proposition_5
 -- name    : RealQT.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:18.410658+00:00
 -- url     : https://prove2.me/theorems/725ac011-86ff-5651-a610-d4af2e888fe6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_05.Thm_GlobalTheory_UPel_HT_Gen_IsGHecke_kills
 -- name    : GlobalTheory.UPel.HT.Gen.IsGHecke.kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:46.201304+00:00
 -- url     : https://prove2.me/theorems/1705f167-541f-51e7-a364-ecfb9082ebb7

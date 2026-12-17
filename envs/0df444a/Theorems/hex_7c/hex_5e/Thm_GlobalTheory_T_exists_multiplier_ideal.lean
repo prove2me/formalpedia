@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5e.Thm_GlobalTheory_T_exists_multiplier_ideal
 -- name    : GlobalTheory.T.exists_multiplier_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:46.646899+00:00
 -- url     : https://prove2.me/theorems/7c5e2231-fc3f-5bc0-bdc0-0a5d61d2b84b

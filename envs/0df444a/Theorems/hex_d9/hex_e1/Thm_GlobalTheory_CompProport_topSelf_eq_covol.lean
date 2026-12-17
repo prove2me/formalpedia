@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e1.Thm_GlobalTheory_CompProport_topSelf_eq_covol
 -- name    : GlobalTheory.CompProport.topSelf_eq_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:35.908013+00:00
 -- url     : https://prove2.me/theorems/d9e10e3b-dcad-5aa9-9a2a-7953906bfa15

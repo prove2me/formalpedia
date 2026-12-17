@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_20.Thm_P2M_ChowFormHeightComparison__CF_M_log_pull_7f33cdc999f5
 -- name    : P2M_ChowFormHeightComparison__CF_M_log_pull_7f33cdc999f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:31.513369+00:00
 -- url     : https://prove2.me/theorems/bc20df1b-ca4c-5725-a4b6-c9fd46cee1ac

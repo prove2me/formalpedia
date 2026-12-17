@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e7.Thm_StratAnalogMech_theorem_2
 -- name    : StratAnalogMech.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:20:58.056927+00:00
 -- url     : https://prove2.me/theorems/a2e7bb11-ed87-5e4b-917c-0843c22799ec

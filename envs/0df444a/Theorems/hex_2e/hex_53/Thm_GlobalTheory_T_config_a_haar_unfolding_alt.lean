@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_53.Thm_GlobalTheory_T_config_a_haar_unfolding_alt
 -- name    : GlobalTheory.T.config_a_haar_unfolding_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:51.744038+00:00
 -- url     : https://prove2.me/theorems/2e5389c0-1828-53ff-9fb8-8c0ab895d9ce

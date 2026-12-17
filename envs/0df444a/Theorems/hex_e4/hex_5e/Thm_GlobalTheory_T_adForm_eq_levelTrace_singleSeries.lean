@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_5e.Thm_GlobalTheory_T_adForm_eq_levelTrace_singleSeries
 -- name    : GlobalTheory.T.adForm_eq_levelTrace_singleSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:05.986481+00:00
 -- url     : https://prove2.me/theorems/e45e9a63-6dd9-59d9-b214-70178b2826c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9e.Thm_GlobalTheory_T_flagSpace_component_smooth_projective_connected
 -- name    : GlobalTheory.T.flagSpace_component_smooth_projective_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:34.988659+00:00
 -- url     : https://prove2.me/theorems/e79e3533-02a1-5aa2-b3b4-9fc360d4c419

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b7.Thm_Young_Hybrid_pair_step
 -- name    : Young.Hybrid.pair_step
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:33.018219+00:00
 -- url     : https://prove2.me/theorems/17b7b600-ed5b-584b-8ee4-b3e62636f6d9

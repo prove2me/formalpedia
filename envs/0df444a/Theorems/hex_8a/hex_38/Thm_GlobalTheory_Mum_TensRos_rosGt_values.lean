@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_38.Thm_GlobalTheory_Mum_TensRos_rosGt_values
 -- name    : GlobalTheory.Mum.TensRos.rosGt_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:31:18.156262+00:00
 -- url     : https://prove2.me/theorems/8a38a1a3-0c42-5ed2-9a0e-5724017eaea8

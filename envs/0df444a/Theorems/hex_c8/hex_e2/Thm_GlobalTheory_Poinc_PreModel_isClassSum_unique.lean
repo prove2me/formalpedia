@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e2.Thm_GlobalTheory_Poinc_PreModel_isClassSum_unique
 -- name    : GlobalTheory.Poinc.PreModel.isClassSum_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:02.616802+00:00
 -- url     : https://prove2.me/theorems/c8e2c8d7-688e-517c-99ad-519e815f764b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_05.Thm_GlobalTheory_UMin_IntTheta_pull_pull
 -- name    : GlobalTheory.UMin.IntTheta.pull_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:31.061386+00:00
 -- url     : https://prove2.me/theorems/3c0596ad-f3e2-504b-b1e8-a584774aa7aa

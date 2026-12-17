@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8a.Thm_GlobalTheory_BallGram_count_ball_gram
 -- name    : GlobalTheory.BallGram.count_ball_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:48:14.494639+00:00
 -- url     : https://prove2.me/theorems/c48a8a9c-5648-598e-b702-8a075c9ca622

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b3.Thm_GlobalTheory_PairStep_kltAt_add_general_member
 -- name    : GlobalTheory.PairStep.kltAt_add_general_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:50.332208+00:00
 -- url     : https://prove2.me/theorems/33b3223d-fb12-5e57-933c-38a5798e6dcc

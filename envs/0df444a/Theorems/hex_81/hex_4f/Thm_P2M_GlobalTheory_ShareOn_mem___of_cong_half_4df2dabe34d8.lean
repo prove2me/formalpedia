@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4f.Thm_P2M_GlobalTheory_ShareOn_mem___of_cong_half_4df2dabe34d8
 -- name    : P2M_GlobalTheory_ShareOn_mem___of_cong_half_4df2dabe34d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:37:40.194923+00:00
 -- url     : https://prove2.me/theorems/814f03fc-cc94-562a-a608-1bf85af91dfb

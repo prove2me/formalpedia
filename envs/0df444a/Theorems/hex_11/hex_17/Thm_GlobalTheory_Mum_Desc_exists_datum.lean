@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_17.Thm_GlobalTheory_Mum_Desc_exists_datum
 -- name    : GlobalTheory.Mum.Desc.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:09.227849+00:00
 -- url     : https://prove2.me/theorems/11178673-f316-57fa-a3eb-6b1a917f36eb

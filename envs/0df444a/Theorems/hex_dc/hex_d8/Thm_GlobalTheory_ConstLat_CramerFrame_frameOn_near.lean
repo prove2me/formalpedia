@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d8.Thm_GlobalTheory_ConstLat_CramerFrame_frameOn_near
 -- name    : GlobalTheory.ConstLat.CramerFrame.frameOn_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:22.0075+00:00
 -- url     : https://prove2.me/theorems/dcd84cc6-d284-54f6-b409-4f824f60410c

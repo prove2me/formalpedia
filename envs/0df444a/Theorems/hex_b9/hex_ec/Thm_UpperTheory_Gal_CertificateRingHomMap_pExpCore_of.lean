@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ec.Thm_UpperTheory_Gal_CertificateRingHomMap_pExpCore_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pExpCore_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:03.399553+00:00
 -- url     : https://prove2.me/theorems/b9ec7047-eaab-523f-b8e0-6e0297cbe501

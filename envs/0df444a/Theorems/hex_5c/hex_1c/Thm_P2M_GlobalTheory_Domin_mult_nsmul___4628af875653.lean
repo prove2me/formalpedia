@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1c.Thm_P2M_GlobalTheory_Domin_mult_nsmul___4628af875653
 -- name    : P2M_GlobalTheory_Domin_mult_nsmul___4628af875653
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:29.617521+00:00
 -- url     : https://prove2.me/theorems/5c1cee56-6f85-58de-aaa5-66275cc99c4e

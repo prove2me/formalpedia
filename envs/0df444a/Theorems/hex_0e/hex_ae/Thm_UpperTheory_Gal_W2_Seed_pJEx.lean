@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ae.Thm_UpperTheory_Gal_W2_Seed_pJEx
 -- name    : UpperTheory.Gal.W2.Seed.pJEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:38.281388+00:00
 -- url     : https://prove2.me/theorems/0eae96f5-5ea3-53bd-b160-8ceae00de75a

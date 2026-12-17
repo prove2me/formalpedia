@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_81.Thm_GlobalTheory_T_tautologicalBase_matching_monomials_ratio_unit
 -- name    : GlobalTheory.T.tautologicalBase_matching_monomials_ratio_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:07.361503+00:00
 -- url     : https://prove2.me/theorems/0381c796-bed5-565e-ac8b-0f11a1456ae1

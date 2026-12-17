@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_c0.Thm_GlobalTheory_RigChart_Model_toroidalChartsForFan
 -- name    : GlobalTheory.RigChart.Model.toroidalChartsForFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:57.968699+00:00
 -- url     : https://prove2.me/theorems/38c05e69-2822-5b53-ab4c-eec6abbbe70d

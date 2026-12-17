@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e4.Thm_Formalism_L2_Ker_Seam_ok_toCar
 -- name    : Formalism.L2.Ker.Seam.ok_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:55.553222+00:00
 -- url     : https://prove2.me/theorems/a8e4303a-36da-596f-8d6c-eb0bf4258d31

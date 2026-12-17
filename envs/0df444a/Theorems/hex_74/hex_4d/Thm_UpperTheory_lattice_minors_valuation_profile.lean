@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4d.Thm_UpperTheory_lattice_minors_valuation_profile
 -- name    : UpperTheory.lattice_minors_valuation_profile
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:51.209001+00:00
 -- url     : https://prove2.me/theorems/744d8aed-36e1-5292-8100-0becf312fa96

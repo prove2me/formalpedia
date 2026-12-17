@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2b.Thm_GlobalTheory_T_constant_abelian_scheme_theta_degree_zero
 -- name    : GlobalTheory.T.constant_abelian_scheme_theta_degree_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:11.693213+00:00
 -- url     : https://prove2.me/theorems/002bd07a-6577-5958-8e82-a975f9ba915c

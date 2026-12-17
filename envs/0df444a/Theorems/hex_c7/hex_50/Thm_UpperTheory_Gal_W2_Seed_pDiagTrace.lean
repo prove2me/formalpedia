@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_50.Thm_UpperTheory_Gal_W2_Seed_pDiagTrace
 -- name    : UpperTheory.Gal.W2.Seed.pDiagTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:29.626515+00:00
 -- url     : https://prove2.me/theorems/c750db36-9565-5908-879f-d6cf07d5f601

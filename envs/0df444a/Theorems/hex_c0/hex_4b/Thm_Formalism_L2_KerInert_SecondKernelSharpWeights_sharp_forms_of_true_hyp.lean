@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4b.Thm_Formalism_L2_KerInert_SecondKernelSharpWeights_sharp_forms_of_true_hyp
 -- name    : Formalism.L2.KerInert.SecondKernelSharpWeights.sharp_forms_of_true_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:25.848688+00:00
 -- url     : https://prove2.me/theorems/c04b0551-40a6-5839-9589-6e4078f813fd

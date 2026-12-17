@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e9.Thm_GlobalTheory_ProdUnif_exists_strBox_of_isSumDeg
 -- name    : GlobalTheory.ProdUnif.exists_strBox_of_isSumDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:11.926977+00:00
 -- url     : https://prove2.me/theorems/9ce903cb-12c0-591c-ab38-a5702540b5c3

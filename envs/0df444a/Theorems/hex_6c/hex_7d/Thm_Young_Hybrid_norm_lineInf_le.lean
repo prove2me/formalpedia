@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_7d.Thm_Young_Hybrid_norm_lineInf_le
 -- name    : Young.Hybrid.norm_lineInf_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:43:45.582778+00:00
 -- url     : https://prove2.me/theorems/6c7db022-4ce7-598c-8a4c-3b9e49693db2

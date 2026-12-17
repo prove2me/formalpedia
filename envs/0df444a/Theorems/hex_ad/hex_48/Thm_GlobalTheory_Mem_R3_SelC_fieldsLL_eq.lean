@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_48.Thm_GlobalTheory_Mem_R3_SelC_fieldsLL_eq
 -- name    : GlobalTheory.Mem.R3.SelC.fieldsLL_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:16.005551+00:00
 -- url     : https://prove2.me/theorems/ad48b512-9e83-5574-8729-a04bae709ebf

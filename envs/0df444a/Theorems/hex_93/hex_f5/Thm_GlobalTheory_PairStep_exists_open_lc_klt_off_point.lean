@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_PairStep_exists_open_lc_klt_off_point
 -- name    : GlobalTheory.PairStep.exists_open_lc_klt_off_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:45.150831+00:00
 -- url     : https://prove2.me/theorems/93f50d6a-4f9b-551d-8561-81901b1639b3

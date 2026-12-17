@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b0.Thm_FullNonlocality_bell_functional_eq8
 -- name    : FullNonlocality.bell_functional_eq8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:40.733463+00:00
 -- url     : https://prove2.me/theorems/95b0c678-bb25-5854-bc7c-400b81f67ff3

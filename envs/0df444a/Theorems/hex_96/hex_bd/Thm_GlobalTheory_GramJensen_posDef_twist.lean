@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bd.Thm_GlobalTheory_GramJensen_posDef_twist
 -- name    : GlobalTheory.GramJensen.posDef_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:32.794327+00:00
 -- url     : https://prove2.me/theorems/96bdcb5a-1870-5e8a-8be4-2ecdc45d5809

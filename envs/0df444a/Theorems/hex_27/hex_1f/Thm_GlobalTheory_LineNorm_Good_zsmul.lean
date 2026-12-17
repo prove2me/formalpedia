@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_1f.Thm_GlobalTheory_LineNorm_Good_zsmul
 -- name    : GlobalTheory.LineNorm.Good.zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:49.13926+00:00
 -- url     : https://prove2.me/theorems/271ffaab-1b56-5877-babc-f6b4926f5fbf

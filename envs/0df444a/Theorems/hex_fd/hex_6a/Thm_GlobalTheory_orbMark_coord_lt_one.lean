@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6a.Thm_GlobalTheory_orbMark_coord_lt_one
 -- name    : GlobalTheory.orbMark_coord_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:30.981988+00:00
 -- url     : https://prove2.me/theorems/fd6a3a9b-bd4a-588a-ad39-e9e273d25eb4

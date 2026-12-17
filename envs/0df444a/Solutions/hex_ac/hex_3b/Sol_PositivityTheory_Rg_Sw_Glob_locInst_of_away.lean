@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.locInst_of_away
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T18:52:12.949961+00:00
+-- url     : https://prove2.me/submissions/c03a3fa9-e300-4bd2-944f-c7c5f7a8cb1d
+
+import Definitions.hex_55.hex_c6.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocInst
+import Definitions.hex_c8.hex_66.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocLawL
+import Definitions.hex_20.hex_54.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocLawB
+import Definitions.hex_9a.hex_be.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocLaw
+import Definitions.hex_7c.hex_4a.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocRho
+import Definitions.hex_b1.hex_16.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocVac
+import Definitions.hex_2c.hex_48.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocKvac
+import Definitions.hex_43.hex_c6.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocCellTop
+import Definitions.hex_d7.hex_56.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocInstTop
+import Theorems.hex_0f.hex_f4.Thm_PositivityTheory_Rg_Sw_Glob_locInst_of_cell
+import Theorems.hex_74.hex_6c.Thm_Formalism_FourierDecayAlt_P_MAx2_R2_hT
+import Theorems.hex_c1.hex_7e.Thm_P2M_PositivityTheory_Rg_Sw_Glob_lIcell_of__c000a9b303c9
+import Theorems.hex_d0.hex_3a.Thm_PositivityTheory_Rg_Sw_Glob_lIcont
+import Theorems.hex_8e.hex_87.Thm_PositivityTheory_Rg_Sw_Glob_lIlaw
+import Theorems.hex_5e.hex_a8.Thm_PositivityTheory_Rg_Sw_Glob_lIvac
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.Glob
+namespace PositivityTheory.Rg.Sw.Glob
+theorem _root_.solution (hA : AwayAct) (hT : TensMem) : LocInst :=
+  locInst_of_cell (lIcell_of' hA lIcont lIlaw lIvac) hT
+end PositivityTheory.Rg.Sw.Glob

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_80.Thm_AtomicOrbitalSim_lemma_13
 -- name    : AtomicOrbitalSim.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:59.31385+00:00
 -- url     : https://prove2.me/theorems/e080840c-a843-5537-9378-54c13c76d66e

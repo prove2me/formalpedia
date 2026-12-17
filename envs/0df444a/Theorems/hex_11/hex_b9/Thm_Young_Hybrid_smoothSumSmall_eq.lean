@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b9.Thm_Young_Hybrid_smoothSumSmall_eq
 -- name    : Young.Hybrid.smoothSumSmall_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:09.001192+00:00
 -- url     : https://prove2.me/theorems/11b92efa-ce27-5886-806b-2746fb7b1a0d

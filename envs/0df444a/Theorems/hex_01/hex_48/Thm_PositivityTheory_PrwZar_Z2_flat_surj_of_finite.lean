@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_48.Thm_PositivityTheory_PrwZar_Z2_flat_surj_of_finite
 -- name    : PositivityTheory.PrwZar.Z2.flat_surj_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:09.71653+00:00
 -- url     : https://prove2.me/theorems/0148fcf6-a67f-57de-9cac-c2b1ae6321a7

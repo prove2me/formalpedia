@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_89.Thm_UpperTheory_tower_separated_of_trivial_powerCartesian
 -- name    : UpperTheory.tower_separated_of_trivial_powerCartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:35.752081+00:00
 -- url     : https://prove2.me/theorems/4e89ac0b-a45a-5ce7-a2d7-d16cb5cab48c

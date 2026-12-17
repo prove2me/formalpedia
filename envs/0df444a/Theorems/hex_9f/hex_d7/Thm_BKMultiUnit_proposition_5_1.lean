@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d7.Thm_BKMultiUnit_proposition_5_1
 -- name    : BKMultiUnit.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:28:24.344594+00:00
 -- url     : https://prove2.me/theorems/9fd79cf7-fd4e-5634-a019-7bc818ef9b8e

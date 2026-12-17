@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e1.Thm_DifferentiableLines_tendsto_arc_reads
 -- name    : DifferentiableLines.tendsto_arc_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:33.965468+00:00
 -- url     : https://prove2.me/theorems/a5e156f4-aa8d-5b54-b013-3a677019ee39

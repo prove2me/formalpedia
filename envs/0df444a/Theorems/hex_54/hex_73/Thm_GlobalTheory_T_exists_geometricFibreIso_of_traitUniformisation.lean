@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_73.Thm_GlobalTheory_T_exists_geometricFibreIso_of_traitUniformisation
 -- name    : GlobalTheory.T.exists_geometricFibreIso_of_traitUniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:03.113434+00:00
 -- url     : https://prove2.me/theorems/54739348-d105-5a70-a0e6-030f541aca43

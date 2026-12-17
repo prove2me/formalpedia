@@ -23415,9 +23415,9 @@
 {"parent": "GlobalTheory.QuadGenerator.isIntegral_int", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_HasLevelStd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuadGenerator.isIntegral_int", "child": "ReciprocityTheory_ReductiveGroups_UnramifiedIntegrals_ModDefs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QuadGenerator.isIntegral_int", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_JetAnalytic", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.RS.reading_module_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_ReadingModuleHolds", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.RS.reading_module_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_ReadSplitOfJoin", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.RS.reading_module_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_OfEqOfLocComp", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.RS.reading_module_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_ReadingModuleHolds", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.RS.reading_module_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_ReadSplitOfJoin", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.RS.reading_module_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalSeparation_OfEqOfLocComp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblSiegelLagr.vmvG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxDoubledCoordinatesStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblSiegelLagr.vmvG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLeviElementSkewCm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DblSiegelLagr.vmvG", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianAdaptedPlaneSeesaw", "via": ["solution", "statement"]}
@@ -28573,12 +28573,12 @@
 {"parent": "GlobalTheory.ChartQuot.eq_on_unit", "child": "Formalism.L2.DIV.DivTied3.ofSplit", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChartQuot.eq_on_unit", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsAlgebraMapOfSigRFixed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ChartQuot.eq_on_unit", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueGeometryTwistLocalIdentity", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIInfScaleMul", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusActionModelCoordinates", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusActionModelCoordinatesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
+{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIInfScaleMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusActionModelCoordinates", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorusActionModelCoordinatesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.torus_action_model_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DenseSec.chart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DenseSectionsOfAlgebraicAffineNbhdStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DenseSec.chart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtChart", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DenseSec.chart", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothGroupSectionsDenseInFibres", "via": ["solution", "statement"]}
@@ -28818,26 +28818,26 @@
 {"parent": "PositivityTheory.RgDs.B.dsExists", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SumCycWordEqEtr", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgDs.B.dsExists", "child": "Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_CoverExistsOf", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgDs.B.dsExists", "child": "Development_WeilBound_RepresentationTheoryGL_DiscreteSeries_DiscreteSeriesCovers_DiscreteSeriesHilbert_HilbertSpaceRealisationHolds", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCell", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_SiegelWeilUnitarySchrodingerLit", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_RationalHermitianCountable_CountableRatHerm", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHermPart", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotentStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_EqZeroOfFourierCoefficientsVanish", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__LeftInvOfIsSection_df7d465536a8a8e8", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentMapContinuousAdditive", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "GroundTheory_GlobalFields_IdeleGroups_InfiniteProjInfiniteEmbeddingOfNe", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_CoefDataExists", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilSchrodingerRealParameter", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainFourierUnfoldingStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParamStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHalfTr", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCharacterCellFactorizationStatement", "via": ["statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCell", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_SiegelWeilUnitarySchrodingerLit", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_RationalHermitianCountable_CountableRatHerm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHermPart", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotentStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_EqZeroOfFourierCoefficientsVanish", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__LeftInvOfIsSection_df7d465536a8a8e8", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentMapContinuousAdditive", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "GroundTheory_GlobalFields_IdeleGroups_InfiniteProjInfiniteEmbeddingOfNe", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_CoefDataExists", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilSchrodingerRealParameter", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainFourierUnfoldingStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParamStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHalfTr", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.countable_cosets", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCharacterCellFactorizationStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReprModTrivialQuotientPairingLevelPushEqPow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsProjOverWeierstrass", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReprModTrivialQuotientPairingLevelPushEqPow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WpQTrivRight", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReprModTrivialQuotientPairingLevelPushEqPow", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
@@ -44427,23 +44427,23 @@
 {"parent": "GlobalTheory.TorusRM.TransFrame.unitValue_ne_zero", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_DifferentiableOnProdOfForall", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusRM.TransFrame.unitValue_ne_zero", "child": "GlobalTheory.ZH.PowSec.Reg.val", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusRM.TransFrame.unitValue_ne_zero", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsRelAmpleOfIsProjBy", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsAbelianSchemeAway", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbelianSchemeGerms", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_LineBundleSpreadsOutFromGenericFibreProper", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_SiegelCompactSupport_ExistsSabExtension", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_OActSpreadFromDenseFibresAbelianScheme", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConnectedSpaceSpecOfIsLocalRing", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsGloballyGeneratedIffGeneratingSections", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_AbelianSchemeSpreadsOverLocalization", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsSecOfFinite", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["statement"]}
-{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FinConstFor", "via": ["statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsRelAmpleOfIsProjBy", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ExistsAbelianSchemeAway", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "ReciprocityTheory.ChartRestriction.G.Out.TLinPf.hA", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbelianSchemeGerms", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_IsAbelianSchemeAndExtendOfGenericHoms", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_LineBundleSpreadsOutFromGenericFibreProper", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_SiegelCompactSupport_ExistsSabExtension", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_OActSpreadFromDenseFibresAbelianScheme", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_CardComapMulFinsumEqFinsumFibres", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ConnectedSpaceSpecOfIsLocalRing", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_IsGloballyGeneratedIffGeneratingSections", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_WeilBound_CoreStatements_TorusUniformisation_ChowMahlerFamilies_AbelianSchemeSpreadsOverLocalization", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_ExistsSecOfFinite", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_GenericExistsUniqueOActOfIsGrpPullback", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FinConstFor", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.al_of_q", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SqLLaw", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.SquareSplitPairs.al_of_q", "child": "Formalism_LocalToGlobal_KernelLattices_ColumnData_ColumnDataEquations_SqLMat", "via": ["solution", "statement"]}
 {"parent": "C89cBilinearRefinement.thm_K33_double_counting_m5", "child": "C89cBilinearRefinement_9YM9BG", "via": ["solution", "statement"]}
@@ -52530,27 +52530,27 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LastStepDatumEquivariantRationalUnitaryStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LastStepDatumEquivariantRationalUnitary", "via": ["statement"]}
 {"parent": "RleRelaxationV3.int_sq_nonneg", "child": "RleRelaxationV3_8MRSX3", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "GlobalTheory.CovolumeOneSelfDual.unfold", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCell", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_SiegelWeilUnitarySchrodingerLit", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_RationalHermitianCountable_CountableRatHerm", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHermPart", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotentStatement", "via": ["statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCell", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_SiegelWeilUnitarySchrodingerLit", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__EisensteinMaximalParabolic_ba70374362366937", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SiegelParabolicUnnMatrixBlockUpperTriangular", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_RationalHermitianCountable_CountableRatHerm", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHermPart", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CosetCellInvariantUnipotentStatement", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "GlobalTheory.UnfoldRat.unfold", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_EqZeroOfFourierCoefficientsVanish", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__LeftInvOfIsSection_df7d465536a8a8e8", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentMapContinuousAdditive", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "GroundTheory_GlobalFields_IdeleGroups_InfiniteProjInfiniteEmbeddingOfNe", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_CoefDataExists", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilSchrodingerRealParameter", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainFourierUnfoldingStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParamStatement", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHalfTr", "via": ["statement"]}
-{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCharacterCellFactorizationStatement", "via": ["statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IwasawaDecompositionUnitary", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_EqZeroOfFourierCoefficientsVanish", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__LeftInvOfIsSection_df7d465536a8a8e8", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnipotentMapContinuousAdditive", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "GroundTheory_GlobalFields_IdeleGroups_InfiniteProjInfiniteEmbeddingOfNe", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_CoefDataExists", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilSchrodingerRealParameter", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FundamentalDomainFourierUnfoldingStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BigCellCosetsHermitianParamStatement", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContinuousHalfTr", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.PfSWUS.HUnfold.unfold", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateCharacterCellFactorizationStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexMultiplicationDeRhamForm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexMultiplicationDeRhamForm", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ConjugateOrderData", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexMultiplicationDeRhamForm", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TateUnramifiedOfTorsionUnramified_0b5d84df6035189c", "via": ["statement"]}

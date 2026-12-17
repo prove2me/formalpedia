@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_81.Thm_UpperTheory_Gal_W2_Seed_BarEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.BarEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:01.716194+00:00
 -- url     : https://prove2.me/theorems/b481690d-1bf2-5d6f-8731-740701101c60

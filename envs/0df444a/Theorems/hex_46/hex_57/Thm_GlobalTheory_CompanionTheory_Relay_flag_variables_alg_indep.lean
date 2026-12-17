@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_57.Thm_GlobalTheory_CompanionTheory_Relay_flag_variables_alg_indep
 -- name    : GlobalTheory.CompanionTheory.Relay.flag_variables_alg_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:57:58.364511+00:00
 -- url     : https://prove2.me/theorems/46572eff-e85d-5f53-9186-9bae6a85991e

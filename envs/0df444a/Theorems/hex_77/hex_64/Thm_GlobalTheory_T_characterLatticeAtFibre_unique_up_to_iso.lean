@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_64.Thm_GlobalTheory_T_characterLatticeAtFibre_unique_up_to_iso
 -- name    : GlobalTheory.T.characterLatticeAtFibre_unique_up_to_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:21.857493+00:00
 -- url     : https://prove2.me/theorems/77644093-3cf0-568e-9df9-64d07507e006

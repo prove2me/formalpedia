@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_28.Thm_GlobalTheory_T_exists_finite_extension_mumford_bundle_polarisation
 -- name    : GlobalTheory.T.exists_finite_extension_mumford_bundle_polarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:54.640744+00:00
 -- url     : https://prove2.me/theorems/6d288a99-ee58-5245-896a-47ee2251107a

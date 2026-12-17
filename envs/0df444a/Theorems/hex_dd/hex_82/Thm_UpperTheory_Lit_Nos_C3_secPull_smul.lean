@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_82.Thm_UpperTheory_Lit_Nos_C3_secPull_smul
 -- name    : UpperTheory.Lit.Nos.C3.secPull_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:56.406805+00:00
 -- url     : https://prove2.me/theorems/dd822e92-e820-5a5e-b5ec-ac2d0747dc4e

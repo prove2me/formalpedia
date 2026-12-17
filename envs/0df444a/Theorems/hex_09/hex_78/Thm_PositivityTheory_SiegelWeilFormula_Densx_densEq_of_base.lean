@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_78.Thm_PositivityTheory_SiegelWeilFormula_Densx_densEq_of_base
 -- name    : PositivityTheory.SiegelWeilFormula.Densx.densEq_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:16.826671+00:00
 -- url     : https://prove2.me/theorems/09783615-3ee5-5b4a-add9-2ae947c88a39

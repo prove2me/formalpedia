@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_dc.Thm_GlobalTheory_AV_AbVar_IsogTate_vmap_bijective_of_isIsogeny
 -- name    : GlobalTheory.AV.AbVar.IsogTate.vmap_bijective_of_isIsogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:06.100749+00:00
 -- url     : https://prove2.me/theorems/25dc40f1-c043-50ca-bea3-1c7f0cefe86f

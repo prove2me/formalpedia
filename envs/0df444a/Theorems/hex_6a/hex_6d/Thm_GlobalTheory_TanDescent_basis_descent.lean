@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_6d.Thm_GlobalTheory_TanDescent_basis_descent
 -- name    : GlobalTheory.TanDescent.basis_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:15.845753+00:00
 -- url     : https://prove2.me/theorems/6a6d619e-2b64-574d-b153-ce7480e17dde

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d6.Thm_RootFieldNumerics_locPer
 -- name    : RootFieldNumerics.locPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:48:35.946286+00:00
 -- url     : https://prove2.me/theorems/b7d6a2f6-066a-506b-865e-5ea83f8afcb3

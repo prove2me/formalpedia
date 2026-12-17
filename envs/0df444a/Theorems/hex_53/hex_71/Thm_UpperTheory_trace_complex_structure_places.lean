@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_71.Thm_UpperTheory_trace_complex_structure_places
 -- name    : UpperTheory.trace_complex_structure_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:50.964612+00:00
 -- url     : https://prove2.me/theorems/5371b0d7-1929-5e68-8a84-3cc8b94df673

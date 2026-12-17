@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_ec.Thm_Young_Hybrid_norm_mellinW_le_pow
 -- name    : Young.Hybrid.norm_mellinW_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:52.04136+00:00
 -- url     : https://prove2.me/theorems/92ece87e-5cf6-5788-bbe0-19c322ea1b05

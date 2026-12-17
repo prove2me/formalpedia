@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_82.Thm_GlobalTheory_MumCore_fibre_descends
 -- name    : GlobalTheory.MumCore.fibre_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:49.754134+00:00
 -- url     : https://prove2.me/theorems/5d82f24d-0180-5be0-b39e-affaf28600f1

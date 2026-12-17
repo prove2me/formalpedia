@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a0.Thm_GlobalTheory_T_rosatiGenerator_components_torusExtension
 -- name    : GlobalTheory.T.rosatiGenerator_components_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:01.013632+00:00
 -- url     : https://prove2.me/theorems/f3a00531-4769-5176-83e0-5a6737289a15

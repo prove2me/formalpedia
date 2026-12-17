@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_37.Thm_UpperTheory_exists_gTateIso_twist_of_similitude
 -- name    : UpperTheory.exists_gTateIso_twist_of_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:39.787707+00:00
 -- url     : https://prove2.me/theorems/1c3797ca-7fab-59b4-b986-8031b87c4b97

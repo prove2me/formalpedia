@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_fd.Thm_GlobalTheory_T_tiltedPoints_covered_by_representativeCells
 -- name    : GlobalTheory.T.tiltedPoints_covered_by_representativeCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:34.076706+00:00
 -- url     : https://prove2.me/theorems/13fdd583-989d-5730-b1e4-5321404c7984

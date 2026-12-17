@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9b.Thm_FermiLeeYang_kramers_subfamily
 -- name    : FermiLeeYang.kramers_subfamily
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:35:18.313587+00:00
 -- url     : https://prove2.me/theorems/e59b25f0-2252-536a-9abc-20840bf64770

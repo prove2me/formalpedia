@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_76.Thm_Young_Hybrid_gauss_shift
 -- name    : Young.Hybrid.gauss_shift
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:10.317565+00:00
 -- url     : https://prove2.me/theorems/e5767271-3183-5104-92f9-17040651af7a

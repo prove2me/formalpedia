@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3c.Thm_GlobalTheory_AnisoStdModel_const_unique
 -- name    : GlobalTheory.AnisoStdModel.const_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:10.639982+00:00
 -- url     : https://prove2.me/theorems/103ce12a-c647-5d4b-bb5d-f61f206fbf53

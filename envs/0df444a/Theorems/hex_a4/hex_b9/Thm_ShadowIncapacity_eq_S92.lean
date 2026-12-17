@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b9.Thm_ShadowIncapacity_eq_S92
 -- name    : ShadowIncapacity.eq_S92
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:17.684807+00:00
 -- url     : https://prove2.me/theorems/a4b9c9a4-ac0d-59b7-8dc9-8990b013c972

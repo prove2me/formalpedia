@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_49.Thm_GlobalTheory_SeriesTie_RatNe_exists_rat_of_ser_ne
 -- name    : GlobalTheory.SeriesTie.RatNe.exists_rat_of_ser_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:11:03.421257+00:00
 -- url     : https://prove2.me/theorems/0149e84b-2b7b-527d-8091-9eb95e4172a0

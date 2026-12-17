@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_da.Thm_GlobalTheory_DualCon_Model_not_dimLe_unit_ell
 -- name    : GlobalTheory.DualCon.Model.not_dimLe_unit_ell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:26.576187+00:00
 -- url     : https://prove2.me/theorems/c2da75a2-bc57-5b02-adca-96c7b2c3eefd

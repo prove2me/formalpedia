@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4c.Thm_GlobalTheory_CompanionTheory_Ar_Flat_GenOnModel_centre_comp
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.GenOnModel.centre_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:45.100388+00:00
 -- url     : https://prove2.me/theorems/714c6b29-4cf2-5435-9b64-1a47b57219cc

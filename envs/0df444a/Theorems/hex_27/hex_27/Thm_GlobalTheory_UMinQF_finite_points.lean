@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_27.Thm_GlobalTheory_UMinQF_finite_points
 -- name    : GlobalTheory.UMinQF.finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:31.755173+00:00
 -- url     : https://prove2.me/theorems/2727d3f6-4873-5498-9839-eca7ee204f37

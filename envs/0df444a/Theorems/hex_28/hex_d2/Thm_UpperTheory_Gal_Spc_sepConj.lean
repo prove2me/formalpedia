@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d2.Thm_UpperTheory_Gal_Spc_sepConj
 -- name    : UpperTheory.Gal.Spc.sepConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:58.381314+00:00
 -- url     : https://prove2.me/theorems/28d29b49-40c6-5be9-af16-e0980ad4081e

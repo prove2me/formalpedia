@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_46.Thm_GlobalTheory_ShFam_Pad_IthCheck_capDeg_divP_cD
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.capDeg_divP_cD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:28.552498+00:00
 -- url     : https://prove2.me/theorems/654623df-6a45-56b6-93c3-b215ab1feddb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ff.Thm_GlobalTheory_ShFam_Pad_NModel_vDeg_of_relDim
 -- name    : GlobalTheory.ShFam.Pad.NModel.vDeg_of_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:15.01393+00:00
 -- url     : https://prove2.me/theorems/c7fff71c-094f-58a3-94ff-d2fec3cf7013

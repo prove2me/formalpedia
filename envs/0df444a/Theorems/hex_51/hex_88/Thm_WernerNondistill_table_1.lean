@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_88.Thm_WernerNondistill_table_1
 -- name    : WernerNondistill.table_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:43:34.939198+00:00
 -- url     : https://prove2.me/theorems/51888009-5f1f-539c-81ee-106c5db1a4af

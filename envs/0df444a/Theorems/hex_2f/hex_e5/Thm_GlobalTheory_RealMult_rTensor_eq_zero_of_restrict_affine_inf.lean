@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e5.Thm_GlobalTheory_RealMult_rTensor_eq_zero_of_restrict_affine_inf
 -- name    : GlobalTheory.RealMult.rTensor_eq_zero_of_restrict_affine_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:27.571806+00:00
 -- url     : https://prove2.me/theorems/2fe5dc83-d599-5a39-ab31-6842081510b5

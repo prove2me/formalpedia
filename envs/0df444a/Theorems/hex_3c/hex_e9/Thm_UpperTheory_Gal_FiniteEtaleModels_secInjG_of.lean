@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e9.Thm_UpperTheory_Gal_FiniteEtaleModels_secInjG_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.secInjG_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:57.604899+00:00
 -- url     : https://prove2.me/theorems/3ce98fb8-8d67-5c00-a475-c3515fd916d0

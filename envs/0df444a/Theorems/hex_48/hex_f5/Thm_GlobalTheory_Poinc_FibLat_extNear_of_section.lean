@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f5.Thm_GlobalTheory_Poinc_FibLat_extNear_of_section
 -- name    : GlobalTheory.Poinc.FibLat.extNear_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:08.290411+00:00
 -- url     : https://prove2.me/theorems/48f5f8fd-62c5-5cfc-8f70-57a722188b40

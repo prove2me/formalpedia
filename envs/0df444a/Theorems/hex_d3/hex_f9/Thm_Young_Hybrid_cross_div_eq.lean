@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f9.Thm_Young_Hybrid_cross_div_eq
 -- name    : Young.Hybrid.cross_div_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:30.796566+00:00
 -- url     : https://prove2.me/theorems/d3f96c39-3063-5c05-b829-734a4ac23d29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9b.Thm_GlobalTheory_DualCon_Model_hasRep_of_dual
 -- name    : GlobalTheory.DualCon.Model.hasRep_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:47.441046+00:00
 -- url     : https://prove2.me/theorems/ff9bacc2-41a6-5b27-8a7d-0470e4da4806

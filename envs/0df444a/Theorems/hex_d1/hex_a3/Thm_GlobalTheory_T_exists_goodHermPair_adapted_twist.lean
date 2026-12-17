@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a3.Thm_GlobalTheory_T_exists_goodHermPair_adapted_twist
 -- name    : GlobalTheory.T.exists_goodHermPair_adapted_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:34.571532+00:00
 -- url     : https://prove2.me/theorems/d1a3a463-96c2-571c-8e65-2f8dff21b91c

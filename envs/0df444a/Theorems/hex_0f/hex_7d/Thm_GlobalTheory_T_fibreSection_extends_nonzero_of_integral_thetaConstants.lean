@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7d.Thm_GlobalTheory_T_fibreSection_extends_nonzero_of_integral_thetaConstants
 -- name    : GlobalTheory.T.fibreSection_extends_nonzero_of_integral_thetaConstants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:48:15.765485+00:00
 -- url     : https://prove2.me/theorems/0f7db828-b8d0-552a-8536-9529cd06a727

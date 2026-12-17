@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ae.Thm_UpperTheory_clopRep_finite_etale_of_constant_rank
 -- name    : UpperTheory.clopRep_finite_etale_of_constant_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:53.934625+00:00
 -- url     : https://prove2.me/theorems/20ae4eb1-68ba-5222-ae51-db66f06e1770

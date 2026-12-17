@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_chernPart_sheet
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.chernPart_sheet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:15.042208+00:00
 -- url     : https://prove2.me/theorems/afb8b5d1-f93f-53fc-85a7-53edc96ffa0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7e.Thm_GlobalTheory_T_testGridStageLatticesProperties_proof
 -- name    : GlobalTheory.T.testGridStageLatticesProperties_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:06:58.41492+00:00
 -- url     : https://prove2.me/theorems/c37ea368-865e-52ae-b50f-65ba70f1bb2e

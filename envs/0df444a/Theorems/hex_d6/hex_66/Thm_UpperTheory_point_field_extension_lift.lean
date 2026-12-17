@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_66.Thm_UpperTheory_point_field_extension_lift
 -- name    : UpperTheory.point_field_extension_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:42.341165+00:00
 -- url     : https://prove2.me/theorems/d6667bc1-a89e-5844-9b25-bccad4f3a0c4

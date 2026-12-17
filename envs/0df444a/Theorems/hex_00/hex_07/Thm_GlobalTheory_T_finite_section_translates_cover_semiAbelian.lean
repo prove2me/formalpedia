@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_07.Thm_GlobalTheory_T_finite_section_translates_cover_semiAbelian
 -- name    : GlobalTheory.T.finite_section_translates_cover_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:20.117826+00:00
 -- url     : https://prove2.me/theorems/0007214d-5377-5ff2-9efb-8e4a35b673ac

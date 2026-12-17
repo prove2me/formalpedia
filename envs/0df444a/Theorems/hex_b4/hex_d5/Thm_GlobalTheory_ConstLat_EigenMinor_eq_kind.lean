@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d5.Thm_GlobalTheory_ConstLat_EigenMinor_eq_kind
 -- name    : GlobalTheory.ConstLat.EigenMinor.eq_kind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:00.774926+00:00
 -- url     : https://prove2.me/theorems/b4d5084c-4668-5859-8ad8-5402edba0b09

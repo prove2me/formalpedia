@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4d.Thm_PositivityTheory_Xgn_exists_torsion_group_extension
 -- name    : PositivityTheory.Xgn.exists_torsion_group_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:05.534027+00:00
 -- url     : https://prove2.me/theorems/d14d58cd-0002-547f-893d-6e13a3c52183

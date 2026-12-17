@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6e.Thm_IncompatRoI_eq_E14
 -- name    : IncompatRoI.eq_E14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:00.250899+00:00
 -- url     : https://prove2.me/theorems/696e9db5-56e8-5822-a932-7be4d18aa8aa

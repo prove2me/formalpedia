@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_16.Thm_Formalism_L2_Ker_Base_stdOK_toCar
 -- name    : Formalism.L2.Ker.Base.stdOK_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:15.689804+00:00
 -- url     : https://prove2.me/theorems/61163cf5-fa38-590d-9500-8dca91b873d9

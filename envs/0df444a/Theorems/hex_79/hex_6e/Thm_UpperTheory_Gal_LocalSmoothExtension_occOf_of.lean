@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_6e.Thm_UpperTheory_Gal_LocalSmoothExtension_occOf_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.occOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:36.170612+00:00
 -- url     : https://prove2.me/theorems/796eb431-702b-5ec6-ad71-3fbebfb83e0c

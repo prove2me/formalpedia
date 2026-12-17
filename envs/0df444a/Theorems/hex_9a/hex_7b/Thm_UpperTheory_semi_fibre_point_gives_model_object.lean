@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7b.Thm_UpperTheory_semi_fibre_point_gives_model_object
 -- name    : UpperTheory.semi_fibre_point_gives_model_object
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:48.097599+00:00
 -- url     : https://prove2.me/theorems/9a7bfabb-4251-525c-9222-c26f06237ea1

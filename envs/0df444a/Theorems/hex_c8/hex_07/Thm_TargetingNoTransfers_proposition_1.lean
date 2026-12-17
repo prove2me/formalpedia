@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_07.Thm_TargetingNoTransfers_proposition_1
 -- name    : TargetingNoTransfers.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:41:30.256284+00:00
 -- url     : https://prove2.me/theorems/c80772c0-4dbd-5277-9a50-d08fe6d3541c

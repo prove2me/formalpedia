@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1c.Thm_GlobalTheory_TorRef_StepCheck_isTame_resInt
 -- name    : GlobalTheory.TorRef.StepCheck.isTame_resInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:39.346055+00:00
 -- url     : https://prove2.me/theorems/f01ce11b-471d-5f2a-b640-a6404406fc9f

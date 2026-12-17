@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4d.Thm_GlobalTheory_HeatUConn_uconn
 -- name    : GlobalTheory.HeatUConn.uconn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:13:15.693801+00:00
 -- url     : https://prove2.me/theorems/7e4debd1-9a7b-56bd-946e-255c20859169

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_05.Thm_PositivityTheory_Xgn_TestGroupPoint_Par_isIntegrallyClosed_of_denom
 -- name    : PositivityTheory.Xgn.TestGroupPoint.Par.isIntegrallyClosed_of_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:32.227176+00:00
 -- url     : https://prove2.me/theorems/9f05f438-14cd-5a03-88f3-49a4057b8659

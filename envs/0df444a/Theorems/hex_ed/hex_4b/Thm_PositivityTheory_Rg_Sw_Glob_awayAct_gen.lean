@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4b.Thm_PositivityTheory_Rg_Sw_Glob_awayAct_gen
 -- name    : PositivityTheory.Rg.Sw.Glob.awayAct_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:53:51.338822+00:00
 -- url     : https://prove2.me/theorems/ed4b3dd7-b98c-5686-8c3d-39f333f3166d

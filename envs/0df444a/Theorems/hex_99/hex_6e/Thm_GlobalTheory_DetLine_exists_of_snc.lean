@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6e.Thm_GlobalTheory_DetLine_exists_of_snc
 -- name    : GlobalTheory.DetLine.exists_of_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:06.679263+00:00
 -- url     : https://prove2.me/theorems/996ed7db-8824-5bfa-b1f4-b83fd0b62850

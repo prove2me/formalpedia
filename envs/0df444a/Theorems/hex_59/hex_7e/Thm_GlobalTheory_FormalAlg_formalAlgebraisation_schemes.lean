@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_59.hex_7e.Thm_GlobalTheory_FormalAlg_formalAlgebraisation_schemes
+-- name    : GlobalTheory.FormalAlg.formalAlgebraisation_schemes
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:35:55.720929+00:00
+-- url     : https://prove2.me/theorems/597e21b2-5c75-53a7-960d-213b767bfee1
+-- title:
+--   Formal Alg: formal Algebraisation schemes
+-- statement:
+--   The Formal Alg construction uses the formal Algebraisation schemes property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AlgebraisationProperFormalSchemeAmpleBundle.lean#L48-L94
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/AlgebraisationProperFormalSchemeAmpleBundle.lean#L48-L94
+
+import Mathlib
+import Definitions.hex_1f.hex_70.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__FormalAlgebraisation_7c2ebf494af3a4ae
+import Definitions.hex_fe.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CancelPowersOfCechLineBundlesStatement
+import Definitions.hex_46.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsProjectiveAlgebraisationFormalEmbeddingComStatement
+import Definitions.hex_99.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLineBundleAlgebraisationGeneratedSystemStatement
+import Definitions.hex_aa.hex_8e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LineBundleIsoAlgebraisedPowersCompatibleStatement
+import Definitions.hex_b5.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBundleIsoZpowLocalUnitsPowStatement
+import Definitions.hex_8c.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BundleIsoLocalUnitsCompOfPullbackSectionsStatement
+import Definitions.hex_75.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsVeryAmpleCompatibleSectionsThickeningTowerStatement
+import Definitions.hex_ba.hex_09.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_RelAmpleIffVeryAmpleBy
+import Definitions.hex_7e.hex_06.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_VeryAmpleByPull
+import Definitions.hex_15.hex_69.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_IsProperOfIsProjBy
+import Definitions.hex_a2.hex_83.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_SectionPull
+import Definitions.hex_c2.hex_73.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools
+import Definitions.hex_d2.hex_db.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine
+import Definitions.hex_d9.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlgebraisationProperFormalSchemeAmpleBundle
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.AbLaw GlobalTheory.FormalAlg GlobalTheory.Degen.FormalEmb
+open GlobalTheory GlobalTheory.FormalAlg
+
+theorem GlobalTheory.FormalAlg.formalAlgebraisation_schemes : GlobalTheory.Published.FormalAlgebraisation.Schemes := by sorry

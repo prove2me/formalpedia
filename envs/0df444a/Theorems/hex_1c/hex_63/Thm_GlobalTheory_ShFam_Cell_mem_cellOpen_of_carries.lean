@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_63.Thm_GlobalTheory_ShFam_Cell_mem_cellOpen_of_carries
 -- name    : GlobalTheory.ShFam.Cell.mem_cellOpen_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:58.750099+00:00
 -- url     : https://prove2.me/theorems/1c634e9c-e687-5f7d-83b4-5c5c8eba692b

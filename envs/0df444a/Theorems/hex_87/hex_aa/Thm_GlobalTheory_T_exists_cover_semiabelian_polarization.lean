@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_aa.Thm_GlobalTheory_T_exists_cover_semiabelian_polarization
 -- name    : GlobalTheory.T.exists_cover_semiabelian_polarization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:38.244063+00:00
 -- url     : https://prove2.me/theorems/87aa82a0-d181-5495-a226-13c6cbe29105

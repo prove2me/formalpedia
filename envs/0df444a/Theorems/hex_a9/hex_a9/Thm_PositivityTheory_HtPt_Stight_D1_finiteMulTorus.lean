@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a9.Thm_PositivityTheory_HtPt_Stight_D1_finiteMulTorus
 -- name    : PositivityTheory.HtPt.Stight.D1.finiteMulTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:54.731923+00:00
 -- url     : https://prove2.me/theorems/a9a91dca-1a25-5c2a-a227-e97b245a9a84

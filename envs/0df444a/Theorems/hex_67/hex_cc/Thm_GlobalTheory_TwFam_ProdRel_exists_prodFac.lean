@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_cc.Thm_GlobalTheory_TwFam_ProdRel_exists_prodFac
 -- name    : GlobalTheory.TwFam.ProdRel.exists_prodFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:29.327648+00:00
 -- url     : https://prove2.me/theorems/67cc26b9-9905-5504-bf70-255a697253d0

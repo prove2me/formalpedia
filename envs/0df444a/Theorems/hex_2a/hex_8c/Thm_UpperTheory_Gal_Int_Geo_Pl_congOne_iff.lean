@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8c.Thm_UpperTheory_Gal_Int_Geo_Pl_congOne_iff
 -- name    : UpperTheory.Gal.Int.Geo.Pl.congOne_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:44.063631+00:00
 -- url     : https://prove2.me/theorems/2a8ca87a-5d5d-5dd2-9915-f80349caadc0

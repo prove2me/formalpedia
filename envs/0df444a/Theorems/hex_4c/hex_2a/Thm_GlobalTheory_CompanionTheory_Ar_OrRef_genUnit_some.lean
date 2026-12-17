@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_OrRef_genUnit_some
 -- name    : GlobalTheory.CompanionTheory.Ar.OrRef.genUnit_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:36:49.426827+00:00
 -- url     : https://prove2.me/theorems/4c2a5f17-90ae-5412-82d5-e601a0eff851

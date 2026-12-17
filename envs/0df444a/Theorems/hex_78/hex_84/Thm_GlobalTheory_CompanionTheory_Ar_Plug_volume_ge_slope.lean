@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_84.Thm_GlobalTheory_CompanionTheory_Ar_Plug_volume_ge_slope
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.volume_ge_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:38.920633+00:00
 -- url     : https://prove2.me/theorems/7884ac6e-dd10-54f8-a0c6-231517e637a6

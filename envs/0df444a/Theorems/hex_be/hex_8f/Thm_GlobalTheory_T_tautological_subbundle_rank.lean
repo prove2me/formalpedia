@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8f.Thm_GlobalTheory_T_tautological_subbundle_rank
 -- name    : GlobalTheory.T.tautological_subbundle_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:32.87181+00:00
 -- url     : https://prove2.me/theorems/be8fb162-0a25-5c3e-8e78-95e021b01e2d

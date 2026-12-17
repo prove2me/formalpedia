@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5a.Thm_GlobalTheory_LieRead_ht_single_eq_stepGrDeg
 -- name    : GlobalTheory.LieRead.ht_single_eq_stepGrDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:25.441206+00:00
 -- url     : https://prove2.me/theorems/8b5a596e-b885-5d84-bd71-572502adfd66

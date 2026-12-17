@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3e.Thm_GlobalTheory_PolDeg_ofDeg_c
 -- name    : GlobalTheory.PolDeg.ofDeg_c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:00.396295+00:00
 -- url     : https://prove2.me/theorems/ec3e95ee-2d40-56ea-8025-bb15fe322ed7

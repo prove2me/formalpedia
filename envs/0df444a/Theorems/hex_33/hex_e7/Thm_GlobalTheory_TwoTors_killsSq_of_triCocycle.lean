@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e7.Thm_GlobalTheory_TwoTors_killsSq_of_triCocycle
 -- name    : GlobalTheory.TwoTors.killsSq_of_triCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:14.418838+00:00
 -- url     : https://prove2.me/theorems/33e75ba7-eeba-5d7a-b7f8-0a6e4bd44a99

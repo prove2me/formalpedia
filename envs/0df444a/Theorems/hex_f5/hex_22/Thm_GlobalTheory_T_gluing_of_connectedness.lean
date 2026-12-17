@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_22.Thm_GlobalTheory_T_gluing_of_connectedness
 -- name    : GlobalTheory.T.gluing_of_connectedness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:44.368433+00:00
 -- url     : https://prove2.me/theorems/f522e39d-e51a-590b-83d8-31ef7a8f9ebf

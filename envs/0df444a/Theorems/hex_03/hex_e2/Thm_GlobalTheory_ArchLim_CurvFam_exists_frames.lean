@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e2.Thm_GlobalTheory_ArchLim_CurvFam_exists_frames
 -- name    : GlobalTheory.ArchLim.CurvFam.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:29.654215+00:00
 -- url     : https://prove2.me/theorems/03e27c02-5fe6-536e-a031-7366f7534a62

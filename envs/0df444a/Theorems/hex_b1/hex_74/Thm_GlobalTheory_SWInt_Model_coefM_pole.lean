@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_74.Thm_GlobalTheory_SWInt_Model_coefM_pole
 -- name    : GlobalTheory.SWInt.Model.coefM_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:45.278527+00:00
 -- url     : https://prove2.me/theorems/b1748f81-22f1-55c3-9ca8-c3c898badd8c

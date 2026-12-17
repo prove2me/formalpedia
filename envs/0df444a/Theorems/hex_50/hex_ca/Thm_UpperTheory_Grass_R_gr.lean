@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ca.Thm_UpperTheory_Grass_R_gr
 -- name    : UpperTheory.Grass.R.gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:58.27254+00:00
 -- url     : https://prove2.me/theorems/50ca0dde-d1f2-50bd-a585-8f0b39fd867d

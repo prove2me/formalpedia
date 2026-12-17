@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ae.Thm_OptCorrEqEFG_corollary_19
 -- name    : OptCorrEqEFG.corollary_19
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:45.505399+00:00
 -- url     : https://prove2.me/theorems/e6ae7f2c-d2f4-5610-aaa3-fc0285c3da0a

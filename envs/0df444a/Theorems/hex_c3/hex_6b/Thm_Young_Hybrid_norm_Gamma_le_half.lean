@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_6b.Thm_Young_Hybrid_norm_Gamma_le_half
 -- name    : Young.Hybrid.norm_Gamma_le_half
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:20.178125+00:00
 -- url     : https://prove2.me/theorems/c36b3ca9-4918-5f4c-a400-951716228008

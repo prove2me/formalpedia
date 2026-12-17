@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_11.Thm_GlobalTheory_CubeModel_pic_of_cube
 -- name    : GlobalTheory.CubeModel.pic_of_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:29.316595+00:00
 -- url     : https://prove2.me/theorems/d2114cd5-01cf-575a-a5d8-be49bdf61bf9

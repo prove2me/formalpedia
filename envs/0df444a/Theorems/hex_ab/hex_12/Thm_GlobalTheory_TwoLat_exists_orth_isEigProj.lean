@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_12.Thm_GlobalTheory_TwoLat_exists_orth_isEigProj
 -- name    : GlobalTheory.TwoLat.exists_orth_isEigProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:04:32.854367+00:00
 -- url     : https://prove2.me/theorems/ab127cde-9ca0-56a8-ad4b-95a463f39fbe

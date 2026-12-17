@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a9.Thm_GlobalTheory_XiIntSteps_xi_int_of_ties
 -- name    : GlobalTheory.XiIntSteps.xi_int_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:59.585557+00:00
 -- url     : https://prove2.me/theorems/2ea98451-3994-5fcc-8a11-dc4dcf1371aa

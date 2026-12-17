@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_52.Thm_UpperTheory_lattice_grading_log_product
 -- name    : UpperTheory.lattice_grading_log_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:44.275921+00:00
 -- url     : https://prove2.me/theorems/52522eb3-5eb0-5ce7-b58b-bd480bf3d676

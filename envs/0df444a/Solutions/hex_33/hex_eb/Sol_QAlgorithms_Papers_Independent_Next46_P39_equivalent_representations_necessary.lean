@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Next46.P39.equivalent_representations_necessary
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-17T11:38:18.82315+00:00
 -- url     : https://prove2.me/submissions/35718b06-b206-4778-8ec2-f233c5988980
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ab.hex_5b.Thm_QAlgorithms_Papers_Independent_Next46_P39_orbit_span_dimension
 import Theorems.hex_2e.hex_2b.Thm_QAlgorithms_Papers_Independent_Next46_P39_likelihood_dimension

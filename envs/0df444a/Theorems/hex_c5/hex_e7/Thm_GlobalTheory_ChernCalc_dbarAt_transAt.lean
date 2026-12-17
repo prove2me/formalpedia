@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e7.Thm_GlobalTheory_ChernCalc_dbarAt_transAt
 -- name    : GlobalTheory.ChernCalc.dbarAt_transAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:34:52.225874+00:00
 -- url     : https://prove2.me/theorems/c5e7626e-b302-5e1f-beb6-6d332cc3d784

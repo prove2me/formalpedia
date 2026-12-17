@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f6.Thm_GlobalTheory_T_root_model_flag_compare
 -- name    : GlobalTheory.T.root_model_flag_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:02:37.029572+00:00
 -- url     : https://prove2.me/theorems/daf6c084-a19d-5007-a6bd-fc13319b0608

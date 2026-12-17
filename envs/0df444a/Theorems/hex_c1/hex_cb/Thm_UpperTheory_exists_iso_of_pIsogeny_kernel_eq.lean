@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cb.Thm_UpperTheory_exists_iso_of_pIsogeny_kernel_eq
 -- name    : UpperTheory.exists_iso_of_pIsogeny_kernel_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:12.702814+00:00
 -- url     : https://prove2.me/theorems/c1cb60ed-2351-571d-965d-6b587116e56c

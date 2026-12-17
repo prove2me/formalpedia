@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_19.Thm_GlobalTheory_T_arithmetic_bundle_rank_comparison
 -- name    : GlobalTheory.T.arithmetic_bundle_rank_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:52.637161+00:00
 -- url     : https://prove2.me/theorems/5b194dc4-1bb4-5b9f-9c33-7f0bc73136dd

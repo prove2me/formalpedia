@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_14.Thm_UpperTheory_Gal_W2_sheetOf_of
 -- name    : UpperTheory.Gal.W2.sheetOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:21.658288+00:00
 -- url     : https://prove2.me/theorems/3b14d17f-4fb8-5025-b3c1-6e77c9c7ee34

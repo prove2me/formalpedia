@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_22.Thm_RootFieldNumerics_Rig_ev_sec
 -- name    : RootFieldNumerics.Rig.ev_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:56.410287+00:00
 -- url     : https://prove2.me/theorems/d62276c3-54ab-535c-a034-73c49ea7a66c

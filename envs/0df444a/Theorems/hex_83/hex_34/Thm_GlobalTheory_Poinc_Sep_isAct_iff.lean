@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_34.Thm_GlobalTheory_Poinc_Sep_isAct_iff
 -- name    : GlobalTheory.Poinc.Sep.isAct_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:41.293599+00:00
 -- url     : https://prove2.me/theorems/8334eda1-e78a-55e1-901b-b6be4344e950

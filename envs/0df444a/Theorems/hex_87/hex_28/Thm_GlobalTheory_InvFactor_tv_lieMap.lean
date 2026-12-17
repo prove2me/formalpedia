@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_28.Thm_GlobalTheory_InvFactor_tv_lieMap
 -- name    : GlobalTheory.InvFactor.tv_lieMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:40.090726+00:00
 -- url     : https://prove2.me/theorems/8728a5ea-edb0-5872-9b81-80b3edcbb5e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_24.Thm_Young_Hybrid_norm_phiLine_le
 -- name    : Young.Hybrid.norm_phiLine_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:36:33.886248+00:00
 -- url     : https://prove2.me/theorems/622408b8-cb5f-534c-bacd-d9cff1419ed0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6e.Thm_UpperTheory_Gal_Spc_tyTop
 -- name    : UpperTheory.Gal.Spc.tyTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:10.421559+00:00
 -- url     : https://prove2.me/theorems/f26eddbd-5718-52d4-84a4-74861d56f3da

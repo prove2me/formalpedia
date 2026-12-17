@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9c.Thm_UpperTheory_curvature_connection_bound
 -- name    : UpperTheory.curvature_connection_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:14.565354+00:00
 -- url     : https://prove2.me/theorems/889c448a-e36c-56d9-b6aa-d6e43e0da38e

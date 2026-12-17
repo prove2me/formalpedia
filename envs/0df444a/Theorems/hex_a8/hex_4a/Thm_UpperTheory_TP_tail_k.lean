@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4a.Thm_UpperTheory_TP_tail_k
 -- name    : UpperTheory.TP.tail_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:59.473719+00:00
 -- url     : https://prove2.me/theorems/a84a56de-d67a-523d-9105-8df3ffddfbdf

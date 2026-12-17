@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_8b.Thm_QAlgorithms_Papers_Independent_Next46_P39_all_irreps_contribute
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.all_irreps_contribute
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:48:57.777977+00:00
 -- url     : https://prove2.me/theorems/f78bd4d9-c641-4189-a042-cdb1138eade9

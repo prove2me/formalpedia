@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_05.Thm_GlobalTheory_LogResExist_exists_logRes
 -- name    : GlobalTheory.LogResExist.exists_logRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:56.127031+00:00
 -- url     : https://prove2.me/theorems/92051cea-c8d4-546a-847d-e063dd37b808

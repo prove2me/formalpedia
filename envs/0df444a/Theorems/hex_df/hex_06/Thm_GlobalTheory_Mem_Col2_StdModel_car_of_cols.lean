@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_06.Thm_GlobalTheory_Mem_Col2_StdModel_car_of_cols
 -- name    : GlobalTheory.Mem.Col2.StdModel.car_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:31.686484+00:00
 -- url     : https://prove2.me/theorems/df06016c-333a-53b5-8f38-c5f15b1a6148

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5a.Thm_Young_Hybrid_norm_family_W_le
 -- name    : Young.Hybrid.norm_family_W_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:17.299772+00:00
 -- url     : https://prove2.me/theorems/e05a6dcb-cd6a-5077-85de-46d40e134b47

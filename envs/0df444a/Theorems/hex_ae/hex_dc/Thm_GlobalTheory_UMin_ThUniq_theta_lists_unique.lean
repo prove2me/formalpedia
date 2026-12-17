@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_dc.Thm_GlobalTheory_UMin_ThUniq_theta_lists_unique
 -- name    : GlobalTheory.UMin.ThUniq.theta_lists_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:53.439419+00:00
 -- url     : https://prove2.me/theorems/aedc1fb9-412c-559b-9ef9-dc71e28c757e

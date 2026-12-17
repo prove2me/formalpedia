@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_06.Thm_Young_Hybrid_Gamma_quot_le_large
 -- name    : Young.Hybrid.Gamma_quot_le_large
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:44.776949+00:00
 -- url     : https://prove2.me/theorems/4a0646e9-7da4-55d3-9207-a966d2a7ed83

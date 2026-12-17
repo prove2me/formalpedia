@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_3e.Thm_GlobalTheory_T_exists_common_scale_thetaConstants_at_trait
 -- name    : GlobalTheory.T.exists_common_scale_thetaConstants_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:07.737486+00:00
 -- url     : https://prove2.me/theorems/013e3b3f-726a-54fb-8103-56bf63de2ac8

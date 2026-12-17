@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_54.Thm_RandomStreamCI_CodeIntersection_Supplement_generalized_convexity_bound
 -- name    : RandomStreamCI.CodeIntersection.Supplement.generalized_convexity_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:49:25.952575+00:00
 -- url     : https://prove2.me/theorems/9754dded-9056-4ca2-ae24-2d858e896d6a

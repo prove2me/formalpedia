@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8a.Thm_GlobalTheory_ClosedFibreConn_isPreconnected_closedFibre
 -- name    : GlobalTheory.ClosedFibreConn.isPreconnected_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:36:23.46124+00:00
 -- url     : https://prove2.me/theorems/5d8aa3e3-7326-5aa6-aa7f-38702497183d

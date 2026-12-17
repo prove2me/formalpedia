@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_47.Thm_GlobalTheory_T_polarisationTwist_lattice_selfDual_same_stabilisers
 -- name    : GlobalTheory.T.polarisationTwist_lattice_selfDual_same_stabilisers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:40:15.520818+00:00
 -- url     : https://prove2.me/theorems/2747cd74-3bb1-5e06-8ec6-35bb6f383afd

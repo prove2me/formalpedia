@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7d.Thm_GlobalTheory_Mum_Emb_pullback_iso_of_closed
 -- name    : GlobalTheory.Mum.Emb.pullback_iso_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:52.839486+00:00
 -- url     : https://prove2.me/theorems/767d92d6-f5d1-5ff7-8496-86d23ca5fba0

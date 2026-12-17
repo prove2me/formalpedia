@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ff.Thm_GlobalTheory_ShFam_KitEx_kits_nonempty
 -- name    : GlobalTheory.ShFam.KitEx.kits_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:10.269216+00:00
 -- url     : https://prove2.me/theorems/c6ff54d3-c821-5c60-9358-6ec25b5781ed

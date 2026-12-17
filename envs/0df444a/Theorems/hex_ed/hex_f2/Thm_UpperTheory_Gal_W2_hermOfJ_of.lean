@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f2.Thm_UpperTheory_Gal_W2_hermOfJ_of
 -- name    : UpperTheory.Gal.W2.hermOfJ_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:46.020942+00:00
 -- url     : https://prove2.me/theorems/edf26bf3-eabb-54cd-b018-bf4aafb86394

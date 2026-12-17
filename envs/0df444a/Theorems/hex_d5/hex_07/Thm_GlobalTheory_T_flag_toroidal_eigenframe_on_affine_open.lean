@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_07.Thm_GlobalTheory_T_flag_toroidal_eigenframe_on_affine_open
 -- name    : GlobalTheory.T.flag_toroidal_eigenframe_on_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:38.398184+00:00
 -- url     : https://prove2.me/theorems/d5075c69-ac04-5b35-a271-797721ac87af

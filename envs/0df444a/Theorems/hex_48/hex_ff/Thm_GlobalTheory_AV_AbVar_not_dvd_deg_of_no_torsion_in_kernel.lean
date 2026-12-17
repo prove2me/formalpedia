@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ff.Thm_GlobalTheory_AV_AbVar_not_dvd_deg_of_no_torsion_in_kernel
 -- name    : GlobalTheory.AV.AbVar.not_dvd_deg_of_no_torsion_in_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:13.367802+00:00
 -- url     : https://prove2.me/theorems/48ff3d23-0d50-5d87-a0ea-19e98d9c4b0d

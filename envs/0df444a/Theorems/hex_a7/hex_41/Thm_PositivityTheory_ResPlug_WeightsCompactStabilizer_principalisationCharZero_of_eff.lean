@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_41.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero_of_eff
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.principalisationCharZero_of_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:00.99449+00:00
 -- url     : https://prove2.me/theorems/a7415719-c0f1-53e3-9d06-c060c9658f8d

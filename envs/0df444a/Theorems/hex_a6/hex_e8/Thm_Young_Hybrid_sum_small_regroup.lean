@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e8.Thm_Young_Hybrid_sum_small_regroup
 -- name    : Young.Hybrid.sum_small_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:51.553076+00:00
 -- url     : https://prove2.me/theorems/a6e88aa0-4bd3-55fa-8606-b25fe1ead629

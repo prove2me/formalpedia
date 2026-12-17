@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e8.Thm_GlobalTheory_T_galoisQuotient_smooth_baseChange_iso_closedFibre
 -- name    : GlobalTheory.T.galoisQuotient_smooth_baseChange_iso_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:28.424493+00:00
 -- url     : https://prove2.me/theorems/28e8424a-ad50-5970-8626-0549268c298f

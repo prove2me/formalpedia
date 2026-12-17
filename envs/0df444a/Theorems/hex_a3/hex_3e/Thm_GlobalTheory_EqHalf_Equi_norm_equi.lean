@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3e.Thm_GlobalTheory_EqHalf_Equi_norm_equi
 -- name    : GlobalTheory.EqHalf.Equi.norm_equi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:44.90787+00:00
 -- url     : https://prove2.me/theorems/a33e1fcd-1862-5d1c-ae2d-564ab970cfa7

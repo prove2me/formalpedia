@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2f.Thm_GlobalTheory_TorusFibreImm_isClosedImmersion_fibre
 -- name    : GlobalTheory.TorusFibreImm.isClosedImmersion_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:00.55756+00:00
 -- url     : https://prove2.me/theorems/852f9256-3ebd-5044-89cd-81302ef3c667

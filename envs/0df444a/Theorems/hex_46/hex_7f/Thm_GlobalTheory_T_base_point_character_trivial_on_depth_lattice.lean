@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_7f.Thm_GlobalTheory_T_base_point_character_trivial_on_depth_lattice
 -- name    : GlobalTheory.T.base_point_character_trivial_on_depth_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:05.856577+00:00
 -- url     : https://prove2.me/theorems/467fef84-fa3c-51a6-9f23-b8f857cee3fe

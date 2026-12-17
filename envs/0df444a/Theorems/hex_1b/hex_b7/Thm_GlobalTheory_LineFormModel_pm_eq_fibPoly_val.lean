@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b7.Thm_GlobalTheory_LineFormModel_pm_eq_fibPoly_val
 -- name    : GlobalTheory.LineFormModel.pm_eq_fibPoly_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:40.923153+00:00
 -- url     : https://prove2.me/theorems/1bb74341-1f5a-56f7-96f8-ff117691cbf6

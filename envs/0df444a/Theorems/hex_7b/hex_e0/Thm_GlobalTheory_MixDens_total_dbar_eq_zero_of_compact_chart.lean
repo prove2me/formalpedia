@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e0.Thm_GlobalTheory_MixDens_total_dbar_eq_zero_of_compact_chart
 -- name    : GlobalTheory.MixDens.total_dbar_eq_zero_of_compact_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:07.77732+00:00
 -- url     : https://prove2.me/theorems/7be00feb-085b-59d3-b7d4-ff2b81e54934

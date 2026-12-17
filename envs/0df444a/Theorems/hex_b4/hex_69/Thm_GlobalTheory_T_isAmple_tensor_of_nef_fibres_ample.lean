@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_69.Thm_GlobalTheory_T_isAmple_tensor_of_nef_fibres_ample
 -- name    : GlobalTheory.T.isAmple_tensor_of_nef_fibres_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:45.781913+00:00
 -- url     : https://prove2.me/theorems/b46901e0-8bdb-5f70-a42a-8936bcee3d08

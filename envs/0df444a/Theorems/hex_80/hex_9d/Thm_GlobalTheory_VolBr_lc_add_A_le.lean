@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9d.Thm_GlobalTheory_VolBr_lc_add_A_le
 -- name    : GlobalTheory.VolBr.lc_add_A_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:32.19248+00:00
 -- url     : https://prove2.me/theorems/809d98b1-797d-5135-a008-512acf5f09b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8b.Thm_LeeYangTensors_lemma_3
 -- name    : LeeYangTensors.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:50.411639+00:00
 -- url     : https://prove2.me/theorems/758b7979-c291-5b9e-a3af-05de2f1945fd

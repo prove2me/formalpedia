@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_56.Thm_UpperTheory_Gal_W2_rPer_of
 -- name    : UpperTheory.Gal.W2.rPer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:04.831601+00:00
 -- url     : https://prove2.me/theorems/5b5635c6-8b59-5005-9e1c-cb3de1d86e81

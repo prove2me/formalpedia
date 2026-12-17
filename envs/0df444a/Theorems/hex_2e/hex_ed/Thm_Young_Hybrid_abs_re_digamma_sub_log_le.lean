@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ed.Thm_Young_Hybrid_abs_re_digamma_sub_log_le
 -- name    : Young.Hybrid.abs_re_digamma_sub_log_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:45.217722+00:00
 -- url     : https://prove2.me/theorems/2eed4952-536f-5f77-a6ff-c464d7b0d658

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_b8.Thm_Young_Hybrid_norm_orth_bilin_le
 -- name    : Young.Hybrid.norm_orth_bilin_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:45.689483+00:00
 -- url     : https://prove2.me/theorems/43b81fae-c060-5d97-8a69-f87141d2dc33

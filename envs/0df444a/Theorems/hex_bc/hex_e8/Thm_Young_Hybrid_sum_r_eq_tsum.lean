@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e8.Thm_Young_Hybrid_sum_r_eq_tsum
 -- name    : Young.Hybrid.sum_r_eq_tsum
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:43.484873+00:00
 -- url     : https://prove2.me/theorems/bce8eb8f-7cfb-5a2a-9d46-775266b438f3

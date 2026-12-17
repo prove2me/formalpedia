@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_GlobalTheory_DualCon_FieldRep_hasRep_field
 -- name    : GlobalTheory.DualCon.FieldRep.hasRep_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:17.404939+00:00
 -- url     : https://prove2.me/theorems/7b76519e-88e0-587f-9437-2c65bd83eee2

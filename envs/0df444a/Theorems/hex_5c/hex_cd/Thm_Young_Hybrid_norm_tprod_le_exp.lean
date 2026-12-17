@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cd.Thm_Young_Hybrid_norm_tprod_le_exp
 -- name    : Young.Hybrid.norm_tprod_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:30.485691+00:00
 -- url     : https://prove2.me/theorems/5ccd9c73-d329-5977-bc6f-5df4898a8aa1

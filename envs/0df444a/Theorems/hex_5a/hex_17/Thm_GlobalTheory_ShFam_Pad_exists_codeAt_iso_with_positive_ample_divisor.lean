@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_17.Thm_GlobalTheory_ShFam_Pad_exists_codeAt_iso_with_positive_ample_divisor
 -- name    : GlobalTheory.ShFam.Pad.exists_codeAt_iso_with_positive_ample_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:02.665404+00:00
 -- url     : https://prove2.me/theorems/5a17cb88-aa7e-5d4e-bef2-d839f1ade3b0

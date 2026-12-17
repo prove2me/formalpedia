@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_68.Thm_UpperTheory_Lit_Nos_C2_exists_veryAmple_families_stable_matrix
 -- name    : UpperTheory.Lit.Nos.C2.exists_veryAmple_families_stable_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:29.772563+00:00
 -- url     : https://prove2.me/theorems/7168358b-f307-5e85-a327-4067e442acb2

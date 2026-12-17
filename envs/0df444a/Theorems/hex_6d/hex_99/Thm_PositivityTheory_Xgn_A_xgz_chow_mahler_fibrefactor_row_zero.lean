@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_99.Thm_PositivityTheory_Xgn_A_xgz_chow_mahler_fibrefactor_row_zero
 -- name    : PositivityTheory.Xgn.A_xgz_chow_mahler_fibrefactor.row_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:31.578141+00:00
 -- url     : https://prove2.me/theorems/6d99ee5d-dfe5-5a81-b092-ba59a69063a1

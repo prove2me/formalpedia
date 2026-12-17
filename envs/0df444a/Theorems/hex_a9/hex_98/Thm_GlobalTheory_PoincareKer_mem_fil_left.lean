@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_98.Thm_GlobalTheory_PoincareKer_mem_fil_left
 -- name    : GlobalTheory.PoincareKer.mem_fil_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:55.054899+00:00
 -- url     : https://prove2.me/theorems/a9982897-2304-5128-9825-a7fc3e7c3b49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_92.Thm_PositivityTheory_PrwZar_Z2_isFinite_of_ker
 -- name    : PositivityTheory.PrwZar.Z2.isFinite_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:29.01774+00:00
 -- url     : https://prove2.me/theorems/07922588-2d94-5800-9de4-cdc75f18e6ea

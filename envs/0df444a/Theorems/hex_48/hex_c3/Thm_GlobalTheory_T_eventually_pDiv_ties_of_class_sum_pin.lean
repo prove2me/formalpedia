@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c3.Thm_GlobalTheory_T_eventually_pDiv_ties_of_class_sum_pin
 -- name    : GlobalTheory.T.eventually_pDiv_ties_of_class_sum_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:14.584617+00:00
 -- url     : https://prove2.me/theorems/48c353e6-683f-502c-bbd8-540705a14a0f

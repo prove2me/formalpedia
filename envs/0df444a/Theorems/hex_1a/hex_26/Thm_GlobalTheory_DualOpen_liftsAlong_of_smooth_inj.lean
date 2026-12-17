@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_26.Thm_GlobalTheory_DualOpen_liftsAlong_of_smooth_inj
 -- name    : GlobalTheory.DualOpen.liftsAlong_of_smooth_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:53.699031+00:00
 -- url     : https://prove2.me/theorems/1a26fc96-0232-56fe-80b5-1945e4e0e97d

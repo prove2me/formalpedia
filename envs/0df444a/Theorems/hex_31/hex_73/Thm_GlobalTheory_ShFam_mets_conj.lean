@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_73.Thm_GlobalTheory_ShFam_mets_conj
 -- name    : GlobalTheory.ShFam.mets_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:14:10.21758+00:00
 -- url     : https://prove2.me/theorems/31732846-83ed-5549-ac18-355316672352

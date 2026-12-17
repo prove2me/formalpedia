@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_47.Thm_GlobalTheory_T_transgression_term_density_good_patch
 -- name    : GlobalTheory.T.transgression_term_density_good_patch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:48:57.223104+00:00
 -- url     : https://prove2.me/theorems/ed470f12-5681-5ff7-a966-94c4c9c40f17

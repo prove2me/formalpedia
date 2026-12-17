@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_be.Thm_GlobalTheory_ShFam_Pad_IthCheck_exists_vRes_eq_zero
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.exists_vRes_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:48.947222+00:00
 -- url     : https://prove2.me/theorems/cbbe61d5-d27b-5e8d-a693-5b0f2a88ecce

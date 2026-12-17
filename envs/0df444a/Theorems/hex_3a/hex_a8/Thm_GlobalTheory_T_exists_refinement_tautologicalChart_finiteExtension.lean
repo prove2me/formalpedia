@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a8.Thm_GlobalTheory_T_exists_refinement_tautologicalChart_finiteExtension
 -- name    : GlobalTheory.T.exists_refinement_tautologicalChart_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:48.431733+00:00
 -- url     : https://prove2.me/theorems/3aa8688c-ae2a-594b-b9dd-9cafcb40189a

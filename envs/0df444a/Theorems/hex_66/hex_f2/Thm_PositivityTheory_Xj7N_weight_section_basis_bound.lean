@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f2.Thm_PositivityTheory_Xj7N_weight_section_basis_bound
 -- name    : PositivityTheory.Xj7N.weight_section_basis_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:09.086756+00:00
 -- url     : https://prove2.me/theorems/66f2974f-e76e-5968-a947-9b8c121a1af0

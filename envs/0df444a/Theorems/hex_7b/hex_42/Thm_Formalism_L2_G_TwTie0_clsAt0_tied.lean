@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_42.Thm_Formalism_L2_G_TwTie0_clsAt0_tied
 -- name    : Formalism.L2.G.TwTie0.clsAt0_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:38.675864+00:00
 -- url     : https://prove2.me/theorems/7b421d3f-9d6d-5b5c-be01-f78afae9a380

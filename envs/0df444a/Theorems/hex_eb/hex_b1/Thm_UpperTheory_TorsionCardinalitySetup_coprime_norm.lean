@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b1.Thm_UpperTheory_TorsionCardinalitySetup_coprime_norm
 -- name    : UpperTheory.TorsionCardinalitySetup.coprime_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:14.611293+00:00
 -- url     : https://prove2.me/theorems/ebb1f720-f963-52f4-ab7f-bd59bba1018b

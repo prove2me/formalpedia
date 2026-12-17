@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3a.Thm_GlobalTheory_PolFan_OrbMark_exists_pieces_match
 -- name    : GlobalTheory.PolFan.OrbMark.exists_pieces_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:42:00.432278+00:00
 -- url     : https://prove2.me/theorems/cf3afb15-6f5a-558f-8ec5-568a48763c59

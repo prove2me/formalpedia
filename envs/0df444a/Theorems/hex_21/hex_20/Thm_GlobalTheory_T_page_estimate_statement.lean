@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_20.Thm_GlobalTheory_T_page_estimate_statement
 -- name    : GlobalTheory.T.page_estimate_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:26:57.907586+00:00
 -- url     : https://prove2.me/theorems/2120314e-767d-57ca-b6a7-c29ca053403f

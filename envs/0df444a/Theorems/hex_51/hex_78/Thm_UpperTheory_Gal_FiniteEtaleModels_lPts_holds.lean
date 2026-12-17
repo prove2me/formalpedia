@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_78.Thm_UpperTheory_Gal_FiniteEtaleModels_lPts_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.lPts_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:44.922204+00:00
 -- url     : https://prove2.me/theorems/5178ebc5-7c78-5eda-91a1-aaf817e0372c

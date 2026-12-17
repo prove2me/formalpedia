@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f7.Thm_UpperTheory_Gal_FixZ_descFin_of
 -- name    : UpperTheory.Gal.FixZ.descFin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:22.092545+00:00
 -- url     : https://prove2.me/theorems/6af708ad-3171-5570-90eb-1ff85bf89566

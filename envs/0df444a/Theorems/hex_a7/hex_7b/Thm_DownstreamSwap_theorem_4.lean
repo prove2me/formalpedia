@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7b.Thm_DownstreamSwap_theorem_4
 -- name    : DownstreamSwap.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:41.525414+00:00
 -- url     : https://prove2.me/theorems/a77b4475-5460-54f5-bdad-a4f936292254

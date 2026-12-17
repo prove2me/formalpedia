@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_87.Thm_GlobalTheory_AbCoh_AxesSq_axesMap_baseChange_injective
 -- name    : GlobalTheory.AbCoh.AxesSq.axesMap_baseChange_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:55:32.90877+00:00
 -- url     : https://prove2.me/theorems/d2875566-8848-53aa-a8ed-4a48fd33ae85

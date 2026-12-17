@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_55.Thm_GlobalTheory_DefiniteBC_GoodModel_cuspReadG_of_family
 -- name    : GlobalTheory.DefiniteBC.GoodModel.cuspReadG_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:40.300942+00:00
 -- url     : https://prove2.me/theorems/67557d38-c85a-588a-be29-0ea0273723b2

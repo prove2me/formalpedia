@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e6.Thm_GlobalTheory_T_uniformised_trait_theta_constants_two_levels_integral
 -- name    : GlobalTheory.T.uniformised_trait_theta_constants_two_levels_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:10.348673+00:00
 -- url     : https://prove2.me/theorems/2ce6ec30-b804-5307-add2-b19b87e482bb

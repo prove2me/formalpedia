@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2c.Thm_GlobalTheory_PairStep_exists_isolated_of_lcCut_zero
 -- name    : GlobalTheory.PairStep.exists_isolated_of_lcCut_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:48.363832+00:00
 -- url     : https://prove2.me/theorems/5f2c0d70-9357-5c68-baff-047699d7d1cc

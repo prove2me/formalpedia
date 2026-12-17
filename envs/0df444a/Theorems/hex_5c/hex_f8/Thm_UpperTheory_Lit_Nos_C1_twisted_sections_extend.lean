@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f8.Thm_UpperTheory_Lit_Nos_C1_twisted_sections_extend
 -- name    : UpperTheory.Lit.Nos.C1.twisted_sections_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:49.158907+00:00
 -- url     : https://prove2.me/theorems/5cf80a02-2916-52f2-93d2-56e9e792360e

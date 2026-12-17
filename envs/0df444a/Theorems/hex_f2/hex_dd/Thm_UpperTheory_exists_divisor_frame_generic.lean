@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_dd.Thm_UpperTheory_exists_divisor_frame_generic
 -- name    : UpperTheory.exists_divisor_frame_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:53.788523+00:00
 -- url     : https://prove2.me/theorems/f2dd44d1-4830-5036-907e-3d6cffcb9621

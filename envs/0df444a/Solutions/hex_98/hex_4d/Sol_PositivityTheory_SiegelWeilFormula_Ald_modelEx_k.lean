@@ -1,0 +1,32 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Ald.modelEx_k
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T18:24:25.669725+00:00
+-- url     : https://prove2.me/submissions/54fe59db-ee8a-4b16-ae43-c2d824ec0137
+
+import Definitions.hex_4b.hex_9d.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ModelEx
+import Definitions.hex_98.hex_4e.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_SplitStab
+import Definitions.hex_28.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_HalfIndexLattices_IsLatRepL
+import Definitions.hex_85.hex_73.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldCut
+import Definitions.hex_ed.hex_e2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_ModelExistsOfSiegelSmall
+import Definitions.hex_3d.hex_60.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldSiegelP
+import Definitions.hex_9d.hex_33.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_ThetaKernels_SiegelWeilAldModel
+import Theorems.hex_9b.hex_89.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelExists_of_siegelSmall
+import Theorems.hex_46.hex_4b.Thm_PositivityTheory_SiegelWeilFormula_Ald_siegelSmall_of_slice_k
+import Theorems.hex_45.hex_7f.Thm_PositivityTheory_SiegelWeilFormula_Ald_sliceFacts
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+noncomputable section
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Ald
+namespace PositivityTheory.SiegelWeilFormula.Ald
+theorem _root_.solution : _root_.PositivityTheory.SiegelWeilFormula.Ald.ModelEx_k := _root_.PositivityTheory.SiegelWeilFormula.Ald.modelExists_of_siegelSmall (_root_.PositivityTheory.SiegelWeilFormula.Ald.siegelSmall_of_slice_k sliceFacts)
+end PositivityTheory.SiegelWeilFormula.Ald

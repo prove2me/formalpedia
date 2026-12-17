@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bb.Thm_GlobalTheory_GoodTop_hasInt_corrDens_of_goodPatch
 -- name    : GlobalTheory.GoodTop.hasInt_corrDens_of_goodPatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:23.713484+00:00
 -- url     : https://prove2.me/theorems/6cbbec5c-caa3-548a-a793-650e1637e5ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_UpperTheory_frame_generic_integral
 -- name    : UpperTheory.frame_generic_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:08.914607+00:00
 -- url     : https://prove2.me/theorems/0fa01b93-fc10-5748-980c-aead7eb99355

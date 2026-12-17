@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_52.Thm_GlobalTheory_T_matching_monomial
 -- name    : GlobalTheory.T.matching_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:46:36.696558+00:00
 -- url     : https://prove2.me/theorems/17528a0f-69b7-5472-a633-b807bb8863d9

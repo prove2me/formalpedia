@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c1.Thm_ModelDimension_cusp_form_extension_vanishing
 -- name    : ModelDimension.cusp_form_extension_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:51.042594+00:00
 -- url     : https://prove2.me/theorems/96c13b88-432e-5b2e-a9fb-338b8e15f166

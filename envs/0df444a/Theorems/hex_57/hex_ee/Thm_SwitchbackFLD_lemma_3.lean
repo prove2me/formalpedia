@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ee.Thm_SwitchbackFLD_lemma_3
 -- name    : SwitchbackFLD.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:01:59.871144+00:00
 -- url     : https://prove2.me/theorems/57ee26ae-8aa6-5590-82f8-266ca19b5957

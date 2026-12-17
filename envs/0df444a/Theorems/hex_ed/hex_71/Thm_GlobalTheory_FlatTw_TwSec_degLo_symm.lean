@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_71.Thm_GlobalTheory_FlatTw_TwSec_degLo_symm
 -- name    : GlobalTheory.FlatTw.TwSec.degLo_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:47.292934+00:00
 -- url     : https://prove2.me/theorems/ed7140a9-44c2-579b-a5f1-0d8f54f438bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_86.Thm_GlobalTheory_MumTwistCP_exists_cp_transl
 -- name    : GlobalTheory.MumTwistCP.exists_cp_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:16.665893+00:00
 -- url     : https://prove2.me/theorems/2c861d40-0243-5239-a04a-aaba703d20ce

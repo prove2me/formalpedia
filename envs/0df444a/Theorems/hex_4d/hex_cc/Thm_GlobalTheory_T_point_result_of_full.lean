@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cc.Thm_GlobalTheory_T_point_result_of_full
 -- name    : GlobalTheory.T.point_result_of_full
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:11.583483+00:00
 -- url     : https://prove2.me/theorems/4dcc41d3-f996-56d9-b659-2a9df6cd08e9

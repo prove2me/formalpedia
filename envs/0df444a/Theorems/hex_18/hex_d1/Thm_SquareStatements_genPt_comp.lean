@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d1.Thm_SquareStatements_genPt_comp
 -- name    : SquareStatements.genPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:08.675481+00:00
 -- url     : https://prove2.me/theorems/18d1bcad-98d2-538f-980c-af251f1ea097

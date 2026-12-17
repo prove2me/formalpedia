@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ca.Thm_UpperTheory_eigenvariety_over_frame_alt
 -- name    : UpperTheory.eigenvariety_over_frame_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:50.218659+00:00
 -- url     : https://prove2.me/theorems/09ca0f23-6e4f-53ec-a9ac-e653f5f1c571

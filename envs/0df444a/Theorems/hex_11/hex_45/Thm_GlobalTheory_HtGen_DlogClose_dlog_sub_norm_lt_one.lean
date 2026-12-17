@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_45.Thm_GlobalTheory_HtGen_DlogClose_dlog_sub_norm_lt_one
 -- name    : GlobalTheory.HtGen.DlogClose.dlog_sub_norm_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:53.68592+00:00
 -- url     : https://prove2.me/theorems/11452d07-d8ed-536d-a98c-fa984a364fe7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_52.Thm_SwitchbackFLD_theorem_2
 -- name    : SwitchbackFLD.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:00:40.920343+00:00
 -- url     : https://prove2.me/theorems/1852c824-3fea-5502-bece-207cec6df03d

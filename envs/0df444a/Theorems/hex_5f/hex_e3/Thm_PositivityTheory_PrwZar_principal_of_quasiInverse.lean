@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e3.Thm_PositivityTheory_PrwZar_principal_of_quasiInverse
 -- name    : PositivityTheory.PrwZar.principal_of_quasiInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:07:42.770556+00:00
 -- url     : https://prove2.me/theorems/5fe3bd05-5b03-5915-9aee-a45364e05b91

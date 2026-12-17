@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f6.Thm_GlobalTheory_TInj_lattice_iso_eq_of_tautPts
 -- name    : GlobalTheory.TInj.lattice_iso_eq_of_tautPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:22.275084+00:00
 -- url     : https://prove2.me/theorems/c4f64f19-0eae-5db0-8dca-fb6f086e9c9c

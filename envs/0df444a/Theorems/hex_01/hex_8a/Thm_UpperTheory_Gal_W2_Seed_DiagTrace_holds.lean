@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8a.Thm_UpperTheory_Gal_W2_Seed_DiagTrace_holds
 -- name    : UpperTheory.Gal.W2.Seed.DiagTrace_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:26.139689+00:00
 -- url     : https://prove2.me/theorems/018ab8b9-66cd-5072-a10d-74a6947aac6e

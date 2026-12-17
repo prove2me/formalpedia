@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_aa.Thm_GlobalTheory_Mum_PFactor_ofFactor_e
 -- name    : GlobalTheory.Mum.PFactor.ofFactor_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:04.042855+00:00
 -- url     : https://prove2.me/theorems/7faaff4f-b0c7-58c8-a654-9993e45fbe61

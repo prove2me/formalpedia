@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8c.Thm_GlobalTheory_ShFam_Cell_inComp_of_le
 -- name    : GlobalTheory.ShFam.Cell.inComp_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:36.101621+00:00
 -- url     : https://prove2.me/theorems/248c7df0-5836-5226-814d-38588a8f3168

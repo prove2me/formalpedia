@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_f2.Thm_UpperTheory_Gal_W2_Seed_PerfOf_holds
 -- name    : UpperTheory.Gal.W2.Seed.PerfOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:32.734044+00:00
 -- url     : https://prove2.me/theorems/10f21577-7ce4-5cd3-a75b-90ec4209350f

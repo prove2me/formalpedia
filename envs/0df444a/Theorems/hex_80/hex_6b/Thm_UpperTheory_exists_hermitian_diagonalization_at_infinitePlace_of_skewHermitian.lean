@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_6b.Thm_UpperTheory_exists_hermitian_diagonalization_at_infinitePlace_of_skewHermitian
 -- name    : UpperTheory.exists_hermitian_diagonalization_at_infinitePlace_of_skewHermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:18.388421+00:00
 -- url     : https://prove2.me/theorems/806b4925-cf82-5834-8322-9a8b921a735c

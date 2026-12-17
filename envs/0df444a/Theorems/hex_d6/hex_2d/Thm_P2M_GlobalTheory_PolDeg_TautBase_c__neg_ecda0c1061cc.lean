@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2d.Thm_P2M_GlobalTheory_PolDeg_TautBase_c__neg_ecda0c1061cc
 -- name    : P2M_GlobalTheory_PolDeg_TautBase_c__neg_ecda0c1061cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:34.987868+00:00
 -- url     : https://prove2.me/theorems/d62d218c-ba5c-50fa-8839-70c8799c9c56

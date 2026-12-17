@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a4.Thm_GlobalTheory_ChartIdeal_idlAlong_eq_span_monomial
 -- name    : GlobalTheory.ChartIdeal.idlAlong_eq_span_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:07:51.772311+00:00
 -- url     : https://prove2.me/theorems/dba4c798-2f37-5350-9040-b443d412c145

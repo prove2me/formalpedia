@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d6.Thm_UpperTheory_Gal_W2_Seed_pRealIso
 -- name    : UpperTheory.Gal.W2.Seed.pRealIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:05.03072+00:00
 -- url     : https://prove2.me/theorems/c8d698c8-dc50-5585-84d9-b6f5622b4f46

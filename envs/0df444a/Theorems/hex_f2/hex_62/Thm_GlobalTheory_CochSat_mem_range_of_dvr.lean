@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_62.Thm_GlobalTheory_CochSat_mem_range_of_dvr
 -- name    : GlobalTheory.CochSat.mem_range_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:23.683637+00:00
 -- url     : https://prove2.me/theorems/f2620c3e-d87b-5fca-855d-cf1c40fdad8e

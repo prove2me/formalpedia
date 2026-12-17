@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_73.Thm_WeldedTreeHard_observation_2_6
 -- name    : WeldedTreeHard.observation_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:27.23536+00:00
 -- url     : https://prove2.me/theorems/c773c017-feca-53da-ac98-b35ba781b53b

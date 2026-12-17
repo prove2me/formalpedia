@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_95.Thm_PositivityTheory_PrwZar_relAmple_zb
 -- name    : PositivityTheory.PrwZar.relAmple_zb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:19.48349+00:00
 -- url     : https://prove2.me/theorems/f095f604-ab20-5077-829b-e7f437559876

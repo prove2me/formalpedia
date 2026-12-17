@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_61.Thm_PGLandscape_Regularized_barrier_greedy_kl_bound
 -- name    : PGLandscape.Regularized.barrier_greedy_kl_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:28:06.404982+00:00
 -- url     : https://prove2.me/theorems/da616324-d062-45f1-afee-920fb465bf31

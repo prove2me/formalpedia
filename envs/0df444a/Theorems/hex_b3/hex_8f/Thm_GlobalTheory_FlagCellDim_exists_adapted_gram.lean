@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_8f.Thm_GlobalTheory_FlagCellDim_exists_adapted_gram
 -- name    : GlobalTheory.FlagCellDim.exists_adapted_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:48.531615+00:00
 -- url     : https://prove2.me/theorems/b38fbd70-ac5d-5dfe-9043-c712dfca5cbd

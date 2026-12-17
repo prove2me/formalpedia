@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_43.Thm_PrivPrivSPA_lemma_3_3
 -- name    : PrivPrivSPA.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:24:41.22816+00:00
 -- url     : https://prove2.me/theorems/3b4346c6-acce-5122-9352-2f6b8219519b

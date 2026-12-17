@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_11.Thm_GlobalTheory_Mum_PreCover_nonempty_labCover
 -- name    : GlobalTheory.Mum.PreCover.nonempty_labCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:18.835883+00:00
 -- url     : https://prove2.me/theorems/6211940f-6517-5711-a793-9b7d6542c1de

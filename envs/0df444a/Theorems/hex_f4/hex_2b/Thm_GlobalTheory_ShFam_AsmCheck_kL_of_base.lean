@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_2b.Thm_GlobalTheory_ShFam_AsmCheck_kL_of_base
 -- name    : GlobalTheory.ShFam.AsmCheck.kL_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:52.00488+00:00
 -- url     : https://prove2.me/theorems/f42b2d4f-c429-5d99-87db-3ead4d4ccbb3

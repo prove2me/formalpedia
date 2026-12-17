@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e6.Thm_GlobalTheory_T_cover_refinement_exists
 -- name    : GlobalTheory.T.cover_refinement_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:55.690996+00:00
 -- url     : https://prove2.me/theorems/03e6a1be-a0f7-50c3-9af5-96fae64c29bc

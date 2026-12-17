@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3d.Thm_GlobalTheory_DetLine_exists_isLogChart_snc
 -- name    : GlobalTheory.DetLine.exists_isLogChart_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:02.395098+00:00
 -- url     : https://prove2.me/theorems/333d3565-e954-5b66-be34-f451c43d25af

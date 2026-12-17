@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e2.Thm_UpperTheory_Gal_LocalSmoothExtension_lefSum_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.lefSum_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:58.562485+00:00
 -- url     : https://prove2.me/theorems/03e2e192-03ce-52e8-bb02-4969b457a400

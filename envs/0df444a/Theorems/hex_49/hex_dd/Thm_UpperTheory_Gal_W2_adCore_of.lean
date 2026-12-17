@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_dd.Thm_UpperTheory_Gal_W2_adCore_of
 -- name    : UpperTheory.Gal.W2.adCore_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:35.511084+00:00
 -- url     : https://prove2.me/theorems/49dd8cc3-64fc-57b7-8d86-8f761b855974

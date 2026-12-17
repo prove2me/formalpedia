@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_60.Thm_GlobalTheory_Core_HypAt_hypL_at_points_alt
 -- name    : GlobalTheory.Core.HypAt.hypL_at_points_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:10.971318+00:00
 -- url     : https://prove2.me/theorems/22604bc7-608c-53e9-9ed7-5eaa058c8cdf

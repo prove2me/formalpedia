@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_23.Thm_GlobalTheory_T_exists_unit_killing_square_tripleFibreCocycle_mulTwo
 -- name    : GlobalTheory.T.exists_unit_killing_square_tripleFibreCocycle_mulTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:29.548059+00:00
 -- url     : https://prove2.me/theorems/f5236a63-e804-54ca-90c8-0830dd1746ad

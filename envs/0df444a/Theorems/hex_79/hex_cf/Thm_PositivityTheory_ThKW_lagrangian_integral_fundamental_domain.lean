@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cf.Thm_PositivityTheory_ThKW_lagrangian_integral_fundamental_domain
 -- name    : PositivityTheory.ThKW.lagrangian_integral_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:39.83779+00:00
 -- url     : https://prove2.me/theorems/79cf2cea-73e7-51aa-abea-12496951b14c

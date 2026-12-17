@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7c.Thm_GlobalTheory_T_exists_affine_nonzeroLocus_flat_local_baseChange
 -- name    : GlobalTheory.T.exists_affine_nonzeroLocus_flat_local_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:38.74848+00:00
 -- url     : https://prove2.me/theorems/217c8d32-bbb8-5ba8-acdf-25c3c6d2065e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ba.Thm_PositivityTheory_Xgn_TestGroupPoint_reducesAt_pack
 -- name    : PositivityTheory.Xgn.TestGroupPoint.reducesAt_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:43.11274+00:00
 -- url     : https://prove2.me/theorems/aaba0c36-f795-5515-82a6-f86c3b1f3231

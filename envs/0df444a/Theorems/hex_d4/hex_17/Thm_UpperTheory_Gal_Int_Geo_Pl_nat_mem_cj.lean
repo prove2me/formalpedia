@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_17.Thm_UpperTheory_Gal_Int_Geo_Pl_nat_mem_cj
 -- name    : UpperTheory.Gal.Int.Geo.Pl.nat_mem_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:36.418822+00:00
 -- url     : https://prove2.me/theorems/d4170281-479b-5cc4-9ee5-ec9268a3c6db

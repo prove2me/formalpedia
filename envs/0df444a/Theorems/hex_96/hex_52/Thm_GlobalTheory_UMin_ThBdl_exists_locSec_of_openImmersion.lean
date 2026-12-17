@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_52.Thm_GlobalTheory_UMin_ThBdl_exists_locSec_of_openImmersion
 -- name    : GlobalTheory.UMin.ThBdl.exists_locSec_of_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:12.947089+00:00
 -- url     : https://prove2.me/theorems/9652f78b-8129-504c-b563-a76bf9d9bc50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9c.Thm_UpperTheory_Gal_W2_Seed_pDeltaEx
 -- name    : UpperTheory.Gal.W2.Seed.pDeltaEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:01.414897+00:00
 -- url     : https://prove2.me/theorems/819c5abf-e2a7-5a01-8cac-cb8c6905bc6f

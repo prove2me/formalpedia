@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_3a.Thm_GlobalTheory_ConjCMPoint_conj_unif
 -- name    : GlobalTheory.ConjCMPoint.conj_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:29.709633+00:00
 -- url     : https://prove2.me/theorems/dc3ab285-8dc7-5902-beaf-23cbacb4832e

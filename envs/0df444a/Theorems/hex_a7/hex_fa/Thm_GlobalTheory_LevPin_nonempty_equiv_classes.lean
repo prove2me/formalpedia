@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fa.Thm_GlobalTheory_LevPin_nonempty_equiv_classes
 -- name    : GlobalTheory.LevPin.nonempty_equiv_classes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:50.599072+00:00
 -- url     : https://prove2.me/theorems/a7fa9dcf-e370-580f-afc3-512497d66d52

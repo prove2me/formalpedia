@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_95.Thm_GlobalTheory_Mean4O_Setup_IsFlagHeightData_eq_aux
 -- name    : GlobalTheory.Mean4O.Setup.IsFlagHeightData.eq_aux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:00.192484+00:00
 -- url     : https://prove2.me/theorems/289590af-7a8a-5d30-9c6e-11f908187017

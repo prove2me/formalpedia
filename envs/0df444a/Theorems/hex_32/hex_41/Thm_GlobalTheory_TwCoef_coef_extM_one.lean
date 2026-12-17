@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_41.Thm_GlobalTheory_TwCoef_coef_extM_one
 -- name    : GlobalTheory.TwCoef.coef_extM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:52.761517+00:00
 -- url     : https://prove2.me/theorems/3241d0a6-7695-5378-b40c-c7fce66baf40

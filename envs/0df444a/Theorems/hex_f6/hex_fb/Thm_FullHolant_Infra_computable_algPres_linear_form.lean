@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fb.Thm_FullHolant_Infra_computable_algPres_linear_form
 -- name    : FullHolant.Infra.computable_algPres_linear_form
--- status  : Open
+-- status  : Proved
 -- author  : @joaobasso
 -- created : 2026-12-17T06:49:15.750305+00:00
 -- url     : https://prove2.me/theorems/f6fb1843-4451-5f09-a44b-cf8a9924840d

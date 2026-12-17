@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_84.Thm_GlobalTheory_Mean4O_ReadsEx_nonempty_latModel
 -- name    : GlobalTheory.Mean4O.ReadsEx.nonempty_latModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:23:25.081589+00:00
 -- url     : https://prove2.me/theorems/ac84c0cd-7131-57cf-9481-63c9d6f3c60e

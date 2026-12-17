@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5a.Thm_GlobalTheory_TopAgree_red_iff
 -- name    : GlobalTheory.TopAgree.red_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:28:47.702042+00:00
 -- url     : https://prove2.me/theorems/c25a4a11-a7a9-5c06-a799-9a0d7118aa73

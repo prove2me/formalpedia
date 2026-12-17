@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ee.Thm_GlobalTheory_T_thetaSymmetricFunctions_integral_unit_normalLocalDomain
 -- name    : GlobalTheory.T.thetaSymmetricFunctions_integral_unit_normalLocalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:35.038096+00:00
 -- url     : https://prove2.me/theorems/38eeadcb-7efc-5718-9e37-eb82b539c9b2

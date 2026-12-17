@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_82.Thm_GlobalTheory_T_descent_data_chain_step
 -- name    : GlobalTheory.T.descent_data_chain_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:08.347105+00:00
 -- url     : https://prove2.me/theorems/7482b87a-1fa4-53b9-8073-0a11897ede2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_63.Thm_GlobalTheory_RegSW_WeakModel_met_aniso
 -- name    : GlobalTheory.RegSW.WeakModel.met_aniso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:54.109516+00:00
 -- url     : https://prove2.me/theorems/9063952c-7499-58c1-942a-60bdc417c1f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_28.Thm_GlobalTheory_SiegelLawDblTargetF_lagr_law
 -- name    : GlobalTheory.SiegelLawDblTargetF.lagr_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:46:01.438474+00:00
 -- url     : https://prove2.me/theorems/9a286b53-89cc-596f-8e2d-778f39d99f98

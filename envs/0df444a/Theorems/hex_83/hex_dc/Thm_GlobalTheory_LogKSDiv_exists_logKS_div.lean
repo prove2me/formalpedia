@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_dc.Thm_GlobalTheory_LogKSDiv_exists_logKS_div
 -- name    : GlobalTheory.LogKSDiv.exists_logKS_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:19.475486+00:00
 -- url     : https://prove2.me/theorems/83dc6d82-063b-51c7-bb11-70607acb40cd

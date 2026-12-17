@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_dc.Thm_Young_Hybrid_sum_pairs_conductor_eq
 -- name    : Young.Hybrid.sum_pairs_conductor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:03.097054+00:00
 -- url     : https://prove2.me/theorems/39dcb686-6768-54c7-871f-84c402ce1dc0

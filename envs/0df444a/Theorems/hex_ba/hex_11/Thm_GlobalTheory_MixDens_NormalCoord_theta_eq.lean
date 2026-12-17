@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_11.Thm_GlobalTheory_MixDens_NormalCoord_theta_eq
 -- name    : GlobalTheory.MixDens.NormalCoord.theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:06.556128+00:00
 -- url     : https://prove2.me/theorems/ba115090-8f59-5f2b-b2b5-45256d8de771

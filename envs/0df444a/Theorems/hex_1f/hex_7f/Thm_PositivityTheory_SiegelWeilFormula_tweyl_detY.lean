@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7f.Thm_PositivityTheory_SiegelWeilFormula_tweyl_detY
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.detY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:32.637928+00:00
 -- url     : https://prove2.me/theorems/1f7f2267-b7b6-58e4-a547-da575f4aaa72

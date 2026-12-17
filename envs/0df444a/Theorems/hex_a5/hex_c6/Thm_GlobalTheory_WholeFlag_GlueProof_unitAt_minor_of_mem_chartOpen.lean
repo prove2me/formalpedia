@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c6.Thm_GlobalTheory_WholeFlag_GlueProof_unitAt_minor_of_mem_chartOpen
 -- name    : GlobalTheory.WholeFlag.GlueProof.unitAt_minor_of_mem_chartOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:19:50.337601+00:00
 -- url     : https://prove2.me/theorems/a5c6c1a5-8ba9-580f-8240-48de15d11adf

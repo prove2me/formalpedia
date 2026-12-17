@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_db.Thm_SheetDecomposition_pieces_of
 -- name    : SheetDecomposition.pieces_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:17.166144+00:00
 -- url     : https://prove2.me/theorems/35dba9a8-bfa3-55de-add1-e16fd07d67ee

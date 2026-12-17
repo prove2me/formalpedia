@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d1.Thm_GlobalTheory_TwoTors_TripleProd_isPullback
 -- name    : GlobalTheory.TwoTors.TripleProd.isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:26.439868+00:00
 -- url     : https://prove2.me/theorems/44d16c95-5e22-5532-bb57-360f444c34b9

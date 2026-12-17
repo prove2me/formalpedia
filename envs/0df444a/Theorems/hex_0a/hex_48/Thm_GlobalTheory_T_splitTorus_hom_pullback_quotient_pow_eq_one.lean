@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_48.Thm_GlobalTheory_T_splitTorus_hom_pullback_quotient_pow_eq_one
 -- name    : GlobalTheory.T.splitTorus_hom_pullback_quotient_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:51:53.027884+00:00
 -- url     : https://prove2.me/theorems/0a484a16-68ec-5c88-9a1b-64cbb01c16f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b3.Thm_Young_Hybrid_norm_nuFac_le
 -- name    : Young.Hybrid.norm_nuFac_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:52.367824+00:00
 -- url     : https://prove2.me/theorems/9fb33fd0-4b98-5303-bd21-2e2120439ea4

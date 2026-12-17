@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_dd.Thm_GlobalTheory_WeilAdjoint_map_unit_eq
 -- name    : GlobalTheory.WeilAdjoint.map_unit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:18:49.804137+00:00
 -- url     : https://prove2.me/theorems/87ddb4bf-2dac-5262-9306-9b936e24c49f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_bd.Thm_GlobalTheory_T_exists_routeDatum_translationCombination_goodPlace
 -- name    : GlobalTheory.T.exists_routeDatum_translationCombination_goodPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:23:26.341792+00:00
 -- url     : https://prove2.me/theorems/95bd32ad-9635-59be-992f-58cc5fd55eb2

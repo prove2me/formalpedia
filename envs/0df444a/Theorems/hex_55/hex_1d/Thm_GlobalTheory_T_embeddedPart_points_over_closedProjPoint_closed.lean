@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1d.Thm_GlobalTheory_T_embeddedPart_points_over_closedProjPoint_closed
 -- name    : GlobalTheory.T.embeddedPart_points_over_closedProjPoint_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:53.33338+00:00
 -- url     : https://prove2.me/theorems/551db8f7-4436-50d1-9cea-d20d8d422469

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ed.Thm_UpperTheory_Gal_LocalSmoothExtension_legBc_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.legBc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:53.537415+00:00
 -- url     : https://prove2.me/theorems/d8ed12cb-af12-5580-af56-3586c2036e60

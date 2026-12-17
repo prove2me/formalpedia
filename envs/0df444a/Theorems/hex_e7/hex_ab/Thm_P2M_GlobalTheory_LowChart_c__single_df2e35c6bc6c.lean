@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ab.Thm_P2M_GlobalTheory_LowChart_c__single_df2e35c6bc6c
 -- name    : P2M_GlobalTheory_LowChart_c__single_df2e35c6bc6c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:59.068725+00:00
 -- url     : https://prove2.me/theorems/e7abefa8-514f-5bcc-81b9-60137626f625

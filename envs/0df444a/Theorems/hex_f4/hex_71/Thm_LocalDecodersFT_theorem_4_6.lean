@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_71.Thm_LocalDecodersFT_theorem_4_6
 -- name    : LocalDecodersFT.theorem_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:52.535485+00:00
 -- url     : https://prove2.me/theorems/f471250d-1d8c-5cf0-93dc-19945cac6bf6

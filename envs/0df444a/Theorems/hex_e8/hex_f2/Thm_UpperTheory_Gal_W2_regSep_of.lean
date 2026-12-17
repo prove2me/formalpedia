@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f2.Thm_UpperTheory_Gal_W2_regSep_of
 -- name    : UpperTheory.Gal.W2.regSep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:03.539765+00:00
 -- url     : https://prove2.me/theorems/e8f26ef8-bc4c-5518-a097-cccaf8681b64

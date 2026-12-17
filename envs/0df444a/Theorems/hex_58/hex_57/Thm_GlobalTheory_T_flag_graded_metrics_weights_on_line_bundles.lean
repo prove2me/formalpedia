@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_57.Thm_GlobalTheory_T_flag_graded_metrics_weights_on_line_bundles
 -- name    : GlobalTheory.T.flag_graded_metrics_weights_on_line_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:14.57296+00:00
 -- url     : https://prove2.me/theorems/5857bde1-ad9b-5767-82a8-7f86f851bb22

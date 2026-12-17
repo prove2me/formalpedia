@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ca.Thm_UpperTheory_exists_vector_bundle_gluing
 -- name    : UpperTheory.exists_vector_bundle_gluing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:01.781608+00:00
 -- url     : https://prove2.me/theorems/85ca58ee-a6da-5c30-b6ca-4efa3a0ba6b6

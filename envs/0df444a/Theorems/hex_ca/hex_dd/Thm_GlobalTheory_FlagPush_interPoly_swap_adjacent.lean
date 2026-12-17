@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_dd.Thm_GlobalTheory_FlagPush_interPoly_swap_adjacent
 -- name    : GlobalTheory.FlagPush.interPoly_swap_adjacent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:42:18.68792+00:00
 -- url     : https://prove2.me/theorems/cadd6689-71fa-5179-a923-faee2febf2ca

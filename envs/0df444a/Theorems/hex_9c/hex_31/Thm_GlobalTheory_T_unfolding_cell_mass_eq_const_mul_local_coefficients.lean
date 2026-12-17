@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_31.Thm_GlobalTheory_T_unfolding_cell_mass_eq_const_mul_local_coefficients
 -- name    : GlobalTheory.T.unfolding_cell_mass_eq_const_mul_local_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:10.347082+00:00
 -- url     : https://prove2.me/theorems/9c313c4f-6194-5cf7-9251-4bc598766fc8

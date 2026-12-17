@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_fe.Thm_CompanionTheory_RgDs_B_discreteSeriesUpqExists
 -- name    : CompanionTheory.RgDs.B.discreteSeriesUpqExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:10.621478+00:00
 -- url     : https://prove2.me/theorems/cbfed54b-d2fe-5613-b4a7-ed0e8f909602

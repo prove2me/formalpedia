@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_63.Thm_GlobalTheory_T_exists_thetaSeries_rational_vector_ne_zero_of_cuspForms
 -- name    : GlobalTheory.T.exists_thetaSeries_rational_vector_ne_zero_of_cuspForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:35:14.313825+00:00
 -- url     : https://prove2.me/theorems/f163e005-aa57-5bb3-8efc-d6960bd6a1ae

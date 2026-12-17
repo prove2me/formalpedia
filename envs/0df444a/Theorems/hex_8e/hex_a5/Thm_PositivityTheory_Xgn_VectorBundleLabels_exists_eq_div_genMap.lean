@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a5.Thm_PositivityTheory_Xgn_VectorBundleLabels_exists_eq_div_genMap
 -- name    : PositivityTheory.Xgn.VectorBundleLabels.exists_eq_div_genMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:29.031654+00:00
 -- url     : https://prove2.me/theorems/8ea55b7b-dee8-53af-85cd-02c6ed348cb0

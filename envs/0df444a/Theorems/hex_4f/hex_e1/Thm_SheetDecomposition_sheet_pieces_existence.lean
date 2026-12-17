@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e1.Thm_SheetDecomposition_sheet_pieces_existence
 -- name    : SheetDecomposition.sheet_pieces_existence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:39.818014+00:00
 -- url     : https://prove2.me/theorems/4fe1afd0-5548-5584-bf15-b84c4b29920a

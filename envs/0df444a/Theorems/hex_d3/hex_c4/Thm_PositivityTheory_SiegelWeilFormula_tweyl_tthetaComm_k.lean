@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c4.Thm_PositivityTheory_SiegelWeilFormula_tweyl_tthetaComm_k
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.tthetaComm_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:09.046998+00:00
 -- url     : https://prove2.me/theorems/d3c4c402-5f90-5f0d-a56d-6dc8841c00a6

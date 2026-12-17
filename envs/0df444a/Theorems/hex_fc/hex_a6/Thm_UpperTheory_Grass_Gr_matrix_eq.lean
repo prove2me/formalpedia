@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a6.Thm_UpperTheory_Grass_Gr_matrix_eq
 -- name    : UpperTheory.Grass.Gr.matrix_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:58.865933+00:00
 -- url     : https://prove2.me/theorems/fca60df4-4c1b-52e5-a33a-34254ef7986a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_04.Thm_UpperTheory_chart_minors_valuation_bound
 -- name    : UpperTheory.chart_minors_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:55.367478+00:00
 -- url     : https://prove2.me/theorems/ef046a46-ada0-5b76-8a3e-805c0dff7897

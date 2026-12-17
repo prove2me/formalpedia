@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b3.Thm_AdvFTQC_Codes_theorem_4_2
 -- name    : AdvFTQC.Codes.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:26:39.63062+00:00
 -- url     : https://prove2.me/theorems/51b345d0-eab8-5be6-bfd6-d0c977237f06

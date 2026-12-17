@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_4f.Thm_UpperTheory_Gal_G3_pTatePull
 -- name    : UpperTheory.Gal.G3.pTatePull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:43.131489+00:00
 -- url     : https://prove2.me/theorems/d64f1155-d425-5ef5-972a-17f5615baaaa

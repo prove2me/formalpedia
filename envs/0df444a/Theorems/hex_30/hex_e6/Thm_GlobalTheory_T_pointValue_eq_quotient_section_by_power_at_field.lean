@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e6.Thm_GlobalTheory_T_pointValue_eq_quotient_section_by_power_at_field
 -- name    : GlobalTheory.T.pointValue_eq_quotient_section_by_power_at_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:15.101058+00:00
 -- url     : https://prove2.me/theorems/30e6d79a-7742-5308-9a1c-cb0f928c6ce5

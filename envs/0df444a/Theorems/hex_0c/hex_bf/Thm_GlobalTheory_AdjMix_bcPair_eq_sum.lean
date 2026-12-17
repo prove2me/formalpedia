@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_bf.Thm_GlobalTheory_AdjMix_bcPair_eq_sum
 -- name    : GlobalTheory.AdjMix.bcPair_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:26.293904+00:00
 -- url     : https://prove2.me/theorems/0cbfa49c-977c-5537-9277-3f99766912d4

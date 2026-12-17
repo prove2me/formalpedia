@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e1.Thm_GlobalTheory_WeilAdjoint_map_comp_weilHom
 -- name    : GlobalTheory.WeilAdjoint.map_comp_weilHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:20:29.175622+00:00
 -- url     : https://prove2.me/theorems/0de1e595-10de-5139-82b4-083d7125429d

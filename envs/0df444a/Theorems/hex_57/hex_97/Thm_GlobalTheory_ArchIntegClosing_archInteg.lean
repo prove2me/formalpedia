@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_97.Thm_GlobalTheory_ArchIntegClosing_archInteg
 -- name    : GlobalTheory.ArchIntegClosing.archInteg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:30.792829+00:00
 -- url     : https://prove2.me/theorems/579768fe-7759-564c-991b-5a124ce7e3dc

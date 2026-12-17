@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_91.Thm_GlobalTheory_ThKTorus_Scale_norm_eval_torus_le
 -- name    : GlobalTheory.ThKTorus.Scale.norm_eval_torus_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:58.202487+00:00
 -- url     : https://prove2.me/theorems/6c91c344-e25d-5ca5-85f9-073775aaa417

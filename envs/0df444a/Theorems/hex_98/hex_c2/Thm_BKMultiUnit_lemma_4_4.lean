@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c2.Thm_BKMultiUnit_lemma_4_4
 -- name    : BKMultiUnit.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:23:41.118863+00:00
 -- url     : https://prove2.me/theorems/98c2d4d3-32d6-5ef0-af94-3fb2b74aac97

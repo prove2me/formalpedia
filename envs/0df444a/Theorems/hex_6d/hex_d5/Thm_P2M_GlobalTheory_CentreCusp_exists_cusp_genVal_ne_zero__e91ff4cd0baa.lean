@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d5.Thm_P2M_GlobalTheory_CentreCusp_exists_cusp_genVal_ne_zero__e91ff4cd0baa
 -- name    : P2M_GlobalTheory_CentreCusp_exists_cusp_genVal_ne_zero__e91ff4cd0baa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:59:35.700767+00:00
 -- url     : https://prove2.me/theorems/6dd5b8e7-c8a7-5870-857a-008ec805ce01

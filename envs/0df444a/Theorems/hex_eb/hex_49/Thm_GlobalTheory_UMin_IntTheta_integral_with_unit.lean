@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_49.Thm_GlobalTheory_UMin_IntTheta_integral_with_unit
 -- name    : GlobalTheory.UMin.IntTheta.integral_with_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:51:06.326832+00:00
 -- url     : https://prove2.me/theorems/eb499b94-0fad-532f-a49a-c989ee104358

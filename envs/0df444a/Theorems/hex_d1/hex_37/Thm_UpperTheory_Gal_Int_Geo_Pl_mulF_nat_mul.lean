@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_37.Thm_UpperTheory_Gal_Int_Geo_Pl_mulF_nat_mul
 -- name    : UpperTheory.Gal.Int.Geo.Pl.mulF_nat_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:56.279655+00:00
 -- url     : https://prove2.me/theorems/d137eca1-e9c4-5ec6-8917-2d13052ba07d

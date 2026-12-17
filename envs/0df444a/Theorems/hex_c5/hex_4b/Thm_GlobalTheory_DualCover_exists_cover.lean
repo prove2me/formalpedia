@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_4b.Thm_GlobalTheory_DualCover_exists_cover
 -- name    : GlobalTheory.DualCover.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:47.214486+00:00
 -- url     : https://prove2.me/theorems/c54bb3a0-7373-5474-b3c7-309be8df96f2

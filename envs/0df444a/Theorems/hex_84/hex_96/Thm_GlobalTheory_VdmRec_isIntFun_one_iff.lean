@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_96.Thm_GlobalTheory_VdmRec_isIntFun_one_iff
 -- name    : GlobalTheory.VdmRec.isIntFun_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:33.471058+00:00
 -- url     : https://prove2.me/theorems/8496d85d-eac4-5ae9-9b5d-6cc3f2f9106d

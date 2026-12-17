@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_75.Thm_GlobalTheory_T_exists_realisedThetaSystem_normalLevelModel
 -- name    : GlobalTheory.T.exists_realisedThetaSystem_normalLevelModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:33.117278+00:00
 -- url     : https://prove2.me/theorems/7b7536cb-a148-59dc-b32b-2456e12b1b1e

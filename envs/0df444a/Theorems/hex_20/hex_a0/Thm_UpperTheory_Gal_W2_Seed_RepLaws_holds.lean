@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a0.Thm_UpperTheory_Gal_W2_Seed_RepLaws_holds
 -- name    : UpperTheory.Gal.W2.Seed.RepLaws_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:46.115214+00:00
 -- url     : https://prove2.me/theorems/20a0f6f4-7862-5f2a-ac35-ce228441c61a

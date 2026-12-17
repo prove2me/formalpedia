@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_88.Thm_UpperTheory_Gal_W2_Seed_pTrEx
 -- name    : UpperTheory.Gal.W2.Seed.pTrEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:44.693589+00:00
 -- url     : https://prove2.me/theorems/c2888b86-0185-59e7-bcf3-ed27300d2571

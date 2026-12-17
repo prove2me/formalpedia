@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_71.Thm_GlobalTheory_T_exists_uniformisedGroup_galoisAutomorphism_map
 -- name    : GlobalTheory.T.exists_uniformisedGroup_galoisAutomorphism_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:17.533167+00:00
 -- url     : https://prove2.me/theorems/2e71671d-125f-5b5f-943a-d36f151cd8bb

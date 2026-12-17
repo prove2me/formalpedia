@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_15.Thm_PositivityTheory_PrwZar_Z2_pfiF_fib_closed
 -- name    : PositivityTheory.PrwZar.Z2.pfiF_fib_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:11.709553+00:00
 -- url     : https://prove2.me/theorems/7d15b1db-b7f0-5118-90a7-4e5cd914ad99

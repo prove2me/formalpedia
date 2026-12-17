@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_3a.Thm_GlobalTheory_T_exists_cover_regularising_functions
 -- name    : GlobalTheory.T.exists_cover_regularising_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:37:56.954468+00:00
 -- url     : https://prove2.me/theorems/213af9de-73ee-55e1-91bd-5c60b068bcca

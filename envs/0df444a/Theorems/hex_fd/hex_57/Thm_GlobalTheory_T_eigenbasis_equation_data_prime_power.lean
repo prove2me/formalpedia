@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_57.Thm_GlobalTheory_T_eigenbasis_equation_data_prime_power
 -- name    : GlobalTheory.T.eigenbasis_equation_data_prime_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:13.865563+00:00
 -- url     : https://prove2.me/theorems/fd571cd2-5171-5e96-95b8-0406b8a0494e

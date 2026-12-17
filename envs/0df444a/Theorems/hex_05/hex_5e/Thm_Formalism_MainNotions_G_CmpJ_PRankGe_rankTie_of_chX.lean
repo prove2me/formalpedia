@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5e.Thm_Formalism_MainNotions_G_CmpJ_PRankGe_rankTie_of_chX
 -- name    : Formalism.MainNotions.G.CmpJ.PRankGe.rankTie_of_chX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:16.035713+00:00
 -- url     : https://prove2.me/theorems/055e6421-fb61-5fc6-9751-4591ef85db8e

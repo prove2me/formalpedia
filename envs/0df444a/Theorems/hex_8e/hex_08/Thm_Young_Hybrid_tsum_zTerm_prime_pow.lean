@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_08.Thm_Young_Hybrid_tsum_zTerm_prime_pow
 -- name    : Young.Hybrid.tsum_zTerm_prime_pow
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:45.566628+00:00
 -- url     : https://prove2.me/theorems/8e082bae-95af-5e4b-b104-cfee2f3111a3

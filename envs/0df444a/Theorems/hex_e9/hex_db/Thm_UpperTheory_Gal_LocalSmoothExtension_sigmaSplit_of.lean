@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_db.Thm_UpperTheory_Gal_LocalSmoothExtension_sigmaSplit_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.sigmaSplit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:37.143741+00:00
 -- url     : https://prove2.me/theorems/e9dbadc0-9cd2-5eff-8e2d-b32ce4179638

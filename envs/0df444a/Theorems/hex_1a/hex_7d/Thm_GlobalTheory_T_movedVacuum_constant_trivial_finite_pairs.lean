@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7d.Thm_GlobalTheory_T_movedVacuum_constant_trivial_finite_pairs
 -- name    : GlobalTheory.T.movedVacuum_constant_trivial_finite_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:00:20.124248+00:00
 -- url     : https://prove2.me/theorems/1a7da957-6aab-5788-a461-dede23851b67

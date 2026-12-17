@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.absThm
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:26:14.810372+00:00
+-- url     : https://prove2.me/submissions/8059a34a-54a6-4cf2-b726-358e108b81d3
+
+import Definitions.hex_6e.hex_91.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_VanishTop
+import Definitions.hex_2f.hex_5e.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_AbsoluteConvergence_GenCoreTop
+import Definitions.hex_63.hex_a2.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GaussianPlaneIntegrals_NullIff
+import Definitions.hex_39.hex_a8.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_PolynomialDerivatives_LcOf
+import Definitions.hex_28.hex_ad.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_Wtc
+import Definitions.hex_11.hex_b9.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_StrongEisensteinBounds_Strong
+import Definitions.hex_59.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaAutomorphicOfConvergenceStatement
+import Definitions.hex_f9.hex_4a.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_VanishTop2
+import Theorems.hex_74.hex_e2.Thm_PositivityTheory_Rg_Sw_AbsSt_absThm_of
+import Theorems.hex_c3.hex_c5.Thm_PositivityTheory_Rg_Sw_cyc_of
+import Theorems.hex_27.hex_a6.Thm_PositivityTheory_Rg_Sw_fft
+import Theorems.hex_17.hex_65.Thm_PositivityTheory_Rg_Sw_lc_of
+import Theorems.hex_ef.hex_22.Thm_PositivityTheory_Rg_Sw_lv
+import Theorems.hex_42.hex_4c.Thm_PositivityTheory_Rg_Sw_nullIff
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.Glob
+namespace PositivityTheory.Rg.Sw.Glob
+theorem _root_.solution : AbsThm := AbsSt.absThm_of lv (cyc_of fft) (lc_of fft) nullIff
+end PositivityTheory.Rg.Sw.Glob

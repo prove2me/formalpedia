@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a6.Thm_GlobalTheory_VdmCoef_total_eq
 -- name    : GlobalTheory.VdmCoef.total_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:14:39.265277+00:00
 -- url     : https://prove2.me/theorems/baa69772-9e28-55ad-b9d1-f8aa1ed25d0d

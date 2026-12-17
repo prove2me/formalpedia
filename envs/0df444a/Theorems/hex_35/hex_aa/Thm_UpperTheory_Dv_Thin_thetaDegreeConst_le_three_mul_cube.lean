@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_aa.Thm_UpperTheory_Dv_Thin_thetaDegreeConst_le_three_mul_cube
 -- name    : UpperTheory.Dv.Thin.thetaDegreeConst_le_three_mul_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:10.117073+00:00
 -- url     : https://prove2.me/theorems/35aafaf8-fe74-5dba-86af-2a7ad11bad5f

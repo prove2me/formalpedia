@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_30.Thm_Young_Hybrid_smoothSumSmall_regroup
 -- name    : Young.Hybrid.smoothSumSmall_regroup
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:19.143343+00:00
 -- url     : https://prove2.me/theorems/ca30c0b6-950d-5554-b424-3621b623769c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_99.Thm_GlobalTheory_T_exists_rational_logCanonicalThreshold_at_point
 -- name    : GlobalTheory.T.exists_rational_logCanonicalThreshold_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:29:27.615128+00:00
 -- url     : https://prove2.me/theorems/5599c92c-fb87-5f0a-bd9f-5267d43dc83b

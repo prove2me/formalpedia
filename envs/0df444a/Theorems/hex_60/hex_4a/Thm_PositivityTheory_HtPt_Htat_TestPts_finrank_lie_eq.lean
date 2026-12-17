@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4a.Thm_PositivityTheory_HtPt_Htat_TestPts_finrank_lie_eq
 -- name    : PositivityTheory.HtPt.Htat.TestPts.finrank_lie_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:46.486231+00:00
 -- url     : https://prove2.me/theorems/604a2928-b047-550c-8b43-00ee682eda6b

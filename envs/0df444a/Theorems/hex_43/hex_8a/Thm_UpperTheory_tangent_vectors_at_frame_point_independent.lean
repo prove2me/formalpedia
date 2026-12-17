@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8a.Thm_UpperTheory_tangent_vectors_at_frame_point_independent
 -- name    : UpperTheory.tangent_vectors_at_frame_point_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:11.158802+00:00
 -- url     : https://prove2.me/theorems/438ae454-d4af-57ee-a220-f26c56177501

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b4.Thm_Young_Hybrid_charPart_delta_eq
 -- name    : Young.Hybrid.charPart_delta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:04.55036+00:00
 -- url     : https://prove2.me/theorems/22b44582-7d51-571c-b5ec-0aebe64db53a

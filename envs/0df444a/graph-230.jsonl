@@ -5932,7 +5932,7 @@
 {"parent": "GlobalTheory.FlatTrans.up_bigPt", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalFlatMapFactorIntertwinesTranslations", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatTrans.up_bigPt", "child": "Formalism.IndefR.CxPass.LevelOperators.Hyp.up", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp16_k2008", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ManyBodyChirality.theorem_7", "child": "ManyBodyChirality_AnyonTheory", "via": ["statement"]}
+{"parent": "ManyBodyChirality.theorem_7", "child": "ManyBodyChirality_AnyonTheory", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinOrth.thetaNormSq_heisenbergOp_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_SqNormIntegralFundamentalDomainEqL2NormSq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinOrth.thetaNormSq_heisenbergOp_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ApplyAddInfRat", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinOrth.thetaNormSq_heisenbergOp_invariant", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_RealIdemMulOfReal", "via": ["solution", "statement"]}
@@ -8036,7 +8036,7 @@
 {"parent": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "child": "P2M_Formalism_BasicNotions_Examples__exampleRanks_t_ec1b9c4ed304", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "child": "Formalism.L2.Col.FunAt.sum", "via": ["statement"]}
 {"parent": "Formalism_LocalToGlobal_KernelLattices_ColumnData", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["statement"]}
-{"parent": "ManyBodyChirality.theorem_6", "child": "ManyBodyChirality_AnyonTheory", "via": ["statement"]}
+{"parent": "ManyBodyChirality.theorem_6", "child": "ManyBodyChirality_AnyonTheory", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockRealOrth.cplxO_pm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorsOverVacuaDenseThetaFunctions", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockRealOrth.cplxO_pm", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockCreationPreservesFockVectorsTwoFrames", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FockRealOrth.cplxO_pm", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_OrthRealHeisenbergTranslatesVacuumOfOrthFock", "via": ["solution", "statement"]}
@@ -8954,7 +8954,7 @@
 {"parent": "GlobalTheory.T.heisenbergOneParamDeriv_orthDecJoined_eq_sum", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_EqZeroOfAeFundamentalDomain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heisenbergOneParamDeriv_orthDecJoined_eq_sum", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.heisenbergOneParamDeriv_orthDecJoined_eq_sum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsBiThetaIffJoin", "via": ["solution", "statement"]}
-{"parent": "ManyBodyChirality.lemma_1", "child": "ManyBodyChirality_AnyonTheory", "via": ["statement"]}
+{"parent": "ManyBodyChirality.lemma_1", "child": "ManyBodyChirality_AnyonTheory", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.WGlue.weighted_uniform_rotated_of_expansion_alt_alt", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_TheoremBConstants", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.WGlue.weighted_uniform_rotated_of_expansion_alt_alt", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory.WaveGrid.WGlue.weighted_uniform_rotated_of_expansion_alt_alt", "child": "Formalism_SharpRestriction_CuspSpanNormBounds_RatioInvLeFrameFactor", "via": ["solution", "statement"]}
@@ -22115,7 +22115,7 @@
 {"parent": "GlobalTheory.BumpMixQuasi.pair_rat", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_WittExtensionSumMulMiddleCoordinate", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BumpMixQuasi.pair_rat", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BumpMixQuasi.pair_rat", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PoincareSumOverRationalHomThetaLawZeroCore", "via": ["solution", "statement"]}
-{"parent": "ManyBodyChirality.theorem_1", "child": "ManyBodyChirality_AnyonTheory", "via": ["statement"]}
+{"parent": "ManyBodyChirality.theorem_1", "child": "ManyBodyChirality_AnyonTheory", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSmoothFunAndRightDerivEqLeftInvariantVectorFieStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSmoothFunAndRightDerivEqLeftInvariantVectorField", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSmoothFunAndRightDerivEqLeftInvariantVectorFieStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsExpLieAlgebraComplexUnits", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsSmoothFunAndRightDerivEqLeftInvariantVectorFieStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfMemWeakIn", "via": ["statement"]}
@@ -24422,8 +24422,8 @@
 {"parent": "GlobalTheory.LocMod.DblInhab.eventually_isUnram", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StandardCharacterConductorAlmostAllStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.DblInhab.eventually_isUnram", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousSingleAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocMod.DblInhab.eventually_isUnram", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_InfinitelyManySplitPlacesStatement", "via": ["solution", "statement"]}
-{"parent": "ManyBodyChirality.lemma_8", "child": "ManyBodyChirality_Purification", "via": ["statement"]}
-{"parent": "ManyBodyChirality.lemma_8", "child": "WildeQIT_partialTrace", "via": ["statement"]}
+{"parent": "ManyBodyChirality.lemma_8", "child": "ManyBodyChirality_Purification", "via": ["solution", "statement"]}
+{"parent": "ManyBodyChirality.lemma_8", "child": "WildeQIT_partialTrace", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PcAdd.iterated_sub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PartialCoefficientSub", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PcAdd.iterated_sub", "child": "Development_WeilBound_RepresentationTheoryGL_RegularisedSiegelWeil_ThetaIdempotents_HeckeEta", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.PcAdd.iterated_sub", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FourierZeroHolds", "via": ["solution", "statement"]}
@@ -26004,7 +26004,7 @@
 {"parent": "GlobalTheory.SplitSelfDual.selfDual_lattice_split", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LawLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitSelfDual.selfDual_lattice_split", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_NotMemSpanOfCommute", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitSelfDual.selfDual_lattice_split", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_AddCharConductorAndHaarIntegersExist", "via": ["solution", "statement"]}
-{"parent": "PlanckThermal.eq_C9", "child": "PlanckThermal_Basic", "via": ["statement"]}
+{"parent": "PlanckThermal.eq_C9", "child": "PlanckThermal_Basic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.placesToAdeles", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacuaStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.placesToAdeles", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PlacewiseToAdelicDecompositionForall", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.placesToAdeles", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SelfDualImageAdelicPointWittCoreStatement", "via": ["solution", "statement"]}

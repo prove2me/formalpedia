@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_PositivityTheory_Rg_Sw_Glob_UnipH_mat_iota_nU
 -- name    : PositivityTheory.Rg.Sw.Glob.UnipH.mat_iota_nU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:16.884971+00:00
 -- url     : https://prove2.me/theorems/14c5ef17-8d10-54c3-8f86-b68313f7b092

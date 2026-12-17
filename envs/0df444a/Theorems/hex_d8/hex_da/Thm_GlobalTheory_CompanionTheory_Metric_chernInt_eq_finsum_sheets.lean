@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_da.Thm_GlobalTheory_CompanionTheory_Metric_chernInt_eq_finsum_sheets
 -- name    : GlobalTheory.CompanionTheory.Metric.chernInt_eq_finsum_sheets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:10.356484+00:00
 -- url     : https://prove2.me/theorems/d8daa398-6c30-5966-8981-9c2216ff4982

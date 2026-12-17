@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cb.Thm_UpperTheory_BaseChangeIdentities_baseChange_speh_of_discreteSeries
 -- name    : UpperTheory.BaseChangeIdentities.baseChange_speh_of_discreteSeries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:11.653587+00:00
 -- url     : https://prove2.me/theorems/47cbae51-7377-573e-b748-3c928e43779c

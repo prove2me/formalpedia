@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e0.Thm_GlobalTheory_thetaConst_pow_eq_at_root
 -- name    : GlobalTheory.thetaConst_pow_eq_at_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:14.63511+00:00
 -- url     : https://prove2.me/theorems/3de011ee-ac69-5037-84f2-03adecf5e049

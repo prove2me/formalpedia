@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_40.Thm_GlobalTheory_CochInt_exists_bcTan_eq_of_isCochFrame
 -- name    : GlobalTheory.CochInt.exists_bcTan_eq_of_isCochFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:53.528417+00:00
 -- url     : https://prove2.me/theorems/97407806-4d4f-5108-aecf-e434ed9fccf4

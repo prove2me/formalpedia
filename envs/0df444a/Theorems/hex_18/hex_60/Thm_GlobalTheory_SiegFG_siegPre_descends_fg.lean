@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_60.Thm_GlobalTheory_SiegFG_siegPre_descends_fg
 -- name    : GlobalTheory.SiegFG.siegPre_descends_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:22.018117+00:00
 -- url     : https://prove2.me/theorems/18607701-9b4e-531c-95d2-4f2786a5db89

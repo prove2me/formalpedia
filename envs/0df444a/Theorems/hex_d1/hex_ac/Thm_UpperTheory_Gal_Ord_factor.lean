@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ac.Thm_UpperTheory_Gal_Ord_factor
 -- name    : UpperTheory.Gal.Ord.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:02.550383+00:00
 -- url     : https://prove2.me/theorems/d1acbf30-4a80-5173-94bb-8165efafd530

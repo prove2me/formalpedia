@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_19.Thm_UpperTheory_unfolding_component_linear_independence
 -- name    : UpperTheory.unfolding_component_linear_independence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:16.760505+00:00
 -- url     : https://prove2.me/theorems/f9198a8e-8233-5180-892b-dcd21a05ecdc

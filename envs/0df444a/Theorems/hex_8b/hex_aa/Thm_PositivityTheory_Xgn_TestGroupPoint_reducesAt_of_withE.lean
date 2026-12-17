@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_aa.Thm_PositivityTheory_Xgn_TestGroupPoint_reducesAt_of_withE
 -- name    : PositivityTheory.Xgn.TestGroupPoint.reducesAt_of_withE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:07.848165+00:00
 -- url     : https://prove2.me/theorems/8baacde1-53fd-5aa6-842e-0a3079a42640

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8d.Thm_UpperTheory_Gal_Int_Geo_Pl_wtOf_of
 -- name    : UpperTheory.Gal.Int.Geo.Pl.wtOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:01.645372+00:00
 -- url     : https://prove2.me/theorems/158d10d3-a2a5-5b0c-b420-631e351e3327

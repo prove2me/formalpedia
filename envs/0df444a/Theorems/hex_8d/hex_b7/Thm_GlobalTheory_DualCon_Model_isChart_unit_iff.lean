@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b7.Thm_GlobalTheory_DualCon_Model_isChart_unit_iff
 -- name    : GlobalTheory.DualCon.Model.isChart_unit_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:46.144851+00:00
 -- url     : https://prove2.me/theorems/8db78ae1-4aaf-5459-ad64-281a89b8043f

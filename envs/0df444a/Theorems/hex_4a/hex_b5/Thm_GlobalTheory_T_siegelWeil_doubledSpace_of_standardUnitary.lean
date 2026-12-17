@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b5.Thm_GlobalTheory_T_siegelWeil_doubledSpace_of_standardUnitary
 -- name    : GlobalTheory.T.siegelWeil_doubledSpace_of_standardUnitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:21:44.569086+00:00
 -- url     : https://prove2.me/theorems/4ab528df-fc97-5605-8271-5d90af5c89aa

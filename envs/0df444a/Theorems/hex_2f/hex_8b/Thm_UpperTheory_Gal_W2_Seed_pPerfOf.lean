@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8b.Thm_UpperTheory_Gal_W2_Seed_pPerfOf
 -- name    : UpperTheory.Gal.W2.Seed.pPerfOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:39.620258+00:00
 -- url     : https://prove2.me/theorems/2f8b5c2e-9e16-58ed-8999-82b0cb080440

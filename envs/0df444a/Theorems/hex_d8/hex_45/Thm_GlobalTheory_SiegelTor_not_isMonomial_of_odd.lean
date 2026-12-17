@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_45.Thm_GlobalTheory_SiegelTor_not_isMonomial_of_odd
 -- name    : GlobalTheory.SiegelTor.not_isMonomial_of_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:04.770821+00:00
 -- url     : https://prove2.me/theorems/d845ba08-2768-56b4-bd64-4580ee03e073

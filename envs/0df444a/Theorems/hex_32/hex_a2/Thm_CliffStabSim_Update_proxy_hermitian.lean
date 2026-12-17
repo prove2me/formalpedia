@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a2.Thm_CliffStabSim_Update_proxy_hermitian
 -- name    : CliffStabSim.Update.proxy_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:52.117717+00:00
 -- url     : https://prove2.me/theorems/32a24d92-bb10-578b-bddf-a7a79c67ca59

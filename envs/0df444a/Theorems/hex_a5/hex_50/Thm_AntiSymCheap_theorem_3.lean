@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_50.Thm_AntiSymCheap_theorem_3
 -- name    : AntiSymCheap.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:06.527893+00:00
 -- url     : https://prove2.me/theorems/a550c9b9-936b-5b58-a6bd-b50185292df2

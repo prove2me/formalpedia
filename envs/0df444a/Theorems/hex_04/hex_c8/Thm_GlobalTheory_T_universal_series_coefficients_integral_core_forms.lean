@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_c8.Thm_GlobalTheory_T_universal_series_coefficients_integral_core_forms
 -- name    : GlobalTheory.T.universal_series_coefficients_integral_core_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:17.327654+00:00
 -- url     : https://prove2.me/theorems/04c88e9c-0813-5eb2-bf4b-d84e1f7b7f8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_57.Thm_GlobalTheory_CanExtM_mem_rangeSub
 -- name    : GlobalTheory.CanExtM.mem_rangeSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:25.392148+00:00
 -- url     : https://prove2.me/theorems/cc578a49-9166-5387-b97b-084f58da33fd

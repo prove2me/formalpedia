@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d9.Thm_GlobalTheory_WeilHom_exists_isWeilHom
 -- name    : GlobalTheory.WeilHom.exists_isWeilHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:05.723478+00:00
 -- url     : https://prove2.me/theorems/0cd99030-c371-5fa3-9b14-30a9566007cb

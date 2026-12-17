@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9b.Thm_GlobalTheory_SemiposObj_semipos_onObj
 -- name    : GlobalTheory.SemiposObj.semipos_onObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:31.698253+00:00
 -- url     : https://prove2.me/theorems/339bdd9e-9e22-5667-914d-672c5375fee6

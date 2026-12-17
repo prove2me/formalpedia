@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_32.Thm_UpperTheory_joined_matrices_valuation_compare
 -- name    : UpperTheory.joined_matrices_valuation_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:45.054603+00:00
 -- url     : https://prove2.me/theorems/9b32d792-70b7-53de-bd40-53fef561f9c9

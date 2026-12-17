@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ce.Thm_GlobalTheory_EqHalf_LineCover_unitAt_letter
 -- name    : GlobalTheory.EqHalf.LineCover.unitAt_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:28.097506+00:00
 -- url     : https://prove2.me/theorems/4bce7949-e142-5613-9a7e-607f7ef89242

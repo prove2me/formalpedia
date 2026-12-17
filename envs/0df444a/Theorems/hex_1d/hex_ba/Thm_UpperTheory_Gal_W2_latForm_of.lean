@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ba.Thm_UpperTheory_Gal_W2_latForm_of
 -- name    : UpperTheory.Gal.W2.latForm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:17.982983+00:00
 -- url     : https://prove2.me/theorems/1dba75f3-b3c5-5aba-94ec-03c213167d64

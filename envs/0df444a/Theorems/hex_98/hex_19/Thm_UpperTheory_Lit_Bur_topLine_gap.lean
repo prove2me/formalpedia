@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_19.Thm_UpperTheory_Lit_Bur_topLine_gap
 -- name    : UpperTheory.Lit.Bur.topLine_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:49.570286+00:00
 -- url     : https://prove2.me/theorems/98197e69-2ad1-506a-b465-0d463d19177c

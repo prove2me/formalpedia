@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_71.Thm_GlobalTheory_ShFam_GalCarry_exists_locRel
 -- name    : GlobalTheory.ShFam.GalCarry.exists_locRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:16.500287+00:00
 -- url     : https://prove2.me/theorems/bd71c1ee-a751-54b3-a290-5c61a966679e

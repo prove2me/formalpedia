@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_97.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_htFn_eq
 -- name    : GlobalTheory.ArithmeticHeightTower.FormZc.htFn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:21.109044+00:00
 -- url     : https://prove2.me/theorems/20975d2e-f01f-5870-bc07-6c1bcb7782a0

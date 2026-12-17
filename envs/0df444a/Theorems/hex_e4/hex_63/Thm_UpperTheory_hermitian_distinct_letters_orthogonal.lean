@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_63.Thm_UpperTheory_hermitian_distinct_letters_orthogonal
 -- name    : UpperTheory.hermitian_distinct_letters_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:43.921915+00:00
 -- url     : https://prove2.me/theorems/e4634e6a-392b-5006-aaf8-ff540a4144b2

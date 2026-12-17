@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_19.Thm_GlobalTheory_T_holomorphicMorse_sections_mL_add_A_uniform
 -- name    : GlobalTheory.T.holomorphicMorse_sections_mL_add_A_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:32:57.165861+00:00
 -- url     : https://prove2.me/theorems/5019c09d-0d59-50fb-a955-5cbab20e9055

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_36.Thm_UpperTheory_Gal_W2_Seed_pSumDoset
 -- name    : UpperTheory.Gal.W2.Seed.pSumDoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:03.599418+00:00
 -- url     : https://prove2.me/theorems/d0363adb-f609-57d4-a5b2-1540f7e2645c

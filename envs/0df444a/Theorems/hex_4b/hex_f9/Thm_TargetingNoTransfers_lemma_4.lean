@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f9.Thm_TargetingNoTransfers_lemma_4
 -- name    : TargetingNoTransfers.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:07:36.104498+00:00
 -- url     : https://prove2.me/theorems/4bf9e9a2-c765-5736-a457-e66666d842a2

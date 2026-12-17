@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_44.Thm_GlobalTheory_LieFilt_exists_regular_blockUni_change
 -- name    : GlobalTheory.LieFilt.exists_regular_blockUni_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:39.268963+00:00
 -- url     : https://prove2.me/theorems/ce442afa-f4b8-5ac9-baa7-d430fa5fcc0b

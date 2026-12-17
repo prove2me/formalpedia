@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ed.Thm_GlobalTheory_QTw_RescTest_norm_dQ
 -- name    : GlobalTheory.QTw.RescTest.norm_dQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:13.341358+00:00
 -- url     : https://prove2.me/theorems/27edcf84-7e68-55d8-9d55-b04f8ad9cf69

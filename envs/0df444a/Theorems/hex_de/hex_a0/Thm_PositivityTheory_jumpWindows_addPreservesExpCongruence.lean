@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a0.Thm_PositivityTheory_jumpWindows_addPreservesExpCongruence
 -- name    : PositivityTheory.jumpWindows.addPreservesExpCongruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:17.071625+00:00
 -- url     : https://prove2.me/theorems/dea00eac-8222-526a-99dd-54d43ee25b60

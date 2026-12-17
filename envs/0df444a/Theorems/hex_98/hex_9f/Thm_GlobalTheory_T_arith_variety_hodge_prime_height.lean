@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_9f.Thm_GlobalTheory_T_arith_variety_hodge_prime_height
 -- name    : GlobalTheory.T.arith_variety_hodge_prime_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:59.434142+00:00
 -- url     : https://prove2.me/theorems/989f798f-3228-5371-97f2-957187332bc7

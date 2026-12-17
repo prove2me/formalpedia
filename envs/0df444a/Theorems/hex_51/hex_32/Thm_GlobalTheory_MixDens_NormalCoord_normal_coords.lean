@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_32.Thm_GlobalTheory_MixDens_NormalCoord_normal_coords
 -- name    : GlobalTheory.MixDens.NormalCoord.normal_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:19.194288+00:00
 -- url     : https://prove2.me/theorems/51327d6f-01fe-584c-83a7-7aab3248ab9f

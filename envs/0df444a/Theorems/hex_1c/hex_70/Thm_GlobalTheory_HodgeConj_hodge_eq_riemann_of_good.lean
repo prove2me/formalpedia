@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_70.Thm_GlobalTheory_HodgeConj_hodge_eq_riemann_of_good
 -- name    : GlobalTheory.HodgeConj.hodge_eq_riemann_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:28.683274+00:00
 -- url     : https://prove2.me/theorems/1c70d9e5-4a88-5437-9f93-b4cb7a20c56a

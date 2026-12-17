@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_47.Thm_GlobalTheory_LocM_AllPrimesCheck_over_induces
 -- name    : GlobalTheory.LocM.AllPrimesCheck.over_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:03.634182+00:00
 -- url     : https://prove2.me/theorems/40471ac4-4357-5c5f-aede-1035fcb0842b

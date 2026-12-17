@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7c.Thm_Young_Hybrid_sum_moduli_eq_shift
 -- name    : Young.Hybrid.sum_moduli_eq_shift
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:25.006346+00:00
 -- url     : https://prove2.me/theorems/737caeac-55d8-5a98-87c7-6a6817696e09

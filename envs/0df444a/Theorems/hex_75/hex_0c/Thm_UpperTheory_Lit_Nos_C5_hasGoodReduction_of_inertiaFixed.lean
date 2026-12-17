@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0c.Thm_UpperTheory_Lit_Nos_C5_hasGoodReduction_of_inertiaFixed
 -- name    : UpperTheory.Lit.Nos.C5.hasGoodReduction_of_inertiaFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:00.323481+00:00
 -- url     : https://prove2.me/theorems/750c4500-0e4a-5935-8659-5a9cfbd92418

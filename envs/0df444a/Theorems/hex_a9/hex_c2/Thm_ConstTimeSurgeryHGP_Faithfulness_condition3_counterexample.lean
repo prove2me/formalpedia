@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c2.Thm_ConstTimeSurgeryHGP_Faithfulness_condition3_counterexample
 -- name    : ConstTimeSurgeryHGP.Faithfulness.condition3_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-14T22:12:43.412417+00:00
 -- url     : https://prove2.me/theorems/a9c240c6-99c2-58a6-a34b-00b4487ed2cb

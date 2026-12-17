@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2f.Thm_SquareStatements_PB_eq_of_lines
 -- name    : SquareStatements.PB_eq_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:21.567036+00:00
 -- url     : https://prove2.me/theorems/9b2f1771-b639-5166-9501-b26f7d49df75

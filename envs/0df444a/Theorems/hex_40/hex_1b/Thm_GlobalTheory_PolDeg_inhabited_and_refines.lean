@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1b.Thm_GlobalTheory_PolDeg_inhabited_and_refines
 -- name    : GlobalTheory.PolDeg.inhabited_and_refines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:16.963742+00:00
 -- url     : https://prove2.me/theorems/401b6088-b6aa-561e-a44b-b94f18c67573

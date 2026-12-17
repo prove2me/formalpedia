@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fa.Thm_BosonAntiConc_lemma_4
 -- name    : BosonAntiConc.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:23.485496+00:00
 -- url     : https://prove2.me/theorems/fffa2ba2-78b4-5f41-9208-5d827af735c1

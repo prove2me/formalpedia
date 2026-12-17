@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_f8.Thm_GlobalTheory_T_tateModuleMap_coker_card_eq_kerTorsion_card
 -- name    : GlobalTheory.T.tateModuleMap_coker_card_eq_kerTorsion_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:40.919485+00:00
 -- url     : https://prove2.me/theorems/b2f87ed0-aba2-563f-a37f-520cdec66549

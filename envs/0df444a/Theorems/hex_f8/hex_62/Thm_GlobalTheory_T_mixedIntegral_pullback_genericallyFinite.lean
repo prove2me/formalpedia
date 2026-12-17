@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_62.Thm_GlobalTheory_T_mixedIntegral_pullback_genericallyFinite
 -- name    : GlobalTheory.T.mixedIntegral_pullback_genericallyFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:58.207911+00:00
 -- url     : https://prove2.me/theorems/f8627ff8-e5eb-5937-89b0-9cdfd9d83ebc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_f7.Thm_UpperTheory_Gal_LocalSmoothExtension_specConj_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.specConj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:06.932629+00:00
 -- url     : https://prove2.me/theorems/20f7b7e9-5ca7-5ba5-b85e-d90132c09635

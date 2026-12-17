@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_19.Thm_GlobalTheory_LevelPrimePower_exists_intermediate
 -- name    : GlobalTheory.LevelPrimePower.exists_intermediate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:02.551437+00:00
 -- url     : https://prove2.me/theorems/0519ff72-dab1-5573-bf78-89c10a1ffd96

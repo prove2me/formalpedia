@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_64.Thm_GlobalTheory_T_dual_lattice_base_change
 -- name    : GlobalTheory.T.dual_lattice_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:46.260849+00:00
 -- url     : https://prove2.me/theorems/21647517-f1ce-519a-b990-4b5e71a6b83e

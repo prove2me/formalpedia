@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_1e.Thm_GlobalTheory_T_mumford_bundle_iso_eq_one_along_axes
 -- name    : GlobalTheory.T.mumford_bundle_iso_eq_one_along_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:35.641698+00:00
 -- url     : https://prove2.me/theorems/891e29ec-d9b1-5e32-a1ed-a0ebaefe6aa7

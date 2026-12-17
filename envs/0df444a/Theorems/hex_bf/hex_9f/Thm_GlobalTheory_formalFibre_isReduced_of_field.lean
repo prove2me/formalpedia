@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9f.Thm_GlobalTheory_formalFibre_isReduced_of_field
 -- name    : GlobalTheory.formalFibre_isReduced_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:15.430296+00:00
 -- url     : https://prove2.me/theorems/bf9f5541-219b-571a-a816-009534373836

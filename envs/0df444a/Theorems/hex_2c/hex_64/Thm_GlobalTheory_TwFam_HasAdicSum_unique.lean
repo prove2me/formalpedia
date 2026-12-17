@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_64.Thm_GlobalTheory_TwFam_HasAdicSum_unique
 -- name    : GlobalTheory.TwFam.HasAdicSum.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:34.648478+00:00
 -- url     : https://prove2.me/theorems/2c643a99-13a2-5ef3-bbca-4e1625157991

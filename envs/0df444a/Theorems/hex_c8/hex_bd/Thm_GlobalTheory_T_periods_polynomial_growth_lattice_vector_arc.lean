@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bd.Thm_GlobalTheory_T_periods_polynomial_growth_lattice_vector_arc
 -- name    : GlobalTheory.T.periods_polynomial_growth_lattice_vector_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:32.432638+00:00
 -- url     : https://prove2.me/theorems/c8bd2cfd-0668-5330-8b17-c29826b60a52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3d.Thm_GlobalTheory_T_besselToJacobiFirstStepFlatMapSupport_all
 -- name    : GlobalTheory.T.besselToJacobiFirstStepFlatMapSupport_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:01.457767+00:00
 -- url     : https://prove2.me/theorems/873d912c-09da-5945-acf2-2401974e960f

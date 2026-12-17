@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1f.Thm_Young_Hybrid_riemannZeta_eq_zetaTail
 -- name    : Young.Hybrid.riemannZeta_eq_zetaTail
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:49.872606+00:00
 -- url     : https://prove2.me/theorems/9c1ff962-99f9-53ba-ba71-86f18b1ee836

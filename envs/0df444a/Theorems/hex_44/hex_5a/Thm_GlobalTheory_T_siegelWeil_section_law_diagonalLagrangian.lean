@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5a.Thm_GlobalTheory_T_siegelWeil_section_law_diagonalLagrangian
 -- name    : GlobalTheory.T.siegelWeil_section_law_diagonalLagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:10.144484+00:00
 -- url     : https://prove2.me/theorems/445ad2e4-1a88-5b94-bd01-48e48bb3024d

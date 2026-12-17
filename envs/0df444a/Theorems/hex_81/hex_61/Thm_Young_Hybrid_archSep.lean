@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_61.Thm_Young_Hybrid_archSep
 -- name    : Young.Hybrid.archSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:17:45.300595+00:00
 -- url     : https://prove2.me/theorems/81619275-7d47-5046-af33-277bb2a62373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e8.Thm_Young_Hybrid_hasSum_line
 -- name    : Young.Hybrid.hasSum_line
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:14.677898+00:00
 -- url     : https://prove2.me/theorems/a7e8eb50-42ae-5755-973c-8a5924ed9ac5

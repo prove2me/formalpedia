@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_77.Thm_UpperTheory_eigen_basis_of_independent_eigenvectors
 -- name    : UpperTheory.eigen_basis_of_independent_eigenvectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:44.383983+00:00
 -- url     : https://prove2.me/theorems/b077f1df-6043-52c4-bc52-a35265582e95

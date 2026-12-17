@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2b.Thm_UpperTheory_Gal_LocalSmoothExtension_tatePull_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.tatePull_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:51.047617+00:00
 -- url     : https://prove2.me/theorems/cf2b0511-dff1-556b-af24-0e4e6870348b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b6.Thm_UpperTheory_Gal_W2_fInt_of
 -- name    : UpperTheory.Gal.W2.fInt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:48.750965+00:00
 -- url     : https://prove2.me/theorems/61b6d8ed-1bcb-5fa8-8dac-92505c4f05cd

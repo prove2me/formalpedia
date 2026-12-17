@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_77.Thm_GlobalTheory_T_graded_line_first_chern_forms_pullback_cell
 -- name    : GlobalTheory.T.graded_line_first_chern_forms_pullback_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:43.503172+00:00
 -- url     : https://prove2.me/theorems/33774991-93bc-5689-92d2-025882bfaebd

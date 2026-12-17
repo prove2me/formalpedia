@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ad.Thm_UpperTheory_Gal_LocalSmoothExtension_dPairPol_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.dPairPol_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:59.281205+00:00
 -- url     : https://prove2.me/theorems/16ad20c5-e7e9-500e-b277-8804244cac9d

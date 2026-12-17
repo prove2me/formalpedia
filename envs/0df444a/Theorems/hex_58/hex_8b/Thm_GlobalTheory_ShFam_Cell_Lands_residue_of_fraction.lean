@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8b.Thm_GlobalTheory_ShFam_Cell_Lands_residue_of_fraction
 -- name    : GlobalTheory.ShFam.Cell.Lands.residue_of_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:34.616393+00:00
 -- url     : https://prove2.me/theorems/588bc222-adc9-57e0-b788-4048d2722edb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_11.Thm_GlobalTheory_ShiftUnitPart_exists_shift_div_monomial
 -- name    : GlobalTheory.ShiftUnitPart.exists_shift_div_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:13.733487+00:00
 -- url     : https://prove2.me/theorems/d3110f0a-208a-5a1b-8781-3c9bb004d979

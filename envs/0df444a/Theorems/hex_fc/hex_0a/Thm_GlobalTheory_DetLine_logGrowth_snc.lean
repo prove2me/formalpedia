@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0a.Thm_GlobalTheory_DetLine_logGrowth_snc
 -- name    : GlobalTheory.DetLine.logGrowth_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:16.66715+00:00
 -- url     : https://prove2.me/theorems/fc0a01a0-9935-5329-8826-63598e8dd796

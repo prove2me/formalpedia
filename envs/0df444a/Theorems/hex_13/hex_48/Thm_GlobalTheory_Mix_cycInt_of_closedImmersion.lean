@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_48.Thm_GlobalTheory_Mix_cycInt_of_closedImmersion
 -- name    : GlobalTheory.Mix.cycInt_of_closedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:42.065962+00:00
 -- url     : https://prove2.me/theorems/13483779-6769-5c73-9ca0-b006a69c7f09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c8.Thm_Formalism_MainNotions_G_CmpJ_PRankGe_chartRankGe_stepInOf
 -- name    : Formalism.MainNotions.G.CmpJ.PRankGe.chartRankGe_stepInOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:57.766972+00:00
 -- url     : https://prove2.me/theorems/2dc81b48-4f15-5005-a8e2-e6a02a6af01b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_98.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_eps_eq
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.eps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:58.506704+00:00
 -- url     : https://prove2.me/theorems/8a982c3e-c435-57f0-b7ea-fd536924d40f

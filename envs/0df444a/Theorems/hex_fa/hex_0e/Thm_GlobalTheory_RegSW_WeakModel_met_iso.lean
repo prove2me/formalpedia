@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0e.Thm_GlobalTheory_RegSW_WeakModel_met_iso
 -- name    : GlobalTheory.RegSW.WeakModel.met_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:54.013215+00:00
 -- url     : https://prove2.me/theorems/fa0e1cd8-ecc2-5931-9de3-91ff488d4547

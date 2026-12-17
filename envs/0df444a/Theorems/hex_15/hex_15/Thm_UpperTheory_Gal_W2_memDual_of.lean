@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_15.Thm_UpperTheory_Gal_W2_memDual_of
 -- name    : UpperTheory.Gal.W2.memDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:17.568373+00:00
 -- url     : https://prove2.me/theorems/151520b0-e492-574e-b4a6-1377a07d42de

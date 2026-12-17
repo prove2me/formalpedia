@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1b.Thm_P2M_GlobalTheory_LocM_CommonMod_genMap___a91fc37e2f93
 -- name    : P2M_GlobalTheory_LocM_CommonMod_genMap___a91fc37e2f93
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:53.825779+00:00
 -- url     : https://prove2.me/theorems/5c1b56fc-8c79-541f-93f1-091be8e6e0bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b4.Thm_GlobalTheory_TraitLift_exists_lift_of_isCpl
 -- name    : GlobalTheory.TraitLift.exists_lift_of_isCpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:42:13.657781+00:00
 -- url     : https://prove2.me/theorems/49b4f77e-9f4f-50a0-87c0-5fde2ddc2153

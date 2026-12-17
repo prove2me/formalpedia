@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_90.Thm_UpperTheory_Gal_LocalSmoothExtension_invRoots_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.invRoots_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:59.417286+00:00
 -- url     : https://prove2.me/theorems/8990f982-1ec0-5684-9333-2cf93512f37c

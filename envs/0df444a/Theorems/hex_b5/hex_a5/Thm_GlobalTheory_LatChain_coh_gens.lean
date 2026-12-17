@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_a5.Thm_GlobalTheory_LatChain_coh_gens
 -- name    : GlobalTheory.LatChain.coh_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:49.052618+00:00
 -- url     : https://prove2.me/theorems/b5a563ff-808b-5209-b7f4-430cd9eac5d8

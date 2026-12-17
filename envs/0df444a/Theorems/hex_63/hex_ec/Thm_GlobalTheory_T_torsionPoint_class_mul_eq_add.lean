@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ec.Thm_GlobalTheory_T_torsionPoint_class_mul_eq_add
 -- name    : GlobalTheory.T.torsionPoint_class_mul_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:35.86626+00:00
 -- url     : https://prove2.me/theorems/63ec1b74-e5d2-5fdf-9c24-00d7f2dbd258

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_25.Thm_UpperTheory_Gal_LocalSmoothExtension_rootW_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.rootW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:24.318422+00:00
 -- url     : https://prove2.me/theorems/de25b263-45dc-5b8e-b06d-cfe2fe441dd4

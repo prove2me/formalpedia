@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bb.Thm_GlobalTheory_ShFam_Pad_firstChern_lineBundleTheory
 -- name    : GlobalTheory.ShFam.Pad.firstChern_lineBundleTheory
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:02.362725+00:00
 -- url     : https://prove2.me/theorems/52bb9678-1d6a-5a4a-b847-212bacba1ada

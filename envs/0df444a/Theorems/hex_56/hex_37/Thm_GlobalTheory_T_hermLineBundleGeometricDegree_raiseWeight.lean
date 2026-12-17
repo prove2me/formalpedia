@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_37.Thm_GlobalTheory_T_hermLineBundleGeometricDegree_raiseWeight
 -- name    : GlobalTheory.T.hermLineBundleGeometricDegree_raiseWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:59.668479+00:00
 -- url     : https://prove2.me/theorems/5637b359-cfce-5abd-90c8-393766b49aca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a5.Thm_GlobalTheory_CompanionTheory_Ar_Plug_GeoReadModel_transport
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.GeoReadModel.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:43.188816+00:00
 -- url     : https://prove2.me/theorems/a2a54c62-e79c-5160-b02a-2ee3d4490bc5

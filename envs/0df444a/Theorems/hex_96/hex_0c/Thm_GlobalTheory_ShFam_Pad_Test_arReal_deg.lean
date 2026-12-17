@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0c.Thm_GlobalTheory_ShFam_Pad_Test_arReal_deg
 -- name    : GlobalTheory.ShFam.Pad.Test.arReal_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:12.170603+00:00
 -- url     : https://prove2.me/theorems/960c6d76-c956-510e-a1ae-cf80335facad

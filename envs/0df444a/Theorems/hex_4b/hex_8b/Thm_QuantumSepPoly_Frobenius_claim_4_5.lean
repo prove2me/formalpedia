@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_8b.Thm_QuantumSepPoly_Frobenius_claim_4_5
 -- name    : QuantumSepPoly.Frobenius.claim_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:12:09.930194+00:00
 -- url     : https://prove2.me/theorems/4b8bf5a4-c5ed-42b8-93c7-77ac1360b74f

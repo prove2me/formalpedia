@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_34.Thm_GlobalTheory_T_config_a_local_factor_decomposition
 -- name    : GlobalTheory.T.config_a_local_factor_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:23.150378+00:00
 -- url     : https://prove2.me/theorems/53345ffe-b11e-5d23-a4a0-3760f46f2e2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e1.Thm_QAlgorithms_Papers_Independent_Information100_P56_covariant_preprocessing
 -- name    : QAlgorithms.Papers.Independent.Information100.P56.covariant_preprocessing
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:12:44.939314+00:00
 -- url     : https://prove2.me/theorems/51e1ffd9-6930-426d-b66a-55d3e1fd0e65

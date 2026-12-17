@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_41.Thm_GlobalTheory_TChart_periodConst_symm
 -- name    : GlobalTheory.TChart.periodConst_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:17.174606+00:00
 -- url     : https://prove2.me/theorems/ed41d517-ab36-5e92-b6cc-42aa761546bc

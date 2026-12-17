@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8b.Thm_UpperTheory_Gal_G3_pDescMap
 -- name    : UpperTheory.Gal.G3.pDescMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:00.745511+00:00
 -- url     : https://prove2.me/theorems/7e8b289e-c02b-5e34-b049-be873e02230e

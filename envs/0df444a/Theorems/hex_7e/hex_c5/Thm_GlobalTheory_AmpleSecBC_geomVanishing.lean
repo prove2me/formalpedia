@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c5.Thm_GlobalTheory_AmpleSecBC_geomVanishing
 -- name    : GlobalTheory.AmpleSecBC.geomVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:15.140393+00:00
 -- url     : https://prove2.me/theorems/7ec5c9e2-7679-528b-9135-e666dc9f2b1c

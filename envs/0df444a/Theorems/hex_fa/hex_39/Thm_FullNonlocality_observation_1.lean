@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_39.Thm_FullNonlocality_observation_1
 -- name    : FullNonlocality.observation_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:41:30.204611+00:00
 -- url     : https://prove2.me/theorems/fa39babc-bf67-5188-bd87-f7c05299c22e

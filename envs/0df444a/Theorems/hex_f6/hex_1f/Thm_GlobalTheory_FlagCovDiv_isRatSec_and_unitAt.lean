@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1f.Thm_GlobalTheory_FlagCovDiv_isRatSec_and_unitAt
 -- name    : GlobalTheory.FlagCovDiv.isRatSec_and_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:10.672595+00:00
 -- url     : https://prove2.me/theorems/f61fb2a2-e122-55c4-90a1-809beb56196b

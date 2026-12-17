@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_87.Thm_GlobalTheory_T_metric_smooth_psh_iff_potential_psh
 -- name    : GlobalTheory.T.metric_smooth_psh_iff_potential_psh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:08.677862+00:00
 -- url     : https://prove2.me/theorems/9187960a-0434-54ed-96b4-eb42f4e2646f

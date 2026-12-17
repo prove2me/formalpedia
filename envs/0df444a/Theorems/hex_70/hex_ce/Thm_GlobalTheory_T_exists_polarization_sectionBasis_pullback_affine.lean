@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ce.Thm_GlobalTheory_T_exists_polarization_sectionBasis_pullback_affine
 -- name    : GlobalTheory.T.exists_polarization_sectionBasis_pullback_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:10.33714+00:00
 -- url     : https://prove2.me/theorems/70ce7a99-8810-56a0-8cc2-134070e39864

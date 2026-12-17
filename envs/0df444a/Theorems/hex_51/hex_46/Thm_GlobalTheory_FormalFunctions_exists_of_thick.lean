@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_46.Thm_GlobalTheory_FormalFunctions_exists_of_thick
 -- name    : GlobalTheory.FormalFunctions.exists_of_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:00.014564+00:00
 -- url     : https://prove2.me/theorems/51464986-a206-52cd-8a8d-d5b7bdba4d24

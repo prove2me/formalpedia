@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a4.Thm_GlobalTheory_T_exists_twistedKernel_closed_finiteFlat_affineBase
 -- name    : GlobalTheory.T.exists_twistedKernel_closed_finiteFlat_affineBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:50.691188+00:00
 -- url     : https://prove2.me/theorems/c4a4d761-48e9-536a-afdd-0325fe9260f1

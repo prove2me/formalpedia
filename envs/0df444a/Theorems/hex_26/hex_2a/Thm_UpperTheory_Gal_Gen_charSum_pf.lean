@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_2a.Thm_UpperTheory_Gal_Gen_charSum_pf
 -- name    : UpperTheory.Gal.Gen.charSum_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:53.844245+00:00
 -- url     : https://prove2.me/theorems/262af58a-5055-5758-abf3-5f258ee1549b

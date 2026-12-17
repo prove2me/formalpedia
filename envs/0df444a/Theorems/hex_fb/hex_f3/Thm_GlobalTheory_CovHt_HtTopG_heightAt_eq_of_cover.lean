@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f3.Thm_GlobalTheory_CovHt_HtTopG_heightAt_eq_of_cover
 -- name    : GlobalTheory.CovHt.HtTopG.heightAt_eq_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:02.974704+00:00
 -- url     : https://prove2.me/theorems/fbf31026-17d4-559e-b7f2-1aa173a8cbfb

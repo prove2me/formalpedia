@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_49.Thm_GlobalTheory_T_mixed_chern_integral_point_closure_closed_subscheme
 -- name    : GlobalTheory.T.mixed_chern_integral_point_closure_closed_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:31:41.680633+00:00
 -- url     : https://prove2.me/theorems/874971a4-d78c-59fa-b1e0-a70d54768360

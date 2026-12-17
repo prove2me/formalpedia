@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ae.Thm_GlobalTheory_SeriesTie_NormRat_exists_ser_ne_zero
 -- name    : GlobalTheory.SeriesTie.NormRat.exists_ser_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:11.056491+00:00
 -- url     : https://prove2.me/theorems/82aee12b-4e54-5ec8-b17a-0a6eaf9f965d

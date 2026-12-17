@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f2.Thm_GlobalTheory_T_characterLattice_unitaryClassicalTrait_centre
 -- name    : GlobalTheory.T.characterLattice_unitaryClassicalTrait_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:46:19.211613+00:00
 -- url     : https://prove2.me/theorems/3af20784-6780-5278-8831-c327935c210d

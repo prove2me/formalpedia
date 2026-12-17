@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8e.Thm_GlobalTheory_Mum_ratio_odd_mul
 -- name    : GlobalTheory.Mum.ratio_odd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:42.775361+00:00
 -- url     : https://prove2.me/theorems/568efc1b-b687-56df-8b0c-ed9cf6f559dd

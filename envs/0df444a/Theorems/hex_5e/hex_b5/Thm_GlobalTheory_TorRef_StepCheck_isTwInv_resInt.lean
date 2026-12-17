@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b5.Thm_GlobalTheory_TorRef_StepCheck_isTwInv_resInt
 -- name    : GlobalTheory.TorRef.StepCheck.isTwInv_resInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:19.2784+00:00
 -- url     : https://prove2.me/theorems/5eb5d872-310c-5cdb-9b3a-f7f5b3db2422

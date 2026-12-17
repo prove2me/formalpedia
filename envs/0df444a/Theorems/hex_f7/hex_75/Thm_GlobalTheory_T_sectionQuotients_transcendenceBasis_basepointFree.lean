@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_75.Thm_GlobalTheory_T_sectionQuotients_transcendenceBasis_basepointFree
 -- name    : GlobalTheory.T.sectionQuotients_transcendenceBasis_basepointFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:12:30.086636+00:00
 -- url     : https://prove2.me/theorems/f775e28a-9850-5623-94dc-756f7eeb955b

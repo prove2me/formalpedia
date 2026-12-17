@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_06.Thm_Formalism_MainNotions_G_TwTie_mm_of_latTied
 -- name    : Formalism.MainNotions.G.TwTie.mm_of_latTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:38.659595+00:00
 -- url     : https://prove2.me/theorems/a7060400-715f-5fc7-b1b9-af74728d5adc

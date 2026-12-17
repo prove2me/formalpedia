@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e5.Thm_Young_Hybrid_sum_offPlus_main_shift
 -- name    : Young.Hybrid.sum_offPlus_main_shift
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:02.88265+00:00
 -- url     : https://prove2.me/theorems/09e53433-10a5-5ae3-a68c-95387df0d12e

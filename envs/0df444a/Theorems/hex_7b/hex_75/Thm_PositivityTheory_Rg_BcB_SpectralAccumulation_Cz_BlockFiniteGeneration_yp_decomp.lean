@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_75.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_yp_decomp
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.yp_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:50:36.299492+00:00
 -- url     : https://prove2.me/theorems/7b75adbc-c312-503f-a312-cb64b3170687

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ba.Thm_GlobalTheory_Poinc_GSetup_exists_thetaSys_at
 -- name    : GlobalTheory.Poinc.GSetup.exists_thetaSys_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:32:38.212484+00:00
 -- url     : https://prove2.me/theorems/d0baf2d2-b8a3-5298-ab1e-57c8d57fe739

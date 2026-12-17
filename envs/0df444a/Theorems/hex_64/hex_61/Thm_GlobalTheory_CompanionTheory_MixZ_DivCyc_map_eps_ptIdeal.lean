@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_61.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_map_eps_ptIdeal
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.map_eps_ptIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:08.525181+00:00
 -- url     : https://prove2.me/theorems/64618bab-0bb6-5876-a100-f7a0a520d841

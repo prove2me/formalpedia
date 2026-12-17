@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_17.Thm_Young_Hybrid_periodic_growth_prime
 -- name    : Young.Hybrid.periodic_growth_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:02.670757+00:00
 -- url     : https://prove2.me/theorems/9e175873-c0cf-5720-91b7-035758e16e98

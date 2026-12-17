@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_93.Thm_PositivityTheory_PfSWUS_SwsHeight_component_block_matrix
 -- name    : PositivityTheory.PfSWUS.SwsHeight.component_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:08.636241+00:00
 -- url     : https://prove2.me/theorems/14935b7e-68e0-5025-af65-78ec49af3da4

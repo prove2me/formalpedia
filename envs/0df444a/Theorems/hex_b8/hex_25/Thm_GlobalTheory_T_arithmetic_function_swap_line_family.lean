@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_25.Thm_GlobalTheory_T_arithmetic_function_swap_line_family
 -- name    : GlobalTheory.T.arithmetic_function_swap_line_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:35.326706+00:00
 -- url     : https://prove2.me/theorems/b825fd03-2a43-5af1-b8a4-e5dddd8696db

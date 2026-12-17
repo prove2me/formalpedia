@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_77.Thm_SheetDecomposition_degMu_eq
 -- name    : SheetDecomposition.degMu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:52.03395+00:00
 -- url     : https://prove2.me/theorems/1577d44a-7c4a-58ae-a2fd-fba0ef474ea5

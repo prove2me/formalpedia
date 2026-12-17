@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_09.Thm_WeldedTreeHard_proposition_2_7
 -- name    : WeldedTreeHard.proposition_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:27.930647+00:00
 -- url     : https://prove2.me/theorems/ee0932bc-c8b9-578e-a68f-c3166ee51943

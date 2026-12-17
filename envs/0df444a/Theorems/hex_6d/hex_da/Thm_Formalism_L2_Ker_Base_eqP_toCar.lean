@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_da.Thm_Formalism_L2_Ker_Base_eqP_toCar
 -- name    : Formalism.L2.Ker.Base.eqP_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:12.756738+00:00
 -- url     : https://prove2.me/theorems/6dda5f24-4ff1-5d56-83b2-b7ba13370da1

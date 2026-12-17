@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_14.Thm_Young_Hybrid_norm_deriv_digamma_sub_inv_le
 -- name    : Young.Hybrid.norm_deriv_digamma_sub_inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:18:59.575071+00:00
 -- url     : https://prove2.me/theorems/b2147ac7-f251-54d7-8ab7-00a23a7456da

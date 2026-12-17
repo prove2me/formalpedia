@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c6.Thm_UpperTheory_flag_bundle_chart_points
 -- name    : UpperTheory.flag_bundle_chart_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:00.545171+00:00
 -- url     : https://prove2.me/theorems/cac6d9ae-72c3-5edb-b5f6-a2b60311e4a1

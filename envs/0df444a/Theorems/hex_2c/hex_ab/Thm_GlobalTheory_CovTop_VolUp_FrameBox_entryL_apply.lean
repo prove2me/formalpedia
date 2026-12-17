@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ab.Thm_GlobalTheory_CovTop_VolUp_FrameBox_entryL_apply
 -- name    : GlobalTheory.CovTop.VolUp.FrameBox.entryL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:59.064829+00:00
 -- url     : https://prove2.me/theorems/2cab072b-3102-5e1e-a22b-bb3f5d1f574a

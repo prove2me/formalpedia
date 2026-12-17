@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_dc.Thm_GlobalTheory_T_chernPart_sheet_image_eq
 -- name    : GlobalTheory.T.chernPart_sheet_image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:13.506046+00:00
 -- url     : https://prove2.me/theorems/92dcc9a6-3a2e-502f-858d-fd2ae9cadddb

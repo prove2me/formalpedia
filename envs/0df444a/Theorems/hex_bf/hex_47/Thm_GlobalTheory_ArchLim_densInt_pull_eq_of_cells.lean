@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_47.Thm_GlobalTheory_ArchLim_densInt_pull_eq_of_cells
 -- name    : GlobalTheory.ArchLim.densInt_pull_eq_of_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:02.680464+00:00
 -- url     : https://prove2.me/theorems/bf473906-0e62-5d6c-827f-c3bf0f64bf89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_45.Thm_WastefulSignaling_theorem_3
 -- name    : WastefulSignaling.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:23:33.394482+00:00
 -- url     : https://prove2.me/theorems/0b453e56-4e6d-5ee8-a15c-ca1f74154191

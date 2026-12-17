@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_95.Thm_GlobalTheory_CompanionTheory_Relay_ball_average_fibre_count
 -- name    : GlobalTheory.CompanionTheory.Relay.ball_average_fibre_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:57.435392+00:00
 -- url     : https://prove2.me/theorems/6995c9a4-2c37-5e24-8229-7decc657fbee

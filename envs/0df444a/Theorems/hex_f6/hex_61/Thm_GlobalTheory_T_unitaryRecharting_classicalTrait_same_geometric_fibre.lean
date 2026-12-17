@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_61.Thm_GlobalTheory_T_unitaryRecharting_classicalTrait_same_geometric_fibre
 -- name    : GlobalTheory.T.unitaryRecharting_classicalTrait_same_geometric_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:10.984511+00:00
 -- url     : https://prove2.me/theorems/f66111fd-1c18-54a7-9888-40bd7ebeeee8

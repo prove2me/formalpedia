@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_67.Thm_GlobalTheory_Mum_SecEmb_emb_of_secs
 -- name    : GlobalTheory.Mum.SecEmb.emb_of_secs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:34.584091+00:00
 -- url     : https://prove2.me/theorems/c367aa08-70ac-59c7-a32f-62a0bf7b5e41

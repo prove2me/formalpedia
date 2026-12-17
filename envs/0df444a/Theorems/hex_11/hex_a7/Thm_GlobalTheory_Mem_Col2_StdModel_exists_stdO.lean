@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a7.Thm_GlobalTheory_Mem_Col2_StdModel_exists_stdO
 -- name    : GlobalTheory.Mem.Col2.StdModel.exists_stdO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:19.694895+00:00
 -- url     : https://prove2.me/theorems/11a7557e-edff-5779-8281-22754fa2c1cc

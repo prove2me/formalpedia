@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_97.Thm_GlobalTheory_EtaleCompletionRadical_isRadical_map_of_isEtaleCompletion
 -- name    : GlobalTheory.EtaleCompletionRadical.isRadical_map_of_isEtaleCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:02.907434+00:00
 -- url     : https://prove2.me/theorems/5f973671-8ee1-549c-b6be-3fa02beaf65d

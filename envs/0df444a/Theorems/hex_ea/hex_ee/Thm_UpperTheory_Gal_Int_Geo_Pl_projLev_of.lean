@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ee.Thm_UpperTheory_Gal_Int_Geo_Pl_projLev_of
 -- name    : UpperTheory.Gal.Int.Geo.Pl.projLev_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:12.335957+00:00
 -- url     : https://prove2.me/theorems/eaeeeac8-436b-5a81-8613-bcbc8e66913d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_63.Thm_GlobalTheory_Mem_LocalPack_Test_exponent_eq
 -- name    : GlobalTheory.Mem.LocalPack.Test.exponent_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:48.246721+00:00
 -- url     : https://prove2.me/theorems/26636667-0504-52ce-923a-1a6aa72b2c68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_72.Thm_GlobalTheory_PoincareKer_mem_fil_of_orth
 -- name    : GlobalTheory.PoincareKer.mem_fil_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:08.09049+00:00
 -- url     : https://prove2.me/theorems/0a72966e-fe07-5358-9a88-31d2b033a3d3

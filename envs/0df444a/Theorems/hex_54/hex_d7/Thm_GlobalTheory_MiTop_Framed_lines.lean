@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d7.Thm_GlobalTheory_MiTop_Framed_lines
 -- name    : GlobalTheory.MiTop.Framed.lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:24.047332+00:00
 -- url     : https://prove2.me/theorems/54d7eda5-6d06-541f-aacd-f315f3251b4b

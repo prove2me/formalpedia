@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a2.Thm_UpperTheory_integral_span_membership_of_eigen
 -- name    : UpperTheory.integral_span_membership_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:31.698624+00:00
 -- url     : https://prove2.me/theorems/18a21324-684b-515a-8c2f-f42717e0932d

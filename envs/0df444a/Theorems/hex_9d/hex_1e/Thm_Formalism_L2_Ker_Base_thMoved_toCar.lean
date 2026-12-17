@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_1e.Thm_Formalism_L2_Ker_Base_thMoved_toCar
 -- name    : Formalism.L2.Ker.Base.thMoved_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:56.945604+00:00
 -- url     : https://prove2.me/theorems/9d1e516d-f483-5677-95d7-cacc3a7446e4

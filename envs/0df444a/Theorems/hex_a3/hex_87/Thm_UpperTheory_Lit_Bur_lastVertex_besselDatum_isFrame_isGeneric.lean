@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_87.Thm_UpperTheory_Lit_Bur_lastVertex_besselDatum_isFrame_isGeneric
 -- name    : UpperTheory.Lit.Bur.lastVertex_besselDatum_isFrame_isGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:34.869802+00:00
 -- url     : https://prove2.me/theorems/a387649f-4f1f-51cf-95c5-1a0521c81ed3

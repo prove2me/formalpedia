@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_af.Thm_UpperTheory_Grass_exists_gr
 -- name    : UpperTheory.Grass.exists_gr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:34.187574+00:00
 -- url     : https://prove2.me/theorems/64af02eb-44f6-5905-b2e5-536037c017e6

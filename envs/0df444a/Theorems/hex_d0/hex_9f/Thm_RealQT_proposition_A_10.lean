@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9f.Thm_RealQT_proposition_A_10
 -- name    : RealQT.proposition_A_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:01.703074+00:00
 -- url     : https://prove2.me/theorems/d09f5fda-dd55-5596-a0bf-859ac66a88ac

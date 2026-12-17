@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e3.Thm_Young_Hybrid_div_totient_le_rpow
 -- name    : Young.Hybrid.div_totient_le_rpow
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:36:15.39476+00:00
 -- url     : https://prove2.me/theorems/30e3e515-bd2c-5217-b6ee-61ffc366932c

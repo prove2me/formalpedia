@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_87.Thm_PositivityTheory_Rg_Sw_Glob_opGen_of
 -- name    : PositivityTheory.Rg.Sw.Glob.opGen_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:59.688683+00:00
 -- url     : https://prove2.me/theorems/a287aed2-f2df-5859-aa1a-0aaa40047d26

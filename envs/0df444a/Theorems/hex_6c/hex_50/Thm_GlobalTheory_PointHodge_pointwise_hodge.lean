@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_50.Thm_GlobalTheory_PointHodge_pointwise_hodge
 -- name    : GlobalTheory.PointHodge.pointwise_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:44.225742+00:00
 -- url     : https://prove2.me/theorems/6c50365c-aa55-53ca-b51a-6ff092f07bea

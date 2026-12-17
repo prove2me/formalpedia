@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ac.Thm_ShortPathDequant_corollary_2_2
 -- name    : ShortPathDequant.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:56.70977+00:00
 -- url     : https://prove2.me/theorems/7dacd55e-d6ff-5752-9172-c22873addd2c

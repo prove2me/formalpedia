@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a9.Thm_GlobalTheory_Heat_WtSub_resG_resG
 -- name    : GlobalTheory.Heat.WtSub.resG_resG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:51.239938+00:00
 -- url     : https://prove2.me/theorems/61a9483d-b7da-59bb-9779-6b31a9a09be7

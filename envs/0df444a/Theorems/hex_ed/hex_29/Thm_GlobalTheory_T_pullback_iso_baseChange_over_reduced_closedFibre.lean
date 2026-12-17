@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_29.Thm_GlobalTheory_T_pullback_iso_baseChange_over_reduced_closedFibre
 -- name    : GlobalTheory.T.pullback_iso_baseChange_over_reduced_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:04.695684+00:00
 -- url     : https://prove2.me/theorems/ed290822-74e0-570f-a5c2-bb9cfbef8a50

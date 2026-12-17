@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_cb.Thm_UpperTheory_exists_clopRep_of_isSplitOfRank
 -- name    : UpperTheory.exists_clopRep_of_isSplitOfRank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:59.7713+00:00
 -- url     : https://prove2.me/theorems/86cb7059-52e9-5093-83bb-9e2137564452

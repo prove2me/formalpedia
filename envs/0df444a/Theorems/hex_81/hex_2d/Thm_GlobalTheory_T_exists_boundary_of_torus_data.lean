@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2d.Thm_GlobalTheory_T_exists_boundary_of_torus_data
 -- name    : GlobalTheory.T.exists_boundary_of_torus_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:14.379131+00:00
 -- url     : https://prove2.me/theorems/812dea7c-7789-574f-ba29-7d81c83197ea

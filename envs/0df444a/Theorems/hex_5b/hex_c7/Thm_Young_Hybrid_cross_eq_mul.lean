@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c7.Thm_Young_Hybrid_cross_eq_mul
 -- name    : Young.Hybrid.cross_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:17.308799+00:00
 -- url     : https://prove2.me/theorems/5bc717a4-38f4-5e8f-824b-747af3824252

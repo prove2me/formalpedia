@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_35.Thm_UpperTheory_Gal_Int_Geo_Pl_Tj_tCong
 -- name    : UpperTheory.Gal.Int.Geo.Pl.Tj.tCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:29.871474+00:00
 -- url     : https://prove2.me/theorems/623528ce-c092-5d2b-ace5-1732049263b3

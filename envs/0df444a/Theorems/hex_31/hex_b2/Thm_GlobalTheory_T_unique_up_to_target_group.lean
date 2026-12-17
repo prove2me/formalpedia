@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b2.Thm_GlobalTheory_T_unique_up_to_target_group
 -- name    : GlobalTheory.T.unique_up_to_target_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:25.847342+00:00
 -- url     : https://prove2.me/theorems/31b23a6e-3f9f-5442-9092-2930b75b6e24

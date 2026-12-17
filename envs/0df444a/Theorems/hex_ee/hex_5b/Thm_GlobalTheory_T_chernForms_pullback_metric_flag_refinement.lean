@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5b.Thm_GlobalTheory_T_chernForms_pullback_metric_flag_refinement
 -- name    : GlobalTheory.T.chernForms_pullback_metric_flag_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:51:17.529594+00:00
 -- url     : https://prove2.me/theorems/ee5b33d6-63aa-54e4-af4f-646053911f2d

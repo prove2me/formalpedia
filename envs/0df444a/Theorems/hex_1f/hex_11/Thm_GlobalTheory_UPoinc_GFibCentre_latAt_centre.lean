@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_11.Thm_GlobalTheory_UPoinc_GFibCentre_latAt_centre
 -- name    : GlobalTheory.UPoinc.GFibCentre.latAt_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:08:12.020483+00:00
 -- url     : https://prove2.me/theorems/1f113317-db76-55a2-9fe4-da63d783089e

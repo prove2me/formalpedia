@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_19.Thm_UpperTheory_Lit_Nos_C4_exists_scheme_model_descent_unramified
 -- name    : UpperTheory.Lit.Nos.C4.exists_scheme_model_descent_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:15.2786+00:00
 -- url     : https://prove2.me/theorems/74195b29-a4c1-5818-91dc-3b33aa9df7e1

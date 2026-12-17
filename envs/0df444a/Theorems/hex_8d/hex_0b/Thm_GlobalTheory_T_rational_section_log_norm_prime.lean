@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0b.Thm_GlobalTheory_T_rational_section_log_norm_prime
 -- name    : GlobalTheory.T.rational_section_log_norm_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:32:39.88548+00:00
 -- url     : https://prove2.me/theorems/8d0b4a15-69ca-52e0-93c8-3bd9f7313436

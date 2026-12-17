@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_70.Thm_DistMonogamy_lemma_5
 -- name    : DistMonogamy.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:25.796594+00:00
 -- url     : https://prove2.me/theorems/6070c110-4f24-5d10-8d51-e158fc7253b3

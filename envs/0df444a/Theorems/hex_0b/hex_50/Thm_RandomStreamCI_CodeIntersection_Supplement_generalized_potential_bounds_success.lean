@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_50.Thm_RandomStreamCI_CodeIntersection_Supplement_generalized_potential_bounds_success
 -- name    : RandomStreamCI.CodeIntersection.Supplement.generalized_potential_bounds_success
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:48:09.003323+00:00
 -- url     : https://prove2.me/theorems/0b508f9d-655d-48cd-af3b-e8bf3f7f9461

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2a.Thm_GlobalTheory_T_arith_base_hermitian_bundles_fourth
 -- name    : GlobalTheory.T.arith_base_hermitian_bundles_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:19.861952+00:00
 -- url     : https://prove2.me/theorems/aa2a1a0f-2243-5043-ab19-c79213eb97f8

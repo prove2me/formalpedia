@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f1.Thm_GlobalTheory_FlatDenom_exists_horizontal
 -- name    : GlobalTheory.FlatDenom.exists_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:38:59.187686+00:00
 -- url     : https://prove2.me/theorems/d7f1b268-73ff-548e-9b52-bdc20894f6a8

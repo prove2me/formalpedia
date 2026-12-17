@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b1.Thm_GlobalTheory_TripleAssembly_Onto_map_algF_eq_top
 -- name    : GlobalTheory.TripleAssembly.Onto.map_algF_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:51.097557+00:00
 -- url     : https://prove2.me/theorems/8fb1c0fe-e3db-54bd-8dcf-12f93ca13660

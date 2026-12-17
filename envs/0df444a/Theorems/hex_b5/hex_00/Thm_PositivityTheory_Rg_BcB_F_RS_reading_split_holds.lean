@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_00.Thm_PositivityTheory_Rg_BcB_F_RS_reading_split_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.reading_split_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:50.023996+00:00
 -- url     : https://prove2.me/theorems/b5006591-6ab4-589c-918c-2daab0121c5a

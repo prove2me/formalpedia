@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a1.Thm_GlobalTheory_CompanionTheory_Ar_Flat_line_function_norm_zero_away
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.line_function_norm_zero_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:27:05.676626+00:00
 -- url     : https://prove2.me/theorems/65a1e9f6-04c8-529e-8269-ba4a846c7498

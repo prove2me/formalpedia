@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8b.Thm_UpperTheory_true_model_chart_divisor_metric
 -- name    : UpperTheory.true_model_chart_divisor_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:24.197133+00:00
 -- url     : https://prove2.me/theorems/8e8b82cc-badc-515e-b603-4938b128d033

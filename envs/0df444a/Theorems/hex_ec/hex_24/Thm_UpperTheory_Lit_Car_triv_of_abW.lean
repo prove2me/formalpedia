@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_24.Thm_UpperTheory_Lit_Car_triv_of_abW
 -- name    : UpperTheory.Lit.Car.triv_of_abW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:47.204098+00:00
 -- url     : https://prove2.me/theorems/ec240079-3110-5d60-860e-9d20bce4aa96

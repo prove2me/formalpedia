@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_82.Thm_GlobalTheory_T_riemann_form_closed
 -- name    : GlobalTheory.T.riemann_form_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:25:57.289514+00:00
 -- url     : https://prove2.me/theorems/47829029-e688-56b2-bf7c-d1f0b6a86342

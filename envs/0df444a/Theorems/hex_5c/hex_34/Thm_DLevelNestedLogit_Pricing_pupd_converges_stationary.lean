@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_34.Thm_DLevelNestedLogit_Pricing_pupd_converges_stationary
 -- name    : DLevelNestedLogit.Pricing.pupd_converges_stationary
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-03T06:05:01.60382+00:00
 -- url     : https://prove2.me/theorems/5c341717-88e4-42f4-a63e-c00e98904b67

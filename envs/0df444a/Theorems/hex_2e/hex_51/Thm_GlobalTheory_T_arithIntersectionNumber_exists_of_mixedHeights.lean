@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_51.Thm_GlobalTheory_T_arithIntersectionNumber_exists_of_mixedHeights
 -- name    : GlobalTheory.T.arithIntersectionNumber_exists_of_mixedHeights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:43.280817+00:00
 -- url     : https://prove2.me/theorems/2e5118d2-b916-52ac-88c9-1869ec19389f

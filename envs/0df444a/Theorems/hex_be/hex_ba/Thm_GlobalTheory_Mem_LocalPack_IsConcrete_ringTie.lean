@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ba.Thm_GlobalTheory_Mem_LocalPack_IsConcrete_ringTie
 -- name    : GlobalTheory.Mem.LocalPack.IsConcrete.ringTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:27.741401+00:00
 -- url     : https://prove2.me/theorems/beba3ec8-2ed7-5832-a29e-300379d3bc2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cf.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_finite_copy_emulator
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.finite_copy_emulator
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T00:30:49.211741+00:00
 -- url     : https://prove2.me/theorems/15cfe5ba-b51f-5d1e-9d03-44181533d8a2

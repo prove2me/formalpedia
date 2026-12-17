@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_fc.Thm_TransvCZAlmostGood_proposition_5_2
 -- name    : TransvCZAlmostGood.proposition_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:48.163411+00:00
 -- url     : https://prove2.me/theorems/a2fc6c37-60d5-54cc-9784-6aaa26fdd21b

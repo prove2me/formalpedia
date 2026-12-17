@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_04.Thm_GlobalTheory_ShFam_pn_refMet_add
 -- name    : GlobalTheory.ShFam.pn_refMet_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:04.662147+00:00
 -- url     : https://prove2.me/theorems/4704ce8f-4743-5bf2-8150-e0151a53a996

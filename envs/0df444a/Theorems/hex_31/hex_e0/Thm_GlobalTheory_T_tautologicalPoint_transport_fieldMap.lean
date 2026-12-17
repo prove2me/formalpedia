@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e0.Thm_GlobalTheory_T_tautologicalPoint_transport_fieldMap
 -- name    : GlobalTheory.T.tautologicalPoint_transport_fieldMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:31:51.939046+00:00
 -- url     : https://prove2.me/theorems/31e06924-24c2-5f72-a023-57a3e9ed575d

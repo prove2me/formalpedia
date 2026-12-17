@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_1c.Thm_UpperTheory_Gal_crystallineComparison_Mod_caseW_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.caseW_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:52.010013+00:00
 -- url     : https://prove2.me/theorems/3d1cc682-15ec-5303-b66b-238feb63b7a5

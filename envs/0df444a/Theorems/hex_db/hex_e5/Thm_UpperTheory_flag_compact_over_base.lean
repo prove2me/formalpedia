@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e5.Thm_UpperTheory_flag_compact_over_base
 -- name    : UpperTheory.flag_compact_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:38.108864+00:00
 -- url     : https://prove2.me/theorems/dbe54441-3e17-5b39-86b2-e65e09aea865

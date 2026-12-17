@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_94.Thm_GlobalTheory_AmplePt_exists_affine_nonzeroLocus_of_square
 -- name    : GlobalTheory.AmplePt.exists_affine_nonzeroLocus_of_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:54:18.94165+00:00
 -- url     : https://prove2.me/theorems/89943812-0c0a-53d0-a974-f68f693e9307

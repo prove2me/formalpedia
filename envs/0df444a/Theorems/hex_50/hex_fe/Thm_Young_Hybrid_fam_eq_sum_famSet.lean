@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fe.Thm_Young_Hybrid_fam_eq_sum_famSet
 -- name    : Young.Hybrid.fam_eq_sum_famSet
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:19.629738+00:00
 -- url     : https://prove2.me/theorems/50fea166-3fcc-5d9e-8961-cfa8dac324bd

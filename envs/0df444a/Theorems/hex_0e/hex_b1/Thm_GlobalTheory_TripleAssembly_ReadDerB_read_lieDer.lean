@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b1.Thm_GlobalTheory_TripleAssembly_ReadDerB_read_lieDer
 -- name    : GlobalTheory.TripleAssembly.ReadDerB.read_lieDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:07.600103+00:00
 -- url     : https://prove2.me/theorems/0eb19fad-79ce-5950-ab7b-936d2ade49d9

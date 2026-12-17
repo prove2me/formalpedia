@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_37.Thm_TeleDriving_AsymIntermediate_appD_case_ii_two_roots
 -- name    : TeleDriving.AsymIntermediate.appD_case_ii_two_roots
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:48.530394+00:00
 -- url     : https://prove2.me/theorems/0f377757-5ab3-4ea5-b2bc-e7a609bf90ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f5.Thm_GlobalTheory_UPel_HT_ES_IsogDVR_exists_isPIsog_extend_dvr
 -- name    : GlobalTheory.UPel.HT.ES.IsogDVR.exists_isPIsog_extend_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:58.609052+00:00
 -- url     : https://prove2.me/theorems/93f527cc-43ae-53ef-8b03-1a7ce7d358aa

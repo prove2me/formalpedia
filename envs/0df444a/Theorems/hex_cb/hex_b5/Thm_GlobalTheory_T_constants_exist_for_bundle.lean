@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b5.Thm_GlobalTheory_T_constants_exist_for_bundle
 -- name    : GlobalTheory.T.constants_exist_for_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:39.344564+00:00
 -- url     : https://prove2.me/theorems/cbb5bd36-6fc4-52e2-a81c-fcdec4e9eec4

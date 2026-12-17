@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_8a.Thm_GlobalTheory_T_kottwitzLieCondition_locally_cut_out_by_ideal
 -- name    : GlobalTheory.T.kottwitzLieCondition_locally_cut_out_by_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:06.014908+00:00
 -- url     : https://prove2.me/theorems/648a2d2b-1eda-5777-bbe8-be3779d3961a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_df.Thm_GlobalTheory_LatHt_abs_ht_rootSym_sub_le
 -- name    : GlobalTheory.LatHt.abs_ht_rootSym_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:30.871237+00:00
 -- url     : https://prove2.me/theorems/8ddfbb1c-0e6b-5282-ba69-ba7a1dae248e

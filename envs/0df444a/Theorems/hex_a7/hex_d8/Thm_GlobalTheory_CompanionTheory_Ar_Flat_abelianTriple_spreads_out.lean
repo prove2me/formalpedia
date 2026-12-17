@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d8.Thm_GlobalTheory_CompanionTheory_Ar_Flat_abelianTriple_spreads_out
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.abelianTriple_spreads_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:24:36.479666+00:00
 -- url     : https://prove2.me/theorems/a7d8b5b2-c5d3-599f-9e00-498bb1a70ef0

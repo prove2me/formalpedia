@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_91.Thm_GlobalTheory_T_canonical_bundle_class_in_radical
 -- name    : GlobalTheory.T.canonical_bundle_class_in_radical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:26.759405+00:00
 -- url     : https://prove2.me/theorems/f9918c07-41c7-5dd0-af54-b1305cc33f97

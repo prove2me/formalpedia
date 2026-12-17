@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_27.Thm_Young_Hybrid_sum_pairs_split
 -- name    : Young.Hybrid.sum_pairs_split
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:52.232763+00:00
 -- url     : https://prove2.me/theorems/3527d5ea-80a8-5144-85fa-de540f3a9dde

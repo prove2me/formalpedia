@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_94.Thm_GlobalTheory_Mum_GeoDesc_exists_geomIso_of_unif
 -- name    : GlobalTheory.Mum.GeoDesc.exists_geomIso_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:30.521471+00:00
 -- url     : https://prove2.me/theorems/4f9425cf-8d62-5082-9348-1b9b3e7ac730

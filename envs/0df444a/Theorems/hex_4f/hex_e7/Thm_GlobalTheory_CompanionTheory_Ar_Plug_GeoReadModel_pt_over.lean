@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e7.Thm_GlobalTheory_CompanionTheory_Ar_Plug_GeoReadModel_pt_over
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.GeoReadModel.pt_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:43.061518+00:00
 -- url     : https://prove2.me/theorems/4fe7ad59-cd56-5ca1-aef0-8fc7415241f8

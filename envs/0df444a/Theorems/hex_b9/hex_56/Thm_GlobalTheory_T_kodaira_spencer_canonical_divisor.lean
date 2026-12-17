@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_56.Thm_GlobalTheory_T_kodaira_spencer_canonical_divisor
 -- name    : GlobalTheory.T.kodaira_spencer_canonical_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:46.743556+00:00
 -- url     : https://prove2.me/theorems/b9567aa6-2a42-5988-a494-f470a248a844

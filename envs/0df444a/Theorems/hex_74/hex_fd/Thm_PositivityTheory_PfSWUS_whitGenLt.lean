@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fd.Thm_PositivityTheory_PfSWUS_whitGenLt
 -- name    : PositivityTheory.PfSWUS.whitGenLt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:08:49.986646+00:00
 -- url     : https://prove2.me/theorems/74fd043f-a2b9-5c83-be96-a21d4ba49346

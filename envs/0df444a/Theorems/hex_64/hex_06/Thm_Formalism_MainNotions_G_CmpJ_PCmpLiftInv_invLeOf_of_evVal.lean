@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_06.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftInv_invLeOf_of_evVal
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftInv.invLeOf_of_evVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:24.824484+00:00
 -- url     : https://prove2.me/theorems/64062ae6-8d2f-571b-8643-529875740edb

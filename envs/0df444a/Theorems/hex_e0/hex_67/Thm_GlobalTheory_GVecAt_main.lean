@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_67.Thm_GlobalTheory_GVecAt_main
 -- name    : GlobalTheory.GVecAt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:43.314762+00:00
 -- url     : https://prove2.me/theorems/e067215f-8fd2-52eb-805b-9e26e128f542

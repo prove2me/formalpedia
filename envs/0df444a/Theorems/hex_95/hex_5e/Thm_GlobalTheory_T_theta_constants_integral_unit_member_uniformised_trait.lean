@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5e.Thm_GlobalTheory_T_theta_constants_integral_unit_member_uniformised_trait
 -- name    : GlobalTheory.T.theta_constants_integral_unit_member_uniformised_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:08.433792+00:00
 -- url     : https://prove2.me/theorems/955ebe56-c03f-517c-8b88-6faf5f1bc8d4

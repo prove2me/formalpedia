@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_98.Thm_UpperTheory_Dv_Thin_theta_sup_le
 -- name    : UpperTheory.Dv.Thin.theta_sup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:31.751252+00:00
 -- url     : https://prove2.me/theorems/7f98eaf2-4348-507e-bc7c-a2c5c281737a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4b.Thm_CarbonPricingTraffic_theorem_3_2
 -- name    : CarbonPricingTraffic.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:24:37.958218+00:00
 -- url     : https://prove2.me/theorems/8e4b9f00-49a4-59f5-a908-5e6779f18d22

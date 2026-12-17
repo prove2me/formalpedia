@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_97.Thm_GlobalTheory_T_arith_intersection_form_exists
 -- name    : GlobalTheory.T.arith_intersection_form_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:47.48948+00:00
 -- url     : https://prove2.me/theorems/3f97224f-b1fb-5b1f-b677-c3b3d8c02bbf

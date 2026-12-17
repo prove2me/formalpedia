@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e7.Thm_UpperTheory_even_weight_dictionary_frame
 -- name    : UpperTheory.even_weight_dictionary_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:12.307994+00:00
 -- url     : https://prove2.me/theorems/90e75cf0-5869-5a5a-82f2-c791301e6814

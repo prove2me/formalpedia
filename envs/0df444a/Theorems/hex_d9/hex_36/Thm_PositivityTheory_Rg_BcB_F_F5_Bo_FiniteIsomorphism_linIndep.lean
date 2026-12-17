@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_36.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_FiniteIsomorphism_linIndep
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.FiniteIsomorphism.linIndep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:33.281076+00:00
 -- url     : https://prove2.me/theorems/d936b419-9c77-5cc2-a29f-b6c5e354873a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c3.Thm_WSSRobust_lemma_12
 -- name    : WSSRobust.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:40.102367+00:00
 -- url     : https://prove2.me/theorems/5bc34c4e-ea50-5f0c-b7b1-2f27acb23f01

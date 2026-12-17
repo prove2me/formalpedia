@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_14.Thm_GlobalTheory_T_formalFunctions_exists_globalFunction_of_thickenings
 -- name    : GlobalTheory.T.formalFunctions_exists_globalFunction_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:08:56.739251+00:00
 -- url     : https://prove2.me/theorems/1614a021-2d47-5633-a261-c59555acb6a3

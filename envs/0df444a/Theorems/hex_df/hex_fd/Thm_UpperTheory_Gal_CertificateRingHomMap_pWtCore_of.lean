@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fd.Thm_UpperTheory_Gal_CertificateRingHomMap_pWtCore_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pWtCore_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:43.206614+00:00
 -- url     : https://prove2.me/theorems/dffdd9ac-7829-5630-a19e-dafc8ca0bdf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_ca.Thm_TeleDriving_AsymIntermediate_appD2_mode_ratio_tendsto
 -- name    : TeleDriving.AsymIntermediate.appD2_mode_ratio_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:56.796304+00:00
 -- url     : https://prove2.me/theorems/2bca3b40-2129-4dd3-9ab3-c4850ca1964a

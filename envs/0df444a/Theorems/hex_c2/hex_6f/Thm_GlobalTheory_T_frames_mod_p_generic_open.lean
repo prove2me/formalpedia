@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6f.Thm_GlobalTheory_T_frames_mod_p_generic_open
 -- name    : GlobalTheory.T.frames_mod_p_generic_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:01.263948+00:00
 -- url     : https://prove2.me/theorems/c26f6dad-c03e-55be-bf68-192afe518b3b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d8.Thm_GlobalTheory_FlagDegTie_flag_gdeg_eq_degFl
 -- name    : GlobalTheory.FlagDegTie.flag_gdeg_eq_degFl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:49:38.553+00:00
 -- url     : https://prove2.me/theorems/95d899a2-ce0a-56d9-a5aa-3bddf9967df8

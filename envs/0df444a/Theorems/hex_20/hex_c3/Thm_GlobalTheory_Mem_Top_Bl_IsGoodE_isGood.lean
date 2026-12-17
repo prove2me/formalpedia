@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c3.Thm_GlobalTheory_Mem_Top_Bl_IsGoodE_isGood
 -- name    : GlobalTheory.Mem.Top.Bl.IsGoodE.isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:13.504272+00:00
 -- url     : https://prove2.me/theorems/20c337fa-d8a4-5b45-903e-e5bc5a91d754

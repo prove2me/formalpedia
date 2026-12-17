@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_df.Thm_GlobalTheory_T_torsion_representable_finite_free
 -- name    : GlobalTheory.T.torsion_representable_finite_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:25.818384+00:00
 -- url     : https://prove2.me/theorems/5edf5173-7df8-5cae-b464-585ac2cfac10

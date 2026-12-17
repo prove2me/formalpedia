@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7c.Thm_UpperTheory_Lit_Sw47_fockAniso_of_ranges
 -- name    : UpperTheory.Lit.Sw47.fockAniso_of_ranges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:45.958201+00:00
 -- url     : https://prove2.me/theorems/987c9d8a-2c66-5258-9f39-b2baffb788d0

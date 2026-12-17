@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f2.Thm_Young_Hybrid_norm_gammaFac_dual_le
 -- name    : Young.Hybrid.norm_gammaFac_dual_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:27:05.018735+00:00
 -- url     : https://prove2.me/theorems/f9f233a7-3071-5e42-a2ff-6823e9d180fc

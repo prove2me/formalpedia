@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_e3.Thm_UpperTheory_tower_finiteEtale_of_trivial_powerCartesian
 -- name    : UpperTheory.tower_finiteEtale_of_trivial_powerCartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:10.665928+00:00
 -- url     : https://prove2.me/theorems/f1e3d8b4-ff3d-5198-ba89-79adc9305428

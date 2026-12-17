@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_17.Thm_LeeYangTensors_corollary_1
 -- name    : LeeYangTensors.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:49.621078+00:00
 -- url     : https://prove2.me/theorems/b717551b-15c0-51c6-a498-d350e92c095e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_05.Thm_GlobalTheory_T_exists_ample_power_lift_of_nonvanishing_on_closed
 -- name    : GlobalTheory.T.exists_ample_power_lift_of_nonvanishing_on_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:49.816082+00:00
 -- url     : https://prove2.me/theorems/ac050a60-383f-578f-aa87-b32982f07ed4

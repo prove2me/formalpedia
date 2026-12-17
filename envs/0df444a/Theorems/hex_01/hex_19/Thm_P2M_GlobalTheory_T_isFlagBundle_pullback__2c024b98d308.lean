@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_19.Thm_P2M_GlobalTheory_T_isFlagBundle_pullback__2c024b98d308
 -- name    : P2M_GlobalTheory_T_isFlagBundle_pullback__2c024b98d308
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:53:15.593115+00:00
 -- url     : https://prove2.me/theorems/011981d1-5c54-5dfe-8494-df4ade2a04c9

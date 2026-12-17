@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_c7.Thm_RandRegSparse_proposition_3_5
 -- name    : RandRegSparse.proposition_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:37:41.173654+00:00
 -- url     : https://prove2.me/theorems/a8c77454-09c3-513f-8006-a823679d439e

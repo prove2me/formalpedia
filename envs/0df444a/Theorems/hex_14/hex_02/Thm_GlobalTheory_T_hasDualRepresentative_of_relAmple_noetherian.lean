@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_02.Thm_GlobalTheory_T_hasDualRepresentative_of_relAmple_noetherian
 -- name    : GlobalTheory.T.hasDualRepresentative_of_relAmple_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:54.208491+00:00
 -- url     : https://prove2.me/theorems/14027cfa-9fee-5cc8-a2bf-434cd15a4ea0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c5.Thm_UpperTheory_Gal_W2_Seed_DeltaEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.DeltaEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:22.043206+00:00
 -- url     : https://prove2.me/theorems/4bc511da-171d-5a29-b465-61831b1a37a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1f.Thm_ChachaPolyCt_glueSealOk_of_heapOk_errOk_v2
 -- name    : ChachaPolyCt.glueSealOk_of_heapOk_errOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:49.186333+00:00
 -- url     : https://prove2.me/theorems/441fb8f3-931a-5890-af49-2a49b8e3719d

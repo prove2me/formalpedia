@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_archInt_over_int
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.archInt_over_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:37.961719+00:00
 -- url     : https://prove2.me/theorems/ec3fc2d9-798e-5647-b6e2-c9c016e4cb9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_95.Thm_GlobalTheory_T_generators_result
 -- name    : GlobalTheory.T.generators_result
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:02.665657+00:00
 -- url     : https://prove2.me/theorems/d695a526-139c-5a4b-8c38-221a18930683

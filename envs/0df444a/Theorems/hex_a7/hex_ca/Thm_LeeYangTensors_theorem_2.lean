@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ca.Thm_LeeYangTensors_theorem_2
 -- name    : LeeYangTensors.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:14.639659+00:00
 -- url     : https://prove2.me/theorems/a7ca584e-ef69-5c4a-ae44-300ec5bf6642

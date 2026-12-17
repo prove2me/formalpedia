@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_1d.Thm_PositivityTheory_SiegelWeilFormula_Ald_SliceP_slice0_pureA
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:45:14.449099+00:00
 -- url     : https://prove2.me/theorems/581d5216-e5c9-57bf-b2ed-c88b13f8eac7

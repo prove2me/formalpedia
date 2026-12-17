@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_11.Thm_GlobalTheory_T_fullFlagBundle_pushForward_formula
 -- name    : GlobalTheory.T.fullFlagBundle_pushForward_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:53.479484+00:00
 -- url     : https://prove2.me/theorems/29118d19-bc1b-5337-9df9-481772cfc4e3

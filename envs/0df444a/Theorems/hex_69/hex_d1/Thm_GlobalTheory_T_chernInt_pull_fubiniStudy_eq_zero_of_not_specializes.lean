@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d1.Thm_GlobalTheory_T_chernInt_pull_fubiniStudy_eq_zero_of_not_specializes
 -- name    : GlobalTheory.T.chernInt_pull_fubiniStudy_eq_zero_of_not_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:57.933324+00:00
 -- url     : https://prove2.me/theorems/69d1505d-531c-57a0-94e4-722784cd9d11

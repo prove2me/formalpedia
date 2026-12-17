@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c3.Thm_GlobalTheory_ConstLatRel_relData_of_eqData
 -- name    : GlobalTheory.ConstLatRel.relData_of_eqData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:17.207141+00:00
 -- url     : https://prove2.me/theorems/abc31800-38b8-512f-b56d-9928cc282c71

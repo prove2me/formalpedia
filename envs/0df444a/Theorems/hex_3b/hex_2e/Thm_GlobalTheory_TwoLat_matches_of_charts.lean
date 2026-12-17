@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2e.Thm_GlobalTheory_TwoLat_matches_of_charts
 -- name    : GlobalTheory.TwoLat.matches_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:09.8357+00:00
 -- url     : https://prove2.me/theorems/3b2e8510-a24e-5013-9ee6-1f84d5c7c2dd

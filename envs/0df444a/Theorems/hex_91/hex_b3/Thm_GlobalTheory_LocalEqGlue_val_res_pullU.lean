@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b3.Thm_GlobalTheory_LocalEqGlue_val_res_pullU
 -- name    : GlobalTheory.LocalEqGlue.val_res_pullU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:56.761011+00:00
 -- url     : https://prove2.me/theorems/91b3717c-c262-57f3-8991-282c3c16bfe5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5a.Thm_SheetDecomposition_exists_base
 -- name    : SheetDecomposition.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:02.669203+00:00
 -- url     : https://prove2.me/theorems/7f5a7d05-495d-5dd2-a99d-fa93989278bb

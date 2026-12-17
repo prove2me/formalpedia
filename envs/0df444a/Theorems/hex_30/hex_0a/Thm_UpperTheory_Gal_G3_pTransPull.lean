@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_0a.Thm_UpperTheory_Gal_G3_pTransPull
 -- name    : UpperTheory.Gal.G3.pTransPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:25.773905+00:00
 -- url     : https://prove2.me/theorems/300a03c7-bfc5-5bcc-bb09-d86a6f999b6a

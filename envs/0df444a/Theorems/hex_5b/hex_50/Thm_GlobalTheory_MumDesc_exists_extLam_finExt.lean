@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_50.Thm_GlobalTheory_MumDesc_exists_extLam_finExt
 -- name    : GlobalTheory.MumDesc.exists_extLam_finExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:58:16.440929+00:00
 -- url     : https://prove2.me/theorems/5b503733-39c6-59f0-9754-8011e29a28ac

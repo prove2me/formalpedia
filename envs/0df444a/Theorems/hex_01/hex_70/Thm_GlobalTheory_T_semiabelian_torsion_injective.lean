@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_70.Thm_GlobalTheory_T_semiabelian_torsion_injective
 -- name    : GlobalTheory.T.semiabelian_torsion_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:26.00027+00:00
 -- url     : https://prove2.me/theorems/0170a2c6-4a80-5dba-9c0b-5ffce9587cba

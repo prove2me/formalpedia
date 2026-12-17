@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_90.Thm_Young_Hybrid_zeta_growth
 -- name    : Young.Hybrid.zeta_growth
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:34.559134+00:00
 -- url     : https://prove2.me/theorems/4f905869-c52d-5f09-90ed-6fde8ce902ab

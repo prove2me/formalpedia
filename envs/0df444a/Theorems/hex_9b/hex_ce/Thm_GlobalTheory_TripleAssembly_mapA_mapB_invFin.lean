@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ce.Thm_GlobalTheory_TripleAssembly_mapA_mapB_invFin
 -- name    : GlobalTheory.TripleAssembly.mapA_mapB_invFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:41.501883+00:00
 -- url     : https://prove2.me/theorems/9bce97d3-79f5-53ff-b3bf-fa4297d4669c

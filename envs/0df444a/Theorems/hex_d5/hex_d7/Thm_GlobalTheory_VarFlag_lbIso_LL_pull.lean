@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d7.Thm_GlobalTheory_VarFlag_lbIso_LL_pull
 -- name    : GlobalTheory.VarFlag.lbIso_LL_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:56.147299+00:00
 -- url     : https://prove2.me/theorems/d5d72a46-0654-593e-9e54-e226f40b7579

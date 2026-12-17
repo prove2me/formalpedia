@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_50.Thm_GlobalTheory_UMin_Model_symTup_two
 -- name    : GlobalTheory.UMin.Model.symTup_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:21.202272+00:00
 -- url     : https://prove2.me/theorems/47506609-51b3-5cbf-a2c4-fe5308760677

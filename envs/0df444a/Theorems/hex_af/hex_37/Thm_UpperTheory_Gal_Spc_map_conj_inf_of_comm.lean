@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_37.Thm_UpperTheory_Gal_Spc_map_conj_inf_of_comm
 -- name    : UpperTheory.Gal.Spc.map_conj_inf_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:34.518273+00:00
 -- url     : https://prove2.me/theorems/af370a81-5be4-5a14-ac9b-87c1407925ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b7.Thm_GlobalTheory_Mum_FibClosed_range_inter_fibre_closed
 -- name    : GlobalTheory.Mum.FibClosed.range_inter_fibre_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:48.180151+00:00
 -- url     : https://prove2.me/theorems/cdb744a8-d846-50d4-97b0-cc503386b0d3

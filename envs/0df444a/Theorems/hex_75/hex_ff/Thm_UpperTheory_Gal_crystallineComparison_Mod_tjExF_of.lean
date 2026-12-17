@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ff.Thm_UpperTheory_Gal_crystallineComparison_Mod_tjExF_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.tjExF_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:32.446965+00:00
 -- url     : https://prove2.me/theorems/75ffc517-a65f-5a8c-adeb-e1ab35774cd9

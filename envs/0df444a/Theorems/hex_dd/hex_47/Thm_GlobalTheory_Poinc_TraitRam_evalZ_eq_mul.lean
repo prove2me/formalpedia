@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_47.Thm_GlobalTheory_Poinc_TraitRam_evalZ_eq_mul
 -- name    : GlobalTheory.Poinc.TraitRam.evalZ_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:32:25.301924+00:00
 -- url     : https://prove2.me/theorems/dd473ecd-afc2-5ae5-9763-a5427e0893cc

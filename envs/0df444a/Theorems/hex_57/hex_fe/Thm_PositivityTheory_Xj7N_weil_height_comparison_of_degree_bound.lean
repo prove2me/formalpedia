@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_fe.Thm_PositivityTheory_Xj7N_weil_height_comparison_of_degree_bound
 -- name    : PositivityTheory.Xj7N.weil_height_comparison_of_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:52.419218+00:00
 -- url     : https://prove2.me/theorems/57fe0e5c-8c99-5444-af27-421468ba0fed

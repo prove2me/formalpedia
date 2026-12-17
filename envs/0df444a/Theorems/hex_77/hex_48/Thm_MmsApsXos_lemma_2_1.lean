@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_48.Thm_MmsApsXos_lemma_2_1
 -- name    : MmsApsXos.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:02.667486+00:00
 -- url     : https://prove2.me/theorems/7748f7a3-f54a-5001-9729-cac3dc088c29

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P67.register_pulse_history
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T05:56:29.069565+00:00
 -- url     : https://prove2.me/submissions/b1ff919e-1478-45eb-bc83-c3558c687043
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_da.hex_84.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_local_history_wiring
 import Definitions.hex_c6.hex_01.Def_QAlgorithms_Papers_Independent_Intakethird100_P67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_69.Thm_GlobalTheory_T_veryAmple_power_of_extension_genericFibre_abelianModel
 -- name    : GlobalTheory.T.veryAmple_power_of_extension_genericFibre_abelianModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:26.455519+00:00
 -- url     : https://prove2.me/theorems/ac696184-104e-5e5b-9a5f-415854fe0b72

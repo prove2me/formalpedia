@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ea.Thm_UpperTheory_Gal_Int_Geo_Pl_mem_idHat_iff
 -- name    : UpperTheory.Gal.Int.Geo.Pl.mem_idHat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:38.596224+00:00
 -- url     : https://prove2.me/theorems/a3ea4a83-1fb1-571d-92ad-7186c49470e6

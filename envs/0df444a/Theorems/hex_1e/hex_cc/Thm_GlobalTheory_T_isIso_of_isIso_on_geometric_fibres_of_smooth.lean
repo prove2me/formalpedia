@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_cc.Thm_GlobalTheory_T_isIso_of_isIso_on_geometric_fibres_of_smooth
 -- name    : GlobalTheory.T.isIso_of_isIso_on_geometric_fibres_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:32.244478+00:00
 -- url     : https://prove2.me/theorems/1ecc54f3-bf56-5981-9f6e-8722d3d9b9cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_08.Thm_GlobalTheory_ShFam_MetsTest_pn_lieFac
 -- name    : GlobalTheory.ShFam.MetsTest.pn_lieFac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:34.261019+00:00
 -- url     : https://prove2.me/theorems/89086a74-b95e-5070-8fff-fee23551fe97

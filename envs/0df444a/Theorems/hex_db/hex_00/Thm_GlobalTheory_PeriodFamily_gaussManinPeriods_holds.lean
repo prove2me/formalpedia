@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_00.Thm_GlobalTheory_PeriodFamily_gaussManinPeriods_holds
 -- name    : GlobalTheory.PeriodFamily.gaussManinPeriods_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:11.852322+00:00
 -- url     : https://prove2.me/theorems/db0099e5-bbe2-5a27-bb93-e7968b7a8e52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_61.Thm_GlobalTheory_BcRead_FinPl_lg_root_eq
 -- name    : GlobalTheory.BcRead.FinPl.lg_root_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:54:24.186227+00:00
 -- url     : https://prove2.me/theorems/20613e1f-fe40-5be4-8c09-89a4f3e1a8ca

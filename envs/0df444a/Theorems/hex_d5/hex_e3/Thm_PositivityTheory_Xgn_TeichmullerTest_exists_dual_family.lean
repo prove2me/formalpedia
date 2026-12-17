@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_e3.Thm_PositivityTheory_Xgn_TeichmullerTest_exists_dual_family
 -- name    : PositivityTheory.Xgn.TeichmullerTest.exists_dual_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:30.403761+00:00
 -- url     : https://prove2.me/theorems/d5e351fa-a459-5614-aa82-f5cec15c37e5

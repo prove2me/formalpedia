@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3e.Thm_GlobalTheory_T_exists_pullback_frame_spanning_flag
 -- name    : GlobalTheory.T.exists_pullback_frame_spanning_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:27.654465+00:00
 -- url     : https://prove2.me/theorems/283e290e-1e41-5e3d-bd23-7c70c1ed9898

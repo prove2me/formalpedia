@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f8.Thm_UpperTheory_Gal_FiniteEtaleModels_powMap_congr
 -- name    : UpperTheory.Gal.FiniteEtaleModels.powMap_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:25.187108+00:00
 -- url     : https://prove2.me/theorems/95f85e47-5420-57eb-8bc8-cbb39dc33b31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_94.Thm_GlobalTheory_WholeFlag_GlueProof_genAt_mul_chartC_unitAt
 -- name    : GlobalTheory.WholeFlag.GlueProof.genAt_mul_chartC_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:00.344064+00:00
 -- url     : https://prove2.me/theorems/0a949231-0719-564a-a96f-b52f067201b0

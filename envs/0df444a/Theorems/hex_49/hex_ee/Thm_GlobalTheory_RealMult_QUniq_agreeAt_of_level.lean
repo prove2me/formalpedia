@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_ee.Thm_GlobalTheory_RealMult_QUniq_agreeAt_of_level
 -- name    : GlobalTheory.RealMult.QUniq.agreeAt_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:02.057576+00:00
 -- url     : https://prove2.me/theorems/49ee3256-1ed1-510e-b85d-19c0aefabfda

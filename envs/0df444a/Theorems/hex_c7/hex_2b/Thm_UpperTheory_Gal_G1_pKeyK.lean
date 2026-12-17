@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2b.Thm_UpperTheory_Gal_G1_pKeyK
 -- name    : UpperTheory.Gal.G1.pKeyK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:34.634846+00:00
 -- url     : https://prove2.me/theorems/c72be420-17ba-578d-b7a8-626c13a56444

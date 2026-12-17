@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4d.Thm_WSSRobust_corollary_24
 -- name    : WSSRobust.corollary_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:51:00.187708+00:00
 -- url     : https://prove2.me/theorems/d14dd0c9-03cb-548a-9ab5-689498c1fb3c

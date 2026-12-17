@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_47.Thm_UpperTheory_Gal_Int_Geo_packEx_of
 -- name    : UpperTheory.Gal.Int.Geo.packEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:14.054337+00:00
 -- url     : https://prove2.me/theorems/f04752a0-bdec-53c7-9f95-ac819c6e9cd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5f.Thm_GlobalTheory_T_cm_type_lattice_symplectic_basis
 -- name    : GlobalTheory.T.cm_type_lattice_symplectic_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:40.281069+00:00
 -- url     : https://prove2.me/theorems/cd5fded0-ee63-5815-aa97-d16cb75b9117

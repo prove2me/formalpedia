@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_f7.Thm_IncompatRoI_eq_E1_bound
 -- name    : IncompatRoI.eq_E1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:42.192628+00:00
 -- url     : https://prove2.me/theorems/b1f7924f-f937-54aa-8e6a-b9a22a8fa354

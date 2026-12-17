@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0e.Thm_P2M_GlobalTheory_T_page_estimate_statement__157bae02a6e7
 -- name    : P2M_GlobalTheory_T_page_estimate_statement__157bae02a6e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:55.420982+00:00
 -- url     : https://prove2.me/theorems/980e4256-073b-5c01-b16c-e9a284b587c3

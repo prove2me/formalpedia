@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_6a.Thm_P2M_PositivityTheory_Rg_Sw_Glob_gaussLaw_of__4e235263e848
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_gaussLaw_of__4e235263e848
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:23.863738+00:00
 -- url     : https://prove2.me/theorems/7a6a9285-021e-581c-9056-a5b35434d788

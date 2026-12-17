@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_bb.Thm_UpperTheory_Gal_FiniteEtaleModels_quotOf_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.quotOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:57.902499+00:00
 -- url     : https://prove2.me/theorems/bcbbdc45-b6e5-5c2d-8a72-6dfa7f7e2f84

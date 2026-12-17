@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2a.Thm_GlobalTheory_T_psiCoordinates_evenCharacters_fourthPowers_associated
 -- name    : GlobalTheory.T.psiCoordinates_evenCharacters_fourthPowers_associated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:29.913604+00:00
 -- url     : https://prove2.me/theorems/222a5430-f8d5-53af-b178-f7f09e498eb8

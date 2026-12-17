@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_63.Thm_RootFieldNumerics_RF_tauIn_injective
 -- name    : RootFieldNumerics.RF.tauIn_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:47.86213+00:00
 -- url     : https://prove2.me/theorems/eb6353ab-98f1-5d22-9399-e8677368a524

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_87.Thm_PositivityTheory_Rg_Sw_Glob_lIlaw
 -- name    : PositivityTheory.Rg.Sw.Glob.lIlaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:06:07.672327+00:00
 -- url     : https://prove2.me/theorems/8e873e9f-9a9b-56e1-921f-c76c3bc68478

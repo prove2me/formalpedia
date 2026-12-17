@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fe.Thm_GlobalTheory_AmpleGenericSemiAb_isAmpleLB_of_generic_of_symm
 -- name    : GlobalTheory.AmpleGenericSemiAb.isAmpleLB_of_generic_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:30.225689+00:00
 -- url     : https://prove2.me/theorems/ddfed082-7103-5568-94f5-afc731fd33b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e3.Thm_GlobalTheory_T_divides_of_norm_bounded_points
 -- name    : GlobalTheory.T.divides_of_norm_bounded_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:03.382496+00:00
 -- url     : https://prove2.me/theorems/43e3e869-cd10-5eab-82eb-1d558c92212e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_88.Thm_GlobalTheory_CompanionTheory_Ar_Plug_FinTr_Approx_approx_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.FinTr.Approx.approx_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:13.058546+00:00
 -- url     : https://prove2.me/theorems/4688edd8-efe7-5466-a8d5-ff55cda71c1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_b1.Thm_GlobalTheory_CycPair_mem_of_mult_divOfSec_ne_zero
 -- name    : GlobalTheory.CycPair.mem_of_mult_divOfSec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:22.942801+00:00
 -- url     : https://prove2.me/theorems/91b1c4bc-a176-57b6-9096-fb785980a9bc

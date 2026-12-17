@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b1.Thm_GlobalTheory_Mem_Col2_StdModel_readsKTop_killed
 -- name    : GlobalTheory.Mem.Col2.StdModel.readsKTop_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:45.706712+00:00
 -- url     : https://prove2.me/theorems/7ab13bae-e693-5558-916c-7b24013a85d5

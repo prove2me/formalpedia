@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_08.Thm_UpperTheory_Gal_W2_Seed_OrbEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.OrbEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:06.68221+00:00
 -- url     : https://prove2.me/theorems/8a088f06-5cb8-5db6-9414-632ac943e64f

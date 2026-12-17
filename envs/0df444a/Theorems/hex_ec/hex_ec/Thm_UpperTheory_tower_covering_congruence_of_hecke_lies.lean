@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ec.Thm_UpperTheory_tower_covering_congruence_of_hecke_lies
 -- name    : UpperTheory.tower_covering_congruence_of_hecke_lies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:09.851672+00:00
 -- url     : https://prove2.me/theorems/ecec1da6-ffac-5d05-9a93-0a7af7259cb0

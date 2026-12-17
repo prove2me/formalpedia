@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_87.Thm_UpperTheory_Gal_W2_pFrameEx_of
 -- name    : UpperTheory.Gal.W2.pFrameEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:08.018105+00:00
 -- url     : https://prove2.me/theorems/7f87bfa0-c026-544d-a519-effb49ae5ffa

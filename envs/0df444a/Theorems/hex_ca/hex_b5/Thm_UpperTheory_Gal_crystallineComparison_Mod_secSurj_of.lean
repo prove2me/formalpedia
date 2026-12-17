@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b5.Thm_UpperTheory_Gal_crystallineComparison_Mod_secSurj_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.secSurj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:39.019791+00:00
 -- url     : https://prove2.me/theorems/cab54934-2a2e-59c6-b6b3-745ca0ca58ab

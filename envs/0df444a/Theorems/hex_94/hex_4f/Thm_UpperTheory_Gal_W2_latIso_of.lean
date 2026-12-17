@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4f.Thm_UpperTheory_Gal_W2_latIso_of
 -- name    : UpperTheory.Gal.W2.latIso_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:52.141416+00:00
 -- url     : https://prove2.me/theorems/944f1cf4-95d5-5719-93b1-40eb067cfb48

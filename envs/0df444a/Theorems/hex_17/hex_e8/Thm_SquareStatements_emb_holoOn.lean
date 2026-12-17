@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e8.Thm_SquareStatements_emb_holoOn
 -- name    : SquareStatements.emb_holoOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:50.66985+00:00
 -- url     : https://prove2.me/theorems/17e89610-7d87-5e88-8588-4dac84f442f8

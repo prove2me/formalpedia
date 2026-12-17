@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_83.Thm_GlobalTheory_ShFam_Pad_Test_polar_cube
 -- name    : GlobalTheory.ShFam.Pad.Test.polar_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:02.453921+00:00
 -- url     : https://prove2.me/theorems/8883d3af-1726-5e5a-b37b-8461e1b43cfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_6a.Thm_UpperTheory_Gal_G1_pUnitCls
 -- name    : UpperTheory.Gal.G1.pUnitCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:13.328953+00:00
 -- url     : https://prove2.me/theorems/196a22a8-9333-5c9f-8ef6-37a9f7147062

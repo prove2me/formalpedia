@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c7.Thm_UpperTheory_Gal_Spc_splitC
 -- name    : UpperTheory.Gal.Spc.splitC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:12.698893+00:00
 -- url     : https://prove2.me/theorems/a9c7eafb-31d0-5bba-b911-7e5174b292f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_fd.Thm_GlobalTheory_LineFormModel_omF_eq
 -- name    : GlobalTheory.LineFormModel.omF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:17.504867+00:00
 -- url     : https://prove2.me/theorems/48fdbe42-8986-55c9-92c1-bac49a869909

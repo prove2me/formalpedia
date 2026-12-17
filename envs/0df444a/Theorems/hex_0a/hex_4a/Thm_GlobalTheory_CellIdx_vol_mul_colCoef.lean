@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_4a.Thm_GlobalTheory_CellIdx_vol_mul_colCoef
 -- name    : GlobalTheory.CellIdx.vol_mul_colCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:49.107127+00:00
 -- url     : https://prove2.me/theorems/0a4a6a1e-153f-5df7-95ff-c0edbeb3047b

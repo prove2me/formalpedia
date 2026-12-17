@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_93.Thm_PositivityTheory_UnitarySelfGeneration_o_algover
 -- name    : PositivityTheory.UnitarySelfGeneration.o_algover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:34.19107+00:00
 -- url     : https://prove2.me/theorems/c5933ef9-10e1-511c-a2be-663f15820878

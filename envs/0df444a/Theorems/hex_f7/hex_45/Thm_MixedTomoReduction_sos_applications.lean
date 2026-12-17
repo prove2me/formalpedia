@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_45.Thm_MixedTomoReduction_sos_applications
 -- name    : MixedTomoReduction.sos_applications
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:35.907863+00:00
 -- url     : https://prove2.me/theorems/f745603a-6612-5840-8b80-7523ece55fc8

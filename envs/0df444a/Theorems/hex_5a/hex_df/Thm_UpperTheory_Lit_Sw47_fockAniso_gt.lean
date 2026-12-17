@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_df.Thm_UpperTheory_Lit_Sw47_fockAniso_gt
 -- name    : UpperTheory.Lit.Sw47.fockAniso_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:58.402563+00:00
 -- url     : https://prove2.me/theorems/5adf02e0-f2ed-5ccf-8d4b-80fdfbc636f7

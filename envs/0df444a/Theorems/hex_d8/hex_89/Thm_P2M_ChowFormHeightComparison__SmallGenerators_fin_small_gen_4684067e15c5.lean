@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_89.Thm_P2M_ChowFormHeightComparison__SmallGenerators_fin_small_gen_4684067e15c5
 -- name    : P2M_ChowFormHeightComparison__SmallGenerators_fin_small_gen_4684067e15c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:33.182229+00:00
 -- url     : https://prove2.me/theorems/d88946fb-728d-5af2-b51f-5b5e015f679d

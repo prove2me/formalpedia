@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a6.Thm_CarbonPricingTraffic_corollary_4_2
 -- name    : CarbonPricingTraffic.corollary_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:26:48.233216+00:00
 -- url     : https://prove2.me/theorems/59a6ff00-8ad3-5ed2-8126-5ee38d2912e6

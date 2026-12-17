@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ee.Thm_SubmodGAPRandOrder_lemma_3_3
 -- name    : SubmodGAPRandOrder.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:56:54.076653+00:00
 -- url     : https://prove2.me/theorems/46ee667b-fe53-5319-ab1c-d550ec8305d6

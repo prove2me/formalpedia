@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2c.Thm_Young_Hybrid_liftChar_apply_prime
 -- name    : Young.Hybrid.liftChar_apply_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:41.445006+00:00
 -- url     : https://prove2.me/theorems/f12c39bb-c429-5b82-b0fd-edf6665b1c4d

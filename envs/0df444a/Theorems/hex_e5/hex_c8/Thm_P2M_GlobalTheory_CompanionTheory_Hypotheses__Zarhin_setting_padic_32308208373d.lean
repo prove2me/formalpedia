@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c8.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_setting_padic_32308208373d
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_setting_padic_32308208373d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:21.310229+00:00
 -- url     : https://prove2.me/theorems/e5c89015-e3b0-5f24-92b0-c9d4fea9872e

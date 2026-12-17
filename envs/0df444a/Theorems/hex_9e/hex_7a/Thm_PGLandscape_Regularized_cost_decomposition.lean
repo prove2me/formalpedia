@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7a.Thm_PGLandscape_Regularized_cost_decomposition
 -- name    : PGLandscape.Regularized.cost_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:27:26.408318+00:00
 -- url     : https://prove2.me/theorems/9e7a98d9-9c3a-4c7c-b2d9-7e93d9c87d33

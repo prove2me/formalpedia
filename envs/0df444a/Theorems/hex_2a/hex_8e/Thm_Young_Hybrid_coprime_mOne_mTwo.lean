@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_8e.Thm_Young_Hybrid_coprime_mOne_mTwo
 -- name    : Young.Hybrid.coprime_mOne_mTwo
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:28.157029+00:00
 -- url     : https://prove2.me/theorems/2a8e6eaa-5b27-5206-b504-2f21d03a82f9

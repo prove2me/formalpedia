@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c3.Thm_BoundInfo_lemma_B_3
 -- name    : BoundInfo.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:18:19.221172+00:00
 -- url     : https://prove2.me/theorems/bdc34ed8-ae32-52eb-98a7-4267002ab058

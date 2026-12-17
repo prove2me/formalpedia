@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6d.Thm_GlobalTheory_T_continuous_fibre_integral_cutoff
 -- name    : GlobalTheory.T.continuous_fibre_integral_cutoff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:53.356417+00:00
 -- url     : https://prove2.me/theorems/b56d0c59-7edf-5ece-9417-976eaf10caa7

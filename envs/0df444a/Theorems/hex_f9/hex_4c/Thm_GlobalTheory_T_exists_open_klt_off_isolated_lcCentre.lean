@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4c.Thm_GlobalTheory_T_exists_open_klt_off_isolated_lcCentre
 -- name    : GlobalTheory.T.exists_open_klt_off_isolated_lcCentre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:53.849834+00:00
 -- url     : https://prove2.me/theorems/f94ce023-0584-5a48-ab00-cec01ab37a4f

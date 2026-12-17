@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7b.Thm_Formalism_L2_Ker_isCurveIdeal_ofRec
 -- name    : Formalism.L2.Ker.isCurveIdeal_ofRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:48.125285+00:00
 -- url     : https://prove2.me/theorems/a97b3c3e-76f0-5088-8089-354451127d9e

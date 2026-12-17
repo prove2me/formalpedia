@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ce.Thm_ChachaPolyCt_exists_ctxOk_of_heapOk_errOk_v2
 -- name    : ChachaPolyCt.exists_ctxOk_of_heapOk_errOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:24:02.660394+00:00
 -- url     : https://prove2.me/theorems/53ce0337-76c2-53b9-a584-733038187d48

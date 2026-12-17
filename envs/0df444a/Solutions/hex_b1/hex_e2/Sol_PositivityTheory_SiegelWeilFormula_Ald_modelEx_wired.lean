@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Ald.modelEx_wired
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:36:19.544481+00:00
+-- url     : https://prove2.me/submissions/19ff2d0a-b7ad-40db-95cb-f129dbcae2a8
+
+import Definitions.hex_dc.hex_8b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ModelPf
+import Definitions.hex_de.hex_20.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ExistsSchwartzOneCpt
+import Definitions.hex_59.hex_4b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_SubSplitOf
+import Definitions.hex_7e.hex_a9.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_SchrTransl
+import Definitions.hex_bb.hex_62.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_DiagonalColumnInclusion_IncMDiagCols
+import Definitions.hex_42.hex_24.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_BilinearFormExamples_AdelicCoordinatesEvalZeroFormMemAdmissible
+import Definitions.hex_a8.hex_e0.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ModelW
+import Theorems.hex_ae.hex_b6.Thm_PositivityTheory_SiegelWeilFormula_Ald_bigT
+import Theorems.hex_78.hex_22.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelEx_of
+import Theorems.hex_a1.hex_d0.Thm_PositivityTheory_SiegelWeilFormula_Ald_opBox_of
+import Theorems.hex_45.hex_7f.Thm_PositivityTheory_SiegelWeilFormula_Ald_sliceFacts
+import Theorems.hex_bc.hex_34.Thm_PositivityTheory_SiegelWeilFormula_Ald_subSplit_of
+import Theorems.hex_28.hex_55.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_sEv
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct NNReal Matrix Classical
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK.Dbl GlobalTheory.Cont PositivityTheory.Rg.Sw
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Ald
+namespace PositivityTheory.SiegelWeilFormula.Ald
+theorem _root_.solution (hD : SDarb) (hP : PartCharInv) (hC : ChartFacts) (hG : SiegelSmall) (hS : SmallS) : ModelEx :=
+  modelEx_of hD PositivityTheory.SiegelWeilFormula.Ldexa.sEv bigT sliceFacts (opBox_of hP sliceFacts) (subSplit_of sliceFacts) hC hG hS
+end PositivityTheory.SiegelWeilFormula.Ald

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3c.Thm_GlobalTheory_ShFam_Pad_AdmTest_exponent_three
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.exponent_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:18.315547+00:00
 -- url     : https://prove2.me/theorems/583c1941-5684-58c2-89fd-5fb5bbe90eb2

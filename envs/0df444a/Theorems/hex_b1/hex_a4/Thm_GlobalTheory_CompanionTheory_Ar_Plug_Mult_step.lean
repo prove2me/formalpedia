@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_a4.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Mult_step
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Mult.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:16:29.566557+00:00
 -- url     : https://prove2.me/theorems/b1a442f3-5fca-5704-9667-e86b501f9355

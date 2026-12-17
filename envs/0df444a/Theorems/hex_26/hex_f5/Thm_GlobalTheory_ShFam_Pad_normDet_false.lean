@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f5.Thm_GlobalTheory_ShFam_Pad_normDet_false
 -- name    : GlobalTheory.ShFam.Pad.normDet_false
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:06.233694+00:00
 -- url     : https://prove2.me/theorems/26f5a111-aef8-5d8a-badc-d6ea11addc21

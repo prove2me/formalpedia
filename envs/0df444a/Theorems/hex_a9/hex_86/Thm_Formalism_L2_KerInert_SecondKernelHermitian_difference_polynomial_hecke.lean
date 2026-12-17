@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_86.Thm_Formalism_L2_KerInert_SecondKernelHermitian_difference_polynomial_hecke
 -- name    : Formalism.L2.KerInert.SecondKernelHermitian.difference_polynomial_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:48.301818+00:00
 -- url     : https://prove2.me/theorems/a98620d2-eea0-520f-9d37-0f9f2e114d34

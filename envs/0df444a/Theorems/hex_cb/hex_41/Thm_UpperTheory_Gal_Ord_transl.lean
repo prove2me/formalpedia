@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_41.Thm_UpperTheory_Gal_Ord_transl
 -- name    : UpperTheory.Gal.Ord.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:43.649202+00:00
 -- url     : https://prove2.me/theorems/cb41325b-37ae-51fa-bd89-7fd54572ec7c

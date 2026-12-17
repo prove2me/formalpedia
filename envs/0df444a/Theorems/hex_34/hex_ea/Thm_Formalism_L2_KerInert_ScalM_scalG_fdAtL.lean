@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ea.Thm_Formalism_L2_KerInert_ScalM_scalG_fdAtL
 -- name    : Formalism.L2.KerInert.ScalM.scalG_fdAtL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:38.855036+00:00
 -- url     : https://prove2.me/theorems/34eac562-01f1-58f1-b837-fa84a054289a

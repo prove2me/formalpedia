@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_12.Thm_PositivityTheory_PrwZar_lam_phiP
 -- name    : PositivityTheory.PrwZar.lam_phiP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:56.045076+00:00
 -- url     : https://prove2.me/theorems/c412b728-3dbb-5a1f-b189-a2ba051e91d3

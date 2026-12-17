@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b5.Thm_GlobalTheory_RegularisationModel_not_isPshExt_bot
 -- name    : GlobalTheory.RegularisationModel.not_isPshExt_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:31.996204+00:00
 -- url     : https://prove2.me/theorems/d3b56c52-cccd-54f7-8c6b-1da7fbd8a9f5

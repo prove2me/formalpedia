@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_32.Thm_EqTransfers_lemma_5_3
 -- name    : EqTransfers.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:01:29.544562+00:00
 -- url     : https://prove2.me/theorems/fc32ed8b-ed75-5a06-976c-45b849892fb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_19.Thm_GlobalTheory_QLastPf_biComb_smul
 -- name    : GlobalTheory.QLastPf.biComb_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:17.328082+00:00
 -- url     : https://prove2.me/theorems/1019c186-79bc-5848-b9db-e46ab02f6e87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e0.Thm_UpperTheory_vector_bundle_subbundle_universal
 -- name    : UpperTheory.vector_bundle_subbundle_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:53.969017+00:00
 -- url     : https://prove2.me/theorems/28e022cf-1d97-55ef-b38a-47555ed2a679

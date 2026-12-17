@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_2c.Thm_GlobalTheory_ShFam_MetsTest_cutWt_zero
 -- name    : GlobalTheory.ShFam.MetsTest.cutWt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:15.573348+00:00
 -- url     : https://prove2.me/theorems/a52c90c2-542a-563f-8e61-54261cac6011

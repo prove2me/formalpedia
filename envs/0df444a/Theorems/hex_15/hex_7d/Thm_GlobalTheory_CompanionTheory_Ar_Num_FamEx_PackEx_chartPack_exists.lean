@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_PackEx_chartPack_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.PackEx.chartPack_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:05:28.211582+00:00
 -- url     : https://prove2.me/theorems/157d7d94-8236-5acf-8e9b-f9c4edb01810

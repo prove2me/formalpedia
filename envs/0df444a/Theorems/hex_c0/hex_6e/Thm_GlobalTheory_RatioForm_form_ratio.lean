@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_6e.Thm_GlobalTheory_RatioForm_form_ratio
 -- name    : GlobalTheory.RatioForm.form_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:49:39.535012+00:00
 -- url     : https://prove2.me/theorems/c06e8d83-aa1c-557d-82b1-9e7333e023ad

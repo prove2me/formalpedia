@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_00.Thm_GlobalTheory_SiegTh_exists_symE_pCrd
 -- name    : GlobalTheory.SiegTh.exists_symE_pCrd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:45.218063+00:00
 -- url     : https://prove2.me/theorems/be007741-d62c-5e16-ad0c-01dd32502768

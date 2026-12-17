@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_3d.Thm_GlobalTheory_OrdPush_finsum_ord_fnMap_mul_residueDegree
 -- name    : GlobalTheory.OrdPush.finsum_ord_fnMap_mul_residueDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:24.152623+00:00
 -- url     : https://prove2.me/theorems/ed3d4f50-d1c4-52f0-86de-3c7ace7a74d9

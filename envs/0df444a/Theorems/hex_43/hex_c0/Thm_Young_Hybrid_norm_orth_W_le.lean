@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c0.Thm_Young_Hybrid_norm_orth_W_le
 -- name    : Young.Hybrid.norm_orth_W_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:17.10495+00:00
 -- url     : https://prove2.me/theorems/43c0a5a3-4b0e-5720-a860-c5d07f7abedf

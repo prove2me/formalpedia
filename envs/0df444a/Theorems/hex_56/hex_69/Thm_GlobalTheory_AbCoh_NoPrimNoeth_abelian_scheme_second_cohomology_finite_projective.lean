@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_69.Thm_GlobalTheory_AbCoh_NoPrimNoeth_abelian_scheme_second_cohomology_finite_projective
 -- name    : GlobalTheory.AbCoh.NoPrimNoeth.abelian_scheme_second_cohomology_finite_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:58:31.082342+00:00
 -- url     : https://prove2.me/theorems/56691256-9b74-5267-a67c-bb277d0724a4

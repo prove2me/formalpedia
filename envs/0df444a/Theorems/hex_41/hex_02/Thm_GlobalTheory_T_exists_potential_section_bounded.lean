@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_02.Thm_GlobalTheory_T_exists_potential_section_bounded
 -- name    : GlobalTheory.T.exists_potential_section_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:07.05008+00:00
 -- url     : https://prove2.me/theorems/41029740-96cc-5ead-b98a-8dcf3e2ecb67

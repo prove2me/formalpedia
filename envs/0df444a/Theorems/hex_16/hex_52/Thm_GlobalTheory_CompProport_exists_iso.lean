@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_52.Thm_GlobalTheory_CompProport_exists_iso
 -- name    : GlobalTheory.CompProport.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:08.119328+00:00
 -- url     : https://prove2.me/theorems/16525fbb-d5f9-5cf4-95af-db7f6a57ce0a

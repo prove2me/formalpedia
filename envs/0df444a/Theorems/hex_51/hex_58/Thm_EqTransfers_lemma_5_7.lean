@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_58.Thm_EqTransfers_lemma_5_7
 -- name    : EqTransfers.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:01:21.724887+00:00
 -- url     : https://prove2.me/theorems/5158b19c-5a2c-5d6a-9704-52d340a379e0

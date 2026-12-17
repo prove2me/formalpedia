@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_09.Thm_GlobalTheory_VdmRec_CutSec_exists_cuts
 -- name    : GlobalTheory.VdmRec.CutSec.exists_cuts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:19:32.474485+00:00
 -- url     : https://prove2.me/theorems/0009c5b7-ab15-57d0-8a78-24740df8b17c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bd.Thm_GlobalTheory_T_exists_flatCover_additiveFamily_eq_lambda
 -- name    : GlobalTheory.T.exists_flatCover_additiveFamily_eq_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:05.444103+00:00
 -- url     : https://prove2.me/theorems/86bd2322-fa28-5ece-9489-cb20857689de

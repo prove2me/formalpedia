@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c0.Thm_UpperTheory_Gal_Int_Geo_Pl_Tj_cjInt
 -- name    : UpperTheory.Gal.Int.Geo.Pl.Tj.cjInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:40.110608+00:00
 -- url     : https://prove2.me/theorems/fac0980d-efec-5b21-8bae-b3ff53f4513d

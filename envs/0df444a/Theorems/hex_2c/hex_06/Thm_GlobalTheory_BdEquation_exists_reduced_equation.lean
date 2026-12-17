@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_06.Thm_GlobalTheory_BdEquation_exists_reduced_equation
 -- name    : GlobalTheory.BdEquation.exists_reduced_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:13:42.364481+00:00
 -- url     : https://prove2.me/theorems/2c061e86-7fde-5a61-8c38-646320e5926a

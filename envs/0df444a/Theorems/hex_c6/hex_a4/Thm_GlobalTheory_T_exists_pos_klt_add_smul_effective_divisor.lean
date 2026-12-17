@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a4.Thm_GlobalTheory_T_exists_pos_klt_add_smul_effective_divisor
 -- name    : GlobalTheory.T.exists_pos_klt_add_smul_effective_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:30:39.287488+00:00
 -- url     : https://prove2.me/theorems/c6a4f23e-b8ba-520b-8060-9ade22a0a2b9

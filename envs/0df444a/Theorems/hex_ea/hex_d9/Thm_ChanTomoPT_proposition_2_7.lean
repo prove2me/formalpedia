@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d9.Thm_ChanTomoPT_proposition_2_7
 -- name    : ChanTomoPT.proposition_2_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:40:49.282065+00:00
 -- url     : https://prove2.me/theorems/ead9ec41-52a6-5560-b106-cba242275cfe

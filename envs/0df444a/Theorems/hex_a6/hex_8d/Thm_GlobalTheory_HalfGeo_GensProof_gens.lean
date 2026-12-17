@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8d.Thm_GlobalTheory_HalfGeo_GensProof_gens
 -- name    : GlobalTheory.HalfGeo.GensProof.gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:44.539041+00:00
 -- url     : https://prove2.me/theorems/a68da5f6-e9d7-5e91-b6af-a6be2272ce91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_28.Thm_GlobalTheory_T_flag_root_divisor_relation
 -- name    : GlobalTheory.T.flag_root_divisor_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:25.860663+00:00
 -- url     : https://prove2.me/theorems/0628e8cb-d24b-5ccb-911b-df2560c2c539

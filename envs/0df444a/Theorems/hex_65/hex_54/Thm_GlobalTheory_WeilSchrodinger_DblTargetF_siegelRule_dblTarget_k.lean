@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_54.Thm_GlobalTheory_WeilSchrodinger_DblTargetF_siegelRule_dblTarget_k
 -- name    : GlobalTheory.WeilSchrodinger.DblTargetF.siegelRule_dblTarget_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:57.574425+00:00
 -- url     : https://prove2.me/theorems/6554f333-1141-5cdb-8fc7-24fa18e5cd35

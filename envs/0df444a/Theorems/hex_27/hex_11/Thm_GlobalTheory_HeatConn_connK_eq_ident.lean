@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_11.Thm_GlobalTheory_HeatConn_connK_eq_ident
 -- name    : GlobalTheory.HeatConn.connK_eq_ident
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:20:22.765385+00:00
 -- url     : https://prove2.me/theorems/2711d994-1568-5590-8730-3829864a9cd9

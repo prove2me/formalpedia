@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c0.Thm_GlobalTheory_MixHt_arFormExists_of_isMix
 -- name    : GlobalTheory.MixHt.arFormExists_of_isMix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:34.531393+00:00
 -- url     : https://prove2.me/theorems/4fc056c8-14e3-5eab-95ed-647eeb6bfbe8

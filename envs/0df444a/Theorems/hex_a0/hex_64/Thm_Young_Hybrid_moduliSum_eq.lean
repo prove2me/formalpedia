@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_64.Thm_Young_Hybrid_moduliSum_eq
 -- name    : Young.Hybrid.moduliSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:13.177924+00:00
 -- url     : https://prove2.me/theorems/a0644965-5e6e-531a-a942-e9ca412aea33

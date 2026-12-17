@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_12.Thm_RealQT_lemma_A_19
 -- name    : RealQT.lemma_A_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:38.554642+00:00
 -- url     : https://prove2.me/theorems/0e12269f-342b-5277-943c-a4f736fa35b2

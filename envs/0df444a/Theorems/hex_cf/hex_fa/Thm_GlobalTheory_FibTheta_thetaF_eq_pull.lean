@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fa.Thm_GlobalTheory_FibTheta_thetaF_eq_pull
 -- name    : GlobalTheory.FibTheta.thetaF_eq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:56.285428+00:00
 -- url     : https://prove2.me/theorems/cffac126-aa7c-50f5-95cc-ae0f245eb2cc

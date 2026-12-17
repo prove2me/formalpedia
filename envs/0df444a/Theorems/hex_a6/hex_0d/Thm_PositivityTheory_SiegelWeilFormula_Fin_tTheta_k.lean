@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0d.Thm_PositivityTheory_SiegelWeilFormula_Fin_tTheta_k
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.tTheta_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:11.040838+00:00
 -- url     : https://prove2.me/theorems/a60dc78e-cfad-5e3e-bb20-5174191fbecd

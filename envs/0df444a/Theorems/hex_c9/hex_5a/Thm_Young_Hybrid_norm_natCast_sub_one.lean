@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_5a.Thm_Young_Hybrid_norm_natCast_sub_one
 -- name    : Young.Hybrid.norm_natCast_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:25.515701+00:00
 -- url     : https://prove2.me/theorems/c95a27a6-a245-5973-b373-19aefc15007c

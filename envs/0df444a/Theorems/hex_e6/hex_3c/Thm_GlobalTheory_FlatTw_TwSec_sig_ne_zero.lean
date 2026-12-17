@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3c.Thm_GlobalTheory_FlatTw_TwSec_sig_ne_zero
 -- name    : GlobalTheory.FlatTw.TwSec.sig_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:39.465832+00:00
 -- url     : https://prove2.me/theorems/e63c07b1-7872-5d1e-a46e-594fb7b112d9

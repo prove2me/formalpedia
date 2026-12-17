@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_BT_TorsEnd_endomorphism_restricts_to_torsion
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.TorsEnd.endomorphism_restricts_to_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:32:07.038617+00:00
 -- url     : https://prove2.me/theorems/a0bd1e12-3396-524b-8489-be95881f3f05

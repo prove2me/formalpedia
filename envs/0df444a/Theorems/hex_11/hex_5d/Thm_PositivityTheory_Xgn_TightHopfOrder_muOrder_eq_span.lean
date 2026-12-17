@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_5d.Thm_PositivityTheory_Xgn_TightHopfOrder_muOrder_eq_span
 -- name    : PositivityTheory.Xgn.TightHopfOrder.muOrder_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:38:35.185538+00:00
 -- url     : https://prove2.me/theorems/115d3edf-9720-5c7f-be16-44c4095df0ef

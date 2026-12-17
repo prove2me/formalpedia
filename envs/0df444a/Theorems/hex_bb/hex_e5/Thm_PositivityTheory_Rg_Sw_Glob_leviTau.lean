@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e5.Thm_PositivityTheory_Rg_Sw_Glob_leviTau
 -- name    : PositivityTheory.Rg.Sw.Glob.leviTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:42.72375+00:00
 -- url     : https://prove2.me/theorems/bbe5f911-25be-56b6-bd22-6b33a7ad8921

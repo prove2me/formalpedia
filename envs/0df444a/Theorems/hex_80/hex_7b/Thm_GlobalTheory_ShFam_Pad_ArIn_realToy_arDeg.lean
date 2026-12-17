@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7b.Thm_GlobalTheory_ShFam_Pad_ArIn_realToy_arDeg
 -- name    : GlobalTheory.ShFam.Pad.ArIn.realToy_arDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:11.442718+00:00
 -- url     : https://prove2.me/theorems/807bbda9-ba6a-5216-970f-94ea1e89a41b

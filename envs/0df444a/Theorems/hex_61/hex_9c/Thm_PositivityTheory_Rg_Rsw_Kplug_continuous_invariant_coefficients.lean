@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9c.Thm_PositivityTheory_Rg_Rsw_Kplug_continuous_invariant_coefficients
 -- name    : PositivityTheory.Rg.Rsw.Kplug.continuous_invariant_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:54.565918+00:00
 -- url     : https://prove2.me/theorems/619c6f6f-b200-5d47-96d3-2a9c7a6c584a

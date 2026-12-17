@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_07.Thm_Young_Hybrid_norm_wHat_mul_pow_le
 -- name    : Young.Hybrid.norm_wHat_mul_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:22.933138+00:00
 -- url     : https://prove2.me/theorems/0c07ce12-7bdb-5956-839f-493c02546ffc

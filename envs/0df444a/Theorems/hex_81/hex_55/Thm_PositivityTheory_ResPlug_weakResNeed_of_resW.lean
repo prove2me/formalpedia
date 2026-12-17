@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_55.Thm_PositivityTheory_ResPlug_weakResNeed_of_resW
 -- name    : PositivityTheory.ResPlug.weakResNeed_of_resW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:58.247345+00:00
 -- url     : https://prove2.me/theorems/81556101-0fed-5de4-abac-0c71ac8f4819

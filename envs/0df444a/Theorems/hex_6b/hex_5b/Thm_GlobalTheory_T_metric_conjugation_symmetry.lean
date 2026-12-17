@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5b.Thm_GlobalTheory_T_metric_conjugation_symmetry
 -- name    : GlobalTheory.T.metric_conjugation_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:52:11.61855+00:00
 -- url     : https://prove2.me/theorems/6b5b412b-caa3-51e4-be48-03266de24c79

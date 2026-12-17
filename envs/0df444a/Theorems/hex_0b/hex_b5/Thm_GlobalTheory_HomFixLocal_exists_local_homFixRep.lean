@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b5.Thm_GlobalTheory_HomFixLocal_exists_local_homFixRep
 -- name    : GlobalTheory.HomFixLocal.exists_local_homFixRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:46.452344+00:00
 -- url     : https://prove2.me/theorems/0bb53587-da86-52a4-86c3-ea0cf6f24b95

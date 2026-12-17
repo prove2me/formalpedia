@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_00.Thm_PositivityTheory_PrwZar_Z2_two_cls_eMap
 -- name    : PositivityTheory.PrwZar.Z2.two_cls_eMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:30.892781+00:00
 -- url     : https://prove2.me/theorems/5b007b7f-3d24-51c7-bb6e-ac3e5af2822f

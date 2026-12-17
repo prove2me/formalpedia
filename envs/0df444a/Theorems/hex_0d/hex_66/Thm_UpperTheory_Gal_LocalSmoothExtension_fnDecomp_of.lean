@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_66.Thm_UpperTheory_Gal_LocalSmoothExtension_fnDecomp_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.fnDecomp_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:40.078556+00:00
 -- url     : https://prove2.me/theorems/0d6699ee-d74b-517f-9617-2c795297bc13

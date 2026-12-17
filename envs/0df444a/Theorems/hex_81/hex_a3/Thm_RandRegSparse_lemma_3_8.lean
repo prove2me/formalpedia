@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a3.Thm_RandRegSparse_lemma_3_8
 -- name    : RandRegSparse.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:37:16.503325+00:00
 -- url     : https://prove2.me/theorems/81a390e2-8a8b-5fed-af7e-2fc2c8acc550

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_51.Thm_Young_Hybrid_sum_moduliW_orthCond
 -- name    : Young.Hybrid.sum_moduliW_orthCond
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:31.635496+00:00
 -- url     : https://prove2.me/theorems/8451a93b-b28c-57f5-8ccd-771fa815d108

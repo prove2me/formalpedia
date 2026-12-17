@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fc.Thm_P2M_ChowFormHeightComparison__RegularPointExistence_exists_cdvr_point_gen_77c05bc8c06f
 -- name    : P2M_ChowFormHeightComparison__RegularPointExistence_exists_cdvr_point_gen_77c05bc8c06f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:16.706514+00:00
 -- url     : https://prove2.me/theorems/8cfcd9c3-2186-5bd0-886f-46995da65059

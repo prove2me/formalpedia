@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_be.Thm_UpperTheory_product_formula_height
 -- name    : UpperTheory.product_formula_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:42.442525+00:00
 -- url     : https://prove2.me/theorems/d6beff9a-be0e-5242-a030-55717bce6957

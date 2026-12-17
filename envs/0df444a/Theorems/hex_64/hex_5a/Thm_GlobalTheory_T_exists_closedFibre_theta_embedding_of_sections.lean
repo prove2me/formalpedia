@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5a.Thm_GlobalTheory_T_exists_closedFibre_theta_embedding_of_sections
 -- name    : GlobalTheory.T.exists_closedFibre_theta_embedding_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:08.192877+00:00
 -- url     : https://prove2.me/theorems/645aa769-e9a8-5408-b090-4dbe22a0bef9

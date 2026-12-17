@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_17.Thm_UpperTheory_Lit_Nos_C3_secPull_add
 -- name    : UpperTheory.Lit.Nos.C3.secPull_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:58.885074+00:00
 -- url     : https://prove2.me/theorems/6517299a-5220-5ea5-9844-d0b65b6c322b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_22.Thm_P2M_GlobalTheory_QFChart_c__smul_single_e5d7774e63af
 -- name    : P2M_GlobalTheory_QFChart_c__smul_single_e5d7774e63af
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:22.859518+00:00
 -- url     : https://prove2.me/theorems/ee22e2eb-097a-5f38-8b3b-7306108124af

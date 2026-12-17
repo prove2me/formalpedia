@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_1d.Thm_GlobalTheory_OrthFilt_isGraded_rank_one
 -- name    : GlobalTheory.OrthFilt.isGraded_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:31.748666+00:00
 -- url     : https://prove2.me/theorems/071d43b4-06ac-5918-a0f0-0f454d3d2798

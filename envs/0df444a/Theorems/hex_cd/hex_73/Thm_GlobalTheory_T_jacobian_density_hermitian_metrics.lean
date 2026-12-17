@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_73.Thm_GlobalTheory_T_jacobian_density_hermitian_metrics
 -- name    : GlobalTheory.T.jacobian_density_hermitian_metrics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:34.33449+00:00
 -- url     : https://prove2.me/theorems/cd73c804-85c5-58b1-b625-26d0067ec14e

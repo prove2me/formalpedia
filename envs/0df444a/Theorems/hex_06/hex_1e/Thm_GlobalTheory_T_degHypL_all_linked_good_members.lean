@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_1e.Thm_GlobalTheory_T_degHypL_all_linked_good_members
 -- name    : GlobalTheory.T.degHypL_all_linked_good_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:25.213559+00:00
 -- url     : https://prove2.me/theorems/061e7acb-970e-55e9-a427-2d7385dd3961

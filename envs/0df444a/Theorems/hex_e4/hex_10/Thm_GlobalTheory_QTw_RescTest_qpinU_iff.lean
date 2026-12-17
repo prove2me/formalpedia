@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_10.Thm_GlobalTheory_QTw_RescTest_qpinU_iff
 -- name    : GlobalTheory.QTw.RescTest.qpinU_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:08.32259+00:00
 -- url     : https://prove2.me/theorems/e410bc3a-a9de-54dc-9fff-93ce731e71ff

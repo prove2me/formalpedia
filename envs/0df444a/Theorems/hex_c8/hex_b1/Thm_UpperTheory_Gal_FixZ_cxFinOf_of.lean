@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b1.Thm_UpperTheory_Gal_FixZ_cxFinOf_of
 -- name    : UpperTheory.Gal.FixZ.cxFinOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:36.538187+00:00
 -- url     : https://prove2.me/theorems/c8b156a6-7c04-56d2-9221-fc2f586f8d7d

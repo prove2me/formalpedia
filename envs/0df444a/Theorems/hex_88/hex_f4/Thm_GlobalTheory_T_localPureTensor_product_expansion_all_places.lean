@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f4.Thm_GlobalTheory_T_localPureTensor_product_expansion_all_places
 -- name    : GlobalTheory.T.localPureTensor_product_expansion_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:24.637547+00:00
 -- url     : https://prove2.me/theorems/88f4cd32-cd5e-5904-98fc-897b35618eeb

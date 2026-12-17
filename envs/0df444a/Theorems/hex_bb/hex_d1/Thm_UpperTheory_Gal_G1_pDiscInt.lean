@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d1.Thm_UpperTheory_Gal_G1_pDiscInt
 -- name    : UpperTheory.Gal.G1.pDiscInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:25.150197+00:00
 -- url     : https://prove2.me/theorems/bbd1efab-0395-5770-aae8-ef14ad3a0663

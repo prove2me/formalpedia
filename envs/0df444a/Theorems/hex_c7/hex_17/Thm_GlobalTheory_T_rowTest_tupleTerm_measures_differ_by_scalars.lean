@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_17.Thm_GlobalTheory_T_rowTest_tupleTerm_measures_differ_by_scalars
 -- name    : GlobalTheory.T.rowTest_tupleTerm_measures_differ_by_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:16.057124+00:00
 -- url     : https://prove2.me/theorems/c7172f59-5994-5201-b9ff-81c8372edace

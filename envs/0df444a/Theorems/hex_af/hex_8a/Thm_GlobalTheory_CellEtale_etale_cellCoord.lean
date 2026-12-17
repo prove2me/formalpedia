@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8a.Thm_GlobalTheory_CellEtale_etale_cellCoord
 -- name    : GlobalTheory.CellEtale.etale_cellCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:41.306018+00:00
 -- url     : https://prove2.me/theorems/af8ab4d9-7e86-51f9-9bd6-61bc15b10e76

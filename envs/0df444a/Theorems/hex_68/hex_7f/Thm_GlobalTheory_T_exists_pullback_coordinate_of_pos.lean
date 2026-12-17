@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7f.Thm_GlobalTheory_T_exists_pullback_coordinate_of_pos
 -- name    : GlobalTheory.T.exists_pullback_coordinate_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:57.80353+00:00
 -- url     : https://prove2.me/theorems/687f698a-479a-5a11-aea2-db1ba087b06a

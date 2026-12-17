@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ef.Thm_Young_Hybrid_mellin_shift
 -- name    : Young.Hybrid.mellin_shift
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:13.188569+00:00
 -- url     : https://prove2.me/theorems/75efea0a-2ecb-53e2-bca5-0324bfff7d64

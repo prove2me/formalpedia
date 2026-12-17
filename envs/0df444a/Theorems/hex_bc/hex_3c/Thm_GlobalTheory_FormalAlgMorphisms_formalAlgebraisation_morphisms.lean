@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3c.Thm_GlobalTheory_FormalAlgMorphisms_formalAlgebraisation_morphisms
 -- name    : GlobalTheory.FormalAlgMorphisms.formalAlgebraisation_morphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:30.294326+00:00
 -- url     : https://prove2.me/theorems/bc3c1928-66c9-5b9d-9479-f870f9f52352

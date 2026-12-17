@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7f.Thm_GlobalTheory_T_tripleFiberProductOverMulTwo_isPullback
 -- name    : GlobalTheory.T.tripleFiberProductOverMulTwo_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:03.912889+00:00
 -- url     : https://prove2.me/theorems/f77f5b36-3546-5b00-8a47-bca89afa1f38

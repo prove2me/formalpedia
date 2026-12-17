@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_79.Thm_PositivityTheory_PrwZar_zc_rigid
 -- name    : PositivityTheory.PrwZar.zc_rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:52.243582+00:00
 -- url     : https://prove2.me/theorems/9c79b38f-5ee9-5ab2-acd3-3321e34b585e

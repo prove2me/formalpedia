@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9e.Thm_FullNonlocality_lemma_appD_overlap
 -- name    : FullNonlocality.lemma_appD_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:09.18923+00:00
 -- url     : https://prove2.me/theorems/5c9e5a0a-85ba-5465-a3de-31cf5000a106

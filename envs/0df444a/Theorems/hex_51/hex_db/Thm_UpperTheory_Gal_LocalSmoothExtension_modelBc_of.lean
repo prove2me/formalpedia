@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_db.Thm_UpperTheory_Gal_LocalSmoothExtension_modelBc_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.modelBc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:46.672503+00:00
 -- url     : https://prove2.me/theorems/51db0071-abba-5563-a607-26f6d087334f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_82.Thm_GlobalTheory_T_torusPointSection_along_spreadingTrait
 -- name    : GlobalTheory.T.torusPointSection_along_spreadingTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:23.274328+00:00
 -- url     : https://prove2.me/theorems/ec8210c6-32e2-5101-bd50-ebfb0cb5d2d8

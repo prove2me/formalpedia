@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f9.Thm_GlobalTheory_RigChart_Model_isMonomial_per
 -- name    : GlobalTheory.RigChart.Model.isMonomial_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:07.487551+00:00
 -- url     : https://prove2.me/theorems/28f9066e-ab5e-530e-9abf-b7c7558b5cb2

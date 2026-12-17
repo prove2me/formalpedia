@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d4.Thm_GlobalTheory_ZM_ProjExt_hom_ext_of_secCoord
 -- name    : GlobalTheory.ZM.ProjExt.hom_ext_of_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:38.773001+00:00
 -- url     : https://prove2.me/theorems/e4d4099d-7b23-5d03-93b3-e0271220c939

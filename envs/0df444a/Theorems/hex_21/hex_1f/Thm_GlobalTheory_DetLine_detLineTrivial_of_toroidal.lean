@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_1f.Thm_GlobalTheory_DetLine_detLineTrivial_of_toroidal
 -- name    : GlobalTheory.DetLine.detLineTrivial_of_toroidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:56.904383+00:00
 -- url     : https://prove2.me/theorems/211f3fa7-c568-5bef-8020-1a058fed72aa

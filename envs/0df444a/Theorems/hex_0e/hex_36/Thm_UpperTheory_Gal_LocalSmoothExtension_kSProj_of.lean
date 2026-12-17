@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_36.Thm_UpperTheory_Gal_LocalSmoothExtension_kSProj_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.kSProj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:34.885493+00:00
 -- url     : https://prove2.me/theorems/0e369661-3f4b-57d5-822b-2dba04fdbab0

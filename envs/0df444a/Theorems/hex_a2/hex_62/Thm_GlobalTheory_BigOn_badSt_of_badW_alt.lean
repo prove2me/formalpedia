@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_GlobalTheory_BigOn_badSt_of_badW_alt
 -- name    : GlobalTheory.BigOn.badSt_of_badW_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:22.344278+00:00
 -- url     : https://prove2.me/theorems/a26209fb-2bf6-5d05-9f37-acf9b78e7b78

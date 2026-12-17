@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bd.Thm_GlobalTheory_LocM_chtTrue_yEta
 -- name    : GlobalTheory.LocM.chtTrue_yEta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:34.954589+00:00
 -- url     : https://prove2.me/theorems/5cbd31ae-3575-5b20-bcae-c017638695c4

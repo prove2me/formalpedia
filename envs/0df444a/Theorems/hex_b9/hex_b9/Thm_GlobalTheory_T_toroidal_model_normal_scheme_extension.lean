@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b9.Thm_GlobalTheory_T_toroidal_model_normal_scheme_extension
 -- name    : GlobalTheory.T.toroidal_model_normal_scheme_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:56.194385+00:00
 -- url     : https://prove2.me/theorems/b9b95e34-464a-50ae-b1b0-dad44904dbf7

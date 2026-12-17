@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e6.Thm_RandomStreamCI_CodeIntersection_potential_bounds_success
 -- name    : RandomStreamCI.CodeIntersection.potential_bounds_success
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:31:27.393834+00:00
 -- url     : https://prove2.me/theorems/46e6c8c9-170e-41da-a3ab-19cc22b49382

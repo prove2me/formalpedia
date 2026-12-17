@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Alg_coeffSpan_rt
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Alg.coeffSpan_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:58.144565+00:00
 -- url     : https://prove2.me/theorems/3f4c0242-1d86-504f-8a7d-01ac084d6998

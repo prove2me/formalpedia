@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for UpperTheory.Gal.FiniteEtaleModels.liesAbs_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:25:12.666011+00:00
+-- url     : https://prove2.me/submissions/c21bc437-16dd-41b2-be74-7253d5100d28
+
+import Mathlib
+import Definitions.hex_db.hex_19.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LiesAbsOf
+import Definitions.hex_f5.hex_11.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LGrpHolds
+import Definitions.hex_8a.hex_56.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LPtsHolds
+import Definitions.hex_30.hex_c8.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LPSigPt
+import Definitions.hex_73.hex_fc.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LPSigFin
+import Definitions.hex_d7.hex_f4.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LPCount
+import Definitions.hex_af.hex_48.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LIdxHolds
+import Definitions.hex_65.hex_ef.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_PSigmaFEt
+import Definitions.hex_70.hex_d1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_FiniteEtaleModels_LiesAbsHolds
+import Theorems.hex_62.hex_93.Thm_UpperTheory_Gal_FiniteEtaleModels_lCount_holds
+import Theorems.hex_ed.hex_f4.Thm_UpperTheory_Gal_FiniteEtaleModels_lGrp_holds
+import Theorems.hex_6e.hex_bf.Thm_UpperTheory_Gal_FiniteEtaleModels_lIdx_holds
+import Theorems.hex_51.hex_78.Thm_UpperTheory_Gal_FiniteEtaleModels_lPts_holds
+import Theorems.hex_af.hex_e7.Thm_UpperTheory_Gal_FiniteEtaleModels_lSigFin_holds
+import Theorems.hex_af.hex_78.Thm_UpperTheory_Gal_FiniteEtaleModels_lSigPt_holds
+import Theorems.hex_28.hex_14.Thm_UpperTheory_Gal_FiniteEtaleModels_liesAbs_of
+import Theorems.hex_b6.hex_85.Thm_UpperTheory_Gal_FiniteEtaleModels_sigmaFEt_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.FiniteEtaleModels
+namespace UpperTheory.Gal.FiniteEtaleModels
+theorem _root_.solution : LiesAbs :=
+  liesAbs_of (lPts_holds lGrp_holds) (lCount_holds lSigPt_holds lSigFin_holds) lIdx_holds sigmaFEt_holds
+end UpperTheory.Gal.FiniteEtaleModels

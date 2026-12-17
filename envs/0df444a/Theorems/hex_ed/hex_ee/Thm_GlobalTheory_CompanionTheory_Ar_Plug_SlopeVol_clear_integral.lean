@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SlopeVol_clear_integral
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SlopeVol.clear_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:19.603905+00:00
 -- url     : https://prove2.me/theorems/edee2398-ccf1-5c9b-b204-b8a667c98583

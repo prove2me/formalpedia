@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ed.Thm_UpperTheory_Gal_W2_Seed_TyLev_triv_of_le
 -- name    : UpperTheory.Gal.W2.Seed.TyLev.triv_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:47.893788+00:00
 -- url     : https://prove2.me/theorems/47ed822c-b67d-530d-afc0-6762893ac59e

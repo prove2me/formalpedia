@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b8.Thm_GlobalTheory_T_lastRow_real_iterated_integral_eq_const_mul_finite
 -- name    : GlobalTheory.T.lastRow_real_iterated_integral_eq_const_mul_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:37.913484+00:00
 -- url     : https://prove2.me/theorems/28b8b83d-9c7a-5f0a-829d-9ceeedcd20d3

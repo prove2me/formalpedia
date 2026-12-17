@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4f.Thm_GlobalTheory_FrameRead_res_eq_natW_add
 -- name    : GlobalTheory.FrameRead.res_eq_natW_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:25.292507+00:00
 -- url     : https://prove2.me/theorems/9b4f2b0c-f06c-5376-a9e3-ecbb25e3c319

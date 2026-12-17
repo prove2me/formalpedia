@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_09.Thm_UpperTheory_Gal_W2_pLatOf_of
 -- name    : UpperTheory.Gal.W2.pLatOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:06.382553+00:00
 -- url     : https://prove2.me/theorems/8e09e534-7eed-557c-b3ba-4f0698ba804b

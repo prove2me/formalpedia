@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_e5.Thm_GlobalTheory_ComplexUniformization_complex_unif_of_sig_one
 -- name    : GlobalTheory.ComplexUniformization.complex_unif_of_sig_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:21.561489+00:00
 -- url     : https://prove2.me/theorems/63e5dda9-0df9-5f8c-83d9-ff777d990e05

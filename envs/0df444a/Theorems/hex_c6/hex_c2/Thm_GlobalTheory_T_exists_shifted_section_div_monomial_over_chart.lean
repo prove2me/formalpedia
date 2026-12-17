@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c2.Thm_GlobalTheory_T_exists_shifted_section_div_monomial_over_chart
 -- name    : GlobalTheory.T.exists_shifted_section_div_monomial_over_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:02.642769+00:00
 -- url     : https://prove2.me/theorems/c6c23a53-6a21-5178-b996-01e32ee69e30

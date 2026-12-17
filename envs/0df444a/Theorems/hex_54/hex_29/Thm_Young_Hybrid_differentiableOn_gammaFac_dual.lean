@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_29.Thm_Young_Hybrid_differentiableOn_gammaFac_dual
 -- name    : Young.Hybrid.differentiableOn_gammaFac_dual
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:38:42.079903+00:00
 -- url     : https://prove2.me/theorems/54296fa0-2948-5912-9095-ee22e5288617

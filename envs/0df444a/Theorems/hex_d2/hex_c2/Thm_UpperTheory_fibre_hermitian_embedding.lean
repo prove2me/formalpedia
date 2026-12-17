@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_c2.Thm_UpperTheory_fibre_hermitian_embedding
 -- name    : UpperTheory.fibre_hermitian_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:01:28.529991+00:00
 -- url     : https://prove2.me/theorems/d2c26cd7-003e-5aaa-8928-b79c65124eea

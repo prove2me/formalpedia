@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d8.Thm_UpperTheory_form_scalar_of_adelic_endo_preserving_lattice
 -- name    : UpperTheory.form_scalar_of_adelic_endo_preserving_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:07.33624+00:00
 -- url     : https://prove2.me/theorems/96d81d24-8a8e-58f9-a272-372f8d75905e

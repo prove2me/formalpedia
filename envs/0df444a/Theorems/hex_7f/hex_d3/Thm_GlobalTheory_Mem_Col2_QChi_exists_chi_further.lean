@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d3.Thm_GlobalTheory_Mem_Col2_QChi_exists_chi_further
 -- name    : GlobalTheory.Mem.Col2.QChi.exists_chi_further
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:18:52.727187+00:00
 -- url     : https://prove2.me/theorems/7fd31b88-04d4-508d-990e-7b883a2b783b

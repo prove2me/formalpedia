@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_40.Thm_UncloneableBit_lemma_5
 -- name    : UncloneableBit.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:10.193386+00:00
 -- url     : https://prove2.me/theorems/3d40067a-adbf-5c29-987b-0318c8c6d079

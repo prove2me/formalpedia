@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ab.Thm_PositivityTheory_jumpWindows_smooth_vectors_conjugation_holds
 -- name    : PositivityTheory.jumpWindows.smooth_vectors_conjugation_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:08.59357+00:00
 -- url     : https://prove2.me/theorems/beaba152-5ff3-5b71-b83b-f8e8397222b1

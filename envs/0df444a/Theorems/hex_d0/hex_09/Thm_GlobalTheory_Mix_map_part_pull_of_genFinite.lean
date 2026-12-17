@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_09.Thm_GlobalTheory_Mix_map_part_pull_of_genFinite
 -- name    : GlobalTheory.Mix.map_part_pull_of_genFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:33.040025+00:00
 -- url     : https://prove2.me/theorems/d009c3e0-2319-5f5a-8e72-ee83c2f09276

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c8.Thm_JoyOfCryptography_claim10_4_prf_mac
 -- name    : JoyOfCryptography.claim10_4_prf_mac
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T00:55:42.748563+00:00
 -- url     : https://prove2.me/theorems/3dc89986-fab6-528f-8673-94139c7e05d6

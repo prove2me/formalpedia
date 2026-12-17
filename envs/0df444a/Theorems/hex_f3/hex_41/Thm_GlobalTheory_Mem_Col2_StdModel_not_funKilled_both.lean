@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_41.Thm_GlobalTheory_Mem_Col2_StdModel_not_funKilled_both
 -- name    : GlobalTheory.Mem.Col2.StdModel.not_funKilled_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:31.540804+00:00
 -- url     : https://prove2.me/theorems/f3413935-5349-533d-8dc5-f08565fae44a

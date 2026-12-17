@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e0.Thm_PositivityTheory_RgUd_TP_Nil_Final_nilCore
 -- name    : PositivityTheory.RgUd.TP.Nil.Final.nilCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:02:21.74578+00:00
 -- url     : https://prove2.me/theorems/32e03130-b54a-5d35-a75d-504d9f3fc1f5

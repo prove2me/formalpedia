@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e2.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_nTorsion_finite_of_isProper
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.nTorsion_finite_of_isProper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:32:07.457488+00:00
 -- url     : https://prove2.me/theorems/39e21365-f2de-541a-9738-98b327b8fbdd

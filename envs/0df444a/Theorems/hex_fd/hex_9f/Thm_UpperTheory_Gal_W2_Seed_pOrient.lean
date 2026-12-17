@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_9f.Thm_UpperTheory_Gal_W2_Seed_pOrient
 -- name    : UpperTheory.Gal.W2.Seed.pOrient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:20.529827+00:00
 -- url     : https://prove2.me/theorems/fd9faa5b-521a-5b55-8bc1-816d5988eaba

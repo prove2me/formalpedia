@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_c5.Thm_GlobalTheory_T_toroidal_boundary_local_equation
 -- name    : GlobalTheory.T.toroidal_boundary_local_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:39:49.415534+00:00
 -- url     : https://prove2.me/theorems/dbc51689-c01e-5eec-a37f-24c729beb9b8

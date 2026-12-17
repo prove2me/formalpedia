@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_da.Thm_GlobalTheory_T_exists_tensor_torsion_point_of_component_tuple
 -- name    : GlobalTheory.T.exists_tensor_torsion_point_of_component_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:21.683537+00:00
 -- url     : https://prove2.me/theorems/d7da0dd9-982e-5798-867d-c7b7795222ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f1.Thm_GlobalTheory_LatChain_bil_sum_eq_of_moves
 -- name    : GlobalTheory.LatChain.bil_sum_eq_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:00.207725+00:00
 -- url     : https://prove2.me/theorems/bef1fd4e-3671-506d-ba60-448de0c48f33

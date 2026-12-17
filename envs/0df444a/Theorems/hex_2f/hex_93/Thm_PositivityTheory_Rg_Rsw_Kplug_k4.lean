@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_93.Thm_PositivityTheory_Rg_Rsw_Kplug_k4
 -- name    : PositivityTheory.Rg.Rsw.Kplug.k4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:37:44.726775+00:00
 -- url     : https://prove2.me/theorems/2f93d07b-18d0-5533-be3b-6068ffde6919

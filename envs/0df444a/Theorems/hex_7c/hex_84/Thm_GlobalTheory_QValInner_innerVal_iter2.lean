@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_84.Thm_GlobalTheory_QValInner_innerVal_iter2
 -- name    : GlobalTheory.QValInner.innerVal_iter2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:39:19.162712+00:00
 -- url     : https://prove2.me/theorems/7c84c7a2-1db2-51ab-a9d7-d88c8a6631ca

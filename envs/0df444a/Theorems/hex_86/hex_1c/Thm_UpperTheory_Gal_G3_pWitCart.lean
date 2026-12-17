@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_1c.Thm_UpperTheory_Gal_G3_pWitCart
 -- name    : UpperTheory.Gal.G3.pWitCart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:57.086344+00:00
 -- url     : https://prove2.me/theorems/861c6d2c-c7b7-54d2-90ac-5a881388b2bf

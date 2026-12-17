@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7c.Thm_PDPCPolar_pdpc_heralded_decomposition
 -- name    : PDPCPolar.pdpc_heralded_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:11.745663+00:00
 -- url     : https://prove2.me/theorems/af7cd326-1c6c-5cb8-9bf5-4677a4350ab7

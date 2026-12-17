@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_15.Thm_Formalism_L2_PairingIndexBounds_F_dataAway_xiAtRec
 -- name    : Formalism.L2.PairingIndexBounds.F.dataAway_xiAtRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:24.1436+00:00
 -- url     : https://prove2.me/theorems/d5154076-fb80-5bf3-ac15-c5bc9af152f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_c4.Thm_GlobalTheory_T_thetaConstantList_realisedSystem_up_to_rootsOfUnity
 -- name    : GlobalTheory.T.thetaConstantList_realisedSystem_up_to_rootsOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:12:11.719084+00:00
 -- url     : https://prove2.me/theorems/f5c47528-4ef0-53da-af4b-88b7908d1634

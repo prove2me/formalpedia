@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_23.Thm_GlobalTheory_CovTest_SwapLine_swapSum_eq
 -- name    : GlobalTheory.CovTest.SwapLine.swapSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:39.18848+00:00
 -- url     : https://prove2.me/theorems/c323041d-bc19-56d1-8ca7-c7439d3b15d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f5.Thm_UpperTheory_lie_combinations_independent_under_iso
 -- name    : UpperTheory.lie_combinations_independent_under_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:18.283789+00:00
 -- url     : https://prove2.me/theorems/17f5ec9b-d3cb-576e-a605-8d8cbe352095

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_63.Thm_GlobalTheory_Mem_R3_SelC_colRecC_ev_bijective
 -- name    : GlobalTheory.Mem.R3.SelC.colRecC_ev_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:29.215972+00:00
 -- url     : https://prove2.me/theorems/a463930d-0fa5-5075-98d5-2c4c49526b3e

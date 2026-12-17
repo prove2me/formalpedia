@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_83.Thm_GlobalTheory_Mean4O_ReadsEx_conjInv_graded_reference_lines
 -- name    : GlobalTheory.Mean4O.ReadsEx.conjInv_graded_reference_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:02.41501+00:00
 -- url     : https://prove2.me/theorems/e8831e2a-43d2-5579-9c93-c3641963f54a

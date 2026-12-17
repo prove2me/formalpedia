@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_88.Thm_GlobalTheory_BdryData_dense_not_liesIn
 -- name    : GlobalTheory.BdryData.dense_not_liesIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:31:41.754898+00:00
 -- url     : https://prove2.me/theorems/8488b346-26fb-54d0-9593-6f6f00754335

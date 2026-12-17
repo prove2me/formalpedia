@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ae.Thm_UpperTheory_Gal_W2_Seed_pSphComm
 -- name    : UpperTheory.Gal.W2.Seed.pSphComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:07.576757+00:00
 -- url     : https://prove2.me/theorems/26ae0711-583e-5629-953b-41a2320820f2

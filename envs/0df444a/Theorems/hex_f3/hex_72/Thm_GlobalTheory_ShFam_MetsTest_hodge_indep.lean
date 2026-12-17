@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_72.Thm_GlobalTheory_ShFam_MetsTest_hodge_indep
 -- name    : GlobalTheory.ShFam.MetsTest.hodge_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:08.573943+00:00
 -- url     : https://prove2.me/theorems/f372b5c8-0934-5e42-a80c-d9823b2470da

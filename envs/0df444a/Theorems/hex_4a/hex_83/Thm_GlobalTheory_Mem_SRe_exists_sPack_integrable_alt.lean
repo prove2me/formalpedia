@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_83.Thm_GlobalTheory_Mem_SRe_exists_sPack_integrable_alt
 -- name    : GlobalTheory.Mem.SRe.exists_sPack_integrable_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:18.099509+00:00
 -- url     : https://prove2.me/theorems/4a83f356-ba36-5125-82ce-ae5e16ed598d

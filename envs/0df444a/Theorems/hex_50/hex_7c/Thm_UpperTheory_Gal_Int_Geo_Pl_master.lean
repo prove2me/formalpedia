@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_7c.Thm_UpperTheory_Gal_Int_Geo_Pl_master
 -- name    : UpperTheory.Gal.Int.Geo.Pl.master
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:40.758811+00:00
 -- url     : https://prove2.me/theorems/507c9f19-815a-5942-bfd6-75af9861bff2

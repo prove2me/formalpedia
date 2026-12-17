@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_86.Thm_PositivityTheory_Rg_Rsw_Kplug_theta_kernel_identity
 -- name    : PositivityTheory.Rg.Rsw.Kplug.theta_kernel_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:35:48.316885+00:00
 -- url     : https://prove2.me/theorems/c6862889-972e-53c8-813c-6da85e14e5d5

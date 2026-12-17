@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a8.Thm_GlobalTheory_DualOpen_fieldChart_of_inj
 -- name    : GlobalTheory.DualOpen.fieldChart_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:51:28.263262+00:00
 -- url     : https://prove2.me/theorems/dea8d54b-3579-552d-8b29-1b19c386e45e

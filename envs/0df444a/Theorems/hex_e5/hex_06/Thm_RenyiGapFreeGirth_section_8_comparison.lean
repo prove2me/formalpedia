@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_06.Thm_RenyiGapFreeGirth_section_8_comparison
 -- name    : RenyiGapFreeGirth.section_8_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:44.947486+00:00
 -- url     : https://prove2.me/theorems/e506bde2-14ae-548b-94e4-882b734bfb79

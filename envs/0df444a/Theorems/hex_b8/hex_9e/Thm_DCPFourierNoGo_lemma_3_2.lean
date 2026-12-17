@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9e.Thm_DCPFourierNoGo_lemma_3_2
 -- name    : DCPFourierNoGo.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:14.741592+00:00
 -- url     : https://prove2.me/theorems/b89e1e26-b7b2-5a32-8f6f-c45be9e6d5c5

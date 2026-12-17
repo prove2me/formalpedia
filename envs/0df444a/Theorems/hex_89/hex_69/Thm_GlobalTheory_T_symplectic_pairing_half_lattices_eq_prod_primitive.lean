@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_69.Thm_GlobalTheory_T_symplectic_pairing_half_lattices_eq_prod_primitive
 -- name    : GlobalTheory.T.symplectic_pairing_half_lattices_eq_prod_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:22:50.61328+00:00
 -- url     : https://prove2.me/theorems/896912fc-8bb2-51c8-93e6-3a66dfe421eb

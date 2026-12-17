@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_1b.Thm_UpperTheory_Gal_LocalSmoothExtension_InvRoots_holds
 -- name    : UpperTheory.Gal.LocalSmoothExtension.InvRoots_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:53:11.929052+00:00
 -- url     : https://prove2.me/theorems/1f1bf0bc-da8a-5d3d-a245-c6066ced5d08

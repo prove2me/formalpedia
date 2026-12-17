@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_78.Thm_GlobalTheory_T_heatOperators_symbol_zero_torsion_points_horizontal
 -- name    : GlobalTheory.T.heatOperators_symbol_zero_torsion_points_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:28.678929+00:00
 -- url     : https://prove2.me/theorems/4c782b27-0b50-57f9-8016-aee1767753d7

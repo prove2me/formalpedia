@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d9.Thm_ManyBodyChirality_theorem_7
 -- name    : ManyBodyChirality.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:31.045155+00:00
 -- url     : https://prove2.me/theorems/61d9eaa7-6050-59ae-a75c-adbe200919c6

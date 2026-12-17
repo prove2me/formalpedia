@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_70.Thm_DepolGaussian_lemma_3
 -- name    : DepolGaussian.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:40.400849+00:00
 -- url     : https://prove2.me/theorems/61704c56-2af3-5ba9-806e-d59047fd8812

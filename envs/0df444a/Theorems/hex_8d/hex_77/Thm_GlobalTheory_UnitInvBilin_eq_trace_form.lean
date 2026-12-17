@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_77.Thm_GlobalTheory_UnitInvBilin_eq_trace_form
 -- name    : GlobalTheory.UnitInvBilin.eq_trace_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:35.381149+00:00
 -- url     : https://prove2.me/theorems/8d77e132-a273-5473-8f1b-81a26fc56ce4

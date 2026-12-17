@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7b.Thm_GlobalTheory_PullbackForm_isForm_pullback
 -- name    : GlobalTheory.PullbackForm.isForm_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:14.586581+00:00
 -- url     : https://prove2.me/theorems/ce7b3605-383d-5749-83d1-b930cbb046bd

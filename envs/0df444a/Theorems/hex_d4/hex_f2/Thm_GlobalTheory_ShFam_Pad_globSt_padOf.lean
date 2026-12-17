@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f2.Thm_GlobalTheory_ShFam_Pad_globSt_padOf
 -- name    : GlobalTheory.ShFam.Pad.globSt_padOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:28.44054+00:00
 -- url     : https://prove2.me/theorems/d4f2685d-071d-581d-b73d-1edd7a9d29f0

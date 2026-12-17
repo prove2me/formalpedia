@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e4.Thm_GlobalTheory_Poinc_PreModel_exists_isUnit_term_zero
 -- name    : GlobalTheory.Poinc.PreModel.exists_isUnit_term_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:51.547266+00:00
 -- url     : https://prove2.me/theorems/9ce473fd-5b9a-503d-ac10-110553121b99

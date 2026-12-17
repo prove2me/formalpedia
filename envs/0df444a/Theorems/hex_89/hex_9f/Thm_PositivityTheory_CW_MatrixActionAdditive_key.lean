@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9f.Thm_PositivityTheory_CW_MatrixActionAdditive_key
 -- name    : PositivityTheory.CW.MatrixActionAdditive.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:07.533131+00:00
 -- url     : https://prove2.me/theorems/899f695a-e3b7-5e95-8e7c-87fc62bbea8a

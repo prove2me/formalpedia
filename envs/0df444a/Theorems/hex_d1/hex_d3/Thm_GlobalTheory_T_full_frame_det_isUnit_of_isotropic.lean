@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d3.Thm_GlobalTheory_T_full_frame_det_isUnit_of_isotropic
 -- name    : GlobalTheory.T.full_frame_det_isUnit_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:09.678588+00:00
 -- url     : https://prove2.me/theorems/d1d39be2-ccf1-587f-909f-b04905dcff8f

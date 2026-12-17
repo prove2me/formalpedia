@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_0e.Thm_GlobalTheory_ShFam_Pad_bcOf_eq
 -- name    : GlobalTheory.ShFam.Pad.bcOf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:34.518087+00:00
 -- url     : https://prove2.me/theorems/dc0e0c35-3b1b-56ec-be1c-23d4fee2749a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f8.Thm_RootFieldNumerics_Rig_ev_point
 -- name    : RootFieldNumerics.Rig.ev_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:17.954767+00:00
 -- url     : https://prove2.me/theorems/3af8e3d0-b038-56b0-808e-9ad7ae0b34d1

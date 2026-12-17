@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b7.Thm_GlobalTheory_Transport_Entry_entry_transport
 -- name    : GlobalTheory.Transport.Entry.entry_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:17.044245+00:00
 -- url     : https://prove2.me/theorems/06b752d7-3872-5e98-8db7-e8f44fde062f

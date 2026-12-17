@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_14.Thm_GlobalTheory_TopVal_LevTw_levChi_of_bWit_alt
 -- name    : GlobalTheory.TopVal.LevTw.levChi_of_bWit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:02.137632+00:00
 -- url     : https://prove2.me/theorems/9114b902-f86f-528d-9424-ff6f3fec2ed3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ec.Thm_GlobalTheory_BdryData_isPotential_compPot
 -- name    : GlobalTheory.BdryData.isPotential_compPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:55.845262+00:00
 -- url     : https://prove2.me/theorems/e5ec5596-76b2-5357-86fa-9c8b74d49a80

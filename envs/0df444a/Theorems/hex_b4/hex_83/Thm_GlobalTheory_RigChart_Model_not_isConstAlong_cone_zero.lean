@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_83.Thm_GlobalTheory_RigChart_Model_not_isConstAlong_cone_zero
 -- name    : GlobalTheory.RigChart.Model.not_isConstAlong_cone_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:51.385793+00:00
 -- url     : https://prove2.me/theorems/b4836554-51b4-52b5-b837-63027ab4a2dc

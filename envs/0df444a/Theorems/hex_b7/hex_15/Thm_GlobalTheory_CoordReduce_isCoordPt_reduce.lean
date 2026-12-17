@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_15.Thm_GlobalTheory_CoordReduce_isCoordPt_reduce
 -- name    : GlobalTheory.CoordReduce.isCoordPt_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:05.056774+00:00
 -- url     : https://prove2.me/theorems/b715c927-d234-5a89-ae80-b2fa92884e0e

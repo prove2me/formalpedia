@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a9.Thm_PositivityTheory_Xgn_A_xgz_height_r_vol_up_model_nef_exists_coord
 -- name    : PositivityTheory.Xgn.A_xgz_height_r_vol_up_model_nef.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:30:52.249236+00:00
 -- url     : https://prove2.me/theorems/1da955a4-d419-5cdd-b286-9a04814dcbb7

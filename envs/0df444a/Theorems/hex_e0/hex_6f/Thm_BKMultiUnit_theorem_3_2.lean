@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_6f.Thm_BKMultiUnit_theorem_3_2
 -- name    : BKMultiUnit.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:29:03.981127+00:00
 -- url     : https://prove2.me/theorems/e06f4283-96f9-5f0b-a81d-f12341d57d34

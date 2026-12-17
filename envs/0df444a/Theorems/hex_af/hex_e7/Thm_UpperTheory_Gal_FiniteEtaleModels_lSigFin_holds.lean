@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e7.Thm_UpperTheory_Gal_FiniteEtaleModels_lSigFin_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.lSigFin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:30.028039+00:00
 -- url     : https://prove2.me/theorems/afe7dbd7-8e97-52ee-b82a-4ce0435b841d

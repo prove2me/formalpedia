@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_UpperTheory_Lit_Bur_sepLine_gap
 -- name    : UpperTheory.Lit.Bur.sepLine_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:53.091881+00:00
 -- url     : https://prove2.me/theorems/3b6b50a5-9bd2-5b76-aa60-a059e4aefbd8

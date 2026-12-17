@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4d.Thm_UpperTheory_Gal_W2_Seed_Ori_Th_act
 -- name    : UpperTheory.Gal.W2.Seed.Ori.Th_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:55.33457+00:00
 -- url     : https://prove2.me/theorems/744d29d7-e5ca-5743-97b1-bccd25fd591f

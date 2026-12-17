@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f5.Thm_GlobalTheory_T_uniformisation_product_of_uniformisedGroups
 -- name    : GlobalTheory.T.uniformisation_product_of_uniformisedGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:18.850161+00:00
 -- url     : https://prove2.me/theorems/a4f5728e-20d8-57da-b264-9faf99ea5ab6

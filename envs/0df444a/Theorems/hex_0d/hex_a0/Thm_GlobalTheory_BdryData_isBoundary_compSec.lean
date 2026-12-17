@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a0.Thm_GlobalTheory_BdryData_isBoundary_compSec
 -- name    : GlobalTheory.BdryData.isBoundary_compSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:30.968305+00:00
 -- url     : https://prove2.me/theorems/0da0bff2-b474-5ce3-930a-289fe9e75742

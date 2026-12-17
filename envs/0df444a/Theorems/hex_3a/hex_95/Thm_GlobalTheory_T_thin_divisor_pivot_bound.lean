@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_95.Thm_GlobalTheory_T_thin_divisor_pivot_bound
 -- name    : GlobalTheory.T.thin_divisor_pivot_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:21.211728+00:00
 -- url     : https://prove2.me/theorems/3a958b7a-5bc6-51eb-9f80-361f56b1c556

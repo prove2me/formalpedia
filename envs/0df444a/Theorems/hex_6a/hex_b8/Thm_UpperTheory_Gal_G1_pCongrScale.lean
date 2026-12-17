@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b8.Thm_UpperTheory_Gal_G1_pCongrScale
 -- name    : UpperTheory.Gal.G1.pCongrScale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:10.361366+00:00
 -- url     : https://prove2.me/theorems/6ab8f114-d4aa-5b83-adac-cfa3872359b5

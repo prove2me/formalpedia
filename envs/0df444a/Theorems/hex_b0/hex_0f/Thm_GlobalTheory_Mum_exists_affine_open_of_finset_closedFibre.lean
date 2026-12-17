@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_0f.Thm_GlobalTheory_Mum_exists_affine_open_of_finset_closedFibre
 -- name    : GlobalTheory.Mum.exists_affine_open_of_finset_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:40.553609+00:00
 -- url     : https://prove2.me/theorems/b00fcf70-4049-5cb6-b220-a094991cd052

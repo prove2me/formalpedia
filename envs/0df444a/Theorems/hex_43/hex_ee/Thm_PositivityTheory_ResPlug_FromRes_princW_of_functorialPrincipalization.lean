@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ee.Thm_PositivityTheory_ResPlug_FromRes_princW_of_functorialPrincipalization
 -- name    : PositivityTheory.ResPlug.FromRes.princW_of_functorialPrincipalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:07:18.933843+00:00
 -- url     : https://prove2.me/theorems/43eed706-0f18-5190-95b2-b9a3508155ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d5.Thm_GlobalTheory_Mem_LocalPack_Test_localIs_record_free
 -- name    : GlobalTheory.Mem.LocalPack.Test.localIs_record_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:31.304977+00:00
 -- url     : https://prove2.me/theorems/78d5f803-3e2b-5279-ad14-028583271d3b

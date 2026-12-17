@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_12.Thm_GlobalTheory_SiegCmp_theta_two_levels_prim
 -- name    : GlobalTheory.SiegCmp.theta_two_levels_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:56.365945+00:00
 -- url     : https://prove2.me/theorems/8112657f-8f09-5613-8ab5-d6a4319477cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d2.Thm_GlobalTheory_T_exists_markedForm_pieces_rays_of_simplicialCells
 -- name    : GlobalTheory.T.exists_markedForm_pieces_rays_of_simplicialCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:03:22.097486+00:00
 -- url     : https://prove2.me/theorems/44d20a68-f832-5564-8ca8-eafe4587061f

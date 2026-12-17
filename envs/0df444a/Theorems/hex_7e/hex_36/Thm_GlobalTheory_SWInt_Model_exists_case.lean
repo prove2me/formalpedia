@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_36.Thm_GlobalTheory_SWInt_Model_exists_case
 -- name    : GlobalTheory.SWInt.Model.exists_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:45.168048+00:00
 -- url     : https://prove2.me/theorems/7e36caa8-2fac-5f9a-a287-2dda788aec9c

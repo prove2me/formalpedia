@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_61.Thm_UpperTheory_Gal_TP_Skew_baseEx_holds
 -- name    : UpperTheory.Gal.TP.Skew.baseEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:46.202095+00:00
 -- url     : https://prove2.me/theorems/bf614e66-143a-5ef0-8a6f-fe32c3d42c30

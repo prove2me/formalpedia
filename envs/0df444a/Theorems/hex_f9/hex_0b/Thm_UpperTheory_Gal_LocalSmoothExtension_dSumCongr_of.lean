@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0b.Thm_UpperTheory_Gal_LocalSmoothExtension_dSumCongr_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.dSumCongr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:32.068898+00:00
 -- url     : https://prove2.me/theorems/f90bf35d-d774-58dd-82f7-3ae577fb5edb

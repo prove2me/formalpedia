@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9e.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SlopeVol_clearN_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SlopeVol.clearN_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:09:43.775339+00:00
 -- url     : https://prove2.me/theorems/3c9eb645-3b58-5c19-8085-45d2e3a491f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e5.Thm_UpperTheory_frame_generic_chart_norm
 -- name    : UpperTheory.frame_generic_chart_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:59.019406+00:00
 -- url     : https://prove2.me/theorems/5ee58f10-7358-550d-92d0-82aae9135761

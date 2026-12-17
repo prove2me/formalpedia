@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b0.Thm_PositivityTheory_HtPt_Twexists_exists_qfGroup
 -- name    : PositivityTheory.HtPt.Twexists.exists_qfGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:49.261838+00:00
 -- url     : https://prove2.me/theorems/6cb00249-2a71-5d50-91f1-ec1a30a06584

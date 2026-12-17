@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_59.Thm_PositivityTheory_Sph_locDataV
 -- name    : PositivityTheory.Sph.locDataV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:16.785552+00:00
 -- url     : https://prove2.me/theorems/61591f45-1c87-531a-a834-44597a561b09

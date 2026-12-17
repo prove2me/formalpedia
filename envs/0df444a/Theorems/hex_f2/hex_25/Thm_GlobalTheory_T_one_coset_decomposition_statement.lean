@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_25.Thm_GlobalTheory_T_one_coset_decomposition_statement
 -- name    : GlobalTheory.T.one_coset_decomposition_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:01.679512+00:00
 -- url     : https://prove2.me/theorems/f2255ae1-0215-5056-8b22-f7ceaa8df4d7

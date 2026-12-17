@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_eb.Thm_GlobalTheory_TwoLat_GrGlue_exists_isTrans
 -- name    : GlobalTheory.TwoLat.GrGlue.exists_isTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:46.082745+00:00
 -- url     : https://prove2.me/theorems/aaeb65e7-ba51-52f8-853f-e55bc5d32906

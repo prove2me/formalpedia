@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_66.Thm_GlobalTheory_T_congruence_subgroup_indicator_weight
 -- name    : GlobalTheory.T.congruence_subgroup_indicator_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:32.968903+00:00
 -- url     : https://prove2.me/theorems/1d66771f-c920-52d8-bebd-38f2cc4f1f2d

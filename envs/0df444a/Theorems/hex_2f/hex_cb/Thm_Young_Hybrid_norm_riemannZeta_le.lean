@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cb.Thm_Young_Hybrid_norm_riemannZeta_le
 -- name    : Young.Hybrid.norm_riemannZeta_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:51.641473+00:00
 -- url     : https://prove2.me/theorems/2fcb5e4c-ad2b-5e39-8a1b-0bd036c58087

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ee.Thm_GlobalTheory_SteinIso_exists_isometric_pull_toSpec
 -- name    : GlobalTheory.SteinIso.exists_isometric_pull_toSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:16.211484+00:00
 -- url     : https://prove2.me/theorems/89eedeb8-7935-5b71-ab63-355a866a38d4

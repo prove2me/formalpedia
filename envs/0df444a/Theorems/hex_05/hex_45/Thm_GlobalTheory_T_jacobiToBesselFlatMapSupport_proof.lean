@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_45.Thm_GlobalTheory_T_jacobiToBesselFlatMapSupport_proof
 -- name    : GlobalTheory.T.jacobiToBesselFlatMapSupport_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:03:29.379713+00:00
 -- url     : https://prove2.me/theorems/0545b9e5-1422-594e-ab56-5880af4bec52

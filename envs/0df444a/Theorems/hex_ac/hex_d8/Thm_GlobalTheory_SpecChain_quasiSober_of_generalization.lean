@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d8.Thm_GlobalTheory_SpecChain_quasiSober_of_generalization
 -- name    : GlobalTheory.SpecChain.quasiSober_of_generalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:11.153214+00:00
 -- url     : https://prove2.me/theorems/acd89b53-0599-5914-ac52-df89891dfb90

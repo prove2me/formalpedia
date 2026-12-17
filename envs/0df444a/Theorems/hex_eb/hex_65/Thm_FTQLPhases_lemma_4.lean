@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_65.Thm_FTQLPhases_lemma_4
 -- name    : FTQLPhases.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:49.303629+00:00
 -- url     : https://prove2.me/theorems/eb6506ea-5054-5120-960c-268a82b16e07

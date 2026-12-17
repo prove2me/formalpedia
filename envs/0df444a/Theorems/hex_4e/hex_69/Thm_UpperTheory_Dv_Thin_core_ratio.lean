@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_69.Thm_UpperTheory_Dv_Thin_core_ratio
 -- name    : UpperTheory.Dv.Thin.core_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:49:22.741344+00:00
 -- url     : https://prove2.me/theorems/4e69b260-37b9-50cf-8f3b-b1655d9d7c0d

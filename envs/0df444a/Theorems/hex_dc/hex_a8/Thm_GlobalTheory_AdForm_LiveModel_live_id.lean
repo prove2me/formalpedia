@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a8.Thm_GlobalTheory_AdForm_LiveModel_live_id
 -- name    : GlobalTheory.AdForm.LiveModel.live_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:29.580488+00:00
 -- url     : https://prove2.me/theorems/dca8198d-3b0d-5110-903f-174f6bf6bd1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0c.Thm_UpperTheory_Top_recS
 -- name    : UpperTheory.Top.recS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:53.456026+00:00
 -- url     : https://prove2.me/theorems/7b0c28c8-a152-51ee-8677-5c2a06d820e1

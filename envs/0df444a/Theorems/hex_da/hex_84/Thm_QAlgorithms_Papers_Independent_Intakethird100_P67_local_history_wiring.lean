@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_84.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_local_history_wiring
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.local_history_wiring
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T05:56:17.91554+00:00
 -- url     : https://prove2.me/theorems/da847835-80f2-5764-b3da-7bb3df358fc6

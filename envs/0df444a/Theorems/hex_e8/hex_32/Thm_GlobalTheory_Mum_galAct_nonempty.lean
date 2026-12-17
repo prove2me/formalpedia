@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_32.Thm_GlobalTheory_Mum_galAct_nonempty
 -- name    : GlobalTheory.Mum.galAct_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:16:45.337045+00:00
 -- url     : https://prove2.me/theorems/e832f330-b396-5135-9a3c-81e674e76254

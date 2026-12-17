@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_81.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Test_int_mem_modelSmall
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Test.int_mem_modelSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:29.323269+00:00
 -- url     : https://prove2.me/theorems/868179c2-dcc3-55dc-85f3-b3bb0fa61ee8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_34.Thm_GlobalTheory_FlatLine_Model_flatExistsAt_unique
 -- name    : GlobalTheory.FlatLine.Model.flatExistsAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:14.628641+00:00
 -- url     : https://prove2.me/theorems/6c347abe-5e3a-5b84-ad51-143958da6078

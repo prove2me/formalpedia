@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_20.Thm_GlobalTheory_T_axes_vanishing_noetherian_abelian
 -- name    : GlobalTheory.T.axes_vanishing_noetherian_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:31.241637+00:00
 -- url     : https://prove2.me/theorems/3f205a55-c5b3-53c0-b323-9d2e41707335

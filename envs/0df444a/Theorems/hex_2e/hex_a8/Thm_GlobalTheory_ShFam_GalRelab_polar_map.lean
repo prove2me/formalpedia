@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a8.Thm_GlobalTheory_ShFam_GalRelab_polar_map
 -- name    : GlobalTheory.ShFam.GalRelab.polar_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:16.787479+00:00
 -- url     : https://prove2.me/theorems/2ea8d104-0a1f-5db0-8d69-ad4cb760f325

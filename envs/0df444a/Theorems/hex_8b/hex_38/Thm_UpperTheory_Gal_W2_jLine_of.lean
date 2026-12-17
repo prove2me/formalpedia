@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_38.Thm_UpperTheory_Gal_W2_jLine_of
 -- name    : UpperTheory.Gal.W2.jLine_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:10.600953+00:00
 -- url     : https://prove2.me/theorems/8b38a56c-0c85-5e8b-822e-f71dff2f404c

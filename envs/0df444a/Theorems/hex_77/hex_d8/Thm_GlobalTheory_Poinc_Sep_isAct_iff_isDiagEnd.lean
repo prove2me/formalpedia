@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_d8.Thm_GlobalTheory_Poinc_Sep_isAct_iff_isDiagEnd
 -- name    : GlobalTheory.Poinc.Sep.isAct_iff_isDiagEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:37.429998+00:00
 -- url     : https://prove2.me/theorems/77d848c0-ddbb-57f9-9642-fab6fae18608

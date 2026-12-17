@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ac.Thm_GlobalTheory_ShFam_GalCarry_hodge_metAt
 -- name    : GlobalTheory.ShFam.GalCarry.hodge_metAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:03.775831+00:00
 -- url     : https://prove2.me/theorems/4fac88df-68e8-56e8-abea-8a5db72d6b59

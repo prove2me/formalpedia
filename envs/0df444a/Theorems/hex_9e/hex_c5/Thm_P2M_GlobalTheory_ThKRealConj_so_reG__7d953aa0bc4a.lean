@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c5.Thm_P2M_GlobalTheory_ThKRealConj_so_reG__7d953aa0bc4a
 -- name    : P2M_GlobalTheory_ThKRealConj_so_reG__7d953aa0bc4a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:19.829602+00:00
 -- url     : https://prove2.me/theorems/9ec5f8ad-17f6-51b5-93c4-7b161935aedb

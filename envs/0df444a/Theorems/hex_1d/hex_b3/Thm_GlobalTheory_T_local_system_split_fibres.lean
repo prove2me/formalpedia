@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b3.Thm_GlobalTheory_T_local_system_split_fibres
 -- name    : GlobalTheory.T.local_system_split_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:27.78404+00:00
 -- url     : https://prove2.me/theorems/1db322fd-c0e5-5c18-8406-133ed28f9271

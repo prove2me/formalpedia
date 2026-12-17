@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_68.Thm_GlobalTheory_AdjMix_rank_two
 -- name    : GlobalTheory.AdjMix.rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:32.97765+00:00
 -- url     : https://prove2.me/theorems/a9682556-84fb-5a6f-ac0f-350db2fa604e

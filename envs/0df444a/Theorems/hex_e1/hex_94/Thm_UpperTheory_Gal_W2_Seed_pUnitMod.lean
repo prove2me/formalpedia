@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_94.Thm_UpperTheory_Gal_W2_Seed_pUnitMod
 -- name    : UpperTheory.Gal.W2.Seed.pUnitMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:20.068816+00:00
 -- url     : https://prove2.me/theorems/e1948e06-77e4-581b-9a54-0bae370cb500

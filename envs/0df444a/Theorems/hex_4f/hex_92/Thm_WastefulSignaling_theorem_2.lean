@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_92.Thm_WastefulSignaling_theorem_2
 -- name    : WastefulSignaling.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:23:44.414476+00:00
 -- url     : https://prove2.me/theorems/4f9209a0-229f-5677-a06e-bda4720df5cc

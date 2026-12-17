@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b3.Thm_GlobalTheory_VdmPolar_key
 -- name    : GlobalTheory.VdmPolar.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:42.559674+00:00
 -- url     : https://prove2.me/theorems/0cb3adb2-b664-512a-b355-61ca82d4ad65

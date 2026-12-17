@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_16.Thm_UpperTheory_Gal_Int_Geo_Plan_pack
 -- name    : UpperTheory.Gal.Int.Geo.Plan.pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:58.461139+00:00
 -- url     : https://prove2.me/theorems/fd16aae3-c9d5-5fbe-81fc-8c0dd771e8ab

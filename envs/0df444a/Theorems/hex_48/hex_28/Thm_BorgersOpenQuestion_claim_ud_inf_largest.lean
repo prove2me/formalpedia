@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_28.Thm_BorgersOpenQuestion_claim_ud_inf_largest
 -- name    : BorgersOpenQuestion.claim_ud_inf_largest
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:04:03.116926+00:00
 -- url     : https://prove2.me/theorems/48280c00-9a3a-5c0b-8c57-f6c698fe8b59

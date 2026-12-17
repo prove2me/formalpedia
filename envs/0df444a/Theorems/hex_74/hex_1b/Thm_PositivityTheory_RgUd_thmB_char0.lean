@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1b.Thm_PositivityTheory_RgUd_thmB_char0
 -- name    : PositivityTheory.RgUd.thmB_char0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:34.284383+00:00
 -- url     : https://prove2.me/theorems/741bbe9f-d35d-50db-b0cd-96b2e7b235cb

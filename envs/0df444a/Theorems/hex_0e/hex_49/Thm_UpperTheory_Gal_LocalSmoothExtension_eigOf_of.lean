@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_49.Thm_UpperTheory_Gal_LocalSmoothExtension_eigOf_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.eigOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:06.398117+00:00
 -- url     : https://prove2.me/theorems/0e498091-f45d-5746-b675-2e1435caab20

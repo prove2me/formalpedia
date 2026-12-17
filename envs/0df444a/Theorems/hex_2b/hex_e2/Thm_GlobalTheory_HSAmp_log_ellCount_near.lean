@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_e2.Thm_GlobalTheory_HSAmp_log_ellCount_near
 -- name    : GlobalTheory.HSAmp.log_ellCount_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:43:17.944648+00:00
 -- url     : https://prove2.me/theorems/2be20c86-1506-50f7-a55f-e2adc965d1b7

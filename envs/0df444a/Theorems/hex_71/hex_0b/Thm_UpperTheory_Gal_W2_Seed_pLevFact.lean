@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0b.Thm_UpperTheory_Gal_W2_Seed_pLevFact
 -- name    : UpperTheory.Gal.W2.Seed.pLevFact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:34.659387+00:00
 -- url     : https://prove2.me/theorems/710bea90-15b4-5fea-aa75-e3a3acbfebf4

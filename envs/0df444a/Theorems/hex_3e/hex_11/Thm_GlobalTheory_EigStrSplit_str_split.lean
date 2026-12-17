@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_11.Thm_GlobalTheory_EigStrSplit_str_split
 -- name    : GlobalTheory.EigStrSplit.str_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:41.071396+00:00
 -- url     : https://prove2.me/theorems/3e11f717-7ed5-59ee-b435-5f4a67e6e816

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_04.Thm_UpperTheory_Lit_Nos_C5_mapsTo_fixedField_inertia
 -- name    : UpperTheory.Lit.Nos.C5.mapsTo_fixedField_inertia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:14.153364+00:00
 -- url     : https://prove2.me/theorems/cc047b23-5a72-558d-9248-ba2f04698edf

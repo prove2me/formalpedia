@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_87.Thm_GlobalTheory_T_complex_hessian_adjugate_divergence_free
 -- name    : GlobalTheory.T.complex_hessian_adjugate_divergence_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:50.67034+00:00
 -- url     : https://prove2.me/theorems/34873574-5177-578e-bd96-cb687ceec47e

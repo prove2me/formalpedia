@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ab.Thm_GlobalTheory_ShFam_Pad_locSt_padOf
 -- name    : GlobalTheory.ShFam.Pad.locSt_padOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:03.214191+00:00
 -- url     : https://prove2.me/theorems/fdab859f-8971-5347-add8-225e416b4b81

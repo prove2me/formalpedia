@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_43.Thm_ShortPathDequant_theorem_2_4
 -- name    : ShortPathDequant.theorem_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:21.656471+00:00
 -- url     : https://prove2.me/theorems/8443df2f-e56d-588e-8f25-af38782cd818

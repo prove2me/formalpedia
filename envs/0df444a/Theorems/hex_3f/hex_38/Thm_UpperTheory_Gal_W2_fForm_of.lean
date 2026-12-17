@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_38.Thm_UpperTheory_Gal_W2_fForm_of
 -- name    : UpperTheory.Gal.W2.fForm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:56.523119+00:00
 -- url     : https://prove2.me/theorems/3f383760-8e48-5ed1-8453-559f7f15ea83

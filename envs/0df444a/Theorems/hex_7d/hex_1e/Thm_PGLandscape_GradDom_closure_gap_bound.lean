@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_1e.Thm_PGLandscape_GradDom_closure_gap_bound
 -- name    : PGLandscape.GradDom.closure_gap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:21.597606+00:00
 -- url     : https://prove2.me/theorems/7d1e1290-129f-4fe7-8a6c-76dacc7158df

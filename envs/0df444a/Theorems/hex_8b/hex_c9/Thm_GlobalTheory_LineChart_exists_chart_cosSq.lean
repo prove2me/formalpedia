@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c9.Thm_GlobalTheory_LineChart_exists_chart_cosSq
 -- name    : GlobalTheory.LineChart.exists_chart_cosSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:54.690833+00:00
 -- url     : https://prove2.me/theorems/8bc92084-6848-5d4e-b39b-73d6b521d160

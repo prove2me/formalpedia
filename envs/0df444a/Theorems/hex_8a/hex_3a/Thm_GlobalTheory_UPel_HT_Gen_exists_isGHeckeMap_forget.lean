@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3a.Thm_GlobalTheory_UPel_HT_Gen_exists_isGHeckeMap_forget
 -- name    : GlobalTheory.UPel.HT.Gen.exists_isGHeckeMap_forget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:15.517421+00:00
 -- url     : https://prove2.me/theorems/8a3a2428-2c38-5bb5-989c-dff4f67ecb9d

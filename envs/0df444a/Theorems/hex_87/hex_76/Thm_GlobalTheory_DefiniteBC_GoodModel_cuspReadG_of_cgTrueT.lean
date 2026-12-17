@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_76.Thm_GlobalTheory_DefiniteBC_GoodModel_cuspReadG_of_cgTrueT
 -- name    : GlobalTheory.DefiniteBC.GoodModel.cuspReadG_of_cgTrueT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:24.246695+00:00
 -- url     : https://prove2.me/theorems/8776866b-f310-5fe4-8fa6-a5555ec3e3ef

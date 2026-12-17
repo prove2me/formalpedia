@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_89.Thm_GlobalTheory_T_arithmetic_bundle_generic_setup
 -- name    : GlobalTheory.T.arithmetic_bundle_generic_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:55.625636+00:00
 -- url     : https://prove2.me/theorems/0e894027-5249-5ec4-8b83-27b1159ad812

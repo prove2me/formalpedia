@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a7.Thm_UpperTheory_Gal_G3_pTwFEt
 -- name    : UpperTheory.Gal.G3.pTwFEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:57.715804+00:00
 -- url     : https://prove2.me/theorems/7fa73f90-7f19-50a4-a465-83009a9cfd8b

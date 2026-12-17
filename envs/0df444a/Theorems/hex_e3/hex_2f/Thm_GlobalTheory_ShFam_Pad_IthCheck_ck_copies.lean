@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2f.Thm_GlobalTheory_ShFam_Pad_IthCheck_ck_copies
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.ck_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:36.509995+00:00
 -- url     : https://prove2.me/theorems/e32f4e0d-6788-5ad1-bfa5-b802d9175698

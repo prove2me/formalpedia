@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_38.Thm_GlobalTheory_T_flag_component_structure_map_spec
 -- name    : GlobalTheory.T.flag_component_structure_map_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:04:54.72613+00:00
 -- url     : https://prove2.me/theorems/8738cbad-19ac-5f54-bd46-932c00f398f1

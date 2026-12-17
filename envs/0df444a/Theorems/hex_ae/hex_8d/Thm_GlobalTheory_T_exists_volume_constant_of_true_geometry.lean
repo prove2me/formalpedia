@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8d.Thm_GlobalTheory_T_exists_volume_constant_of_true_geometry
 -- name    : GlobalTheory.T.exists_volume_constant_of_true_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:09.357743+00:00
 -- url     : https://prove2.me/theorems/ae8dc085-b52a-5713-9203-d0beeca2a6cf

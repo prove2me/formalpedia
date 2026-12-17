@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d6.Thm_GlobalTheory_TwoLat_exists_grChart
 -- name    : GlobalTheory.TwoLat.exists_grChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:17.339487+00:00
 -- url     : https://prove2.me/theorems/2dd6fad1-2251-530e-a296-5021ba8f51cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_46.Thm_UpperTheory_Gal_Gen_toPolyX_pf
 -- name    : UpperTheory.Gal.Gen.toPolyX_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:58.073649+00:00
 -- url     : https://prove2.me/theorems/4b460779-e5ce-5fc8-b8a2-efc80464cd12

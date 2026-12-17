@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_52.Thm_Formalism_L2_KerInert_AdmGA_local_model_lattices_admissible
 -- name    : Formalism.L2.KerInert.AdmGA.local_model_lattices_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:05.689958+00:00
 -- url     : https://prove2.me/theorems/7352dd59-4a3f-5c9f-b24d-3cb09f21c5be

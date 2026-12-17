@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_be.Thm_GlobalTheory_T_transport_symmetric_lifts_theta_group_trait
 -- name    : GlobalTheory.T.transport_symmetric_lifts_theta_group_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:46.113304+00:00
 -- url     : https://prove2.me/theorems/8ebef215-9687-550f-a057-6b1aa57b4154

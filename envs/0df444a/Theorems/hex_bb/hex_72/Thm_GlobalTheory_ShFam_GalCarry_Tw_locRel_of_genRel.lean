@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_72.Thm_GlobalTheory_ShFam_GalCarry_Tw_locRel_of_genRel
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.locRel_of_genRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:48:29.818953+00:00
 -- url     : https://prove2.me/theorems/bb72721f-6f6d-5451-b267-3bac74818110

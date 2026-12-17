@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c7.Thm_GlobalTheory_T_small_section_count_continuous_from_above
 -- name    : GlobalTheory.T.small_section_count_continuous_from_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:02.084082+00:00
 -- url     : https://prove2.me/theorems/9dc711c3-d10e-5818-9a6d-6508d819daa2

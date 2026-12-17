@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c0.Thm_PositivityTheory_SiegelWeilFormula_tweyl_exists_scalar_k
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.exists_scalar_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:46.89099+00:00
 -- url     : https://prove2.me/theorems/cfc09f57-03ce-56f1-aa3b-f535ea6f404c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_3b.Thm_UpperTheory_Gal_LocalSmoothExtension_invPolProps_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.invPolProps_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:45.191418+00:00
 -- url     : https://prove2.me/theorems/e63b883a-0bed-5f95-81da-6098b969bbb0

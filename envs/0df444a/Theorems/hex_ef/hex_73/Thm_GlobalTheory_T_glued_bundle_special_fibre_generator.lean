@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_73.Thm_GlobalTheory_T_glued_bundle_special_fibre_generator
 -- name    : GlobalTheory.T.glued_bundle_special_fibre_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:43.711935+00:00
 -- url     : https://prove2.me/theorems/ef736c94-7ac9-5ea1-823e-3a64b2efcf4d

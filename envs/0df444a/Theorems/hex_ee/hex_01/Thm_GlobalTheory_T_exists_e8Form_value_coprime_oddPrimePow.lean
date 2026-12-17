@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_01.Thm_GlobalTheory_T_exists_e8Form_value_coprime_oddPrimePow
 -- name    : GlobalTheory.T.exists_e8Form_value_coprime_oddPrimePow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:15.278996+00:00
 -- url     : https://prove2.me/theorems/ee014a1c-c24c-55d5-b10d-73b8f4dedaf4

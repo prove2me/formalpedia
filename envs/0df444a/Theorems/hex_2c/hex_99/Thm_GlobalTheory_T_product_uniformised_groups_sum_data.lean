@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_99.Thm_GlobalTheory_T_product_uniformised_groups_sum_data
 -- name    : GlobalTheory.T.product_uniformised_groups_sum_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:51.493334+00:00
 -- url     : https://prove2.me/theorems/2c999103-0339-5efc-b0d2-7be0a19467f4

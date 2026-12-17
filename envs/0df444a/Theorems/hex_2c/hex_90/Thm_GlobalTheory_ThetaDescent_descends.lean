@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_90.Thm_GlobalTheory_ThetaDescent_descends
 -- name    : GlobalTheory.ThetaDescent.descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:32.48562+00:00
 -- url     : https://prove2.me/theorems/2c90c2d6-d449-5645-a04e-2424d08be5a8

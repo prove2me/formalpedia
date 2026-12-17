@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_49.Thm_SharpQMix_eq_17_19
 -- name    : SharpQMix.eq_17_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:35.212701+00:00
 -- url     : https://prove2.me/theorems/db492da8-5e15-537e-857d-6ad1ef8db713

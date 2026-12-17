@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d0.Thm_GlobalTheory_TInj_lamVal_axes_one
 -- name    : GlobalTheory.TInj.lamVal_axes_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:17.016248+00:00
 -- url     : https://prove2.me/theorems/59d07487-73ad-5471-99f1-32ec953d4611

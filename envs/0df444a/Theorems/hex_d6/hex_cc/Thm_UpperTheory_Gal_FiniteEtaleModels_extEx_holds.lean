@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cc.Thm_UpperTheory_Gal_FiniteEtaleModels_extEx_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.extEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:10.920671+00:00
 -- url     : https://prove2.me/theorems/d6ccfc48-9d52-5987-9093-994f5663545c

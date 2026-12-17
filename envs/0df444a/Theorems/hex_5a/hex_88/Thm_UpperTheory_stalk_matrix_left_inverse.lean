@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_88.Thm_UpperTheory_stalk_matrix_left_inverse
 -- name    : UpperTheory.stalk_matrix_left_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:28.152362+00:00
 -- url     : https://prove2.me/theorems/5a88bb0e-aa2b-511f-a340-cdc8782fefdc

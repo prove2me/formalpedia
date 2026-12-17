@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_00.Thm_UpperTheory_Gal_W2_powSm_of
 -- name    : UpperTheory.Gal.W2.powSm_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:24.135863+00:00
 -- url     : https://prove2.me/theorems/800094f6-c991-568f-8c60-56c0693001a0

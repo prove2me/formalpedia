@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_6c.Thm_UpperTheory_Gal_FixZ_bridge_of
 -- name    : UpperTheory.Gal.FixZ.bridge_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:39.99304+00:00
 -- url     : https://prove2.me/theorems/f96cba08-c311-534b-b9d3-0bb47bca1f57

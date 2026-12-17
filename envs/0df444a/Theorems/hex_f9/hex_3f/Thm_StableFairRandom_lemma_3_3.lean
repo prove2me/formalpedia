@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3f.Thm_StableFairRandom_lemma_3_3
 -- name    : StableFairRandom.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:49:27.064194+00:00
 -- url     : https://prove2.me/theorems/f93f846a-125c-517e-bd9d-6ec0cc07cb42

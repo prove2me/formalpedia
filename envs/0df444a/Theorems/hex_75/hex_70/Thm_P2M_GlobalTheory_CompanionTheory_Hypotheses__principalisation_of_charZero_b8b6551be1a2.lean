@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_70.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__principalisation_of_charZero_b8b6551be1a2
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__principalisation_of_charZero_b8b6551be1a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:15.728559+00:00
 -- url     : https://prove2.me/theorems/7570ba00-fff1-5e9a-813a-20c4a45605b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bd.Thm_GlobalTheory_T_geometricFibre_projEmbedding_fixedGroup_connected
 -- name    : GlobalTheory.T.geometricFibre_projEmbedding_fixedGroup_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:31.195189+00:00
 -- url     : https://prove2.me/theorems/63bdbcbb-2426-5a0a-ad3e-7a3aa8f8fa8f

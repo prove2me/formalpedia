@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e6.Thm_PositivityTheory_Member_SiegelModularCharts_tripleExt
 -- name    : PositivityTheory.Member.SiegelModularCharts.tripleExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:47.589637+00:00
 -- url     : https://prove2.me/theorems/11e63114-97a0-5fd7-ad28-b7a983ba2ead

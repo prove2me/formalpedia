@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_07.Thm_GlobalTheory_PsiSign_psi_eq_tau_of_bundle_primitive_for_endomorphism
 -- name    : GlobalTheory.PsiSign.psi_eq_tau_of_bundle_primitive_for_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:26.499119+00:00
 -- url     : https://prove2.me/theorems/87079299-a14c-57ad-a645-af9ac73a604f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1f.Thm_GlobalTheory_T_seesaw_weil_doubling_value
 -- name    : GlobalTheory.T.seesaw_weil_doubling_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:28:11.277412+00:00
 -- url     : https://prove2.me/theorems/b01f8256-8c21-50ef-a22c-ede56fa20932

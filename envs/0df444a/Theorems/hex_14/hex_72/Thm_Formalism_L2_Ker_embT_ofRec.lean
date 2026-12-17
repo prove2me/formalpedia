@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_72.Thm_Formalism_L2_Ker_embT_ofRec
 -- name    : Formalism.L2.Ker.embT_ofRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:31.198583+00:00
 -- url     : https://prove2.me/theorems/1472607e-9901-553b-b4ee-97dbf1f30716

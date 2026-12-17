@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4b.Thm_GlobalTheory_T_exists_section_translate_baseChange_of_point
 -- name    : GlobalTheory.T.exists_section_translate_baseChange_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:17.740483+00:00
 -- url     : https://prove2.me/theorems/4d4b3247-f973-56cd-b08d-403f1cf39fd3

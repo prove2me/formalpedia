@@ -21959,20 +21959,20 @@
 {"parent": "RandomSizeStable_Stability_VotingRule", "child": "StableVotingDistortion_HasDistortionAtMost", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials", "child": "RandomStreamCI_CodeIntersection_Supplement_Agreement", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_convexity_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_convexity_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_growth", "child": "RandomStreamCI_CodeIntersection_Supplement_Agreement", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_growth", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Asymptotics", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Asymptotics", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Quantum", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.conditional_min_entropy", "child": "RandomStreamCI_CodeIntersection_Branching", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.conditional_min_entropy", "child": "RandomStreamCI_CodeIntersection_Branching", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.density_restoring_partition", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.explicit_folded_codes", "child": "RandomStreamCI_CodeIntersection_Codes", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.exponential_quantum_space_advantage", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.forgetting_potential", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.forgetting_potential", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.potential_evolution", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.small_fixed_core", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["solution", "statement"]}

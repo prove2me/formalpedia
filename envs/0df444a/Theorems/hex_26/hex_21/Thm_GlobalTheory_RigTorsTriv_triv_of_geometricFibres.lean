@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_21.Thm_GlobalTheory_RigTorsTriv_triv_of_geometricFibres
 -- name    : GlobalTheory.RigTorsTriv.triv_of_geometricFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:20:44.729679+00:00
 -- url     : https://prove2.me/theorems/262148cb-4b32-5a67-80fb-8e308ee3091f

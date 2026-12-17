@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ab.Thm_GlobalTheory_T_goodMetric_cut_topChern_density_patch
 -- name    : GlobalTheory.T.goodMetric_cut_topChern_density_patch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:04.687318+00:00
 -- url     : https://prove2.me/theorems/75abb54f-42f9-5a14-8d19-a2eb1f86211a

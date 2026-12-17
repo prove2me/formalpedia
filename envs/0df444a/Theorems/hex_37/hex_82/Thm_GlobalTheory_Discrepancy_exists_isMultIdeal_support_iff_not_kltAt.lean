@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_82.Thm_GlobalTheory_Discrepancy_exists_isMultIdeal_support_iff_not_kltAt
 -- name    : GlobalTheory.Discrepancy.exists_isMultIdeal_support_iff_not_kltAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:49:33.730301+00:00
 -- url     : https://prove2.me/theorems/37827ecf-a4d0-5f00-ad7a-1a9816c0c3dc

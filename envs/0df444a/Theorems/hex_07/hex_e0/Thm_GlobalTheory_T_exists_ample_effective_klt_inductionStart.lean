@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e0.Thm_GlobalTheory_T_exists_ample_effective_klt_inductionStart
 -- name    : GlobalTheory.T.exists_ample_effective_klt_inductionStart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:24.12012+00:00
 -- url     : https://prove2.me/theorems/07e001a1-fc3a-5e68-b794-b251ec052b79

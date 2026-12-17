@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_80.Thm_UpperTheory_coordinate_eigenframe_height
 -- name    : UpperTheory.coordinate_eigenframe_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:20.583632+00:00
 -- url     : https://prove2.me/theorems/b98085e3-9e22-53ee-bb77-e3510eeda450

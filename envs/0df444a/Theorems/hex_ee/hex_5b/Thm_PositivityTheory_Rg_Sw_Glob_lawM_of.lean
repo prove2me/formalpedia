@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5b.Thm_PositivityTheory_Rg_Sw_Glob_lawM_of
 -- name    : PositivityTheory.Rg.Sw.Glob.lawM_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:57.744355+00:00
 -- url     : https://prove2.me/theorems/ee5b9efd-21c7-5f4e-95a9-5c24627179a9

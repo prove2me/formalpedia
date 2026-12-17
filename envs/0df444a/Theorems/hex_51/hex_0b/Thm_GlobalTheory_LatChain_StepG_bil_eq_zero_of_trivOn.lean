@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_0b.Thm_GlobalTheory_LatChain_StepG_bil_eq_zero_of_trivOn
 -- name    : GlobalTheory.LatChain.StepG.bil_eq_zero_of_trivOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:42.898578+00:00
 -- url     : https://prove2.me/theorems/510b0440-a47c-5ea9-9f85-072eeade0806

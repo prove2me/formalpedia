@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_88.Thm_GlobalTheory_qeRing_of_finiteType_int
 -- name    : GlobalTheory.qeRing_of_finiteType_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:51:39.332236+00:00
 -- url     : https://prove2.me/theorems/ac886293-ee93-5b9b-bd05-2bc8eca42a0b

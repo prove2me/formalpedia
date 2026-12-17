@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_Mright_stable
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.Mright_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:37.956334+00:00
 -- url     : https://prove2.me/theorems/ec4fcd4f-386d-5484-96ab-21c41a106540

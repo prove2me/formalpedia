@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0a.Thm_UpperTheory_Gal_W2_Seed_FormPerfSt_holds
 -- name    : UpperTheory.Gal.W2.Seed.FormPerfSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:41.432719+00:00
 -- url     : https://prove2.me/theorems/f70a3e47-b9ab-5ac3-8a49-fa7099fe8ad9

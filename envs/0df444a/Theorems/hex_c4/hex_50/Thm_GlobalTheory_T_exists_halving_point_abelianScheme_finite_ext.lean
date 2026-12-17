@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_50.Thm_GlobalTheory_T_exists_halving_point_abelianScheme_finite_ext
 -- name    : GlobalTheory.T.exists_halving_point_abelianScheme_finite_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:17.118474+00:00
 -- url     : https://prove2.me/theorems/c4504124-6421-52a5-ac2f-92a1ab2fc04f

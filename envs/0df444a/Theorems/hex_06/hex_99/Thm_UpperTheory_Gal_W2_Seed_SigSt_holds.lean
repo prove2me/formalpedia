@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_99.Thm_UpperTheory_Gal_W2_Seed_SigSt_holds
 -- name    : UpperTheory.Gal.W2.Seed.SigSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:13.407484+00:00
 -- url     : https://prove2.me/theorems/069946b7-5bb9-5fd2-938a-85b2e5602f71

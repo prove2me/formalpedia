@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8f.Thm_PositivityTheory_ResPlug_FromRes_resW_of_functorialResolution
 -- name    : PositivityTheory.ResPlug.FromRes.resW_of_functorialResolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:07:59.829693+00:00
 -- url     : https://prove2.me/theorems/ba8f1cfd-8dac-51f8-875d-742a59c7c239

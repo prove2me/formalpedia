@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_8c.Thm_GlobalTheory_T_bott_chern_matrix_is_form
 -- name    : GlobalTheory.T.bott_chern_matrix_is_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:05:30.110018+00:00
 -- url     : https://prove2.me/theorems/ec8cd9c0-3a89-54e9-9bcf-2a06442d52cf

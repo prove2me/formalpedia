@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f6.Thm_GlobalTheory_T_abs_log_card_ballIn_sub_gramVolume_le
 -- name    : GlobalTheory.T.abs_log_card_ballIn_sub_gramVolume_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:41.572775+00:00
 -- url     : https://prove2.me/theorems/4ff6ca94-e3e1-5a9a-9251-3e9e6e1a5570

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_0a.Thm_GlobalTheory_Mem_Top_Bl_OXModel_mk_emb
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.mk_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:20.399059+00:00
 -- url     : https://prove2.me/theorems/6c0af805-d3da-54e3-9875-6b861600147e

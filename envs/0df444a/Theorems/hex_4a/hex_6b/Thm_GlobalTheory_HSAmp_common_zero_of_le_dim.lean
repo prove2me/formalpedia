@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_6b.Thm_GlobalTheory_HSAmp_common_zero_of_le_dim
 -- name    : GlobalTheory.HSAmp.common_zero_of_le_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:32:07.49749+00:00
 -- url     : https://prove2.me/theorems/4a6b9f55-37cc-57f3-b661-4cc375b46aa0

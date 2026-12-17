@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0d.Thm_RootFieldNumerics_RF_exists_factor
 -- name    : RootFieldNumerics.RF.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:44.026555+00:00
 -- url     : https://prove2.me/theorems/8a0d8063-2d6d-50f1-9505-1a7f9fd77af6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_58.Thm_ChachaPolyCt_startOk_and_exitOk_v2
 -- name    : ChachaPolyCt.startOk_and_exitOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:58.50276+00:00
 -- url     : https://prove2.me/theorems/bb588be8-27d9-5ace-b961-3b6a3b616f7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_64.Thm_GlobalTheory_T_level_trace_adapted_translate_alt
 -- name    : GlobalTheory.T.level_trace_adapted_translate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:11.799259+00:00
 -- url     : https://prove2.me/theorems/c0647d8c-0947-577b-a7d4-4a42bed88327

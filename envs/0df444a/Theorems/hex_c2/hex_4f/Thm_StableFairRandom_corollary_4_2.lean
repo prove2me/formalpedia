@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_StableFairRandom_corollary_4_2
 -- name    : StableFairRandom.corollary_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:59:24.068855+00:00
 -- url     : https://prove2.me/theorems/c24f2bff-1948-5354-8c01-f2d17fdaffab

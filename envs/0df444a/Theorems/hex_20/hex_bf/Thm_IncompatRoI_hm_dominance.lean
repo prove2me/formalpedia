@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_bf.Thm_IncompatRoI_hm_dominance
 -- name    : IncompatRoI.hm_dominance
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:20.223831+00:00
 -- url     : https://prove2.me/theorems/20bf5208-ad45-5d33-8d74-453527ce2bc8

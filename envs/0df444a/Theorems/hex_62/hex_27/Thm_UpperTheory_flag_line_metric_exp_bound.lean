@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_27.Thm_UpperTheory_flag_line_metric_exp_bound
 -- name    : UpperTheory.flag_line_metric_exp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:57.767783+00:00
 -- url     : https://prove2.me/theorems/62276552-4ee5-522a-b89d-159d5dfc205d

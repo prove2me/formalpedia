@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_c6.Thm_GlobalTheory_PolFan_Mark_exists_markFun_props
 -- name    : GlobalTheory.PolFan.Mark.exists_markFun_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:33.01597+00:00
 -- url     : https://prove2.me/theorems/e5c6295a-202f-5de0-b45c-6690017096ae

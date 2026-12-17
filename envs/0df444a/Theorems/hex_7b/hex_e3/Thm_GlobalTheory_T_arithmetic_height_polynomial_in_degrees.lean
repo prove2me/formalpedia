@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e3.Thm_GlobalTheory_T_arithmetic_height_polynomial_in_degrees
 -- name    : GlobalTheory.T.arithmetic_height_polynomial_in_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:14.448669+00:00
 -- url     : https://prove2.me/theorems/7be325f4-48ae-5d74-a5c6-f3177765428f

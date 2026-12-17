@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_7a.Thm_UpperTheory_Grass_cmp_app_sec
 -- name    : UpperTheory.Grass.cmp_app_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:20.459627+00:00
 -- url     : https://prove2.me/theorems/8c7a1202-4c3b-5297-ac16-d17605f67d7e

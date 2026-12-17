@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fd.Thm_GlobalTheory_T_genericallyFinite_finite_near_codimOne_point
 -- name    : GlobalTheory.T.genericallyFinite_finite_near_codimOne_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:12:52.696253+00:00
 -- url     : https://prove2.me/theorems/6dfd33a3-c287-5391-a31a-54083f15179d

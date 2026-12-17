@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_BT_torsion_etale_of_isUnit
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.torsion_etale_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:14:33.47558+00:00
 -- url     : https://prove2.me/theorems/db0ebf11-cd72-57c2-baab-c05fc0618bcb

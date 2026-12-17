@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cc.Thm_GlobalTheory_TorRef_StepCheck_refines_zero
 -- name    : GlobalTheory.TorRef.StepCheck.refines_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:42.562512+00:00
 -- url     : https://prove2.me/theorems/cfcc0150-623a-5057-a199-2ff0bc4837c5

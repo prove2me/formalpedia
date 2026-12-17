@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ef.Thm_UpperTheory_primeToP_isogeny_of_adelic_endo_preserving_lattice
 -- name    : UpperTheory.primeToP_isogeny_of_adelic_endo_preserving_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:00.120392+00:00
 -- url     : https://prove2.me/theorems/20ef4863-8dfe-5538-aab5-9a850aa5036a

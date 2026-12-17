@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_61.Thm_GlobalTheory_CovTop_MeasLow_nef_share_lower_bound_alt
 -- name    : GlobalTheory.CovTop.MeasLow.nef_share_lower_bound_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:59:06.223995+00:00
 -- url     : https://prove2.me/theorems/1461faf1-1531-5e2d-a491-f4c76de97e26

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_eb.Thm_Young_Hybrid_orthCond_iff
 -- name    : Young.Hybrid.orthCond_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:53.502892+00:00
 -- url     : https://prove2.me/theorems/f2ebb59d-f56c-5f9c-93d4-bf699b0a004f

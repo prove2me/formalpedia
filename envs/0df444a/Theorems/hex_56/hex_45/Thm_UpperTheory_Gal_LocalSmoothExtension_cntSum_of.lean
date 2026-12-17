@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_45.Thm_UpperTheory_Gal_LocalSmoothExtension_cntSum_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.cntSum_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:17.47862+00:00
 -- url     : https://prove2.me/theorems/5645695e-e180-5796-81fc-4ad709c85ff0

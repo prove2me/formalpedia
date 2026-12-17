@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c1.Thm_UpperTheory_Gal_W2_pkEquiv_of
 -- name    : UpperTheory.Gal.W2.pkEquiv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:00.95111+00:00
 -- url     : https://prove2.me/theorems/5ac189f0-0bc7-5d7a-8468-a2b423dbc932

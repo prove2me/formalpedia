@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2b.Thm_GlobalTheory_T_flag_point_tangent_base_change
 -- name    : GlobalTheory.T.flag_point_tangent_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:14.890597+00:00
 -- url     : https://prove2.me/theorems/e12b715c-e504-5eea-9260-8e11cd1b59d9

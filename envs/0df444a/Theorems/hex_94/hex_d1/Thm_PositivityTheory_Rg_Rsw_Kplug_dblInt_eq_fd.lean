@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d1.Thm_PositivityTheory_Rg_Rsw_Kplug_dblInt_eq_fd
 -- name    : PositivityTheory.Rg.Rsw.Kplug.dblInt_eq_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:39.641751+00:00
 -- url     : https://prove2.me/theorems/94d10c97-739e-5885-af94-384a1fe75ea8

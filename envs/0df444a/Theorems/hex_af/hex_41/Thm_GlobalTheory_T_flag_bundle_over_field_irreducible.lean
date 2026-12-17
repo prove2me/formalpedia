@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_41.Thm_GlobalTheory_T_flag_bundle_over_field_irreducible
 -- name    : GlobalTheory.T.flag_bundle_over_field_irreducible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:54.226877+00:00
 -- url     : https://prove2.me/theorems/af412c39-74bd-596b-a7cb-08350f860841

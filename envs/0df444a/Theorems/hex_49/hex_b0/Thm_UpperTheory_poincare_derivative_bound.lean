@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b0.Thm_UpperTheory_poincare_derivative_bound
 -- name    : UpperTheory.poincare_derivative_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:38.290542+00:00
 -- url     : https://prove2.me/theorems/49b09eae-ab15-5ae4-afda-6c057a68b286

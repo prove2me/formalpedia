@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_84.Thm_GlobalTheory_MumProd_prod_main
 -- name    : GlobalTheory.MumProd.prod_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:04:35.11936+00:00
 -- url     : https://prove2.me/theorems/a184ea05-ae1f-5f22-955c-01d27affbdf7

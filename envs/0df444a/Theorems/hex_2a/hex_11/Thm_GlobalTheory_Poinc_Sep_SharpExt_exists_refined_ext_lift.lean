@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_11.Thm_GlobalTheory_Poinc_Sep_SharpExt_exists_refined_ext_lift
 -- name    : GlobalTheory.Poinc.Sep.SharpExt.exists_refined_ext_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:26.484521+00:00
 -- url     : https://prove2.me/theorems/2a111f5d-27ae-51d8-b1b5-3bb8fbacb1df

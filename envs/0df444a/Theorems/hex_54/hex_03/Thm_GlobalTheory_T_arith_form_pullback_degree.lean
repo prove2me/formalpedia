@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_03.Thm_GlobalTheory_T_arith_form_pullback_degree
 -- name    : GlobalTheory.T.arith_form_pullback_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:10.899912+00:00
 -- url     : https://prove2.me/theorems/5403f327-9855-5237-a26f-853adde07428

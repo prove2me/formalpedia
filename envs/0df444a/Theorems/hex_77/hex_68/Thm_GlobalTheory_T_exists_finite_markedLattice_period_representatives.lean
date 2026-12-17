@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_68.Thm_GlobalTheory_T_exists_finite_markedLattice_period_representatives
 -- name    : GlobalTheory.T.exists_finite_markedLattice_period_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:10.080276+00:00
 -- url     : https://prove2.me/theorems/7768d2ad-8c12-556b-bb01-5562f04447db

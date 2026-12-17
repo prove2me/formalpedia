@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_9a.Thm_GlobalTheory_AdForm_LiveModel_ramL_first
 -- name    : GlobalTheory.AdForm.LiveModel.ramL_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:45.480426+00:00
 -- url     : https://prove2.me/theorems/899aea9b-281d-5768-ae5f-8ce40714c28b

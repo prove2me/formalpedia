@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f8.Thm_GlobalTheory_AV_AbVar_galois_iff_frob
 -- name    : GlobalTheory.AV.AbVar.galois_iff_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:38.673095+00:00
 -- url     : https://prove2.me/theorems/c2f89061-0df3-51e3-b9fb-d17c8e2d0609

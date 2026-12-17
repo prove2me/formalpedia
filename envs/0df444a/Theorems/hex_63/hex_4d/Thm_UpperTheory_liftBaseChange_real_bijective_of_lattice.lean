@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4d.Thm_UpperTheory_liftBaseChange_real_bijective_of_lattice
 -- name    : UpperTheory.liftBaseChange_real_bijective_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:27.458448+00:00
 -- url     : https://prove2.me/theorems/634d772a-de66-5a07-a2a8-28f1b696e779

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_91.Thm_GlobalTheory_CovTest_BCFlag_step_unique
 -- name    : GlobalTheory.CovTest.BCFlag.step_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:54:53.719761+00:00
 -- url     : https://prove2.me/theorems/7a91fa23-eddf-546d-8772-b0db05640a92

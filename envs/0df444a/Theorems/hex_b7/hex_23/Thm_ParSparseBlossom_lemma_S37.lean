@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_23.Thm_ParSparseBlossom_lemma_S37
 -- name    : ParSparseBlossom.lemma_S37
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:02.985492+00:00
 -- url     : https://prove2.me/theorems/b7238996-51a3-532d-9b4a-082a918a4fe1

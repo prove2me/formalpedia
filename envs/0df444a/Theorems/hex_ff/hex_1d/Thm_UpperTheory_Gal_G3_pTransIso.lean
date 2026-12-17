@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_1d.Thm_UpperTheory_Gal_G3_pTransIso
 -- name    : UpperTheory.Gal.G3.pTransIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:06.022434+00:00
 -- url     : https://prove2.me/theorems/ff1db976-b61b-52d1-92ea-1da614dbf995

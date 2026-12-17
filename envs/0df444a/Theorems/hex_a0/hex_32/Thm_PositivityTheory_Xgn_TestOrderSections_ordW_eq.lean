@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_32.Thm_PositivityTheory_Xgn_TestOrderSections_ordW_eq
 -- name    : PositivityTheory.Xgn.TestOrderSections.ordW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:59.389813+00:00
 -- url     : https://prove2.me/theorems/a032ba95-9d42-567c-a83f-2b331f659c26

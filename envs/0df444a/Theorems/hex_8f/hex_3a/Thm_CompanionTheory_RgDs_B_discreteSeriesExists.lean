@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3a.Thm_CompanionTheory_RgDs_B_discreteSeriesExists
 -- name    : CompanionTheory.RgDs.B.discreteSeriesExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:08.066455+00:00
 -- url     : https://prove2.me/theorems/8f3ab210-db91-5772-832e-732cddf0c405

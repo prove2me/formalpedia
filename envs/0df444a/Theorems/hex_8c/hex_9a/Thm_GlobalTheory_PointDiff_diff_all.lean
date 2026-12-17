@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9a.Thm_GlobalTheory_PointDiff_diff_all
 -- name    : GlobalTheory.PointDiff.diff_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:30.405751+00:00
 -- url     : https://prove2.me/theorems/8c9a268f-c26c-5313-b8a4-b7e5a111c130

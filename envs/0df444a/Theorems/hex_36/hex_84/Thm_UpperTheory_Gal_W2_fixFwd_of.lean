@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_84.Thm_UpperTheory_Gal_W2_fixFwd_of
 -- name    : UpperTheory.Gal.W2.fixFwd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:26.558989+00:00
 -- url     : https://prove2.me/theorems/36844612-7b94-5e32-9c68-b1ee7c507562

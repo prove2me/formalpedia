@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a8.Thm_PGLandscape_FiniteHorizon_argmin_separable
 -- name    : PGLandscape.FiniteHorizon.argmin_separable
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:28.405357+00:00
 -- url     : https://prove2.me/theorems/85a81541-14e3-4a47-b460-f996a8e3b674

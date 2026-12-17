@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d7.Thm_ShadowIncapacity_lemma_S11
 -- name    : ShadowIncapacity.lemma_S11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:24.697642+00:00
 -- url     : https://prove2.me/theorems/d2d73172-6887-55ce-8b69-3102fc1ef944

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_0e.Thm_P2M_GlobalTheory_FlagSmooth_smooth___96d1c2d1680a
 -- name    : P2M_GlobalTheory_FlagSmooth_smooth___96d1c2d1680a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:35:31.635278+00:00
 -- url     : https://prove2.me/theorems/030eb73f-40b5-5202-ab88-451986adfcc6

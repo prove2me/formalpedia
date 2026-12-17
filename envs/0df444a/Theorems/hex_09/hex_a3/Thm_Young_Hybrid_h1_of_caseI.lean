@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a3.Thm_Young_Hybrid_h1_of_caseI
 -- name    : Young.Hybrid.h1_of_caseI
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:28.952532+00:00
 -- url     : https://prove2.me/theorems/09a308bf-80d4-5957-8dcd-f83dc4931236

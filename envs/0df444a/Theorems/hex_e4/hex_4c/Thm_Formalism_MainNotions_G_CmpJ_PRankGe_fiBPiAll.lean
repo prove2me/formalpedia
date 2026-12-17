@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_4c.Thm_Formalism_MainNotions_G_CmpJ_PRankGe_fiBPiAll
 -- name    : Formalism.MainNotions.G.CmpJ.PRankGe.fiBPiAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:16.183384+00:00
 -- url     : https://prove2.me/theorems/e44ce00d-b927-5d81-bf24-cb2cd6a56a74

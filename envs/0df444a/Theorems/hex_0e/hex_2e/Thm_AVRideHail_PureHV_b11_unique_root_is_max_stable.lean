@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2e.Thm_AVRideHail_PureHV_b11_unique_root_is_max_stable
 -- name    : AVRideHail.PureHV.b11_unique_root_is_max_stable
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:46.975918+00:00
 -- url     : https://prove2.me/theorems/0e2eee2a-3ec6-4e2c-af9f-c96e25125c8f

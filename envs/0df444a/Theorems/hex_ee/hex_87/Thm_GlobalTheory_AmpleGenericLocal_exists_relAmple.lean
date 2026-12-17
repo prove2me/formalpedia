@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_87.Thm_GlobalTheory_AmpleGenericLocal_exists_relAmple
 -- name    : GlobalTheory.AmpleGenericLocal.exists_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:15:56.401576+00:00
 -- url     : https://prove2.me/theorems/ee871709-49a4-5bc0-aabb-3c8cf9441e5a

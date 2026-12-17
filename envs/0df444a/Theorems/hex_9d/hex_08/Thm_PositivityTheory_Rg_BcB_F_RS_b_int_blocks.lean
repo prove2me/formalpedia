@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_08.Thm_PositivityTheory_Rg_BcB_F_RS_b_int_blocks
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_int_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:40.245779+00:00
 -- url     : https://prove2.me/theorems/9d08596b-5bbb-5b59-a235-bd44e4fd9bdf

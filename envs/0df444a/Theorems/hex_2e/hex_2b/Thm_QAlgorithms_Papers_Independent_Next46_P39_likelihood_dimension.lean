@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_2b.Thm_QAlgorithms_Papers_Independent_Next46_P39_likelihood_dimension
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.likelihood_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:48:16.898994+00:00
 -- url     : https://prove2.me/theorems/2e2be5a4-3785-489c-80f0-7b2af9a8ff74

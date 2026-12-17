@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_e5.Thm_GlobalTheory_TopAgree_main
 -- name    : GlobalTheory.TopAgree.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:15:39.592725+00:00
 -- url     : https://prove2.me/theorems/c7e552b8-9ffb-5d82-83fa-a9568ea9c292

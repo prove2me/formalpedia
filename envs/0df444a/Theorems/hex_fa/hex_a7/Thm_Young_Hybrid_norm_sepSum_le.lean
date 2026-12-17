@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a7.Thm_Young_Hybrid_norm_sepSum_le
 -- name    : Young.Hybrid.norm_sepSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:49.080937+00:00
 -- url     : https://prove2.me/theorems/faa78f40-5a5b-5ed5-8ecc-f5c1754c227c

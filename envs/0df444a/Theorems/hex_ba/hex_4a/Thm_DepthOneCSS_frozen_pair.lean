@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4a.Thm_DepthOneCSS_frozen_pair
 -- name    : DepthOneCSS.frozen_pair
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:17.187205+00:00
 -- url     : https://prove2.me/theorems/ba4a14bc-1ccc-5709-89de-efb973c18662

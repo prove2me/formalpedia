@@ -2092,12 +2092,12 @@
 {"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KmapEq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Formalism.L2.DIV.FirstCols.chain", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.kernelEntry_rationalEquivariance_transports", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_KernelEntryRationalEquivarianceTransports", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AwayActions_Imports", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AwayActions_AlgebraMapAEInjective", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AwayActions_Imports", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Formalism.MainNotions.Lnk.Mod.he", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_AwayActions_AlgebraMapAEInjective", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.snd_smooth_proper", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.snd_smooth_proper", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.snd_smooth_proper", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}

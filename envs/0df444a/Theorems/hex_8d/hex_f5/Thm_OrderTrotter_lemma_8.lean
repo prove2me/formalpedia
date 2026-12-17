@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f5.Thm_OrderTrotter_lemma_8
 -- name    : OrderTrotter.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:33:17.888509+00:00
 -- url     : https://prove2.me/theorems/8df55857-3397-5da1-b386-d30a1c104c3b

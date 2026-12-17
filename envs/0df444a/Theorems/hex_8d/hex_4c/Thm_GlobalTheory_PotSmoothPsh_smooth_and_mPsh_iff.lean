@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4c.Thm_GlobalTheory_PotSmoothPsh_smooth_and_mPsh_iff
 -- name    : GlobalTheory.PotSmoothPsh.smooth_and_mPsh_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:53.727822+00:00
 -- url     : https://prove2.me/theorems/8d4c002a-ac60-544d-b8c7-a2ac42fba400

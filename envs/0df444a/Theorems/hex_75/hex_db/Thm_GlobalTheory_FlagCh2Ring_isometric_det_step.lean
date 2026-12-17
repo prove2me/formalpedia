@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_db.Thm_GlobalTheory_FlagCh2Ring_isometric_det_step
 -- name    : GlobalTheory.FlagCh2Ring.isometric_det_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:54.540269+00:00
 -- url     : https://prove2.me/theorems/75db64ed-d5d9-59be-b312-2c2c914f3ce2

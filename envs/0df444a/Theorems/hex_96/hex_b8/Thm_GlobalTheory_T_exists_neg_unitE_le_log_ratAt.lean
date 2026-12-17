@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b8.Thm_GlobalTheory_T_exists_neg_unitE_le_log_ratAt
 -- name    : GlobalTheory.T.exists_neg_unitE_le_log_ratAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:48.636178+00:00
 -- url     : https://prove2.me/theorems/96b88a18-e3a4-5075-b46c-dc925fbda71f

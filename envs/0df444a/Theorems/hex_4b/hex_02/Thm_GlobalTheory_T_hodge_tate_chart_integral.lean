@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_02.Thm_GlobalTheory_T_hodge_tate_chart_integral
 -- name    : GlobalTheory.T.hodge_tate_chart_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:40.870408+00:00
 -- url     : https://prove2.me/theorems/4b026533-c932-5e02-9070-940b16342903

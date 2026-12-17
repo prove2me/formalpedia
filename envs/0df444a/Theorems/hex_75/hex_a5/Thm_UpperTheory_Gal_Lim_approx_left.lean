@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_a5.Thm_UpperTheory_Gal_Lim_approx_left
 -- name    : UpperTheory.Gal.Lim.approx_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:53.610386+00:00
 -- url     : https://prove2.me/theorems/75a5447d-b7bc-5a27-ba9a-623368b84e6b

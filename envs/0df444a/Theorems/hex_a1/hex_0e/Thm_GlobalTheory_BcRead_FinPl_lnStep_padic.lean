@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0e.Thm_GlobalTheory_BcRead_FinPl_lnStep_padic
 -- name    : GlobalTheory.BcRead.FinPl.lnStep_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:32:49.560842+00:00
 -- url     : https://prove2.me/theorems/a10eafea-b7e0-55ab-873e-dc3684fc51e6

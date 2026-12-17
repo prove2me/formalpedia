@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_10.Thm_GlobalTheory_FinPl_suppFirst_holds
 -- name    : GlobalTheory.FinPl.suppFirst_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:26.22483+00:00
 -- url     : https://prove2.me/theorems/75107761-bbc2-540f-812e-919646055416

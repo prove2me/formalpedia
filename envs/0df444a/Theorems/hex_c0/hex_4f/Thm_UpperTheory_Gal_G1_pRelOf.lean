@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4f.Thm_UpperTheory_Gal_G1_pRelOf
 -- name    : UpperTheory.Gal.G1.pRelOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:20.223486+00:00
 -- url     : https://prove2.me/theorems/c04f383c-70f1-5ef0-922a-23b71dde56ee

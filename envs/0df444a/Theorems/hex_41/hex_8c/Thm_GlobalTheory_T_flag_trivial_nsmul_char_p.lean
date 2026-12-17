@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8c.Thm_GlobalTheory_T_flag_trivial_nsmul_char_p
 -- name    : GlobalTheory.T.flag_trivial_nsmul_char_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:34.112487+00:00
 -- url     : https://prove2.me/theorems/418c0149-8f89-5fd2-90f0-4e50a975f9a6

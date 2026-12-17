@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_92.Thm_PositivityTheory_Tls2_Pl_lelongLimit
 -- name    : PositivityTheory.Tls2.Pl.lelongLimit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:00.244838+00:00
 -- url     : https://prove2.me/theorems/e2921548-154f-5f91-8bee-19e7df9b352d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_80.Thm_QAlgorithms_Papers_Independent_Next46_P39_square_root_measurement
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.square_root_measurement
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:46:14.601687+00:00
 -- url     : https://prove2.me/theorems/c2808d8b-ec32-47b1-8de9-5dfe0e8174a9

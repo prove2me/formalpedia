@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_52.Thm_GlobalTheory_Mum_Wit_pfac_e
 -- name    : GlobalTheory.Mum.Wit.pfac_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:03.779207+00:00
 -- url     : https://prove2.me/theorems/12527b6f-68c4-5d6d-a9f3-436b09adff66

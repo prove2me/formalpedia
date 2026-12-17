@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5b.Thm_QAlgorithms_Papers_Independent_Next46_P39_orbit_span_dimension
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.orbit_span_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:46:49.795088+00:00
 -- url     : https://prove2.me/theorems/ab5bbaf3-d3cb-4a87-9586-5792b0bf1049

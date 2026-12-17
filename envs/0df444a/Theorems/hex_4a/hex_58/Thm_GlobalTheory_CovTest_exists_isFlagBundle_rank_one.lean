@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_58.Thm_GlobalTheory_CovTest_exists_isFlagBundle_rank_one
 -- name    : GlobalTheory.CovTest.exists_isFlagBundle_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:21.150851+00:00
 -- url     : https://prove2.me/theorems/4a583a74-d144-5d33-ac28-d3514bef0c7c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_75.Thm_GlobalTheory_ThickEndo_lim_mul
 -- name    : GlobalTheory.ThickEndo.lim_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:20.387748+00:00
 -- url     : https://prove2.me/theorems/5175a8c6-94e5-5b3f-b4ec-44edff632834

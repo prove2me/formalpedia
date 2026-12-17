@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f7.Thm_UpperTheory_cut_lattice_two_embeddings_bound
 -- name    : UpperTheory.cut_lattice_two_embeddings_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:47.861141+00:00
 -- url     : https://prove2.me/theorems/4ff71859-a699-5338-b418-6d22230ff073

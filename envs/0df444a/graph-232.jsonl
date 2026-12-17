@@ -98901,7 +98901,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselLinkKappaAdjointTauFactor", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselLinkKappaAdjointTauFactor", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselLinkKappaAdjointTauFactor", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "Prove2MeLaplacianDiameter.spectral_count", "child": "Prove2MeLaplacianDiameter", "via": ["statement"]}
+{"parent": "Prove2MeLaplacianDiameter.spectral_count", "child": "Prove2MeLaplacianDiameter", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.curve_lattice_compatible", "child": "Formalism_LocalToGlobal_InertKernelTheory_StatementCurve", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.curve_lattice_compatible", "child": "Formalism_LocalToGlobal_InertKernelTheory_InertCoprimeLemmas_HalfTorsionNotMemCmLattice", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.KerInert.curve_lattice_compatible", "child": "Formalism_PeriodIntegrals_UnitaryGroupMassFormula_QuadraticDedekindZeta_LocOdd", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_24.Thm_PositivityTheory_Xgn_AbelianSchemeSpreading_exists_ample_of_finite
 -- name    : PositivityTheory.Xgn.AbelianSchemeSpreading.exists_ample_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:21.621325+00:00
 -- url     : https://prove2.me/theorems/f124f165-7e8a-5e54-aad4-0b9b7d7f4fa7

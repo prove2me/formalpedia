@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e8.Thm_UncloneableBit_lemma_14
 -- name    : UncloneableBit.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:32.994484+00:00
 -- url     : https://prove2.me/theorems/bbe8d488-e464-594f-9d70-c5e0ec9902a8

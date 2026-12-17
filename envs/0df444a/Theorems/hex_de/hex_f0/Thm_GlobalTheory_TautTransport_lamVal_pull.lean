@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f0.Thm_GlobalTheory_TautTransport_lamVal_pull
 -- name    : GlobalTheory.TautTransport.lamVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:41:39.004754+00:00
 -- url     : https://prove2.me/theorems/def0f050-323f-581c-ae4f-b443870f2a85

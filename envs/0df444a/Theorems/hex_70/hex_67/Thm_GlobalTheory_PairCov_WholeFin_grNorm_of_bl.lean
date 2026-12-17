@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_67.Thm_GlobalTheory_PairCov_WholeFin_grNorm_of_bl
 -- name    : GlobalTheory.PairCov.WholeFin.grNorm_of_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:16.679175+00:00
 -- url     : https://prove2.me/theorems/7067fb50-c0cd-5fc8-8d9e-a166dbd6a031

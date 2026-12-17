@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ae.Thm_GlobalTheory_T_generic_frame_component_bound
 -- name    : GlobalTheory.T.generic_frame_component_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:41.569223+00:00
 -- url     : https://prove2.me/theorems/9aae09bc-f03e-5a62-8e9f-62bdc7572159

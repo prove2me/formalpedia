@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ba.Thm_UpperTheory_span_real_matrix_mulVec_infinitePlace_embedding_eq_top
 -- name    : UpperTheory.span_real_matrix_mulVec_infinitePlace_embedding_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:29.811638+00:00
 -- url     : https://prove2.me/theorems/4aba30c2-ec27-5844-b298-8847466e1674

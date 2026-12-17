@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3e.Thm_PositivityTheory_Rg_Sw_Glob_NbarH_ftLoc_vac
 -- name    : PositivityTheory.Rg.Sw.Glob.NbarH.ftLoc_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:43:41.383884+00:00
 -- url     : https://prove2.me/theorems/2b3e0cf0-04b0-5ef5-8adc-96181105b597

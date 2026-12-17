@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_7e.Thm_Young_Hybrid_integrable_hrShift
 -- name    : Young.Hybrid.integrable_hrShift
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:43:08.964319+00:00
 -- url     : https://prove2.me/theorems/a57e359c-63b4-5f79-9432-446af851fe3f

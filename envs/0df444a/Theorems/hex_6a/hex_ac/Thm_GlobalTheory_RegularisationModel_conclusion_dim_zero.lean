@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ac.Thm_GlobalTheory_RegularisationModel_conclusion_dim_zero
 -- name    : GlobalTheory.RegularisationModel.conclusion_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:12.013664+00:00
 -- url     : https://prove2.me/theorems/6aac2405-dcfa-5551-a4fa-faa06b15d732

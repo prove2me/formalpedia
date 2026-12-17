@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_07.Thm_UpperTheory_exists_valuationSubring_below
 -- name    : UpperTheory.exists_valuationSubring_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:09.910247+00:00
 -- url     : https://prove2.me/theorems/6707a6c4-f5c5-5e9b-a863-e7fcf57a6906

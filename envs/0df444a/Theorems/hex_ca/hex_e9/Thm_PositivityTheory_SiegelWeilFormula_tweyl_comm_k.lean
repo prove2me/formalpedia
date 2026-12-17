@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e9.Thm_PositivityTheory_SiegelWeilFormula_tweyl_comm_k
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.comm_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:47.7501+00:00
 -- url     : https://prove2.me/theorems/cae9e1bf-3dc5-5ac0-81c5-cb9209b9f761

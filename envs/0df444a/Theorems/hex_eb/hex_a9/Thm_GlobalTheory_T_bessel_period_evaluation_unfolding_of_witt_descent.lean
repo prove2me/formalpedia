@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a9.Thm_GlobalTheory_T_bessel_period_evaluation_unfolding_of_witt_descent
 -- name    : GlobalTheory.T.bessel_period_evaluation_unfolding_of_witt_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:24.639732+00:00
 -- url     : https://prove2.me/theorems/eba903bc-318f-5881-9982-56ebc3141af9

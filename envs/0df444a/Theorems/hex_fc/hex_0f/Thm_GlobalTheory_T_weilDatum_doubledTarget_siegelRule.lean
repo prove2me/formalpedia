@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0f.Thm_GlobalTheory_T_weilDatum_doubledTarget_siegelRule
 -- name    : GlobalTheory.T.weilDatum_doubledTarget_siegelRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:30.434691+00:00
 -- url     : https://prove2.me/theorems/fc0f936b-4cfb-5d66-96aa-812dfa19e012

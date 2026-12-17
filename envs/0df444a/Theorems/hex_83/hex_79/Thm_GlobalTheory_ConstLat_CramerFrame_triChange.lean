@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_79.Thm_GlobalTheory_ConstLat_CramerFrame_triChange
 -- name    : GlobalTheory.ConstLat.CramerFrame.triChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:48.925215+00:00
 -- url     : https://prove2.me/theorems/8379e35f-400f-5a77-aa2f-a28718cad117

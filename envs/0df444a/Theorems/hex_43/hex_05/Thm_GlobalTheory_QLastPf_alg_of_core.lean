@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_05.Thm_GlobalTheory_QLastPf_alg_of_core
 -- name    : GlobalTheory.QLastPf.alg_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:05.616943+00:00
 -- url     : https://prove2.me/theorems/430514d6-c905-5eaa-b24e-9685b9a1b3df

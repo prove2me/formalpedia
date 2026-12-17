@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ac.Thm_QAlgorithms_Papers_Independent_Next46_P39_orbit_projector
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.orbit_projector
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:44:39.884294+00:00
 -- url     : https://prove2.me/theorems/91ac4e83-949b-4db9-9d10-b7ea1f72f33c

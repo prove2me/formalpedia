@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_44.Thm_PositivityTheory_Rg_Rsw_Kplug_k3a
 -- name    : PositivityTheory.Rg.Rsw.Kplug.k3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:35.171481+00:00
 -- url     : https://prove2.me/theorems/a34414fa-d89a-5f4d-91a3-f2671a910df5

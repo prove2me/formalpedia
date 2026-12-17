@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_b7.Thm_GlobalTheory_SiegLoc_TraitOrd_exists_compare
 -- name    : GlobalTheory.SiegLoc.TraitOrd.exists_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:47.742526+00:00
 -- url     : https://prove2.me/theorems/10b79151-2811-51ec-b586-2547e53b4dd9

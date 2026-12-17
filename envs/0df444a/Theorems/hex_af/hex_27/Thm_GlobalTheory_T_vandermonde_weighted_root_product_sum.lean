@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_27.Thm_GlobalTheory_T_vandermonde_weighted_root_product_sum
 -- name    : GlobalTheory.T.vandermonde_weighted_root_product_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:50:50.070048+00:00
 -- url     : https://prove2.me/theorems/af2720ab-7dc1-5e18-a295-3910eec1038b

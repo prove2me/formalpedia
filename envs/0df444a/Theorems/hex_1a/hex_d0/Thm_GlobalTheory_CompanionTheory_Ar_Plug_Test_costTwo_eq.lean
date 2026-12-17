@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d0.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Test_costTwo_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Test.costTwo_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:44.37068+00:00
 -- url     : https://prove2.me/theorems/1ad025a2-8187-5fc7-87cd-6ad7bae7a05a

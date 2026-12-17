@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_65.Thm_Young_Hybrid_norm_zetaTail_le
 -- name    : Young.Hybrid.norm_zetaTail_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:51.454976+00:00
 -- url     : https://prove2.me/theorems/0b657161-d4ca-5ba7-8ffb-ad6bbba81180

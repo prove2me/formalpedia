@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b6.Thm_UpperTheory_one_tmul_mem_completedLattice_iff
 -- name    : UpperTheory.one_tmul_mem_completedLattice_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:47.820156+00:00
 -- url     : https://prove2.me/theorems/c5b68125-d23b-5723-8df8-979c64ada137

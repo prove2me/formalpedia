@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_8f.Thm_Young_Hybrid_integral_w_mul_le
 -- name    : Young.Hybrid.integral_w_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:46.581104+00:00
 -- url     : https://prove2.me/theorems/df8fab8a-9f95-57de-8dcc-f75bcab2e76c

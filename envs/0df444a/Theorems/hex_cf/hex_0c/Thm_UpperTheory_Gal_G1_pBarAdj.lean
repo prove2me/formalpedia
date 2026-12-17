@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_0c.Thm_UpperTheory_Gal_G1_pBarAdj
 -- name    : UpperTheory.Gal.G1.pBarAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:48.709936+00:00
 -- url     : https://prove2.me/theorems/cf0c0d4c-6fb5-547a-b8af-124c8da4983a

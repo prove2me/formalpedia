@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_84.Thm_UpperTheory_Gal_W2_intMult_of
 -- name    : UpperTheory.Gal.W2.intMult_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:29.345039+00:00
 -- url     : https://prove2.me/theorems/1384a987-69e7-5ee2-9721-32a034352917

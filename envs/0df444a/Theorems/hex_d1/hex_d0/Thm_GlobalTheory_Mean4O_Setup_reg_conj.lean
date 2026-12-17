@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d0.Thm_GlobalTheory_Mean4O_Setup_reg_conj
 -- name    : GlobalTheory.Mean4O.Setup.reg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:08.288467+00:00
 -- url     : https://prove2.me/theorems/d1d066df-c72e-5ce4-8a3c-2b04e6fd1ba4

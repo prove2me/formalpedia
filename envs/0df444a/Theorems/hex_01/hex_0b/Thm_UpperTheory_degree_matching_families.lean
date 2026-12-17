@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0b.Thm_UpperTheory_degree_matching_families
 -- name    : UpperTheory.degree_matching_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:17.17764+00:00
 -- url     : https://prove2.me/theorems/010b6ec7-37da-5c3b-b72c-49f2f2cfd87c

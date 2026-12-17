@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_GlobalTheory_T_uniformisedPoint_extends_along_thetaMap
 -- name    : GlobalTheory.T.uniformisedPoint_extends_along_thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:15.314711+00:00
 -- url     : https://prove2.me/theorems/5a9eeaaf-6f6d-54f2-8f9f-7a647405f344

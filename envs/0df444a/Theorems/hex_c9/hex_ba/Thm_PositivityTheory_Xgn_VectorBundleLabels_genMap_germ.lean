@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ba.Thm_PositivityTheory_Xgn_VectorBundleLabels_genMap_germ
 -- name    : PositivityTheory.Xgn.VectorBundleLabels.genMap_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:53.65099+00:00
 -- url     : https://prove2.me/theorems/c9ba8296-64b7-5317-a42a-a066d82d5929

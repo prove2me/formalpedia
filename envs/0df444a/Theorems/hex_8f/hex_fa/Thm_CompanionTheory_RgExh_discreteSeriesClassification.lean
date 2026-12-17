@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_fa.Thm_CompanionTheory_RgExh_discreteSeriesClassification
 -- name    : CompanionTheory.RgExh.discreteSeriesClassification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:22.972091+00:00
 -- url     : https://prove2.me/theorems/8ffaae8d-6ef0-5336-8d61-69bed240ef06

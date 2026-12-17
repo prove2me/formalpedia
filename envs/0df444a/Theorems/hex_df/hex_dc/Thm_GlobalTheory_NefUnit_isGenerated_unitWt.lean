@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_dc.Thm_GlobalTheory_NefUnit_isGenerated_unitWt
 -- name    : GlobalTheory.NefUnit.isGenerated_unitWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:57:07.447494+00:00
 -- url     : https://prove2.me/theorems/dfdc0d05-05c5-545c-849c-6abb90e19b39

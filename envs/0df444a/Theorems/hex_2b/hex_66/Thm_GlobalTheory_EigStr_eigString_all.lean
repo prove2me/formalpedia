@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_66.Thm_GlobalTheory_EigStr_eigString_all
 -- name    : GlobalTheory.EigStr.eigString_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:19.964205+00:00
 -- url     : https://prove2.me/theorems/2b6658f1-6dc7-5b59-934b-1b0fda40d54f

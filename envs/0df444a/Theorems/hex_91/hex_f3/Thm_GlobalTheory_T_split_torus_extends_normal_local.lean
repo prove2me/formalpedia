@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f3.Thm_GlobalTheory_T_split_torus_extends_normal_local
 -- name    : GlobalTheory.T.split_torus_extends_normal_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:01.164901+00:00
 -- url     : https://prove2.me/theorems/91f3dfe6-b9b7-516b-865b-7b24bc056685

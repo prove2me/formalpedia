@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_89.Thm_GlobalTheory_T_mumfordBundleIso_comparison_normalisedGenerator
 -- name    : GlobalTheory.T.mumfordBundleIso_comparison_normalisedGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:58.418283+00:00
 -- url     : https://prove2.me/theorems/2f89721e-a4b6-5633-9b03-43c42fb555b5

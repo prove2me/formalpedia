@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_55.Thm_UpperTheory_tower_covering_of_invariant_finiteEtale_separated
 -- name    : UpperTheory.tower_covering_of_invariant_finiteEtale_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:00.668476+00:00
 -- url     : https://prove2.me/theorems/455592d1-78bb-54e2-a312-d3a6ef3cd892

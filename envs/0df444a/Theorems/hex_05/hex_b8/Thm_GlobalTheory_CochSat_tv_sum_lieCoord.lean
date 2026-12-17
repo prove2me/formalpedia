@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_b8.Thm_GlobalTheory_CochSat_tv_sum_lieCoord
 -- name    : GlobalTheory.CochSat.tv_sum_lieCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:44.68446+00:00
 -- url     : https://prove2.me/theorems/05b8d62e-7f58-59db-be05-09c6c6f0f8b8

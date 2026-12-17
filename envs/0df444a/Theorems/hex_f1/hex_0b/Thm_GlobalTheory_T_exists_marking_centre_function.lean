@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0b.Thm_GlobalTheory_T_exists_marking_centre_function
 -- name    : GlobalTheory.T.exists_marking_centre_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:45.731059+00:00
 -- url     : https://prove2.me/theorems/f10bcbf3-d37d-54d9-b14e-e40162a9a769

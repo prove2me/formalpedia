@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_84.Thm_GlobalTheory_FlagZ_StepDet_isometric_det_step
 -- name    : GlobalTheory.FlagZ.StepDet.isometric_det_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:52:35.744+00:00
 -- url     : https://prove2.me/theorems/ce84bb89-eb12-5798-ab87-fea683ea29dc

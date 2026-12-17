@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cf.Thm_GlobalTheory_T_torus_form_statement_holds
 -- name    : GlobalTheory.T.torus_form_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:48.827701+00:00
 -- url     : https://prove2.me/theorems/18cf2d4f-2421-524e-ac4d-bd9ce0a8e297

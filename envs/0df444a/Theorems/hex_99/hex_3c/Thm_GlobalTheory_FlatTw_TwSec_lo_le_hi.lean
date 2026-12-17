@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3c.Thm_GlobalTheory_FlatTw_TwSec_lo_le_hi
 -- name    : GlobalTheory.FlatTw.TwSec.lo_le_hi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:20.009459+00:00
 -- url     : https://prove2.me/theorems/993cc15b-daf2-5b07-852f-00de947b9969

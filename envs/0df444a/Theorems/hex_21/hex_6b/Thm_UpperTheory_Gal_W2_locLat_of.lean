@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6b.Thm_UpperTheory_Gal_W2_locLat_of
 -- name    : UpperTheory.Gal.W2.locLat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:00.153868+00:00
 -- url     : https://prove2.me/theorems/216bcb07-6b13-50ea-96e0-d2177df405f8

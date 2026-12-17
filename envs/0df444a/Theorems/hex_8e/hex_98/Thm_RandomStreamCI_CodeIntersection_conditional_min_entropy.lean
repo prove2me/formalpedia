@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_98.Thm_RandomStreamCI_CodeIntersection_conditional_min_entropy
 -- name    : RandomStreamCI.CodeIntersection.conditional_min_entropy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:30:18.020327+00:00
 -- url     : https://prove2.me/theorems/8e98bdbb-812c-4aec-b5b1-db7b064d200d

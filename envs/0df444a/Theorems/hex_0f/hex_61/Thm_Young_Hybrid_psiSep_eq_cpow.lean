@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_61.Thm_Young_Hybrid_psiSep_eq_cpow
 -- name    : Young.Hybrid.psiSep_eq_cpow
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:15.77191+00:00
 -- url     : https://prove2.me/theorems/0f61fd3d-a3d3-5819-8e13-85df7b4949e3

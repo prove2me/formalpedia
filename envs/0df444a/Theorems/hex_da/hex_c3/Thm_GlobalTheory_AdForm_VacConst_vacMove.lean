@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c3.Thm_GlobalTheory_AdForm_VacConst_vacMove
 -- name    : GlobalTheory.AdForm.VacConst.vacMove
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:25.110618+00:00
 -- url     : https://prove2.me/theorems/dac3dcd2-4021-5e56-b554-8809e25ffb3f

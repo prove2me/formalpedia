@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b4.Thm_UpperTheory_Lit_Sw47_fockAniso_le
 -- name    : UpperTheory.Lit.Sw47.fockAniso_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:57.480562+00:00
 -- url     : https://prove2.me/theorems/f7b48118-2286-5b76-9a36-80bda5ac79f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8f.Thm_GlobalTheory_CloFlag_isFlagBundle_of_isPullback
 -- name    : GlobalTheory.CloFlag.isFlagBundle_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:43:43.940412+00:00
 -- url     : https://prove2.me/theorems/588f83aa-e2fe-5ed1-9b52-9ddb342de8c3

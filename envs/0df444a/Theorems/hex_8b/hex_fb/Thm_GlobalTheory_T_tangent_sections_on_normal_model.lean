@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_fb.Thm_GlobalTheory_T_tangent_sections_on_normal_model
 -- name    : GlobalTheory.T.tangent_sections_on_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:51.325595+00:00
 -- url     : https://prove2.me/theorems/8bfb5109-39a7-5b91-a6ad-6bc2d550db89

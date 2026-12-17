@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_30.Thm_GlobalTheory_HSAmp_volFS_meas
 -- name    : GlobalTheory.HSAmp.volFS_meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:47.376835+00:00
 -- url     : https://prove2.me/theorems/49300179-84ee-5978-9754-bcc9487daee5

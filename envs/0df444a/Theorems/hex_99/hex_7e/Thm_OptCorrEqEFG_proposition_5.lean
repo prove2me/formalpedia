@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7e.Thm_OptCorrEqEFG_proposition_5
 -- name    : OptCorrEqEFG.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:48.187807+00:00
 -- url     : https://prove2.me/theorems/997e8683-b00a-5279-a118-aa0d66bb16b2

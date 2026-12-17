@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f0.Thm_SubsysComplexity_Moments_eq_C41_C45
 -- name    : SubsysComplexity.Moments.eq_C41_C45
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:15.246761+00:00
 -- url     : https://prove2.me/theorems/a4f090a0-e8bb-5607-bb6a-c9a7266e8a3b

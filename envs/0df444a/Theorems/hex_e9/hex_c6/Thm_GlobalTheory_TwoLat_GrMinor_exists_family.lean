@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c6.Thm_GlobalTheory_TwoLat_GrMinor_exists_family
 -- name    : GlobalTheory.TwoLat.GrMinor.exists_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:28.833635+00:00
 -- url     : https://prove2.me/theorems/e9c6e1ba-28af-5af2-a610-16abb70911b1

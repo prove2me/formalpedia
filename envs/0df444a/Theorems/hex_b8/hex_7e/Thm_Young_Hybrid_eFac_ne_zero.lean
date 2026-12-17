@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_7e.Thm_Young_Hybrid_eFac_ne_zero
 -- name    : Young.Hybrid.eFac_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:42.404587+00:00
 -- url     : https://prove2.me/theorems/b87e5daf-5ff7-5070-9c6b-b3d56e05447c

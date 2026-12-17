@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f6.Thm_GlobalTheory_T_seesaw_weil_factorization
 -- name    : GlobalTheory.T.seesaw_weil_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:29.604971+00:00
 -- url     : https://prove2.me/theorems/6af610af-2924-54c1-9879-4d79c31f6215

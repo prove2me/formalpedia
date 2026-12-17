@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4d.Thm_PrivPrivSPA_theorem_4_1
 -- name    : PrivPrivSPA.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:12:23.146608+00:00
 -- url     : https://prove2.me/theorems/f44d0115-76b7-5952-972f-b5c5811c6e5b

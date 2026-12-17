@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4d.Thm_KeychainProblem_observation_1
 -- name    : KeychainProblem.observation_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:56:31.32113+00:00
 -- url     : https://prove2.me/theorems/244d5270-f723-504d-aa2f-63618aa303c5

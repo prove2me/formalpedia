@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c4.Thm_UpperTheory_TorsionCardinalitySetup_kill_of_pow
 -- name    : UpperTheory.TorsionCardinalitySetup.kill_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:32.943951+00:00
 -- url     : https://prove2.me/theorems/54c4dd4a-b7f9-5f4b-9d10-d863b74090ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_df.Thm_KDistinctLB_lemma_3_21
 -- name    : KDistinctLB.lemma_3_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:12.554952+00:00
 -- url     : https://prove2.me/theorems/28df5334-f096-5634-9afd-7d8e9d4e9697

@@ -45471,7 +45471,7 @@
 {"parent": "SKWeakPoincare.lemma_6_4", "child": "SKAnnealing_Sampling_plantedTilted", "via": ["statement"]}
 {"parent": "SKWeakPoincare.lemma_6_4", "child": "SKAnnealing_Sampling_tilt", "via": ["statement"]}
 {"parent": "SKWeakPoincare.lemma_6_6", "child": "SKWeakPoincare_fMean", "via": ["statement"]}
-{"parent": "SKWeakPoincare.lemma_6_7", "child": "SKWeakPoincare_fMean", "via": ["statement"]}
+{"parent": "SKWeakPoincare.lemma_6_7", "child": "SKWeakPoincare_fMean", "via": ["solution", "statement"]}
 {"parent": "SKWeakPoincare.lemma_D_3", "child": "CriticalSK", "via": ["statement"]}
 {"parent": "SKWeakPoincare.lemma_D_3", "child": "SKWeakPoincare_OmegaEnd", "via": ["statement"]}
 {"parent": "SKWeakPoincare.theorem_1_1", "child": "CriticalSK", "via": ["statement"]}

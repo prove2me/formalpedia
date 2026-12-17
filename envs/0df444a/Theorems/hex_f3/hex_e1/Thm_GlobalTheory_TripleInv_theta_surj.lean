@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e1.Thm_GlobalTheory_TripleInv_theta_surj
 -- name    : GlobalTheory.TripleInv.theta_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:34.503833+00:00
 -- url     : https://prove2.me/theorems/f3e19789-5238-57b5-b5d7-a07013797435

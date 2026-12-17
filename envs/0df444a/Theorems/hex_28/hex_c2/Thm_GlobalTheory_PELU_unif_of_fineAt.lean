@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_GlobalTheory_PELU_unif_of_fineAt
 -- name    : GlobalTheory.PELU.unif_of_fineAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:54.166718+00:00
 -- url     : https://prove2.me/theorems/28c2e63c-ee00-5fbb-bef2-2ed799e0f67f

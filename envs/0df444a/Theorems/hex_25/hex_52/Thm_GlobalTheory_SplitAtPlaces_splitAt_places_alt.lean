@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_52.Thm_GlobalTheory_SplitAtPlaces_splitAt_places_alt
 -- name    : GlobalTheory.SplitAtPlaces.splitAt_places_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:58:13.056185+00:00
 -- url     : https://prove2.me/theorems/25523767-56a7-5421-951c-547a91fccb8c

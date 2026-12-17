@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c5.Thm_PositivityTheory_Rg_Sw_Glob_LeviH_bC_one
 -- name    : PositivityTheory.Rg.Sw.Glob.LeviH.bC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:48.498759+00:00
 -- url     : https://prove2.me/theorems/64c5fab3-9477-501b-aa93-ccdb4088a1cc

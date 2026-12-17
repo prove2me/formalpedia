@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f9.Thm_OptCorrEqEFG_lemma_18
 -- name    : OptCorrEqEFG.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:36.740873+00:00
 -- url     : https://prove2.me/theorems/e9f9a2f4-2d3a-5a9b-95d9-0b546a5432fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ec.Thm_GlobalTheory_T_triangular_chart_minor_limit
 -- name    : GlobalTheory.T.triangular_chart_minor_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:44.727974+00:00
 -- url     : https://prove2.me/theorems/ebec1d64-0b76-5273-8d7c-868b7d6d1aca

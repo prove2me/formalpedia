@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ef.Thm_GlobalTheory_T_cokernel_subbundle_isVB
 -- name    : GlobalTheory.T.cokernel_subbundle_isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:03.205258+00:00
 -- url     : https://prove2.me/theorems/ddefabfd-d5d5-54f1-bbfa-77f824d60046

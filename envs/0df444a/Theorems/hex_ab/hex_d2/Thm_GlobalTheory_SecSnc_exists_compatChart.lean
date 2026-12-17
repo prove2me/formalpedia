@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d2.Thm_GlobalTheory_SecSnc_exists_compatChart
 -- name    : GlobalTheory.SecSnc.exists_compatChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:05.761747+00:00
 -- url     : https://prove2.me/theorems/abd2a796-df41-5136-8e4b-48f772fbc5ca

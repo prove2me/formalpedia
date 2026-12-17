@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_de.Thm_GlobalTheory_ChernCalc_pullback_chernF
 -- name    : GlobalTheory.ChernCalc.pullback_chernF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:59:57.987219+00:00
 -- url     : https://prove2.me/theorems/a7deaf98-a9bf-5b4f-8a08-640d0f035608

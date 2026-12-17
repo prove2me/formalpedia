@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f7.Thm_GlobalTheory_MixGen_map_part
 -- name    : GlobalTheory.MixGen.map_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:30.158059+00:00
 -- url     : https://prove2.me/theorems/daf7de37-f919-540e-bd8d-fef6516ecd9c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_32.Thm_GlobalTheory_ConstLat_CramerFrame_lg_eq_log_frameC
 -- name    : GlobalTheory.ConstLat.CramerFrame.lg_eq_log_frameC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:21.911132+00:00
 -- url     : https://prove2.me/theorems/93323267-7996-501f-8e7e-b46a0cc75279

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_95.Thm_GlobalTheory_LiftAmple_exists_sec_nonzero_on_closed
 -- name    : GlobalTheory.LiftAmple.exists_sec_nonzero_on_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:12.19248+00:00
 -- url     : https://prove2.me/theorems/8f9559ab-6abc-5df1-b40a-e9e46f7e5b05

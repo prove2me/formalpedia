@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e5.Thm_GlobalTheory_T_modular_rule_ext_of_level_twelve
 -- name    : GlobalTheory.T.modular_rule_ext_of_level_twelve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:54.460949+00:00
 -- url     : https://prove2.me/theorems/aae58924-048d-5cc1-8dd7-c219f501c9d3

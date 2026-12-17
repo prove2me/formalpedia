@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_79.Thm_UpperTheory_vanishing_sections_toroidal_flag_independent
 -- name    : UpperTheory.vanishing_sections_toroidal_flag_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:22.95435+00:00
 -- url     : https://prove2.me/theorems/a2790921-0fd3-5289-a488-916dc6f2056a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_91.Thm_GlobalTheory_T_polynomial_power_eq_of_integral_points
 -- name    : GlobalTheory.T.polynomial_power_eq_of_integral_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:47.493806+00:00
 -- url     : https://prove2.me/theorems/38912451-08ff-523b-b042-ffb708c34781

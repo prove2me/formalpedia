@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a1.Thm_GlobalTheory_CompHS_FinFr_nrm_mul
 -- name    : GlobalTheory.CompHS.FinFr.nrm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:59.554826+00:00
 -- url     : https://prove2.me/theorems/5ca17492-c296-521f-a678-2af1265c1c04

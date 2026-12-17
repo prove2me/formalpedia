@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_1a.Thm_GlobalTheory_PolDeg_half_models
 -- name    : GlobalTheory.PolDeg.half_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:05.371258+00:00
 -- url     : https://prove2.me/theorems/3a1a9eb6-566a-5a96-ab5d-b5800da1f3b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_44.Thm_UpperTheory_exists_finset_span_of_integral_multiples
 -- name    : UpperTheory.exists_finset_span_of_integral_multiples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:55.761464+00:00
 -- url     : https://prove2.me/theorems/96449c2f-0dc1-5f96-a587-147897a5f0b7

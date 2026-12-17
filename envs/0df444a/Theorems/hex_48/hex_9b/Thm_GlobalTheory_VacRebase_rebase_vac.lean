@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9b.Thm_GlobalTheory_VacRebase_rebase_vac
 -- name    : GlobalTheory.VacRebase.rebase_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:01.055919+00:00
 -- url     : https://prove2.me/theorems/489b6bc1-8d26-5ae1-bccb-3a582c34cb20

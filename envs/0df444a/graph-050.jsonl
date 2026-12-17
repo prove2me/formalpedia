@@ -46729,8 +46729,8 @@
 {"parent": "TolProdTest.eq_56", "child": "OptimalSpectrum_Entangled_uniformSphere", "via": ["statement"]}
 {"parent": "TolProdTest.eq_56", "child": "TolProdTest_hk", "via": ["statement"]}
 {"parent": "TolProdTest.eq_66", "child": "TolProdTest_hk", "via": ["statement"]}
-{"parent": "TolProdTest.fact_3_1", "child": "TolProdTest_fC", "via": ["statement"]}
-{"parent": "TolProdTest.fact_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "TolProdTest.fact_3_1", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.fact_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.lemma_3_3_i", "child": "TolProdTest_fprod", "via": ["statement"]}
 {"parent": "TolProdTest.lemma_3_3_i", "child": "TolProdTest_lambdaCc", "via": ["statement"]}
 {"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_fC", "via": ["statement"]}
@@ -46754,7 +46754,7 @@
 {"parent": "TolProdTest.theorem_3_4", "child": "TolProdTest_fC", "via": ["statement"]}
 {"parent": "TolProdTest.theorem_3_4", "child": "TolProdTest_zk", "via": ["statement"]}
 {"parent": "TolProdTest.theorem_3_4", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_8_copies", "child": "TolProdTest_protoT", "via": ["statement"]}
+{"parent": "TolProdTest.theorem_3_8_copies", "child": "TolProdTest_protoT", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.theorem_3_8_implementation", "child": "TolProdTest_acceptProbMixed", "via": ["statement"]}
 {"parent": "TolProdTest.theorem_3_8_implementation", "child": "TolProdTest_idealAccept", "via": ["statement"]}
 {"parent": "TolProdTest.theorem_3_8_implementation", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}

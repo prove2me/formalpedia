@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_64.Thm_UpperTheory_Gal_LocalSmoothExtension_mapEq_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.mapEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:03.913731+00:00
 -- url     : https://prove2.me/theorems/4c648515-b90e-5d20-ba7c-dcda976f1274

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d2.Thm_UpperTheory_Gal_W2_coordIso_of
 -- name    : UpperTheory.Gal.W2.coordIso_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:40.414391+00:00
 -- url     : https://prove2.me/theorems/d2d2c154-516f-595e-9f9f-ff79e9374c36

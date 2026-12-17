@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_46.Thm_UpperTheory_Gal_W2_isogCoord_of
 -- name    : UpperTheory.Gal.W2.isogCoord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:38.236323+00:00
 -- url     : https://prove2.me/theorems/c7465a7a-a693-52f9-b48a-25cffef6d021

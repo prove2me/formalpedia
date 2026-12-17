@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_44.Thm_GlobalTheory_T_vandermonde_density_symmetric
 -- name    : GlobalTheory.T.vandermonde_density_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:52:42.432234+00:00
 -- url     : https://prove2.me/theorems/6c448a70-6f47-5106-8e88-234a785de7c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a5.Thm_GlobalTheory_VdmRec_vdmPol_one
 -- name    : GlobalTheory.VdmRec.vdmPol_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:37.841097+00:00
 -- url     : https://prove2.me/theorems/e2a540a1-d69d-577f-bfee-c2514e146d83

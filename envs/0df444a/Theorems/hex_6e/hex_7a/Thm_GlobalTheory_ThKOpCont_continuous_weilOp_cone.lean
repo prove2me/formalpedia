@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7a.Thm_GlobalTheory_ThKOpCont_continuous_weilOp_cone
 -- name    : GlobalTheory.ThKOpCont.continuous_weilOp_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:56.65448+00:00
 -- url     : https://prove2.me/theorems/6e7ad4f9-de24-5b07-9956-2490f79f32aa

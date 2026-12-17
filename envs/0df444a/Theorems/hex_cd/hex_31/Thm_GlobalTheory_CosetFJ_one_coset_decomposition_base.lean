@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_31.Thm_GlobalTheory_CosetFJ_one_coset_decomposition_base
 -- name    : GlobalTheory.CosetFJ.one_coset_decomposition_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:14.248723+00:00
 -- url     : https://prove2.me/theorems/cd315d54-e06f-563c-9bc0-c5ae8b9a55bb

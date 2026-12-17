@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_08.Thm_UpperTheory_Dv_Thin_covers_and_of_covers_of_imp_alt
 -- name    : UpperTheory.Dv.Thin.covers_and_of_covers_of_imp_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:46.821401+00:00
 -- url     : https://prove2.me/theorems/7f084337-6f7e-52c2-bb5d-51644c08e8f2

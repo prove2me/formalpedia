@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a3.Thm_GlobalTheory_VdmPolar_apolar_vdmPol_prod
 -- name    : GlobalTheory.VdmPolar.apolar_vdmPol_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:53.343482+00:00
 -- url     : https://prove2.me/theorems/44a3dff8-e6d6-54d1-af1c-62fbfa6c65b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_58.Thm_UpperTheory_Gal_Int_Geo_Pl_primeProj_holds
 -- name    : UpperTheory.Gal.Int.Geo.Pl.primeProj_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:08:53.314204+00:00
 -- url     : https://prove2.me/theorems/e1584308-22c1-5fdb-a3ff-4a0ec9200358

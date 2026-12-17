@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a9.Thm_GlobalTheory_FlatModel_glueSt_of
 -- name    : GlobalTheory.FlatModel.glueSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:54.929684+00:00
 -- url     : https://prove2.me/theorems/9da901fa-bd54-5d24-ba70-c90ef4e49a6f

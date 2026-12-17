@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_UpperTheory_joined_matrix_det_valuation_one
 -- name    : UpperTheory.joined_matrix_det_valuation_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:28.628603+00:00
 -- url     : https://prove2.me/theorems/e3452baa-6573-5f61-a1e6-6e7adefa10e4

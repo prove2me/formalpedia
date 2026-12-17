@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_16.Thm_PositivityTheory_Xgn_TestOrderSections_exists_hopf
 -- name    : PositivityTheory.Xgn.TestOrderSections.exists_hopf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:25.937325+00:00
 -- url     : https://prove2.me/theorems/77169ac7-7758-5f10-8ceb-4438cac433ca

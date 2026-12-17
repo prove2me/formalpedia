@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f5.Thm_GlobalTheory_TwFam_exists_terms
 -- name    : GlobalTheory.TwFam.exists_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:42.510691+00:00
 -- url     : https://prove2.me/theorems/42f5268b-4b19-53c8-89a4-7e032bcdacbe

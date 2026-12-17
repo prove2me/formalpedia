@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5b.Thm_GlobalTheory_Mum_isIso_of_isIso_fibres
 -- name    : GlobalTheory.Mum.isIso_of_isIso_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:05.436227+00:00
 -- url     : https://prove2.me/theorems/8a5ba07c-1118-5c4d-b96f-304b84bf7777

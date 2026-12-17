@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_5a.Thm_GlobalTheory_HalfGeo_PointClauses_ptSt_of_fullSt
 -- name    : GlobalTheory.HalfGeo.PointClauses.ptSt_of_fullSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:00.409329+00:00
 -- url     : https://prove2.me/theorems/525a76b2-f3a5-5f3b-bd64-842b5fdb96bb

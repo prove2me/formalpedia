@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d9.Thm_GlobalTheory_T_finite_test_divisors_klt_lc_pencil_boundaries
 -- name    : GlobalTheory.T.finite_test_divisors_klt_lc_pencil_boundaries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:31.161497+00:00
 -- url     : https://prove2.me/theorems/7fd9feff-360f-5e19-90ee-c9b953fdbc07

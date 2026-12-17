@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4e.Thm_GlobalTheory_VertMix_vertMix
 -- name    : GlobalTheory.VertMix.vertMix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:15:25.076255+00:00
 -- url     : https://prove2.me/theorems/624e1081-0278-5e9b-bace-e3255424ef5c

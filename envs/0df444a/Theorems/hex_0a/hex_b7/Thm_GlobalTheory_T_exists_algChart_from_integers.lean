@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_b7.Thm_GlobalTheory_T_exists_algChart_from_integers
 -- name    : GlobalTheory.T.exists_algChart_from_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:44.760613+00:00
 -- url     : https://prove2.me/theorems/0ab7f42b-ac0b-5521-990b-483e5142af67

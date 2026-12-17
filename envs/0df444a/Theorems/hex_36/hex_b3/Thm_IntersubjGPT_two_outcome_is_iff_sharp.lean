@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b3.Thm_IntersubjGPT_two_outcome_is_iff_sharp
 -- name    : IntersubjGPT.two_outcome_is_iff_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:15.407737+00:00
 -- url     : https://prove2.me/theorems/36b30921-adbd-5ffe-a7cb-5ca3b103f145

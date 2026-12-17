@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_10.Thm_GlobalTheory_UMin_thList_real
 -- name    : GlobalTheory.UMin.thList_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:13.596486+00:00
 -- url     : https://prove2.me/theorems/d6109500-faca-5a3c-a815-7913b78e9bee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_df.Thm_GlobalTheory_CompanionTheory_Ar_HT_TestPts_reduces_at_point
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.TestPts.reduces_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:42:46.282504+00:00
 -- url     : https://prove2.me/theorems/d5df57f2-313a-5ba0-a1b6-49ae8351ee90

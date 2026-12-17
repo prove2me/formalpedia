@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_67.Thm_PositivityTheory_Xgn_sequence_test_function
 -- name    : PositivityTheory.Xgn.sequence_test_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:06.654689+00:00
 -- url     : https://prove2.me/theorems/9867a7ce-857d-5617-bbbb-d20a3c53d824

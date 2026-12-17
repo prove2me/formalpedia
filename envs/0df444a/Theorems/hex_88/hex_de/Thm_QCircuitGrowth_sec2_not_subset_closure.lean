@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_de.Thm_QCircuitGrowth_sec2_not_subset_closure
 -- name    : QCircuitGrowth.sec2_not_subset_closure
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:43.219004+00:00
 -- url     : https://prove2.me/theorems/88de0bc3-739e-56a4-aed9-315d7eadf803

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_e2.Thm_GlobalTheory_LatHt_latCmp
 -- name    : GlobalTheory.LatHt.latCmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:06.656041+00:00
 -- url     : https://prove2.me/theorems/4de2a21c-f46d-5090-9ba6-b33040c1eb9c

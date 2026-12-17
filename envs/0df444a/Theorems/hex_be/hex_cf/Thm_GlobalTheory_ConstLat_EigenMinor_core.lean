@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_cf.Thm_GlobalTheory_ConstLat_EigenMinor_core
 -- name    : GlobalTheory.ConstLat.EigenMinor.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:13.504248+00:00
 -- url     : https://prove2.me/theorems/becf8186-e894-5674-92fc-6051637931fd

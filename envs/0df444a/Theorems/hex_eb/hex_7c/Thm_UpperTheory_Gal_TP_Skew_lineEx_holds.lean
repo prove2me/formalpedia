@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_7c.Thm_UpperTheory_Gal_TP_Skew_lineEx_holds
 -- name    : UpperTheory.Gal.TP.Skew.lineEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:18.492289+00:00
 -- url     : https://prove2.me/theorems/eb7c2289-a46f-5fb3-ac38-e7b22ca14cb7

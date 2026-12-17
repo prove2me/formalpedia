@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_42.Thm_GlobalTheory_T_exists_nonzero_local_scalars
 -- name    : GlobalTheory.T.exists_nonzero_local_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:26.038952+00:00
 -- url     : https://prove2.me/theorems/41429553-28f9-5588-87b0-d3227d9c86a1

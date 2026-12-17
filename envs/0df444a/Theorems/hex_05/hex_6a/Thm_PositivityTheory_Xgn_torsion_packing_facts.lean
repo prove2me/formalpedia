@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6a.Thm_PositivityTheory_Xgn_torsion_packing_facts
 -- name    : PositivityTheory.Xgn.torsion_packing_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:09:00.110981+00:00
 -- url     : https://prove2.me/theorems/056a556b-f341-54c2-842b-b020f7496a39

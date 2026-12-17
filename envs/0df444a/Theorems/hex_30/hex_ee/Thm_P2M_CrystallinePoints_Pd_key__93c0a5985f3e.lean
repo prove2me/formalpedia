@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ee.Thm_P2M_CrystallinePoints_Pd_key__93c0a5985f3e
 -- name    : P2M_CrystallinePoints_Pd_key__93c0a5985f3e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:37.948485+00:00
 -- url     : https://prove2.me/theorems/30eeb19a-17c2-55e3-b755-704569faab42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_47.Thm_GlobalTheory_Mem_Col2_QChi_exists_locChi
 -- name    : GlobalTheory.Mem.Col2.QChi.exists_locChi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:11.909479+00:00
 -- url     : https://prove2.me/theorems/31473a6f-f5b8-58e6-a4bb-fbb979f864ab

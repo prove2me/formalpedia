@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7e.Thm_GlobalTheory_CentreCusp_exists_cuspOn_ne_zero_of_ball
 -- name    : GlobalTheory.CentreCusp.exists_cuspOn_ne_zero_of_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:30.754399+00:00
 -- url     : https://prove2.me/theorems/907ed5da-77ea-52ea-9c8a-0d1085f2371b

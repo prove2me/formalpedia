@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_HtUniq_exists_gamma
 -- name    : GlobalTheory.CompanionTheory.Ar.HtUniq.exists_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:22:56.076202+00:00
 -- url     : https://prove2.me/theorems/16c7df50-c630-5aa0-84db-c9f6267bb9f4

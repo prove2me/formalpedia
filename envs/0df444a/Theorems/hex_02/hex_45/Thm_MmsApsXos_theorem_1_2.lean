@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_45.Thm_MmsApsXos_theorem_1_2
 -- name    : MmsApsXos.theorem_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:53.921851+00:00
 -- url     : https://prove2.me/theorems/02459545-861e-5df4-a0e6-e1dbf79b2380

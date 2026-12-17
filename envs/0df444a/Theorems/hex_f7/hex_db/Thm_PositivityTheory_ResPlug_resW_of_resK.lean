@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_db.Thm_PositivityTheory_ResPlug_resW_of_resK
 -- name    : PositivityTheory.ResPlug.resW_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:50.283562+00:00
 -- url     : https://prove2.me/theorems/f7db86b6-be9f-54dc-8142-1343868f8481

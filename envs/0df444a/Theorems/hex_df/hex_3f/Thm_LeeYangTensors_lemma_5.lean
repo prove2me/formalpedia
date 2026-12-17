@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3f.Thm_LeeYangTensors_lemma_5
 -- name    : LeeYangTensors.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:04.517922+00:00
 -- url     : https://prove2.me/theorems/df3f899b-cd96-5abc-9371-591c33274bf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d9.Thm_PositivityTheory_PrwZar_lam_zb
 -- name    : PositivityTheory.PrwZar.lam_zb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:16.311347+00:00
 -- url     : https://prove2.me/theorems/d0d96e2e-4f19-5149-be91-b137ea2b5b48

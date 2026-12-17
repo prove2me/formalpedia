@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b5.Thm_GlobalTheory_T_mixedChernMeasure_integral_eq_genericFibre
 -- name    : GlobalTheory.T.mixedChernMeasure_integral_eq_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:08.603483+00:00
 -- url     : https://prove2.me/theorems/24b56177-cbe8-56a4-9547-eef7523af75d

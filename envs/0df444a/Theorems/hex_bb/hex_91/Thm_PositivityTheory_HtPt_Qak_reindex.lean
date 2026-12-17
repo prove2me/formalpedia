@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_91.Thm_PositivityTheory_HtPt_Qak_reindex
 -- name    : PositivityTheory.HtPt.Qak.reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:06.852516+00:00
 -- url     : https://prove2.me/theorems/bb91407b-7227-5f66-859f-6524a9ac6260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_72.Thm_GlobalTheory_DualCon_Model_fibInj_of_inj
 -- name    : GlobalTheory.DualCon.Model.fibInj_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:17.034169+00:00
 -- url     : https://prove2.me/theorems/7172857c-29be-5313-8ba2-ff9728873509

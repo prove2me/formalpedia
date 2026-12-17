@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a3.Thm_GlobalTheory_FormalCorr_mem_map_fibreIdeal
 -- name    : GlobalTheory.FormalCorr.mem_map_fibreIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:48.697075+00:00
 -- url     : https://prove2.me/theorems/1fa32c1d-5850-5fb5-ac7d-dd6ce6292890

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_59.Thm_GlobalTheory_ThK_LiftContDef_continuous_liftW_small
 -- name    : GlobalTheory.ThK.LiftContDef.continuous_liftW_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:57.445451+00:00
 -- url     : https://prove2.me/theorems/e859a150-b9db-592d-b1b1-631bd175b349

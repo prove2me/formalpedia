@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_Young_Hybrid_LFunctionTrivChar_growth
 -- name    : Young.Hybrid.LFunctionTrivChar_growth
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:34.732761+00:00
 -- url     : https://prove2.me/theorems/b94da16b-1f07-5d80-a834-56ed31aa78a7

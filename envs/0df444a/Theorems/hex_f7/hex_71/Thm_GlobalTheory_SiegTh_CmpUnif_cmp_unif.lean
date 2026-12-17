@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_71.Thm_GlobalTheory_SiegTh_CmpUnif_cmp_unif
 -- name    : GlobalTheory.SiegTh.CmpUnif.cmp_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:46:55.754543+00:00
 -- url     : https://prove2.me/theorems/f771f909-d410-598d-9aa7-2632a135457e

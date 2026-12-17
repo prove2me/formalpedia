@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_9e.Thm_UpperTheory_Gal_W2_placeT_of
 -- name    : UpperTheory.Gal.W2.placeT_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:34.541281+00:00
 -- url     : https://prove2.me/theorems/4a9ed7a3-e0a3-5774-818a-0ff262ed6eaa

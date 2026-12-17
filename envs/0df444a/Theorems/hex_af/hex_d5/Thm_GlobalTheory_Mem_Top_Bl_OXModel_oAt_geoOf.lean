@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d5.Thm_GlobalTheory_Mem_Top_Bl_OXModel_oAt_geoOf
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.oAt_geoOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:02.722375+00:00
 -- url     : https://prove2.me/theorems/afd5095b-c2ca-5f85-9e95-f9e49884685d

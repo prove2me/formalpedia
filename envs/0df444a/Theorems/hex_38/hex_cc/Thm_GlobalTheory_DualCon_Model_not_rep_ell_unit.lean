@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cc.Thm_GlobalTheory_DualCon_Model_not_rep_ell_unit
 -- name    : GlobalTheory.DualCon.Model.not_rep_ell_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:46.037278+00:00
 -- url     : https://prove2.me/theorems/38cc1cc9-772d-5eaf-a97d-91254f861d12

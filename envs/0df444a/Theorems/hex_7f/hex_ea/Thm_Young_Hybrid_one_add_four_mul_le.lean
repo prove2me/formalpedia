@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ea.Thm_Young_Hybrid_one_add_four_mul_le
 -- name    : Young.Hybrid.one_add_four_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:03.392608+00:00
 -- url     : https://prove2.me/theorems/7fea235e-9e05-5864-af11-735c3ab936ee

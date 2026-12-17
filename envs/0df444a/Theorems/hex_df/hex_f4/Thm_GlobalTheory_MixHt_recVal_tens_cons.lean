@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f4.Thm_GlobalTheory_MixHt_recVal_tens_cons
 -- name    : GlobalTheory.MixHt.recVal_tens_cons
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:02.664512+00:00
 -- url     : https://prove2.me/theorems/dff46c01-0ec4-56eb-abc2-397ce2f863fc

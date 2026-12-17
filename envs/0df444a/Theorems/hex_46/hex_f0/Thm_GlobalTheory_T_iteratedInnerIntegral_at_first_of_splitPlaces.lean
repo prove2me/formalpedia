@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f0.Thm_GlobalTheory_T_iteratedInnerIntegral_at_first_of_splitPlaces
 -- name    : GlobalTheory.T.iteratedInnerIntegral_at_first_of_splitPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:39.953485+00:00
 -- url     : https://prove2.me/theorems/46f0d376-aed3-5f06-ba5f-d343a2d8d7ad

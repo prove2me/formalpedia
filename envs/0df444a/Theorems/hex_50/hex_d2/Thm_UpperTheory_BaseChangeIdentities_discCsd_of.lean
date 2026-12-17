@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d2.Thm_UpperTheory_BaseChangeIdentities_discCsd_of
 -- name    : UpperTheory.BaseChangeIdentities.discCsd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:56.643542+00:00
 -- url     : https://prove2.me/theorems/50d2495f-22de-510f-8ee1-40848b2acc7d

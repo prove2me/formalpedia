@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4d.Thm_UpperTheory_TP_schurStep_k
 -- name    : UpperTheory.TP.schurStep_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:21.827887+00:00
 -- url     : https://prove2.me/theorems/ce4daa8f-73ed-5089-9eef-0d18fb09c9be

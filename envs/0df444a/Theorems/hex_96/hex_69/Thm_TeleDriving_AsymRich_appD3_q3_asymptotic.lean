@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_69.Thm_TeleDriving_AsymRich_appD3_q3_asymptotic
 -- name    : TeleDriving.AsymRich.appD3_q3_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:29:02.213979+00:00
 -- url     : https://prove2.me/theorems/96695489-c97c-4b1f-8554-f2db98203ca1

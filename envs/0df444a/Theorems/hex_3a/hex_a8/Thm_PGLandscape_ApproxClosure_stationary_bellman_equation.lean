@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a8.Thm_PGLandscape_ApproxClosure_stationary_bellman_equation
 -- name    : PGLandscape.ApproxClosure.stationary_bellman_equation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:28:01.878519+00:00
 -- url     : https://prove2.me/theorems/3aa8a167-26cd-4ae4-9359-5db2f7e47bc9

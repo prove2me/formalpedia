@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_09.Thm_GlobalTheory_TopAgree_locHom_eq
 -- name    : GlobalTheory.TopAgree.locHom_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:58.052482+00:00
 -- url     : https://prove2.me/theorems/f509b470-7d64-5f24-8ab4-cbf6bbd81044

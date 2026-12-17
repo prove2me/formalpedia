@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e5.Thm_UpperTheory_Gal_G1_pDefSign
 -- name    : UpperTheory.Gal.G1.pDefSign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:16.629188+00:00
 -- url     : https://prove2.me/theorems/c6e58c5c-9a36-5739-92b9-4a99b7cbc2db

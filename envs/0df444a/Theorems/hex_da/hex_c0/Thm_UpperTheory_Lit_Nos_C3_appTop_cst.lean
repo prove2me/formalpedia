@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c0.Thm_UpperTheory_Lit_Nos_C3_appTop_cst
 -- name    : UpperTheory.Lit.Nos.C3.appTop_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:52.036103+00:00
 -- url     : https://prove2.me/theorems/dac02455-f3b5-51dd-9d84-b04cbae0458b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_26.Thm_UpperTheory_Gal_crystallineComparison_Mod_objTri_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.objTri_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:04.648366+00:00
 -- url     : https://prove2.me/theorems/9f26a6d9-eb50-5542-9a31-81a7f5d4ad80

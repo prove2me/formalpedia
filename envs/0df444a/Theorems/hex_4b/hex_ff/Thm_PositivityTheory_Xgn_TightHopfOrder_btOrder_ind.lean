@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ff.Thm_PositivityTheory_Xgn_TightHopfOrder_btOrder_ind
 -- name    : PositivityTheory.Xgn.TightHopfOrder.btOrder_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:59.079657+00:00
 -- url     : https://prove2.me/theorems/4bff24cb-2270-500c-b00c-740756a6fe1c

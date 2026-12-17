@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_12.Thm_GlobalTheory_DualPol_hasRepAF_of_relAmple
 -- name    : GlobalTheory.DualPol.hasRepAF_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:26.564871+00:00
 -- url     : https://prove2.me/theorems/cd12e6e6-7f32-5c19-90e1-bfcff797df1e

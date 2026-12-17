@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_85.Thm_GlobalTheory_Mum_secRatioEq_of_generic
 -- name    : GlobalTheory.Mum.secRatioEq_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:07.065952+00:00
 -- url     : https://prove2.me/theorems/2285dd84-d27c-5496-9a2d-f912d4bbaadb

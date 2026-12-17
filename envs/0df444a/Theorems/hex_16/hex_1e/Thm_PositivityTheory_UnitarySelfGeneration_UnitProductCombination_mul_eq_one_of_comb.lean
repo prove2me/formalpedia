@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1e.Thm_PositivityTheory_UnitarySelfGeneration_UnitProductCombination_mul_eq_one_of_comb
 -- name    : PositivityTheory.UnitarySelfGeneration.UnitProductCombination.mul_eq_one_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:16.526325+00:00
 -- url     : https://prove2.me/theorems/161e36b4-619d-562c-8470-258fd9a07e0f

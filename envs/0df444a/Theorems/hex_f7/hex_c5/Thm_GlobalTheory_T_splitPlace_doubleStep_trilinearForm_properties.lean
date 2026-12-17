@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c5.Thm_GlobalTheory_T_splitPlace_doubleStep_trilinearForm_properties
 -- name    : GlobalTheory.T.splitPlace_doubleStep_trilinearForm_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:47:03.944542+00:00
 -- url     : https://prove2.me/theorems/f7c5875a-dcaa-56b1-b040-7537dbebcc26

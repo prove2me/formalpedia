@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_83.Thm_GlobalTheory_T_termExpansion_weight_correspondence_at_level
 -- name    : GlobalTheory.T.termExpansion_weight_correspondence_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:48.275062+00:00
 -- url     : https://prove2.me/theorems/f483d4aa-e914-5bc8-b64b-453db70098ac

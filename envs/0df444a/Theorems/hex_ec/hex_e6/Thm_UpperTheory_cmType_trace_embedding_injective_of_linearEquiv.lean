@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e6.Thm_UpperTheory_cmType_trace_embedding_injective_of_linearEquiv
 -- name    : UpperTheory.cmType_trace_embedding_injective_of_linearEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:35.463877+00:00
 -- url     : https://prove2.me/theorems/ece6a54e-6543-5c38-a419-d243122b5250

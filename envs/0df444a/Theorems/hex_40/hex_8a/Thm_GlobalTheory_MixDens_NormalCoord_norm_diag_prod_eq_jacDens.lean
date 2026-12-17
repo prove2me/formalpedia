@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8a.Thm_GlobalTheory_MixDens_NormalCoord_norm_diag_prod_eq_jacDens
 -- name    : GlobalTheory.MixDens.NormalCoord.norm_diag_prod_eq_jacDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:38:06.140394+00:00
 -- url     : https://prove2.me/theorems/408a6225-43b0-5c77-82eb-5449081bfb6a

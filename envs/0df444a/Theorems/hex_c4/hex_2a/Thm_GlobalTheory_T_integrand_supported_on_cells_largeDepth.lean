@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2a.Thm_GlobalTheory_T_integrand_supported_on_cells_largeDepth
 -- name    : GlobalTheory.T.integrand_supported_on_cells_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:41:52.147062+00:00
 -- url     : https://prove2.me/theorems/c42a975b-1ec8-5ce1-9989-7727f440b8f0

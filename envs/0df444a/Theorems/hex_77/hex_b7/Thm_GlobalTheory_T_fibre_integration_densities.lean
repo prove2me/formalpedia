@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b7.Thm_GlobalTheory_T_fibre_integration_densities
 -- name    : GlobalTheory.T.fibre_integration_densities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:12.150104+00:00
 -- url     : https://prove2.me/theorems/77b70c42-c280-56b5-9655-eb57a7ea61fa

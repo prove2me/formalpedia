@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_91.Thm_GlobalTheory_T_regular_metric_conjugation_invariant
 -- name    : GlobalTheory.T.regular_metric_conjugation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:40.822429+00:00
 -- url     : https://prove2.me/theorems/0791fa75-235c-5174-93ef-a6b8fe4b45b4

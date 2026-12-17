@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bc.Thm_UpperTheory_flag_polynomial_dimension
 -- name    : UpperTheory.flag_polynomial_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:57.810224+00:00
 -- url     : https://prove2.me/theorems/d2bc74c4-7099-52ff-b128-416c7b07bf5a

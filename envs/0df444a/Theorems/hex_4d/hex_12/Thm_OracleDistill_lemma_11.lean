@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_12.Thm_OracleDistill_lemma_11
 -- name    : OracleDistill.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:44:28.537615+00:00
 -- url     : https://prove2.me/theorems/4d1209b3-5d19-59fb-8209-81ebffb170d6

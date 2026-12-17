@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_22.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Alg_exists_repV
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Alg.exists_repV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:33:39.7397+00:00
 -- url     : https://prove2.me/theorems/52226751-63f7-5e0c-9dfe-9771cde4f233

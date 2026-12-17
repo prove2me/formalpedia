@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ce.Thm_GlobalTheory_UMin_OmExt_om_ext
 -- name    : GlobalTheory.UMin.OmExt.om_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:23.309772+00:00
 -- url     : https://prove2.me/theorems/b5ce8974-743c-58fe-8132-dbd3ef7dbcd5

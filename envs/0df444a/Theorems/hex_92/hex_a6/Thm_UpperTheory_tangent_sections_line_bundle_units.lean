@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a6.Thm_UpperTheory_tangent_sections_line_bundle_units
 -- name    : UpperTheory.tangent_sections_line_bundle_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:49.358228+00:00
 -- url     : https://prove2.me/theorems/92a630ea-5113-5d7d-92f8-04c54b150035

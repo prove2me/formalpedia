@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_44.Thm_GlobalTheory_T_splitPlaceDoubleStepLocalIteratedIntegral_proof
 -- name    : GlobalTheory.T.splitPlaceDoubleStepLocalIteratedIntegral_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:05.810498+00:00
 -- url     : https://prove2.me/theorems/0f4409ac-ceb9-5828-9421-0e7bb7bf3efd

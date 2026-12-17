@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_80.Thm_GlobalTheory_UMin_Model_prim_one_two
 -- name    : GlobalTheory.UMin.Model.prim_one_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:20.15634+00:00
 -- url     : https://prove2.me/theorems/f28055e4-02c3-5d26-b7e3-a469f38e2bf0

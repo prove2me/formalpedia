@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_73.Thm_UpperTheory_Gal_crystallineComparison_Mod_etInj_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.etInj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:55.59518+00:00
 -- url     : https://prove2.me/theorems/8d732e2f-afc7-576b-9600-09c043301d2e

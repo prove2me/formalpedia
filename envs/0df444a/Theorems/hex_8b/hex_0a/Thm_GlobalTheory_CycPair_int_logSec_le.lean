@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0a.Thm_GlobalTheory_CycPair_int_logSec_le
 -- name    : GlobalTheory.CycPair.int_logSec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:32.901282+00:00
 -- url     : https://prove2.me/theorems/8b0a3b2b-72d7-56ee-a6ac-bfb05a67cf2e

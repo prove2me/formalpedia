@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_48.Thm_GlobalTheory_Poinc_Sep_MemberTest_exists_endU
 -- name    : GlobalTheory.Poinc.Sep.MemberTest.exists_endU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:16.226415+00:00
 -- url     : https://prove2.me/theorems/61484109-db39-5a27-83cf-72fe14554672

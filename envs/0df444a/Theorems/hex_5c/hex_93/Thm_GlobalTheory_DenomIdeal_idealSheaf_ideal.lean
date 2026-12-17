@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_93.Thm_GlobalTheory_DenomIdeal_idealSheaf_ideal
 -- name    : GlobalTheory.DenomIdeal.idealSheaf_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:04.502057+00:00
 -- url     : https://prove2.me/theorems/5c93863b-2947-5064-b312-6ed5d887d63f

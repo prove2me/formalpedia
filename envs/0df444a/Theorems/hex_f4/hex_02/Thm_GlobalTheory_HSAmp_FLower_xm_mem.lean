@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_02.Thm_GlobalTheory_HSAmp_FLower_xm_mem
 -- name    : GlobalTheory.HSAmp.FLower.xm_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:38:42.156763+00:00
 -- url     : https://prove2.me/theorems/f402dc6f-10a6-5ee0-8934-456619e2a1b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_2e.Thm_GlobalTheory_LatDRSpan_exists_smul_mem_lieCoordLat
 -- name    : GlobalTheory.LatDRSpan.exists_smul_mem_lieCoordLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:50:56.808861+00:00
 -- url     : https://prove2.me/theorems/312e7126-e8aa-5807-8b16-9d56f4172bb8

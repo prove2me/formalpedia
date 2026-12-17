@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_fe.Thm_UpperTheory_Gal_G1_pLocRoot
 -- name    : UpperTheory.Gal.G1.pLocRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:22.232965+00:00
 -- url     : https://prove2.me/theorems/44fe3302-e159-544d-9645-6a09d07fe1e0

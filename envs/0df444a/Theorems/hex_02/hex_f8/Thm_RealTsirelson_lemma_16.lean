@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_f8.Thm_RealTsirelson_lemma_16
 -- name    : RealTsirelson.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:53.93406+00:00
 -- url     : https://prove2.me/theorems/02f8cf68-73e1-5c33-a172-c06fb37bc636

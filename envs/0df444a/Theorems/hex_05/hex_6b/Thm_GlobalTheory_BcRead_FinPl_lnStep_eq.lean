@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_6b.Thm_GlobalTheory_BcRead_FinPl_lnStep_eq
 -- name    : GlobalTheory.BcRead.FinPl.lnStep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:59.20536+00:00
 -- url     : https://prove2.me/theorems/056b39b6-9635-5ac9-8105-8d86478df446

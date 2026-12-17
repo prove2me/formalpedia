@@ -9135,9 +9135,9 @@
 {"parent": "LindbladShallow.lemma_3_6", "child": "LindbladShallow_occupation", "via": ["statement"]}
 {"parent": "LindbladShallow.lemma_4_1", "child": "LindbladShallow_dnorm", "via": ["statement"]}
 {"parent": "LindbladShallow.lemma_4_1", "child": "LindbladShallow_transducer", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_4_10", "child": "LindbladShallow_smoothCoeff", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_4_2", "child": "LindbladShallow_dnorm", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_4_2", "child": "LindbladShallow_extendPriv", "via": ["statement"]}
+{"parent": "LindbladShallow.lemma_4_10", "child": "LindbladShallow_smoothCoeff", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_4_2", "child": "LindbladShallow_dnorm", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_4_2", "child": "LindbladShallow_extendPriv", "via": ["solution", "statement"]}
 {"parent": "LindbladShallow.lemma_5_8", "child": "LindbladShallow_routing", "via": ["statement"]}
 {"parent": "LindbladShallow.lemma_A_1", "child": "LindbladShallow_gksl", "via": ["statement"]}
 {"parent": "LindbladShallow.lemma_A_2", "child": "LindbladShallow_gksl", "via": ["statement"]}

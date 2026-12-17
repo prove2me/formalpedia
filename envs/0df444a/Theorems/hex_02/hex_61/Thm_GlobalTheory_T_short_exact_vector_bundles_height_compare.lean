@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_61.Thm_GlobalTheory_T_short_exact_vector_bundles_height_compare
 -- name    : GlobalTheory.T.short_exact_vector_bundles_height_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:34.03278+00:00
 -- url     : https://prove2.me/theorems/026101b5-f5d7-516a-a5eb-099beadd1238

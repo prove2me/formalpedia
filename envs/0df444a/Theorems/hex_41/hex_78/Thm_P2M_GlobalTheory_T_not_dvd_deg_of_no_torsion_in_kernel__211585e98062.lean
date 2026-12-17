@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_78.Thm_P2M_GlobalTheory_T_not_dvd_deg_of_no_torsion_in_kernel__211585e98062
 -- name    : P2M_GlobalTheory_T_not_dvd_deg_of_no_torsion_in_kernel__211585e98062
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:01.160152+00:00
 -- url     : https://prove2.me/theorems/4178c803-68a7-5702-a9d9-f7dac37f9dfb

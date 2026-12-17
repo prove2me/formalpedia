@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2a.Thm_Young_Hybrid_two_rpow_neg_lt_one
 -- name    : Young.Hybrid.two_rpow_neg_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:42.440916+00:00
 -- url     : https://prove2.me/theorems/bb2ab339-7cb1-59d6-9ff1-16dea1cbfaeb

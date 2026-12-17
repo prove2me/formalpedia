@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_53.Thm_GlobalTheory_AnPer_TaylorClause_pTaylor0
 -- name    : GlobalTheory.AnPer.TaylorClause.pTaylor0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:23:29.72155+00:00
 -- url     : https://prove2.me/theorems/9e53aa14-86df-5b2f-acb3-5ae15b5b5375

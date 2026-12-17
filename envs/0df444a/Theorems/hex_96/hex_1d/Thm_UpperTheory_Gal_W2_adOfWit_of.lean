@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1d.Thm_UpperTheory_Gal_W2_adOfWit_of
 -- name    : UpperTheory.Gal.W2.adOfWit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:44.147632+00:00
 -- url     : https://prove2.me/theorems/961d86f8-57bf-5413-81ff-cd2d4efc95a1

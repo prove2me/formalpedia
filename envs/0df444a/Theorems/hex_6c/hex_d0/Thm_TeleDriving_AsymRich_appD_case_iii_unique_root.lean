@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d0.Thm_TeleDriving_AsymRich_appD_case_iii_unique_root
 -- name    : TeleDriving.AsymRich.appD_case_iii_unique_root
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:54.348979+00:00
 -- url     : https://prove2.me/theorems/6cd00c32-8a62-401b-a993-cf7737e3a350

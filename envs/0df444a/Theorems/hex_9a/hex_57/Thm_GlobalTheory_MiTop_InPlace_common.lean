@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_57.Thm_GlobalTheory_MiTop_InPlace_common
 -- name    : GlobalTheory.MiTop.InPlace.common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:52.141483+00:00
 -- url     : https://prove2.me/theorems/9a574ebc-fa14-5a10-aa01-d4d043f227ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_60.Thm_GlobalTheory_HomChgConj_isConj_pull
 -- name    : GlobalTheory.HomChgConj.isConj_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:01.73048+00:00
 -- url     : https://prove2.me/theorems/b360c28c-5e64-5114-a199-66d8d771fa4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_76.Thm_GlobalTheory_ProdUnifExists_exists_unif
 -- name    : GlobalTheory.ProdUnifExists.exists_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:21.895468+00:00
 -- url     : https://prove2.me/theorems/bd76e56f-6d16-581c-a23e-157f8ee637e2

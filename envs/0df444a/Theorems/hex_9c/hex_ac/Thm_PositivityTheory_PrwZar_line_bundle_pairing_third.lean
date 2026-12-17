@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ac.Thm_PositivityTheory_PrwZar_line_bundle_pairing_third
 -- name    : PositivityTheory.PrwZar.line_bundle_pairing_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:43.878185+00:00
 -- url     : https://prove2.me/theorems/9cacea1f-a1c4-5311-964b-8c0cac411cc0

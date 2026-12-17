@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a5.Thm_UpperTheory_Gal_Int_Geo_Pl_congOne_conj
 -- name    : UpperTheory.Gal.Int.Geo.Pl.congOne_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:00.601108+00:00
 -- url     : https://prove2.me/theorems/0ca58822-6c75-5cc8-8a1e-1be66289052e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_42.Thm_GlobalTheory_T_generic_degree_eq_flag_degree
 -- name    : GlobalTheory.T.generic_degree_eq_flag_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:58.371253+00:00
 -- url     : https://prove2.me/theorems/8642f116-5a04-547d-8b78-db09faccbbfb

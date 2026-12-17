@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_f4.Thm_GlobalTheory_RiemFormKer_smul_mem_lattice
 -- name    : GlobalTheory.RiemFormKer.smul_mem_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:51.897256+00:00
 -- url     : https://prove2.me/theorems/21f40f78-e7bd-5a70-8214-9879df1166c9

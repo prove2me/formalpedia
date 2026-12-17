@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ca.Thm_GlobalTheory_T_exists_algebraic_factor_of_unimodular_tensor
 -- name    : GlobalTheory.T.exists_algebraic_factor_of_unimodular_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:48.331743+00:00
 -- url     : https://prove2.me/theorems/d4ca803d-e07b-5a9c-b02e-a7fb96ad9a89

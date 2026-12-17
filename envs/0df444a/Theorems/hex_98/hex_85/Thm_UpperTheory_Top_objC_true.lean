@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_85.Thm_UpperTheory_Top_objC_true
 -- name    : UpperTheory.Top.objC_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:52.294804+00:00
 -- url     : https://prove2.me/theorems/98854be6-5b44-538e-8302-b874219ae2fa

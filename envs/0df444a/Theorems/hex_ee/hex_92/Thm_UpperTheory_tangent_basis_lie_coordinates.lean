@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_92.Thm_UpperTheory_tangent_basis_lie_coordinates
 -- name    : UpperTheory.tangent_basis_lie_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:11.520995+00:00
 -- url     : https://prove2.me/theorems/ee9246e3-bb99-58d0-ad0c-1666df009a37

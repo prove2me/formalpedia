@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c3.Thm_EqTransfers_theorem_4_6
 -- name    : EqTransfers.theorem_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:10:54.554482+00:00
 -- url     : https://prove2.me/theorems/7dc3fcd3-ba8a-5b48-a6e6-a81472f7def9

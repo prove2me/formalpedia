@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_48.Thm_GlobalTheory_Mem_Col2_ChExM_qPi_of_adAt
 -- name    : GlobalTheory.Mem.Col2.ChExM.qPi_of_adAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:46.85447+00:00
 -- url     : https://prove2.me/theorems/3648377d-cfa1-5fd0-9314-3221562bb9f0

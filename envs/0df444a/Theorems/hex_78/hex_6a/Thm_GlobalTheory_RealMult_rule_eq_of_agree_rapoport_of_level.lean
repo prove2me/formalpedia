@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_6a.Thm_GlobalTheory_RealMult_rule_eq_of_agree_rapoport_of_level
 -- name    : GlobalTheory.RealMult.rule_eq_of_agree_rapoport_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:43.143291+00:00
 -- url     : https://prove2.me/theorems/786a0022-5689-5e69-bf53-440525b36a87

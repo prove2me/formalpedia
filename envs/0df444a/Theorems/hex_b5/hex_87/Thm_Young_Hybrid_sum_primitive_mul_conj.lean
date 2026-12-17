@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_Young_Hybrid_sum_primitive_mul_conj
 -- name    : Young.Hybrid.sum_primitive_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:18:43.302335+00:00
 -- url     : https://prove2.me/theorems/b5874547-5e50-551a-9dbd-ac1c1442a0a8

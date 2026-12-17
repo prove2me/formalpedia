@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_38.Thm_GlobalTheory_CovTop_log_norm_prod_of
 -- name    : GlobalTheory.CovTop.log_norm_prod_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:07.371561+00:00
 -- url     : https://prove2.me/theorems/f138dde2-c1ac-579c-b55b-9d24cd7d783a

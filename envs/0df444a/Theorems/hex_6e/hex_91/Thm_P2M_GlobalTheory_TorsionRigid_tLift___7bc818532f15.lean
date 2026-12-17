@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_91.Thm_P2M_GlobalTheory_TorsionRigid_tLift___7bc818532f15
 -- name    : P2M_GlobalTheory_TorsionRigid_tLift___7bc818532f15
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:04.476012+00:00
 -- url     : https://prove2.me/theorems/6e918799-901d-5723-a87d-ec4b8ba21f08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ad.Thm_GlobalTheory_Mum_TensExist_exists_tens
 -- name    : GlobalTheory.Mum.TensExist.exists_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:23.809956+00:00
 -- url     : https://prove2.me/theorems/81adcf1f-2657-54f8-a913-f7a8d90f5a66

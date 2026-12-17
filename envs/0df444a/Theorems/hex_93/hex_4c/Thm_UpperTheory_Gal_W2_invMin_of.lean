@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4c.Thm_UpperTheory_Gal_W2_invMin_of
 -- name    : UpperTheory.Gal.W2.invMin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:51.216007+00:00
 -- url     : https://prove2.me/theorems/934cd9cd-e57f-540a-9480-c291cb5cdf22

@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.opGen_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:39:41.062606+00:00
+-- url     : https://prove2.me/submissions/c86d2106-6495-4c52-91f9-63998da95e6e
+
+import Definitions.hex_31.hex_64.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_HasCLMNbar
+import Definitions.hex_8a.hex_a3.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocalL2Isometry
+import Definitions.hex_ff.hex_f6.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_UnipotentPartBlockMatrix
+import Definitions.hex_7d.hex_fd.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_AdelicConjTransposeBlockMatrixTwoByTwoFin
+import Definitions.hex_c9.hex_34.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocCellA
+import Definitions.hex_22.hex_06.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_Decomp
+import Definitions.hex_c4.hex_76.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LNe
+import Definitions.hex_4f.hex_f3.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_AwayNZ
+import Definitions.hex_8a.hex_81.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_WopTop
+import Theorems.hex_9c.hex_87.Thm_P2M_PositivityTheory_Rg_Sw_Glob_opGen_of__005b298ffd9e
+import Theorems.hex_bb.hex_e5.Thm_PositivityTheory_Rg_Sw_Glob_leviTau
+import Theorems.hex_88.hex_92.Thm_PositivityTheory_Rg_Sw_Glob_schOps
+import Theorems.hex_f3.hex_a5.Thm_PositivityTheory_Rg_Sw_Glob_unipTau
+import Theorems.hex_54.hex_1a.Thm_PositivityTheory_Rg_Sw_Glob_wEx
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.Glob
+namespace PositivityTheory.Rg.Sw.Glob
+theorem _root_.solution (hF : FTfact) : OpGen := opGen_of' unipTau leviTau wEx schOps hF
+end PositivityTheory.Rg.Sw.Glob

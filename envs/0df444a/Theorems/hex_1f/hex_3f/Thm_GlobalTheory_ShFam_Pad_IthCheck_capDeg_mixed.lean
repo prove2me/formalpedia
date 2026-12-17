@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3f.Thm_GlobalTheory_ShFam_Pad_IthCheck_capDeg_mixed
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.capDeg_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:50.595614+00:00
 -- url     : https://prove2.me/theorems/1f3f5a0e-ae9e-51de-84d4-3bc32ff38805

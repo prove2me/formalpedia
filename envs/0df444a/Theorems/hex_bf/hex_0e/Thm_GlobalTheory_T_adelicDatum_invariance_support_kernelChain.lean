@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0e.Thm_GlobalTheory_T_adelicDatum_invariance_support_kernelChain
 -- name    : GlobalTheory.T.adelicDatum_invariance_support_kernelChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:55.529752+00:00
 -- url     : https://prove2.me/theorems/bf0e6c95-05eb-5643-9375-13a925050c46

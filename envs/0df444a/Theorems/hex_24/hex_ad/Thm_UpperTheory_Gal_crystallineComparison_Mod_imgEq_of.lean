@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ad.Thm_UpperTheory_Gal_crystallineComparison_Mod_imgEq_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.imgEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:08.351887+00:00
 -- url     : https://prove2.me/theorems/24ad5e32-1270-586f-8ef4-5fdee6d18bf2

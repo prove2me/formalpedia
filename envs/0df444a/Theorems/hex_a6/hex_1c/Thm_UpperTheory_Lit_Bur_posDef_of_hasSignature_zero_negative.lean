@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1c.Thm_UpperTheory_Lit_Bur_posDef_of_hasSignature_zero_negative
 -- name    : UpperTheory.Lit.Bur.posDef_of_hasSignature_zero_negative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:50.54302+00:00
 -- url     : https://prove2.me/theorems/a61c7c70-cb01-5c55-a08b-27677343bd27

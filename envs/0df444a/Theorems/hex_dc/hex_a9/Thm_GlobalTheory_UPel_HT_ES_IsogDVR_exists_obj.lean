@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_a9.Thm_GlobalTheory_UPel_HT_ES_IsogDVR_exists_obj
 -- name    : GlobalTheory.UPel.HT.ES.IsogDVR.exists_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:49.683534+00:00
 -- url     : https://prove2.me/theorems/dca953a7-f4f7-5fe8-952d-242cebb36550

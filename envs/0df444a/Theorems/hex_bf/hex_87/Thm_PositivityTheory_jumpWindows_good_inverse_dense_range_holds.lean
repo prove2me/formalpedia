@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_87.Thm_PositivityTheory_jumpWindows_good_inverse_dense_range_holds
 -- name    : PositivityTheory.jumpWindows.good_inverse_dense_range_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:15.785483+00:00
 -- url     : https://prove2.me/theorems/bf878444-b672-50fe-8a9d-71fae99539a3

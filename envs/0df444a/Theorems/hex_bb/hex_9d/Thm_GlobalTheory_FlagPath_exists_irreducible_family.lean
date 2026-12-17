@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9d.Thm_GlobalTheory_FlagPath_exists_irreducible_family
 -- name    : GlobalTheory.FlagPath.exists_irreducible_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:37.913227+00:00
 -- url     : https://prove2.me/theorems/bb9d3ffb-f46f-59da-a77e-ac37bcfbfbe6

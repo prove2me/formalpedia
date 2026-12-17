@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a4.Thm_GlobalTheory_TorusFormPf_torusForm
 -- name    : GlobalTheory.TorusFormPf.torusForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:04.117347+00:00
 -- url     : https://prove2.me/theorems/96a4869c-51e1-548c-9213-08dd5aeca0d8

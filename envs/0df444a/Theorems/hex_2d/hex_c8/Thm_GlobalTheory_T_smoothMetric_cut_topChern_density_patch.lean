@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c8.Thm_GlobalTheory_T_smoothMetric_cut_topChern_density_patch
 -- name    : GlobalTheory.T.smoothMetric_cut_topChern_density_patch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:53.873476+00:00
 -- url     : https://prove2.me/theorems/2dc8aef5-e208-5d2f-8493-7c3a903a8aad

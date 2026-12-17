@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a0.Thm_PositivityTheory_ResPlug_GBnd_exists_chart_coords_of_rsp
 -- name    : PositivityTheory.ResPlug.GBnd.exists_chart_coords_of_rsp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:13.625133+00:00
 -- url     : https://prove2.me/theorems/e1a08321-3a73-5e1d-9f57-cce6bc9ca536

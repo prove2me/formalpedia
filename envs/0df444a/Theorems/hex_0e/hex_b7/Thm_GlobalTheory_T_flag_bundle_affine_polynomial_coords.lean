@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b7.Thm_GlobalTheory_T_flag_bundle_affine_polynomial_coords
 -- name    : GlobalTheory.T.flag_bundle_affine_polynomial_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:28.075888+00:00
 -- url     : https://prove2.me/theorems/0eb72ae4-4fa8-513e-a7c6-578f5e162c0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6b.Thm_PositivityTheory_Rg_Sw_Glob_lawNbar_of
 -- name    : PositivityTheory.Rg.Sw.Glob.lawNbar_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:35.771986+00:00
 -- url     : https://prove2.me/theorems/4c6b582e-cef2-5fe9-b6fb-528833767894

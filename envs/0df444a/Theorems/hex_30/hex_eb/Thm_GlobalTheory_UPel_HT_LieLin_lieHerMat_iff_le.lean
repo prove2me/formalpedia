@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_eb.Thm_GlobalTheory_UPel_HT_LieLin_lieHerMat_iff_le
 -- name    : GlobalTheory.UPel.HT.LieLin.lieHerMat_iff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:43.466944+00:00
 -- url     : https://prove2.me/theorems/30eb7e82-e052-5a38-8dda-31516409d351

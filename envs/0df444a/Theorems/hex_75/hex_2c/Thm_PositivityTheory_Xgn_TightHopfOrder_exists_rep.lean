@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2c.Thm_PositivityTheory_Xgn_TightHopfOrder_exists_rep
 -- name    : PositivityTheory.Xgn.TightHopfOrder.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:41.401471+00:00
 -- url     : https://prove2.me/theorems/752c36b2-36d9-5e8d-a6da-fb5a3558fe39

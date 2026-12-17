@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b5.Thm_GlobalTheory_T_glued_generator_is_generator
 -- name    : GlobalTheory.T.glued_generator_is_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:17.035574+00:00
 -- url     : https://prove2.me/theorems/cab59655-3068-58da-b94c-cbaa80d8852e

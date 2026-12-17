@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8a.Thm_UpperTheory_Gal_FiniteEtaleModels_O_tResim
 -- name    : UpperTheory.Gal.FiniteEtaleModels.O.tResim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:57.573591+00:00
 -- url     : https://prove2.me/theorems/db8a1bc4-b0dd-5646-99cc-ae0872a3be8c

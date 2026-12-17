@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_87.Thm_GlobalTheory_T_levelPrime_operators_stepZero_scale_norms
 -- name    : GlobalTheory.T.levelPrime_operators_stepZero_scale_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:59.917757+00:00
 -- url     : https://prove2.me/theorems/a8877946-5bfc-516f-8435-5f9b4572bae7

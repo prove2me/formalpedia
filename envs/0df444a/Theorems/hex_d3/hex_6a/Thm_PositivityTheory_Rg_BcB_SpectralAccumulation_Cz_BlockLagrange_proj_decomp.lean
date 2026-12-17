@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockLagrange_proj_decomp
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockLagrange.proj_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:05.893238+00:00
 -- url     : https://prove2.me/theorems/d36aa0df-55b7-5070-a3c2-2d4f4c204df1

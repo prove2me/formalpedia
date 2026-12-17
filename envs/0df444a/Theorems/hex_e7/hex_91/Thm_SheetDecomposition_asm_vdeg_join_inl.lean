@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_91.Thm_SheetDecomposition_asm_vdeg_join_inl
 -- name    : SheetDecomposition.asm_vdeg_join_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:21.167909+00:00
 -- url     : https://prove2.me/theorems/e791e21f-5c02-526b-b59d-2c551184f094

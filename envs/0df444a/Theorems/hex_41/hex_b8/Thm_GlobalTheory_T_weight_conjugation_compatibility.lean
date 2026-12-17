@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b8.Thm_GlobalTheory_T_weight_conjugation_compatibility
 -- name    : GlobalTheory.T.weight_conjugation_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:08.832485+00:00
 -- url     : https://prove2.me/theorems/41b83c6d-fb69-58cf-9477-2938fb7dce95

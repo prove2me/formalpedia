@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_01.Thm_UpperTheory_Gal_crystallineComparison_Mod_secInj_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.secInj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:17.42858+00:00
 -- url     : https://prove2.me/theorems/bd01d230-f368-533f-9ff2-ef692859de46

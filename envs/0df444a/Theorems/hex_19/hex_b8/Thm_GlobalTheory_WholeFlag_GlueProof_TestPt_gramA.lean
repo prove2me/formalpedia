@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b8.Thm_GlobalTheory_WholeFlag_GlueProof_TestPt_gramA
 -- name    : GlobalTheory.WholeFlag.GlueProof.TestPt.gramA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:11.106486+00:00
 -- url     : https://prove2.me/theorems/19b8b5b2-0282-52dc-b062-9b8895da7cdb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_fe.Thm_GlobalTheory_AdjMix_isDens_bc
 -- name    : GlobalTheory.AdjMix.isDens_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:45:25.949421+00:00
 -- url     : https://prove2.me/theorems/53fec94b-a7fb-5e43-9b3a-8b07aa1fef32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_28.Thm_GlobalTheory_ShFam_Pad_NModel_VPair_exists_finLB
 -- name    : GlobalTheory.ShFam.Pad.NModel.VPair.exists_finLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:31.488963+00:00
 -- url     : https://prove2.me/theorems/d428486e-95d1-5e5e-96f6-58472300a973

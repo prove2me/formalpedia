@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_5d.Thm_GlobalTheory_LocM_At_vrat_trans
 -- name    : GlobalTheory.LocM.At.vrat_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:28.415155+00:00
 -- url     : https://prove2.me/theorems/765dd34b-8391-5edd-b45f-38418f1e05aa

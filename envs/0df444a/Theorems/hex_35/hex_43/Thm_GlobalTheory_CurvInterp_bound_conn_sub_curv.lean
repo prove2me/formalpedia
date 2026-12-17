@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_43.Thm_GlobalTheory_CurvInterp_bound_conn_sub_curv
 -- name    : GlobalTheory.CurvInterp.bound_conn_sub_curv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:10.852953+00:00
 -- url     : https://prove2.me/theorems/35431249-5305-5c72-88d8-2997c23817a2

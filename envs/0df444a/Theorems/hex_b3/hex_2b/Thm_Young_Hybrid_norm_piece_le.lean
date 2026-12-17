@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2b.Thm_Young_Hybrid_norm_piece_le
 -- name    : Young.Hybrid.norm_piece_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:36:03.807634+00:00
 -- url     : https://prove2.me/theorems/b32bd9ab-bea8-5dd5-b276-5db63d6a2903

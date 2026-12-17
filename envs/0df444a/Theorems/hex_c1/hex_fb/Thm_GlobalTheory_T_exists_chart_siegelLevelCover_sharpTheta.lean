@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fb.Thm_GlobalTheory_T_exists_chart_siegelLevelCover_sharpTheta
 -- name    : GlobalTheory.T.exists_chart_siegelLevelCover_sharpTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:02.816578+00:00
 -- url     : https://prove2.me/theorems/c1fb7f95-6b42-5c48-bcc6-3d9593f6227c

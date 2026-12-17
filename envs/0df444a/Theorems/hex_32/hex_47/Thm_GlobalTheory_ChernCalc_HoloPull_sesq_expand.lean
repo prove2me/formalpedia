@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_47.Thm_GlobalTheory_ChernCalc_HoloPull_sesq_expand
 -- name    : GlobalTheory.ChernCalc.HoloPull.sesq_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:07.749486+00:00
 -- url     : https://prove2.me/theorems/324767a1-727b-5082-b328-1cd35ec253f9

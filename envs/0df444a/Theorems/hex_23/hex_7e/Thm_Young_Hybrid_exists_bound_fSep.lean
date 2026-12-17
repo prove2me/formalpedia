@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7e.Thm_Young_Hybrid_exists_bound_fSep
 -- name    : Young.Hybrid.exists_bound_fSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:22:26.801001+00:00
 -- url     : https://prove2.me/theorems/237eea30-a641-5795-ba39-8d9ba295a57f

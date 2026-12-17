@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b6.Thm_GlobalTheory_T_weil_pairing_antisymmetric_of_symmetric
 -- name    : GlobalTheory.T.weil_pairing_antisymmetric_of_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:08.759283+00:00
 -- url     : https://prove2.me/theorems/c7b69c51-51f5-5af2-9b3d-e16d19b11859

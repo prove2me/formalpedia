@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b2.Thm_PositivityTheory_SiegelWeilFormula_KAway_free_etale_sheaf_zmod_exists_hom_sending_generator
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.free_etale_sheaf_zmod_exists_hom_sending_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:45:06.224716+00:00
 -- url     : https://prove2.me/theorems/eeb2c49b-bad0-584d-997a-54ac14cab886

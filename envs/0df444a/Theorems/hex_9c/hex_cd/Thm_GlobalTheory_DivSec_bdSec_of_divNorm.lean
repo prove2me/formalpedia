@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_cd.Thm_GlobalTheory_DivSec_bdSec_of_divNorm
 -- name    : GlobalTheory.DivSec.bdSec_of_divNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:43.831404+00:00
 -- url     : https://prove2.me/theorems/9ccd2996-54f7-5ad4-986c-c97771d94bf4

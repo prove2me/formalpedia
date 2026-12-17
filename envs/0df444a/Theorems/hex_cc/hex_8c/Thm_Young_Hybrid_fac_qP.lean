@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_8c.Thm_Young_Hybrid_fac_qP
 -- name    : Young.Hybrid.fac_qP
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:46.127985+00:00
 -- url     : https://prove2.me/theorems/cc8c9244-1c23-58bf-9bee-419cbdcd2e66

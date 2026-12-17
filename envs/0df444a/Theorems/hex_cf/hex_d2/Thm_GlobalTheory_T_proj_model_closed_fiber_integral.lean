@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d2.Thm_GlobalTheory_T_proj_model_closed_fiber_integral
 -- name    : GlobalTheory.T.proj_model_closed_fiber_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:58.275546+00:00
 -- url     : https://prove2.me/theorems/cfd27014-e3a5-514b-8322-c821375787e3

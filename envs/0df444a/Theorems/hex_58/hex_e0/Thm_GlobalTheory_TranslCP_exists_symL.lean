@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e0.Thm_GlobalTheory_TranslCP_exists_symL
 -- name    : GlobalTheory.TranslCP.exists_symL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:35.167482+00:00
 -- url     : https://prove2.me/theorems/58e0336c-335b-58a0-bd4d-14f9aff44bd6

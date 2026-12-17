@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_71.Thm_UpperTheory_Lit_Bur_burGap_model
 -- name    : UpperTheory.Lit.Bur.burGap_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:42.377651+00:00
 -- url     : https://prove2.me/theorems/16717cb9-1a8a-547e-9f02-948c6b439f13

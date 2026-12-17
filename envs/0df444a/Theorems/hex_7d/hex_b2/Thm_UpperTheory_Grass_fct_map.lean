@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b2.Thm_UpperTheory_Grass_fct_map
 -- name    : UpperTheory.Grass.fct_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:28.855778+00:00
 -- url     : https://prove2.me/theorems/7db254ea-5721-54d0-bc7e-19a3bfff665a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f5.Thm_UpperTheory_Gal_W2_Seed_pMemFn
 -- name    : UpperTheory.Gal.W2.Seed.pMemFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:31.938966+00:00
 -- url     : https://prove2.me/theorems/a4f5810f-98ed-582e-abe5-bc478f720d25

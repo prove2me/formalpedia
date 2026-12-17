@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c3.Thm_GlobalTheory_UMin_ThBdl_exists_locSec_theta_chart
 -- name    : GlobalTheory.UMin.ThBdl.exists_locSec_theta_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:51.800593+00:00
 -- url     : https://prove2.me/theorems/39c32ec0-a31e-52f5-a78f-a8b96ea49511

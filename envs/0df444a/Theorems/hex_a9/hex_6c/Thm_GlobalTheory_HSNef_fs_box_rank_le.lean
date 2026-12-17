@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6c.Thm_GlobalTheory_HSNef_fs_box_rank_le
 -- name    : GlobalTheory.HSNef.fs_box_rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:30:14.680521+00:00
 -- url     : https://prove2.me/theorems/a96cb58a-d48b-5237-aeee-9b10788849cb

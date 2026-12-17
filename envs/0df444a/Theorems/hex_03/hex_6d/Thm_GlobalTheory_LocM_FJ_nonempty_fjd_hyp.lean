@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6d.Thm_GlobalTheory_LocM_FJ_nonempty_fjd_hyp
 -- name    : GlobalTheory.LocM.FJ.nonempty_fjd_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:56.9485+00:00
 -- url     : https://prove2.me/theorems/036d0684-8cb7-5faa-80c6-fd3e3ced8c22

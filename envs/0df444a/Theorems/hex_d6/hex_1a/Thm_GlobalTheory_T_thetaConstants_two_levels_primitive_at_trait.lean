@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1a.Thm_GlobalTheory_T_thetaConstants_two_levels_primitive_at_trait
 -- name    : GlobalTheory.T.thetaConstants_two_levels_primitive_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:18.026553+00:00
 -- url     : https://prove2.me/theorems/d61a4818-7d4a-5096-85a0-f388bcbd4406

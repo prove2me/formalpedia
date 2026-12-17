@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_40.Thm_UpperTheory_hecke_lift_exists_of_quotient_level
 -- name    : UpperTheory.hecke_lift_exists_of_quotient_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:22.469308+00:00
 -- url     : https://prove2.me/theorems/424025a6-ab0c-5b90-aa51-89619d871bbd

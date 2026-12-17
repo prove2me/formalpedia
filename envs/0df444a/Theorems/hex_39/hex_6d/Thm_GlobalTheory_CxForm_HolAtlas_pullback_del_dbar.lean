@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6d.Thm_GlobalTheory_CxForm_HolAtlas_pullback_del_dbar
 -- name    : GlobalTheory.CxForm.HolAtlas.pullback_del_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:27:27.867954+00:00
 -- url     : https://prove2.me/theorems/396dbf37-f5d7-5764-8a09-c28448985780

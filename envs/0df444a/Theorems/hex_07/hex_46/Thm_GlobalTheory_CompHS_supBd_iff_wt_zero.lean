@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_46.Thm_GlobalTheory_CompHS_supBd_iff_wt_zero
 -- name    : GlobalTheory.CompHS.supBd_iff_wt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:35.671546+00:00
 -- url     : https://prove2.me/theorems/0746a73e-6614-5c1a-a03d-f91f44ab5c25

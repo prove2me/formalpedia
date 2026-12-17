@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ea.Thm_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_eqP_top
 -- name    : Formalism.L2.Ker.Cd.PairingIndexBounds.Eq.eqP_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:43.980811+00:00
 -- url     : https://prove2.me/theorems/24ea6d37-732a-5eeb-ac61-a543b8c1765d

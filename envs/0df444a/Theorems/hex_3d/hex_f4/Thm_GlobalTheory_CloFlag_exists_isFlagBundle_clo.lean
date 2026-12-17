@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f4.Thm_GlobalTheory_CloFlag_exists_isFlagBundle_clo
 -- name    : GlobalTheory.CloFlag.exists_isFlagBundle_clo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:59.459482+00:00
 -- url     : https://prove2.me/theorems/3df4e1fa-9277-57f4-afdc-3812b2c1b4de

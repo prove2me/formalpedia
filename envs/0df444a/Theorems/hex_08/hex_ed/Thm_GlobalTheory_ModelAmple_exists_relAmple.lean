@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ed.Thm_GlobalTheory_ModelAmple_exists_relAmple
 -- name    : GlobalTheory.ModelAmple.exists_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:31.773178+00:00
 -- url     : https://prove2.me/theorems/08ed9463-b9bf-5a9b-950f-40db983ea710

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d7.Thm_P2M_GlobalTheory_TorsionRigid___pow_d7c9696a28aa
 -- name    : P2M_GlobalTheory_TorsionRigid___pow_d7c9696a28aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:29.286595+00:00
 -- url     : https://prove2.me/theorems/bbd7c57f-c53b-5beb-8eaf-475d4f95c229

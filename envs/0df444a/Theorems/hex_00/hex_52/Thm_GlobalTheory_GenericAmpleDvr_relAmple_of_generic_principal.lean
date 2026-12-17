@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_52.Thm_GlobalTheory_GenericAmpleDvr_relAmple_of_generic_principal
 -- name    : GlobalTheory.GenericAmpleDvr.relAmple_of_generic_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:50.719675+00:00
 -- url     : https://prove2.me/theorems/0052af1b-e1d2-5741-80eb-0ed239829bf5

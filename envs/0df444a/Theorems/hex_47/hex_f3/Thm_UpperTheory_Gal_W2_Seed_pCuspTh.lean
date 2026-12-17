@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f3.Thm_UpperTheory_Gal_W2_Seed_pCuspTh
 -- name    : UpperTheory.Gal.W2.Seed.pCuspTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:08.127234+00:00
 -- url     : https://prove2.me/theorems/47f38fd3-d5e1-5b8c-b808-b59fa8fedde5

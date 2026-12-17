@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f0.Thm_GlobalTheory_FlatTw_unramPts_of_index_one__0df002
 -- name    : GlobalTheory.FlatTw.unramPts_of_index_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:16.666488+00:00
 -- url     : https://prove2.me/theorems/0df002f1-579f-5638-a627-fd20eee7996d

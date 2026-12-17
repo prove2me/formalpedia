@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_14.Thm_GlobalTheory_FlatModel_princSt_of_connSt_propZ_densSt
 -- name    : GlobalTheory.FlatModel.princSt_of_connSt_propZ_densSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:29:02.658837+00:00
 -- url     : https://prove2.me/theorems/c8142144-062d-5868-947c-afbb66c51b38

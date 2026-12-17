@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_87.Thm_KDistinctLB_corollary_3_24
 -- name    : KDistinctLB.corollary_3_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:32.391815+00:00
 -- url     : https://prove2.me/theorems/bc875517-8628-5ced-8a2d-ea0b060e8b93

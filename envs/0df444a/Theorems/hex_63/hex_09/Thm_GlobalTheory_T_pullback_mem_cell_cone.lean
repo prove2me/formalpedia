@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_09.Thm_GlobalTheory_T_pullback_mem_cell_cone
 -- name    : GlobalTheory.T.pullback_mem_cell_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:14.317501+00:00
 -- url     : https://prove2.me/theorems/63094482-d4d3-5d96-9291-ac710c293a61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_93.Thm_GlobalTheory_exists_mul_map_points_of_thickEndo
 -- name    : GlobalTheory.exists_mul_map_points_of_thickEndo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:47:12.925627+00:00
 -- url     : https://prove2.me/theorems/ba939a80-f79b-50b1-a799-ab646214f0af

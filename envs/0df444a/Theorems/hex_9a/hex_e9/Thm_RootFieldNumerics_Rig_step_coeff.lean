@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e9.Thm_RootFieldNumerics_Rig_step_coeff
 -- name    : RootFieldNumerics.Rig.step_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:41.500646+00:00
 -- url     : https://prove2.me/theorems/9ae96b13-271d-5c2b-b42e-bc9325763dea

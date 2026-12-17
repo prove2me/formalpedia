@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_77.Thm_GlobalTheory_Domin_eq_of_specializes_of_coheight
 -- name    : GlobalTheory.Domin.eq_of_specializes_of_coheight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:03.3878+00:00
 -- url     : https://prove2.me/theorems/27772006-5bcd-54fd-8898-1e7a33099557

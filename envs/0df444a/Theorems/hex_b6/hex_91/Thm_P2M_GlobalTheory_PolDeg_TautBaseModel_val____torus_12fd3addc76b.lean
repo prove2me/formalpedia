@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_91.Thm_P2M_GlobalTheory_PolDeg_TautBaseModel_val____torus_12fd3addc76b
 -- name    : P2M_GlobalTheory_PolDeg_TautBaseModel_val____torus_12fd3addc76b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:54.248434+00:00
 -- url     : https://prove2.me/theorems/b691252f-9a19-5eb5-b929-442e86fa2986

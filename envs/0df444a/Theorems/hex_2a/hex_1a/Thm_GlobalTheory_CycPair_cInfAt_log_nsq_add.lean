@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1a.Thm_GlobalTheory_CycPair_cInfAt_log_nsq_add
 -- name    : GlobalTheory.CycPair.cInfAt_log_nsq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:15.019758+00:00
 -- url     : https://prove2.me/theorems/2a1a3de5-0e2b-5b79-8bd6-95f6f28222a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d7.Thm_UpperTheory_Gal_Int_Geo_Pl_goodOf_of
 -- name    : UpperTheory.Gal.Int.Geo.Pl.goodOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:38.355188+00:00
 -- url     : https://prove2.me/theorems/b1d7c9ae-de64-5625-b288-f214e47be366

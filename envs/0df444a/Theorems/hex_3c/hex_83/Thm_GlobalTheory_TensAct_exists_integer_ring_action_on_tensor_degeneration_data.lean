@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_83.Thm_GlobalTheory_TensAct_exists_integer_ring_action_on_tensor_degeneration_data
 -- name    : GlobalTheory.TensAct.exists_integer_ring_action_on_tensor_degeneration_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:48.669675+00:00
 -- url     : https://prove2.me/theorems/3c83d83d-e04c-5661-8ca1-03129091919a

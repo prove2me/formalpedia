@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b1.Thm_PGLandscape_ApproxClosure_stationary_gap_le
 -- name    : PGLandscape.ApproxClosure.stationary_gap_le
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:29:09.895506+00:00
 -- url     : https://prove2.me/theorems/71b1b849-1573-4bfa-a885-86b3dacc365c

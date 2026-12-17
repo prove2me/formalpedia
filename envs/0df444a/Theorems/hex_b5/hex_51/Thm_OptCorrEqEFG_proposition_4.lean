@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_51.Thm_OptCorrEqEFG_proposition_4
 -- name    : OptCorrEqEFG.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:42.32641+00:00
 -- url     : https://prove2.me/theorems/b551763c-2bd6-52ca-b65c-046520b50e8a

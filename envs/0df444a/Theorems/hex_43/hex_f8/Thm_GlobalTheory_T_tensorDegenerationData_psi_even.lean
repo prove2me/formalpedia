@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f8.Thm_GlobalTheory_T_tensorDegenerationData_psi_even
 -- name    : GlobalTheory.T.tensorDegenerationData_psi_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:31.304943+00:00
 -- url     : https://prove2.me/theorems/43f83cb4-3e17-51d3-abfa-40974029c2bb

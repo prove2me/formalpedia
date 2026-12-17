@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f5.Thm_GlobalTheory_T_gram_change_block_diagonal_frame
 -- name    : GlobalTheory.T.gram_change_block_diagonal_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:10:09.3344+00:00
 -- url     : https://prove2.me/theorems/edf5fc5d-ff0a-5091-9900-0d3e5b626746

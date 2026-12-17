@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_4a.Thm_GlobalTheory_RowShape_big_monoAt_rowN
 -- name    : GlobalTheory.RowShape.big_monoAt_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:14:36.484278+00:00
 -- url     : https://prove2.me/theorems/584aff4d-c8d9-5c3f-a1d8-3e5855e0b808

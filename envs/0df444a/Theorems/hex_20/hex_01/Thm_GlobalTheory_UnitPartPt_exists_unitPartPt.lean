@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_01.Thm_GlobalTheory_UnitPartPt_exists_unitPartPt
 -- name    : GlobalTheory.UnitPartPt.exists_unitPartPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:49.454657+00:00
 -- url     : https://prove2.me/theorems/2001cbde-1a85-5bd2-a50a-2e1354b777af

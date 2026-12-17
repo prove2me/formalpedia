@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a8.Thm_UpperTheory_Gal_W2_Seed_UEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.UEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:49.551726+00:00
 -- url     : https://prove2.me/theorems/24a80324-59e6-547a-9236-a9c9a8697ed0

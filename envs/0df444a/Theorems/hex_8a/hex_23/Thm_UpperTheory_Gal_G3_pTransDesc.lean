@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_23.Thm_UpperTheory_Gal_G3_pTransDesc
 -- name    : UpperTheory.Gal.G3.pTransDesc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:01.846092+00:00
 -- url     : https://prove2.me/theorems/8a2340f1-d76e-520e-b680-b6a658df6e1a

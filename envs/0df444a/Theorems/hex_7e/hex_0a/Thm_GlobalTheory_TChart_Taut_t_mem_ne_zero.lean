@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_0a.Thm_GlobalTheory_TChart_Taut_t_mem_ne_zero
 -- name    : GlobalTheory.TChart.Taut.t_mem_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:31.780106+00:00
 -- url     : https://prove2.me/theorems/7e0a7541-39ac-564f-8260-b972bfab08c9

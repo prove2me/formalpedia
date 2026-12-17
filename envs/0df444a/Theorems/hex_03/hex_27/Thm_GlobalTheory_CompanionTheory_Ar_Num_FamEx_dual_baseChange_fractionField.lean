@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_dual_baseChange_fractionField
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.dual_baseChange_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:25.12248+00:00
 -- url     : https://prove2.me/theorems/0327ebec-876f-5778-b001-4002a8a902db

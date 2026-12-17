@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5d.Thm_GlobalTheory_T_mumfordBundleIso_additive_cubicalStructure
 -- name    : GlobalTheory.T.mumfordBundleIso_additive_cubicalStructure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:33:04.350938+00:00
 -- url     : https://prove2.me/theorems/3d5d47af-9284-5cf8-bd94-324b71a425cf

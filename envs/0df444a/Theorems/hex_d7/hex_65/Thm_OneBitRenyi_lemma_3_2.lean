@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_65.Thm_OneBitRenyi_lemma_3_2
 -- name    : OneBitRenyi.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:41.784659+00:00
 -- url     : https://prove2.me/theorems/d7654a0d-d718-545c-bfff-fa8d82e19198

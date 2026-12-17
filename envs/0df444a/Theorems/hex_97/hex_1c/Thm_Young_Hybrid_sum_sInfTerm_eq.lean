@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1c.Thm_Young_Hybrid_sum_sInfTerm_eq
 -- name    : Young.Hybrid.sum_sInfTerm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:29.211805+00:00
 -- url     : https://prove2.me/theorems/971c57d0-1402-5a0f-99e1-290057f09777

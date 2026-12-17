@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ed.Thm_GlobalTheory_T_tautological_flag_det_isometric
 -- name    : GlobalTheory.T.tautological_flag_det_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:41:15.789256+00:00
 -- url     : https://prove2.me/theorems/c9ed0fe2-6e7a-5822-8683-ab6ed3abe90e

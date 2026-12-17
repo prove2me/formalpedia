@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_53.Thm_GlobalTheory_ChernCalc_PowCoh_dbar_transFld
 -- name    : GlobalTheory.ChernCalc.PowCoh.dbar_transFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:29:35.532568+00:00
 -- url     : https://prove2.me/theorems/fc5339ae-a5cc-5195-a963-7b4d1dca37ef

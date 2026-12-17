@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e9.Thm_UpperTheory_archimedean_section_on_component
 -- name    : UpperTheory.archimedean_section_on_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:45.077474+00:00
 -- url     : https://prove2.me/theorems/23e90819-5d25-59fc-97d8-8cf642a4e8f7

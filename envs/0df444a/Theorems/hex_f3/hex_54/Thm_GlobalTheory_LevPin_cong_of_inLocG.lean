@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_54.Thm_GlobalTheory_LevPin_cong_of_inLocG
 -- name    : GlobalTheory.LevPin.cong_of_inLocG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:20.695996+00:00
 -- url     : https://prove2.me/theorems/f3542119-e850-5e3a-94e7-ddb3b9b018ad

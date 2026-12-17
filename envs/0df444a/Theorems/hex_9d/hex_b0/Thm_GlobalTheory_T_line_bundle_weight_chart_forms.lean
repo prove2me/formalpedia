@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b0.Thm_GlobalTheory_T_line_bundle_weight_chart_forms
 -- name    : GlobalTheory.T.line_bundle_weight_chart_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:10.615886+00:00
 -- url     : https://prove2.me/theorems/9db0f954-604b-5e63-bde5-ef94647d0080

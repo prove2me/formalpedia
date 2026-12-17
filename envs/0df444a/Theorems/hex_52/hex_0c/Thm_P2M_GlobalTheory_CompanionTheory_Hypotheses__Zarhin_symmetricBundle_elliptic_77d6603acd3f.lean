@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_0c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_symmetricBundle_elliptic_77d6603acd3f
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_symmetricBundle_elliptic_77d6603acd3f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:18.601607+00:00
 -- url     : https://prove2.me/theorems/520c08a7-1bc2-542b-893b-fd3822a8879f

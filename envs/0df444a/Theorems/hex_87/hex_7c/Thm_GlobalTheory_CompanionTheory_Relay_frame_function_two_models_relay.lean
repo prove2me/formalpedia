@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_CompanionTheory_Relay_frame_function_two_models_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.frame_function_two_models_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:49:43.059931+00:00
 -- url     : https://prove2.me/theorems/877c3fb1-043e-502d-8d6c-d0a84b3a719d

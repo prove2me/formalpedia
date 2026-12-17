@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8e.Thm_UpperTheory_Gal_G3_pQuotUniq
 -- name    : UpperTheory.Gal.G3.pQuotUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:12.124721+00:00
 -- url     : https://prove2.me/theorems/af8e3d9a-f7f9-50c8-94d0-720698b44848

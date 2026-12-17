@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_d4.hex_06.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_SiegelWeilSchrodingerOfLocal
+-- name    : Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_SiegelWeilSchrodingerOfLocal
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:47:58.734607+00:00
+-- url     : https://prove2.me/theorems/d406028d-cfef-59b7-899b-5608ddd09cb1
+-- title:
+--   Siegel Weil Schrodinger Of Local
+-- statement:
+--   Definitions and structural lemmas for Siegel Weil Schrodinger Of Local, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/UnitarySchrodingerModel/SiegelWeilSchrodingerOfLocal.lean
+
+import Mathlib
+import Definitions.hex_1d.hex_cf.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaCoefficientOfConvergenceStatement
+import Definitions.hex_6a.hex_25.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHoldsStatement
+import Definitions.hex_4f.hex_ba.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_NondegenerateOfWhittakerStatement
+import Definitions.hex_35.hex_28.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerNondegenerateOfIwasawaStatement
+import Definitions.hex_8e.hex_28.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FockSplittingMaximalCompactStatement
+import Definitions.hex_23.hex_a8.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerAdditivityStatement
+import Definitions.hex_4d.hex_f1.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SphericalBigCell_IfrBAddOfWeilThetaConvergence
+import Definitions.hex_a8.hex_5a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingMonomialStatement
+import Definitions.hex_6a.hex_d7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DictionaryMaximalCompactPartsStatement
+import Definitions.hex_6a.hex_b2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_AnisotropyOfRangeStatement
+import Definitions.hex_79.hex_c3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_WhittakerMaximalCompactGeneralStatement
+import Definitions.hex_f9.hex_4a.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_VanishTop2
+import Definitions.hex_59.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaAutomorphicOfConvergenceStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace PositivityTheory.PfSWUS
+open PositivityTheory.Rg.Sw.Glob
+end PositivityTheory.PfSWUS
+end
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f0.Thm_GlobalTheory_T_exists_isCoordMat_of_isLieLat_of_isGrLat
 -- name    : GlobalTheory.T.exists_isCoordMat_of_isLieLat_of_isGrLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:02.734657+00:00
 -- url     : https://prove2.me/theorems/36f02292-2046-502c-8c7e-9fb6bbb897e3

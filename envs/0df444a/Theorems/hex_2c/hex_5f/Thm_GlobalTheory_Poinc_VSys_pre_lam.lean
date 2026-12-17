@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_5f.Thm_GlobalTheory_Poinc_VSys_pre_lam
 -- name    : GlobalTheory.Poinc.VSys.pre_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:11.323873+00:00
 -- url     : https://prove2.me/theorems/2c5f0b7d-3153-53d1-b8c0-45aed4b4c85c

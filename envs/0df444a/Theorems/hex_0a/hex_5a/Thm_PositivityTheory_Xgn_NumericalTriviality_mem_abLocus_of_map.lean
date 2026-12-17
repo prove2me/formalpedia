@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5a.Thm_PositivityTheory_Xgn_NumericalTriviality_mem_abLocus_of_map
 -- name    : PositivityTheory.Xgn.NumericalTriviality.mem_abLocus_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:21.31476+00:00
 -- url     : https://prove2.me/theorems/0a5af123-fd12-57f8-ba04-ffdb2cebaab7

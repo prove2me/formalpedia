@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0c.Thm_GlobalTheory_T_rank_le_fubiniStudy_boxFamily
 -- name    : GlobalTheory.T.rank_le_fubiniStudy_boxFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:12.289737+00:00
 -- url     : https://prove2.me/theorems/a70c53fa-1ea9-5d86-ab03-c5b6c98d98df

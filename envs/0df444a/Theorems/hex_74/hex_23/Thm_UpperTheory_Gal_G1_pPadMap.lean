@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_23.Thm_UpperTheory_Gal_G1_pPadMap
 -- name    : UpperTheory.Gal.G1.pPadMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:26.209059+00:00
 -- url     : https://prove2.me/theorems/7423c4b7-1de6-5595-9d7f-f405c84b0013

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_cc.Thm_GlobalTheory_Poinc_Sep_Model_tate_tauIn
 -- name    : GlobalTheory.Poinc.Sep.Model.tate_tauIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:11.374411+00:00
 -- url     : https://prove2.me/theorems/88ccd437-2404-5f6a-9566-b3a00572a96c

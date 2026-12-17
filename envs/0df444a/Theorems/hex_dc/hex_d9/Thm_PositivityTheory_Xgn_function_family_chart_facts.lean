@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d9.Thm_PositivityTheory_Xgn_function_family_chart_facts
 -- name    : PositivityTheory.Xgn.function_family_chart_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:22.005792+00:00
 -- url     : https://prove2.me/theorems/dcd9ad55-a55f-59b7-a57f-0fe150f91689

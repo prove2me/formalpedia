@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_b8.Thm_GlobalTheory_PairStep_exists_pos_kltAt_add_smul
 -- name    : GlobalTheory.PairStep.exists_pos_kltAt_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:57:39.479024+00:00
 -- url     : https://prove2.me/theorems/42b8e80b-460d-522c-8f32-deee17fbb71d

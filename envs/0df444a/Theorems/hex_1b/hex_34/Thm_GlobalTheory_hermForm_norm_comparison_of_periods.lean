@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_34.Thm_GlobalTheory_hermForm_norm_comparison_of_periods
 -- name    : GlobalTheory.hermForm_norm_comparison_of_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:17.157026+00:00
 -- url     : https://prove2.me/theorems/1b34fef8-c656-53dc-b239-0235df5bc2fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6e.Thm_GlobalTheory_ShFam_Pad_FinLB_existsUnique_lift
 -- name    : GlobalTheory.ShFam.Pad.FinLB.existsUnique_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:26.617818+00:00
 -- url     : https://prove2.me/theorems/e56ec026-b63a-5f3c-872d-09353ea98adf

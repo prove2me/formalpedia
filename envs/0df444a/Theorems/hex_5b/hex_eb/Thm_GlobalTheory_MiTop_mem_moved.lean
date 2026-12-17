@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_eb.Thm_GlobalTheory_MiTop_mem_moved
 -- name    : GlobalTheory.MiTop.mem_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:10.592271+00:00
 -- url     : https://prove2.me/theorems/5beba002-f076-5e7f-b93f-16f7d07700a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_4b.Thm_GlobalTheory_T_exists_snc_coordinates_complexPoint_smoothVariety
 -- name    : GlobalTheory.T.exists_snc_coordinates_complexPoint_smoothVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:45:23.324544+00:00
 -- url     : https://prove2.me/theorems/b44bc859-8418-5f46-9674-f4bfbe2e8654

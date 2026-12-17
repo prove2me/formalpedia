@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b1.Thm_GlobalTheory_CompanionTheory_MM_matchMono
 -- name    : GlobalTheory.CompanionTheory.MM.matchMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:48:08.027926+00:00
 -- url     : https://prove2.me/theorems/35b1586a-2a8f-5cb8-be25-0ee5deda7808

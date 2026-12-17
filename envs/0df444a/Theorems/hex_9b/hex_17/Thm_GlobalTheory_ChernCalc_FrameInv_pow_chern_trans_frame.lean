@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_17.Thm_GlobalTheory_ChernCalc_FrameInv_pow_chern_trans_frame
 -- name    : GlobalTheory.ChernCalc.FrameInv.pow_chern_trans_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:40.532634+00:00
 -- url     : https://prove2.me/theorems/9b174c91-34af-5f9a-8856-398fdee64fe3

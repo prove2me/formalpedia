@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_45.Thm_Formalism_L2_Ker_Base_kappa_toCar
 -- name    : Formalism.L2.Ker.Base.kappa_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:12.661961+00:00
 -- url     : https://prove2.me/theorems/f84592fb-5498-5abe-976b-fcc680160fe5

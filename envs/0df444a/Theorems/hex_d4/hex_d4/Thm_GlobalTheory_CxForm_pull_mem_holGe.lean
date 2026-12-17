@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d4.Thm_GlobalTheory_CxForm_pull_mem_holGe
 -- name    : GlobalTheory.CxForm.pull_mem_holGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:37:24.596813+00:00
 -- url     : https://prove2.me/theorems/d4d44936-b463-5431-a3f3-9ba75884ca24

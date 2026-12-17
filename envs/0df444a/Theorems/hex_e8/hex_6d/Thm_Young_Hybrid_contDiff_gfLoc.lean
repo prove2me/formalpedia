@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6d.Thm_Young_Hybrid_contDiff_gfLoc
 -- name    : Young.Hybrid.contDiff_gfLoc
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:18:10.211245+00:00
 -- url     : https://prove2.me/theorems/e86d7408-1130-57b5-aafc-a99fb2d1d5c7

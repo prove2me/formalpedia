@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_42.Thm_RealTsirelson_eq_81_85
 -- name    : RealTsirelson.eq_81_85
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:55.130937+00:00
 -- url     : https://prove2.me/theorems/8d425c45-b717-518e-a861-1f0794d561af

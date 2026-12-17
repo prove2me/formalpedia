@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_49.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_register_pulse_history
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.register_pulse_history
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T05:18:41.633695+00:00
 -- url     : https://prove2.me/theorems/3449ef75-02c3-57e7-8fc5-b2c79b9cd547

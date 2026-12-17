@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_5c.Thm_WeldedTreeHard_lemma_2_8
 -- name    : WeldedTreeHard.lemma_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:51.287538+00:00
 -- url     : https://prove2.me/theorems/785c8150-fec0-5859-aff7-63e16e03ea80

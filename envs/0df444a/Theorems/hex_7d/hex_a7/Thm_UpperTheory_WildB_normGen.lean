@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_a7.Thm_UpperTheory_WildB_normGen
 -- name    : UpperTheory.WildB.normGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:09.000046+00:00
 -- url     : https://prove2.me/theorems/7da7cb32-5b8b-5db3-a216-4abdd187c028

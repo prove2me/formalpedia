@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_8f.Thm_GlobalTheory_Mum_FibConn_fib_conn
 -- name    : GlobalTheory.Mum.FibConn.fib_conn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:50.058073+00:00
 -- url     : https://prove2.me/theorems/698fbaf7-4810-510c-ad39-771e8ea3a800

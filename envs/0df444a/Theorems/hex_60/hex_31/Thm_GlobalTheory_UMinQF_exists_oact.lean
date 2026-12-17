@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_31.Thm_GlobalTheory_UMinQF_exists_oact
 -- name    : GlobalTheory.UMinQF.exists_oact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:13.866789+00:00
 -- url     : https://prove2.me/theorems/60311f5a-2660-5275-876c-2b0b7ba2ced7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0c.Thm_GlobalTheory_UMin_IntTheta_at_cdvr
 -- name    : GlobalTheory.UMin.IntTheta.at_cdvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:31.522196+00:00
 -- url     : https://prove2.me/theorems/fa0c811d-a754-5bdd-9de5-48091b798174

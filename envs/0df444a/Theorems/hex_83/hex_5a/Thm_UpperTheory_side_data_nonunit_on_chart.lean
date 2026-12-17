@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5a.Thm_UpperTheory_side_data_nonunit_on_chart
 -- name    : UpperTheory.side_data_nonunit_on_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:35.983551+00:00
 -- url     : https://prove2.me/theorems/835af418-ae4c-5f1e-b97f-7cb2c46945f5

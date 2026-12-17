@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_73.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_scal
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.scal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:09:05.967519+00:00
 -- url     : https://prove2.me/theorems/2b730add-ba8a-51d0-8a4a-985fb77d1f6c

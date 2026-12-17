@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_66.Thm_GlobalTheory_VertFibre_num_fnB_const
 -- name    : GlobalTheory.VertFibre.num_fnB_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:40.902117+00:00
 -- url     : https://prove2.me/theorems/e466c0d9-68af-5218-a836-244f5960776a

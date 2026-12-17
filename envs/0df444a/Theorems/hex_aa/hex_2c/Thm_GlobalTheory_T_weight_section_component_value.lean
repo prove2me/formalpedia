@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2c.Thm_GlobalTheory_T_weight_section_component_value
 -- name    : GlobalTheory.T.weight_section_component_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:48:30.619413+00:00
 -- url     : https://prove2.me/theorems/aa2cc542-e567-54f9-a750-366c29a18ffe

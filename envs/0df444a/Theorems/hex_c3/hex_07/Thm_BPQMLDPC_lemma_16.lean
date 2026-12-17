@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_07.Thm_BPQMLDPC_lemma_16
 -- name    : BPQMLDPC.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:23.08412+00:00
 -- url     : https://prove2.me/theorems/c30758b7-fffe-5b31-aa1c-fd39c2c926bc

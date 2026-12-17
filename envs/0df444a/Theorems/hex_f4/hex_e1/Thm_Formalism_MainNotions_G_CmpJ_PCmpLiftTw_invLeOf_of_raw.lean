@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e1.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftTw_invLeOf_of_raw
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftTw.invLeOf_of_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:46.702488+00:00
 -- url     : https://prove2.me/theorems/f4e14cd2-4963-5cbf-b42e-ce39f90d8d54

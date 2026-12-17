@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d2.Thm_GlobalTheory_ProdUnif_isBoxGen_cub
 -- name    : GlobalTheory.ProdUnif.isBoxGen_cub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:14.878581+00:00
 -- url     : https://prove2.me/theorems/b6d2cfe1-05d6-545c-bfac-279ac0299516

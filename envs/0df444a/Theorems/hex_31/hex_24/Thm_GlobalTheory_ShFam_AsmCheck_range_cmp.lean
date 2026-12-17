@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_24.Thm_GlobalTheory_ShFam_AsmCheck_range_cmp
 -- name    : GlobalTheory.ShFam.AsmCheck.range_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:53.868346+00:00
 -- url     : https://prove2.me/theorems/3124a71a-df9e-5c63-a5e9-55ce622c22ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1d.Thm_PositivityTheory_jumpWindows_mirabolic_induction_step_holds
 -- name    : PositivityTheory.jumpWindows.mirabolic_induction_step_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:08.798095+00:00
 -- url     : https://prove2.me/theorems/341dc466-91b7-52c5-a4f7-e518951bb6d6

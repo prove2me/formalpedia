@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f6.Thm_PositivityTheory_ResPlug_GEndGen_isLocallyGeneratedByNonZeroDivisor_comap_blowup
 -- name    : PositivityTheory.ResPlug.GEndGen.isLocallyGeneratedByNonZeroDivisor_comap_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:42.163936+00:00
 -- url     : https://prove2.me/theorems/2ef611d5-e4e3-553b-8b78-919c02515f27

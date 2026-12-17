@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3d.Thm_GlobalTheory_T_exists_holomorphic_latticeBasis_punctPolydiscCover_polyGrowth
 -- name    : GlobalTheory.T.exists_holomorphic_latticeBasis_punctPolydiscCover_polyGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:26.432634+00:00
 -- url     : https://prove2.me/theorems/8c3dd687-6c38-5491-8a89-77e265669066

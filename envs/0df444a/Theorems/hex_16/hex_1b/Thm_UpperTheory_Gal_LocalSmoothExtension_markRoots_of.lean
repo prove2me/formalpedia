@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1b.Thm_UpperTheory_Gal_LocalSmoothExtension_markRoots_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.markRoots_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:49.187906+00:00
 -- url     : https://prove2.me/theorems/161b35d4-5358-57fd-af8f-daf41b6db6c3

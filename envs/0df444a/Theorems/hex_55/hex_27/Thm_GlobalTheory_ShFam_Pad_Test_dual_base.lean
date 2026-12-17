@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_27.Thm_GlobalTheory_ShFam_Pad_Test_dual_base
 -- name    : GlobalTheory.ShFam.Pad.Test.dual_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:08.333229+00:00
 -- url     : https://prove2.me/theorems/55270768-2c07-53fe-8fb4-99ecbafcadc7

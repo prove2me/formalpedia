@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9c.Thm_GlobalTheory_Mum_AnySec_gs_one
 -- name    : GlobalTheory.Mum.AnySec.gs_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:20.925755+00:00
 -- url     : https://prove2.me/theorems/a89ceb35-5f7e-5685-a440-54c456c910c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_37.Thm_GlobalTheory_TChart_isComplAt_intCast_rat
 -- name    : GlobalTheory.TChart.isComplAt_intCast_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:48.774629+00:00
 -- url     : https://prove2.me/theorems/9c370849-d768-50cb-8725-f15537c058f0

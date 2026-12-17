@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_73.Thm_TargetingNoTransfers_theorem_2
 -- name    : TargetingNoTransfers.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:50:49.8786+00:00
 -- url     : https://prove2.me/theorems/0f734545-a5e6-5494-ae22-832101cb1ffe

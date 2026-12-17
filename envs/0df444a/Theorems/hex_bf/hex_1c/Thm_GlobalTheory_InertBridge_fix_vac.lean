@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_GlobalTheory_InertBridge_fix_vac
 -- name    : GlobalTheory.InertBridge.fix_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:53.532455+00:00
 -- url     : https://prove2.me/theorems/bf1c9a28-2c0c-5e3b-a47b-d970281be39c

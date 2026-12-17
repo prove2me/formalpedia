@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_40.Thm_SuperaddPerm_lemma_3_2
 -- name    : SuperaddPerm.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:35:20.005684+00:00
 -- url     : https://prove2.me/theorems/e0406c50-5be6-5473-aeab-14282e0d1eff

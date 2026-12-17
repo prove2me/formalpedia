@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_93.Thm_UpperTheory_Gal_FiniteEtaleModels_lCount_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.lCount_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:05.915476+00:00
 -- url     : https://prove2.me/theorems/6293c642-565c-5724-add9-a25ba3eb6de6

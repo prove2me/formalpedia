@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_99.Thm_GlobalTheory_ThickSep_exists_short
 -- name    : GlobalTheory.ThickSep.exists_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:30.054666+00:00
 -- url     : https://prove2.me/theorems/9099406a-91cf-5d1f-a712-fe444cfe258b

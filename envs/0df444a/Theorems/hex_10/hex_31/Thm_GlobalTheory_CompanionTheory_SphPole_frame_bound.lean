@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_31.Thm_GlobalTheory_CompanionTheory_SphPole_frame_bound
 -- name    : GlobalTheory.CompanionTheory.SphPole.frame_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:40.281932+00:00
 -- url     : https://prove2.me/theorems/10317715-80a1-510c-bf5d-b953bd6416fa

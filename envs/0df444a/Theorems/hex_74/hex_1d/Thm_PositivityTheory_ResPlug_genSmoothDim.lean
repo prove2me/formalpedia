@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_1d.Thm_PositivityTheory_ResPlug_genSmoothDim
 -- name    : PositivityTheory.ResPlug.genSmoothDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:28.133493+00:00
 -- url     : https://prove2.me/theorems/741d28a3-aa98-515a-8aa4-9fa2b119d709

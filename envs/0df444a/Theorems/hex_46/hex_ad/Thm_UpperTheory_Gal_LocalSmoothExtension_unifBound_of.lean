@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ad.Thm_UpperTheory_Gal_LocalSmoothExtension_unifBound_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.unifBound_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:12.217873+00:00
 -- url     : https://prove2.me/theorems/46ad6f39-c5c4-5336-8bcf-8a78f998934d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a5.Thm_UpperTheory_Lit_Bur_topCfg
 -- name    : UpperTheory.Lit.Bur.topCfg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:46.690047+00:00
 -- url     : https://prove2.me/theorems/40a5c585-4d9e-54f3-b231-d499d9acc61e

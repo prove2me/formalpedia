@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d6.Thm_GlobalTheory_ShFam_Mumford_mumfordU_shimOf
 -- name    : GlobalTheory.ShFam.Mumford.mumfordU_shimOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:06.736084+00:00
 -- url     : https://prove2.me/theorems/87d65626-513a-5633-9757-b22f541f680b

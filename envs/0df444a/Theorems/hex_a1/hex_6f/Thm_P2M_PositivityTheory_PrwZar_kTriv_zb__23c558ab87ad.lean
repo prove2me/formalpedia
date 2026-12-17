@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6f.Thm_P2M_PositivityTheory_PrwZar_kTriv_zb__23c558ab87ad
 -- name    : P2M_PositivityTheory_PrwZar_kTriv_zb__23c558ab87ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:10.706618+00:00
 -- url     : https://prove2.me/theorems/a16fbdda-2623-54dd-88dd-4bc0e87f2ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a9.Thm_LocalDecodersFT_lemma_3_6
 -- name    : LocalDecodersFT.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:30.582972+00:00
 -- url     : https://prove2.me/theorems/56a99c37-1d3a-526c-a5cc-9d66533fc3c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3d.Thm_GlobalTheory_T_integrableAgainstMixedChernForm_iff_pull_iso
 -- name    : GlobalTheory.T.integrableAgainstMixedChernForm_iff_pull_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:52.657863+00:00
 -- url     : https://prove2.me/theorems/893dac28-04b1-5343-add2-d45135b0f3a2

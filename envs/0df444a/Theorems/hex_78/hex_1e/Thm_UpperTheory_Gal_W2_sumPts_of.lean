@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1e.Thm_UpperTheory_Gal_W2_sumPts_of
 -- name    : UpperTheory.Gal.W2.sumPts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:59.933942+00:00
 -- url     : https://prove2.me/theorems/781e79de-6022-5cb5-97e8-7261454d175a

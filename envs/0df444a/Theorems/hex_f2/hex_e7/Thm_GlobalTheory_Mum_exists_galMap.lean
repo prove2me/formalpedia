@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e7.Thm_GlobalTheory_Mum_exists_galMap
 -- name    : GlobalTheory.Mum.exists_galMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:27.458782+00:00
 -- url     : https://prove2.me/theorems/f2e74d9a-bbd7-5729-b11b-86d4c4dd1d8b

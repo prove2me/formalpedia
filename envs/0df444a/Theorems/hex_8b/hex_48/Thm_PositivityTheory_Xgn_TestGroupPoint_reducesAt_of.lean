@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_48.Thm_PositivityTheory_Xgn_TestGroupPoint_reducesAt_of
 -- name    : PositivityTheory.Xgn.TestGroupPoint.reducesAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:33.900259+00:00
 -- url     : https://prove2.me/theorems/8b48c829-e52b-54c1-90d7-a348d74d790c

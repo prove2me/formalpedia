@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_35.Thm_UpperTheory_Gal_G1_pFinCls
 -- name    : UpperTheory.Gal.G1.pFinCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:19.550165+00:00
 -- url     : https://prove2.me/theorems/87359b20-eedc-5ed5-bb4f-4854f691cd8b

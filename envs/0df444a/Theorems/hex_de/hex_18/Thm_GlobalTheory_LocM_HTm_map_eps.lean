@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_18.Thm_GlobalTheory_LocM_HTm_map_eps
 -- name    : GlobalTheory.LocM.HTm.map_eps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:51.643196+00:00
 -- url     : https://prove2.me/theorems/de18ec56-5b96-5eee-b253-a18d0b8f90ea

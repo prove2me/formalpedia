@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fe.Thm_GlobalTheory_MixHt_transport
 -- name    : GlobalTheory.MixHt.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:02.814771+00:00
 -- url     : https://prove2.me/theorems/95fe57e9-c4a4-5324-8c8b-1f7702a04e2c

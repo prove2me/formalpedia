@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_34.Thm_PositivityTheory_Xj7N_norm_small_le
 -- name    : PositivityTheory.Xj7N.norm_small_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:55.731951+00:00
 -- url     : https://prove2.me/theorems/123455a0-2534-5c16-9f7b-554439b81019

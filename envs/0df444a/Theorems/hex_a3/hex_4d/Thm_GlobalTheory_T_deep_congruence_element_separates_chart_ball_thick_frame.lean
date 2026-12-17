@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_4d.Thm_GlobalTheory_T_deep_congruence_element_separates_chart_ball_thick_frame
 -- name    : GlobalTheory.T.deep_congruence_element_separates_chart_ball_thick_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:08.859118+00:00
 -- url     : https://prove2.me/theorems/a34d87c9-b876-52ee-9fa1-fa80d030358e

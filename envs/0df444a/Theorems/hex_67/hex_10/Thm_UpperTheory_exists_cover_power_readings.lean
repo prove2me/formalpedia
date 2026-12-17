@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_10.Thm_UpperTheory_exists_cover_power_readings
 -- name    : UpperTheory.exists_cover_power_readings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:13.94511+00:00
 -- url     : https://prove2.me/theorems/6710852f-59dc-5275-9e38-085744d0c791

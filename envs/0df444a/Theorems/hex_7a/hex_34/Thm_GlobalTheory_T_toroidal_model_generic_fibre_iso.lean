@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_34.Thm_GlobalTheory_T_toroidal_model_generic_fibre_iso
 -- name    : GlobalTheory.T.toroidal_model_generic_fibre_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:33:44.863357+00:00
 -- url     : https://prove2.me/theorems/7a344d7c-9909-57ad-872a-9d9c2db6bf5e

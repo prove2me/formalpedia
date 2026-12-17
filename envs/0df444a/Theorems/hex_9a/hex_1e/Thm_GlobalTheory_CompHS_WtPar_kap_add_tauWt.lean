@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1e.Thm_GlobalTheory_CompHS_WtPar_kap_add_tauWt
 -- name    : GlobalTheory.CompHS.WtPar.kap_add_tauWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:30.904616+00:00
 -- url     : https://prove2.me/theorems/9a1e52e2-83ee-53ac-a966-e24bab2bff34

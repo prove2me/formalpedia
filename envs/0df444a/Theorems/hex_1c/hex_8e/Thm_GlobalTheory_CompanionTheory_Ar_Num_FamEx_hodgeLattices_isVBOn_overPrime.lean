@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8e.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_hodgeLattices_isVBOn_overPrime
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.hodgeLattices_isVBOn_overPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:29:42.17531+00:00
 -- url     : https://prove2.me/theorems/1c8eda5f-3799-5e92-9ab1-32beffa5e1d7

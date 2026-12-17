@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f9.Thm_Formalism_L2_Ker_isChi_ofRec
 -- name    : Formalism.L2.Ker.isChi_ofRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:13.24976+00:00
 -- url     : https://prove2.me/theorems/9bf9d0a0-dd7f-5831-ba7d-eb7a0d5d9c94

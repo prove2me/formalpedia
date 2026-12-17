@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c6.Thm_UpperTheory_baseExtension_holds
 -- name    : UpperTheory.baseExtension_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:45.233394+00:00
 -- url     : https://prove2.me/theorems/14c61a87-a8a9-5981-801a-5743371eea07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_71.Thm_Young_Hybrid_pairs_bound_total
 -- name    : Young.Hybrid.pairs_bound_total
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:34.636496+00:00
 -- url     : https://prove2.me/theorems/217180cc-dbec-56cf-ae8a-2bcb190c2260

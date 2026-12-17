@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_98.Thm_GlobalTheory_UPel_HT_LieLin_lieHer_iff_mat
 -- name    : GlobalTheory.UPel.HT.LieLin.lieHer_iff_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:58.301482+00:00
 -- url     : https://prove2.me/theorems/07983b03-c403-53ba-983e-ffea629a48ce

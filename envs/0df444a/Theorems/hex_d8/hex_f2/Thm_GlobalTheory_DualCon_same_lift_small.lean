@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f2.Thm_GlobalTheory_DualCon_same_lift_small
 -- name    : GlobalTheory.DualCon.same_lift_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:49:42.745966+00:00
 -- url     : https://prove2.me/theorems/d8f22afd-9f5f-5237-beed-ff992284caec

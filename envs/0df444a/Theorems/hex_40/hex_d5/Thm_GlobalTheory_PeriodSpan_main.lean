@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d5.Thm_GlobalTheory_PeriodSpan_main
 -- name    : GlobalTheory.PeriodSpan.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:28.575508+00:00
 -- url     : https://prove2.me/theorems/40d54d4e-83de-50b6-b3b6-a3a3afd63927

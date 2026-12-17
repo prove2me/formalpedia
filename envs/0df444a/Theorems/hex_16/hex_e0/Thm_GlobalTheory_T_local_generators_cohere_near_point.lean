@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_e0.Thm_GlobalTheory_T_local_generators_cohere_near_point
 -- name    : GlobalTheory.T.local_generators_cohere_near_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:28:19.459753+00:00
 -- url     : https://prove2.me/theorems/16e0b2fc-b40e-5700-8251-3bd780e18d1b

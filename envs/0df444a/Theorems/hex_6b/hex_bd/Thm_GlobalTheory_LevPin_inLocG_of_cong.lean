@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bd.Thm_GlobalTheory_LevPin_inLocG_of_cong
 -- name    : GlobalTheory.LevPin.inLocG_of_cong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:52.273893+00:00
 -- url     : https://prove2.me/theorems/6bbd7ed4-d318-5f6e-a8d4-759042377a4c

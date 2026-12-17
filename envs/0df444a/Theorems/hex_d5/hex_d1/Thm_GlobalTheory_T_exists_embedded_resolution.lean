@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d1.Thm_GlobalTheory_T_exists_embedded_resolution
 -- name    : GlobalTheory.T.exists_embedded_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:24:21.33831+00:00
 -- url     : https://prove2.me/theorems/d5d18de2-cee6-5e4e-8380-558d0f0e553b

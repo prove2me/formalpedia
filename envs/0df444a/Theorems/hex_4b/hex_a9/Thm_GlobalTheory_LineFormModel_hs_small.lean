@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a9.Thm_GlobalTheory_LineFormModel_hs_small
 -- name    : GlobalTheory.LineFormModel.hs_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:13.186515+00:00
 -- url     : https://prove2.me/theorems/4ba99da0-8485-50c0-b396-65298d159270

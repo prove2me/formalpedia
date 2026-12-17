@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_62.Thm_GlobalTheory_FlagCell2_cellMap_image_eq
 -- name    : GlobalTheory.FlagCell2.cellMap_image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:11.428242+00:00
 -- url     : https://prove2.me/theorems/f2622b88-d176-5323-af4e-d63afcc11cd1

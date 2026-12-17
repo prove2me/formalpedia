@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7a.Thm_RootFieldNumerics_hasPer_conj
 -- name    : RootFieldNumerics.hasPer_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:49.822886+00:00
 -- url     : https://prove2.me/theorems/db7af5ef-2b33-511f-84e0-6cbe8333b8f9

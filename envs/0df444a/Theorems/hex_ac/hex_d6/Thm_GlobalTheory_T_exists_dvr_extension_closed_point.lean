@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d6.Thm_GlobalTheory_T_exists_dvr_extension_closed_point
 -- name    : GlobalTheory.T.exists_dvr_extension_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:25.287341+00:00
 -- url     : https://prove2.me/theorems/acd68284-959c-551b-aece-2ed7925793b6

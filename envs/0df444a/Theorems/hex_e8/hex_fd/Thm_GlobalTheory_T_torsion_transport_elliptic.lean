@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_fd.Thm_GlobalTheory_T_torsion_transport_elliptic
 -- name    : GlobalTheory.T.torsion_transport_elliptic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:59.486564+00:00
 -- url     : https://prove2.me/theorems/e8fd9f04-de90-585a-89a9-f23145f2a45c

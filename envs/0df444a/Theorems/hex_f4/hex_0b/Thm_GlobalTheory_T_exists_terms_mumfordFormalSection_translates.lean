@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_0b.Thm_GlobalTheory_T_exists_terms_mumfordFormalSection_translates
 -- name    : GlobalTheory.T.exists_terms_mumfordFormalSection_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:26.477637+00:00
 -- url     : https://prove2.me/theorems/f40b9087-2f5c-5692-897b-eb965cd0deae

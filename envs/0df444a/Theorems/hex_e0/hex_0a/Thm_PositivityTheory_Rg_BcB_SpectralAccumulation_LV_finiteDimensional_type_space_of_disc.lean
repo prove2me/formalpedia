@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_0a.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_finiteDimensional_type_space_of_disc
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.finiteDimensional_type_space_of_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:17.857275+00:00
 -- url     : https://prove2.me/theorems/e00aba82-b9e2-5981-a219-27aebe59e962

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ed.Thm_UpperTheory_Gal_FiniteEtaleModels_etaPtB_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.etaPtB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:13.915485+00:00
 -- url     : https://prove2.me/theorems/cced23ef-8957-5adb-9134-16c71d82f5ae

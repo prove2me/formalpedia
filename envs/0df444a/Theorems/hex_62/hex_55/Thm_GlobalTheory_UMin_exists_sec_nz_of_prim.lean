@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_55.Thm_GlobalTheory_UMin_exists_sec_nz_of_prim
 -- name    : GlobalTheory.UMin.exists_sec_nz_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:32.405991+00:00
 -- url     : https://prove2.me/theorems/62555cba-56cd-50d7-98ea-f5314171c767

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_47.Thm_UpperTheory_Gal_W2_Seed_pFormCoord
 -- name    : UpperTheory.Gal.W2.Seed.pFormCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:33.71179+00:00
 -- url     : https://prove2.me/theorems/484782f4-4029-51ac-a595-94afb71bd1cb

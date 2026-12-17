@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_19.Thm_GlobalTheory_T_inertPlace_integralUnitaryPoints_fix_vacuum
 -- name    : GlobalTheory.T.inertPlace_integralUnitaryPoints_fix_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:18:58.803151+00:00
 -- url     : https://prove2.me/theorems/da19826f-f56d-5597-9e1a-33be995b8208

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ee.Thm_GlobalTheory_T_arithmeticSurface_fibre_isProjOver_zmod_dim_le_one
 -- name    : GlobalTheory.T.arithmeticSurface_fibre_isProjOver_zmod_dim_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:26.554473+00:00
 -- url     : https://prove2.me/theorems/9dee0a5c-88b4-54a2-bb4e-f3ec222118e7

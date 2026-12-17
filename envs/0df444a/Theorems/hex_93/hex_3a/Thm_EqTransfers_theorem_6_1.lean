@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_3a.Thm_EqTransfers_theorem_6_1
 -- name    : EqTransfers.theorem_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:19:03.113485+00:00
 -- url     : https://prove2.me/theorems/933a1300-6cc0-5fce-bde6-50dd171719a9

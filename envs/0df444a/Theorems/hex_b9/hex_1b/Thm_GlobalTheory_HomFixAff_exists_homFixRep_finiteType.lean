@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1b.Thm_GlobalTheory_HomFixAff_exists_homFixRep_finiteType
 -- name    : GlobalTheory.HomFixAff.exists_homFixRep_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:49.211865+00:00
 -- url     : https://prove2.me/theorems/b91b4465-b46d-52ba-9b3a-03db27ad5141

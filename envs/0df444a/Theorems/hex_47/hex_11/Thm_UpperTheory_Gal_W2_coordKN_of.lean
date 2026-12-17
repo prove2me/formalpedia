@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_11.Thm_UpperTheory_Gal_W2_coordKN_of
 -- name    : UpperTheory.Gal.W2.coordKN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:28.188634+00:00
 -- url     : https://prove2.me/theorems/471103f8-87ed-5011-9a00-98f03569c35c

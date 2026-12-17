@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7c.Thm_GlobalTheory_TInj_ext_id
 -- name    : GlobalTheory.TInj.ext_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:45.657983+00:00
 -- url     : https://prove2.me/theorems/0c7c441b-f52f-5cb2-ae99-6d6c5c20485e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_09.Thm_GlobalTheory_T_principalSiegel_descends_finiteType_subring
 -- name    : GlobalTheory.T.principalSiegel_descends_finiteType_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:27.390362+00:00
 -- url     : https://prove2.me/theorems/02097a00-368a-5437-a571-4144172d3a13

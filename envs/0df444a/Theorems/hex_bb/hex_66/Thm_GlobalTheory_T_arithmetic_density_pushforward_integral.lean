@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_66.Thm_GlobalTheory_T_arithmetic_density_pushforward_integral
 -- name    : GlobalTheory.T.arithmetic_density_pushforward_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:40.017352+00:00
 -- url     : https://prove2.me/theorems/bb668ce7-4aa9-56df-88e8-c2c1939e323c

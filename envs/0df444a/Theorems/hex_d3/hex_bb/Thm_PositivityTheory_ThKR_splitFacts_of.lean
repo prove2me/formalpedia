@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_bb.Thm_PositivityTheory_ThKR_splitFacts_of
 -- name    : PositivityTheory.ThKR.splitFacts_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:31.183904+00:00
 -- url     : https://prove2.me/theorems/d3bb332e-095c-5561-a18a-fcf422896969

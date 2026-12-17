@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5a.Thm_PositivityTheory_Rg_Rsw_Kplug_resKilled_of_leaves
 -- name    : PositivityTheory.Rg.Rsw.Kplug.resKilled_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:37.540603+00:00
 -- url     : https://prove2.me/theorems/7c5a9259-174f-555c-a217-c0141b1e87a3

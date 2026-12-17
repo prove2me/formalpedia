@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e4.Thm_UpperTheory_lattice_data_valuation_of_difference
 -- name    : UpperTheory.lattice_data_valuation_of_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:48.191474+00:00
 -- url     : https://prove2.me/theorems/6ee4b3a0-708c-5f59-94bf-6b44546eb7bf

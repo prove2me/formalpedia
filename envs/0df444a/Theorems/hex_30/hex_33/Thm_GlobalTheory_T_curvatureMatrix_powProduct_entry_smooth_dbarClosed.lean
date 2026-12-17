@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_33.Thm_GlobalTheory_T_curvatureMatrix_powProduct_entry_smooth_dbarClosed
 -- name    : GlobalTheory.T.curvatureMatrix_powProduct_entry_smooth_dbarClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:13.567484+00:00
 -- url     : https://prove2.me/theorems/3033382f-b046-539a-92ac-95bd4da37a44

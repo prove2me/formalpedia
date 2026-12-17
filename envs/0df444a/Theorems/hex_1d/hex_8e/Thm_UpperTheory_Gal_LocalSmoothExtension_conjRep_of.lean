@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_8e.Thm_UpperTheory_Gal_LocalSmoothExtension_conjRep_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.conjRep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:33.856906+00:00
 -- url     : https://prove2.me/theorems/1d8e2a62-59c1-54b4-a56d-bb2050a65302

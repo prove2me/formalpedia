@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5c.Thm_GlobalTheory_CompProport_exists_flagTor
 -- name    : GlobalTheory.CompProport.exists_flagTor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:51.123762+00:00
 -- url     : https://prove2.me/theorems/155c5cad-0c3c-540e-a556-100e590b476a

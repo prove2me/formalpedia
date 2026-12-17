@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ae.Thm_GlobalTheory_ShFam_BdArc_ArcLat_exists_continuous_latBasis_of_arc
 -- name    : GlobalTheory.ShFam.BdArc.ArcLat.exists_continuous_latBasis_of_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:56.094632+00:00
 -- url     : https://prove2.me/theorems/47ae81e1-504d-55c9-862a-f759d0ced56b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d4.Thm_GlobalTheory_ShFam_Pad_AdmTest_exists_member
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.exists_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:36.274795+00:00
 -- url     : https://prove2.me/theorems/ead4a54d-25c3-52b6-aad3-08d9ee954d24

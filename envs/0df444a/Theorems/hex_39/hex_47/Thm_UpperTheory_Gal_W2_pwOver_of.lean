@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_47.Thm_UpperTheory_Gal_W2_pwOver_of
 -- name    : UpperTheory.Gal.W2.pwOver_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:36.439475+00:00
 -- url     : https://prove2.me/theorems/3947ee3a-2246-50d0-bb40-ee9130248954

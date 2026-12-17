@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_91.Thm_PositivityTheory_ResPlug_FromRes_isBlowupSeq_topMap
 -- name    : PositivityTheory.ResPlug.FromRes.isBlowupSeq_topMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:02:29.487602+00:00
 -- url     : https://prove2.me/theorems/85911e4d-7abf-5609-83fd-f67bdf8ab87c

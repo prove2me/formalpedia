@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_42.Thm_PositivityTheory_HtPt_Kftwo_exists_square
 -- name    : PositivityTheory.HtPt.Kftwo.exists_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:23.098029+00:00
 -- url     : https://prove2.me/theorems/2a42b407-e55d-52fe-8561-f2ecebde9c80

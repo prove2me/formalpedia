@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_21.Thm_GlobalTheory_FlagIrrFld_irreducibleSpace_of_isFlagBundle
 -- name    : GlobalTheory.FlagIrrFld.irreducibleSpace_of_isFlagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:08.975658+00:00
 -- url     : https://prove2.me/theorems/ba2172d5-45c0-5129-9cb2-077e41685f38

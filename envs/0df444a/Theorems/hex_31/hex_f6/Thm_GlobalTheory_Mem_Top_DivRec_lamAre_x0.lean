@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f6.Thm_GlobalTheory_Mem_Top_DivRec_lamAre_x0
 -- name    : GlobalTheory.Mem.Top.DivRec.lamAre_x0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:55.837113+00:00
 -- url     : https://prove2.me/theorems/31f683c7-c51e-5d40-8d0e-d13cbdd14030

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_1c.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_eval_xyP
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.eval_xyP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:43:31.25213+00:00
 -- url     : https://prove2.me/theorems/aa1c8171-06e6-5052-bb83-82f8c93fa88b

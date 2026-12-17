@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_0d.Thm_PositivityTheory_ResPlug_resK_of_resolution_of_principalisation
 -- name    : PositivityTheory.ResPlug.resK_of_resolution_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:23.089756+00:00
 -- url     : https://prove2.me/theorems/9a0db2ab-3f96-5ec4-b9d4-36683f9712e3

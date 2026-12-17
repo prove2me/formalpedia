@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6b.Thm_UpperTheory_Gal_W2_lineBasis_of
 -- name    : UpperTheory.Gal.W2.lineBasis_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:28.247759+00:00
 -- url     : https://prove2.me/theorems/c46bdaab-c3cc-592b-bbaa-8c814d0f1a77

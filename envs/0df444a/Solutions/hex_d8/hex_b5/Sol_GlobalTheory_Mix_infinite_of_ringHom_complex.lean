@@ -1,0 +1,50 @@
+-- Prove2me | solution 1 for GlobalTheory.Mix.infinite_of_ringHom_complex
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T18:10:44.290495+00:00
+-- url     : https://prove2.me/submissions/32b53867-f06d-427a-8951-321f6438e97b
+
+import Mathlib
+import Definitions.hex_8b.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DensConst
+import Definitions.hex_72.hex_9b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ContinuousBcPt
+import Definitions.hex_81.hex_b2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsAmbOfIsArithVar
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_12.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalSectionDivisorPullbackGeneric
+import Definitions.hex_ad.hex_55.Def_ReciprocityTheory_AnalyticForms_PotentialTheory_ProjectiveLineFubiniStudyFacts
+import Definitions.hex_ac.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReciprocityDefectAddBundleSectionStatement
+import Definitions.hex_76.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteCoheightOneNotMemOpenStatement
+import Definitions.hex_df.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmoothSemipositiveWeightOfGenerated
+import Definitions.hex_c7.hex_86.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReciprocitySectionsGeneratedBundlesStatement
+import Definitions.hex_6e.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGeneratedTwistSectionNonvanishingFiniteSetStatement
+import Definitions.hex_b6.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithReciprocityNoCommonDivisorProjective
+import Theorems.hex_b7.hex_10.Thm_GlobalTheory_Ex_ArcF_charZero
+import Theorems.hex_6e.hex_e3.Thm_GlobalTheory_Ex_Full_charZero
+import Theorems.hex_2b.hex_6e.Thm_GlobalTheory_FlagZ_charZero
+import Theorems.hex_7f.hex_5b.Thm_GlobalTheory_FrameCmp_Ind_of_injective
+import Theorems.hex_2a.hex_96.Thm_GlobalTheory_Twist_SecModule_of_injective
+import Theorems.hex_a8.hex_6e.Thm_GlobalTheory_WeightFamily_Reading_Isometric_cast
+import Theorems.hex_3a.hex_5e.Thm_GlobalTheory_ZH_TestVal_charZero
+import Theorems.hex_a8.hex_d2.Thm_GlobalTheory_ZH_WeightZeroUnit_charZero
+import Theorems.hex_59.hex_4c.Thm_GlobalTheory_ZJ_Core_Test_charZero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Set Filter Topology MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.R
+open GlobalTheory GlobalTheory.Cartier GlobalTheory.CxPts GlobalTheory.Points GlobalTheory.CechPic GlobalTheory.ChartGlue GlobalTheory.Mix
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.Mix
+namespace GlobalTheory.Mix
+theorem _root_.solution {F : Type} [Field F] (σ : F →+* ℂ) : Infinite F := by
+  haveI : CharZero F := σ.charZero
+  exact Infinite.of_injective (Nat.cast : ℕ → F) Nat.cast_injective
+end GlobalTheory.Mix

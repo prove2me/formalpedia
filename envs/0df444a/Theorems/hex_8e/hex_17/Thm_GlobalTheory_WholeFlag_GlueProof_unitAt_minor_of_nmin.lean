@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_17.Thm_GlobalTheory_WholeFlag_GlueProof_unitAt_minor_of_nmin
 -- name    : GlobalTheory.WholeFlag.GlueProof.unitAt_minor_of_nmin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:35.116749+00:00
 -- url     : https://prove2.me/theorems/8e1706e0-eb13-50ff-87c7-d9d97ee47730

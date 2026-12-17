@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a9.Thm_GlobalTheory_TwU_Rigid_xiAd_unique
 -- name    : GlobalTheory.TwU.Rigid.xiAd_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:22.157529+00:00
 -- url     : https://prove2.me/theorems/bfa986db-b7f0-5dd8-a59e-8175395643c4

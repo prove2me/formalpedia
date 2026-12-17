@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_89.Thm_P2M_ChowFormHeightComparison__RegularPointExistence_reg_all_5d75d12e2cd2
 -- name    : P2M_ChowFormHeightComparison__RegularPointExistence_reg_all_5d75d12e2cd2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:39:10.262263+00:00
 -- url     : https://prove2.me/theorems/35893d2e-ce73-5f1b-afe6-2ca97a0146bf

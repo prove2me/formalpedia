@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8f.Thm_Young_Hybrid_differentiableOn_eProd
 -- name    : Young.Hybrid.differentiableOn_eProd
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:45.030287+00:00
 -- url     : https://prove2.me/theorems/3c8f98b7-3309-505b-b3e7-986901f10b56

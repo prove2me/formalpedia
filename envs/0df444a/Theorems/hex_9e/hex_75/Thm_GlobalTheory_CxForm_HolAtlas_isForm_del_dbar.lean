@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_75.Thm_GlobalTheory_CxForm_HolAtlas_isForm_del_dbar
 -- name    : GlobalTheory.CxForm.HolAtlas.isForm_del_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:22.132464+00:00
 -- url     : https://prove2.me/theorems/9e754a41-8cc6-51db-8a36-005002dee414

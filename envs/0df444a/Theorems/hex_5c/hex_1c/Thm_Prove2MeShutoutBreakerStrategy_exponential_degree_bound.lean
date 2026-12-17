@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_1c.Thm_Prove2MeShutoutBreakerStrategy_exponential_degree_bound
 -- name    : Prove2MeShutoutBreakerStrategy.exponential_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:49:07.318961+00:00
 -- url     : https://prove2.me/theorems/5c1c8690-af1f-5594-8ead-b150c175a571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d7.Thm_UpperTheory_Gal_G3_pTwMem
 -- name    : UpperTheory.Gal.G3.pTwMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:13.305664+00:00
 -- url     : https://prove2.me/theorems/6dd7484d-5339-5ab3-abfc-4efaef1710d0

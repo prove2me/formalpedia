@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_db.Thm_GlobalTheory_T_splitting_character_restricted_eta
 -- name    : GlobalTheory.T.splitting_character_restricted_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:03.583801+00:00
 -- url     : https://prove2.me/theorems/74db2f66-e3e1-5ec6-b0e1-4fddd9264e82

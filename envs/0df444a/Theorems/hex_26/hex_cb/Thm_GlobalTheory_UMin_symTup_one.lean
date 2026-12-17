@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_cb.Thm_GlobalTheory_UMin_symTup_one
 -- name    : GlobalTheory.UMin.symTup_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:30.863849+00:00
 -- url     : https://prove2.me/theorems/26cb6bda-41a5-59ba-9ab8-b0eee7e973de

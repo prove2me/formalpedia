@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_68.Thm_GlobalTheory_T_rational_section_divisor_comparison
 -- name    : GlobalTheory.T.rational_section_divisor_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:57.938247+00:00
 -- url     : https://prove2.me/theorems/aa68451b-330c-5b23-8c9f-29d81ca810fd

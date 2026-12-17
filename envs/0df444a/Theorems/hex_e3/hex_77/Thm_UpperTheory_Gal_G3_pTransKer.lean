@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_77.Thm_UpperTheory_Gal_G3_pTransKer
 -- name    : UpperTheory.Gal.G3.pTransKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:01.830224+00:00
 -- url     : https://prove2.me/theorems/e37719be-85af-5be4-bca3-43e94f5e219a

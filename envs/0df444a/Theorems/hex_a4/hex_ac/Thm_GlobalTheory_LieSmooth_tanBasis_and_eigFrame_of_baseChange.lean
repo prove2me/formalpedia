@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ac.Thm_GlobalTheory_LieSmooth_tanBasis_and_eigFrame_of_baseChange
 -- name    : GlobalTheory.LieSmooth.tanBasis_and_eigFrame_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:58.152214+00:00
 -- url     : https://prove2.me/theorems/a4ac2c95-5f4e-5b16-b683-7be0477dfc9b

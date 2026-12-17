@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_57.Thm_Young_Hybrid_outer_of_validInner
 -- name    : Young.Hybrid.outer_of_validInner
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:40.489143+00:00
 -- url     : https://prove2.me/theorems/f55728f3-62f2-536d-ba12-da70b964f0e3

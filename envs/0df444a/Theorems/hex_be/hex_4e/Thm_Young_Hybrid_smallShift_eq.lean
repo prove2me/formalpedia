@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4e.Thm_Young_Hybrid_smallShift_eq
 -- name    : Young.Hybrid.smallShift_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:36:59.596759+00:00
 -- url     : https://prove2.me/theorems/be4e4e83-b39e-50f0-84db-645de76ef4e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9b.Thm_PositivityTheory_SiegelWeilFormula_KAway_adDecomp_k
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.adDecomp_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:26.956765+00:00
 -- url     : https://prove2.me/theorems/2f9bda49-428c-52ca-81a7-5c0d48e6465c

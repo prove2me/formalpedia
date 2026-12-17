@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7f.Thm_PositivityTheory_SiegelWeilFormula_Ald_sliceFacts
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.sliceFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:06:55.783912+00:00
 -- url     : https://prove2.me/theorems/457f8ba5-2e31-52b3-b29b-da6cdac77279

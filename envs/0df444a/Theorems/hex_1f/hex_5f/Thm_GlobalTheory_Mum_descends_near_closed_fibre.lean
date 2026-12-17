@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5f.Thm_GlobalTheory_Mum_descends_near_closed_fibre
 -- name    : GlobalTheory.Mum.descends_near_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:01.138075+00:00
 -- url     : https://prove2.me/theorems/1f5f46bb-6439-58c2-b2f9-0c9d28ff4a53

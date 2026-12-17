@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b6.Thm_GlobalTheory_Mean4O_CombForm_combForm
 -- name    : GlobalTheory.Mean4O.CombForm.combForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:27.12249+00:00
 -- url     : https://prove2.me/theorems/e7b69de3-11c7-5df8-b3b0-aa7f1eae2e81

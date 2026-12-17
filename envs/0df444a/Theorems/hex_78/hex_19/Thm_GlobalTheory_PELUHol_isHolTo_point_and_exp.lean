@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_19.Thm_GlobalTheory_PELUHol_isHolTo_point_and_exp
 -- name    : GlobalTheory.PELUHol.isHolTo_point_and_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:01.38496+00:00
 -- url     : https://prove2.me/theorems/7819260b-3ebf-50f8-bb5a-a09dd29ac81a

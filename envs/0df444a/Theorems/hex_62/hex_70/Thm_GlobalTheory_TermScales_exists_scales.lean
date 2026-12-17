@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_70.Thm_GlobalTheory_TermScales_exists_scales
 -- name    : GlobalTheory.TermScales.exists_scales
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:35.252973+00:00
 -- url     : https://prove2.me/theorems/627000b3-4556-51ce-bf83-1daafd07c223

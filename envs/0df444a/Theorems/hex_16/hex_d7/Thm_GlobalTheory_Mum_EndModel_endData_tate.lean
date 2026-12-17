@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d7.Thm_GlobalTheory_Mum_EndModel_endData_tate
 -- name    : GlobalTheory.Mum.EndModel.endData_tate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:03.401743+00:00
 -- url     : https://prove2.me/theorems/16d711ac-5153-50da-b982-aa75731a9e39

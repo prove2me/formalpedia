@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_73.Thm_Formalism_L2_Ker_AmbIn_xiHyp
 -- name    : Formalism.L2.Ker.AmbIn.xiHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:16.68633+00:00
 -- url     : https://prove2.me/theorems/8573ba9f-17ee-5d03-b274-58b545674865

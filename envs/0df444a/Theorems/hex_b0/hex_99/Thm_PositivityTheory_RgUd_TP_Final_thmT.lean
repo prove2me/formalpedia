@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_99.Thm_PositivityTheory_RgUd_TP_Final_thmT
 -- name    : PositivityTheory.RgUd.TP.Final.thmT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:11.664617+00:00
 -- url     : https://prove2.me/theorems/b0998896-7b22-5b42-90f6-70d0bf4697f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d6.Thm_GlobalTheory_PELU_nonempty_unif
 -- name    : GlobalTheory.PELU.nonempty_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:14.021383+00:00
 -- url     : https://prove2.me/theorems/07d6feb5-1fc9-5890-8ea7-9e24c03296a3

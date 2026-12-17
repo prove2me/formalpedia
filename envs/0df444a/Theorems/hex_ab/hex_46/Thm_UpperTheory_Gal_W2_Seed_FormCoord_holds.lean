@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_46.Thm_UpperTheory_Gal_W2_Seed_FormCoord_holds
 -- name    : UpperTheory.Gal.W2.Seed.FormCoord_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:37.091095+00:00
 -- url     : https://prove2.me/theorems/ab463a47-ba27-57e3-be2b-9d6c2ef0c14b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_28.Thm_SheetDecomposition_asm_vdeg_join_inr
 -- name    : SheetDecomposition.asm_vdeg_join_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:25.101657+00:00
 -- url     : https://prove2.me/theorems/3a28f691-623c-51a2-b292-d8668993ece0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_44.Thm_GlobalTheory_T_exists_toroidalCanonicalBundle_weight_line
 -- name    : GlobalTheory.T.exists_toroidalCanonicalBundle_weight_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:57:23.776796+00:00
 -- url     : https://prove2.me/theorems/1b4411f5-3671-55b4-ad96-4b418c5a6e1d

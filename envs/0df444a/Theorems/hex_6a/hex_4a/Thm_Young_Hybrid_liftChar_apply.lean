@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4a.Thm_Young_Hybrid_liftChar_apply
 -- name    : Young.Hybrid.liftChar_apply
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:01.235004+00:00
 -- url     : https://prove2.me/theorems/6a4a9647-5da2-5640-b31d-0b1569d573d2

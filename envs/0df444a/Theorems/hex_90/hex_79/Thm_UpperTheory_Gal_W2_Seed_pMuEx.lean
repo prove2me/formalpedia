@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_79.Thm_UpperTheory_Gal_W2_Seed_pMuEx
 -- name    : UpperTheory.Gal.W2.Seed.pMuEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:40.349356+00:00
 -- url     : https://prove2.me/theorems/90792b75-f39d-55c5-8295-f0d0524bd466

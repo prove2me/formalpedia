@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_84.Thm_PositivityTheory_PfSWUS_SwsHeight_hwInf
 -- name    : PositivityTheory.PfSWUS.SwsHeight.hwInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:38.405594+00:00
 -- url     : https://prove2.me/theorems/e8840b41-fd61-5c42-a085-c8c5ed31917e

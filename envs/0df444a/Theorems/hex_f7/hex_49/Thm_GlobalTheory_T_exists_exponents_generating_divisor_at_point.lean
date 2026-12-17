@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_49.Thm_GlobalTheory_T_exists_exponents_generating_divisor_at_point
 -- name    : GlobalTheory.T.exists_exponents_generating_divisor_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:45.30827+00:00
 -- url     : https://prove2.me/theorems/f74918c6-7c13-5bc0-9fab-2f45dd23ea8a

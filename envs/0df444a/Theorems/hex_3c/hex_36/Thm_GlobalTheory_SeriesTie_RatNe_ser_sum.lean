@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_36.Thm_GlobalTheory_SeriesTie_RatNe_ser_sum
 -- name    : GlobalTheory.SeriesTie.RatNe.ser_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:10:35.029609+00:00
 -- url     : https://prove2.me/theorems/3c36f7c0-02d4-5e19-bf25-9698b96dcd63

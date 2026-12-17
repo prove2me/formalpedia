@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1d.Thm_UpperTheory_Gal_G3_pWitComp
 -- name    : UpperTheory.Gal.G3.pWitComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:25.824774+00:00
 -- url     : https://prove2.me/theorems/eb1d0a15-32e3-5ba0-9ac6-2f6d6273cf2e

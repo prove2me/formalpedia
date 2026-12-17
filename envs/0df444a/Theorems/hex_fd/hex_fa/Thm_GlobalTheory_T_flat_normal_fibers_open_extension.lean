@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fa.Thm_GlobalTheory_T_flat_normal_fibers_open_extension
 -- name    : GlobalTheory.T.flat_normal_fibers_open_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:45.052489+00:00
 -- url     : https://prove2.me/theorems/fdfa5df5-bac3-5f5b-9ba8-8b7b45e29652

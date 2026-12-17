@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_09.Thm_UpperTheory_Gal_LocalSmoothExtension_listsEx_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.listsEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:59.116012+00:00
 -- url     : https://prove2.me/theorems/0f0929e4-ee1e-5281-b636-ca7c7b3ec8a7

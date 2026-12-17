@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_60.Thm_GlobalTheory_ShFam_GalCarry_arTop_eq
 -- name    : GlobalTheory.ShFam.GalCarry.arTop_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:29.110025+00:00
 -- url     : https://prove2.me/theorems/75605617-e98e-50ab-9f34-4caede6f225f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_75.Thm_PositivityTheory_Rg_BcB_F_RS_reading_module_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.reading_module_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:31.018472+00:00
 -- url     : https://prove2.me/theorems/55754d58-6f67-5f30-90f0-cb21fd31fd3b

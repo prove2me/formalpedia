@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ef.Thm_ParetoTiers_theorem_2
 -- name    : ParetoTiers.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:54:57.477301+00:00
 -- url     : https://prove2.me/theorems/9fef2dcb-e9f4-5a49-8b60-dfc4bd57252a

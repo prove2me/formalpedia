@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ac.Thm_GlobalTheory_T_besselLattice_splits_along_witt_normalFrames
 -- name    : GlobalTheory.T.besselLattice_splits_along_witt_normalFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:16:24.405132+00:00
 -- url     : https://prove2.me/theorems/beac0cef-1b8a-5f28-85c4-d40b15710e46

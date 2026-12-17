@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_14.Thm_GlobalTheory_T_theta_cusp_value_formula_at_weight
 -- name    : GlobalTheory.T.theta_cusp_value_formula_at_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:50.744777+00:00
 -- url     : https://prove2.me/theorems/0d142b3a-7fc2-55cf-95f1-7f84b8bf5107

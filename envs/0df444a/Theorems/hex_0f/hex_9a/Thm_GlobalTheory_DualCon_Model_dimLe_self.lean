@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_9a.Thm_GlobalTheory_DualCon_Model_dimLe_self
 -- name    : GlobalTheory.DualCon.Model.dimLe_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:32.242114+00:00
 -- url     : https://prove2.me/theorems/0f9aee8b-263c-595c-a875-ec9ff12db6d3

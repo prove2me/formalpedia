@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_bc.Thm_GlobalTheory_LocM_AllPrimesCheck_alp_eq
 -- name    : GlobalTheory.LocM.AllPrimesCheck.alp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:43.782045+00:00
 -- url     : https://prove2.me/theorems/13bc0cbe-f46d-55c4-a652-400eced8252d

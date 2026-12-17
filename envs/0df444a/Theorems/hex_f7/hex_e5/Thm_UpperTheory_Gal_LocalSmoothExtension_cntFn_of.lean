@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e5.Thm_UpperTheory_Gal_LocalSmoothExtension_cntFn_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.cntFn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:34.223782+00:00
 -- url     : https://prove2.me/theorems/f7e57190-7fda-53dc-8e7f-94411f06c630

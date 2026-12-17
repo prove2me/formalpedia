@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_3f.Thm_GlobalTheory_Mem_LocalPack_recordAllTies_level
 -- name    : GlobalTheory.Mem.LocalPack.recordAllTies_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:15.690106+00:00
 -- url     : https://prove2.me/theorems/3c3ff5be-343e-544a-ba6a-d0dfb518bbf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b4.Thm_GlobalTheory_T_local_bessel_uniqueness_holds
 -- name    : GlobalTheory.T.local_bessel_uniqueness_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:43:16.902907+00:00
 -- url     : https://prove2.me/theorems/e1b4fac0-bae7-5bf8-8b6e-4e10d607323b

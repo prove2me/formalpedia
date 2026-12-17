@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c4.Thm_GlobalTheory_T_frameCarried_descend_finiteEtale_extension
 -- name    : GlobalTheory.T.frameCarried_descend_finiteEtale_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:06.374263+00:00
 -- url     : https://prove2.me/theorems/edc4a553-87e3-5fc2-918c-562f3fb10042

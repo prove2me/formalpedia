@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a8.Thm_GlobalTheory_SiegTh_TraitScale_exists_scale
 -- name    : GlobalTheory.SiegTh.TraitScale.exists_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:59.440633+00:00
 -- url     : https://prove2.me/theorems/97a8b814-39f1-5f2d-a8ee-340108ddfea0

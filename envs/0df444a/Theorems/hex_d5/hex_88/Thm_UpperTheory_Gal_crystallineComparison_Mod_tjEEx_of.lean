@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_88.Thm_UpperTheory_Gal_crystallineComparison_Mod_tjEEx_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.tjEEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:10.905434+00:00
 -- url     : https://prove2.me/theorems/d58887e5-043f-552d-90d8-ee9b4f910785

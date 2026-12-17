@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_17.Thm_NeutronDiffQ_theorem_7
 -- name    : NeutronDiffQ.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:17.768479+00:00
 -- url     : https://prove2.me/theorems/c0176042-33b6-553e-b9f8-5eb37ee4e1fc

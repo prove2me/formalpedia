@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cb.Thm_LossyGBS_eq_S27
 -- name    : LossyGBS.eq_S27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:30.349707+00:00
 -- url     : https://prove2.me/theorems/c7cba7bc-ef48-5179-9fe7-5df24797e950

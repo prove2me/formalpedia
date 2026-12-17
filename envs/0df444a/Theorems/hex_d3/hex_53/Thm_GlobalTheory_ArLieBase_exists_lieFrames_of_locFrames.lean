@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_53.Thm_GlobalTheory_ArLieBase_exists_lieFrames_of_locFrames
 -- name    : GlobalTheory.ArLieBase.exists_lieFrames_of_locFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:11.018903+00:00
 -- url     : https://prove2.me/theorems/d353732d-8f0b-5752-89ea-fc2c45b0aa25

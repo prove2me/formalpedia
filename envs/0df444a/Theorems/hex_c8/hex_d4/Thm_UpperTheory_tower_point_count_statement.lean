@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d4.Thm_UpperTheory_tower_point_count_statement
 -- name    : UpperTheory.tower_point_count_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:00.699269+00:00
 -- url     : https://prove2.me/theorems/c8d4fb32-4308-564d-92e9-2fcb0d4ea8ee

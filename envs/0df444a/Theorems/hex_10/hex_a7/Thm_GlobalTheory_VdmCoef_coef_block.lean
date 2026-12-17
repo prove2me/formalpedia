@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a7.Thm_GlobalTheory_VdmCoef_coef_block
 -- name    : GlobalTheory.VdmCoef.coef_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:32.495485+00:00
 -- url     : https://prove2.me/theorems/10a7d245-afbc-559f-b7cd-a2588faf6f9f

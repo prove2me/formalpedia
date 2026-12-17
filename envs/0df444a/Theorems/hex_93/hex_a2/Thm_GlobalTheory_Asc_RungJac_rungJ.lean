@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a2.Thm_GlobalTheory_Asc_RungJac_rungJ
 -- name    : GlobalTheory.Asc.RungJac.rungJ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:25.094332+00:00
 -- url     : https://prove2.me/theorems/93a201e3-3856-56ed-b70f-4c319260efb0

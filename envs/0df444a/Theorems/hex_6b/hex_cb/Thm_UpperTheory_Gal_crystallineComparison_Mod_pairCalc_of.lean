@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_cb.Thm_UpperTheory_Gal_crystallineComparison_Mod_pairCalc_of
 -- name    : UpperTheory.Gal.crystallineComparison.Mod.pairCalc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:58.2141+00:00
 -- url     : https://prove2.me/theorems/6bcbce5b-fa7f-534a-aff6-ad6975a1346d

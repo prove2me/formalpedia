@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ec.Thm_GlobalTheory_TwoLat_GrGlue_isGrLat_of_cover
 -- name    : GlobalTheory.TwoLat.GrGlue.isGrLat_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:28.782702+00:00
 -- url     : https://prove2.me/theorems/2dec30df-0a80-5c7f-bbbf-7770d1c0ec18

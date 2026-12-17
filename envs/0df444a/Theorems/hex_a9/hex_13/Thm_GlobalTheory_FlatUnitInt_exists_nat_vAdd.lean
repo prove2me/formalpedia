@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_13.Thm_GlobalTheory_FlatUnitInt_exists_nat_vAdd
 -- name    : GlobalTheory.FlatUnitInt.exists_nat_vAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:10.081992+00:00
 -- url     : https://prove2.me/theorems/a913ccc2-d270-5bad-9736-3885bddeddc7

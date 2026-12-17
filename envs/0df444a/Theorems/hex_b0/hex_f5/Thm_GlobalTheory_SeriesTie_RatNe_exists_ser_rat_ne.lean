@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f5.Thm_GlobalTheory_SeriesTie_RatNe_exists_ser_rat_ne
 -- name    : GlobalTheory.SeriesTie.RatNe.exists_ser_rat_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:07:16.464486+00:00
 -- url     : https://prove2.me/theorems/b0f55773-06ed-5968-8e54-06cd47867e69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_eb.Thm_GlobalTheory_LineFormModel_downP_eq_baseT
 -- name    : GlobalTheory.LineFormModel.downP_eq_baseT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:51.71262+00:00
 -- url     : https://prove2.me/theorems/feebfbbc-8c5f-5371-810f-caf6404a5d9e

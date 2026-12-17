@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d0.Thm_P2M_GlobalTheory_BigOn_Exp_adForm_eq_levelTrace_singleSeries__5283259d7bcc
 -- name    : P2M_GlobalTheory_BigOn_Exp_adForm_eq_levelTrace_singleSeries__5283259d7bcc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:08:19.760745+00:00
 -- url     : https://prove2.me/theorems/2ad0c451-2761-5815-a153-c273d60cd3d5

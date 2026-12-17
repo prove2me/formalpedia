@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_df.Thm_ObfArbQC_lemma_3_8
 -- name    : ObfArbQC.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:13.363318+00:00
 -- url     : https://prove2.me/theorems/aadf9d0c-1744-5de9-987e-08803c8f098a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_62.Thm_UpperTheory_Grass_isRepresentable
 -- name    : UpperTheory.Grass.isRepresentable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:10.920847+00:00
 -- url     : https://prove2.me/theorems/f1627cd1-b98a-5685-87d2-c58f7502253d

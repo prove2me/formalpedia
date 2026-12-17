@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_51.Thm_GlobalTheory_T_exists_blowup_effective_cartier_cover
 -- name    : GlobalTheory.T.exists_blowup_effective_cartier_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:16.781495+00:00
 -- url     : https://prove2.me/theorems/1a513d8d-6bf3-5f58-995c-e15e61c3fe0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9c.Thm_GlobalTheory_T_exists_continuous_period_basis_along_arc
 -- name    : GlobalTheory.T.exists_continuous_period_basis_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:55.904209+00:00
 -- url     : https://prove2.me/theorems/359c2934-68a4-5974-8d73-dc7934acd727

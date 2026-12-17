@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ad.Thm_UpperTheory_Gal_FiniteEtaleModels_normExt_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.normExt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:23.897056+00:00
 -- url     : https://prove2.me/theorems/50ad17cf-da67-5b8c-8d80-ac938291f2b7

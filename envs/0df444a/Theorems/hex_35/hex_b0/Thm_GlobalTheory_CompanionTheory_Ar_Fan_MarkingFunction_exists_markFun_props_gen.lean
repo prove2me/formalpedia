@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b0.Thm_GlobalTheory_CompanionTheory_Ar_Fan_MarkingFunction_exists_markFun_props_gen
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.MarkingFunction.exists_markFun_props_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:35.892783+00:00
 -- url     : https://prove2.me/theorems/35b0ee65-0f79-5dd5-b4e5-904d0f1a800a

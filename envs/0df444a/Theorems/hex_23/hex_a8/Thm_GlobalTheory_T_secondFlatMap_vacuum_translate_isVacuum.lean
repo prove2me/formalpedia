@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a8.Thm_GlobalTheory_T_secondFlatMap_vacuum_translate_isVacuum
 -- name    : GlobalTheory.T.secondFlatMap_vacuum_translate_isVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:41.270487+00:00
 -- url     : https://prove2.me/theorems/23a862cd-aff8-5819-a7c4-52f39cd8d57c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_74.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SlopeVol_vLa_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SlopeVol.vLa_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:15.194259+00:00
 -- url     : https://prove2.me/theorems/6b74fb78-b723-5817-924f-c3138fb55712

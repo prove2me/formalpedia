@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d1.Thm_UpperTheory_flag_component_eigen_frame
 -- name    : UpperTheory.flag_component_eigen_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:00.35249+00:00
 -- url     : https://prove2.me/theorems/dfd13666-5d90-5058-94db-8f7c94aa5971

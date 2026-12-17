@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_da.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_bM_apply
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.bM_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:13.08196+00:00
 -- url     : https://prove2.me/theorems/43da61f8-ba3e-5426-b356-77ec6f90c693

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_db.Thm_UpperTheory_Gal_Int_Geo_Pl_inId_span
 -- name    : UpperTheory.Gal.Int.Geo.Pl.inId_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:33.155056+00:00
 -- url     : https://prove2.me/theorems/97db6d6b-332b-59b0-bb97-094d65f4991e

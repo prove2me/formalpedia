@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_8e.Thm_GlobalTheory_T_archIntegrable_iff_over_integers
 -- name    : GlobalTheory.T.archIntegrable_iff_over_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:18.619936+00:00
 -- url     : https://prove2.me/theorems/b58e0d3e-80fa-55f1-a24e-1e0577b0fbbe

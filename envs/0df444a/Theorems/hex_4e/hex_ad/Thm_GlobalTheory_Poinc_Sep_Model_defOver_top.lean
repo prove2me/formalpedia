@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ad.Thm_GlobalTheory_Poinc_Sep_Model_defOver_top
 -- name    : GlobalTheory.Poinc.Sep.Model.defOver_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:55.228195+00:00
 -- url     : https://prove2.me/theorems/4ead5315-23eb-5739-acb0-849f2bd7c31f

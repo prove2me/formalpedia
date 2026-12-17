@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_GlobalTheory_AnisoStdModel_height_unique
 -- name    : GlobalTheory.AnisoStdModel.height_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:02.498513+00:00
 -- url     : https://prove2.me/theorems/0e61aa72-dc97-5e45-856b-e05273961de3

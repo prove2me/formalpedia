@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e2.Thm_GlobalTheory_CompanionTheory_SphPole_sphBound_of_htExist
 -- name    : GlobalTheory.CompanionTheory.SphPole.sphBound_of_htExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:16.962779+00:00
 -- url     : https://prove2.me/theorems/5ae2e163-cc02-5dd6-b17d-c2793c1cc6bf

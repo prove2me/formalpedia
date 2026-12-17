@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_39.Thm_Formalism_L2_Ker_Cd_KS_locNorm_ambOf_of
 -- name    : Formalism.L2.Ker.Cd.KS.locNorm_ambOf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:50.608086+00:00
 -- url     : https://prove2.me/theorems/db393e96-02a0-5a18-a5a9-72846ad9bbca

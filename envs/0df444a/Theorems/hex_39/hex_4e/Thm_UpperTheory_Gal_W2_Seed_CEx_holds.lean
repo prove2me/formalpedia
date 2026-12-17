@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4e.Thm_UpperTheory_Gal_W2_Seed_CEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.CEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:04.989087+00:00
 -- url     : https://prove2.me/theorems/394e3a41-f494-5462-a7c2-bb00e06b4dfc

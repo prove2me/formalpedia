@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4f.Thm_GlobalTheory_SWACase_Model_ranges_met
 -- name    : GlobalTheory.SWACase.Model.ranges_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:13.233454+00:00
 -- url     : https://prove2.me/theorems/0b4f574d-a52c-5dde-b7b1-981cbdbf246f

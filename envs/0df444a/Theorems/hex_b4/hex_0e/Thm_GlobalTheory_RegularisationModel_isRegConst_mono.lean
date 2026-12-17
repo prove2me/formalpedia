@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0e.Thm_GlobalTheory_RegularisationModel_isRegConst_mono
 -- name    : GlobalTheory.RegularisationModel.isRegConst_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:10.966755+00:00
 -- url     : https://prove2.me/theorems/b40e994c-d20c-5d02-b96e-980f055d1b7a

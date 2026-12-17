@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_31.Thm_FairCoreImputations_theorem_9
 -- name    : FairCoreImputations.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:47:44.575424+00:00
 -- url     : https://prove2.me/theorems/8d3195d5-8736-5ab6-9c86-29550ee4aebb

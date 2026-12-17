@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_dd.Thm_OptDQI_corollary_IV_1
 -- name    : OptDQI.corollary_IV_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:54.376457+00:00
 -- url     : https://prove2.me/theorems/37dddea8-2419-58ef-abd8-d21105f5d833

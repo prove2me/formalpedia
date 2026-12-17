@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P67.finite_copy_emulator
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T04:07:44.998551+00:00
 -- url     : https://prove2.me/submissions/612903c7-189b-45c3-8f1d-f4f177c1a204
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_10.hex_3d.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_controlled_swap_history_dilation
 import Theorems.hex_09.hex_61.Thm_TraceNormSeminorm_traceNorm_add_le

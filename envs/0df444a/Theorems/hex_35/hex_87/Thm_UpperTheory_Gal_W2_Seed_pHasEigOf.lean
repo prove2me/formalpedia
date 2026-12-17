@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_87.Thm_UpperTheory_Gal_W2_Seed_pHasEigOf
 -- name    : UpperTheory.Gal.W2.Seed.pHasEigOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:21.162803+00:00
 -- url     : https://prove2.me/theorems/3587c8f0-17c9-532c-8ddd-cb56037d4067

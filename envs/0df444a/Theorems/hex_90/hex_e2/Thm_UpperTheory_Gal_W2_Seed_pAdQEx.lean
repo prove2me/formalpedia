@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e2.Thm_UpperTheory_Gal_W2_Seed_pAdQEx
 -- name    : UpperTheory.Gal.W2.Seed.pAdQEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:31.640013+00:00
 -- url     : https://prove2.me/theorems/90e25715-19f6-5943-a0a9-a7a30c4678fc

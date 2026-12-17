@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_34.Thm_Young_Hybrid_kCompl_mul_eq
 -- name    : Young.Hybrid.kCompl_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:51.284431+00:00
 -- url     : https://prove2.me/theorems/0e34b727-665d-5d7b-bc64-42ba180d30d5

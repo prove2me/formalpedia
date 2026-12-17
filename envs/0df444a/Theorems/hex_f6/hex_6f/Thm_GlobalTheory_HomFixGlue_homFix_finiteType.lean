@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6f.Thm_GlobalTheory_HomFixGlue_homFix_finiteType
 -- name    : GlobalTheory.HomFixGlue.homFix_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:25.8772+00:00
 -- url     : https://prove2.me/theorems/f66feb02-c43e-5ea3-9c8e-665144325916

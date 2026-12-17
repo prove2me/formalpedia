@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cc.Thm_BorgersOpenQuestion_lemma_3
 -- name    : BorgersOpenQuestion.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:05:27.017914+00:00
 -- url     : https://prove2.me/theorems/24cc5afa-7a91-5f5d-84aa-63b345d12a39

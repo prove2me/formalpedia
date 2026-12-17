@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f7.Thm_GlobalTheory_KSSymm_form_symm
 -- name    : GlobalTheory.KSSymm.form_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:34.583429+00:00
 -- url     : https://prove2.me/theorems/f2f74806-fe0d-57bb-95db-405b3cf6d84b

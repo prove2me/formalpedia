@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a7.Thm_GlobalTheory_ShFam_GalCarry_LocCarry_tri_trans
 -- name    : GlobalTheory.ShFam.GalCarry.LocCarry.tri_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:39.392803+00:00
 -- url     : https://prove2.me/theorems/9fa70808-3002-5a15-9983-19d084a22b6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ce.Thm_TeleDriving_AsymRich_lemma5
 -- name    : TeleDriving.AsymRich.lemma5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:29:05.731011+00:00
 -- url     : https://prove2.me/theorems/20cedbe5-3b1d-4690-bd21-d231214ee7b7

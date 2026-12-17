@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_23.Thm_UpperTheory_affine_open_tangent_combinations
 -- name    : UpperTheory.affine_open_tangent_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:57.232811+00:00
 -- url     : https://prove2.me/theorems/c72305d5-11a6-5d37-9257-31dd0cf185e3

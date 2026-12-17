@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5d.Thm_GlobalTheory_T_exists_coboundary_of_mem_hodgeFiltration
 -- name    : GlobalTheory.T.exists_coboundary_of_mem_hodgeFiltration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:40.467058+00:00
 -- url     : https://prove2.me/theorems/5d5da39a-9ffb-5560-8253-7cbe1b1ba67b

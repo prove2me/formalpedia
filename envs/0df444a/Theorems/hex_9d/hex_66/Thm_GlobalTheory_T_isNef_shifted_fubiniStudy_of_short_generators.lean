@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_66.Thm_GlobalTheory_T_isNef_shifted_fubiniStudy_of_short_generators
 -- name    : GlobalTheory.T.isNef_shifted_fubiniStudy_of_short_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:18.078486+00:00
 -- url     : https://prove2.me/theorems/9d66fcaf-b3c0-5c52-b7f8-060a0ec638ca

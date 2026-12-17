@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_80.Thm_GlobalTheory_CompanionTheory_Ar_Plug_growth_le_vol_deg
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.growth_le_vol_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:01.278063+00:00
 -- url     : https://prove2.me/theorems/d6806868-d006-5f45-a57b-5ffdf209e903

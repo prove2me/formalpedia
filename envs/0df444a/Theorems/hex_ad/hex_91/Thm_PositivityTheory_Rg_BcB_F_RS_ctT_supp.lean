@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_91.Thm_PositivityTheory_Rg_BcB_F_RS_ctT_supp
 -- name    : PositivityTheory.Rg.BcB.F.RS.ctT_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:32.01571+00:00
 -- url     : https://prove2.me/theorems/ad91a261-ed74-59be-b2f2-4d6e1503d393

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_66.Thm_GlobalTheory_InertSuppChar_char_eq_one
 -- name    : GlobalTheory.InertSuppChar.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:08.575636+00:00
 -- url     : https://prove2.me/theorems/d366a87f-9bed-5e59-b7df-dbfa61847749

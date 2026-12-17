@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_89.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelExists_of_siegelSmall
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.modelExists_of_siegelSmall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:41.078237+00:00
 -- url     : https://prove2.me/theorems/9b89a99d-1468-5373-b75c-5c0de7451045

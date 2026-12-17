@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fc.Thm_GlobalTheory_PlaceBd_placeBd
 -- name    : GlobalTheory.PlaceBd.placeBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:54.826932+00:00
 -- url     : https://prove2.me/theorems/72fcfbc4-fabf-5a8a-bb2b-35061cef70eb

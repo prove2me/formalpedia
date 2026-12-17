@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_23.Thm_UpperTheory_trace_eta_pointwise
 -- name    : UpperTheory.trace_eta_pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:42.495484+00:00
 -- url     : https://prove2.me/theorems/70232323-bc38-5623-a858-38369b21debc

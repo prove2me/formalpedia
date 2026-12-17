@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e2.Thm_GlobalTheory_T_exists_frame_near_closedFibre_point
 -- name    : GlobalTheory.T.exists_frame_near_closedFibre_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:50.238646+00:00
 -- url     : https://prove2.me/theorems/d9e260f6-234f-525c-bd85-ca7380f33b9f

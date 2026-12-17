@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_47.Thm_GlobalTheory_T_isOpen_kawamataLogTerminalLocus_logCanonicalLocus
 -- name    : GlobalTheory.T.isOpen_kawamataLogTerminalLocus_logCanonicalLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:27.19073+00:00
 -- url     : https://prove2.me/theorems/7f476d5a-b972-57fc-9e85-0c8194950d4b

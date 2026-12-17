@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_10.Thm_RightEntanglement_lemma_13
 -- name    : RightEntanglement.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:03.645486+00:00
 -- url     : https://prove2.me/theorems/52108407-973f-5eb6-9611-606672a5d1ff

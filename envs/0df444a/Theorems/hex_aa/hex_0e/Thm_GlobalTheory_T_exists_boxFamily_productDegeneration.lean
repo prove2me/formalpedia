@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0e.Thm_GlobalTheory_T_exists_boxFamily_productDegeneration
 -- name    : GlobalTheory.T.exists_boxFamily_productDegeneration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:20.908566+00:00
 -- url     : https://prove2.me/theorems/aa0effef-7fab-5b41-841f-10c14454cbe7

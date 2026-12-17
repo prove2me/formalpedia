@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c0.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_Pm_unit
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.Pm_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:58.308958+00:00
 -- url     : https://prove2.me/theorems/22c09f1c-3162-5a87-ba7a-f0fca11e8a2b

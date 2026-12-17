@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_61.Thm_UpperTheory_Gal_W2_Seed_pLevSec
 -- name    : UpperTheory.Gal.W2.Seed.pLevSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:51.25878+00:00
 -- url     : https://prove2.me/theorems/30614fe8-e901-51b5-8a48-1412b9fd0127

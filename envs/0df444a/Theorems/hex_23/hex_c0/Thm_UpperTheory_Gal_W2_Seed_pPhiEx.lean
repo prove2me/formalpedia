@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_c0.Thm_UpperTheory_Gal_W2_Seed_pPhiEx
 -- name    : UpperTheory.Gal.W2.Seed.pPhiEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:36.373814+00:00
 -- url     : https://prove2.me/theorems/23c0d42d-946c-53cf-9c11-4545d5191a06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_15.Thm_GlobalTheory_MiTop_linkComm_of_laws
 -- name    : GlobalTheory.MiTop.linkComm_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:08.716559+00:00
 -- url     : https://prove2.me/theorems/86157857-9c9c-5a98-b0d7-799d56348cb9

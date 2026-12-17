@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fb.Thm_GlobalTheory_UPel_HT_LieLin_decomp_iff_kill
 -- name    : GlobalTheory.UPel.HT.LieLin.decomp_iff_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:43.701869+00:00
 -- url     : https://prove2.me/theorems/68fb937e-d2cd-5e1d-81bf-68d8617a3f48

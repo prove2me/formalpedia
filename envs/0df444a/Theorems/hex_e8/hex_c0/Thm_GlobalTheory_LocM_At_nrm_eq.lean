@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c0.Thm_GlobalTheory_LocM_At_nrm_eq
 -- name    : GlobalTheory.LocM.At.nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:35.076934+00:00
 -- url     : https://prove2.me/theorems/e8c0e6db-5530-5efe-983b-b8d10f078d30

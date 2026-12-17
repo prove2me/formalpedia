@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_83.Thm_GlobalTheory_TChart_galRigid_of_surjective
 -- name    : GlobalTheory.TChart.galRigid_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:54.546865+00:00
 -- url     : https://prove2.me/theorems/7983e243-694d-526e-a535-ad966073e442

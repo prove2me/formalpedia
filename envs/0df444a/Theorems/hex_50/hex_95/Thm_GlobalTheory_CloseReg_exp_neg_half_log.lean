@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_95.Thm_GlobalTheory_CloseReg_exp_neg_half_log
 -- name    : GlobalTheory.CloseReg.exp_neg_half_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:27.211694+00:00
 -- url     : https://prove2.me/theorems/509581ab-50ea-56c5-9daf-2f10b530e6d2

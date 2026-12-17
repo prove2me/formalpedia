@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_08.Thm_GlobalTheory_HSNef_exists_good_pair_twist
 -- name    : GlobalTheory.HSNef.exists_good_pair_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:43.805155+00:00
 -- url     : https://prove2.me/theorems/f9084118-b15c-5b2c-a40e-2f31c52483a1

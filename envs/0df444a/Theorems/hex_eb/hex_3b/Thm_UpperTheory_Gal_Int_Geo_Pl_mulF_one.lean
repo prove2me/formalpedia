@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_UpperTheory_Gal_Int_Geo_Pl_mulF_one
 -- name    : UpperTheory.Gal.Int.Geo.Pl.mulF_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:23.296962+00:00
 -- url     : https://prove2.me/theorems/eb3b11f8-d9b3-52cc-a06b-215d9b4ecf74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_67.Thm_P2M_ChowFormHeightComparison__weight_sections_height_estimate_cb1f81a4c49f
 -- name    : P2M_ChowFormHeightComparison__weight_sections_height_estimate_cb1f81a4c49f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:00.394499+00:00
 -- url     : https://prove2.me/theorems/4d670fc1-80fb-557c-a5a5-6615a213fbc7

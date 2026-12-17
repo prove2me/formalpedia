@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b6.Thm_GlobalTheory_T_steinFibre_closedFibre_point_subset_open_part
 -- name    : GlobalTheory.T.steinFibre_closedFibre_point_subset_open_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:30.866037+00:00
 -- url     : https://prove2.me/theorems/70b60c1f-c9e3-5be2-8f1c-e360885db149

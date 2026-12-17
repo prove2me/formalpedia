@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_79.Thm_UpperTheory_Lit_Sw47_fa_of
 -- name    : UpperTheory.Lit.Sw47.fa_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:19.544266+00:00
 -- url     : https://prove2.me/theorems/7a7963f0-7230-53d4-9ec2-b54423d484e2

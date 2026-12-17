@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_27.Thm_GlobalTheory_EtaleCompletionRadical_isReduced_adicCompletion_tensor_residueField
 -- name    : GlobalTheory.EtaleCompletionRadical.isReduced_adicCompletion_tensor_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:09.019449+00:00
 -- url     : https://prove2.me/theorems/3a27a33e-2be7-5f7a-b838-273be9a065f4

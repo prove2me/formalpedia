@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_88.Thm_UpperTheory_Lit_exists_spectralData_gap_alt
 -- name    : UpperTheory.Lit.exists_spectralData_gap_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:24.537829+00:00
 -- url     : https://prove2.me/theorems/07882a5a-6c13-58bb-8547-a65e60bbfa0c

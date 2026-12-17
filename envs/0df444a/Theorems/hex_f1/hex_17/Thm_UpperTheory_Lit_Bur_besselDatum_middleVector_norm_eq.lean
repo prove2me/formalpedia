@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_17.Thm_UpperTheory_Lit_Bur_besselDatum_middleVector_norm_eq
 -- name    : UpperTheory.Lit.Bur.besselDatum_middleVector_norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:20.003496+00:00
 -- url     : https://prove2.me/theorems/f117ab17-28c6-593a-8c6f-ea9cb065f750

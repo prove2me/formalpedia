@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0f.Thm_GlobalTheory_T_root_model_origin_compatibility
 -- name    : GlobalTheory.T.root_model_origin_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:30.496819+00:00
 -- url     : https://prove2.me/theorems/c20fac10-1c85-53e2-a32b-9e974ed6bf88

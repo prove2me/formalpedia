@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_18.Thm_GlobalTheory_SpecChain_eqvGen_of_isPreconnected
 -- name    : GlobalTheory.SpecChain.eqvGen_of_isPreconnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:00.481543+00:00
 -- url     : https://prove2.me/theorems/6a18ea52-ffd4-5c1c-96a1-9c418ddf9582

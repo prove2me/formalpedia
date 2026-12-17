@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5f.Thm_BKMultiUnit_lemma_E_6
 -- name    : BKMultiUnit.lemma_E_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:21:09.992478+00:00
 -- url     : https://prove2.me/theorems/295f2f5e-407f-5bc4-a21c-f4af1dc34347

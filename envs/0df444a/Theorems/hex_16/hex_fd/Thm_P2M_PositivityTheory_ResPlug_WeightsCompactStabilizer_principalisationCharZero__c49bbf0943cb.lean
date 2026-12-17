@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fd.Thm_P2M_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero__c49bbf0943cb
 -- name    : P2M_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero__c49bbf0943cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:14.414011+00:00
 -- url     : https://prove2.me/theorems/16fd2299-4ef4-5eec-b327-73210b13ac49

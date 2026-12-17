@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_06.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_framed_chart
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_framed_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:09.434481+00:00
 -- url     : https://prove2.me/theorems/c106990b-57b5-5d7f-837e-8c4e4d1cde02

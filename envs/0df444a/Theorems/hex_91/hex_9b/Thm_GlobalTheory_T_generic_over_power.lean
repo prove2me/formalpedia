@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9b.Thm_GlobalTheory_T_generic_over_power
 -- name    : GlobalTheory.T.generic_over_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:43.792538+00:00
 -- url     : https://prove2.me/theorems/919b767b-2b69-5dc3-8510-bd483ec1094b

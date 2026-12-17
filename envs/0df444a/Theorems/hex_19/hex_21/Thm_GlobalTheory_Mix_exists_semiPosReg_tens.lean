@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_21.Thm_GlobalTheory_Mix_exists_semiPosReg_tens
 -- name    : GlobalTheory.Mix.exists_semiPosReg_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:30.689478+00:00
 -- url     : https://prove2.me/theorems/1921f4e3-3e99-5ff9-8884-9b2d5e4a36fe

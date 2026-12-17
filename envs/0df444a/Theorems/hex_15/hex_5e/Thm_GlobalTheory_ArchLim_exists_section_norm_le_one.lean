@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5e.Thm_GlobalTheory_ArchLim_exists_section_norm_le_one
 -- name    : GlobalTheory.ArchLim.exists_section_norm_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:48.556908+00:00
 -- url     : https://prove2.me/theorems/155eb6aa-6c31-5932-9c70-0204a6244bd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_9d.Thm_UpperTheory_Gal_W2_Seed_pStdForm
 -- name    : UpperTheory.Gal.W2.Seed.pStdForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:06.872911+00:00
 -- url     : https://prove2.me/theorems/3f9d338b-9530-5170-a184-01709f6c013f

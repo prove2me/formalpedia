@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_13.Thm_GlobalTheory_SymAmple_exists_ample_symmetric
 -- name    : GlobalTheory.SymAmple.exists_ample_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:18.996709+00:00
 -- url     : https://prove2.me/theorems/de13cc9c-bc5c-533a-afd5-b32c6bf80374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_18.Thm_UpperTheory_Dv_Thin_cover_dimension_size_bounds_alt
 -- name    : UpperTheory.Dv.Thin.cover_dimension_size_bounds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:07.251168+00:00
 -- url     : https://prove2.me/theorems/1618c4e7-6938-507e-87ef-eaf31b02a5c2

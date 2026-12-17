@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8d.Thm_GlobalTheory_ShFam_Pad_Test_latHT_torus
 -- name    : GlobalTheory.ShFam.Pad.Test.latHT_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:21.22386+00:00
 -- url     : https://prove2.me/theorems/d28d1540-5bb3-5dc5-b659-e9ab135fe764

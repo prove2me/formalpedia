@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_86.Thm_GlobalTheory_CompHS_FinFr_fac_nrm_indep
 -- name    : GlobalTheory.CompHS.FinFr.fac_nrm_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:54.377418+00:00
 -- url     : https://prove2.me/theorems/f586afc5-eb01-56bf-a707-f7b88a3902fa

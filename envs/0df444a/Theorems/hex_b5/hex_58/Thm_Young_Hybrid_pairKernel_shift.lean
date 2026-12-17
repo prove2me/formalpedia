@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_58.Thm_Young_Hybrid_pairKernel_shift
 -- name    : Young.Hybrid.pairKernel_shift
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:07.102486+00:00
 -- url     : https://prove2.me/theorems/b558497d-8fec-50ce-ab77-981ac24c494b

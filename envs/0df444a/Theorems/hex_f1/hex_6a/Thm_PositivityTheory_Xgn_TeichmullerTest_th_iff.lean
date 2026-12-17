@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6a.Thm_PositivityTheory_Xgn_TeichmullerTest_th_iff
 -- name    : PositivityTheory.Xgn.TeichmullerTest.th_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:20.148375+00:00
 -- url     : https://prove2.me/theorems/f16a8c44-6fc7-5a19-8f3b-fc9e43d59e0e

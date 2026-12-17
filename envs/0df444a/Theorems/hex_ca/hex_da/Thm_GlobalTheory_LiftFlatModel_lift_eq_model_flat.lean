@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_da.Thm_GlobalTheory_LiftFlatModel_lift_eq_model_flat
 -- name    : GlobalTheory.LiftFlatModel.lift_eq_model_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:55.480479+00:00
 -- url     : https://prove2.me/theorems/cada42a1-9b8c-562e-ac1c-7bedbd4f2566

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_73.Thm_PositivityTheory_SiegelWeilFormula_Ald_bigT_k
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.bigT_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:49.379902+00:00
 -- url     : https://prove2.me/theorems/b273251c-6846-55f7-9ff2-ccfc3d67797e

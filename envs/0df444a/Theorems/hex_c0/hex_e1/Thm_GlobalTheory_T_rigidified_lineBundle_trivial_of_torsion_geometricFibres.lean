@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e1.Thm_GlobalTheory_T_rigidified_lineBundle_trivial_of_torsion_geometricFibres
 -- name    : GlobalTheory.T.rigidified_lineBundle_trivial_of_torsion_geometricFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:46.439435+00:00
 -- url     : https://prove2.me/theorems/c0e194d5-cd11-542c-887b-808876c68c6d

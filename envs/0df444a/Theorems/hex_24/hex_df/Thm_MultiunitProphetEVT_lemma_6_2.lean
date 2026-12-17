@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_df.Thm_MultiunitProphetEVT_lemma_6_2
 -- name    : MultiunitProphetEVT.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:56:19.010625+00:00
 -- url     : https://prove2.me/theorems/24dfbcf9-0e7e-5c9d-ad45-ad6d881e1224

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c9.Thm_P2M_ChowFormHeightComparison__RegularPointExistence_regulator_bound_all_68e6a4c5380a
 -- name    : P2M_ChowFormHeightComparison__RegularPointExistence_regulator_bound_all_68e6a4c5380a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:37:44.161871+00:00
 -- url     : https://prove2.me/theorems/29c96721-f278-5dae-99fb-1ef4b688bec1

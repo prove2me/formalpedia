@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_85.Thm_GlobalTheory_UPel_HT_Gen_IsGHecke_mul_exp
 -- name    : GlobalTheory.UPel.HT.Gen.IsGHecke.mul_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:21.325252+00:00
 -- url     : https://prove2.me/theorems/fc85271b-8813-5e13-9fce-1e8ad2755a1f

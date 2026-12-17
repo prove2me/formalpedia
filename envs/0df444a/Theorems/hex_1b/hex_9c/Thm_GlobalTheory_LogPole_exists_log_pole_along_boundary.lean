@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9c.Thm_GlobalTheory_LogPole_exists_log_pole_along_boundary
 -- name    : GlobalTheory.LogPole.exists_log_pole_along_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:33.952615+00:00
 -- url     : https://prove2.me/theorems/1b9c7422-fa71-5dcd-8551-54f9406ecf95

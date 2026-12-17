@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_66.Thm_GlobalTheory_RowVal_volAt_big
 -- name    : GlobalTheory.RowVal.volAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:21:53.343811+00:00
 -- url     : https://prove2.me/theorems/6f6675e4-39dd-5674-b3b0-b966828a1a1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d1.Thm_SparseWinLose_lemma_4
 -- name    : SparseWinLose.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:37:40.956526+00:00
 -- url     : https://prove2.me/theorems/6ed10e67-f492-56dc-9c59-2778d151b461

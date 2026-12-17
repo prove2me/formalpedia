@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ec.Thm_QAdviceGoodCodes_lemma_5_17
 -- name    : QAdviceGoodCodes.lemma_5_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:23.246485+00:00
 -- url     : https://prove2.me/theorems/64ec5334-beae-5b21-ab1e-4bfade5d495b

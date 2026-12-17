@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c1.Thm_GlobalTheory_AdForm_LiveModel_pinChL_withTop
 -- name    : GlobalTheory.AdForm.LiveModel.pinChL_withTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:03.565036+00:00
 -- url     : https://prove2.me/theorems/e4c1f546-6cd3-591e-b3fd-d1c694c37562

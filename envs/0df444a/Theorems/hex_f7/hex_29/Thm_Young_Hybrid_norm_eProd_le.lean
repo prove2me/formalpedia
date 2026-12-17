@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_29.Thm_Young_Hybrid_norm_eProd_le
 -- name    : Young.Hybrid.norm_eProd_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:42.414363+00:00
 -- url     : https://prove2.me/theorems/f7291dfa-1acc-5726-b904-971d4ffb7645

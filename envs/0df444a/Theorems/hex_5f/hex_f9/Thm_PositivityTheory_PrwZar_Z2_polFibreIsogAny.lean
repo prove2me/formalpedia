@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_f9.Thm_PositivityTheory_PrwZar_Z2_polFibreIsogAny
 -- name    : PositivityTheory.PrwZar.Z2.polFibreIsogAny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:21.771417+00:00
 -- url     : https://prove2.me/theorems/5ff993f9-52da-5b1b-a09c-b55b379a968b

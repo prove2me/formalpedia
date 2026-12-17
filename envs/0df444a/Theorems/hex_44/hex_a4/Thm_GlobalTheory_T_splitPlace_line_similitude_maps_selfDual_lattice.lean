@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_a4.Thm_GlobalTheory_T_splitPlace_line_similitude_maps_selfDual_lattice
 -- name    : GlobalTheory.T.splitPlace_line_similitude_maps_selfDual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:42:00.022493+00:00
 -- url     : https://prove2.me/theorems/44a4663c-eeb7-5425-953c-f9c3b668a3b5

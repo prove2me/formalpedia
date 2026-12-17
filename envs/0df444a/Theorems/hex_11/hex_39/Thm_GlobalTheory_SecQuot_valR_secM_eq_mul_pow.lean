@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_39.Thm_GlobalTheory_SecQuot_valR_secM_eq_mul_pow
 -- name    : GlobalTheory.SecQuot.valR_secM_eq_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:34.01323+00:00
 -- url     : https://prove2.me/theorems/11395b6b-2382-55ad-ad0a-437e5b1633e0

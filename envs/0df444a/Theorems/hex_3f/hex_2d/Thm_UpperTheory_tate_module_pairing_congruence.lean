@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2d.Thm_UpperTheory_tate_module_pairing_congruence
 -- name    : UpperTheory.tate_module_pairing_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:08.743975+00:00
 -- url     : https://prove2.me/theorems/3f2d3174-7188-5664-9c61-50d11b7233e6

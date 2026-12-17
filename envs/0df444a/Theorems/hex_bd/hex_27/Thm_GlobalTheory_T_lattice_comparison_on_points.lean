@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_27.Thm_GlobalTheory_T_lattice_comparison_on_points
 -- name    : GlobalTheory.T.lattice_comparison_on_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:20.990545+00:00
 -- url     : https://prove2.me/theorems/bd27258b-5be2-56dc-bcb8-cd202bc67efb

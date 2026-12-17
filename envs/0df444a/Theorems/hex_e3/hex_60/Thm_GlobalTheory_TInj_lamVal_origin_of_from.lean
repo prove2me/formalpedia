@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_60.Thm_GlobalTheory_TInj_lamVal_origin_of_from
 -- name    : GlobalTheory.TInj.lamVal_origin_of_from
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:25.684418+00:00
 -- url     : https://prove2.me/theorems/e3600a81-95ed-5685-9d6c-35925efa9b2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d9.Thm_GlobalTheory_CompHS_FinFr_wedgeNrm_spec
 -- name    : GlobalTheory.CompHS.FinFr.wedgeNrm_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:39.611335+00:00
 -- url     : https://prove2.me/theorems/68d9c13f-15cb-5fc2-8697-9b1c8d816251

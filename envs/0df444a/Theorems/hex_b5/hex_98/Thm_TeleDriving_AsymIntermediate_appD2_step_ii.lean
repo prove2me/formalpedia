@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_98.Thm_TeleDriving_AsymIntermediate_appD2_step_ii
 -- name    : TeleDriving.AsymIntermediate.appD2_step_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:53.973979+00:00
 -- url     : https://prove2.me/theorems/b598bc43-d570-4c71-8430-97421951ec71

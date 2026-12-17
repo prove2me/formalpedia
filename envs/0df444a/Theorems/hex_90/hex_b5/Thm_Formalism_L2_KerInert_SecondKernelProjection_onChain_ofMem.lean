@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b5.Thm_Formalism_L2_KerInert_SecondKernelProjection_onChain_ofMem
 -- name    : Formalism.L2.KerInert.SecondKernelProjection.onChain_ofMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:52.919498+00:00
 -- url     : https://prove2.me/theorems/90b56394-09f2-5834-b5ab-23ae4fbe4c53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e4.Thm_GlobalTheory_T_hermitian_form_positive_log_chart
 -- name    : GlobalTheory.T.hermitian_form_positive_log_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:35.554856+00:00
 -- url     : https://prove2.me/theorems/59e4ebbf-3e8e-59ea-8fd1-5c767dba3ddd

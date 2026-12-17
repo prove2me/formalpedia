@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b8.Thm_PositivityTheory_PrwZar_relAmple_lPart
 -- name    : PositivityTheory.PrwZar.relAmple_lPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:34.832699+00:00
 -- url     : https://prove2.me/theorems/4fb86f96-dc69-56c5-a2d4-2cbfd21ae4e0

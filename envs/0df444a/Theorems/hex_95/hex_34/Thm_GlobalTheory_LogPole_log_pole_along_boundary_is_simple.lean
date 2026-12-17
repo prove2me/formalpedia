@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_34.Thm_GlobalTheory_LogPole_log_pole_along_boundary_is_simple
 -- name    : GlobalTheory.LogPole.log_pole_along_boundary_is_simple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:03.127129+00:00
 -- url     : https://prove2.me/theorems/9534e2d7-06a1-55c1-9afb-2b0997d8244e

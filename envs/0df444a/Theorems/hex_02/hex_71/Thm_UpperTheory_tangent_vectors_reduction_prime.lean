@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_71.Thm_UpperTheory_tangent_vectors_reduction_prime
 -- name    : UpperTheory.tangent_vectors_reduction_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:26.349706+00:00
 -- url     : https://prove2.me/theorems/027145b8-a2b7-53ed-b8c7-743b2d261c89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_81.Thm_Young_Hybrid_norm_sum_far_le
 -- name    : Young.Hybrid.norm_sum_far_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:37.703472+00:00
 -- url     : https://prove2.me/theorems/7081806f-8636-559f-b548-44f68c8ccb2f

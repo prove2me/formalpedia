@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_90.Thm_GlobalTheory_T_self_intersection_continuous_limit
 -- name    : GlobalTheory.T.self_intersection_continuous_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:19.889963+00:00
 -- url     : https://prove2.me/theorems/b8905335-bd1d-52e8-862c-4b1784f225bd

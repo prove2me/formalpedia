@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c7.Thm_Young_Hybrid_isBounded_boxSep
 -- name    : Young.Hybrid.isBounded_boxSep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:15.708989+00:00
 -- url     : https://prove2.me/theorems/86c7643a-b5bf-5b6e-934d-027da360d2c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a5.Thm_GlobalTheory_T_exists_nonzero_section_closed_fibre_of_primitive_theta
 -- name    : GlobalTheory.T.exists_nonzero_section_closed_fibre_of_primitive_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:59.05701+00:00
 -- url     : https://prove2.me/theorems/73a58487-0f8b-5155-a713-a3f67f40bfbd

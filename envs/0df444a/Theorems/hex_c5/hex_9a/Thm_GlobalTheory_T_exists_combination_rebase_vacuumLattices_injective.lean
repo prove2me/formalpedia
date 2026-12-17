@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9a.Thm_GlobalTheory_T_exists_combination_rebase_vacuumLattices_injective
 -- name    : GlobalTheory.T.exists_combination_rebase_vacuumLattices_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:57.025643+00:00
 -- url     : https://prove2.me/theorems/c59a9347-1ad6-5746-a589-b2a260e71e80

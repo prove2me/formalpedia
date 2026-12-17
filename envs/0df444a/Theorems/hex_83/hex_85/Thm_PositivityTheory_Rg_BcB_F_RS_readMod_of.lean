@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_85.Thm_PositivityTheory_Rg_BcB_F_RS_readMod_of
 -- name    : PositivityTheory.Rg.BcB.F.RS.readMod_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:26.185765+00:00
 -- url     : https://prove2.me/theorems/83851433-1964-5883-95a9-554d9a804276

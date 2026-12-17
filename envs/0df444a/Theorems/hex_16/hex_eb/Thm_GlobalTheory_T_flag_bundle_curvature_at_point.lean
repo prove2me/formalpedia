@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_eb.Thm_GlobalTheory_T_flag_bundle_curvature_at_point
 -- name    : GlobalTheory.T.flag_bundle_curvature_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:31:15.23848+00:00
 -- url     : https://prove2.me/theorems/16eb0570-e38f-5de5-8a7e-c70d7f9f6644

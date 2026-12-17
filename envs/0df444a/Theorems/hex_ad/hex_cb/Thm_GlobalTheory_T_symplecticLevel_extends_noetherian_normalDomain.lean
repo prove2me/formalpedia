@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_cb.Thm_GlobalTheory_T_symplecticLevel_extends_noetherian_normalDomain
 -- name    : GlobalTheory.T.symplecticLevel_extends_noetherian_normalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:20.125155+00:00
 -- url     : https://prove2.me/theorems/adcb3779-653f-5854-a1c8-226ed3bfec14

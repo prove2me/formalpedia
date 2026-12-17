@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1d.Thm_GlobalTheory_T_jacobiToBessel_carries_flagLines_rowPeriod_succ
 -- name    : GlobalTheory.T.jacobiToBessel_carries_flagLines_rowPeriod_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:41.316438+00:00
 -- url     : https://prove2.me/theorems/791da281-a74d-5793-a3d8-8c545e1e53fb

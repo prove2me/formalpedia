@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_30.Thm_GlobalTheory_MiTop_exists_framed_adapted
 -- name    : GlobalTheory.MiTop.exists_framed_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:24.075344+00:00
 -- url     : https://prove2.me/theorems/8830113e-cc35-5d0c-bf9a-0df7bc9d8a1a

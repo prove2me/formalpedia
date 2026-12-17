@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_52.Thm_GlobalTheory_T_model_change_of_field_points_a
 -- name    : GlobalTheory.T.model_change_of_field_points_a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:36.428305+00:00
 -- url     : https://prove2.me/theorems/5752248f-2a40-5bf4-8664-b96a0e4184e9

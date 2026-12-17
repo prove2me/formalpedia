@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_11.Thm_GlobalTheory_T_exists_ample_pow_section_nonvanishing_on_closed
 -- name    : GlobalTheory.T.exists_ample_pow_section_nonvanishing_on_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:36.804381+00:00
 -- url     : https://prove2.me/theorems/7d11765b-9ce0-5b8a-a9cf-08926473e828

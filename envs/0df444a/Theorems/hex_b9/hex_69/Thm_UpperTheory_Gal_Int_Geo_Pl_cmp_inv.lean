@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_69.Thm_UpperTheory_Gal_Int_Geo_Pl_cmp_inv
 -- name    : UpperTheory.Gal.Int.Geo.Pl.cmp_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:43.545893+00:00
 -- url     : https://prove2.me/theorems/b96942cc-b00b-5c9b-b19f-6a80b69f2409

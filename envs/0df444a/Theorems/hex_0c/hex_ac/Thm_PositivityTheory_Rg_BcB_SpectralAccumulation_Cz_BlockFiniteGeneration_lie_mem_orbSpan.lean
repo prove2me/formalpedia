@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ac.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_lie_mem_orbSpan
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.lie_mem_orbSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:57:08.320612+00:00
 -- url     : https://prove2.me/theorems/0caca99f-6e68-57eb-b9ff-d8da1695c9ef

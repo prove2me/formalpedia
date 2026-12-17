@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d1.Thm_GlobalTheory_Mem_Col2_StdModel_ipMt_smul
 -- name    : GlobalTheory.Mem.Col2.StdModel.ipMt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:14.89548+00:00
 -- url     : https://prove2.me/theorems/8fd1e77c-0139-5f39-9d16-d0cc25142b2a

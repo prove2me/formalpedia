@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_11.Thm_GlobalTheory_T_torsion_split_normal_base
 -- name    : GlobalTheory.T.torsion_split_normal_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:42:43.360296+00:00
 -- url     : https://prove2.me/theorems/dd11da1e-8b2f-5a0d-8e59-b4ae06c1414c

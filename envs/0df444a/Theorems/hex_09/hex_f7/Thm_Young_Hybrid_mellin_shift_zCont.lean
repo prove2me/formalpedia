@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f7.Thm_Young_Hybrid_mellin_shift_zCont
 -- name    : Young.Hybrid.mellin_shift_zCont
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:29.318036+00:00
 -- url     : https://prove2.me/theorems/09f77733-6cbd-554b-8e1d-16adee5b676d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_25.Thm_PositivityTheory_Rg_Sw_Glob_AwayH_actsAway_n
 -- name    : PositivityTheory.Rg.Sw.Glob.AwayH.actsAway_n
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:52:44.716433+00:00
 -- url     : https://prove2.me/theorems/8525056b-c4ff-5ac6-a730-695b2839e4c3

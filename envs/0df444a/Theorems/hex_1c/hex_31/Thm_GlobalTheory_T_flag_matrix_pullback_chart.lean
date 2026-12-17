@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_31.Thm_GlobalTheory_T_flag_matrix_pullback_chart
 -- name    : GlobalTheory.T.flag_matrix_pullback_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:38.661011+00:00
 -- url     : https://prove2.me/theorems/1c3103f9-4f50-5327-baaa-c3a163055a8f

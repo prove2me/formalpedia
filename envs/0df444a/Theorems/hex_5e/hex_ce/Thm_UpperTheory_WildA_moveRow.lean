@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ce.Thm_UpperTheory_WildA_moveRow
 -- name    : UpperTheory.WildA.moveRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:36.953551+00:00
 -- url     : https://prove2.me/theorems/5ecef5c1-c178-5385-bc3d-b31b53b32bcb

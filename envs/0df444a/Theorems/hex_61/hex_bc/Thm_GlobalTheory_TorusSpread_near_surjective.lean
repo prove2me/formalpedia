@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bc.Thm_GlobalTheory_TorusSpread_near_surjective
 -- name    : GlobalTheory.TorusSpread.near_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:53:56.272233+00:00
 -- url     : https://prove2.me/theorems/61bcc869-de8a-5660-8b9c-a39a8faf314b

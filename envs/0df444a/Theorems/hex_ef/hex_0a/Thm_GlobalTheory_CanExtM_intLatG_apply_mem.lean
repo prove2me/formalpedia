@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0a.Thm_GlobalTheory_CanExtM_intLatG_apply_mem
 -- name    : GlobalTheory.CanExtM.intLatG_apply_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:32.608571+00:00
 -- url     : https://prove2.me/theorems/ef0aa927-50dc-5383-8295-9b2cfb83ec3b

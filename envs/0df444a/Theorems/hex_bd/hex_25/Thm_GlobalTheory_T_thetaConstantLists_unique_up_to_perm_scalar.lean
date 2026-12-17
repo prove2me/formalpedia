@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_25.Thm_GlobalTheory_T_thetaConstantLists_unique_up_to_perm_scalar
 -- name    : GlobalTheory.T.thetaConstantLists_unique_up_to_perm_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:28:58.435822+00:00
 -- url     : https://prove2.me/theorems/bd250bb0-8cc7-57b4-ba7c-be34c8aa2111

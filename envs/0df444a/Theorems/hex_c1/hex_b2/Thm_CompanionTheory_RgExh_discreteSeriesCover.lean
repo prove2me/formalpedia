@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b2.Thm_CompanionTheory_RgExh_discreteSeriesCover
 -- name    : CompanionTheory.RgExh.discreteSeriesCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:16.372469+00:00
 -- url     : https://prove2.me/theorems/c1b27107-b509-521f-b059-4ebf8532d0b4

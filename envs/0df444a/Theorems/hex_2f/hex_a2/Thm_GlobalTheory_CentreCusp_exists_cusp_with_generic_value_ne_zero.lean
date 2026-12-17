@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a2.Thm_GlobalTheory_CentreCusp_exists_cusp_with_generic_value_ne_zero
 -- name    : GlobalTheory.CentreCusp.exists_cusp_with_generic_value_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:12.631086+00:00
 -- url     : https://prove2.me/theorems/2fa27e9e-e390-5dd2-a81b-9450a42e7191

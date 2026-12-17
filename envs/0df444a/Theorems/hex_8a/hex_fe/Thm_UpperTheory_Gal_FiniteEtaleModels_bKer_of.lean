@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fe.Thm_UpperTheory_Gal_FiniteEtaleModels_bKer_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.bKer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:55.230206+00:00
 -- url     : https://prove2.me/theorems/8afe62b7-706c-55e5-aff0-81b0052244ba

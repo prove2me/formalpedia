@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2b.Thm_GlobalTheory_HSAmp_gram_point
 -- name    : GlobalTheory.HSAmp.gram_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:00.003481+00:00
 -- url     : https://prove2.me/theorems/9d2b1ae4-2b8e-574f-a468-101a3b7ddd62

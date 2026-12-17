@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_00.Thm_GlobalTheory_T_chernTransgression_forms_frame_invariant
 -- name    : GlobalTheory.T.chernTransgression_forms_frame_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:47.350584+00:00
 -- url     : https://prove2.me/theorems/710030f7-4d6b-5202-b7e4-99bf08acbd13

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_33.Thm_GlobalTheory_CompProport_topSelf_eq_inter
 -- name    : GlobalTheory.CompProport.topSelf_eq_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:40.361744+00:00
 -- url     : https://prove2.me/theorems/8e334a38-50ad-50a7-b3ca-3b76b99d757b

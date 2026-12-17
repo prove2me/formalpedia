@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_89.Thm_GlobalTheory_CovTest_BCFlag_step_key
 -- name    : GlobalTheory.CovTest.BCFlag.step_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:02.955832+00:00
 -- url     : https://prove2.me/theorems/0c896f8a-a31b-5c40-a584-e72f8f2dc36e

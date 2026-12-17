@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b2.Thm_GlobalTheory_OrdPull_sum_ord_pull
 -- name    : GlobalTheory.OrdPull.sum_ord_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:56:33.206066+00:00
 -- url     : https://prove2.me/theorems/3ab2113b-72d8-5e8c-ac44-a0b2aabca37c

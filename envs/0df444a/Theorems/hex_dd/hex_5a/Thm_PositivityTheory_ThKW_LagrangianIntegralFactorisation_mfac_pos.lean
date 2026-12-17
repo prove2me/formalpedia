@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5a.Thm_PositivityTheory_ThKW_LagrangianIntegralFactorisation_mfac_pos
 -- name    : PositivityTheory.ThKW.LagrangianIntegralFactorisation.mfac_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:42.085598+00:00
 -- url     : https://prove2.me/theorems/dd5ad342-8703-5208-8619-fca8b328ec66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_48.Thm_GlobalTheory_T_dim_zero_stalk_trivial_period
 -- name    : GlobalTheory.T.dim_zero_stalk_trivial_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:04.442715+00:00
 -- url     : https://prove2.me/theorems/15483848-6432-5890-82ac-c7d3575140b8

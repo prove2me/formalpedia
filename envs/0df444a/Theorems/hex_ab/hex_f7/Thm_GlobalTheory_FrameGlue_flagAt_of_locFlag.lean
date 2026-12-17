@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f7.Thm_GlobalTheory_FrameGlue_flagAt_of_locFlag
 -- name    : GlobalTheory.FrameGlue.flagAt_of_locFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:08:31.777491+00:00
 -- url     : https://prove2.me/theorems/abf7ec75-326b-5755-a263-1872cdecf125

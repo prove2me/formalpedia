@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6b.Thm_GlobalTheory_T_reads_compare_of_scaled_local_norms
 -- name    : GlobalTheory.T.reads_compare_of_scaled_local_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:49.242194+00:00
 -- url     : https://prove2.me/theorems/276b836b-dfe4-5266-af14-7710f68b4527

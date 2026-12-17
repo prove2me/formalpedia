@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_GlobalTheory_ArchLim_CurvFam_opNorm_curv_pull
 -- name    : GlobalTheory.ArchLim.CurvFam.opNorm_curv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:20.273679+00:00
 -- url     : https://prove2.me/theorems/22ac7766-cd1b-5236-a89e-30e3315d7d14

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_7b.Thm_UpperTheory_exists_graded_section_flag
 -- name    : UpperTheory.exists_graded_section_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:57.885769+00:00
 -- url     : https://prove2.me/theorems/af7b271b-ee4e-5d36-a505-62f152440663

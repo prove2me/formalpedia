@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_db.Thm_UpperTheory_Gal_G1_datEx_of
 -- name    : UpperTheory.Gal.G1.datEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:25.204939+00:00
 -- url     : https://prove2.me/theorems/a9db8c50-1d7a-503f-8bb4-9389f12a9fc0

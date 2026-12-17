@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cf.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_clause3
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.clause3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:10.930068+00:00
 -- url     : https://prove2.me/theorems/2fcfb9a5-5d29-582a-8566-febf5b5da605

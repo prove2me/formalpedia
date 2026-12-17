@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_15.Thm_XiaoAffineDiag_lemma_1
 -- name    : XiaoAffineDiag.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:41.412768+00:00
 -- url     : https://prove2.me/theorems/0a15d41d-0654-5ce0-a07a-3a4c925b2c82

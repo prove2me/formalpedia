@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_39.Thm_GlobalTheory_LineFormModel_pm_two
 -- name    : GlobalTheory.LineFormModel.pm_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:10.874807+00:00
 -- url     : https://prove2.me/theorems/773908ff-7646-5fac-9aa7-a8507f892c77

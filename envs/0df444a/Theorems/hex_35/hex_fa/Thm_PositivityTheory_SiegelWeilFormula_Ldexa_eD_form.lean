@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fa.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_eD_form
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.eD_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:11.666989+00:00
 -- url     : https://prove2.me/theorems/35fa240a-0153-5121-82fb-c6ce5c73f10b

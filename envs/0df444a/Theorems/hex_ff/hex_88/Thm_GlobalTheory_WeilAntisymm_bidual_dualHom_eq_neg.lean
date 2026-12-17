@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_88.Thm_GlobalTheory_WeilAntisymm_bidual_dualHom_eq_neg
 -- name    : GlobalTheory.WeilAntisymm.bidual_dualHom_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:37.601527+00:00
 -- url     : https://prove2.me/theorems/ff88f45c-f130-51a9-a99d-624689fb69d1

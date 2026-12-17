@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ad.Thm_GlobalTheory_T_minors_triangular_change_invariant
 -- name    : GlobalTheory.T.minors_triangular_change_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:31:09.663996+00:00
 -- url     : https://prove2.me/theorems/ceadf037-a02a-536b-870a-b15935864d3d

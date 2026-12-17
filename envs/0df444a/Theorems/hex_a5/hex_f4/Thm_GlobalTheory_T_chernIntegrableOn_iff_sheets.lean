@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_f4.Thm_GlobalTheory_T_chernIntegrableOn_iff_sheets
 -- name    : GlobalTheory.T.chernIntegrableOn_iff_sheets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:48:45.343778+00:00
 -- url     : https://prove2.me/theorems/a5f4670a-0903-521c-8447-bb7467f2d27c

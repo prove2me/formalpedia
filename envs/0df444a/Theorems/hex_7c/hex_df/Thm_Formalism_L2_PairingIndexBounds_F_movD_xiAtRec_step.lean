@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_df.Thm_Formalism_L2_PairingIndexBounds_F_movD_xiAtRec_step
 -- name    : Formalism.L2.PairingIndexBounds.F.movD_xiAtRec_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:11.506115+00:00
 -- url     : https://prove2.me/theorems/7cdf5d57-eccf-5fd1-970c-7254b30f666f

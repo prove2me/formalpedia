@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8f.Thm_PositivityTheory_RgBcC_RealD_multiplicity_formula_holds
 -- name    : PositivityTheory.RgBcC.RealD.multiplicity_formula_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:52.636462+00:00
 -- url     : https://prove2.me/theorems/998f78fb-fbaf-5d78-94e3-a5469ef41635

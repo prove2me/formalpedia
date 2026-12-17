@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_86.Thm_GlobalTheory_WeilHom_exists_of_isDual
 -- name    : GlobalTheory.WeilHom.exists_of_isDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:18:55.065483+00:00
 -- url     : https://prove2.me/theorems/61861830-515b-55b0-a2c9-7d9208a1f822

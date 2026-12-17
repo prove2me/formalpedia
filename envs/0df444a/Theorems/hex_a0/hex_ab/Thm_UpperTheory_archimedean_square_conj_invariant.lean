@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ab.Thm_UpperTheory_archimedean_square_conj_invariant
 -- name    : UpperTheory.archimedean_square_conj_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:44.417876+00:00
 -- url     : https://prove2.me/theorems/a0ab9786-686b-5666-b30a-883502fc477f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_93.Thm_GlobalTheory_T_weil_pairing_exists_of_cube_theorem
 -- name    : GlobalTheory.T.weil_pairing_exists_of_cube_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:22.909327+00:00
 -- url     : https://prove2.me/theorems/0b932e6e-0bc3-5ece-9442-60c7fd37f379

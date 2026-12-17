@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_83.Thm_KeychainProblem_theorem_2
 -- name    : KeychainProblem.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:56:34.05004+00:00
 -- url     : https://prove2.me/theorems/4883bf0b-de17-5ec2-9a7e-8530b8f36c45

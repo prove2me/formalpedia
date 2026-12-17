@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_17.Thm_GlobalTheory_T_exists_logKodairaSpencer_local_eigenFrame
 -- name    : GlobalTheory.T.exists_logKodairaSpencer_local_eigenFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:35.877679+00:00
 -- url     : https://prove2.me/theorems/a7179bdc-e0d8-5d0f-b2f7-8bb2ac9d5309

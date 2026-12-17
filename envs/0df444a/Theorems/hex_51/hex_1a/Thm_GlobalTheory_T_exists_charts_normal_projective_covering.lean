@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1a.Thm_GlobalTheory_T_exists_charts_normal_projective_covering
 -- name    : GlobalTheory.T.exists_charts_normal_projective_covering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:08.83296+00:00
 -- url     : https://prove2.me/theorems/511acbad-cde3-5c17-bf2d-edec43b24c90

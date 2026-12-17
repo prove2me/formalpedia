@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_94.Thm_GlobalTheory_ShFam_Pad_LB_ithOf
 -- name    : GlobalTheory.ShFam.Pad.LB_ithOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:55.837385+00:00
 -- url     : https://prove2.me/theorems/6394551e-be29-5de6-9451-686cffbd857e

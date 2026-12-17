@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8a.Thm_GlobalTheory_LevPin_finE_mem_levelAfL
 -- name    : GlobalTheory.LevPin.finE_mem_levelAfL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:28.024117+00:00
 -- url     : https://prove2.me/theorems/e88a4127-3ebf-52da-9130-fd279bf7f8fc

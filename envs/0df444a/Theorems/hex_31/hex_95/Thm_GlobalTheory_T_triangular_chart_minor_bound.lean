@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_95.Thm_GlobalTheory_T_triangular_chart_minor_bound
 -- name    : GlobalTheory.T.triangular_chart_minor_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:04.386181+00:00
 -- url     : https://prove2.me/theorems/3195d150-ce80-51c2-ac71-b44b66483e2a

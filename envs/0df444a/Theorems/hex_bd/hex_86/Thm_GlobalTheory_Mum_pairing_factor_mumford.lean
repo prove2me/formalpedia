@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_86.Thm_GlobalTheory_Mum_pairing_factor_mumford
 -- name    : GlobalTheory.Mum.pairing_factor_mumford
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:16.526104+00:00
 -- url     : https://prove2.me/theorems/bd86a0ea-c86c-538c-bde4-0de8628b860e

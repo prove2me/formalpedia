@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_87.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_open_secZ
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.open_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:31.767994+00:00
 -- url     : https://prove2.me/theorems/0187aa94-73b1-5304-92a6-98f64040ff7a

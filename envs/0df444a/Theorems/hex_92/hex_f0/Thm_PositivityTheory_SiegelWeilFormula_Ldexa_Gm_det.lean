@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f0.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_Gm_det
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.Gm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:31.195018+00:00
 -- url     : https://prove2.me/theorems/92f01173-1103-5ae8-b370-83e39460243f

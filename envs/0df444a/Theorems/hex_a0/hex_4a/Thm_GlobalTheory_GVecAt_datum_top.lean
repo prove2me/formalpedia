@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4a.Thm_GlobalTheory_GVecAt_datum_top
 -- name    : GlobalTheory.GVecAt.datum_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:54.447533+00:00
 -- url     : https://prove2.me/theorems/a04a955b-6de1-5835-bc72-6cc0300e57e8

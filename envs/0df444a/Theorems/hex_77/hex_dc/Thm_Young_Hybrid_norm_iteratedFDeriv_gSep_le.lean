@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dc.Thm_Young_Hybrid_norm_iteratedFDeriv_gSep_le
 -- name    : Young.Hybrid.norm_iteratedFDeriv_gSep_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:22:05.04003+00:00
 -- url     : https://prove2.me/theorems/77dcc643-bca1-5fed-b1d5-c4b8901b52cc

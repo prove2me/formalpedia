@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_75.Thm_UpperTheory_Gal_W2_Seed_pCodiffGen
 -- name    : UpperTheory.Gal.W2.Seed.pCodiffGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:41.702679+00:00
 -- url     : https://prove2.me/theorems/fe756a8d-9da3-5ec6-9048-7a71b99fea76

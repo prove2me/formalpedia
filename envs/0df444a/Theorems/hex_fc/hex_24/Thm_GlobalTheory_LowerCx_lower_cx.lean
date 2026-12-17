@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_24.Thm_GlobalTheory_LowerCx_lower_cx
 -- name    : GlobalTheory.LowerCx.lower_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:13.325486+00:00
 -- url     : https://prove2.me/theorems/fc242e5e-4929-517c-b15e-c17e3773eeca

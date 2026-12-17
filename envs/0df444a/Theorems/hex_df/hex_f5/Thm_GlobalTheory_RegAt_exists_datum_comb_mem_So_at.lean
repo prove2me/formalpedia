@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_GlobalTheory_RegAt_exists_datum_comb_mem_So_at
 -- name    : GlobalTheory.RegAt.exists_datum_comb_mem_So_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:18.838325+00:00
 -- url     : https://prove2.me/theorems/dff5f63d-070e-5ec3-8b57-e2b990953ec9

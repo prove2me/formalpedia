@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_fb.Thm_GlobalTheory_Poinc_VPre_pre_toVSys
 -- name    : GlobalTheory.Poinc.VPre.pre_toVSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:40.606714+00:00
 -- url     : https://prove2.me/theorems/c8fbfad1-87a0-59ba-a758-9f67708e0b5a

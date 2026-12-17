@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_b7.Thm_GlobalTheory_T_matrix_regular_adapted_local
 -- name    : GlobalTheory.T.matrix_regular_adapted_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:35.188833+00:00
 -- url     : https://prove2.me/theorems/92b74c90-0db0-5fa4-916a-3a324fc15d71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4f.Thm_GlobalTheory_T_cartier_divisor_section_nonzero_locus
 -- name    : GlobalTheory.T.cartier_divisor_section_nonzero_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:50:53.554969+00:00
 -- url     : https://prove2.me/theorems/134f4d25-ff1a-51be-afdd-c45f8e79618f

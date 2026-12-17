@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b0.Thm_GlobalTheory_T_thetaMap_finite_geometricFibres_of_large_level
 -- name    : GlobalTheory.T.thetaMap_finite_geometricFibres_of_large_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:05.661043+00:00
 -- url     : https://prove2.me/theorems/bcb03f0c-c613-5645-9301-f77482468400

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_dc.Thm_UpperTheory_Gal_LocalSmoothExtension_sigmaFEt_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.sigmaFEt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:56.336528+00:00
 -- url     : https://prove2.me/theorems/c3dcd4f2-1fbd-5417-a811-d7d98de1b9be

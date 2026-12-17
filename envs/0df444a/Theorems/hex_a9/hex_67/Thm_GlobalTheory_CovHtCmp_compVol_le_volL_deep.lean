@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_67.Thm_GlobalTheory_CovHtCmp_compVol_le_volL_deep
 -- name    : GlobalTheory.CovHtCmp.compVol_le_volL_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:46.651728+00:00
 -- url     : https://prove2.me/theorems/a9673b8d-4dde-5d89-b0f1-1232d04ffcb8

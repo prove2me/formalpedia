@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_63.Thm_GlobalTheory_HtGen_FlagPoint_pairDet_values
 -- name    : GlobalTheory.HtGen.FlagPoint.pairDet_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:10.541484+00:00
 -- url     : https://prove2.me/theorems/4f637a5b-1290-5ce2-85f6-242a30f9a58e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cb.Thm_GlobalTheory_UnitPart_unitPart
 -- name    : GlobalTheory.UnitPart.unitPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:47.157663+00:00
 -- url     : https://prove2.me/theorems/04cb60b1-7afb-5b5f-be87-057f4bcfaf49

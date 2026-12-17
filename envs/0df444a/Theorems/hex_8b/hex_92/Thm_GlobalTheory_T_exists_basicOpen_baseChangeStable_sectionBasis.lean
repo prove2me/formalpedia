@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_92.Thm_GlobalTheory_T_exists_basicOpen_baseChangeStable_sectionBasis
 -- name    : GlobalTheory.T.exists_basicOpen_baseChangeStable_sectionBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:34.24274+00:00
 -- url     : https://prove2.me/theorems/8b928f33-fc57-5557-92ae-156f9f2f0126

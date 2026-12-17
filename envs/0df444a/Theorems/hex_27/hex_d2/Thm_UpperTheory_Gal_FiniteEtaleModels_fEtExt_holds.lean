@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d2.Thm_UpperTheory_Gal_FiniteEtaleModels_fEtExt_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.fEtExt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:06.881307+00:00
 -- url     : https://prove2.me/theorems/27d28e3f-d14b-56c7-bead-f30f7756cfae

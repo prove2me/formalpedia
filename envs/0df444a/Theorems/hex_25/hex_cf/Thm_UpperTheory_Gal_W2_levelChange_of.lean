@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_cf.Thm_UpperTheory_Gal_W2_levelChange_of
 -- name    : UpperTheory.Gal.W2.levelChange_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:30.091285+00:00
 -- url     : https://prove2.me/theorems/25cf7c93-b280-5c68-ba25-b7ff2bf00f17

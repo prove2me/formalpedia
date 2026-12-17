@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d1.Thm_UpperTheory_Gal_FixZ_etCancel_of
 -- name    : UpperTheory.Gal.FixZ.etCancel_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:05.650761+00:00
 -- url     : https://prove2.me/theorems/61d178c1-2cae-57ae-b3aa-bc9af3764c05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e7.Thm_GlobalTheory_WholeFlag_Glue_isUnit_det_fullFrame_local
 -- name    : GlobalTheory.WholeFlag.Glue.isUnit_det_fullFrame_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:05.191437+00:00
 -- url     : https://prove2.me/theorems/a7e7981a-8739-549c-9bef-eb8fdfdf61bd

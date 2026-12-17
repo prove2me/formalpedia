@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_5a.Thm_GlobalTheory_T_eq_of_markedForms_in_same_cell_simplicialFan
 -- name    : GlobalTheory.T.eq_of_markedForms_in_same_cell_simplicialFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:42.250067+00:00
 -- url     : https://prove2.me/theorems/595a99bd-0634-52cd-b885-c0119613b85e

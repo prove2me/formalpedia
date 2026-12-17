@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c8.Thm_GlobalTheory_DualCon_Model_eq_of_inj_triv
 -- name    : GlobalTheory.DualCon.Model.eq_of_inj_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:15.123699+00:00
 -- url     : https://prove2.me/theorems/70c8bfab-a0b3-5c72-a48b-d703657a507f

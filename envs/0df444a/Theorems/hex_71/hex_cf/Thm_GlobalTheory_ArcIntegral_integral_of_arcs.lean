@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_cf.Thm_GlobalTheory_ArcIntegral_integral_of_arcs
 -- name    : GlobalTheory.ArcIntegral.integral_of_arcs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:14.413822+00:00
 -- url     : https://prove2.me/theorems/71cfcf40-f815-5fe5-abd5-892f438b305a

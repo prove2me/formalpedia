@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d9.Thm_GlobalTheory_T_cusp_form_exists_below_frame_bound
 -- name    : GlobalTheory.T.cusp_form_exists_below_frame_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:58.417997+00:00
 -- url     : https://prove2.me/theorems/ebd9f54f-e5a4-57e9-872d-fe778ba64c51

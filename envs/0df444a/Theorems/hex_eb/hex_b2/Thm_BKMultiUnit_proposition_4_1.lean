@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b2.Thm_BKMultiUnit_proposition_4_1
 -- name    : BKMultiUnit.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:27:40.307435+00:00
 -- url     : https://prove2.me/theorems/ebb2a16b-a732-5420-a500-c79f23e239a9

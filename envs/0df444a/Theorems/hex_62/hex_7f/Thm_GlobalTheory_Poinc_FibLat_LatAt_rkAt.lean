@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_7f.Thm_GlobalTheory_Poinc_FibLat_LatAt_rkAt
 -- name    : GlobalTheory.Poinc.FibLat.LatAt.rkAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:37.121181+00:00
 -- url     : https://prove2.me/theorems/627f05e8-77ad-5596-989b-37b519279940

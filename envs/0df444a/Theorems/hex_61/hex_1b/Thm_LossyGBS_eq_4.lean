@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_1b.Thm_LossyGBS_eq_4
 -- name    : LossyGBS.eq_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:10.312548+00:00
 -- url     : https://prove2.me/theorems/611be412-fc22-5965-8b7f-6f4b8b7913e7

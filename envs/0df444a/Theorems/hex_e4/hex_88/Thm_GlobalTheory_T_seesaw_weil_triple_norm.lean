@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_88.Thm_GlobalTheory_T_seesaw_weil_triple_norm
 -- name    : GlobalTheory.T.seesaw_weil_triple_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:46.732489+00:00
 -- url     : https://prove2.me/theorems/e4883e95-3704-5c5b-80ae-ed73cdc5b3bb

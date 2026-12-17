@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e6.Thm_GlobalTheory_AV_AbVar_exists_quasiInverse_isogeny
 -- name    : GlobalTheory.AV.AbVar.exists_quasiInverse_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:42:44.805391+00:00
 -- url     : https://prove2.me/theorems/d7e6af74-e78d-5cca-8cae-c12457c29714

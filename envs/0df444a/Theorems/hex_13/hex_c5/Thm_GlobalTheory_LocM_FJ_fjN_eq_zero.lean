@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c5.Thm_GlobalTheory_LocM_FJ_fjN_eq_zero
 -- name    : GlobalTheory.LocM.FJ.fjN_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:40.485232+00:00
 -- url     : https://prove2.me/theorems/13c5d73e-e35f-581c-a226-d6ff2cbff65c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f4.Thm_UpperTheory_Gal_FiniteEtaleModels_lGrp_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.lGrp_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:12.208193+00:00
 -- url     : https://prove2.me/theorems/edf452ef-03fe-5fbd-a856-9345adca6d81

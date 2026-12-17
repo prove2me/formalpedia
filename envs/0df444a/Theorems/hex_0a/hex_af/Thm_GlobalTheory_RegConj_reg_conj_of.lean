@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_af.Thm_GlobalTheory_RegConj_reg_conj_of
 -- name    : GlobalTheory.RegConj.reg_conj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:10.872403+00:00
 -- url     : https://prove2.me/theorems/0aafa064-d9b3-55bd-80ac-846296b0dc6a

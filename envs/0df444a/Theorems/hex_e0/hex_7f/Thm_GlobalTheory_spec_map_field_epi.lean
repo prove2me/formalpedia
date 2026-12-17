@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7f.Thm_GlobalTheory_spec_map_field_epi
 -- name    : GlobalTheory.spec_map_field_epi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:02.997777+00:00
 -- url     : https://prove2.me/theorems/e07f4589-9b2e-5a3a-8606-14b7ef2cd01d

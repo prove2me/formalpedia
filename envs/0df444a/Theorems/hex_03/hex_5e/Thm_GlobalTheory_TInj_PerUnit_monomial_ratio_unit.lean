@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_5e.Thm_GlobalTheory_TInj_PerUnit_monomial_ratio_unit
 -- name    : GlobalTheory.TInj.PerUnit.monomial_ratio_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:05.711485+00:00
 -- url     : https://prove2.me/theorems/035e65dc-0a83-5ca1-a774-5611f232d1cb

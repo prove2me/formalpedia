@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_66.Thm_PositivityTheory_Xj7N_fac_nsmul
 -- name    : PositivityTheory.Xj7N.fac_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:56.066478+00:00
 -- url     : https://prove2.me/theorems/086675e8-25e9-5bb6-b0c5-fb0f2e70d9f9

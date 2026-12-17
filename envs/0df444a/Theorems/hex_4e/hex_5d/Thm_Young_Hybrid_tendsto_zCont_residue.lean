@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5d.Thm_Young_Hybrid_tendsto_zCont_residue
 -- name    : Young.Hybrid.tendsto_zCont_residue
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:53.747245+00:00
 -- url     : https://prove2.me/theorems/4e5dc823-f247-5b75-9c27-cedace71b771

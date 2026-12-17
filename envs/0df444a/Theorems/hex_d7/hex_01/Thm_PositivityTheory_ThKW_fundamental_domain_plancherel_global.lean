@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_01.Thm_PositivityTheory_ThKW_fundamental_domain_plancherel_global
 -- name    : PositivityTheory.ThKW.fundamental_domain_plancherel_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:05.701595+00:00
 -- url     : https://prove2.me/theorems/d7010aa1-2b41-53e1-9488-b9b2e2a498b7

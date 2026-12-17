@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_96.Thm_UpperTheory_Gal_FixZ_wtEq_of
 -- name    : UpperTheory.Gal.FixZ.wtEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:33.401951+00:00
 -- url     : https://prove2.me/theorems/b296302e-e2f9-5af8-bf79-46698734baa4

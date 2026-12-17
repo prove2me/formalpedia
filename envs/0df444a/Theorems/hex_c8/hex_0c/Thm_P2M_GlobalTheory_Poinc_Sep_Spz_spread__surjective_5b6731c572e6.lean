@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0c.Thm_P2M_GlobalTheory_Poinc_Sep_Spz_spread__surjective_5b6731c572e6
 -- name    : P2M_GlobalTheory_Poinc_Sep_Spz_spread__surjective_5b6731c572e6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:51:17.227856+00:00
 -- url     : https://prove2.me/theorems/c80cddd7-ed08-5ea1-88c8-70121c897dea

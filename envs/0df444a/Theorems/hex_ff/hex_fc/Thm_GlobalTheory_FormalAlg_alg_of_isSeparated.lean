@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fc.Thm_GlobalTheory_FormalAlg_alg_of_isSeparated
 -- name    : GlobalTheory.FormalAlg.alg_of_isSeparated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:14.401815+00:00
 -- url     : https://prove2.me/theorems/fffccf13-16fd-593e-aff3-ec26ac5fd95c

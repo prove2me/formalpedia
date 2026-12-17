@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d4.Thm_UpperTheory_Gal_W2_Seed_pStabKer
 -- name    : UpperTheory.Gal.W2.Seed.pStabKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:25.333758+00:00
 -- url     : https://prove2.me/theorems/fcd4f825-f6a9-5019-8da8-08ef43a190eb

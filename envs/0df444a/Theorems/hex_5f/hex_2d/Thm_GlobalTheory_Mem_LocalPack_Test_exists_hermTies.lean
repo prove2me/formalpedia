@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_2d.Thm_GlobalTheory_Mem_LocalPack_Test_exists_hermTies
 -- name    : GlobalTheory.Mem.LocalPack.Test.exists_hermTies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:57.557061+00:00
 -- url     : https://prove2.me/theorems/5f2d69fa-2d4a-5255-86b5-cbd7c0d8ed79

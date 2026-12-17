@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_58.Thm_Formalism_L2_Ker_La_ofRec
 -- name    : Formalism.L2.Ker.La_ofRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:43.750898+00:00
 -- url     : https://prove2.me/theorems/6258b0af-3fa1-5ef9-af9c-7872d19e4ca8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5f.Thm_GlobalTheory_ChernCalc_loc_fields_near
 -- name    : GlobalTheory.ChernCalc.loc_fields_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:03:22.641482+00:00
 -- url     : https://prove2.me/theorems/da5f9d28-651c-5e8b-b586-09fac485580b

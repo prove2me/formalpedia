@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0c.Thm_GlobalTheory_T_periods_polyGrowth_of_bounded_coisotropic
 -- name    : GlobalTheory.T.periods_polyGrowth_of_bounded_coisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:45.142355+00:00
 -- url     : https://prove2.me/theorems/790c4431-34eb-582f-b49e-23b055fdff73

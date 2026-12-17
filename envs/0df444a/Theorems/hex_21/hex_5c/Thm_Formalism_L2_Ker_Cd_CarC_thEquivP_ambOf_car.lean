@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_5c.Thm_Formalism_L2_Ker_Cd_CarC_thEquivP_ambOf_car
 -- name    : Formalism.L2.Ker.Cd.CarC.thEquivP_ambOf_car
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:31.015038+00:00
 -- url     : https://prove2.me/theorems/215c3ffb-d6ca-5fea-aa84-4a11e2a14a2e

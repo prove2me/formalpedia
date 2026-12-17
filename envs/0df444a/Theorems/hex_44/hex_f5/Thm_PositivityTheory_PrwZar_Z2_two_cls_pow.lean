@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f5.Thm_PositivityTheory_PrwZar_Z2_two_cls_pow
 -- name    : PositivityTheory.PrwZar.Z2.two_cls_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:34.587739+00:00
 -- url     : https://prove2.me/theorems/44f5c095-b44b-5ff8-8e2c-b0a04126ec18

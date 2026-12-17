@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_12.Thm_GlobalTheory_Mem_LocalPack_Test_orbits_pos
 -- name    : GlobalTheory.Mem.LocalPack.Test.orbits_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:25.908659+00:00
 -- url     : https://prove2.me/theorems/4712ca1c-2f11-5554-bca2-9c8a1de485fa

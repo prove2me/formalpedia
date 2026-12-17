@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_f6.Thm_GlobalTheory_T_algebraic_chart_local_analytic_param
 -- name    : GlobalTheory.T.algebraic_chart_local_analytic_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:10.646434+00:00
 -- url     : https://prove2.me/theorems/4ff6244c-e616-57e7-9c6e-3fefb7cc1ac8

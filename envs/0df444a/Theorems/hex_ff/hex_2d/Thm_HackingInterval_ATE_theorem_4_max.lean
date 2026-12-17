@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_2d.Thm_HackingInterval_ATE_theorem_4_max
 -- name    : HackingInterval.ATE.theorem_4_max
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:16.590989+00:00
 -- url     : https://prove2.me/theorems/ff2d67cd-84d5-42ea-9d57-0de11eda91c5

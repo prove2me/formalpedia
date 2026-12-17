@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8e.Thm_FermiLeeYang_eq_3
 -- name    : FermiLeeYang.eq_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:34:20.239122+00:00
 -- url     : https://prove2.me/theorems/858e0d10-f6df-5f35-9817-4df12342d1db

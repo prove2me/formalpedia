@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_16.Thm_PositivityTheory_Xgn_TestGroupPoint_point_data
 -- name    : PositivityTheory.Xgn.TestGroupPoint.point_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:35.576363+00:00
 -- url     : https://prove2.me/theorems/1916e6dd-7541-56c2-8988-6d1c121870d8

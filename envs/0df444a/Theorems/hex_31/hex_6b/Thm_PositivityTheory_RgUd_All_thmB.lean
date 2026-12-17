@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6b.Thm_PositivityTheory_RgUd_All_thmB
 -- name    : PositivityTheory.RgUd.All.thmB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:41.770546+00:00
 -- url     : https://prove2.me/theorems/316b96d9-0b80-501d-925c-63e758143264

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_8e.Thm_GlobalTheory_WholeFlag_GlueProof_nmin_eq
 -- name    : GlobalTheory.WholeFlag.GlueProof.nmin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:36.716699+00:00
 -- url     : https://prove2.me/theorems/b28e1d08-23dd-59af-bf5b-ea75b643e826

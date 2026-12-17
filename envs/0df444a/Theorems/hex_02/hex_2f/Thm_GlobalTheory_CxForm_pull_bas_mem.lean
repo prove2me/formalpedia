@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2f.Thm_GlobalTheory_CxForm_pull_bas_mem
 -- name    : GlobalTheory.CxForm.pull_bas_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:26.87967+00:00
 -- url     : https://prove2.me/theorems/022f70a1-4071-5e79-a63b-3e9f34f079d0

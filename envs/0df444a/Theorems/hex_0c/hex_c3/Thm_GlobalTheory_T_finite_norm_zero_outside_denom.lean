@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c3.Thm_GlobalTheory_T_finite_norm_zero_outside_denom
 -- name    : GlobalTheory.T.finite_norm_zero_outside_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:55.936576+00:00
 -- url     : https://prove2.me/theorems/0cc388a6-1852-5fdb-a634-d55ba5e637be

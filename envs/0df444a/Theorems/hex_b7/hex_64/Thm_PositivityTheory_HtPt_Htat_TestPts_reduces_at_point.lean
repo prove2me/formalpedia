@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_64.Thm_PositivityTheory_HtPt_Htat_TestPts_reduces_at_point
 -- name    : PositivityTheory.HtPt.Htat.TestPts.reduces_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:12.137722+00:00
 -- url     : https://prove2.me/theorems/b764e7b7-0722-5c83-b2b9-e2c34064762c

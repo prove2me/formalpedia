@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_63.Thm_GlobalTheory_T_barycentric_stage_extension
 -- name    : GlobalTheory.T.barycentric_stage_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:41.845475+00:00
 -- url     : https://prove2.me/theorems/4b6353bd-9485-52ee-b857-0da6a17e55be

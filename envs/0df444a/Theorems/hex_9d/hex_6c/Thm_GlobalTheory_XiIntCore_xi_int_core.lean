@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_6c.Thm_GlobalTheory_XiIntCore_xi_int_core
 -- name    : GlobalTheory.XiIntCore.xi_int_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:05.563256+00:00
 -- url     : https://prove2.me/theorems/9d6c316e-491d-581d-a969-b468a13dec96

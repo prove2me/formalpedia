@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fa.Thm_GlobalTheory_LiftLevel_lift_level_datum
 -- name    : GlobalTheory.LiftLevel.lift_level_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:16:55.595774+00:00
 -- url     : https://prove2.me/theorems/9bfab96e-4db5-5740-88be-adad90b5c36d

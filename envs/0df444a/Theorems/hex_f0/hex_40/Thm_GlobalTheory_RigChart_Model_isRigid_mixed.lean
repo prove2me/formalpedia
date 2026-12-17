@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_40.Thm_GlobalTheory_RigChart_Model_isRigid_mixed
 -- name    : GlobalTheory.RigChart.Model.isRigid_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:19.447903+00:00
 -- url     : https://prove2.me/theorems/f0402ef3-2beb-5644-92e8-6823a1d49953

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_74.Thm_PositivityTheory_PfWsf_Top_head_of_two
 -- name    : PositivityTheory.PfWsf.Top.head_of_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:07.819328+00:00
 -- url     : https://prove2.me/theorems/f1745475-80ec-5495-99ea-f9f05d75ec17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_44.Thm_PositivityTheory_Xgn_SequenceTestFunction_hasTestPoints_of_withE
 -- name    : PositivityTheory.Xgn.SequenceTestFunction.hasTestPoints_of_withE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:29.836695+00:00
 -- url     : https://prove2.me/theorems/33445f93-2d52-5dbb-b1c9-63363195f669

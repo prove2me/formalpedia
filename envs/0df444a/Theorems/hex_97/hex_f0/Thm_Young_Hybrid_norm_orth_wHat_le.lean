@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f0.Thm_Young_Hybrid_norm_orth_wHat_le
 -- name    : Young.Hybrid.norm_orth_wHat_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:50.405687+00:00
 -- url     : https://prove2.me/theorems/97f052fd-adbb-5d02-bbfe-4796329ae47e

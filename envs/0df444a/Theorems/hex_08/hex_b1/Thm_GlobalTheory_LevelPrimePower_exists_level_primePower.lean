@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_b1.Thm_GlobalTheory_LevelPrimePower_exists_level_primePower
 -- name    : GlobalTheory.LevelPrimePower.exists_level_primePower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:32.62069+00:00
 -- url     : https://prove2.me/theorems/08b1aba7-242a-5c16-95a9-a84ec439362e

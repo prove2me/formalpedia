@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f6.Thm_UpperTheory_exists_chart_transition
 -- name    : UpperTheory.exists_chart_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:10.663678+00:00
 -- url     : https://prove2.me/theorems/cbf69dea-ab19-523d-b66c-34cd379756d7

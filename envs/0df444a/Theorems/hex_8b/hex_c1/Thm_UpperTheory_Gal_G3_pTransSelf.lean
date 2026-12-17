@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c1.Thm_UpperTheory_Gal_G3_pTransSelf
 -- name    : UpperTheory.Gal.G3.pTransSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:03.001203+00:00
 -- url     : https://prove2.me/theorems/8bc1411b-4df2-5c7e-8f47-a566b750ab5a

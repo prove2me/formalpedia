@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_89.Thm_GlobalTheory_ShFam_Pad_AdmTest_exponent_two
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.exponent_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:37.287838+00:00
 -- url     : https://prove2.me/theorems/198910b2-0bd2-5729-8ed8-2a3465a1ffa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_HTLift_exists_tors
 -- name    : GlobalTheory.CompanionTheory.Ar.HTLift.exists_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:58.980266+00:00
 -- url     : https://prove2.me/theorems/7536e0c8-91a2-541a-8cb4-6fed2a44cb9f

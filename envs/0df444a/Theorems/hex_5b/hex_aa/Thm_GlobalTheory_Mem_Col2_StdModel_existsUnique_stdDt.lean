@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_aa.Thm_GlobalTheory_Mem_Col2_StdModel_existsUnique_stdDt
 -- name    : GlobalTheory.Mem.Col2.StdModel.existsUnique_stdDt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:14.851512+00:00
 -- url     : https://prove2.me/theorems/5baa15f6-54d9-5186-b771-7e17ab031bd1

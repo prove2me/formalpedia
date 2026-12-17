@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c9.Thm_GlobalTheory_Poinc_PreModel_not_exact
 -- name    : GlobalTheory.Poinc.PreModel.not_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:03.953587+00:00
 -- url     : https://prove2.me/theorems/7fc95115-6b50-5a54-ba08-91f443b64f28

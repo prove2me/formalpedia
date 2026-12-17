@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dc.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.principalisationCharZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:11.976986+00:00
 -- url     : https://prove2.me/theorems/4bdc741d-7812-54f5-99c7-1f9d1382e713

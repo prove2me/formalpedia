@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_e8.Thm_GlobalTheory_ShFam_Pad_FinLB_lb_dual
 -- name    : GlobalTheory.ShFam.Pad.FinLB.lb_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:41.614322+00:00
 -- url     : https://prove2.me/theorems/41e8016d-6d71-5848-b046-00b13fed13bd

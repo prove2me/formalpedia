@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ae.Thm_GlobalTheory_T_period_chart_form_equation
 -- name    : GlobalTheory.T.period_chart_form_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:29:10.58981+00:00
 -- url     : https://prove2.me/theorems/01ae0fd5-0881-5ea1-a574-14a23d97d687

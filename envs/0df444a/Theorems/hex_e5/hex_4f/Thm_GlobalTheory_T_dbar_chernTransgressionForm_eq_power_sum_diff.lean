@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_4f.Thm_GlobalTheory_T_dbar_chernTransgressionForm_eq_power_sum_diff
 -- name    : GlobalTheory.T.dbar_chernTransgressionForm_eq_power_sum_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:34.601911+00:00
 -- url     : https://prove2.me/theorems/e54fc108-9e29-51d1-af51-b4a86126ada1

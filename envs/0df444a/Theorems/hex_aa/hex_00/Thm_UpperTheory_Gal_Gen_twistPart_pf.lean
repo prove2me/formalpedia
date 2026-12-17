@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_00.Thm_UpperTheory_Gal_Gen_twistPart_pf
 -- name    : UpperTheory.Gal.Gen.twistPart_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:21.694824+00:00
 -- url     : https://prove2.me/theorems/aa001479-0fcc-50a2-b3b9-044338b75a76

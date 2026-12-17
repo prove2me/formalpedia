@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ad.Thm_GlobalTheory_Mem_LocalPack_Test_isConcrete_record_iff
 -- name    : GlobalTheory.Mem.LocalPack.Test.isConcrete_record_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:56.823131+00:00
 -- url     : https://prove2.me/theorems/a9adf5a8-c23c-55cd-9dfc-ac8dfb26c19f

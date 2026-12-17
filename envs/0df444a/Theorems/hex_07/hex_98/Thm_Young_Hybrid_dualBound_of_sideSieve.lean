@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_98.Thm_Young_Hybrid_dualBound_of_sideSieve
 -- name    : Young.Hybrid.dualBound_of_sideSieve
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:28.880014+00:00
 -- url     : https://prove2.me/theorems/07987c86-8d09-5925-933b-f7c4d8151671

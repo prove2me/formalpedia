@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_4a.Thm_GlobalTheory_LogPole_exists_pole
 -- name    : GlobalTheory.LogPole.exists_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:24.924798+00:00
 -- url     : https://prove2.me/theorems/a84ac5e0-250e-5e37-bfb4-48a776280aa4

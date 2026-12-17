@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_69.Thm_GlobalTheory_T_rowTest_definitePeriod_change_of_measures
 -- name    : GlobalTheory.T.rowTest_definitePeriod_change_of_measures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:36.02282+00:00
 -- url     : https://prove2.me/theorems/9e69f40e-c375-5c1c-8885-60d0f6a330cf

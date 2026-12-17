@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_af.Thm_GlobalTheory_T_exists_fubiniStudyWeights_bounded_difference
 -- name    : GlobalTheory.T.exists_fubiniStudyWeights_bounded_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:48:48.314576+00:00
 -- url     : https://prove2.me/theorems/10affd89-e762-57b7-85fa-4cd36ae0558d

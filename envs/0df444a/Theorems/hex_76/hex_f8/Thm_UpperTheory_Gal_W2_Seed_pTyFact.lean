@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f8.Thm_UpperTheory_Gal_W2_Seed_pTyFact
 -- name    : UpperTheory.Gal.W2.Seed.pTyFact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:53.900738+00:00
 -- url     : https://prove2.me/theorems/76f8e27d-95dc-5d2f-85bf-6ce0d3cb67fe

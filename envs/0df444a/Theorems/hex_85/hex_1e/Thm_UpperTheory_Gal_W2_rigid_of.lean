@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_1e.Thm_UpperTheory_Gal_W2_rigid_of
 -- name    : UpperTheory.Gal.W2.rigid_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:00.983898+00:00
 -- url     : https://prove2.me/theorems/851e166b-e1b4-5161-ae81-88f180fbe9b9

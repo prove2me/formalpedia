@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_73.Thm_GlobalTheory_T_flags_connected_irreducible_base
 -- name    : GlobalTheory.T.flags_connected_irreducible_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:01.369489+00:00
 -- url     : https://prove2.me/theorems/4a737bf7-a12f-5bdb-bbbd-cd73d74e83b1

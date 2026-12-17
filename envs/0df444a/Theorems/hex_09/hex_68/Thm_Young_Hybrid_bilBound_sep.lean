@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_68.Thm_Young_Hybrid_bilBound_sep
 -- name    : Young.Hybrid.bilBound_sep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:19.228787+00:00
 -- url     : https://prove2.me/theorems/0968e921-d80d-52b8-844a-aad58a606c1d

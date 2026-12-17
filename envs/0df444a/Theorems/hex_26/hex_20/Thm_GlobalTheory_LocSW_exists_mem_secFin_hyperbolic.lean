@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_20.Thm_GlobalTheory_LocSW_exists_mem_secFin_hyperbolic
 -- name    : GlobalTheory.LocSW.exists_mem_secFin_hyperbolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:05.399379+00:00
 -- url     : https://prove2.me/theorems/26200342-0995-51e3-a3cf-76edd5d4e6e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_47.Thm_PositivityTheory_Rg_BcB_F_RS_treeMod_of
 -- name    : PositivityTheory.Rg.BcB.F.RS.treeMod_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:19.041941+00:00
 -- url     : https://prove2.me/theorems/f647a502-27fd-5c94-a83e-10ef08a2778f

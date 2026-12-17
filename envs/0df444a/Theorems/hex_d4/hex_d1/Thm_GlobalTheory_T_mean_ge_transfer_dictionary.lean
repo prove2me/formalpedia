@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d1.Thm_GlobalTheory_T_mean_ge_transfer_dictionary
 -- name    : GlobalTheory.T.mean_ge_transfer_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:27:57.420772+00:00
 -- url     : https://prove2.me/theorems/d4d198b5-5790-5d1a-92f0-68ebda59bc8f

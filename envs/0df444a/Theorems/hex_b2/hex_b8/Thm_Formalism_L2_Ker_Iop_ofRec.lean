@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b8.Thm_Formalism_L2_Ker_Iop_ofRec
 -- name    : Formalism.L2.Ker.Iop_ofRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:46.903156+00:00
 -- url     : https://prove2.me/theorems/b2b8b978-61a6-5964-98c4-fd98618dc1df

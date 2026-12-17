@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e1.Thm_UpperTheory_Gal_W2_Seed_pActsConv
 -- name    : UpperTheory.Gal.W2.Seed.pActsConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:50.211068+00:00
 -- url     : https://prove2.me/theorems/96e1ae64-5050-5df7-81d4-10dddc5e340b

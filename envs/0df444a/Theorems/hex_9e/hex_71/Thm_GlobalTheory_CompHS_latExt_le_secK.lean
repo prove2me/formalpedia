@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_71.Thm_GlobalTheory_CompHS_latExt_le_secK
 -- name    : GlobalTheory.CompHS.latExt_le_secK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:32.662578+00:00
 -- url     : https://prove2.me/theorems/9e712027-0f97-5ef2-bbd5-a0763ac5c4b5

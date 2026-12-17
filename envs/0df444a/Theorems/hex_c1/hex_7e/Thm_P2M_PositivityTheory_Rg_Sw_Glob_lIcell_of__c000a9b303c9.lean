@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7e.Thm_P2M_PositivityTheory_Rg_Sw_Glob_lIcell_of__c000a9b303c9
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_lIcell_of__c000a9b303c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:42.218897+00:00
 -- url     : https://prove2.me/theorems/c17e06ee-c0df-5d31-8d28-34b0ed4cc00d

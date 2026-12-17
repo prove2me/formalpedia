@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d3.Thm_GlobalTheory_LevPin_finCong_iff_hatCong
 -- name    : GlobalTheory.LevPin.finCong_iff_hatCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:30.259082+00:00
 -- url     : https://prove2.me/theorems/f4d3fb88-70a6-52fd-8248-92e6f5a88774

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_4d.Thm_GlobalTheory_AdForm_LiveModel_ramL_last
 -- name    : GlobalTheory.AdForm.LiveModel.ramL_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:02.551129+00:00
 -- url     : https://prove2.me/theorems/634d7641-a216-53bd-b476-9e0a583d3492

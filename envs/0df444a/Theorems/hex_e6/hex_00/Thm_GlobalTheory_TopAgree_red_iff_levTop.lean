@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_00.Thm_GlobalTheory_TopAgree_red_iff_levTop
 -- name    : GlobalTheory.TopAgree.red_iff_levTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:48.671999+00:00
 -- url     : https://prove2.me/theorems/e600c4ee-05a1-5440-bf4d-e66d6151694d

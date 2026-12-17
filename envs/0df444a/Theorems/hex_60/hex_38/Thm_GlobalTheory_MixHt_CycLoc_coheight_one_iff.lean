@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_38.Thm_GlobalTheory_MixHt_CycLoc_coheight_one_iff
 -- name    : GlobalTheory.MixHt.CycLoc.coheight_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:15:42.493325+00:00
 -- url     : https://prove2.me/theorems/6038c0de-71a1-51ac-a6e6-e440eab69ca5

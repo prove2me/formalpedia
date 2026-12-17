@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_8c.Thm_GlobalTheory_T_twistedRelation_pullback_of_integralThetaFunctionalEquation
 -- name    : GlobalTheory.T.twistedRelation_pullback_of_integralThetaFunctionalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:01.381905+00:00
 -- url     : https://prove2.me/theorems/078cff35-a5a9-52bf-b0ae-15b08c4d72d3

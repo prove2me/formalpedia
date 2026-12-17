@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_55.Thm_UpperTheory_hecke_lift_separated_of_lattice_congruence
 -- name    : UpperTheory.hecke_lift_separated_of_lattice_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:56.033398+00:00
 -- url     : https://prove2.me/theorems/ea553c87-e498-5ed1-97e7-b30db8092c7b

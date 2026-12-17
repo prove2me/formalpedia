@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f1.Thm_GlobalTheory_T_flag_torus_frame_smooth
 -- name    : GlobalTheory.T.flag_torus_frame_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:12.364698+00:00
 -- url     : https://prove2.me/theorems/a0f1895d-8350-534a-b577-dacefe7ea75a

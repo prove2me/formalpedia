@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d9.Thm_GlobalTheory_T_exists_descent_of_charts_pulled_back_from_flat
 -- name    : GlobalTheory.T.exists_descent_of_charts_pulled_back_from_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:36.637985+00:00
 -- url     : https://prove2.me/theorems/03d9d2ae-eed0-5274-a601-a93c49f81e8a

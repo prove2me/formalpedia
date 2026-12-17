@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1f.Thm_UpperTheory_Gal_LocalSmoothExtension_cxFlat_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.cxFlat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:00.247124+00:00
 -- url     : https://prove2.me/theorems/8f1f5333-27a9-5630-9535-dc9a63e71c06

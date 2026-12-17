@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_5a.Thm_GlobalTheory_UPoinc_UModel_uApproxAt_zero
 -- name    : GlobalTheory.UPoinc.UModel.uApproxAt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:12.135959+00:00
 -- url     : https://prove2.me/theorems/045aacf3-65e2-5ba7-87e2-aa3495991b3c

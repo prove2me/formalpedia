@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a6.Thm_GlobalTheory_RowVal_big_suppOn_of_flat
 -- name    : GlobalTheory.RowVal.big_suppOn_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:44.310941+00:00
 -- url     : https://prove2.me/theorems/aca61832-65f0-55f6-8e5a-9709a7f7e8a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_71.Thm_GlobalTheory_LocActV_finite_point_acts_placewise
 -- name    : GlobalTheory.LocActV.finite_point_acts_placewise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:59.149546+00:00
 -- url     : https://prove2.me/theorems/4c71c8fc-4c87-5447-b179-f67692c0b549

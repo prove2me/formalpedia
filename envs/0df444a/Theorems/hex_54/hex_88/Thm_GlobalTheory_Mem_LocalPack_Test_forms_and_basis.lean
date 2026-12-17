@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_88.Thm_GlobalTheory_Mem_LocalPack_Test_forms_and_basis
 -- name    : GlobalTheory.Mem.LocalPack.Test.forms_and_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:16.050171+00:00
 -- url     : https://prove2.me/theorems/548845bf-e622-5c41-98a3-ef66a5a5fa1b

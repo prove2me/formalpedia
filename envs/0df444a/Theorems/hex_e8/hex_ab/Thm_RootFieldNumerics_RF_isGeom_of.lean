@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ab.Thm_RootFieldNumerics_RF_isGeom_of
 -- name    : RootFieldNumerics.RF.isGeom_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:16.072892+00:00
 -- url     : https://prove2.me/theorems/e8abdb7d-b652-55dd-a677-db8e96f7f09b

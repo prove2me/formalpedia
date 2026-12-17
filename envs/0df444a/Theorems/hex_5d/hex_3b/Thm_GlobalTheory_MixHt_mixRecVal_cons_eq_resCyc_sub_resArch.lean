@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3b.Thm_GlobalTheory_MixHt_mixRecVal_cons_eq_resCyc_sub_resArch
 -- name    : GlobalTheory.MixHt.mixRecVal_cons_eq_resCyc_sub_resArch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:55.827934+00:00
 -- url     : https://prove2.me/theorems/5d3b2e33-a9fd-576c-8f91-2d9cb8b9d8fc

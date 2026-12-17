@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_48.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_exists_height
 -- name    : GlobalTheory.ArithmeticHeightTower.FormZc.exists_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:23.912164+00:00
 -- url     : https://prove2.me/theorems/2c48e0b1-c28b-5148-a702-f01d7079c9e5

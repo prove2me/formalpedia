@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_79.Thm_GlobalTheory_CovHt_HtTopG_slope_le_ht
 -- name    : GlobalTheory.CovHt.HtTopG.slope_le_ht
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:45.639526+00:00
 -- url     : https://prove2.me/theorems/71799df3-d9b1-50b5-983d-6d0124a4254f

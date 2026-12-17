@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5f.Thm_GlobalTheory_LineCos_tendsto_integral_kernel_mul
 -- name    : GlobalTheory.LineCos.tendsto_integral_kernel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:25.774668+00:00
 -- url     : https://prove2.me/theorems/c25fd11f-d8d8-55ff-9a09-5e6c61ddfa21

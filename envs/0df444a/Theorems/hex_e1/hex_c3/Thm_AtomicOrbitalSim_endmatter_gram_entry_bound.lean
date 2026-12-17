@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c3.Thm_AtomicOrbitalSim_endmatter_gram_entry_bound
 -- name    : AtomicOrbitalSim.endmatter_gram_entry_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:29.535364+00:00
 -- url     : https://prove2.me/theorems/e1c37ed2-4ba3-5d5c-b46f-a48ab3df9ddf

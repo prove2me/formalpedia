@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7c.Thm_GlobalTheory_FirstRowEndLaw_core
 -- name    : GlobalTheory.FirstRowEndLaw.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:19.946297+00:00
 -- url     : https://prove2.me/theorems/3f7c62af-f082-526e-bedb-d1a69837664e

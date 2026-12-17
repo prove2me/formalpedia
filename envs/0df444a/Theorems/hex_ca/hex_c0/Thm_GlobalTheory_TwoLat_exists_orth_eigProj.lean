@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c0.Thm_GlobalTheory_TwoLat_exists_orth_eigProj
 -- name    : GlobalTheory.TwoLat.exists_orth_eigProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:37.818632+00:00
 -- url     : https://prove2.me/theorems/cac09c2f-5ef1-528d-bd90-7e71a25f2aef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c8.Thm_GlobalTheory_BcUnique_DensPull_dens_mul_eq_dens_pull
 -- name    : GlobalTheory.BcUnique.DensPull.dens_mul_eq_dens_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:11.049084+00:00
 -- url     : https://prove2.me/theorems/f8c844a2-e065-5f9f-bcc0-ee7b133a62d2

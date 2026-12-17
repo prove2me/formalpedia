@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_11.Thm_GlobalTheory_CechCmp_fc_apply
 -- name    : GlobalTheory.CechCmp.fc_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:41.638544+00:00
 -- url     : https://prove2.me/theorems/5e110ab1-7e81-598d-897c-5930419e07e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_da.Thm_GlobalTheory_T_conj_invariant_norm_potential_comb
 -- name    : GlobalTheory.T.conj_invariant_norm_potential_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:04.625827+00:00
 -- url     : https://prove2.me/theorems/49da1027-fe8d-5a52-863c-5e3759bc1834

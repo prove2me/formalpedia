@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8d.Thm_PositivityTheory_HtPt_Kftwo_exists_type
 -- name    : PositivityTheory.HtPt.Kftwo.exists_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:02.144945+00:00
 -- url     : https://prove2.me/theorems/358d3e92-f909-5384-b882-0b97f44b6b8e

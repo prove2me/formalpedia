@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ba.Thm_GlobalTheory_T_flag_bundle_hermitian_line_degree
 -- name    : GlobalTheory.T.flag_bundle_hermitian_line_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:22.330961+00:00
 -- url     : https://prove2.me/theorems/69ba77e5-1b06-5171-b1f5-de4b4024168c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_64.Thm_GlobalTheory_T_semipositive_iff_plurisubharmonic
 -- name    : GlobalTheory.T.semipositive_iff_plurisubharmonic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:39.370779+00:00
 -- url     : https://prove2.me/theorems/9a64dde2-52a2-5c6c-a340-a7e9d310c3d9

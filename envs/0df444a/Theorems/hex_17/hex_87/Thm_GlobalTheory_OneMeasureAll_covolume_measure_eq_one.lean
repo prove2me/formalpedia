@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_87.Thm_GlobalTheory_OneMeasureAll_covolume_measure_eq_one
 -- name    : GlobalTheory.OneMeasureAll.covolume_measure_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:41:17.492005+00:00
 -- url     : https://prove2.me/theorems/17879f1e-5e7d-5243-8523-f1f747191b6a

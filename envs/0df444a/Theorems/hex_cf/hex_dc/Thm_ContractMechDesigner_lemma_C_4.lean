@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_dc.Thm_ContractMechDesigner_lemma_C_4
 -- name    : ContractMechDesigner.lemma_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:18:50.654488+00:00
 -- url     : https://prove2.me/theorems/cfdca5d3-7ffa-5605-810d-eabbb36a6358

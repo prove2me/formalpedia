@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ea.Thm_GlobalTheory_BcUnique_continuous_integral_fib
 -- name    : GlobalTheory.BcUnique.continuous_integral_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:28.796496+00:00
 -- url     : https://prove2.me/theorems/d0ea58f5-c9fb-5150-b7e4-925446318ebc

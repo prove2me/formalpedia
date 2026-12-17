@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a1.Thm_UpperTheory_Gal_W2_Seed_pPhiTy
 -- name    : UpperTheory.Gal.W2.Seed.pPhiTy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:08.466125+00:00
 -- url     : https://prove2.me/theorems/6da1a532-7b2d-5524-8da0-e76c55f6b4eb

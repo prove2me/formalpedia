@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_94.Thm_GlobalTheory_T_eigen_frame_chart_off_boundary_second
 -- name    : GlobalTheory.T.eigen_frame_chart_off_boundary_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:57.065586+00:00
 -- url     : https://prove2.me/theorems/8494b85b-3210-5e0a-a3f6-a3af3a4bc39a

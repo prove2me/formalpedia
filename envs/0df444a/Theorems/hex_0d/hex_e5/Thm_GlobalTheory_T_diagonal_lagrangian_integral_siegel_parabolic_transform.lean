@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e5.Thm_GlobalTheory_T_diagonal_lagrangian_integral_siegel_parabolic_transform
 -- name    : GlobalTheory.T.diagonal_lagrangian_integral_siegel_parabolic_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:54.647254+00:00
 -- url     : https://prove2.me/theorems/0de566e4-25a7-54e4-a1f3-4e9119fcc652

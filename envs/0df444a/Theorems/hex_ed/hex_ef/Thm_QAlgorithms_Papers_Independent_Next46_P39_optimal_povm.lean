@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ef.Thm_QAlgorithms_Papers_Independent_Next46_P39_optimal_povm
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.optimal_povm
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:45:24.366036+00:00
 -- url     : https://prove2.me/theorems/edefd566-74ea-4d01-8d17-02db873d6d68

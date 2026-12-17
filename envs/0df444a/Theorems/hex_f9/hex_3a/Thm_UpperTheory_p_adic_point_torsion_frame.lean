@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_3a.Thm_UpperTheory_p_adic_point_torsion_frame
 -- name    : UpperTheory.p_adic_point_torsion_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:00.420678+00:00
 -- url     : https://prove2.me/theorems/f93a724a-8754-5815-80be-56a0caa53055

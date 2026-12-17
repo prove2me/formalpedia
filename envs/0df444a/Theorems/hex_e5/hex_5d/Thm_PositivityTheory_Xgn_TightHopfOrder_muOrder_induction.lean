@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5d.Thm_PositivityTheory_Xgn_TightHopfOrder_muOrder_induction
 -- name    : PositivityTheory.Xgn.TightHopfOrder.muOrder_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:42.511524+00:00
 -- url     : https://prove2.me/theorems/e55dd8c6-f86d-5ef8-9bf3-109de29fd0c7

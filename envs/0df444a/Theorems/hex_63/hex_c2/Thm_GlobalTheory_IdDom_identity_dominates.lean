@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c2.Thm_GlobalTheory_IdDom_identity_dominates
 -- name    : GlobalTheory.IdDom.identity_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:57.356098+00:00
 -- url     : https://prove2.me/theorems/63c27f8b-84ce-575d-97d8-decbf9a9a31e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_e8.Thm_GlobalTheory_T_triangular_frames_on_smooth_curves
 -- name    : GlobalTheory.T.triangular_frames_on_smooth_curves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:33.19095+00:00
 -- url     : https://prove2.me/theorems/89e8b1ba-3164-5bb1-8f58-953aa89510a2

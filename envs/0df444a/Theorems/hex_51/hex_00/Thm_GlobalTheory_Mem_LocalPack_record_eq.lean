@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_00.Thm_GlobalTheory_Mem_LocalPack_record_eq
 -- name    : GlobalTheory.Mem.LocalPack.record_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:27.86486+00:00
 -- url     : https://prove2.me/theorems/51006c7a-cf34-5bb3-b42c-5612082fd61e

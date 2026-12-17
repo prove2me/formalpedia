@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_96.Thm_GlobalTheory_T_isRegularRing_formalFibre_of_essFiniteType
 -- name    : GlobalTheory.T.isRegularRing_formalFibre_of_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:18.831004+00:00
 -- url     : https://prove2.me/theorems/af969211-74ae-586f-8ec5-c5ec6196a108

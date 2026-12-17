@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_1b.Thm_GlobalTheory_AdForm_LiveModel_pinColL_of_pinColT
 -- name    : GlobalTheory.AdForm.LiveModel.pinColL_of_pinColT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:45.107153+00:00
 -- url     : https://prove2.me/theorems/5a1bb97d-4ed9-55c9-bdb4-bf9d701fd35e

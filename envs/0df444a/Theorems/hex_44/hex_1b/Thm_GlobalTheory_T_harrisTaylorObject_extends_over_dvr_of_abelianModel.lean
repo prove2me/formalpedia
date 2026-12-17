@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1b.Thm_GlobalTheory_T_harrisTaylorObject_extends_over_dvr_of_abelianModel
 -- name    : GlobalTheory.T.harrisTaylorObject_extends_over_dvr_of_abelianModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:30.571972+00:00
 -- url     : https://prove2.me/theorems/441b8e54-2dc9-5fed-9cb8-397a9b249f6a

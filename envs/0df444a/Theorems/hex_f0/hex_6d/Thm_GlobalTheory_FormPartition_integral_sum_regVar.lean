@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6d.Thm_GlobalTheory_FormPartition_integral_sum_regVar
 -- name    : GlobalTheory.FormPartition.integral_sum_regVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:43.388423+00:00
 -- url     : https://prove2.me/theorems/f06dc6bd-39dd-5127-b477-de9ebe816957

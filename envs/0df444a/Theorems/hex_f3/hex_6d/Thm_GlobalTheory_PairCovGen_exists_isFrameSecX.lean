@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6d.Thm_GlobalTheory_PairCovGen_exists_isFrameSecX
 -- name    : GlobalTheory.PairCovGen.exists_isFrameSecX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:26.376566+00:00
 -- url     : https://prove2.me/theorems/f36d2da0-7841-5a88-9b57-005bd32e41a8

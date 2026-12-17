@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2b.Thm_UpperTheory_Gal_W2_rdAct_of
 -- name    : UpperTheory.Gal.W2.rdAct_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:35.538764+00:00
 -- url     : https://prove2.me/theorems/d42b881f-e47e-5e74-b10f-7959cbfe67b5

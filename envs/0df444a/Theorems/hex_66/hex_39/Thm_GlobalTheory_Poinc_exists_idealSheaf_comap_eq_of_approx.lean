@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_39.Thm_GlobalTheory_Poinc_exists_idealSheaf_comap_eq_of_approx
 -- name    : GlobalTheory.Poinc.exists_idealSheaf_comap_eq_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:03.512484+00:00
 -- url     : https://prove2.me/theorems/6639eb48-bf9d-533d-bb02-c87bb9b400d3

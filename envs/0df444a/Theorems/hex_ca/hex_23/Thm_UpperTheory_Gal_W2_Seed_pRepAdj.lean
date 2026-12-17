@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_23.Thm_UpperTheory_Gal_W2_Seed_pRepAdj
 -- name    : UpperTheory.Gal.W2.Seed.pRepAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:26.797549+00:00
 -- url     : https://prove2.me/theorems/ca237368-8cc8-50f8-83bf-a5fc6903cf3e

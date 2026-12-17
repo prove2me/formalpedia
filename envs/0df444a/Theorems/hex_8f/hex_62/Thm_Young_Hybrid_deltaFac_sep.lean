@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_62.Thm_Young_Hybrid_deltaFac_sep
 -- name    : Young.Hybrid.deltaFac_sep
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:46.480379+00:00
 -- url     : https://prove2.me/theorems/8f623904-668f-56ed-8ce4-ac4df8b14f4b

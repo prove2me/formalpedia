@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_32.Thm_PositivityTheory_Tls2_Pl_poincareLelong_of
 -- name    : PositivityTheory.Tls2.Pl.poincareLelong_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:00.23069+00:00
 -- url     : https://prove2.me/theorems/e43272fd-f7b8-5630-b4b4-1918bac7ca81

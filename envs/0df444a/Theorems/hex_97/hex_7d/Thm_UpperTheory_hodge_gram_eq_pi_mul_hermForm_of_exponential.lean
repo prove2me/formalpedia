@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_7d.Thm_UpperTheory_hodge_gram_eq_pi_mul_hermForm_of_exponential
 -- name    : UpperTheory.hodge_gram_eq_pi_mul_hermForm_of_exponential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:35.541963+00:00
 -- url     : https://prove2.me/theorems/977d18c4-e200-59d9-8679-b8689134f2ac

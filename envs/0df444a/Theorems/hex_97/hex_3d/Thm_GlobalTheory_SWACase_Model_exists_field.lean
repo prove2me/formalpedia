@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3d.Thm_GlobalTheory_SWACase_Model_exists_field
 -- name    : GlobalTheory.SWACase.Model.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:51.533572+00:00
 -- url     : https://prove2.me/theorems/973deb5a-557e-504e-9afa-1663adb11986

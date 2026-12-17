@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fb.Thm_GlobalTheory_T_reducedClosureOfPoint_properties
 -- name    : GlobalTheory.T.reducedClosureOfPoint_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:09.522092+00:00
 -- url     : https://prove2.me/theorems/08fb7dc0-70dc-5d13-85f7-bad2da89746d

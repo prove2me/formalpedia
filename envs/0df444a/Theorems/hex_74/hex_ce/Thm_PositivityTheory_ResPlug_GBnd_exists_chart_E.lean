@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ce.Thm_PositivityTheory_ResPlug_GBnd_exists_chart_E
 -- name    : PositivityTheory.ResPlug.GBnd.exists_chart_E
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:16.798604+00:00
 -- url     : https://prove2.me/theorems/74ce2dae-d1fa-5bb2-a5f7-7afe1b3a79f5

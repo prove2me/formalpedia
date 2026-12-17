@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_21.Thm_GlobalTheory_T_exists_iso_closedImmersions_same_genericPoint
 -- name    : GlobalTheory.T.exists_iso_closedImmersions_same_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:50.001057+00:00
 -- url     : https://prove2.me/theorems/72215437-07cd-52fa-a0f8-abbd0745fbc8

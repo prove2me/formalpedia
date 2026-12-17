@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_92.Thm_GlobalTheory_PoincareL2_poincare_l2_inequality
 -- name    : GlobalTheory.PoincareL2.poincare_l2_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:49.956213+00:00
 -- url     : https://prove2.me/theorems/2692a8e2-9b3d-591d-acc6-d9107b1a6f52

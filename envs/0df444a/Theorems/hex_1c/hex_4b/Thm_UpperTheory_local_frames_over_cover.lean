@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4b.Thm_UpperTheory_local_frames_over_cover
 -- name    : UpperTheory.local_frames_over_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:50.782183+00:00
 -- url     : https://prove2.me/theorems/1c4b7323-e845-5562-9a0f-ec92239d0356

@@ -14235,17 +14235,17 @@
 {"parent": "ShelahHalesJewett_Ackermann", "child": "ShelahHalesJewett_HalesJewett", "via": ["statement"]}
 {"parent": "ShelahHalesJewett_HalesJewett", "child": "ShelahHalesJewett_Line", "via": ["statement"]}
 {"parent": "ShelahHalesJewett_Solution", "child": "ShelahHalesJewett_Ackermann", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.cnot_count_qsd", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_csMat", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_mux2", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_muxRot", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_ry", "via": ["statement"]}
+{"parent": "ShendeQSD.Synthesis.cnot_count_qsd", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_csMat", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_mux2", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.csd", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.cz_eq_cnot_conj", "child": "QAlgorithms_Defs_Gates", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.cz_eq_cnot_conj", "child": "ShendeQSD_Synthesis_czLib", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.cz_eq_cnot_conj", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
-{"parent": "ShendeQSD.Synthesis.demultiplex", "child": "ShendeQSD_Synthesis_mux2", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.demultiplex", "child": "ShendeQSD_Synthesis_muxRot", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.demultiplex", "child": "ShendeQSD_Synthesis_rz", "via": ["statement"]}
+{"parent": "ShendeQSD.Synthesis.demultiplex", "child": "ShendeQSD_Synthesis_mux2", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.demultiplex", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.demultiplex", "child": "ShendeQSD_Synthesis_rz", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.demux_rot", "child": "ShendeQSD_Synthesis_cnotFromSelect", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.demux_rot", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.demux_rot", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
@@ -14254,20 +14254,20 @@
 {"parent": "ShendeQSD.Synthesis.demux_single_rot", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.demux_single_rot", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD.Synthesis.demux_single_rot", "child": "ShendeQSD_Synthesis_rz", "via": ["solution", "statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_muxRot", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_ry", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_rz", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRy_cz_count", "child": "ShendeQSD_Synthesis_czLib", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRy_cz_count", "child": "ShendeQSD_Synthesis_muxRot", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.muxRy_cz_count", "child": "ShendeQSD_Synthesis_ry", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.qsd", "child": "ShendeQSD_Synthesis_muxRot", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.qsd", "child": "ShendeQSD_Synthesis_ry", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.qsd", "child": "ShendeQSD_Synthesis_rz", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.qsd_recursive_count", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.two_qubit_diag_two_cnot", "child": "QAlgorithms_Defs_Gates", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.two_qubit_diag_two_cnot", "child": "ShendeQSD_Synthesis_ry", "via": ["statement"]}
-{"parent": "ShendeQSD.Synthesis.two_qubit_three_cnot", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRot_cnot_count", "child": "ShendeQSD_Synthesis_rz", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRy_cz_count", "child": "ShendeQSD_Synthesis_czLib", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRy_cz_count", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.muxRy_cz_count", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.qsd", "child": "ShendeQSD_Synthesis_muxRot", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.qsd", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.qsd", "child": "ShendeQSD_Synthesis_rz", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.qsd_recursive_count", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.two_qubit_diag_two_cnot", "child": "QAlgorithms_Defs_Gates", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.two_qubit_diag_two_cnot", "child": "ShendeQSD_Synthesis_ry", "via": ["solution", "statement"]}
+{"parent": "ShendeQSD.Synthesis.two_qubit_three_cnot", "child": "ShendeQSD_Synthesis_cnotCount", "via": ["solution", "statement"]}
 {"parent": "ShendeQSD_Synthesis_cnotCount", "child": "ShendeQSD_Synthesis_gateLib", "via": ["statement"]}
 {"parent": "ShendeQSD_Synthesis_czLib", "child": "ShendeQSD_Synthesis_gateLib", "via": ["statement"]}
 {"parent": "ShendeQSD_Synthesis_gateLib", "child": "QAlgorithms_Defs_Circuit", "via": ["statement"]}
@@ -49300,7 +49300,7 @@
 {"parent": "StateIndepNRM.instance_bound", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
 {"parent": "StateIndepNRM.lemma_1", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
 {"parent": "StateIndepNRM.scaled_upper_bound", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
-{"parent": "StateIndepNRM.theorem_1", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
+{"parent": "StateIndepNRM.theorem_1", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
 {"parent": "StateIndepNRM_IsAdmissible", "child": "StateIndepNRM_Instance", "via": ["statement"]}
 {"parent": "StateIndepNRM_IsAdmissible", "child": "StateIndepNRM_IsPoissonDemand", "via": ["statement"]}
 {"parent": "StateIndepNRM_IsDetOptimal", "child": "StateIndepNRM_Instance", "via": ["statement"]}
@@ -87283,36 +87283,36 @@
 {"parent": "Tegmark_ensemble", "child": "Tegmark_phys", "via": ["statement"]}
 {"parent": "Tegmark_ensemble", "child": "Tegmark_sig", "via": ["statement"]}
 {"parent": "Tegmark_phys", "child": "Tegmark_sig", "via": ["statement"]}
-{"parent": "TeleDriving.AmpleFleet.appC3_pi_bound", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AmpleFleet.appC3_pi_strictAnti", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AmpleFleet.lemma3_iii_root", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
+{"parent": "TeleDriving.AmpleFleet.appC3_pi_bound", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AmpleFleet.appC3_pi_strictAnti", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AmpleFleet.lemma3_iii_root", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AmpleFleet.lemma3_rho_strictConvex", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AmpleFleet.lemma4", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AmpleFleet.theorem_1C", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
-{"parent": "TeleDriving.AsymIntermediate.appD2_mode_ratio_tendsto", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymIntermediate.appD2_step_i", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymIntermediate.appD2_step_ii", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymIntermediate.appD_case_ii_two_roots", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
+{"parent": "TeleDriving.AsymIntermediate.appD2_mode_ratio_tendsto", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymIntermediate.appD2_step_i", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymIntermediate.appD2_step_ii", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymIntermediate.appD_case_ii_two_roots", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AsymIntermediate.theorem_2B", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_H_unimodal", "child": "TeleDriving_AsymLimited_Aux", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_H_unimodal", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_lower_mass_vanishes", "child": "TeleDriving_AsymLimited_Aux", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_lower_mass_vanishes", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_piHat", "child": "TeleDriving_AsymLimited_Aux", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_piHat", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_piTilde", "child": "TeleDriving_AsymLimited_Aux", "via": ["statement"]}
-{"parent": "TeleDriving.AsymLimited.appD1_piTilde", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_H_unimodal", "child": "TeleDriving_AsymLimited_Aux", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_H_unimodal", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_lower_mass_vanishes", "child": "TeleDriving_AsymLimited_Aux", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_lower_mass_vanishes", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_piHat", "child": "TeleDriving_AsymLimited_Aux", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_piHat", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_piTilde", "child": "TeleDriving_AsymLimited_Aux", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymLimited.appD1_piTilde", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AsymLimited.appD1_rho_gt", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AsymLimited.theorem_2A", "child": "TeleDriving.AsymLimited.appD1_rho_gt", "via": ["solution"]}
 {"parent": "TeleDriving.AsymLimited.theorem_2A", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
-{"parent": "TeleDriving.AsymRich.appD3_q3_asymptotic", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymRich.appD_case_iii_unique_root", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymRich.footnote14", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
-{"parent": "TeleDriving.AsymRich.lemma5", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
+{"parent": "TeleDriving.AsymRich.appD3_q3_asymptotic", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymRich.appD_case_iii_unique_root", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymRich.footnote14", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
+{"parent": "TeleDriving.AsymRich.lemma5", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AsymRich.theorem_2C", "child": "TeleDriving_AsymRich_NStar", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.AsymRich.theorem_2C", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.ScarceFleet.appC1_condition5_iff", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
-{"parent": "TeleDriving.ScarceFleet.appC1_dichotomy", "child": "TeleDriving_ScarceFleet_Model", "via": ["statement"]}
+{"parent": "TeleDriving.ScarceFleet.appC1_dichotomy", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.ScarceFleet.lemma3_rho_strictConvex", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.ScarceFleet.lemma4", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}
 {"parent": "TeleDriving.ScarceFleet.theorem_1A", "child": "TeleDriving_ScarceFleet_Model", "via": ["solution", "statement"]}

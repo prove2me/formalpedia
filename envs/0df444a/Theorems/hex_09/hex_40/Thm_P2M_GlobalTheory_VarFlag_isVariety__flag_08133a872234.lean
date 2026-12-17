@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_40.Thm_P2M_GlobalTheory_VarFlag_isVariety__flag_08133a872234
 -- name    : P2M_GlobalTheory_VarFlag_isVariety__flag_08133a872234
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:19.190431+00:00
 -- url     : https://prove2.me/theorems/094010e8-8eeb-5cfe-ad8e-55c01cb65f86

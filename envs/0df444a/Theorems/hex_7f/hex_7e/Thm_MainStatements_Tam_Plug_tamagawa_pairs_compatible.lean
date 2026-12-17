@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_7e.Thm_MainStatements_Tam_Plug_tamagawa_pairs_compatible
 -- name    : MainStatements.Tam.Plug.tamagawa_pairs_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:10:04.96099+00:00
 -- url     : https://prove2.me/theorems/7f7e62c2-5c9e-5c30-a2dd-410ee9da0b4d

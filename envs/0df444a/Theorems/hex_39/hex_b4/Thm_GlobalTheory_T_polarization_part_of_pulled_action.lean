@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b4.Thm_GlobalTheory_T_polarization_part_of_pulled_action
 -- name    : GlobalTheory.T.polarization_part_of_pulled_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:55.770666+00:00
 -- url     : https://prove2.me/theorems/39b41891-6261-5aca-8bf4-0638bfb8749d

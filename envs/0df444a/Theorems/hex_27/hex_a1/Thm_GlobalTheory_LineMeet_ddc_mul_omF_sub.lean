@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a1.Thm_GlobalTheory_LineMeet_ddc_mul_omF_sub
 -- name    : GlobalTheory.LineMeet.ddc_mul_omF_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:43.655734+00:00
 -- url     : https://prove2.me/theorems/27a17a34-0a79-5c88-8a13-b066e47db209

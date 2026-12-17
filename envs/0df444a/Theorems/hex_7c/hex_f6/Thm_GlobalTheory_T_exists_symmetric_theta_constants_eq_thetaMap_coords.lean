@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_f6.Thm_GlobalTheory_T_exists_symmetric_theta_constants_eq_thetaMap_coords
 -- name    : GlobalTheory.T.exists_symmetric_theta_constants_eq_thetaMap_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:23.10951+00:00
 -- url     : https://prove2.me/theorems/7cf684f3-5935-5f8e-afad-c28808dfcd69

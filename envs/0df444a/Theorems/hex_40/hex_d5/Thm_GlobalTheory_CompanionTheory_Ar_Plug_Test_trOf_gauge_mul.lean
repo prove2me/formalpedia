@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d5.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Test_trOf_gauge_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Test.trOf_gauge_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:17.327454+00:00
 -- url     : https://prove2.me/theorems/40d545d5-b000-56f7-b494-651e2a44d417

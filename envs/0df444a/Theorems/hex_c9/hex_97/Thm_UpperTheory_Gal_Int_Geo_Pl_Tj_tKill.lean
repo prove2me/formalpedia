@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_97.Thm_UpperTheory_Gal_Int_Geo_Pl_Tj_tKill
 -- name    : UpperTheory.Gal.Int.Geo.Pl.Tj.tKill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:35.08862+00:00
 -- url     : https://prove2.me/theorems/c9979eed-1641-504e-af1d-46a8c6cca307

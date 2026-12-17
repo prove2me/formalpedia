@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1e.Thm_GibbsBlockSep_lemma_C1
 -- name    : GibbsBlockSep.lemma_C1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:47.412165+00:00
 -- url     : https://prove2.me/theorems/e51e7381-af83-5dc6-adcb-ac473b6a877d

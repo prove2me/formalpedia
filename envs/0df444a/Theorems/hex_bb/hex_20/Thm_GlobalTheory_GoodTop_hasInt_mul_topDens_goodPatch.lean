@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_20.Thm_GlobalTheory_GoodTop_hasInt_mul_topDens_goodPatch
 -- name    : GlobalTheory.GoodTop.hasInt_mul_topDens_goodPatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:13:59.834189+00:00
 -- url     : https://prove2.me/theorems/bb20222d-805e-5bee-9551-15937102ae5e

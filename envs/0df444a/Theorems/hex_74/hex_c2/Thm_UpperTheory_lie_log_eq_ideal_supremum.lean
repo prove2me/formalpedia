@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c2.Thm_UpperTheory_lie_log_eq_ideal_supremum
 -- name    : UpperTheory.lie_log_eq_ideal_supremum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:53:11.17676+00:00
 -- url     : https://prove2.me/theorems/74c2dc35-538a-534b-ba69-48d845b4bc40

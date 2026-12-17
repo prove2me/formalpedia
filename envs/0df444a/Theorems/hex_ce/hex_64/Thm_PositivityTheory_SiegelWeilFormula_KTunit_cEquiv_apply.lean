@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_64.Thm_PositivityTheory_SiegelWeilFormula_KTunit_cEquiv_apply
 -- name    : PositivityTheory.SiegelWeilFormula.KTunit.cEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:11.948091+00:00
 -- url     : https://prove2.me/theorems/ce648ae7-2ddd-53df-8713-0c074351e723

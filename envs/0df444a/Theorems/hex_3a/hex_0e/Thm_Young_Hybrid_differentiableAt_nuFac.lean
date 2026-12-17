@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_0e.Thm_Young_Hybrid_differentiableAt_nuFac
 -- name    : Young.Hybrid.differentiableAt_nuFac
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:46.652361+00:00
 -- url     : https://prove2.me/theorems/3a0ea5ee-c481-51f2-8ab1-b782b7be1998

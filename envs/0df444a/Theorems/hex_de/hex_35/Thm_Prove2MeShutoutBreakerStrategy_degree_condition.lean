@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_35.Thm_Prove2MeShutoutBreakerStrategy_degree_condition
 -- name    : Prove2MeShutoutBreakerStrategy.degree_condition
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:15:52.963533+00:00
 -- url     : https://prove2.me/theorems/de35df40-604a-570e-b6c7-771da1558692

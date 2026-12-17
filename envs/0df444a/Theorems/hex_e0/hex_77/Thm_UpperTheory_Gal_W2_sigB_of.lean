@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_77.Thm_UpperTheory_Gal_W2_sigB_of
 -- name    : UpperTheory.Gal.W2.sigB_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:34.630243+00:00
 -- url     : https://prove2.me/theorems/e07735ed-88ff-5966-8c26-12a26681ce25

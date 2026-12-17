@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_48.Thm_GlobalTheory_AdForm_LiveModel_exists_pinTopL
 -- name    : GlobalTheory.AdForm.LiveModel.exists_pinTopL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:03.509799+00:00
 -- url     : https://prove2.me/theorems/4a48e252-bfe1-536d-8706-62b49fbe6b41

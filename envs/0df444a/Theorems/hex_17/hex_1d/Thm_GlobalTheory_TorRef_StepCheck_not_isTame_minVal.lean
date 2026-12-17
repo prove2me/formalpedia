@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_1d.Thm_GlobalTheory_TorRef_StepCheck_not_isTame_minVal
 -- name    : GlobalTheory.TorRef.StepCheck.not_isTame_minVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:33.507193+00:00
 -- url     : https://prove2.me/theorems/171ddc36-4d81-51b5-9086-d484e3a90a58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6d.Thm_UpperTheory_Gal_FixZ_trFEt_of
 -- name    : UpperTheory.Gal.FixZ.trFEt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:51.276787+00:00
 -- url     : https://prove2.me/theorems/676d0339-3a4e-5cf3-a5ed-c61a238aa3b6

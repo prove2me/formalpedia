@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_39.Thm_GlobalTheory_KeyEven_keyTrait_of_keyTraitU
 -- name    : GlobalTheory.KeyEven.keyTrait_of_keyTraitU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:52.279203+00:00
 -- url     : https://prove2.me/theorems/8e391691-f053-5080-beab-32cdf791cdc2

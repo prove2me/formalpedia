@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4a.Thm_GlobalTheory_ArLieBase_charZero_sec
 -- name    : GlobalTheory.ArLieBase.charZero_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:54.06517+00:00
 -- url     : https://prove2.me/theorems/3f4ab2ee-5395-5859-a43f-65b8619d91c2

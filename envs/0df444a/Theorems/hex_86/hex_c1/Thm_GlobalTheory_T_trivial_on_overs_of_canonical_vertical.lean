@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c1.Thm_GlobalTheory_T_trivial_on_overs_of_canonical_vertical
 -- name    : GlobalTheory.T.trivial_on_overs_of_canonical_vertical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:50.33336+00:00
 -- url     : https://prove2.me/theorems/86c185cc-2c63-5d85-8ed4-85a25a2e8b8e

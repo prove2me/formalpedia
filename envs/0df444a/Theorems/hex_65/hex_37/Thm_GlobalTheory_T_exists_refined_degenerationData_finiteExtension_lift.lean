@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_37.Thm_GlobalTheory_T_exists_refined_degenerationData_finiteExtension_lift
 -- name    : GlobalTheory.T.exists_refined_degenerationData_finiteExtension_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:44.786331+00:00
 -- url     : https://prove2.me/theorems/6537a812-c155-5d04-8d97-61a13ced0ab8

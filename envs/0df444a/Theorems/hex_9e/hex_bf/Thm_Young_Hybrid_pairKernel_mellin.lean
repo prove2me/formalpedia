@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bf.Thm_Young_Hybrid_pairKernel_mellin
 -- name    : Young.Hybrid.pairKernel_mellin
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:23.403484+00:00
 -- url     : https://prove2.me/theorems/9ebf0a04-fdd0-5c31-86af-77bcb10e0e84

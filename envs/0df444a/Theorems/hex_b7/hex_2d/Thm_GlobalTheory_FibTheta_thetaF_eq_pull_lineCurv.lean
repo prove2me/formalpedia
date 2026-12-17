@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_2d.Thm_GlobalTheory_FibTheta_thetaF_eq_pull_lineCurv
 -- name    : GlobalTheory.FibTheta.thetaF_eq_pull_lineCurv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:12.290101+00:00
 -- url     : https://prove2.me/theorems/b72d4001-b256-56e5-b833-f97c3664e8cc

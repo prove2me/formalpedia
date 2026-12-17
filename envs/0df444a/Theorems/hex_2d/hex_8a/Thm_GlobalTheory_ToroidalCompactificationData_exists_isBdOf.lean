@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8a.Thm_GlobalTheory_ToroidalCompactificationData_exists_isBdOf
 -- name    : GlobalTheory.ToroidalCompactificationData.exists_isBdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:09.862486+00:00
 -- url     : https://prove2.me/theorems/2d8a979f-8b4e-5e43-a26a-520780d9b70f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e8.Thm_GlobalTheory_MetricIndep_int_sub_half
 -- name    : GlobalTheory.MetricIndep.int_sub_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:51.797633+00:00
 -- url     : https://prove2.me/theorems/cae882fc-3584-5c9e-854b-5d60ab2691c9

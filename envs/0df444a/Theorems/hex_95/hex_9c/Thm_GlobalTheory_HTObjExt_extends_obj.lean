@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9c.Thm_GlobalTheory_HTObjExt_extends_obj
 -- name    : GlobalTheory.HTObjExt.extends_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:02:32.186671+00:00
 -- url     : https://prove2.me/theorems/959c275d-212b-5eff-9e38-2baa891e3d42

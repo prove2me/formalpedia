@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_ba.Thm_GlobalTheory_ShFam_Cell_exists_cell_nhds
 -- name    : GlobalTheory.ShFam.Cell.exists_cell_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:00.806822+00:00
 -- url     : https://prove2.me/theorems/ebbac37f-df85-5f89-9a87-65ecc3859f06

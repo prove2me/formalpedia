@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_75.Thm_UpperTheory_Gal_G3_pWitFree
 -- name    : UpperTheory.Gal.G3.pWitFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:17.517952+00:00
 -- url     : https://prove2.me/theorems/7975eb36-a1a0-5346-b4f6-2e98ce2084b1

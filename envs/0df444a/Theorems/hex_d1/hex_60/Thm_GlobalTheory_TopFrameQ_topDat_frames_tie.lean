@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_60.Thm_GlobalTheory_TopFrameQ_topDat_frames_tie
 -- name    : GlobalTheory.TopFrameQ.topDat_frames_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:28:58.357295+00:00
 -- url     : https://prove2.me/theorems/d160f490-885b-5ad2-aea9-cb5d995f1bb3

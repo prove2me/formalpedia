@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5b.Thm_GlobalTheory_TranslCP_exists_transl
 -- name    : GlobalTheory.TranslCP.exists_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:35.118636+00:00
 -- url     : https://prove2.me/theorems/925b836e-c3a9-5a18-99b0-9d9fe2b45ed4

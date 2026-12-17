@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2a.Thm_GlobalTheory_ConstLat_EigenMinor_ge_kind
 -- name    : GlobalTheory.ConstLat.EigenMinor.ge_kind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:39.568743+00:00
 -- url     : https://prove2.me/theorems/7a2a5230-04e1-5b7d-9b89-24277abb0f94

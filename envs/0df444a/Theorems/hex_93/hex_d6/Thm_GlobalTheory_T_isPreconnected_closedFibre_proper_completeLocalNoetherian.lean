@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d6.Thm_GlobalTheory_T_isPreconnected_closedFibre_proper_completeLocalNoetherian
 -- name    : GlobalTheory.T.isPreconnected_closedFibre_proper_completeLocalNoetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:30.347293+00:00
 -- url     : https://prove2.me/theorems/93d6a50b-47aa-5b7f-acba-1f1baba583ad

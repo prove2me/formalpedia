@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_94.Thm_UpperTheory_Gal_W2_Seed_pSeenShape
 -- name    : UpperTheory.Gal.W2.Seed.pSeenShape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:08.29426+00:00
 -- url     : https://prove2.me/theorems/989439df-bbfe-5ba8-8d0f-3954f2352981

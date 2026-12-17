@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_8c.Thm_PositivityTheory_Xgn_vector_bundle_lattice_labels
 -- name    : PositivityTheory.Xgn.vector_bundle_lattice_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:29.61305+00:00
 -- url     : https://prove2.me/theorems/7b8cf148-125a-5e7a-8c35-45578f3a11bc

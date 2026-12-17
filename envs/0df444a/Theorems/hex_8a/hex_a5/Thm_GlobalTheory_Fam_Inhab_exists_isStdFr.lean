@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a5.Thm_GlobalTheory_Fam_Inhab_exists_isStdFr
 -- name    : GlobalTheory.Fam.Inhab.exists_isStdFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:09.981113+00:00
 -- url     : https://prove2.me/theorems/8aa5220b-dab4-50ce-bfb2-105dc8a7c991

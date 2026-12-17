@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_95.Thm_ShadowIncapacity_proposition_S12
 -- name    : ShadowIncapacity.proposition_S12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:59.145927+00:00
 -- url     : https://prove2.me/theorems/02951f96-93be-51c8-ac45-9526554a1e43

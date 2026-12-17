@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_09.Thm_GlobalTheory_T_exists_character_allCharts_furtherPlaces
 -- name    : GlobalTheory.T.exists_character_allCharts_furtherPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:14.681802+00:00
 -- url     : https://prove2.me/theorems/a109337d-03bd-5e91-aa78-fefb3dc45f64

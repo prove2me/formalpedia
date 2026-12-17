@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_52.Thm_GlobalTheory_T_arith_variety_prime_torsion
 -- name    : GlobalTheory.T.arith_variety_prime_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:02.107474+00:00
 -- url     : https://prove2.me/theorems/da522bde-1fb2-5b9f-b012-e075b3a04781

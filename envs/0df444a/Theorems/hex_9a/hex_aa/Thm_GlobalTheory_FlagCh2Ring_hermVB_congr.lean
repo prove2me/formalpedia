@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_aa.Thm_GlobalTheory_FlagCh2Ring_hermVB_congr
 -- name    : GlobalTheory.FlagCh2Ring.hermVB_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:40.306705+00:00
 -- url     : https://prove2.me/theorems/9aaab55a-e36a-5e3f-a950-91c77b9f2693

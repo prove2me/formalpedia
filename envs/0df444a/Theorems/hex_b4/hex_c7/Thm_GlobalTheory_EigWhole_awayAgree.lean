@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c7.Thm_GlobalTheory_EigWhole_awayAgree
 -- name    : GlobalTheory.EigWhole.awayAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:30.120485+00:00
 -- url     : https://prove2.me/theorems/b4c7b13b-ce0b-5dd9-a9fc-e96a07167986

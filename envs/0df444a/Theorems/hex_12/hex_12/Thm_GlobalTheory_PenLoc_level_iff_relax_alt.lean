@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_12.Thm_GlobalTheory_PenLoc_level_iff_relax_alt
 -- name    : GlobalTheory.PenLoc.level_iff_relax_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:37.737835+00:00
 -- url     : https://prove2.me/theorems/12127830-66dd-55cc-949a-f47b762a2983

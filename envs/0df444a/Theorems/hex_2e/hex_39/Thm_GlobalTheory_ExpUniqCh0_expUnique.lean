@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_39.Thm_GlobalTheory_ExpUniqCh0_expUnique
 -- name    : GlobalTheory.ExpUniqCh0.expUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:16.570501+00:00
 -- url     : https://prove2.me/theorems/2e397660-7e64-5600-a4d7-a26e15c02256

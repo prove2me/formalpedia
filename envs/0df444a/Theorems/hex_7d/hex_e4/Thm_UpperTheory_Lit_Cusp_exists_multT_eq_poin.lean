@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e4.Thm_UpperTheory_Lit_Cusp_exists_multT_eq_poin
 -- name    : UpperTheory.Lit.Cusp.exists_multT_eq_poin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:16.576802+00:00
 -- url     : https://prove2.me/theorems/7de4b249-c28d-5cdb-ba3d-2bcb0edccf6a

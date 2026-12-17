@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f2.Thm_UpperTheory_Grass_isSheaf_fct
 -- name    : UpperTheory.Grass.isSheaf_fct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:14.130938+00:00
 -- url     : https://prove2.me/theorems/76f23f5d-aea1-541b-a3ea-59ae94bd2ac2

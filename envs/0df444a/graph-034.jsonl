@@ -29770,22 +29770,22 @@
 {"parent": "PGDRevision20261113_NumericalCertificates", "child": "PGDRevision20261113_Examples", "via": ["statement"]}
 {"parent": "PGDRevision20261113_NumericalCertificates", "child": "PGDRevision20261113_MeasureExtension", "via": ["statement"]}
 {"parent": "PGDRevision20261113_Series", "child": "PGDRevision20261113_Geometry", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.bellman_error_le_eps", "child": "PGLandscape_ApproxClosure_Condition5", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.bellman_error_le_eps", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.bellman_error_le_eps", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
+{"parent": "PGLandscape.ApproxClosure.bellman_error_le_eps", "child": "PGLandscape_ApproxClosure_Condition5", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.bellman_error_le_eps", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.bellman_error_le_eps", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.ApproxClosure.bellman_le", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
 {"parent": "PGLandscape.ApproxClosure.bellman_le", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.ApproxClosure.occupancy_ge", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.ApproxClosure.occupancy_ge", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.ApproxClosure.performance_difference", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
 {"parent": "PGLandscape.ApproxClosure.performance_difference", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
-{"parent": "PGLandscape.ApproxClosure.policy_gradient_theorem", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.policy_gradient_theorem", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.stationary_bellman_equation", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.stationary_bellman_equation", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.stationary_gap_le", "child": "PGLandscape_ApproxClosure_Condition5", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.stationary_gap_le", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.ApproxClosure.stationary_gap_le", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
+{"parent": "PGLandscape.ApproxClosure.policy_gradient_theorem", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.policy_gradient_theorem", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.stationary_bellman_equation", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.stationary_bellman_equation", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.stationary_gap_le", "child": "PGLandscape_ApproxClosure_Condition5", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.stationary_gap_le", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.ApproxClosure.stationary_gap_le", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Closure.average_bellman_equation", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Closure.bellman_le", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Closure.occupancy_ge", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
@@ -29803,10 +29803,10 @@
 {"parent": "PGLandscape.Concentrability.gap_le_bellman_error_occupancy", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Concentrability.performance_difference", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Concentrability.sup_norm_error_bound", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
-{"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
-{"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_FiniteHorizon_Stages", "via": ["statement"]}
-{"parent": "PGLandscape.FiniteHorizon.lemma1_minimizer_iff_ae", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
+{"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.FiniteHorizon.argmin_separable", "child": "PGLandscape_FiniteHorizon_Stages", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.FiniteHorizon.lemma1_minimizer_iff_ae", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.FiniteHorizon.occupancy_balance", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.FiniteHorizon.occupancy_balance_stage", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
@@ -29820,34 +29820,34 @@
 {"parent": "PGLandscape.FiniteHorizon.stationary_optimal_finite_horizon", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.FiniteHorizon.stationary_optimal_finite_horizon", "child": "PGLandscape_FiniteHorizon_Stages", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.GradDom.bellman_le", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
-{"parent": "PGLandscape.GradDom.closure_gap_bound", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.GradDom.closure_gap_bound", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
+{"parent": "PGLandscape.GradDom.closure_gap_bound", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.GradDom.closure_gap_bound", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.GradDom.loss_gradient_dominated", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.GradDom.loss_gradient_dominated", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.GradDom.occupancy_ge", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.GradDom.performance_difference", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
-{"parent": "PGLandscape.GradDom.policy_gradient_theorem", "child": "PGLandscape_Closure_Conditions", "via": ["statement"]}
-{"parent": "PGLandscape.GradDom.policy_gradient_theorem", "child": "PGLandscape_Closure_MDP", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "PGLandscape_Regularized_Model", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "PGLandscape_Regularized_Model", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "PGLandscape_Regularized_Model", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["statement"]}
-{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "PGLandscape_Regularized_Model", "via": ["statement"]}
+{"parent": "PGLandscape.GradDom.policy_gradient_theorem", "child": "PGLandscape_Closure_Conditions", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.GradDom.policy_gradient_theorem", "child": "PGLandscape_Closure_MDP", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_bellman", "child": "PGLandscape_Regularized_Model", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_kl_bound", "child": "PGLandscape_Regularized_Model", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.barrier_greedy_near_optimal", "child": "PGLandscape_Regularized_Model", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "FoundationsML_ReinforcementLearning_QFunction", "via": ["solution", "statement"]}
+{"parent": "PGLandscape.Regularized.cost_decomposition", "child": "PGLandscape_Regularized_Model", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Regularized.regularization_gap", "child": "FoundationsML_ReinforcementLearning_IsPolicy", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Regularized.regularization_gap", "child": "FoundationsML_ReinforcementLearning_IsTransitionKernel", "via": ["solution", "statement"]}
 {"parent": "PGLandscape.Regularized.regularization_gap", "child": "FoundationsML_ReinforcementLearning_PolicyValue", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bf.Thm_GlobalTheory_HSAmp_Morse_local_bound
 -- name    : GlobalTheory.HSAmp.Morse.local_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:05:45.702623+00:00
 -- url     : https://prove2.me/theorems/edbf5c18-e745-5790-b360-740b7d912355

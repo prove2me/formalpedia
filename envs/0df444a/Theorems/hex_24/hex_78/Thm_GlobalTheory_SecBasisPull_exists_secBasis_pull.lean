@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_78.Thm_GlobalTheory_SecBasisPull_exists_secBasis_pull
 -- name    : GlobalTheory.SecBasisPull.exists_secBasis_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:50:03.22131+00:00
 -- url     : https://prove2.me/theorems/24787021-67da-5e9b-b9fd-c8595d5e1112

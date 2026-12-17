@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ac.Thm_GlobalTheory_TInj_coords_eq_of_match
 -- name    : GlobalTheory.TInj.coords_eq_of_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:16.910584+00:00
 -- url     : https://prove2.me/theorems/cdac875c-9f7f-5037-8c68-45d7ac7e1cbc

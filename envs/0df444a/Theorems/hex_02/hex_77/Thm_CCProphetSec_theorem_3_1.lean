@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_77.Thm_CCProphetSec_theorem_3_1
 -- name    : CCProphetSec.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:32:54.395943+00:00
 -- url     : https://prove2.me/theorems/0277407b-2187-51b0-8293-07d2a04d0cc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_92.Thm_GlobalTheory_FlatTw_TwSec_lo_le_hi_of_hasPts
 -- name    : GlobalTheory.FlatTw.TwSec.lo_le_hi_of_hasPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:46.572165+00:00
 -- url     : https://prove2.me/theorems/1292c555-05e6-5753-9f82-d39f38785708

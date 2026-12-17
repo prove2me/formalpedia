@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e4.Thm_GlobalTheory_T_cochain_frame_extends_integrally
 -- name    : GlobalTheory.T.cochain_frame_extends_integrally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:50.918835+00:00
 -- url     : https://prove2.me/theorems/44e4b5b7-81d8-5005-837e-4c3def9bdab3

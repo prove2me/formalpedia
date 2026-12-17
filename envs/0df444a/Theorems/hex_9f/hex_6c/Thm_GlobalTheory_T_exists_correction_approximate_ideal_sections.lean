@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6c.Thm_GlobalTheory_T_exists_correction_approximate_ideal_sections
 -- name    : GlobalTheory.T.exists_correction_approximate_ideal_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:01:32.280349+00:00
 -- url     : https://prove2.me/theorems/9f6ca93d-e763-5ba3-b136-3f55d81de49d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6b.Thm_GlobalTheory_ChernCalc_PowCoh_dbar_powFld
 -- name    : GlobalTheory.ChernCalc.PowCoh.dbar_powFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:31:10.714684+00:00
 -- url     : https://prove2.me/theorems/ef6b05c0-31c4-5eae-b574-ba9a764da604

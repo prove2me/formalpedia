@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_64.Thm_DownstreamSwap_theorem_5
 -- name    : DownstreamSwap.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:37.416905+00:00
 -- url     : https://prove2.me/theorems/e164fcc8-9b1c-5566-92b1-e94342579d2a

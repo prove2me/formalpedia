@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_56.Thm_GlobalTheory_SymExtend_exists_open_unit_mul_sq
 -- name    : GlobalTheory.SymExtend.exists_open_unit_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:28.858789+00:00
 -- url     : https://prove2.me/theorems/2b568522-3558-5d3f-8dc8-a96ab33897f9

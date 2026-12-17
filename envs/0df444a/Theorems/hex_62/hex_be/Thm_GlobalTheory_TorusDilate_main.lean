@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_be.Thm_GlobalTheory_TorusDilate_main
 -- name    : GlobalTheory.TorusDilate.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:04:17.406413+00:00
 -- url     : https://prove2.me/theorems/62becd47-2698-5306-9186-d0bcca58fd98

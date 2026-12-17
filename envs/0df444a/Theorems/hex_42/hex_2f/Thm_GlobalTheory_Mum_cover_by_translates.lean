@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2f.Thm_GlobalTheory_Mum_cover_by_translates
 -- name    : GlobalTheory.Mum.cover_by_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:54.691078+00:00
 -- url     : https://prove2.me/theorems/422ff392-5a71-576c-b6a0-f93bf78ccd1e

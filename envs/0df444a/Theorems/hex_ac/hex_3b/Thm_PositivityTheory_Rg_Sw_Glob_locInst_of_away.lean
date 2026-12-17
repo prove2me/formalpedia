@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_3b.Thm_PositivityTheory_Rg_Sw_Glob_locInst_of_away
 -- name    : PositivityTheory.Rg.Sw.Glob.locInst_of_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:56.806983+00:00
 -- url     : https://prove2.me/theorems/ac3b22f2-986a-508b-92ff-ab5d11fff8db

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0e.Thm_GlobalTheory_AnisoStdModel_conclusion_zero
 -- name    : GlobalTheory.AnisoStdModel.conclusion_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:39.489283+00:00
 -- url     : https://prove2.me/theorems/040e7138-97af-5fcc-b7e4-ff7965c92867

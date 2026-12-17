@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_73.Thm_GlobalTheory_HSAmp_HSUpper_fg_finrank_le
 -- name    : GlobalTheory.HSAmp.HSUpper.fg_finrank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:07.975375+00:00
 -- url     : https://prove2.me/theorems/a373bd4e-906e-577d-8af8-85e6b814173b

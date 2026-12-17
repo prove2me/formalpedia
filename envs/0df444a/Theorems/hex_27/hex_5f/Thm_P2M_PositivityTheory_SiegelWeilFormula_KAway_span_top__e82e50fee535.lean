@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5f.Thm_P2M_PositivityTheory_SiegelWeilFormula_KAway_span_top__e82e50fee535
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KAway_span_top__e82e50fee535
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:04.449595+00:00
 -- url     : https://prove2.me/theorems/275f29fc-2e26-50e1-9c22-42e2fea6334c

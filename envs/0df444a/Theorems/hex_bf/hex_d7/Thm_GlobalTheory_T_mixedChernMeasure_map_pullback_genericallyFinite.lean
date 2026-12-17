@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d7.Thm_GlobalTheory_T_mixedChernMeasure_map_pullback_genericallyFinite
 -- name    : GlobalTheory.T.mixedChernMeasure_map_pullback_genericallyFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:24:00.932364+00:00
 -- url     : https://prove2.me/theorems/bfd70172-e4d2-5df1-b40f-55b71e23622f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ec.Thm_GlobalTheory_TwFam_Small_hasAdicSum_iff
 -- name    : GlobalTheory.TwFam.Small.hasAdicSum_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:52.442692+00:00
 -- url     : https://prove2.me/theorems/74ec1bcd-5e44-586b-a911-407578a97ad3

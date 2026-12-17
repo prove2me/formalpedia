@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_96.Thm_PositivityTheory_ResPlug_GBnd_exists_labels
 -- name    : PositivityTheory.ResPlug.GBnd.exists_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:10.587484+00:00
 -- url     : https://prove2.me/theorems/0e963d59-63c7-5c35-a344-ebe0c0771a83

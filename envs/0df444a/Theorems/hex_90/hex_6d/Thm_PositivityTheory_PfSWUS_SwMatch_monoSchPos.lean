@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6d.Thm_PositivityTheory_PfSWUS_SwMatch_monoSchPos
 -- name    : PositivityTheory.PfSWUS.SwMatch.monoSchPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:53.087426+00:00
 -- url     : https://prove2.me/theorems/906dfd50-1b35-597c-bae8-e8abdf9eaaf8

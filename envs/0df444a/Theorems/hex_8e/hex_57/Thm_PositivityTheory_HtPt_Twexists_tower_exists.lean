@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_57.Thm_PositivityTheory_HtPt_Twexists_tower_exists
 -- name    : PositivityTheory.HtPt.Twexists.tower_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:59.290799+00:00
 -- url     : https://prove2.me/theorems/8e5739ee-12e6-5edd-89ba-4879aae8da6b

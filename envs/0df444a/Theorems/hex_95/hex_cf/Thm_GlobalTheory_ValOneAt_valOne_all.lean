@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_cf.Thm_GlobalTheory_ValOneAt_valOne_all
 -- name    : GlobalTheory.ValOneAt.valOne_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:38.90395+00:00
 -- url     : https://prove2.me/theorems/95cf3a79-3c03-5072-b4b8-62337e181f39

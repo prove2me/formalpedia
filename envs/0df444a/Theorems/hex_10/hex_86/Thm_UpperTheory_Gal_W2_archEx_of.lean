@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_86.Thm_UpperTheory_Gal_W2_archEx_of
 -- name    : UpperTheory.Gal.W2.archEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:11.339899+00:00
 -- url     : https://prove2.me/theorems/1086df2d-c130-5a26-afe3-5fd5544c3707

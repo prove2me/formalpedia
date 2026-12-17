@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c6.Thm_GlobalTheory_PolFan_CarDim_qEquiv_mk
 -- name    : GlobalTheory.PolFan.CarDim.qEquiv_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:29.798118+00:00
 -- url     : https://prove2.me/theorems/88c68345-ce3a-5f57-bc5b-cb9cd5973470

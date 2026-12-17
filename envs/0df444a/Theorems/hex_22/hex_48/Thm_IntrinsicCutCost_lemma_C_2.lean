@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_48.Thm_IntrinsicCutCost_lemma_C_2
 -- name    : IntrinsicCutCost.lemma_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:21.929662+00:00
 -- url     : https://prove2.me/theorems/224835fe-3cb5-5e9f-bf19-8cedeea55634

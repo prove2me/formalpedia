@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_68.Thm_GlobalTheory_CovTest_bcFl_of_eq_two_mul
 -- name    : GlobalTheory.CovTest.bcFl_of_eq_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:11.957007+00:00
 -- url     : https://prove2.me/theorems/d36857d5-495e-566e-b98a-343ea2cf515d

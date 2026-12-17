@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_24.Thm_GlobalTheory_T_cover_chart_lattice_transform_inverse
 -- name    : GlobalTheory.T.cover_chart_lattice_transform_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:29.261185+00:00
 -- url     : https://prove2.me/theorems/5e246fed-ed17-558d-b5c0-a72339cd33e5

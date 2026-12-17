@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_06.Thm_GlobalTheory_MixDens_total_eq_of_cells
 -- name    : GlobalTheory.MixDens.total_eq_of_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:05.55048+00:00
 -- url     : https://prove2.me/theorems/50069739-10fe-558e-9c03-d9070f5af695

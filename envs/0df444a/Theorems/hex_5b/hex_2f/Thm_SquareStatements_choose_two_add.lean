@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2f.Thm_SquareStatements_choose_two_add
 -- name    : SquareStatements.choose_two_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:43.738222+00:00
 -- url     : https://prove2.me/theorems/5b2fd4a8-2b46-53ed-a21f-045a8f5e1748

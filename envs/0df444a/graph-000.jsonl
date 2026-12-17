@@ -9284,8 +9284,8 @@
 {"parent": "AVRideHail.MonopolyCapacity.lemma4_profit_decreasing", "child": "AVRideHail_MonopolyCapacity_Model", "via": ["solution", "statement"]}
 {"parent": "AVRideHail.MonopolyCapacity.proposition7_optimal_fleet", "child": "AVRideHail_MonopolyCapacity_Model", "via": ["solution", "statement"]}
 {"parent": "AVRideHail.MonopolyCapacity.proposition8_optimal_capacity", "child": "AVRideHail_MonopolyCapacity_Model", "via": ["solution", "statement"]}
-{"parent": "AVRideHail.PureHV.b11_unique_root_is_max_stable", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
-{"parent": "AVRideHail.PureHV.b13_dstar_increasing", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
+{"parent": "AVRideHail.PureHV.b11_unique_root_is_max_stable", "child": "AVRideHail_PureHV_Model", "via": ["solution", "statement"]}
+{"parent": "AVRideHail.PureHV.b13_dstar_increasing", "child": "AVRideHail_PureHV_Model", "via": ["solution", "statement"]}
 {"parent": "AVRideHail.PureHV.b16_price_special_cases", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
 {"parent": "AVRideHail.PureHV.lemma1_nMin_strictMono_bijOn", "child": "AVRideHail_MonopolyCapacity_Model", "via": ["solution"]}
 {"parent": "AVRideHail.PureHV.lemma1_nMin_strictMono_bijOn", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
@@ -20911,7 +20911,7 @@
 {"parent": "AdvanceSales.Pricing.lemma_29", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.proposition_20", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.proposition_21", "child": "AdvanceSales_Pricing_Setting", "via": ["solution", "statement"]}
-{"parent": "AdvanceSales.Pricing.proposition_9", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
+{"parent": "AdvanceSales.Pricing.proposition_9", "child": "AdvanceSales_Pricing_Setting", "via": ["solution", "statement"]}
 {"parent": "AdvanceSales.Pricing.theorem_1", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.theorem_14", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.theorem_4", "child": "AdvanceSales_Pricing_Setting", "via": ["solution", "statement"]}
@@ -22938,7 +22938,7 @@
 {"parent": "AgriChain.LandAlloc.lemma_1", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.lemma_2", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.overplanting", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
-{"parent": "AgriChain.LandAlloc.sym_chain_prices", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
+{"parent": "AgriChain.LandAlloc.sym_chain_prices", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_2", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_4_part_1", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_6", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}

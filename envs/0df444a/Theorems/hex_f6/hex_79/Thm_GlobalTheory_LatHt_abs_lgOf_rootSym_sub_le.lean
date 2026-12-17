@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_79.Thm_GlobalTheory_LatHt_abs_lgOf_rootSym_sub_le
 -- name    : GlobalTheory.LatHt.abs_lgOf_rootSym_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:42:31.250746+00:00
 -- url     : https://prove2.me/theorems/f679727e-0aca-5e3f-8bc8-52e958dcba06

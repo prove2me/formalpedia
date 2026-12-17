@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_37.Thm_GlobalTheory_TwU_xiAt_cong_invariant
 -- name    : GlobalTheory.TwU.xiAt_cong_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:29.341495+00:00
 -- url     : https://prove2.me/theorems/113762a6-250a-50da-afa2-f28242190fdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c9.Thm_UpperTheory_exists_rational_equiv_of_isPlace
 -- name    : UpperTheory.exists_rational_equiv_of_isPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:18.715886+00:00
 -- url     : https://prove2.me/theorems/bec97eaf-c2cb-53dd-9c30-1349670ff0b2

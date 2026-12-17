@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9c.Thm_GlobalTheory_FlatPairing_pairing_eq_prod
 -- name    : GlobalTheory.FlatPairing.pairing_eq_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:10.155828+00:00
 -- url     : https://prove2.me/theorems/b69c8550-ef08-5b9a-928a-44680b7b1592

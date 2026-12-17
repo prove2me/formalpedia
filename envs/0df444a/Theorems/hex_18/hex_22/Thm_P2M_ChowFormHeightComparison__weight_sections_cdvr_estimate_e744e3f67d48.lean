@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_22.Thm_P2M_ChowFormHeightComparison__weight_sections_cdvr_estimate_e744e3f67d48
 -- name    : P2M_ChowFormHeightComparison__weight_sections_cdvr_estimate_e744e3f67d48
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:57.41783+00:00
 -- url     : https://prove2.me/theorems/182206b9-1878-5bdc-8bcf-0afc3d594717

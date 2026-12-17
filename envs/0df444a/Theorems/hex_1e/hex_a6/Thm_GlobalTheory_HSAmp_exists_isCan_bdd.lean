@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a6.Thm_GlobalTheory_HSAmp_exists_isCan_bdd
 -- name    : GlobalTheory.HSAmp.exists_isCan_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:27.08965+00:00
 -- url     : https://prove2.me/theorems/1ea6254a-4a7c-5132-86f6-f8062bebb63d

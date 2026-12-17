@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5d.Thm_StabPolytopeMagic_eq_A7
 -- name    : StabPolytopeMagic.eq_A7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:34:44.629348+00:00
 -- url     : https://prove2.me/theorems/355de861-5e07-57c2-b150-9e835e9d16e3

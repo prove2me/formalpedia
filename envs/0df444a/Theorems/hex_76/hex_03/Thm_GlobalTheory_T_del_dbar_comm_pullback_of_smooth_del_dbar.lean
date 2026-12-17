@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_03.Thm_GlobalTheory_T_del_dbar_comm_pullback_of_smooth_del_dbar
 -- name    : GlobalTheory.T.del_dbar_comm_pullback_of_smooth_del_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:34.061482+00:00
 -- url     : https://prove2.me/theorems/7603fb0e-55e0-58ce-8024-8ee47938df2d

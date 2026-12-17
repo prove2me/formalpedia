@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bb.Thm_TeleDriving_AmpleFleet_appC3_pi_strictAnti
 -- name    : TeleDriving.AmpleFleet.appC3_pi_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:39.849976+00:00
 -- url     : https://prove2.me/theorems/f6bb6db6-699e-4731-9511-91ed722d994f

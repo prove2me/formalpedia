@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e6.Thm_GlobalTheory_LatStabVac_vacuum_fixed_off_finite
 -- name    : GlobalTheory.LatStabVac.vacuum_fixed_off_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:49.766764+00:00
 -- url     : https://prove2.me/theorems/2de67339-e4ca-57a8-bc15-400315462e8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_cc.Thm_Young_Hybrid_qM_ne_zero
 -- name    : Young.Hybrid.qM_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:46.146726+00:00
 -- url     : https://prove2.me/theorems/b7cc8efe-290a-55c7-843c-251005775b32

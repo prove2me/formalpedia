@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_54.Thm_UpperTheory_Gal_Ord_dzero
 -- name    : UpperTheory.Gal.Ord.dzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:52.841166+00:00
 -- url     : https://prove2.me/theorems/bc543848-bb02-5c29-9a72-e818f2436af9

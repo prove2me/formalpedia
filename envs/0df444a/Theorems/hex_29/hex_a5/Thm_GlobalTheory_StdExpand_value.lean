@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a5.Thm_GlobalTheory_StdExpand_value
 -- name    : GlobalTheory.StdExpand.value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:40.472952+00:00
 -- url     : https://prove2.me/theorems/29a5c698-550b-5ef8-a0f5-804f136459f3

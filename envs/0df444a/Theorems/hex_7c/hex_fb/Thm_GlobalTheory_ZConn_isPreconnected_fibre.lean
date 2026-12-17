@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_fb.Thm_GlobalTheory_ZConn_isPreconnected_fibre
 -- name    : GlobalTheory.ZConn.isPreconnected_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:36.004144+00:00
 -- url     : https://prove2.me/theorems/7cfb6728-7f50-5681-b8ac-e5c32b68f44c

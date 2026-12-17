@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b9.Thm_GlobalTheory_RealMult_rule_eq_on_extend_chart
 -- name    : GlobalTheory.RealMult.rule_eq_on_extend_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:54:40.684041+00:00
 -- url     : https://prove2.me/theorems/bfb96175-b446-57a7-97d6-078b58530f28

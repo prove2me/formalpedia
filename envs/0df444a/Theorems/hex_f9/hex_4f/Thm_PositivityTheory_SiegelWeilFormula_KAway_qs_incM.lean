@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4f.Thm_PositivityTheory_SiegelWeilFormula_KAway_qs_incM
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.qs_incM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:39.10493+00:00
 -- url     : https://prove2.me/theorems/f94ff3a9-ee69-513d-96ec-78263c61c047

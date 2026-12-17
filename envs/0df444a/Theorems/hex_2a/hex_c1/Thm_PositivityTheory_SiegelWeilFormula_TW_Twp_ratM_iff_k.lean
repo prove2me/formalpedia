@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c1.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_ratM_iff_k
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.ratM_iff_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:45.438363+00:00
 -- url     : https://prove2.me/theorems/2ac1b42e-0c45-5d04-bd82-7b95cb0db9a0

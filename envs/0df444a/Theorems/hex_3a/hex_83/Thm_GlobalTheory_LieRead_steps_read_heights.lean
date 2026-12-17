@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_83.Thm_GlobalTheory_LieRead_steps_read_heights
 -- name    : GlobalTheory.LieRead.steps_read_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:53:51.693333+00:00
 -- url     : https://prove2.me/theorems/3a83f525-72c3-52c9-ad5b-cb715ed6d958

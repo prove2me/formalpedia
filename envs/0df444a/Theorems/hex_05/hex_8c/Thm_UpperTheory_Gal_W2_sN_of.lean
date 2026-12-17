@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_8c.Thm_UpperTheory_Gal_W2_sN_of
 -- name    : UpperTheory.Gal.W2.sN_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:42.307938+00:00
 -- url     : https://prove2.me/theorems/058c6163-1b14-5313-8053-bf5da6ae19ea

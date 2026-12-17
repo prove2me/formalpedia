@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_57.Thm_PositivityTheory_jumpWindows_whittaker_nondegenerate_holds
 -- name    : PositivityTheory.jumpWindows.whittaker_nondegenerate_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:41.045793+00:00
 -- url     : https://prove2.me/theorems/5b57ef5c-74be-58ad-8143-93fd95bfa202

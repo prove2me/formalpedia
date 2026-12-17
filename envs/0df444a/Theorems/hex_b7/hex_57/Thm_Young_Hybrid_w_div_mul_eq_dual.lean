@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_57.Thm_Young_Hybrid_w_div_mul_eq_dual
 -- name    : Young.Hybrid.w_div_mul_eq_dual
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:33.537919+00:00
 -- url     : https://prove2.me/theorems/b7570059-66a8-5aa8-bfd3-9bfa9f6731ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_P2M_GlobalTheory_BoxFamSum_gen_box__30e284ee7385
 -- name    : P2M_GlobalTheory_BoxFamSum_gen_box__30e284ee7385
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:29.084002+00:00
 -- url     : https://prove2.me/theorems/2c5645d0-b1cf-5428-9f46-fe612ffc1328

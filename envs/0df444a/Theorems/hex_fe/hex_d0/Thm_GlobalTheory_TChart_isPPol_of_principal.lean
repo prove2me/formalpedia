@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_d0.Thm_GlobalTheory_TChart_isPPol_of_principal
 -- name    : GlobalTheory.TChart.isPPol_of_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:26.256768+00:00
 -- url     : https://prove2.me/theorems/fed09d7d-e8d1-5523-b44f-9132f16e5a47

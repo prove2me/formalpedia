@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_53.Thm_UpperTheory_exists_unitary_unit_hermitian_form_of_cm_lattice
 -- name    : UpperTheory.exists_unitary_unit_hermitian_form_of_cm_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:21.513977+00:00
 -- url     : https://prove2.me/theorems/ba53178d-6d74-582d-b071-2f46b144d04c

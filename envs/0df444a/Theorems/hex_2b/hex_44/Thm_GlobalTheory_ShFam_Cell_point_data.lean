@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_44.Thm_GlobalTheory_ShFam_Cell_point_data
 -- name    : GlobalTheory.ShFam.Cell.point_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:34.379041+00:00
 -- url     : https://prove2.me/theorems/2b44c1cb-9f07-59ae-9755-0ea42dfd7b22

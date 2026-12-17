@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bd.Thm_RealTsirelson_eq_119
 -- name    : RealTsirelson.eq_119
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:53.152434+00:00
 -- url     : https://prove2.me/theorems/4bbd715b-8349-5b5a-bca5-0b0d7627c2c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_37.Thm_GlobalTheory_VdmApolarPair_bb_off
 -- name    : GlobalTheory.VdmApolarPair.bb_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:07.677035+00:00
 -- url     : https://prove2.me/theorems/0437d268-484a-5057-8840-71f3c632b8c0

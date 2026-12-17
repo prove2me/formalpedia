@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_97.Thm_GlobalTheory_T_product_uniformised_groups_uniformised_by_sum
 -- name    : GlobalTheory.T.product_uniformised_groups_uniformised_by_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:43.331655+00:00
 -- url     : https://prove2.me/theorems/a8971653-0d3d-5b21-9281-e6668c657600

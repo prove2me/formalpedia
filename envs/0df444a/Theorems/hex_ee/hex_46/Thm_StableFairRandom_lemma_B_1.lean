@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_46.Thm_StableFairRandom_lemma_B_1
 -- name    : StableFairRandom.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:53:11.801654+00:00
 -- url     : https://prove2.me/theorems/ee46e31b-9bb9-5b7b-bfa7-19c8d5c5c74e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_5f.Thm_GlobalTheory_FlatTw_exists_twSec_ne_zero
 -- name    : GlobalTheory.FlatTw.exists_twSec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:02.09125+00:00
 -- url     : https://prove2.me/theorems/7e5f41c6-7ee8-5ebe-a63a-9aca547518cc

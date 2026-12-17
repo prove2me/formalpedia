@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_09.Thm_BorgersOpenQuestion_lemma_2
 -- name    : BorgersOpenQuestion.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:04:51.527489+00:00
 -- url     : https://prove2.me/theorems/81091add-6fcf-501d-88fc-612727737283

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e7.Thm_PositivityTheory_Xgn_NumericalTriviality_exists_hodgeLat
 -- name    : PositivityTheory.Xgn.NumericalTriviality.exists_hodgeLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:37.619296+00:00
 -- url     : https://prove2.me/theorems/e9e72e41-96a6-53fc-bc88-67778d98eb20

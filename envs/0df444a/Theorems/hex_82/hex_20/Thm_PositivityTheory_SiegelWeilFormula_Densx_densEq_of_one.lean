@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_20.Thm_PositivityTheory_SiegelWeilFormula_Densx_densEq_of_one
 -- name    : PositivityTheory.SiegelWeilFormula.Densx.densEq_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:20.201017+00:00
 -- url     : https://prove2.me/theorems/82207805-4394-5fbe-93ba-14e09d853d4d

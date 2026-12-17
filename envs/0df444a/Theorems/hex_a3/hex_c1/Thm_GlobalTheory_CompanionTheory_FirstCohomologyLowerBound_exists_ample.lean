@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c1.Thm_GlobalTheory_CompanionTheory_FirstCohomologyLowerBound_exists_ample
 -- name    : GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.exists_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:33:44.725103+00:00
 -- url     : https://prove2.me/theorems/a3c18b31-3348-5611-bfad-539fc1538375

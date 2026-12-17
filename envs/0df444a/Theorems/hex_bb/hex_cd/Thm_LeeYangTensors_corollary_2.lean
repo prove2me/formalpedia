@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cd.Thm_LeeYangTensors_corollary_2
 -- name    : LeeYangTensors.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:04.497476+00:00
 -- url     : https://prove2.me/theorems/bbcd9cb2-1b10-5edf-a5c1-22a6b8a4fb9d

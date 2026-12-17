@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_91.Thm_GlobalTheory_CellEtale_isDomain_sections
 -- name    : GlobalTheory.CellEtale.isDomain_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:02.065228+00:00
 -- url     : https://prove2.me/theorems/2f91221c-feca-5036-b1e7-8c769c126e4e

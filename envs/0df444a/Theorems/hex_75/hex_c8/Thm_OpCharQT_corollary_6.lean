@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c8.Thm_OpCharQT_corollary_6
 -- name    : OpCharQT.corollary_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:04.994357+00:00
 -- url     : https://prove2.me/theorems/75c87b42-e382-5237-bbe0-434bc55d374f

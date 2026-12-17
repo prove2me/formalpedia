@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5d.Thm_GlobalTheory_DetLine_horFn_horOf_snc
 -- name    : GlobalTheory.DetLine.horFn_horOf_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:58:28.549493+00:00
 -- url     : https://prove2.me/theorems/655ddef7-1dec-5c40-ab7c-63610bfb4ab3

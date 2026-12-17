@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6e.Thm_GlobalTheory_MixHt_Step_isRatSec_tens_mul
 -- name    : GlobalTheory.MixHt.Step.isRatSec_tens_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:00.173746+00:00
 -- url     : https://prove2.me/theorems/c56e3e85-f0f2-5e35-94e7-b2f755306db0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ba.Thm_GlobalTheory_T_markedFormIndicator_zeroOne_barycentres_polyFan
 -- name    : GlobalTheory.T.markedFormIndicator_zeroOne_barycentres_polyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:10.314479+00:00
 -- url     : https://prove2.me/theorems/24ba22f1-0675-5e02-9179-616341490fe0

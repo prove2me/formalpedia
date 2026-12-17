@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_9a.Thm_PositivityTheory_Xgn_VectorBundleLabels_normalCpt_of_isCptGen
 -- name    : PositivityTheory.Xgn.VectorBundleLabels.normalCpt_of_isCptGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:20.101682+00:00
 -- url     : https://prove2.me/theorems/f39a011b-636b-5d4c-8f49-1a7576d1f343

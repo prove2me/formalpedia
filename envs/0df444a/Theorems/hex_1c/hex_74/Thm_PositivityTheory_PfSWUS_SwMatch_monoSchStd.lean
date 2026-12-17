@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_74.Thm_PositivityTheory_PfSWUS_SwMatch_monoSchStd
 -- name    : PositivityTheory.PfSWUS.SwMatch.monoSchStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:23.481308+00:00
 -- url     : https://prove2.me/theorems/1c749b30-1b69-5748-b645-ea9804a6d64c

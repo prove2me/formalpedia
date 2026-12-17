@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f6.Thm_GlobalTheory_WholeFlag_GlueProof_chosen_minor_max
 -- name    : GlobalTheory.WholeFlag.GlueProof.chosen_minor_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:20:14.362114+00:00
 -- url     : https://prove2.me/theorems/b4f6d514-45be-570d-b19d-827399373268

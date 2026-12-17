@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fe.Thm_UpperTheory_exponential_hermitian_holomorphic
 -- name    : UpperTheory.exponential_hermitian_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:47.074749+00:00
 -- url     : https://prove2.me/theorems/e3fe781e-9f0f-56e1-92d9-354e63871716

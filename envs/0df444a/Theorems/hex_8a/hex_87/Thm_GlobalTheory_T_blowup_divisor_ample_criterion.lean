@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_87.Thm_GlobalTheory_T_blowup_divisor_ample_criterion
 -- name    : GlobalTheory.T.blowup_divisor_ample_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:36.797949+00:00
 -- url     : https://prove2.me/theorems/8a87414f-a047-5a21-8097-6c97ec2bf974

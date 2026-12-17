@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_56.Thm_GlobalTheory_T_exists_finiteNormalCover_symmBundle_power_decomposition
 -- name    : GlobalTheory.T.exists_finiteNormalCover_symmBundle_power_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:45.406141+00:00
 -- url     : https://prove2.me/theorems/8356e055-7862-5bf4-bf27-ef1e3537fc7d

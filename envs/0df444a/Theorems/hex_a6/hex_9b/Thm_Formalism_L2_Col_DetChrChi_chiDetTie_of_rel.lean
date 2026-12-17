@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9b.Thm_Formalism_L2_Col_DetChrChi_chiDetTie_of_rel
 -- name    : Formalism.L2.Col.DetChrChi.chiDetTie_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:01.896771+00:00
 -- url     : https://prove2.me/theorems/a69b8509-ffa8-5912-b48a-adec3ebc5c1d

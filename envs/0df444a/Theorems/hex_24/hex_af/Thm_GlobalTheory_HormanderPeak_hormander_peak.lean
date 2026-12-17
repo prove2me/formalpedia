@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_af.Thm_GlobalTheory_HormanderPeak_hormander_peak
 -- name    : GlobalTheory.HormanderPeak.hormander_peak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:44.557008+00:00
 -- url     : https://prove2.me/theorems/24af78a8-3b39-5b0c-90d0-fc2a042bf8ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9e.Thm_GlobalTheory_ShFam_Pad_AdmTest_finiteTwisting_not_isGenerator
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.finiteTwisting_not_isGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:17.525332+00:00
 -- url     : https://prove2.me/theorems/329e5141-0b68-5282-bfb0-4d5d96c3295c

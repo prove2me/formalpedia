@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_41.Thm_GlobalTheory_ShFam_Pad_NModel_vdiv_symm
 -- name    : GlobalTheory.ShFam.Pad.NModel.vdiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:27.913761+00:00
 -- url     : https://prove2.me/theorems/75415f67-2721-510c-a279-e91e50d7d2a3

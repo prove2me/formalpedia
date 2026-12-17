@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_54.Thm_GlobalTheory_FlatTw_mem_badPrimes_iff
 -- name    : GlobalTheory.FlatTw.mem_badPrimes_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:09.818746+00:00
 -- url     : https://prove2.me/theorems/fd541401-e359-5376-af34-978fe8212165

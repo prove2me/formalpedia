@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b5.Thm_GlobalTheory_UMin_Model_symAt_of_thList
 -- name    : GlobalTheory.UMin.Model.symAt_of_thList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:08.445934+00:00
 -- url     : https://prove2.me/theorems/c9b57de8-827b-5fe8-8e8d-689325c66ce2

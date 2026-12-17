@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a8.Thm_GlobalTheory_SiegExtend_push_lev
 -- name    : GlobalTheory.SiegExtend.push_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:20.490581+00:00
 -- url     : https://prove2.me/theorems/26a80a32-2532-5a7a-9077-c92fe5facb23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f8.Thm_GlobalTheory_MixHt_Step_recVal_congr
 -- name    : GlobalTheory.MixHt.Step.recVal_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:38.243319+00:00
 -- url     : https://prove2.me/theorems/47f8e068-f679-5a57-8611-0b4dad62766e

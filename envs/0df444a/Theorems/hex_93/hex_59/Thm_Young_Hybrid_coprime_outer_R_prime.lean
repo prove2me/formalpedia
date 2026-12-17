@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_59.Thm_Young_Hybrid_coprime_outer_R_prime
 -- name    : Young.Hybrid.coprime_outer_R_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:32.215908+00:00
 -- url     : https://prove2.me/theorems/9359e7d1-64da-5203-bebd-ea9a4821ad43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_64.Thm_PositivityTheory_ResPlug_GBnd_mem_E_iff_of_ideal_eq
 -- name    : PositivityTheory.ResPlug.GBnd.mem_E_iff_of_ideal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:59.441421+00:00
 -- url     : https://prove2.me/theorems/fc643e62-2539-5a61-86ee-9335ca2f7dbd

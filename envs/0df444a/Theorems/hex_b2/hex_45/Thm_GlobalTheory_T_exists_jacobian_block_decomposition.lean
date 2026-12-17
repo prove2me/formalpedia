@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_45.Thm_GlobalTheory_T_exists_jacobian_block_decomposition
 -- name    : GlobalTheory.T.exists_jacobian_block_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:18.327309+00:00
 -- url     : https://prove2.me/theorems/b245fe77-fd7b-5bc3-85c9-34a0534b8f72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5f.Thm_UpperTheory_Gal_W2_fixGa_of
 -- name    : UpperTheory.Gal.W2.fixGa_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:51.759394+00:00
 -- url     : https://prove2.me/theorems/f75f0e90-9698-5e5e-ae3e-0203a4160758

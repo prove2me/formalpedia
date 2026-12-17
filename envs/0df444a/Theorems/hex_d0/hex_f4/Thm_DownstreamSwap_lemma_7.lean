@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_f4.Thm_DownstreamSwap_lemma_7
 -- name    : DownstreamSwap.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:26:55.554054+00:00
 -- url     : https://prove2.me/theorems/d0f476ab-7560-5fe3-b02c-fdbe68832bc3

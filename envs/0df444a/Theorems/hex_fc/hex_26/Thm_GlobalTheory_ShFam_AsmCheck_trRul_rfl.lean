@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_26.Thm_GlobalTheory_ShFam_AsmCheck_trRul_rfl
 -- name    : GlobalTheory.ShFam.AsmCheck.trRul_rfl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:08.743487+00:00
 -- url     : https://prove2.me/theorems/fc26ca3e-9692-5679-822f-66b5de84ef04

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a7.Thm_GlobalTheory_T_exists_idele_generates_polarisationIdeal_conjPlaces
 -- name    : GlobalTheory.T.exists_idele_generates_polarisationIdeal_conjPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:48.742455+00:00
 -- url     : https://prove2.me/theorems/49a70d15-6a71-5662-815c-a34552aa8995

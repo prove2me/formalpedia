@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_48.Thm_GlobalTheory_LocM_AllPrimesCheck_exists_ats
 -- name    : GlobalTheory.LocM.AllPrimesCheck.exists_ats
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:11.654954+00:00
 -- url     : https://prove2.me/theorems/2e483942-5f22-525c-b8ab-0c9e2c4d020f

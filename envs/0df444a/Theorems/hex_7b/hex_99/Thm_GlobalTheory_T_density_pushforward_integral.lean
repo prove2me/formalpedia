@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_99.Thm_GlobalTheory_T_density_pushforward_integral
 -- name    : GlobalTheory.T.density_pushforward_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:40.061646+00:00
 -- url     : https://prove2.me/theorems/7b994efe-eb6f-59dc-ad5d-edd9e5e2a606

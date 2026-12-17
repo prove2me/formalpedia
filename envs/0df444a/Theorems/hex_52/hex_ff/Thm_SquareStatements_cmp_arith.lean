@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ff.Thm_SquareStatements_cmp_arith
 -- name    : SquareStatements.cmp_arith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:15.191587+00:00
 -- url     : https://prove2.me/theorems/52ff0eda-b2c7-5566-bf22-af267f3bc7e6

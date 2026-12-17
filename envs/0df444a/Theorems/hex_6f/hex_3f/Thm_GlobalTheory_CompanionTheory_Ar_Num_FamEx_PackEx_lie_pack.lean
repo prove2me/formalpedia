@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3f.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_PackEx_lie_pack
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.PackEx.lie_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:53.357486+00:00
 -- url     : https://prove2.me/theorems/6f3f650a-11b1-5ace-9144-944fa2dfd152

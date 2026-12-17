@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6e.Thm_GlobalTheory_OrdCechDep_cst_eq
 -- name    : GlobalTheory.OrdCechDep.cst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:53.463652+00:00
 -- url     : https://prove2.me/theorems/d46e1523-6056-5348-b2c7-24893fab8937

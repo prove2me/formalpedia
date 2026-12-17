@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_21.Thm_GlobalTheory_LineFormModel_chernForm_secondChernClass
 -- name    : GlobalTheory.LineFormModel.chernForm_secondChernClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:41.315346+00:00
 -- url     : https://prove2.me/theorems/7d21e0ee-bff2-5971-96cf-8b9e254bd191

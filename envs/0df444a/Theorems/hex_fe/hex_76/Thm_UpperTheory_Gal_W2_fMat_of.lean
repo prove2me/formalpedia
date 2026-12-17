@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_76.Thm_UpperTheory_Gal_W2_fMat_of
 -- name    : UpperTheory.Gal.W2.fMat_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:54.755473+00:00
 -- url     : https://prove2.me/theorems/fe76010c-4379-5ad5-927a-ac176dd172c6

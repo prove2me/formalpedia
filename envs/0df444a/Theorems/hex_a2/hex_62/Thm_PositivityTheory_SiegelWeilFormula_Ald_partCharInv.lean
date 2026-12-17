@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_62.Thm_PositivityTheory_SiegelWeilFormula_Ald_partCharInv
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.partCharInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:20.834246+00:00
 -- url     : https://prove2.me/theorems/a26272a8-9b61-5ca4-b0aa-2a583803c0ce

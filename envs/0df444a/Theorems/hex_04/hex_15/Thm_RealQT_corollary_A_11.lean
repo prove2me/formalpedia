@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_15.Thm_RealQT_corollary_A_11
 -- name    : RealQT.corollary_A_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:15.735968+00:00
 -- url     : https://prove2.me/theorems/0415bd47-b43d-5090-a491-557d0621170f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d3.Thm_GlobalTheory_T_flag_compactification_separated_proper
 -- name    : GlobalTheory.T.flag_compactification_separated_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:20.375564+00:00
 -- url     : https://prove2.me/theorems/14d38423-1787-58a9-b143-01a4595067f1

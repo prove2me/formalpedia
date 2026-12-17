@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e3.Thm_GlobalTheory_Mem_LocalPack_Test_rank_eq
 -- name    : GlobalTheory.Mem.LocalPack.Test.rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:35.811488+00:00
 -- url     : https://prove2.me/theorems/85e322f3-cf65-5665-814c-afccdaba6efc

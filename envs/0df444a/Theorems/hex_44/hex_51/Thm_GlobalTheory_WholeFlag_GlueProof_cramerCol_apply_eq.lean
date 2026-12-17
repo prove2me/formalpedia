@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_51.Thm_GlobalTheory_WholeFlag_GlueProof_cramerCol_apply_eq
 -- name    : GlobalTheory.WholeFlag.GlueProof.cramerCol_apply_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:55.325763+00:00
 -- url     : https://prove2.me/theorems/445118a6-1316-5073-b0ae-7d0d295e2dfc

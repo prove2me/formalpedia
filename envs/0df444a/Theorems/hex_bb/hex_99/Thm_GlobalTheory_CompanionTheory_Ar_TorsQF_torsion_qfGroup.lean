@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_99.Thm_GlobalTheory_CompanionTheory_Ar_TorsQF_torsion_qfGroup
 -- name    : GlobalTheory.CompanionTheory.Ar.TorsQF.torsion_qfGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:22:03.40826+00:00
 -- url     : https://prove2.me/theorems/bb994ab2-9589-5566-ae6a-e4d7362ddab6

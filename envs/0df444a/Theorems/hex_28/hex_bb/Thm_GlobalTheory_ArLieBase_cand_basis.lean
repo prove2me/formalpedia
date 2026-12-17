@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_bb.Thm_GlobalTheory_ArLieBase_cand_basis
 -- name    : GlobalTheory.ArLieBase.cand_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:42.238913+00:00
 -- url     : https://prove2.me/theorems/28bb1683-95ab-57ee-ade9-eb1da86048e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_48.Thm_GlobalTheory_PolDeg_exists_symmetric_pol
 -- name    : GlobalTheory.PolDeg.exists_symmetric_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:29.783023+00:00
 -- url     : https://prove2.me/theorems/f2483589-954b-57d1-a359-d45e34a597b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_99.Thm_TransvCZAlmostGood_observation_5_61
 -- name    : TransvCZAlmostGood.observation_5_61
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:19.7546+00:00
 -- url     : https://prove2.me/theorems/349922e0-7b62-591c-9ea3-6eb97d3eb149

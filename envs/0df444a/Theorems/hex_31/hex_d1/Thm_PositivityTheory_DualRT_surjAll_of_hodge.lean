@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d1.Thm_PositivityTheory_DualRT_surjAll_of_hodge
 -- name    : PositivityTheory.DualRT.surjAll_of_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:02.366648+00:00
 -- url     : https://prove2.me/theorems/31d169d9-f21d-51bc-9450-2df4fa72be69

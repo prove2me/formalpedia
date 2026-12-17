@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_90.Thm_PositivityTheory_PrwZar_Z2_pull_pow_add_inv
 -- name    : PositivityTheory.PrwZar.Z2.pull_pow_add_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:16.420484+00:00
 -- url     : https://prove2.me/theorems/09909edd-a6b8-5d55-85bb-8cbf5648b88f

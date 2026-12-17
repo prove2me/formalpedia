@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_90.Thm_Young_Hybrid_smoothSumInf_diag_le
 -- name    : Young.Hybrid.smoothSumInf_diag_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:52.796158+00:00
 -- url     : https://prove2.me/theorems/1490b6ba-5e33-5b08-af71-27d9c4204bf4

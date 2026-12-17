@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_64.Thm_OptDQI_lemma_IV_3
 -- name    : OptDQI.lemma_IV_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:19.904557+00:00
 -- url     : https://prove2.me/theorems/a0645306-6a3f-590b-a6c4-27a87992394d

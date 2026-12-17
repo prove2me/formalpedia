@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_af.Thm_IncompatRoI_example_2
 -- name    : IncompatRoI.example_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:43.299744+00:00
 -- url     : https://prove2.me/theorems/52af014d-537a-5118-96cd-839c7d1d8f5b

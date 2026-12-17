@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_79.Thm_GlobalTheory_TChart_isComplAt_id
 -- name    : GlobalTheory.TChart.isComplAt_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:41.567291+00:00
 -- url     : https://prove2.me/theorems/31793b01-3de7-512d-b7ad-eeb95cb2283d

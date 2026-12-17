@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bf.Thm_UpperTheory_Gal_FiniteEtaleModels_lIdx_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.lIdx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:00.030357+00:00
 -- url     : https://prove2.me/theorems/6ebf4e65-8e04-5c5e-bcb0-756676d13fd1

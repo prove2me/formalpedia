@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_57.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_integral_cov
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.integral_cov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:57:12.931123+00:00
 -- url     : https://prove2.me/theorems/675783ca-7311-55d9-8ad5-da93c8420a8f

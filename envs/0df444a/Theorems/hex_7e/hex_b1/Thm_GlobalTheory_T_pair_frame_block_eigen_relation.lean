@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b1.Thm_GlobalTheory_T_pair_frame_block_eigen_relation
 -- name    : GlobalTheory.T.pair_frame_block_eigen_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:23.954103+00:00
 -- url     : https://prove2.me/theorems/7eb16ec4-923b-5c32-9dab-e211d595c31f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ea.Thm_PositivityTheory_ResPlug_princNeed_of_resW
 -- name    : PositivityTheory.ResPlug.princNeed_of_resW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:43.655566+00:00
 -- url     : https://prove2.me/theorems/c8ea3668-6fce-56b0-a689-22102c138c06

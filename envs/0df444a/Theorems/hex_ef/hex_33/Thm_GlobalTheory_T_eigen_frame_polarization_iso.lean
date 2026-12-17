@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_33.Thm_GlobalTheory_T_eigen_frame_polarization_iso
 -- name    : GlobalTheory.T.eigen_frame_polarization_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:38.839478+00:00
 -- url     : https://prove2.me/theorems/ef33d80c-dcd4-5da0-9f48-ce86cb5c89ca

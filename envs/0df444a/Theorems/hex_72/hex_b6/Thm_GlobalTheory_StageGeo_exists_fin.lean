@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_b6.Thm_GlobalTheory_StageGeo_exists_fin
 -- name    : GlobalTheory.StageGeo.exists_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:46.814841+00:00
 -- url     : https://prove2.me/theorems/72b67c63-a5d6-5b0c-80df-7b09fb909119

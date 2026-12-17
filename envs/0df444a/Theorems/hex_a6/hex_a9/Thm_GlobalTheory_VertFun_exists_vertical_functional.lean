@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a9.Thm_GlobalTheory_VertFun_exists_vertical_functional
 -- name    : GlobalTheory.VertFun.exists_vertical_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:59.601153+00:00
 -- url     : https://prove2.me/theorems/a6a90325-d2b5-5add-bd35-85a5f66486b0

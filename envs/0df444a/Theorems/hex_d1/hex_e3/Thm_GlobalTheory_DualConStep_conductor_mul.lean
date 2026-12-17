@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e3.Thm_GlobalTheory_DualConStep_conductor_mul
 -- name    : GlobalTheory.DualConStep.conductor_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:14.086348+00:00
 -- url     : https://prove2.me/theorems/d1e30c0f-f73f-5026-b2be-74765e875c4e

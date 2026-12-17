@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_a6.Thm_UpperTheory_exists_holomorphic_adapted_chart
 -- name    : UpperTheory.exists_holomorphic_adapted_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:10.234699+00:00
 -- url     : https://prove2.me/theorems/c4a674c0-a4d2-5d40-8aa1-5b11a56b4c3b

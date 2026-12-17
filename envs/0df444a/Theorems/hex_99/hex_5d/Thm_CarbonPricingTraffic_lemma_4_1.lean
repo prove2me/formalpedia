@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_5d.Thm_CarbonPricingTraffic_lemma_4_1
 -- name    : CarbonPricingTraffic.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:27:10.752117+00:00
 -- url     : https://prove2.me/theorems/995d6415-3403-5064-af57-2b4df7f0f415

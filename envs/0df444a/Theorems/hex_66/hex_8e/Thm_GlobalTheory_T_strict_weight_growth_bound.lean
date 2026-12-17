@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8e.Thm_GlobalTheory_T_strict_weight_growth_bound
 -- name    : GlobalTheory.T.strict_weight_growth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:36:50.61382+00:00
 -- url     : https://prove2.me/theorems/668efd30-32a9-520d-be2e-c33987c76351

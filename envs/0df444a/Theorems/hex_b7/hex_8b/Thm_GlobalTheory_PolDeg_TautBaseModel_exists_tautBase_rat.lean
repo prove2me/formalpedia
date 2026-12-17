@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8b.Thm_GlobalTheory_PolDeg_TautBaseModel_exists_tautBase_rat
 -- name    : GlobalTheory.PolDeg.TautBaseModel.exists_tautBase_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:41.238044+00:00
 -- url     : https://prove2.me/theorems/b78b3c1e-2f6a-5a34-8568-6265cb75cf90

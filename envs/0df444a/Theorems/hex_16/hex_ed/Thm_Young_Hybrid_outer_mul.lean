@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ed.Thm_Young_Hybrid_outer_mul
 -- name    : Young.Hybrid.outer_mul
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:45.458282+00:00
 -- url     : https://prove2.me/theorems/16ed4e15-13f1-531a-9592-6fcbb2632989

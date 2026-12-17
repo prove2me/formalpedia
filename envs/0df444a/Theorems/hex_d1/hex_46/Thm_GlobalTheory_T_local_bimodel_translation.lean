@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_46.Thm_GlobalTheory_T_local_bimodel_translation
 -- name    : GlobalTheory.T.local_bimodel_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:28:07.336169+00:00
 -- url     : https://prove2.me/theorems/d146768d-7536-567a-aa17-47359ffc2aa5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_17.Thm_P2M_ChowFormHeightComparison__SmallGenerators_cdvr_point_92ecef49ef23
 -- name    : P2M_ChowFormHeightComparison__SmallGenerators_cdvr_point_92ecef49ef23
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:54.106577+00:00
 -- url     : https://prove2.me/theorems/da17e125-3973-51d0-b6b6-e3eb1d0d5f68

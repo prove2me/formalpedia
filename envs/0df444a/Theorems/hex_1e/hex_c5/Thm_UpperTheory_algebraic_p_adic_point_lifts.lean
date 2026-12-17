@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c5.Thm_UpperTheory_algebraic_p_adic_point_lifts
 -- name    : UpperTheory.algebraic_p_adic_point_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:46.34228+00:00
 -- url     : https://prove2.me/theorems/1ec55686-50c8-5cf3-9e40-ec43dbaf9d14

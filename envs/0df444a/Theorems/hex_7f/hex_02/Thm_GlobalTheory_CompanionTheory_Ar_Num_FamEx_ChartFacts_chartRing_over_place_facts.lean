@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_02.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_ChartFacts_chartRing_over_place_facts
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.ChartFacts.chartRing_over_place_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:51:56.652993+00:00
 -- url     : https://prove2.me/theorems/7f0292bf-48aa-5b2f-b771-37e20575c656

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_cc.Thm_GlobalTheory_T_exists_weight_ample_twist_quotient
 -- name    : GlobalTheory.T.exists_weight_ample_twist_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:41.391133+00:00
 -- url     : https://prove2.me/theorems/aecc3959-2f17-543d-b7e6-fc380e60445c

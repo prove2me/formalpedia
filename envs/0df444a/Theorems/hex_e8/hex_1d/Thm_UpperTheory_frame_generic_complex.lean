@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1d.Thm_UpperTheory_frame_generic_complex
 -- name    : UpperTheory.frame_generic_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:55.663218+00:00
 -- url     : https://prove2.me/theorems/e81d135d-767a-56c9-85a8-f4ace94bd2e8

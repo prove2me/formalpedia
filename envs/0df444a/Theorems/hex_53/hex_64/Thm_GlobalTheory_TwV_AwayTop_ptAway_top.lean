@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_64.Thm_GlobalTheory_TwV_AwayTop_ptAway_top
 -- name    : GlobalTheory.TwV.AwayTop.ptAway_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:14.562197+00:00
 -- url     : https://prove2.me/theorems/5364b91e-ecfa-5644-962a-20d0b9dd951c

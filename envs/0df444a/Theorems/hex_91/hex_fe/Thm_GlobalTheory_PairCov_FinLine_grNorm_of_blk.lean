@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fe.Thm_GlobalTheory_PairCov_FinLine_grNorm_of_blk
 -- name    : GlobalTheory.PairCov.FinLine.grNorm_of_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:19.192593+00:00
 -- url     : https://prove2.me/theorems/91fe98d0-a919-5bdc-8cdc-6bb65ee73e05

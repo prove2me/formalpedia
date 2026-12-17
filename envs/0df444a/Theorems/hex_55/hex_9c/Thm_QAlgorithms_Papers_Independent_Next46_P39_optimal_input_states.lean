@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9c.Thm_QAlgorithms_Papers_Independent_Next46_P39_optimal_input_states
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.optimal_input_states
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:43:51.298993+00:00
 -- url     : https://prove2.me/theorems/559c3293-fa8e-49d7-b870-5357922bd6c4

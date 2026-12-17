@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_98.Thm_Young_Hybrid_norm_deltaLoc_inv_le
 -- name    : Young.Hybrid.norm_deltaLoc_inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:48.776452+00:00
 -- url     : https://prove2.me/theorems/f4985708-cb89-5210-890f-5ef81cc60aa2

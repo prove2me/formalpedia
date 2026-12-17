@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_da.Thm_GlobalTheory_AdForm_LiveModel_pinTopL_lev
 -- name    : GlobalTheory.AdForm.LiveModel.pinTopL_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:35.871938+00:00
 -- url     : https://prove2.me/theorems/2fda4fa5-3b2c-5555-9a90-5f0618581153

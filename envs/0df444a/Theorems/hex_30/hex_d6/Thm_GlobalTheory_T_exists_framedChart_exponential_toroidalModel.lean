@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d6.Thm_GlobalTheory_T_exists_framedChart_exponential_toroidalModel
 -- name    : GlobalTheory.T.exists_framedChart_exponential_toroidalModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:17.692477+00:00
 -- url     : https://prove2.me/theorems/30d692f7-d7fc-5086-9689-4d92f688ca2e

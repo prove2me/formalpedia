@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_55.Thm_GlobalTheory_ShFam_GalCarry_LocCarry_tri_of_isMap
 -- name    : GlobalTheory.ShFam.GalCarry.LocCarry.tri_of_isMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:13.427004+00:00
 -- url     : https://prove2.me/theorems/b355ca3d-2127-582b-8659-b6658e9d65ca

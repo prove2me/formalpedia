@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_65.Thm_GlobalTheory_LatChain_exists_cross_of_relFlag
 -- name    : GlobalTheory.LatChain.exists_cross_of_relFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:20.7374+00:00
 -- url     : https://prove2.me/theorems/69659f4b-2f61-5f01-b9de-57c3a7d125db

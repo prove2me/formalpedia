@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ce.Thm_DepthOneCSS_carbon_dpart
 -- name    : DepthOneCSS.carbon_dpart
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:23.803514+00:00
 -- url     : https://prove2.me/theorems/b5ce17c3-d308-54dc-8845-e3538e56a34e

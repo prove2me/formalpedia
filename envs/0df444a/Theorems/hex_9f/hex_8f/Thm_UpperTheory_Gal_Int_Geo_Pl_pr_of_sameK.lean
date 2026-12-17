@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8f.Thm_UpperTheory_Gal_Int_Geo_Pl_pr_of_sameK
 -- name    : UpperTheory.Gal.Int.Geo.Pl.pr_of_sameK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:39.483595+00:00
 -- url     : https://prove2.me/theorems/9f8fdc82-49f2-5c19-b91e-9d804ed64cd4

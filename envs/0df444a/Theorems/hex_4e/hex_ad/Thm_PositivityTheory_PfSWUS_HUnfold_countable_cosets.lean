@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ad.Thm_PositivityTheory_PfSWUS_HUnfold_countable_cosets
 -- name    : PositivityTheory.PfSWUS.HUnfold.countable_cosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:50.652369+00:00
 -- url     : https://prove2.me/theorems/4ead2e5e-0065-5bf1-9d01-1c6c593e4edd

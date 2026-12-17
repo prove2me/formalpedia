@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b6.Thm_GlobalTheory_LineQuot_IsLineQuot_tower
 -- name    : GlobalTheory.LineQuot.IsLineQuot.tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:02.310146+00:00
 -- url     : https://prove2.me/theorems/87b60f1c-6369-5d0a-ba00-b769591b396e

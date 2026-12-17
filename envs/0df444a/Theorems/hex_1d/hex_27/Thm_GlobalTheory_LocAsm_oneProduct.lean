@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_27.Thm_GlobalTheory_LocAsm_oneProduct
 -- name    : GlobalTheory.LocAsm.oneProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:45.141034+00:00
 -- url     : https://prove2.me/theorems/1d27cc7c-510f-5fec-806f-fffb2033e9fb

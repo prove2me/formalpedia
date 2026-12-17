@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_6f.Thm_UpperTheory_Gal_LocalSmoothExtension_schWConj_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.schWConj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:10.759477+00:00
 -- url     : https://prove2.me/theorems/e16f9069-df88-59e3-b460-4a3f9d424eee

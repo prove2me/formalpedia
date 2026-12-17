@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_88.Thm_CCProphetSec_corollary_2_1
 -- name    : CCProphetSec.corollary_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:20:07.573264+00:00
 -- url     : https://prove2.me/theorems/de887d95-9e55-50bf-95e6-80342b1a3ce7

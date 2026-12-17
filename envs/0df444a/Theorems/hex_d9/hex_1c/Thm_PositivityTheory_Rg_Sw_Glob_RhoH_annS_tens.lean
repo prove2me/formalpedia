@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1c.Thm_PositivityTheory_Rg_Sw_Glob_RhoH_annS_tens
 -- name    : PositivityTheory.Rg.Sw.Glob.RhoH.annS_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:43:33.998297+00:00
 -- url     : https://prove2.me/theorems/d91cc22d-4546-568c-89e3-bbc852c34eae

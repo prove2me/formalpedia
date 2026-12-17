@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_36.Thm_P2M_ChowFormHeightComparison__height_lower_bound_of_regulator_12f3b4611070
 -- name    : P2M_ChowFormHeightComparison__height_lower_bound_of_regulator_12f3b4611070
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:27:50.056755+00:00
 -- url     : https://prove2.me/theorems/8a36e6bc-48c4-5002-88fa-fbb5f24f820e

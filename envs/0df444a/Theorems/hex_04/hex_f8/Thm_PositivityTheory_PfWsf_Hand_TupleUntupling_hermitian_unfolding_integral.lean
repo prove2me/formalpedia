@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_f8.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_hermitian_unfolding_integral
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.hermitian_unfolding_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:16.13185+00:00
 -- url     : https://prove2.me/theorems/04f88467-dbcd-5318-aeec-bd1a8b51b116

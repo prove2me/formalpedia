@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a6.Thm_GlobalTheory_T_boundary_ideal_power_maps
 -- name    : GlobalTheory.T.boundary_ideal_power_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:59.661476+00:00
 -- url     : https://prove2.me/theorems/f2a6a23f-6afb-5e0d-9a6a-ae829cf91f67

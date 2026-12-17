@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_c7.Thm_Young_Hybrid_norm_eFac_sub_one_le
 -- name    : Young.Hybrid.norm_eFac_sub_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:35.111547+00:00
 -- url     : https://prove2.me/theorems/6cc74a48-cfec-5ef2-848e-03ed439dd1ec

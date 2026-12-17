@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f0.Thm_TeleDriving_AsymRich_footnote14
 -- name    : TeleDriving.AsymRich.footnote14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:58.901474+00:00
 -- url     : https://prove2.me/theorems/81f0d433-e0f3-46bb-9a7b-065c41e03421

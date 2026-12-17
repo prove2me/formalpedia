@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_14.Thm_PositivityTheory_PrwZar_zcPair_eq_one
 -- name    : PositivityTheory.PrwZar.zcPair_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:10.96355+00:00
 -- url     : https://prove2.me/theorems/f71402cc-6b35-53ee-85b8-01c889565080

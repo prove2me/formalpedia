@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_62.Thm_UpperTheory_site_exists_of_splitting_and_power_projector
 -- name    : UpperTheory.site_exists_of_splitting_and_power_projector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:34.001633+00:00
 -- url     : https://prove2.me/theorems/4a62ada8-78d5-57cc-820c-de420786df91

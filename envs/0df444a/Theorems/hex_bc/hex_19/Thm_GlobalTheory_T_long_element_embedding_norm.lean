@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_19.Thm_GlobalTheory_T_long_element_embedding_norm
 -- name    : GlobalTheory.T.long_element_embedding_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:05.037653+00:00
 -- url     : https://prove2.me/theorems/bc19e1e4-d923-55c7-b1ff-cd18df925746

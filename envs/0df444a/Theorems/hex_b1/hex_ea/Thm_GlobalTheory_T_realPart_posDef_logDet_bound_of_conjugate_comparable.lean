@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_GlobalTheory_T_realPart_posDef_logDet_bound_of_conjugate_comparable
 -- name    : GlobalTheory.T.realPart_posDef_logDet_bound_of_conjugate_comparable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:07:27.507934+00:00
 -- url     : https://prove2.me/theorems/b1eafb1c-ac13-5a3f-9c8b-fa485972e451

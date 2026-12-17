@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_af.Thm_GlobalTheory_TriFlag_deg_on_curve
 -- name    : GlobalTheory.TriFlag.deg_on_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:08:37.307717+00:00
 -- url     : https://prove2.me/theorems/5eaf7e36-8aeb-5395-b17b-2cfe169d8916

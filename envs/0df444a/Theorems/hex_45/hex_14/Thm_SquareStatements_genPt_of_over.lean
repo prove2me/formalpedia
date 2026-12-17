@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_14.Thm_SquareStatements_genPt_of_over
 -- name    : SquareStatements.genPt_of_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:21.050699+00:00
 -- url     : https://prove2.me/theorems/45149576-add8-5162-8b02-ac0ab7587488

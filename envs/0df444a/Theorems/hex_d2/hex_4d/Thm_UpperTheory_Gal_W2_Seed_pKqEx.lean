@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_4d.Thm_UpperTheory_Gal_W2_Seed_pKqEx
 -- name    : UpperTheory.Gal.W2.Seed.pKqEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:32.97293+00:00
 -- url     : https://prove2.me/theorems/d24def11-a2e7-5095-b034-e4019d03a733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_01.Thm_UpperTheory_Gal_W2_actY_of
 -- name    : UpperTheory.Gal.W2.actY_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:09.90985+00:00
 -- url     : https://prove2.me/theorems/35016072-7901-5a70-bf6a-200622df7aa8

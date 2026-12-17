@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_66.Thm_GlobalTheory_ShFam_Cell_exists_cell_pt
 -- name    : GlobalTheory.ShFam.Cell.exists_cell_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:06.9584+00:00
 -- url     : https://prove2.me/theorems/a5664535-8f7b-53c5-a07e-e943162fc9d6

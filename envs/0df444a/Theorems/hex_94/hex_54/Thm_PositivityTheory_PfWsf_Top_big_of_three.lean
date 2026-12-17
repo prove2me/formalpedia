@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_54.Thm_PositivityTheory_PfWsf_Top_big_of_three
 -- name    : PositivityTheory.PfWsf.Top.big_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:12.096836+00:00
 -- url     : https://prove2.me/theorems/9454d383-cd1e-519e-bf49-95d3bf0932f5

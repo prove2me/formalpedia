@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3d.Thm_BorgersOpenQuestion_theorem_4
 -- name    : BorgersOpenQuestion.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:06:27.964396+00:00
 -- url     : https://prove2.me/theorems/903dbdd7-57e4-55a4-9e01-15f110500e39

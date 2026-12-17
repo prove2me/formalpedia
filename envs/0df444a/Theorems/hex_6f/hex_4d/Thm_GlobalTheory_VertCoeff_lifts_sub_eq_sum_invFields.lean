@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4d.Thm_GlobalTheory_VertCoeff_lifts_sub_eq_sum_invFields
 -- name    : GlobalTheory.VertCoeff.lifts_sub_eq_sum_invFields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:11.5482+00:00
 -- url     : https://prove2.me/theorems/6f4d03ea-f850-5192-b794-fb6f5f1376d5

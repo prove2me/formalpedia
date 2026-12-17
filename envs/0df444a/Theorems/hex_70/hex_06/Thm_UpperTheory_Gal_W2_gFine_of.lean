@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_06.Thm_UpperTheory_Gal_W2_gFine_of
 -- name    : UpperTheory.Gal.W2.gFine_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:51.478477+00:00
 -- url     : https://prove2.me/theorems/700668c6-2ef5-5867-bfa6-515152556bbf

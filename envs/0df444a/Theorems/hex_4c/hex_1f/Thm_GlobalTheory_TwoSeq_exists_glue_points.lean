@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1f.Thm_GlobalTheory_TwoSeq_exists_glue_points
 -- name    : GlobalTheory.TwoSeq.exists_glue_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:15.146481+00:00
 -- url     : https://prove2.me/theorems/4c1f39fd-2a64-595b-a1a8-b345a2ecfb89

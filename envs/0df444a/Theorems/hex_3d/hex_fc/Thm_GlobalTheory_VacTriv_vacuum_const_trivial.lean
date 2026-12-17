@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fc.Thm_GlobalTheory_VacTriv_vacuum_const_trivial
 -- name    : GlobalTheory.VacTriv.vacuum_const_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:15.911382+00:00
 -- url     : https://prove2.me/theorems/3dfc8f33-87ac-5de0-96dd-a8f14f43127f

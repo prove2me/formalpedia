@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_08.Thm_PositivityTheory_Xgn_PackingFacts_isUnit_natCast
 -- name    : PositivityTheory.Xgn.PackingFacts.isUnit_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:29.788711+00:00
 -- url     : https://prove2.me/theorems/f008722a-afce-5f49-a78f-d3e19e02acce

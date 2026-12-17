@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e9.Thm_PositivityTheory_Xgn_A_xgz_height_r_vol_up_model_nef_isNef_of_small
 -- name    : PositivityTheory.Xgn.A_xgz_height_r_vol_up_model_nef.isNef_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:40.582113+00:00
 -- url     : https://prove2.me/theorems/abe9b4d2-c428-56dc-abcc-6a38857f6e80

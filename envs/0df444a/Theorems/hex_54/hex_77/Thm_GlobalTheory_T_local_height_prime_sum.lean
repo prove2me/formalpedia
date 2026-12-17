@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_77.Thm_GlobalTheory_T_local_height_prime_sum
 -- name    : GlobalTheory.T.local_height_prime_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:50.998902+00:00
 -- url     : https://prove2.me/theorems/547762a5-e322-5503-b474-9698cd43e22f

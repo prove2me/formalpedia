@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_83.Thm_GlobalTheory_FlagMove_flagMat_move
 -- name    : GlobalTheory.FlagMove.flagMat_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:59:49.30596+00:00
 -- url     : https://prove2.me/theorems/b883c617-435e-5527-8560-686fdff7bb11

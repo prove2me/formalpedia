@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f0.Thm_GlobalTheory_TChart_Taut_comap_maximalIdeal
 -- name    : GlobalTheory.TChart.Taut.comap_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:10.313375+00:00
 -- url     : https://prove2.me/theorems/90f00a3c-920b-5e76-9e29-01dac0111618

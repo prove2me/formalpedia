@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_70.Thm_UpperTheory_complex_points_dense_open
 -- name    : UpperTheory.complex_points_dense_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:11.244346+00:00
 -- url     : https://prove2.me/theorems/fa700b03-8ade-507c-960e-648c86fe1080

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a7.Thm_GlobalTheory_T_hecke_coefficients_congruence_scaled
 -- name    : GlobalTheory.T.hecke_coefficients_congruence_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:23.276012+00:00
 -- url     : https://prove2.me/theorems/25a705fd-d478-502b-8024-354c7b28dfb6

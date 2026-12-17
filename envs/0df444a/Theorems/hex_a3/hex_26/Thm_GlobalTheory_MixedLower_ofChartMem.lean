@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_26.Thm_GlobalTheory_MixedLower_ofChartMem
 -- name    : GlobalTheory.MixedLower.ofChartMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:52.603412+00:00
 -- url     : https://prove2.me/theorems/a3267d60-700f-5fcd-8269-94e7ed335260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d3.Thm_GlobalTheory_ThickSep_deep_cong_chart_sep
 -- name    : GlobalTheory.ThickSep.deep_cong_chart_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:25.296561+00:00
 -- url     : https://prove2.me/theorems/a9d33bf2-ae72-59a2-8a32-f0eee69f17cb

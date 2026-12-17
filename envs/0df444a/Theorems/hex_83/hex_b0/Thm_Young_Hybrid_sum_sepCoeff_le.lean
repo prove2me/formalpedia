@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b0.Thm_Young_Hybrid_sum_sepCoeff_le
 -- name    : Young.Hybrid.sum_sepCoeff_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:06.976337+00:00
 -- url     : https://prove2.me/theorems/83b05f92-b65b-5bd1-9f3d-6395ae63b7a4

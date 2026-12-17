@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4c.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_exists_chart_sheet
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.exists_chart_sheet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:47.304625+00:00
 -- url     : https://prove2.me/theorems/514c33d2-6e0f-563e-97dd-696363be63f1

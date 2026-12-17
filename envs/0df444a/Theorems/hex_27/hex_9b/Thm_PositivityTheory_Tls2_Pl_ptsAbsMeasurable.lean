@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9b.Thm_PositivityTheory_Tls2_Pl_ptsAbsMeasurable
 -- name    : PositivityTheory.Tls2.Pl.ptsAbsMeasurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:12.849617+00:00
 -- url     : https://prove2.me/theorems/279bee9c-5425-5146-9f4a-5252d1a25e85

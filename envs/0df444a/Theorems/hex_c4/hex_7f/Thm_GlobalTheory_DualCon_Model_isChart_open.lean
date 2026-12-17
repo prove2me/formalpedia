@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7f.Thm_GlobalTheory_DualCon_Model_isChart_open
 -- name    : GlobalTheory.DualCon.Model.isChart_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:03.872161+00:00
 -- url     : https://prove2.me/theorems/c47f6fd7-00cd-5ee5-9c48-be3d65fed09e

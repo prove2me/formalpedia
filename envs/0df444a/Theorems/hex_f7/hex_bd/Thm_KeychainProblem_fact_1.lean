@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_bd.Thm_KeychainProblem_fact_1
 -- name    : KeychainProblem.fact_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:04:31.167493+00:00
 -- url     : https://prove2.me/theorems/f7bda288-7b1f-5e5c-949d-6251c82687df

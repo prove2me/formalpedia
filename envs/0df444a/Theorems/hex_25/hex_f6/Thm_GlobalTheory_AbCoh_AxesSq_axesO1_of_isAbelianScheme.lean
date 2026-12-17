@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f6.Thm_GlobalTheory_AbCoh_AxesSq_axesO1_of_isAbelianScheme
 -- name    : GlobalTheory.AbCoh.AxesSq.axesO1_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:57.397499+00:00
 -- url     : https://prove2.me/theorems/25f6e2fc-6bc5-5254-bf39-153eb8d74b45

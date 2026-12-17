@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2b.Thm_GlobalTheory_Dieu_isIsog_hasLogDeg_map
 -- name    : GlobalTheory.Dieu.isIsog_hasLogDeg_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:36.158829+00:00
 -- url     : https://prove2.me/theorems/9f2b1986-bedf-5068-8df9-16ef7bd293f2

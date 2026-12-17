@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_76.Thm_GlobalTheory_T_gridRowMovedLattice_splits_bessel_largeDepth
 -- name    : GlobalTheory.T.gridRowMovedLattice_splits_bessel_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:51.097694+00:00
 -- url     : https://prove2.me/theorems/20767f89-61a7-5050-87c7-9b8b95fcd407

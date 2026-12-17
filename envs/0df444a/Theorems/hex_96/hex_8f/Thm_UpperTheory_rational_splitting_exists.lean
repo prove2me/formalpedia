@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_8f.Thm_UpperTheory_rational_splitting_exists
 -- name    : UpperTheory.rational_splitting_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:51.989272+00:00
 -- url     : https://prove2.me/theorems/968f8ee8-cc66-59ea-b25b-0030bcb2f0b5

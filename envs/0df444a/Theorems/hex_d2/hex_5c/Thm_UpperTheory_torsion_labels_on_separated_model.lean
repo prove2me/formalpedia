@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5c.Thm_UpperTheory_torsion_labels_on_separated_model
 -- name    : UpperTheory.torsion_labels_on_separated_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:37.721763+00:00
 -- url     : https://prove2.me/theorems/d25c3865-d156-5bb1-ae99-21d9f4fab65f

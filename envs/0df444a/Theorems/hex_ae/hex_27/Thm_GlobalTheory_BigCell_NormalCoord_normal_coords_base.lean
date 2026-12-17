@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_27.Thm_GlobalTheory_BigCell_NormalCoord_normal_coords_base
 -- name    : GlobalTheory.BigCell.NormalCoord.normal_coords_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:18.057004+00:00
 -- url     : https://prove2.me/theorems/ae27071c-b1f7-5c3f-b941-4845abe4f0ae

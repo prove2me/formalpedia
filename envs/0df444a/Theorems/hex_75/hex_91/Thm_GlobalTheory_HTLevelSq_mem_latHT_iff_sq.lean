@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_91.Thm_GlobalTheory_HTLevelSq_mem_latHT_iff_sq
 -- name    : GlobalTheory.HTLevelSq.mem_latHT_iff_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:00.46516+00:00
 -- url     : https://prove2.me/theorems/7591f059-d0e2-5bc8-89b0-61fa6d80917a

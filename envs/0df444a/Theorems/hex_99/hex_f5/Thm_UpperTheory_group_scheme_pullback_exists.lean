@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f5.Thm_UpperTheory_group_scheme_pullback_exists
 -- name    : UpperTheory.group_scheme_pullback_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:31.440284+00:00
 -- url     : https://prove2.me/theorems/99f5c8c8-d2b8-54ac-8001-3a345cc1c2f3

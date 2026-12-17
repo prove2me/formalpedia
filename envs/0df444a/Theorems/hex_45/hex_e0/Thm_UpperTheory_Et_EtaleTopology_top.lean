@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e0.Thm_UpperTheory_Et_EtaleTopology_top
 -- name    : UpperTheory.Et.EtaleTopology.top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:53.430298+00:00
 -- url     : https://prove2.me/theorems/45e0b899-83e8-5525-a489-1a721c99311c

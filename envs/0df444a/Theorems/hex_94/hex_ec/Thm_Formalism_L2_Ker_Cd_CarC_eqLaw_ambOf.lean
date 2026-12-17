@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ec.Thm_Formalism_L2_Ker_Cd_CarC_eqLaw_ambOf
 -- name    : Formalism.L2.Ker.Cd.CarC.eqLaw_ambOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:18.332835+00:00
 -- url     : https://prove2.me/theorems/94ecdd0f-d62f-58d1-a80d-e3171a24e853

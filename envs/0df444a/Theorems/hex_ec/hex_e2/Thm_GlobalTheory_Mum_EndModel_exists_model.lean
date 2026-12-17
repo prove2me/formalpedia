@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e2.Thm_GlobalTheory_Mum_EndModel_exists_model
 -- name    : GlobalTheory.Mum.EndModel.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:13.74525+00:00
 -- url     : https://prove2.me/theorems/ece29da5-53b0-5fa8-b7a9-2564515c92a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_65.Thm_Formalism_MainNotions_G_CmpJ_PEvValChain_chartRankGe_of_ties
 -- name    : Formalism.MainNotions.G.CmpJ.PEvValChain.chartRankGe_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:02.323274+00:00
 -- url     : https://prove2.me/theorems/d3658131-f054-5e2c-a87f-1a03e44e631c

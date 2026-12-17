@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_GlobalTheory_TorRef_StepCheck_isPolFan_posMin_one
 -- name    : GlobalTheory.TorRef.StepCheck.isPolFan_posMin_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:06.200973+00:00
 -- url     : https://prove2.me/theorems/5c651ca3-9a26-5fbf-a5f2-b0d3933e3e6a

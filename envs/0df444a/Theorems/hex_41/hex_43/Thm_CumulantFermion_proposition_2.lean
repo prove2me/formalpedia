@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_43.Thm_CumulantFermion_proposition_2
 -- name    : CumulantFermion.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:45:06.977036+00:00
 -- url     : https://prove2.me/theorems/41433dce-1926-5746-8760-84f527c60582

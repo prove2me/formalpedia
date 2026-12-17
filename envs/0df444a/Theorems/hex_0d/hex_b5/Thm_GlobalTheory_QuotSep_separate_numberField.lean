@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b5.Thm_GlobalTheory_QuotSep_separate_numberField
 -- name    : GlobalTheory.QuotSep.separate_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:40.345005+00:00
 -- url     : https://prove2.me/theorems/0db570a7-bf3c-5df9-b9cb-2b891b6e4039

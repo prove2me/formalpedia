@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_7e.Thm_LocalDecodersFT_lemma_5_5
 -- name    : LocalDecodersFT.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:08.479178+00:00
 -- url     : https://prove2.me/theorems/3f7e6c6c-fe0e-5324-9cfe-bd908d03e131

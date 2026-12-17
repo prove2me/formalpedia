@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d6.Thm_GlobalTheory_T_exists_ample_symmetric_lineBundle_semiAbelian
 -- name    : GlobalTheory.T.exists_ample_symmetric_lineBundle_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:07.96776+00:00
 -- url     : https://prove2.me/theorems/9ed6ab59-9df5-5d54-9009-aa6a087a3db2

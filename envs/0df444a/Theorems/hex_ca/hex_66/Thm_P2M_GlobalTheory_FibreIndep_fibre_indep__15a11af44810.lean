@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_66.Thm_P2M_GlobalTheory_FibreIndep_fibre_indep__15a11af44810
 -- name    : P2M_GlobalTheory_FibreIndep_fibre_indep__15a11af44810
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:15:19.633322+00:00
 -- url     : https://prove2.me/theorems/ca66dcd2-dc7a-5515-b0fb-063fa98504ae

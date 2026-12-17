@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_37.Thm_StableFairRandom_theorem_3_8
 -- name    : StableFairRandom.theorem_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:59:12.777679+00:00
 -- url     : https://prove2.me/theorems/25374c85-2cfc-5922-b739-f0bacca4d31c

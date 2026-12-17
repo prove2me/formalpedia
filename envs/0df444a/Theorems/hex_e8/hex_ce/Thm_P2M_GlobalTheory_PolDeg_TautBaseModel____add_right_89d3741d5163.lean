@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ce.Thm_P2M_GlobalTheory_PolDeg_TautBaseModel____add_right_89d3741d5163
 -- name    : P2M_GlobalTheory_PolDeg_TautBaseModel____add_right_89d3741d5163
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:43.840879+00:00
 -- url     : https://prove2.me/theorems/e8ce0677-e8f5-51f7-9392-dcd9dde6040e

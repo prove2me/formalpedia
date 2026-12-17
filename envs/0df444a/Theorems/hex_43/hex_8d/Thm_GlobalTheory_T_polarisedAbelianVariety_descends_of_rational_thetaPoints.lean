@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8d.Thm_GlobalTheory_T_polarisedAbelianVariety_descends_of_rational_thetaPoints
 -- name    : GlobalTheory.T.polarisedAbelianVariety_descends_of_rational_thetaPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:08.164333+00:00
 -- url     : https://prove2.me/theorems/438d65bd-33f8-5487-9094-c79094662059

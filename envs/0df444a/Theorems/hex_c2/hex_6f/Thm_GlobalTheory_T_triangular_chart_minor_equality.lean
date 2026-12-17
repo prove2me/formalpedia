@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6f.Thm_GlobalTheory_T_triangular_chart_minor_equality
 -- name    : GlobalTheory.T.triangular_chart_minor_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:44.522407+00:00
 -- url     : https://prove2.me/theorems/c26f4a48-85c4-5634-933d-ab0d7ddfd7be

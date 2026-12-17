@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_18.Thm_GlobalTheory_Mum_TensAct_qkAct_tens
 -- name    : GlobalTheory.Mum.TensAct.qkAct_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:23:33.003491+00:00
 -- url     : https://prove2.me/theorems/a518c48f-3433-53be-9b51-2d5a9f09909f

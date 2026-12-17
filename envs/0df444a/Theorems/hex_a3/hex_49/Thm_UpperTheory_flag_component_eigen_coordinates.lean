@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_49.Thm_UpperTheory_flag_component_eigen_coordinates
 -- name    : UpperTheory.flag_component_eigen_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:19.445054+00:00
 -- url     : https://prove2.me/theorems/a3491bff-1106-5c80-95c8-50302f4eb4bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6f.Thm_UpperTheory_theta_pair_plane_unipotent
 -- name    : UpperTheory.theta_pair_plane_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:48.864517+00:00
 -- url     : https://prove2.me/theorems/6e6f1aaa-163c-5b6f-a5c7-9bcf6b7f3cee

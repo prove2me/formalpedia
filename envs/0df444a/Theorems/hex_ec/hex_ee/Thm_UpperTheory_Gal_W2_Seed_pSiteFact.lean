@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ee.Thm_UpperTheory_Gal_W2_Seed_pSiteFact
 -- name    : UpperTheory.Gal.W2.Seed.pSiteFact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:25.961491+00:00
 -- url     : https://prove2.me/theorems/eceef5b4-883e-5bc4-9873-7ecb208a376d

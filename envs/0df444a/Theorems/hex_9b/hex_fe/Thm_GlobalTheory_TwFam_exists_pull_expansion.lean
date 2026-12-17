@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fe.Thm_GlobalTheory_TwFam_exists_pull_expansion
 -- name    : GlobalTheory.TwFam.exists_pull_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:07.511022+00:00
 -- url     : https://prove2.me/theorems/9bfefcf1-23be-524d-9ed5-410afd2ca0e9

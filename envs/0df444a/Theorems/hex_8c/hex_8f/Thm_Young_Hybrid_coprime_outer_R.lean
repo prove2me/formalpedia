@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8f.Thm_Young_Hybrid_coprime_outer_R
 -- name    : Young.Hybrid.coprime_outer_R
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:35.427602+00:00
 -- url     : https://prove2.me/theorems/8c8f3d12-1f5d-5e97-8052-cea5ae579aba

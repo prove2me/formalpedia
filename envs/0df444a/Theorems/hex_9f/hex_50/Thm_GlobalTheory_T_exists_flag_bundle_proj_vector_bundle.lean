@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_50.Thm_GlobalTheory_T_exists_flag_bundle_proj_vector_bundle
 -- name    : GlobalTheory.T.exists_flag_bundle_proj_vector_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:30.630008+00:00
 -- url     : https://prove2.me/theorems/9f50d44a-123b-5633-b747-9a1ff4e9dc12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_0e.Thm_UpperTheory_standard_datum_exists
 -- name    : UpperTheory.standard_datum_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:27.441083+00:00
 -- url     : https://prove2.me/theorems/130ee361-e56a-5fd5-949c-c835e280aac5

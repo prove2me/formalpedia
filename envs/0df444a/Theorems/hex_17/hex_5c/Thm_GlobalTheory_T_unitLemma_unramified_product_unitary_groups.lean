@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5c.Thm_GlobalTheory_T_unitLemma_unramified_product_unitary_groups
 -- name    : GlobalTheory.T.unitLemma_unramified_product_unitary_groups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:07.264531+00:00
 -- url     : https://prove2.me/theorems/175c2b1c-8af2-55c7-9456-6fdeba5f3e82

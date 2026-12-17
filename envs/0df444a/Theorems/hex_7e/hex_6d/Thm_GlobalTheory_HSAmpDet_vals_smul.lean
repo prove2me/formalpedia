@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6d.Thm_GlobalTheory_HSAmpDet_vals_smul
 -- name    : GlobalTheory.HSAmpDet.vals_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:31.180972+00:00
 -- url     : https://prove2.me/theorems/7e6d76ff-44a7-5d16-a4d1-d6b4aad2db2c

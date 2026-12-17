@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_GlobalTheory_LineChart_exists_cell
 -- name    : GlobalTheory.LineChart.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:32.938506+00:00
 -- url     : https://prove2.me/theorems/00cb710f-4f62-5ea5-ac3f-2421f9c1b77a

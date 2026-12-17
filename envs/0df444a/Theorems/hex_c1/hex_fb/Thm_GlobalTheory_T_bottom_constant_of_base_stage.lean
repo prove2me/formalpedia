@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fb.Thm_GlobalTheory_T_bottom_constant_of_base_stage
 -- name    : GlobalTheory.T.bottom_constant_of_base_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:53.117047+00:00
 -- url     : https://prove2.me/theorems/c1fb5a14-2ab5-59b3-9a92-570ef781ff0a

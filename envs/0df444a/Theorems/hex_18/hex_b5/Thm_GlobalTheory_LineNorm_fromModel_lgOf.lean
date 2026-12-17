@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_b5.Thm_GlobalTheory_LineNorm_fromModel_lgOf
 -- name    : GlobalTheory.LineNorm.fromModel_lgOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:42.890515+00:00
 -- url     : https://prove2.me/theorems/18b5ea5b-3942-5029-acb1-14e23e54e10c

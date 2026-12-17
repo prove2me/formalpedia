@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3e.Thm_UpperTheory_Gal_W2_fixedPoints_integral_base_of_uniformisation
 -- name    : UpperTheory.Gal.W2.fixedPoints_integral_base_of_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:23.599848+00:00
 -- url     : https://prove2.me/theorems/943e3044-f2f5-5fc1-b73e-df74cd97442b

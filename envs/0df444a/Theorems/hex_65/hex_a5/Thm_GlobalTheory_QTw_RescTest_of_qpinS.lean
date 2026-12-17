@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a5.Thm_GlobalTheory_QTw_RescTest_of_qpinS
 -- name    : GlobalTheory.QTw.RescTest.of_qpinS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:05.661498+00:00
 -- url     : https://prove2.me/theorems/65a55863-085b-53bb-bb22-9a42646bc89f

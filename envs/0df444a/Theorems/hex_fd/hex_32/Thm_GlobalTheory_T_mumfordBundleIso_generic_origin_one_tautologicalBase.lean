@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_32.Thm_GlobalTheory_T_mumfordBundleIso_generic_origin_one_tautologicalBase
 -- name    : GlobalTheory.T.mumfordBundleIso_generic_origin_one_tautologicalBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:59.698428+00:00
 -- url     : https://prove2.me/theorems/fd320bed-428a-5718-88da-2cf1f05274d6

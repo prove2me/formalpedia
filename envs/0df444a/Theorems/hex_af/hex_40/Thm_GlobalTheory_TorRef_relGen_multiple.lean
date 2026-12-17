@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_40.Thm_GlobalTheory_TorRef_relGen_multiple
 -- name    : GlobalTheory.TorRef.relGen_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:55.703212+00:00
 -- url     : https://prove2.me/theorems/af40ad30-2a7e-5870-9edb-5a1e1d5a9aa5

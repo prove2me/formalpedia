@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b5.Thm_GlobalTheory_T_mInt_eq_difference_potential_measures
 -- name    : GlobalTheory.T.mInt_eq_difference_potential_measures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:59.074083+00:00
 -- url     : https://prove2.me/theorems/feb5e097-dc85-5cbb-a65f-02f167af6d90

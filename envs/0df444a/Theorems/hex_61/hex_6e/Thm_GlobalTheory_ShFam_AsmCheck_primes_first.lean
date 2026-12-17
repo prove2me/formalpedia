@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6e.Thm_GlobalTheory_ShFam_AsmCheck_primes_first
 -- name    : GlobalTheory.ShFam.AsmCheck.primes_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:51.118238+00:00
 -- url     : https://prove2.me/theorems/616e73f4-7425-58eb-ac26-e55d8f64d1ff

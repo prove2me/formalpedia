@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_09.Thm_GlobalTheory_T_seesaw_weil_zeta_residue
 -- name    : GlobalTheory.T.seesaw_weil_zeta_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:42.783286+00:00
 -- url     : https://prove2.me/theorems/1b09ca82-2199-50a8-8b1f-1c62d59543bd

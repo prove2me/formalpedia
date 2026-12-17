@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_5f.Thm_UpperTheory_Gal_Spc_specOfF
 -- name    : UpperTheory.Gal.Spc.specOfF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:18.744812+00:00
 -- url     : https://prove2.me/theorems/725f5b93-ad4a-5e05-8d9b-64f7b643e48e

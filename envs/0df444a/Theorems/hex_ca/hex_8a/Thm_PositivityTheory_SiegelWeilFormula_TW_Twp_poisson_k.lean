@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8a.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_poisson_k
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.poisson_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:06.926652+00:00
 -- url     : https://prove2.me/theorems/ca8adb62-c13b-5c47-8410-a3569841eec9

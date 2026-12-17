@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0b.Thm_GlobalTheory_LogNormCmp_exists_span_crd_dUnit
 -- name    : GlobalTheory.LogNormCmp.exists_span_crd_dUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:45.59773+00:00
 -- url     : https://prove2.me/theorems/e10be181-e7c5-5ad4-ae28-f4b03111b943

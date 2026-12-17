@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_be.Thm_UpperTheory_Gal_W2_fixFinite_of
 -- name    : UpperTheory.Gal.W2.fixFinite_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:40.577914+00:00
 -- url     : https://prove2.me/theorems/d2be0c70-30b9-5f76-bf64-a5ce6bd64d37

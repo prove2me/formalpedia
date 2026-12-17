@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e9.Thm_GlobalTheory_T_kawamataLogTerminal_add_generalMember_linearSystem
 -- name    : GlobalTheory.T.kawamataLogTerminal_add_generalMember_linearSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:59.265594+00:00
 -- url     : https://prove2.me/theorems/06e98e00-933a-5984-8fed-235a48a0bb6c

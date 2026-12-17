@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Next46.P39.reference_dimension
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-17T11:37:39.488923+00:00
 -- url     : https://prove2.me/submissions/c45d14f2-b54b-4b56-954e-60e37691d885
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_63.hex_a5.Thm_QAlgorithms_Papers_Independent_Next46_P39_ancilla_likelihood
 import Definitions.hex_fc.hex_a1.Def_QAlgorithms_Papers_Independent_Next46_P39

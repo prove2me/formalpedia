@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_14.Thm_UpperTheory_Gal_LocalSmoothExtension_hodgeEig_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.hodgeEig_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:01.061495+00:00
 -- url     : https://prove2.me/theorems/71148100-078f-5be5-9839-9b832620bbac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_c7.Thm_GlobalTheory_ReBase_prU_val
 -- name    : GlobalTheory.ReBase.prU_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:30.51004+00:00
 -- url     : https://prove2.me/theorems/dfc766c1-e166-5e2b-80db-574af43bb61c

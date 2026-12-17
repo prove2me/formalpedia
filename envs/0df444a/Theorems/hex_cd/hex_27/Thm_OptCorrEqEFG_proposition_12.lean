@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_27.Thm_OptCorrEqEFG_proposition_12
 -- name    : OptCorrEqEFG.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:45.392975+00:00
 -- url     : https://prove2.me/theorems/cd27472b-ae16-56d3-8419-0ea6c1a6e7ff

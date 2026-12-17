@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3e.Thm_GlobalTheory_GoodMetric_goodChernWeil_of_goodTopChernForm
 -- name    : GlobalTheory.GoodMetric.goodChernWeil_of_goodTopChernForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:13:25.088325+00:00
 -- url     : https://prove2.me/theorems/b23e814a-6915-5ab9-8cd0-c1b75673fe35

@@ -1,0 +1,45 @@
+-- Prove2me | solution 1 for PositivityTheory.RgEis.Sp.Hd.siegelEisensteinContinuation
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:13:59.595329+00:00
+-- url     : https://prove2.me/submissions/c6097e4e-299b-4e7b-8fd4-28f944d97eda
+
+import Definitions.hex_f0.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SiegelMultOf
+import Definitions.hex_7b.hex_97.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinContinuation_EisensteinChartSplitting_SiegelEisensteinContinuationOf
+import Definitions.hex_c9.hex_3a.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinContinuation_EisensteinChartSplitting_SiegelEisensteinContinuation
+import Theorems.hex_4a.hex_62.Thm_GlobalTheory_CompanionTheory_EisDict_dict
+import Theorems.hex_b1.hex_80.Thm_GlobalTheory_CompanionTheory_RgEisExt_extLaw
+import Theorems.hex_54.hex_fa.Thm_GlobalTheory_CompanionTheory_RgEisSec_secLaw
+import Theorems.hex_14.hex_c4.Thm_GlobalTheory_CompanionTheory_RgEisTop_grpTop
+import Theorems.hex_30.hex_ff.Thm_GlobalTheory_CompanionTheory_RgEis_bdetLaw
+import Theorems.hex_e5.hex_1e.Thm_GlobalTheory_CompanionTheory_RgEis_dictInf
+import Theorems.hex_84.hex_12.Thm_GlobalTheory_CompanionTheory_StdGoodAd_stdGood
+import Theorems.hex_b9.hex_f8.Thm_PositivityTheory_RgEis_Hd_bdetLaw
+import Theorems.hex_71.hex_68.Thm_PositivityTheory_RgEis_Hd_cmGood_of
+import Theorems.hex_0c.hex_c8.Thm_PositivityTheory_RgEis_Hd_dict
+import Theorems.hex_fd.hex_4d.Thm_PositivityTheory_RgEis_Hd_dictInf
+import Theorems.hex_fc.hex_14.Thm_PositivityTheory_RgEis_Hd_extLaw
+import Theorems.hex_ed.hex_8a.Thm_PositivityTheory_RgEis_Hd_grpTop
+import Theorems.hex_39.hex_57.Thm_PositivityTheory_RgEis_Hd_parLaw_of
+import Theorems.hex_1a.hex_dc.Thm_PositivityTheory_RgEis_Hd_secLaw
+import Theorems.hex_75.hex_db.Thm_PositivityTheory_RgEis_Hd_sgAll
+import Theorems.hex_ad.hex_60.Thm_PositivityTheory_RgEis_Hd_stdGood
+import Theorems.hex_10.hex_f5.Thm_PositivityTheory_RgEis_Hd_wallLaw_of
+import Theorems.hex_b3.hex_c5.Thm_PositivityTheory_RgEis_Sp_siegelEisensteinContinuation_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgEis PositivityTheory.RgEis.Sp PositivityTheory.RgEis.Sp.Hd
+open PositivityTheory.RgEis.Hd
+namespace PositivityTheory.RgEis.Sp.Hd
+theorem _root_.solution : GlobalTheory.Published.SiegelEisensteinContinuation :=
+  Sp.siegelEisensteinContinuation_of dict dictInf secLaw (wallLaw_of secLaw) (cmGood_of stdGood dict dictInf) grpTop bdetLaw
+    extLaw (parLaw_of bdetLaw extLaw grpTop) PositivityTheory.RgEis.Hd.sgAll
+end PositivityTheory.RgEis.Sp.Hd

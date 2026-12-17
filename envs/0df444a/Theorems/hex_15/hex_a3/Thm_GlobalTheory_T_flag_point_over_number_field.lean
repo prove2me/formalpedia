@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a3.Thm_GlobalTheory_T_flag_point_over_number_field
 -- name    : GlobalTheory.T.flag_point_over_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:40.669317+00:00
 -- url     : https://prove2.me/theorems/15a38baf-fb26-5337-b0b2-59c6fa245194

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_11.Thm_ChachaPolyCt_DrvTok_cmd_seal_v3
 -- name    : ChachaPolyCt.DrvTok.cmd_seal_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:48.766002+00:00
 -- url     : https://prove2.me/theorems/35119e7e-6949-5104-9e9e-49e43c54c132

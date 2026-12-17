@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_25.Thm_OpCharQT_lemma_appB
 -- name    : OpCharQT.lemma_appB
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:02.849122+00:00
 -- url     : https://prove2.me/theorems/13252b83-f545-5013-a80b-fb6c94b12739

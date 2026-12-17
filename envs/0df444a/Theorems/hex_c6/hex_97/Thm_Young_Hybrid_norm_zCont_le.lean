@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_97.Thm_Young_Hybrid_norm_zCont_le
 -- name    : Young.Hybrid.norm_zCont_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:49.17026+00:00
 -- url     : https://prove2.me/theorems/c69781c7-0488-5b4c-9686-a7d83f6966f4

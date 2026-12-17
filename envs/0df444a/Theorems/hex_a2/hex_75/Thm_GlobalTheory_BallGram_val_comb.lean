@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_75.Thm_GlobalTheory_BallGram_val_comb
 -- name    : GlobalTheory.BallGram.val_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:33:14.199372+00:00
 -- url     : https://prove2.me/theorems/a2756d28-056c-51bf-98f7-0b1a696fd047

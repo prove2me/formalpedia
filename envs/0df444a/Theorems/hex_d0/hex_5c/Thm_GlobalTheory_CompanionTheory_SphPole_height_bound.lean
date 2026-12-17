@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_5c.Thm_GlobalTheory_CompanionTheory_SphPole_height_bound
 -- name    : GlobalTheory.CompanionTheory.SphPole.height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:22.541508+00:00
 -- url     : https://prove2.me/theorems/d05ca729-dceb-5195-a5b0-a4a155a8d909

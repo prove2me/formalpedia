@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3b.Thm_PositivityTheory_jumpWindows_whittaker_expansion_cuspidal_holds
 -- name    : PositivityTheory.jumpWindows.whittaker_expansion_cuspidal_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:22.825828+00:00
 -- url     : https://prove2.me/theorems/253b3e57-81ed-5399-8036-a3bee89709c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e9.Thm_MultiunitProphetEVT_lemma_C_5
 -- name    : MultiunitProphetEVT.lemma_C_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:49:23.451559+00:00
 -- url     : https://prove2.me/theorems/b9e9fe10-56ae-5c74-9db4-bfb59073ea78

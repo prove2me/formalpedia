@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9e.Thm_GlobalTheory_T_integral_point_extension_split
 -- name    : GlobalTheory.T.integral_point_extension_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:00:35.881797+00:00
 -- url     : https://prove2.me/theorems/549ea60f-1e60-5466-8e0c-1a4b2265a017

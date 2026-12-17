@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_db.Thm_GlobalTheory_ShFam_Pad_LineTest_expo_root_second
 -- name    : GlobalTheory.ShFam.Pad.LineTest.expo_root_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:18.546207+00:00
 -- url     : https://prove2.me/theorems/d9dbabfd-0a60-5734-bf82-edfe1c1bd0a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7f.Thm_Young_Hybrid_separation
 -- name    : Young.Hybrid.separation
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:22:21.455103+00:00
 -- url     : https://prove2.me/theorems/fa7f8a92-8269-5d96-b97e-3929fc56efd7

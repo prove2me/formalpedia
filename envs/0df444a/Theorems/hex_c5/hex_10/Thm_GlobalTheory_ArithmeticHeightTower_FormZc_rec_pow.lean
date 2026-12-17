@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_10.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_rec_pow
 -- name    : GlobalTheory.ArithmeticHeightTower.FormZc.rec_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:49:18.640824+00:00
 -- url     : https://prove2.me/theorems/c510cf0a-90bc-54db-a969-7a59959d9723

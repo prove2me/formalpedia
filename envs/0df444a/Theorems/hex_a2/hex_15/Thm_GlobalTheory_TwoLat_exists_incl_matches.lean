@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_GlobalTheory_TwoLat_exists_incl_matches
 -- name    : GlobalTheory.TwoLat.exists_incl_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:17.446925+00:00
 -- url     : https://prove2.me/theorems/a215a062-7db4-5714-9649-437420a86044

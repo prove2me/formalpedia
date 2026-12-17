@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_5e.Thm_GlobalTheory_T_graded_degree_height_bound
 -- name    : GlobalTheory.T.graded_degree_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:18:38.170588+00:00
 -- url     : https://prove2.me/theorems/7b5e6db4-d1ae-5f8c-beb6-9daa8a57dd71

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5e.Thm_Formalism_MainNotions_G_KAat_basesAt_spec
 -- name    : Formalism.MainNotions.G.KAat.basesAt_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:38.594248+00:00
 -- url     : https://prove2.me/theorems/345e36f5-cd78-5e23-bd0d-dad9b6c5d970

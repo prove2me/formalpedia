@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e0.Thm_GlobalTheory_FlatTw_TwSec_cInf_eq
 -- name    : GlobalTheory.FlatTw.TwSec.cInf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:24.393004+00:00
 -- url     : https://prove2.me/theorems/4ae0293a-5de4-52a2-a439-da1e4cc348c7

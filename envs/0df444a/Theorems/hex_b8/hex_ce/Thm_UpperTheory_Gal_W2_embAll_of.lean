@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ce.Thm_UpperTheory_Gal_W2_embAll_of
 -- name    : UpperTheory.Gal.W2.embAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:34.282687+00:00
 -- url     : https://prove2.me/theorems/b8ce3503-fc45-50b8-a033-66be48677515

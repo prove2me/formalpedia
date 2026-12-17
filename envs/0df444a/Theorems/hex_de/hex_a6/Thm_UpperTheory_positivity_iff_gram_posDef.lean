@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_a6.Thm_UpperTheory_positivity_iff_gram_posDef
 -- name    : UpperTheory.positivity_iff_gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:33.155233+00:00
 -- url     : https://prove2.me/theorems/dea624c1-d526-5632-9850-f46939430e48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cc.Thm_DCPFourierNoGo_corollary_2_2
 -- name    : DCPFourierNoGo.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:51.18215+00:00
 -- url     : https://prove2.me/theorems/79cc1035-f2a7-5dfb-b860-d8d0f79e1394

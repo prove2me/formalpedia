@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ff.Thm_UpperTheory_Gal_W2_Seed_RepEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.RepEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:54.114244+00:00
 -- url     : https://prove2.me/theorems/ecff4551-a829-5a3b-9ab2-cb42fed58c0c

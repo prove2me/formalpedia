@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fe.Thm_GlobalTheory_ShareOn_IsTransp_uniq
 -- name    : GlobalTheory.ShareOn.IsTransp.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:52:26.735507+00:00
 -- url     : https://prove2.me/theorems/36fe28b8-8a66-5a5c-8db2-f09f5046e393

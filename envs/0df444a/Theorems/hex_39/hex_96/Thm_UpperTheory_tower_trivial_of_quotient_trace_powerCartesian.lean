@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_96.Thm_UpperTheory_tower_trivial_of_quotient_trace_powerCartesian
 -- name    : UpperTheory.tower_trivial_of_quotient_trace_powerCartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:23.882325+00:00
 -- url     : https://prove2.me/theorems/3996d6f3-eb00-559e-997d-fdb63d7dba5b

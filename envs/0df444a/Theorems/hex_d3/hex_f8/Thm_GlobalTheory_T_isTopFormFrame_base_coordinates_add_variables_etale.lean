@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f8.Thm_GlobalTheory_T_isTopFormFrame_base_coordinates_add_variables_etale
 -- name    : GlobalTheory.T.isTopFormFrame_base_coordinates_add_variables_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:51.277139+00:00
 -- url     : https://prove2.me/theorems/d3f8149b-56ac-515f-b139-6f849c66fcf1

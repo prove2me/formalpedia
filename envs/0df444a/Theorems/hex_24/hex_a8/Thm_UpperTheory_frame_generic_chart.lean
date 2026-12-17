@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a8.Thm_UpperTheory_frame_generic_chart
 -- name    : UpperTheory.frame_generic_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:18.951553+00:00
 -- url     : https://prove2.me/theorems/24a8c0f1-f177-55a5-9ad7-4cfe20b041a8

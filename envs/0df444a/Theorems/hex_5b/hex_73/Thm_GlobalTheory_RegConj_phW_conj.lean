@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_73.Thm_GlobalTheory_RegConj_phW_conj
 -- name    : GlobalTheory.RegConj.phW_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:04.980754+00:00
 -- url     : https://prove2.me/theorems/5b73a08c-b6c4-5777-bdb1-cb1f056582d0

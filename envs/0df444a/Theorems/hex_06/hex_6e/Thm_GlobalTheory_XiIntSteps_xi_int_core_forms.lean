@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6e.Thm_GlobalTheory_XiIntSteps_xi_int_core_forms
 -- name    : GlobalTheory.XiIntSteps.xi_int_core_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:58.732426+00:00
 -- url     : https://prove2.me/theorems/066eab83-b348-5efc-b7d5-32d4a81b7cfc

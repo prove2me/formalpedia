@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0f.Thm_UpperTheory_power_map_cartesian
 -- name    : UpperTheory.power_map_cartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:37.354555+00:00
 -- url     : https://prove2.me/theorems/f10f055d-b1da-5fcf-9028-d31889503156

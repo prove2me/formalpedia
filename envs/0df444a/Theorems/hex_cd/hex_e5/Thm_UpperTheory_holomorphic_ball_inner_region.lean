@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e5.Thm_UpperTheory_holomorphic_ball_inner_region
 -- name    : UpperTheory.holomorphic_ball_inner_region
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:22.007003+00:00
 -- url     : https://prove2.me/theorems/cde5c18d-50c8-5482-b617-dbdac30ad7de

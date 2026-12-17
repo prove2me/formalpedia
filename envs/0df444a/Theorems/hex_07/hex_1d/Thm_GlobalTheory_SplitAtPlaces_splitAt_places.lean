@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_1d.Thm_GlobalTheory_SplitAtPlaces_splitAt_places
 -- name    : GlobalTheory.SplitAtPlaces.splitAt_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:58:04.573486+00:00
 -- url     : https://prove2.me/theorems/071d2c9b-52ff-5203-a63e-8ed0c785b2b3

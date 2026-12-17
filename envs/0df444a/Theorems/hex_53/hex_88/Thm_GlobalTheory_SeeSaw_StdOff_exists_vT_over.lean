@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_88.Thm_GlobalTheory_SeeSaw_StdOff_exists_vT_over
 -- name    : GlobalTheory.SeeSaw.StdOff.exists_vT_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:47.237905+00:00
 -- url     : https://prove2.me/theorems/53881620-5d7a-54f6-b446-7b8a0e42bf70

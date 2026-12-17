@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ff.Thm_OptCorrEqEFG_proposition_13
 -- name    : OptCorrEqEFG.proposition_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:54:36.826835+00:00
 -- url     : https://prove2.me/theorems/38ffb2e7-e0d0-5b4c-ba8f-9c6d158c2c4e

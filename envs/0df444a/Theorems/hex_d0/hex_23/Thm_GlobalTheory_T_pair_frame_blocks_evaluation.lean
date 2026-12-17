@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_23.Thm_GlobalTheory_T_pair_frame_blocks_evaluation
 -- name    : GlobalTheory.T.pair_frame_blocks_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:08.252467+00:00
 -- url     : https://prove2.me/theorems/d023e62e-8d27-5687-9c77-3f768fd2708f

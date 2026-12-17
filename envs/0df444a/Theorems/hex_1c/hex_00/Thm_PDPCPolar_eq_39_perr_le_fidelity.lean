@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_00.Thm_PDPCPolar_eq_39_perr_le_fidelity
 -- name    : PDPCPolar.eq_39_perr_le_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:37.826303+00:00
 -- url     : https://prove2.me/theorems/1c005e86-f0dc-56d8-807d-dfc078379219

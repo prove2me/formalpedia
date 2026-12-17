@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_08.Thm_GlobalTheory_T_log_lattice_points_quadratic_ball_estimate
 -- name    : GlobalTheory.T.log_lattice_points_quadratic_ball_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:36.484587+00:00
 -- url     : https://prove2.me/theorems/e5085dc8-6c34-5351-86f2-b2aab3f3d086

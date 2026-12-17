@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7e.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_left_slice_eq_sum
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.left_slice_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T05:48:27.182451+00:00
 -- url     : https://prove2.me/theorems/5f7e85f3-2e2e-5e15-9ace-26af3829a8ab

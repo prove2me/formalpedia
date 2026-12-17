@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a1.Thm_UpperTheory_Lit_Nos_C3_exists_compatible_projective_embeddings
 -- name    : UpperTheory.Lit.Nos.C3.exists_compatible_projective_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:19.483223+00:00
 -- url     : https://prove2.me/theorems/c0a17b09-f7c5-5931-acc5-010ec7d91d8c

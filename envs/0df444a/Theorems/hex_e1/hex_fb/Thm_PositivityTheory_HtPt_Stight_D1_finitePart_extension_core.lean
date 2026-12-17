@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_fb.Thm_PositivityTheory_HtPt_Stight_D1_finitePart_extension_core
 -- name    : PositivityTheory.HtPt.Stight.D1.finitePart_extension_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:13.899216+00:00
 -- url     : https://prove2.me/theorems/e1fb28cd-2237-5304-a60a-e0273722fded

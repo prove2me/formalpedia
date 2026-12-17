@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e4.Thm_KDistinctLB_proposition_3_11
 -- name    : KDistinctLB.proposition_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:23.889387+00:00
 -- url     : https://prove2.me/theorems/b4e4a001-d2f3-5437-971e-5e8823ba4b47

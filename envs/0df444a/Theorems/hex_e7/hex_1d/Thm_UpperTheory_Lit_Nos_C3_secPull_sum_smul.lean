@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1d.Thm_UpperTheory_Lit_Nos_C3_secPull_sum_smul
 -- name    : UpperTheory.Lit.Nos.C3.secPull_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:46.040492+00:00
 -- url     : https://prove2.me/theorems/e71d40d4-e655-563d-b597-7cd574cec71c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6c.Thm_PositivityTheory_DualRT_toPicard_surjective
 -- name    : PositivityTheory.DualRT.toPicard_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:29.016625+00:00
 -- url     : https://prove2.me/theorems/946cb926-f15c-5b7d-b319-d9feaecfb8fc

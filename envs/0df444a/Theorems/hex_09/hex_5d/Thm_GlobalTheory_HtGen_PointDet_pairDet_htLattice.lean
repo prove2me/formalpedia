@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_5d.Thm_GlobalTheory_HtGen_PointDet_pairDet_htLattice
 -- name    : GlobalTheory.HtGen.PointDet.pairDet_htLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:42:17.137483+00:00
 -- url     : https://prove2.me/theorems/095dca0d-3234-5ae2-9a51-8a2d9219edec

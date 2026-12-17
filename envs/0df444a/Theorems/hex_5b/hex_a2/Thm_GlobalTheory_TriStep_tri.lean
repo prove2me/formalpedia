@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a2.Thm_GlobalTheory_TriStep_tri
 -- name    : GlobalTheory.TriStep.tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:11.932776+00:00
 -- url     : https://prove2.me/theorems/5ba2a891-f01a-5804-bb5a-b19a18ea9739

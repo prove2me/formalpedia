@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_77.Thm_PositivityTheory_PrwZar_killedAny
 -- name    : PositivityTheory.PrwZar.killedAny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:59.126796+00:00
 -- url     : https://prove2.me/theorems/5777b4a2-ac59-561a-91fe-a14062b7cb68

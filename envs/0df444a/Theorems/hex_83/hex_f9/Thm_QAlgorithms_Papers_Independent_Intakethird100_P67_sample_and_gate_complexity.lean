@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f9.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_sample_and_gate_complexity
 -- name    : QAlgorithms.Papers.Independent.Intakethird100.P67.sample_and_gate_complexity
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-11-01T08:50:42.814193+00:00
 -- url     : https://prove2.me/theorems/83f9234a-c0d1-421f-8ee4-be38c75dddaf

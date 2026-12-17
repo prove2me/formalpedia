@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_70.Thm_Young_Hybrid_norm_gammaFac_strip
 -- name    : Young.Hybrid.norm_gammaFac_strip
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:37:18.744013+00:00
 -- url     : https://prove2.me/theorems/51706737-c549-5060-ad95-60f414dd1965

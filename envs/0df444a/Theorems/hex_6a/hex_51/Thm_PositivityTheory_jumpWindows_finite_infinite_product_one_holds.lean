@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_51.Thm_PositivityTheory_jumpWindows_finite_infinite_product_one_holds
 -- name    : PositivityTheory.jumpWindows.finite_infinite_product_one_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:59.423119+00:00
 -- url     : https://prove2.me/theorems/6a51ccb3-6109-5d47-921c-6250d52bc562

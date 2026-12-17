@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_09.Thm_PGLandscape_ApproxClosure_policy_gradient_theorem
 -- name    : PGLandscape.ApproxClosure.policy_gradient_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:28:43.207572+00:00
 -- url     : https://prove2.me/theorems/6b099e20-3472-41c3-a651-ffe016b1b851

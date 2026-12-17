@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_02.Thm_GlobalTheory_SiegelTor_exists_support
 -- name    : GlobalTheory.SiegelTor.exists_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:34.988166+00:00
 -- url     : https://prove2.me/theorems/d0020a7e-ad08-5c43-b18a-6b1302d5cda5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b0.Thm_GlobalTheory_T_mem_map_fibreDivisibilityIdeal_completion_limit
 -- name    : GlobalTheory.T.mem_map_fibreDivisibilityIdeal_completion_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:01.869591+00:00
 -- url     : https://prove2.me/theorems/56b05c67-da9c-583b-8b7a-d3bb808a05a4

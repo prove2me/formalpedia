@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8a.Thm_UpperTheory_Gal_G1_exists_auxiliary_prime_cmDatum
 -- name    : UpperTheory.Gal.G1.exists_auxiliary_prime_cmDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:35.690324+00:00
 -- url     : https://prove2.me/theorems/db8a0a4b-0b39-5e27-bd2a-570c215239d6

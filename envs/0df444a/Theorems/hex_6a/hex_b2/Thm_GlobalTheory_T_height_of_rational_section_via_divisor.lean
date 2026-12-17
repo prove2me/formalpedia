@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b2.Thm_GlobalTheory_T_height_of_rational_section_via_divisor
 -- name    : GlobalTheory.T.height_of_rational_section_via_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:32.407434+00:00
 -- url     : https://prove2.me/theorems/6ab2feb3-e108-5f7d-9294-c4aec5251b66

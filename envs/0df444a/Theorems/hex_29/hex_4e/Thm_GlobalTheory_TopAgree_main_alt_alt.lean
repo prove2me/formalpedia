@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4e.Thm_GlobalTheory_TopAgree_main_alt_alt
 -- name    : GlobalTheory.TopAgree.main_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:25.478432+00:00
 -- url     : https://prove2.me/theorems/294e160b-f728-5270-aa06-166e68384d25

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Next46.P39.all_irreps_contribute
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-17T11:38:56.506958+00:00
 -- url     : https://prove2.me/submissions/548bfa50-1f28-4600-bb70-49d1971d9e93
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ab.hex_5b.Thm_QAlgorithms_Papers_Independent_Next46_P39_orbit_span_dimension
 import Theorems.hex_2e.hex_2b.Thm_QAlgorithms_Papers_Independent_Next46_P39_likelihood_dimension

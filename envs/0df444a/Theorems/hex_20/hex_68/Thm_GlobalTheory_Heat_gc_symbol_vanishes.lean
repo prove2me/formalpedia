@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_68.Thm_GlobalTheory_Heat_gc_symbol_vanishes
 -- name    : GlobalTheory.Heat.gc_symbol_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:56.981854+00:00
 -- url     : https://prove2.me/theorems/20688f7b-4206-5ac9-87f0-e16ed3dd253a

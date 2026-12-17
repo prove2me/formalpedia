@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_GlobalTheory_HSAmp_count_ball_asymp
 -- name    : GlobalTheory.HSAmp.count_ball_asymp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:04.38589+00:00
 -- url     : https://prove2.me/theorems/b5878971-9c05-5b48-9b40-2e1ca60e71ea

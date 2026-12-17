@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_15.Thm_GlobalTheory_UnitDescent_unit_descends
 -- name    : GlobalTheory.UnitDescent.unit_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:31.028662+00:00
 -- url     : https://prove2.me/theorems/801500e9-aa5a-5d60-b8f1-05599a0f3493

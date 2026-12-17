@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_e7.Thm_PositivityTheory_ResPlug_GBnd_radical_coordIdeal_singleton
 -- name    : PositivityTheory.ResPlug.GBnd.radical_coordIdeal_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:46.533969+00:00
 -- url     : https://prove2.me/theorems/43e7345a-6c93-5034-af95-97cca73c7267

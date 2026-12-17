@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e7.Thm_MultidimBFM_claim_4_1
 -- name    : MultidimBFM.claim_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:10:53.746829+00:00
 -- url     : https://prove2.me/theorems/3ce7100a-e161-5b3c-b176-d3b0c84bfe75

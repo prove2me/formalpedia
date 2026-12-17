@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_53.Thm_GlobalTheory_TwFam_exists_prod_family
 -- name    : GlobalTheory.TwFam.exists_prod_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:22.912568+00:00
 -- url     : https://prove2.me/theorems/0e537e45-3d8b-5280-a590-a3600e66253f

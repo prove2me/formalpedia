@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b0.Thm_Young_Hybrid_gammaFac_deriv_bounds
 -- name    : Young.Hybrid.gammaFac_deriv_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:49.754008+00:00
 -- url     : https://prove2.me/theorems/88b02e53-05de-5550-8937-061a7523c61d

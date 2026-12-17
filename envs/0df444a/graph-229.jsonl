@@ -88443,7 +88443,7 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeCharUnramifiedAtQuotientSameResidualStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__HoweUnram_eefddb7069b11965", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeCharUnramifiedAtQuotientSameResidualStatement", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HeckeCharUnramifiedAtQuotientSameResidualStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ConjPlEqCP", "via": ["statement"]}
-{"parent": "PlanckThermal.seminorm_props", "child": "PlanckThermal_Basic", "via": ["statement"]}
+{"parent": "PlanckThermal.seminorm_props", "child": "PlanckThermal_Basic", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubledPairThetaFunction_eq_zero_of_schrodinger_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubledPairThetaFunctionEqZeroOfSchrodingerEqZer", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubledPairThetaFunction_eq_zero_of_schrodinger_eq_zero", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_HeckeFormNSOfHeckeForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.doubledPairThetaFunction_eq_zero_of_schrodinger_eq_zero", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubledPairThetaFunctionEqZeroOfSchrodingerEqZerStatement", "via": ["solution", "statement"]}

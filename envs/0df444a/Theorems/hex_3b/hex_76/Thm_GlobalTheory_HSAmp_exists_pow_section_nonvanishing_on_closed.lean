@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_76.Thm_GlobalTheory_HSAmp_exists_pow_section_nonvanishing_on_closed
 -- name    : GlobalTheory.HSAmp.exists_pow_section_nonvanishing_on_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:34.645487+00:00
 -- url     : https://prove2.me/theorems/3b765102-ff74-5aad-9846-fd6e7d115f93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4e.Thm_GlobalTheory_LocM_chtTrue_genK
 -- name    : GlobalTheory.LocM.chtTrue_genK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:06.611796+00:00
 -- url     : https://prove2.me/theorems/f24e66b8-fd86-5d82-bb2f-5454ab2e6884

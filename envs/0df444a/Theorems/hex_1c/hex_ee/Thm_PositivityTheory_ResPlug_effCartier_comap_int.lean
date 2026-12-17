@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ee.Thm_PositivityTheory_ResPlug_effCartier_comap_int
 -- name    : PositivityTheory.ResPlug.effCartier_comap_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:35.34518+00:00
 -- url     : https://prove2.me/theorems/1ceef820-06f1-54df-af80-a37c9d780678

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_57.Thm_GlobalTheory_FlagCh2Ring_psum_two
 -- name    : GlobalTheory.FlagCh2Ring.psum_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:17.758493+00:00
 -- url     : https://prove2.me/theorems/c357af80-0e29-5bf8-9f1a-d946310f3c2d

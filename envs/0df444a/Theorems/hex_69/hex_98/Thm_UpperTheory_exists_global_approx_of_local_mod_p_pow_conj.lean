@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_98.Thm_UpperTheory_exists_global_approx_of_local_mod_p_pow_conj
 -- name    : UpperTheory.exists_global_approx_of_local_mod_p_pow_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:58.785469+00:00
 -- url     : https://prove2.me/theorems/69984ace-8f86-5eba-955a-6037e1e22e08

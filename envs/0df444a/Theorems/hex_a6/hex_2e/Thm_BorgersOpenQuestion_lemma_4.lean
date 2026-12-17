@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_2e.Thm_BorgersOpenQuestion_lemma_4
 -- name    : BorgersOpenQuestion.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:05:41.209492+00:00
 -- url     : https://prove2.me/theorems/a62e1466-ce4f-5fd2-8577-0ba68bc9ae7e

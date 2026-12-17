@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_bd.Thm_GlobalTheory_CovTest_BCFlag_isFlagBundle_baseChange
 -- name    : GlobalTheory.CovTest.BCFlag.isFlagBundle_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:30:40.168189+00:00
 -- url     : https://prove2.me/theorems/e0bdd5c3-4bd5-5480-a000-382a49e4d302

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2c.Thm_GlobalTheory_T_divisor_generates_local_period_matrix
 -- name    : GlobalTheory.T.divisor_generates_local_period_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:00.083565+00:00
 -- url     : https://prove2.me/theorems/cf2ca362-f79f-5af8-9a0f-3907bc56c13e

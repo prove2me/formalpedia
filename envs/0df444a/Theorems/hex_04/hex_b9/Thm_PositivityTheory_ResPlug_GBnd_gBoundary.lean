@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b9.Thm_PositivityTheory_ResPlug_GBnd_gBoundary
 -- name    : PositivityTheory.ResPlug.GBnd.gBoundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:13.462831+00:00
 -- url     : https://prove2.me/theorems/04b9071e-be13-5740-a48b-c5fbc2d9dc4a

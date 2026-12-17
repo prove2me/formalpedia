@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_37.Thm_GlobalTheory_LineFormModel_polynomialOfCoeffs_eq_swapPolynomial
 -- name    : GlobalTheory.LineFormModel.polynomialOfCoeffs_eq_swapPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:35.720725+00:00
 -- url     : https://prove2.me/theorems/f5374b47-a4b7-5db5-829a-be6997e8bf28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_de.Thm_GlobalTheory_T_exists_integralClosure_finite_galoisStable_thetaRing
 -- name    : GlobalTheory.T.exists_integralClosure_finite_galoisStable_thetaRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:15.066883+00:00
 -- url     : https://prove2.me/theorems/81defd89-795b-5429-8943-d006ca078039

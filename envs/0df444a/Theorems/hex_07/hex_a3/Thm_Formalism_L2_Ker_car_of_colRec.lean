@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a3.Thm_Formalism_L2_Ker_car_of_colRec
 -- name    : Formalism.L2.Ker.car_of_colRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:31.005908+00:00
 -- url     : https://prove2.me/theorems/07a3fd43-abc5-5a3e-99dd-f7cf02b03b42

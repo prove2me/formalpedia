@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5c.Thm_UpperTheory_Gal_W2_fTrace_of
 -- name    : UpperTheory.Gal.W2.fTrace_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:26.738466+00:00
 -- url     : https://prove2.me/theorems/105cff74-5b97-58ca-acc6-4d9fb484a712

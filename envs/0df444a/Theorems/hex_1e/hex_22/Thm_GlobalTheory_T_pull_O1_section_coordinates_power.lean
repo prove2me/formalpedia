@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_22.Thm_GlobalTheory_T_pull_O1_section_coordinates_power
 -- name    : GlobalTheory.T.pull_O1_section_coordinates_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:52.936612+00:00
 -- url     : https://prove2.me/theorems/1e228247-09cd-5c80-946f-0e8f4ab210b8

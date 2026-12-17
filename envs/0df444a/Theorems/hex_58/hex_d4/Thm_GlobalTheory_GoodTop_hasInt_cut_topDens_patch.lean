@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d4.Thm_GlobalTheory_GoodTop_hasInt_cut_topDens_patch
 -- name    : GlobalTheory.GoodTop.hasInt_cut_topDens_patch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:44.112849+00:00
 -- url     : https://prove2.me/theorems/58d4131f-2044-5d9d-8026-848744d770a5

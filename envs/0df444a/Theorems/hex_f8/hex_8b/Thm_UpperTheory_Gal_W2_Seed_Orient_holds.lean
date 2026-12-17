@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8b.Thm_UpperTheory_Gal_W2_Seed_Orient_holds
 -- name    : UpperTheory.Gal.W2.Seed.Orient_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:42.493059+00:00
 -- url     : https://prove2.me/theorems/f88b556a-9d9e-50c0-8113-0a63261dfc0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5f.Thm_GlobalTheory_PtExt_HodgeOrth_fil_orthogonal
 -- name    : GlobalTheory.PtExt.HodgeOrth.fil_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:55:16.152563+00:00
 -- url     : https://prove2.me/theorems/0f5fdb72-0490-543c-bdf8-3ca9149bc00c

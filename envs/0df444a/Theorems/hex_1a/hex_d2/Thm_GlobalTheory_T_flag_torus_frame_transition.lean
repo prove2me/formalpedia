@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_d2.Thm_GlobalTheory_T_flag_torus_frame_transition
 -- name    : GlobalTheory.T.flag_torus_frame_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:49:15.635558+00:00
 -- url     : https://prove2.me/theorems/1ad214da-c9a9-561b-be01-f27b8bab1936

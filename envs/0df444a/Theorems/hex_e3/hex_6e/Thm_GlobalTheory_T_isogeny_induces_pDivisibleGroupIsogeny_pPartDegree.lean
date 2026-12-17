@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6e.Thm_GlobalTheory_T_isogeny_induces_pDivisibleGroupIsogeny_pPartDegree
 -- name    : GlobalTheory.T.isogeny_induces_pDivisibleGroupIsogeny_pPartDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:10.055398+00:00
 -- url     : https://prove2.me/theorems/e36ef60e-18e6-5d7c-b9bb-344ec2bb471c

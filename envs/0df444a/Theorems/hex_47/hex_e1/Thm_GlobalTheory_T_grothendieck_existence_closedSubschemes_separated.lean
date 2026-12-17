@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_e1.Thm_GlobalTheory_T_grothendieck_existence_closedSubschemes_separated
 -- name    : GlobalTheory.T.grothendieck_existence_closedSubschemes_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:17:54.079624+00:00
 -- url     : https://prove2.me/theorems/47e16887-fd35-5a49-8251-11eb5ebcb63b

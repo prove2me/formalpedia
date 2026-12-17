@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9a.Thm_UpperTheory_Gal_W2_rDicEx_of
 -- name    : UpperTheory.Gal.W2.rDicEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:02.031933+00:00
 -- url     : https://prove2.me/theorems/409adab3-e7d3-5fd8-883e-c54831704ff3

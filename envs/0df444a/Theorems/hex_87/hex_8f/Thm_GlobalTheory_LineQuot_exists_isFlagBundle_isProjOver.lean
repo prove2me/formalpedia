@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8f.Thm_GlobalTheory_LineQuot_exists_isFlagBundle_isProjOver
 -- name    : GlobalTheory.LineQuot.exists_isFlagBundle_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:05.51683+00:00
 -- url     : https://prove2.me/theorems/878fa770-d8f5-5714-95a5-b72cae88f5f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_23.Thm_UpperTheory_Gal_W2_Seed_CodiffGen_holds
 -- name    : UpperTheory.Gal.W2.Seed.CodiffGen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:19.096689+00:00
 -- url     : https://prove2.me/theorems/be23d99b-b955-5b97-8394-48515f444e65

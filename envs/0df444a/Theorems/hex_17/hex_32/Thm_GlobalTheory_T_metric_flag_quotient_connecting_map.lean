@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_32.Thm_GlobalTheory_T_metric_flag_quotient_connecting_map
 -- name    : GlobalTheory.T.metric_flag_quotient_connecting_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:53.131244+00:00
 -- url     : https://prove2.me/theorems/173213c8-6fd4-5663-9845-118e1bea6488

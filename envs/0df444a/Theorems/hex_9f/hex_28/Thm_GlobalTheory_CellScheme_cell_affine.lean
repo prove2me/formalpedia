@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_28.Thm_GlobalTheory_CellScheme_cell_affine
 -- name    : GlobalTheory.CellScheme.cell_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:45.387569+00:00
 -- url     : https://prove2.me/theorems/9f28d7a6-a201-52b6-b312-799e5e9e74d4

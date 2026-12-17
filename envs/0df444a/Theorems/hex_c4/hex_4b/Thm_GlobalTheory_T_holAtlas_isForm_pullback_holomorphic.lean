@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4b.Thm_GlobalTheory_T_holAtlas_isForm_pullback_holomorphic
 -- name    : GlobalTheory.T.holAtlas_isForm_pullback_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:46:39.595304+00:00
 -- url     : https://prove2.me/theorems/c44bcdd4-89f7-5a67-9519-f9e2158ce3bd

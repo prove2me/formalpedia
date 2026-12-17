@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ca.Thm_GlobalTheory_T_measure_heightShell_le_isotropicFrame_quotient
 -- name    : GlobalTheory.T.measure_heightShell_le_isotropicFrame_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:22.323534+00:00
 -- url     : https://prove2.me/theorems/02ca6d5d-65a0-510e-b858-735dd0a8a62a

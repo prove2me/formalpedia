@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_7e.Thm_GlobalTheory_OneMeasureRatio_log_covolume_ratio_le
 -- name    : GlobalTheory.OneMeasureRatio.log_covolume_ratio_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:30:57.304452+00:00
 -- url     : https://prove2.me/theorems/647e047d-7737-5171-8ca8-7b061c643ab3

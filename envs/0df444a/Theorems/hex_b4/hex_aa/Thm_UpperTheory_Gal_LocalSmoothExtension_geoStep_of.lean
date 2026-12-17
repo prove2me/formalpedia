@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_aa.Thm_UpperTheory_Gal_LocalSmoothExtension_geoStep_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.geoStep_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:01.624427+00:00
 -- url     : https://prove2.me/theorems/b4aa0dec-08a3-50c9-8f86-1678b5c16149

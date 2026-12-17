@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_05.Thm_UpperTheory_Gal_G3_pPowSm
 -- name    : UpperTheory.Gal.G3.pPowSm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:16.105065+00:00
 -- url     : https://prove2.me/theorems/0f059fbc-c269-5b84-977d-f816094a590c

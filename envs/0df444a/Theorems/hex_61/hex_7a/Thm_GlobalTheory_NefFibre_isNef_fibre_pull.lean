@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7a.Thm_GlobalTheory_NefFibre_isNef_fibre_pull
 -- name    : GlobalTheory.NefFibre.isNef_fibre_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:18.749176+00:00
 -- url     : https://prove2.me/theorems/617a9a13-c5a9-5a55-8a9c-dc0653cd9807

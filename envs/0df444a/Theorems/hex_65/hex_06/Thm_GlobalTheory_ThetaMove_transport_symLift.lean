@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_06.Thm_GlobalTheory_ThetaMove_transport_symLift
 -- name    : GlobalTheory.ThetaMove.transport_symLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:27:02.290776+00:00
 -- url     : https://prove2.me/theorems/6506844d-28c0-5011-9f9b-2c3f31bba044

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_d9.Thm_UpperTheory_exists_valuationSubring_extension_p
 -- name    : UpperTheory.exists_valuationSubring_extension_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:16.47998+00:00
 -- url     : https://prove2.me/theorems/b5d90921-c28e-5f98-9a0f-e1cf607da2cb

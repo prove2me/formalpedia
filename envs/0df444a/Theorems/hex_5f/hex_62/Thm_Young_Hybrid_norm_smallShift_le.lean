@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_62.Thm_Young_Hybrid_norm_smallShift_le
 -- name    : Young.Hybrid.norm_smallShift_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:35:44.272167+00:00
 -- url     : https://prove2.me/theorems/5f62619c-965c-5f2c-8af6-55bb8aad9544

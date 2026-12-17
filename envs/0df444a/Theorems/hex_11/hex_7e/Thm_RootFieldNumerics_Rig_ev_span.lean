@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7e.Thm_RootFieldNumerics_Rig_ev_span
 -- name    : RootFieldNumerics.Rig.ev_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T21:57:31.844091+00:00
 -- url     : https://prove2.me/theorems/117e0cc2-2d27-5d09-8a3f-75ba82dddef1

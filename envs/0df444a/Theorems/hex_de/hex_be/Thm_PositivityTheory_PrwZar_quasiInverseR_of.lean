@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_be.Thm_PositivityTheory_PrwZar_quasiInverseR_of
 -- name    : PositivityTheory.PrwZar.quasiInverseR_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:27.357989+00:00
 -- url     : https://prove2.me/theorems/debeaa09-b730-5c13-9f3b-4cec6d4532e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e4.Thm_GlobalTheory_T_ddcLeviForm_eq_zero_of_complexLine_invariant
 -- name    : GlobalTheory.T.ddcLeviForm_eq_zero_of_complexLine_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:33.809568+00:00
 -- url     : https://prove2.me/theorems/9ae469de-ed6e-54f7-887f-3405c73b1077

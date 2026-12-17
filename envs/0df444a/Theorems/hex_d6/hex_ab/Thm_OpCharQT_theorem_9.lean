@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ab.Thm_OpCharQT_theorem_9
 -- name    : OpCharQT.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:58.726037+00:00
 -- url     : https://prove2.me/theorems/d6ab08b2-dbcf-55ff-895b-70442726282c

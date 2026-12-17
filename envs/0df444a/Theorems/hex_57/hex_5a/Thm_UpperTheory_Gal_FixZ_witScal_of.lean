@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5a.Thm_UpperTheory_Gal_FixZ_witScal_of
 -- name    : UpperTheory.Gal.FixZ.witScal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:22.252863+00:00
 -- url     : https://prove2.me/theorems/575a3765-569a-5fb8-974c-30a3d465283a

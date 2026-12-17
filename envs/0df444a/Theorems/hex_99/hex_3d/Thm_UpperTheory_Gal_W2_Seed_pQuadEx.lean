@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3d.Thm_UpperTheory_Gal_W2_Seed_pQuadEx
 -- name    : UpperTheory.Gal.W2.Seed.pQuadEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:39.384733+00:00
 -- url     : https://prove2.me/theorems/993dd3b9-909b-501a-bbfd-d612777a24f5

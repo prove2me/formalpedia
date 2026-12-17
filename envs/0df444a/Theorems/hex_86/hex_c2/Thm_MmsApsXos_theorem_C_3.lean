@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c2.Thm_MmsApsXos_theorem_C_3
 -- name    : MmsApsXos.theorem_C_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:03.232032+00:00
 -- url     : https://prove2.me/theorems/86c23fcf-af17-5f24-abd3-7395a3439e4a

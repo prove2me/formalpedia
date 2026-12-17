@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_24.Thm_MmsApsXos_theorem_D_2
 -- name    : MmsApsXos.theorem_D_2
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:18.181904+00:00
 -- url     : https://prove2.me/theorems/ad245724-e051-5818-8263-129c11ea9a01

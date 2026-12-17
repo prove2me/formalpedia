@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c3.Thm_GlobalTheory_T_barycentricSubdivision_star_step_cells
 -- name    : GlobalTheory.T.barycentricSubdivision_star_step_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:19:18.595845+00:00
 -- url     : https://prove2.me/theorems/50c3bd83-ed54-516f-94b6-8651d6d62199

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c1.Thm_GlobalTheory_VdmCoeff_coeff_vdm
 -- name    : GlobalTheory.VdmCoeff.coeff_vdm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:14.444926+00:00
 -- url     : https://prove2.me/theorems/14c1db3d-5ae1-54f6-99b7-0ad10e868a66

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0a.Thm_GlobalTheory_SeriesTie_NormRatStd_exists_ser_ne_zero
 -- name    : GlobalTheory.SeriesTie.NormRatStd.exists_ser_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:55:09.268479+00:00
 -- url     : https://prove2.me/theorems/410a520e-abc2-59f0-a6dc-690af838af4a

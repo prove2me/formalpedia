@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ed.Thm_GlobalTheory_HTLine_Dvd_dvd_of_forall_pt
 -- name    : GlobalTheory.HTLine.Dvd.dvd_of_forall_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:52.545773+00:00
 -- url     : https://prove2.me/theorems/4ced89f6-30d8-53d4-9e41-8db06ea886ea

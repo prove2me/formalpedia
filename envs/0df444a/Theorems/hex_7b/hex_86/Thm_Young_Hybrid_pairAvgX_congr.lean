@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_86.Thm_Young_Hybrid_pairAvgX_congr
 -- name    : Young.Hybrid.pairAvgX_congr
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:28.383531+00:00
 -- url     : https://prove2.me/theorems/7b8672b7-40ba-5291-a2e8-81c99d344cd7

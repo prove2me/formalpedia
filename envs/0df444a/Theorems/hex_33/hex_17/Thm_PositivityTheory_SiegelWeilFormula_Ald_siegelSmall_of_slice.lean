@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_17.Thm_PositivityTheory_SiegelWeilFormula_Ald_siegelSmall_of_slice
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.siegelSmall_of_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:01.442778+00:00
 -- url     : https://prove2.me/theorems/331710a8-1337-5c25-af1a-1dfdc8b500c0

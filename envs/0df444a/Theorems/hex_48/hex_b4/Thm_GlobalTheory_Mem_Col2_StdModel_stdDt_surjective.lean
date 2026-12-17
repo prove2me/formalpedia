@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b4.Thm_GlobalTheory_Mem_Col2_StdModel_stdDt_surjective
 -- name    : GlobalTheory.Mem.Col2.StdModel.stdDt_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:11.435217+00:00
 -- url     : https://prove2.me/theorems/48b4403a-9c63-59e9-baa5-348067705de5

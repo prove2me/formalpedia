@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_29.Thm_UpperTheory_Grass_R_frAt_iff
 -- name    : UpperTheory.Grass.R.frAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:08.392236+00:00
 -- url     : https://prove2.me/theorems/c3298bf5-7d46-5ce4-b980-f7d299537321

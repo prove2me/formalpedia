@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_40.Thm_CCProphetSec_theorem_5_1
 -- name    : CCProphetSec.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:31:41.962484+00:00
 -- url     : https://prove2.me/theorems/2b40a3a7-8153-55b7-972f-f5bf3c821160

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_8c.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_kl_mul__b00be43cf1a5
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_kl_mul__b00be43cf1a5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:29.077114+00:00
 -- url     : https://prove2.me/theorems/778c3f7d-14d8-58d5-862a-6869d85d3234

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_dd.Thm_Young_Hybrid_integrable_smoothG
 -- name    : Young.Hybrid.integrable_smoothG
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:28.50504+00:00
 -- url     : https://prove2.me/theorems/f6dd366c-e0a8-5093-873d-215270436604

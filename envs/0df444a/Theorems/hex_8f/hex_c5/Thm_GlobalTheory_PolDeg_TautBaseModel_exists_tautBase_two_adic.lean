@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c5.Thm_GlobalTheory_PolDeg_TautBaseModel_exists_tautBase_two_adic
 -- name    : GlobalTheory.PolDeg.TautBaseModel.exists_tautBase_two_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:29.626324+00:00
 -- url     : https://prove2.me/theorems/8fc5c975-85e7-5197-9e2e-bbdab34fd435

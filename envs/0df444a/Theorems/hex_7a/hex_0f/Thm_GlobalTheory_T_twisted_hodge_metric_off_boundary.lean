@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0f.Thm_GlobalTheory_T_twisted_hodge_metric_off_boundary
 -- name    : GlobalTheory.T.twisted_hodge_metric_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:07.74928+00:00
 -- url     : https://prove2.me/theorems/7a0f0dbc-3980-5c50-a350-f17a0db721c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f4.Thm_GlobalTheory_PushInt_mixInt_pull
 -- name    : GlobalTheory.PushInt.mixInt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:25.415586+00:00
 -- url     : https://prove2.me/theorems/eaf40f65-ef9f-5b1f-a082-9377471fd17c

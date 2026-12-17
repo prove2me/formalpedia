@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_be.Thm_GlobalTheory_ShFam_Pad_AdmTest_finiteTwisting_lineBundle
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.finiteTwisting_lineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:57.769939+00:00
 -- url     : https://prove2.me/theorems/dcbe9731-39a7-5006-a43c-7944699fe3f4

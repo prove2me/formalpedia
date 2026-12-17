@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_top_mean_cusp_weight
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.top_mean_cusp_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:59:58.459711+00:00
 -- url     : https://prove2.me/theorems/e237bb7b-b89f-5919-a02d-a5c05126f9b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_96.Thm_UpperTheory_Gal_W2_heckeCoord_of
 -- name    : UpperTheory.Gal.W2.heckeCoord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:31.274966+00:00
 -- url     : https://prove2.me/theorems/61962ace-dae2-5551-bca7-9b909a48da09

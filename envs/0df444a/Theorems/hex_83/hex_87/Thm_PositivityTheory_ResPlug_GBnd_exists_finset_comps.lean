@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_87.Thm_PositivityTheory_ResPlug_GBnd_exists_finset_comps
 -- name    : PositivityTheory.ResPlug.GBnd.exists_finset_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:45.591925+00:00
 -- url     : https://prove2.me/theorems/83870c98-ad4c-5426-aee2-30c46bc88395

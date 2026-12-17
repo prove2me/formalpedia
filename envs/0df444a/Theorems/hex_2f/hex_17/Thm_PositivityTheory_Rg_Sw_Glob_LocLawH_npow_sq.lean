@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_17.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_npow_sq
 -- name    : PositivityTheory.Rg.Sw.Glob.LocLawH.npow_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:48:08.711037+00:00
 -- url     : https://prove2.me/theorems/2f17cda4-620d-5466-9adc-6ded1f06a117

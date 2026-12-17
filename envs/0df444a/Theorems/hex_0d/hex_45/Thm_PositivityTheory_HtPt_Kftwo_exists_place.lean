@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_45.Thm_PositivityTheory_HtPt_Kftwo_exists_place
 -- name    : PositivityTheory.HtPt.Kftwo.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:22.469486+00:00
 -- url     : https://prove2.me/theorems/0d45e787-cd45-5344-96a6-2d2f182ffe4a

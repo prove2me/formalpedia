@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c1.Thm_GlobalTheory_LocM_HTm_subtype_comp_embV
 -- name    : GlobalTheory.LocM.HTm.subtype_comp_embV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:58.473623+00:00
 -- url     : https://prove2.me/theorems/3cc1c830-ddd4-53ce-9165-20c32652ad8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_0c.Thm_GlobalTheory_T_flag_frame_prime_tangent_compat
 -- name    : GlobalTheory.T.flag_frame_prime_tangent_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:15.733627+00:00
 -- url     : https://prove2.me/theorems/460ce3dc-fc85-5f25-9b92-3a9aa42b5bbb

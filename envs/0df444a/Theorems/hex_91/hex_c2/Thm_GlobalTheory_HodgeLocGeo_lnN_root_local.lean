@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c2.Thm_GlobalTheory_HodgeLocGeo_lnN_root_local
 -- name    : GlobalTheory.HodgeLocGeo.lnN_root_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:11:50.15462+00:00
 -- url     : https://prove2.me/theorems/91c298c3-e072-5504-b483-04be82de4f3c

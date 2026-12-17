@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_e2.Thm_UpperTheory_Gal_W2_Seed_pSetupEx
 -- name    : UpperTheory.Gal.W2.Seed.pSetupEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:30.143065+00:00
 -- url     : https://prove2.me/theorems/88e2e294-deb9-5a07-bf9f-ba02b0ef25ad

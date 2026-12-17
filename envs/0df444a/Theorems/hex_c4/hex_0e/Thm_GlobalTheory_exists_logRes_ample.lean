@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0e.Thm_GlobalTheory_exists_logRes_ample
 -- name    : GlobalTheory.exists_logRes_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:41.782168+00:00
 -- url     : https://prove2.me/theorems/c40ed324-28b5-5c73-bddf-3ff186f18a78

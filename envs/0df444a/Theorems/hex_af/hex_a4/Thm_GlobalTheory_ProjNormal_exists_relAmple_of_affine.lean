@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a4.Thm_GlobalTheory_ProjNormal_exists_relAmple_of_affine
 -- name    : GlobalTheory.ProjNormal.exists_relAmple_of_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:42:08.617671+00:00
 -- url     : https://prove2.me/theorems/afa4fb40-e758-5699-8cb9-e10279ee5817

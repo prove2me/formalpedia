@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_14.Thm_GlobalTheory_CovTest_HhTest_vol_mul
 -- name    : GlobalTheory.CovTest.HhTest.vol_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:10.475036+00:00
 -- url     : https://prove2.me/theorems/2f1424ca-f057-534c-8ba4-a0ccf93fd1cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_72.Thm_UpperTheory_power_projector_exists
 -- name    : UpperTheory.power_projector_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:05.449775+00:00
 -- url     : https://prove2.me/theorems/bc725f45-c846-57cd-995b-8a4efb4490ea

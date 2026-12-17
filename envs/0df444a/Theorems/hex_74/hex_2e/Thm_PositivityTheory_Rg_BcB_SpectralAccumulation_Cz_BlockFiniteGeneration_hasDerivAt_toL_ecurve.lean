@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_2e.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_hasDerivAt_toL_ecurve
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.hasDerivAt_toL_ecurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:26:20.639087+00:00
 -- url     : https://prove2.me/theorems/742e0b88-2fe2-5383-b5f6-787ea8ad27b1

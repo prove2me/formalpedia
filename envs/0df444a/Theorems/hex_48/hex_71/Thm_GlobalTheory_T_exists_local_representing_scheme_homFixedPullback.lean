@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_71.Thm_GlobalTheory_T_exists_local_representing_scheme_homFixedPullback
 -- name    : GlobalTheory.T.exists_local_representing_scheme_homFixedPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:48.055675+00:00
 -- url     : https://prove2.me/theorems/4871e822-9190-5596-83b8-7311581cb256

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ad.Thm_GlobalTheory_T_keyValue_unit_traits_of_uniformised_traits
 -- name    : GlobalTheory.T.keyValue_unit_traits_of_uniformised_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:19:17.238684+00:00
 -- url     : https://prove2.me/theorems/98adee77-1ed7-5de7-8491-97382c301dec

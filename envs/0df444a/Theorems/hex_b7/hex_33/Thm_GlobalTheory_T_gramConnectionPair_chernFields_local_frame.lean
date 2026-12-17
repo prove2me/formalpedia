@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_33.Thm_GlobalTheory_T_gramConnectionPair_chernFields_local_frame
 -- name    : GlobalTheory.T.gramConnectionPair_chernFields_local_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:02.622099+00:00
 -- url     : https://prove2.me/theorems/b7338f7e-8e6b-5455-9585-ee32e72b37df

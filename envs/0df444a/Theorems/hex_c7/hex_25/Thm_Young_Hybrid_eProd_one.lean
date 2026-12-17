@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_25.Thm_Young_Hybrid_eProd_one
 -- name    : Young.Hybrid.eProd_one
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:18.413041+00:00
 -- url     : https://prove2.me/theorems/c72545b0-57f9-5bc2-84b5-55d418c324fe

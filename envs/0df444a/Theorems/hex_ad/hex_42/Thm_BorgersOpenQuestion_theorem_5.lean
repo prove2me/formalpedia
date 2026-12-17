@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_42.Thm_BorgersOpenQuestion_theorem_5
 -- name    : BorgersOpenQuestion.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:05:57.837485+00:00
 -- url     : https://prove2.me/theorems/ad4225d1-6351-5383-ac5a-670ea1423a4d

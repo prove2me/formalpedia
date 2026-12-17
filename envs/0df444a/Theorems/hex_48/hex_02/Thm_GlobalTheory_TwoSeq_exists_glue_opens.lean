@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_02.Thm_GlobalTheory_TwoSeq_exists_glue_opens
 -- name    : GlobalTheory.TwoSeq.exists_glue_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:37.7921+00:00
 -- url     : https://prove2.me/theorems/48027495-51d3-5e37-b51e-878f655f1511

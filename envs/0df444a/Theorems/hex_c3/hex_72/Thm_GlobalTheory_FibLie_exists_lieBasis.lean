@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_72.Thm_GlobalTheory_FibLie_exists_lieBasis
 -- name    : GlobalTheory.FibLie.exists_lieBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:18.712632+00:00
 -- url     : https://prove2.me/theorems/c372c782-a1f9-5587-9ace-f23789e457e6

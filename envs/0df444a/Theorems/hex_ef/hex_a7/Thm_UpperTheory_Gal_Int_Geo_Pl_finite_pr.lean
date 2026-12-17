@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_a7.Thm_UpperTheory_Gal_Int_Geo_Pl_finite_pr
 -- name    : UpperTheory.Gal.Int.Geo.Pl.finite_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:07.803079+00:00
 -- url     : https://prove2.me/theorems/efa71f95-dca6-53dc-a89c-e19ead03fdf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_67.Thm_GlobalTheory_OrdPush_finsum_ord_mul_inertiaDeg
 -- name    : GlobalTheory.OrdPush.finsum_ord_mul_inertiaDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:56:00.165382+00:00
 -- url     : https://prove2.me/theorems/2d678108-0d50-555c-9a9d-c958c2c49001

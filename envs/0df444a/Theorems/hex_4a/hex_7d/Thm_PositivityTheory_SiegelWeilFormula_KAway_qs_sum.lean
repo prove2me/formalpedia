@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7d.Thm_PositivityTheory_SiegelWeilFormula_KAway_qs_sum
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.qs_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:58.705275+00:00
 -- url     : https://prove2.me/theorems/4a7d7d2e-2ca9-5834-8418-c5e6d4d6b726

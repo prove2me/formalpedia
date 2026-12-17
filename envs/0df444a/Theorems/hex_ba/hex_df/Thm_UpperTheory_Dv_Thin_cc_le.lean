@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_df.Thm_UpperTheory_Dv_Thin_cc_le
 -- name    : UpperTheory.Dv.Thin.cc_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:53.686477+00:00
 -- url     : https://prove2.me/theorems/badf04e1-e28d-5f94-9647-1c0ab1234c7f

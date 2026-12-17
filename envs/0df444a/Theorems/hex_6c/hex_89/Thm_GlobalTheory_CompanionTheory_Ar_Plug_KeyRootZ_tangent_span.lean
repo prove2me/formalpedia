@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_89.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_tangent_span
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.tangent_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:51.783828+00:00
 -- url     : https://prove2.me/theorems/6c892ec9-0026-5940-b432-a05cfecd9f4e

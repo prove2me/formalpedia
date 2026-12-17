@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4b.Thm_GlobalTheory_CochSat_cochar_saturated
 -- name    : GlobalTheory.CochSat.cochar_saturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:21.939486+00:00
 -- url     : https://prove2.me/theorems/be4b60b1-ef69-529c-966b-cdf804b6165a

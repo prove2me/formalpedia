@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_4b.Thm_GlobalTheory_SeriesTie_NormRatStd_exists_isNorm_isRatScalar_std
 -- name    : GlobalTheory.SeriesTie.NormRatStd.exists_isNorm_isRatScalar_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:54.016492+00:00
 -- url     : https://prove2.me/theorems/b14b593a-4108-5466-bca5-9c5b5236f91f

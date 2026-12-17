@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_41.Thm_GlobalTheory_T_horizontal_prime_divisor_integral_eq_generic_fibre
 -- name    : GlobalTheory.T.horizontal_prime_divisor_integral_eq_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:17:12.018297+00:00
 -- url     : https://prove2.me/theorems/1c41d168-b921-5405-a0fc-59b06d0e3978

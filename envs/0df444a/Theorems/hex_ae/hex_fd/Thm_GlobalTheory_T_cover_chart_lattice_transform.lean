@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_fd.Thm_GlobalTheory_T_cover_chart_lattice_transform
 -- name    : GlobalTheory.T.cover_chart_lattice_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:10.793608+00:00
 -- url     : https://prove2.me/theorems/aefd529d-c400-5830-b33d-a6943d5c164c

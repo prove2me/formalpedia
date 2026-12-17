@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fb.Thm_GlobalTheory_T_flag_bundle_projective_over_base
 -- name    : GlobalTheory.T.flag_bundle_projective_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:01:04.225426+00:00
 -- url     : https://prove2.me/theorems/acfb1774-4379-5520-b60f-6431f580caf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_1c.Thm_GlobalTheory_SquareAgree_matchUpToScalar
 -- name    : GlobalTheory.SquareAgree.matchUpToScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:48.829164+00:00
 -- url     : https://prove2.me/theorems/841c14c7-1f3c-5da6-b104-ef8019c51f06

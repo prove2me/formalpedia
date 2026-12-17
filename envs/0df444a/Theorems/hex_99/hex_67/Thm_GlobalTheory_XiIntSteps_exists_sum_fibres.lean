@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_67.Thm_GlobalTheory_XiIntSteps_exists_sum_fibres
 -- name    : GlobalTheory.XiIntSteps.exists_sum_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:40.728745+00:00
 -- url     : https://prove2.me/theorems/996770f6-30ed-5711-b2d1-77f84339bbe1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ca.Thm_GlobalTheory_ChernCalc_powAt_transAt_smooth
 -- name    : GlobalTheory.ChernCalc.powAt_transAt_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:32:03.221488+00:00
 -- url     : https://prove2.me/theorems/93ca0c81-4c17-580e-87d2-e6288ae397c4

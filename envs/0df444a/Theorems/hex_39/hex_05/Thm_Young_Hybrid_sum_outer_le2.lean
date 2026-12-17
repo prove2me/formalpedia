@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_05.Thm_Young_Hybrid_sum_outer_le2
 -- name    : Young.Hybrid.sum_outer_le2
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:52.575414+00:00
 -- url     : https://prove2.me/theorems/39057073-a18f-554b-a750-ecc7e1d625d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_88.Thm_GlobalTheory_T_injective_generic_fibre_section_restriction
 -- name    : GlobalTheory.T.injective_generic_fibre_section_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:06.006251+00:00
 -- url     : https://prove2.me/theorems/bf885464-e6bb-551e-9b24-edb507e01aea

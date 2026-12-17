@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_53.Thm_GlobalTheory_MetricIndep_compactSpace_of_projOver
 -- name    : GlobalTheory.MetricIndep.compactSpace_of_projOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:07.967325+00:00
 -- url     : https://prove2.me/theorems/425338af-bbd5-5254-aaa1-9c8d7215b4ad

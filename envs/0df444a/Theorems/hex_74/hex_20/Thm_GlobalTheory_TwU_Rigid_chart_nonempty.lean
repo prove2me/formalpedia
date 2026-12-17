@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_20.Thm_GlobalTheory_TwU_Rigid_chart_nonempty
 -- name    : GlobalTheory.TwU.Rigid.chart_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:25.770281+00:00
 -- url     : https://prove2.me/theorems/7420bb49-a2ff-5d94-8693-23596808bad2

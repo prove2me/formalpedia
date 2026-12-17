@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c6.Thm_GlobalTheory_T_lastStepDatum_twistPrime_invariant_congruentFrames
 -- name    : GlobalTheory.T.lastStepDatum_twistPrime_invariant_congruentFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:32.83881+00:00
 -- url     : https://prove2.me/theorems/cdc6dd64-3fb7-5299-8e67-5ad5fb3ab7d0

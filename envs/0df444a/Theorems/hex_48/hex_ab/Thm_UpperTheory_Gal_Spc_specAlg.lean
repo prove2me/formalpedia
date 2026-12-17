@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ab.Thm_UpperTheory_Gal_Spc_specAlg
 -- name    : UpperTheory.Gal.Spc.specAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:54.984506+00:00
 -- url     : https://prove2.me/theorems/48ab91f8-60d0-5a0a-9cfd-6db2a86a31a4

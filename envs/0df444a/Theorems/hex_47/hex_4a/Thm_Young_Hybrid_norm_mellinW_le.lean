@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4a.Thm_Young_Hybrid_norm_mellinW_le
 -- name    : Young.Hybrid.norm_mellinW_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:11.228182+00:00
 -- url     : https://prove2.me/theorems/474a6f6b-ba1b-57f9-bc99-258fa24ffcbf

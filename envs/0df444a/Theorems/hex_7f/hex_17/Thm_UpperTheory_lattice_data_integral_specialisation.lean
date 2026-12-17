@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_17.Thm_UpperTheory_lattice_data_integral_specialisation
 -- name    : UpperTheory.lattice_data_integral_specialisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:35.763752+00:00
 -- url     : https://prove2.me/theorems/7f17543e-4ab6-56f0-8929-eaaefa90562e

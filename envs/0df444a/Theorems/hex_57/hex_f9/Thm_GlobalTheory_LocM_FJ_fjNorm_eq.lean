@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f9.Thm_GlobalTheory_LocM_FJ_fjNorm_eq
 -- name    : GlobalTheory.LocM.FJ.fjNorm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:13.850877+00:00
 -- url     : https://prove2.me/theorems/57f9a06f-dc97-5d28-b1db-ac9457c5cca7

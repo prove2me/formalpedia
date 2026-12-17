@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_31.Thm_PositivityTheory_Rg_Sw_Glob_SchDH_hasDerivAt_curve
 -- name    : PositivityTheory.Rg.Sw.Glob.SchDH.hasDerivAt_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:43:38.603088+00:00
 -- url     : https://prove2.me/theorems/5631b7c6-5580-51fa-a770-5394289dc84e

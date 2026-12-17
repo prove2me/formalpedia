@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_eb.Thm_QAlgorithms_Papers_Independent_Next46_P39_equivalent_representations_necessary
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.equivalent_representations_necessary
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:50:49.234626+00:00
 -- url     : https://prove2.me/theorems/33eb2d82-f1b0-47e4-b1ca-f09a007837b6

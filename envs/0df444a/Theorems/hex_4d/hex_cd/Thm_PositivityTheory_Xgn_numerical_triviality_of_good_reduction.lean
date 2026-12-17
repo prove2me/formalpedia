@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cd.Thm_PositivityTheory_Xgn_numerical_triviality_of_good_reduction
 -- name    : PositivityTheory.Xgn.numerical_triviality_of_good_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:39.148202+00:00
 -- url     : https://prove2.me/theorems/4dcd9884-6f9a-5812-bd63-33e25ba53293

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6d.Thm_GlobalTheory_HensNbhd_exists_finite_etale_section
 -- name    : GlobalTheory.HensNbhd.exists_finite_etale_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:18.95265+00:00
 -- url     : https://prove2.me/theorems/416d6e41-7057-5961-b76e-4523aa56a83d

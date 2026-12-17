@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_82.Thm_GlobalTheory_T_curvature_power_sum_transgression_smooth_dbar_closed
 -- name    : GlobalTheory.T.curvature_power_sum_transgression_smooth_dbar_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:57.252671+00:00
 -- url     : https://prove2.me/theorems/9082d5d1-4464-57f8-8ea5-ef2f1fc2fa3d

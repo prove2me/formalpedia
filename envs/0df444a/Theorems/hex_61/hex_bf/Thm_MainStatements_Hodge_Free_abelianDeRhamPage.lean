@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bf.Thm_MainStatements_Hodge_Free_abelianDeRhamPage
 -- name    : MainStatements.Hodge.Free.abelianDeRhamPage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:51:47.468083+00:00
 -- url     : https://prove2.me/theorems/61bfa928-3a8d-5bdf-83d9-fdae18ec9633

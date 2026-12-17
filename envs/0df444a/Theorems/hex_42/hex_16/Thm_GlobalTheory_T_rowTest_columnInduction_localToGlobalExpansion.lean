@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_16.Thm_GlobalTheory_T_rowTest_columnInduction_localToGlobalExpansion
 -- name    : GlobalTheory.T.rowTest_columnInduction_localToGlobalExpansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:21.53708+00:00
 -- url     : https://prove2.me/theorems/4216f440-4d8b-5880-ab2d-6b9fb03de741

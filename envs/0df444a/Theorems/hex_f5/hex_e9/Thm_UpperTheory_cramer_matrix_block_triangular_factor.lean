@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_e9.Thm_UpperTheory_cramer_matrix_block_triangular_factor
 -- name    : UpperTheory.cramer_matrix_block_triangular_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:49.775291+00:00
 -- url     : https://prove2.me/theorems/f5e94ea5-775a-55cd-977f-0ae5c5b1fb72

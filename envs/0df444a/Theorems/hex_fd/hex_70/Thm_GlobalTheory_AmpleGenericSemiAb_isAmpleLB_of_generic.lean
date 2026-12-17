@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_70.Thm_GlobalTheory_AmpleGenericSemiAb_isAmpleLB_of_generic
 -- name    : GlobalTheory.AmpleGenericSemiAb.isAmpleLB_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:45.30349+00:00
 -- url     : https://prove2.me/theorems/fd703047-40f5-5dcc-bcfa-a1286dab4a6b

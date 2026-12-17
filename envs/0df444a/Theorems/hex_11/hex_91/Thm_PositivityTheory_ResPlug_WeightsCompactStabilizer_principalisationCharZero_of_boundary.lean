@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_91.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero_of_boundary
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.principalisationCharZero_of_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:08.132479+00:00
 -- url     : https://prove2.me/theorems/11916bdd-3ee1-5586-931f-8ad6df57fe90

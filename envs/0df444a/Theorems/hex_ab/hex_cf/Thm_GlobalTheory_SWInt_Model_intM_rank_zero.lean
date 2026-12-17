@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cf.Thm_GlobalTheory_SWInt_Model_intM_rank_zero
 -- name    : GlobalTheory.SWInt.Model.intM_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:15.656389+00:00
 -- url     : https://prove2.me/theorems/abcf481e-d9eb-546b-9557-83e0d1f1f0a5

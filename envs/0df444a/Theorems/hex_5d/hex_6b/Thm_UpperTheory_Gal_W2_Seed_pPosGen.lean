@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6b.Thm_UpperTheory_Gal_W2_Seed_pPosGen
 -- name    : UpperTheory.Gal.W2.Seed.pPosGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:40.742018+00:00
 -- url     : https://prove2.me/theorems/5d6b2a9d-650b-52b0-9387-ac63bd8f8bd5

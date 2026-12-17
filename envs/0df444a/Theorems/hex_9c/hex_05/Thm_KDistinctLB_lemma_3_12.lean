@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_05.Thm_KDistinctLB_lemma_3_12
 -- name    : KDistinctLB.lemma_3_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:32.552242+00:00
 -- url     : https://prove2.me/theorems/9c052c73-eb81-5f32-874f-477f7391e57e

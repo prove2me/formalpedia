@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_c0.Thm_UpperTheory_weil_pairing_labels_torsion_points
 -- name    : UpperTheory.weil_pairing_labels_torsion_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:18.619675+00:00
 -- url     : https://prove2.me/theorems/6fc0a83c-4aea-5d64-a148-17bf6e51f85f

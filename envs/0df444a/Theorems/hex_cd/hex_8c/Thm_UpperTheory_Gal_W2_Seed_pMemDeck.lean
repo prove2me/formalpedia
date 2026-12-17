@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8c.Thm_UpperTheory_Gal_W2_Seed_pMemDeck
 -- name    : UpperTheory.Gal.W2.Seed.pMemDeck
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:43.710615+00:00
 -- url     : https://prove2.me/theorems/cd8c705f-c1f5-51ed-ba83-5f55096511a5

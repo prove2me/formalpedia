@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_00.Thm_P2M_GlobalTheory_T_weilOK_of_rank_one_gram__75f2c89d0902
 -- name    : P2M_GlobalTheory_T_weilOK_of_rank_one_gram__75f2c89d0902
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:40.372184+00:00
 -- url     : https://prove2.me/theorems/d400cba9-6fe8-590e-9fd9-17db5a165bac

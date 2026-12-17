@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_3b.Thm_GlobalTheory_PolFan_eq_of_orbMark_of_inRCone_cell
 -- name    : GlobalTheory.PolFan.eq_of_orbMark_of_inRCone_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:20.146373+00:00
 -- url     : https://prove2.me/theorems/a73b8466-8e4d-5b7c-835f-1ea8ed64dbc5

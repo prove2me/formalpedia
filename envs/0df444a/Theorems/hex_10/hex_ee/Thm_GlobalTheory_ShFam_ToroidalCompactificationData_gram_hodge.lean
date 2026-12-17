@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ee.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_gram_hodge
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.gram_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:08.847523+00:00
 -- url     : https://prove2.me/theorems/10eef18f-5584-5222-9b07-33197cb4fbc9

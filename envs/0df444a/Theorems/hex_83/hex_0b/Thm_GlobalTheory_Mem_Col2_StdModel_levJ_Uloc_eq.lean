@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_0b.Thm_GlobalTheory_Mem_Col2_StdModel_levJ_Uloc_eq
 -- name    : GlobalTheory.Mem.Col2.StdModel.levJ_Uloc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:16.800234+00:00
 -- url     : https://prove2.me/theorems/830bfc4e-287c-5993-8c0a-b997345917c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b4.Thm_GlobalTheory_RelAmpleComp_exists_weight_isAmple_lineBundle_comp
 -- name    : GlobalTheory.RelAmpleComp.exists_weight_isAmple_lineBundle_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:38.707871+00:00
 -- url     : https://prove2.me/theorems/30b4bb46-b370-50ee-adf1-436b64215bda

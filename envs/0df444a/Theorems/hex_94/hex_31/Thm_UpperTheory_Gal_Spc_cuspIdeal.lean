@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_31.Thm_UpperTheory_Gal_Spc_cuspIdeal
 -- name    : UpperTheory.Gal.Spc.cuspIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:08.444852+00:00
 -- url     : https://prove2.me/theorems/94315bf0-48a9-5b9b-985c-fe032dcc9e76

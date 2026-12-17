@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_88.Thm_UpperTheory_Gal_W2_Seed_pCenFacts
 -- name    : UpperTheory.Gal.W2.Seed.pCenFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:17.651145+00:00
 -- url     : https://prove2.me/theorems/96885e76-60e3-5e53-a144-f5391d15da64

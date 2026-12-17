@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_24.Thm_QAlgorithms_Papers_Independent_Next46_P39_external_entanglement_saturation
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.external_entanglement_saturation
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:52:14.113987+00:00
 -- url     : https://prove2.me/theorems/12241180-9511-4e28-a2bd-29782b0a9f4a

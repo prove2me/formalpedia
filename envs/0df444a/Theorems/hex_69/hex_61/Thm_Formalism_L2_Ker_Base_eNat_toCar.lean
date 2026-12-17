@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_61.Thm_Formalism_L2_Ker_Base_eNat_toCar
 -- name    : Formalism.L2.Ker.Base.eNat_toCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:12.821294+00:00
 -- url     : https://prove2.me/theorems/696185a5-0d6b-5157-bee0-e7ef9e9fb758

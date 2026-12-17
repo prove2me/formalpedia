@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_53.Thm_GlobalTheory_SiegTh_ThIntAll_exists_symE_pCrd_of_sharp
 -- name    : GlobalTheory.SiegTh.ThIntAll.exists_symE_pCrd_of_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:32.2064+00:00
 -- url     : https://prove2.me/theorems/14530be3-9c4d-56f6-9a86-20b60898c2cc

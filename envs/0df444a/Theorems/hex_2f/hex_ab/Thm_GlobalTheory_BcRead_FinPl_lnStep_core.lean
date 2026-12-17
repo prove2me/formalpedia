@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ab.Thm_GlobalTheory_BcRead_FinPl_lnStep_core
 -- name    : GlobalTheory.BcRead.FinPl.lnStep_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:32:39.494278+00:00
 -- url     : https://prove2.me/theorems/2fab5052-5ce2-5845-8daa-23b8130dec72

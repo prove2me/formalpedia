@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7d.Thm_GlobalTheory_MixHt_recVal_iso_symm
 -- name    : GlobalTheory.MixHt.recVal_iso_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:11.024542+00:00
 -- url     : https://prove2.me/theorems/d07d91e7-8609-5453-b266-a52bb7dfd519

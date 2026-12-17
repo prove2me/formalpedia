@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cc.Thm_GlobalTheory_ShFam_Pad_HTBound_htBound
 -- name    : GlobalTheory.ShFam.Pad.HTBound.htBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:39:00.478303+00:00
 -- url     : https://prove2.me/theorems/b3ccfadb-385e-508a-ab3e-2b9bae6f7401

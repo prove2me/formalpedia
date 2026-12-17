@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_31.Thm_GlobalTheory_PolFan_Mark_evalZ_markFun
 -- name    : GlobalTheory.PolFan.Mark.evalZ_markFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:20.475621+00:00
 -- url     : https://prove2.me/theorems/ec31d908-8b11-5acf-902f-852db15b712c

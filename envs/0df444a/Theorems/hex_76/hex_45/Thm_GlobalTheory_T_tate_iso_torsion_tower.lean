@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_45.Thm_GlobalTheory_T_tate_iso_torsion_tower
 -- name    : GlobalTheory.T.tate_iso_torsion_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:16.435683+00:00
 -- url     : https://prove2.me/theorems/7645ed48-3aff-56da-8dd1-679f14d046e7

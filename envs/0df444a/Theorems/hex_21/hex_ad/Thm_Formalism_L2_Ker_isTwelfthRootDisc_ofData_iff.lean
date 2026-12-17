@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ad.Thm_Formalism_L2_Ker_isTwelfthRootDisc_ofData_iff
 -- name    : Formalism.L2.Ker.isTwelfthRootDisc_ofData_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:16.176641+00:00
 -- url     : https://prove2.me/theorems/21ada7b1-9ceb-51ef-b6c3-7ae118641332

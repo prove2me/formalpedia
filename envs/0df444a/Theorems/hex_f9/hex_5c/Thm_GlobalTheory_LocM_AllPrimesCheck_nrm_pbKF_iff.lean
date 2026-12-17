@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5c.Thm_GlobalTheory_LocM_AllPrimesCheck_nrm_pbKF_iff
 -- name    : GlobalTheory.LocM.AllPrimesCheck.nrm_pbKF_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:38.639096+00:00
 -- url     : https://prove2.me/theorems/f95ca265-84d0-5fcf-86cc-063b1e19e85a

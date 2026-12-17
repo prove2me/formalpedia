@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_47.Thm_UpperTheory_Gal_W2_Seed_pCodiffUnit
 -- name    : UpperTheory.Gal.W2.Seed.pCodiffUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:27.03258+00:00
 -- url     : https://prove2.me/theorems/9e47eae5-ce25-5b3a-816e-9d36d8b284f8

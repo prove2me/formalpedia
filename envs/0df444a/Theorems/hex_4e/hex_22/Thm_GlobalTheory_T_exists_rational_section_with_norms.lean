@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_22.Thm_GlobalTheory_T_exists_rational_section_with_norms
 -- name    : GlobalTheory.T.exists_rational_section_with_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:13.276665+00:00
 -- url     : https://prove2.me/theorems/4e227dae-2140-5c1d-8c1b-559b305378c5

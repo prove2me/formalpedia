@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_75.Thm_GlobalTheory_RegularisationModel_not_isPshExt_spike
 -- name    : GlobalTheory.RegularisationModel.not_isPshExt_spike
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:25.636089+00:00
 -- url     : https://prove2.me/theorems/9675e537-6f6e-5afe-b6be-c066f49c89ee

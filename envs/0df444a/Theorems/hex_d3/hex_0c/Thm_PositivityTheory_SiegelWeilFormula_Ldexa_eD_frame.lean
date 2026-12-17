@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0c.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_eD_frame
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.eD_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:59.013802+00:00
 -- url     : https://prove2.me/theorems/d30cf48a-9c7f-554c-b0fd-620688f769bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b0.Thm_QAlgorithms_Papers_Independent_Information100_P56_binary_convex_envelope
 -- name    : QAlgorithms.Papers.Independent.Information100.P56.binary_convex_envelope
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:16:11.720297+00:00
 -- url     : https://prove2.me/theorems/3fb08c60-ff62-4338-98bd-cb8247a1c915

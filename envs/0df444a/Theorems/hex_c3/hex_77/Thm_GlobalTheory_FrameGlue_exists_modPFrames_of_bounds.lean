@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_77.Thm_GlobalTheory_FrameGlue_exists_modPFrames_of_bounds
 -- name    : GlobalTheory.FrameGlue.exists_modPFrames_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:05:27.599513+00:00
 -- url     : https://prove2.me/theorems/c3773c4e-1868-53f1-8b7e-da1e98750516

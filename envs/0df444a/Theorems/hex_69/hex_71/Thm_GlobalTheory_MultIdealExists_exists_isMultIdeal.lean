@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_71.Thm_GlobalTheory_MultIdealExists_exists_isMultIdeal
 -- name    : GlobalTheory.MultIdealExists.exists_isMultIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:48:12.784203+00:00
 -- url     : https://prove2.me/theorems/69717ce8-5b03-5f82-aecc-3b8290b43077

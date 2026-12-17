@@ -49425,30 +49425,30 @@
 {"parent": "CertRandQROM.Supplement.theorem_6_6_correctness", "child": "CertRandQROM_code", "via": ["statement"]}
 {"parent": "CertRandQROM.Supplement.theorem_6_6_correctness", "child": "CommitOpen_Benign_Model", "via": ["statement"]}
 {"parent": "CertRandQROM.Supplement.theorem_6_6_correctness", "child": "ErasureQTanner_noisyProb", "via": ["statement"]}
-{"parent": "CertRandQROM.claim_7_5_few_heavy_codewords", "child": "CertRandQROM_HeavilyQueries", "via": ["statement"]}
-{"parent": "CertRandQROM.claim_7_5_few_heavy_codewords", "child": "CertRandQROM_code", "via": ["statement"]}
-{"parent": "CertRandQROM.claim_7_5_few_heavy_codewords", "child": "TFNPRom_IsListRecoverable", "via": ["statement"]}
-{"parent": "CertRandQROM.corollary_4_2", "child": "CertRandQROM_flipOn", "via": ["statement"]}
-{"parent": "CertRandQROM.corollary_4_2", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
+{"parent": "CertRandQROM.claim_7_5_few_heavy_codewords", "child": "CertRandQROM_HeavilyQueries", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.claim_7_5_few_heavy_codewords", "child": "CertRandQROM_code", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.claim_7_5_few_heavy_codewords", "child": "TFNPRom_IsListRecoverable", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.corollary_4_2", "child": "CertRandQROM_flipOn", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.corollary_4_2", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_3_1_trace_dist_le_euclid", "child": "CommitOpen_Benign_Model", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_3_1_trace_dist_le_euclid", "child": "SqrtQueries.pure_traceDist_le", "via": ["solution"]}
 {"parent": "CertRandQROM.lemma_3_3_query_norms", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
-{"parent": "CertRandQROM.lemma_3_4_swapping", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_4_1_local_stability", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_flipOn", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_queryNorm", "via": ["statement"]}
+{"parent": "CertRandQROM.lemma_3_4_swapping", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_4_1_local_stability", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_flipOn", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_5_2_code_family", "child": "CertRandQROM_code", "via": ["statement"]}
 {"parent": "CertRandQROM.lemma_5_2_code_family", "child": "TFNPRom_IsListRecoverable", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_3_low_entropy_heavy", "child": "CertRandQROM_Event3", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_3_low_entropy_heavy", "child": "ErasureQTanner_noisyProb", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_Event2", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_biasP", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_code", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "ErasureQTanner_noisyProb", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "TFNPRom_IsListRecoverable", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event1", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event2", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event3", "via": ["statement"]}
+{"parent": "CertRandQROM.lemma_7_3_low_entropy_heavy", "child": "CertRandQROM_Event3", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_3_low_entropy_heavy", "child": "ErasureQTanner_noisyProb", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_Event2", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_biasP", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_code", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "ErasureQTanner_noisyProb", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "TFNPRom_IsListRecoverable", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event1", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event2", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event3", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_Event1", "via": ["statement"]}
 {"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_biasP", "via": ["statement"]}
 {"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_code", "via": ["statement"]}
@@ -54503,8 +54503,8 @@
 {"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_ChoiceNetwork", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_cdlpValue", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Asymptotic.dp_le_cdlp", "child": "ChoiceCDLP_Asymptotic_dpValue", "via": ["solution", "statement"]}
-{"parent": "ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["statement"]}
-{"parent": "ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost", "child": "ChoiceCDLP_Efficient_cdlpOptimal", "via": ["statement"]}
+{"parent": "ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
+{"parent": "ChoiceCDLP.Efficient.cdlp_dual_zero_reduced_cost", "child": "ChoiceCDLP_Efficient_cdlpOptimal", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_ChoiceNetwork", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_IsEfficient", "via": ["solution", "statement"]}
 {"parent": "ChoiceCDLP.Efficient.cdlp_positive_time_efficient", "child": "ChoiceCDLP_Efficient_cdlpOptimal", "via": ["solution", "statement"]}

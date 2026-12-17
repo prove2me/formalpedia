@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b8.Thm_UpperTheory_Gal_LocalSmoothExtension_memOp2_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.memOp2_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:06.594407+00:00
 -- url     : https://prove2.me/theorems/2eb810c8-1c24-5a5e-8d91-05ee3775f10f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3c.Thm_GlobalTheory_TwoSeq_Datum_restrictsTo_restrict
 -- name    : GlobalTheory.TwoSeq.Datum.restrictsTo_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:24.858842+00:00
 -- url     : https://prove2.me/theorems/f13c7777-6c41-5443-a286-468de99ef89a

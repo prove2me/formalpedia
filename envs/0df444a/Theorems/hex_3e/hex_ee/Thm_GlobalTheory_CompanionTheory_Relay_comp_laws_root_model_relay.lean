@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ee.Thm_GlobalTheory_CompanionTheory_Relay_comp_laws_root_model_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.comp_laws_root_model_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:52:10.711176+00:00
 -- url     : https://prove2.me/theorems/3eeeff72-e101-5202-bc37-dc679d5d8d0a

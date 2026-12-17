@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_7d.Thm_GlobalTheory_CloFlag_sq_key
 -- name    : GlobalTheory.CloFlag.sq_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:51:43.269772+00:00
 -- url     : https://prove2.me/theorems/9e7d3530-1bc7-5f50-b4a5-5f95b82d5627

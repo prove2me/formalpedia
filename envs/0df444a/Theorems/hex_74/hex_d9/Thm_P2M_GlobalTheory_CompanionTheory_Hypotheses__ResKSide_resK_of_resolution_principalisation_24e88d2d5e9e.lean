@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_d9.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__ResKSide_resK_of_resolution_principalisation_24e88d2d5e9e
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__ResKSide_resK_of_resolution_principalisation_24e88d2d5e9e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:37.599241+00:00
 -- url     : https://prove2.me/theorems/74d9f715-6927-5af4-bd54-e2d9583deced

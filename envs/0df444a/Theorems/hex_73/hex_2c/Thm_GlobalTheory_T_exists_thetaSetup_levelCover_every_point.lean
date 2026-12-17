@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2c.Thm_GlobalTheory_T_exists_thetaSetup_levelCover_every_point
 -- name    : GlobalTheory.T.exists_thetaSetup_levelCover_every_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:31:25.986131+00:00
 -- url     : https://prove2.me/theorems/732c8a53-3127-5dc6-b839-b0093860363e

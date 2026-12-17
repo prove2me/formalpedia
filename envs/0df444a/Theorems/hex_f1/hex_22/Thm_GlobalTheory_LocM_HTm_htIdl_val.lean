@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_22.Thm_GlobalTheory_LocM_HTm_htIdl_val
 -- name    : GlobalTheory.LocM.HTm.htIdl_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:58.397124+00:00
 -- url     : https://prove2.me/theorems/f122114e-0d4a-5d53-845c-29a6f28fb296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_77.Thm_GlobalTheory_LatJet_modelConj_of_deRham
 -- name    : GlobalTheory.LatJet.modelConj_of_deRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:50.608419+00:00
 -- url     : https://prove2.me/theorems/c077f9b0-7d27-53b9-a09a-9e0465aa3769

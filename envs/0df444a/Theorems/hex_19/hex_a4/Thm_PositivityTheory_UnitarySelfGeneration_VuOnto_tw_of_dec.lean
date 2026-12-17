@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a4.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_tw_of_dec
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.tw_of_dec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:38.161222+00:00
 -- url     : https://prove2.me/theorems/19a44091-db22-50a0-a261-fec1cb9d1f87

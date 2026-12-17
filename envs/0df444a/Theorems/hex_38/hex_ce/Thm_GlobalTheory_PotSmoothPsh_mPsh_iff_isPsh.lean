@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ce.Thm_GlobalTheory_PotSmoothPsh_mPsh_iff_isPsh
 -- name    : GlobalTheory.PotSmoothPsh.mPsh_iff_isPsh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:36.15438+00:00
 -- url     : https://prove2.me/theorems/38ce1f30-36bc-5ce6-9614-60d618b13198

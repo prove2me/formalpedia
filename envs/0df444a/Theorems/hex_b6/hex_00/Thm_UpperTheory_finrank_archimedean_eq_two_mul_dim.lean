@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_00.Thm_UpperTheory_finrank_archimedean_eq_two_mul_dim
 -- name    : UpperTheory.finrank_archimedean_eq_two_mul_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:11.137468+00:00
 -- url     : https://prove2.me/theorems/b600b569-20b5-5955-94b3-232534edc954

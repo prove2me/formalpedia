@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ec.Thm_GlobalTheory_TopVal_LevTw_levIs_of_bWit_alt
 -- name    : GlobalTheory.TopVal.LevTw.levIs_of_bWit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:15.904487+00:00
 -- url     : https://prove2.me/theorems/feecbc69-87e9-59bc-9a66-a0d2ee719302

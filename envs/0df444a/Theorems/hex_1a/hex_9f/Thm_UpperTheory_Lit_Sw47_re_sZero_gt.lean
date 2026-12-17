@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9f.Thm_UpperTheory_Lit_Sw47_re_sZero_gt
 -- name    : UpperTheory.Lit.Sw47.re_sZero_gt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:06.200577+00:00
 -- url     : https://prove2.me/theorems/1a9f9704-cc5c-5ef6-b735-d35d050c6a2f

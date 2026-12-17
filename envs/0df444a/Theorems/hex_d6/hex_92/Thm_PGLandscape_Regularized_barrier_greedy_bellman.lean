@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_92.Thm_PGLandscape_Regularized_barrier_greedy_bellman
 -- name    : PGLandscape.Regularized.barrier_greedy_bellman
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:27:30.264803+00:00
 -- url     : https://prove2.me/theorems/d6924987-bac6-4c5d-8bac-03424ec45554

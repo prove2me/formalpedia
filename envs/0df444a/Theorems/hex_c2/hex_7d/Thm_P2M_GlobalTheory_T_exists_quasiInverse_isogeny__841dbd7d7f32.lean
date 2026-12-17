@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7d.Thm_P2M_GlobalTheory_T_exists_quasiInverse_isogeny__841dbd7d7f32
 -- name    : P2M_GlobalTheory_T_exists_quasiInverse_isogeny__841dbd7d7f32
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:39.270308+00:00
 -- url     : https://prove2.me/theorems/c27d134d-1bbd-53f5-a44d-bca917ebb6a6

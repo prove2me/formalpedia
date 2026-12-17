@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d5.Thm_PositivityTheory_Rg_Rsw_sphBound
 -- name    : PositivityTheory.Rg.Rsw.sphBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:49:42.538174+00:00
 -- url     : https://prove2.me/theorems/81d5b558-8e3e-56f6-948e-7ad62a5c6388

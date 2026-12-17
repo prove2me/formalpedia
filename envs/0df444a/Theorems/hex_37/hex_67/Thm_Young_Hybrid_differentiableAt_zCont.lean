@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_67.Thm_Young_Hybrid_differentiableAt_zCont
 -- name    : Young.Hybrid.differentiableAt_zCont
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:49.006168+00:00
 -- url     : https://prove2.me/theorems/376790e2-cd34-5e4f-ae7b-19d4e7de028d

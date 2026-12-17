@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4f.Thm_GlobalTheory_T_auxiliary_set_field_data_congruence
 -- name    : GlobalTheory.T.auxiliary_set_field_data_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:20.912639+00:00
 -- url     : https://prove2.me/theorems/224fd42f-d978-50b4-8856-9bcb2ece7266

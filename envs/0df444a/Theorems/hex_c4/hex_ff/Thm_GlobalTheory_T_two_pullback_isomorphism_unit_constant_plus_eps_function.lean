@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ff.Thm_GlobalTheory_T_two_pullback_isomorphism_unit_constant_plus_eps_function
 -- name    : GlobalTheory.T.two_pullback_isomorphism_unit_constant_plus_eps_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:49.050218+00:00
 -- url     : https://prove2.me/theorems/c4ffdb00-6070-50f6-bd22-89480ae8b6b3

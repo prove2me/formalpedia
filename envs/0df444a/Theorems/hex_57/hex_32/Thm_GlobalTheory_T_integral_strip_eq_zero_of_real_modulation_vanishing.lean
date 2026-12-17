@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_32.Thm_GlobalTheory_T_integral_strip_eq_zero_of_real_modulation_vanishing
 -- name    : GlobalTheory.T.integral_strip_eq_zero_of_real_modulation_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:19.74688+00:00
 -- url     : https://prove2.me/theorems/5732e633-289d-53bb-8139-195ad1a624fc

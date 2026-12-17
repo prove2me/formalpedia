@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_18.Thm_GlobalTheory_UMin_pCrd_of_symAt
 -- name    : GlobalTheory.UMin.pCrd_of_symAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:59:20.631396+00:00
 -- url     : https://prove2.me/theorems/a218b0a0-e323-5038-a5f7-d8175b1f762e

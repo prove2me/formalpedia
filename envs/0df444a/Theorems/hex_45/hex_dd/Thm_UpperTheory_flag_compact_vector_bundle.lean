@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_dd.Thm_UpperTheory_flag_compact_vector_bundle
 -- name    : UpperTheory.flag_compact_vector_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:01.358289+00:00
 -- url     : https://prove2.me/theorems/45ddb34c-4534-5b92-b4d7-c7baed2ac707

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_torsionAlong_of_fullTorsion
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.torsionAlong_of_fullTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:53:20.202491+00:00
 -- url     : https://prove2.me/theorems/22e83385-14a9-5114-8b71-d725323f7c57

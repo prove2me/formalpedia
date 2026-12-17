@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5f.Thm_PGLandscape_Regularized_barrier_greedy_near_optimal
 -- name    : PGLandscape.Regularized.barrier_greedy_near_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T05:28:56.168826+00:00
 -- url     : https://prove2.me/theorems/4b5f32dd-4b78-4e77-b304-bcedb382ad2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_dc.Thm_GlobalTheory_T_raynaud_lineBundle_relAmple_of_generic_semiAbelian
 -- name    : GlobalTheory.T.raynaud_lineBundle_relAmple_of_generic_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:05.344431+00:00
 -- url     : https://prove2.me/theorems/94dc4ae4-6bc2-5e2f-9aa2-f6da4cd774a1

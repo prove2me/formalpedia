@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_47.Thm_PositivityTheory_Xgn_NumericalTriviality_quot_eig_dual
 -- name    : PositivityTheory.Xgn.NumericalTriviality.quot_eig_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:18.092434+00:00
 -- url     : https://prove2.me/theorems/02476f86-6964-5925-9b66-0942538fad27

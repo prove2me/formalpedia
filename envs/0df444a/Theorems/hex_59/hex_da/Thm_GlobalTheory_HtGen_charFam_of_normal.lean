@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_da.Thm_GlobalTheory_HtGen_charFam_of_normal
 -- name    : GlobalTheory.HtGen.charFam_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:15.490485+00:00
 -- url     : https://prove2.me/theorems/59dad6d4-4800-5a4e-8577-213aa2ab7723

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_2c.Thm_GlobalTheory_T_unitaryModuli_finite_points_with_given_polarisedFibre
 -- name    : GlobalTheory.T.unitaryModuli_finite_points_with_given_polarisedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:49:56.470822+00:00
 -- url     : https://prove2.me/theorems/392c3d7e-7508-55ec-825b-627f2d5e31e9

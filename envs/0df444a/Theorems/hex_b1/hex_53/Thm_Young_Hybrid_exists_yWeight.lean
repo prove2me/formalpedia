@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_53.Thm_Young_Hybrid_exists_yWeight
 -- name    : Young.Hybrid.exists_yWeight
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:51.744615+00:00
 -- url     : https://prove2.me/theorems/b1531b9c-5b46-5f56-99a4-975cf4f81c5d

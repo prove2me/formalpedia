@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_11.Thm_GlobalTheory_DualCon_Model_ell_rep
 -- name    : GlobalTheory.DualCon.Model.ell_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:51.404635+00:00
 -- url     : https://prove2.me/theorems/db115113-4afb-5f99-a619-b900e8fa9c41

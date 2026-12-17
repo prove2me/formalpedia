@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P67.sample_and_gate_complexity
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T00:31:19.225166+00:00
 -- url     : https://prove2.me/submissions/5bdd1c4e-1cbb-497e-bb39-a269c0a0ee6f
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_15.hex_cf.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_finite_copy_emulator
 import Theorems.hex_f1.hex_d4.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_ideal_spectral_error

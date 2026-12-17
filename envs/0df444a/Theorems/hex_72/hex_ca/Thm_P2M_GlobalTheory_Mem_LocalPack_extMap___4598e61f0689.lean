@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ca.Thm_P2M_GlobalTheory_Mem_LocalPack_extMap___4598e61f0689
 -- name    : P2M_GlobalTheory_Mem_LocalPack_extMap___4598e61f0689
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:30.746397+00:00
 -- url     : https://prove2.me/theorems/72cadc0d-b1e0-534d-87e2-a4c15919ed8e

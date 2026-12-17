@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8f.Thm_GlobalTheory_AmpleCut_exists_irreducible_diff_NV
 -- name    : GlobalTheory.AmpleCut.exists_irreducible_diff_NV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:08.668242+00:00
 -- url     : https://prove2.me/theorems/208f4717-a1df-535e-80c1-040a8def66ad

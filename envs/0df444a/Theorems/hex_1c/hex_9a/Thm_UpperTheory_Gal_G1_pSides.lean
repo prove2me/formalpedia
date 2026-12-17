@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9a.Thm_UpperTheory_Gal_G1_pSides
 -- name    : UpperTheory.Gal.G1.pSides
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:35.30774+00:00
 -- url     : https://prove2.me/theorems/1c9a13b7-8a80-5291-88e6-04b0eb220ce2

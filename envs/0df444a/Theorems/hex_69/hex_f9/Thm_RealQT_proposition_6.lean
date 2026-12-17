@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f9.Thm_RealQT_proposition_6
 -- name    : RealQT.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:41.694502+00:00
 -- url     : https://prove2.me/theorems/69f95769-b949-5949-b847-7df35eb4eb10

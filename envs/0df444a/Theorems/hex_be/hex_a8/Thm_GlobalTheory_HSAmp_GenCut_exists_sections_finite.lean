@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a8.Thm_GlobalTheory_HSAmp_GenCut_exists_sections_finite
 -- name    : GlobalTheory.HSAmp.GenCut.exists_sections_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:58.411483+00:00
 -- url     : https://prove2.me/theorems/bea85d85-3cc6-5caf-933f-d47c25d6d66d

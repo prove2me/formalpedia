@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_c8.Thm_Formalism_L2_KerInert_ScalM_mInv_fdAtL
 -- name    : Formalism.L2.KerInert.ScalM.mInv_fdAtL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:15.276835+00:00
 -- url     : https://prove2.me/theorems/20c88154-07cd-5001-9570-f2dfec65c5a1

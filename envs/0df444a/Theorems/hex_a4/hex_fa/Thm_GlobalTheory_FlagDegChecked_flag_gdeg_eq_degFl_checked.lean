@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fa.Thm_GlobalTheory_FlagDegChecked_flag_gdeg_eq_degFl_checked
 -- name    : GlobalTheory.FlagDegChecked.flag_gdeg_eq_degFl_checked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:57.269895+00:00
 -- url     : https://prove2.me/theorems/a4fa1b89-0b47-572c-882a-179787fcf24f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_de.Thm_GlobalTheory_BigTop_lamLow_of_classicalTheorems
 -- name    : GlobalTheory.BigTop.lamLow_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:13.195753+00:00
 -- url     : https://prove2.me/theorems/d3dee307-b564-5d42-b8b8-b474b34ea2f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_52.Thm_GlobalTheory_T_torus_action_model_coordinates
 -- name    : GlobalTheory.T.torus_action_model_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:17:27.973179+00:00
 -- url     : https://prove2.me/theorems/5d52b38f-5a90-5eb4-9e68-30f02f3dc927

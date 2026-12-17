@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1d.Thm_UpperTheory_tangent_basis_change_torsion_character
 -- name    : UpperTheory.tangent_basis_change_torsion_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:52.38811+00:00
 -- url     : https://prove2.me/theorems/6a1dd207-c747-5b9b-bb2b-714fa75c92de

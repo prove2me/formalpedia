@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c1.Thm_GlobalTheory_ClopenPush_isPotential_pot_up
 -- name    : GlobalTheory.ClopenPush.isPotential_pot_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:58.880433+00:00
 -- url     : https://prove2.me/theorems/09c1aac8-9d1c-57d0-a5af-22387fcdd5aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a0.Thm_UpperTheory_Gal_G3_pKSNice
 -- name    : UpperTheory.Gal.G3.pKSNice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:02.597175+00:00
 -- url     : https://prove2.me/theorems/daa068d1-eb52-591e-9580-46eee63136e3

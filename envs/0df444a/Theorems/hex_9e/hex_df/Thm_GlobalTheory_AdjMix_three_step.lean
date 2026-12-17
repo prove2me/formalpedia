@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_df.Thm_GlobalTheory_AdjMix_three_step
 -- name    : GlobalTheory.AdjMix.three_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:23.632355+00:00
 -- url     : https://prove2.me/theorems/9edf834b-146e-5b76-93ed-b99b239305b8

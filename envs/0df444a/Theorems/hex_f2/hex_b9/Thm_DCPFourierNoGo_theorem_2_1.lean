@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b9.Thm_DCPFourierNoGo_theorem_2_1
 -- name    : DCPFourierNoGo.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:06.420695+00:00
 -- url     : https://prove2.me/theorems/f2b91516-3594-522a-bae8-b3ddddd0ba8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a0.Thm_UpperTheory_padic_coordinate_infimum
 -- name    : UpperTheory.padic_coordinate_infimum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:48.414041+00:00
 -- url     : https://prove2.me/theorems/dba04525-72c3-5beb-be15-9e55b49a0049

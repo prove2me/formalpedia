@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_46.Thm_GlobalTheory_TorRef_blowExSt
 -- name    : GlobalTheory.TorRef.blowExSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:03.152626+00:00
 -- url     : https://prove2.me/theorems/db468cc0-d001-56f0-aee1-8ab1114c7ee5

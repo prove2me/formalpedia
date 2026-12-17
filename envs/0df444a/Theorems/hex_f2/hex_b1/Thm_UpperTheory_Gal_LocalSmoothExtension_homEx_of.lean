@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b1.Thm_UpperTheory_Gal_LocalSmoothExtension_homEx_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.homEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:17.356519+00:00
 -- url     : https://prove2.me/theorems/f2b16455-09c5-53a4-9079-31394e75bac4

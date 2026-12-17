@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_8f.Thm_KDistinctLB_claim_3_7
 -- name    : KDistinctLB.claim_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:01.277139+00:00
 -- url     : https://prove2.me/theorems/678f487b-209c-585f-be17-3ad9b91fc4ae

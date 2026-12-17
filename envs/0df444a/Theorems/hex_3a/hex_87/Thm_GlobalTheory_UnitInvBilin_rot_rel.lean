@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_87.Thm_GlobalTheory_UnitInvBilin_rot_rel
 -- name    : GlobalTheory.UnitInvBilin.rot_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:44.296201+00:00
 -- url     : https://prove2.me/theorems/3a871994-ee79-5251-ae22-7480cc1e3dbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_7a.Thm_GlobalTheory_LevPin_exists_cofactor
 -- name    : GlobalTheory.LevPin.exists_cofactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:39.885589+00:00
 -- url     : https://prove2.me/theorems/167a8cd3-36a4-5feb-9c9b-098d24a33937

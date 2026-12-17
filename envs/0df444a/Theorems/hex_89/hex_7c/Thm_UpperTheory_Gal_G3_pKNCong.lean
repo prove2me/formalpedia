@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7c.Thm_UpperTheory_Gal_G3_pKNCong
 -- name    : UpperTheory.Gal.G3.pKNCong
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:18.591976+00:00
 -- url     : https://prove2.me/theorems/897c81f4-e6b4-598f-895a-046017f85c33

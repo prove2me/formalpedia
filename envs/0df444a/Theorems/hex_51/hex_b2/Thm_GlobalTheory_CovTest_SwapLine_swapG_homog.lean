@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b2.Thm_GlobalTheory_CovTest_SwapLine_swapG_homog
 -- name    : GlobalTheory.CovTest.SwapLine.swapG_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:10.388551+00:00
 -- url     : https://prove2.me/theorems/51b2a300-1f9c-5d54-9d7d-edf8b8471189

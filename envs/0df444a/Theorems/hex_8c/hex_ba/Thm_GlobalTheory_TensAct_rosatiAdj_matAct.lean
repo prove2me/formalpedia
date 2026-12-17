@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_ba.Thm_GlobalTheory_TensAct_rosatiAdj_matAct
 -- name    : GlobalTheory.TensAct.rosatiAdj_matAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:59.192007+00:00
 -- url     : https://prove2.me/theorems/8cba7fa9-cb06-5033-a4ba-0a6fa3dd1c98

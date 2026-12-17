@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_74.Thm_GlobalTheory_ModelAmpleExt_relAmple_of_generic
 -- name    : GlobalTheory.ModelAmpleExt.relAmple_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:47:47.51273+00:00
 -- url     : https://prove2.me/theorems/1674e723-e581-54d9-8df2-2cbca588de47

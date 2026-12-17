@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_99.Thm_Formalism_L2_Ker_ambOf_ofCar
 -- name    : Formalism.L2.Ker.ambOf_ofCar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:46.830626+00:00
 -- url     : https://prove2.me/theorems/e899180e-40ec-5c85-abe3-e5b84ab1f4c5

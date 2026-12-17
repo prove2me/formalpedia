@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d2.Thm_ProjSchedTW_StableSchedules_uniform_shifts_suffice
 -- name    : ProjSchedTW.StableSchedules.uniform_shifts_suffice
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T01:14:33.889503+00:00
 -- url     : https://prove2.me/theorems/11d2faa6-9471-40da-9c28-9ea5bda8cd60

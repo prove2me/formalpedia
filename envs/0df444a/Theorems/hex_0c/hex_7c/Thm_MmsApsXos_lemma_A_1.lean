@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7c.Thm_MmsApsXos_lemma_A_1
 -- name    : MmsApsXos.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:21:02.003369+00:00
 -- url     : https://prove2.me/theorems/0c7c6cc4-b85a-5270-ab3b-9b6a09d7d5d7

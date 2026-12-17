@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8d.Thm_GlobalTheory_ConstLat_EigenMinor_graded_minor_log_eigen
 -- name    : GlobalTheory.ConstLat.EigenMinor.graded_minor_log_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:59.564836+00:00
 -- url     : https://prove2.me/theorems/7c8d41ea-a353-5847-9da0-9459514efda2

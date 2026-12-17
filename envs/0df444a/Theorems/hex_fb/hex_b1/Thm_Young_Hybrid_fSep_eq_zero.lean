@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b1.Thm_Young_Hybrid_fSep_eq_zero
 -- name    : Young.Hybrid.fSep_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:05.657814+00:00
 -- url     : https://prove2.me/theorems/fbb187ff-2a48-5617-90fc-a6202d23ab84

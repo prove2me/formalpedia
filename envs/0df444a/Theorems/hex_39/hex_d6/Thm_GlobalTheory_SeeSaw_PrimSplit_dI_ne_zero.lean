@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d6.Thm_GlobalTheory_SeeSaw_PrimSplit_dI_ne_zero
 -- name    : GlobalTheory.SeeSaw.PrimSplit.dI_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:34.604327+00:00
 -- url     : https://prove2.me/theorems/39d627c1-e691-5019-b7be-f5fec689bc27

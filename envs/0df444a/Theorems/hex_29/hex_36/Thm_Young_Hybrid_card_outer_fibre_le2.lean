@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_36.Thm_Young_Hybrid_card_outer_fibre_le2
 -- name    : Young.Hybrid.card_outer_fibre_le2
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:54.223916+00:00
 -- url     : https://prove2.me/theorems/29360f57-d0f8-5539-85f5-746aadb37335

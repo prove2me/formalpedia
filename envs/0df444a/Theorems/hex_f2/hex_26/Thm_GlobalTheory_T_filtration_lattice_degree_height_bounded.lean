@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_26.Thm_GlobalTheory_T_filtration_lattice_degree_height_bounded
 -- name    : GlobalTheory.T.filtration_lattice_degree_height_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:19.342962+00:00
 -- url     : https://prove2.me/theorems/f2262ba5-8a6a-5e67-a8de-0464894ba415

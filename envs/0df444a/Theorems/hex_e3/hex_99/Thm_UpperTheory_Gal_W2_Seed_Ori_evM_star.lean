@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_99.Thm_UpperTheory_Gal_W2_Seed_Ori_evM_star
 -- name    : UpperTheory.Gal.W2.Seed.Ori.evM_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:24.188121+00:00
 -- url     : https://prove2.me/theorems/e3996575-2685-56f9-ba65-97b86dcb6856

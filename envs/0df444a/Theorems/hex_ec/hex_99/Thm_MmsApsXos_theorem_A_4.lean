@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_99.Thm_MmsApsXos_theorem_A_4
 -- name    : MmsApsXos.theorem_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:31:34.253134+00:00
 -- url     : https://prove2.me/theorems/ec992f30-7352-5899-a167-2bf14132bf9a

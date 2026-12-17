@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d2.Thm_GlobalTheory_T_standardPairSecondMember_eq_prod_local_gridBases
 -- name    : GlobalTheory.T.standardPairSecondMember_eq_prod_local_gridBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:42.040719+00:00
 -- url     : https://prove2.me/theorems/20d277e5-a3b5-5994-9eea-2777d8e74834

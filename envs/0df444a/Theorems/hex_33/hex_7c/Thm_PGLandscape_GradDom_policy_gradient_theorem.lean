@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7c.Thm_PGLandscape_GradDom_policy_gradient_theorem
 -- name    : PGLandscape.GradDom.policy_gradient_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T06:27:54.131081+00:00
 -- url     : https://prove2.me/theorems/337ce39a-9b83-48d0-89bc-57741981ccd4

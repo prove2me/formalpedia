@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_cc.Thm_GlobalTheory_T_full_intersection_height_bound
 -- name    : GlobalTheory.T.full_intersection_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:59.568963+00:00
 -- url     : https://prove2.me/theorems/0fcc2ac9-e11a-5ca7-aab5-f8e53c73110c

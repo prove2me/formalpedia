@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ce.Thm_GlobalTheory_T_exists_chevalley_correction_over_proper_fibre
 -- name    : GlobalTheory.T.exists_chevalley_correction_over_proper_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:23.692738+00:00
 -- url     : https://prove2.me/theorems/a3cee5b5-e52f-54aa-8cdc-5a043519d4b4

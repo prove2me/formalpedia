@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_14.Thm_SheetDecomposition_mu_flag_side
 -- name    : SheetDecomposition.mu_flag_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:14.331178+00:00
 -- url     : https://prove2.me/theorems/7514fd83-4911-5dec-b184-44d4b1f2a5c0

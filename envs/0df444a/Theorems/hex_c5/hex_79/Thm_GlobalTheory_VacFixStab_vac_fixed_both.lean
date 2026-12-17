@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_79.Thm_GlobalTheory_VacFixStab_vac_fixed_both
 -- name    : GlobalTheory.VacFixStab.vac_fixed_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:15.941355+00:00
 -- url     : https://prove2.me/theorems/c5791dc0-81f0-5dfa-a6f5-6bee55d70291

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_34.Thm_UpperTheory_Gal_W2_trDual_of
 -- name    : UpperTheory.Gal.W2.trDual_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:30.652508+00:00
 -- url     : https://prove2.me/theorems/0f346ed4-ea8f-54ee-b34b-37cd2905f97e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_eb.Thm_GlobalTheory_DualCon_Model_liftAt_baseChange
 -- name    : GlobalTheory.DualCon.Model.liftAt_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:06.711153+00:00
 -- url     : https://prove2.me/theorems/dceba903-ea1f-5547-9adc-706e65fbba91

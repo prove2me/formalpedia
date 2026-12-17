@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_30.Thm_UpperTheory_Dv_Thin_exists_large
 -- name    : UpperTheory.Dv.Thin.exists_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:04.43996+00:00
 -- url     : https://prove2.me/theorems/30300465-407b-577c-9193-a9e0d7740e2c

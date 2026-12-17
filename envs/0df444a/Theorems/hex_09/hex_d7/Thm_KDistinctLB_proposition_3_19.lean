@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d7.Thm_KDistinctLB_proposition_3_19
 -- name    : KDistinctLB.proposition_3_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:57.966081+00:00
 -- url     : https://prove2.me/theorems/09d7b09c-404a-5da0-b386-e46ac7db0e29

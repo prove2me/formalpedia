@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_46.Thm_GlobalTheory_T_extend_regularThetaSection_any_fractionField
 -- name    : GlobalTheory.T.extend_regularThetaSection_any_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:10.223639+00:00
 -- url     : https://prove2.me/theorems/8c4673ff-498b-5752-a678-dd65f648cc72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_af.Thm_GlobalTheory_CompanionTheory_Relay_arith_variety_prime_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.arith_variety_prime_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:16:59.276484+00:00
 -- url     : https://prove2.me/theorems/afafd125-220b-5462-bb6a-aa5b95b4600b

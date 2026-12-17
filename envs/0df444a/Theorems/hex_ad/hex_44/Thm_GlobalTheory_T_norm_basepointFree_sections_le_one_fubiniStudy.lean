@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_44.Thm_GlobalTheory_T_norm_basepointFree_sections_le_one_fubiniStudy
 -- name    : GlobalTheory.T.norm_basepointFree_sections_le_one_fubiniStudy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:49.011789+00:00
 -- url     : https://prove2.me/theorems/ad44ce61-2b59-5562-846f-b7d119b712dd

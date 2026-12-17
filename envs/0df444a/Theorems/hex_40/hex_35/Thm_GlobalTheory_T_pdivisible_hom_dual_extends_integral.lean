@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_35.Thm_GlobalTheory_T_pdivisible_hom_dual_extends_integral
 -- name    : GlobalTheory.T.pdivisible_hom_dual_extends_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:32.314393+00:00
 -- url     : https://prove2.me/theorems/40356d30-8fa8-56e8-acc5-08130587ddfc

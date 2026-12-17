@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1f.Thm_GlobalTheory_MixDens_exists_cell_charts
 -- name    : GlobalTheory.MixDens.exists_cell_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:24:43.670672+00:00
 -- url     : https://prove2.me/theorems/6e1f304a-300b-5eb7-939a-9f365e45ed42

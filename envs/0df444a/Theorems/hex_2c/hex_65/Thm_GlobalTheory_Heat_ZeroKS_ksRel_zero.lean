@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_65.Thm_GlobalTheory_Heat_ZeroKS_ksRel_zero
 -- name    : GlobalTheory.Heat.ZeroKS.ksRel_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:08.035484+00:00
 -- url     : https://prove2.me/theorems/2c658c44-7e36-5847-9061-6e59e530b1e0

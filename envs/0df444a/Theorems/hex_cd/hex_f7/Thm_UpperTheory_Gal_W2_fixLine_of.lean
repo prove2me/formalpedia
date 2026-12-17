@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f7.Thm_UpperTheory_Gal_W2_fixLine_of
 -- name    : UpperTheory.Gal.W2.fixLine_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:17.968846+00:00
 -- url     : https://prove2.me/theorems/cdf7a62b-27f7-5b05-9172-a4be3012cc7f

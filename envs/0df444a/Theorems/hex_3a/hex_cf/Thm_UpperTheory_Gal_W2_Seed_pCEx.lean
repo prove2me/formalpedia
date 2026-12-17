@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_cf.Thm_UpperTheory_Gal_W2_Seed_pCEx
 -- name    : UpperTheory.Gal.W2.Seed.pCEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:22.658941+00:00
 -- url     : https://prove2.me/theorems/3acf6ef4-1611-5476-9461-c477fb70558f

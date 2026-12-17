@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8b.Thm_UpperTheory_Gal_W2_Seed_HdSign_holds
 -- name    : UpperTheory.Gal.W2.Seed.HdSign_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:14.586802+00:00
 -- url     : https://prove2.me/theorems/9f8b109f-afc7-5880-81cb-b82745142ce0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_93.Thm_Young_Hybrid_norm_deltaFac_le
 -- name    : Young.Hybrid.norm_deltaFac_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:36.803597+00:00
 -- url     : https://prove2.me/theorems/6693ce3d-1dc1-5641-b969-e83c7dd5f148

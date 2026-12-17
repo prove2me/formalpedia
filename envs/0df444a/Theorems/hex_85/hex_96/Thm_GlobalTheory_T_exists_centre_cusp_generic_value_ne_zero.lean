@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_96.Thm_GlobalTheory_T_exists_centre_cusp_generic_value_ne_zero
 -- name    : GlobalTheory.T.exists_centre_cusp_generic_value_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:13.577074+00:00
 -- url     : https://prove2.me/theorems/859693dd-a9fc-5da9-b03c-ad9c35c8d84a

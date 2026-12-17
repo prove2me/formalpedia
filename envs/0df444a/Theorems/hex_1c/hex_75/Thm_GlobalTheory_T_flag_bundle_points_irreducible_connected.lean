@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_75.Thm_GlobalTheory_T_flag_bundle_points_irreducible_connected
 -- name    : GlobalTheory.T.flag_bundle_points_irreducible_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:12.895994+00:00
 -- url     : https://prove2.me/theorems/1c75392e-89cf-5de6-9f37-b99f82dda190

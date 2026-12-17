@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_6a.Thm_GlobalTheory_T_psi_square_even_terms_correspond_transport
 -- name    : GlobalTheory.T.psi_square_even_terms_correspond_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:44.838327+00:00
 -- url     : https://prove2.me/theorems/246a63b1-9aaa-581c-8181-200e53ae9cdb

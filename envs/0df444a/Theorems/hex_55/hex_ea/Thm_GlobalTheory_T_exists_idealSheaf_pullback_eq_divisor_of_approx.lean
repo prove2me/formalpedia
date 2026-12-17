@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ea.Thm_GlobalTheory_T_exists_idealSheaf_pullback_eq_divisor_of_approx
 -- name    : GlobalTheory.T.exists_idealSheaf_pullback_eq_divisor_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:31.446238+00:00
 -- url     : https://prove2.me/theorems/55eabef2-e882-59bf-98b0-4629660fb706

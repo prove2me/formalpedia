@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_32.Thm_UpperTheory_GalN_V_winC_of_unitary
 -- name    : UpperTheory.GalN.V.winC_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:26.570397+00:00
 -- url     : https://prove2.me/theorems/04324944-6fb7-58ba-bc52-38702c5d73f4

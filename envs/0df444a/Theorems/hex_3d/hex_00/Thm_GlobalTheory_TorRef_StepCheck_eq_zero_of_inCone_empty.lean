@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_00.Thm_GlobalTheory_TorRef_StepCheck_eq_zero_of_inCone_empty
 -- name    : GlobalTheory.TorRef.StepCheck.eq_zero_of_inCone_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:22.204478+00:00
 -- url     : https://prove2.me/theorems/3d00f184-6678-5c84-9e6e-8b86d191eabd

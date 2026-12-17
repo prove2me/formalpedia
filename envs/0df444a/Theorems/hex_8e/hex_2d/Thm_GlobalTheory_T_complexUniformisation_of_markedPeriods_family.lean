@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2d.Thm_GlobalTheory_T_complexUniformisation_of_markedPeriods_family
 -- name    : GlobalTheory.T.complexUniformisation_of_markedPeriods_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:55.482393+00:00
 -- url     : https://prove2.me/theorems/8e2d731f-6477-5841-8d23-bd95d4674a6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_13.Thm_MmsApsXos_theorem_A_3
 -- name    : MmsApsXos.theorem_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:02.910863+00:00
 -- url     : https://prove2.me/theorems/81137648-42a9-5865-aa94-b9edbe6c5efc

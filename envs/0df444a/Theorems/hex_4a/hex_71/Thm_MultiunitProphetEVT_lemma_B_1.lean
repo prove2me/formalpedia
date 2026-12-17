@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_71.Thm_MultiunitProphetEVT_lemma_B_1
 -- name    : MultiunitProphetEVT.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:59.737133+00:00
 -- url     : https://prove2.me/theorems/4a710f9e-241d-55bc-8968-57dd78aadaef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9c.Thm_GlobalTheory_PhaseOneOnto_phase_mem_coefField
 -- name    : GlobalTheory.PhaseOneOnto.phase_mem_coefField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:15:10.240608+00:00
 -- url     : https://prove2.me/theorems/c29c5c4e-0e75-53b2-a621-440c211ddf25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9f.Thm_GlobalTheory_T_torsion_group_endomorphism_lift
 -- name    : GlobalTheory.T.torsion_group_endomorphism_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:20.194761+00:00
 -- url     : https://prove2.me/theorems/889faab7-a489-5fdc-8372-92b583d28eae

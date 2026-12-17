@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_02.Thm_Young_Hybrid_differentiableAt_deltaFac
 -- name    : Young.Hybrid.differentiableAt_deltaFac
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:31.001475+00:00
 -- url     : https://prove2.me/theorems/810257b9-5543-5acb-af94-4ce0f34b1bf6

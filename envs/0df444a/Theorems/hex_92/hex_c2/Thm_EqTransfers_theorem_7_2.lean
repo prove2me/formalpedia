@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c2.Thm_EqTransfers_theorem_7_2
 -- name    : EqTransfers.theorem_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:04:54.851319+00:00
 -- url     : https://prove2.me/theorems/92c29349-7db1-5409-8615-fcb803dea213

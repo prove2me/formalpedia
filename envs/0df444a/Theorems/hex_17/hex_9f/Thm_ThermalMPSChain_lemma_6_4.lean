@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9f.Thm_ThermalMPSChain_lemma_6_4
 -- name    : ThermalMPSChain.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:48:26.867479+00:00
 -- url     : https://prove2.me/theorems/179ffee5-a4a1-5eff-a7b1-8bd0e0680211

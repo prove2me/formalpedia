@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_51.Thm_PositivityTheory_Rg_Sw_Glob_lIrho
 -- name    : PositivityTheory.Rg.Sw.Glob.lIrho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:45:00.194569+00:00
 -- url     : https://prove2.me/theorems/d151f53b-638e-5725-90fb-429890c017fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_51.Thm_GlobalTheory_AdForm_LiveModel_top_subsingleton
 -- name    : GlobalTheory.AdForm.LiveModel.top_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:31.712239+00:00
 -- url     : https://prove2.me/theorems/f1512327-92c7-5b4c-a641-ce969c399bce

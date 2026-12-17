@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b5.Thm_GlobalTheory_SeeSaw_TopLevel_topLev_std
 -- name    : GlobalTheory.SeeSaw.TopLevel.topLev_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:44.408692+00:00
 -- url     : https://prove2.me/theorems/46b549ed-c816-573b-9790-b991c48ba9d0

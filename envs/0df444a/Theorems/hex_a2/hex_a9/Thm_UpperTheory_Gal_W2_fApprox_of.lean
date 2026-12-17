@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a9.Thm_UpperTheory_Gal_W2_fApprox_of
 -- name    : UpperTheory.Gal.W2.fApprox_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:45.180094+00:00
 -- url     : https://prove2.me/theorems/a2a9094b-f12d-5583-90a8-e5eca42b0b36

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Intakethird100.P67.controlled_swap_history_dilation
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-17T05:18:52.643296+00:00
 -- url     : https://prove2.me/submissions/1d56ee0a-f754-4547-90c0-31eb92254408
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_34.hex_49.Thm_QAlgorithms_Papers_Independent_Intakethird100_P67_register_pulse_history
 import Definitions.hex_c6.hex_01.Def_QAlgorithms_Papers_Independent_Intakethird100_P67

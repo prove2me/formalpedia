@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_95.Thm_GlobalTheory_TermScales_isAt_congr
 -- name    : GlobalTheory.TermScales.isAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:31:23.110513+00:00
 -- url     : https://prove2.me/theorems/da955775-63a7-5cf5-8883-ec663c2e781f

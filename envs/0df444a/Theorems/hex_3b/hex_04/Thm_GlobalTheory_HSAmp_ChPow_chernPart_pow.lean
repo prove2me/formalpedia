@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_04.Thm_GlobalTheory_HSAmp_ChPow_chernPart_pow
 -- name    : GlobalTheory.HSAmp.ChPow.chernPart_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:00.111498+00:00
 -- url     : https://prove2.me/theorems/3b0409b5-bcaa-5f2d-b095-710d9ce555cc

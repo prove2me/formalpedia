@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_21.Thm_Young_Hybrid_hasDerivAt_gammaFac_mul_gfL
 -- name    : Young.Hybrid.hasDerivAt_gammaFac_mul_gfL
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:18:59.989103+00:00
 -- url     : https://prove2.me/theorems/0e213100-ac78-537f-aa76-61f3c42d95ea

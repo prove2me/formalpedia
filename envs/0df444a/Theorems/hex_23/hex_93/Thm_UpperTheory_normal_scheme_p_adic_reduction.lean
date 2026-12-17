@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_93.Thm_UpperTheory_normal_scheme_p_adic_reduction
 -- name    : UpperTheory.normal_scheme_p_adic_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:46.058595+00:00
 -- url     : https://prove2.me/theorems/2393b359-d97f-5261-92ea-7028b072f9da

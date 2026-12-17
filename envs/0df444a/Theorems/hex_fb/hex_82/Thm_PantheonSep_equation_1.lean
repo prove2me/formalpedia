@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_82.Thm_PantheonSep_equation_1
 -- name    : PantheonSep.equation_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:44:08.906977+00:00
 -- url     : https://prove2.me/theorems/fb8280e5-bc12-5253-aef0-045999ed0053

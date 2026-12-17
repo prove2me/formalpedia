@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b0.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_cutTail
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.cutTail
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:46.902874+00:00
 -- url     : https://prove2.me/theorems/f6b02f71-2145-5f75-b30e-301ec2b2da27

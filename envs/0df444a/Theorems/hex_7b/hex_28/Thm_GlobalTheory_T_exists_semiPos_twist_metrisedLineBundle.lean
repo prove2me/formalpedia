@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_28.Thm_GlobalTheory_T_exists_semiPos_twist_metrisedLineBundle
 -- name    : GlobalTheory.T.exists_semiPos_twist_metrisedLineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:03.815981+00:00
 -- url     : https://prove2.me/theorems/7b2811b5-e71c-5b2e-a687-4b0c2fe83a6c

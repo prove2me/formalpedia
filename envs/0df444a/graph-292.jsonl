@@ -2544,14 +2544,14 @@
 {"parent": "GlobalTheory.QTw.Join.xi_eq_xiOff_mul", "child": "Formalism.IndefR.LatticeTransfer.Lat.Tr.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QTw.Join.xi_eq_xiOff_mul", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QTw.Join.xi_eq_xiOff_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RescOne", "via": ["solution", "statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_SupremumConstantLogBound", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_CovolumeRatioIdentity", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FieldOfDefinitionDescentProp", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberUpperBoundAlt", "via": ["statement"]}
-{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_PlugPairs", "via": ["statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_SupremumConstantLogBound", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_CovolumeRatioIdentity", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FieldOfDefinitionDescentProp", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberUpperBoundAlt", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.Plug.tamagawa_pairs_product", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_PlugPairs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.sections_move_integral", "child": "GlobalTheory.WeightPoint.HasWtGen.inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.sections_move_integral", "child": "GlobalTheory.GroupGlue.MulCompat.inv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.sections_move_integral", "child": "GlobalTheory.UU.IsWt.inv", "via": ["solution", "statement"]}
@@ -3074,31 +3074,31 @@
 {"parent": "GlobalTheory.Poinc.SepLam.mem_of_forall_mem_sup_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FourierTermSystemLamOfExactClassSums", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.SepLam.mem_of_forall_mem_sup_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeastVectorUniqueInClassModStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k1397", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TupleFreeLevelLeCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.BranchingSystems.Sys.box", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdAtKStdOfTwist", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceProjectionEqOfPrimeComponentEq", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepBeforeLastEqSSucc", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "GlobalTheory.FinPl.TamePlaces.tame", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueGeometryTupleFreeValue", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueGeometryTwistLocalData", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnKernelDataCompatibleStepCharts", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "GlobalTheory.Segre.Embeds.box", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsFiniteAdeleProjectionIntegralReduction", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.NormUnitaryCountingLemmas.Final.h2", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TwistPrimeRationalCosetSameOrbitIffLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousSwapR", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "GlobalTheory.TangentRigid.Top.cast", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BcPrVMemLevelVLOfMoves", "via": ["statement"]}
-{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TupleFreeLevelLeCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.BranchingSystems.Sys.box", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdAtKStdOfTwist", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SplitPlaceProjectionEqOfPrimeComponentEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_StepBeforeLastEqSSucc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.IndefR.Cx.CxCore.h2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "GlobalTheory.FinPl.TamePlaces.tame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueGeometryTupleFreeValue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TrueGeometryTwistLocalData", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnKernelDataCompatibleStepCharts", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "GlobalTheory.Segre.Embeds.box", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsFiniteAdeleProjectionIntegralReduction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.NormUnitaryCountingLemmas.Final.h2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_HarishChandraModulesOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_TwistPrimeRationalCosetSameOrbitIffLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ContinuousSwapR", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "GlobalTheory.TangentRigid.Top.cast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BcPrVMemLevelVLOfMoves", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PenLoc.level_iff_relax", "child": "Formalism.NormUnitaryCountingLemmas.Final.h1", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp22_k0150", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.eq_sum_of_isIntegral_genericChart", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.eq_sum_of_isIntegral_genericChart", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_GlobalTheory_TorRef_StepCheck_resInt_eval
 -- name    : GlobalTheory.TorRef.StepCheck.resInt_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:25.019957+00:00
 -- url     : https://prove2.me/theorems/5bcc0409-816d-5c0f-8a45-96cd7ab62558

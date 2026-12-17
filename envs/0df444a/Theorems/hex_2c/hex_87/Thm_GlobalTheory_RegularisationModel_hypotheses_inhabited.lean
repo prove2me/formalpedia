@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_87.Thm_GlobalTheory_RegularisationModel_hypotheses_inhabited
 -- name    : GlobalTheory.RegularisationModel.hypotheses_inhabited
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:04.66125+00:00
 -- url     : https://prove2.me/theorems/2c87d012-2720-5568-bd0f-317ec6713485

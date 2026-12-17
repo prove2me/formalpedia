@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_46.Thm_GlobalTheory_LocM_At_SES_exactMod_sum
 -- name    : GlobalTheory.LocM.At.SES.exactMod_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:31.879726+00:00
 -- url     : https://prove2.me/theorems/c0468611-afa2-5d07-b5c7-db44461f3b96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d6.Thm_GlobalTheory_Mem_Top_Bl_OXModel_exists_lab
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.exists_lab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:31.600216+00:00
 -- url     : https://prove2.me/theorems/56d6cf76-8d41-52ae-b95b-dfd9de39172c

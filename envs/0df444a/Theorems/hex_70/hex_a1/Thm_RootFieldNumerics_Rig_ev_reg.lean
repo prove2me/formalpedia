@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a1.Thm_RootFieldNumerics_Rig_ev_reg
 -- name    : RootFieldNumerics.Rig.ev_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:17:35.673042+00:00
 -- url     : https://prove2.me/theorems/70a1f4da-9a5e-555f-84b0-407e2bdb7fa4

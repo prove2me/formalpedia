@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_16.Thm_GlobalTheory_UMin_prim_of_polFib
 -- name    : GlobalTheory.UMin.prim_of_polFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:27.50398+00:00
 -- url     : https://prove2.me/theorems/db163530-88d0-5bc1-9cd9-e4a4e25896f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e8.Thm_GlobalTheory_twisted_siegel_weil_identity_of_siegel_weil_formula
 -- name    : GlobalTheory.twisted_siegel_weil_identity_of_siegel_weil_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:54:34.764551+00:00
 -- url     : https://prove2.me/theorems/e5e85a53-9f48-5f42-ba7b-d855dd41c526

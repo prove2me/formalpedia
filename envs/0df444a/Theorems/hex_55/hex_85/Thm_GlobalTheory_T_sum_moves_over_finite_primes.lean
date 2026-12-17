@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_85.Thm_GlobalTheory_T_sum_moves_over_finite_primes
 -- name    : GlobalTheory.T.sum_moves_over_finite_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:50.416484+00:00
 -- url     : https://prove2.me/theorems/55856f92-ec0c-5286-98b2-91c7c50935a7

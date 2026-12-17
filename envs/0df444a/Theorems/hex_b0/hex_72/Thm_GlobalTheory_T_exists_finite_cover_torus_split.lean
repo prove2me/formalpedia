@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_72.Thm_GlobalTheory_T_exists_finite_cover_torus_split
 -- name    : GlobalTheory.T.exists_finite_cover_torus_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:40.677636+00:00
 -- url     : https://prove2.me/theorems/b0720a99-3a8d-5ae4-8d23-a582adc3f996

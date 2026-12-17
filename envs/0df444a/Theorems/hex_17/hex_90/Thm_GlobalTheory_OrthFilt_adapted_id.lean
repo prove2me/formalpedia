@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_90.Thm_GlobalTheory_OrthFilt_adapted_id
 -- name    : GlobalTheory.OrthFilt.adapted_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:40.602121+00:00
 -- url     : https://prove2.me/theorems/17909497-ba29-5855-aaa8-51dc96ca5953

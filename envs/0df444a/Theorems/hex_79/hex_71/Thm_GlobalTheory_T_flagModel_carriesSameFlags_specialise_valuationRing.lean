@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_71.Thm_GlobalTheory_T_flagModel_carriesSameFlags_specialise_valuationRing
 -- name    : GlobalTheory.T.flagModel_carriesSameFlags_specialise_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:45:05.784495+00:00
 -- url     : https://prove2.me/theorems/79710557-c460-5a5e-b84b-49aa603ddfff

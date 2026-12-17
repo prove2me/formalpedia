@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_85.Thm_GlobalTheory_UPel_HT_LieLoc_kill_of_decomp
 -- name    : GlobalTheory.UPel.HT.LieLoc.kill_of_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:07.842348+00:00
 -- url     : https://prove2.me/theorems/8885ef48-dcc2-577e-a54f-861cbeb6d8c7

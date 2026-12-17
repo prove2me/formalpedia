@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_87.Thm_P2M_GlobalTheory_BoxFamSum_exists_isBoxFam__6ccdbf57d43e
 -- name    : P2M_GlobalTheory_BoxFamSum_exists_isBoxFam__6ccdbf57d43e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:27.301847+00:00
 -- url     : https://prove2.me/theorems/a087c103-8a8c-5b98-94ba-930573e67778

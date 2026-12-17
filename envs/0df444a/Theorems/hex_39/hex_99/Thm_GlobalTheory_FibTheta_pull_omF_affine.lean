@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_99.Thm_GlobalTheory_FibTheta_pull_omF_affine
 -- name    : GlobalTheory.FibTheta.pull_omF_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:13.787424+00:00
 -- url     : https://prove2.me/theorems/3999ca06-91ad-5238-b2d4-190f7818e9b9

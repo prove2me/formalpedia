@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Flat_numTriv_offS
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.numTriv_offS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:25:43.039578+00:00
 -- url     : https://prove2.me/theorems/4bfa2dfb-0e20-523e-8c26-4aada6b24228

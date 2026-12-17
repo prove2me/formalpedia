@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d0.Thm_UpperTheory_p_adic_lattice_membership_approximated
 -- name    : UpperTheory.p_adic_lattice_membership_approximated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:40.303084+00:00
 -- url     : https://prove2.me/theorems/08d045f9-0a4d-52e4-ba25-eaf3651fcc2c

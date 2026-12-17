@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1b.Thm_QSpeedupDepth_proposition_7_7
 -- name    : QSpeedupDepth.proposition_7_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:11.070096+00:00
 -- url     : https://prove2.me/theorems/cd1b9751-18b9-5705-b09d-5d974598e3e5

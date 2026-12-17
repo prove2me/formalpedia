@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_bb.Thm_Young_Hybrid_summable_norm_zTerm
 -- name    : Young.Hybrid.summable_norm_zTerm
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:45.437943+00:00
 -- url     : https://prove2.me/theorems/cebb6d54-a395-50c7-8d3f-1dc5f22f97be

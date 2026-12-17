@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0b.Thm_GlobalTheory_DiffCoc_diff_isCoc
 -- name    : GlobalTheory.DiffCoc.diff_isCoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:52.455392+00:00
 -- url     : https://prove2.me/theorems/420b7f79-37d0-5d7d-ad4e-561cdf739120

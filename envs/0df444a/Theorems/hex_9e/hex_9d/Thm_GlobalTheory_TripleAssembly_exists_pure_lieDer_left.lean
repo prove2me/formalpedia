@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9d.Thm_GlobalTheory_TripleAssembly_exists_pure_lieDer_left
 -- name    : GlobalTheory.TripleAssembly.exists_pure_lieDer_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:16.641759+00:00
 -- url     : https://prove2.me/theorems/9e9d157a-f60c-56dd-a944-36bf45c44338

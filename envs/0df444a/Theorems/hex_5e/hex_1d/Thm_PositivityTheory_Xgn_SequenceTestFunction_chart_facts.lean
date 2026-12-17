@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_1d.Thm_PositivityTheory_Xgn_SequenceTestFunction_chart_facts
 -- name    : PositivityTheory.Xgn.SequenceTestFunction.chart_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:26.881712+00:00
 -- url     : https://prove2.me/theorems/5e1d17f0-c1b9-54cb-9513-431b972a0c5b

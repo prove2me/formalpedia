@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_37.Thm_GlobalTheory_CovGminTop_covering_gmin_of_gram_deep_size
 -- name    : GlobalTheory.CovGminTop.covering_gmin_of_gram_deep_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:53:16.541483+00:00
 -- url     : https://prove2.me/theorems/2f379e34-7090-5741-8c36-c0bdb949eb8f

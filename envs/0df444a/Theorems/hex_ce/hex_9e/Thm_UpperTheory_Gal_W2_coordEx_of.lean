@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9e.Thm_UpperTheory_Gal_W2_coordEx_of
 -- name    : UpperTheory.Gal.W2.coordEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:19.267731+00:00
 -- url     : https://prove2.me/theorems/ce9ef6e5-d585-5994-8aec-64f32bc344b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_37.Thm_GlobalTheory_Mem_LocalPack_Test_orbit_length
 -- name    : GlobalTheory.Mem.LocalPack.Test.orbit_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:17.503137+00:00
 -- url     : https://prove2.me/theorems/3537eb0c-d1b7-50c8-aea1-8f07b19a4290

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_5e.Thm_GlobalTheory_Mem_Col2_ChExM_exists_conj_level
 -- name    : GlobalTheory.Mem.Col2.ChExM.exists_conj_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:00.392502+00:00
 -- url     : https://prove2.me/theorems/a95e74aa-3383-5de7-a701-87717285a0fa

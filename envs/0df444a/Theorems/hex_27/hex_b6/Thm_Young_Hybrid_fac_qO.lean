@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b6.Thm_Young_Hybrid_fac_qO
 -- name    : Young.Hybrid.fac_qO
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:45.506956+00:00
 -- url     : https://prove2.me/theorems/27b6dbb1-f7e6-5b44-bfd9-be1391c322b6

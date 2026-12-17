@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_95.Thm_GlobalTheory_T_kodairaSpencer_relation_zero_derivation_of_shifted
 -- name    : GlobalTheory.T.kodairaSpencer_relation_zero_derivation_of_shifted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:42.739816+00:00
 -- url     : https://prove2.me/theorems/a6955ad0-c1c2-5837-a937-4593c3ee425b

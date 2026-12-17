@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_91.Thm_GlobalTheory_T_difference_invariantLifts_isWeightZeroCechCocycle
 -- name    : GlobalTheory.T.difference_invariantLifts_isWeightZeroCechCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:37.574598+00:00
 -- url     : https://prove2.me/theorems/05916937-64d8-59aa-8a8b-058760e9cb32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9f.Thm_BorgersOpenQuestion_theorem_3
 -- name    : BorgersOpenQuestion.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:05:41.465651+00:00
 -- url     : https://prove2.me/theorems/9c9fd9f3-85c0-56d3-89d0-ffb832f69b1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_07.Thm_GlobalTheory_LocM_HTm_isFst_fstMap
 -- name    : GlobalTheory.LocM.HTm.isFst_fstMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:22.148232+00:00
 -- url     : https://prove2.me/theorems/06076452-0d1a-5a7c-b95c-6d3e9982d112

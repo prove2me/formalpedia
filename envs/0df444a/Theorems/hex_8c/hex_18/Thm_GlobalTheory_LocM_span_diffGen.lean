@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_18.Thm_GlobalTheory_LocM_span_diffGen
 -- name    : GlobalTheory.LocM.span_diffGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:56.267004+00:00
 -- url     : https://prove2.me/theorems/8c189935-bd1c-5b2f-afc0-b47e58c8d187

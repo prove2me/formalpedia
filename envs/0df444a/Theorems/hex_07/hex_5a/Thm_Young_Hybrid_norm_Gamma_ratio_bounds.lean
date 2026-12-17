@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_5a.Thm_Young_Hybrid_norm_Gamma_ratio_bounds
 -- name    : Young.Hybrid.norm_Gamma_ratio_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:45.409714+00:00
 -- url     : https://prove2.me/theorems/075a381c-c128-58e8-bf49-61465f6802e1

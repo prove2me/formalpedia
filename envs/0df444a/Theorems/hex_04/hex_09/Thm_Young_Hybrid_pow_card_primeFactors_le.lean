@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_09.Thm_Young_Hybrid_pow_card_primeFactors_le
 -- name    : Young.Hybrid.pow_card_primeFactors_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:26.427483+00:00
 -- url     : https://prove2.me/theorems/04091ba6-fc43-5171-ab23-9d8bfdfe4738

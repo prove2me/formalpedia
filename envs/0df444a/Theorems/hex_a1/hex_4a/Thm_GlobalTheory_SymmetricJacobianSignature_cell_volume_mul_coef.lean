@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_4a.Thm_GlobalTheory_SymmetricJacobianSignature_cell_volume_mul_coef
 -- name    : GlobalTheory.SymmetricJacobianSignature.cell_volume_mul_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:34.760482+00:00
 -- url     : https://prove2.me/theorems/a14a0702-270a-5adb-863f-80093fe8a189

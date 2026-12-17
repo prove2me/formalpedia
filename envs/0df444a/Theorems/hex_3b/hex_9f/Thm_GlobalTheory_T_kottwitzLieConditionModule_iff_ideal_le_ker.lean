@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9f.Thm_GlobalTheory_T_kottwitzLieConditionModule_iff_ideal_le_ker
 -- name    : GlobalTheory.T.kottwitzLieConditionModule_iff_ideal_le_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:03.392754+00:00
 -- url     : https://prove2.me/theorems/3b9f4128-b45e-5df5-b251-93dcc9b00b3a

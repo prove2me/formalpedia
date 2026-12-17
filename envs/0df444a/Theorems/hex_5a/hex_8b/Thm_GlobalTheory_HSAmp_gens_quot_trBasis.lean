@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_8b.Thm_GlobalTheory_HSAmp_gens_quot_trBasis
 -- name    : GlobalTheory.HSAmp.gens_quot_trBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:01.740481+00:00
 -- url     : https://prove2.me/theorems/5a8b87e7-eaf1-5038-821b-3726406c4d5a

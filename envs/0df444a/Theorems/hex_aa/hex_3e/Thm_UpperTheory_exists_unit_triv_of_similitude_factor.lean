@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3e.Thm_UpperTheory_exists_unit_triv_of_similitude_factor
 -- name    : UpperTheory.exists_unit_triv_of_similitude_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:06.704974+00:00
 -- url     : https://prove2.me/theorems/aa3eb28d-6347-5253-92a4-41be786022ea

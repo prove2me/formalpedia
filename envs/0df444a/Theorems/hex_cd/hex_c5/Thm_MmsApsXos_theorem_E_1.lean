@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_c5.Thm_MmsApsXos_theorem_E_1
 -- name    : MmsApsXos.theorem_E_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:03.291307+00:00
 -- url     : https://prove2.me/theorems/cdc57f27-3765-5733-9659-9171ad7c5683

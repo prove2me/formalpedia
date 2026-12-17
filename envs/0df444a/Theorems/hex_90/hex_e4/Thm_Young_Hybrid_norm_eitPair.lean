@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e4.Thm_Young_Hybrid_norm_eitPair
 -- name    : Young.Hybrid.norm_eitPair
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:22.674498+00:00
 -- url     : https://prove2.me/theorems/90e498fe-2ba5-5d3f-819f-5311ced67923

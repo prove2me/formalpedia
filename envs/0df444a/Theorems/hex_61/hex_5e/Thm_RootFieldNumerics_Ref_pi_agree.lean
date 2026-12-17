@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5e.Thm_RootFieldNumerics_Ref_pi_agree
 -- name    : RootFieldNumerics.Ref.pi_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:55.832747+00:00
 -- url     : https://prove2.me/theorems/615ef613-b559-54a4-ae47-2d85bf8ffefc

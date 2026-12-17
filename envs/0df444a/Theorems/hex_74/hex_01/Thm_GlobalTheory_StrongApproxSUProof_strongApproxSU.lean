@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_01.Thm_GlobalTheory_StrongApproxSUProof_strongApproxSU
 -- name    : GlobalTheory.StrongApproxSUProof.strongApproxSU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:46.816908+00:00
 -- url     : https://prove2.me/theorems/7401a169-c440-579e-a090-d3973fb25aad

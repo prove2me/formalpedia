@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c6.Thm_GlobalTheory_T_geometricDegree_pos_of_ample_semiPositive
 -- name    : GlobalTheory.T.geometricDegree_pos_of_ample_semiPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:26.279742+00:00
 -- url     : https://prove2.me/theorems/c1c6532c-1bcd-5247-a602-ff39c3704890

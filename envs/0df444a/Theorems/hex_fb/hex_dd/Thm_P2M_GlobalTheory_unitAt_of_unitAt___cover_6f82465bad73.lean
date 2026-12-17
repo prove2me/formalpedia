@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_dd.Thm_P2M_GlobalTheory_unitAt_of_unitAt___cover_6f82465bad73
 -- name    : P2M_GlobalTheory_unitAt_of_unitAt___cover_6f82465bad73
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:12.610801+00:00
 -- url     : https://prove2.me/theorems/fbdd6aba-65bc-51cd-97df-cce57bfc34e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_11.Thm_UpperTheory_Gal_G3_pEtDesc
 -- name    : UpperTheory.Gal.G3.pEtDesc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:01.49733+00:00
 -- url     : https://prove2.me/theorems/6d1161e3-cdd9-5a87-aa69-2e610732e9bb

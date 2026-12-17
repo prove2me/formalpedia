@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_66.Thm_GlobalTheory_QLastCore_iter_places
 -- name    : GlobalTheory.QLastCore.iter_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:51:59.49457+00:00
 -- url     : https://prove2.me/theorems/0b6663ff-5a3e-5566-944e-b094550f37a6

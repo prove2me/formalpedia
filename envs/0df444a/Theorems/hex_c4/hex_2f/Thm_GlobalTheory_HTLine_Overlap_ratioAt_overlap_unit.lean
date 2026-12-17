@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2f.Thm_GlobalTheory_HTLine_Overlap_ratioAt_overlap_unit
 -- name    : GlobalTheory.HTLine.Overlap.ratioAt_overlap_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:40.360557+00:00
 -- url     : https://prove2.me/theorems/c42f2bc8-5fbf-5e52-a206-016185ddbac9

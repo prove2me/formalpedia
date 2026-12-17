@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f6.Thm_UpperTheory_quotient_separated_of_trace_unit_crt
 -- name    : UpperTheory.quotient_separated_of_trace_unit_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:32.767435+00:00
 -- url     : https://prove2.me/theorems/c6f6ad55-aedd-5efc-9f7b-6407be7f69e7

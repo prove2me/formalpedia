@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_08.Thm_UpperTheory_Gal_Int_Geo_Pl_cj_cj
 -- name    : UpperTheory.Gal.Int.Geo.Pl.cj_cj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:00.342796+00:00
 -- url     : https://prove2.me/theorems/89081023-0ea4-5d6f-a018-477416586c6c

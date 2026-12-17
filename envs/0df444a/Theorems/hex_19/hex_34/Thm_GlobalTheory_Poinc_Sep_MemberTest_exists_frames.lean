@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_34.Thm_GlobalTheory_Poinc_Sep_MemberTest_exists_frames
 -- name    : GlobalTheory.Poinc.Sep.MemberTest.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:40.266756+00:00
 -- url     : https://prove2.me/theorems/19342e28-e575-5b77-8db5-61f7a4e327a0

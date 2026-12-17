@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_27.Thm_P2M_GlobalTheory_VdmPolar_apolar_C_mul_left__a34a54c81361
 -- name    : P2M_GlobalTheory_VdmPolar_apolar_C_mul_left__a34a54c81361
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:16.894476+00:00
 -- url     : https://prove2.me/theorems/cf27aa14-8e57-5b73-afba-af614e0884c2

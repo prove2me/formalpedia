@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.DrvTok.cmd_seal_v3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-17T16:00:54.970804+00:00
 -- url     : https://prove2.me/submissions/971700e6-170c-4a9c-b7ee-8ff6d9cfa920
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_30.hex_68.Def_ChachaPolyCt_DrvTok_v2
 import Definitions.hex_2c.hex_e3.Def_ChachaPolyCt_Driver

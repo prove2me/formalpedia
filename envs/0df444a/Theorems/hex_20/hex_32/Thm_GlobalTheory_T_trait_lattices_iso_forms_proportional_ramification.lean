@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_32.Thm_GlobalTheory_T_trait_lattices_iso_forms_proportional_ramification
 -- name    : GlobalTheory.T.trait_lattices_iso_forms_proportional_ramification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:03.175242+00:00
 -- url     : https://prove2.me/theorems/2032ae22-ac7a-55a1-92a3-f6b59dece89f

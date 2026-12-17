@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_45.Thm_GlobalTheory_T_uniformisationData_translate_orderTwo_isTwist
 -- name    : GlobalTheory.T.uniformisationData_translate_orderTwo_isTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:30.460236+00:00
 -- url     : https://prove2.me/theorems/6f45f2cf-8cb8-5683-aa4b-4264a13169fe

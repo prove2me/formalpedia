@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bf.Thm_UpperTheory_Gal_G1_pHenselV
 -- name    : UpperTheory.Gal.G1.pHenselV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:11.132483+00:00
 -- url     : https://prove2.me/theorems/babfa01b-8b7f-5114-931d-59eff4d107d9

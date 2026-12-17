@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8e.Thm_DownstreamSwap_lemma_6
 -- name    : DownstreamSwap.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:28:50.680595+00:00
 -- url     : https://prove2.me/theorems/d18e95eb-4eb2-5311-bcd5-84ae4448a9be

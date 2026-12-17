@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_48.Thm_GlobalTheory_LatChain_can_zero_mem_rad
 -- name    : GlobalTheory.LatChain.can_zero_mem_rad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:36.51232+00:00
 -- url     : https://prove2.me/theorems/a348f86c-c7b8-5619-9873-9813ea621d8f

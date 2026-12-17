@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_85.Thm_GlobalTheory_T_isEtaleCompletion_of_quasiFinite_galoisRigid
 -- name    : GlobalTheory.T.isEtaleCompletion_of_quasiFinite_galoisRigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:33.739627+00:00
 -- url     : https://prove2.me/theorems/4d85dab1-b36c-5a96-b991-851a00a9f147

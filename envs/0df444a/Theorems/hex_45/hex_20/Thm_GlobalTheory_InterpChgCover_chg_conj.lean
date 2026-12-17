@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_20.Thm_GlobalTheory_InterpChgCover_chg_conj
 -- name    : GlobalTheory.InterpChgCover.chg_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:09.272736+00:00
 -- url     : https://prove2.me/theorems/45200300-59ab-5b5a-8ae7-274996bc92c1

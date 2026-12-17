@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_04.Thm_UpperTheory_exists_splitBasis_skewLattice_of_frame
 -- name    : UpperTheory.exists_splitBasis_skewLattice_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:03.196202+00:00
 -- url     : https://prove2.me/theorems/63045bdc-61cf-5898-a77c-76d93b7126f6

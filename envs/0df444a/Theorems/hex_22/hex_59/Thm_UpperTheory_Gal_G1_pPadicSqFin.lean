@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_59.Thm_UpperTheory_Gal_G1_pPadicSqFin
 -- name    : UpperTheory.Gal.G1.pPadicSqFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:14.161554+00:00
 -- url     : https://prove2.me/theorems/22592f18-6852-527c-8e47-59f6c4a4b32d

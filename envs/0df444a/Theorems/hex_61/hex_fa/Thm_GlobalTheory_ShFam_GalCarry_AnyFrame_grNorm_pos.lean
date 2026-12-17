@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_fa.Thm_GlobalTheory_ShFam_GalCarry_AnyFrame_grNorm_pos
 -- name    : GlobalTheory.ShFam.GalCarry.AnyFrame.grNorm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:49:52.155355+00:00
 -- url     : https://prove2.me/theorems/61fa909a-fed4-5b9e-a00d-f7617d1fba47

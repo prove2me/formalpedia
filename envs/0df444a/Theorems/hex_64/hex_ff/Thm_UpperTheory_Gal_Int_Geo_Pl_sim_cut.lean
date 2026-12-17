@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ff.Thm_UpperTheory_Gal_Int_Geo_Pl_sim_cut
 -- name    : UpperTheory.Gal.Int.Geo.Pl.sim_cut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:38.120533+00:00
 -- url     : https://prove2.me/theorems/64ffb27e-385e-5ae7-96cd-5b2a83de9e03

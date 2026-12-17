@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_94.Thm_UpperTheory_Gal_TP_Skew_baseEx
 -- name    : UpperTheory.Gal.TP.Skew.baseEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:52.503698+00:00
 -- url     : https://prove2.me/theorems/2e9463d4-d8de-5fa0-ae13-6aeb43bfc9eb

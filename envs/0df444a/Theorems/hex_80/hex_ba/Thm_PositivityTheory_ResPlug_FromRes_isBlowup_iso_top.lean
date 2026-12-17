@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ba.Thm_PositivityTheory_ResPlug_FromRes_isBlowup_iso_top
 -- name    : PositivityTheory.ResPlug.FromRes.isBlowup_iso_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:03.358809+00:00
 -- url     : https://prove2.me/theorems/80badbbb-0286-5174-8db8-bfb519bdd0d1

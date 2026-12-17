@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_41.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_congr_symm
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.congr_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:32.149322+00:00
 -- url     : https://prove2.me/theorems/02413775-2cca-5ff6-996e-fed0bfb49a50

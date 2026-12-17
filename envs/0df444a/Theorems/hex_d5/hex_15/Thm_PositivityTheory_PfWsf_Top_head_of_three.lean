@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_15.Thm_PositivityTheory_PfWsf_Top_head_of_three
 -- name    : PositivityTheory.PfWsf.Top.head_of_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:39.805544+00:00
 -- url     : https://prove2.me/theorems/d515dc45-72ee-5845-8f80-5c04d622ae5c

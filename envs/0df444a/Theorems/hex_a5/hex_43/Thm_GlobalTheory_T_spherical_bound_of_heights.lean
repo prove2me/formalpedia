@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_43.Thm_GlobalTheory_T_spherical_bound_of_heights
 -- name    : GlobalTheory.T.spherical_bound_of_heights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:37:13.405483+00:00
 -- url     : https://prove2.me/theorems/a543a212-f848-5475-9ed9-1ea1ea3a887f

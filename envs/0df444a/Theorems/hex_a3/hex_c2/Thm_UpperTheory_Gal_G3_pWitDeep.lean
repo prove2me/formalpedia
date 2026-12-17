@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c2.Thm_UpperTheory_Gal_G3_pWitDeep
 -- name    : UpperTheory.Gal.G3.pWitDeep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:03.711512+00:00
 -- url     : https://prove2.me/theorems/a3c2f6ac-1b7c-505d-8a5c-bd4a1a44b27d

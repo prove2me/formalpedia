@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_e8.Thm_GlobalTheory_T_image_degree_positive
 -- name    : GlobalTheory.T.image_degree_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:02:40.217691+00:00
 -- url     : https://prove2.me/theorems/c1e855b8-e31a-5744-b2bb-7192c2e74bbe

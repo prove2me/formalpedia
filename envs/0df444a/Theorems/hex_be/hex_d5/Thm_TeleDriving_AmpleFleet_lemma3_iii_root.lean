@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_d5.Thm_TeleDriving_AmpleFleet_lemma3_iii_root
 -- name    : TeleDriving.AmpleFleet.lemma3_iii_root
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:28:46.426979+00:00
 -- url     : https://prove2.me/theorems/bed5331d-0f02-460b-b964-634f030ce295

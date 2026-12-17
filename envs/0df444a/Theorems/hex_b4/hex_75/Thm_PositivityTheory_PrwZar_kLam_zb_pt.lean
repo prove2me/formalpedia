@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_75.Thm_PositivityTheory_PrwZar_kLam_zb_pt
 -- name    : PositivityTheory.PrwZar.kLam_zb_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:49.453687+00:00
 -- url     : https://prove2.me/theorems/b475c5b0-bf9b-5fa5-a488-ad0ffbd35376

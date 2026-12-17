@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_87.Thm_GlobalTheory_VdmPolar_polar_vdmPol
 -- name    : GlobalTheory.VdmPolar.polar_vdmPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:34.325565+00:00
 -- url     : https://prove2.me/theorems/7b877706-aba5-586f-a870-cb86fa7c1b17

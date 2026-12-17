@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0e.Thm_GlobalTheory_T_exists_root_divisors_of_frame_bundle
 -- name    : GlobalTheory.T.exists_root_divisors_of_frame_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:23.16235+00:00
 -- url     : https://prove2.me/theorems/ca0e0efb-7528-56ee-bbe1-5cf6e8ad7b92

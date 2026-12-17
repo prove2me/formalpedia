@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2d.Thm_GlobalTheory_FlagClsLoc_main
 -- name    : GlobalTheory.FlagClsLoc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:09.211191+00:00
 -- url     : https://prove2.me/theorems/812d3f5c-6b7b-59c1-bc9f-c7143ebafec2

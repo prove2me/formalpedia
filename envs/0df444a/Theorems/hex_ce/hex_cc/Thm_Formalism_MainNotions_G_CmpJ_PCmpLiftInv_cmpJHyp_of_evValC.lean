@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cc.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftInv_cmpJHyp_of_evValC
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftInv.cmpJHyp_of_evValC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:23.740213+00:00
 -- url     : https://prove2.me/theorems/ceccf8b2-6612-5716-91a4-1b6d5a3c098d

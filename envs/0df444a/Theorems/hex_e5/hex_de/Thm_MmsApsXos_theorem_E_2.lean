@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_de.Thm_MmsApsXos_theorem_E_2
 -- name    : MmsApsXos.theorem_E_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:01.055503+00:00
 -- url     : https://prove2.me/theorems/e5deb418-9634-5d75-bd90-8df023f348bb

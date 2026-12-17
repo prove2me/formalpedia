@@ -1,0 +1,51 @@
+-- Prove2me | solution 1 for GlobalTheory.FlagZ.TautCell.isTaut_tautFlag
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:38:02.694481+00:00
+-- url     : https://prove2.me/submissions/17b1be00-78ed-40a9-88b3-900bac0651b8
+
+import Mathlib
+import Definitions.hex_d4.hex_74.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsIsFlagBundleRankOne
+import Definitions.hex_24.hex_9e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NormSqColGrLineOfOrthogonal
+import Definitions.hex_4e.hex_39.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__RegularAlteration_b78583d90351b40e
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_16.hex_50.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ArBirational_e57ed7bed4c64c7a
+import Definitions.hex_b3.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_RestrictPullbackIsoHomAppPullbackSections
+import Definitions.hex_7a.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ColSec
+import Definitions.hex_12.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StalkStepMono
+import Definitions.hex_4c.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SchubertCellOpenImmersion
+import Definitions.hex_3d.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPointInSomeCell
+import Definitions.hex_60.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvMulApplyEqZeroOfMinor
+import Definitions.hex_1e.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEqFlagPtOfIsLocalRing
+import Definitions.hex_76.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsOpenImmersionCellFlAlt
+import Definitions.hex_7f.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GLColumnsIsFrameStatement
+import Definitions.hex_db.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniversalFlagCellFrameStatement
+import Definitions.hex_fb.hex_53.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CokernelSubbundleIsVBStatement
+import Definitions.hex_af.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniversalFlagLastInclIsIsoStatement
+import Definitions.hex_e4.hex_63.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniversalFlagFrameSpecialize
+import Definitions.hex_bd.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TautologicalFlagExists
+import Theorems.hex_21.hex_79.Thm_GlobalTheory_T_universal_flag_cell_frame
+import Theorems.hex_ea.hex_2c.Thm_GlobalTheory_T_universal_flag_frame_specialize
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.QCoh (freeModule)
+open GlobalTheory.FlagZ
+open GlobalTheory GlobalTheory.FlagZ GlobalTheory.FlagZ.TautCell
+open GlobalTheory.VB
+variable (ι : Type) [Fintype ι] (N : ℕ)
+namespace GlobalTheory.FlagZ.TautCell
+theorem _root_.solution : GlobalTheory.FlagZ.Taut.IsTaut ι N (tautFlag ι N) := fun A _ g a l =>
+  GlobalTheory.T.universal_flag_frame_specialize ι N a l (fun w => GlobalTheory.T.universal_flag_cell_frame ι N w a l) (isVB_F ι N a l) A g
+end GlobalTheory.FlagZ.TautCell

@@ -26318,12 +26318,12 @@
 {"parent": "InputSparsity_Regress_Basic", "child": "InputSparsity_Embed_SparseEmbedding", "via": ["statement"]}
 {"parent": "InsiderDonations.donor_foc", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.eq_A3", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
-{"parent": "InsiderDonations.eq_A4", "child": "InsiderDonations_Model", "via": ["statement"]}
+{"parent": "InsiderDonations.eq_A4", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.eq_A6", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.eta_mse", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.price_recast", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
-{"parent": "InsiderDonations.proposition_1", "child": "InsiderDonations_Model", "via": ["statement"]}
-{"parent": "InsiderDonations.proposition_3", "child": "InsiderDonations_Model", "via": ["statement"]}
+{"parent": "InsiderDonations.proposition_1", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
+{"parent": "InsiderDonations.proposition_3", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "InsiderDonations.trader_foc", "child": "InsiderDonations_Model", "via": ["solution", "statement"]}
 {"parent": "Int.exists_modEq_and_modEq_and_isCoprime", "child": "P2M_Util", "via": ["solution"]}
 {"parent": "Int.exists_not_dvd_and_le_and_not_isSquare_and_forall_prime_of_sq_sub_four_mul_ne_zero", "child": "P2M_Util", "via": ["solution"]}

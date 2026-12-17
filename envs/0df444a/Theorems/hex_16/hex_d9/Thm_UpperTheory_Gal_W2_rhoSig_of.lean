@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d9.Thm_UpperTheory_Gal_W2_rhoSig_of
 -- name    : UpperTheory.Gal.W2.rhoSig_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:30.074986+00:00
 -- url     : https://prove2.me/theorems/16d9927d-8dda-5033-9dfa-689fa94982fb

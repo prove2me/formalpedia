@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_14.Thm_GlobalTheory_ModelLiftConj_model_weight_isConj_of_lift
 -- name    : GlobalTheory.ModelLiftConj.model_weight_isConj_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:44:01.460319+00:00
 -- url     : https://prove2.me/theorems/39148243-2f50-56bb-94c7-4a8e5880edc5

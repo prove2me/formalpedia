@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_c6.Thm_GlobalTheory_T_fubiniStudyWeightIncrement_semiPositive_curvature
 -- name    : GlobalTheory.T.fubiniStudyWeightIncrement_semiPositive_curvature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:41.067075+00:00
 -- url     : https://prove2.me/theorems/2cc69c5c-05ff-52fa-93ae-88a29b73a771

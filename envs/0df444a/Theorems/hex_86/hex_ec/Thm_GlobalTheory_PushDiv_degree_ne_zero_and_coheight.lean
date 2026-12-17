@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ec.Thm_GlobalTheory_PushDiv_degree_ne_zero_and_coheight
 -- name    : GlobalTheory.PushDiv.degree_ne_zero_and_coheight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:47.992073+00:00
 -- url     : https://prove2.me/theorems/86ece379-db84-500e-afd0-990cd043a5ed

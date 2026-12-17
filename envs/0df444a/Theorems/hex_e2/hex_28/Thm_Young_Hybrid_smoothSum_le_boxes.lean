@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_28.Thm_Young_Hybrid_smoothSum_le_boxes
 -- name    : Young.Hybrid.smoothSum_le_boxes
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:11.364418+00:00
 -- url     : https://prove2.me/theorems/e228a1ce-73b8-59e2-b856-7529a0a70f8f

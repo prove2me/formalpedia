@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_20.Thm_GlobalTheory_ShFam_BdArc_exists_period_basis_halfPlane
 -- name    : GlobalTheory.ShFam.BdArc.exists_period_basis_halfPlane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:02.007196+00:00
 -- url     : https://prove2.me/theorems/63200b6c-130c-59b5-9118-e7098791eaae

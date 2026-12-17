@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6d.Thm_GlobalTheory_T_tautological_flag_map_unique
 -- name    : GlobalTheory.T.tautological_flag_map_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:28.796346+00:00
 -- url     : https://prove2.me/theorems/866d995e-d498-5e7c-aa1b-40016e98d5de

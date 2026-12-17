@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_e9.Thm_GlobalTheory_Nef_semiAbelianLieSeminegative
 -- name    : GlobalTheory.Nef.semiAbelianLieSeminegative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:10.201103+00:00
 -- url     : https://prove2.me/theorems/bae93b0c-3931-5f55-8bb1-bf33677caa3a

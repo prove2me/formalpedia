@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4a.Thm_GlobalTheory_CompHS_FinFr_abs_val_le_one
 -- name    : GlobalTheory.CompHS.FinFr.abs_val_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:45.967842+00:00
 -- url     : https://prove2.me/theorems/5e4ab6db-b742-5458-a94e-85320019c4c8

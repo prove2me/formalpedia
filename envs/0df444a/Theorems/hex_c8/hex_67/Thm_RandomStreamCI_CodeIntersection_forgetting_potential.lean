@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_67.Thm_RandomStreamCI_CodeIntersection_forgetting_potential
 -- name    : RandomStreamCI.CodeIntersection.forgetting_potential
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:31:39.919609+00:00
 -- url     : https://prove2.me/theorems/c86769b1-4dd9-4c42-a39c-4864f2c0808e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_37.Thm_GlobalTheory_RegSW_WeakModel_isPairRes_thetaInt
 -- name    : GlobalTheory.RegSW.WeakModel.isPairRes_thetaInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:27.043172+00:00
 -- url     : https://prove2.me/theorems/2a3720cc-7211-5a64-8fab-4c310fbf7c46

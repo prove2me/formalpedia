@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f2.Thm_GlobalTheory_T_tautological_point_torus_extension_add
 -- name    : GlobalTheory.T.tautological_point_torus_extension_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:06.831838+00:00
 -- url     : https://prove2.me/theorems/ebf22051-b01a-56ac-9dbc-aba2a7650338

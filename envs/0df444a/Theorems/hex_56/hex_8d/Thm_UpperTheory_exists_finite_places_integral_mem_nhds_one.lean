@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8d.Thm_UpperTheory_exists_finite_places_integral_mem_nhds_one
 -- name    : UpperTheory.exists_finite_places_integral_mem_nhds_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:20.396594+00:00
 -- url     : https://prove2.me/theorems/568d9f4e-53cc-51fd-86c2-8a46b206c59a

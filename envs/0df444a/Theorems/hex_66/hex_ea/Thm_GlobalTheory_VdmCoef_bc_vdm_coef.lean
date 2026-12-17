@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ea.Thm_GlobalTheory_VdmCoef_bc_vdm_coef
 -- name    : GlobalTheory.VdmCoef.bc_vdm_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:37.09987+00:00
 -- url     : https://prove2.me/theorems/66ea7e4b-0952-5a63-b2b9-289e365ef568

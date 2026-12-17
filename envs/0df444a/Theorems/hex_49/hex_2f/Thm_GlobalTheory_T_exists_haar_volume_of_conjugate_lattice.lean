@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2f.Thm_GlobalTheory_T_exists_haar_volume_of_conjugate_lattice
 -- name    : GlobalTheory.T.exists_haar_volume_of_conjugate_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:16.794581+00:00
 -- url     : https://prove2.me/theorems/492f574a-975a-5642-9880-3deb71daeda3

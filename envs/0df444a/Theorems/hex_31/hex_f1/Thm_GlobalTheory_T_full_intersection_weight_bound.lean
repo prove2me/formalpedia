@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_f1.Thm_GlobalTheory_T_full_intersection_weight_bound
 -- name    : GlobalTheory.T.full_intersection_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:17.417298+00:00
 -- url     : https://prove2.me/theorems/31f12d4a-a927-57e3-8f8d-42c812fd5d60

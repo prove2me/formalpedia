@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ca.Thm_UpperTheory_exists_true_model_over
 -- name    : UpperTheory.exists_true_model_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:10.989009+00:00
 -- url     : https://prove2.me/theorems/66ca8869-4539-5efb-8315-c594de844c66

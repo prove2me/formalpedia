@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_25.Thm_GlobalTheory_Mem_R3_SelC_face_pt
 -- name    : GlobalTheory.Mem.R3.SelC.face_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:15.78775+00:00
 -- url     : https://prove2.me/theorems/f325f3d1-8434-5ef9-a62e-2497d38a0e4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2e.Thm_GlobalTheory_T_torus_spread_lattice_map_surjective
 -- name    : GlobalTheory.T.torus_spread_lattice_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:34.625481+00:00
 -- url     : https://prove2.me/theorems/f12eada7-8c4d-5ff2-b62e-0e9d810370e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_16.Thm_GlobalTheory_T_exists_finite_extension_galois_equivariant_labels
 -- name    : GlobalTheory.T.exists_finite_extension_galois_equivariant_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:59.418222+00:00
 -- url     : https://prove2.me/theorems/30161c76-ed81-53ff-89e0-0ca4879aa826

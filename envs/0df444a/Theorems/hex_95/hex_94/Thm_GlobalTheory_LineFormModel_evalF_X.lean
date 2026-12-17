@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_94.Thm_GlobalTheory_LineFormModel_evalF_X
 -- name    : GlobalTheory.LineFormModel.evalF_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:53.925489+00:00
 -- url     : https://prove2.me/theorems/959463e1-4292-57dd-8e5f-29f268a55a58

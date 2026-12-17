@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_80.Thm_PositivityTheory_Xgn_TestGroupPoint_lattices
 -- name    : PositivityTheory.Xgn.TestGroupPoint.lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:56.675021+00:00
 -- url     : https://prove2.me/theorems/7d8004a7-5f4c-57b0-83ea-6a53d98361d7

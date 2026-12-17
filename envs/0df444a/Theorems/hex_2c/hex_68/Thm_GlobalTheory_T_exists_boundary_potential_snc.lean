@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_68.Thm_GlobalTheory_T_exists_boundary_potential_snc
 -- name    : GlobalTheory.T.exists_boundary_potential_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:56.253608+00:00
 -- url     : https://prove2.me/theorems/2c684e42-5c50-5bb9-94df-83e618628288

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c0.Thm_UpperTheory_posDef_letter_block_matrix
 -- name    : UpperTheory.posDef_letter_block_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:47.89972+00:00
 -- url     : https://prove2.me/theorems/56c065e7-7644-5f62-aa34-607d89afecd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_8c.Thm_GlobalTheory_T_flag_toroidal_eigen_frame
 -- name    : GlobalTheory.T.flag_toroidal_eigen_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:59.111134+00:00
 -- url     : https://prove2.me/theorems/5f8c94b7-d2fb-5dff-9fb3-20b8c556659e

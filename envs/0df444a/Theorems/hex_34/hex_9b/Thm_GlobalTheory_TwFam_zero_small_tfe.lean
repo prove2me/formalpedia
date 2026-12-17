@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9b.Thm_GlobalTheory_TwFam_zero_small_tfe
 -- name    : GlobalTheory.TwFam.zero_small_tfe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:34.141549+00:00
 -- url     : https://prove2.me/theorems/349b6152-81d3-5a5c-bdbf-59a6daa3d41c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a8.Thm_PositivityTheory_PfSWUS_SwsHeight_local_det
 -- name    : PositivityTheory.PfSWUS.SwsHeight.local_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:44.08866+00:00
 -- url     : https://prove2.me/theorems/9aa8699a-8421-5325-85a5-247c560e609f

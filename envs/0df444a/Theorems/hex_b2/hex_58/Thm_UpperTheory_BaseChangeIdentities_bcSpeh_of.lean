@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_58.Thm_UpperTheory_BaseChangeIdentities_bcSpeh_of
 -- name    : UpperTheory.BaseChangeIdentities.bcSpeh_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:38:59.687958+00:00
 -- url     : https://prove2.me/theorems/b258dd59-9fe2-560b-a0f1-1c43c185b538

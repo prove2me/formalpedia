@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7f.Thm_OptCorrEqEFG_lemma_17
 -- name    : OptCorrEqEFG.lemma_17
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:36.887889+00:00
 -- url     : https://prove2.me/theorems/f67febf9-82bb-5a1b-808a-8a5159e6a8fc

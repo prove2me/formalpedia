@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a8.Thm_PositivityTheory_Rg_Sw_Glob_AW_compAt_a_one
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.compAt_a_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:37.077725+00:00
 -- url     : https://prove2.me/theorems/1ba84e94-9722-5937-9967-9f220f5e36bb

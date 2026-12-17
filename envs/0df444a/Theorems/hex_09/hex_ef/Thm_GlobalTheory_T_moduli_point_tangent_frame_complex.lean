@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ef.Thm_GlobalTheory_T_moduli_point_tangent_frame_complex
 -- name    : GlobalTheory.T.moduli_point_tangent_frame_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:52.67695+00:00
 -- url     : https://prove2.me/theorems/09ef63d3-601a-531e-a7ab-fdac9bdb23b0

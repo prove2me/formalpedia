@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_22.Thm_GlobalTheory_FlagOverField_geometricallyConnected_of_isFlagBundle
 -- name    : GlobalTheory.FlagOverField.geometricallyConnected_of_isFlagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:19.427135+00:00
 -- url     : https://prove2.me/theorems/52225312-8019-5ec7-9822-e65cc4883d5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1e.Thm_GlobalTheory_T_abelianScheme_torsionPoint_locally_constant_geomPoint
 -- name    : GlobalTheory.T.abelianScheme_torsionPoint_locally_constant_geomPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:41.91262+00:00
 -- url     : https://prove2.me/theorems/361e8809-fdab-56b4-9631-c7f3ef2ac7d6

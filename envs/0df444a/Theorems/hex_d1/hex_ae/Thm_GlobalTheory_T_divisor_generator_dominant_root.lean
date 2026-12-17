@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ae.Thm_GlobalTheory_T_divisor_generator_dominant_root
 -- name    : GlobalTheory.T.divisor_generator_dominant_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:53.762139+00:00
 -- url     : https://prove2.me/theorems/d1ae5fc2-6c7d-5c34-a2fe-6ecf621056d9

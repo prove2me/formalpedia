@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_83.Thm_GlobalTheory_T_exists_additive_action_thickeningEndos_completePoints
 -- name    : GlobalTheory.T.exists_additive_action_thickeningEndos_completePoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:40.986663+00:00
 -- url     : https://prove2.me/theorems/8f834a1b-33ac-5501-9d03-ed959d4b9735

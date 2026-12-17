@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_36.Thm_UpperTheory_Gal_W2_pkTop_of
 -- name    : UpperTheory.Gal.W2.pkTop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:25.248054+00:00
 -- url     : https://prove2.me/theorems/6636151a-2139-5ab9-9d3b-bb74f276d700

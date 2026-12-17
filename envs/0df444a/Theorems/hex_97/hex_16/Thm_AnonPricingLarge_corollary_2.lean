@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_16.Thm_AnonPricingLarge_corollary_2
 -- name    : AnonPricingLarge.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:01:39.223468+00:00
 -- url     : https://prove2.me/theorems/97161b38-80ac-5082-8757-15c1982c211d

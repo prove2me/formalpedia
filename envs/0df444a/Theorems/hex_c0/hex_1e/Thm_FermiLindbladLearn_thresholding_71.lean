@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1e.Thm_FermiLindbladLearn_thresholding_71
 -- name    : FermiLindbladLearn.thresholding_71
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:07.206375+00:00
 -- url     : https://prove2.me/theorems/c01e6815-0187-555b-ae22-75a859bbc949

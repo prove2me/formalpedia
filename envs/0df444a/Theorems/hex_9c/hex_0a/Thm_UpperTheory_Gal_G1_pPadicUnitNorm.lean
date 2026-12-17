@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0a.Thm_UpperTheory_Gal_G1_pPadicUnitNorm
 -- name    : UpperTheory.Gal.G1.pPadicUnitNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:24.689937+00:00
 -- url     : https://prove2.me/theorems/9c0ac7a8-1c5b-53a0-a997-796ae2fc2c3c

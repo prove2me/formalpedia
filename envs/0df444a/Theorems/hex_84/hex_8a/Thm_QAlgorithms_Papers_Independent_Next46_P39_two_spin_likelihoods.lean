@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8a.Thm_QAlgorithms_Papers_Independent_Next46_P39_two_spin_likelihoods
 -- name    : QAlgorithms.Papers.Independent.Next46.P39.two_spin_likelihoods
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:49:58.90598+00:00
 -- url     : https://prove2.me/theorems/848a5a3b-6306-41da-9c98-585e5b4d7fb3

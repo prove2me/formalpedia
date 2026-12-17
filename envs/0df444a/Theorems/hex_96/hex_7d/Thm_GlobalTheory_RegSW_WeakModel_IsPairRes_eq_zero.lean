@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7d.Thm_GlobalTheory_RegSW_WeakModel_IsPairRes_eq_zero
 -- name    : GlobalTheory.RegSW.WeakModel.IsPairRes.eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:37.421777+00:00
 -- url     : https://prove2.me/theorems/967d84d8-c8c2-5ba6-bd1b-426a4c49a29b

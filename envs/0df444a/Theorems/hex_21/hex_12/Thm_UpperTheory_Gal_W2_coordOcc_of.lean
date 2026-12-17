@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_12.Thm_UpperTheory_Gal_W2_coordOcc_of
 -- name    : UpperTheory.Gal.W2.coordOcc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:51.317988+00:00
 -- url     : https://prove2.me/theorems/21124850-80c6-5dae-ad57-1e23220d5082

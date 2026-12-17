@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_5e.Thm_GlobalTheory_PolDeg_TautBaseModel_not_forall_exists_data
 -- name    : GlobalTheory.PolDeg.TautBaseModel.not_forall_exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:30.395171+00:00
 -- url     : https://prove2.me/theorems/2b5eb7fd-8847-5032-a1b0-cdd2b6492144

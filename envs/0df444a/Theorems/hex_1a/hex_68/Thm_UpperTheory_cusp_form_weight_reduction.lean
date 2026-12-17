@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_68.Thm_UpperTheory_cusp_form_weight_reduction
 -- name    : UpperTheory.cusp_form_weight_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:43.928976+00:00
 -- url     : https://prove2.me/theorems/1a686446-192e-5eb3-bffb-55945e97ea55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_e8.Thm_GlobalTheory_ImageModel_IsModelOf_bound
 -- name    : GlobalTheory.ImageModel.IsModelOf.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:24:14.338857+00:00
 -- url     : https://prove2.me/theorems/0ce87a19-3c11-5db0-a089-77ee90dcba6f

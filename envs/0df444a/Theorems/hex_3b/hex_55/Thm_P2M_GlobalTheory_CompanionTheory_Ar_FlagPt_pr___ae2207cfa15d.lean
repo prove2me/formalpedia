@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_55.Thm_P2M_GlobalTheory_CompanionTheory_Ar_FlagPt_pr___ae2207cfa15d
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_FlagPt_pr___ae2207cfa15d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:49.309514+00:00
 -- url     : https://prove2.me/theorems/3b55e1d8-d798-5717-8a98-b5ab70c00cb9

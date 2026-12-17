@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8c.Thm_GlobalTheory_ShFam_Pad_CDiv_eff_opp_ofEff
 -- name    : GlobalTheory.ShFam.Pad.CDiv.eff_opp_ofEff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:02.766674+00:00
 -- url     : https://prove2.me/theorems/908cfcbc-5d06-5741-bd16-24a5ee5fd15d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0b.Thm_GlobalTheory_LocM_redMap_comp
 -- name    : GlobalTheory.LocM.redMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:16.694037+00:00
 -- url     : https://prove2.me/theorems/d80b0b14-9f82-5350-b6c4-32f4e38ac076

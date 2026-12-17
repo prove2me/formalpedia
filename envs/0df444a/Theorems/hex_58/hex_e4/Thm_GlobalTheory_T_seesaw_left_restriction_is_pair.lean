@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e4.Thm_GlobalTheory_T_seesaw_left_restriction_is_pair
 -- name    : GlobalTheory.T.seesaw_left_restriction_is_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:24.809859+00:00
 -- url     : https://prove2.me/theorems/58e4c186-0354-5bba-8967-245ab6f10b69

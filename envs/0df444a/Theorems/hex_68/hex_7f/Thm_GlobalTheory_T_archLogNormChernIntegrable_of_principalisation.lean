@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_7f.Thm_GlobalTheory_T_archLogNormChernIntegrable_of_principalisation
 -- name    : GlobalTheory.T.archLogNormChernIntegrable_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:25.365649+00:00
 -- url     : https://prove2.me/theorems/687fc647-fa20-50c6-a148-ee7d5052e49a

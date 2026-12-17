@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_bb.Thm_PositivityTheory_Rg_Sw_Glob_gIdil_gen
 -- name    : PositivityTheory.Rg.Sw.Glob.gIdil_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:13.720879+00:00
 -- url     : https://prove2.me/theorems/41bbed98-a499-5531-a155-4f003c6baf73

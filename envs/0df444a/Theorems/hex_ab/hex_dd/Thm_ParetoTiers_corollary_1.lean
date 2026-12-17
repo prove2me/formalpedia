@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_dd.Thm_ParetoTiers_corollary_1
 -- name    : ParetoTiers.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:44:14.377017+00:00
 -- url     : https://prove2.me/theorems/abdd1ae8-20e3-563d-bffc-06fc876022c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_59.Thm_UpperTheory_Gal_Int_Geo_Pl_siteTriv_of
 -- name    : UpperTheory.Gal.Int.Geo.Pl.siteTriv_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:02.994399+00:00
 -- url     : https://prove2.me/theorems/265989a4-d908-5811-90a6-00eba9f35882

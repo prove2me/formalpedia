@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_90.Thm_PositivityTheory_Rg_DzCong_CongruenceClosure_continuous_coeff_charpoly
 -- name    : PositivityTheory.Rg.DzCong.CongruenceClosure.continuous_coeff_charpoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:08.074423+00:00
 -- url     : https://prove2.me/theorems/89908af5-ef58-58a7-ae69-66dc1a57a98a

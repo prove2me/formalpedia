@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_94.Thm_UpperTheory_pull_cartier_pic_agree
 -- name    : UpperTheory.pull_cartier_pic_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:13.50537+00:00
 -- url     : https://prove2.me/theorems/b094556c-31e8-5d09-8747-e6fd604901a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6c.Thm_P2M_GlobalTheory_Domin_mult_sub__e17831949aa8
 -- name    : P2M_GlobalTheory_Domin_mult_sub__e17831949aa8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:45.701928+00:00
 -- url     : https://prove2.me/theorems/e56cec6a-d5ac-554f-a09f-2984fd6625d1

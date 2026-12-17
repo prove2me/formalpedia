@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b4.Thm_GlobalTheory_CompanionTheory_Ar_Plug_exists_small_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.exists_small_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:45:59.011734+00:00
 -- url     : https://prove2.me/theorems/cbb4b3ec-ed3c-5ba7-a0a3-3a1cc94cf825

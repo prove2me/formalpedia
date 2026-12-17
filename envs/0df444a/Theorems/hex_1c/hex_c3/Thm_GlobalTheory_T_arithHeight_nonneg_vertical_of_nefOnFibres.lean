@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c3.Thm_GlobalTheory_T_arithHeight_nonneg_vertical_of_nefOnFibres
 -- name    : GlobalTheory.T.arithHeight_nonneg_vertical_of_nefOnFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:29.548727+00:00
 -- url     : https://prove2.me/theorems/1cc33616-22e8-5740-a5bd-fa22a866eb52

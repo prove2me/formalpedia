@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_03.Thm_GlobalTheory_T_true_geometry_tuple_free_value_alt
 -- name    : GlobalTheory.T.true_geometry_tuple_free_value_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:53.496479+00:00
 -- url     : https://prove2.me/theorems/ea03feb6-ab8d-5c86-9ae5-eeca6ebe5925

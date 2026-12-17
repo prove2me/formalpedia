@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_29.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_gen_all
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.gen_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:42:28.327777+00:00
 -- url     : https://prove2.me/theorems/3929939e-0c3d-5adc-9444-22ac3e045862

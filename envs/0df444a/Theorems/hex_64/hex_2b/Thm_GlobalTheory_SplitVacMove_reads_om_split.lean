@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_2b.Thm_GlobalTheory_SplitVacMove_reads_om_split
 -- name    : GlobalTheory.SplitVacMove.reads_om_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:28.873525+00:00
 -- url     : https://prove2.me/theorems/642bdfbc-a1e5-5117-8f73-15f73f984f36

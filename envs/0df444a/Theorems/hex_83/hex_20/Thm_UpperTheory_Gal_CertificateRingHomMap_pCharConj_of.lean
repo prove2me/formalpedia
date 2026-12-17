@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_20.Thm_UpperTheory_Gal_CertificateRingHomMap_pCharConj_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pCharConj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:59.16777+00:00
 -- url     : https://prove2.me/theorems/83201f60-a95d-5923-af6d-e7d7ec6c8fe4

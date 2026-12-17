@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d2.Thm_CCProphetSec_observation_2_1
 -- name    : CCProphetSec.observation_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:52.309485+00:00
 -- url     : https://prove2.me/theorems/cad29993-e4fb-52c2-aa03-52fd698ab9f3

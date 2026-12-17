@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a1.Thm_RootFieldNumerics_Rig_ev_frame
 -- name    : RootFieldNumerics.Rig.ev_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:57.902552+00:00
 -- url     : https://prove2.me/theorems/00a1401b-8929-5c79-a4f4-8f08625d0302

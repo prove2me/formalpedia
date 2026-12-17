@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_32.Thm_GlobalTheory_T_nef_fibre_of_norms_power
 -- name    : GlobalTheory.T.nef_fibre_of_norms_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:35.035773+00:00
 -- url     : https://prove2.me/theorems/eb3278d6-083c-50cd-987e-0a53049b69a7

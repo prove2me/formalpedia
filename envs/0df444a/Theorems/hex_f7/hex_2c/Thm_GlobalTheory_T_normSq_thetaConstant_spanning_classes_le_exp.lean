@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_2c.Thm_GlobalTheory_T_normSq_thetaConstant_spanning_classes_le_exp
 -- name    : GlobalTheory.T.normSq_thetaConstant_spanning_classes_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:07.70898+00:00
 -- url     : https://prove2.me/theorems/f72cb6e0-ea80-5bb5-8809-9dca37edf8c9

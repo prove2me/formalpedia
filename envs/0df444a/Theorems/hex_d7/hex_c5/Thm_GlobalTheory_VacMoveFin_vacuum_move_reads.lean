@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c5.Thm_GlobalTheory_VacMoveFin_vacuum_move_reads
 -- name    : GlobalTheory.VacMoveFin.vacuum_move_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:49.268029+00:00
 -- url     : https://prove2.me/theorems/d7c5db89-f86f-573a-88bf-447f435cca02

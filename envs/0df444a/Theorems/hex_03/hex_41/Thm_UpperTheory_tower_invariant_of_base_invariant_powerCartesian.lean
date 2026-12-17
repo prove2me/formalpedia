@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_41.Thm_UpperTheory_tower_invariant_of_base_invariant_powerCartesian
 -- name    : UpperTheory.tower_invariant_of_base_invariant_powerCartesian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:07.817967+00:00
 -- url     : https://prove2.me/theorems/0341efc0-ba92-5f1c-84c5-6cc16544f126

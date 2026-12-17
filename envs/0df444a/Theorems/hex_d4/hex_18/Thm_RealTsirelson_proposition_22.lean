@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_18.Thm_RealTsirelson_proposition_22
 -- name    : RealTsirelson.proposition_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:32.716927+00:00
 -- url     : https://prove2.me/theorems/d4189ee0-380b-57f0-85f1-38eb95979107

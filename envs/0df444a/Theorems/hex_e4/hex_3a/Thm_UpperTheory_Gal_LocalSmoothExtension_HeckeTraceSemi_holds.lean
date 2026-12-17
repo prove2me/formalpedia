@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_3a.Thm_UpperTheory_Gal_LocalSmoothExtension_HeckeTraceSemi_holds
 -- name    : UpperTheory.Gal.LocalSmoothExtension.HeckeTraceSemi_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:01.438482+00:00
 -- url     : https://prove2.me/theorems/e43af51b-3301-530e-bd15-c42329da82da

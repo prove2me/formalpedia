@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c9.Thm_GlobalTheory_Mem_LocalPack_recordAllTies_forms
 -- name    : GlobalTheory.Mem.LocalPack.recordAllTies_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:49.086747+00:00
 -- url     : https://prove2.me/theorems/abc90c08-9244-51f8-b9de-1dcf2e292b35

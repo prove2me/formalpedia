@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_71.Thm_GlobalTheory_ShFam_Pad_FinLB_aeval_firstChern_surjective
 -- name    : GlobalTheory.ShFam.Pad.FinLB.aeval_firstChern_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:53.110304+00:00
 -- url     : https://prove2.me/theorems/087107d8-a3cf-5313-85e9-1524df7ce465

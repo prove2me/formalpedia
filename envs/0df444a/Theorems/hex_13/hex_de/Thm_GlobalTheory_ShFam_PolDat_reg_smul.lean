@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_de.Thm_GlobalTheory_ShFam_PolDat_reg_smul
 -- name    : GlobalTheory.ShFam.PolDat.reg_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:37.464181+00:00
 -- url     : https://prove2.me/theorems/13de171c-09e7-5ba9-bfd6-565be885f7ee

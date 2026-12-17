@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_48.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_zarhinStatement_of_0816ce2620b9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_zarhinStatement_of_0816ce2620b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:18.088013+00:00
 -- url     : https://prove2.me/theorems/35482a33-0231-57fb-ad9c-50dac6a54bf2

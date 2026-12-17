@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_67.Thm_GlobalTheory_T_full_torsion_injective_subalgebra
 -- name    : GlobalTheory.T.full_torsion_injective_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:47.151841+00:00
 -- url     : https://prove2.me/theorems/a7672693-4071-58ec-af3d-00dd62f42ed9

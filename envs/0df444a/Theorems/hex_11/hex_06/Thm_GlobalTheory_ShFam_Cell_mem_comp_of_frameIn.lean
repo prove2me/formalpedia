@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_06.Thm_GlobalTheory_ShFam_Cell_mem_comp_of_frameIn
 -- name    : GlobalTheory.ShFam.Cell.mem_comp_of_frameIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:19.869485+00:00
 -- url     : https://prove2.me/theorems/1106ff62-f51e-522a-a3b9-8352082ae74d

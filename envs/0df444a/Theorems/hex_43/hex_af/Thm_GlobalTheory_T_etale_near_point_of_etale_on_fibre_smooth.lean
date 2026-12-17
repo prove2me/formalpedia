@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_af.Thm_GlobalTheory_T_etale_near_point_of_etale_on_fibre_smooth
 -- name    : GlobalTheory.T.etale_near_point_of_etale_on_fibre_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:53.097244+00:00
 -- url     : https://prove2.me/theorems/43afc4ec-8117-5412-9ea7-28d0ae3e6082

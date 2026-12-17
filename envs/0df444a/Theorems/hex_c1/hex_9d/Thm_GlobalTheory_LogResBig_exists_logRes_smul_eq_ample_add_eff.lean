@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9d.Thm_GlobalTheory_LogResBig_exists_logRes_smul_eq_ample_add_eff
 -- name    : GlobalTheory.LogResBig.exists_logRes_smul_eq_ample_add_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:47.557401+00:00
 -- url     : https://prove2.me/theorems/c19d146a-9ef5-5d87-8430-05aef0b3bc3e

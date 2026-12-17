@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_63.Thm_UpperTheory_Gal_LocalSmoothExtension_groupTop_of__3063b8
 -- name    : UpperTheory.Gal.LocalSmoothExtension.groupTop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:14.807624+00:00
 -- url     : https://prove2.me/theorems/3063b8ff-617f-5c80-a8f5-b8ee1be9584e

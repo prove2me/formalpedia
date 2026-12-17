@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_14.Thm_GlobalTheory_FlatTw_intOff_zero
 -- name    : GlobalTheory.FlatTw.intOff_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:06.785506+00:00
 -- url     : https://prove2.me/theorems/9114f333-a596-56b8-b49b-a697678c0f2e

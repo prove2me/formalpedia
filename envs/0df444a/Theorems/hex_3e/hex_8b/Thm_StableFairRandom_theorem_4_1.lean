@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8b.Thm_StableFairRandom_theorem_4_1
 -- name    : StableFairRandom.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:37:07.294727+00:00
 -- url     : https://prove2.me/theorems/3e8bfe94-0b8e-575f-91e4-332a1da70ee8

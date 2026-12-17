@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_46.Thm_GlobalTheory_T_pulledBack_period_constants_symmetric
 -- name    : GlobalTheory.T.pulledBack_period_constants_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:06.930493+00:00
 -- url     : https://prove2.me/theorems/434603d4-7ba3-5c70-8c1a-60a0915c5394

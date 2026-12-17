@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ee.Thm_GlobalTheory_LogCanon_exists_kap_theta
 -- name    : GlobalTheory.LogCanon.exists_kap_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:35.611127+00:00
 -- url     : https://prove2.me/theorems/75ee935c-b52f-51dc-ab67-1d8c06e8a702

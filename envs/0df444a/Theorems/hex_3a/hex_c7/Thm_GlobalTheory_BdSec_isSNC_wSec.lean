@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_c7.Thm_GlobalTheory_BdSec_isSNC_wSec
 -- name    : GlobalTheory.BdSec.isSNC_wSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:55.258487+00:00
 -- url     : https://prove2.me/theorems/3ac772c7-b76c-5942-9ff7-62d06a517e83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_fb.Thm_GlobalTheory_T_exists_coordinates_logVectorFields_determinant
 -- name    : GlobalTheory.T.exists_coordinates_logVectorFields_determinant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:49:15.65772+00:00
 -- url     : https://prove2.me/theorems/b1fb2262-e7a6-55c5-adba-0b7a35424263

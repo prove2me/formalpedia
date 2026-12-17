@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4f.Thm_GlobalTheory_T_generic_unit_equation_chart
 -- name    : GlobalTheory.T.generic_unit_equation_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:42.383822+00:00
 -- url     : https://prove2.me/theorems/984faba8-f40c-5bb4-8273-2750d10379bf

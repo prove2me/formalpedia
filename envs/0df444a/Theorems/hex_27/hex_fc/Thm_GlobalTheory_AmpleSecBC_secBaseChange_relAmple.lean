@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fc.Thm_GlobalTheory_AmpleSecBC_secBaseChange_relAmple
 -- name    : GlobalTheory.AmpleSecBC.secBaseChange_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:15:12.27948+00:00
 -- url     : https://prove2.me/theorems/27fcbc6b-d21f-5c35-8064-b1b39af13d8b

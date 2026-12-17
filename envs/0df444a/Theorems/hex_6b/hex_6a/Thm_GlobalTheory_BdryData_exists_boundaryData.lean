@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6a.Thm_GlobalTheory_BdryData_exists_boundaryData
 -- name    : GlobalTheory.BdryData.exists_boundaryData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:48.295062+00:00
 -- url     : https://prove2.me/theorems/6b6a9b46-c74b-5b79-aba7-67aaf5fc479c

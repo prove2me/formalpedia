@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e5.Thm_GlobalTheory_LieBase_hasChernIntegral_covol_flagDeg
 -- name    : GlobalTheory.LieBase.hasChernIntegral_covol_flagDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:37.148794+00:00
 -- url     : https://prove2.me/theorems/e0e5c4d9-8542-5c07-b6a8-e3b7d78593a9

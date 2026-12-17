@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_96.Thm_UpperTheory_Gal_LocalSmoothExtension_coeffOcc_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.coeffOcc_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:54.387316+00:00
 -- url     : https://prove2.me/theorems/61967c24-c6df-5bf9-9b2c-7a2f8a82bf47

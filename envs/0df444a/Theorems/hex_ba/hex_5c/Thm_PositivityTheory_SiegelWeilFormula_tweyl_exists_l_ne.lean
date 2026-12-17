@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5c.Thm_PositivityTheory_SiegelWeilFormula_tweyl_exists_l_ne
 -- name    : PositivityTheory.SiegelWeilFormula.tweyl.exists_l_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:32.471359+00:00
 -- url     : https://prove2.me/theorems/ba5c9d27-36b5-532a-8d21-41a613229308

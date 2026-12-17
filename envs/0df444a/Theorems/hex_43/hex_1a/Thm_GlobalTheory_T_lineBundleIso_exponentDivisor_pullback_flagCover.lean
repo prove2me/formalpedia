@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1a.Thm_GlobalTheory_T_lineBundleIso_exponentDivisor_pullback_flagCover
 -- name    : GlobalTheory.T.lineBundleIso_exponentDivisor_pullback_flagCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:39.18853+00:00
 -- url     : https://prove2.me/theorems/431a7cae-9242-5faa-8b00-43adfc3ebd24

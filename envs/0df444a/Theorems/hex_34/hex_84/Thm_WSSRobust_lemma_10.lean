@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_84.Thm_WSSRobust_lemma_10
 -- name    : WSSRobust.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:33.753397+00:00
 -- url     : https://prove2.me/theorems/3484cfeb-57a1-5312-9026-321946065818

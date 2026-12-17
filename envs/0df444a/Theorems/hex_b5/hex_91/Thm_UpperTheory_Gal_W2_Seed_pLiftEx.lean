@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_91.Thm_UpperTheory_Gal_W2_Seed_pLiftEx
 -- name    : UpperTheory.Gal.W2.Seed.pLiftEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:30.264655+00:00
 -- url     : https://prove2.me/theorems/b5916cc4-fe58-53ca-9d1b-d76d64a2f2db

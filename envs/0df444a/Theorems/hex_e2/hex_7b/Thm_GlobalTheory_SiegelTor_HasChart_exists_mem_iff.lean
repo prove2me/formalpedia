@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_7b.Thm_GlobalTheory_SiegelTor_HasChart_exists_mem_iff
 -- name    : GlobalTheory.SiegelTor.HasChart.exists_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:35.249621+00:00
 -- url     : https://prove2.me/theorems/e27bf9af-6fff-5557-b906-46ed1b58d2d6

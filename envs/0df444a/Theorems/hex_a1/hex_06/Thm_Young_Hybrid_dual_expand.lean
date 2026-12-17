@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_06.Thm_Young_Hybrid_dual_expand
 -- name    : Young.Hybrid.dual_expand
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:12.870498+00:00
 -- url     : https://prove2.me/theorems/a1062431-bfe0-5815-b09e-909e0c73682d

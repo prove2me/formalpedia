@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c4.Thm_GlobalTheory_T_verticalSecondOrderSymbol_vanishes_of_polarisation
 -- name    : GlobalTheory.T.verticalSecondOrderSymbol_vanishes_of_polarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:39:08.192275+00:00
 -- url     : https://prove2.me/theorems/b8c43254-2e82-52c9-a6bd-86e1a2d74d06

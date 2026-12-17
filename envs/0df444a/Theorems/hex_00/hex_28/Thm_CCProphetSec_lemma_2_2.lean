@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_28.Thm_CCProphetSec_lemma_2_2
 -- name    : CCProphetSec.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:58.630488+00:00
 -- url     : https://prove2.me/theorems/0028ffca-d5f7-5c26-99e5-1e75edaefa7f

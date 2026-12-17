@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a9.Thm_Young_Hybrid_fac_qR
 -- name    : Young.Hybrid.fac_qR
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:46.00048+00:00
 -- url     : https://prove2.me/theorems/d3a9c62a-c665-50bc-8c34-110606cbce45

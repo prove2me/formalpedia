@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_28.Thm_PrivPrivSPA_proposition_H_2
 -- name    : PrivPrivSPA.proposition_H_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:15:17.749405+00:00
 -- url     : https://prove2.me/theorems/ec28a99c-3057-566e-9c10-be64e6044767

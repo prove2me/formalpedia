@@ -1,0 +1,57 @@
+-- Prove2me | solution 1 for GlobalTheory.LatJet.An.jetAnalytic_of_periods
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:43:04.358988+00:00
+-- url     : https://prove2.me/submissions/ff1865f0-ddf5-4025-a1f1-5e62fad27c21
+
+import Mathlib
+import Definitions.hex_87.hex_c2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_StepsNonvacuous
+import Definitions.hex_32.hex_dc.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f
+import Definitions.hex_0d.hex_28.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379
+import Definitions.hex_6c.hex_22.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924
+import Definitions.hex_3d.hex_64.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCrystalPairing_2ad229ba9dec169c
+import Definitions.hex_25.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AnalyticAtOfDifferentiableOnFin
+import Definitions.hex_90.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IteratedFDerivCompCongr
+import Definitions.hex_90.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitOfPiNeZero
+import Definitions.hex_92.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetCalculusStatementStatement
+import Definitions.hex_50.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChartOfHilbertBlumenthalStatement
+import Definitions.hex_a0.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoordinateExistenceOfPeriodsStatement
+import Definitions.hex_f9.hex_18.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetDeterminantOfDeRhamStatement
+import Definitions.hex_7b.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalFrameStatementStatement
+import Definitions.hex_f4.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GermExistenceOfChartStatement
+import Definitions.hex_a9.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetZetaOfDeRhamStatement
+import Definitions.hex_6b.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetAnalyticOfPeriods
+import Theorems.hex_c5.hex_ed.Thm_GlobalTheory_LatJet_An_Chain_jetChain_of_jetCalc
+import Theorems.hex_01.hex_b7.Thm_GlobalTheory_LatJet_An_holLift_of_jetCalc
+import Theorems.hex_c6.hex_ea.Thm_GlobalTheory_LatJet_An_jetAnalytic_of_steps
+import Theorems.hex_4d.hex_a3.Thm_GlobalTheory_T_chart_of_hilbert_blumenthal
+import Theorems.hex_0d.hex_b1.Thm_GlobalTheory_T_coordinate_existence_of_periods
+import Theorems.hex_d4.hex_86.Thm_GlobalTheory_T_diagonal_frame_statement
+import Theorems.hex_38.hex_d0.Thm_GlobalTheory_T_germ_existence_of_chart
+import Theorems.hex_f4.hex_54.Thm_GlobalTheory_T_jet_calculus_statement
+import Theorems.hex_37.hex_87.Thm_GlobalTheory_T_jet_determinant_of_de_rham
+import Theorems.hex_d8.hex_bd.Thm_GlobalTheory_T_jet_zeta_of_de_rham
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open GlobalTheory.LatVal GlobalTheory.LatJet GlobalTheory.LatJet.An
+open GlobalTheory GlobalTheory.LatJet GlobalTheory.LatJet.An
+namespace GlobalTheory.LatJet.An
+theorem _root_.solution :
+    GlobalTheory.Published.GaussManinPeriods → GlobalTheory.Published.PeriodComparison → GlobalTheory.Published.HilbertBlumenthal →
+      GlobalTheory.Published.GrothendieckDeformation → GlobalTheory.Published.AbelianDeRham → GlobalTheory.Published.AbelianDualCrystal →
+      GlobalTheory.IndefiniteRowSideFullHecke.DefiningCoordinates.Statement → JetAnalytic :=
+  fun hGM _ hHB _ hDR _ hS =>
+    have hC : JetCalc := GlobalTheory.T.jet_calculus_statement
+    jetAnalytic_of_steps hC (Chain.jetChain_of_jetCalc hC)
+      (GlobalTheory.T.germ_existence_of_chart (GlobalTheory.T.chart_of_hilbert_blumenthal hHB) (holLift_of_jetCalc hC))
+      (GlobalTheory.T.coordinate_existence_of_periods hGM hC GlobalTheory.T.diagonal_frame_statement) (GlobalTheory.T.jet_zeta_of_de_rham hDR hC) (GlobalTheory.T.jet_determinant_of_de_rham hDR hC) hS
+end GlobalTheory.LatJet.An

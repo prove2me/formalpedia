@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c4.Thm_UpperTheory_Gal_CertificateRingHomMap_pTrRho_of
 -- name    : UpperTheory.Gal.CertificateRingHomMap.pTrRho_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:49.013233+00:00
 -- url     : https://prove2.me/theorems/9ec4d5c9-411a-5ac7-a67c-70bf21902fff

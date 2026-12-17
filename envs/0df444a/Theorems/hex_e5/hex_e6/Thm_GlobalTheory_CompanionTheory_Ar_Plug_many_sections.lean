@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e6.Thm_GlobalTheory_CompanionTheory_Ar_Plug_many_sections
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.many_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:13.858081+00:00
 -- url     : https://prove2.me/theorems/e5e63644-ce88-5cc5-96bb-0f41c01ce3c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_29.Thm_GlobalTheory_WholeFlag_Glue_Lattice_compare_frames
 -- name    : GlobalTheory.WholeFlag.Glue.Lattice.compare_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:24:00.309801+00:00
 -- url     : https://prove2.me/theorems/4a29080d-eaa7-5cde-9918-c711351c1a72

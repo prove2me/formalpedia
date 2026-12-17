@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ea.Thm_UpperTheory_Gal_G3_pMapOfIso
 -- name    : UpperTheory.Gal.G3.pMapOfIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:56.704002+00:00
 -- url     : https://prove2.me/theorems/6aeaf542-8581-59db-a789-04033e2bab1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_af.Thm_GlobalTheory_PairStep_exists_threshold_lcAt_not_kltAt
 -- name    : GlobalTheory.PairStep.exists_threshold_lcAt_not_kltAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:57:37.399431+00:00
 -- url     : https://prove2.me/theorems/46af3f7f-f1b8-58c9-abed-68a0058b2e3b

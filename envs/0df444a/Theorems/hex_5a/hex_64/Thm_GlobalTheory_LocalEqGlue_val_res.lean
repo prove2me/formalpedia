@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_64.Thm_GlobalTheory_LocalEqGlue_val_res
 -- name    : GlobalTheory.LocalEqGlue.val_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:35.513477+00:00
 -- url     : https://prove2.me/theorems/5a642dc0-3197-5cec-bd1c-92ef26cdc172

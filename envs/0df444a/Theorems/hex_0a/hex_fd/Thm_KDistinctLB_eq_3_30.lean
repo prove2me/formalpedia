@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fd.Thm_KDistinctLB_eq_3_30
 -- name    : KDistinctLB.eq_3_30
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:21.553825+00:00
 -- url     : https://prove2.me/theorems/0afd689f-a762-51e7-a995-da6c9d796e7a

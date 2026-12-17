@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ea.Thm_GlobalTheory_ShFam_Pad_IthCheck_capDeg_empty
 -- name    : GlobalTheory.ShFam.Pad.IthCheck.capDeg_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:17.776239+00:00
 -- url     : https://prove2.me/theorems/83ea07c5-4cf2-50d6-b0c5-10bc7dc83420

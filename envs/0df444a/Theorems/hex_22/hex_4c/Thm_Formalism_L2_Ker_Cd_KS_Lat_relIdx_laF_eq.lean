@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4c.Thm_Formalism_L2_Ker_Cd_KS_Lat_relIdx_laF_eq
 -- name    : Formalism.L2.Ker.Cd.KS.Lat.relIdx_laF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:50.082598+00:00
 -- url     : https://prove2.me/theorems/224cae21-27b6-53cb-b91c-3e3c8f62e19a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_dc.Thm_PositivityTheory_Rg_Sw_Glob_main
 -- name    : PositivityTheory.Rg.Sw.Glob.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:56.828337+00:00
 -- url     : https://prove2.me/theorems/ebdc1818-aa02-52af-afd3-9db59218f5a3

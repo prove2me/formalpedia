@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_80.Thm_P2M_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_mulO_la__2615501365c4
 -- name    : P2M_Formalism_L2_Ker_Cd_PairingIndexBounds_Eq_Mu_mulO_la__2615501365c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:23.676196+00:00
 -- url     : https://prove2.me/theorems/f0807ef2-28bb-5413-b3ae-2e3747b8b44e

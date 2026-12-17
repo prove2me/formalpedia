@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_24.Thm_GlobalTheory_MixXLeviU_evalZero_levi_unit
 -- name    : GlobalTheory.MixXLeviU.evalZero_levi_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:03.879383+00:00
 -- url     : https://prove2.me/theorems/1b24d3d0-afe7-5b4e-8c65-909619261a96

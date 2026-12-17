@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_18.Thm_GlobalTheory_TorusLieCoord_lieCoord_bijective_add_smul
 -- name    : GlobalTheory.TorusLieCoord.lieCoord_bijective_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:37.302543+00:00
 -- url     : https://prove2.me/theorems/42188bbe-62e3-56b5-9400-eca31a8ac643

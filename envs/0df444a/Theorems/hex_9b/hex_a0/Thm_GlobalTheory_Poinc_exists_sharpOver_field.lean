@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a0.Thm_GlobalTheory_Poinc_exists_sharpOver_field
 -- name    : GlobalTheory.Poinc.exists_sharpOver_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:44.874625+00:00
 -- url     : https://prove2.me/theorems/9ba01c56-484f-5c5e-90fd-8abff3f1f2c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_db.Thm_GlobalTheory_T_period_map_span_top_and_finrank_from_cech_periods
 -- name    : GlobalTheory.T.period_map_span_top_and_finrank_from_cech_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:31:20.728577+00:00
 -- url     : https://prove2.me/theorems/93dbc825-3fb0-5297-87fb-eaca8af8d308

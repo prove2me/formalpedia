@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_exists_qfGroup_of_generic_fullTorsion
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.exists_qfGroup_of_generic_fullTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:54:28.870269+00:00
 -- url     : https://prove2.me/theorems/6738a69c-2379-5b54-87e8-8f9704a4a44c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6a.Thm_GlobalTheory_MixHt_CycLoc_of_term_ne_zero
 -- name    : GlobalTheory.MixHt.CycLoc.of_term_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:58.349482+00:00
 -- url     : https://prove2.me/theorems/276a9487-b2c2-56b4-9b44-5ad74cb37493

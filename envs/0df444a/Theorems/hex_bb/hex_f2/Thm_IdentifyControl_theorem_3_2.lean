@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_f2.Thm_IdentifyControl_theorem_3_2
 -- name    : IdentifyControl.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:03.616073+00:00
 -- url     : https://prove2.me/theorems/bbf2641e-0fb4-5e3f-81b4-4a81a84210ae

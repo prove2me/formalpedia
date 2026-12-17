@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_77.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Mult_vs_mult
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Mult.vs_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:16:44.876523+00:00
 -- url     : https://prove2.me/theorems/e97765ef-4c56-596a-83bd-19727bf733bc

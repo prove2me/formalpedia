@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_46.Thm_GlobalTheory_SmallDatum_exists_datum_comb_mem_So
 -- name    : GlobalTheory.SmallDatum.exists_datum_comb_mem_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:00:40.713706+00:00
 -- url     : https://prove2.me/theorems/1046251d-bc54-59c9-814a-2e080d1f3e46

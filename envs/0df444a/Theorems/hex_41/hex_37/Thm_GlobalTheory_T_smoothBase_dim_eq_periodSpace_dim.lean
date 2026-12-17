@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_37.Thm_GlobalTheory_T_smoothBase_dim_eq_periodSpace_dim
 -- name    : GlobalTheory.T.smoothBase_dim_eq_periodSpace_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:34.169914+00:00
 -- url     : https://prove2.me/theorems/413759a2-d5b0-5bfe-9545-bebd3d9e602f

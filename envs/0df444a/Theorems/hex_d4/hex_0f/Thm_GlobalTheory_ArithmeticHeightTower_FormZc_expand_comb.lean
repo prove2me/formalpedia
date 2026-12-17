@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0f.Thm_GlobalTheory_ArithmeticHeightTower_FormZc_expand_comb
 -- name    : GlobalTheory.ArithmeticHeightTower.FormZc.expand_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:08.265776+00:00
 -- url     : https://prove2.me/theorems/d40f87f0-d97f-5c29-8293-f9e877dac55d

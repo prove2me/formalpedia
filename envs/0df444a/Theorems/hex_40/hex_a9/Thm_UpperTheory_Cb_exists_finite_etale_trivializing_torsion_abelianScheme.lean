@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a9.Thm_UpperTheory_Cb_exists_finite_etale_trivializing_torsion_abelianScheme
 -- name    : UpperTheory.Cb.exists_finite_etale_trivializing_torsion_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:19.565095+00:00
 -- url     : https://prove2.me/theorems/40a9b01d-13d5-5b1a-9455-b9d3e19d283c

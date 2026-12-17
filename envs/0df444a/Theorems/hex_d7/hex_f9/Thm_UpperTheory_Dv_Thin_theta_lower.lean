@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f9.Thm_UpperTheory_Dv_Thin_theta_lower
 -- name    : UpperTheory.Dv.Thin.theta_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:56.809468+00:00
 -- url     : https://prove2.me/theorems/d7f9c963-6c0e-585c-9aaf-643b54a90f51

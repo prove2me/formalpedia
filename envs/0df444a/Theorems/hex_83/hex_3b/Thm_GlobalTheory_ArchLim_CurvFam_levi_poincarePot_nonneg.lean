@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3b.Thm_GlobalTheory_ArchLim_CurvFam_levi_poincarePot_nonneg
 -- name    : GlobalTheory.ArchLim.CurvFam.levi_poincarePot_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:15.891556+00:00
 -- url     : https://prove2.me/theorems/833b6e97-47af-5849-bb0f-af5af4152e29

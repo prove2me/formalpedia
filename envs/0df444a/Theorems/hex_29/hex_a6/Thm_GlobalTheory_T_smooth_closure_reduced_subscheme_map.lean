@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a6.Thm_GlobalTheory_T_smooth_closure_reduced_subscheme_map
 -- name    : GlobalTheory.T.smooth_closure_reduced_subscheme_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:39:12.648787+00:00
 -- url     : https://prove2.me/theorems/29a60c19-5b54-5852-bbb4-c26d9ebc7653

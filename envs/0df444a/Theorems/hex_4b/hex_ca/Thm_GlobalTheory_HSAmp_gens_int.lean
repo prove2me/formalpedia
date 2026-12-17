@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ca.Thm_GlobalTheory_HSAmp_gens_int
 -- name    : GlobalTheory.HSAmp.gens_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:58.225909+00:00
 -- url     : https://prove2.me/theorems/4bca2559-7226-5cf5-a07f-a482301a2e5a

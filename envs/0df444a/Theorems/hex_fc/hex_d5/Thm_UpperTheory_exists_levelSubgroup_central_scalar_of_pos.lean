@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d5.Thm_UpperTheory_exists_levelSubgroup_central_scalar_of_pos
 -- name    : UpperTheory.exists_levelSubgroup_central_scalar_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:20.556963+00:00
 -- url     : https://prove2.me/theorems/fcd584e3-ba5c-5fc1-887c-3d5e2962b258

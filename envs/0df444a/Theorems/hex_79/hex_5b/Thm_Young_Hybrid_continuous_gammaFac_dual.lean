@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_5b.Thm_Young_Hybrid_continuous_gammaFac_dual
 -- name    : Young.Hybrid.continuous_gammaFac_dual
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:25:44.834962+00:00
 -- url     : https://prove2.me/theorems/795b557e-93a8-5c4b-abf9-fe7c0a8375ab

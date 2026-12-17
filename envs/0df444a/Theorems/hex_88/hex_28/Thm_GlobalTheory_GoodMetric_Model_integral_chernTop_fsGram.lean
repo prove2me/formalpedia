@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_28.Thm_GlobalTheory_GoodMetric_Model_integral_chernTop_fsGram
 -- name    : GlobalTheory.GoodMetric.Model.integral_chernTop_fsGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:12.229754+00:00
 -- url     : https://prove2.me/theorems/8828d13a-5e93-5440-847c-fd95025f7d1e

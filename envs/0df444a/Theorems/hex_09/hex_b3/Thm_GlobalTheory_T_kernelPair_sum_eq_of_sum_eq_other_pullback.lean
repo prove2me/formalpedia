@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_b3.Thm_GlobalTheory_T_kernelPair_sum_eq_of_sum_eq_other_pullback
 -- name    : GlobalTheory.T.kernelPair_sum_eq_of_sum_eq_other_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:56.357808+00:00
 -- url     : https://prove2.me/theorems/09b3a976-9644-51b5-a6ae-a51b6540463a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_4f.Thm_GlobalTheory_DualConStep_hasRepAF_factor
 -- name    : GlobalTheory.DualConStep.hasRepAF_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:04.914212+00:00
 -- url     : https://prove2.me/theorems/bb4fcdda-0c97-5f95-aab6-6755020d03e8

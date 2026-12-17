@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_54.Thm_UpperTheory_exists_rows_attaining_minor_values
 -- name    : UpperTheory.exists_rows_attaining_minor_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:30.760682+00:00
 -- url     : https://prove2.me/theorems/c0549165-8165-5abf-8ec8-37ceda8145eb

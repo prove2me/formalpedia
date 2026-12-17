@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a5.Thm_GlobalTheory_HSAmp_Morse_cmb_le
 -- name    : GlobalTheory.HSAmp.Morse.cmb_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:36.019215+00:00
 -- url     : https://prove2.me/theorems/74a5f7b5-0262-5007-a2ab-61e83e355299

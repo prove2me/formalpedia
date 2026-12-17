@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_40.Thm_GlobalTheory_T_tautological_flag_universal
 -- name    : GlobalTheory.T.tautological_flag_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:24.718571+00:00
 -- url     : https://prove2.me/theorems/c0400f1a-3c11-5efa-bce6-7d149dbdd8a0

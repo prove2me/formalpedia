@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9a.Thm_GlobalTheory_UpMeas_lintegral_up_le
 -- name    : GlobalTheory.UpMeas.lintegral_up_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:13:22.960873+00:00
 -- url     : https://prove2.me/theorems/e49ad02a-51ff-5434-8a9a-276f86be6274

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_58.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_gap_of_le
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.gap_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:38.413811+00:00
 -- url     : https://prove2.me/theorems/7858f9df-d9c9-506a-bb62-dca0ce28aa36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_18.Thm_GlobalTheory_PairCov_FinLine_lnStep_one
 -- name    : GlobalTheory.PairCov.FinLine.lnStep_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:49.006272+00:00
 -- url     : https://prove2.me/theorems/231811c5-9d9b-5a11-96ba-c3d7fe98bfac

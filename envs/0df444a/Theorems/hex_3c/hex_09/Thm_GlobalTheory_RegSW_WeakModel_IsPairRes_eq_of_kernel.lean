@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_09.Thm_GlobalTheory_RegSW_WeakModel_IsPairRes_eq_of_kernel
 -- name    : GlobalTheory.RegSW.WeakModel.IsPairRes.eq_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:43.76314+00:00
 -- url     : https://prove2.me/theorems/3c09fa1d-8193-5628-8151-e72829b953c1

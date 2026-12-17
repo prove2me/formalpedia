@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_60.Thm_GlobalTheory_T_log_measure_ratio_bounded
 -- name    : GlobalTheory.T.log_measure_ratio_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:04.778575+00:00
 -- url     : https://prove2.me/theorems/eb601678-6405-575a-b774-34c66fc8424e

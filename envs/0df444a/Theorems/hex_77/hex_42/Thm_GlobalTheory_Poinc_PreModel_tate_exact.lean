@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_42.Thm_GlobalTheory_Poinc_PreModel_tate_exact
 -- name    : GlobalTheory.Poinc.PreModel.tate_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:55.073825+00:00
 -- url     : https://prove2.me/theorems/77426dc7-e1ec-5732-b3ea-c4841ae18071

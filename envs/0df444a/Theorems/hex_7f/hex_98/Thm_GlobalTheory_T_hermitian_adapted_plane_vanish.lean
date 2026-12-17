@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_98.Thm_GlobalTheory_T_hermitian_adapted_plane_vanish
 -- name    : GlobalTheory.T.hermitian_adapted_plane_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:52.74156+00:00
 -- url     : https://prove2.me/theorems/7f9863be-e6a0-50b6-89d7-49cc7bee6333

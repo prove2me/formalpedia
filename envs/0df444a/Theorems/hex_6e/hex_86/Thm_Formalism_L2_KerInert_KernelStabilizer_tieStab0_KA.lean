@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_86.Thm_Formalism_L2_KerInert_KernelStabilizer_tieStab0_KA
 -- name    : Formalism.L2.KerInert.KernelStabilizer.tieStab0_KA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:25.815742+00:00
 -- url     : https://prove2.me/theorems/6e86104d-5fc0-598a-a83d-bcd3e37f51cc

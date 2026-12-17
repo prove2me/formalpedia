@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e2.Thm_GlobalTheory_FibreIndep_fibre_indep
 -- name    : GlobalTheory.FibreIndep.fibre_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:03.719395+00:00
 -- url     : https://prove2.me/theorems/e4e2f1e8-3d37-5427-bfdf-26ca064fd87c

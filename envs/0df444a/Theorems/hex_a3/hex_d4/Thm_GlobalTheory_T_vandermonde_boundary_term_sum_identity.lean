@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_d4.Thm_GlobalTheory_T_vandermonde_boundary_term_sum_identity
 -- name    : GlobalTheory.T.vandermonde_boundary_term_sum_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:16:46.906915+00:00
 -- url     : https://prove2.me/theorems/a3d49886-2662-5abe-be32-326baed2d732

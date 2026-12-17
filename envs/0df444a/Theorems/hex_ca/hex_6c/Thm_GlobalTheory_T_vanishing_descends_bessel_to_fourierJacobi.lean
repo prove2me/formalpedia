@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6c.Thm_GlobalTheory_T_vanishing_descends_bessel_to_fourierJacobi
 -- name    : GlobalTheory.T.vanishing_descends_bessel_to_fourierJacobi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:04.422331+00:00
 -- url     : https://prove2.me/theorems/ca6c701a-cc0a-5901-b4cc-ca8aa1b7a9b4

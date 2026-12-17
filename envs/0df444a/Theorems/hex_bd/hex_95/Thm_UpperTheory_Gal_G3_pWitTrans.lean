@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_95.Thm_UpperTheory_Gal_G3_pWitTrans
 -- name    : UpperTheory.Gal.G3.pWitTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:57.214506+00:00
 -- url     : https://prove2.me/theorems/bd95952d-47e9-5acd-a472-85033eb8f7c7

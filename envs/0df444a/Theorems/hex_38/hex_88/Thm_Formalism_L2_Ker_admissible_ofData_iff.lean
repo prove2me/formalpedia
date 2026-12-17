@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_88.Thm_Formalism_L2_Ker_admissible_ofData_iff
 -- name    : Formalism.L2.Ker.admissible_ofData_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:24.914849+00:00
 -- url     : https://prove2.me/theorems/388893b2-bbc9-5a2e-b36b-6eeaeab160cd

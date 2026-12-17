@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_85.Thm_GlobalTheory_T_unramified_places_vacuum_fixed
 -- name    : GlobalTheory.T.unramified_places_vacuum_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:04.050483+00:00
 -- url     : https://prove2.me/theorems/378538a4-6c8b-51aa-aa9d-45826b772478

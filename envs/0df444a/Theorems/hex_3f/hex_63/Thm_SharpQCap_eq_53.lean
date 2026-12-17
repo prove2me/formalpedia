@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_63.Thm_SharpQCap_eq_53
 -- name    : SharpQCap.eq_53
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:14:30.604841+00:00
 -- url     : https://prove2.me/theorems/3f63bf33-db9d-5c0c-a86e-2a8f3f479c88

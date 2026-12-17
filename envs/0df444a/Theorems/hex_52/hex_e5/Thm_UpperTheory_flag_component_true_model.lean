@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e5.Thm_UpperTheory_flag_component_true_model
 -- name    : UpperTheory.flag_component_true_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:29.394347+00:00
 -- url     : https://prove2.me/theorems/52e5869a-c215-5f8d-90af-1e95b923816b

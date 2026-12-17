@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_05.Thm_GlobalTheory_ShFam_co_x0F
 -- name    : GlobalTheory.ShFam.co_x0F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:01.791481+00:00
 -- url     : https://prove2.me/theorems/de050625-6703-5ca3-94db-4c1dcd380a7b

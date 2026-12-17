@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6a.Thm_UpperTheory_card_fiber_eq_relIndex_of_normal_quotient
 -- name    : UpperTheory.card_fiber_eq_relIndex_of_normal_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:38.066498+00:00
 -- url     : https://prove2.me/theorems/496ad3dc-1d89-5138-9903-61586087a343

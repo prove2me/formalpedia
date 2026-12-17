@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_90.Thm_GlobalTheory_T_generic_relation_unit_symmetric
 -- name    : GlobalTheory.T.generic_relation_unit_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:39.004455+00:00
 -- url     : https://prove2.me/theorems/8190a3e5-84dc-5b57-ba87-7095bff4cedd

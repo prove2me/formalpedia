@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_14.Thm_GlobalTheory_DetLineIntZero_tendsto_log_pow_div_sqrt
 -- name    : GlobalTheory.DetLineIntZero.tendsto_log_pow_div_sqrt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:02.952753+00:00
 -- url     : https://prove2.me/theorems/0314ea63-94ca-510c-94f1-996acd767c4d

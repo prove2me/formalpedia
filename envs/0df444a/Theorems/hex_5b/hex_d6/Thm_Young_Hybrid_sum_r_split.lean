@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d6.Thm_Young_Hybrid_sum_r_split
 -- name    : Young.Hybrid.sum_r_split
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:43.673866+00:00
 -- url     : https://prove2.me/theorems/5bd6e77d-0408-589d-93cc-ca650fb7b4fd

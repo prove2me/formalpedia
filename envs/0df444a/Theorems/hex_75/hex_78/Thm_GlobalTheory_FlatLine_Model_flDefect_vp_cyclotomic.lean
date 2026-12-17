@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_78.Thm_GlobalTheory_FlatLine_Model_flDefect_vp_cyclotomic
 -- name    : GlobalTheory.FlatLine.Model.flDefect_vp_cyclotomic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:55.827589+00:00
 -- url     : https://prove2.me/theorems/75784918-4529-5283-b936-616120f24d53

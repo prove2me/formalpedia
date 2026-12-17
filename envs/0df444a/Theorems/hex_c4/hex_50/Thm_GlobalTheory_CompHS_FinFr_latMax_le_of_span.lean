@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_50.Thm_GlobalTheory_CompHS_FinFr_latMax_le_of_span
 -- name    : GlobalTheory.CompHS.FinFr.latMax_le_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:52.288075+00:00
 -- url     : https://prove2.me/theorems/c4504184-594e-5563-b93b-d165fe64343e

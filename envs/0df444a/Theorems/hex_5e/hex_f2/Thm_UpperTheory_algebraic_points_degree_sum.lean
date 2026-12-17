@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f2.Thm_UpperTheory_algebraic_points_degree_sum
 -- name    : UpperTheory.algebraic_points_degree_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:19.133547+00:00
 -- url     : https://prove2.me/theorems/5ef20506-43a5-5e6e-b6f9-18f93608afa3

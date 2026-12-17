@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_eb.Thm_Formalism_L2_Ker_AmbIn_eqP
 -- name    : Formalism.L2.Ker.AmbIn.eqP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:52.513941+00:00
 -- url     : https://prove2.me/theorems/6bebd36e-01ca-5759-88ad-43c798f30737

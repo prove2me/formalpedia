@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_18.Thm_GlobalTheory_UMin_Model_not_prim_two
 -- name    : GlobalTheory.UMin.Model.not_prim_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:20.779932+00:00
 -- url     : https://prove2.me/theorems/7b18f443-5fa7-5d81-896a-95ac4cd3cf17

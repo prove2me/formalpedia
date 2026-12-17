@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a8.Thm_GlobalTheory_T_bessel_to_fourierJacobi_nonvanishing_tower
 -- name    : GlobalTheory.T.bessel_to_fourierJacobi_nonvanishing_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:47:07.478569+00:00
 -- url     : https://prove2.me/theorems/5ea8311c-e08d-54ad-aedc-caeb06446ba6

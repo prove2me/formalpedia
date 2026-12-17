@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0f.Thm_Young_Hybrid_LFunction_growth
 -- name    : Young.Hybrid.LFunction_growth
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:34.035916+00:00
 -- url     : https://prove2.me/theorems/2b0fd7f3-abc0-52bc-97e4-51504938dfa5

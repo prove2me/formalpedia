@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_38.Thm_GlobalTheory_T_exists_tautological_point_torus_extension
 -- name    : GlobalTheory.T.exists_tautological_point_torus_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:42.963196+00:00
 -- url     : https://prove2.me/theorems/7638b265-0b22-57aa-9f5d-c46a90269d15

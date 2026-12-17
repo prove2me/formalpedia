@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_21.Thm_Young_Hybrid_sum_r_le
 -- name    : Young.Hybrid.sum_r_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:35:43.799393+00:00
 -- url     : https://prove2.me/theorems/3e2110dd-ab0e-52fc-afae-fc03fc192a7f

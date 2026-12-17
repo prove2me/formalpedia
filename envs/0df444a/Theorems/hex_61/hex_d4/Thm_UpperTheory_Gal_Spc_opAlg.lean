@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_d4.Thm_UpperTheory_Gal_Spc_opAlg
 -- name    : UpperTheory.Gal.Spc.opAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:01.754649+00:00
 -- url     : https://prove2.me/theorems/61d4fcc2-0435-5a41-b126-34621074d6ce

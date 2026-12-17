@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_89.Thm_GlobalTheory_FrameRead_detPol_map
 -- name    : GlobalTheory.FrameRead.detPol_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:28.929701+00:00
 -- url     : https://prove2.me/theorems/ee89e278-2abd-5a8d-b1a7-8d4100585b5f

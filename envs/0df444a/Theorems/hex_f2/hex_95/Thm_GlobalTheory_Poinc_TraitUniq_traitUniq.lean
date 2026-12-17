@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_95.Thm_GlobalTheory_Poinc_TraitUniq_traitUniq
 -- name    : GlobalTheory.Poinc.TraitUniq.traitUniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:10:56.757563+00:00
 -- url     : https://prove2.me/theorems/f2957558-77fc-58a6-b2cb-d23f23b7463e

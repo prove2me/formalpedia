@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_c0.Thm_Young_Hybrid_shiftH_eq
 -- name    : Young.Hybrid.shiftH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:35:52.267843+00:00
 -- url     : https://prove2.me/theorems/fdc0712e-4be3-5133-8b22-5f2ad488529e

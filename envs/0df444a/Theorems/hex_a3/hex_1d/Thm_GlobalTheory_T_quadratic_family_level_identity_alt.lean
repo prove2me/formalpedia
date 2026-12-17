@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1d.Thm_GlobalTheory_T_quadratic_family_level_identity_alt
 -- name    : GlobalTheory.T.quadratic_family_level_identity_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:53.776788+00:00
 -- url     : https://prove2.me/theorems/a31d0bba-0417-52e8-b3b6-841d2ecd65b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_17.Thm_GlobalTheory_CongMatch_match_principal_congruence_inert
 -- name    : GlobalTheory.CongMatch.match_principal_congruence_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:40.705195+00:00
 -- url     : https://prove2.me/theorems/6417c291-bbf9-5b27-8bf5-c9dd62f43a1d

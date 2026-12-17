@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_54.Thm_FTQLPhases_proposition_1
 -- name    : FTQLPhases.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:49.547143+00:00
 -- url     : https://prove2.me/theorems/c8546b44-876f-5d84-8a00-817c9c5d5923

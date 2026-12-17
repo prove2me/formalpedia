@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_41.Thm_BKMultiUnit_theorem_4_2
 -- name    : BKMultiUnit.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:28:30.979335+00:00
 -- url     : https://prove2.me/theorems/7441fbbd-f461-5e95-ba2d-a2e8ec31a467

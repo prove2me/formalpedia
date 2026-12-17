@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6e.Thm_GlobalTheory_LiftLevel_exists_isGen
 -- name    : GlobalTheory.LiftLevel.exists_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:51:40.134301+00:00
 -- url     : https://prove2.me/theorems/606e234e-557c-5950-bc4e-25fe715238aa

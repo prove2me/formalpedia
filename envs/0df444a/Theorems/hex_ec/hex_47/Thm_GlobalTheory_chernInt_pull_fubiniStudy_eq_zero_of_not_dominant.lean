@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_47.Thm_GlobalTheory_chernInt_pull_fubiniStudy_eq_zero_of_not_dominant
 -- name    : GlobalTheory.chernInt_pull_fubiniStudy_eq_zero_of_not_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:30:10.735998+00:00
 -- url     : https://prove2.me/theorems/ec47f362-7e44-5462-9392-e015c526f66d

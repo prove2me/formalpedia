@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a5.Thm_GlobalTheory_T_exists_relAmple_of_affineOpen_meets_fibres
 -- name    : GlobalTheory.T.exists_relAmple_of_affineOpen_meets_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:12:44.44184+00:00
 -- url     : https://prove2.me/theorems/8da59a1f-fba5-5362-a24c-889a5746defd

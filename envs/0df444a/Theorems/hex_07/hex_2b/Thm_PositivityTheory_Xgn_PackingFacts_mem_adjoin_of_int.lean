@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2b.Thm_PositivityTheory_Xgn_PackingFacts_mem_adjoin_of_int
 -- name    : PositivityTheory.Xgn.PackingFacts.mem_adjoin_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:35.933429+00:00
 -- url     : https://prove2.me/theorems/072bedab-27f8-52f4-8ad0-8871da1b9941

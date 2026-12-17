@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1d.Thm_GlobalTheory_Mean4O_CoverInt_chernInt_cover
 -- name    : GlobalTheory.Mean4O.CoverInt.chernInt_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:13.806426+00:00
 -- url     : https://prove2.me/theorems/e91d25bd-8c94-5e59-bfdd-5bdf449e6c56

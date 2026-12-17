@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_GlobalTheory_EqHalf_InducedProof_equivar_induced
 -- name    : GlobalTheory.EqHalf.InducedProof.equivar_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:13.816052+00:00
 -- url     : https://prove2.me/theorems/8fa89136-d343-5734-b57d-c6b5bc43bc77

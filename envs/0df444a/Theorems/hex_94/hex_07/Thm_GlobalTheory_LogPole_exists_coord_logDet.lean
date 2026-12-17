@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_07.Thm_GlobalTheory_LogPole_exists_coord_logDet
 -- name    : GlobalTheory.LogPole.exists_coord_logDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:41.021736+00:00
 -- url     : https://prove2.me/theorems/94076a21-343e-55a4-b7f7-a532117466ed

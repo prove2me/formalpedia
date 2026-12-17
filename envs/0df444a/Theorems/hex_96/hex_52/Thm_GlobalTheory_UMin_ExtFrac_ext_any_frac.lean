@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_52.Thm_GlobalTheory_UMin_ExtFrac_ext_any_frac
 -- name    : GlobalTheory.UMin.ExtFrac.ext_any_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:27.987641+00:00
 -- url     : https://prove2.me/theorems/9652e129-0ed6-5295-a253-d00614c28d6a

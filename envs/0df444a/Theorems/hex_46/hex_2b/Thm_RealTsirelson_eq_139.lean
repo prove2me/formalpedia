@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_2b.Thm_RealTsirelson_eq_139
 -- name    : RealTsirelson.eq_139
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:54.328226+00:00
 -- url     : https://prove2.me/theorems/462b2f87-aa13-5cb8-b4e6-60d10e4b94ac

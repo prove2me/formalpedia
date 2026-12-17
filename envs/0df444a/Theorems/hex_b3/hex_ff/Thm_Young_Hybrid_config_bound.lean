@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ff.Thm_Young_Hybrid_config_bound
 -- name    : Young.Hybrid.config_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:30.836466+00:00
 -- url     : https://prove2.me/theorems/b3ffbb67-4879-5091-b5e9-db4ded03a128

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2f.Thm_GlobalTheory_LocM_HTm_exists_isLift
 -- name    : GlobalTheory.LocM.HTm.exists_isLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:33.609765+00:00
 -- url     : https://prove2.me/theorems/882ffaa7-14a2-5aeb-bf59-019194874e1c

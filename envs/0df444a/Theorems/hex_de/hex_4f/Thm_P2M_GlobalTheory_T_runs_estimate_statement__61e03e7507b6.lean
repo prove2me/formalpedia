@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4f.Thm_P2M_GlobalTheory_T_runs_estimate_statement__61e03e7507b6
 -- name    : P2M_GlobalTheory_T_runs_estimate_statement__61e03e7507b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:09.082571+00:00
 -- url     : https://prove2.me/theorems/de4f0887-c51b-532b-9817-e03cbcda1838

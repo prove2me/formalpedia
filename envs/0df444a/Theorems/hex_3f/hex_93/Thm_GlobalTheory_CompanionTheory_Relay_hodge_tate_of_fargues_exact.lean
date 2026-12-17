@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_93.Thm_GlobalTheory_CompanionTheory_Relay_hodge_tate_of_fargues_exact
 -- name    : GlobalTheory.CompanionTheory.Relay.hodge_tate_of_fargues_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:55.949722+00:00
 -- url     : https://prove2.me/theorems/3f9355ce-bda6-52dc-9993-6f757be3c08a

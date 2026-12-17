@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8f.Thm_GlobalTheory_T_ample_pullback_intersection_degree_pos_of_ne_zero
 -- name    : GlobalTheory.T.ample_pullback_intersection_degree_pos_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:59.685906+00:00
 -- url     : https://prove2.me/theorems/b08f7088-21f8-5b37-bfa7-49ff2beeb706

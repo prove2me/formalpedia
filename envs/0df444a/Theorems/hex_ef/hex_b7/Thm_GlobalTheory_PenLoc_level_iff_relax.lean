@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b7.Thm_GlobalTheory_PenLoc_level_iff_relax
 -- name    : GlobalTheory.PenLoc.level_iff_relax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:17.902554+00:00
 -- url     : https://prove2.me/theorems/efb78904-9d8e-5cc8-b08b-7dbe8eac7271

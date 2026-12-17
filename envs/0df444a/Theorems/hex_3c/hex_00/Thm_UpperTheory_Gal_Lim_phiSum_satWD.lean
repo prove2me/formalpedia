@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_00.Thm_UpperTheory_Gal_Lim_phiSum_satWD
 -- name    : UpperTheory.Gal.Lim.phiSum_satWD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:09.122547+00:00
 -- url     : https://prove2.me/theorems/3c000105-2899-57bc-be40-a13fe2bc1524

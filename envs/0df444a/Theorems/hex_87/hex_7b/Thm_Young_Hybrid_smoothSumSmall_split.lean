@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7b.Thm_Young_Hybrid_smoothSumSmall_split
 -- name    : Young.Hybrid.smoothSumSmall_split
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:37:04.074717+00:00
 -- url     : https://prove2.me/theorems/877becd5-23cd-54db-9ae3-272cea8fdaca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_0f.Thm_UpperTheory_Gal_FiniteEtaleModels_O_epsEx
 -- name    : UpperTheory.Gal.FiniteEtaleModels.O.epsEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:47.160633+00:00
 -- url     : https://prove2.me/theorems/ca0fd170-2125-59e7-802d-55e29d0d8aa8

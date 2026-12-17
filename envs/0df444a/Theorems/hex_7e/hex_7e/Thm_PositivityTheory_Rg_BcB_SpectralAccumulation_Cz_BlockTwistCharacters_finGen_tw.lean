@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7e.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockTwistCharacters_finGen_tw
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockTwistCharacters.finGen_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:51.274834+00:00
 -- url     : https://prove2.me/theorems/7e7e83d3-78c3-5589-afc2-ed2196e633f0

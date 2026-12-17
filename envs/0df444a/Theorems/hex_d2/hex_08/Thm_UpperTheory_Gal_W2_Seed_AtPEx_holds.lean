@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_08.Thm_UpperTheory_Gal_W2_Seed_AtPEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.AtPEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:26.176718+00:00
 -- url     : https://prove2.me/theorems/d208eec6-d092-56b0-85ca-569f54341d9e

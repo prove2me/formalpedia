@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_02.Thm_GlobalTheory_T_weil_pairing_adjoint_endomorphism
 -- name    : GlobalTheory.T.weil_pairing_adjoint_endomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:47:41.893579+00:00
 -- url     : https://prove2.me/theorems/c002c47c-d5d5-58dd-9495-43b0a40c0e1c

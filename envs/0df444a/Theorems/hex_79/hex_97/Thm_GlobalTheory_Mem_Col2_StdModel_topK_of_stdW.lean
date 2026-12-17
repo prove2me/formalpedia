@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_97.Thm_GlobalTheory_Mem_Col2_StdModel_topK_of_stdW
 -- name    : GlobalTheory.Mem.Col2.StdModel.topK_of_stdW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:38.998867+00:00
 -- url     : https://prove2.me/theorems/79972c1e-67a1-5843-a03b-77766dc944c9

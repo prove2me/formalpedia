@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_0e.Thm_GlobalTheory_T_rank_le_geometricDegree_of_isNef
 -- name    : GlobalTheory.T.rank_le_geometricDegree_of_isNef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:20.744482+00:00
 -- url     : https://prove2.me/theorems/c00e72ba-09b4-57c0-bc00-2bcf7ce7ef40

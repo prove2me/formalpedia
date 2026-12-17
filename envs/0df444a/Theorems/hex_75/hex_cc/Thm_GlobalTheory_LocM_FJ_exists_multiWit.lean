@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_cc.Thm_GlobalTheory_LocM_FJ_exists_multiWit
 -- name    : GlobalTheory.LocM.FJ.exists_multiWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:26.95307+00:00
 -- url     : https://prove2.me/theorems/75cc82ce-45bf-5934-bd3e-2d9c02ac87f1

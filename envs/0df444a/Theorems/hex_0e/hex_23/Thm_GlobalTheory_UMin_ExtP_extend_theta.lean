@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_23.Thm_GlobalTheory_UMin_ExtP_extend_theta
 -- name    : GlobalTheory.UMin.ExtP.extend_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:30.4526+00:00
 -- url     : https://prove2.me/theorems/0e236bb2-73e0-5336-ae56-2f0be0a14467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_36.Thm_GlobalTheory_SWInt_Model_secSpace_bot_ne_bot
 -- name    : GlobalTheory.SWInt.Model.secSpace_bot_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:54.371157+00:00
 -- url     : https://prove2.me/theorems/6236e49c-45a3-56a8-ab5e-f6e5a28a0ab0

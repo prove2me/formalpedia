@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_15.Thm_GlobalTheory_UPel_HT_LieLoc_lam_prod_gen
 -- name    : GlobalTheory.UPel.HT.LieLoc.lam_prod_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:18.845994+00:00
 -- url     : https://prove2.me/theorems/ad158632-b772-5c4f-9300-59a1d3127021

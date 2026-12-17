@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_50.Thm_Young_Hybrid_psiSep_eq_zero_of_lt
 -- name    : Young.Hybrid.psiSep_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:21:05.779649+00:00
 -- url     : https://prove2.me/theorems/315000da-5a58-58e4-8f70-3c22516f7fa6

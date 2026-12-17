@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_3d.Thm_P2M_PositivityTheory_Rg_Sw_Glob_NbarH_ftLoc_const_mul__59d28551a467
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_NbarH_ftLoc_const_mul__59d28551a467
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:14.392407+00:00
 -- url     : https://prove2.me/theorems/973d59ab-d370-5eec-8a61-0362923bba65

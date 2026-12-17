@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_38.Thm_PositivityTheory_jumpWindows_hit_valuation_bound
 -- name    : PositivityTheory.jumpWindows.hit_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:40.961407+00:00
 -- url     : https://prove2.me/theorems/1138d5f0-a817-5d62-8109-ee1e60586058

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_02.Thm_Formalism_L2_Ker_AmbIn_isDgen
 -- name    : Formalism.L2.Ker.AmbIn.isDgen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:45.995203+00:00
 -- url     : https://prove2.me/theorems/6f02e7f3-c8fa-543d-939b-beed3fa5dce1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f9.Thm_GlobalTheory_TrivFlag_flagOfTriv_zero
 -- name    : GlobalTheory.TrivFlag.flagOfTriv_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:31.287417+00:00
 -- url     : https://prove2.me/theorems/43f9d191-1525-5303-83f1-6f7e45a6333b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_54.Thm_GlobalTheory_T_coordinateMap_etale_near_properFibre
 -- name    : GlobalTheory.T.coordinateMap_etale_near_properFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:47.620512+00:00
 -- url     : https://prove2.me/theorems/b3543694-f3c8-57f3-b145-5ba5d66157a1

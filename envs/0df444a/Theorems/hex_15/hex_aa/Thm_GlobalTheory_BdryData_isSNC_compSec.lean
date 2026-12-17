@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_aa.Thm_GlobalTheory_BdryData_isSNC_compSec
 -- name    : GlobalTheory.BdryData.isSNC_compSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:28:34.218478+00:00
 -- url     : https://prove2.me/theorems/15aaebec-9b88-5f66-80fd-d117bf2eca3b

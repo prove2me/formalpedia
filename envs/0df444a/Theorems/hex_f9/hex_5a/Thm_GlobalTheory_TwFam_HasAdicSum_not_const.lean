@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_5a.Thm_GlobalTheory_TwFam_HasAdicSum_not_const
 -- name    : GlobalTheory.TwFam.HasAdicSum.not_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:04.038784+00:00
 -- url     : https://prove2.me/theorems/f95a572e-10c2-5590-812b-671a21766c5f

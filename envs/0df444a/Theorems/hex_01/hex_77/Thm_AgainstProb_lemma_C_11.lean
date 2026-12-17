@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_77.Thm_AgainstProb_lemma_C_11
 -- name    : AgainstProb.lemma_C_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:46.065953+00:00
 -- url     : https://prove2.me/theorems/0177b187-cf6a-54a5-a32c-137cfd144390

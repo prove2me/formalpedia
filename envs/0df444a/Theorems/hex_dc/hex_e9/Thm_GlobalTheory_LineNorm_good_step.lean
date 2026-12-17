@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e9.Thm_GlobalTheory_LineNorm_good_step
 -- name    : GlobalTheory.LineNorm.good_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:14.656633+00:00
 -- url     : https://prove2.me/theorems/dce97d7f-73be-59ff-bd8d-58d67269e95c

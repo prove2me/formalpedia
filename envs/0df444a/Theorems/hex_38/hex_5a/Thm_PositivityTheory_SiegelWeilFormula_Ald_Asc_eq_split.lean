@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5a.Thm_PositivityTheory_SiegelWeilFormula_Ald_Asc_eq_split
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.Asc.eq_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:50:27.789556+00:00
 -- url     : https://prove2.me/theorems/385a0e3b-0924-501f-8c9a-d2653e3b02ea

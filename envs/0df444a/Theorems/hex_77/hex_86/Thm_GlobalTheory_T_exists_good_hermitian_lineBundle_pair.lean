@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_86.Thm_GlobalTheory_T_exists_good_hermitian_lineBundle_pair
 -- name    : GlobalTheory.T.exists_good_hermitian_lineBundle_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:16.331783+00:00
 -- url     : https://prove2.me/theorems/7786e831-0b42-5e35-bbc5-ab302a57dea1

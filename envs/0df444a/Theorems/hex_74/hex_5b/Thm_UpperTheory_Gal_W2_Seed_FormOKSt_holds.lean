@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5b.Thm_UpperTheory_Gal_W2_Seed_FormOKSt_holds
 -- name    : UpperTheory.Gal.W2.Seed.FormOKSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:46.391123+00:00
 -- url     : https://prove2.me/theorems/745b35f8-2598-5907-96eb-9c42c83c3052

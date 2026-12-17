@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_83.Thm_GlobalTheory_UPel_HT_LieLin_lieHer_ideal
 -- name    : GlobalTheory.UPel.HT.LieLin.lieHer_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:16.394282+00:00
 -- url     : https://prove2.me/theorems/a58340bb-1697-5e61-9c06-90e60bdf5dfb

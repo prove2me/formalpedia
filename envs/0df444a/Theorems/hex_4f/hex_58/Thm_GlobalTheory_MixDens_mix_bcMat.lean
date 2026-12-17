@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_58.Thm_GlobalTheory_MixDens_mix_bcMat
 -- name    : GlobalTheory.MixDens.mix_bcMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:48.929529+00:00
 -- url     : https://prove2.me/theorems/4f58ddf6-2d60-5f2c-a4e8-771e46b94222

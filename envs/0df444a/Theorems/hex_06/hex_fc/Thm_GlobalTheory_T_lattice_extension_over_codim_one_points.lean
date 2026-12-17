@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fc.Thm_GlobalTheory_T_lattice_extension_over_codim_one_points
 -- name    : GlobalTheory.T.lattice_extension_over_codim_one_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:32.493134+00:00
 -- url     : https://prove2.me/theorems/06fcfe4e-6ea3-5a7d-87b9-68cdb0a49bfb

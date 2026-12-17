@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0d.Thm_GlobalTheory_ShFam_MetsTest_gram_some_ne
 -- name    : GlobalTheory.ShFam.MetsTest.gram_some_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:54.607007+00:00
 -- url     : https://prove2.me/theorems/ae0d4226-57a9-579a-8e34-44f48c300ccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a5.Thm_PositivityTheory_Rg_Sw_Glob_unipTau
 -- name    : PositivityTheory.Rg.Sw.Glob.unipTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:51:46.736302+00:00
 -- url     : https://prove2.me/theorems/f3a506f7-3965-5594-a39f-b25e73e022e0

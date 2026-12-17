@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_f6.Thm_GlobalTheory_T_exists_product_small_twistedFunctionalEqn_family
 -- name    : GlobalTheory.T.exists_product_small_twistedFunctionalEqn_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:20.431635+00:00
 -- url     : https://prove2.me/theorems/65f64530-9649-58c7-88a0-4bd511f80816

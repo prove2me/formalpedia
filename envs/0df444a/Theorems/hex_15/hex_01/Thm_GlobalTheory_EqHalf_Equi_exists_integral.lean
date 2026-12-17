@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_01.Thm_GlobalTheory_EqHalf_Equi_exists_integral
 -- name    : GlobalTheory.EqHalf.Equi.exists_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:14.765677+00:00
 -- url     : https://prove2.me/theorems/150108c0-b02b-5891-836a-50cb0ccdda37

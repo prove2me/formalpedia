@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_87.Thm_GlobalTheory_Mem_R3_SelC_ker_chi_eq
 -- name    : GlobalTheory.Mem.R3.SelC.ker_chi_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:09.181049+00:00
 -- url     : https://prove2.me/theorems/34875535-14f1-5eff-a095-db15b8113bdc

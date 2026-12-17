@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_99.Thm_UpperTheory_Gal_G1_pRootAt
 -- name    : UpperTheory.Gal.G1.pRootAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:40.211164+00:00
 -- url     : https://prove2.me/theorems/70998d54-d47a-5b9f-9262-67310283eb89

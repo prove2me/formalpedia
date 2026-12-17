@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_1a.Thm_P2M_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero___7cd507a6068a
 -- name    : P2M_PositivityTheory_ResPlug_WeightsCompactStabilizer_principalisationCharZero___7cd507a6068a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:59.990583+00:00
 -- url     : https://prove2.me/theorems/af1a4c53-7807-56ed-83c6-8af8f2090274

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_36.Thm_GlobalTheory_AmpNefFib_main
 -- name    : GlobalTheory.AmpNefFib.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:49:58.503333+00:00
 -- url     : https://prove2.me/theorems/d236366e-31fe-544f-a1e2-414f5eb7c8b9

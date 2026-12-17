@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_53.Thm_UpperTheory_lie_lattice_successive_vectors_span
 -- name    : UpperTheory.lie_lattice_successive_vectors_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:54.197744+00:00
 -- url     : https://prove2.me/theorems/2b531c04-a748-5ffa-8f24-157dc4831d7f

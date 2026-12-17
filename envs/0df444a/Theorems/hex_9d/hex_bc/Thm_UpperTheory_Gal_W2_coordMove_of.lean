@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bc.Thm_UpperTheory_Gal_W2_coordMove_of
 -- name    : UpperTheory.Gal.W2.coordMove_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:04.342993+00:00
 -- url     : https://prove2.me/theorems/9dbc3cf9-848b-5a67-b6ae-17fe3c9bdc59

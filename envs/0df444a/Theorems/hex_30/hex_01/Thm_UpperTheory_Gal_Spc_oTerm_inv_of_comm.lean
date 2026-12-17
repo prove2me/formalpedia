@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_01.Thm_UpperTheory_Gal_Spc_oTerm_inv_of_comm
 -- name    : UpperTheory.Gal.Spc.oTerm_inv_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:12.451634+00:00
 -- url     : https://prove2.me/theorems/30011f1a-ed87-5df1-a199-d8d58dd27b4a

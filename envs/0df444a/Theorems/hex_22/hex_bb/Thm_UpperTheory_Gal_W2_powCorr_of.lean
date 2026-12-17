@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bb.Thm_UpperTheory_Gal_W2_powCorr_of
 -- name    : UpperTheory.Gal.W2.powCorr_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:19.88323+00:00
 -- url     : https://prove2.me/theorems/22bbf034-c64a-5cf5-8a87-ea24a3ff253d

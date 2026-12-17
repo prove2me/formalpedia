@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_52.Thm_GlobalTheory_QLastPf_qLast_of_pin
 -- name    : GlobalTheory.QLastPf.qLast_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:52.314833+00:00
 -- url     : https://prove2.me/theorems/6d5206a2-319a-5146-a153-725aee0d3738

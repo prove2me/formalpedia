@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ff.Thm_SquareStatements_stEmb
 -- name    : SquareStatements.stEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:59.805868+00:00
 -- url     : https://prove2.me/theorems/d7ff2fe8-f521-51ee-9c6b-2f547c43f7b7

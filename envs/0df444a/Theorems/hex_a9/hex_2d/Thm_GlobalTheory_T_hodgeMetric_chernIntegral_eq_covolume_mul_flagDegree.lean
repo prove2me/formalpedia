@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2d.Thm_GlobalTheory_T_hodgeMetric_chernIntegral_eq_covolume_mul_flagDegree
 -- name    : GlobalTheory.T.hodgeMetric_chernIntegral_eq_covolume_mul_flagDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:09.672487+00:00
 -- url     : https://prove2.me/theorems/a92dc324-891c-515f-8718-dcc949fa88fc

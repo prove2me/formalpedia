@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_09.Thm_GlobalTheory_ThetaLevel_torsVals_real
 -- name    : GlobalTheory.ThetaLevel.torsVals_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:25.56941+00:00
 -- url     : https://prove2.me/theorems/d7091769-a6b1-5128-a406-813019bb053a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0b.Thm_SelfIntersectionVolumeEstimates_ImageNefG_exists_nef_model_image
 -- name    : SelfIntersectionVolumeEstimates.ImageNefG.exists_nef_model_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:09.706022+00:00
 -- url     : https://prove2.me/theorems/5e0b646f-18ca-5a5f-a27e-ef34441da301

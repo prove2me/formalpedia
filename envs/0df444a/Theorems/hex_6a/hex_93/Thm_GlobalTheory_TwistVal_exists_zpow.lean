@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_93.Thm_GlobalTheory_TwistVal_exists_zpow
 -- name    : GlobalTheory.TwistVal.exists_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:43.32068+00:00
 -- url     : https://prove2.me/theorems/6a93acd6-e90c-58f8-bde3-b01faa1fa659

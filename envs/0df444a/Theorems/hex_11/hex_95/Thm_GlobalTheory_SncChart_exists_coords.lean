@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_95.Thm_GlobalTheory_SncChart_exists_coords
 -- name    : GlobalTheory.SncChart.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:09:59.319993+00:00
 -- url     : https://prove2.me/theorems/1195665b-8619-5e00-a858-473c3b298dc4

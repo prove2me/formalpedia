@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_8a.Thm_PositivityTheory_CW_c3a
 -- name    : PositivityTheory.CW.c3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:11:45.749743+00:00
 -- url     : https://prove2.me/theorems/048aa03d-0c54-51b1-a97f-048595141165

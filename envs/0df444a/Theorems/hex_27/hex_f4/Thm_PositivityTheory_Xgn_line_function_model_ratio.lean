@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f4.Thm_PositivityTheory_Xgn_line_function_model_ratio
 -- name    : PositivityTheory.Xgn.line_function_model_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:17.005376+00:00
 -- url     : https://prove2.me/theorems/27f41f54-f5b1-5be8-bf50-63038f689217

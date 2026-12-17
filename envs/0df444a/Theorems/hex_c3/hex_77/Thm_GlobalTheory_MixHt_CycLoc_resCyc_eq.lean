@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_77.Thm_GlobalTheory_MixHt_CycLoc_resCyc_eq
 -- name    : GlobalTheory.MixHt.CycLoc.resCyc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:53.027851+00:00
 -- url     : https://prove2.me/theorems/c3776fe6-a414-5869-98da-40c845ab67fa

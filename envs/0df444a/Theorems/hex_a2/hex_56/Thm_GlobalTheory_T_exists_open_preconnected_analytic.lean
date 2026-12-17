@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_56.Thm_GlobalTheory_T_exists_open_preconnected_analytic
 -- name    : GlobalTheory.T.exists_open_preconnected_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:52.92998+00:00
 -- url     : https://prove2.me/theorems/a256224c-d740-5134-ba6b-7b1e7e9e5597

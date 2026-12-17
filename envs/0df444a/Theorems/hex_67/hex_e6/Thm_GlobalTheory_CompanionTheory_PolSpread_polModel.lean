@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_e6.Thm_GlobalTheory_CompanionTheory_PolSpread_polModel
 -- name    : GlobalTheory.CompanionTheory.PolSpread.polModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:12.45909+00:00
 -- url     : https://prove2.me/theorems/67e6b2fe-c7e8-5e8f-a88e-6fedb5871785

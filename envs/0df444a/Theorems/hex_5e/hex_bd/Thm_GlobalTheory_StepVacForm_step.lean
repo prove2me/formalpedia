@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bd.Thm_GlobalTheory_StepVacForm_step
 -- name    : GlobalTheory.StepVacForm.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:05.422578+00:00
 -- url     : https://prove2.me/theorems/5ebdfefd-5c08-54b9-83e4-6c7fa63b1143

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_54.Thm_GlobalTheory_MiTop_linkComm_of_laws_alt
 -- name    : GlobalTheory.MiTop.linkComm_of_laws_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:25.351469+00:00
 -- url     : https://prove2.me/theorems/d6540bb0-2f0d-5cd3-bb6b-735bda81c95a

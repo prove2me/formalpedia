@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a6.Thm_SFHeisGap_theorem_2_tight
 -- name    : SFHeisGap.theorem_2_tight
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:40.938537+00:00
 -- url     : https://prove2.me/theorems/19a6c4d2-d4a2-5b6a-8792-69f2c56f39c3

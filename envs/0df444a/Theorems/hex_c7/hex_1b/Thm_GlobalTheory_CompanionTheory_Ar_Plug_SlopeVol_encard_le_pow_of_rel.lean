@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SlopeVol_encard_le_pow_of_rel
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SlopeVol.encard_le_pow_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:17:46.299425+00:00
 -- url     : https://prove2.me/theorems/c71b963d-00e5-5625-81c1-81718147fe0e

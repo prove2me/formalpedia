@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_85.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_pieces_nonempty
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.pieces_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:59.464384+00:00
 -- url     : https://prove2.me/theorems/1d85c1e4-cb86-5914-a8ec-f7b5ea91f8d9

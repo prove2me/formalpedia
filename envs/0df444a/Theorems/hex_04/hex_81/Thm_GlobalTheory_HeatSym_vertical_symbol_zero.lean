@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_81.Thm_GlobalTheory_HeatSym_vertical_symbol_zero
 -- name    : GlobalTheory.HeatSym.vertical_symbol_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:57.033831+00:00
 -- url     : https://prove2.me/theorems/048117b3-cc2f-5434-8a5e-39cfed56f30b

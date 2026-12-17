@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a6.Thm_GlobalTheory_LocM_FJ_coefSet_nonempty_of_nonneg
 -- name    : GlobalTheory.LocM.FJ.coefSet_nonempty_of_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:20.382105+00:00
 -- url     : https://prove2.me/theorems/cca60269-a974-5407-8184-8fbb529ff917

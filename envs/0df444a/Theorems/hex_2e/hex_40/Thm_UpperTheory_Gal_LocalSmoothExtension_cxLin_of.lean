@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_40.Thm_UpperTheory_Gal_LocalSmoothExtension_cxLin_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.cxLin_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:52.026617+00:00
 -- url     : https://prove2.me/theorems/2e40a27f-0e47-5892-8afe-0b0e967f5048

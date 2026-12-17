@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a9.Thm_GlobalTheory_SymmetricJacobianSignature_idxRatio_row
 -- name    : GlobalTheory.SymmetricJacobianSignature.idxRatio_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:12.493484+00:00
 -- url     : https://prove2.me/theorems/7aa949f0-e4fd-516a-aa78-6ad933428b08

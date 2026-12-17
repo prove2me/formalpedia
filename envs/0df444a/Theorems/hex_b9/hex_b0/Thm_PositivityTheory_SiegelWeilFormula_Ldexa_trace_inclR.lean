@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b0.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_trace_inclR
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.trace_inclR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:21.903484+00:00
 -- url     : https://prove2.me/theorems/b9b03e1d-170b-5081-8903-326db0ac1474

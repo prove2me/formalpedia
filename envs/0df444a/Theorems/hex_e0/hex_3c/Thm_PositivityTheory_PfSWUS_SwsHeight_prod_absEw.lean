@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3c.Thm_PositivityTheory_PfSWUS_SwsHeight_prod_absEw
 -- name    : PositivityTheory.PfSWUS.SwsHeight.prod_absEw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:23.443207+00:00
 -- url     : https://prove2.me/theorems/e03c4155-a2e9-50a0-99b0-dcaaa0a424af

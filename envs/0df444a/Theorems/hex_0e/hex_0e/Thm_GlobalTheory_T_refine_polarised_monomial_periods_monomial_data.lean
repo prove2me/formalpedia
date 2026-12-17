@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_0e.Thm_GlobalTheory_T_refine_polarised_monomial_periods_monomial_data
 -- name    : GlobalTheory.T.refine_polarised_monomial_periods_monomial_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:24:06.17248+00:00
 -- url     : https://prove2.me/theorems/0e0e94f6-dafd-5e02-8251-6dd7c68943c0

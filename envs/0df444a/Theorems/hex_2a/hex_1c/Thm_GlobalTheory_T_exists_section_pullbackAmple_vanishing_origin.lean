@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_T_exists_section_pullbackAmple_vanishing_origin
 -- name    : GlobalTheory.T.exists_section_pullbackAmple_vanishing_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:11.263535+00:00
 -- url     : https://prove2.me/theorems/2a1ce119-1e04-5023-b4e9-bb09054141fe

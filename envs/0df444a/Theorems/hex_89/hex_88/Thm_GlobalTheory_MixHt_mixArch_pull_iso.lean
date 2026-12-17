@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_88.Thm_GlobalTheory_MixHt_mixArch_pull_iso
 -- name    : GlobalTheory.MixHt.mixArch_pull_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:44:01.717791+00:00
 -- url     : https://prove2.me/theorems/89882b0e-d36e-5da1-b91b-8d5db28246cb

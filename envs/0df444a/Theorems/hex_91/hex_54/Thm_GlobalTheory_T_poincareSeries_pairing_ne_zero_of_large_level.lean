@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_54.Thm_GlobalTheory_T_poincareSeries_pairing_ne_zero_of_large_level
 -- name    : GlobalTheory.T.poincareSeries_pairing_ne_zero_of_large_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:10.179964+00:00
 -- url     : https://prove2.me/theorems/91547acb-f36d-5ccc-89d6-568ea68e0878

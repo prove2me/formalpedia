@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6c.Thm_UpperTheory_local_metric_lower_bound
 -- name    : UpperTheory.local_metric_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:59.845247+00:00
 -- url     : https://prove2.me/theorems/926cca90-663f-5222-ab43-fa36515534c9

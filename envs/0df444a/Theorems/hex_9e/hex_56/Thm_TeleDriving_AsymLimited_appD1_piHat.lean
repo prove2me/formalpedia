@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_56.Thm_TeleDriving_AsymLimited_appD1_piHat
 -- name    : TeleDriving.AsymLimited.appD1_piHat
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:29:29.792781+00:00
 -- url     : https://prove2.me/theorems/9e56dfcc-6c90-4188-8d26-3b93b9dd8a65

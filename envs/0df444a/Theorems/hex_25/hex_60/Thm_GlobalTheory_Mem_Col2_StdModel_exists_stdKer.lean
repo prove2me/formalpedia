@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_60.Thm_GlobalTheory_Mem_Col2_StdModel_exists_stdKer
 -- name    : GlobalTheory.Mem.Col2.StdModel.exists_stdKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:15.159993+00:00
 -- url     : https://prove2.me/theorems/2560148d-3f47-5201-8f6c-0d7b2d11a392

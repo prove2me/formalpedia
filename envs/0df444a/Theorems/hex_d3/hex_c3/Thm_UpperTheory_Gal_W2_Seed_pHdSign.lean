@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_c3.Thm_UpperTheory_Gal_W2_Seed_pHdSign
 -- name    : UpperTheory.Gal.W2.Seed.pHdSign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:29.227976+00:00
 -- url     : https://prove2.me/theorems/d3c399c4-0d19-58f2-ae69-a082d2764cb2

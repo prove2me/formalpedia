@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_14.Thm_GlobalTheory_QLastCore_core
 -- name    : GlobalTheory.QLastCore.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:52:09.893574+00:00
 -- url     : https://prove2.me/theorems/c314d3d3-8ff3-5d43-a58b-595f7c76e296

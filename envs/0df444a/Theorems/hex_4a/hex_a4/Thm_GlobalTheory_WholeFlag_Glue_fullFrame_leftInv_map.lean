@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a4.Thm_GlobalTheory_WholeFlag_Glue_fullFrame_leftInv_map
 -- name    : GlobalTheory.WholeFlag.Glue.fullFrame_leftInv_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:23:31.99048+00:00
 -- url     : https://prove2.me/theorems/4aa4cb26-e329-53b0-a27a-24a49d01038a

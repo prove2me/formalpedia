@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9c.Thm_GlobalTheory_ShFam_Pad_NModel_vDeg_prod
 -- name    : GlobalTheory.ShFam.Pad.NModel.vDeg_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:34.641224+00:00
 -- url     : https://prove2.me/theorems/b29c6fcf-64d4-597e-9651-24f59e486025

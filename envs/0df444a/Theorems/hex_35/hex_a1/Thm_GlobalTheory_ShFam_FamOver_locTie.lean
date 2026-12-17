@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a1.Thm_GlobalTheory_ShFam_FamOver_locTie
 -- name    : GlobalTheory.ShFam.FamOver.locTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:26.075935+00:00
 -- url     : https://prove2.me/theorems/35a1cce1-2d63-5dda-a088-512dee86c32d

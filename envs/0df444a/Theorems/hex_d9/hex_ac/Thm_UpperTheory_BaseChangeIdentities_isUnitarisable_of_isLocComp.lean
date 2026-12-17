@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ac.Thm_UpperTheory_BaseChangeIdentities_isUnitarisable_of_isLocComp
 -- name    : UpperTheory.BaseChangeIdentities.isUnitarisable_of_isLocComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:04.31465+00:00
 -- url     : https://prove2.me/theorems/d9acb088-e782-5c14-b16a-0c98ffa97e73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_70.Thm_GlobalTheory_VertFibre_finsum_ord_mul_deg_eq
 -- name    : GlobalTheory.VertFibre.finsum_ord_mul_deg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:36.458894+00:00
 -- url     : https://prove2.me/theorems/b970ce60-59b1-529a-a6bc-27e9690792ed

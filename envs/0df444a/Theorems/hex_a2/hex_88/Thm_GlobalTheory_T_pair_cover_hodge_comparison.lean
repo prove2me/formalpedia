@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_88.Thm_GlobalTheory_T_pair_cover_hodge_comparison
 -- name    : GlobalTheory.T.pair_cover_hodge_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:26:35.656719+00:00
 -- url     : https://prove2.me/theorems/a288f4dd-5a82-58af-8510-d0ce11a2d0e2

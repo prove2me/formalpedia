@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_da.Thm_GlobalTheory_ShFam_Pad_capDeg_ithOf
 -- name    : GlobalTheory.ShFam.Pad.capDeg_ithOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:31.117867+00:00
 -- url     : https://prove2.me/theorems/0bda0306-587a-52af-aab5-d9fc6d72b343

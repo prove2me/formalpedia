@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2a.Thm_Formalism_L2_Ker_Cd_KS_frame_std
 -- name    : Formalism.L2.Ker.Cd.KS.frame_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:43.709508+00:00
 -- url     : https://prove2.me/theorems/0a2a5144-4ea0-593b-9984-5707862571eb

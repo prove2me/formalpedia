@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_12.Thm_GlobalTheory_Heat_WtSub_resG_self
 -- name    : GlobalTheory.Heat.WtSub.resG_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:54.594844+00:00
 -- url     : https://prove2.me/theorems/ec12145d-baa8-592d-8bbe-34aa94209450

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f8.Thm_GlobalTheory_MixHt_arMix_of_mixHt
 -- name    : GlobalTheory.MixHt.arMix_of_mixHt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:47.005712+00:00
 -- url     : https://prove2.me/theorems/ddf8e07a-3557-5a6e-8a08-cd480f1b29ce

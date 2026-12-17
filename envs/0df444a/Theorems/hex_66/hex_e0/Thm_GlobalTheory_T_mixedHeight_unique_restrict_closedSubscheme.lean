@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e0.Thm_GlobalTheory_T_mixedHeight_unique_restrict_closedSubscheme
 -- name    : GlobalTheory.T.mixedHeight_unique_restrict_closedSubscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:44:27.201812+00:00
 -- url     : https://prove2.me/theorems/66e08945-733d-5e62-936f-08f5a4aa32a6

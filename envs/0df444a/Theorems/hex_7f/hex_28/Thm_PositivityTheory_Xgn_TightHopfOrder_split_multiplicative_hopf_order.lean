@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_28.Thm_PositivityTheory_Xgn_TightHopfOrder_split_multiplicative_hopf_order
 -- name    : PositivityTheory.Xgn.TightHopfOrder.split_multiplicative_hopf_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:08.005211+00:00
 -- url     : https://prove2.me/theorems/7f289d0c-c7b5-5b3f-996d-635d51b5d2ab

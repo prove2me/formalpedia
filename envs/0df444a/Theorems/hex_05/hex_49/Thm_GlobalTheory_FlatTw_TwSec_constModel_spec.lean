@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_49.Thm_GlobalTheory_FlatTw_TwSec_constModel_spec
 -- name    : GlobalTheory.FlatTw.TwSec.constModel_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:24.443347+00:00
 -- url     : https://prove2.me/theorems/0549f9b7-76de-5de7-9e3e-0cb0e198fff1

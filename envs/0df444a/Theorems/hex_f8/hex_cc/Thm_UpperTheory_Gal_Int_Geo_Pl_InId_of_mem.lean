@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_cc.Thm_UpperTheory_Gal_Int_Geo_Pl_InId_of_mem
 -- name    : UpperTheory.Gal.Int.Geo.Pl.InId.of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:31.806537+00:00
 -- url     : https://prove2.me/theorems/f8ccc6d5-701c-5c1c-9c0d-da2023ac76f8

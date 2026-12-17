@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_ba.Thm_GlobalTheory_T_transgression_topChernForm_goodPatch
 -- name    : GlobalTheory.T.transgression_topChernForm_goodPatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:52:03.529494+00:00
 -- url     : https://prove2.me/theorems/93ba3ecb-dc19-523d-9ad4-b8c3ed24714d

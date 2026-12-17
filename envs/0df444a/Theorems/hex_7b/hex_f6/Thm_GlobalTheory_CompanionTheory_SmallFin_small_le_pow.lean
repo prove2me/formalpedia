@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f6.Thm_GlobalTheory_CompanionTheory_SmallFin_small_le_pow
 -- name    : GlobalTheory.CompanionTheory.SmallFin.small_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:48.691739+00:00
 -- url     : https://prove2.me/theorems/7bf61bdb-eef3-5ab6-9fdd-63d7f151b8fb

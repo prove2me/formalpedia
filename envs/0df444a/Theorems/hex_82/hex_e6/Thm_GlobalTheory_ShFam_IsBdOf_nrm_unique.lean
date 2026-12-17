@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e6.Thm_GlobalTheory_ShFam_IsBdOf_nrm_unique
 -- name    : GlobalTheory.ShFam.IsBdOf.nrm_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:17.826381+00:00
 -- url     : https://prove2.me/theorems/82e65b69-90f2-5ae1-a89d-94f7e8c0edb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_11.Thm_GlobalTheory_ShFam_MetsTest_comparison
 -- name    : GlobalTheory.ShFam.MetsTest.comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:57.17424+00:00
 -- url     : https://prove2.me/theorems/a1118373-a92d-56c0-aefb-a8a5a5d66612

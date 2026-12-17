@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ae.Thm_GlobalTheory_PtDescent_exists_descent
 -- name    : GlobalTheory.PtDescent.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:02.863067+00:00
 -- url     : https://prove2.me/theorems/34ae3adb-f05b-539d-8083-9a29b221a2f3

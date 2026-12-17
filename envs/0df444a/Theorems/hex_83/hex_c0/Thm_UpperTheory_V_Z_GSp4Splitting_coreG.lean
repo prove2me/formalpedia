@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c0.Thm_UpperTheory_V_Z_GSp4Splitting_coreG
 -- name    : UpperTheory.V.Z.GSp4Splitting.coreG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:36.308191+00:00
 -- url     : https://prove2.me/theorems/83c0b070-5d5a-50e2-bf07-9ed95843be01

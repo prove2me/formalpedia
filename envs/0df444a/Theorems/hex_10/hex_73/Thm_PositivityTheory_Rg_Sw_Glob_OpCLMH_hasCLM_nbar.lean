@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_73.Thm_PositivityTheory_Rg_Sw_Glob_OpCLMH_hasCLM_nbar
 -- name    : PositivityTheory.Rg.Sw.Glob.OpCLMH.hasCLM_nbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:44:10.197571+00:00
 -- url     : https://prove2.me/theorems/1073459a-e816-5cdf-9643-6815392335ec

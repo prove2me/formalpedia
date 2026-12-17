@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_88.Thm_PositivityTheory_Xgn_AbelianSchemeSpreading_isProjOver_abelian
 -- name    : PositivityTheory.Xgn.AbelianSchemeSpreading.isProjOver_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:33:40.456774+00:00
 -- url     : https://prove2.me/theorems/6e888948-b1a0-5642-a21c-f06041f989e9

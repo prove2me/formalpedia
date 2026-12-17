@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d9.Thm_GlobalTheory_HodgeRelation_chernTop_lieGram_rel_mul
 -- name    : GlobalTheory.HodgeRelation.chernTop_lieGram_rel_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:07.154072+00:00
 -- url     : https://prove2.me/theorems/08d95f1a-2b05-58df-980b-1d3cdc88660d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_b5.Thm_Young_Hybrid_smoothGP_small_eq
 -- name    : Young.Hybrid.smoothGP_small_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:49.262148+00:00
 -- url     : https://prove2.me/theorems/74b550e4-9b3c-5548-86bf-5b7488bd61cd

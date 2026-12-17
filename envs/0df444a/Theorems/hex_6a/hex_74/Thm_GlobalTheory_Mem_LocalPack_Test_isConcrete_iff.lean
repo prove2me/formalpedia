@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_74.Thm_GlobalTheory_Mem_LocalPack_Test_isConcrete_iff
 -- name    : GlobalTheory.Mem.LocalPack.Test.isConcrete_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:14.427402+00:00
 -- url     : https://prove2.me/theorems/6a74f2e4-8a31-5cc4-932e-7ab022db5ff6

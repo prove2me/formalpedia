@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_07.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_hasDerivAt_aT
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.hasDerivAt_aT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:37:25.567078+00:00
 -- url     : https://prove2.me/theorems/4107519f-f5ff-589a-980f-8dc0141131c5

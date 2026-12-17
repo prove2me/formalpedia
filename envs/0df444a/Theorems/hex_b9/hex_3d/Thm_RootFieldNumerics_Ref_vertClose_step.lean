@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3d.Thm_RootFieldNumerics_Ref_vertClose_step
 -- name    : RootFieldNumerics.Ref.vertClose_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:25.703363+00:00
 -- url     : https://prove2.me/theorems/b93d4cfe-344a-5ce8-9eb8-122cae91d573

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_50.Thm_MultidimBFM_theorem_3_2
 -- name    : MultidimBFM.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:23:57.863663+00:00
 -- url     : https://prove2.me/theorems/21504cd0-288b-5884-aa1a-0e98264eda0c

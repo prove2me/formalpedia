@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ac.Thm_Formalism_MainNotions_G_CmpJ_PCmpLiftTw_cmpJHyp_of_raw
 -- name    : Formalism.MainNotions.G.CmpJ.PCmpLiftTw.cmpJHyp_of_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:25.065509+00:00
 -- url     : https://prove2.me/theorems/68ac3681-447d-5d7e-8345-9915e37f48f9

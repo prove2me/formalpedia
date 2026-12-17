@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e5.Thm_UpperTheory_Gal_LocalSmoothExtension_testOne_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.testOne_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:32.300056+00:00
 -- url     : https://prove2.me/theorems/d6e53c4f-038b-5fb1-9d3e-2a82e588bac0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_93.Thm_UpperTheory_Gal_W2_pkPerf_of
 -- name    : UpperTheory.Gal.W2.pkPerf_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:50.099265+00:00
 -- url     : https://prove2.me/theorems/46933de5-4016-5124-9911-bc373e3b22a2

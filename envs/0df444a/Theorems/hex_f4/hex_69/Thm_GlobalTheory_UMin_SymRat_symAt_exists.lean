@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_69.Thm_GlobalTheory_UMin_SymRat_symAt_exists
 -- name    : GlobalTheory.UMin.SymRat.symAt_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:40.15031+00:00
 -- url     : https://prove2.me/theorems/f469eead-04da-5632-8204-075bdfb4945f

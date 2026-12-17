@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_1d.Thm_GlobalTheory_ChernCalc_pull_chern_of_eventually
 -- name    : GlobalTheory.ChernCalc.pull_chern_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:49:13.985303+00:00
 -- url     : https://prove2.me/theorems/8b1de7b7-ccf6-5c3f-bf72-6430e64a7d73

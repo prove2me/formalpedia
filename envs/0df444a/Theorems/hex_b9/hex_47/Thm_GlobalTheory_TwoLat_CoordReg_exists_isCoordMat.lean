@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_47.Thm_GlobalTheory_TwoLat_CoordReg_exists_isCoordMat
 -- name    : GlobalTheory.TwoLat.CoordReg.exists_isCoordMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:53.491492+00:00
 -- url     : https://prove2.me/theorems/b947ff86-c019-5c95-afeb-113f2aaa3d8e

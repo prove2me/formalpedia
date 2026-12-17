@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_22.Thm_UpperTheory_exists_normal_proj_common_model
 -- name    : UpperTheory.exists_normal_proj_common_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:01.879769+00:00
 -- url     : https://prove2.me/theorems/132274a3-1c9a-505b-ab73-171f5f5ff0e7

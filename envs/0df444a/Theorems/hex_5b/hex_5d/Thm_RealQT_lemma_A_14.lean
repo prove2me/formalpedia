@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5d.Thm_RealQT_lemma_A_14
 -- name    : RealQT.lemma_A_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:59.295234+00:00
 -- url     : https://prove2.me/theorems/5b5d4c12-c619-5f2a-81c5-29347e6730d8

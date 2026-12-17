@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_17.Thm_Young_Hybrid_hasDerivAt_GammaR_lin
 -- name    : Young.Hybrid.hasDerivAt_GammaR_lin
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:49.67615+00:00
 -- url     : https://prove2.me/theorems/371729c5-1674-5ad5-9bc8-4b108b708cf4

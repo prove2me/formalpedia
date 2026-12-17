@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_1a.Thm_GlobalTheory_T_triple_unitary_action_unipotent
 -- name    : GlobalTheory.T.triple_unitary_action_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:39.089954+00:00
 -- url     : https://prove2.me/theorems/451a2063-4d95-5f7a-a46b-86b821bcc418

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bc.Thm_SwitchbackFLD_lemma_2
 -- name    : SwitchbackFLD.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:53:09.943574+00:00
 -- url     : https://prove2.me/theorems/b9bcc3b7-2846-53b3-b1c4-ae65e12675e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_30.Thm_GlobalTheory_T_flagSpace_intersectionNumber_adjacent_swap_neg
 -- name    : GlobalTheory.T.flagSpace_intersectionNumber_adjacent_swap_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:54.670239+00:00
 -- url     : https://prove2.me/theorems/f43071a1-cd3e-5934-a89b-cea57e2ac847

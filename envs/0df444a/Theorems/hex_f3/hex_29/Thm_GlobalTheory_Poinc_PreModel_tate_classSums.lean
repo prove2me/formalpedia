@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_29.Thm_GlobalTheory_Poinc_PreModel_tate_classSums
 -- name    : GlobalTheory.Poinc.PreModel.tate_classSums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:51.150388+00:00
 -- url     : https://prove2.me/theorems/f329bb7d-d1ef-5322-a5d7-72bfff87a4f5

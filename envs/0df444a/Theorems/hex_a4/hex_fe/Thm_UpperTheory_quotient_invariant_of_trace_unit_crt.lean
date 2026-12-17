@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_fe.Thm_UpperTheory_quotient_invariant_of_trace_unit_crt
 -- name    : UpperTheory.quotient_invariant_of_trace_unit_crt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:06.949147+00:00
 -- url     : https://prove2.me/theorems/a4fed366-b9b7-5bbf-90f8-9f40edf48f84

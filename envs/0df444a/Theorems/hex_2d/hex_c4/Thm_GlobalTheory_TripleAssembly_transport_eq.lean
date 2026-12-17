@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c4.Thm_GlobalTheory_TripleAssembly_transport_eq
 -- name    : GlobalTheory.TripleAssembly.transport_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:28.976613+00:00
 -- url     : https://prove2.me/theorems/2dc4044f-9c40-5eab-8cbd-5c620770d110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d1.Thm_GlobalTheory_T_boundary_divisor_has_reduced_equation
 -- name    : GlobalTheory.T.boundary_divisor_has_reduced_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:17.63005+00:00
 -- url     : https://prove2.me/theorems/67d10ee3-dec5-55d3-bc40-1c4a4052187f

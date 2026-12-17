@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c2.Thm_UpperTheory_extend_to_invertible_matrix
 -- name    : UpperTheory.extend_to_invertible_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:55.03602+00:00
 -- url     : https://prove2.me/theorems/28c27568-969c-5155-b569-9f70c7a29fb8

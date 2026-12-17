@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ad.Thm_GlobalTheory_Core_Rk_Exh_Top_downNe_of_core
 -- name    : GlobalTheory.Core.Rk.Exh.Top.downNe_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:23.327728+00:00
 -- url     : https://prove2.me/theorems/2cad29cf-85d4-5119-9b5d-4eb61f620efa

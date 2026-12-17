@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_fd.Thm_GlobalTheory_DetHT_geoSt_of_regLocSt
 -- name    : GlobalTheory.DetHT.geoSt_of_regLocSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:26:52.258489+00:00
 -- url     : https://prove2.me/theorems/cffd3382-bed8-5b47-beb8-ad9ff3da048b

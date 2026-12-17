@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_35.Thm_GlobalTheory_CellMass_cell_mass
 -- name    : GlobalTheory.CellMass.cell_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:15.489483+00:00
 -- url     : https://prove2.me/theorems/64354ab7-7ea4-5905-a7c1-0f4b1a1e6064

@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_CompanionTheory_Ar_FlagPt_pr___ae2207cfa15d
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T17:12:18.066016+00:00
+-- url     : https://prove2.me/submissions/de0406ad-46d5-4401-8c67-b7c6e50e188d
+
+import Mathlib
+import Definitions.hex_8a.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagTorusAlgebraicallyClosed
+import Definitions.hex_33.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ComplexPointsNonemptyDenseVariety
+import Definitions.hex_18.hex_ae.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ToroidalBoundaryMetricData
+import Definitions.hex_ca.hex_b9.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_NotIsBettiZero
+import Definitions.hex_a2.hex_60.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_NotRedDouble
+import Definitions.hex_31.hex_f0.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_OverPrOfFnAlgClosed
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits NumberField
+open ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory GlobalTheory.Toroidal GlobalTheory.ShFam GlobalTheory.ShFam.Pad ReciprocityTheory.ChartRestriction.G.FD
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.FlagPt
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : ReciprocityTheory.ChartRestriction.G.Geo.Tor.Host E} {Dw : Datum H}
+  {l : Level H} {Xo : Moduli Dw l} {c : Coeff l} {O : Type} [CommRing O] {β : O →+* c.F}
+  {Z : Model Xo c β} {F : Type} [Field F] {e : F ≃+* c.F} {σ : c.F →+* ℂ}
+variable {N : ℕ} {U : Formalism.L2.PjFree.Unf Xo c σ N} (Φ : FlagTor Z e U)
+variable {Φ} {k : U.Comp} {x : (U.X k).dom}
+namespace GlobalTheory.CompanionTheory.Ar.FlagPt
+theorem _root_.solution (hc : CarriedC (Φ.C k) (U.un k x)) :
+    (pr Φ k x.1).1 ≫ (Φ.C k).π = GlobalTheory.AllWt.ptF (S := CAt σ) (U.un k x) ≫ Z.jQ := (over_pr hc).1
+end GlobalTheory.CompanionTheory.Ar.FlagPt

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ca.Thm_GlobalTheory_EqHalf_LineCover_exists_cover
 -- name    : GlobalTheory.EqHalf.LineCover.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:48.561376+00:00
 -- url     : https://prove2.me/theorems/fdcaebcb-87b0-5302-b596-076dd7e5e79f

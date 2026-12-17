@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_07.Thm_GlobalTheory_TwInputs_JoinModel_twOf_xdAll
 -- name    : GlobalTheory.TwInputs.JoinModel.twOf_xdAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:17.004963+00:00
 -- url     : https://prove2.me/theorems/9c071ce1-8650-5bb2-85eb-15a431eaa6da

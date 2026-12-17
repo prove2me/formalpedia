@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_1b.Thm_GlobalTheory_FlagCell_steps_iso_of_spans_top
 -- name    : GlobalTheory.FlagCell.steps_iso_of_spans_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:06:27.030014+00:00
 -- url     : https://prove2.me/theorems/971be5c8-ab70-5946-a783-e98e7b8f0187

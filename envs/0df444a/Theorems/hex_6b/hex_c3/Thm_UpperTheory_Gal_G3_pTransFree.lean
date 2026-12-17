@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c3.Thm_UpperTheory_Gal_G3_pTransFree
 -- name    : UpperTheory.Gal.G3.pTransFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:07.923923+00:00
 -- url     : https://prove2.me/theorems/6bc3ce74-06b6-5795-ae18-97be7be85c5b

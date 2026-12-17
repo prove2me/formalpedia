@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_31.Thm_EqTransfers_lemma_6_4
 -- name    : EqTransfers.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:01:39.040126+00:00
 -- url     : https://prove2.me/theorems/ea3115a8-a084-5b8c-af27-dd2ca962c84b

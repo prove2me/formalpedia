@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_56.Thm_GlobalTheory_T_config_A_evaluation_ext
 -- name    : GlobalTheory.T.config_A_evaluation_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:02.852893+00:00
 -- url     : https://prove2.me/theorems/e656a953-580f-5cda-8332-e626aaeb13aa

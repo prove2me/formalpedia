@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a1.Thm_GlobalTheory_T_tangent_basis_torsion_chars
 -- name    : GlobalTheory.T.tangent_basis_torsion_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:08:25.091386+00:00
 -- url     : https://prove2.me/theorems/43a14c25-0b5a-5a9d-8233-a64731f0a6df

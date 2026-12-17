@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a0.Thm_PositivityTheory_HtPt_Stight_D1_kernel_pull
 -- name    : PositivityTheory.HtPt.Stight.D1.kernel_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:23.361658+00:00
 -- url     : https://prove2.me/theorems/42a0fabe-d8aa-5416-adee-249795bab030

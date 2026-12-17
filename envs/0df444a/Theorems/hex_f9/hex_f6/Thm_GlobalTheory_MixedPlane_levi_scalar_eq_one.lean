@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f6.Thm_GlobalTheory_MixedPlane_levi_scalar_eq_one
 -- name    : GlobalTheory.MixedPlane.levi_scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:51.567253+00:00
 -- url     : https://prove2.me/theorems/f9f64454-f3a0-5deb-9805-922d48a60352

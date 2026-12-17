@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4d.Thm_UpperTheory_GalN_V_unitary_twist
 -- name    : UpperTheory.GalN.V.unitary_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:23.530329+00:00
 -- url     : https://prove2.me/theorems/cd4d0654-db96-5d77-bed4-6b73afe909c5

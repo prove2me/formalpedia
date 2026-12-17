@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1c.Thm_GlobalTheory_FlagCovFin_finNorm_of_flagCover
 -- name    : GlobalTheory.FlagCovFin.finNorm_of_flagCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:23.91363+00:00
 -- url     : https://prove2.me/theorems/0d1c3152-3065-51e3-a460-c552d63c0d54

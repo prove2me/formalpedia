@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_53.Thm_UpperTheory_Gal_FiniteEtaleModels_O_liftSys
 -- name    : UpperTheory.Gal.FiniteEtaleModels.O.liftSys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:22.707352+00:00
 -- url     : https://prove2.me/theorems/bb53ca0a-c719-5e47-82a8-b697603a67b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c2.Thm_UpperTheory_Gal_G1_pStdForm
 -- name    : UpperTheory.Gal.G1.pStdForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:12.833905+00:00
 -- url     : https://prove2.me/theorems/87c2101c-be4a-5fb3-84d7-a6465f838eb1

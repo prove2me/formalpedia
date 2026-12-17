@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_7b.Thm_GaussFlowTest_lemma_D_2
 -- name    : GaussFlowTest.lemma_D_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:25:29.613314+00:00
 -- url     : https://prove2.me/theorems/d17b6cac-c6a6-582f-9648-ce6444399b6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_40.Thm_GlobalTheory_T_exists_routeDatum_finite_pureTensors_vacuum
 -- name    : GlobalTheory.T.exists_routeDatum_finite_pureTensors_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:12:40.106612+00:00
 -- url     : https://prove2.me/theorems/c140be87-be69-56a4-8d45-5c92c7d1442b

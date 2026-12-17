@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_de.Thm_GlobalTheory_Mum_Tens_nonempty_factor
 -- name    : GlobalTheory.Mum.Tens.nonempty_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:30:47.56005+00:00
 -- url     : https://prove2.me/theorems/67defebc-0f6c-59f7-a245-695e85e56bd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_6c.Thm_GlobalTheory_Mum_TensRos_rosVT_components
 -- name    : GlobalTheory.Mum.TensRos.rosVT_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:31:05.695552+00:00
 -- url     : https://prove2.me/theorems/866c5fe2-a899-5db5-b241-f6845684f339

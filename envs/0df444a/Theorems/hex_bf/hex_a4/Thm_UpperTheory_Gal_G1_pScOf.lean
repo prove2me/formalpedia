@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a4.Thm_UpperTheory_Gal_G1_pScOf
 -- name    : UpperTheory.Gal.G1.pScOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:16.907285+00:00
 -- url     : https://prove2.me/theorems/bfa4539b-146c-5da2-874e-e080d86275a9

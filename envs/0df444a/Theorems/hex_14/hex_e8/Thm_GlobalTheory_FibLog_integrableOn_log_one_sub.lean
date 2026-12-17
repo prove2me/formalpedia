@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e8.Thm_GlobalTheory_FibLog_integrableOn_log_one_sub
 -- name    : GlobalTheory.FibLog.integrableOn_log_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:32.484231+00:00
 -- url     : https://prove2.me/theorems/14e82086-59d5-5e33-a212-6e24311c0efd

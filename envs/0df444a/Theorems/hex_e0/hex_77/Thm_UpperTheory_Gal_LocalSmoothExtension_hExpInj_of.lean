@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_77.Thm_UpperTheory_Gal_LocalSmoothExtension_hExpInj_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.hExpInj_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:10.557485+00:00
 -- url     : https://prove2.me/theorems/e07746d2-3cfd-5f13-8cdd-c1e212c0151d

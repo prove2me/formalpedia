@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2f.Thm_GlobalTheory_GoodTop_goodTopChernForm
 -- name    : GlobalTheory.GoodTop.goodTopChernForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:03:31.338325+00:00
 -- url     : https://prove2.me/theorems/762f37ee-dd4c-54c9-be97-0237a6e38e7e

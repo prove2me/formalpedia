@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e8.Thm_GlobalTheory_T_flag_torus_frame_unique
 -- name    : GlobalTheory.T.flag_torus_frame_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:06.120859+00:00
 -- url     : https://prove2.me/theorems/99e8cd13-c710-5129-9fe3-a44f39f44f66

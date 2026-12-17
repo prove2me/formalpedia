@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_08.Thm_PositivityTheory_SiegelWeilFormula_Ldexa_sDarb_k
 -- name    : PositivityTheory.SiegelWeilFormula.Ldexa.sDarb_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:30.999964+00:00
 -- url     : https://prove2.me/theorems/25086d15-abd2-5676-9a50-accab20fc5a8

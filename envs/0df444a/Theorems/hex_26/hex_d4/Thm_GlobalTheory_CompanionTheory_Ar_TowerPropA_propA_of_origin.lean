@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d4.Thm_GlobalTheory_CompanionTheory_Ar_TowerPropA_propA_of_origin
 -- name    : GlobalTheory.CompanionTheory.Ar.TowerPropA.propA_of_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:47.785564+00:00
 -- url     : https://prove2.me/theorems/26d48fae-2c22-5059-b6b2-926f6646767c

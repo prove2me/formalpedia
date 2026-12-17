@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_93.Thm_P2M_GlobalTheory_PolDeg_TautBaseModel_val____zero_92be1568c965
 -- name    : P2M_GlobalTheory_PolDeg_TautBaseModel_val____zero_92be1568c965
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:53.851427+00:00
 -- url     : https://prove2.me/theorems/5c93e312-29f8-550b-b2b5-bd75183d780b

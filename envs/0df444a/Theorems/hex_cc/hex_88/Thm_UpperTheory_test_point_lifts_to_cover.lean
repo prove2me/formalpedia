@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_88.Thm_UpperTheory_test_point_lifts_to_cover
 -- name    : UpperTheory.test_point_lifts_to_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:10.831808+00:00
 -- url     : https://prove2.me/theorems/cc88e66a-6a9a-501c-9c78-491d64e75882

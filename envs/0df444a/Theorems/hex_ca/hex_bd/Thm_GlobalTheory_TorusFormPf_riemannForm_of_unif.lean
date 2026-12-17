@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bd.Thm_GlobalTheory_TorusFormPf_riemannForm_of_unif
 -- name    : GlobalTheory.TorusFormPf.riemannForm_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:22.330923+00:00
 -- url     : https://prove2.me/theorems/cabd6532-3eeb-51b2-9904-c056af673d3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_64.Thm_UpperTheory_Gal_W2_Seed_pEvEx
 -- name    : UpperTheory.Gal.W2.Seed.pEvEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:36.765861+00:00
 -- url     : https://prove2.me/theorems/a564a140-126f-5689-a464-78036deddec2

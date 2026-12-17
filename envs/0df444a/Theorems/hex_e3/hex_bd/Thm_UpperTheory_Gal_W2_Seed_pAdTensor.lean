@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_bd.Thm_UpperTheory_Gal_W2_Seed_pAdTensor
 -- name    : UpperTheory.Gal.W2.Seed.pAdTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:26.822027+00:00
 -- url     : https://prove2.me/theorems/e3bd0ebe-f7f3-54e5-9cfb-fde3b6956fe5

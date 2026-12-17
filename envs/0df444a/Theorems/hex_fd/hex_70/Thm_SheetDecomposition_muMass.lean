@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_70.Thm_SheetDecomposition_muMass
 -- name    : SheetDecomposition.muMass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:47.611312+00:00
 -- url     : https://prove2.me/theorems/fd703d80-6832-563e-a169-0e5a1e55dd2f

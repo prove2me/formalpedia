@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_0c.Thm_GlobalTheory_VdmPolar_apolar_mul_X_pow
 -- name    : GlobalTheory.VdmPolar.apolar_mul_X_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:17:36.504862+00:00
 -- url     : https://prove2.me/theorems/8c0cd4e0-672f-565a-a4f0-5a4a72eef0ac

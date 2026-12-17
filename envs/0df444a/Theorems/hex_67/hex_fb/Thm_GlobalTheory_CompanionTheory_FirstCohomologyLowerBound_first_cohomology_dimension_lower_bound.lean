@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fb.Thm_GlobalTheory_CompanionTheory_FirstCohomologyLowerBound_first_cohomology_dimension_lower_bound
 -- name    : GlobalTheory.CompanionTheory.FirstCohomologyLowerBound.first_cohomology_dimension_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:34:53.200149+00:00
 -- url     : https://prove2.me/theorems/67fb5a5c-425b-5d4c-ae3f-63bb1bb9c5bf

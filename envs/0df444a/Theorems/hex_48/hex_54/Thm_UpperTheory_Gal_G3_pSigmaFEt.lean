@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_54.Thm_UpperTheory_Gal_G3_pSigmaFEt
 -- name    : UpperTheory.Gal.G3.pSigmaFEt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:16.441408+00:00
 -- url     : https://prove2.me/theorems/48546e2a-97e1-5320-b550-027b3aec1a26

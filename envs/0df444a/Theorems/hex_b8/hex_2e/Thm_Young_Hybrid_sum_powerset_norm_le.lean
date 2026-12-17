@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2e.Thm_Young_Hybrid_sum_powerset_norm_le
 -- name    : Young.Hybrid.sum_powerset_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:26:58.771982+00:00
 -- url     : https://prove2.me/theorems/b82ef801-b66f-5e82-a9f2-cd1fee885072

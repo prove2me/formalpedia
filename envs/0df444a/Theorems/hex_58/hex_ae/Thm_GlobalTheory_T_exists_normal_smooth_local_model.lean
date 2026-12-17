@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ae.Thm_GlobalTheory_T_exists_normal_smooth_local_model
 -- name    : GlobalTheory.T.exists_normal_smooth_local_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:22.546487+00:00
 -- url     : https://prove2.me/theorems/58ae6772-785d-5fbf-974b-3216c5d4afe2

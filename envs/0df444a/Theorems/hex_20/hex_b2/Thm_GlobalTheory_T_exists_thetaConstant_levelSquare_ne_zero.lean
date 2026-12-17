@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b2.Thm_GlobalTheory_T_exists_thetaConstant_levelSquare_ne_zero
 -- name    : GlobalTheory.T.exists_thetaConstant_levelSquare_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:06.157999+00:00
 -- url     : https://prove2.me/theorems/20b2318d-8f7b-5a64-96a9-55498000c463

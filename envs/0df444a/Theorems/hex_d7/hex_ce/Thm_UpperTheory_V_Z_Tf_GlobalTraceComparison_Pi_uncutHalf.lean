@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ce.Thm_UpperTheory_V_Z_Tf_GlobalTraceComparison_Pi_uncutHalf
 -- name    : UpperTheory.V.Z.Tf.GlobalTraceComparison.Pi.uncutHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:24.038661+00:00
 -- url     : https://prove2.me/theorems/d7ced0f2-8025-5130-a5f9-cb25e7c26e4b

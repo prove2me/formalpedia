@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_63.Thm_PositivityTheory_PrwZar_kTriv_zb
 -- name    : PositivityTheory.PrwZar.kTriv_zb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:13:41.834131+00:00
 -- url     : https://prove2.me/theorems/5d635b88-fb6a-5a7b-af08-e097e9d56280

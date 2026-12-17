@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0e.Thm_GlobalTheory_VertTriv_num_vert_triv
 -- name    : GlobalTheory.VertTriv.num_vert_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:19:13.551514+00:00
 -- url     : https://prove2.me/theorems/a30ef864-122d-5239-926e-961e954bf344

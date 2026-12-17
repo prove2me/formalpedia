@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_40.Thm_GongMSD_proposition_3_3
 -- name    : GongMSD.proposition_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:37.402368+00:00
 -- url     : https://prove2.me/theorems/6040a120-8bf4-5ae1-a3a4-4ccf80369bb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a3.Thm_FullNonlocality_lc_criterion
 -- name    : FullNonlocality.lc_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:28.647262+00:00
 -- url     : https://prove2.me/theorems/13a36044-fb0f-5c75-987f-149553cdfdf7

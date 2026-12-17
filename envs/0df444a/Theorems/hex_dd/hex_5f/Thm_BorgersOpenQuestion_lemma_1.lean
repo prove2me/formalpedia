@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5f.Thm_BorgersOpenQuestion_lemma_1
 -- name    : BorgersOpenQuestion.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:04:51.144485+00:00
 -- url     : https://prove2.me/theorems/dd5fa491-a146-5cdc-9a7a-9b9841270350

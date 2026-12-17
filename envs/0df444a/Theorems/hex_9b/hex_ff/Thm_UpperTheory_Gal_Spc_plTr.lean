@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ff.Thm_UpperTheory_Gal_Spc_plTr
 -- name    : UpperTheory.Gal.Spc.plTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:06.975429+00:00
 -- url     : https://prove2.me/theorems/9bff6ee8-c043-5a42-84f1-155ff95af5ef

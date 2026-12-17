@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5b.Thm_MmsApsXos_corollary_A_2
 -- name    : MmsApsXos.corollary_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:30:45.575234+00:00
 -- url     : https://prove2.me/theorems/5a5b9447-4956-58a4-acf0-7a62ed496d15

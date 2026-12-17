@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b2.Thm_GlobalTheory_T_modules_iso_of_matching_frames
 -- name    : GlobalTheory.T.modules_iso_of_matching_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:26:44.35936+00:00
 -- url     : https://prove2.me/theorems/34b211d1-6ff8-5545-ba6e-9531216a4f72

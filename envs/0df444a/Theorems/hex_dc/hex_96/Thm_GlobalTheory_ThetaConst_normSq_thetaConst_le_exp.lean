@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_96.Thm_GlobalTheory_ThetaConst_normSq_thetaConst_le_exp
 -- name    : GlobalTheory.ThetaConst.normSq_thetaConst_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:22.635549+00:00
 -- url     : https://prove2.me/theorems/dc96ce90-9ffe-5b5d-8d03-1052cd10ccf8

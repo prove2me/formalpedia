@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_b2.Thm_GlobalTheory_ShFam_Cell_eq_of_cellMap_coords
 -- name    : GlobalTheory.ShFam.Cell.eq_of_cellMap_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:38.124477+00:00
 -- url     : https://prove2.me/theorems/9bb2359b-b425-5509-8f6e-6e55dff58d4b

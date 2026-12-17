@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_45.Thm_GlobalTheory_T_type_data_unit_shift_relation_alt
 -- name    : GlobalTheory.T.type_data_unit_shift_relation_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:42.119681+00:00
 -- url     : https://prove2.me/theorems/e6458748-c17d-570e-a1db-030a5e45f00a

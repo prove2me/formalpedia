@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_ec.Thm_GlobalTheory_T_curvature_part_of_hessian_center
 -- name    : GlobalTheory.T.curvature_part_of_hessian_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:55.35322+00:00
 -- url     : https://prove2.me/theorems/fcecb038-c165-51e1-9c9b-769b279fdf52

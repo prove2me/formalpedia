@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ff.Thm_GlobalTheory_FlatTw_not_intOff_half
 -- name    : GlobalTheory.FlatTw.not_intOff_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:22.550303+00:00
 -- url     : https://prove2.me/theorems/aeff4a08-b6aa-520e-8e8d-89b2fd873d72

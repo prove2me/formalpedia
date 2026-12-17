@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d4.Thm_GlobalTheory_ModelAmple_veryAmpleBy_pw_of_generic
 -- name    : GlobalTheory.ModelAmple.veryAmpleBy_pw_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:44.187478+00:00
 -- url     : https://prove2.me/theorems/fad48ff7-e07f-510d-a404-2eab4d1552bb

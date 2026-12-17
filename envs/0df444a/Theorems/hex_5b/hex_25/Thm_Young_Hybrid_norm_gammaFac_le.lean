@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_25.Thm_Young_Hybrid_norm_gammaFac_le
 -- name    : Young.Hybrid.norm_gammaFac_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:19:02.263344+00:00
 -- url     : https://prove2.me/theorems/5b25bf14-dffd-5a25-ac51-a279a05e5d4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_60.Thm_GlobalTheory_GoodFock_killed_capelli
 -- name    : GlobalTheory.GoodFock.killed_capelli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:54.484879+00:00
 -- url     : https://prove2.me/theorems/f8607889-282c-583f-beb3-997b912a6d97

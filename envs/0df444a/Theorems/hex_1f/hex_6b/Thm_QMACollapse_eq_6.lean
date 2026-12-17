@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6b.Thm_QMACollapse_eq_6
 -- name    : QMACollapse.eq_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:52:00.095743+00:00
 -- url     : https://prove2.me/theorems/1f6ba84f-2e1b-5b49-aa81-ae6b7772845e

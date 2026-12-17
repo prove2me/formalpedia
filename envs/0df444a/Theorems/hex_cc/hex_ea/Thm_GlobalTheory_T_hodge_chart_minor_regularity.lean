@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_GlobalTheory_T_hodge_chart_minor_regularity
 -- name    : GlobalTheory.T.hodge_chart_minor_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:48.968265+00:00
 -- url     : https://prove2.me/theorems/cceae997-2042-5915-a9fd-5d3ad18c9ac7

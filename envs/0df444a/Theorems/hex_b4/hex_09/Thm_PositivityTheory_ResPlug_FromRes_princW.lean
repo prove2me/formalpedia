@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_09.Thm_PositivityTheory_ResPlug_FromRes_princW
 -- name    : PositivityTheory.ResPlug.FromRes.princW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:10.021229+00:00
 -- url     : https://prove2.me/theorems/b40918ca-c58a-53cc-99ad-648bf2ff9cd7

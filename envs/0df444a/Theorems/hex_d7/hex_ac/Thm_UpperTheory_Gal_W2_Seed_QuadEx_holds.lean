@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ac.Thm_UpperTheory_Gal_W2_Seed_QuadEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.QuadEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:58.843555+00:00
 -- url     : https://prove2.me/theorems/d7aca3a7-a22b-5a90-ac82-2d187372f882

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_16.Thm_GlobalTheory_GVecAt_datum_mid
 -- name    : GlobalTheory.GVecAt.datum_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:24.272805+00:00
 -- url     : https://prove2.me/theorems/f7166e57-9f3a-5493-bb24-b08b6e9e615e

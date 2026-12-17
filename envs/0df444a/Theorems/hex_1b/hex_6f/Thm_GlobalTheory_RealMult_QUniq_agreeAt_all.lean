@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6f.Thm_GlobalTheory_RealMult_QUniq_agreeAt_all
 -- name    : GlobalTheory.RealMult.QUniq.agreeAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:19.087911+00:00
 -- url     : https://prove2.me/theorems/1b6fd739-b4f1-506f-88bc-c815fc5e4970

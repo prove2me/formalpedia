@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c3.Thm_GlobalTheory_ShFam_Pad_Test_polar_sq
 -- name    : GlobalTheory.ShFam.Pad.Test.polar_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:12.293656+00:00
 -- url     : https://prove2.me/theorems/0cc31abb-ec51-59de-9232-7e6418c87136

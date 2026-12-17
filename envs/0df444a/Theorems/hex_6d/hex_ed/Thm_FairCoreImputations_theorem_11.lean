@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ed.Thm_FairCoreImputations_theorem_11
 -- name    : FairCoreImputations.theorem_11
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:56:43.564509+00:00
 -- url     : https://prove2.me/theorems/6ded862b-c184-545d-b778-d63efc3bc439

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b2.Thm_PositivityTheory_ThKW_PhaseFourierInjectivity_cont
 -- name    : PositivityTheory.ThKW.PhaseFourierInjectivity.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:59.138123+00:00
 -- url     : https://prove2.me/theorems/8bb2f14b-2772-59dd-ad3b-7713b4e2545b

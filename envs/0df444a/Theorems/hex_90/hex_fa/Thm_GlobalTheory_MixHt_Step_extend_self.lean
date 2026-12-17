@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fa.Thm_GlobalTheory_MixHt_Step_extend_self
 -- name    : GlobalTheory.MixHt.Step.extend_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:16.320899+00:00
 -- url     : https://prove2.me/theorems/90facec3-b2e7-5ba5-95fa-d43d8945c588

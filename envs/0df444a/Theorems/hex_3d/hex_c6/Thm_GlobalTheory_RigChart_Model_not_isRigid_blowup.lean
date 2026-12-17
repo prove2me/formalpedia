@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c6.Thm_GlobalTheory_RigChart_Model_not_isRigid_blowup
 -- name    : GlobalTheory.RigChart.Model.not_isRigid_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:16.568716+00:00
 -- url     : https://prove2.me/theorems/3dc6fd30-96e0-5051-9673-65392bee859c

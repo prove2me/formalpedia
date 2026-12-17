@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_66.Thm_GlobalTheory_ThK_weil_ev_exchange
 -- name    : GlobalTheory.ThK.weil_ev_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:51:06.691485+00:00
 -- url     : https://prove2.me/theorems/1d665830-01b1-5cff-a22f-9bb8c59b2eab

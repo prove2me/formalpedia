@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_04.Thm_DepthOneCSS_kernel_z
 -- name    : DepthOneCSS.kernel_z
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:17.782635+00:00
 -- url     : https://prove2.me/theorems/ea040f45-67d8-5f7c-9849-9c6218651670

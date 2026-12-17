@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_67.Thm_GlobalTheory_ShFam_AsmCheck_not_parTie
 -- name    : GlobalTheory.ShFam.AsmCheck.not_parTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:51.366545+00:00
 -- url     : https://prove2.me/theorems/b067e927-55d8-5ecc-884a-1995026d04ab

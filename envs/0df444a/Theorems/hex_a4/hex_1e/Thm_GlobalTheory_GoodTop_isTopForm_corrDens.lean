@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_1e.Thm_GlobalTheory_GoodTop_isTopForm_corrDens
 -- name    : GlobalTheory.GoodTop.isTopForm_corrDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:08:48.867031+00:00
 -- url     : https://prove2.me/theorems/a41eb5cd-6a5c-55ba-9cf8-cda9066e952c

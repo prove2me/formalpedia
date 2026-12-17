@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e8.Thm_GlobalTheory_UMin_QF_finite_fibre_thMap
 -- name    : GlobalTheory.UMin.QF.finite_fibre_thMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:00:18.02559+00:00
 -- url     : https://prove2.me/theorems/7ee8edc4-032d-57c3-91d3-6d9f0ce4a49c

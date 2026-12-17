@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c8.Thm_ParetoTiers_corollary_2
 -- name    : ParetoTiers.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:44:27.474741+00:00
 -- url     : https://prove2.me/theorems/6bc85fcd-7ae0-5cb0-b941-a0210ef9e619

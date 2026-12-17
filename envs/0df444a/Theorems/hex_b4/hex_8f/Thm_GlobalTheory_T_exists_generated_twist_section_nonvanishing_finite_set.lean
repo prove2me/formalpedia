@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8f.Thm_GlobalTheory_T_exists_generated_twist_section_nonvanishing_finite_set
 -- name    : GlobalTheory.T.exists_generated_twist_section_nonvanishing_finite_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:29.648568+00:00
 -- url     : https://prove2.me/theorems/b48f3a9c-c60e-538e-8e16-9744337d15fd

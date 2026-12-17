@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7b.Thm_GlobalTheory_T_divisor_potential_isSNC_boundary
 -- name    : GlobalTheory.T.divisor_potential_isSNC_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:53:38.097199+00:00
 -- url     : https://prove2.me/theorems/d07bfd60-a9a8-5ea0-9d29-9d9997c8ec63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_14.Thm_GlobalTheory_Poinc_Sep_MemberTest_terms_sum
 -- name    : GlobalTheory.Poinc.Sep.MemberTest.terms_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:43.321345+00:00
 -- url     : https://prove2.me/theorems/fd14802c-896c-58c1-beb8-0b0c1fcce0d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c6.Thm_GlobalTheory_TriStep_isBiTheta_of_prod
 -- name    : GlobalTheory.TriStep.isBiTheta_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:03:36.08018+00:00
 -- url     : https://prove2.me/theorems/31c6dc63-0591-5f25-9e30-32c3f955324c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_44.Thm_GlobalTheory_ShareOn_ReadsInv_mul_inv_mem
 -- name    : GlobalTheory.ShareOn.ReadsInv.mul_inv_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:59.466693+00:00
 -- url     : https://prove2.me/theorems/9844b750-d8f7-582a-a80f-33e494ce6369

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_6b.Thm_UpperTheory_Gal_Spc_hasCompactSupport_of_doubleCosets
 -- name    : UpperTheory.Gal.Spc.hasCompactSupport_of_doubleCosets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:04.624759+00:00
 -- url     : https://prove2.me/theorems/d16b3c37-f69c-5d4b-afcb-40396f448684

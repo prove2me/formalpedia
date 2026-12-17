@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6a.Thm_GlobalTheory_GoodTop_hasInt_patch_transgression
 -- name    : GlobalTheory.GoodTop.hasInt_patch_transgression
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:12.159581+00:00
 -- url     : https://prove2.me/theorems/f66a3dbb-8f8f-5a63-ab51-a638d01cc51f

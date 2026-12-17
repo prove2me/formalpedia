@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_69.Thm_SharpQMix_one_sided_counterexample
 -- name    : SharpQMix.one_sided_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:35.129533+00:00
 -- url     : https://prove2.me/theorems/a369ec2a-1310-536d-8681-0b11720f02a7

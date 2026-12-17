@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9b.Thm_StableFairRandom_proposition_C_1
 -- name    : StableFairRandom.proposition_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:50:25.962195+00:00
 -- url     : https://prove2.me/theorems/889b5393-c10c-5b20-805b-313d7171dd11

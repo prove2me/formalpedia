@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_04.Thm_GlobalTheory_UPel_HT_Gen_IsGHeckeMap_over
 -- name    : GlobalTheory.UPel.HT.Gen.IsGHeckeMap.over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:16.115192+00:00
 -- url     : https://prove2.me/theorems/5c043f26-aa30-506a-8b70-843f6bef51a7

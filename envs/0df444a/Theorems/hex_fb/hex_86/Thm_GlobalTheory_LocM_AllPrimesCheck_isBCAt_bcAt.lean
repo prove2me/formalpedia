@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_86.Thm_GlobalTheory_LocM_AllPrimesCheck_isBCAt_bcAt
 -- name    : GlobalTheory.LocM.AllPrimesCheck.isBCAt_bcAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:53.819733+00:00
 -- url     : https://prove2.me/theorems/fb86ae73-c044-5ebc-bc54-b6343ec8e965

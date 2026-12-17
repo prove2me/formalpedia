@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d1.Thm_GlobalTheory_T_closed_subscheme_smooth_model_dimension
 -- name    : GlobalTheory.T.closed_subscheme_smooth_model_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:00.271929+00:00
 -- url     : https://prove2.me/theorems/a0d16be6-8fe1-544b-bd8d-441a65417c4e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a9.Thm_GlobalTheory_T_exists_finiteType_scheme_representing_polarizedHoms
 -- name    : GlobalTheory.T.exists_finiteType_scheme_representing_polarizedHoms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:06.486978+00:00
 -- url     : https://prove2.me/theorems/dba97662-0496-5c8c-a8b8-498111d565fd

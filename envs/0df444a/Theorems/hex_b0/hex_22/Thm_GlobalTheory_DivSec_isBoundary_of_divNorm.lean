@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_22.Thm_GlobalTheory_DivSec_isBoundary_of_divNorm
 -- name    : GlobalTheory.DivSec.isBoundary_of_divNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:49:18.652101+00:00
 -- url     : https://prove2.me/theorems/b0223327-697f-5c8d-b2eb-e14cc54f4b95

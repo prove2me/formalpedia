@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_35.Thm_GlobalTheory_ShFam_MetsTest_tendsto_wt
 -- name    : GlobalTheory.ShFam.MetsTest.tendsto_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:34.381669+00:00
 -- url     : https://prove2.me/theorems/8735202e-d8db-5c10-bdaa-3e4d78f48f24

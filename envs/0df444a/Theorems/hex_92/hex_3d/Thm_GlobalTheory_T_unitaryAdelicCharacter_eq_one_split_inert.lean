@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3d.Thm_GlobalTheory_T_unitaryAdelicCharacter_eq_one_split_inert
 -- name    : GlobalTheory.T.unitaryAdelicCharacter_eq_one_split_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:18.233141+00:00
 -- url     : https://prove2.me/theorems/923d4fed-b597-520d-a456-9677aba5687d

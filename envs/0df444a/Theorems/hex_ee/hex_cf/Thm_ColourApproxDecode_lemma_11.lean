@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cf.Thm_ColourApproxDecode_lemma_11
 -- name    : ColourApproxDecode.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:22.166165+00:00
 -- url     : https://prove2.me/theorems/eecf9528-34f2-5b9f-a386-bdd9bf706413

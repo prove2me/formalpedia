@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_38.Thm_GlobalTheory_T_tensor_rational_injectivity
 -- name    : GlobalTheory.T.tensor_rational_injectivity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:02.965785+00:00
 -- url     : https://prove2.me/theorems/ba388a03-409e-574c-90b3-e9df26be937a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_af.Thm_GlobalTheory_T_tateSimilitude_geometric_points_of_generic_dvr
 -- name    : GlobalTheory.T.tateSimilitude_geometric_points_of_generic_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:40.993124+00:00
 -- url     : https://prove2.me/theorems/16af8f35-8672-5c37-8c53-10511acfa96b

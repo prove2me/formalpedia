@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_25.Thm_GlobalTheory_RegularisationModel_not_isPshExt_dip
 -- name    : GlobalTheory.RegularisationModel.not_isPshExt_dip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:15.763699+00:00
 -- url     : https://prove2.me/theorems/11258ae2-9648-5683-b65c-f417888dd70a

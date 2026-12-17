@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_42.Thm_GlobalTheory_MixHt_CycLoc_finsum_eq
 -- name    : GlobalTheory.MixHt.CycLoc.finsum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:17.220148+00:00
 -- url     : https://prove2.me/theorems/ad42d04e-8ab7-59fb-8363-92ad0554924d

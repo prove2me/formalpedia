@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b0.Thm_GlobalTheory_T_exists_cubeProduct_twistedSections_vanishing
 -- name    : GlobalTheory.T.exists_cubeProduct_twistedSections_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:01.443919+00:00
 -- url     : https://prove2.me/theorems/bfb0e324-ede4-563d-ae1f-5aaafa6abd29

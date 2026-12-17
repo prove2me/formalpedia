@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_99.Thm_UpperTheory_Gal_Spc_facCont
 -- name    : UpperTheory.Gal.Spc.facCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:56.219088+00:00
 -- url     : https://prove2.me/theorems/d29905ce-61eb-57c9-b7fb-6e5d548cc82d

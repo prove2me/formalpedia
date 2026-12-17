@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6d.Thm_Formalism_MainNotions_G_TwTie_twU_of_tied
 -- name    : Formalism.MainNotions.G.TwTie.twU_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:44:21.372545+00:00
 -- url     : https://prove2.me/theorems/3f6d5534-a6fe-5c10-b7be-f2fd3d5c0650

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d5.Thm_UpperTheory_Gal_LocalSmoothExtension_hopWord_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.hopWord_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:53.179191+00:00
 -- url     : https://prove2.me/theorems/d0d5fcaf-2b09-5d50-8829-725ec4bd23f5

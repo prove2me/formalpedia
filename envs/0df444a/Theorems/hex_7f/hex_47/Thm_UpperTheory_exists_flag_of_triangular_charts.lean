@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_47.Thm_UpperTheory_exists_flag_of_triangular_charts
 -- name    : UpperTheory.exists_flag_of_triangular_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:57.260929+00:00
 -- url     : https://prove2.me/theorems/7f474ff7-d1b2-50b4-83a1-bba6b97d5cbc

@@ -1,0 +1,111 @@
+-- Prove2me | solution 1 for Young.Hybrid.card_image_outer_left
+-- status  : ACCEPTED   (prove)
+-- author  : @Rasmus Østergaard
+-- created : 2026-12-17T17:01:41.35558+00:00
+-- url     : https://prove2.me/submissions/7f6e4852-7321-4ae3-9d56-6f1e65b4eca2
+
+/-
+Copyright 2026 Rasmus Rahbek Østergaard and contributors. Licensed under the Apache License 2.0.
+-/
+import Definitions.hex_7f.hex_41.Def_Young_Hybrid_Multiplicity
+import Definitions.hex_e4.hex_f5.Def_Young_Hybrid_QSplit
+import Theorems.hex_aa.hex_33.Thm_Young_Hybrid_fac_qM
+import Theorems.hex_27.hex_b6.Thm_Young_Hybrid_fac_qO
+import Theorems.hex_cc.hex_8c.Thm_Young_Hybrid_fac_qP
+import Theorems.hex_d3.hex_a9.Thm_Young_Hybrid_fac_qR
+import Theorems.hex_c0.hex_1b.Thm_Young_Hybrid_factorization_fpart
+import Theorems.hex_4e.hex_b5.Thm_Young_Hybrid_fpart_ne_zero
+import Mathlib
+
+/-!
+# Multiplicity of the outer tuples (Theorem 1.5, stage C: (4.25))
+
+For a fixed modulus `q₁`, the outer tuple `outer q₁ q₂` depends only on the `q₁`-smooth part of
+`q₂` (`outer_eq_sp`). So the number of outer tuples met as `q₂` runs over `[1, Q]` is at most
+the number of `q₁`-smooth `g ≤ Q`, which is `≪_ε (q₁ Q)^ε` by Rankin's trick
+(`card_smooth_le`): `#{g ≤ Q} ≤ Q^ε Σ_{g | q₁^Q} g^{-ε} = Q^ε ∏_{p | q₁} Σ_e p^{-eε}`.
+-/
+
+open Finset Real
+
+namespace Young.Hybrid
+
+/-! ### Rankin's trick -/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/-! ### The outer tuple depends only on smooth parts -/
+
+
+
+theorem fac_sp (n m p : ℕ) :
+    (sp n m).factorization p = if 0 < n.factorization p then m.factorization p else 0 := by
+  unfold sp; convert factorization_fpart _ _ p
+
+theorem sp_ne_zero (n m : ℕ) : sp n m ≠ 0 := fpart_ne_zero _ _
+
+theorem sp_dvd (n : ℕ) {m : ℕ} (hm : m ≠ 0) : sp n m ∣ m := by
+  rw [← Nat.factorization_le_iff_dvd (sp_ne_zero _ _) hm]
+  intro p; rw [fac_sp]; split_ifs <;> omega
+
+theorem primeFactors_sp_subset (n m : ℕ) : (sp n m).primeFactors ⊆ n.primeFactors := by
+  intro p hp
+  have hpp := Nat.prime_of_mem_primeFactors hp
+  rw [← Nat.support_factorization, Finsupp.mem_support_iff, fac_sp] at hp
+  split_ifs at hp with h
+  · rw [← Nat.support_factorization, Finsupp.mem_support_iff]; omega
+  · exact absurd rfl hp
+
+
+
+theorem outer_eq_sp_left (q₁ q₂ : ℕ) : outer q₁ q₂ = outer (sp q₂ q₁) q₂ := by
+  simp only [outer, Prod.mk.injEq]
+  refine ⟨?_, ?_, ?_, ?_, ?_⟩ <;>
+  · refine Nat.eq_of_factorization_eq (fpart_ne_zero _ _) (fpart_ne_zero _ _) fun p ↦ ?_
+    simp only [fac_qO, fac_qP, fac_qM, fac_qR, fac_sp]
+    split_ifs <;> omega
+
+
+
+theorem sp_mem_smoothSet {n m Q : ℕ} (hm : m ∈ Icc 1 Q) : sp n m ∈ smoothSet n Q := by
+  rw [mem_Icc] at hm
+  have hm0 : m ≠ 0 := by omega
+  rw [smoothSet, mem_filter, mem_Icc]
+  exact ⟨⟨Nat.one_le_iff_ne_zero.2 (sp_ne_zero _ _),
+    (Nat.le_of_dvd (by omega) (sp_dvd n hm0)).trans hm.2⟩, primeFactors_sp_subset n m⟩
+
+
+
+
+
+
+
+
+
+end Young.Hybrid
+
+
+
+open Finset Real
+open Young
+open Young.Hybrid
+
+/-- For fixed `q₂`, few outer tuples. -/
+theorem solution (q₂ : ℕ) {Q : ℕ} {A : Finset ℕ} (hA : A ⊆ Icc 1 Q) :
+    #(A.image fun q₁ ↦ outer q₁ q₂) ≤ #(smoothSet q₂ Q) := by
+  refine (card_le_card fun o ho ↦ ?_).trans
+    (card_image_le (s := smoothSet q₂ Q) (f := fun q₁ ↦ outer q₁ q₂))
+  obtain ⟨q₁, hq₁, rfl⟩ := mem_image.1 ho
+  exact mem_image.2 ⟨sp q₂ q₁, sp_mem_smoothSet (hA hq₁), (outer_eq_sp_left q₁ q₂).symm⟩

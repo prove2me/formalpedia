@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_98.Thm_UpperTheory_Gal_LocalSmoothExtension_polPull_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.polPull_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:42.167922+00:00
 -- url     : https://prove2.me/theorems/6698bcc1-df38-588d-b6ba-357d51047311

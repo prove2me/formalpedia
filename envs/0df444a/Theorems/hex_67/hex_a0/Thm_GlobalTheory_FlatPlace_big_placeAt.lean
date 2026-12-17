@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_a0.Thm_GlobalTheory_FlatPlace_big_placeAt
 -- name    : GlobalTheory.FlatPlace.big_placeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:18.619367+00:00
 -- url     : https://prove2.me/theorems/67a06fff-f320-5574-8f5c-faa8be6fa0fa

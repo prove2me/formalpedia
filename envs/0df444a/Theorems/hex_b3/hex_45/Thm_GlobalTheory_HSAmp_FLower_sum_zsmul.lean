@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_45.Thm_GlobalTheory_HSAmp_FLower_sum_zsmul
 -- name    : GlobalTheory.HSAmp.FLower.sum_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:38:42.983286+00:00
 -- url     : https://prove2.me/theorems/b345c6a0-5d30-5c85-a8d7-1e6ae8b0dce3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8e.Thm_GlobalTheory_GoodMetric_Model_antisymm_fibrePoint_three
 -- name    : GlobalTheory.GoodMetric.Model.antisymm_fibrePoint_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:05.000398+00:00
 -- url     : https://prove2.me/theorems/658eeb2f-c6ec-5301-b4fe-62aee90dce4a

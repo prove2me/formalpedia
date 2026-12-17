@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_12.Thm_GlobalTheory_ShFam_Pad_Test_root_in_range
 -- name    : GlobalTheory.ShFam.Pad.Test.root_in_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:12.24681+00:00
 -- url     : https://prove2.me/theorems/7b12f28a-3b99-5149-8290-f17ddbfa5f10

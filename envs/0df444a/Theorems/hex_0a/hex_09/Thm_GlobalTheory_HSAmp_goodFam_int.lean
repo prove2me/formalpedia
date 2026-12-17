@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_09.Thm_GlobalTheory_HSAmp_goodFam_int
 -- name    : GlobalTheory.HSAmp.goodFam_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:38.443263+00:00
 -- url     : https://prove2.me/theorems/0a09908a-f1bc-5ef5-b662-2f9812e1705c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d9.Thm_SwitchbackFLD_eq_24_25
 -- name    : SwitchbackFLD.eq_24_25
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:03.139687+00:00
 -- url     : https://prove2.me/theorems/0dd9d1d2-589a-52b0-b48a-335f2890d31f

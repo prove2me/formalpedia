@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f3.Thm_DeFinettiAnyDist_lemma_3
 -- name    : DeFinettiAnyDist.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:28:23.35006+00:00
 -- url     : https://prove2.me/theorems/4ef317f0-49ca-5100-a74c-b345fda4999c

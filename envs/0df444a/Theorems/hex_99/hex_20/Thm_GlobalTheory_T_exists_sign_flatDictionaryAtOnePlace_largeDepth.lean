@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_20.Thm_GlobalTheory_T_exists_sign_flatDictionaryAtOnePlace_largeDepth
 -- name    : GlobalTheory.T.exists_sign_flatDictionaryAtOnePlace_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:31.642417+00:00
 -- url     : https://prove2.me/theorems/9920ca59-3622-554a-af58-002faee6d161

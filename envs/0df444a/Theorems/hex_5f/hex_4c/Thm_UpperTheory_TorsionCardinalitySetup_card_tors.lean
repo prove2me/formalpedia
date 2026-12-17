@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4c.Thm_UpperTheory_TorsionCardinalitySetup_card_tors
 -- name    : UpperTheory.TorsionCardinalitySetup.card_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:23.327484+00:00
 -- url     : https://prove2.me/theorems/5f4cbc8d-edf5-56cf-b498-6f697d371137

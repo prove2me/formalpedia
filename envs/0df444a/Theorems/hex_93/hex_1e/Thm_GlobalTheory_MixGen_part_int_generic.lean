@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1e.Thm_GlobalTheory_MixGen_part_int_generic
 -- name    : GlobalTheory.MixGen.part_int_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:51.943858+00:00
 -- url     : https://prove2.me/theorems/931e85b7-e0fd-51c1-92fc-5701dbdb0273

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_23.Thm_UpperTheory_Gal_Int_Geo_Pl_Tj_tCard
 -- name    : UpperTheory.Gal.Int.Geo.Pl.Tj.tCard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:33.183182+00:00
 -- url     : https://prove2.me/theorems/f523f42d-c93a-54f2-9ad1-985fab0bd089

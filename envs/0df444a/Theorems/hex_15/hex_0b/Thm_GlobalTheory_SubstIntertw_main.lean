@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0b.Thm_GlobalTheory_SubstIntertw_main
 -- name    : GlobalTheory.SubstIntertw.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:09.693503+00:00
 -- url     : https://prove2.me/theorems/150b2cad-2d78-5b56-ad2b-7fa30257377b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_9d.Thm_GlobalTheory_CompanionTheory_Ar_RootAlg_algOver_of_immersion
 -- name    : GlobalTheory.CompanionTheory.Ar.RootAlg.algOver_of_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:41:17.778749+00:00
 -- url     : https://prove2.me/theorems/089d846d-5dff-5b0e-af35-9629d0f116cf

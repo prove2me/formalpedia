@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_53.Thm_GlobalTheory_T_local_component_measure_equation
 -- name    : GlobalTheory.T.local_component_measure_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:46.562098+00:00
 -- url     : https://prove2.me/theorems/8853a9d0-2fa2-5764-b7fc-343211d3ea84

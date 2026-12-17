@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_36.Thm_UpperTheory_Gal_G3_pMemOp
 -- name    : UpperTheory.Gal.G3.pMemOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:06.453306+00:00
 -- url     : https://prove2.me/theorems/333660f3-071d-5b9b-8845-213dcc5adaf1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9c.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_near_optimal_uniform
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_near_optimal_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:18:18.249997+00:00
 -- url     : https://prove2.me/theorems/a29ced0b-8e88-4ed8-9fe9-329fbdc39021

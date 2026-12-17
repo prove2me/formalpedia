@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_de.Thm_UpperTheory_exists_primePow_scalar_integral_of_good_prime
 -- name    : UpperTheory.exists_primePow_scalar_integral_of_good_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:17.609766+00:00
 -- url     : https://prove2.me/theorems/82de36d4-c103-5296-b58c-ff31a39b569a

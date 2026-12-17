@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_35.Thm_GlobalTheory_T_hasChernIntegral_linear_of_density_eq_sum
 -- name    : GlobalTheory.T.hasChernIntegral_linear_of_density_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:33.72776+00:00
 -- url     : https://prove2.me/theorems/b235ee9e-b064-5ded-aa00-a703564756e6

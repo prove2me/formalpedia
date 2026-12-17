@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_3c.Thm_ColourApproxDecode_lemma_7
 -- name    : ColourApproxDecode.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:51.714824+00:00
 -- url     : https://prove2.me/theorems/5a3c4386-362f-594f-89ff-ed255f7ee8a0

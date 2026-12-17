@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d0.Thm_GlobalTheory_LocM_FJ_fjN_le_iff
 -- name    : GlobalTheory.LocM.FJ.fjN_le_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:11.587782+00:00
 -- url     : https://prove2.me/theorems/f1d09dd6-d250-587d-b106-97ec82777229

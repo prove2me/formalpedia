@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_81.Thm_GlobalTheory_ConstLat_CramerFrame_unitAt_genAt_mul_frameC
 -- name    : GlobalTheory.ConstLat.CramerFrame.unitAt_genAt_mul_frameC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:48.609222+00:00
 -- url     : https://prove2.me/theorems/bf8166ea-61e2-58a8-bc82-3dbef9abfe07

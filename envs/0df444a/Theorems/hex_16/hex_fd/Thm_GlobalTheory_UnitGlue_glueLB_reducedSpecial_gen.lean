@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fd.Thm_GlobalTheory_UnitGlue_glueLB_reducedSpecial_gen
 -- name    : GlobalTheory.UnitGlue.glueLB_reducedSpecial_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:55.035027+00:00
 -- url     : https://prove2.me/theorems/16fd7ac6-3f57-5009-95a3-3811658882f2

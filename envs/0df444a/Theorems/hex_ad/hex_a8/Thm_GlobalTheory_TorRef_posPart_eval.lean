@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a8.Thm_GlobalTheory_TorRef_posPart_eval
 -- name    : GlobalTheory.TorRef.posPart_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:17.997616+00:00
 -- url     : https://prove2.me/theorems/ada879b6-b80d-54be-9d62-a87ec927e9cb

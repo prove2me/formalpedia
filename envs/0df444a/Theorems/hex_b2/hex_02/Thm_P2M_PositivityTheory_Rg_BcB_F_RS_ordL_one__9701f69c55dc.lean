@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_02.Thm_P2M_PositivityTheory_Rg_BcB_F_RS_ordL_one__9701f69c55dc
 -- name    : P2M_PositivityTheory_Rg_BcB_F_RS_ordL_one__9701f69c55dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:19.658681+00:00
 -- url     : https://prove2.me/theorems/b202a265-b667-5d6f-a41a-6f2ff0a33337

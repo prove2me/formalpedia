@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1e.Thm_GlobalTheory_Poinc_Sep_MemberTest_polar_adjoint
 -- name    : GlobalTheory.Poinc.Sep.MemberTest.polar_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:03.958165+00:00
 -- url     : https://prove2.me/theorems/6f1e4256-346b-5fdd-a341-d492b31ef633

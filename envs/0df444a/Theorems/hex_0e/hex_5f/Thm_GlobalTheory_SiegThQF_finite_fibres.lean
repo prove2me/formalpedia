@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5f.Thm_GlobalTheory_SiegThQF_finite_fibres
 -- name    : GlobalTheory.SiegThQF.finite_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:37.010585+00:00
 -- url     : https://prove2.me/theorems/0e5fee8a-ff0a-5fe9-9a2e-40197243555a

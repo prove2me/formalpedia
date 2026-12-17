@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_78.Thm_GlobalTheory_PolDeg_refine_monomial_of_polarised
 -- name    : GlobalTheory.PolDeg.refine_monomial_of_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:27.604765+00:00
 -- url     : https://prove2.me/theorems/8d78c4cc-28fe-5c56-8a79-cab3501bb3ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6f.Thm_GlobalTheory_T_isOpen_range_complex_uniformization
 -- name    : GlobalTheory.T.isOpen_range_complex_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:46.396506+00:00
 -- url     : https://prove2.me/theorems/876fa365-26a2-523e-b45c-085c3af17021

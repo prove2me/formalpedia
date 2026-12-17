@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c1.Thm_Young_Hybrid_riemannZeta_eq_zetaTail_of_one_lt
 -- name    : Young.Hybrid.riemannZeta_eq_zetaTail_of_one_lt
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:20:48.962739+00:00
 -- url     : https://prove2.me/theorems/d5c108e9-cb78-5555-878c-3fbc86dc5267

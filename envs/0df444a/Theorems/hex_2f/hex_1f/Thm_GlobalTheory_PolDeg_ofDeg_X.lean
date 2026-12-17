@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1f.Thm_GlobalTheory_PolDeg_ofDeg_X
 -- name    : GlobalTheory.PolDeg.ofDeg_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:30.156964+00:00
 -- url     : https://prove2.me/theorems/2f1fc8ae-ecf0-5e1b-ad7c-240619fe2e98

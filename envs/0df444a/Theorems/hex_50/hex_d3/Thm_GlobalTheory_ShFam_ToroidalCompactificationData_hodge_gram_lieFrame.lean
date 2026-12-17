@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d3.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_hodge_gram_lieFrame
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.hodge_gram_lieFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:33.537501+00:00
 -- url     : https://prove2.me/theorems/50d3509e-dea5-5442-9c7c-016690b5bc1b

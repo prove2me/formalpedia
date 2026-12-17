@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4f.Thm_GlobalTheory_CanExtM_intLat_pair_mem
 -- name    : GlobalTheory.CanExtM.intLat_pair_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:35.45816+00:00
 -- url     : https://prove2.me/theorems/624f2b36-e4a4-51bd-bb07-a9792cc21762

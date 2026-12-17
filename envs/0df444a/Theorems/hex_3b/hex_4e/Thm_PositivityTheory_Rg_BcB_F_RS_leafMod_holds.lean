@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_4e.Thm_PositivityTheory_Rg_BcB_F_RS_leafMod_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.leafMod_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:26:51.409676+00:00
 -- url     : https://prove2.me/theorems/3b4e3683-51d3-5292-a0e7-29d11b0f37ba

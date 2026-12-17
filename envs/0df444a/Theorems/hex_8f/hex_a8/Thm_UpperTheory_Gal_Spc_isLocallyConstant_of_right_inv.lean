@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a8.Thm_UpperTheory_Gal_Spc_isLocallyConstant_of_right_inv
 -- name    : UpperTheory.Gal.Spc.isLocallyConstant_of_right_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:34.370488+00:00
 -- url     : https://prove2.me/theorems/8fa8c327-c85b-5899-8dd5-0fd5a425cb22

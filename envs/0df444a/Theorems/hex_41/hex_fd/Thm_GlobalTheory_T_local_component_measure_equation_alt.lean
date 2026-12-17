@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fd.Thm_GlobalTheory_T_local_component_measure_equation_alt
 -- name    : GlobalTheory.T.local_component_measure_equation_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:38:37.896202+00:00
 -- url     : https://prove2.me/theorems/41fd2ec8-bc74-526e-a5cd-2a8dc6d34537

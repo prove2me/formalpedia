@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_55.Thm_GlobalTheory_T_minor_bounds_on_chart_open
 -- name    : GlobalTheory.T.minor_bounds_on_chart_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:35.909722+00:00
 -- url     : https://prove2.me/theorems/ee558445-7a9c-567a-b918-f73c5559e890

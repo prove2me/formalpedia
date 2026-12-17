@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_80.Thm_AtomicOrbitalSim_endmatter_lambda_min_lower_bound
 -- name    : AtomicOrbitalSim.endmatter_lambda_min_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:34.158982+00:00
 -- url     : https://prove2.me/theorems/61803802-98da-5c1c-bfa2-9d9dbf5eb4d8

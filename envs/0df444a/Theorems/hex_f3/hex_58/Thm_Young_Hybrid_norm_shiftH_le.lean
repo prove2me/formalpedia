@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_58.Thm_Young_Hybrid_norm_shiftH_le
 -- name    : Young.Hybrid.norm_shiftH_le
--- status  : Open
+-- status  : Proved
 -- author  : @Rasmus Østergaard
 -- created : 2026-12-17T16:36:33.558011+00:00
 -- url     : https://prove2.me/theorems/f358ae03-2e5f-529d-baec-7568718ccc94

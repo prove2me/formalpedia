@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_18.Thm_GlobalTheory_VertForm_exists_symm_arForm
 -- name    : GlobalTheory.VertForm.exists_symm_arForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:13.770808+00:00
 -- url     : https://prove2.me/theorems/d2185e3d-610b-5ae3-b944-0ba11a557cf1

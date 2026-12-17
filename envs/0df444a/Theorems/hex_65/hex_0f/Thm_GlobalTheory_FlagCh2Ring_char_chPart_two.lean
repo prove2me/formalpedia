@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_0f.Thm_GlobalTheory_FlagCh2Ring_char_chPart_two
 -- name    : GlobalTheory.FlagCh2Ring.char_chPart_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:40:32.226726+00:00
 -- url     : https://prove2.me/theorems/650f1e2f-7432-5d21-ae6a-880198219dd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f6.Thm_UpperTheory_Gal_Spc_vanForms
 -- name    : UpperTheory.Gal.Spc.vanForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:52.779997+00:00
 -- url     : https://prove2.me/theorems/84f60e8a-67fa-5b47-8621-b3e7bd9d036d

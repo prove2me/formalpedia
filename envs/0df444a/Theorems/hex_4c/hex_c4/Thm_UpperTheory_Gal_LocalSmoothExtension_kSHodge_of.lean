@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c4.Thm_UpperTheory_Gal_LocalSmoothExtension_kSHodge_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.kSHodge_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:18.556775+00:00
 -- url     : https://prove2.me/theorems/4cc49898-87e6-5b35-a004-6d9e29d9c0e7

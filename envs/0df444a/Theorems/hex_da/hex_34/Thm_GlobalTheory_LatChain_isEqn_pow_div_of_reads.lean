@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_34.Thm_GlobalTheory_LatChain_isEqn_pow_div_of_reads
 -- name    : GlobalTheory.LatChain.isEqn_pow_div_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:18.784431+00:00
 -- url     : https://prove2.me/theorems/da341455-5ee7-533f-aae7-f7432cd81770

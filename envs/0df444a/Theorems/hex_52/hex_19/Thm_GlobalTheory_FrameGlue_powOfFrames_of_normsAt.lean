@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_19.Thm_GlobalTheory_FrameGlue_powOfFrames_of_normsAt
 -- name    : GlobalTheory.FrameGlue.powOfFrames_of_normsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:59.464008+00:00
 -- url     : https://prove2.me/theorems/521900d7-4d8a-5632-b605-6793ef80dcdf

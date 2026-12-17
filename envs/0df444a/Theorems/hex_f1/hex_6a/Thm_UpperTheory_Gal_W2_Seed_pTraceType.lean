@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_6a.Thm_UpperTheory_Gal_W2_Seed_pTraceType
 -- name    : UpperTheory.Gal.W2.Seed.pTraceType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:16.241516+00:00
 -- url     : https://prove2.me/theorems/f16a1ebe-9cfa-563b-aa19-aac44be6c194

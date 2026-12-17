@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_68.Thm_UpperTheory_GalN_V_win_algSat
 -- name    : UpperTheory.GalN.V.win_algSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:31.716007+00:00
 -- url     : https://prove2.me/theorems/0a68b93f-36fc-5806-b670-748280c69a4a

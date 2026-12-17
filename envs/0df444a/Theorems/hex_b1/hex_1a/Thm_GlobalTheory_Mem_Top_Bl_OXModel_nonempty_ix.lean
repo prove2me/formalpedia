@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1a.Thm_GlobalTheory_Mem_Top_Bl_OXModel_nonempty_ix
 -- name    : GlobalTheory.Mem.Top.Bl.OXModel.nonempty_ix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:40.370333+00:00
 -- url     : https://prove2.me/theorems/b11ad92b-d33c-559b-841f-52d87f96106f

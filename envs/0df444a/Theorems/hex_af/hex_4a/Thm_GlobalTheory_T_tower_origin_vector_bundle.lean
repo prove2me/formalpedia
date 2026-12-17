@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4a.Thm_GlobalTheory_T_tower_origin_vector_bundle
 -- name    : GlobalTheory.T.tower_origin_vector_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:23.007487+00:00
 -- url     : https://prove2.me/theorems/af4ab35c-a2a0-5171-8f56-f109749e2465

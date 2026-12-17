@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9c.Thm_QAdvOpNorm_fact_2_4
 -- name    : QAdvOpNorm.fact_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:27.927302+00:00
 -- url     : https://prove2.me/theorems/6b9c3719-97f4-5b0e-a2b5-61f855423ce0
