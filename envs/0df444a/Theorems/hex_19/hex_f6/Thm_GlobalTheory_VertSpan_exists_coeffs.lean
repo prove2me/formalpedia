@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f6.Thm_GlobalTheory_VertSpan_exists_coeffs
 -- name    : GlobalTheory.VertSpan.exists_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:10.003131+00:00
 -- url     : https://prove2.me/theorems/19f6d210-5782-5da8-a329-49882d72d39e

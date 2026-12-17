@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_46.Thm_GlobalTheory_FlipTranslate_lat_facts
 -- name    : GlobalTheory.FlipTranslate.lat_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:23.127843+00:00
 -- url     : https://prove2.me/theorems/66463360-8e46-53df-879e-8bba3268523e

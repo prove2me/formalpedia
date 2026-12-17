@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3e.Thm_GlobalTheory_Poinc_GLift_transport
 -- name    : GlobalTheory.Poinc.GLift.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:59.590781+00:00
 -- url     : https://prove2.me/theorems/b33ea4d8-c7f7-5845-b1de-70cbcbaf517f

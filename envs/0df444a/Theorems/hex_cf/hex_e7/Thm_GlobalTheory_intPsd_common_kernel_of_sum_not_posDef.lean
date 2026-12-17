@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e7.Thm_GlobalTheory_intPsd_common_kernel_of_sum_not_posDef
 -- name    : GlobalTheory.intPsd_common_kernel_of_sum_not_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:20.05121+00:00
 -- url     : https://prove2.me/theorems/cfe7678b-190e-5f61-8239-14149cfe5be9

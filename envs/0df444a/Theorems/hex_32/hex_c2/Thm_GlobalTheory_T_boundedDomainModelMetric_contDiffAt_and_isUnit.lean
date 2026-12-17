@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c2.Thm_GlobalTheory_T_boundedDomainModelMetric_contDiffAt_and_isUnit
 -- name    : GlobalTheory.T.boundedDomainModelMetric_contDiffAt_and_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:16.537939+00:00
 -- url     : https://prove2.me/theorems/32c2af25-64e2-5295-b212-54c8f0cb8e5c

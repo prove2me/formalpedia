@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_27.Thm_GlobalTheory_T_unramified_points_good_level
 -- name    : GlobalTheory.T.unramified_points_good_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:54.059479+00:00
 -- url     : https://prove2.me/theorems/e927d2ca-54fb-5722-b6c0-bfcdbd0d897a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cd.Thm_GlobalTheory_T_flagBundle_point_flags_unique_flagCover_point
 -- name    : GlobalTheory.T.flagBundle_point_flags_unique_flagCover_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:01.102478+00:00
 -- url     : https://prove2.me/theorems/1ccd88a5-0f6e-5249-aa96-68542f0aa874

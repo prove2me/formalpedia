@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_52.Thm_GlobalTheory_ShFam_Pad_GenId_ext_chart
 -- name    : GlobalTheory.ShFam.Pad.GenId.ext_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:12.679475+00:00
 -- url     : https://prove2.me/theorems/ef52131a-260d-59a4-85f7-cabdc2a00e32

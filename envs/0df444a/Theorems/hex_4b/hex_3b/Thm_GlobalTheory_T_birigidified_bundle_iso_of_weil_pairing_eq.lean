@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_3b.Thm_GlobalTheory_T_birigidified_bundle_iso_of_weil_pairing_eq
 -- name    : GlobalTheory.T.birigidified_bundle_iso_of_weil_pairing_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:21:24.814351+00:00
 -- url     : https://prove2.me/theorems/4b3bf0f0-8f70-574e-ae36-0a99a1b34c74

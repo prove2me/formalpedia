@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_83.Thm_GlobalTheory_UnitGlue_EvalPt_isUnit_natCast_fraction
 -- name    : GlobalTheory.UnitGlue.EvalPt.isUnit_natCast_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:39.098671+00:00
 -- url     : https://prove2.me/theorems/e283dad0-90b1-5d7f-b8e4-62786c786181

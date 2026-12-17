@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_7a.Thm_GlobalTheory_T_exists_smooth_projective_birational_model
 -- name    : GlobalTheory.T.exists_smooth_projective_birational_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:16.395922+00:00
 -- url     : https://prove2.me/theorems/5c7aa44e-e595-5c4e-84c6-d34aedc2eac5

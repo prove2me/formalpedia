@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4a.Thm_GlobalTheory_CovTop_BadRep_badRep_at
 -- name    : GlobalTheory.CovTop.BadRep.badRep_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:32.196611+00:00
 -- url     : https://prove2.me/theorems/c04a880e-a880-5964-b67d-afb1a42f4db5

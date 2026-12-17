@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ca.Thm_GlobalTheory_VacShapeCl_fg_of_bound
 -- name    : GlobalTheory.VacShapeCl.fg_of_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:19.55591+00:00
 -- url     : https://prove2.me/theorems/9eca44e9-aba9-5db9-b42c-e4f6dd54a961

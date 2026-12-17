@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_43.Thm_GlobalTheory_Mean4O_Cover_isDown_continuous_surjective
 -- name    : GlobalTheory.Mean4O.Cover.isDown_continuous_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:52:15.29792+00:00
 -- url     : https://prove2.me/theorems/89439aa2-ae76-514e-836b-b0f209a43e7f

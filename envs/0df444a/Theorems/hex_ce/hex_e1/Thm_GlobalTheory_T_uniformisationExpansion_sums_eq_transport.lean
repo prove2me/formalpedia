@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e1.Thm_GlobalTheory_T_uniformisationExpansion_sums_eq_transport
 -- name    : GlobalTheory.T.uniformisationExpansion_sums_eq_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:08.674478+00:00
 -- url     : https://prove2.me/theorems/cee13227-833d-5b30-8262-ab8f8f00ced8

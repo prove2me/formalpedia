@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_3a.Thm_GlobalTheory_ToricTorsionClosedPt_main
 -- name    : GlobalTheory.ToricTorsionClosedPt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:48.498855+00:00
 -- url     : https://prove2.me/theorems/9c3a7640-5c9d-5544-9404-3c6d304ae5ba

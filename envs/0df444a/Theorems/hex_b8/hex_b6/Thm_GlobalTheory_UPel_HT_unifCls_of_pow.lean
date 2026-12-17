@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b6.Thm_GlobalTheory_UPel_HT_unifCls_of_pow
 -- name    : GlobalTheory.UPel.HT.unifCls_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:13.972486+00:00
 -- url     : https://prove2.me/theorems/b8b6bdcc-e7c6-591a-b1a2-26f49b40a7a2

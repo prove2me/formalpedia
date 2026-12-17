@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_94.Thm_GlobalTheory_TorsCharExt_exists_char
 -- name    : GlobalTheory.TorsCharExt.exists_char
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:29.364486+00:00
 -- url     : https://prove2.me/theorems/6394f62d-8149-5223-bcf8-39c704ed3423

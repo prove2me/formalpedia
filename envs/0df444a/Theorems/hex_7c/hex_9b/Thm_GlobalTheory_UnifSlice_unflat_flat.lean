@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9b.Thm_GlobalTheory_UnifSlice_unflat_flat
 -- name    : GlobalTheory.UnifSlice.unflat_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:33.636582+00:00
 -- url     : https://prove2.me/theorems/7c9b6476-d120-53c1-9fc4-66ec8e794f35

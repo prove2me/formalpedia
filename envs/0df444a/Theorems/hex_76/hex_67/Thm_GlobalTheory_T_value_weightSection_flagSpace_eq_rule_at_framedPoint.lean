@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_67.Thm_GlobalTheory_T_value_weightSection_flagSpace_eq_rule_at_framedPoint
 -- name    : GlobalTheory.T.value_weightSection_flagSpace_eq_rule_at_framedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:28.780011+00:00
 -- url     : https://prove2.me/theorems/7667db79-2cf4-5c68-b052-b8afc84bddc9

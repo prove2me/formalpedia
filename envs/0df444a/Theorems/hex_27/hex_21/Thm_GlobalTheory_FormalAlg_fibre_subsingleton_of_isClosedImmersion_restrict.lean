@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_21.Thm_GlobalTheory_FormalAlg_fibre_subsingleton_of_isClosedImmersion_restrict
 -- name    : GlobalTheory.FormalAlg.fibre_subsingleton_of_isClosedImmersion_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:31:26.158895+00:00
 -- url     : https://prove2.me/theorems/2721d47a-e641-5cd8-9840-bd2b35c11c45

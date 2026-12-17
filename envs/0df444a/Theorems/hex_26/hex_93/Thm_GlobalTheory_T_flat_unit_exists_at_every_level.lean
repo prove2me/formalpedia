@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_93.Thm_GlobalTheory_T_flat_unit_exists_at_every_level
 -- name    : GlobalTheory.T.flat_unit_exists_at_every_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:57.024021+00:00
 -- url     : https://prove2.me/theorems/26930587-b48a-519a-9fa5-8562f66aa4cd

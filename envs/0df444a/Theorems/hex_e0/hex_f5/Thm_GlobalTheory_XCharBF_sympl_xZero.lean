@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_f5.Thm_GlobalTheory_XCharBF_sympl_xZero
 -- name    : GlobalTheory.XCharBF.sympl_xZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:44.053602+00:00
 -- url     : https://prove2.me/theorems/e0f5f04a-5a13-5cf5-8439-338ab6bd39e4

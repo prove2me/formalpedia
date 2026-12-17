@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_bc.Thm_GlobalTheory_DualLine_mem_of_hA
 -- name    : GlobalTheory.DualLine.mem_of_hA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:46:44.361809+00:00
 -- url     : https://prove2.me/theorems/4abcf28b-266f-5d32-9e66-c11df174c256

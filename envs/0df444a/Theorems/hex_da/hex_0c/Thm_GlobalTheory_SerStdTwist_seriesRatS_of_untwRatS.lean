@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0c.Thm_GlobalTheory_SerStdTwist_seriesRatS_of_untwRatS
 -- name    : GlobalTheory.SerStdTwist.seriesRatS_of_untwRatS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:32:16.745968+00:00
 -- url     : https://prove2.me/theorems/da0c2316-979c-5842-80f3-98f8948c67c0

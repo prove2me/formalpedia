@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_23.Thm_GlobalTheory_T_exists_unitPartPeriodTau_zero_value_one
 -- name    : GlobalTheory.T.exists_unitPartPeriodTau_zero_value_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:25.360706+00:00
 -- url     : https://prove2.me/theorems/2c2379bb-635f-5adf-a21b-3f4ce35f4a3b

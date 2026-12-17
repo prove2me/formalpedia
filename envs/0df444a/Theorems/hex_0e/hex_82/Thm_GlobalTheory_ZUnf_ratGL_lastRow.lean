@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_82.Thm_GlobalTheory_ZUnf_ratGL_lastRow
 -- name    : GlobalTheory.ZUnf.ratGL_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:33.665085+00:00
 -- url     : https://prove2.me/theorems/0e825f34-b08f-5029-bf66-1072eb5e568a

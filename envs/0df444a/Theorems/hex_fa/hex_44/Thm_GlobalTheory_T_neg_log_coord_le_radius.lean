@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_44.Thm_GlobalTheory_T_neg_log_coord_le_radius
 -- name    : GlobalTheory.T.neg_log_coord_le_radius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:53.766385+00:00
 -- url     : https://prove2.me/theorems/fa440705-0aec-5657-967d-520828aacb30

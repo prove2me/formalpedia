@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_16.Thm_GlobalTheory_T_exists_ne_of_isCMType_of_ne
 -- name    : GlobalTheory.T.exists_ne_of_isCMType_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:24.612081+00:00
 -- url     : https://prove2.me/theorems/b416770b-e5fb-56f1-b343-06fb6b7348f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_99.Thm_GlobalTheory_UMin_ThBdl_cross_ratio_sections
 -- name    : GlobalTheory.UMin.ThBdl.cross_ratio_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:50.187023+00:00
 -- url     : https://prove2.me/theorems/97996034-2063-52ae-9e8e-a0202ba21f3f

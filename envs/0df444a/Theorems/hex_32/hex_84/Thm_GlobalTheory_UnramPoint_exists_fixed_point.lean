@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_84.Thm_GlobalTheory_UnramPoint_exists_fixed_point
 -- name    : GlobalTheory.UnramPoint.exists_fixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:10.338545+00:00
 -- url     : https://prove2.me/theorems/328436c2-d048-5337-8d92-2314e175823a

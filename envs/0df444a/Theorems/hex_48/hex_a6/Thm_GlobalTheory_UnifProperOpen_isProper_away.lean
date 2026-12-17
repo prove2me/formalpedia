@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a6.Thm_GlobalTheory_UnifProperOpen_isProper_away
 -- name    : GlobalTheory.UnifProperOpen.isProper_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:42.742484+00:00
 -- url     : https://prove2.me/theorems/48a64d49-a52e-5259-8886-62d913e1d157

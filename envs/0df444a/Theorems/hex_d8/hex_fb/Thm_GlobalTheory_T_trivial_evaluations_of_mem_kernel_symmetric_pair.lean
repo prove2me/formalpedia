@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_fb.Thm_GlobalTheory_T_trivial_evaluations_of_mem_kernel_symmetric_pair
 -- name    : GlobalTheory.T.trivial_evaluations_of_mem_kernel_symmetric_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:24.127232+00:00
 -- url     : https://prove2.me/theorems/d8fbb4cc-7d54-59c0-8fd8-3a229dcee705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e3.Thm_GlobalTheory_HodgeGramGen_an_moeb
 -- name    : GlobalTheory.HodgeGramGen.an_moeb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:51.673728+00:00
 -- url     : https://prove2.me/theorems/cde3a987-8a93-50e3-bfa6-f57aa7045374

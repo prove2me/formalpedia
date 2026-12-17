@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_35.Thm_GlobalTheory_UnitPart_val_pull_g
 -- name    : GlobalTheory.UnitPart.val_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:01.261364+00:00
 -- url     : https://prove2.me/theorems/183532e4-25fb-5833-8256-b92a4b8e6cf5

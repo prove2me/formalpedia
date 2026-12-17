@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ac.Thm_GlobalTheory_FlagHodge_isUnit_allDet
 -- name    : GlobalTheory.FlagHodge.isUnit_allDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:18.993512+00:00
 -- url     : https://prove2.me/theorems/54ac7cca-b167-5d51-9416-236d7ff239f7

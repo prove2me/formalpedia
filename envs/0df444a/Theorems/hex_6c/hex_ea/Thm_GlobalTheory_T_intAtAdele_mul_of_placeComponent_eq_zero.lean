@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ea.Thm_GlobalTheory_T_intAtAdele_mul_of_placeComponent_eq_zero
 -- name    : GlobalTheory.T.intAtAdele_mul_of_placeComponent_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:06:32.066176+00:00
 -- url     : https://prove2.me/theorems/6cea5f89-b6dd-51a1-99a2-a0c6095b1a8e

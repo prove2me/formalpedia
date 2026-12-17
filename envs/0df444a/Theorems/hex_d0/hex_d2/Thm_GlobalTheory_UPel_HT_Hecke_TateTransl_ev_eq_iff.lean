@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d2.Thm_GlobalTheory_UPel_HT_Hecke_TateTransl_ev_eq_iff
 -- name    : GlobalTheory.UPel.HT.Hecke.TateTransl.ev_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:24:22.85435+00:00
 -- url     : https://prove2.me/theorems/d0d2d28b-f722-51bd-bcbe-edfcaf808b0b

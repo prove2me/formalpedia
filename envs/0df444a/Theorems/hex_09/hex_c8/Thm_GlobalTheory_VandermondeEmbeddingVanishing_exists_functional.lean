@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c8.Thm_GlobalTheory_VandermondeEmbeddingVanishing_exists_functional
 -- name    : GlobalTheory.VandermondeEmbeddingVanishing.exists_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:12.290894+00:00
 -- url     : https://prove2.me/theorems/09c84e48-600a-522e-9b16-0c1f0451f273

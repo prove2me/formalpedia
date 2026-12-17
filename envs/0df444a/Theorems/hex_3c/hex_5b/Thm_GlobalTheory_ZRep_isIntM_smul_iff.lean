@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5b.Thm_GlobalTheory_ZRep_isIntM_smul_iff
 -- name    : GlobalTheory.ZRep.isIntM_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:03.951992+00:00
 -- url     : https://prove2.me/theorems/3c5b8390-f435-5405-a58c-4772a327a2ea

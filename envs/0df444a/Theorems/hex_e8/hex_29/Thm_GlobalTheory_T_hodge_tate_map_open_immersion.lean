@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_29.Thm_GlobalTheory_T_hodge_tate_map_open_immersion
 -- name    : GlobalTheory.T.hodge_tate_map_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:08.371885+00:00
 -- url     : https://prove2.me/theorems/e8297e4b-5a92-5a01-883a-31e3e0341719

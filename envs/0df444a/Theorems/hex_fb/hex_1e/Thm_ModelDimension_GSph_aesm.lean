@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1e.Thm_ModelDimension_GSph_aesm
 -- name    : ModelDimension.GSph.aesm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:39:23.44122+00:00
 -- url     : https://prove2.me/theorems/fb1e9df6-f12b-54c1-b136-7bea944be8dc

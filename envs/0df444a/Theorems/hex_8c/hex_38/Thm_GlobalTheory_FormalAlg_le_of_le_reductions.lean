@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_38.Thm_GlobalTheory_FormalAlg_le_of_le_reductions
 -- name    : GlobalTheory.FormalAlg.le_of_le_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:29.449189+00:00
 -- url     : https://prove2.me/theorems/8c383d82-95f6-5265-8d7c-e03fac5c1982

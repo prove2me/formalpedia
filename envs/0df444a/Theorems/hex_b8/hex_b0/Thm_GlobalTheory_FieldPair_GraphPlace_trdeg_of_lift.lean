@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b0.Thm_GlobalTheory_FieldPair_GraphPlace_trdeg_of_lift
 -- name    : GlobalTheory.FieldPair.GraphPlace.trdeg_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:25.67379+00:00
 -- url     : https://prove2.me/theorems/b8b01278-66c4-55c9-a923-ead2fc5286d6

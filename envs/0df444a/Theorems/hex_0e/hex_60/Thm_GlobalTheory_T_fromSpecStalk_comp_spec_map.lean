@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_60.Thm_GlobalTheory_T_fromSpecStalk_comp_spec_map
 -- name    : GlobalTheory.T.fromSpecStalk_comp_spec_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:50.858597+00:00
 -- url     : https://prove2.me/theorems/0e603cff-c148-5b1b-9b3d-ec3ab04ff0e3

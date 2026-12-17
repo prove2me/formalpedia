@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_47.Thm_GlobalTheory_siegCover_build
 -- name    : GlobalTheory.siegCover_build
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:15.900597+00:00
 -- url     : https://prove2.me/theorems/9d471e16-1d52-5813-b29f-5fd88133c6e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6c.Thm_GlobalTheory_UPoinc_UOrdEq_mul
 -- name    : GlobalTheory.UPoinc.UOrdEq.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:13:53.437686+00:00
 -- url     : https://prove2.me/theorems/676cefd0-db12-53ca-8124-5ce225225b33

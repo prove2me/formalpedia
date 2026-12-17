@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0c.Thm_GlobalTheory_ZUnfWt_det_blkU
 -- name    : GlobalTheory.ZUnfWt.det_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:00.049064+00:00
 -- url     : https://prove2.me/theorems/f00c71a4-4ad1-5ba0-8109-cf38aa0c291f

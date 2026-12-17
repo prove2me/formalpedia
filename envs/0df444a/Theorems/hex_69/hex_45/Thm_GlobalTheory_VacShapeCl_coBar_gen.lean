@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_45.Thm_GlobalTheory_VacShapeCl_coBar_gen
 -- name    : GlobalTheory.VacShapeCl.coBar_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:40:47.93489+00:00
 -- url     : https://prove2.me/theorems/6945fb55-4574-5018-a6db-b26d6342b314

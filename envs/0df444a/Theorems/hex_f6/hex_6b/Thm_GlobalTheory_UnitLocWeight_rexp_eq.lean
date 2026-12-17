@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6b.Thm_GlobalTheory_UnitLocWeight_rexp_eq
 -- name    : GlobalTheory.UnitLocWeight.rexp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:28:51.971076+00:00
 -- url     : https://prove2.me/theorems/f66ba211-4e8c-5eab-be56-2393db15c9b9

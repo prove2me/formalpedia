@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3f.Thm_GlobalTheory_T_componentUniformisation_fibre_arithmeticGroup_related
 -- name    : GlobalTheory.T.componentUniformisation_fibre_arithmeticGroup_related
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:15.848467+00:00
 -- url     : https://prove2.me/theorems/b03fa8cd-529c-5ea7-ba7d-7a8a03218bae

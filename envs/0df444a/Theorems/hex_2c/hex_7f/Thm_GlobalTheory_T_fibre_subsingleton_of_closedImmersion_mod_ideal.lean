@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_7f.Thm_GlobalTheory_T_fibre_subsingleton_of_closedImmersion_mod_ideal
 -- name    : GlobalTheory.T.fibre_subsingleton_of_closedImmersion_mod_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:17.493015+00:00
 -- url     : https://prove2.me/theorems/2c7f8825-686d-58b6-a722-39d2ea023a0c

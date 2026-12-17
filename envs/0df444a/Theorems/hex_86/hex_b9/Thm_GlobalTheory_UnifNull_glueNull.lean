@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b9.Thm_GlobalTheory_UnifNull_glueNull
 -- name    : GlobalTheory.UnifNull.glueNull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:23.096827+00:00
 -- url     : https://prove2.me/theorems/86b92606-0112-536d-a757-0dd814d98e47

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7b.Thm_GlobalTheory_EigDivPic_pull_toLB_eq
 -- name    : GlobalTheory.EigDivPic.pull_toLB_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:34.028057+00:00
 -- url     : https://prove2.me/theorems/fe7b6878-e26b-5c30-a513-6e7a85e9e1a2

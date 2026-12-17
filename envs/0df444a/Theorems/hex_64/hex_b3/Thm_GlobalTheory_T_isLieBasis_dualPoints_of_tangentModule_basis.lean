@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_b3.Thm_GlobalTheory_T_isLieBasis_dualPoints_of_tangentModule_basis
 -- name    : GlobalTheory.T.isLieBasis_dualPoints_of_tangentModule_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:25.712013+00:00
 -- url     : https://prove2.me/theorems/64b37771-624b-5a0b-a624-4432152dcaeb

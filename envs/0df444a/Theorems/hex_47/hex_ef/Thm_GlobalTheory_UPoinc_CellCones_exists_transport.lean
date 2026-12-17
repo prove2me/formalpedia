@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ef.Thm_GlobalTheory_UPoinc_CellCones_exists_transport
 -- name    : GlobalTheory.UPoinc.CellCones.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:14.999075+00:00
 -- url     : https://prove2.me/theorems/47ef05e2-1289-54f8-85cc-12e0c5bd6902

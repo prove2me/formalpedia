@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4d.Thm_GlobalTheory_SchubertPoint_schubGam_pointPoly
 -- name    : GlobalTheory.SchubertPoint.schubGam_pointPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:42.459369+00:00
 -- url     : https://prove2.me/theorems/e34d53ff-0031-5578-a6dd-67952f8eaa38

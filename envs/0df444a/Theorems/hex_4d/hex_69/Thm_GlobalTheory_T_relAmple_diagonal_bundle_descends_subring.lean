@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_69.Thm_GlobalTheory_T_relAmple_diagonal_bundle_descends_subring
 -- name    : GlobalTheory.T.relAmple_diagonal_bundle_descends_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:38.663622+00:00
 -- url     : https://prove2.me/theorems/4d694655-cd70-59a1-a86b-2fd7b21f4794

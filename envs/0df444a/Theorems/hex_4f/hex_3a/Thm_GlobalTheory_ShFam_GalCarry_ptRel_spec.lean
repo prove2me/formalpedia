@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_3a.Thm_GlobalTheory_ShFam_GalCarry_ptRel_spec
 -- name    : GlobalTheory.ShFam.GalCarry.ptRel_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:49:36.764601+00:00
 -- url     : https://prove2.me/theorems/4f3a09f4-50bc-57bd-832c-a3b89098f91c

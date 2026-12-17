@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_84.Thm_GlobalTheory_USpread_exists_to_stalk
 -- name    : GlobalTheory.USpread.exists_to_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:43.403986+00:00
 -- url     : https://prove2.me/theorems/08846d1f-ff92-572c-9433-dbad78e2fd18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e8.Thm_GlobalTheory_T_matched_theta_lift_cusp_integral
 -- name    : GlobalTheory.T.matched_theta_lift_cusp_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:44:53.105811+00:00
 -- url     : https://prove2.me/theorems/7ae892ca-f1b2-55a4-9e39-1e7288e431c2

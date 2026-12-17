@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_22.Thm_GlobalTheory_ChernFrame_chern_frame_closed
 -- name    : GlobalTheory.ChernFrame.chern_frame_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:12.343624+00:00
 -- url     : https://prove2.me/theorems/3022cd23-6490-574f-a334-3a9557c28743

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c3.Thm_MainStatements_Tam_comp
 -- name    : MainStatements.Tam.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:09:18.282941+00:00
 -- url     : https://prove2.me/theorems/5ac31112-2d8a-5a48-b1ea-6585c441978e

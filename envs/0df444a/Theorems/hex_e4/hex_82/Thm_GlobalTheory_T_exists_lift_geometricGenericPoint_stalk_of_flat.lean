@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_82.Thm_GlobalTheory_T_exists_lift_geometricGenericPoint_stalk_of_flat
 -- name    : GlobalTheory.T.exists_lift_geometricGenericPoint_stalk_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:17.462522+00:00
 -- url     : https://prove2.me/theorems/e482cfcd-e7ba-59bc-a840-4907b54cc14b

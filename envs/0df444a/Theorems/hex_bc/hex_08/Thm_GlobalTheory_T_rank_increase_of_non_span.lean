@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_08.Thm_GlobalTheory_T_rank_increase_of_non_span
 -- name    : GlobalTheory.T.rank_increase_of_non_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:31.972099+00:00
 -- url     : https://prove2.me/theorems/bc085cb2-d1e4-5c83-95d3-f6d1bcc5af5a

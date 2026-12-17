@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_dd.Thm_GlobalTheory_T_iso_preserves_rigidification_at_origin
 -- name    : GlobalTheory.T.iso_preserves_rigidification_at_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:10.48863+00:00
 -- url     : https://prove2.me/theorems/38dd59a5-c777-5351-ad46-e3f3cfeb0702

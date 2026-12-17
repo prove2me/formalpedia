@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1d.Thm_GlobalTheory_HeatRatio_Square_formEq
 -- name    : GlobalTheory.HeatRatio.Square.formEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:43.308777+00:00
 -- url     : https://prove2.me/theorems/731d2ad7-e93e-5ae1-b3ec-607f3fba92f3

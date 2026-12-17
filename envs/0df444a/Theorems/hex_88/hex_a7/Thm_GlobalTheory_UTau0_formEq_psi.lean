@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a7.Thm_GlobalTheory_UTau0_formEq_psi
 -- name    : GlobalTheory.UTau0.formEq_psi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:38.09467+00:00
 -- url     : https://prove2.me/theorems/88a78786-2348-5db5-9fa5-f310ad86e160

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cf.Thm_GlobalTheory_TripleAssembly_Onto_det_ne_of_hasSig_map
 -- name    : GlobalTheory.TripleAssembly.Onto.det_ne_of_hasSig_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:06:12.763867+00:00
 -- url     : https://prove2.me/theorems/c2cf51c1-47aa-5486-a17a-026989e2bda6

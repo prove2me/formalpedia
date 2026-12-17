@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1e.Thm_GlobalTheory_CompanionTheory_RSecPf_rsec_levi
 -- name    : GlobalTheory.CompanionTheory.RSecPf.rsec_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:24:38.939366+00:00
 -- url     : https://prove2.me/theorems/651e3d74-29f7-502b-b4c4-d6aa13c65b02

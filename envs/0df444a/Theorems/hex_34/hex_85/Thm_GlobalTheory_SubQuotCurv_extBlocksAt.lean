@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_85.Thm_GlobalTheory_SubQuotCurv_extBlocksAt
 -- name    : GlobalTheory.SubQuotCurv.extBlocksAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:54:53.997961+00:00
 -- url     : https://prove2.me/theorems/3485ba1e-67ec-56ce-b8d4-b077ff44e756

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6d.Thm_GlobalTheory_FibreH1_fieldDep
 -- name    : GlobalTheory.FibreH1.fieldDep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:25:46.563486+00:00
 -- url     : https://prove2.me/theorems/e46dd105-5c4b-5eb9-a478-d2a51b3bdac6

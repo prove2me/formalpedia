@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a5.Thm_GlobalTheory_T_existsUnique_dualNumberThickening_open_decomp
 -- name    : GlobalTheory.T.existsUnique_dualNumberThickening_open_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:24.023147+00:00
 -- url     : https://prove2.me/theorems/90a5ebed-d521-520b-91a1-23f714c2c379

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_80.Thm_GlobalTheory_CompanionTheory_Ar_ChangeGeo_spMap_dualMap_id
 -- name    : GlobalTheory.CompanionTheory.Ar.ChangeGeo.spMap_dualMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:31.040485+00:00
 -- url     : https://prove2.me/theorems/e980ea4b-99dc-5bd0-904b-5bad015ab346

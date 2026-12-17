@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_dc.Thm_GlobalTheory_T_hodgeMetric_frame_eq_riemannForm_at_interior_point
 -- name    : GlobalTheory.T.hodgeMetric_frame_eq_riemannForm_at_interior_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:46.038359+00:00
 -- url     : https://prove2.me/theorems/a9dc8aa8-a7f9-546a-97f7-917eb8678d2e

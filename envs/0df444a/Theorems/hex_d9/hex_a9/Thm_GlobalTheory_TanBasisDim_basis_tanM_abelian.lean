@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a9.Thm_GlobalTheory_TanBasisDim_basis_tanM_abelian
 -- name    : GlobalTheory.TanBasisDim.basis_tanM_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:41:55.967265+00:00
 -- url     : https://prove2.me/theorems/d9a904df-1d37-56d9-a4ac-e1effc32984f

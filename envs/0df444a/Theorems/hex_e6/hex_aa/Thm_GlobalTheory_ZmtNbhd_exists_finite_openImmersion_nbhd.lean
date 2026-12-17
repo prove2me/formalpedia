@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_aa.Thm_GlobalTheory_ZmtNbhd_exists_finite_openImmersion_nbhd
 -- name    : GlobalTheory.ZmtNbhd.exists_finite_openImmersion_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:42.168435+00:00
 -- url     : https://prove2.me/theorems/e6aa5c60-76b3-5f10-8df3-6b5558f3654b

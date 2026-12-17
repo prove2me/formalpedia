@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a5.Thm_GlobalTheory_UMin_FibExist_polFib_of_point
 -- name    : GlobalTheory.UMin.FibExist.polFib_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:47:19.139092+00:00
 -- url     : https://prove2.me/theorems/eca55e8f-4faa-565b-a2ca-ccc5eebfe640

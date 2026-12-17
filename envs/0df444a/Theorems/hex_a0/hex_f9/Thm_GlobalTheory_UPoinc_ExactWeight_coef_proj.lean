@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f9.Thm_GlobalTheory_UPoinc_ExactWeight_coef_proj
 -- name    : GlobalTheory.UPoinc.ExactWeight.coef_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:10:48.221465+00:00
 -- url     : https://prove2.me/theorems/a0f9373e-ee99-51f0-8a96-4f0a5d0f6807

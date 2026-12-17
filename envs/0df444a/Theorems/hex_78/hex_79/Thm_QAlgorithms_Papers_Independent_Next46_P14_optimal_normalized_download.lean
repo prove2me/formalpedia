@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_79.Thm_QAlgorithms_Papers_Independent_Next46_P14_optimal_normalized_download
 -- name    : QAlgorithms.Papers.Independent.Next46.P14.optimal_normalized_download
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:14:08.913591+00:00
 -- url     : https://prove2.me/theorems/787923b1-477c-46ac-a884-9b8cf3891d1f

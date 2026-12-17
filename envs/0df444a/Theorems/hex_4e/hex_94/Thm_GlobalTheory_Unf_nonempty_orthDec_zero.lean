@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_94.Thm_GlobalTheory_Unf_nonempty_orthDec_zero
 -- name    : GlobalTheory.Unf.nonempty_orthDec_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:32.229803+00:00
 -- url     : https://prove2.me/theorems/4e94caf6-2fd9-50b1-a7e7-244ab1639392

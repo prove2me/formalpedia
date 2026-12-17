@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1b.Thm_GlobalTheory_T_height_one_prime_principal_local
 -- name    : GlobalTheory.T.height_one_prime_principal_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:57.293638+00:00
 -- url     : https://prove2.me/theorems/fc1bd4b2-bf83-553d-8f67-7f40c64fe7b7

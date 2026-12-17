@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_22.Thm_GlobalTheory_T_exists_siegelLevelStructure_mumfordFamily_tautological
 -- name    : GlobalTheory.T.exists_siegelLevelStructure_mumfordFamily_tautological
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:33.434805+00:00
 -- url     : https://prove2.me/theorems/df222add-97e4-58d0-8dc5-b95cd7e630e0

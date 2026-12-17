@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_25.Thm_GlobalTheory_HolCoordEv_eventually_differentiableAt_dir
 -- name    : GlobalTheory.HolCoordEv.eventually_differentiableAt_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:07:38.440481+00:00
 -- url     : https://prove2.me/theorems/1e255385-4555-5a43-870b-dd3c3a77aab8

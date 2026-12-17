@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b2.Thm_GlobalTheory_ConjFock_depLat_fin
 -- name    : GlobalTheory.ConjFock.depLat_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:41.444633+00:00
 -- url     : https://prove2.me/theorems/46b28817-6444-54d7-a8a8-054b534460c7

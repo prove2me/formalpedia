@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_51.Thm_GlobalTheory_VacComb_heisO_zero_eq_self
 -- name    : GlobalTheory.VacComb.heisO_zero_eq_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:30.70657+00:00
 -- url     : https://prove2.me/theorems/2751071d-43df-5e76-95c6-c8283a9068cc

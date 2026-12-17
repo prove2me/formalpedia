@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_00.Thm_MainStatements_Tam_low
 -- name    : MainStatements.Tam.low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:15:08.914711+00:00
 -- url     : https://prove2.me/theorems/3c002022-b669-5fe9-a0d5-d00116ded7a7

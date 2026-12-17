@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_3c.Thm_GlobalTheory_VacComb_main
 -- name    : GlobalTheory.VacComb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:00.71421+00:00
 -- url     : https://prove2.me/theorems/983ca5dc-61a6-5e5e-8e0e-4fb7da5b6a45

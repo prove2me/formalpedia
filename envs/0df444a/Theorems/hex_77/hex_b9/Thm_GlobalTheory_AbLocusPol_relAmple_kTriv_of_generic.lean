@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b9.Thm_GlobalTheory_AbLocusPol_relAmple_kTriv_of_generic
 -- name    : GlobalTheory.AbLocusPol.relAmple_kTriv_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:08.471562+00:00
 -- url     : https://prove2.me/theorems/77b923d6-6b7a-543f-8a83-922adb5122e5

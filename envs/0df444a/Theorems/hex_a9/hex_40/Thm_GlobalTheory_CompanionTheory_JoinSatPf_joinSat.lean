@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_40.Thm_GlobalTheory_CompanionTheory_JoinSatPf_joinSat
 -- name    : GlobalTheory.CompanionTheory.JoinSatPf.joinSat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-11T06:22:47.006701+00:00
 -- url     : https://prove2.me/theorems/a940d068-891c-504f-bde6-3e38515f872e

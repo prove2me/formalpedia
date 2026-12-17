@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d8.Thm_GlobalTheory_ValOneAt_comb_lin
 -- name    : GlobalTheory.ValOneAt.comb_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:35.221616+00:00
 -- url     : https://prove2.me/theorems/5fd8c945-ebc6-5fa1-a382-5068d51c2fe9

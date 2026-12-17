@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_af.Thm_GlobalTheory_DimEq_isPeriod_trP
 -- name    : GlobalTheory.DimEq.isPeriod_trP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:09.535741+00:00
 -- url     : https://prove2.me/theorems/6eaf54af-6b36-51cb-9d24-a59805709fdb

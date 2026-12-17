@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8b.Thm_GlobalTheory_VacRead_vac_exists_gram_one
 -- name    : GlobalTheory.VacRead.vac_exists_gram_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:41:44.035585+00:00
 -- url     : https://prove2.me/theorems/d28bd8e3-0532-5914-a4b8-0ac7e6ebb33d

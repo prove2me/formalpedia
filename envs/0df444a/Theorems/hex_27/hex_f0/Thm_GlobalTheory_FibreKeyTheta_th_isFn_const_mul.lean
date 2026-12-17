@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f0.Thm_GlobalTheory_FibreKeyTheta_th_isFn_const_mul
 -- name    : GlobalTheory.FibreKeyTheta.th_isFn_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:19:39.035885+00:00
 -- url     : https://prove2.me/theorems/27f07b7a-99df-50bd-bc34-059d85d480c5

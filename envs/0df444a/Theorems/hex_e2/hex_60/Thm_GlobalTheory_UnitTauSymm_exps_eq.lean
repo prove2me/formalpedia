@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_60.Thm_GlobalTheory_UnitTauSymm_exps_eq
 -- name    : GlobalTheory.UnitTauSymm.exps_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:43.040244+00:00
 -- url     : https://prove2.me/theorems/e2600fb1-6097-5040-bef6-3519e14e680c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_da.Thm_GlobalTheory_T_adelicMatrixCongruentOneAtPrime_mul_of_both
 -- name    : GlobalTheory.T.adelicMatrixCongruentOneAtPrime_mul_of_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:15.555507+00:00
 -- url     : https://prove2.me/theorems/c9da2a2c-ea7d-51cb-af61-db2e49f12b2e

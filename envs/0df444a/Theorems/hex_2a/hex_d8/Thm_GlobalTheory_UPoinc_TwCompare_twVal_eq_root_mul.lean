@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d8.Thm_GlobalTheory_UPoinc_TwCompare_twVal_eq_root_mul
 -- name    : GlobalTheory.UPoinc.TwCompare.twVal_eq_root_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:13.440481+00:00
 -- url     : https://prove2.me/theorems/2ad849c2-f6f1-5a61-9992-4fc443c27d43

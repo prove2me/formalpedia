@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b5.Thm_GlobalTheory_T_cov_del_hol_extension_zero
 -- name    : GlobalTheory.T.cov_del_hol_extension_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:20.557497+00:00
 -- url     : https://prove2.me/theorems/4cb530b1-6fa1-5a93-a35f-07e4260976b1

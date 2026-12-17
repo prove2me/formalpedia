@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_01.Thm_GlobalTheory_RowsAtRealTB_rowsB_of_clauses
 -- name    : GlobalTheory.RowsAtRealTB.rowsB_of_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:11.362341+00:00
 -- url     : https://prove2.me/theorems/3d012737-d296-5b9b-89bd-e8dbcfe8832e

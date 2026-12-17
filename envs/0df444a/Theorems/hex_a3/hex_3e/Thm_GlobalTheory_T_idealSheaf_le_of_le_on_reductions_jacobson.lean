@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3e.Thm_GlobalTheory_T_idealSheaf_le_of_le_on_reductions_jacobson
 -- name    : GlobalTheory.T.idealSheaf_le_of_le_on_reductions_jacobson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:41:13.531212+00:00
 -- url     : https://prove2.me/theorems/a33e62d7-62f8-5b1a-9dfd-3a6c394413a6

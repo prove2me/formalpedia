@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d3.Thm_GlobalTheory_UMin_PrimTrait_thList_of_eq
 -- name    : GlobalTheory.UMin.PrimTrait.thList_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:52.82172+00:00
 -- url     : https://prove2.me/theorems/17d308b0-f325-5845-b99b-af76c2b6a6de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_aa.Thm_GlobalTheory_ZUnfWt_lastRow_mul_of_mem
 -- name    : GlobalTheory.ZUnfWt.lastRow_mul_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:23.778966+00:00
 -- url     : https://prove2.me/theorems/d1aaf1e2-f169-551f-84cd-ccc64f260878

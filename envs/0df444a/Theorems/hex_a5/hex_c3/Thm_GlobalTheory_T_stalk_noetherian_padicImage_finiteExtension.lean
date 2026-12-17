@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c3.Thm_GlobalTheory_T_stalk_noetherian_padicImage_finiteExtension
 -- name    : GlobalTheory.T.stalk_noetherian_padicImage_finiteExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:44:56.854239+00:00
 -- url     : https://prove2.me/theorems/a5c3cae8-675e-59c9-91f2-38973dfa1832

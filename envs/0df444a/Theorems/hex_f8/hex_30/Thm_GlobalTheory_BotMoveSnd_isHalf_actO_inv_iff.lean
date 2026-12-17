@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_30.Thm_GlobalTheory_BotMoveSnd_isHalf_actO_inv_iff
 -- name    : GlobalTheory.BotMoveSnd.isHalf_actO_inv_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:18:06.317505+00:00
 -- url     : https://prove2.me/theorems/f83008ec-751e-5544-bf36-c4bf31b192e9

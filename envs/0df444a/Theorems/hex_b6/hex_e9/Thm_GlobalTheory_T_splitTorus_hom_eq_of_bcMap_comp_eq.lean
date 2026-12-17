@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_e9.Thm_GlobalTheory_T_splitTorus_hom_eq_of_bcMap_comp_eq
 -- name    : GlobalTheory.T.splitTorus_hom_eq_of_bcMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:41.345687+00:00
 -- url     : https://prove2.me/theorems/b6e99633-660f-5e96-aa9a-fb9317e87daa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1b.Thm_EqTransfers_lemma_B_2
 -- name    : EqTransfers.lemma_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:01:15.486811+00:00
 -- url     : https://prove2.me/theorems/e91b18a9-9863-56bc-96f4-1b238e0b8583

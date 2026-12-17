@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_f9.Thm_GlobalTheory_UPel_HT_Gen_HeckeRestrict_weil_value
 -- name    : GlobalTheory.UPel.HT.Gen.HeckeRestrict.weil_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:14.996519+00:00
 -- url     : https://prove2.me/theorems/aef95d32-003a-5b2c-b262-b03d0f7e3969

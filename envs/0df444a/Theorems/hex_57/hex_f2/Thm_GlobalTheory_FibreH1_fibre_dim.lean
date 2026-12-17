@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f2.Thm_GlobalTheory_FibreH1_fibre_dim
 -- name    : GlobalTheory.FibreH1.fibre_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:29:36.232707+00:00
 -- url     : https://prove2.me/theorems/57f2c504-9ed6-51b2-a022-9cae8102b3b8

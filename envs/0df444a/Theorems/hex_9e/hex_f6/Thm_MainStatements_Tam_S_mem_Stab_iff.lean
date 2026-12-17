@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f6.Thm_MainStatements_Tam_S_mem_Stab_iff
 -- name    : MainStatements.Tam.S.mem_Stab_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:55:25.941683+00:00
 -- url     : https://prove2.me/theorems/9ef6f384-d22d-50ed-a6f8-960157adc749

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3a.Thm_GlobalTheory_UMin_nz_pull
 -- name    : GlobalTheory.UMin.nz_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:56.47069+00:00
 -- url     : https://prove2.me/theorems/b33a9958-4b99-5c7b-9411-092938e7d998

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cd.Thm_GlobalTheory_exists_fibre_generator_basis
 -- name    : GlobalTheory.exists_fibre_generator_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:40.874814+00:00
 -- url     : https://prove2.me/theorems/bdcd7d08-0245-5295-ad3a-3352fc2e7955

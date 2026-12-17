@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d0.Thm_GlobalTheory_TChart_FromEx_exists_dataFrom
 -- name    : GlobalTheory.TChart.FromEx.exists_dataFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:33.660484+00:00
 -- url     : https://prove2.me/theorems/a0d00ff5-91cc-589e-8377-6f84555f3d69

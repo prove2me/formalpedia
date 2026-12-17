@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_03.Thm_GlobalTheory_LogBack_mem_smul_top_of_coords
 -- name    : GlobalTheory.LogBack.mem_smul_top_of_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:25.16663+00:00
 -- url     : https://prove2.me/theorems/ba03b258-74f2-5084-8c73-c8fc140fd41d

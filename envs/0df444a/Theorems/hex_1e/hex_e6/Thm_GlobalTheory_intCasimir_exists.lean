@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e6.Thm_GlobalTheory_intCasimir_exists
 -- name    : GlobalTheory.intCasimir_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:01.139961+00:00
 -- url     : https://prove2.me/theorems/1ee61d29-b914-55ef-9ebb-3c758d808009

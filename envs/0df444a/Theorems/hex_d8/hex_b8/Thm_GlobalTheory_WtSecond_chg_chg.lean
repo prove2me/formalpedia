@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b8.Thm_GlobalTheory_WtSecond_chg_chg
 -- name    : GlobalTheory.WtSecond.chg_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:31.014023+00:00
 -- url     : https://prove2.me/theorems/d8b8257d-627e-5693-be15-5c84534a39b4

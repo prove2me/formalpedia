@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0b.Thm_YeGoel2026_order_preserved
 -- name    : YeGoel2026.order_preserved
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:26:14.03837+00:00
 -- url     : https://prove2.me/theorems/bd0bd13b-16b6-5e0e-92dc-224456dbe8cf

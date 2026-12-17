@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8b.Thm_GlobalTheory_T_mayer_vietoris_sections_split
 -- name    : GlobalTheory.T.mayer_vietoris_sections_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:04.406672+00:00
 -- url     : https://prove2.me/theorems/068b8af5-e71d-59f0-933c-ff2b4ef01e39

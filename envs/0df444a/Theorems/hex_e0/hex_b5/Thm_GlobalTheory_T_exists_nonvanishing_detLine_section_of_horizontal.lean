@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b5.Thm_GlobalTheory_T_exists_nonvanishing_detLine_section_of_horizontal
 -- name    : GlobalTheory.T.exists_nonvanishing_detLine_section_of_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:27.768487+00:00
 -- url     : https://prove2.me/theorems/e0b573e2-8f30-5655-a524-64598bdbe8a2

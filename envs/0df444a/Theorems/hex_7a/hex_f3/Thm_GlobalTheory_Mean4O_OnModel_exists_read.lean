@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f3.Thm_GlobalTheory_Mean4O_OnModel_exists_read
 -- name    : GlobalTheory.Mean4O.OnModel.exists_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:12.168966+00:00
 -- url     : https://prove2.me/theorems/7af302b4-4241-5b75-aec3-7ad6fbac347d

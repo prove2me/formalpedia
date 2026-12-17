@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ef.Thm_GlobalTheory_connectedSpace_pullback_of_comp_surjective
 -- name    : GlobalTheory.connectedSpace_pullback_of_comp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:51.014416+00:00
 -- url     : https://prove2.me/theorems/94ef2509-8b29-5ef8-80c9-c8423c6b92fb

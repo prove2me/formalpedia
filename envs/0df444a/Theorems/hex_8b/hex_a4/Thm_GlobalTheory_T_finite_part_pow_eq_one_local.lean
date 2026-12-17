@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a4.Thm_GlobalTheory_T_finite_part_pow_eq_one_local
 -- name    : GlobalTheory.T.finite_part_pow_eq_one_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:42.216853+00:00
 -- url     : https://prove2.me/theorems/8ba47d39-a09a-5f9c-b672-1e3ec01e0bae

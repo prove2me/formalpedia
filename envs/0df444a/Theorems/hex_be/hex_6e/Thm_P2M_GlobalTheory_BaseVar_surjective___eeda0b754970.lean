@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_6e.Thm_P2M_GlobalTheory_BaseVar_surjective___eeda0b754970
 -- name    : P2M_GlobalTheory_BaseVar_surjective___eeda0b754970
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:26.654056+00:00
 -- url     : https://prove2.me/theorems/be6e80eb-c79f-56a5-a02e-6d2e791503cd

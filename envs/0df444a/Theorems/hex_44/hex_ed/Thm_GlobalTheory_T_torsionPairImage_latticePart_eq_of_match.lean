@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ed.Thm_GlobalTheory_T_torsionPairImage_latticePart_eq_of_match
 -- name    : GlobalTheory.T.torsionPairImage_latticePart_eq_of_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:04:31.484851+00:00
 -- url     : https://prove2.me/theorems/44ed4257-4ffd-59ed-bdca-676cc236a0b5

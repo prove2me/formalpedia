@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d8.Thm_GlobalTheory_T_mumfordBundleIso_genericFibre_extends_uniformisedGroups
 -- name    : GlobalTheory.T.mumfordBundleIso_genericFibre_extends_uniformisedGroups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:55.576368+00:00
 -- url     : https://prove2.me/theorems/49d83482-3e07-5252-8502-ec789f2808b2

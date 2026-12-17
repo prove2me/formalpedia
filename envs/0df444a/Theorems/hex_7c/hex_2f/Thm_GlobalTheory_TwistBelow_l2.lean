@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_2f.Thm_GlobalTheory_TwistBelow_l2
 -- name    : GlobalTheory.TwistBelow.l2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:41.350291+00:00
 -- url     : https://prove2.me/theorems/7c2f2b9c-fa53-5ed9-8932-19a9731be2d5

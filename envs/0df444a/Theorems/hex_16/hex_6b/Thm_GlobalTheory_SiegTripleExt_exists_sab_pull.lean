@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6b.Thm_GlobalTheory_SiegTripleExt_exists_sab_pull
 -- name    : GlobalTheory.SiegTripleExt.exists_sab_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:48.540612+00:00
 -- url     : https://prove2.me/theorems/166b2095-1f88-560a-ba57-f33682477e4c

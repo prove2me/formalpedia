@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b4.Thm_GlobalTheory_FlatModel_charZero_of_pt
 -- name    : GlobalTheory.FlatModel.charZero_of_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:17.860883+00:00
 -- url     : https://prove2.me/theorems/efb43ccd-d63e-5d8b-b457-9327976d2d50

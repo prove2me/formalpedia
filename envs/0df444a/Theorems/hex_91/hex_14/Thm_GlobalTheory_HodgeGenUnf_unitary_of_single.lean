@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_14.Thm_GlobalTheory_HodgeGenUnf_unitary_of_single
 -- name    : GlobalTheory.HodgeGenUnf.unitary_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:00:19.666854+00:00
 -- url     : https://prove2.me/theorems/911412d0-5a58-5dc4-8245-f706a8ab4bfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_1f.Thm_GlobalTheory_TripleAssembly_LieInv_finTens_cA
 -- name    : GlobalTheory.TripleAssembly.LieInv.finTens_cA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:46.642483+00:00
 -- url     : https://prove2.me/theorems/0c1f230a-1112-5137-999a-e0703bec7bbf

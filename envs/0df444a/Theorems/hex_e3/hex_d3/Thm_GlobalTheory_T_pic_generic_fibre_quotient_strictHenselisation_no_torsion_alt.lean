@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d3.Thm_GlobalTheory_T_pic_generic_fibre_quotient_strictHenselisation_no_torsion_alt
 -- name    : GlobalTheory.T.pic_generic_fibre_quotient_strictHenselisation_no_torsion_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:07.999489+00:00
 -- url     : https://prove2.me/theorems/e3d3b3b7-34ba-5667-9ba9-4672b1fa6b61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a1.Thm_GlobalTheory_UnramPoint_conj_point_eq
 -- name    : GlobalTheory.UnramPoint.conj_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:32.789584+00:00
 -- url     : https://prove2.me/theorems/20a1cb28-df88-5141-83ac-df439d0aab8e

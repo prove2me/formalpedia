@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_95.Thm_GlobalTheory_ShFam_mbIs_of_eq
 -- name    : GlobalTheory.ShFam.mbIs_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:11.297876+00:00
 -- url     : https://prove2.me/theorems/0195aba7-17c8-5e31-ab99-3e8e349eb26a

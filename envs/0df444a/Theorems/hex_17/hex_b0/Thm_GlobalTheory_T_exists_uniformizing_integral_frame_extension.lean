@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b0.Thm_GlobalTheory_T_exists_uniformizing_integral_frame_extension
 -- name    : GlobalTheory.T.exists_uniformizing_integral_frame_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:25.847681+00:00
 -- url     : https://prove2.me/theorems/17b08aa3-dddd-515a-ac7f-764bfce4f177

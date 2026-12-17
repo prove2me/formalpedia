@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_16.Thm_GlobalTheory_appTop_injective_of_surjective_toSpec_domain
 -- name    : GlobalTheory.appTop_injective_of_surjective_toSpec_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:26.967704+00:00
 -- url     : https://prove2.me/theorems/9e166fb0-1c5c-5319-94d8-1e88b4dc05ac

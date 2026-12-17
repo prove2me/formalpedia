@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_87.Thm_GlobalTheory_ShFam_FlagCpt_smoothOn_met_of_eigMet
 -- name    : GlobalTheory.ShFam.FlagCpt.smoothOn_met_of_eigMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:42.847488+00:00
 -- url     : https://prove2.me/theorems/d087388c-18d7-59c7-9d48-6e639f0fa1db

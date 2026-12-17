@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_47.Thm_GlobalTheory_InvFieldBase_real_part
 -- name    : GlobalTheory.InvFieldBase.real_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:42.670744+00:00
 -- url     : https://prove2.me/theorems/3c47e2a6-e6c9-5987-a26a-aed0cc09bc16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d1.Thm_GlobalTheory_T_structureMap_eq_of_same_genericImage_moduli
 -- name    : GlobalTheory.T.structureMap_eq_of_same_genericImage_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:14.607294+00:00
 -- url     : https://prove2.me/theorems/27d16c66-41fe-5684-8895-f06693d2de90

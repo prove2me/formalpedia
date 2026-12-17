@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_bf.Thm_GlobalTheory_T_flagModel_carriesSameFlags_fieldExtension
 -- name    : GlobalTheory.T.flagModel_carriesSameFlags_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:44:28.967689+00:00
 -- url     : https://prove2.me/theorems/d2bff14f-cd20-5e28-9d09-2d7aab9696b6

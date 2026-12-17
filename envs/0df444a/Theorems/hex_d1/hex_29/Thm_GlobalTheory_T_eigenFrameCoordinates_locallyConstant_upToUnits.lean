@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_29.Thm_GlobalTheory_T_eigenFrameCoordinates_locallyConstant_upToUnits
 -- name    : GlobalTheory.T.eigenFrameCoordinates_locallyConstant_upToUnits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:22.58558+00:00
 -- url     : https://prove2.me/theorems/d1291bff-4aa1-57fc-a846-b5212a6fab63

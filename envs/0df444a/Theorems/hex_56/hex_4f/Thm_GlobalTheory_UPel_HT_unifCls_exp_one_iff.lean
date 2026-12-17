@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4f.Thm_GlobalTheory_UPel_HT_unifCls_exp_one_iff
 -- name    : GlobalTheory.UPel.HT.unifCls_exp_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:18.731736+00:00
 -- url     : https://prove2.me/theorems/564f7552-7907-5fe6-adb8-b33661cd3741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a7.Thm_GlobalTheory_T_flagModel_point_carries_unique_flagBundle_point
 -- name    : GlobalTheory.T.flagModel_point_carries_unique_flagBundle_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:25:03.042672+00:00
 -- url     : https://prove2.me/theorems/4ca7b31f-c994-5bfd-aff0-9785915a2b28

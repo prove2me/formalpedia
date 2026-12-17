@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_exists_uniform
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.exists_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:32.493192+00:00
 -- url     : https://prove2.me/theorems/d235a3ac-43ce-53ad-a6c7-27464bd2a989

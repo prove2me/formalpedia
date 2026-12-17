@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_de.Thm_GlobalTheory_VacShapeCl_exists_unit_diff
 -- name    : GlobalTheory.VacShapeCl.exists_unit_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:48.35118+00:00
 -- url     : https://prove2.me/theorems/0dde3359-f9bc-5443-bfb1-c64d07942952

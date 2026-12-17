@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_7f.Thm_GlobalTheory_T_chart_matrix_smooth_invertible
 -- name    : GlobalTheory.T.chart_matrix_smooth_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:55.987578+00:00
 -- url     : https://prove2.me/theorems/027f0433-810f-5c05-a888-8183b96b80a8

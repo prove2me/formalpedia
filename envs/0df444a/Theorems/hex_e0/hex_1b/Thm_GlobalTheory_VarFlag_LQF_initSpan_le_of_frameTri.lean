@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1b.Thm_GlobalTheory_VarFlag_LQF_initSpan_le_of_frameTri
 -- name    : GlobalTheory.VarFlag.LQF.initSpan_le_of_frameTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:04.837623+00:00
 -- url     : https://prove2.me/theorems/e01b371c-cd0c-5643-a522-604370a604f3

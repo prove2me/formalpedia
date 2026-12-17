@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_42.Thm_GlobalTheory_TopVal_TwSet_mem_levS_of_reads
 -- name    : GlobalTheory.TopVal.TwSet.mem_levS_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:43.465074+00:00
 -- url     : https://prove2.me/theorems/5b4255b5-b3e8-5ab1-aa1c-58407110c4cb

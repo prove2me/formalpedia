@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b9.Thm_GlobalTheory_UPoinc_USpreadU_main
 -- name    : GlobalTheory.UPoinc.USpreadU.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:59:45.595573+00:00
 -- url     : https://prove2.me/theorems/1fb995f4-a5de-51fa-b234-51f9bab8acc5

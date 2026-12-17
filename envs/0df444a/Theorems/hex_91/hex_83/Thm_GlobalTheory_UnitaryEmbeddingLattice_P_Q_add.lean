@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_83.Thm_GlobalTheory_UnitaryEmbeddingLattice_P_Q_add
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.P_Q_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:49.979797+00:00
 -- url     : https://prove2.me/theorems/91837003-40d7-5ea8-a3cf-73da52978be5

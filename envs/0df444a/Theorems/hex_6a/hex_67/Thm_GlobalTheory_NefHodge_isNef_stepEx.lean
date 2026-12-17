@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_67.Thm_GlobalTheory_NefHodge_isNef_stepEx
 -- name    : GlobalTheory.NefHodge.isNef_stepEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:12.289437+00:00
 -- url     : https://prove2.me/theorems/6a67971b-390d-55c3-af31-6744a5d8bd1c

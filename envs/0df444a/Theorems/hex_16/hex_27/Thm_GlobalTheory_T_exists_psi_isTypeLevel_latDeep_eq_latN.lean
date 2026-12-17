@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_27.Thm_GlobalTheory_T_exists_psi_isTypeLevel_latDeep_eq_latN
 -- name    : GlobalTheory.T.exists_psi_isTypeLevel_latDeep_eq_latN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:34:04.759639+00:00
 -- url     : https://prove2.me/theorems/162775fd-4a85-5c5a-add2-9cd4ace18cd5

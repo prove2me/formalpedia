@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d0.Thm_GlobalTheory_Heat_WtSub_isWt_res
 -- name    : GlobalTheory.Heat.WtSub.isWt_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:41.310482+00:00
 -- url     : https://prove2.me/theorems/12d0d14c-3312-5670-90d6-088c779a732e

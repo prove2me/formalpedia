@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7b.Thm_GlobalTheory_T_exists_translated_torus_invariant_heat_operator
 -- name    : GlobalTheory.T.exists_translated_torus_invariant_heat_operator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:33.474905+00:00
 -- url     : https://prove2.me/theorems/7c7bca6e-6945-538f-beb2-7cf202888395

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_18.Thm_GlobalTheory_injective_of_finite_of_ringKrullDim_eq_of_local_domain
 -- name    : GlobalTheory.injective_of_finite_of_ringKrullDim_eq_of_local_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:18.996747+00:00
 -- url     : https://prove2.me/theorems/c218b34c-666e-5983-9ec9-6bed1b3a89c7

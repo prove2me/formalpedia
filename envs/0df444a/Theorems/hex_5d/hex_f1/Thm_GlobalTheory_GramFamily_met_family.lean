@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f1.Thm_GlobalTheory_GramFamily_met_family
 -- name    : GlobalTheory.GramFamily.met_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:46.551463+00:00
 -- url     : https://prove2.me/theorems/5df15fad-958f-533f-bfd6-60e99d43e20e

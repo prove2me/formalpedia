@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_94.Thm_GlobalTheory_UnitGlueTransport_ev_transport
 -- name    : GlobalTheory.UnitGlueTransport.ev_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:58.30436+00:00
 -- url     : https://prove2.me/theorems/299427d0-f7fa-54c2-9e0a-5ac8c241e458

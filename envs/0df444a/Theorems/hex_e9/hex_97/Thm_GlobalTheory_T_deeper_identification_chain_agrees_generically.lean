@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_97.Thm_GlobalTheory_T_deeper_identification_chain_agrees_generically
 -- name    : GlobalTheory.T.deeper_identification_chain_agrees_generically
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:56.476606+00:00
 -- url     : https://prove2.me/theorems/e997c6cb-e7c8-58cc-93c8-48177a7cdd14

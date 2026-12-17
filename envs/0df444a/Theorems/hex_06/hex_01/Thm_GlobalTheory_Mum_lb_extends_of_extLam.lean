@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_01.Thm_GlobalTheory_Mum_lb_extends_of_extLam
 -- name    : GlobalTheory.Mum.lb_extends_of_extLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:30:18.923116+00:00
 -- url     : https://prove2.me/theorems/0601dca8-c1fe-596a-9676-ba7d747c5163

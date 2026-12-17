@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_fa.Thm_GlobalTheory_T_symmetricPullbackGenerator_second_difference
 -- name    : GlobalTheory.T.symmetricPullbackGenerator_second_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:47.828375+00:00
 -- url     : https://prove2.me/theorems/f5fae784-2ed6-5826-9ac5-25cd63f0d782

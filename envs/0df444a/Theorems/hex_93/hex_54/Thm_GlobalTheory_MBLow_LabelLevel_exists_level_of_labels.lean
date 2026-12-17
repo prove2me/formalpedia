@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_54.Thm_GlobalTheory_MBLow_LabelLevel_exists_level_of_labels
 -- name    : GlobalTheory.MBLow.LabelLevel.exists_level_of_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:27:43.418073+00:00
 -- url     : https://prove2.me/theorems/93548da3-690b-529e-853b-de2c3d97e094

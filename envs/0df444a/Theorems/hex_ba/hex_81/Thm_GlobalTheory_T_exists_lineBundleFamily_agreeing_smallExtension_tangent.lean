@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_81.Thm_GlobalTheory_T_exists_lineBundleFamily_agreeing_smallExtension_tangent
 -- name    : GlobalTheory.T.exists_lineBundleFamily_agreeing_smallExtension_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:10.677749+00:00
 -- url     : https://prove2.me/theorems/ba81903b-3d7a-5ee3-afce-be4cac1b2856

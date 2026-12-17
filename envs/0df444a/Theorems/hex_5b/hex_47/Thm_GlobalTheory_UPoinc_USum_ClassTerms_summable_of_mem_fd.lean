@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_47.Thm_GlobalTheory_UPoinc_USum_ClassTerms_summable_of_mem_fd
 -- name    : GlobalTheory.UPoinc.USum.ClassTerms.summable_of_mem_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:11.08999+00:00
 -- url     : https://prove2.me/theorems/5b478f4a-3aa4-5f8c-b6f2-50aeb3e221ba

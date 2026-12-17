@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_94.Thm_GlobalTheory_XiSize_ord_nonneg
 -- name    : GlobalTheory.XiSize.ord_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:08.885796+00:00
 -- url     : https://prove2.me/theorems/02943972-8b70-5d74-91a7-1c4f176bad36

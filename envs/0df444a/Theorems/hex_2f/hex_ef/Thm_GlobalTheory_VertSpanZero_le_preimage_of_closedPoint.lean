@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ef.Thm_GlobalTheory_VertSpanZero_le_preimage_of_closedPoint
 -- name    : GlobalTheory.VertSpanZero.le_preimage_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:13.153923+00:00
 -- url     : https://prove2.me/theorems/2fef1e47-0494-5380-8d33-942b2252ff46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_b7.Thm_GlobalTheory_T_inert_place_lattice_stabiliser_fixes_vacuum
 -- name    : GlobalTheory.T.inert_place_lattice_stabiliser_fixes_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:37.777479+00:00
 -- url     : https://prove2.me/theorems/a3b7712b-91c2-5358-93b6-379259b08444

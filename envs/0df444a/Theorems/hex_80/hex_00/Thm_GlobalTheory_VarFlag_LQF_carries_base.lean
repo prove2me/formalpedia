@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_00.Thm_GlobalTheory_VarFlag_LQF_carries_base
 -- name    : GlobalTheory.VarFlag.LQF.carries_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:02.708487+00:00
 -- url     : https://prove2.me/theorems/80001c7b-0294-57be-8486-29d58c4e170a

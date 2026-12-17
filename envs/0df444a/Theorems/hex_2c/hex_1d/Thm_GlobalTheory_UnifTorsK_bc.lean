@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1d.Thm_GlobalTheory_UnifTorsK_bc
 -- name    : GlobalTheory.UnifTorsK.bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:28.295191+00:00
 -- url     : https://prove2.me/theorems/2c1d7147-d2ed-5e80-b554-a5d76ef3adae

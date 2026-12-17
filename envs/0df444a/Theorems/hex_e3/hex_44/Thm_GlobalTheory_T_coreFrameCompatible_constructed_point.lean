@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_44.Thm_GlobalTheory_T_coreFrameCompatible_constructed_point
 -- name    : GlobalTheory.T.coreFrameCompatible_constructed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:11.680716+00:00
 -- url     : https://prove2.me/theorems/e344696e-65ee-5b95-881d-a5c2ddf6d4e3

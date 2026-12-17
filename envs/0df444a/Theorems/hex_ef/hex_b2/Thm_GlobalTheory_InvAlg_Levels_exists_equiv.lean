@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b2.Thm_GlobalTheory_InvAlg_Levels_exists_equiv
 -- name    : GlobalTheory.InvAlg.Levels.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:01:18.649008+00:00
 -- url     : https://prove2.me/theorems/efb2f6d5-b78b-5db7-a3a1-deff60f8441f

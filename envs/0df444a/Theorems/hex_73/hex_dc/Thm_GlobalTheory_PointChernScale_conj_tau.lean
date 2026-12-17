@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GlobalTheory_PointChernScale_conj_tau
 -- name    : GlobalTheory.PointChernScale.conj_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:06.644073+00:00
 -- url     : https://prove2.me/theorems/73dc526c-7a49-5b3a-a8ff-282bd0b1412a

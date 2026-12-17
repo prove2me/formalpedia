@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_72.Thm_GlobalTheory_ShFam_HodgeCarry_metAt_good
 -- name    : GlobalTheory.ShFam.HodgeCarry.metAt_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:07:04.353728+00:00
 -- url     : https://prove2.me/theorems/e172c14f-01c0-54af-94f7-0b779924d699

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_4e.Thm_GlobalTheory_T_isNoetherian_functionFieldModel_arithBase
 -- name    : GlobalTheory.T.isNoetherian_functionFieldModel_arithBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:03.289307+00:00
 -- url     : https://prove2.me/theorems/644ed1e8-21d5-568e-bb58-4c01e6e41088

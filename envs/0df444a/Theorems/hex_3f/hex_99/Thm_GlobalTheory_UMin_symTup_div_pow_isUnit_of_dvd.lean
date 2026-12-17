@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_99.Thm_GlobalTheory_UMin_symTup_div_pow_isUnit_of_dvd
 -- name    : GlobalTheory.UMin.symTup_div_pow_isUnit_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:39.082747+00:00
 -- url     : https://prove2.me/theorems/3f99f325-e9ac-52ce-8223-990d4f788de2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3c.Thm_GlobalTheory_ValArith_ord_inv
 -- name    : GlobalTheory.ValArith.ord_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:50.251362+00:00
 -- url     : https://prove2.me/theorems/9e3c3635-42b0-5ec1-93b8-e2d5d9c2484b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e3.Thm_GlobalTheory_T_eq_of_spMap_subtype_comp_eq_of_isSeparated
 -- name    : GlobalTheory.T.eq_of_spMap_subtype_comp_eq_of_isSeparated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:06.875671+00:00
 -- url     : https://prove2.me/theorems/d7e3dced-4a7c-5ab7-8144-12c5b262940e

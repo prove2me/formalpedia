@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ca.Thm_GlobalTheory_Heat_ConjGauge_exists_pullSec
 -- name    : GlobalTheory.Heat.ConjGauge.exists_pullSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:20.939391+00:00
 -- url     : https://prove2.me/theorems/bfca5441-e8b1-534b-99a9-fc002cb2eb0c

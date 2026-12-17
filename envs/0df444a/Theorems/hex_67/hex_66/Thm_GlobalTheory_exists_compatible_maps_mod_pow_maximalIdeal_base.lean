@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_66.Thm_GlobalTheory_exists_compatible_maps_mod_pow_maximalIdeal_base
 -- name    : GlobalTheory.exists_compatible_maps_mod_pow_maximalIdeal_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:13.203754+00:00
 -- url     : https://prove2.me/theorems/67667ff2-d185-5561-a663-d1cfe778dc48

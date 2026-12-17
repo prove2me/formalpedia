@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b7.Thm_GlobalTheory_XiIntSteps_mem_of_pow_eq_one
 -- name    : GlobalTheory.XiIntSteps.mem_of_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:35.587953+00:00
 -- url     : https://prove2.me/theorems/f7b7dd25-ac34-5d76-9713-28b4037b3270

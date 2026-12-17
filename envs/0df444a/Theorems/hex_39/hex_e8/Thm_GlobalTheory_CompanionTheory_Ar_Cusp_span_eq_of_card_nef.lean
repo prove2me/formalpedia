@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e8.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_span_eq_of_card_nef
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.span_eq_of_card_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:27.77085+00:00
 -- url     : https://prove2.me/theorems/39e82170-ebf3-5bef-83d1-95730ee12f9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_db.Thm_GlobalTheory_HTMap_FP_Gl_loc
 -- name    : GlobalTheory.HTMap.FP.Gl.loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:54:34.016648+00:00
 -- url     : https://prove2.me/theorems/59db9578-7372-5a1b-abc4-7ada8fd0da9c

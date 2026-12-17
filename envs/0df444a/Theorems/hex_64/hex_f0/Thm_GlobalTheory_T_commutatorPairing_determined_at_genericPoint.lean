@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f0.Thm_GlobalTheory_T_commutatorPairing_determined_at_genericPoint
 -- name    : GlobalTheory.T.commutatorPairing_determined_at_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:39:37.89152+00:00
 -- url     : https://prove2.me/theorems/64f04de3-088c-581e-8caf-131bd56a51a0

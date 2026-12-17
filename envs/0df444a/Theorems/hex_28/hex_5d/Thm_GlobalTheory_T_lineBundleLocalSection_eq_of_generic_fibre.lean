@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5d.Thm_GlobalTheory_T_lineBundleLocalSection_eq_of_generic_fibre
 -- name    : GlobalTheory.T.lineBundleLocalSection_eq_of_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:59:10.315492+00:00
 -- url     : https://prove2.me/theorems/285deeef-c1ea-5c13-bdce-ca2a622f6b21

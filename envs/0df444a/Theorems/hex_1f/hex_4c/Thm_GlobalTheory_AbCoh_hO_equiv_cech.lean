@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4c.Thm_GlobalTheory_AbCoh_hO_equiv_cech
 -- name    : GlobalTheory.AbCoh.hO_equiv_cech
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:37.952613+00:00
 -- url     : https://prove2.me/theorems/1f4cc7b7-c33c-5f7a-b1bd-a8f36a0bb50d

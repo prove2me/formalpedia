@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a5.Thm_GlobalTheory_UPoinc_ULabUniq_cm_mk
 -- name    : GlobalTheory.UPoinc.ULabUniq.cm_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:15.400184+00:00
 -- url     : https://prove2.me/theorems/06a5bdd2-98e3-5c53-9dc1-dec3e67b1a91

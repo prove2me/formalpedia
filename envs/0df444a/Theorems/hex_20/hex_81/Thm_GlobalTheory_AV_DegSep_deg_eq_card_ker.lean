@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_81.Thm_GlobalTheory_AV_DegSep_deg_eq_card_ker
 -- name    : GlobalTheory.AV.DegSep.deg_eq_card_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:06:37.984505+00:00
 -- url     : https://prove2.me/theorems/20818e22-eb8d-5e0a-980a-ea2dce6cdc09

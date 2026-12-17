@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7b.Thm_GlobalTheory_ModelExpCoord_coord_holomorphic
 -- name    : GlobalTheory.ModelExpCoord.coord_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:55:56.241036+00:00
 -- url     : https://prove2.me/theorems/2d7b62dc-b5b3-5251-9fbd-c5da3092c5c7

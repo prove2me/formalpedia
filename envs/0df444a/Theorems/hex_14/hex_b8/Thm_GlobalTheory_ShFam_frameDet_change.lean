@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b8.Thm_GlobalTheory_ShFam_frameDet_change
 -- name    : GlobalTheory.ShFam.frameDet_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:52:45.187051+00:00
 -- url     : https://prove2.me/theorems/14b89965-d2a6-5ea0-9358-cdda0198ac7c

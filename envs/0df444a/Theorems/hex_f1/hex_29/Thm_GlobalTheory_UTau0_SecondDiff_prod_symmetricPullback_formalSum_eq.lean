@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_29.Thm_GlobalTheory_UTau0_SecondDiff_prod_symmetricPullback_formalSum_eq
 -- name    : GlobalTheory.UTau0.SecondDiff.prod_symmetricPullback_formalSum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:13.028042+00:00
 -- url     : https://prove2.me/theorems/f129ddf1-992d-537c-bfa4-c3a9115e9da1

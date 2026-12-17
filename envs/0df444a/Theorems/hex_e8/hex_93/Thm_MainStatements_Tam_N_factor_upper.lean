@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_93.Thm_MainStatements_Tam_N_factor_upper
 -- name    : MainStatements.Tam.N.factor_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:06.538986+00:00
 -- url     : https://prove2.me/theorems/e893962e-44e0-5e63-b23b-d1b70cacb264

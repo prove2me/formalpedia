@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5a.Thm_GlobalTheory_T_rosatiGenerator_value_comp_endomorphisms
 -- name    : GlobalTheory.T.rosatiGenerator_value_comp_endomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:41.013279+00:00
 -- url     : https://prove2.me/theorems/a15a7488-8bb0-53f4-b753-4f326674b437

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8d.Thm_GlobalTheory_UnifProperOpen_isProper_restrict
 -- name    : GlobalTheory.UnifProperOpen.isProper_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:11.776467+00:00
 -- url     : https://prove2.me/theorems/1e8db561-3088-5f83-9b32-d04c4be004c3

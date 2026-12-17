@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_41.Thm_GlobalTheory_T_quasi_projective_proper_cover
 -- name    : GlobalTheory.T.quasi_projective_proper_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:02.937433+00:00
 -- url     : https://prove2.me/theorems/1d411915-e595-5ea1-b152-d5469f27f0a0

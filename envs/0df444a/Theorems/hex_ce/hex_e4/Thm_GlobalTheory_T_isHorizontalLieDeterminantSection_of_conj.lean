@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e4.Thm_GlobalTheory_T_isHorizontalLieDeterminantSection_of_conj
 -- name    : GlobalTheory.T.isHorizontalLieDeterminantSection_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:34.960929+00:00
 -- url     : https://prove2.me/theorems/cee429cc-4c76-52fd-82d2-eddc5888fdfe

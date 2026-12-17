@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_16.Thm_GlobalTheory_RRTorsion_exists_defect_eq_zero
 -- name    : GlobalTheory.RRTorsion.exists_defect_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:33.363576+00:00
 -- url     : https://prove2.me/theorems/2416a1b7-758b-5eaa-bd07-15d29286625e

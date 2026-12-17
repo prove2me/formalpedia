@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_3a.Thm_GlobalTheory_T_height_bounded_below_off_zero_locus
 -- name    : GlobalTheory.T.height_bounded_below_off_zero_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:06:27.845584+00:00
 -- url     : https://prove2.me/theorems/ca3a75fb-31ae-5362-9866-0ed04fad465a

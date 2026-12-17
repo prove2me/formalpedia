@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_7a.Thm_GlobalTheory_T_type_nonzero_of_howe_unramified
 -- name    : GlobalTheory.T.type_nonzero_of_howe_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:25.127731+00:00
 -- url     : https://prove2.me/theorems/c27afed0-1d7c-5ae5-83fc-1a60ed39a1eb

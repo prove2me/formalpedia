@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_82.Thm_GlobalTheory_UnitaryMove_blockUnit
 -- name    : GlobalTheory.UnitaryMove.blockUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:55.766303+00:00
 -- url     : https://prove2.me/theorems/4482a159-3fa6-52c1-839a-159c59f1fa3d

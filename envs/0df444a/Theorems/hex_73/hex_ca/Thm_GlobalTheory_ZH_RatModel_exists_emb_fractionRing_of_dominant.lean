@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ca.Thm_GlobalTheory_ZH_RatModel_exists_emb_fractionRing_of_dominant
 -- name    : GlobalTheory.ZH.RatModel.exists_emb_fractionRing_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:00.093484+00:00
 -- url     : https://prove2.me/theorems/73ca0290-b90f-5684-8cf7-52c98ea62213

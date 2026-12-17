@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3e.Thm_GlobalTheory_VacTransFix_nsmul_cancel
 -- name    : GlobalTheory.VacTransFix.nsmul_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:54.519483+00:00
 -- url     : https://prove2.me/theorems/663e8ff4-74f9-5947-8a2e-44cb56018d31

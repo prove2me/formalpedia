@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_be.Thm_GlobalTheory_UnitaryEmbeddingLattice_mulVec_mem_of
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.mulVec_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:43.005381+00:00
 -- url     : https://prove2.me/theorems/cdbe41ab-0bb1-50c4-92cc-730f0bcf9b40

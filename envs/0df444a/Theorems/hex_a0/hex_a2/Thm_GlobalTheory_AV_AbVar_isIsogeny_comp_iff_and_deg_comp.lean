@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a2.Thm_GlobalTheory_AV_AbVar_isIsogeny_comp_iff_and_deg_comp
 -- name    : GlobalTheory.AV.AbVar.isIsogeny_comp_iff_and_deg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:46:09.197942+00:00
 -- url     : https://prove2.me/theorems/a0a22ea2-0a35-5202-b6b4-9b7b5675c795

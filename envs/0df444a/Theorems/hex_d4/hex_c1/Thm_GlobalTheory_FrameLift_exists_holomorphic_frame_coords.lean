@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_c1.Thm_GlobalTheory_FrameLift_exists_holomorphic_frame_coords
 -- name    : GlobalTheory.FrameLift.exists_holomorphic_frame_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:29.691281+00:00
 -- url     : https://prove2.me/theorems/d4c12715-b233-5f1a-b78a-379ed0dfe3e0

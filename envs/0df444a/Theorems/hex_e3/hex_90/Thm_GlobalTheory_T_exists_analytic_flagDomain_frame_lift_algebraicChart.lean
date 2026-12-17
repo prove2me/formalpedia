@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_90.Thm_GlobalTheory_T_exists_analytic_flagDomain_frame_lift_algebraicChart
 -- name    : GlobalTheory.T.exists_analytic_flagDomain_frame_lift_algebraicChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:08.413793+00:00
 -- url     : https://prove2.me/theorems/e390b8a7-774b-57d1-9a21-040c87c216d0

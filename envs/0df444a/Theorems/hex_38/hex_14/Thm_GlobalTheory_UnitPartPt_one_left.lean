@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_14.Thm_GlobalTheory_UnitPartPt_one_left
 -- name    : GlobalTheory.UnitPartPt.one_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:31.744628+00:00
 -- url     : https://prove2.me/theorems/38144186-ea7c-5ed8-bf9d-f11a67231217

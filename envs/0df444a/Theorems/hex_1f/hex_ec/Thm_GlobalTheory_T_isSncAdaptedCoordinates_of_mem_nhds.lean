@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ec.Thm_GlobalTheory_T_isSncAdaptedCoordinates_of_mem_nhds
 -- name    : GlobalTheory.T.isSncAdaptedCoordinates_of_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:39.201825+00:00
 -- url     : https://prove2.me/theorems/1fecc715-6c9d-55ad-8549-9eb20409d3b1

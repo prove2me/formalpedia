@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_41.Thm_GlobalTheory_UnitaryEmbeddingLattice_summandEmbedding_inv
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.summandEmbedding_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:58.276755+00:00
 -- url     : https://prove2.me/theorems/ad413383-add9-53d3-9f05-96e6f4aad4c7

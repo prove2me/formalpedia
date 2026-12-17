@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f1.Thm_GlobalTheory_TripleAssembly_mapB_thO_pure
 -- name    : GlobalTheory.TripleAssembly.mapB_thO_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:10:44.225696+00:00
 -- url     : https://prove2.me/theorems/b3f16e57-ebe4-51a3-b712-612ce2533e85

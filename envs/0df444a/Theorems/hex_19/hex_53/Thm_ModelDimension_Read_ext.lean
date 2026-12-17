@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_53.Thm_ModelDimension_Read_ext
 -- name    : ModelDimension.Read.ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:25.521347+00:00
 -- url     : https://prove2.me/theorems/195347bd-bfde-5763-b27f-fe6302efeb0b

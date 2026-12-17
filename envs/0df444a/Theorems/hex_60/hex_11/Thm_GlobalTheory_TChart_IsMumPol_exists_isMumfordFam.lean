@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_11.Thm_GlobalTheory_TChart_IsMumPol_exists_isMumfordFam
 -- name    : GlobalTheory.TChart.IsMumPol.exists_isMumfordFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:41.287009+00:00
 -- url     : https://prove2.me/theorems/6011b8d1-f960-5765-8636-a6b59ecefc65

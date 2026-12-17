@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_46.Thm_GlobalTheory_WeilStd_weilIs_per
 -- name    : GlobalTheory.WeilStd.weilIs_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:33.239863+00:00
 -- url     : https://prove2.me/theorems/a646b224-9a68-530b-bc45-bfcf570ae1e0

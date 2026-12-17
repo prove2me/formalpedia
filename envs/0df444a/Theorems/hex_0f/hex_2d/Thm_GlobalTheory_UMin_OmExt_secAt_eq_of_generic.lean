@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_2d.Thm_GlobalTheory_UMin_OmExt_secAt_eq_of_generic
 -- name    : GlobalTheory.UMin.OmExt.secAt_eq_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:23.068073+00:00
 -- url     : https://prove2.me/theorems/0f2d1af2-7310-5706-9052-541337b8077e

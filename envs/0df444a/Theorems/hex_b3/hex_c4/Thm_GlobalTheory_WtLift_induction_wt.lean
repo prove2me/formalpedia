@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c4.Thm_GlobalTheory_WtLift_induction_wt
 -- name    : GlobalTheory.WtLift.induction_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:17.606072+00:00
 -- url     : https://prove2.me/theorems/b3c48788-2c54-546c-a097-61a83e4da5fa

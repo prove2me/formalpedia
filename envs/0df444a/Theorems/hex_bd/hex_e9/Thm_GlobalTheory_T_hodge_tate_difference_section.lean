@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e9.Thm_GlobalTheory_T_hodge_tate_difference_section
 -- name    : GlobalTheory.T.hodge_tate_difference_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:33.065273+00:00
 -- url     : https://prove2.me/theorems/bde94e3a-baaa-5420-b23a-147ffb84736d

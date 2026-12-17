@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_ec.Thm_GlobalTheory_UMin_lbIso_detOm_hodge
 -- name    : GlobalTheory.UMin.lbIso_detOm_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:28.410916+00:00
 -- url     : https://prove2.me/theorems/34ecd7f1-81f0-5a40-aa53-3b8df0b24540

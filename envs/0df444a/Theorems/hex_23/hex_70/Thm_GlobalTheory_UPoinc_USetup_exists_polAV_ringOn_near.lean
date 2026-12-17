@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_70.Thm_GlobalTheory_UPoinc_USetup_exists_polAV_ringOn_near
 -- name    : GlobalTheory.UPoinc.USetup.exists_polAV_ringOn_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:05.118717+00:00
 -- url     : https://prove2.me/theorems/2370f319-c59a-5596-8834-55e5095cc1c2

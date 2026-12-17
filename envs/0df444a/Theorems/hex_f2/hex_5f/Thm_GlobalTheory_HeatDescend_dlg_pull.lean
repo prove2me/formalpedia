@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5f.Thm_GlobalTheory_HeatDescend_dlg_pull
 -- name    : GlobalTheory.HeatDescend.dlg_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:12.834822+00:00
 -- url     : https://prove2.me/theorems/f25f0df8-b554-5145-8289-3f73dc666854

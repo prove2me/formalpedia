@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_3e.Thm_GlobalTheory_PrincipalPolPairing_exists_iso_dual
 -- name    : GlobalTheory.PrincipalPolPairing.exists_iso_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:53:24.265883+00:00
 -- url     : https://prove2.me/theorems/3d3ec653-5714-527b-8d83-0436a6801fdd

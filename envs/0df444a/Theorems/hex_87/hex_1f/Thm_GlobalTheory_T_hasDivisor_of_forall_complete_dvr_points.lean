@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1f.Thm_GlobalTheory_T_hasDivisor_of_forall_complete_dvr_points
 -- name    : GlobalTheory.T.hasDivisor_of_forall_complete_dvr_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:58.915484+00:00
 -- url     : https://prove2.me/theorems/871f5f1b-0caf-5904-a677-240b4429c527

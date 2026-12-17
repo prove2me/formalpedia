@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d5.Thm_GlobalTheory_fibre_restrict_scalar_compat
 -- name    : GlobalTheory.fibre_restrict_scalar_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:17.246818+00:00
 -- url     : https://prove2.me/theorems/72d50932-e990-599d-8121-f0a5e1caefeb

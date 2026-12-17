@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_73.Thm_GlobalTheory_UMin_TorsionList_spMap_comp_assoc
 -- name    : GlobalTheory.UMin.TorsionList.spMap_comp_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:52.720015+00:00
 -- url     : https://prove2.me/theorems/34733c56-45f0-5342-b93f-db087cb6a965

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_41.Thm_GlobalTheory_submodule_eq_top_of_sup_maximal_smul_eq_top
 -- name    : GlobalTheory.submodule_eq_top_of_sup_maximal_smul_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:53.354966+00:00
 -- url     : https://prove2.me/theorems/7541dfc5-0844-5a2d-91d6-081e2b45d16c

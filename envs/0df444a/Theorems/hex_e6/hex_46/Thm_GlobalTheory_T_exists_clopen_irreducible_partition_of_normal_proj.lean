@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_46.Thm_GlobalTheory_T_exists_clopen_irreducible_partition_of_normal_proj
 -- name    : GlobalTheory.T.exists_clopen_irreducible_partition_of_normal_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:28.875654+00:00
 -- url     : https://prove2.me/theorems/e646729e-b8ab-525f-bd75-2d9641c34cb0

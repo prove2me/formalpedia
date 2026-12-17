@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d7.Thm_GlobalTheory_UPoinc_qk_lattice_oAct
 -- name    : GlobalTheory.UPoinc.qk_lattice_oAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:15.742561+00:00
 -- url     : https://prove2.me/theorems/37d73fcd-08fd-5b9d-9f50-5fa49be3eaf6

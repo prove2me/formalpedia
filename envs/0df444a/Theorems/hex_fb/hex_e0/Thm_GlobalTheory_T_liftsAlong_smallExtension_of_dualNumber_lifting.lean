@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_e0.Thm_GlobalTheory_T_liftsAlong_smallExtension_of_dualNumber_lifting
 -- name    : GlobalTheory.T.liftsAlong_smallExtension_of_dualNumber_lifting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:25.428658+00:00
 -- url     : https://prove2.me/theorems/fbe029d2-4359-5543-a628-fff4d401fad2

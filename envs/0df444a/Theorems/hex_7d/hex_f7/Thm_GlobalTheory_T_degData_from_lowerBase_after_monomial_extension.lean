@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f7.Thm_GlobalTheory_T_degData_from_lowerBase_after_monomial_extension
 -- name    : GlobalTheory.T.degData_from_lowerBase_after_monomial_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:02.42123+00:00
 -- url     : https://prove2.me/theorems/7df79026-11de-5511-a39f-ea46a6452f28

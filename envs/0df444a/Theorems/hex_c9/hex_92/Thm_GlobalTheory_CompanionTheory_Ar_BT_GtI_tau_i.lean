@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_BT_GtI_tau_i
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.GtI.tau_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:50:06.937487+00:00
 -- url     : https://prove2.me/theorems/c9923f65-cf67-5819-a12d-d43d65bc0fd1

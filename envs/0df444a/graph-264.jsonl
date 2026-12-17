@@ -5484,81 +5484,81 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfForallApplyHodgePrimitiveEqZero", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDatNeZero", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfForallApplyHodgePrimitiveEqZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAdicCompleteSpanNatCastOfIsNilpotent", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfForallApplyHodgePrimitiveEqZero", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiePairingCanonicalRigidifiedExtensionTangent", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.L2.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.IsGradedMap.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "UpperTheory.MU.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Ker.TorS.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.MainNotions.BridgeLemma.GeoDec.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MapDomainFstEqOfCoeffMatrixFamilyBilateralSubsti", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.Bdd.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoeffMatrixFamilyBilateralSubstitutionMonomialCo", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx2.PolyAt.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CW.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.OddRank.vac", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.A.IsDer.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierIndexRationalPairValue", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsRepSuppSplit", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.MainNotions.BridgeCSB.Fil.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorNegSpaceFrameChangeConjSubst", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.LeftDerivativeCurves.Comm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Ker.Cong1.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.H.IsQuadFn0.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.F.EndoZ.T.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfDefinite", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MatrixFamilyBilateralSubstitutionCompEqMul", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisOSumSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Col.SameAt.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.StepData.IntM.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx1.D7.IsPoly.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.StepData.MaxM.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CompactCommutingCartanInvolutionMovedStandard", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BottomExistsIntegrable", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ToricSymbols", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx8.Rep.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_TwistPlacesOffPrimeQZero", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralRightTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx2.LL.neg", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Col.HiRel.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.L2.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx6.HatData.Rep.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.IsGradedMap.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "UpperTheory.MU.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx1.ModelAlgebraRelations.PC.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.IsPol.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Mx7.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Ker.TorS.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Sm.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.MainNotions.BridgeLemma.GeoDec.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MapDomainFstEqOfCoeffMatrixFamilyBilateralSubsti", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx2.J0.Bdd.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_CoeffMatrixFamilyBilateralSubstitutionMonomialCo", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx2.PolyAt.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.NFx1.TC.CW.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.OddRank.vac", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Mx6.PC.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.A.IsDer.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierIndexRationalPairValue", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.CoverDS.UnitEquiv.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_ExistsRepSuppSplit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.MainNotions.BridgeCSB.Fil.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockVectorNegSpaceFrameChangeConjSubst", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.LeftDerivativeCurves.Comm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.HeckeParts.CentralRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Ker.Cong1.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.H.IsQuadFn0.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CuspAlongSmoothRows", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Th1.F.EndoZ.T.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.OrbitalIntegralReduction.Bd.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfDefinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism_LocalToGlobal_IndefiniteReal_DatumVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MatrixFamilyBilateralSubstitutionCompEqMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.OperatorRepresentations.Rep.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_HeisOSumSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Col.SameAt.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_PureTensorLIntertwine", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.StepData.IntM.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.MAx1.D7.IsPoly.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.EtaleIntegralityFacts.DB.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx6.IntQ.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.StepData.MaxM.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.LocalQuad.HermClass.Congr.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_CompactCommutingCartanInvolutionMovedStandard", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BottomExistsIntegrable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.SepPoints.SameGerms.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_ToricSymbols", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx6.IntJ.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx8.Rep.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.StationaryPhaseModel.Sym.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_TwistPlacesOffPrimeQZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralRightTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Definitions_ExistenceOfLattices_CoeSelfDualLatticeInFrameCoordinatesEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Statements_HeckeThetaIntegrals_ThetaIntegralsAgree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.QuadSymbol.NormIndex.Nm.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.LBIso.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.FourierDecayAlt.P.Qx2.LL.neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Formalism.L2.Col.HiRel.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "GlobalTheory.SecRingIso.Corresp.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MovedJet.om_pureTensorO_vac", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.DnAdel.grpId2", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.DnAdel.grpId2", "child": "Formalism_LocalToGlobal_Columns_TiedUpDnLoc", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.DnAdel.grpId2", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CouplingCosetInFramesRationalActionEqStatement", "via": ["solution", "statement"]}
@@ -11120,12 +11120,12 @@
 {"parent": "GRHPackT303", "child": "GRHPackT279", "via": ["statement"]}
 {"parent": "GRHPackT303", "child": "GRHPackT285", "via": ["statement"]}
 {"parent": "BarbaEhlichWojtas.zEval_zOfNat", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightMaximalLePrimeAddDim", "via": ["statement"]}
-{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedComplementDimBound", "via": ["statement"]}
-{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMaximalMvPolynomialLocalization", "via": ["statement"]}
-{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SpanFinrankMaximalIdealLeNcardOfLeSupSq", "via": ["statement"]}
-{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUnifOfIsMumfordOf", "via": ["statement"]}
+{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightMaximalLePrimeAddDim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedComplementDimBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMaximalMvPolynomialLocalization", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_SpanFinrankMaximalIdealLeNcardOfLeSupSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.DedekindDimFormula.polyEquidim", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsUnifOfIsMumfordOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LvCover.GoodMap.comp", "child": "GlobalTheory.SS.FrobSub.Raises.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.LvCover.GoodMap.comp", "child": "GlobalTheory.ThetaAffineGlue.IsMap.comp", "via": ["statement"]}
 {"parent": "GlobalTheory.LvCover.GoodMap.comp", "child": "GlobalTheory.DedekindExt.Agree.comp", "via": ["statement"]}

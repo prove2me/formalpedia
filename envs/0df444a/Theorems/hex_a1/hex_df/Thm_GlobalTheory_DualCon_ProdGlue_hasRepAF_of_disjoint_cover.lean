@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_df.Thm_GlobalTheory_DualCon_ProdGlue_hasRepAF_of_disjoint_cover
 -- name    : GlobalTheory.DualCon.ProdGlue.hasRepAF_of_disjoint_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:35.225482+00:00
 -- url     : https://prove2.me/theorems/a1df24a7-1983-5c06-899f-a59b8032ec4a

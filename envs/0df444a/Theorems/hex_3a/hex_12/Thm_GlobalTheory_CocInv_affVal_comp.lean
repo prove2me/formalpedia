@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_12.Thm_GlobalTheory_CocInv_affVal_comp
 -- name    : GlobalTheory.CocInv.affVal_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:05.148014+00:00
 -- url     : https://prove2.me/theorems/3a1212a3-b044-5591-9c14-2fb612303ed7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_93.Thm_GlobalTheory_ShFam_Pad_GenId_ext_maximal
 -- name    : GlobalTheory.ShFam.Pad.GenId.ext_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:37.15358+00:00
 -- url     : https://prove2.me/theorems/3093f072-bf00-5569-8e81-1a92ec00c814

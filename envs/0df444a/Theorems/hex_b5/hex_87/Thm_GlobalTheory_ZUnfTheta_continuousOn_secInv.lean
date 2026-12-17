@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_GlobalTheory_ZUnfTheta_continuousOn_secInv
 -- name    : GlobalTheory.ZUnfTheta.continuousOn_secInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:38.255566+00:00
 -- url     : https://prove2.me/theorems/b587f656-da99-532c-8884-5005a996a167

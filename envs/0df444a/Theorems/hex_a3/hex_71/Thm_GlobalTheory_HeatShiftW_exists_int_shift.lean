@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_71.Thm_GlobalTheory_HeatShiftW_exists_int_shift
 -- name    : GlobalTheory.HeatShiftW.exists_int_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:42:36.674384+00:00
 -- url     : https://prove2.me/theorems/a3711421-a972-552c-9db8-35f8ee8d07fe

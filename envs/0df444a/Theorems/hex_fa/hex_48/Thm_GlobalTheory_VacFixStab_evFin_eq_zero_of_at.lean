@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_48.Thm_GlobalTheory_VacFixStab_evFin_eq_zero_of_at
 -- name    : GlobalTheory.VacFixStab.evFin_eq_zero_of_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:30.90976+00:00
 -- url     : https://prove2.me/theorems/fa484fe4-f313-51c1-b6ac-eac390349004

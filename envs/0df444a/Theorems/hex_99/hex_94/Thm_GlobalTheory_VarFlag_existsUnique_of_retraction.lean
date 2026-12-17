@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_94.Thm_GlobalTheory_VarFlag_existsUnique_of_retraction
 -- name    : GlobalTheory.VarFlag.existsUnique_of_retraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:02.622752+00:00
 -- url     : https://prove2.me/theorems/9994f6f0-fafa-528c-b660-70c8ee615405

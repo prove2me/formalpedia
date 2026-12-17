@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d6.Thm_GlobalTheory_T_stalkIdeal_vanishingIdeal_preimage_iso
 -- name    : GlobalTheory.T.stalkIdeal_vanishingIdeal_preimage_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:38.612597+00:00
 -- url     : https://prove2.me/theorems/c9d6fafc-c1ea-5597-a4fb-bbe780c7161e

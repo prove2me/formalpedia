@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cd.Thm_GlobalTheory_T_exists_cubicalStructureMap_closedFibre_localHom
 -- name    : GlobalTheory.T.exists_cubicalStructureMap_closedFibre_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:07:33.104052+00:00
 -- url     : https://prove2.me/theorems/d3cddac3-8837-5c72-8daa-0ada9f704286

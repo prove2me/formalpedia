@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ee.Thm_GlobalTheory_UnipThetaTermX_incV_injective
 -- name    : GlobalTheory.UnipThetaTermX.incV_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:24.94348+00:00
 -- url     : https://prove2.me/theorems/aceefd42-a1db-559d-949c-5c15d1db5029

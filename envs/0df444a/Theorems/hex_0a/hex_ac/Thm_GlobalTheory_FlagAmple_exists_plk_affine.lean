@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ac.Thm_GlobalTheory_FlagAmple_exists_plk_affine
 -- name    : GlobalTheory.FlagAmple.exists_plk_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:48.365203+00:00
 -- url     : https://prove2.me/theorems/0aac1dfa-0044-578c-ba0a-0ea672370cb8

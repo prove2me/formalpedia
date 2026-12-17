@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_f1.Thm_GlobalTheory_ArcUniqueGlobal_eq_of_hasArcData_global
 -- name    : GlobalTheory.ArcUniqueGlobal.eq_of_hasArcData_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T22:13:53.349489+00:00
 -- url     : https://prove2.me/theorems/6ff146e5-9e4d-570e-b530-1b2a4c6093ea

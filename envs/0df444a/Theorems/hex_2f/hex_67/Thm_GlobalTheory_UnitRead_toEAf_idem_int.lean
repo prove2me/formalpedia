@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_67.Thm_GlobalTheory_UnitRead_toEAf_idem_int
 -- name    : GlobalTheory.UnitRead.toEAf_idem_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:08.333493+00:00
 -- url     : https://prove2.me/theorems/2f67eccb-2839-59be-8604-120c90e5f3b6

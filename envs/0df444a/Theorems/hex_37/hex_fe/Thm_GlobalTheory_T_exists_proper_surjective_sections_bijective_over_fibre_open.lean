@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fe.Thm_GlobalTheory_T_exists_proper_surjective_sections_bijective_over_fibre_open
 -- name    : GlobalTheory.T.exists_proper_surjective_sections_bijective_over_fibre_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:25.607343+00:00
 -- url     : https://prove2.me/theorems/37fe2cec-7409-5d57-a253-8ff3d724e8a8

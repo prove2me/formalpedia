@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_50.Thm_GlobalTheory_exists_finite_ext_compat_of_finite
 -- name    : GlobalTheory.exists_finite_ext_compat_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:03.308502+00:00
 -- url     : https://prove2.me/theorems/97502a71-83c1-55ed-b40d-7f6bf8fc894b

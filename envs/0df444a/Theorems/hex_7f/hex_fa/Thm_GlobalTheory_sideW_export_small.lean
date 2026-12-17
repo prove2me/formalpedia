@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_fa.Thm_GlobalTheory_sideW_export_small
 -- name    : GlobalTheory.sideW_export_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:20.643639+00:00
 -- url     : https://prove2.me/theorems/7ffa79d8-2c03-590c-a4c0-c2dd32200668

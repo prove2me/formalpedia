@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ec.Thm_GlobalTheory_TorsionSpread_triv_basicOpen_of_triv_fibre
 -- name    : GlobalTheory.TorsionSpread.triv_basicOpen_of_triv_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:25.172197+00:00
 -- url     : https://prove2.me/theorems/6fec52c9-2f03-59f7-b4ab-9b723d2ea6d0

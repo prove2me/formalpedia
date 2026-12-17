@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_0f.Thm_GlobalTheory_UMin_OmExt_spMap_closedPoint
 -- name    : GlobalTheory.UMin.OmExt.spMap_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:16.913998+00:00
 -- url     : https://prove2.me/theorems/f70f6a44-6d18-5ede-861e-5348c9fbc178

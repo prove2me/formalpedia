@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_51.Thm_GlobalTheory_fourier_decay_family
 -- name    : GlobalTheory.fourier_decay_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:46.126482+00:00
 -- url     : https://prove2.me/theorems/9b51c5e7-8f58-5148-ad10-6db8fae64056

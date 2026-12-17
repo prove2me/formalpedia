@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2e.Thm_GlobalTheory_T_symm_lineBundleIso_descends_subring_finset
 -- name    : GlobalTheory.T.symm_lineBundleIso_descends_subring_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:14.406618+00:00
 -- url     : https://prove2.me/theorems/882e8f0e-f70d-53d7-a923-5eadd18e0bce

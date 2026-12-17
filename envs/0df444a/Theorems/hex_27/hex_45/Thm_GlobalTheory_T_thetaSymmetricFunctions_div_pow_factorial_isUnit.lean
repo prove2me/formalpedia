@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_45.Thm_GlobalTheory_T_thetaSymmetricFunctions_div_pow_factorial_isUnit
 -- name    : GlobalTheory.T.thetaSymmetricFunctions_div_pow_factorial_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:29.312536+00:00
 -- url     : https://prove2.me/theorems/27458b8f-ebf8-5ec5-97e9-9c310a248923

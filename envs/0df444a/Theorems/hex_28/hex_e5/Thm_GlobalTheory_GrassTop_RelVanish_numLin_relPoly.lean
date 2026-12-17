@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e5.Thm_GlobalTheory_GrassTop_RelVanish_numLin_relPoly
 -- name    : GlobalTheory.GrassTop.RelVanish.numLin_relPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:55.657891+00:00
 -- url     : https://prove2.me/theorems/28e5f32b-5f5d-5db0-8f90-f7375ff2cd2e

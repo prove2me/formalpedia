@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b4.Thm_GlobalTheory_UMin_SymCmp_pullS_pullS
 -- name    : GlobalTheory.UMin.SymCmp.pullS_pullS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:20.000227+00:00
 -- url     : https://prove2.me/theorems/b8b4df18-e985-585b-86b5-fe3b7a848d85

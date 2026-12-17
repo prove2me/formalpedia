@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_ff.Thm_Farhat2026_label_monotone
 -- name    : Farhat2026.label_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:28:04.270727+00:00
 -- url     : https://prove2.me/theorems/1fff302a-f288-5c11-9c19-8c0e89020f99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6d.Thm_GlobalTheory_WeilSpecialise_unitOn_surjective
 -- name    : GlobalTheory.WeilSpecialise.unitOn_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:04.5046+00:00
 -- url     : https://prove2.me/theorems/1f6db9e0-eedf-5a6d-91af-a57bda527bd0

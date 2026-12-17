@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_68.Thm_GlobalTheory_UPoinc_tied_chain_generic
 -- name    : GlobalTheory.UPoinc.tied_chain_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:12.505733+00:00
 -- url     : https://prove2.me/theorems/8368f7b7-9574-5566-94f9-8b9a817f036e

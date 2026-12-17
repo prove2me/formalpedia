@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_4c.Thm_Farhat2026_value_bounds
 -- name    : Farhat2026.value_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:25:25.827502+00:00
 -- url     : https://prove2.me/theorems/0c4c4133-3d75-5cc5-8688-d5abe7f90087

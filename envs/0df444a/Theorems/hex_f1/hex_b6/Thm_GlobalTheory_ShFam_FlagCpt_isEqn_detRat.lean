@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_b6.Thm_GlobalTheory_ShFam_FlagCpt_isEqn_detRat
 -- name    : GlobalTheory.ShFam.FlagCpt.isEqn_detRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:07:05.447398+00:00
 -- url     : https://prove2.me/theorems/f1b62e57-1a7a-5fba-95f8-3a13d5077430

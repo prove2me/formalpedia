@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ec.Thm_GlobalTheory_preimage_opens_eq_range_of_valuative
 -- name    : GlobalTheory.preimage_opens_eq_range_of_valuative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:17.115871+00:00
 -- url     : https://prove2.me/theorems/abec965a-dcf5-5545-9ebe-4213f339c28e

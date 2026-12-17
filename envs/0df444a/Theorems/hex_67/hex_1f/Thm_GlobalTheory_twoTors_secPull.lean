@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1f.Thm_GlobalTheory_twoTors_secPull
 -- name    : GlobalTheory.twoTors_secPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:11.397668+00:00
 -- url     : https://prove2.me/theorems/671f95af-a41e-5086-bb90-0418bcc96c9f

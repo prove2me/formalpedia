@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_88.Thm_GlobalTheory_T_flatDatum_liftDatum_same_half_translate_conjugatePlaces
 -- name    : GlobalTheory.T.flatDatum_liftDatum_same_half_translate_conjugatePlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:34.729701+00:00
 -- url     : https://prove2.me/theorems/6688d4c7-ee73-5ba4-926a-bafd2a74b2c9

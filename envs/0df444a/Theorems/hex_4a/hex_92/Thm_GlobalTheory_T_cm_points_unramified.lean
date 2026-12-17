@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_92.Thm_GlobalTheory_T_cm_points_unramified
 -- name    : GlobalTheory.T.cm_points_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:46:04.922483+00:00
 -- url     : https://prove2.me/theorems/4a92457e-3638-5da1-97fb-6b5e92f5a805

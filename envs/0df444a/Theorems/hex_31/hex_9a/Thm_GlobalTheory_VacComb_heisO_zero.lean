@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9a.Thm_GlobalTheory_VacComb_heisO_zero
 -- name    : GlobalTheory.VacComb.heisO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:01.860919+00:00
 -- url     : https://prove2.me/theorems/319a25c0-e437-5419-b813-71c3a4ef622b

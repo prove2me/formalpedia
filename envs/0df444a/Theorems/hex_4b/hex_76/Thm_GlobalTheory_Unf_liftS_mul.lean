@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_76.Thm_GlobalTheory_Unf_liftS_mul
 -- name    : GlobalTheory.Unf.liftS_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:44.755779+00:00
 -- url     : https://prove2.me/theorems/4b768de2-3f93-5cf3-bc43-660990c62331

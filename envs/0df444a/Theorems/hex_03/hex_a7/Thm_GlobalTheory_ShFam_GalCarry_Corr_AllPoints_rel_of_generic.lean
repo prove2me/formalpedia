@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a7.Thm_GlobalTheory_ShFam_GalCarry_Corr_AllPoints_rel_of_generic
 -- name    : GlobalTheory.ShFam.GalCarry.Corr.AllPoints.rel_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:00.938023+00:00
 -- url     : https://prove2.me/theorems/03a70bdf-d762-50b8-bac2-3eb6764b4221

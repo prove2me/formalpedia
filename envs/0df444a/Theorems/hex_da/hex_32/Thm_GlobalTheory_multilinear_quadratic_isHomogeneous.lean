@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_32.Thm_GlobalTheory_multilinear_quadratic_isHomogeneous
 -- name    : GlobalTheory.multilinear_quadratic_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:55.971639+00:00
 -- url     : https://prove2.me/theorems/da326680-2c33-5325-86c2-6285258e6975

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fb.Thm_GlobalTheory_Heat_heat_div_monomial
 -- name    : GlobalTheory.Heat.heat_div_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:05:16.09042+00:00
 -- url     : https://prove2.me/theorems/70fb6329-cdec-5adf-8ccc-ebf5ab628eb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_18.Thm_GlobalTheory_UPoinc_UOrdEq_ordGe
 -- name    : GlobalTheory.UPoinc.UOrdEq.ordGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:33.320968+00:00
 -- url     : https://prove2.me/theorems/25182355-40ba-54e4-940a-4ff1d5963190

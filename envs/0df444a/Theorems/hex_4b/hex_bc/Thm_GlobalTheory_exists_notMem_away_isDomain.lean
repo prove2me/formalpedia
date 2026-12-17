@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bc.Thm_GlobalTheory_exists_notMem_away_isDomain
 -- name    : GlobalTheory.exists_notMem_away_isDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:44.59099+00:00
 -- url     : https://prove2.me/theorems/4bbcf80f-2717-500a-bdf6-3d19da338674

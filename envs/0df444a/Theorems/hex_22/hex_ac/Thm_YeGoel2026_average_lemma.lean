@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ac.Thm_YeGoel2026_average_lemma
 -- name    : YeGoel2026.average_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:24:46.684461+00:00
 -- url     : https://prove2.me/theorems/22acc1ff-5c88-5733-a0f9-30f51e4130c9

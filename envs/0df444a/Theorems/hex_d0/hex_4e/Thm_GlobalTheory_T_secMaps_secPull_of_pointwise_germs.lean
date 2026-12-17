@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4e.Thm_GlobalTheory_T_secMaps_secPull_of_pointwise_germs
 -- name    : GlobalTheory.T.secMaps_secPull_of_pointwise_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:12.860651+00:00
 -- url     : https://prove2.me/theorems/d04e5721-5ae5-5fad-ae98-537517e18a47

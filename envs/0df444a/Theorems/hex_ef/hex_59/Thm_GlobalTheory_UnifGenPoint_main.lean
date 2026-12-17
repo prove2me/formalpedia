@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_59.Thm_GlobalTheory_UnifGenPoint_main
 -- name    : GlobalTheory.UnifGenPoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:40.202825+00:00
 -- url     : https://prove2.me/theorems/ef59033f-2318-5aa4-b2a0-2c887d9eb810

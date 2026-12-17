@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f1.Thm_GlobalTheory_FlatModel_exists_large_minors
 -- name    : GlobalTheory.FlatModel.exists_large_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:33.20055+00:00
 -- url     : https://prove2.me/theorems/c8f1254b-0677-58fd-b7d2-9aa93cf25bec

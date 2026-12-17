@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_25.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__CentreOver_seq_of_iso_76105d5a3ab9
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__CentreOver_seq_of_iso_76105d5a3ab9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:01.225524+00:00
 -- url     : https://prove2.me/theorems/2d25da56-1102-5873-aca4-9f367577780d

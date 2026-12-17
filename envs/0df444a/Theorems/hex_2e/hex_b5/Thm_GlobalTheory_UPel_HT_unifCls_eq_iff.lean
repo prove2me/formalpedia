@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b5.Thm_GlobalTheory_UPel_HT_unifCls_eq_iff
 -- name    : GlobalTheory.UPel.HT.unifCls_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:48.744601+00:00
 -- url     : https://prove2.me/theorems/2eb5f311-a16f-5537-b23d-5766f5b5b193

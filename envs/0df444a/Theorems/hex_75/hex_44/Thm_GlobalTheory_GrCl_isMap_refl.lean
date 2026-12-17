@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_44.Thm_GlobalTheory_GrCl_isMap_refl
 -- name    : GlobalTheory.GrCl.isMap_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:24.238011+00:00
 -- url     : https://prove2.me/theorems/7544af0c-96f2-5d9d-bd64-e278031a1ad7

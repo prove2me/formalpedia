@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9e.Thm_GlobalTheory_ArcLieCoord_lie_coords_hasSum
 -- name    : GlobalTheory.ArcLieCoord.lie_coords_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:29:49.557936+00:00
 -- url     : https://prove2.me/theorems/a39ed504-6d08-58a4-ae31-5cbfde0a8988

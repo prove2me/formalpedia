@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d3.Thm_GlobalTheory_VecProd_halfInd_zero_isSBHalf
 -- name    : GlobalTheory.VecProd.halfInd_zero_isSBHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:58.473755+00:00
 -- url     : https://prove2.me/theorems/21d37d2e-fa92-5166-8ae4-7a6dab39cbd2

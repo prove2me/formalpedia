@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9e.Thm_GlobalTheory_T_exists_subfamily_unique_repr_of_spanning_of_local
 -- name    : GlobalTheory.T.exists_subfamily_unique_repr_of_spanning_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:46.479594+00:00
 -- url     : https://prove2.me/theorems/9d9e181f-e92f-5727-a8af-e2a86678c144

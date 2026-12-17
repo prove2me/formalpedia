@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a5.Thm_GlobalTheory_WeightSumSplit_sum_below
 -- name    : GlobalTheory.WeightSumSplit.sum_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:17.11153+00:00
 -- url     : https://prove2.me/theorems/14a55e06-c78c-5c6e-8c41-c8b1273f4c31

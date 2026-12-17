@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fc.Thm_GlobalTheory_VecProd_prodDat_perm
 -- name    : GlobalTheory.VecProd.prodDat_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:32.72648+00:00
 -- url     : https://prove2.me/theorems/b7fce5ad-ac7c-5c5e-9bad-e4f9bb5d2d58

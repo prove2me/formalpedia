@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_61.Thm_GlobalTheory_HTLine_Ratio_exists_ratio
 -- name    : GlobalTheory.HTLine.Ratio.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:18.973478+00:00
 -- url     : https://prove2.me/theorems/c9615ff7-53fb-5dba-92c7-914a58374db8

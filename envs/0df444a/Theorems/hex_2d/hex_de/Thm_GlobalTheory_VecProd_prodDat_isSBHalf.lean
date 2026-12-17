@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_de.Thm_GlobalTheory_VecProd_prodDat_isSBHalf
 -- name    : GlobalTheory.VecProd.prodDat_isSBHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:35.210796+00:00
 -- url     : https://prove2.me/theorems/2dde1f90-be25-558f-ab63-521513052350

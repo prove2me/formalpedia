@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5d.Thm_GlobalTheory_RegCompare_thetaInt_sub
 -- name    : GlobalTheory.RegCompare.thetaInt_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:03.915093+00:00
 -- url     : https://prove2.me/theorems/6f5d83d2-c021-5d2f-a67a-0088f8490d98

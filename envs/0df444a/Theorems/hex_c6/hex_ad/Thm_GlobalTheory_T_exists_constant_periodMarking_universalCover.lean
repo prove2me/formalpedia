@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ad.Thm_GlobalTheory_T_exists_constant_periodMarking_universalCover
 -- name    : GlobalTheory.T.exists_constant_periodMarking_universalCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:45:08.887615+00:00
 -- url     : https://prove2.me/theorems/c6ad86eb-04f2-5038-a7da-3a4bf139df64

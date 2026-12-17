@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_33.Thm_GlobalTheory_RealMult_Obj_lieBaseChange_equiv
 -- name    : GlobalTheory.RealMult.Obj.lieBaseChange_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:51:46.204666+00:00
 -- url     : https://prove2.me/theorems/5633463f-5c50-5ab5-851c-e6bb463be79c

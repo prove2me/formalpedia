@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_13.Thm_GlobalTheory_FirstCells_vac_smul
 -- name    : GlobalTheory.FirstCells.vac_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:33:26.637036+00:00
 -- url     : https://prove2.me/theorems/b01364bb-a3fa-5bc7-b00e-f60926e7db22

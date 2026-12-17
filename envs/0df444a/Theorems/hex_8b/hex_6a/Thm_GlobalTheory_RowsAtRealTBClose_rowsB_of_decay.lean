@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6a.Thm_GlobalTheory_RowsAtRealTBClose_rowsB_of_decay
 -- name    : GlobalTheory.RowsAtRealTBClose.rowsB_of_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:39.263796+00:00
 -- url     : https://prove2.me/theorems/8b6ab011-d58c-5282-b012-9d0050ab1a41

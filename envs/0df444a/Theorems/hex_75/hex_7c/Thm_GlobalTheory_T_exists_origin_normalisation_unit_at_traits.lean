@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7c.Thm_GlobalTheory_T_exists_origin_normalisation_unit_at_traits
 -- name    : GlobalTheory.T.exists_origin_normalisation_unit_at_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:34.274979+00:00
 -- url     : https://prove2.me/theorems/757cd4a8-29f1-5827-b9b8-9efa39cfc1bf

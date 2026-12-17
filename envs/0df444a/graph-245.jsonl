@@ -60604,7 +60604,7 @@
 {"parent": "TransitiveTournamentPGST.sTT_skew", "child": "TransitiveTournamentPGST_9MTVAE", "via": ["solution", "statement"]}
 {"parent": "OrientedProductFreeDichotomy.ite_eq_right_of", "child": "OrientedProductFreeDichotomy_9SD8PE", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp03_k1184", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "JezernikReineke2026.thm_3_4", "child": "JezernikReineke2026_Defs", "via": ["statement"]}
+{"parent": "JezernikReineke2026.thm_3_4", "child": "JezernikReineke2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Helfgott_LogDerivL", "child": "Helfgott_ZeroCount", "via": ["statement"]}
 {"parent": "Helfgott_LogDerivL", "child": "Helfgott_LGrowth", "via": ["statement"]}
 {"parent": "Helfgott_LogDerivL", "child": "Helfgott_Landau", "via": ["statement"]}
@@ -66412,28 +66412,28 @@
 {"parent": "GlobalTheory.LiftSys.Glue.spMap_surjective", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SurjectiveOfIsPullbackSqZero", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviEmbeddingHeightBound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ModerateGrowthConvolutionIntegral", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviEmbeddingHeightBound", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CommuteRtOfMemZalg", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CuspLatticeMulComponentSection", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["statement"]}
-{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CuspLatticeMulComponentSectionStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_SmallOnTower", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_ProjectiveLattices_CompHt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_LamLevel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "GroundTheory_HeightsAndTheta_Heights_ArithmeticBezout_SpecFirstDetFormNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_ThmFlatA", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_LineDegreeClosedFormula", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_CommutativeAlgebra_OnbMat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CuspLatticeMulComponentSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CInfGood", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_RegularFormsIsBundleProjectiveCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_HSClaim", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatDegree", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_CuspOnto", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_BcMapBcVec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_FlatChernWeightEqOfIndependence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Statements_MetricStatements_RankBound", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AbelianVarietyTheory_Definitions_Foundations_IsProbabilityMeasureMuPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_GlobalGeometry_TwistedDualRegularFormsFiniteCover", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Definitions_MetricPeriods_AdelicGLLastRowAndDetModuleUnderLeftMultiplicati", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Formalism_LocalToGlobal_IndefiniteForms_IndefiniteTree_RealCubicMeans_LogMeanShares_LogMeanStatements_ShareLow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.cusp_lattice_mul_component_section", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_CuspLatticeMulComponentSectionStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AugmentationSigmaMapNaturalStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__BijectiveCechDeRhamComparisonDegreeOne_e66aab1df6bb4c3a", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AugmentationSigmaMapNaturalStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_PrimitiveStructureSheafDegTwoVanish", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AugmentationSigmaMapNaturalStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AugmentationSigmaMapNatural", "via": ["statement"]}

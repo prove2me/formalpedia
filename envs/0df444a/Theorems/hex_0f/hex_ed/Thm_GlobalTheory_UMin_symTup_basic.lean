@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ed.Thm_GlobalTheory_UMin_symTup_basic
 -- name    : GlobalTheory.UMin.symTup_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:50.772981+00:00
 -- url     : https://prove2.me/theorems/0fed841b-27fe-559c-baf4-185bd35886d3

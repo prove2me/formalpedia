@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ef.Thm_GlobalTheory_DualCon_ProdGlue_hasRepAF_pi
 -- name    : GlobalTheory.DualCon.ProdGlue.hasRepAF_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:46.700506+00:00
 -- url     : https://prove2.me/theorems/5fef58ce-123c-5153-b876-0d3868169458

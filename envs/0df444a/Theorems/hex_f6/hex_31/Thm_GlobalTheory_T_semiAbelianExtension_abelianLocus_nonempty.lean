@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_31.Thm_GlobalTheory_T_semiAbelianExtension_abelianLocus_nonempty
 -- name    : GlobalTheory.T.semiAbelianExtension_abelianLocus_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:58.515395+00:00
 -- url     : https://prove2.me/theorems/f631e5ad-6d80-56b3-af51-e721c9d42722

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_dc.Thm_GlobalTheory_FlagCover_step
 -- name    : GlobalTheory.FlagCover.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:58.61166+00:00
 -- url     : https://prove2.me/theorems/3adc6aff-a6ac-56a5-9825-478354a5b40c

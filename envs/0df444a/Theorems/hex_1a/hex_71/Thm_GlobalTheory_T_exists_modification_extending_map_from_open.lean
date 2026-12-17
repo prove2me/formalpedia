@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_71.Thm_GlobalTheory_T_exists_modification_extending_map_from_open
 -- name    : GlobalTheory.T.exists_modification_extending_map_from_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:45.276731+00:00
 -- url     : https://prove2.me/theorems/1a712fbf-2306-5a26-b77e-8c4288fdbadf

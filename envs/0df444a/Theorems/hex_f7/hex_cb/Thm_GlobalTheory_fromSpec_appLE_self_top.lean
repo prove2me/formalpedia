@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cb.Thm_GlobalTheory_fromSpec_appLE_self_top
 -- name    : GlobalTheory.fromSpec_appLE_self_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:29.916577+00:00
 -- url     : https://prove2.me/theorems/f7cb4430-555d-5fae-beb9-c9bcd6365600

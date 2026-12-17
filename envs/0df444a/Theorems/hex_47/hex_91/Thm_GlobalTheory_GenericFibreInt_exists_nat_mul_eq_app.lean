@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_91.Thm_GlobalTheory_GenericFibreInt_exists_nat_mul_eq_app
 -- name    : GlobalTheory.GenericFibreInt.exists_nat_mul_eq_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:40:16.379034+00:00
 -- url     : https://prove2.me/theorems/4791bc29-a605-5527-8549-56869d8c97ed

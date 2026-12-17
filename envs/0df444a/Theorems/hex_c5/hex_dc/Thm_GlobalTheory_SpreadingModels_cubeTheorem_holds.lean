@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_dc.Thm_GlobalTheory_SpreadingModels_cubeTheorem_holds
 -- name    : GlobalTheory.SpreadingModels.cubeTheorem_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:40.250702+00:00
 -- url     : https://prove2.me/theorems/c5dcf634-6c68-5c2a-a47a-7d52ce4938a8

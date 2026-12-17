@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_71.Thm_GlobalTheory_ShFam_lbIso_bdPull
 -- name    : GlobalTheory.ShFam.lbIso_bdPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:16.377198+00:00
 -- url     : https://prove2.me/theorems/ba715364-1071-5cca-9ceb-829466175eee

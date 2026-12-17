@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fb.Thm_GlobalTheory_T_exists_lt_binomial_bound_of_mul_pow_lt
 -- name    : GlobalTheory.T.exists_lt_binomial_bound_of_mul_pow_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:23.005474+00:00
 -- url     : https://prove2.me/theorems/a8fbb55b-59a4-59cf-b9f2-80aa2c91d6fc

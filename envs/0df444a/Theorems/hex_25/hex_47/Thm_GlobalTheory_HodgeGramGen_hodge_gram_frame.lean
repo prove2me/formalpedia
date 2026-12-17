@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_47.Thm_GlobalTheory_HodgeGramGen_hodge_gram_frame
 -- name    : GlobalTheory.HodgeGramGen.hodge_gram_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:27.583489+00:00
 -- url     : https://prove2.me/theorems/2547b05b-6c99-54a8-9832-2a95fb6c68bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_38.Thm_GlobalTheory_fibre_const_of_specializes_invariant
 -- name    : GlobalTheory.fibre_const_of_specializes_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:17.29947+00:00
 -- url     : https://prove2.me/theorems/de3853b1-3b91-5ea8-ab5c-a0229b87e7a5

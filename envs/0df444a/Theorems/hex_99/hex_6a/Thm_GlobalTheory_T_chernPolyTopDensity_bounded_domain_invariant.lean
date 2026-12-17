@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6a.Thm_GlobalTheory_T_chernPolyTopDensity_bounded_domain_invariant
 -- name    : GlobalTheory.T.chernPolyTopDensity_bounded_domain_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:25.28073+00:00
 -- url     : https://prove2.me/theorems/996af007-ef74-5bf3-a031-f6fa3c1e0a12

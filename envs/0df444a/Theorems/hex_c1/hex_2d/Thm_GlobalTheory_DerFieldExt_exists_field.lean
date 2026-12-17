@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2d.Thm_GlobalTheory_DerFieldExt_exists_field
 -- name    : GlobalTheory.DerFieldExt.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:49:31.041003+00:00
 -- url     : https://prove2.me/theorems/c12d1358-8de2-5a53-a419-b7ae58086e94

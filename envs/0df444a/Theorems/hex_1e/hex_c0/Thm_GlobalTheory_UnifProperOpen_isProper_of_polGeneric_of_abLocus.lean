@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c0.Thm_GlobalTheory_UnifProperOpen_isProper_of_polGeneric_of_abLocus
 -- name    : GlobalTheory.UnifProperOpen.isProper_of_polGeneric_of_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:16.594548+00:00
 -- url     : https://prove2.me/theorems/1ec08958-e640-5573-90eb-32412aa948be

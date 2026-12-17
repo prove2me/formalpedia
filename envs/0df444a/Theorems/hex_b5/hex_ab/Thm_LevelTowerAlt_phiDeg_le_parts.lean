@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ab.Thm_LevelTowerAlt_phiDeg_le_parts
 -- name    : LevelTowerAlt.phiDeg_le_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:51.484626+00:00
 -- url     : https://prove2.me/theorems/b5ab775f-a5c7-5a96-9a5c-e4bab75ed768

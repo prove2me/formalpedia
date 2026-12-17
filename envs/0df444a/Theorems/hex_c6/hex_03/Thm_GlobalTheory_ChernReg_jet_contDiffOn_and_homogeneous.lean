@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_03.Thm_GlobalTheory_ChernReg_jet_contDiffOn_and_homogeneous
 -- name    : GlobalTheory.ChernReg.jet_contDiffOn_and_homogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:57.590655+00:00
 -- url     : https://prove2.me/theorems/c6032162-af0f-5199-9e2d-5652a1a8b971

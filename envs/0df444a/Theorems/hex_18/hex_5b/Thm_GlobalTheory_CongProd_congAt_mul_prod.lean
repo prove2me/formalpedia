@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5b.Thm_GlobalTheory_CongProd_congAt_mul_prod
 -- name    : GlobalTheory.CongProd.congAt_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:05:55.268509+00:00
 -- url     : https://prove2.me/theorems/185b938e-3e1c-5e04-808d-e866e14ef2e1

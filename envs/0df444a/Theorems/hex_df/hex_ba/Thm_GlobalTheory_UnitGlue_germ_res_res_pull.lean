@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ba.Thm_GlobalTheory_UnitGlue_germ_res_res_pull
 -- name    : GlobalTheory.UnitGlue.germ_res_res_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:25.742808+00:00
 -- url     : https://prove2.me/theorems/dfbad5c2-6e77-5a97-b5aa-9fe6e80c8538

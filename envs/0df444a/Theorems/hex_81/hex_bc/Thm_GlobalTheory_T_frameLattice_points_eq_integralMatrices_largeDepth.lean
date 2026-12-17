@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bc.Thm_GlobalTheory_T_frameLattice_points_eq_integralMatrices_largeDepth
 -- name    : GlobalTheory.T.frameLattice_points_eq_integralMatrices_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:36.035901+00:00
 -- url     : https://prove2.me/theorems/81bc0c77-eeaf-52b7-bf5a-98928210e16b

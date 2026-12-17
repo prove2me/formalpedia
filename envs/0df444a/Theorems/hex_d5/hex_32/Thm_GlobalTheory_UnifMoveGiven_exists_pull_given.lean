@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_32.Thm_GlobalTheory_UnifMoveGiven_exists_pull_given
 -- name    : GlobalTheory.UnifMoveGiven.exists_pull_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:54.461656+00:00
 -- url     : https://prove2.me/theorems/d532f06d-04a7-5ea8-8a8d-ae5a54032d44

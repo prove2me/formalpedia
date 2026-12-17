@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_49.Thm_GlobalTheory_Mum_EvenDesc_agree_artinian
 -- name    : GlobalTheory.Mum.EvenDesc.agree_artinian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:41:15.974281+00:00
 -- url     : https://prove2.me/theorems/2a49c1d5-c626-53e9-aa74-5b27b34d4466

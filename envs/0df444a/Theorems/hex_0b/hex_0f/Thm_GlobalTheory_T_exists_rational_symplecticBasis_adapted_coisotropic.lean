@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0f.Thm_GlobalTheory_T_exists_rational_symplecticBasis_adapted_coisotropic
 -- name    : GlobalTheory.T.exists_rational_symplecticBasis_adapted_coisotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:09.835853+00:00
 -- url     : https://prove2.me/theorems/0b0ffcc1-d219-5f3d-a136-2d47e1523697

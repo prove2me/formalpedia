@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_24.Thm_GlobalTheory_UMin_ThLocal_pullS_comp
 -- name    : GlobalTheory.UMin.ThLocal.pullS_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:52.844074+00:00
 -- url     : https://prove2.me/theorems/c6249f9e-a6d7-59e6-863e-b538dfb0fcf3

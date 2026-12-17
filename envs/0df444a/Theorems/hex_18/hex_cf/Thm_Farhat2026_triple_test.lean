@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cf.Thm_Farhat2026_triple_test
 -- name    : Farhat2026.triple_test
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:28:51.077498+00:00
 -- url     : https://prove2.me/theorems/18cfe37c-57fb-5b1c-a7a3-b487e9a5aefd

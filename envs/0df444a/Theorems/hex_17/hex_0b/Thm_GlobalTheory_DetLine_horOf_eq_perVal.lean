@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0b.Thm_GlobalTheory_DetLine_horOf_eq_perVal
 -- name    : GlobalTheory.DetLine.horOf_eq_perVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:24.239713+00:00
 -- url     : https://prove2.me/theorems/170b897d-f702-5139-b156-240c945e9e9f

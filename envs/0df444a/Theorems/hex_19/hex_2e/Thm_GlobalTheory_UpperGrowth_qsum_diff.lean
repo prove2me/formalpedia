@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2e.Thm_GlobalTheory_UpperGrowth_qsum_diff
 -- name    : GlobalTheory.UpperGrowth.qsum_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:56.294486+00:00
 -- url     : https://prove2.me/theorems/192eef40-cf07-56db-9fb8-e905c6559e22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_7e.Thm_GlobalTheory_T_exists_unitary_datum_standardLattice_tensor_unimodular
 -- name    : GlobalTheory.T.exists_unitary_datum_standardLattice_tensor_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:45.521787+00:00
 -- url     : https://prove2.me/theorems/c87e46b6-2c2e-5301-9152-77f9d5b77e4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_86.Thm_Farhat2026_five_forms
 -- name    : Farhat2026.five_forms
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:24:32.866414+00:00
 -- url     : https://prove2.me/theorems/d6869bd9-feea-5229-83ab-b51428fce21c

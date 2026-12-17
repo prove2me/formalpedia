@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_44.Thm_LevelTowerAlt_small_blocks_numbers
 -- name    : LevelTowerAlt.small_blocks_numbers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:49.164487+00:00
 -- url     : https://prove2.me/theorems/0d44f1c5-931c-5092-bd96-9d3243361a77

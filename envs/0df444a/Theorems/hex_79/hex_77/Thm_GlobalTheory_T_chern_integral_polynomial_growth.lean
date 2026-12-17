@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_77.Thm_GlobalTheory_T_chern_integral_polynomial_growth
 -- name    : GlobalTheory.T.chern_integral_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:23.279525+00:00
 -- url     : https://prove2.me/theorems/79778c6a-c613-5410-97cb-2d28c9fcc81a

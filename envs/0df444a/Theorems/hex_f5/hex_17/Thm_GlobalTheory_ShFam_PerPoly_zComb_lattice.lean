@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_17.Thm_GlobalTheory_ShFam_PerPoly_zComb_lattice
 -- name    : GlobalTheory.ShFam.PerPoly.zComb_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:17.119103+00:00
 -- url     : https://prove2.me/theorems/f517eb9c-9e3f-5288-abff-b8e3a6aeb2ff

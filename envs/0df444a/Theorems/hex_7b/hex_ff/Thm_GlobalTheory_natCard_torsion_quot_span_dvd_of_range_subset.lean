@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ff.Thm_GlobalTheory_natCard_torsion_quot_span_dvd_of_range_subset
 -- name    : GlobalTheory.natCard_torsion_quot_span_dvd_of_range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:39.799438+00:00
 -- url     : https://prove2.me/theorems/7bff1f3e-594e-56fd-ad17-eadc2908dcc1

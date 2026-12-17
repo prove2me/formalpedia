@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_06.Thm_GlobalTheory_T_exists_good_chart_lastStep_allTuples
 -- name    : GlobalTheory.T.exists_good_chart_lastStep_allTuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:08:18.312222+00:00
 -- url     : https://prove2.me/theorems/66067141-00f7-5cea-8878-c25626bd3452

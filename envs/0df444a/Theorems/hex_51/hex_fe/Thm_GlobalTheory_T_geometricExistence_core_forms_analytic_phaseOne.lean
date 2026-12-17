@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_fe.Thm_GlobalTheory_T_geometricExistence_core_forms_analytic_phaseOne
 -- name    : GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:49:52.187238+00:00
 -- url     : https://prove2.me/theorems/51fefdec-fcee-5292-a4df-696442cb3015

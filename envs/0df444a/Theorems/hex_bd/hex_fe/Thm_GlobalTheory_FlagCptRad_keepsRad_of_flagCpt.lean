@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_fe.Thm_GlobalTheory_FlagCptRad_keepsRad_of_flagCpt
 -- name    : GlobalTheory.FlagCptRad.keepsRad_of_flagCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:56:52.039195+00:00
 -- url     : https://prove2.me/theorems/bdfee22e-af97-5bfe-9968-40d76f4455f1

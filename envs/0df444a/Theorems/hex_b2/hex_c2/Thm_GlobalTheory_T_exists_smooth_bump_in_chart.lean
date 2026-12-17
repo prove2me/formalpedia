@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_c2.Thm_GlobalTheory_T_exists_smooth_bump_in_chart
 -- name    : GlobalTheory.T.exists_smooth_bump_in_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:26.465565+00:00
 -- url     : https://prove2.me/theorems/b2c2fe37-2116-56df-8bb1-ebb02692fb87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_98.Thm_GlobalTheory_VacComb_exists_model_vac
 -- name    : GlobalTheory.VacComb.exists_model_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:21.531481+00:00
 -- url     : https://prove2.me/theorems/5f98fb65-bd91-55f4-af5b-b8ca2220c02a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c4.Thm_GlobalTheory_T_log_green_difference_determinant_le
 -- name    : GlobalTheory.T.log_green_difference_determinant_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:38.080619+00:00
 -- url     : https://prove2.me/theorems/71c46306-cea2-576b-8edb-911b4280c656

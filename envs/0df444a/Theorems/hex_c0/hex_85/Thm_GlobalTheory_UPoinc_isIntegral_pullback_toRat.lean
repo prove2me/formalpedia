@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_85.Thm_GlobalTheory_UPoinc_isIntegral_pullback_toRat
 -- name    : GlobalTheory.UPoinc.isIntegral_pullback_toRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:49.876617+00:00
 -- url     : https://prove2.me/theorems/c0853566-e18f-5fda-8213-efe71bf39ad1

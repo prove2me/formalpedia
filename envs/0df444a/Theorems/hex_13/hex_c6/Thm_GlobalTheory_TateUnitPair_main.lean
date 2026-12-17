@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c6.Thm_GlobalTheory_TateUnitPair_main
 -- name    : GlobalTheory.TateUnitPair.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:39:32.790635+00:00
 -- url     : https://prove2.me/theorems/13c6f43b-65de-5223-8b35-542b3ead8029

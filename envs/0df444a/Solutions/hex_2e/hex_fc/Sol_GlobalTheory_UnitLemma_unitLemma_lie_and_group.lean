@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.UnitLemma.unitLemma_lie_and_group
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T04:48:05.384488+00:00
+-- url     : https://prove2.me/submissions/13a5c445-4485-4c6c-880e-746c537a9267
+
+import Mathlib
+import Definitions.hex_20.hex_d0.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_UnitLemmaGroup
+import Definitions.hex_05.hex_c4.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LinearDescent
+import Definitions.hex_72.hex_38.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_FourierMatch
+import Definitions.hex_60.hex_28.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnitLemmaSelfAdjointLieOfCountLimitDescentStatement
+import Definitions.hex_6c.hex_75.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnitLemmaUnitaryGroupOddResidueOfLieStatement
+import Definitions.hex_a5.hex_ae.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnitaryLatticeCountRatioTendstoStatement
+import Definitions.hex_b3.hex_46.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LinearLatticeCountDescentProofStatement
+import Definitions.hex_dd.hex_07.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RelativeFundamentalLemmaCountIdentityOfUnitMatchStatement
+import Definitions.hex_f5.hex_25.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_UnitLemmaLieAlgebraUnitaryGroupOfJacquetRallis
+import Theorems.hex_e2.hex_93.Thm_GlobalTheory_T_linearLatticeCountDescent_proof
+import Theorems.hex_96.hex_e4.Thm_GlobalTheory_T_relativeFundamentalLemmaCountIdentity_of_unitMatch
+import Theorems.hex_44.hex_53.Thm_GlobalTheory_T_unitLemmaSelfAdjointLie_of_count_limit_descent
+import Theorems.hex_d2.hex_12.Thm_GlobalTheory_T_unitLemma_unitary_group_odd_residue_of_lie
+import Theorems.hex_1c.hex_fc.Thm_GlobalTheory_T_unitary_lattice_count_ratio_tendsto
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.UnitLemma Polynomial
+open GlobalTheory GlobalTheory.UnitLemma
+namespace GlobalTheory.UnitLemma
+theorem _root_.solution (hM : ∀ r : ℕ, GlobalTheory.JR.UnitMatch r) :
+    UnitLemmaLie ∧ UnitLemmaGroup :=
+  have hL : UnitLemmaLie := GlobalTheory.T.unitLemmaSelfAdjointLie_of_count_limit_descent (GlobalTheory.T.relativeFundamentalLemmaCountIdentity_of_unitMatch hM) GlobalTheory.T.unitary_lattice_count_ratio_tendsto GlobalTheory.T.linearLatticeCountDescent_proof
+  ⟨hL, GlobalTheory.T.unitLemma_unitary_group_odd_residue_of_lie hL⟩
+end GlobalTheory.UnitLemma

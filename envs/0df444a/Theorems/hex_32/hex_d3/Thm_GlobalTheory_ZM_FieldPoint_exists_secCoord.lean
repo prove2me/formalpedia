@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d3.Thm_GlobalTheory_ZM_FieldPoint_exists_secCoord
 -- name    : GlobalTheory.ZM.FieldPoint.exists_secCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:48:12.014484+00:00
 -- url     : https://prove2.me/theorems/32d3a8ed-8c1f-53db-9e6f-259b521994b1

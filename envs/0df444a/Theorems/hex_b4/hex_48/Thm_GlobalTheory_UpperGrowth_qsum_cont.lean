@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_48.Thm_GlobalTheory_UpperGrowth_qsum_cont
 -- name    : GlobalTheory.UpperGrowth.qsum_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:28.808206+00:00
 -- url     : https://prove2.me/theorems/b4486337-fc87-57ae-a93a-8e4244010e45

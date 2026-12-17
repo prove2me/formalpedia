@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_0b.Thm_GlobalTheory_HodgeGramGen_an_coW
 -- name    : GlobalTheory.HodgeGramGen.an_coW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:37.179007+00:00
 -- url     : https://prove2.me/theorems/4c0b9dd9-5560-534f-98bf-8c231dd334be

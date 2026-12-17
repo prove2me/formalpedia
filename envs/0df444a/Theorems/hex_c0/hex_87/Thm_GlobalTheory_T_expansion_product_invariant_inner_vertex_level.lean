@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_87.Thm_GlobalTheory_T_expansion_product_invariant_inner_vertex_level
 -- name    : GlobalTheory.T.expansion_product_invariant_inner_vertex_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:59.186482+00:00
 -- url     : https://prove2.me/theorems/c0878bbb-430a-53d6-9e44-55e4d695579e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4f.Thm_GlobalTheory_RegularisationModel_isPshExt_coe
 -- name    : GlobalTheory.RegularisationModel.isPshExt_coe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:46.685472+00:00
 -- url     : https://prove2.me/theorems/484f34a1-9666-5e61-94ac-84c08a55a29e

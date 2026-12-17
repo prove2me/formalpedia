@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1c.Thm_GlobalTheory_SplitAway_infinite_setOf_splitsCompletely
 -- name    : GlobalTheory.SplitAway.infinite_setOf_splitsCompletely
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:23:25.899166+00:00
 -- url     : https://prove2.me/theorems/c61c6108-1f2e-5d26-acdb-e5ff575c1ee7

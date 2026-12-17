@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_75.Thm_GlobalTheory_finrank_eigK_eq_finrank_eig_complex
 -- name    : GlobalTheory.finrank_eigK_eq_finrank_eig_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:24.657083+00:00
 -- url     : https://prove2.me/theorems/0475ef2f-5a05-58a6-9cd4-bcde92e1aad1

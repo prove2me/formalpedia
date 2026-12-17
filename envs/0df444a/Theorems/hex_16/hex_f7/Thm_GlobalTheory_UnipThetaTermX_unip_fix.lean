@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f7.Thm_GlobalTheory_UnipThetaTermX_unip_fix
 -- name    : GlobalTheory.UnipThetaTermX.unip_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:19.813812+00:00
 -- url     : https://prove2.me/theorems/16f7b2a2-7a6f-5305-b659-6e3a2dd759bc

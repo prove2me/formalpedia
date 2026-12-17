@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_5a.Thm_GlobalTheory_TInj_baseEq_of_sameImage
 -- name    : GlobalTheory.TInj.baseEq_of_sameImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:59.998113+00:00
 -- url     : https://prove2.me/theorems/5c5a3a23-99ec-55f3-8ef5-165b68310071

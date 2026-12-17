@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d0.Thm_GlobalTheory_unif_bundle_generic_descent
 -- name    : GlobalTheory.unif_bundle_generic_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:59.434272+00:00
 -- url     : https://prove2.me/theorems/b1d0b56c-56b1-5c91-b367-2378c4b7f6f1

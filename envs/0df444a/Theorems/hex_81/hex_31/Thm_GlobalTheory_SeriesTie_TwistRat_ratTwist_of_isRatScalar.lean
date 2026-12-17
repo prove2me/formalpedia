@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_31.Thm_GlobalTheory_SeriesTie_TwistRat_ratTwist_of_isRatScalar
 -- name    : GlobalTheory.SeriesTie.TwistRat.ratTwist_of_isRatScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:29.321096+00:00
 -- url     : https://prove2.me/theorems/8131a5d7-d8c7-579a-9088-08d782865d9a

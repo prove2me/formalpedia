@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b6.Thm_GlobalTheory_PullDiv_compactSpace_of_isProjOver
 -- name    : GlobalTheory.PullDiv.compactSpace_of_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:40.398124+00:00
 -- url     : https://prove2.me/theorems/39b6af17-13d2-59b6-aa75-96af2ad298ae

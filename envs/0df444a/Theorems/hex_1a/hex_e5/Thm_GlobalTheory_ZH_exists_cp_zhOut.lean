@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e5.Thm_GlobalTheory_ZH_exists_cp_zhOut
 -- name    : GlobalTheory.ZH.exists_cp_zhOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:09.408853+00:00
 -- url     : https://prove2.me/theorems/1ae58068-af3d-5ed0-a621-8fe11498caab

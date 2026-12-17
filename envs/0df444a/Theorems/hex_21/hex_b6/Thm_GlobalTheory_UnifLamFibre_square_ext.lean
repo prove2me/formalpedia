@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b6.Thm_GlobalTheory_UnifLamFibre_square_ext
 -- name    : GlobalTheory.UnifLamFibre.square_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:37.90024+00:00
 -- url     : https://prove2.me/theorems/21b6d788-0a5c-5001-9e58-dbadb0e54cc9

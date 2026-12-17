@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_89.Thm_GlobalTheory_TopVal_OneForm_one_form
 -- name    : GlobalTheory.TopVal.OneForm.one_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:21.434482+00:00
 -- url     : https://prove2.me/theorems/7a8985cc-74f8-57f5-b44f-121534b35520

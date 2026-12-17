@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b0.Thm_GlobalTheory_UPoinc_Transport_extend
 -- name    : GlobalTheory.UPoinc.Transport.extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:38.644275+00:00
 -- url     : https://prove2.me/theorems/2db002af-e197-5a58-bfd4-f9e16e067699

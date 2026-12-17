@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_cc.Thm_GlobalTheory_Discrepancy_regAt_of_regularAt_neg_roundDown
 -- name    : GlobalTheory.Discrepancy.regAt_of_regularAt_neg_roundDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:30.825732+00:00
 -- url     : https://prove2.me/theorems/1dccbecc-5c80-531c-ba9c-9d54d49829df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d2.Thm_GlobalTheory_GenericFibreInt_integ
 -- name    : GlobalTheory.GenericFibreInt.integ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:42.590427+00:00
 -- url     : https://prove2.me/theorems/ccd262dc-e365-568e-ba29-206099645bb0

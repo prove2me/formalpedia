@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_61.Thm_GlobalTheory_UnifOffOrigin_exists_totPos
 -- name    : GlobalTheory.UnifOffOrigin.exists_totPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:53.62389+00:00
 -- url     : https://prove2.me/theorems/8861a14f-d9d0-51b6-bcfa-dcce4a5e179a

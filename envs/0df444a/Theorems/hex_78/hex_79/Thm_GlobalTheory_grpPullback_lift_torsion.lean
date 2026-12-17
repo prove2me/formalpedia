@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_79.Thm_GlobalTheory_grpPullback_lift_torsion
 -- name    : GlobalTheory.grpPullback_lift_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:05.142699+00:00
 -- url     : https://prove2.me/theorems/78790efa-3c8b-5e0c-b8ce-bca1fa9a123f

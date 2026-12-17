@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_da.Thm_GlobalTheory_UnitaryMove_ct_mul
 -- name    : GlobalTheory.UnitaryMove.ct_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:51.777025+00:00
 -- url     : https://prove2.me/theorems/88da6cab-8667-5655-8b20-f6df5bcc71e3

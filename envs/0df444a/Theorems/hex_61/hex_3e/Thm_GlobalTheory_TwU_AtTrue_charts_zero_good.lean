@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3e.Thm_GlobalTheory_TwU_AtTrue_charts_zero_good
 -- name    : GlobalTheory.TwU.AtTrue.charts_zero_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:45.697179+00:00
 -- url     : https://prove2.me/theorems/613ed96a-7da5-5b81-852e-c6e5d4b803af

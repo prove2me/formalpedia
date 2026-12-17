@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_15.Thm_GlobalTheory_UnitPartPt_appTop_jK_injective
 -- name    : GlobalTheory.UnitPartPt.appTop_jK_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:13.769544+00:00
 -- url     : https://prove2.me/theorems/a21522b8-84d8-5c87-a492-7e083deb0551

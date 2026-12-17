@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e5.Thm_GlobalTheory_T_isDomain_sections_quot_maximalIdeal_smooth_connected
 -- name    : GlobalTheory.T.isDomain_sections_quot_maximalIdeal_smooth_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:37.619083+00:00
 -- url     : https://prove2.me/theorems/62e5e6c3-e204-5f96-b606-0b77b274b7be

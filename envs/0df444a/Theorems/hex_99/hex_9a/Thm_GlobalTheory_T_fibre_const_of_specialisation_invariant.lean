@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9a.Thm_GlobalTheory_T_fibre_const_of_specialisation_invariant
 -- name    : GlobalTheory.T.fibre_const_of_specialisation_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:49:47.687041+00:00
 -- url     : https://prove2.me/theorems/999a3475-ec85-5d60-b900-3bb336520c48

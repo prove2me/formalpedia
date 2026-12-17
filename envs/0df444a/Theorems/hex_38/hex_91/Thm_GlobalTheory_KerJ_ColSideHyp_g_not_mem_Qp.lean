@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_91.Thm_GlobalTheory_KerJ_ColSideHyp_g_not_mem_Qp
 -- name    : GlobalTheory.KerJ.ColSideHyp.g_not_mem_Qp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:41:36.206945+00:00
 -- url     : https://prove2.me/theorems/3891c64d-bc3a-5c90-b8bf-d0557d7c0225

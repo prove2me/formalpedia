@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_62.Thm_GlobalTheory_UMin_exists_thList
 -- name    : GlobalTheory.UMin.exists_thList
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:44:13.777397+00:00
 -- url     : https://prove2.me/theorems/5262b9d8-2e98-5098-84bf-1dae3a835997

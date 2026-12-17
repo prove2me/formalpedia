@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_03.Thm_GlobalTheory_FlagAmple_PlkLoc_eq_of_toProj_plkSec_eq
 -- name    : GlobalTheory.FlagAmple.PlkLoc.eq_of_toProj_plkSec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:17.822018+00:00
 -- url     : https://prove2.me/theorems/3e030177-3c37-5efb-bb7e-1093f4342d9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_c8.Thm_GlobalTheory_UnitaryEmbeddingLattice_finiteAdele_unitaryEmbedding
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.finiteAdele_unitaryEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:15.505484+00:00
 -- url     : https://prove2.me/theorems/86c8b8d5-7bc3-5e16-bc1d-8cb2906e7aaf

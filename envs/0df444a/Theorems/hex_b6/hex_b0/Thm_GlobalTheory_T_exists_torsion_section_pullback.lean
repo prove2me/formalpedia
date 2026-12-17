@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b0.Thm_GlobalTheory_T_exists_torsion_section_pullback
 -- name    : GlobalTheory.T.exists_torsion_section_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:24.205345+00:00
 -- url     : https://prove2.me/theorems/b6b0edfb-9543-586e-91c1-c92d0f7d0187

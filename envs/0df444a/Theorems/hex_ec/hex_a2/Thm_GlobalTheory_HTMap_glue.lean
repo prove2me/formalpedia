@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a2.Thm_GlobalTheory_HTMap_glue
 -- name    : GlobalTheory.HTMap.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:33.098867+00:00
 -- url     : https://prove2.me/theorems/eca2b12b-c564-58c7-8bd4-d6dc83698190

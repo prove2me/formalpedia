@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e9.Thm_GlobalTheory_T_j_invariant_integral
 -- name    : GlobalTheory.T.j_invariant_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:51.088027+00:00
 -- url     : https://prove2.me/theorems/78e9560c-d5e7-58b1-b1b7-5b4840bd36b1

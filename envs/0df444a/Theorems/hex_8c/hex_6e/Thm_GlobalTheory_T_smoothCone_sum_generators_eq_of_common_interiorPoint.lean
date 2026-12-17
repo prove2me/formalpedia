@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6e.Thm_GlobalTheory_T_smoothCone_sum_generators_eq_of_common_interiorPoint
 -- name    : GlobalTheory.T.smoothCone_sum_generators_eq_of_common_interiorPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:31.869483+00:00
 -- url     : https://prove2.me/theorems/8c6e0f70-0aad-566c-9f07-bb5d5f36eb2b

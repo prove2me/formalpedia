@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a6.Thm_GlobalTheory_ThetaSquareIntegrable_exists_par
 -- name    : GlobalTheory.ThetaSquareIntegrable.exists_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:57.948273+00:00
 -- url     : https://prove2.me/theorems/8ba69613-6b54-55dd-87fd-37fb3878256a

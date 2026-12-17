@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_75.Thm_GlobalTheory_ShFam_Hor_LogCh_analyticOnNhd_frameSec
 -- name    : GlobalTheory.ShFam.Hor.LogCh.analyticOnNhd_frameSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:19:42.234552+00:00
 -- url     : https://prove2.me/theorems/de75e21e-ab81-548b-9e9e-3834e695eb7c

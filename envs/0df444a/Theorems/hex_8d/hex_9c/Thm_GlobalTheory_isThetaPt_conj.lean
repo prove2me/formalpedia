@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_9c.Thm_GlobalTheory_isThetaPt_conj
 -- name    : GlobalTheory.isThetaPt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:29.948634+00:00
 -- url     : https://prove2.me/theorems/8d9c7cb1-c30f-5add-bb27-f9da76889915

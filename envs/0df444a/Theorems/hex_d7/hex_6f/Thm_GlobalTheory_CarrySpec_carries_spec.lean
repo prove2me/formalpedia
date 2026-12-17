@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_6f.Thm_GlobalTheory_CarrySpec_carries_spec
 -- name    : GlobalTheory.CarrySpec.carries_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:25:48.050402+00:00
 -- url     : https://prove2.me/theorems/d76f7563-16ba-593a-84a1-1f8c723755e0

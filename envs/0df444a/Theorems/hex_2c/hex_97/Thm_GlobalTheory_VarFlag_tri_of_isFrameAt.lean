@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_97.Thm_GlobalTheory_VarFlag_tri_of_isFrameAt
 -- name    : GlobalTheory.VarFlag.tri_of_isFrameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:37.922015+00:00
 -- url     : https://prove2.me/theorems/2c9741e2-c167-594a-a1b9-b89eb490ecc2

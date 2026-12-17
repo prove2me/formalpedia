@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_00.Thm_GlobalTheory_TwU_congAt_inv_pos_depth
 -- name    : GlobalTheory.TwU.congAt_inv_pos_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:26:56.056727+00:00
 -- url     : https://prove2.me/theorems/82005c75-f205-5f7d-8afd-4f14ba4b32e6

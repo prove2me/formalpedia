@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fc.Thm_GlobalTheory_UnramPoint_exists_eq_add_nsmul
 -- name    : GlobalTheory.UnramPoint.exists_eq_add_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:18.95611+00:00
 -- url     : https://prove2.me/theorems/fafcfefb-318d-573f-a73e-30f3d63be03a

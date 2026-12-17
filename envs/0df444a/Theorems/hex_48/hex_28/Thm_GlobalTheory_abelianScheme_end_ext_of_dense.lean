@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_28.Thm_GlobalTheory_abelianScheme_end_ext_of_dense
 -- name    : GlobalTheory.abelianScheme_end_ext_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:46.954477+00:00
 -- url     : https://prove2.me/theorems/48283368-9d60-53e5-9bd0-59188dd30e11

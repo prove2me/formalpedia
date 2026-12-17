@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_9e.Thm_GlobalTheory_T_codim_one_point_minimal_prime
 -- name    : GlobalTheory.T.codim_one_point_minimal_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:30.278041+00:00
 -- url     : https://prove2.me/theorems/349e7128-bd8a-5ce3-a46d-1d9f6ae1964d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_eb.Thm_GlobalTheory_FinPartAt_chi_mul
 -- name    : GlobalTheory.FinPartAt.chi_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:35.844466+00:00
 -- url     : https://prove2.me/theorems/cdeb4e02-bb90-53a0-b381-443e8c019734

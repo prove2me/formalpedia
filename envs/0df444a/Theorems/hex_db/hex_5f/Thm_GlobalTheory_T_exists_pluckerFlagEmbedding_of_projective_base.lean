@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5f.Thm_GlobalTheory_T_exists_pluckerFlagEmbedding_of_projective_base
 -- name    : GlobalTheory.T.exists_pluckerFlagEmbedding_of_projective_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:51:01.36418+00:00
 -- url     : https://prove2.me/theorems/db5f25f9-a748-5ec8-af7c-2b6c35ff5f07

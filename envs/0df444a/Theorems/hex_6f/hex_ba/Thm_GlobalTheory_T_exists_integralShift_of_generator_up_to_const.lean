@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ba.Thm_GlobalTheory_T_exists_integralShift_of_generator_up_to_const
 -- name    : GlobalTheory.T.exists_integralShift_of_generator_up_to_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:01.288984+00:00
 -- url     : https://prove2.me/theorems/6fba5ac8-fde8-5184-bfe2-ba50bdafe8b5

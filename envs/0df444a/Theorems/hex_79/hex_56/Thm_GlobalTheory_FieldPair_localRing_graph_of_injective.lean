@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_56.Thm_GlobalTheory_FieldPair_localRing_graph_of_injective
 -- name    : GlobalTheory.FieldPair.localRing_graph_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:47.946718+00:00
 -- url     : https://prove2.me/theorems/7956941e-72a6-5814-9ee6-eeccba4244f9

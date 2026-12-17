@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9c.Thm_MongeAmpereTransport_GlobalTheory_CompanionTheory_MaTransport_mInt_tAtlas
 -- name    : MongeAmpereTransport.GlobalTheory.CompanionTheory.MaTransport.mInt_tAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:47.848907+00:00
 -- url     : https://prove2.me/theorems/169cd794-c9c5-5335-ad54-1db55e2d7d61

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_60.Thm_GlobalTheory_VarFlag_LQF_finite_points
 -- name    : GlobalTheory.VarFlag.LQF.finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:04:56.690626+00:00
 -- url     : https://prove2.me/theorems/666048f4-2f50-5486-8ae4-ce1aa1a3c982

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4b.Thm_GlobalTheory_VacShapeCl_mem_act_std
 -- name    : GlobalTheory.VacShapeCl.mem_act_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:32.829415+00:00
 -- url     : https://prove2.me/theorems/994be6d2-9f17-557a-a2a3-ceca327a7bd9

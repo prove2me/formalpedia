@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d8.Thm_GlobalTheory_ChernPull_chernTop_comp
 -- name    : GlobalTheory.ChernPull.chernTop_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:16.181567+00:00
 -- url     : https://prove2.me/theorems/46d8819c-b8a4-5888-a4a6-3e4346d49811

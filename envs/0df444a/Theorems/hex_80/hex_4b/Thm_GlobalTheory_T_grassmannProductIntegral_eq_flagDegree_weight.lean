@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_4b.Thm_GlobalTheory_T_grassmannProductIntegral_eq_flagDegree_weight
 -- name    : GlobalTheory.T.grassmannProductIntegral_eq_flagDegree_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:14.273482+00:00
 -- url     : https://prove2.me/theorems/804b8af3-77ba-5029-b4f7-a7ab37153925

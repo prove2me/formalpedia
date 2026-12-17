@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_59.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamLat_dotDual_le_divLat
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamLat.dotDual_le_divLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:40.036681+00:00
 -- url     : https://prove2.me/theorems/bd59919f-cc10-53a6-a41b-ade6553f51a0

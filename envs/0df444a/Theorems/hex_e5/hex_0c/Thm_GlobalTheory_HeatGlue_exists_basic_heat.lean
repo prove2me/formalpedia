@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_0c.Thm_GlobalTheory_HeatGlue_exists_basic_heat
 -- name    : GlobalTheory.HeatGlue.exists_basic_heat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:26.282699+00:00
 -- url     : https://prove2.me/theorems/e50cde05-ba5b-5f42-9655-49df5837c2b0

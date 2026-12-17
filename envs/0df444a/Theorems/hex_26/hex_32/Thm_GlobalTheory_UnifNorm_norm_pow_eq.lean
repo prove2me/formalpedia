@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_32.Thm_GlobalTheory_UnifNorm_norm_pow_eq
 -- name    : GlobalTheory.UnifNorm.norm_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:56.44034+00:00
 -- url     : https://prove2.me/theorems/26325856-9524-5da1-ad62-6535ecacd0a3

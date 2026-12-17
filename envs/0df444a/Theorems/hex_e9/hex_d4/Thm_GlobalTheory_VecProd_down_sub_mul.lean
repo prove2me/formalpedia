@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d4.Thm_GlobalTheory_VecProd_down_sub_mul
 -- name    : GlobalTheory.VecProd.down_sub_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:18.877738+00:00
 -- url     : https://prove2.me/theorems/e9d42db4-ee49-5087-ae50-24759258e395

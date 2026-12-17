@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_2b.Thm_GlobalTheory_Mean4O_HtTieRead_mean_eq
 -- name    : GlobalTheory.Mean4O.HtTieRead.mean_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:54.862136+00:00
 -- url     : https://prove2.me/theorems/bc2b231f-4f26-5096-9fe0-189d03f50067

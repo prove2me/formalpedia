@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_38.Thm_GlobalTheory_GrCl_locMaps_of_grel
 -- name    : GlobalTheory.GrCl.locMaps_of_grel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:52:54.590953+00:00
 -- url     : https://prove2.me/theorems/6a382326-89a1-522d-a5b7-56599845c093

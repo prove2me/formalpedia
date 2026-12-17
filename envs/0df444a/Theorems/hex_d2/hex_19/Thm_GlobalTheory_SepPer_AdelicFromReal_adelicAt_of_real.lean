@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_19.Thm_GlobalTheory_SepPer_AdelicFromReal_adelicAt_of_real
 -- name    : GlobalTheory.SepPer.AdelicFromReal.adelicAt_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:39.497584+00:00
 -- url     : https://prove2.me/theorems/d2194a4b-8aab-59d7-b77c-2842526a8629

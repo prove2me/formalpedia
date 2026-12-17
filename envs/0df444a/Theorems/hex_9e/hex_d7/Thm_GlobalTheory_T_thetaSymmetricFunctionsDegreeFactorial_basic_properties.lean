@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d7.Thm_GlobalTheory_T_thetaSymmetricFunctionsDegreeFactorial_basic_properties
 -- name    : GlobalTheory.T.thetaSymmetricFunctionsDegreeFactorial_basic_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:35.990496+00:00
 -- url     : https://prove2.me/theorems/9ed74417-987d-5c9b-8d41-a2c881b41b97

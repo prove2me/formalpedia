@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_18.Thm_GlobalTheory_LogBack_mem_smul_top_of_chart
 -- name    : GlobalTheory.LogBack.mem_smul_top_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:10.084296+00:00
 -- url     : https://prove2.me/theorems/fc1865de-96d9-548f-abd3-e218484eaa1c

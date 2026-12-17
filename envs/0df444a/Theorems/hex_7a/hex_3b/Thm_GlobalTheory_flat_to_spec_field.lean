@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3b.Thm_GlobalTheory_flat_to_spec_field
 -- name    : GlobalTheory.flat_to_spec_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:57.775085+00:00
 -- url     : https://prove2.me/theorems/7a3b531b-4678-5fed-a082-bdbbc2e5d5a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_b7.Thm_GlobalTheory_T_genericPointMap_over_ringHom_unique
 -- name    : GlobalTheory.T.genericPointMap_over_ringHom_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:56.77005+00:00
 -- url     : https://prove2.me/theorems/d8b78506-b351-5b8d-bf50-92219774f481

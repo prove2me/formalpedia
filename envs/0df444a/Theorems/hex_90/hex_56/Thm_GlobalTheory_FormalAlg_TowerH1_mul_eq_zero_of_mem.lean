@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_56.Thm_GlobalTheory_FormalAlg_TowerH1_mul_eq_zero_of_mem
 -- name    : GlobalTheory.FormalAlg.TowerH1.mul_eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:08.849497+00:00
 -- url     : https://prove2.me/theorems/90566d1c-aa42-53de-8f1a-823c131872d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e6.Thm_GlobalTheory_grpObj_smooth_of_geometricallyReduced
 -- name    : GlobalTheory.grpObj_smooth_of_geometricallyReduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:21.680925+00:00
 -- url     : https://prove2.me/theorems/26e65457-8e0a-5ceb-a8fa-f2f326b7647b

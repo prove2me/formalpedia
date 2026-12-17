@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f8.Thm_GlobalTheory_T_twistCharacter_mem_twistFiniteValueProductSubgroup
 -- name    : GlobalTheory.T.twistCharacter_mem_twistFiniteValueProductSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:53.678553+00:00
 -- url     : https://prove2.me/theorems/96f8a51d-099e-5545-8c23-af22748b809c

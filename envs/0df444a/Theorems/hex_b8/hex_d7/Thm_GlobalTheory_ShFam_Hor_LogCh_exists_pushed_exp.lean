@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d7.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_pushed_exp
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_pushed_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:25.403835+00:00
 -- url     : https://prove2.me/theorems/b8d7e9fc-24da-5c0e-b882-de36d7aff8f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_f4.Thm_GlobalTheory_LiftClassSumPrinc_ser_transl
 -- name    : GlobalTheory.LiftClassSumPrinc.ser_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:59.960652+00:00
 -- url     : https://prove2.me/theorems/c6f47644-915b-5f97-bcb3-c4128e43c860

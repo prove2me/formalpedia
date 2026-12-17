@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e7.Thm_GlobalTheory_TopVal_DecoPt_decoOf_eq_forgetFr
 -- name    : GlobalTheory.TopVal.DecoPt.decoOf_eq_forgetFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:12.31162+00:00
 -- url     : https://prove2.me/theorems/c0e7381d-236a-559a-a635-4bf85825c158

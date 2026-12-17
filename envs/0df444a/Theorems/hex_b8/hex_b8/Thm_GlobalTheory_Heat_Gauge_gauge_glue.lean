@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_b8.Thm_GlobalTheory_Heat_Gauge_gauge_glue
 -- name    : GlobalTheory.Heat.Gauge.gauge_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:29.424838+00:00
 -- url     : https://prove2.me/theorems/b8b81509-c510-5cda-b5f5-14e63f08354b

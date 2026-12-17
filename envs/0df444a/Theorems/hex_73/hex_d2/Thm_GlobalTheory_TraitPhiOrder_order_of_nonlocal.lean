@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d2.Thm_GlobalTheory_TraitPhiOrder_order_of_nonlocal
 -- name    : GlobalTheory.TraitPhiOrder.order_of_nonlocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:16.025274+00:00
 -- url     : https://prove2.me/theorems/73d23abb-9811-53cf-a659-8cd98c092a1e

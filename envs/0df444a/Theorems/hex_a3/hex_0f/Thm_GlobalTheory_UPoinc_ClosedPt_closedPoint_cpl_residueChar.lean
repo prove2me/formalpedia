@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_0f.Thm_GlobalTheory_UPoinc_ClosedPt_closedPoint_cpl_residueChar
 -- name    : GlobalTheory.UPoinc.ClosedPt.closedPoint_cpl_residueChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:40.916071+00:00
 -- url     : https://prove2.me/theorems/a30fdc02-83d3-5e23-9960-6faecef1677f

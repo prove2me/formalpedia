@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ef.Thm_GlobalTheory_FinPartOpen_isOpenImmersion_jH
 -- name    : GlobalTheory.FinPartOpen.isOpenImmersion_jH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:23:10.311724+00:00
 -- url     : https://prove2.me/theorems/b5ef332f-8791-5c74-950e-bae02a998d37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_53.Thm_GlobalTheory_DualWeylTensor_main
 -- name    : GlobalTheory.DualWeylTensor.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:26:46.216357+00:00
 -- url     : https://prove2.me/theorems/27531f58-a9ba-5678-8b96-967a06ae4fe0

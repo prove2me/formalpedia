@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_99.Thm_GlobalTheory_UnitLocLastRow_one_int
 -- name    : GlobalTheory.UnitLocLastRow.one_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:31.424901+00:00
 -- url     : https://prove2.me/theorems/44993890-0e3d-58f9-b956-3bb7d0de28ac

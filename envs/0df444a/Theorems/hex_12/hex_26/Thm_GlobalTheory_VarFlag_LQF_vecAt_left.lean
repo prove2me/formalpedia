@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_26.Thm_GlobalTheory_VarFlag_LQF_vecAt_left
 -- name    : GlobalTheory.VarFlag.LQF.vecAt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:24.504529+00:00
 -- url     : https://prove2.me/theorems/12267142-e575-5d56-b64e-8cdf000fcfe8

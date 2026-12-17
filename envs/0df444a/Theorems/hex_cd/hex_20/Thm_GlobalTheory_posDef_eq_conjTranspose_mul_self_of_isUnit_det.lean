@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_20.Thm_GlobalTheory_posDef_eq_conjTranspose_mul_self_of_isUnit_det
 -- name    : GlobalTheory.posDef_eq_conjTranspose_mul_self_of_isUnit_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:11.958135+00:00
 -- url     : https://prove2.me/theorems/cd202b4b-2092-59ae-8a42-43d3b26ee091

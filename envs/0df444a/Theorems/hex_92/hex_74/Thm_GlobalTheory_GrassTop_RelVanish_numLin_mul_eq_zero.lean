@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_74.Thm_GlobalTheory_GrassTop_RelVanish_numLin_mul_eq_zero
 -- name    : GlobalTheory.GrassTop.RelVanish.numLin_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:55.067588+00:00
 -- url     : https://prove2.me/theorems/9274dd0b-dc37-5b99-8417-9fcf37081019

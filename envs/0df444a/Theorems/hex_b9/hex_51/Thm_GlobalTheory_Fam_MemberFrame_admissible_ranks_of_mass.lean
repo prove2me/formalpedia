@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_51.Thm_GlobalTheory_Fam_MemberFrame_admissible_ranks_of_mass
 -- name    : GlobalTheory.Fam.MemberFrame.admissible_ranks_of_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:27.200488+00:00
 -- url     : https://prove2.me/theorems/b951145e-90af-56c4-815b-33880b62e375

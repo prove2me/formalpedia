@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_53.Thm_GlobalTheory_SqDecC_sqDec_complex
 -- name    : GlobalTheory.SqDecC.sqDec_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:06:54.38865+00:00
 -- url     : https://prove2.me/theorems/4b53e78e-8e12-5cdf-8ec1-9d24bcfef943

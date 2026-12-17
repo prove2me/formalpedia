@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_dd.Thm_GlobalTheory_T_exists_hermitian_theta_factor
 -- name    : GlobalTheory.T.exists_hermitian_theta_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:41.496326+00:00
 -- url     : https://prove2.me/theorems/55ddda31-08c0-55f5-bfed-71df87fe4b87

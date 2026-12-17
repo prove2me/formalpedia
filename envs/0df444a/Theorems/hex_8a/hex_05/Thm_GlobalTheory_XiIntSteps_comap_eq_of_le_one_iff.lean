@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_05.Thm_GlobalTheory_XiIntSteps_comap_eq_of_le_one_iff
 -- name    : GlobalTheory.XiIntSteps.comap_eq_of_le_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:04.994837+00:00
 -- url     : https://prove2.me/theorems/8a055648-fc53-58a6-a29e-7bd21b5524d6

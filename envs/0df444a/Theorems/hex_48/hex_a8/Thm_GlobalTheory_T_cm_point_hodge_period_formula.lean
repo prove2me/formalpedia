@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a8.Thm_GlobalTheory_T_cm_point_hodge_period_formula
 -- name    : GlobalTheory.T.cm_point_hodge_period_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:37:44.269366+00:00
 -- url     : https://prove2.me/theorems/48a8aa0d-8fb6-5ee3-bb75-474dcf91a7b0

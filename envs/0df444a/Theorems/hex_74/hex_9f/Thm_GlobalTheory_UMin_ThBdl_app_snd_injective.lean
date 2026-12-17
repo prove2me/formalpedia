@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_9f.Thm_GlobalTheory_UMin_ThBdl_app_snd_injective
 -- name    : GlobalTheory.UMin.ThBdl.app_snd_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:38.601504+00:00
 -- url     : https://prove2.me/theorems/749fbedd-f3e6-55e8-ac76-f75c0172c0e0

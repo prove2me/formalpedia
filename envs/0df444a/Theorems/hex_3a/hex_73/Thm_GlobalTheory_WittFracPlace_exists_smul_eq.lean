@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_73.Thm_GlobalTheory_WittFracPlace_exists_smul_eq
 -- name    : GlobalTheory.WittFracPlace.exists_smul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:47.52767+00:00
 -- url     : https://prove2.me/theorems/3a73d121-5c46-54f8-955d-8cf1b39119f4

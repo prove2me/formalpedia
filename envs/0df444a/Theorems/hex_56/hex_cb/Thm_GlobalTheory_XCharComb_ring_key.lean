@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_cb.Thm_GlobalTheory_XCharComb_ring_key
 -- name    : GlobalTheory.XCharComb.ring_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:20.500487+00:00
 -- url     : https://prove2.me/theorems/56cb64b5-7f41-5cb9-b5ed-bc282a6dabd1

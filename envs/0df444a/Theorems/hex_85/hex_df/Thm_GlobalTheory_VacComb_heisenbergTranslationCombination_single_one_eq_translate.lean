@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_df.Thm_GlobalTheory_VacComb_heisenbergTranslationCombination_single_one_eq_translate
 -- name    : GlobalTheory.VacComb.heisenbergTranslationCombination_single_one_eq_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:12.905276+00:00
 -- url     : https://prove2.me/theorems/85dfb2fc-c305-528b-92b7-96c681ba9d87

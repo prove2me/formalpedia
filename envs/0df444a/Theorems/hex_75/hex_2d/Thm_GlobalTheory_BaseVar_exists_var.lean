@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2d.Thm_GlobalTheory_BaseVar_exists_var
 -- name    : GlobalTheory.BaseVar.exists_var
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:05.217553+00:00
 -- url     : https://prove2.me/theorems/752d9840-5092-516b-aa39-a4ad7efb18ba

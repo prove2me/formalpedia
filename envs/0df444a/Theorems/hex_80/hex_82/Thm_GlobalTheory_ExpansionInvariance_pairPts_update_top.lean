@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_82.Thm_GlobalTheory_ExpansionInvariance_pairPts_update_top
 -- name    : GlobalTheory.ExpansionInvariance.pairPts_update_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:03:30.694497+00:00
 -- url     : https://prove2.me/theorems/80823023-42b2-52c9-ae4f-e20684271c62

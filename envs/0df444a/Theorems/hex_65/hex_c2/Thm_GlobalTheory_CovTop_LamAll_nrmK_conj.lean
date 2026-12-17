@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c2.Thm_GlobalTheory_CovTop_LamAll_nrmK_conj
 -- name    : GlobalTheory.CovTop.LamAll.nrmK_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:15.883474+00:00
 -- url     : https://prove2.me/theorems/65c2f719-c75c-520d-a383-b2f3ff9cb420

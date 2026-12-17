@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_a8.Thm_GlobalTheory_T_generic_point_relation_of_morphism
 -- name    : GlobalTheory.T.generic_point_relation_of_morphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:47.410387+00:00
 -- url     : https://prove2.me/theorems/19a854bd-a29f-50d4-9962-fc1f93a167fb

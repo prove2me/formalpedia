@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b3.Thm_GlobalTheory_T_matching_triple_signature
 -- name    : GlobalTheory.T.matching_triple_signature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:11.808951+00:00
 -- url     : https://prove2.me/theorems/6eb36ec4-11b3-5ba1-815e-2e5a1d3eda62

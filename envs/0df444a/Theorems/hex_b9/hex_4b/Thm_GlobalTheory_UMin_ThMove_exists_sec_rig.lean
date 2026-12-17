@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4b.Thm_GlobalTheory_UMin_ThMove_exists_sec_rig
 -- name    : GlobalTheory.UMin.ThMove.exists_sec_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:52.815242+00:00
 -- url     : https://prove2.me/theorems/b94bbbbc-8967-517e-be00-73b5f7aa0a72

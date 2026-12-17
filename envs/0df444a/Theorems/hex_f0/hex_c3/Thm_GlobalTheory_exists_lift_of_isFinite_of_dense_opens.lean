@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c3.Thm_GlobalTheory_exists_lift_of_isFinite_of_dense_opens
 -- name    : GlobalTheory.exists_lift_of_isFinite_of_dense_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:45.002806+00:00
 -- url     : https://prove2.me/theorems/f0c36e7a-c072-57f8-936a-ae2f1ec6558d

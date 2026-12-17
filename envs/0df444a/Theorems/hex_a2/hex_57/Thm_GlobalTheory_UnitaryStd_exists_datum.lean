@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_57.Thm_GlobalTheory_UnitaryStd_exists_datum
 -- name    : GlobalTheory.UnitaryStd.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:04.306033+00:00
 -- url     : https://prove2.me/theorems/a257ec49-e01e-5e9b-98d3-291cc095b1b6

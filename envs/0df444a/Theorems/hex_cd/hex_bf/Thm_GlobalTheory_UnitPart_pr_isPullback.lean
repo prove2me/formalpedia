@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bf.Thm_GlobalTheory_UnitPart_pr_isPullback
 -- name    : GlobalTheory.UnitPart.pr_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:46.269713+00:00
 -- url     : https://prove2.me/theorems/cdbf474f-119e-571d-a7ba-29e672d2bf27

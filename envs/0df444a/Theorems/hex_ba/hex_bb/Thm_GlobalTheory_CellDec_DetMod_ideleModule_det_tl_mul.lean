@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_bb.Thm_GlobalTheory_CellDec_DetMod_ideleModule_det_tl_mul
 -- name    : GlobalTheory.CellDec.DetMod.ideleModule_det_tl_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:43:09.689404+00:00
 -- url     : https://prove2.me/theorems/babbf3a7-074c-523b-9554-ee98a415ddd4

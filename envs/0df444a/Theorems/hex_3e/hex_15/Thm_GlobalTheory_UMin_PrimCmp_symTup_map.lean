@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_15.Thm_GlobalTheory_UMin_PrimCmp_symTup_map
 -- name    : GlobalTheory.UMin.PrimCmp.symTup_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:55.304871+00:00
 -- url     : https://prove2.me/theorems/3e15b485-ae10-5ad2-92d4-698090994d02

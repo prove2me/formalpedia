@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8c.Thm_GlobalTheory_RegularisationModel_ddcForm_const
 -- name    : GlobalTheory.RegularisationModel.ddcForm_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:44.752822+00:00
 -- url     : https://prove2.me/theorems/308cb3de-7ba4-5e3e-aa85-26a76d185ebb

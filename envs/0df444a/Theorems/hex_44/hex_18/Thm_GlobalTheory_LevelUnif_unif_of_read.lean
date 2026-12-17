@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_18.Thm_GlobalTheory_LevelUnif_unif_of_read
 -- name    : GlobalTheory.LevelUnif.unif_of_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:15:09.492164+00:00
 -- url     : https://prove2.me/theorems/4418eff2-b00a-5cee-be4d-c5158fbf8145

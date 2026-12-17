@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_24.Thm_GlobalTheory_T_exists_open_fixing_negative_vacuum_definite_bottom
 -- name    : GlobalTheory.T.exists_open_fixing_negative_vacuum_definite_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:01.896875+00:00
 -- url     : https://prove2.me/theorems/0724e0d5-ad0f-5388-8342-9caa80468ef1

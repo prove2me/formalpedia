@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2a.Thm_GlobalTheory_ShFam_Pad_Pull_lineModel_pull
 -- name    : GlobalTheory.ShFam.Pad.Pull.lineModel_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:11:36.16836+00:00
 -- url     : https://prove2.me/theorems/792afef1-a4f4-5ee3-856a-430960d4d290

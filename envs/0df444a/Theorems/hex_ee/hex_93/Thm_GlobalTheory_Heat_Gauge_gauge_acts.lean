@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_93.Thm_GlobalTheory_Heat_Gauge_gauge_acts
 -- name    : GlobalTheory.Heat.Gauge.gauge_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:54.565106+00:00
 -- url     : https://prove2.me/theorems/ee938cf5-3297-5f51-8cce-4e4af1c14477

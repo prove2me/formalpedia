@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b9.Thm_GlobalTheory_T_exists_conj_universalTriple_identification
 -- name    : GlobalTheory.T.exists_conj_universalTriple_identification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:24.178265+00:00
 -- url     : https://prove2.me/theorems/07b93635-e65d-5cf3-890d-b1a99ca9ead3

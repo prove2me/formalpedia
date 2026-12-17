@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0f.Thm_GlobalTheory_UPel_HT_Gen_HeckeRestrict_ev_zero
 -- name    : GlobalTheory.UPel.HT.Gen.HeckeRestrict.ev_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:58.017993+00:00
 -- url     : https://prove2.me/theorems/730f3ecb-7ef5-5acf-9053-6cd24277acb0

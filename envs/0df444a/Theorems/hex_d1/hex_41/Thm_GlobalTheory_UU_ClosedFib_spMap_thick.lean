@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_41.Thm_GlobalTheory_UU_ClosedFib_spMap_thick
 -- name    : GlobalTheory.UU.ClosedFib.spMap_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:34.580697+00:00
 -- url     : https://prove2.me/theorems/d14139c7-e32b-5ec3-aeab-ef76eee449fe

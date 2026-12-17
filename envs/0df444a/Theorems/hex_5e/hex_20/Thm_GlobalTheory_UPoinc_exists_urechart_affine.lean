@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_20.Thm_GlobalTheory_UPoinc_exists_urechart_affine
 -- name    : GlobalTheory.UPoinc.exists_urechart_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:37:15.521349+00:00
 -- url     : https://prove2.me/theorems/5e20f0e3-9499-5c3e-9b06-fe2957271259

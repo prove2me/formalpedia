@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_99.Thm_GlobalTheory_exists_levelPoint_pow_eq
 -- name    : GlobalTheory.exists_levelPoint_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:37.502489+00:00
 -- url     : https://prove2.me/theorems/2f991921-030a-5b7a-9a21-9e9d832fc1da

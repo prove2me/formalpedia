@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a6.Thm_GlobalTheory_GrassTop_degFl_rho_antisymm
 -- name    : GlobalTheory.GrassTop.degFl_rho_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:07:28.845326+00:00
 -- url     : https://prove2.me/theorems/99a68cff-f88f-5ccb-bc21-f99ec03cf868

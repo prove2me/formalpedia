@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_bf.Thm_GlobalTheory_UnipHermRatInv_mem_unip_fix
 -- name    : GlobalTheory.UnipHermRatInv.mem_unip_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:25.120024+00:00
 -- url     : https://prove2.me/theorems/cfbf212a-1818-59bd-a33f-15c15ded85ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0f.Thm_GlobalTheory_T_cusp_lattice_mul_component_section
 -- name    : GlobalTheory.T.cusp_lattice_mul_component_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T05:18:49.279085+00:00
 -- url     : https://prove2.me/theorems/110f8133-3142-5905-b785-64e988c22cdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_e1.Thm_GlobalTheory_T_uniformisationLaws_centralMovedReadings
 -- name    : GlobalTheory.T.uniformisationLaws_centralMovedReadings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:58.749489+00:00
 -- url     : https://prove2.me/theorems/b2e1f264-ebd0-53f9-818b-308f11d7ce33

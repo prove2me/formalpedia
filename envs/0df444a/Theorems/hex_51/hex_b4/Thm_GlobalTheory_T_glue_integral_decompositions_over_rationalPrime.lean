@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_b4.Thm_GlobalTheory_T_glue_integral_decompositions_over_rationalPrime
 -- name    : GlobalTheory.T.glue_integral_decompositions_over_rationalPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:12.301326+00:00
 -- url     : https://prove2.me/theorems/51b4cc9c-52c4-5aa0-9592-7bd71242710d

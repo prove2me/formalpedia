@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_b1.Thm_GlobalTheory_T_exists_uniformisation_baseChange_with_coordinates
 -- name    : GlobalTheory.T.exists_uniformisation_baseChange_with_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:21.876487+00:00
 -- url     : https://prove2.me/theorems/e9b11a51-e080-5624-abe2-e5921673859d

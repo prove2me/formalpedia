@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f8.Thm_ModelDimension_GSph_measurable_coefRows
 -- name    : ModelDimension.GSph.measurable_coefRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:30.497473+00:00
 -- url     : https://prove2.me/theorems/84f8a886-357c-5445-b546-d865ff4404b0

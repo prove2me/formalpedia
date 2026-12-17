@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_16.Thm_GlobalTheory_Heat_CoeffWt_isWt_of_local
 -- name    : GlobalTheory.Heat.CoeffWt.isWt_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:41.870967+00:00
 -- url     : https://prove2.me/theorems/56160c66-0543-5da7-aac7-09fe62ba7f41

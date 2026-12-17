@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e7.Thm_GlobalTheory_exists_bilinForm_descend_of_surjective
 -- name    : GlobalTheory.exists_bilinForm_descend_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:15.941104+00:00
 -- url     : https://prove2.me/theorems/e7e7137d-e122-58f8-8dbc-74d6a3792562

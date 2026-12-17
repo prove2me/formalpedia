@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d5.Thm_GlobalTheory_HodgeInteriorGram_gram_eq_riem
 -- name    : GlobalTheory.HodgeInteriorGram.gram_eq_riem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:58.955746+00:00
 -- url     : https://prove2.me/theorems/65d52ba9-9cd8-5f32-b1d8-b1304afe0595

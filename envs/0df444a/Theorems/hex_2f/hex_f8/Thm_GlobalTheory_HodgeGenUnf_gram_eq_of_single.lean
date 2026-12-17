@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f8.Thm_GlobalTheory_HodgeGenUnf_gram_eq_of_single
 -- name    : GlobalTheory.HodgeGenUnf.gram_eq_of_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:43.951713+00:00
 -- url     : https://prove2.me/theorems/2ff80cb2-0fcd-56f7-a4c4-546e521dd4ed

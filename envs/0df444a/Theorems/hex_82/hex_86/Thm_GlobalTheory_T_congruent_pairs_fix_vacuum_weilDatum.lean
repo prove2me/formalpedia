@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_86.Thm_GlobalTheory_T_congruent_pairs_fix_vacuum_weilDatum
 -- name    : GlobalTheory.T.congruent_pairs_fix_vacuum_weilDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:12:42.055538+00:00
 -- url     : https://prove2.me/theorems/82861e9b-0d42-54db-a9d1-4b2b9837eda4

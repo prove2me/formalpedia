@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5a.Thm_GlobalTheory_FlagEmb_PlkPt_plk_pt
 -- name    : GlobalTheory.FlagEmb.PlkPt.plk_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:10:04.527996+00:00
 -- url     : https://prove2.me/theorems/175ab82e-a86a-5663-816c-c2148625a710

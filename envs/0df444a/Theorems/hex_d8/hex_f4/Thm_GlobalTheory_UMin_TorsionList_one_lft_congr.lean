@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f4.Thm_GlobalTheory_UMin_TorsionList_one_lft_congr
 -- name    : GlobalTheory.UMin.TorsionList.one_lft_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:43.856672+00:00
 -- url     : https://prove2.me/theorems/d8f4cacc-2457-5d75-a1ea-2134f9b8b88b

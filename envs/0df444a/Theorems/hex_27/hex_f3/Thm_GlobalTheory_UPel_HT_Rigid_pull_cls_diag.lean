@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f3.Thm_GlobalTheory_UPel_HT_Rigid_pull_cls_diag
 -- name    : GlobalTheory.UPel.HT.Rigid.pull_cls_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:28.10272+00:00
 -- url     : https://prove2.me/theorems/27f35146-f263-52bf-ba06-1318ac85e9c9

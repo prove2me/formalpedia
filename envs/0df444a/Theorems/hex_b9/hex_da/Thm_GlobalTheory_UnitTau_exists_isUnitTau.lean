@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_da.Thm_GlobalTheory_UnitTau_exists_isUnitTau
 -- name    : GlobalTheory.UnitTau.exists_isUnitTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:31.568608+00:00
 -- url     : https://prove2.me/theorems/b9da71ab-3b16-5181-9da8-c4113cbb2b2e

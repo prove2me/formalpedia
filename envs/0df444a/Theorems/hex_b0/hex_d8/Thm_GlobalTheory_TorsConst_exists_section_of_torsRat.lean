@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d8.Thm_GlobalTheory_TorsConst_exists_section_of_torsRat
 -- name    : GlobalTheory.TorsConst.exists_section_of_torsRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:45:44.9653+00:00
 -- url     : https://prove2.me/theorems/b0d877af-af48-555a-a47c-10bf103e6fd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fd.Thm_GlobalTheory_TorRef_Overlap_associated_of_dvr
 -- name    : GlobalTheory.TorRef.Overlap.associated_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:32:05.498304+00:00
 -- url     : https://prove2.me/theorems/76fd5842-7566-521d-80e4-017cd54fd6d0

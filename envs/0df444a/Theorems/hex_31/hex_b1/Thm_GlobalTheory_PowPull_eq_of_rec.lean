@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b1.Thm_GlobalTheory_PowPull_eq_of_rec
 -- name    : GlobalTheory.PowPull.eq_of_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:29:58.398075+00:00
 -- url     : https://prove2.me/theorems/31b12642-572a-5668-8235-511f2b318df3

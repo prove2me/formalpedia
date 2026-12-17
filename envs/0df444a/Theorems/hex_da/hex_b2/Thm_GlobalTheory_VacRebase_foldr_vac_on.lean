@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b2.Thm_GlobalTheory_VacRebase_foldr_vac_on
 -- name    : GlobalTheory.VacRebase.foldr_vac_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:22.061157+00:00
 -- url     : https://prove2.me/theorems/dab2b641-471c-5b90-92e9-938db2074caf

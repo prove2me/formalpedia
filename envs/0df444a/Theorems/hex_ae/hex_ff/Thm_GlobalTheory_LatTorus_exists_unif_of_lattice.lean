@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ff.Thm_GlobalTheory_LatTorus_exists_unif_of_lattice
 -- name    : GlobalTheory.LatTorus.exists_unif_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:21:19.40456+00:00
 -- url     : https://prove2.me/theorems/aeffa654-6199-5e28-8977-4c57e4d4cc2d

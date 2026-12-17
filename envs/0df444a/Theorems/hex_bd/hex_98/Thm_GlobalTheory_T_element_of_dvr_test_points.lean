@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_98.Thm_GlobalTheory_T_element_of_dvr_test_points
 -- name    : GlobalTheory.T.element_of_dvr_test_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:42.02397+00:00
 -- url     : https://prove2.me/theorems/bd98a27c-623e-595f-8d85-af2995d01ff5

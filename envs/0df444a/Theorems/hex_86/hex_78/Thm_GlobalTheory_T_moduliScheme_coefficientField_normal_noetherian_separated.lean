@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_78.Thm_GlobalTheory_T_moduliScheme_coefficientField_normal_noetherian_separated
 -- name    : GlobalTheory.T.moduliScheme_coefficientField_normal_noetherian_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:59.974735+00:00
 -- url     : https://prove2.me/theorems/8678fe81-d894-5c0f-a77f-8e80f0ee4e31

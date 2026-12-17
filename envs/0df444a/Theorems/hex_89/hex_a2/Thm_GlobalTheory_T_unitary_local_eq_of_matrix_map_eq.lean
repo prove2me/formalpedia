@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_a2.Thm_GlobalTheory_T_unitary_local_eq_of_matrix_map_eq
 -- name    : GlobalTheory.T.unitary_local_eq_of_matrix_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:17.083462+00:00
 -- url     : https://prove2.me/theorems/89a2f375-4589-5ee1-a664-cb0bcc547b0f

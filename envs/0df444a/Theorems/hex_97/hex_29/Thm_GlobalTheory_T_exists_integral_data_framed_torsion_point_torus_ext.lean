@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_29.Thm_GlobalTheory_T_exists_integral_data_framed_torsion_point_torus_ext
 -- name    : GlobalTheory.T.exists_integral_data_framed_torsion_point_torus_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:17.982687+00:00
 -- url     : https://prove2.me/theorems/9729b692-f51d-5c77-8e75-ae54e8e4ee91

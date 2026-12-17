@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_18.Thm_CrystallinePoints_Pd_exists_fun
 -- name    : CrystallinePoints.Pd.exists_fun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:57:54.891922+00:00
 -- url     : https://prove2.me/theorems/0418dfdc-b4a5-5c1a-a841-271e32b8ed34

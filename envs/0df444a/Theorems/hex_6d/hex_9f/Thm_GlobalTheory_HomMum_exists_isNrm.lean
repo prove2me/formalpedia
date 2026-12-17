@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_9f.Thm_GlobalTheory_HomMum_exists_isNrm
 -- name    : GlobalTheory.HomMum.exists_isNrm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:03:26.65339+00:00
 -- url     : https://prove2.me/theorems/6d9f4a1f-648c-5614-af25-bf1f84fcd59f

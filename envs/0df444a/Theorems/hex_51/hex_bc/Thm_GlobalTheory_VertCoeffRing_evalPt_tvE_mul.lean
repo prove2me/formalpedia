@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_bc.Thm_GlobalTheory_VertCoeffRing_evalPt_tvE_mul
 -- name    : GlobalTheory.VertCoeffRing.evalPt_tvE_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:29:27.606293+00:00
 -- url     : https://prove2.me/theorems/51bc479f-3fda-560a-920e-78563908dd2d

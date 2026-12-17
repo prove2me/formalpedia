@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d8.Thm_GlobalTheory_VarFlag_smooth_gen
 -- name    : GlobalTheory.VarFlag.smooth_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:02.843137+00:00
 -- url     : https://prove2.me/theorems/45d8141d-0a1e-53ed-8e56-51d9dab28262

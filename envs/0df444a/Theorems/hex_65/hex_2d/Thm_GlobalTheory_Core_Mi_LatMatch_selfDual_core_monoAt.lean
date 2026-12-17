@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_2d.Thm_GlobalTheory_Core_Mi_LatMatch_selfDual_core_monoAt
 -- name    : GlobalTheory.Core.Mi.LatMatch.selfDual_core_monoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T22:19:51.040812+00:00
 -- url     : https://prove2.me/theorems/652dd4a5-7a43-5607-83ae-d4d20aa4cd33

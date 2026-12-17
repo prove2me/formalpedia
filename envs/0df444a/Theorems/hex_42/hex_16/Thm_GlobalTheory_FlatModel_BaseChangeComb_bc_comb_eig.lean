@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_16.Thm_GlobalTheory_FlatModel_BaseChangeComb_bc_comb_eig
 -- name    : GlobalTheory.FlatModel.BaseChangeComb.bc_comb_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:19.154486+00:00
 -- url     : https://prove2.me/theorems/42166fb5-ebeb-5eb1-9101-607ecbc0903e

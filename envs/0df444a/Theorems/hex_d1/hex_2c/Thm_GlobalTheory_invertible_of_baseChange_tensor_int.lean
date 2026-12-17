@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2c.Thm_GlobalTheory_invertible_of_baseChange_tensor_int
 -- name    : GlobalTheory.invertible_of_baseChange_tensor_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:14.841017+00:00
 -- url     : https://prove2.me/theorems/d12c84c6-5200-54d5-b454-0e6b41ca2a22

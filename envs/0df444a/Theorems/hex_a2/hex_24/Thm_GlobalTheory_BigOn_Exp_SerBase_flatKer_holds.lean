@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_24.Thm_GlobalTheory_BigOn_Exp_SerBase_flatKer_holds
 -- name    : GlobalTheory.BigOn.Exp.SerBase.flatKer_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:06:11.635652+00:00
 -- url     : https://prove2.me/theorems/a22469f1-bd39-527b-96b4-b7b190cc0d33

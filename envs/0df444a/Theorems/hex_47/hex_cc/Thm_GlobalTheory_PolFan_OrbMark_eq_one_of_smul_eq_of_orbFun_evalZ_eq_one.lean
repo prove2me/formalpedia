@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cc.Thm_GlobalTheory_PolFan_OrbMark_eq_one_of_smul_eq_of_orbFun_evalZ_eq_one
 -- name    : GlobalTheory.PolFan.OrbMark.eq_one_of_smul_eq_of_orbFun_evalZ_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:13:44.019694+00:00
 -- url     : https://prove2.me/theorems/47cc2cde-60b9-5d11-b001-83bdc007ed4a

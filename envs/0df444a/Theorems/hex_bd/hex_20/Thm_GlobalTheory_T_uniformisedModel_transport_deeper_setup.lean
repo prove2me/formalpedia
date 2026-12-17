@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_20.Thm_GlobalTheory_T_uniformisedModel_transport_deeper_setup
 -- name    : GlobalTheory.T.uniformisedModel_transport_deeper_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:45.509325+00:00
 -- url     : https://prove2.me/theorems/bd20ce2c-beb8-502e-bf9e-328751b610d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c3.Thm_GlobalTheory_exists_complete_regular_meet
 -- name    : GlobalTheory.exists_complete_regular_meet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:24.777619+00:00
 -- url     : https://prove2.me/theorems/34c3f9f8-82aa-53c6-af16-bea3e9f09746

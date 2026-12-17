@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_c6.Thm_GlobalTheory_MulIsogeny_natCast
 -- name    : GlobalTheory.MulIsogeny.natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:26.99886+00:00
 -- url     : https://prove2.me/theorems/87c66a61-e24f-51b3-98b2-c08ca7ed9ce0

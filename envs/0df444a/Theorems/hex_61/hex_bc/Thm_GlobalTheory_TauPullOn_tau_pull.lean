@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bc.Thm_GlobalTheory_TauPullOn_tau_pull
 -- name    : GlobalTheory.TauPullOn.tau_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:42:08.538623+00:00
 -- url     : https://prove2.me/theorems/61bc2fed-dc32-5ce5-ba22-414719bf0b11

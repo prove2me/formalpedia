@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e1.Thm_GlobalTheory_T_exists_symmetric_thetaElement_level_four_square
 -- name    : GlobalTheory.T.exists_symmetric_thetaElement_level_four_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:23.379606+00:00
 -- url     : https://prove2.me/theorems/d0e141af-4993-5b27-86a9-0014f8b6cc69

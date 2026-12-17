@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_71.Thm_GlobalTheory_ConvThetaNe_hasDerivAt_big
 -- name    : GlobalTheory.ConvThetaNe.hasDerivAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:02.651652+00:00
 -- url     : https://prove2.me/theorems/de7102f1-08fc-5af8-9656-ec98ffe5082e

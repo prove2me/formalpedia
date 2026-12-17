@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_40.Thm_GlobalTheory_LineDual_pr_mem_intAt
 -- name    : GlobalTheory.LineDual.pr_mem_intAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:43.756889+00:00
 -- url     : https://prove2.me/theorems/66402776-3e01-52c1-8142-1f5f0189fed6

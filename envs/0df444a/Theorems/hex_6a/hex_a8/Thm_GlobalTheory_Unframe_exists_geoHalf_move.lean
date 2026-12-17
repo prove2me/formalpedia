@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a8.Thm_GlobalTheory_Unframe_exists_geoHalf_move
 -- name    : GlobalTheory.Unframe.exists_geoHalf_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:23.127481+00:00
 -- url     : https://prove2.me/theorems/6aa836e4-8448-5bce-bc5d-ff2528b86b25

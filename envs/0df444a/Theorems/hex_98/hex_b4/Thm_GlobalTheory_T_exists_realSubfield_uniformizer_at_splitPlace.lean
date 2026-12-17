@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b4.Thm_GlobalTheory_T_exists_realSubfield_uniformizer_at_splitPlace
 -- name    : GlobalTheory.T.exists_realSubfield_uniformizer_at_splitPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:03.80457+00:00
 -- url     : https://prove2.me/theorems/98b41857-04af-503b-99d7-fd6c39378c7d

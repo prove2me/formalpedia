@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ed.Thm_GlobalTheory_PolFan_cellMult_lt_of_star_new
 -- name    : GlobalTheory.PolFan.cellMult_lt_of_star_new
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:10.642871+00:00
 -- url     : https://prove2.me/theorems/94eddc36-5695-58a9-ae53-07d202bdab66

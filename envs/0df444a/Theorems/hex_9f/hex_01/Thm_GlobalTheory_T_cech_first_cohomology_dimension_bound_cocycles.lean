@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_01.Thm_GlobalTheory_T_cech_first_cohomology_dimension_bound_cocycles
 -- name    : GlobalTheory.T.cech_first_cohomology_dimension_bound_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:31.442467+00:00
 -- url     : https://prove2.me/theorems/9f0164d0-84e4-569a-91fa-085f49fbcd37

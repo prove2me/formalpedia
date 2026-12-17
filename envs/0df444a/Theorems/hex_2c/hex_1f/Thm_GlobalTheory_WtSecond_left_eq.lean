@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1f.Thm_GlobalTheory_WtSecond_left_eq
 -- name    : GlobalTheory.WtSecond.left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:41.21117+00:00
 -- url     : https://prove2.me/theorems/2c1fac17-a0d3-5aa1-9fe6-d3cdaee0a2dd

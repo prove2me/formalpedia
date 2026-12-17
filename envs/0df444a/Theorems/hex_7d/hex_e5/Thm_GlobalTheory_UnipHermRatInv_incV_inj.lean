@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_e5.Thm_GlobalTheory_UnipHermRatInv_incV_inj
 -- name    : GlobalTheory.UnipHermRatInv.incV_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:24.213599+00:00
 -- url     : https://prove2.me/theorems/7de52210-2847-547a-8705-476a73ba526f

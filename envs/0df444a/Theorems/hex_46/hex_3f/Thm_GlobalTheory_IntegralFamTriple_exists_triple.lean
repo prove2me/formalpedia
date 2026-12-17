@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_3f.Thm_GlobalTheory_IntegralFamTriple_exists_triple
 -- name    : GlobalTheory.IntegralFamTriple.exists_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:42.370389+00:00
 -- url     : https://prove2.me/theorems/463f8d6e-8a33-5748-89e0-79972f2e89cd

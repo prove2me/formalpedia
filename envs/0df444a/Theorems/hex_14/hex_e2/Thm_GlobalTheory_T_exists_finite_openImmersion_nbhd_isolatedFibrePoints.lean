@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e2.Thm_GlobalTheory_T_exists_finite_openImmersion_nbhd_isolatedFibrePoints
 -- name    : GlobalTheory.T.exists_finite_openImmersion_nbhd_isolatedFibrePoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:06.991807+00:00
 -- url     : https://prove2.me/theorems/14e2e97f-c15a-546c-8076-ad9028f0e8ee

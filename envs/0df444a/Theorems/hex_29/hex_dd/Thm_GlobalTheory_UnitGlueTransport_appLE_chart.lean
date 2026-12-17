@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_dd.Thm_GlobalTheory_UnitGlueTransport_appLE_chart
 -- name    : GlobalTheory.UnitGlueTransport.appLE_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:54.749483+00:00
 -- url     : https://prove2.me/theorems/29dd66f6-6620-52fb-a14e-bba31b642817

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e6.Thm_GlobalTheory_DescGlue_glue
 -- name    : GlobalTheory.DescGlue.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:37.707599+00:00
 -- url     : https://prove2.me/theorems/1ae62551-cb3e-5ad5-ad30-caca65f3f31e

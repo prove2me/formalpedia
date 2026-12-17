@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d2.Thm_GlobalTheory_T_twisted_generic_relation_degrees
 -- name    : GlobalTheory.T.twisted_generic_relation_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:02.056074+00:00
 -- url     : https://prove2.me/theorems/c9d25f5b-0b32-5df2-9780-a9b074c7c896

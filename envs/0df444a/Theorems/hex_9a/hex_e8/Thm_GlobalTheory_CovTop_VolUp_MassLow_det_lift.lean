@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_GlobalTheory_CovTop_VolUp_MassLow_det_lift
 -- name    : GlobalTheory.CovTop.VolUp.MassLow.det_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:28:32.715262+00:00
 -- url     : https://prove2.me/theorems/9ae824cc-3935-5e6e-b0cf-29b46d1b36b8

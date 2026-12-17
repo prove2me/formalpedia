@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_79.Thm_GlobalTheory_LevSpread_l2a
 -- name    : GlobalTheory.LevSpread.l2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:16:43.432645+00:00
 -- url     : https://prove2.me/theorems/9f79256b-9eaf-5d59-acd8-f3ffeeb0a21f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1f.Thm_GlobalTheory_T_hermForm_im_real_combination_eq_dotProduct
 -- name    : GlobalTheory.T.hermForm_im_real_combination_eq_dotProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:10.198677+00:00
 -- url     : https://prove2.me/theorems/491f10d4-efa3-5d6d-a9b1-6baf60a159a9

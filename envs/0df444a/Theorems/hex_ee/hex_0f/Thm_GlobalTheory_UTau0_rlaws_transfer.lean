@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0f.Thm_GlobalTheory_UTau0_rlaws_transfer
 -- name    : GlobalTheory.UTau0.rlaws_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:54.296487+00:00
 -- url     : https://prove2.me/theorems/ee0f92b7-b668-50b6-aa6f-ef8cb8178784

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_dd.Thm_GlobalTheory_T_exists_thetaConstant_m_sq_torsion_algClosed_fibre
 -- name    : GlobalTheory.T.exists_thetaConstant_m_sq_torsion_algClosed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:24.867481+00:00
 -- url     : https://prove2.me/theorems/e7dd20cb-83b3-5040-a0cd-3e1255091750

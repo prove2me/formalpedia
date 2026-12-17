@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_8b.Thm_GlobalTheory_T_unitaryRechartings_common_geometricFibre
 -- name    : GlobalTheory.T.unitaryRechartings_common_geometricFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:17.938464+00:00
 -- url     : https://prove2.me/theorems/db8bdadc-5bcd-5953-b9bc-16a6335e473e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a0.Thm_GlobalTheory_WeilThetaRat_thetaSum_om_rat
 -- name    : GlobalTheory.WeilThetaRat.thetaSum_om_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:11:29.469903+00:00
 -- url     : https://prove2.me/theorems/9ea03541-5d8f-5f20-b9a2-f22b1bad83db

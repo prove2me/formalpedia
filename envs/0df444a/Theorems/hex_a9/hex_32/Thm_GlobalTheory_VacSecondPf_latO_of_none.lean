@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_32.Thm_GlobalTheory_VacSecondPf_latO_of_none
 -- name    : GlobalTheory.VacSecondPf.latO_of_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:10.430396+00:00
 -- url     : https://prove2.me/theorems/a9325394-5d7a-5e07-bf89-080d75a118d6

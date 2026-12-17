@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_49.Thm_GlobalTheory_T_twisted_log_pushforward
 -- name    : GlobalTheory.T.twisted_log_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:22:15.647684+00:00
 -- url     : https://prove2.me/theorems/3b4981d3-3e1d-580e-b330-a17f1150c864

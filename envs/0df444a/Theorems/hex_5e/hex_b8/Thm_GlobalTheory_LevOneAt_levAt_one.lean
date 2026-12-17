@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b8.Thm_GlobalTheory_LevOneAt_levAt_one
 -- name    : GlobalTheory.LevOneAt.levAt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:05:01.425699+00:00
 -- url     : https://prove2.me/theorems/5eb89e38-fda0-5e7f-8af6-fb5dfd7e1d64

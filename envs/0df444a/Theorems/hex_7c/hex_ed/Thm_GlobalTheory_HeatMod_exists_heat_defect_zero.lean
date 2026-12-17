@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ed.Thm_GlobalTheory_HeatMod_exists_heat_defect_zero
 -- name    : GlobalTheory.HeatMod.exists_heat_defect_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:10:24.519004+00:00
 -- url     : https://prove2.me/theorems/7cedd6d8-4820-5f8b-8be3-a56d81e2f914

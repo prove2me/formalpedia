@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_57.Thm_GlobalTheory_UnitRead_one_sub_unit
 -- name    : GlobalTheory.UnitRead.one_sub_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:22.328015+00:00
 -- url     : https://prove2.me/theorems/2057d952-db2f-5821-8c71-3310cf37e2d7

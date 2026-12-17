@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f7.Thm_GlobalTheory_GoodTop_chernTop_eq_mixTop
 -- name    : GlobalTheory.GoodTop.chernTop_eq_mixTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:17.270695+00:00
 -- url     : https://prove2.me/theorems/4af78090-8907-582c-b50c-b91881b25226

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_8b.Thm_GlobalTheory_UnipHermRatInv_form_swap_herm
 -- name    : GlobalTheory.UnipHermRatInv.form_swap_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:01.298528+00:00
 -- url     : https://prove2.me/theorems/0c8b1903-9904-5a0f-9c53-23c21bc1e7cf

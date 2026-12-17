@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d5.Thm_GlobalTheory_RowLift_row_lifts_base
 -- name    : GlobalTheory.RowLift.row_lifts_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:12:39.251693+00:00
 -- url     : https://prove2.me/theorems/e2d52412-53e2-5723-a227-1c5c3a155cc1

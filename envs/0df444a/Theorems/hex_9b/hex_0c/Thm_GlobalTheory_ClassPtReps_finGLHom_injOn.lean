@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_0c.Thm_GlobalTheory_ClassPtReps_finGLHom_injOn
 -- name    : GlobalTheory.ClassPtReps.finGLHom_injOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:08:40.634641+00:00
 -- url     : https://prove2.me/theorems/9b0c4aec-e833-5f1a-9905-b8170e069f43

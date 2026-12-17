@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_53.Thm_GlobalTheory_T_lattice_half_representatives_mod_reductions
 -- name    : GlobalTheory.T.lattice_half_representatives_mod_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:15.352673+00:00
 -- url     : https://prove2.me/theorems/5d53c3fc-0621-5c58-b5ac-abb428ace10b

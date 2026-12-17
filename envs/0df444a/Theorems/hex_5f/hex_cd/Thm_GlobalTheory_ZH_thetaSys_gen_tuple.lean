@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cd.Thm_GlobalTheory_ZH_thetaSys_gen_tuple
 -- name    : GlobalTheory.ZH.thetaSys_gen_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:35.346735+00:00
 -- url     : https://prove2.me/theorems/5fcd9873-1ee5-5bf1-887e-692f00157a5b

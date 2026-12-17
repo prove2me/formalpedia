@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ff.Thm_GlobalTheory_VanishAtOver_intAtA_mul_of_prV_eq_zero
 -- name    : GlobalTheory.VanishAtOver.intAtA_mul_of_prV_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:44.117216+00:00
 -- url     : https://prove2.me/theorems/45ffa2a7-0c37-5578-9d55-6d3b7f7355a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_72.Thm_GlobalTheory_periodVec_im_dot
 -- name    : GlobalTheory.periodVec_im_dot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:56.593604+00:00
 -- url     : https://prove2.me/theorems/7072362d-5c41-5909-9d0a-dd612577d16c

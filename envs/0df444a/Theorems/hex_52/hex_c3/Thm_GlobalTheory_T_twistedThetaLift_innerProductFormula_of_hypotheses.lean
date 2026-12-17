@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c3.Thm_GlobalTheory_T_twistedThetaLift_innerProductFormula_of_hypotheses
 -- name    : GlobalTheory.T.twistedThetaLift_innerProductFormula_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:34.212304+00:00
 -- url     : https://prove2.me/theorems/52c363bc-b1ee-5fe8-967d-a94357a3a0df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d6.Thm_GlobalTheory_T_twistedThetaValue_eq_root_mul_thetaOperatorValue
 -- name    : GlobalTheory.T.twistedThetaValue_eq_root_mul_thetaOperatorValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:51:21.895523+00:00
 -- url     : https://prove2.me/theorems/c1d6ab76-80b3-5b06-be1e-af9b3a869892

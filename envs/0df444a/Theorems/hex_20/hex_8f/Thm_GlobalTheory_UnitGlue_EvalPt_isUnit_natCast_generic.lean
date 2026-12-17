@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_8f.Thm_GlobalTheory_UnitGlue_EvalPt_isUnit_natCast_generic
 -- name    : GlobalTheory.UnitGlue.EvalPt.isUnit_natCast_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:46.107996+00:00
 -- url     : https://prove2.me/theorems/208f96f0-5a29-5444-9fa2-647d07f1a906

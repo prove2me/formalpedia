@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_ba.Thm_GlobalTheory_Fc_TieOfLink_rowE_hasTie
 -- name    : GlobalTheory.Fc.TieOfLink.rowE_hasTie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:49.822478+00:00
 -- url     : https://prove2.me/theorems/a6ba8d64-7985-573c-9068-d63f6fb20e4b

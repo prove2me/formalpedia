@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6b.Thm_GlobalTheory_Heat_WtSub_isWt_inv
 -- name    : GlobalTheory.Heat.WtSub.isWt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:00.219948+00:00
 -- url     : https://prove2.me/theorems/e76bac37-36cc-55d7-9b96-7434fecc3bf4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b3.Thm_GlobalTheory_T_heatOperator_shift_div_monomial
 -- name    : GlobalTheory.T.heatOperator_shift_div_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:12.531554+00:00
 -- url     : https://prove2.me/theorems/dbb3adca-2e6f-54da-ad4a-15a327ee77a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f5.Thm_GlobalTheory_T_uniformisedTriple_abelianLocus_proper_relAmple
 -- name    : GlobalTheory.T.uniformisedTriple_abelianLocus_proper_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:04.933094+00:00
 -- url     : https://prove2.me/theorems/9af54e77-826a-5870-986f-caec0c8a970f

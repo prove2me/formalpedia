@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f5.Thm_GlobalTheory_ValFin_isAutFun_rTrans
 -- name    : GlobalTheory.ValFin.isAutFun_rTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:40.976705+00:00
 -- url     : https://prove2.me/theorems/a3f59fa0-5aab-59d2-bcd1-d585f4c3b8be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_14.Thm_GlobalTheory_UnitLocWeight_zc_eq_sum_Eop
 -- name    : GlobalTheory.UnitLocWeight.zc_eq_sum_Eop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:59.884939+00:00
 -- url     : https://prove2.me/theorems/ff14d39f-9563-5a13-9dee-c020544b74af

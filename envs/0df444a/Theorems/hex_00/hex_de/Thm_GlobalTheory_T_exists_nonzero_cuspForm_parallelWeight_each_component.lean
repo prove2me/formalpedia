@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_de.Thm_GlobalTheory_T_exists_nonzero_cuspForm_parallelWeight_each_component
 -- name    : GlobalTheory.T.exists_nonzero_cuspForm_parallelWeight_each_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:55.400709+00:00
 -- url     : https://prove2.me/theorems/00deab47-020d-5ccf-9029-b58070b0f1a2

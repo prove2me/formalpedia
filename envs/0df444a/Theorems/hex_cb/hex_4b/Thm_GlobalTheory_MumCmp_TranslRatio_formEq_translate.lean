@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4b.Thm_GlobalTheory_MumCmp_TranslRatio_formEq_translate
 -- name    : GlobalTheory.MumCmp.TranslRatio.formEq_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:39.732999+00:00
 -- url     : https://prove2.me/theorems/cb4bf9d2-5044-51b6-9461-7ea76392e22c

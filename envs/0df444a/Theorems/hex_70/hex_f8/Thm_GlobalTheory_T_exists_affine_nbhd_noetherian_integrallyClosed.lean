@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f8.Thm_GlobalTheory_T_exists_affine_nbhd_noetherian_integrallyClosed
 -- name    : GlobalTheory.T.exists_affine_nbhd_noetherian_integrallyClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:46.155619+00:00
 -- url     : https://prove2.me/theorems/70f864ff-92cc-596f-be46-2e0013f4f167

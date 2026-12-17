@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_df.Thm_GlobalTheory_Mum_exists_sec_nonzero_on_fibre
 -- name    : GlobalTheory.Mum.exists_sec_nonzero_on_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:08:26.57002+00:00
 -- url     : https://prove2.me/theorems/1fdf7ef0-04ba-524c-97fe-d3b424b32b2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1d.Thm_GlobalTheory_BoxPhase_phase_box_heis
 -- name    : GlobalTheory.BoxPhase.phase_box_heis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T22:23:00.366031+00:00
 -- url     : https://prove2.me/theorems/8a1dd4d8-1eb7-5f82-8795-051dfe7049ef

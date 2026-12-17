@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_47.Thm_GlobalTheory_UPoinc_USpread_sec
 -- name    : GlobalTheory.UPoinc.USpread.sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:53.084272+00:00
 -- url     : https://prove2.me/theorems/6a475185-9c5a-518a-9bb5-df8a510fa0d2

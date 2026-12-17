@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c4.Thm_GlobalTheory_UniStepFB_psiE_idem_entry
 -- name    : GlobalTheory.UniStepFB.psiE_idem_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:04.438396+00:00
 -- url     : https://prove2.me/theorems/a1c4d59d-c826-53d0-9aa8-26b3df30cd0a

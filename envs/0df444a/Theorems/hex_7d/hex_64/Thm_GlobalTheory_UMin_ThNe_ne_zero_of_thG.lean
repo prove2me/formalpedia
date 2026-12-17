@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_64.Thm_GlobalTheory_UMin_ThNe_ne_zero_of_thG
 -- name    : GlobalTheory.UMin.ThNe.ne_zero_of_thG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:21.327479+00:00
 -- url     : https://prove2.me/theorems/7d64b1f4-972e-5a3a-8ee3-3aa0fadf766b

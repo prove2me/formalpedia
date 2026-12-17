@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_91.Thm_GlobalTheory_T_trace_eq_zero_off_subgroup_of_selfTwist
 -- name    : GlobalTheory.T.trace_eq_zero_off_subgroup_of_selfTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:03.576995+00:00
 -- url     : https://prove2.me/theorems/2a91f87c-f5d7-539f-844b-303817e17124

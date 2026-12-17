@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4e.Thm_GlobalTheory_SiegJoin_siegelToroidalPolCharts_of_steps5
 -- name    : GlobalTheory.SiegJoin.siegelToroidalPolCharts_of_steps5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:54.117304+00:00
 -- url     : https://prove2.me/theorems/fc4e9f2b-7a01-5553-9f1a-0dbeea768a29

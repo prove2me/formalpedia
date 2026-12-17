@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_40.Thm_GlobalTheory_T_exists_open_subgroup_fix_vacuum_translates
 -- name    : GlobalTheory.T.exists_open_subgroup_fix_vacuum_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:37.39983+00:00
 -- url     : https://prove2.me/theorems/39408177-ba8d-57a8-96bc-afcca3ad4f4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0a.Thm_GlobalTheory_CompHS_exists_modif_map_of_open
 -- name    : GlobalTheory.CompHS.exists_modif_map_of_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:25:52.634823+00:00
 -- url     : https://prove2.me/theorems/590af5ee-bb88-5be3-92c1-85b62c072c01

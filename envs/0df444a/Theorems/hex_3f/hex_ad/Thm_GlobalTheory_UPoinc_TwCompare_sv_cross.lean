@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ad.Thm_GlobalTheory_UPoinc_TwCompare_sv_cross
 -- name    : GlobalTheory.UPoinc.TwCompare.sv_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:43.84982+00:00
 -- url     : https://prove2.me/theorems/3fad1063-bdc0-558f-b44b-571d838f4250

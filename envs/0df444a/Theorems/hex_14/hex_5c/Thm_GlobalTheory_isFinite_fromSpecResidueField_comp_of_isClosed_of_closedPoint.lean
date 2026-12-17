@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5c.Thm_GlobalTheory_isFinite_fromSpecResidueField_comp_of_isClosed_of_closedPoint
 -- name    : GlobalTheory.isFinite_fromSpecResidueField_comp_of_isClosed_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:41.765626+00:00
 -- url     : https://prove2.me/theorems/145c55b1-e6ab-58e3-b80a-03570a8a270c

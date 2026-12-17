@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_17.Thm_GlobalTheory_VacMoveFin_mulStep
 -- name    : GlobalTheory.VacMoveFin.mulStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:49.445704+00:00
 -- url     : https://prove2.me/theorems/371710b9-1d81-5113-975f-a2462eb6a126

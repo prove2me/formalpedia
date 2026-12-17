@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_a8.Thm_GlobalTheory_XCharComb_intAf_mul
 -- name    : GlobalTheory.XCharComb.intAf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:04.342333+00:00
 -- url     : https://prove2.me/theorems/e6a815b6-e73c-506a-9aef-96d4e98d4ed7

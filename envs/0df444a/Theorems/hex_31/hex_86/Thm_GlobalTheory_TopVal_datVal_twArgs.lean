@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_86.Thm_GlobalTheory_TopVal_datVal_twArgs
 -- name    : GlobalTheory.TopVal.datVal_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:46.106258+00:00
 -- url     : https://prove2.me/theorems/318631d5-ffcb-5630-a13a-1121e994c074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_8e.Thm_GlobalTheory_UPoinc_ExactWeight_val_value
 -- name    : GlobalTheory.UPoinc.ExactWeight.val_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:35.857386+00:00
 -- url     : https://prove2.me/theorems/a58ea6bb-e00c-55cc-bd93-98c9892082b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_47.Thm_GlobalTheory_T_adelic_iso_symm
 -- name    : GlobalTheory.T.adelic_iso_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:50.163697+00:00
 -- url     : https://prove2.me/theorems/95472c6e-02b2-502d-a403-cdc80028cfe9

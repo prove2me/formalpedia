@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7a.Thm_GlobalTheory_T_exists_period_chart_dual_riemann
 -- name    : GlobalTheory.T.exists_period_chart_dual_riemann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:56.638578+00:00
 -- url     : https://prove2.me/theorems/0f7ab875-0e19-5234-b3e0-fbbe09c968a9

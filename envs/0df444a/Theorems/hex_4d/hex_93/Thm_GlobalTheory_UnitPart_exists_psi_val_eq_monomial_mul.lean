@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_93.Thm_GlobalTheory_UnitPart_exists_psi_val_eq_monomial_mul
 -- name    : GlobalTheory.UnitPart.exists_psi_val_eq_monomial_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:10.066268+00:00
 -- url     : https://prove2.me/theorems/4d93f5e4-5f56-5c97-bdcd-71d67e531cd8

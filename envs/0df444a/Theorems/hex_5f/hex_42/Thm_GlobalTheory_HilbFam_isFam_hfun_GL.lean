@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_42.Thm_GlobalTheory_HilbFam_isFam_hfun_GL
 -- name    : GlobalTheory.HilbFam.isFam_hfun_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:43.907914+00:00
 -- url     : https://prove2.me/theorems/5f42f06d-6406-507f-9734-b60b1df1df8b

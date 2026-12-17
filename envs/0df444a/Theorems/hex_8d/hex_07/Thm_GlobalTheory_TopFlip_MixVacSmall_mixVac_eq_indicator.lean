@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_07.Thm_GlobalTheory_TopFlip_MixVacSmall_mixVac_eq_indicator
 -- name    : GlobalTheory.TopFlip.MixVacSmall.mixVac_eq_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:29.094976+00:00
 -- url     : https://prove2.me/theorems/8d07e59c-0c47-5143-8614-cafba55bd9f5

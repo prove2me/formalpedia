@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_63.Thm_GlobalTheory_cocycle_polynomial_defect
 -- name    : GlobalTheory.cocycle_polynomial_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:43.639655+00:00
 -- url     : https://prove2.me/theorems/06639cb8-06a6-54d8-bfa6-f46a99867012

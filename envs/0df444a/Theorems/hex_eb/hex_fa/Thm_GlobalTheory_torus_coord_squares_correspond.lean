@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_fa.Thm_GlobalTheory_torus_coord_squares_correspond
 -- name    : GlobalTheory.torus_coord_squares_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:11.237929+00:00
 -- url     : https://prove2.me/theorems/ebfa59c3-d5de-535b-9bb4-af1c253e5209

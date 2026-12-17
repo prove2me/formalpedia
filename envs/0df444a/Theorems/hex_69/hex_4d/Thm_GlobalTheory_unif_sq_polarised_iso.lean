@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_4d.Thm_GlobalTheory_unif_sq_polarised_iso
 -- name    : GlobalTheory.unif_sq_polarised_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:16.651482+00:00
 -- url     : https://prove2.me/theorems/694d780c-6420-58e6-9f9f-b63bfbda1317

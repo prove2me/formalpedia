@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_af.Thm_GlobalTheory_TInj_gm_spMap_unitOn_top
 -- name    : GlobalTheory.TInj.gm_spMap_unitOn_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:21.160028+00:00
 -- url     : https://prove2.me/theorems/46afef3a-4013-5754-991a-aa9bdecaff7a

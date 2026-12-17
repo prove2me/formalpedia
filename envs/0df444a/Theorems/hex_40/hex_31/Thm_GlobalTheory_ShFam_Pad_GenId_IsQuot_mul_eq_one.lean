@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_31.Thm_GlobalTheory_ShFam_Pad_GenId_IsQuot_mul_eq_one
 -- name    : GlobalTheory.ShFam.Pad.GenId.IsQuot.mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:02.511736+00:00
 -- url     : https://prove2.me/theorems/40317f5b-a39b-57d2-9fca-2bc1f7c094eb

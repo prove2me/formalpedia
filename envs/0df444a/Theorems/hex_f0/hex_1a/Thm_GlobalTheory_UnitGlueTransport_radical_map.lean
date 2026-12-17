@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_1a.Thm_GlobalTheory_UnitGlueTransport_radical_map
 -- name    : GlobalTheory.UnitGlueTransport.radical_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:04.403479+00:00
 -- url     : https://prove2.me/theorems/f01afcc9-475d-59e2-b68a-928b5d2f145a

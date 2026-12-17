@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b6.Thm_GlobalTheory_TwistEmb_exists_forms
 -- name    : GlobalTheory.TwistEmb.exists_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:05.395513+00:00
 -- url     : https://prove2.me/theorems/01b61679-62c8-508f-aaaf-8d20efdc0d6d

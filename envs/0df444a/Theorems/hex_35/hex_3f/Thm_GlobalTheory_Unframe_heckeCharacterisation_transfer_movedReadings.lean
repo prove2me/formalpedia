@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_3f.Thm_GlobalTheory_Unframe_heckeCharacterisation_transfer_movedReadings
 -- name    : GlobalTheory.Unframe.heckeCharacterisation_transfer_movedReadings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:30.528115+00:00
 -- url     : https://prove2.me/theorems/353fd595-3f67-5538-9c93-61b59d82845d

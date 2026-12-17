@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2c.Thm_GlobalTheory_mem_range_of_norm_le_one_at_points_away
 -- name    : GlobalTheory.mem_range_of_norm_le_one_at_points_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:51.09465+00:00
 -- url     : https://prove2.me/theorems/9e2c8042-bca3-5bf4-8763-7ee4ac6470e0

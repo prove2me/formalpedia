@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_23.Thm_GlobalTheory_SerRefCore_algComb_of_ratScalar
 -- name    : GlobalTheory.SerRefCore.algComb_of_ratScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:45.193586+00:00
 -- url     : https://prove2.me/theorems/ec23479a-1b90-5c8e-9107-774bf8ad103a

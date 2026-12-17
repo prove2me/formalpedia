@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_da.Thm_GlobalTheory_FamTrace_LatFwd_lattice_forward_preserves_base
 -- name    : GlobalTheory.FamTrace.LatFwd.lattice_forward_preserves_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:55.894329+00:00
 -- url     : https://prove2.me/theorems/8bda9bcd-2e46-5829-a37e-d0844e35b2bc

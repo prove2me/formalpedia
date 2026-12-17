@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_46.Thm_GlobalTheory_VacTranslateLeft_exists_open_fix_translate_source
 -- name    : GlobalTheory.VacTranslateLeft.exists_open_fix_translate_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:21.251526+00:00
 -- url     : https://prove2.me/theorems/ed464680-f2d1-53e1-beca-7c0292cfdf60

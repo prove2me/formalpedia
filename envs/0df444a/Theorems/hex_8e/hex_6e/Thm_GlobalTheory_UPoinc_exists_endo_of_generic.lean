@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6e.Thm_GlobalTheory_UPoinc_exists_endo_of_generic
 -- name    : GlobalTheory.UPoinc.exists_endo_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:21.069369+00:00
 -- url     : https://prove2.me/theorems/8e6e63e0-d492-5c88-a9a7-b997b672083c

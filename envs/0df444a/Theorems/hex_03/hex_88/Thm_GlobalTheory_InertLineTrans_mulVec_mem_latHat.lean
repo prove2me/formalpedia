@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_88.Thm_GlobalTheory_InertLineTrans_mulVec_mem_latHat
 -- name    : GlobalTheory.InertLineTrans.mulVec_mem_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:01.866695+00:00
 -- url     : https://prove2.me/theorems/0388788b-fef9-5e39-8aa9-6807423296c4

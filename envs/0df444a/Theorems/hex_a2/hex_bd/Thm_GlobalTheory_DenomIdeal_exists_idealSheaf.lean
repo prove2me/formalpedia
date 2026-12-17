@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_bd.Thm_GlobalTheory_DenomIdeal_exists_idealSheaf
 -- name    : GlobalTheory.DenomIdeal.exists_idealSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:41.541015+00:00
 -- url     : https://prove2.me/theorems/a2bd7d75-d609-5088-b365-2d9aa6fa6053

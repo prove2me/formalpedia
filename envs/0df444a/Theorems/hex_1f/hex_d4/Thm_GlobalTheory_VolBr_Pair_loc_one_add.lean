@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d4.Thm_GlobalTheory_VolBr_Pair_loc_one_add
 -- name    : GlobalTheory.VolBr.Pair.loc_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:50.37681+00:00
 -- url     : https://prove2.me/theorems/1fd4372b-0883-5bf5-8171-b7caa98c3d68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9b.Thm_GlobalTheory_T_exists_finite_extension_primes
 -- name    : GlobalTheory.T.exists_finite_extension_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:11.973437+00:00
 -- url     : https://prove2.me/theorems/a49bf783-e625-50c8-b180-481ced2fa7c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f7.Thm_QAlgorithms_Papers_Independent_Next46_P14_spir_capacityRegion
 -- name    : QAlgorithms.Papers.Independent.Next46.P14.spir_capacityRegion
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:09:20.729544+00:00
 -- url     : https://prove2.me/theorems/90f749a0-f304-479d-9eac-604f333816f4

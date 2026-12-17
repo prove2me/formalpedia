@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e3.Thm_GlobalTheory_XScov_genericPoints_XF_finite
 -- name    : GlobalTheory.XScov.genericPoints_XF_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:23.913662+00:00
 -- url     : https://prove2.me/theorems/37e36ae9-3c42-5da1-94fa-db9bfaafd851

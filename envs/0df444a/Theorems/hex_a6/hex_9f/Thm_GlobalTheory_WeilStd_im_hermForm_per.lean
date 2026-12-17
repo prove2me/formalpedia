@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9f.Thm_GlobalTheory_WeilStd_im_hermForm_per
 -- name    : GlobalTheory.WeilStd.im_hermForm_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:34.083658+00:00
 -- url     : https://prove2.me/theorems/a69ffe73-6d31-5844-95d9-167f554fb98c

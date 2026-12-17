@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_36.Thm_GlobalTheory_FieldBC_exists_field_pullback
 -- name    : GlobalTheory.FieldBC.exists_field_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:34.702369+00:00
 -- url     : https://prove2.me/theorems/e536b848-c2cd-553c-a9c5-8d713a30051d

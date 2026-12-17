@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9c.Thm_GlobalTheory_T_hasProperSmoothDualRep_of_finite_product_algebras
 -- name    : GlobalTheory.T.hasProperSmoothDualRep_of_finite_product_algebras
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:55:47.743333+00:00
 -- url     : https://prove2.me/theorems/169cbadc-9e33-5133-9750-17b8b22d7856

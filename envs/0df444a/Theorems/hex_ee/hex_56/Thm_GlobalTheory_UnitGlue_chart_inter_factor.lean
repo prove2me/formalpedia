@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_56.Thm_GlobalTheory_UnitGlue_chart_inter_factor
 -- name    : GlobalTheory.UnitGlue.chart_inter_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:46.281207+00:00
 -- url     : https://prove2.me/theorems/ee56c1d8-ecbd-5708-9c2a-f7b892ae981a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_39.Thm_GlobalTheory_RegCompare_wop_mem
 -- name    : GlobalTheory.RegCompare.wop_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:12.519748+00:00
 -- url     : https://prove2.me/theorems/3e399a5f-9329-5ed9-a022-ec0df40a97a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_f6.Thm_GlobalTheory_ZmtNbhd_exists_image_of_isOpenImmersion
 -- name    : GlobalTheory.ZmtNbhd.exists_image_of_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:23.420985+00:00
 -- url     : https://prove2.me/theorems/14f620f1-e479-54a2-b245-6ab4213b5878

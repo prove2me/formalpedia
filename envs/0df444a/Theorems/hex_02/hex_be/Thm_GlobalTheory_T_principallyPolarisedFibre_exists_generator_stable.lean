@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_be.Thm_GlobalTheory_T_principallyPolarisedFibre_exists_generator_stable
 -- name    : GlobalTheory.T.principallyPolarisedFibre_exists_generator_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:48:27.146482+00:00
 -- url     : https://prove2.me/theorems/02beb255-7684-540c-a112-f4d449e30344

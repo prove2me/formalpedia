@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_74.Thm_GlobalTheory_UnitaryEmbeddingLattice_row_ex
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.row_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:24.340817+00:00
 -- url     : https://prove2.me/theorems/8d748574-b6cf-5d05-8de5-493e9eea0274

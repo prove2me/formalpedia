@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a2.Thm_GlobalTheory_HalfARest_heisO_rest_eq
 -- name    : GlobalTheory.HalfARest.heisO_rest_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:13.902602+00:00
 -- url     : https://prove2.me/theorems/71a276be-e65a-51a2-a5eb-c80c1b7189e1

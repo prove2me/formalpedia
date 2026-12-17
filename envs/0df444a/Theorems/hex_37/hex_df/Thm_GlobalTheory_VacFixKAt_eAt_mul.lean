@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_df.Thm_GlobalTheory_VacFixKAt_eAt_mul
 -- name    : GlobalTheory.VacFixKAt.eAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:17.15267+00:00
 -- url     : https://prove2.me/theorems/37df4f32-0d31-5c9e-ab1b-efaf88f8c9e7

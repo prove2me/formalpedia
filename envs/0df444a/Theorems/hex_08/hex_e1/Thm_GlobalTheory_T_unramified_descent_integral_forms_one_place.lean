@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_e1.Thm_GlobalTheory_T_unramified_descent_integral_forms_one_place
 -- name    : GlobalTheory.T.unramified_descent_integral_forms_one_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:31.081468+00:00
 -- url     : https://prove2.me/theorems/08e133cb-7e69-54c9-9157-9ba08674f9ce

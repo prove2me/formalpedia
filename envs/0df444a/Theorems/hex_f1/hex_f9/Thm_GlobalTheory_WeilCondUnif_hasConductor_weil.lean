@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f9.Thm_GlobalTheory_WeilCondUnif_hasConductor_weil
 -- name    : GlobalTheory.WeilCondUnif.hasConductor_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:34.401025+00:00
 -- url     : https://prove2.me/theorems/f1f99f97-5223-5ea1-a561-992fb52b2d38

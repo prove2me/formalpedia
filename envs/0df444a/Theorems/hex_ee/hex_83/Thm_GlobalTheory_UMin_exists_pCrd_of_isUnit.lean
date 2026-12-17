@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_83.Thm_GlobalTheory_UMin_exists_pCrd_of_isUnit
 -- name    : GlobalTheory.UMin.exists_pCrd_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:55.596482+00:00
 -- url     : https://prove2.me/theorems/ee837a04-aa56-5e00-acb1-81e1f3fbfe45

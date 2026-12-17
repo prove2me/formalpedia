@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_30.Thm_GlobalTheory_T_kaehler_potential_locally_integrable_bound
 -- name    : GlobalTheory.T.kaehler_potential_locally_integrable_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:49.677624+00:00
 -- url     : https://prove2.me/theorems/7230fe28-9350-5ab0-b399-c055fa524865

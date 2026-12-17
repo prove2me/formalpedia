@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_70.Thm_GlobalTheory_VacComb_vacuum_isCombOf
 -- name    : GlobalTheory.VacComb.vacuum_isCombOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:11.813823+00:00
 -- url     : https://prove2.me/theorems/3b704d37-5037-5dbe-83bc-a1917916a52c

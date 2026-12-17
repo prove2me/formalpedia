@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_84.Thm_GlobalTheory_DarbImageRevB_exists_darbAlg_thO_eq_fockF
 -- name    : GlobalTheory.DarbImageRevB.exists_darbAlg_thO_eq_fockF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:11:15.054104+00:00
 -- url     : https://prove2.me/theorems/ae84ba91-ebb5-5f90-9298-904c8b1d61f4

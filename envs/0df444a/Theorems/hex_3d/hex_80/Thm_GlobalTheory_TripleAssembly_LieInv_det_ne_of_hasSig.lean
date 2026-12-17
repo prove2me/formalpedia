@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_80.Thm_GlobalTheory_TripleAssembly_LieInv_det_ne_of_hasSig
 -- name    : GlobalTheory.TripleAssembly.LieInv.det_ne_of_hasSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:01.998188+00:00
 -- url     : https://prove2.me/theorems/3d808a0e-d1e7-5850-85cb-dee380a671dc

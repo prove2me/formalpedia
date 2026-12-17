@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8f.Thm_GlobalTheory_primeIdealOf_minimal_of_coheight_eq_one
 -- name    : GlobalTheory.primeIdealOf_minimal_of_coheight_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:22.234027+00:00
 -- url     : https://prove2.me/theorems/188fdadf-4482-595d-bfe8-a010b42a78fb

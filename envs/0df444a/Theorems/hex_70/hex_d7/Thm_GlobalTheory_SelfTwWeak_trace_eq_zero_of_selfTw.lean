@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d7.Thm_GlobalTheory_SelfTwWeak_trace_eq_zero_of_selfTw
 -- name    : GlobalTheory.SelfTwWeak.trace_eq_zero_of_selfTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:31.017568+00:00
 -- url     : https://prove2.me/theorems/70d76c31-88aa-560b-8672-cb1facdbda01

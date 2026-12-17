@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3a.Thm_GlobalTheory_T_etale_completion_dvr_injective
 -- name    : GlobalTheory.T.etale_completion_dvr_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:34.842088+00:00
 -- url     : https://prove2.me/theorems/943aea28-2cf6-5bc6-9f76-a2d8cc4b9696

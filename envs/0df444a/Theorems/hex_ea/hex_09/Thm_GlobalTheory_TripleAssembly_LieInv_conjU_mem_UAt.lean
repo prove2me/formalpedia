@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_09.Thm_GlobalTheory_TripleAssembly_LieInv_conjU_mem_UAt
 -- name    : GlobalTheory.TripleAssembly.LieInv.conjU_mem_UAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:21.460739+00:00
 -- url     : https://prove2.me/theorems/ea096ad8-cfbe-5400-b9ad-4395cada7e71

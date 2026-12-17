@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_72.Thm_GlobalTheory_ZHAbLocusNonempty_abLocus_nonempty
 -- name    : GlobalTheory.ZHAbLocusNonempty.abLocus_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:46.028485+00:00
 -- url     : https://prove2.me/theorems/0a724d50-36ae-5b3d-8b55-3d8a97d78c93

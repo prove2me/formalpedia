@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e7.Thm_GlobalTheory_LatTorus_trace_eq_im
 -- name    : GlobalTheory.LatTorus.trace_eq_im
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:29.315309+00:00
 -- url     : https://prove2.me/theorems/d6e764b4-033d-546c-9a2f-cc44e9ac20f9

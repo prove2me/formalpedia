@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f6.Thm_GlobalTheory_affine_restrictions_zero_of_minimalPrimes_over
 -- name    : GlobalTheory.affine_restrictions_zero_of_minimalPrimes_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:02.139685+00:00
 -- url     : https://prove2.me/theorems/4df687cd-6f29-5afd-92fd-ac45fd0baffa

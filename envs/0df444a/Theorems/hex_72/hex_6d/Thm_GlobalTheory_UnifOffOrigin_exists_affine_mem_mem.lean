@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6d.Thm_GlobalTheory_UnifOffOrigin_exists_affine_mem_mem
 -- name    : GlobalTheory.UnifOffOrigin.exists_affine_mem_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:56.06176+00:00
 -- url     : https://prove2.me/theorems/726de73b-6246-5327-b0fc-6886159c6d86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6a.Thm_GlobalTheory_T_hasDiv_of_hasDiv_thetaSymmetricFunctionsDegreeFactorial
 -- name    : GlobalTheory.T.hasDiv_of_hasDiv_thetaSymmetricFunctionsDegreeFactorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:03:14.235675+00:00
 -- url     : https://prove2.me/theorems/c16af168-d848-57c2-91ef-1c861d1a94ec

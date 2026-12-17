@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_30.Thm_GlobalTheory_XCharComb_one_mem_intAf
 -- name    : GlobalTheory.XCharComb.one_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:05.069401+00:00
 -- url     : https://prove2.me/theorems/7b303155-edb8-5c3d-9017-dfe49caa494d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a7.Thm_GlobalTheory_T_siegel_principal_artinian_of_principal_pullback
 -- name    : GlobalTheory.T.siegel_principal_artinian_of_principal_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:42.713689+00:00
 -- url     : https://prove2.me/theorems/41a7a864-8488-50ae-ae9c-221515ceb51b

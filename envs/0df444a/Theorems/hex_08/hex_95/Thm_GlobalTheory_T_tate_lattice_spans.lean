@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_GlobalTheory_T_tate_lattice_spans
 -- name    : GlobalTheory.T.tate_lattice_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:14:21.871932+00:00
 -- url     : https://prove2.me/theorems/08956ce7-93af-5dc9-8711-8dca7387b037

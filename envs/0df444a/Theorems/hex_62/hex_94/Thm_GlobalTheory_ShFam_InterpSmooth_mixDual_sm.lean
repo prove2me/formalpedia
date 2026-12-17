@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_94.Thm_GlobalTheory_ShFam_InterpSmooth_mixDual_sm
 -- name    : GlobalTheory.ShFam.InterpSmooth.mixDual_sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:11:12.563328+00:00
 -- url     : https://prove2.me/theorems/62947148-c399-565f-8b4f-4b57de94f4f6

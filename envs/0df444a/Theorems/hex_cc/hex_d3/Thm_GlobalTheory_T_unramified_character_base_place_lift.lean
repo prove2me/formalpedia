@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d3.Thm_GlobalTheory_T_unramified_character_base_place_lift
 -- name    : GlobalTheory.T.unramified_character_base_place_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:32.980376+00:00
 -- url     : https://prove2.me/theorems/ccd35b39-401e-5a74-82e5-ffdfb376ff4d

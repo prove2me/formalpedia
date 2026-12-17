@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2c.Thm_GlobalTheory_UTau0_GenTr_val_tau
 -- name    : GlobalTheory.UTau0.GenTr.val_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:41.898559+00:00
 -- url     : https://prove2.me/theorems/142c87ac-f440-50b1-af89-8abeb4fdd404

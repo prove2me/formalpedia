@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_b4.Thm_GlobalTheory_T_lineBundleIso_of_generic_semiAbelian_completeDVR
 -- name    : GlobalTheory.T.lineBundleIso_of_generic_semiAbelian_completeDVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:32:58.891303+00:00
 -- url     : https://prove2.me/theorems/f6b4276a-7301-5415-90da-91ab89dfea94

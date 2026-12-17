@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c9.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqPure_seqHyp_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqPure.seqHyp_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:42.47058+00:00
 -- url     : https://prove2.me/theorems/32c9b2b1-555e-5e10-ac02-a18ecbe8b3f5

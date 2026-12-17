@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_2e.Thm_GlobalTheory_T_pullbackPolarizedLevelTriple_of_subring_le
 -- name    : GlobalTheory.T.pullbackPolarizedLevelTriple_of_subring_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:10.02536+00:00
 -- url     : https://prove2.me/theorems/ed2ed4b0-2a36-5a43-baf5-f9cc5512c621

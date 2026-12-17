@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7f.Thm_GlobalTheory_UnframeForms_evK_moved
 -- name    : GlobalTheory.UnframeForms.evK_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:50.033218+00:00
 -- url     : https://prove2.me/theorems/4b7f7763-35f9-55cf-9970-ea4e7da57fe9

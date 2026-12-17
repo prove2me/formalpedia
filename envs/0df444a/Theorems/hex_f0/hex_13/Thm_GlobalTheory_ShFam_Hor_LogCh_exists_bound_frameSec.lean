@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_13.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_bound_frameSec
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_bound_frameSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:22.342157+00:00
 -- url     : https://prove2.me/theorems/f01345f7-94cd-5711-a72b-56327f975689

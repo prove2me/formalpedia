@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_16.Thm_GlobalTheory_DualOpen_smallLift_of_tanLift
 -- name    : GlobalTheory.DualOpen.smallLift_of_tanLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:56.029397+00:00
 -- url     : https://prove2.me/theorems/cd162c05-17f1-5693-8825-440e454444e6

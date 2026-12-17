@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_09.Thm_CrystallinePoints_Pd_orth_of_surj
 -- name    : CrystallinePoints.Pd.orth_of_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:58:58.94079+00:00
 -- url     : https://prove2.me/theorems/7c095f40-14e7-5711-9d48-b119dd20703d

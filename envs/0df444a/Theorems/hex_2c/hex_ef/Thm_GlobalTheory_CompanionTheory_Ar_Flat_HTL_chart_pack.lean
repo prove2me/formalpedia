@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ef.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HTL_chart_pack
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HTL.chart_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:29.761569+00:00
 -- url     : https://prove2.me/theorems/2cef6b9f-475d-5ec6-85cb-557e426f908d

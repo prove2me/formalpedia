@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_33.Thm_GlobalTheory_SeriesTie_RatExpand_expands_of_isRatPhase
 -- name    : GlobalTheory.SeriesTie.RatExpand.expands_of_isRatPhase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:43:45.277734+00:00
 -- url     : https://prove2.me/theorems/2133528a-3249-5c34-8d0f-405ae19bda2b

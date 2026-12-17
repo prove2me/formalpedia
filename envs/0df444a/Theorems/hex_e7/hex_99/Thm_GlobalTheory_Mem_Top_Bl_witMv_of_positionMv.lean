@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_99.Thm_GlobalTheory_Mem_Top_Bl_witMv_of_positionMv
 -- name    : GlobalTheory.Mem.Top.Bl.witMv_of_positionMv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:27.401127+00:00
 -- url     : https://prove2.me/theorems/e79920dd-6175-5834-9b23-d00b2adfacb2

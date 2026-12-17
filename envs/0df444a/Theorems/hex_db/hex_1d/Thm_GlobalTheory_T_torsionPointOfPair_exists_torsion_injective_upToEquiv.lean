@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1d.Thm_GlobalTheory_T_torsionPointOfPair_exists_torsion_injective_upToEquiv
 -- name    : GlobalTheory.T.torsionPointOfPair_exists_torsion_injective_upToEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:12.894851+00:00
 -- url     : https://prove2.me/theorems/db1d1dbf-771c-59f9-b66a-f5dc9efb657f

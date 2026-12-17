@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_5c.Thm_GlobalTheory_VolBr_Pair_exists_rep
 -- name    : GlobalTheory.VolBr.Pair.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:22.874956+00:00
 -- url     : https://prove2.me/theorems/c45cf23a-afee-5cf6-9200-c9e55e6b6b35

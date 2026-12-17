@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_70.Thm_GlobalTheory_ClassPtReps_isReps_of_level
 -- name    : GlobalTheory.ClassPtReps.isReps_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:11:07.966131+00:00
 -- url     : https://prove2.me/theorems/397067a5-daf7-5472-a9b8-666d80ed5dab

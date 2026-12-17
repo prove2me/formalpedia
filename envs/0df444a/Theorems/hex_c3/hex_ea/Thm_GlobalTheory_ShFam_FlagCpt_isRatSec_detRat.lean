@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ea.Thm_GlobalTheory_ShFam_FlagCpt_isRatSec_detRat
 -- name    : GlobalTheory.ShFam.FlagCpt.isRatSec_detRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:06:21.208269+00:00
 -- url     : https://prove2.me/theorems/c3ea8508-953b-5edd-9d12-ee0f07f7b507

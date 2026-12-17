@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1f.Thm_GlobalTheory_FlatPlace_big_jacP
 -- name    : GlobalTheory.FlatPlace.big_jacP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:31:42.007268+00:00
 -- url     : https://prove2.me/theorems/571fb16c-8d3c-54ab-982e-d1d1bc716d5f

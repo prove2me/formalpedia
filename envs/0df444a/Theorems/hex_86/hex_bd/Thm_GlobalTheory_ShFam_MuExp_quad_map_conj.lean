@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bd.Thm_GlobalTheory_ShFam_MuExp_quad_map_conj
 -- name    : GlobalTheory.ShFam.MuExp.quad_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:45.966251+00:00
 -- url     : https://prove2.me/theorems/86bda981-02e8-597d-a266-caadf83218c4

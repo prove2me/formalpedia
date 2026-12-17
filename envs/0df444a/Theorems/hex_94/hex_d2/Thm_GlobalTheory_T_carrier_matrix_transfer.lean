@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_d2.Thm_GlobalTheory_T_carrier_matrix_transfer
 -- name    : GlobalTheory.T.carrier_matrix_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:17.026173+00:00
 -- url     : https://prove2.me/theorems/94d26543-295e-593e-a555-4187c059020b

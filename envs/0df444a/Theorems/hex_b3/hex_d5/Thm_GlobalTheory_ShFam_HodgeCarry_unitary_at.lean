@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_d5.Thm_GlobalTheory_ShFam_HodgeCarry_unitary_at
 -- name    : GlobalTheory.ShFam.HodgeCarry.unitary_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:06:40.320486+00:00
 -- url     : https://prove2.me/theorems/b3d53aa1-e3b2-5752-957e-5e9b6ea0653e

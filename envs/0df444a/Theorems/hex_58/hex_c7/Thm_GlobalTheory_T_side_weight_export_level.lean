@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c7.Thm_GlobalTheory_T_side_weight_export_level
 -- name    : GlobalTheory.T.side_weight_export_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:23.840237+00:00
 -- url     : https://prove2.me/theorems/58c75665-2a8a-5dd0-884f-ff7df04ba4f6

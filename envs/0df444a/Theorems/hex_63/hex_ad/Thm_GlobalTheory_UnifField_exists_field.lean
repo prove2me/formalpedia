@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ad.Thm_GlobalTheory_UnifField_exists_field
 -- name    : GlobalTheory.UnifField.exists_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:01.061631+00:00
 -- url     : https://prove2.me/theorems/63ad27ad-b46a-56e0-a58a-208dd72958f7

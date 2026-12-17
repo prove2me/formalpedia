@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c9.Thm_GlobalTheory_T_exists_auxiliary_metric_pullback
 -- name    : GlobalTheory.T.exists_auxiliary_metric_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:32.71376+00:00
 -- url     : https://prove2.me/theorems/cfc9b450-d324-5381-907d-729aa3de6fd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_52.Thm_GlobalTheory_T_siegPB_of_finite_etale_surjective_cover
 -- name    : GlobalTheory.T.siegPB_of_finite_etale_surjective_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:32:44.907391+00:00
 -- url     : https://prove2.me/theorems/1c526c7e-8e65-51c4-948f-b4d8e21f32b6

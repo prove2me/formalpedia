@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4c.Thm_GlobalTheory_LiftLevel_MovedClass_moved_class
 -- name    : GlobalTheory.LiftLevel.MovedClass.moved_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:51.605411+00:00
 -- url     : https://prove2.me/theorems/9e4ccfda-ebd2-5d1c-927b-b6bcbc0d0787

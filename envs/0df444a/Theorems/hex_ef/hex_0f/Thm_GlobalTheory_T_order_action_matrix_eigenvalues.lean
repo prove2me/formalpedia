@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0f.Thm_GlobalTheory_T_order_action_matrix_eigenvalues
 -- name    : GlobalTheory.T.order_action_matrix_eigenvalues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:59.25079+00:00
 -- url     : https://prove2.me/theorems/ef0fe27a-501b-58be-9ee3-d9247c1ec50b

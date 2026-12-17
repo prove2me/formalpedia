@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_27.Thm_GlobalTheory_UPel_HT_Unif_unifAt_change
 -- name    : GlobalTheory.UPel.HT.Unif.unifAt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:07.69247+00:00
 -- url     : https://prove2.me/theorems/b927c0e6-0811-5c6d-a457-7eb21e9ea2e0

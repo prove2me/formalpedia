@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ca.Thm_GlobalTheory_ThetaAgreeConv_thetaInt_wop_of_intg
 -- name    : GlobalTheory.ThetaAgreeConv.thetaInt_wop_of_intg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:44.95907+00:00
 -- url     : https://prove2.me/theorems/d5ca56fe-0c26-5e43-88bc-bbc50f112949

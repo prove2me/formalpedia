@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_76.Thm_GlobalTheory_SquareLocus_translate_mul_inv_isLocus
 -- name    : GlobalTheory.SquareLocus.translate_mul_inv_isLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:03.561572+00:00
 -- url     : https://prove2.me/theorems/9276c0ee-f21f-5c38-8443-c050f0e6137d

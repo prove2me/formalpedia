@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d8.Thm_GlobalTheory_T_ring_bound_of_deep_good
 -- name    : GlobalTheory.T.ring_bound_of_deep_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:39.321635+00:00
 -- url     : https://prove2.me/theorems/41d8274f-7db1-5790-9f55-2eedf0c70bbe

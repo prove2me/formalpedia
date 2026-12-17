@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_35.Thm_GlobalTheory_VecsLast_isSBHalf_frames
 -- name    : GlobalTheory.VecsLast.isSBHalf_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:52.763953+00:00
 -- url     : https://prove2.me/theorems/da353a52-3f8e-525e-81d6-d23a9fafc89e

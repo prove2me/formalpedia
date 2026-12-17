@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_01.Thm_GlobalTheory_T_kaehlerOneForm_eq_zero_of_uniformised_values
 -- name    : GlobalTheory.T.kaehlerOneForm_eq_zero_of_uniformised_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:31.288364+00:00
 -- url     : https://prove2.me/theorems/4a0120f7-41bb-55d4-ba62-62fbe1c0f900

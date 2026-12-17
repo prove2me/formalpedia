@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_emb_injective
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:17.220356+00:00
 -- url     : https://prove2.me/theorems/fb92f144-ce37-52f7-856e-1996e3c5a1ed

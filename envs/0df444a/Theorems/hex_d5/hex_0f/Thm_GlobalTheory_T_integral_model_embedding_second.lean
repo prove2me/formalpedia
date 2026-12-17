@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_0f.Thm_GlobalTheory_T_integral_model_embedding_second
 -- name    : GlobalTheory.T.integral_model_embedding_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:23.394477+00:00
 -- url     : https://prove2.me/theorems/d50fdcc0-6262-5546-9c13-c8d18861cddd

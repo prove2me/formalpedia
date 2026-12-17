@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6d.Thm_GlobalTheory_T_exists_injective_list_m_sq_torsion_polarisedFibre
 -- name    : GlobalTheory.T.exists_injective_list_m_sq_torsion_polarisedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:32.960313+00:00
 -- url     : https://prove2.me/theorems/336d61d9-d807-5f45-8e45-be4255c12112

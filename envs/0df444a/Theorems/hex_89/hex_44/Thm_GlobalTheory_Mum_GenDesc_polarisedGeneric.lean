@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_44.Thm_GlobalTheory_Mum_GenDesc_polarisedGeneric
 -- name    : GlobalTheory.Mum.GenDesc.polarisedGeneric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:12.748641+00:00
 -- url     : https://prove2.me/theorems/8944c126-338e-5195-9ba0-50c7672d71e7

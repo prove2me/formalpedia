@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3d.Thm_GlobalTheory_T_isTwistedThetaValue_translate_orthogonal_torsion
 -- name    : GlobalTheory.T.isTwistedThetaValue_translate_orthogonal_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:21.210379+00:00
 -- url     : https://prove2.me/theorems/183d9212-84e9-5285-bb58-79e42c50a9b5

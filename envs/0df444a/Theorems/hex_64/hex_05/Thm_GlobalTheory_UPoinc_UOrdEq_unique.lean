@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_05.Thm_GlobalTheory_UPoinc_UOrdEq_unique
 -- name    : GlobalTheory.UPoinc.UOrdEq.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:13:55.916218+00:00
 -- url     : https://prove2.me/theorems/64059faf-866a-5826-8cdc-8aa2812b1e63

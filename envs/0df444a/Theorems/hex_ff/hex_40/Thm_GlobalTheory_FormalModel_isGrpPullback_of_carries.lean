@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_40.Thm_GlobalTheory_FormalModel_isGrpPullback_of_carries
 -- name    : GlobalTheory.FormalModel.isGrpPullback_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:36.696141+00:00
 -- url     : https://prove2.me/theorems/ff40213f-82ba-56fe-a51f-f6449f08cfa5

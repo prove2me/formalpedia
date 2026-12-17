@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_2c.Thm_GlobalTheory_T_isPullback_restrict_image_of_restrict_restrict
 -- name    : GlobalTheory.T.isPullback_restrict_image_of_restrict_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:18:53.839475+00:00
 -- url     : https://prove2.me/theorems/5e2ce2dd-82e1-5e17-a182-d085ca7eccda

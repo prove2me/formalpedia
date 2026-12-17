@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e9.Thm_GlobalTheory_WittFracPlace_valuation_lt_one_of_inv_notMem
 -- name    : GlobalTheory.WittFracPlace.valuation_lt_one_of_inv_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:42.230191+00:00
 -- url     : https://prove2.me/theorems/28e91bdb-f103-5fad-b472-6cdf1693dbf8

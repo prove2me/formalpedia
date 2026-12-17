@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1f.Thm_GlobalTheory_ZariskiSections_bijective_appTop_restrict
 -- name    : GlobalTheory.ZariskiSections.bijective_appTop_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:07.693772+00:00
 -- url     : https://prove2.me/theorems/1a1fc365-bc96-51bd-b744-d7f8df8299d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f4.Thm_GlobalTheory_cutoff_chart
 -- name    : GlobalTheory.cutoff_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:39.656486+00:00
 -- url     : https://prove2.me/theorems/77f499a4-8bde-5387-b481-90eabd42e648

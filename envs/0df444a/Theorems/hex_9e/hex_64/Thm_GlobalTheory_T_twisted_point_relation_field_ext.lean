@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_64.Thm_GlobalTheory_T_twisted_point_relation_field_ext
 -- name    : GlobalTheory.T.twisted_point_relation_field_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:28.238095+00:00
 -- url     : https://prove2.me/theorems/9e64b568-77f5-561b-a048-b39dc28eb22f

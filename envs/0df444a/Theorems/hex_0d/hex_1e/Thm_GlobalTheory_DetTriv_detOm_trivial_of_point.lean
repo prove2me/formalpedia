@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_1e.Thm_GlobalTheory_DetTriv_detOm_trivial_of_point
 -- name    : GlobalTheory.DetTriv.detOm_trivial_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:06:56.243978+00:00
 -- url     : https://prove2.me/theorems/0d1e8566-5a2d-5234-8f6f-43b71bf3b238

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_59.Thm_GlobalTheory_T_ideleModule_det_diagonalUniformiser_mul
 -- name    : GlobalTheory.T.ideleModule_det_diagonalUniformiser_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:16:50.100222+00:00
 -- url     : https://prove2.me/theorems/dd59d60f-d041-51f1-8314-48ba3c9d63aa

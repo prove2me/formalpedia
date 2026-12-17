@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6e.Thm_GlobalTheory_T_spread_out_smooth_proper
 -- name    : GlobalTheory.T.spread_out_smooth_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:22:39.054835+00:00
 -- url     : https://prove2.me/theorems/8b6e8823-f4c0-554a-9b7d-f0a2678ef07e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_70.Thm_GlobalTheory_VertCoeffRing_tvE_left
 -- name    : GlobalTheory.VertCoeffRing.tvE_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:30.688081+00:00
 -- url     : https://prove2.me/theorems/6d7026ca-9b65-520f-bb04-2f2adeb86754

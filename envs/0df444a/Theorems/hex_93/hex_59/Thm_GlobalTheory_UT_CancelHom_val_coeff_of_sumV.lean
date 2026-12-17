@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_59.Thm_GlobalTheory_UT_CancelHom_val_coeff_of_sumV
 -- name    : GlobalTheory.UT.CancelHom.val_coeff_of_sumV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:28.942884+00:00
 -- url     : https://prove2.me/theorems/9359676d-478a-5928-bf8a-46a43dd656c4

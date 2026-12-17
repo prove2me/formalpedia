@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_46.Thm_GlobalTheory_T_integral_frame_residue
 -- name    : GlobalTheory.T.integral_frame_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:33.045849+00:00
 -- url     : https://prove2.me/theorems/b6463af5-c44c-5572-ac6a-e2f92a61c566

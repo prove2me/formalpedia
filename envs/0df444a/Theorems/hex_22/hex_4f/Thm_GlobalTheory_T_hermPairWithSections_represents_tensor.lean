@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_4f.Thm_GlobalTheory_T_hermPairWithSections_represents_tensor
 -- name    : GlobalTheory.T.hermPairWithSections_represents_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:03.313489+00:00
 -- url     : https://prove2.me/theorems/224f1700-c9b4-5e99-b116-f9a89ff8fd30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_37.Thm_GlobalTheory_HeatValues_core
 -- name    : GlobalTheory.HeatValues.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:10:06.395242+00:00
 -- url     : https://prove2.me/theorems/00375a18-354b-57f1-ae97-54cb6233f563

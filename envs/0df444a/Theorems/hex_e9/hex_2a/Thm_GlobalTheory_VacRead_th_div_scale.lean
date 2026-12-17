@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_2a.Thm_GlobalTheory_VacRead_th_div_scale
 -- name    : GlobalTheory.VacRead.th_div_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:54:14.484508+00:00
 -- url     : https://prove2.me/theorems/e92a9866-3093-5bc9-a72c-2e6b369cb121

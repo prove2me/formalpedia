@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ad.Thm_GlobalTheory_SeriesTie_BaseRat_ratBase
 -- name    : GlobalTheory.SeriesTie.BaseRat.ratBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:55.287209+00:00
 -- url     : https://prove2.me/theorems/e6ad4fb5-32d7-50fc-8897-f35c0317ba70

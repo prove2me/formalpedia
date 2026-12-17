@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_b3.Thm_GlobalTheory_ShFam_MetLaws_metLaws
 -- name    : GlobalTheory.ShFam.MetLaws.metLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:04:06.211259+00:00
 -- url     : https://prove2.me/theorems/27b34a84-1ca4-5af9-875d-e9084780ee84

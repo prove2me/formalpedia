@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a3.Thm_GlobalTheory_VacTransFix_fix_trans
 -- name    : GlobalTheory.VacTransFix.fix_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:10.725666+00:00
 -- url     : https://prove2.me/theorems/26a33229-c588-5a67-9fb0-b52a96cf93bf

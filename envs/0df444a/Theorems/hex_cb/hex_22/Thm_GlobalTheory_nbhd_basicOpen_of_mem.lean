@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_22.Thm_GlobalTheory_nbhd_basicOpen_of_mem
 -- name    : GlobalTheory.nbhd_basicOpen_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:41.908622+00:00
 -- url     : https://prove2.me/theorems/cb2208c8-8cd0-5af8-975e-033659877825

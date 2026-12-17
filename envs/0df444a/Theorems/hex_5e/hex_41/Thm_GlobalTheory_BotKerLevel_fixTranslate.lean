@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_41.Thm_GlobalTheory_BotKerLevel_fixTranslate
 -- name    : GlobalTheory.BotKerLevel.fixTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:22.360434+00:00
 -- url     : https://prove2.me/theorems/5e4110c7-8c38-5dd0-add8-3a439c5b5a1a

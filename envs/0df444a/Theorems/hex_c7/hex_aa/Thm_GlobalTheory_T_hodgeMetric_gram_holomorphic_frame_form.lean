@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_aa.Thm_GlobalTheory_T_hodgeMetric_gram_holomorphic_frame_form
 -- name    : GlobalTheory.T.hodgeMetric_gram_holomorphic_frame_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:32.087937+00:00
 -- url     : https://prove2.me/theorems/c7aa8e3b-5a92-5f5c-9ed4-c4c0d27ba2a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_b0.Thm_GlobalTheory_T_torsionChar_extends_divisible_level
 -- name    : GlobalTheory.T.torsionChar_extends_divisible_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:34:17.259888+00:00
 -- url     : https://prove2.me/theorems/98b08d52-c77e-5976-94f8-80d1c1e5811c

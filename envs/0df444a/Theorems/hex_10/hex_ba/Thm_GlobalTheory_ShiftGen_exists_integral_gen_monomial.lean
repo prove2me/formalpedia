@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ba.Thm_GlobalTheory_ShiftGen_exists_integral_gen_monomial
 -- name    : GlobalTheory.ShiftGen.exists_integral_gen_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:41.270947+00:00
 -- url     : https://prove2.me/theorems/10ba6624-5c1d-530b-a912-5ac2645735e9

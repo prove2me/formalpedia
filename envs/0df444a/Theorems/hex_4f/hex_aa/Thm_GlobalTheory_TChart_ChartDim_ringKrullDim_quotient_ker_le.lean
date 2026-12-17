@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_aa.Thm_GlobalTheory_TChart_ChartDim_ringKrullDim_quotient_ker_le
 -- name    : GlobalTheory.TChart.ChartDim.ringKrullDim_quotient_ker_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:01.37129+00:00
 -- url     : https://prove2.me/theorems/4faa63e6-c68c-5a2a-8608-8aa378543a26

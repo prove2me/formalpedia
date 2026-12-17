@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_28.Thm_GlobalTheory_exists_normal_finite_model_of_finite_over_open_baseChange
 -- name    : GlobalTheory.exists_normal_finite_model_of_finite_over_open_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:38.912747+00:00
 -- url     : https://prove2.me/theorems/fd285170-0f67-58bd-b57d-5060c1e34282

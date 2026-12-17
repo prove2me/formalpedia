@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5d.Thm_GlobalTheory_T_exists_cover_member_containing_fractionField_point
 -- name    : GlobalTheory.T.exists_cover_member_containing_fractionField_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:52.944191+00:00
 -- url     : https://prove2.me/theorems/175d255c-3c98-5bf1-bafb-00f9c140e175

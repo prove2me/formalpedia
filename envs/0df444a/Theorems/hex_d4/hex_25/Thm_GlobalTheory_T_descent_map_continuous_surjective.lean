@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_25.Thm_GlobalTheory_T_descent_map_continuous_surjective
 -- name    : GlobalTheory.T.descent_map_continuous_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:22.750904+00:00
 -- url     : https://prove2.me/theorems/d4258630-3b07-5277-aae2-cb35483d5d10

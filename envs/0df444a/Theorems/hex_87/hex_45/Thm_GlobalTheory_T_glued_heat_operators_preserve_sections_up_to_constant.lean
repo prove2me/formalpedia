@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_45.Thm_GlobalTheory_T_glued_heat_operators_preserve_sections_up_to_constant
 -- name    : GlobalTheory.T.glued_heat_operators_preserve_sections_up_to_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:22.279206+00:00
 -- url     : https://prove2.me/theorems/87459188-66d2-509e-8ec1-c548002d09f0

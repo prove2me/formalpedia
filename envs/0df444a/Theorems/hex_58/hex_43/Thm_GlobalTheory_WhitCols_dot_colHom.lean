@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_43.Thm_GlobalTheory_WhitCols_dot_colHom
 -- name    : GlobalTheory.WhitCols.dot_colHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:17.067489+00:00
 -- url     : https://prove2.me/theorems/5843fc60-a2d2-5014-bfa6-4090854a1ade

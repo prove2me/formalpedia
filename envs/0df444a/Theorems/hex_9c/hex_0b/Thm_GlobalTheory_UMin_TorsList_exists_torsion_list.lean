@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0b.Thm_GlobalTheory_UMin_TorsList_exists_torsion_list
 -- name    : GlobalTheory.UMin.TorsList.exists_torsion_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:56.16274+00:00
 -- url     : https://prove2.me/theorems/9c0bfe04-662e-563a-b0f5-6864b0eed11e

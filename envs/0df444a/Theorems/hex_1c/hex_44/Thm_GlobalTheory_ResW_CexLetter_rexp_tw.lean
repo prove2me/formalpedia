@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_44.Thm_GlobalTheory_ResW_CexLetter_rexp_tw
 -- name    : GlobalTheory.ResW.CexLetter.rexp_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:56:39.066631+00:00
 -- url     : https://prove2.me/theorems/1c44a08a-aaac-5a15-9745-f0ea95f15cb6

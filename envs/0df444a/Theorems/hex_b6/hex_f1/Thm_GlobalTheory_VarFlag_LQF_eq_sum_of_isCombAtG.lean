@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f1.Thm_GlobalTheory_VarFlag_LQF_eq_sum_of_isCombAtG
 -- name    : GlobalTheory.VarFlag.LQF.eq_sum_of_isCombAtG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:02.588612+00:00
 -- url     : https://prove2.me/theorems/b6f10600-7db3-5ad6-9184-84e04e3bc73b

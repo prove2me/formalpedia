@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_cc.Thm_GlobalTheory_XiSize_ord_nonneg_of_mem
 -- name    : GlobalTheory.XiSize.ord_nonneg_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:03.446475+00:00
 -- url     : https://prove2.me/theorems/e1cc174c-caaa-5ac2-a946-90d80a03e887

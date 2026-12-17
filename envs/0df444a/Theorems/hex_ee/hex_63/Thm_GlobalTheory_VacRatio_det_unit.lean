@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_63.Thm_GlobalTheory_VacRatio_det_unit
 -- name    : GlobalTheory.VacRatio.det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:00.654953+00:00
 -- url     : https://prove2.me/theorems/ee63f7bb-8307-5ac3-9280-44c3d65b36db

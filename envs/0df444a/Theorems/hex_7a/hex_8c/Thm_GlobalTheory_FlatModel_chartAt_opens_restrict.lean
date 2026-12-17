@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_8c.Thm_GlobalTheory_FlatModel_chartAt_opens_restrict
 -- name    : GlobalTheory.FlatModel.chartAt_opens_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:13.568148+00:00
 -- url     : https://prove2.me/theorems/7a8cdf49-6753-51d9-94da-c007ed1da643

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_58.Thm_GlobalTheory_DetLine_nonempty_of_geomConn
 -- name    : GlobalTheory.DetLine.nonempty_of_geomConn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:36.836425+00:00
 -- url     : https://prove2.me/theorems/2b58df94-fbab-5ca8-8c7e-806f30d97e5a

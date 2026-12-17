@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_fe.Thm_GlobalTheory_T_lift_to_prime_localization
 -- name    : GlobalTheory.T.lift_to_prime_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:08.222404+00:00
 -- url     : https://prove2.me/theorems/f3fee510-3a54-5c99-bf5b-1a6d4421e5b8

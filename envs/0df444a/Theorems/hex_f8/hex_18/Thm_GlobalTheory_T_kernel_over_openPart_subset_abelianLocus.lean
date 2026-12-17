@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_18.Thm_GlobalTheory_T_kernel_over_openPart_subset_abelianLocus
 -- name    : GlobalTheory.T.kernel_over_openPart_subset_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:45.52288+00:00
 -- url     : https://prove2.me/theorems/f818340e-4213-5cba-8119-e3f19e954991

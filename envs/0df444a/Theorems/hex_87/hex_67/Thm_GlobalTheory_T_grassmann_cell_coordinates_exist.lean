@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_67.Thm_GlobalTheory_T_grassmann_cell_coordinates_exist
 -- name    : GlobalTheory.T.grassmann_cell_coordinates_exist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:34.671568+00:00
 -- url     : https://prove2.me/theorems/8767fbbb-9a15-5c8c-90dd-febf51856e1c

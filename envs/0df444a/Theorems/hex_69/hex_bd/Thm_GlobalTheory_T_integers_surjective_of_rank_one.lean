@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bd.Thm_GlobalTheory_T_integers_surjective_of_rank_one
 -- name    : GlobalTheory.T.integers_surjective_of_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:29.149961+00:00
 -- url     : https://prove2.me/theorems/69bd2bfa-393c-5203-b99f-87fe0359aac5

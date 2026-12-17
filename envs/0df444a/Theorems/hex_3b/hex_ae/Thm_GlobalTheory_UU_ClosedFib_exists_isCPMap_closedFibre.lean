@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ae.Thm_GlobalTheory_UU_ClosedFib_exists_isCPMap_closedFibre
 -- name    : GlobalTheory.UU.ClosedFib.exists_isCPMap_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:29.94009+00:00
 -- url     : https://prove2.me/theorems/3bae2f88-203e-5090-95cd-0af21e6cbe1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d4.Thm_GlobalTheory_exists_siegPre_of_galois_descended_data
 -- name    : GlobalTheory.exists_siegPre_of_galois_descended_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:19.617308+00:00
 -- url     : https://prove2.me/theorems/d0d43d72-d197-5827-a7b3-34817ed8741d

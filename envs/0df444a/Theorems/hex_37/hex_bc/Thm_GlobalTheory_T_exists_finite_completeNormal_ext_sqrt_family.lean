@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_bc.Thm_GlobalTheory_T_exists_finite_completeNormal_ext_sqrt_family
 -- name    : GlobalTheory.T.exists_finite_completeNormal_ext_sqrt_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:17.185222+00:00
 -- url     : https://prove2.me/theorems/37bccdc4-162b-5419-97af-6a0790f8ec5b

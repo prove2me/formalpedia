@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_72.Thm_GlobalTheory_CosShift_mem_cosSet_add
 -- name    : GlobalTheory.CosShift.mem_cosSet_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:18.965735+00:00
 -- url     : https://prove2.me/theorems/98724c1e-07f2-501b-8251-85f1b0916150

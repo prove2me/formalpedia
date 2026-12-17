@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a6.Thm_GlobalTheory_WtLift_proj_wt
 -- name    : GlobalTheory.WtLift.proj_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:57.884546+00:00
 -- url     : https://prove2.me/theorems/0ea66221-96d4-51f1-bf72-4d0ca0b68c52

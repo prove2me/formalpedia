@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_94.Thm_GlobalTheory_Core_Mi_LatMatch_wShape_of_besFrame
 -- name    : GlobalTheory.Core.Mi.LatMatch.wShape_of_besFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:57:49.855588+00:00
 -- url     : https://prove2.me/theorems/8794ec67-17bb-56b1-8bc7-8369e2909467

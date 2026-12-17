@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ee.Thm_GlobalTheory_HodgeGramGen_an_coOm_inv
 -- name    : GlobalTheory.HodgeGramGen.an_coOm_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:37.866694+00:00
 -- url     : https://prove2.me/theorems/19ee9faf-dc96-535b-9e1a-5c9939e5c0ea

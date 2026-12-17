@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_PB_BMx_baseMetricExists_of_given
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.BMx.baseMetricExists_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:25.849157+00:00
 -- url     : https://prove2.me/theorems/4c7f8a8f-8564-522d-9d74-27fa31334855

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ae.Thm_GlobalTheory_UPoinc_CellCones_exists_finite_cones
 -- name    : GlobalTheory.UPoinc.CellCones.exists_finite_cones
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:10:14.508479+00:00
 -- url     : https://prove2.me/theorems/0eaec60f-7e90-521e-9561-6116b84c6497

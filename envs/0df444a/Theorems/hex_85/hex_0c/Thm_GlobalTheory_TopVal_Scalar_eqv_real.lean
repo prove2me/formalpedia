@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0c.Thm_GlobalTheory_TopVal_Scalar_eqv_real
 -- name    : GlobalTheory.TopVal.Scalar.eqv_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:16.89048+00:00
 -- url     : https://prove2.me/theorems/850c0e93-fdec-5263-8186-760343286bbc

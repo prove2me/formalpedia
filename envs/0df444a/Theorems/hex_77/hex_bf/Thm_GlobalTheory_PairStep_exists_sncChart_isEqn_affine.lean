@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_bf.Thm_GlobalTheory_PairStep_exists_sncChart_isEqn_affine
 -- name    : GlobalTheory.PairStep.exists_sncChart_isEqn_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:10.041628+00:00
 -- url     : https://prove2.me/theorems/77bf1f28-529a-5adc-b2a1-d6c41347595a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_15.Thm_GlobalTheory_ThetaSquare_exists_symmetric_square
 -- name    : GlobalTheory.ThetaSquare.exists_symmetric_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:41:50.899213+00:00
 -- url     : https://prove2.me/theorems/7d155095-30eb-51b8-9d3f-c8cff01130c2

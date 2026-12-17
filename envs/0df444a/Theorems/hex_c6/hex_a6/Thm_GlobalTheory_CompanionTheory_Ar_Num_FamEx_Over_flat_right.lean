@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_flat_right
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.flat_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:15.10874+00:00
 -- url     : https://prove2.me/theorems/c6a615ee-a448-579a-8786-ca143bbd0148

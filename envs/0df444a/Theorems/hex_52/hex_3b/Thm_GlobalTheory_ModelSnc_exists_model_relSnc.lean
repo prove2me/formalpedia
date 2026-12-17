@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_3b.Thm_GlobalTheory_ModelSnc_exists_model_relSnc
 -- name    : GlobalTheory.ModelSnc.exists_model_relSnc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:07:59.745605+00:00
 -- url     : https://prove2.me/theorems/523bbb26-133f-5f9f-8d7b-ac2ba7235ffd

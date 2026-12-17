@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_eb.Thm_GlobalTheory_T_integrable_scalar_action_multiplicityMap_values
 -- name    : GlobalTheory.T.integrable_scalar_action_multiplicityMap_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:57.05855+00:00
 -- url     : https://prove2.me/theorems/05eb4b6f-7cb8-50f6-a1b8-8feb1757971b

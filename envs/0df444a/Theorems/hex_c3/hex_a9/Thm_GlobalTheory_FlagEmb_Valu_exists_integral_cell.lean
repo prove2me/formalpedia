@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a9.Thm_GlobalTheory_FlagEmb_Valu_exists_integral_cell
 -- name    : GlobalTheory.FlagEmb.Valu.exists_integral_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:18.261097+00:00
 -- url     : https://prove2.me/theorems/c3a97548-d014-5340-b0a0-9c8cdac2f24d

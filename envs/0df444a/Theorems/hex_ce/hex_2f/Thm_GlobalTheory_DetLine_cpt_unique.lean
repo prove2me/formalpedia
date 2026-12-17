@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2f.Thm_GlobalTheory_DetLine_cpt_unique
 -- name    : GlobalTheory.DetLine.cpt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:43.042124+00:00
 -- url     : https://prove2.me/theorems/ce2f75aa-52dc-5b33-86af-62a7171a58d6

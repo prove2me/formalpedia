@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8c.Thm_GlobalTheory_ZH_RatModel_exists_isAffineOpen_noetherian_integrallyClosed
 -- name    : GlobalTheory.ZH.RatModel.exists_isAffineOpen_noetherian_integrallyClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:28.615845+00:00
 -- url     : https://prove2.me/theorems/008c80f7-11c2-53e2-a2c5-ccfd3248a67e

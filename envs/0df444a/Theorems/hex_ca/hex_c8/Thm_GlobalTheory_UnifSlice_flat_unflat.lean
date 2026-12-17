@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_c8.Thm_GlobalTheory_UnifSlice_flat_unflat
 -- name    : GlobalTheory.UnifSlice.flat_unflat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:16.315089+00:00
 -- url     : https://prove2.me/theorems/cac8ed43-2cb0-581f-92c9-8c00a3ede995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_a6.Thm_GlobalTheory_AdjCodimTwo_disc_residue_eq
 -- name    : GlobalTheory.AdjCodimTwo.disc_residue_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:04.720235+00:00
 -- url     : https://prove2.me/theorems/cba61a6a-a015-5131-b54a-5c39b4661841

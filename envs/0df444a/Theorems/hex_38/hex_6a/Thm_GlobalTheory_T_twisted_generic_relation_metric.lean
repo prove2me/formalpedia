@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6a.Thm_GlobalTheory_T_twisted_generic_relation_metric
 -- name    : GlobalTheory.T.twisted_generic_relation_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:21.551452+00:00
 -- url     : https://prove2.me/theorems/386a6815-7b4d-5fb6-aa6d-07a6b6ca2667

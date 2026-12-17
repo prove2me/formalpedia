@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_fc.Thm_GlobalTheory_UPoinc_CellCones_cong_addHom
 -- name    : GlobalTheory.UPoinc.CellCones.cong_addHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:27.94549+00:00
 -- url     : https://prove2.me/theorems/3ffcffd2-7793-5af0-a979-1d5f243298b0

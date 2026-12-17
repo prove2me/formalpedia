@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_9d.Thm_GlobalTheory_T_uniformiserOrder_eq_of_associated_stalkImage
 -- name    : GlobalTheory.T.uniformiserOrder_eq_of_associated_stalkImage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:18.188486+00:00
 -- url     : https://prove2.me/theorems/e99d6484-1418-5ba8-ada8-d85ece4ede1e

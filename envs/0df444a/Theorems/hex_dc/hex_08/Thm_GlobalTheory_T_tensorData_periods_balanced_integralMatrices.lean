@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_08.Thm_GlobalTheory_T_tensorData_periods_balanced_integralMatrices
 -- name    : GlobalTheory.T.tensorData_periods_balanced_integralMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:21.634573+00:00
 -- url     : https://prove2.me/theorems/dc087d16-432c-57f7-baf4-cd2b98dcb64f

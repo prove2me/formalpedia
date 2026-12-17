@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_f1.Thm_GlobalTheory_ShFam_GalCarry_presents_pull_comp
 -- name    : GlobalTheory.ShFam.GalCarry.presents_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:04.636483+00:00
 -- url     : https://prove2.me/theorems/3df1b547-d405-5f58-8724-f91f2e42f967

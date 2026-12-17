@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_75.Thm_GlobalTheory_exists_sec_forall_local_condition
 -- name    : GlobalTheory.exists_sec_forall_local_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:33.293527+00:00
 -- url     : https://prove2.me/theorems/f8755132-0ae5-5a44-aa70-1dad2f7c7b6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_66.Thm_GlobalTheory_TwistKerSurj_surjective_twist_kernel
 -- name    : GlobalTheory.TwistKerSurj.surjective_twist_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:55.85698+00:00
 -- url     : https://prove2.me/theorems/5b66f00c-9e0a-5239-ae16-1c339d0581e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6e.Thm_GlobalTheory_InteriorKS_mem_smul_top_of_isKS
 -- name    : GlobalTheory.InteriorKS.mem_smul_top_of_isKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:15:14.913964+00:00
 -- url     : https://prove2.me/theorems/686edeae-6b97-5565-810e-6a0e0be7de50

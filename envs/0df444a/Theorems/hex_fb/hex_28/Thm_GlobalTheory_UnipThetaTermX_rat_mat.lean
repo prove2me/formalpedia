@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_28.Thm_GlobalTheory_UnipThetaTermX_rat_mat
 -- name    : GlobalTheory.UnipThetaTermX.rat_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:24.441373+00:00
 -- url     : https://prove2.me/theorems/fb289094-82c8-52a6-840c-c6a08fce4ca5

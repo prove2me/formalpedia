@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_bb.Thm_GlobalTheory_AV_AbVar_exists_factor_abelianSubvariety
 -- name    : GlobalTheory.AV.AbVar.exists_factor_abelianSubvariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:39.595436+00:00
 -- url     : https://prove2.me/theorems/04bbc1ff-c0ec-5932-8e8d-fceddaff74aa

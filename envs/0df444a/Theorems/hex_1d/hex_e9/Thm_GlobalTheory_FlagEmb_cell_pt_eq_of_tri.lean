@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_e9.Thm_GlobalTheory_FlagEmb_cell_pt_eq_of_tri
 -- name    : GlobalTheory.FlagEmb.cell_pt_eq_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:23:54.782724+00:00
 -- url     : https://prove2.me/theorems/1de9caf9-e798-5524-87fe-7b6db00da678

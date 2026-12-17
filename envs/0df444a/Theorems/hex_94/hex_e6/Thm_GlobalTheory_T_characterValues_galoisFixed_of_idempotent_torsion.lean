@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e6.Thm_GlobalTheory_T_characterValues_galoisFixed_of_idempotent_torsion
 -- name    : GlobalTheory.T.characterValues_galoisFixed_of_idempotent_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:01.359564+00:00
 -- url     : https://prove2.me/theorems/94e6b953-c66f-5b30-86da-8114d93b4f78

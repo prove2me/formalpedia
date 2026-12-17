@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_46.Thm_GlobalTheory_VacFixPair_om_pow_eq
 -- name    : GlobalTheory.VacFixPair.om_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:26.67519+00:00
 -- url     : https://prove2.me/theorems/3a46f34b-af30-5824-ac22-061e88e21be9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cf.Thm_GlobalTheory_PELU_unifClass_eq
 -- name    : GlobalTheory.PELU.unifClass_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:55.924927+00:00
 -- url     : https://prove2.me/theorems/5dcf7aff-423a-5b36-82db-d7e83a52dec7

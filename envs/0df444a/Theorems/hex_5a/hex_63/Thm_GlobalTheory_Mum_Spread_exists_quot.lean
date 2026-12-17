@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_63.Thm_GlobalTheory_Mum_Spread_exists_quot
 -- name    : GlobalTheory.Mum.Spread.exists_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:11.390488+00:00
 -- url     : https://prove2.me/theorems/5a636eb9-76e2-5a18-b49f-b351ea01021e

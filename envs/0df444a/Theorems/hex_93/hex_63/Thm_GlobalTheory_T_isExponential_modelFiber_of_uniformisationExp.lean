@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_T_isExponential_modelFiber_of_uniformisationExp
 -- name    : GlobalTheory.T.isExponential_modelFiber_of_uniformisationExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:02.285942+00:00
 -- url     : https://prove2.me/theorems/9363280a-1cee-5b66-b972-91618e5ec777

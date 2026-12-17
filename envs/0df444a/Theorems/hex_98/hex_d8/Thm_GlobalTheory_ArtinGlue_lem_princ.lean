@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d8.Thm_GlobalTheory_ArtinGlue_lem_princ
 -- name    : GlobalTheory.ArtinGlue.lem_princ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:01.038512+00:00
 -- url     : https://prove2.me/theorems/98d8ea43-a8c9-5a07-8ea3-2208857d22b8

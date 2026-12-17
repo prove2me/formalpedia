@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9a.Thm_GlobalTheory_T_uniformisation_genericFibre_eq_siegelFibre_pullback
 -- name    : GlobalTheory.T.uniformisation_genericFibre_eq_siegelFibre_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:54.236151+00:00
 -- url     : https://prove2.me/theorems/bb9a0cc1-5803-53b7-b89a-cb9a70d644e9

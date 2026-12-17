@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_PB_BMx_gramAt_wFrame
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.BMx.gramAt_wFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:21.388501+00:00
 -- url     : https://prove2.me/theorems/6a45ceed-055d-5e1a-8b04-274731b45748

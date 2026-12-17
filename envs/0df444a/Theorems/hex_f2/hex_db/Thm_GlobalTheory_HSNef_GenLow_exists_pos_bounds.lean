@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_db.Thm_GlobalTheory_HSNef_GenLow_exists_pos_bounds
 -- name    : GlobalTheory.HSNef.GenLow.exists_pos_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:32.125192+00:00
 -- url     : https://prove2.me/theorems/f2dbd669-78ad-509e-8124-a73c406b23f5

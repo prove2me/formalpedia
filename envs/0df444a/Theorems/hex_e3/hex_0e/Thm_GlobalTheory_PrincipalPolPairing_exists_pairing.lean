@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_0e.Thm_GlobalTheory_PrincipalPolPairing_exists_pairing
 -- name    : GlobalTheory.PrincipalPolPairing.exists_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:48.438366+00:00
 -- url     : https://prove2.me/theorems/e30e02d0-f423-54c7-a757-4694a31ce465

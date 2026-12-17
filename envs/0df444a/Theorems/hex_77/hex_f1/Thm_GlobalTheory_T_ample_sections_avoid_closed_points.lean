@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f1.Thm_GlobalTheory_T_ample_sections_avoid_closed_points
 -- name    : GlobalTheory.T.ample_sections_avoid_closed_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:52.896113+00:00
 -- url     : https://prove2.me/theorems/77f1c3b9-9d01-5b84-8eb6-9cff2f1f366d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cd.Thm_GlobalTheory_lbIso_triv_pull_triv
 -- name    : GlobalTheory.lbIso_triv_pull_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:31.868404+00:00
 -- url     : https://prove2.me/theorems/08cd15da-85fb-5a33-9073-24cfe81fc3b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ff.Thm_GlobalTheory_WhitRed_map_pLoc_prod_of_mem
 -- name    : GlobalTheory.WhitRed.map_pLoc_prod_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:01.340287+00:00
 -- url     : https://prove2.me/theorems/84fff94f-8999-562c-844d-899c6e9042f9

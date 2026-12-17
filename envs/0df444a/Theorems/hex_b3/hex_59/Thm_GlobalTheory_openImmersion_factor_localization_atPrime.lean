@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_59.Thm_GlobalTheory_openImmersion_factor_localization_atPrime
 -- name    : GlobalTheory.openImmersion_factor_localization_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:11.65537+00:00
 -- url     : https://prove2.me/theorems/b3599487-32ee-5469-bbd4-78d97a02b459

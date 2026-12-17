@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0d.Thm_GlobalTheory_UnitRead_core_gen
 -- name    : GlobalTheory.UnitRead.core_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:00.982936+00:00
 -- url     : https://prove2.me/theorems/8f0d7156-0a0f-5ebf-94bf-c0e937a01cd6

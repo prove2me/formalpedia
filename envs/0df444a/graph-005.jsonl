@@ -69484,9 +69484,9 @@
 {"parent": "DepthOptQC.Synth.lemma_4", "child": "DepthOptQC_Synth_bmax", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.lemma_4", "child": "DepthOptQC_Synth_thresh", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.lemma_4", "child": "DepthOptQC_Synth_wideThresholdGateSet", "via": ["statement"]}
-{"parent": "DepthOptQC.Synth.lemma_5", "child": "DepthOptQC_Synth_amp", "via": ["statement"]}
-{"parent": "DepthOptQC.Synth.lemma_5", "child": "QAlgorithms_Defs_Basic", "via": ["statement"]}
-{"parent": "DepthOptQC.Synth.lemma_5", "child": "ShendeQSD_Synthesis_rz", "via": ["statement"]}
+{"parent": "DepthOptQC.Synth.lemma_5", "child": "DepthOptQC_Synth_amp", "via": ["solution", "statement"]}
+{"parent": "DepthOptQC.Synth.lemma_5", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
+{"parent": "DepthOptQC.Synth.lemma_5", "child": "ShendeQSD_Synthesis_rz", "via": ["solution", "statement"]}
 {"parent": "DepthOptQC.Synth.lemma_6", "child": "DepthOptQC_Synth_CleanlyApprox", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.lemma_6", "child": "DepthOptQC_Synth_LayeredCircuit", "via": ["statement"]}
 {"parent": "DepthOptQC.Synth.lemma_6", "child": "DepthOptQC_Synth_rzQ", "via": ["statement"]}

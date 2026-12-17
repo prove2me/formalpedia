@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_4d.Thm_GlobalTheory_CellEtale_normal_mvPolynomial
 -- name    : GlobalTheory.CellEtale.normal_mvPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:48.87685+00:00
 -- url     : https://prove2.me/theorems/344d16a6-ae31-5a65-b2d5-f2cd7f970f6f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_80.Thm_GlobalTheory_HeatRatioW_exists_acts
 -- name    : GlobalTheory.HeatRatioW.exists_acts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:57.902058+00:00
 -- url     : https://prove2.me/theorems/a480f13d-0b97-5cec-9b3e-19a5ad23f2de

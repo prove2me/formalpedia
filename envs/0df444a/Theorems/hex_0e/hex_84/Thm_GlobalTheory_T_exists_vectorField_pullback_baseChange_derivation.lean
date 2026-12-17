@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_84.Thm_GlobalTheory_T_exists_vectorField_pullback_baseChange_derivation
 -- name    : GlobalTheory.T.exists_vectorField_pullback_baseChange_derivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:24.421394+00:00
 -- url     : https://prove2.me/theorems/0e849029-140d-51df-9d7d-5722d387ec83

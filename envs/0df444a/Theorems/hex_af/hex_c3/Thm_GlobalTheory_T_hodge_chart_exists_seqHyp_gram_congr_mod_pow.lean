@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c3.Thm_GlobalTheory_T_hodge_chart_exists_seqHyp_gram_congr_mod_pow
 -- name    : GlobalTheory.T.hodge_chart_exists_seqHyp_gram_congr_mod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:11.751784+00:00
 -- url     : https://prove2.me/theorems/afc3543f-2e35-5e8c-a0cf-c0a1c94fb9e1

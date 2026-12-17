@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_d6.Thm_GlobalTheory_LieBase_HoloFrame_exists_holo_frame_chart
 -- name    : GlobalTheory.LieBase.HoloFrame.exists_holo_frame_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:06:40.057467+00:00
 -- url     : https://prove2.me/theorems/2ed635bb-e527-53cf-80e7-351bf980ee70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_2f.Thm_GlobalTheory_EigDivPic_exists_isQuot
 -- name    : GlobalTheory.EigDivPic.exists_isQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:17:04.752898+00:00
 -- url     : https://prove2.me/theorems/7a2fbae6-3139-5ce0-b1d6-6bd5f52839a6

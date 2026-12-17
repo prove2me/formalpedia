@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_4d.Thm_GlobalTheory_dvd_of_norm_le_of_padicComplexInt
 -- name    : GlobalTheory.dvd_of_norm_le_of_padicComplexInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:08.522278+00:00
 -- url     : https://prove2.me/theorems/ed4d4463-3504-5dce-aa62-53fd09575a2e

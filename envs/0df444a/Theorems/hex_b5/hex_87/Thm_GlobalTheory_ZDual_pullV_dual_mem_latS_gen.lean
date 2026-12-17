@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_87.Thm_GlobalTheory_ZDual_pullV_dual_mem_latS_gen
 -- name    : GlobalTheory.ZDual.pullV_dual_mem_latS_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:22.378059+00:00
 -- url     : https://prove2.me/theorems/b587a807-8870-541d-a114-06249875c49d

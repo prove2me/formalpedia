@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b2.Thm_GlobalTheory_UPel_HT_Hecke_TateQuot_comp_pow_pt
 -- name    : GlobalTheory.UPel.HT.Hecke.TateQuot.comp_pow_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:35.103044+00:00
 -- url     : https://prove2.me/theorems/efb26066-0446-5190-8e2c-1287929e06e1

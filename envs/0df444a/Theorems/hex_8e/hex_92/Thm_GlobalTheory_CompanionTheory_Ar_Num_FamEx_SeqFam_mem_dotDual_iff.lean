@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_mem_dotDual_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.mem_dotDual_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:12.192406+00:00
 -- url     : https://prove2.me/theorems/8e92d688-83c8-59bc-8f79-64b33399740e

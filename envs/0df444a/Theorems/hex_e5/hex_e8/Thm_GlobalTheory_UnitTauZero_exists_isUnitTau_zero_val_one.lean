@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_e8.Thm_GlobalTheory_UnitTauZero_exists_isUnitTau_zero_val_one
 -- name    : GlobalTheory.UnitTauZero.exists_isUnitTau_zero_val_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:10.29929+00:00
 -- url     : https://prove2.me/theorems/e5e85044-504c-51d5-a5ca-7e5c6b5face0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ce.Thm_GlobalTheory_UPoinc_USpread_same_of_uSame
 -- name    : GlobalTheory.UPoinc.USpread.same_of_uSame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:52.84058+00:00
 -- url     : https://prove2.me/theorems/c6ce5579-b23e-5517-ae58-7d01cb467d7d

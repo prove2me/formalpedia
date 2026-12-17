@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4a.Thm_GlobalTheory_UPoinc_TraitPullAct_exists_pull_univ
 -- name    : GlobalTheory.UPoinc.TraitPullAct.exists_pull_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:39.100221+00:00
 -- url     : https://prove2.me/theorems/f04a4a3f-d64f-5be0-9dba-b8d4494d4995

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_51.Thm_GlobalTheory_ShFam_MuExp_quad_nonneg
 -- name    : GlobalTheory.ShFam.MuExp.quad_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:57.379434+00:00
 -- url     : https://prove2.me/theorems/1451b814-0a99-5104-8804-2913663ba817

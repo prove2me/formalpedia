@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a2.Thm_GlobalTheory_TopVal_OneForm_row_of_btw_alt
 -- name    : GlobalTheory.TopVal.OneForm.row_of_btw_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:31.926334+00:00
 -- url     : https://prove2.me/theorems/3fa25f35-5d98-5ceb-8080-3bef4979abef

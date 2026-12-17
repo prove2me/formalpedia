@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_87.Thm_GlobalTheory_UPel_HT_OfLift_exists_objMap_comp
 -- name    : GlobalTheory.UPel.HT.OfLift.exists_objMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:38.557515+00:00
 -- url     : https://prove2.me/theorems/d387b036-8081-558c-9caa-ec73b4d5cd0b

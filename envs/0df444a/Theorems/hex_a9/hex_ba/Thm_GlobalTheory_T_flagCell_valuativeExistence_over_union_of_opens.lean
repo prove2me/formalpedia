@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ba.Thm_GlobalTheory_T_flagCell_valuativeExistence_over_union_of_opens
 -- name    : GlobalTheory.T.flagCell_valuativeExistence_over_union_of_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:37.278933+00:00
 -- url     : https://prove2.me/theorems/a9ba4989-d3bf-5dc4-aae0-763ed66b55de

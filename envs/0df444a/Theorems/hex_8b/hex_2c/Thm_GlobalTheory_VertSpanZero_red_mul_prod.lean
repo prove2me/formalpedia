@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2c.Thm_GlobalTheory_VertSpanZero_red_mul_prod
 -- name    : GlobalTheory.VertSpanZero.red_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:34.361491+00:00
 -- url     : https://prove2.me/theorems/8b2c41c2-6ee2-501c-8b5a-bdd95962c220

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_51.Thm_GlobalTheory_WeilTripleW_isHecke_div
 -- name    : GlobalTheory.WeilTripleW.isHecke_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:33.971181+00:00
 -- url     : https://prove2.me/theorems/4f51521b-ad2e-509e-bd67-6099a5bad8b4

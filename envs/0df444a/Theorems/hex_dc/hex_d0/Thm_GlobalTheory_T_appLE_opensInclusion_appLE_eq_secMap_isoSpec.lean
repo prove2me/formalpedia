@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_d0.Thm_GlobalTheory_T_appLE_opensInclusion_appLE_eq_secMap_isoSpec
 -- name    : GlobalTheory.T.appLE_opensInclusion_appLE_eq_secMap_isoSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:13:09.637419+00:00
 -- url     : https://prove2.me/theorems/dcd02bb1-9de1-5e2c-8d8d-271f2cb83932

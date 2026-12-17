@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_3a.Thm_GlobalTheory_ShFam_MuExp_mul_pow_le
 -- name    : GlobalTheory.ShFam.MuExp.mul_pow_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:30.310156+00:00
 -- url     : https://prove2.me/theorems/8c3a3e76-5084-50ea-9f7b-cbb0df93e1ac

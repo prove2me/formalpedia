@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_4b.Thm_QAlgorithms_Papers_Independent_Next46_P14_pir_comparison
 -- name    : QAlgorithms.Papers.Independent.Next46.P14.pir_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:15:09.650084+00:00
 -- url     : https://prove2.me/theorems/684b1315-5f3d-4ea0-b012-a91d03ae2bed

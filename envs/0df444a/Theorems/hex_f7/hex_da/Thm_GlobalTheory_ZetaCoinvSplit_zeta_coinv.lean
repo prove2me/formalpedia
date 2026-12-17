@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_da.Thm_GlobalTheory_ZetaCoinvSplit_zeta_coinv
 -- name    : GlobalTheory.ZetaCoinvSplit.zeta_coinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:50.297615+00:00
 -- url     : https://prove2.me/theorems/f7da25c3-54de-5889-9e96-9e6abdc974c3

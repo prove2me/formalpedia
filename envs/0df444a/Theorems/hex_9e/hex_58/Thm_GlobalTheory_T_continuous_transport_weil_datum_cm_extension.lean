@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_58.Thm_GlobalTheory_T_continuous_transport_weil_datum_cm_extension
 -- name    : GlobalTheory.T.continuous_transport_weil_datum_cm_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:11:22.98126+00:00
 -- url     : https://prove2.me/theorems/9e58af78-3764-5acf-9150-ae78d51d26b5

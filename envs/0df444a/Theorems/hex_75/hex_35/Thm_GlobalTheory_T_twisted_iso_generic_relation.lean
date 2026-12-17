@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_35.Thm_GlobalTheory_T_twisted_iso_generic_relation
 -- name    : GlobalTheory.T.twisted_iso_generic_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:28:57.848669+00:00
 -- url     : https://prove2.me/theorems/75351fba-6e1e-51d8-a6f0-788cb78d9fef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a3.Thm_GlobalTheory_T_polarisedIdempotentFactor_pullback_refinement
 -- name    : GlobalTheory.T.polarisedIdempotentFactor_pullback_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:37.728819+00:00
 -- url     : https://prove2.me/theorems/5ea33cbd-f5a9-54de-923d-aeb39d378b6b

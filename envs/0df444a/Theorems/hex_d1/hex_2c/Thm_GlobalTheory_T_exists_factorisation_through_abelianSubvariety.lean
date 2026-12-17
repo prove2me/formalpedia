@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2c.Thm_GlobalTheory_T_exists_factorisation_through_abelianSubvariety
 -- name    : GlobalTheory.T.exists_factorisation_through_abelianSubvariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:34.769486+00:00
 -- url     : https://prove2.me/theorems/d12c8b16-12d6-50e9-9f7e-dc64b9bc8f56

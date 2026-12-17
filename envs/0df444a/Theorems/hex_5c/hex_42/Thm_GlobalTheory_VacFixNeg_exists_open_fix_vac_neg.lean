@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_42.Thm_GlobalTheory_VacFixNeg_exists_open_fix_vac_neg
 -- name    : GlobalTheory.VacFixNeg.exists_open_fix_vac_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:32.785967+00:00
 -- url     : https://prove2.me/theorems/5c426843-7a3b-591c-8ad8-587c4def1e4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_25.Thm_GlobalTheory_UnfoldRows_algebraMap_comp_single
 -- name    : GlobalTheory.UnfoldRows.algebraMap_comp_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:35.272484+00:00
 -- url     : https://prove2.me/theorems/be256ffc-03a6-5cc0-9909-ca3336f9c7d5

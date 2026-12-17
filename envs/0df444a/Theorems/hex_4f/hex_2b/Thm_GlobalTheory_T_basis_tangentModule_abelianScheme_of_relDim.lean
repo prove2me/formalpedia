@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_2b.Thm_GlobalTheory_T_basis_tangentModule_abelianScheme_of_relDim
 -- name    : GlobalTheory.T.basis_tangentModule_abelianScheme_of_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:10.625494+00:00
 -- url     : https://prove2.me/theorems/4f2bfaf2-ea97-5d41-852a-72ad33ceab11

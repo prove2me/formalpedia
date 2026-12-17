@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_50.Thm_GlobalTheory_XCharComb_complId_mul
 -- name    : GlobalTheory.XCharComb.complId_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:28.296267+00:00
 -- url     : https://prove2.me/theorems/eb503adb-fcaf-532c-8d26-eba7754c9778

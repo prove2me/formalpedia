@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_79.Thm_GlobalTheory_VarFlag_tri_of_carries
 -- name    : GlobalTheory.VarFlag.tri_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:01:14.804621+00:00
 -- url     : https://prove2.me/theorems/2a790ed7-88dd-5ec5-b690-da300abfdd92

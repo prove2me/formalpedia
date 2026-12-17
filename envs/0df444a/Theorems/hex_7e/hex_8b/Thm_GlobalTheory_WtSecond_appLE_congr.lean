@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8b.Thm_GlobalTheory_WtSecond_appLE_congr
 -- name    : GlobalTheory.WtSecond.appLE_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:27.506472+00:00
 -- url     : https://prove2.me/theorems/7e8b56cd-7753-59ee-96ea-4b5f34c634ab

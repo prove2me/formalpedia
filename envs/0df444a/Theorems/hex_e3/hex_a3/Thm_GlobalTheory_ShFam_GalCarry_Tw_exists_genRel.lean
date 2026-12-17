@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a3.Thm_GlobalTheory_ShFam_GalCarry_Tw_exists_genRel
 -- name    : GlobalTheory.ShFam.GalCarry.Tw.exists_genRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:35:53.2737+00:00
 -- url     : https://prove2.me/theorems/e3a39190-4a5c-5f63-8c45-ce2e313a4bd1

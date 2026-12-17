@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f2.Thm_GlobalTheory_VarFlag_rel_baseChange
 -- name    : GlobalTheory.VarFlag.rel_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:22.845536+00:00
 -- url     : https://prove2.me/theorems/77f2d800-8b01-5b61-856f-b2a998274f50

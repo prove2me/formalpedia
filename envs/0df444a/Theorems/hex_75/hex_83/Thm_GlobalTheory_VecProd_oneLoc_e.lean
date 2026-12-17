@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_83.Thm_GlobalTheory_VecProd_oneLoc_e
 -- name    : GlobalTheory.VecProd.oneLoc_e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:02.168666+00:00
 -- url     : https://prove2.me/theorems/7583a69a-2721-55fe-b467-7b6f45ac01aa

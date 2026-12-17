@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_75.Thm_AnalyticReference_An_sum_Ioi_tele
 -- name    : AnalyticReference.An.sum_Ioi_tele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:19.85849+00:00
 -- url     : https://prove2.me/theorems/e67578ce-3e7d-5f09-964a-2402ce2d3da5

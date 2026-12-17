@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8e.Thm_GlobalTheory_Adopt_mongeAmpereIntegral_invariant_homeomorph_transport
 -- name    : GlobalTheory.Adopt.mongeAmpereIntegral_invariant_homeomorph_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:13.864386+00:00
 -- url     : https://prove2.me/theorems/8f8e7933-cbf3-5eb4-a2f4-94e4831c460d

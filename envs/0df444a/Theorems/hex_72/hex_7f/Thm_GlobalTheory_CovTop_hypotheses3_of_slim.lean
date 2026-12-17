@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_72.hex_7f.Thm_GlobalTheory_CovTop_hypotheses3_of_slim
+-- name    : GlobalTheory.CovTop.hypotheses3_of_slim
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T07:37:35.266113+00:00
+-- url     : https://prove2.me/theorems/727f9e12-45b7-5d56-85c0-af98a4f96e31
+-- title:
+--   Cov Top: hypotheses3 of slim
+-- statement:
+--   The Cov Top construction uses the hypotheses3 of slim property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/Hypotheses3OfSlim.lean#L25-L66
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/Hypotheses3OfSlim.lean#L25-L66
+
+import Mathlib
+import Definitions.hex_97.hex_5b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CubeTheorem_0981a103bc2b86e9
+import Definitions.hex_ed.hex_73.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NefProd
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_25.hex_47.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactification_bcf75bfa1b1cbe2d
+import Definitions.hex_d7.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WeylModuleSimpleClosedLowestAlcove
+import Definitions.hex_8c.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LandherrStOfHasseNormSt
+import Definitions.hex_67.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChowFormIntExistsAndChowFormExists
+import Definitions.hex_29.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SerreHolomorphicSectionsHolds
+import Definitions.hex_88.hex_4c.Def_Development_AbelianVarietyTheory_Proofs_AdelicLatticeProofs_HasseNormTheoremQuadraticExtension
+import Definitions.hex_62.hex_65.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_PrincipalPolarisationUniqueSection
+import Definitions.hex_ca.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_SemistableReductionPpavPadicField
+import Definitions.hex_0e.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalChartsOfSiegelOfForFan
+import Definitions.hex_b3.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithIntersectionCalculusOfFormMixedProjection
+import Definitions.hex_f4.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProjectionFormulaAndChernDegreeOfHeightProjectio
+import Definitions.hex_21.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefNumericsOfRiemannRoch
+import Definitions.hex_cc.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDeRhamOfDualityStatement
+import Definitions.hex_30.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GrothendieckDeformationOfLifting
+import Definitions.hex_11.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseChangeOneTmulEqZeroIff
+import Definitions.hex_2b.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TamagawaSpecialUnitaryOfSuStatement
+import Definitions.hex_21.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_AbelianVarietyTorsionCardEqPowProof
+import Definitions.hex_a3.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_Hypotheses3OfSlim
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.CovTop
+
+theorem GlobalTheory.CovTop.hypotheses3_of_slim : Slim → GlobalTheory.Published.CubeTheorem →
+    GlobalTheory.Published.ScholzeWeinsteinB ∧ Hypotheses3 ∧ GlobalTheory.CovHt.HypothesesH := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_76.Thm_GlobalTheory_ptOf_std_entries_intAtA
 -- name    : GlobalTheory.ptOf_std_entries_intAtA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:37.589738+00:00
 -- url     : https://prove2.me/theorems/1576b880-0a21-57ec-8a1b-857c1ae8bf09

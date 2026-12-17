@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d9.Thm_GlobalTheory_T_exists_torsionSection_of_torsionRationalOverFraction
 -- name    : GlobalTheory.T.exists_torsionSection_of_torsionRationalOverFraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:50.034576+00:00
 -- url     : https://prove2.me/theorems/bbd9173d-bf37-5d3c-9136-93a987762005

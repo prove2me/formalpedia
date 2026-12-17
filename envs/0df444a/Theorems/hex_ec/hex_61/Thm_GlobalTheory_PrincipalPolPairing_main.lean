@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_61.Thm_GlobalTheory_PrincipalPolPairing_main
 -- name    : GlobalTheory.PrincipalPolPairing.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:42:34.560988+00:00
 -- url     : https://prove2.me/theorems/ec615699-928a-5d6c-91dd-b29e064bc4ba

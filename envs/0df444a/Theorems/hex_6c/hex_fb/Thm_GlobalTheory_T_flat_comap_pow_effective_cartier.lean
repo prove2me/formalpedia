@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_fb.Thm_GlobalTheory_T_flat_comap_pow_effective_cartier
 -- name    : GlobalTheory.T.flat_comap_pow_effective_cartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:24.276606+00:00
 -- url     : https://prove2.me/theorems/6cfb5c72-b5e8-50b1-bcae-343f23c22231

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_5d.Thm_GlobalTheory_T_semiabelian_extension_normal_model
 -- name    : GlobalTheory.T.semiabelian_extension_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:38.543486+00:00
 -- url     : https://prove2.me/theorems/295d7521-9995-55c5-8438-181bdbd10f27

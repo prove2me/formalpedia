@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_95.Thm_GlobalTheory_UPel_HT_HeckeAd_TateTranslSys_weilIs_ev_value
 -- name    : GlobalTheory.UPel.HT.HeckeAd.TateTranslSys.weilIs_ev_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:59:55.246083+00:00
 -- url     : https://prove2.me/theorems/cd9505bb-42a7-57ec-86f5-7d0382f6a9f0

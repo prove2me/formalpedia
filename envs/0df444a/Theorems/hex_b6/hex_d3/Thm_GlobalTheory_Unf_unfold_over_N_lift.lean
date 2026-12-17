@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d3.Thm_GlobalTheory_Unf_unfold_over_N_lift
 -- name    : GlobalTheory.Unf.unfold_over_N_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:47:31.397855+00:00
 -- url     : https://prove2.me/theorems/b6d3b598-acd2-5c88-b62b-9321dce468ce

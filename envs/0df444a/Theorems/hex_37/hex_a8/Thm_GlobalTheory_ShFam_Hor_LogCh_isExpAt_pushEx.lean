@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_a8.Thm_GlobalTheory_ShFam_Hor_LogCh_isExpAt_pushEx
 -- name    : GlobalTheory.ShFam.Hor.LogCh.isExpAt_pushEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:15:32.066059+00:00
 -- url     : https://prove2.me/theorems/37a8dc2a-4005-5d87-98e3-1af6810c4563

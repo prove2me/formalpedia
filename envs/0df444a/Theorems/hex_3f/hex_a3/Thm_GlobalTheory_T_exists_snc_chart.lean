@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a3.Thm_GlobalTheory_T_exists_snc_chart
 -- name    : GlobalTheory.T.exists_snc_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:17.417532+00:00
 -- url     : https://prove2.me/theorems/3fa36545-d05b-5023-92c5-e6bce9d13519

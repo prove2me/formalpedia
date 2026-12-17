@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_08.Thm_GlobalTheory_ShFam_MuExp_Bd_mono
 -- name    : GlobalTheory.ShFam.MuExp.Bd.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:48.730489+00:00
 -- url     : https://prove2.me/theorems/7f08bde3-b020-5b3f-801c-19d7da34aae2

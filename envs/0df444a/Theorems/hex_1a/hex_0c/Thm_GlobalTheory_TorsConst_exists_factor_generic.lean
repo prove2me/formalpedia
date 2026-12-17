@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_0c.Thm_GlobalTheory_TorsConst_exists_factor_generic
 -- name    : GlobalTheory.TorsConst.exists_factor_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:45:28.260769+00:00
 -- url     : https://prove2.me/theorems/1a0c76c6-f959-5066-9fc8-861028049af1

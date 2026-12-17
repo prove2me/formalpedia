@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2d.Thm_GlobalTheory_exists_maximalIdeal_pow_le_map_maximalIdeal
 -- name    : GlobalTheory.exists_maximalIdeal_pow_le_map_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:04.650437+00:00
 -- url     : https://prove2.me/theorems/df2d6dd5-2683-58fc-b1c0-2e1a1edac29b

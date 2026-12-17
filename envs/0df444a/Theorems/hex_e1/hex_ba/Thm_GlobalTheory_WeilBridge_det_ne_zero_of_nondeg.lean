@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ba.Thm_GlobalTheory_WeilBridge_det_ne_zero_of_nondeg
 -- name    : GlobalTheory.WeilBridge.det_ne_zero_of_nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:50.148292+00:00
 -- url     : https://prove2.me/theorems/e1ba267c-2010-5e56-8871-6d1bacd4a7dd

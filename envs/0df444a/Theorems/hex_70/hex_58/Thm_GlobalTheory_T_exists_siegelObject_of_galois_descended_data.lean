@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_58.Thm_GlobalTheory_T_exists_siegelObject_of_galois_descended_data
 -- name    : GlobalTheory.T.exists_siegelObject_of_galois_descended_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:42.467907+00:00
 -- url     : https://prove2.me/theorems/7058ec27-3162-57ea-b554-ed40f2d602b3

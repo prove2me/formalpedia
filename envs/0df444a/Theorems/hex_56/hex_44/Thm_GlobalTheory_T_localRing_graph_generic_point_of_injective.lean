@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_44.Thm_GlobalTheory_T_localRing_graph_generic_point_of_injective
 -- name    : GlobalTheory.T.localRing_graph_generic_point_of_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:08.989631+00:00
 -- url     : https://prove2.me/theorems/5644d228-181d-5047-9141-675f1942e07a

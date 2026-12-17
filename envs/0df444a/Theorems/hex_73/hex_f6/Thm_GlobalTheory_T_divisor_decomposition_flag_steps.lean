@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f6.Thm_GlobalTheory_T_divisor_decomposition_flag_steps
 -- name    : GlobalTheory.T.divisor_decomposition_flag_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:49.946482+00:00
 -- url     : https://prove2.me/theorems/73f6bcd5-2566-59ab-bc3e-c6248f80b8e8

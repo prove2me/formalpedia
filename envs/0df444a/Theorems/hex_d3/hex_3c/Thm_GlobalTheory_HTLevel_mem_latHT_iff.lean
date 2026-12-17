@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_3c.Thm_GlobalTheory_HTLevel_mem_latHT_iff
 -- name    : GlobalTheory.HTLevel.mem_latHT_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:05:09.632796+00:00
 -- url     : https://prove2.me/theorems/d33cfda4-d98c-59c1-89c6-b77b40698356

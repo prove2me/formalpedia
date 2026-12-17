@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ce.Thm_PositivityTheory_PrwZar_line_bundle_pairing_second
 -- name    : PositivityTheory.PrwZar.line_bundle_pairing_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:55:43.729953+00:00
 -- url     : https://prove2.me/theorems/80ce80f0-5173-5475-86c2-abf81a9a7e9d

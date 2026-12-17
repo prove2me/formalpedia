@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5b.Thm_GlobalTheory_VarFlagLL_tri_cast
 -- name    : GlobalTheory.VarFlagLL.tri_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:42.600424+00:00
 -- url     : https://prove2.me/theorems/3f5b675a-673e-5468-a844-c0cdc5359194

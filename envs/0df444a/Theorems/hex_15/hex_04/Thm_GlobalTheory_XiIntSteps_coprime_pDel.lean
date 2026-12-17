@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_04.Thm_GlobalTheory_XiIntSteps_coprime_pDel
 -- name    : GlobalTheory.XiIntSteps.coprime_pDel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:53.377159+00:00
 -- url     : https://prove2.me/theorems/1504c998-cf22-516b-b5e9-5f812b5039be

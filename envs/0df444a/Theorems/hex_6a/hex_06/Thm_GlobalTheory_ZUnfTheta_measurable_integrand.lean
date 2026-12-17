@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_06.Thm_GlobalTheory_ZUnfTheta_measurable_integrand
 -- name    : GlobalTheory.ZUnfTheta.measurable_integrand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:52:30.956489+00:00
 -- url     : https://prove2.me/theorems/6a0675df-7ee3-5cd6-b9c5-31907673b4ea

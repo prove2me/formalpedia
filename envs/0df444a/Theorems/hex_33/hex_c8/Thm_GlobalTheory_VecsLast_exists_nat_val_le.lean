@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c8.Thm_GlobalTheory_VecsLast_exists_nat_val_le
 -- name    : GlobalTheory.VecsLast.exists_nat_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:19.375967+00:00
 -- url     : https://prove2.me/theorems/33c89fb3-bc14-5f12-ac2e-203bcd5d2dc6

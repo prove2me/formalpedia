@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_64.Thm_GlobalTheory_Poinc_Sep_LiesData_exists_data
 -- name    : GlobalTheory.Poinc.Sep.LiesData.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:46.056971+00:00
 -- url     : https://prove2.me/theorems/1264933f-b0f1-5232-b51f-1f9c247b7ae7

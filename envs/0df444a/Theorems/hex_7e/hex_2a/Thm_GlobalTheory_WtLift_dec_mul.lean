@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2a.Thm_GlobalTheory_WtLift_dec_mul
 -- name    : GlobalTheory.WtLift.dec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:09.26238+00:00
 -- url     : https://prove2.me/theorems/7e2a7318-66fc-5b16-ba23-6ac56473d76c

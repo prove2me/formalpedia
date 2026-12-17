@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_97.Thm_GlobalTheory_T_bottom_triangle_dual_algebraicity_finite_data
 -- name    : GlobalTheory.T.bottom_triangle_dual_algebraicity_finite_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:25.43268+00:00
 -- url     : https://prove2.me/theorems/7397942d-3539-5756-ad47-9d3e3bcf5469

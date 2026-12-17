@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_01.Thm_GlobalTheory_HodgeLin_ratLin_pull
 -- name    : GlobalTheory.HodgeLin.ratLin_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:27.202516+00:00
 -- url     : https://prove2.me/theorems/8c017cbf-7045-5aac-9d9f-d9f1c4362023

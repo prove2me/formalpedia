@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_df.Thm_GlobalTheory_UnifGenPoint_valR_constFn
 -- name    : GlobalTheory.UnifGenPoint.valR_constFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:07.193432+00:00
 -- url     : https://prove2.me/theorems/d4df7240-6eea-5f99-a64f-3c857aa31dfc

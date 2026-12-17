@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_21.Thm_GlobalTheory_CompanionTheory_Ar_Flat_HTL_latOn_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.HTL.latOn_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:32.593561+00:00
 -- url     : https://prove2.me/theorems/3521245c-3958-5dd8-9bf1-0aa163088dc0

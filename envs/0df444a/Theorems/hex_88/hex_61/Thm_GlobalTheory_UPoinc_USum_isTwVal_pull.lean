@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_61.Thm_GlobalTheory_UPoinc_USum_isTwVal_pull
 -- name    : GlobalTheory.UPoinc.USum.isTwVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:58.483208+00:00
 -- url     : https://prove2.me/theorems/886118c4-8bb7-58dc-bccd-ff564bc20349

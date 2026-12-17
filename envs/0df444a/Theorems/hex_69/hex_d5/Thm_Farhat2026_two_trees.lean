@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d5.Thm_Farhat2026_two_trees
 -- name    : Farhat2026.two_trees
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:16:26.59348+00:00
 -- url     : https://prove2.me/theorems/69d5e0f6-93e8-5055-a99c-a89de78ad1ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_71.Thm_GlobalTheory_SplitAway_exists_splitsFully_notMem
 -- name    : GlobalTheory.SplitAway.exists_splitsFully_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:04.962958+00:00
 -- url     : https://prove2.me/theorems/567141c4-59ef-5ac3-9799-a3f7981b8d32

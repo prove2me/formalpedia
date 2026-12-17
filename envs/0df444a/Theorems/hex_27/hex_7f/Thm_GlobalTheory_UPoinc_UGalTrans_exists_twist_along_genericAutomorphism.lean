@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7f.Thm_GlobalTheory_UPoinc_UGalTrans_exists_twist_along_genericAutomorphism
 -- name    : GlobalTheory.UPoinc.UGalTrans.exists_twist_along_genericAutomorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:27.171125+00:00
 -- url     : https://prove2.me/theorems/277f8c2f-319b-5401-ba82-74d4b023e18f

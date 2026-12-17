@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ce.Thm_GlobalTheory_cyclotomic_character_of_ringEquiv
 -- name    : GlobalTheory.cyclotomic_character_of_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:11.708271+00:00
 -- url     : https://prove2.me/theorems/dace5020-2665-5bf3-8f12-f20eb3f0776b

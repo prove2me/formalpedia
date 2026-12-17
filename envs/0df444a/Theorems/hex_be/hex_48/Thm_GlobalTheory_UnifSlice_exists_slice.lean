@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_48.Thm_GlobalTheory_UnifSlice_exists_slice
 -- name    : GlobalTheory.UnifSlice.exists_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:57:18.853789+00:00
 -- url     : https://prove2.me/theorems/be484bb8-eba3-557d-b9b3-b7724ba90b03

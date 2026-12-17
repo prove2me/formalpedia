@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_4a.Thm_GlobalTheory_ZeroAtPlaces_val_nat_lt_one
 -- name    : GlobalTheory.ZeroAtPlaces.val_nat_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:16.429354+00:00
 -- url     : https://prove2.me/theorems/cf4ae591-5ea0-5abb-8083-7945838ca2e7

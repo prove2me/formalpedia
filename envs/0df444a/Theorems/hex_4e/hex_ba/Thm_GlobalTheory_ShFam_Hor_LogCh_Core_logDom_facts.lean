@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ba.Thm_GlobalTheory_ShFam_Hor_LogCh_Core_logDom_facts
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Core.logDom_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:29.779675+00:00
 -- url     : https://prove2.me/theorems/4ebae306-daac-5f41-9de0-2ef65a9f895a

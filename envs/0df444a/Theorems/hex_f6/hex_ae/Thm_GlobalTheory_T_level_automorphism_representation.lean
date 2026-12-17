@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ae.Thm_GlobalTheory_T_level_automorphism_representation
 -- name    : GlobalTheory.T.level_automorphism_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:47.655149+00:00
 -- url     : https://prove2.me/theorems/f6ae48d7-7329-5522-a0d7-3ff0a502f188

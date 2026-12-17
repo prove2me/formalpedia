@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_d3.Thm_GlobalTheory_Fam_MemberSizes_ties_at
 -- name    : GlobalTheory.Fam.MemberSizes.ties_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:38.837578+00:00
 -- url     : https://prove2.me/theorems/01d3a747-6a79-52f6-b04c-0eef6088b70e

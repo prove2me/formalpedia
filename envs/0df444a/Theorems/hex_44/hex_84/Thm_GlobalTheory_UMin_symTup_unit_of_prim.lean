@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_84.Thm_GlobalTheory_UMin_symTup_unit_of_prim
 -- name    : GlobalTheory.UMin.symTup_unit_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:31.687628+00:00
 -- url     : https://prove2.me/theorems/4484a0f3-0ede-5ee0-829f-2658caa9e016

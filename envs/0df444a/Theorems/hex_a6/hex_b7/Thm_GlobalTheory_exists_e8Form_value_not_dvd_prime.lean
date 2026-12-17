@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b7.Thm_GlobalTheory_exists_e8Form_value_not_dvd_prime
 -- name    : GlobalTheory.exists_e8Form_value_not_dvd_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:53.419787+00:00
 -- url     : https://prove2.me/theorems/a6b7bb45-31e6-5f5d-af32-18761f352135

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e2.Thm_GlobalTheory_exists_oAct_extend_dedekindModel
 -- name    : GlobalTheory.exists_oAct_extend_dedekindModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:46.088557+00:00
 -- url     : https://prove2.me/theorems/66e299ff-df62-537d-a036-458aca8efb3f

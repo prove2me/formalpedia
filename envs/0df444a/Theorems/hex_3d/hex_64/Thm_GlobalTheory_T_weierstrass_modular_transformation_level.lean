@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_64.Thm_GlobalTheory_T_weierstrass_modular_transformation_level
 -- name    : GlobalTheory.T.weierstrass_modular_transformation_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:43.872478+00:00
 -- url     : https://prove2.me/theorems/3d64907c-6437-5fdb-b185-d1c30e701b4c

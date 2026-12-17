@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_94.Thm_PositivityTheory_PrwZar_line_bundle_pairing_zeroth
 -- name    : PositivityTheory.PrwZar.line_bundle_pairing_zeroth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:48.941995+00:00
 -- url     : https://prove2.me/theorems/8f94189f-8d5d-5e0a-b300-3dd6afbc87a7

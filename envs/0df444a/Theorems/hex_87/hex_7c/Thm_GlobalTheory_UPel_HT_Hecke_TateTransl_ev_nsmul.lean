@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7c.Thm_GlobalTheory_UPel_HT_Hecke_TateTransl_ev_nsmul
 -- name    : GlobalTheory.UPel.HT.Hecke.TateTransl.ev_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:06.314562+00:00
 -- url     : https://prove2.me/theorems/877c7f29-46b2-5f5f-b531-82553bf4fb5e

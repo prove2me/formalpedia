@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_37.Thm_GlobalTheory_VacLine_mem_thSp_of_lift
 -- name    : GlobalTheory.VacLine.mem_thSp_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:48.953972+00:00
 -- url     : https://prove2.me/theorems/6037b4c3-b8c6-59ab-9c03-6482dd27314f

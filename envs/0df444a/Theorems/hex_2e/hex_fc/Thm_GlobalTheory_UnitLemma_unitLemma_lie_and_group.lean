@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_fc.Thm_GlobalTheory_UnitLemma_unitLemma_lie_and_group
 -- name    : GlobalTheory.UnitLemma.unitLemma_lie_and_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:37.310512+00:00
 -- url     : https://prove2.me/theorems/2efc2485-80ec-57a3-8bbf-55d9be5babe2

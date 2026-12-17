@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_eb.Thm_GlobalTheory_UPel_HT_comp_actN_nsmul
 -- name    : GlobalTheory.UPel.HT.comp_actN_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:58.371618+00:00
 -- url     : https://prove2.me/theorems/faeb36fb-03c6-56b3-b1db-d88bdee9fd55

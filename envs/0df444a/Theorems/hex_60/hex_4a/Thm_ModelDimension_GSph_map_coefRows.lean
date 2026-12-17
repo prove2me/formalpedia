@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_4a.Thm_ModelDimension_GSph_map_coefRows
 -- name    : ModelDimension.GSph.map_coefRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:40.65087+00:00
 -- url     : https://prove2.me/theorems/604a729e-de0e-55ab-a48a-0d1335859794

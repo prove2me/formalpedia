@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6f.Thm_GlobalTheory_UPoinc_ExactWeight_pull_term
 -- name    : GlobalTheory.UPoinc.ExactWeight.pull_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:28.094584+00:00
 -- url     : https://prove2.me/theorems/5a6f3fff-f893-5e75-9ea4-b81ad39848be

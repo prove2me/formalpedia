@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_74.Thm_GlobalTheory_VacLine_fock_real_entire
 -- name    : GlobalTheory.VacLine.fock_real_entire
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:54.664483+00:00
 -- url     : https://prove2.me/theorems/86741b77-e0d0-509b-b5f3-e8ebf2308204

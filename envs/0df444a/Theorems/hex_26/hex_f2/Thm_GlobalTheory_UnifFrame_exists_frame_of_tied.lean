@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_f2.Thm_GlobalTheory_UnifFrame_exists_frame_of_tied
 -- name    : GlobalTheory.UnifFrame.exists_frame_of_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:59.552334+00:00
 -- url     : https://prove2.me/theorems/26f2c9a3-c4cb-5042-9ffd-4c64a5a791fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_02.Thm_GlobalTheory_T_chernForms_frame_independent_closed
 -- name    : GlobalTheory.T.chernForms_frame_independent_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:11.162861+00:00
 -- url     : https://prove2.me/theorems/c602b52a-20bb-58ed-93df-5bb7e9435cf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8a.Thm_GlobalTheory_WhitCols_avg_eq_setIntegral
 -- name    : GlobalTheory.WhitCols.avg_eq_setIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:44.314916+00:00
 -- url     : https://prove2.me/theorems/b18a84b2-94df-588a-8422-fc61773d6a31

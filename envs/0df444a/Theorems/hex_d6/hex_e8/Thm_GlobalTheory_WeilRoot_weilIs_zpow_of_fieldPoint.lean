@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e8.Thm_GlobalTheory_WeilRoot_weilIs_zpow_of_fieldPoint
 -- name    : GlobalTheory.WeilRoot.weilIs_zpow_of_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:55.037969+00:00
 -- url     : https://prove2.me/theorems/d6e85b46-4f0c-508d-a397-749db1ae65ae

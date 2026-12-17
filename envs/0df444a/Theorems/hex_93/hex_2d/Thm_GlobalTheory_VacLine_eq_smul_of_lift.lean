@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_2d.Thm_GlobalTheory_VacLine_eq_smul_of_lift
 -- name    : GlobalTheory.VacLine.eq_smul_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:55.642043+00:00
 -- url     : https://prove2.me/theorems/932d66b2-243d-5224-8d50-4127b2bee5fe

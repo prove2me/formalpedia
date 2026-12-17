@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_68.Thm_GlobalTheory_UnitPartPt_vgen_isGen
 -- name    : GlobalTheory.UnitPartPt.vgen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:27.54407+00:00
 -- url     : https://prove2.me/theorems/b368447f-9acd-5e09-b178-4c8573d43717

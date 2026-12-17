@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dd.Thm_GlobalTheory_VacComb_eq_zero_of_isHalf_zero
 -- name    : GlobalTheory.VacComb.eq_zero_of_isHalf_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:24.252556+00:00
 -- url     : https://prove2.me/theorems/34dd5210-20c0-56c5-ae39-d9a42344fc4b

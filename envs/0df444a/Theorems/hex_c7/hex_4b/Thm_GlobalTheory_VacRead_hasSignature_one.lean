@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4b.Thm_GlobalTheory_VacRead_hasSignature_one
 -- name    : GlobalTheory.VacRead.hasSignature_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:06.364482+00:00
 -- url     : https://prove2.me/theorems/c74b648d-b2c5-566d-b81d-737542ed220b

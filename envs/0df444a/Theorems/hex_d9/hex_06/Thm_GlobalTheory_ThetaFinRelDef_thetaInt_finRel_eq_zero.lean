@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_06.Thm_GlobalTheory_ThetaFinRelDef_thetaInt_finRel_eq_zero
 -- name    : GlobalTheory.ThetaFinRelDef.thetaInt_finRel_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:50.662572+00:00
 -- url     : https://prove2.me/theorems/d9066bc1-cd39-55f7-b1b7-bee172e08ff9

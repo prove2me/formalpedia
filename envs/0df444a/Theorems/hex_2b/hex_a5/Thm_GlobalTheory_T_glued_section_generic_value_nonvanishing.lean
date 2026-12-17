@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a5.Thm_GlobalTheory_T_glued_section_generic_value_nonvanishing
 -- name    : GlobalTheory.T.glued_section_generic_value_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:26.90241+00:00
 -- url     : https://prove2.me/theorems/2ba554a2-ab37-50fb-8583-cc792d12c907

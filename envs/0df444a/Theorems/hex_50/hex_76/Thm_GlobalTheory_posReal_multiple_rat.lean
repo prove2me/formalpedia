@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_76.Thm_GlobalTheory_posReal_multiple_rat
 -- name    : GlobalTheory.posReal_multiple_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:24.348991+00:00
 -- url     : https://prove2.me/theorems/5076fd21-0383-554f-a270-e885e18cc1c2

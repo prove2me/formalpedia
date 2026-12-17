@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1b.Thm_GlobalTheory_VacInertMove_mul_mem_inertInt
 -- name    : GlobalTheory.VacInertMove.mul_mem_inertInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:02.01255+00:00
 -- url     : https://prove2.me/theorems/301b41cf-431a-52b5-bec4-4e5a6450e9d1

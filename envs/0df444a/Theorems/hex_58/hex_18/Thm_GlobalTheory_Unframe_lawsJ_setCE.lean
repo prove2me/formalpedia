@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_18.Thm_GlobalTheory_Unframe_lawsJ_setCE
 -- name    : GlobalTheory.Unframe.lawsJ_setCE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:21.285181+00:00
 -- url     : https://prove2.me/theorems/5818c281-e5bf-58d6-a599-30f6b1020f5c

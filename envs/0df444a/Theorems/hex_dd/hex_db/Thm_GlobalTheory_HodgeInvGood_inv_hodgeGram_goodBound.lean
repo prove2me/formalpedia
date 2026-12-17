@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_db.Thm_GlobalTheory_HodgeInvGood_inv_hodgeGram_goodBound
 -- name    : GlobalTheory.HodgeInvGood.inv_hodgeGram_goodBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:15:57.729964+00:00
 -- url     : https://prove2.me/theorems/dddbe39d-3634-5581-9d4d-46d242c8f8f2

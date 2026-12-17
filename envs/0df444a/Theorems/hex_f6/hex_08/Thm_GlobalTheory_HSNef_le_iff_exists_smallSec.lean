@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_08.Thm_GlobalTheory_HSNef_le_iff_exists_smallSec
 -- name    : GlobalTheory.HSNef.le_iff_exists_smallSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:12.671524+00:00
 -- url     : https://prove2.me/theorems/f608c425-e294-5678-8f24-fb7e200ce426

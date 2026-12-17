@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_03.Thm_GlobalTheory_LogBasis_exists_logDer_basis_of_snc
 -- name    : GlobalTheory.LogBasis.exists_logDer_basis_of_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:29:38.036493+00:00
 -- url     : https://prove2.me/theorems/b503da47-781f-5ac1-8991-7477babebad2

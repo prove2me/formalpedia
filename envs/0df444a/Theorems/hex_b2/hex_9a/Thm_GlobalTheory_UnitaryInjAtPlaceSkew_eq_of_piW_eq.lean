@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_9a.Thm_GlobalTheory_UnitaryInjAtPlaceSkew_eq_of_piW_eq
 -- name    : GlobalTheory.UnitaryInjAtPlaceSkew.eq_of_piW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:53.642514+00:00
 -- url     : https://prove2.me/theorems/b29ad3dc-53c4-58c8-a687-e06596b7813c

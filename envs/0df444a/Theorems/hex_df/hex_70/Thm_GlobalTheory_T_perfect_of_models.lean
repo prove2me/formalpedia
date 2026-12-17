@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_70.Thm_GlobalTheory_T_perfect_of_models
 -- name    : GlobalTheory.T.perfect_of_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:25.081788+00:00
 -- url     : https://prove2.me/theorems/df706c2e-38b6-56ce-89f0-77f50badea03

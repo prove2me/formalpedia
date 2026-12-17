@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_9e.Thm_GlobalTheory_T_semilinear_filtration_base_change
 -- name    : GlobalTheory.T.semilinear_filtration_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:35.560497+00:00
 -- url     : https://prove2.me/theorems/a99e89aa-fe4c-50b0-a44d-2d7daf6e4ac7

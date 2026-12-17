@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fa.Thm_GlobalTheory_UPel_HT_unifCls_lift
 -- name    : GlobalTheory.UPel.HT.unifCls_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:40.017637+00:00
 -- url     : https://prove2.me/theorems/c1fab506-32cc-5d72-8158-094feebffa2d

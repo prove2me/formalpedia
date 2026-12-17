@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_12.Thm_GlobalTheory_T_polynomial_growth_matrix_mul_bounded_vectors
 -- name    : GlobalTheory.T.polynomial_growth_matrix_mul_bounded_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:35.931906+00:00
 -- url     : https://prove2.me/theorems/85129717-0870-5602-9553-606594003cc9

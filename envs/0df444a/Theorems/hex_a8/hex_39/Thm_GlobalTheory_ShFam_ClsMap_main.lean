@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_39.Thm_GlobalTheory_ShFam_ClsMap_main
 -- name    : GlobalTheory.ShFam.ClsMap.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:15.950752+00:00
 -- url     : https://prove2.me/theorems/a8392bdf-d774-514c-bb10-3ba6d81be220

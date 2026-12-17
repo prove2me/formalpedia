@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_00.Thm_GlobalTheory_DarbImage_map_eq
 -- name    : GlobalTheory.DarbImage.map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:14.368291+00:00
 -- url     : https://prove2.me/theorems/3c0064b3-3b77-5cc4-b8c0-7e1823a4352a

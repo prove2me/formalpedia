@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5b.Thm_GlobalTheory_exists_tau_onOpen
 -- name    : GlobalTheory.exists_tau_onOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:24.330188+00:00
 -- url     : https://prove2.me/theorems/655bcc53-1511-57fc-9c82-de03de37ee1d

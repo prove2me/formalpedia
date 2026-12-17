@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_0a.Thm_GlobalTheory_UnipHermRatInv_incM_mul_mul_transpose
 -- name    : GlobalTheory.UnipHermRatInv.incM_mul_mul_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:17.456775+00:00
 -- url     : https://prove2.me/theorems/3d0a9fb4-204c-5626-aa76-f3b7a6a90d70

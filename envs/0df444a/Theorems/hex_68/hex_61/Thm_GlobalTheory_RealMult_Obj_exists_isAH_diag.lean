@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_61.Thm_GlobalTheory_RealMult_Obj_exists_isAH_diag
 -- name    : GlobalTheory.RealMult.Obj.exists_isAH_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:20.497719+00:00
 -- url     : https://prove2.me/theorems/68610a2e-3e7c-5bb5-9a96-8eb9412fb24a

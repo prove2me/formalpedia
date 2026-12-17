@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_53.Thm_GlobalTheory_ChernReg_ExphOn_short_vectors_near_base
 -- name    : GlobalTheory.ChernReg.ExphOn.short_vectors_near_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:40.663715+00:00
 -- url     : https://prove2.me/theorems/5c53eb51-8fba-5971-be73-4dfaee77af7f

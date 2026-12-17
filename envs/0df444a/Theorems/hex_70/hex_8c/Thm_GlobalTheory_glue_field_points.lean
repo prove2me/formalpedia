@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8c.Thm_GlobalTheory_glue_field_points
 -- name    : GlobalTheory.glue_field_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:15.96948+00:00
 -- url     : https://prove2.me/theorems/708c1c3e-1201-581f-87b7-ae3c3c2a5c1c

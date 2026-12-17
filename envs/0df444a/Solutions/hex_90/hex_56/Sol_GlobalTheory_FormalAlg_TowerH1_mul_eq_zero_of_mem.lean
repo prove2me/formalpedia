@@ -1,0 +1,54 @@
+-- Prove2me | solution 1 for GlobalTheory.FormalAlg.TowerH1.mul_eq_zero_of_mem
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T04:06:42.855909+00:00
+-- url     : https://prove2.me/submissions/255c32ed-cd6b-494a-98a8-5c8c142e8d0d
+
+import Mathlib
+import Definitions.hex_a7.hex_04.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BaseIdealIdeal
+import Definitions.hex_1e.hex_38.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ProjectiveNotIsUnit
+import Definitions.hex_a6.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsProjectiveAlgebraisationFormalCompleteLoca
+import Definitions.hex_57.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_ExistsAwayFracOfMemHomLoc
+import Definitions.hex_e7.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHomogeneousFormOfOverlapIdealPowThickeningStatement
+import Definitions.hex_7e.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousFormKilledByPowerOfTripleChartProductStatement
+import Definitions.hex_a6.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftedRatiosEvalIdealMulEqZeroSuccStatement
+import Definitions.hex_ec.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomogeneousFormChartChangeCoeffIdealPowStatement
+import Definitions.hex_ba.hex_f3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThickeningTowerLiftedRatiosProjectiveRelationsStatement
+import Definitions.hex_42.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformSerreVanishingCechCocyclesStatement
+import Definitions.hex_0c.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThickeningTowerCechH1Uniform
+import Theorems.hex_60.hex_64.Thm_GlobalTheory_FormalAlg_TowerH1_cst_eq_zero
+import Theorems.hex_d9.hex_ea.Thm_GlobalTheory_Serre_Lie_map_mul
+import Theorems.hex_10.hex_a4.Thm_ReciprocityTheory_L2DbarEstimates_Y_hy
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.AbLaw GlobalTheory.FormalAlg GlobalTheory.Degen.FormalEmb
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.FormalAlg GlobalTheory.FormalAlg.TowerH1
+variable {R : Type} [CommRing R] {I : Ideal R}
+  {Y : ∀ e : ℕ, Over (Spec (CommRingCat.of (R ⧸ I ^ (e + 1))))}
+namespace GlobalTheory.FormalAlg.TowerH1
+theorem _root_.solution (e : ℕ) (V : (Y e).left.Opens) {x y : Γ((Y e).left, V)}
+    (hx : x ∈ towerIdeal Y e I V) (hy : y ∈ towerIdeal Y e (I ^ e) V) : x * y = 0 := by
+  have h : x * y ∈ towerIdeal Y e (I ^ (e + 1)) V := by
+    have h0 := Ideal.mul_mem_mul hx hy
+    unfold towerIdeal at h0 ⊢
+    rw [← Ideal.map_mul, ← pow_succ'] at h0
+    exact h0
+  have hb : towerIdeal Y e (I ^ (e + 1)) V = ⊥ := by
+    unfold towerIdeal
+    rw [Ideal.map_eq_bot_iff_le_ker]
+    intro a ha
+    exact cst_eq_zero e V ha
+  rw [hb] at h
+  exact h
+end GlobalTheory.FormalAlg.TowerH1

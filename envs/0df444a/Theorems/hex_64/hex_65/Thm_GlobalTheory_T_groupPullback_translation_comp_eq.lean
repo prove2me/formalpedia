@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_65.Thm_GlobalTheory_T_groupPullback_translation_comp_eq
 -- name    : GlobalTheory.T.groupPullback_translation_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:03.540669+00:00
 -- url     : https://prove2.me/theorems/6465a7dc-df7b-57d8-b202-f08cfc779044

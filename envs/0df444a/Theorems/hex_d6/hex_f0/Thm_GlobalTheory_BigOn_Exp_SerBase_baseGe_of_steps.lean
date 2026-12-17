@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f0.Thm_GlobalTheory_BigOn_Exp_SerBase_baseGe_of_steps
 -- name    : GlobalTheory.BigOn.Exp.SerBase.baseGe_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:04.085265+00:00
 -- url     : https://prove2.me/theorems/d6f0f1ce-b27a-5f0e-8b57-1af1c5dc6752

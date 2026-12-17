@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b2.Thm_GlobalTheory_T_exists_denominatorIdealSheaf_principalising_family
 -- name    : GlobalTheory.T.exists_denominatorIdealSheaf_principalising_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:16.069717+00:00
 -- url     : https://prove2.me/theorems/8ab2bcd5-0aa7-53b1-afd6-109fe29ee080

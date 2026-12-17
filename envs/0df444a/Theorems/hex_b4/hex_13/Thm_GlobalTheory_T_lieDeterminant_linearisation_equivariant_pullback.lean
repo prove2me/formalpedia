@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_13.Thm_GlobalTheory_T_lieDeterminant_linearisation_equivariant_pullback
 -- name    : GlobalTheory.T.lieDeterminant_linearisation_equivariant_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:23:30.067956+00:00
 -- url     : https://prove2.me/theorems/b413c13d-d10d-567a-b440-c46ee0245b90

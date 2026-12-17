@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_42.Thm_GlobalTheory_MovedJet_om_pureTensorO_vac
 -- name    : GlobalTheory.MovedJet.om_pureTensorO_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:24:39.84812+00:00
 -- url     : https://prove2.me/theorems/d3428bd8-a3cf-5b9f-83d2-21736d04bcb3

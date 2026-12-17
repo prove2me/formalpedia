@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ef.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_OnLie_vV_sub_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.OnLie.vV_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:06:07.587433+00:00
 -- url     : https://prove2.me/theorems/0def8566-bdb2-599f-b9e1-de5d23b80531

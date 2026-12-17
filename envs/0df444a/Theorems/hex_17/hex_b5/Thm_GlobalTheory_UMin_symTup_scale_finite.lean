@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b5.Thm_GlobalTheory_UMin_symTup_scale_finite
 -- name    : GlobalTheory.UMin.symTup_scale_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:43.565036+00:00
 -- url     : https://prove2.me/theorems/17b5fb0e-1448-5d65-9acd-a9ac35b222e9

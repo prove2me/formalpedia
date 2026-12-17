@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b1.Thm_GlobalTheory_ShFam_Pad_IsGenId_unique
 -- name    : GlobalTheory.ShFam.Pad.IsGenId.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:30.977631+00:00
 -- url     : https://prove2.me/theorems/63b185dc-51a9-5148-a3b5-f8d8fe9c026b

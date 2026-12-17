@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_67.Thm_GlobalTheory_HTMap_hodgeTate_map
 -- name    : GlobalTheory.HTMap.hodgeTate_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:56:43.43263+00:00
 -- url     : https://prove2.me/theorems/a8671884-8b27-5bd8-ad16-be84de3414ba

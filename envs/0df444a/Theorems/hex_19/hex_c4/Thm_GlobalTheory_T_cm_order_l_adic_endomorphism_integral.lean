@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c4.Thm_GlobalTheory_T_cm_order_l_adic_endomorphism_integral
 -- name    : GlobalTheory.T.cm_order_l_adic_endomorphism_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:39.041671+00:00
 -- url     : https://prove2.me/theorems/19c456b9-0b32-56c2-baf8-3a975286f380

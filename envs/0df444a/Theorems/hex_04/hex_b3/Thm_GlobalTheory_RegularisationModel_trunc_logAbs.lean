@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b3.Thm_GlobalTheory_RegularisationModel_trunc_logAbs
 -- name    : GlobalTheory.RegularisationModel.trunc_logAbs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:42.883334+00:00
 -- url     : https://prove2.me/theorems/04b310b5-14ab-5808-b57e-5045725afde9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_36.Thm_GlobalTheory_ValFin_vac_of_all
 -- name    : GlobalTheory.ValFin.vac_of_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:10.716762+00:00
 -- url     : https://prove2.me/theorems/ca36d5c2-ae82-5c48-97be-4e0759eb0dbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c8.Thm_GlobalTheory_UnrEuler_unrFac_ne_zero_of_re_pos
 -- name    : GlobalTheory.UnrEuler.unrFac_ne_zero_of_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:33:57.675763+00:00
 -- url     : https://prove2.me/theorems/e0c8d759-e08b-5e9a-b14d-f0e6ce39e11b

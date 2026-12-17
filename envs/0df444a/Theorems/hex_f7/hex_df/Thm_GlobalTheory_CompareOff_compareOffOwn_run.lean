@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_df.Thm_GlobalTheory_CompareOff_compareOffOwn_run
 -- name    : GlobalTheory.CompareOff.compareOffOwn_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:44.826423+00:00
 -- url     : https://prove2.me/theorems/f7df5515-115a-5134-9f08-c27ed7f8c443

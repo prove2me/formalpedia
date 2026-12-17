@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d6.Thm_GlobalTheory_UnitGlueTransport_ratioProp_of_chart
 -- name    : GlobalTheory.UnitGlueTransport.ratioProp_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:08.583621+00:00
 -- url     : https://prove2.me/theorems/d4d6bc85-71bf-5d7a-9970-71e3125f5eb8

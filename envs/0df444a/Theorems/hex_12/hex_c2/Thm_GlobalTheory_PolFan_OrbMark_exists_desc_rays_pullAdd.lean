@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c2.Thm_GlobalTheory_PolFan_OrbMark_exists_desc_rays_pullAdd
 -- name    : GlobalTheory.PolFan.OrbMark.exists_desc_rays_pullAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:20:12.854293+00:00
 -- url     : https://prove2.me/theorems/12c2e33c-cc79-5e3d-b1ca-ec70cc4bdcd3

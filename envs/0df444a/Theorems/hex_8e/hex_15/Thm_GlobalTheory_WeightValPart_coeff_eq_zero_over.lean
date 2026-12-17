@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_15.Thm_GlobalTheory_WeightValPart_coeff_eq_zero_over
 -- name    : GlobalTheory.WeightValPart.coeff_eq_zero_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:39.396517+00:00
 -- url     : https://prove2.me/theorems/8e15cdfc-8edf-57b4-8d9e-fecaacb530a2

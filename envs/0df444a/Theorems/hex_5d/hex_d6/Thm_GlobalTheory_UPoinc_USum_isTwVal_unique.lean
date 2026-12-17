@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d6.Thm_GlobalTheory_UPoinc_USum_isTwVal_unique
 -- name    : GlobalTheory.UPoinc.USum.isTwVal_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:17.498806+00:00
 -- url     : https://prove2.me/theorems/5dd641d4-9986-53b3-9ce1-fa4a9ce99b2c

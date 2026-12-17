@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_17.Thm_GlobalTheory_GenTransport_exists_strictHenselian_absolutely_closed_local_ring
 -- name    : GlobalTheory.GenTransport.exists_strictHenselian_absolutely_closed_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:48:06.64347+00:00
 -- url     : https://prove2.me/theorems/8617b406-783b-5f9e-9c21-bf80be89371d

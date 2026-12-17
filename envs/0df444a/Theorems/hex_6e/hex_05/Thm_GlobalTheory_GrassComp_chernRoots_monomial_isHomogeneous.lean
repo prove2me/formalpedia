@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_05.Thm_GlobalTheory_GrassComp_chernRoots_monomial_isHomogeneous
 -- name    : GlobalTheory.GrassComp.chernRoots_monomial_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:25.92873+00:00
 -- url     : https://prove2.me/theorems/6e05e3c4-08de-51cd-a374-a799cd3ca45c

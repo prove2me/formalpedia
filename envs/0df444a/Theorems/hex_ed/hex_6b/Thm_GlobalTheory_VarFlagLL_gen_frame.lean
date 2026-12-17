@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6b.Thm_GlobalTheory_VarFlagLL_gen_frame
 -- name    : GlobalTheory.VarFlagLL.gen_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:17.58887+00:00
 -- url     : https://prove2.me/theorems/ed6b7cba-ec28-5387-b5ba-09506a940666

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cc.Thm_GlobalTheory_UMin_spMap_id
 -- name    : GlobalTheory.UMin.spMap_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:38.217106+00:00
 -- url     : https://prove2.me/theorems/f4ccddb1-1ecc-5afd-9019-f4016516c8f7

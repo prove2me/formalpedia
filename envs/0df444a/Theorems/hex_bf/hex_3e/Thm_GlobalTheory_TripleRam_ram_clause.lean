@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3e.Thm_GlobalTheory_TripleRam_ram_clause
 -- name    : GlobalTheory.TripleRam.ram_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:09:02.122877+00:00
 -- url     : https://prove2.me/theorems/bf3e3f24-03f9-5fa9-9dd0-a64056b9bc55

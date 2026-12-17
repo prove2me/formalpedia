@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_47.Thm_GlobalTheory_UnipThetaTermX_unitary_of_rat
 -- name    : GlobalTheory.UnipThetaTermX.unitary_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:15.911457+00:00
 -- url     : https://prove2.me/theorems/c147cb24-bc50-59e6-aec6-1cafff9d7ea2

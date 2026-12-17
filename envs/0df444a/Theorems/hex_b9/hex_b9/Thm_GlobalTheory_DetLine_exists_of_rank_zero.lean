@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b9.Thm_GlobalTheory_DetLine_exists_of_rank_zero
 -- name    : GlobalTheory.DetLine.exists_of_rank_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:04.315488+00:00
 -- url     : https://prove2.me/theorems/b9b95380-715c-5608-80eb-10416c2bc674

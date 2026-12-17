@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_78.Thm_GlobalTheory_TwoOpens_sections_inter_eq_sub_of_subsingleton_cohOn
 -- name    : GlobalTheory.TwoOpens.sections_inter_eq_sub_of_subsingleton_cohOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:53.756707+00:00
 -- url     : https://prove2.me/theorems/e278feb0-b58c-5e1e-9098-e5e37faaea23

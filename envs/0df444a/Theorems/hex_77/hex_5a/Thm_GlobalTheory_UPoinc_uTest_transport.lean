@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5a.Thm_GlobalTheory_UPoinc_uTest_transport
 -- name    : GlobalTheory.UPoinc.uTest_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:56.723579+00:00
 -- url     : https://prove2.me/theorems/775a5d22-46bf-570d-a51d-6bf5f210da8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7b.Thm_GlobalTheory_T_idealSheafData_comap_inf_of_flat
 -- name    : GlobalTheory.T.idealSheafData_comap_inf_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:47.143874+00:00
 -- url     : https://prove2.me/theorems/3b7b634a-a5ec-5633-ad38-ede68af695c3

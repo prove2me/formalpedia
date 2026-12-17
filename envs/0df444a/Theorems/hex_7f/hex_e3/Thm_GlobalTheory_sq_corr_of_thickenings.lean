@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e3.Thm_GlobalTheory_sq_corr_of_thickenings
 -- name    : GlobalTheory.sq_corr_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:17.484288+00:00
 -- url     : https://prove2.me/theorems/7fe37b6b-5c02-5880-b05b-127402e73d69

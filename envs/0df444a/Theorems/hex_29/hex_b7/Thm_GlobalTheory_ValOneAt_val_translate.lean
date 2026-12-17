@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b7.Thm_GlobalTheory_ValOneAt_val_translate
 -- name    : GlobalTheory.ValOneAt.val_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:11.147545+00:00
 -- url     : https://prove2.me/theorems/29b7a92c-6a7f-54a4-9cbe-9a41d8e7efea

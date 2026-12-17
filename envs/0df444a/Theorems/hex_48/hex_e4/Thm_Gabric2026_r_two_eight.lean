@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e4.Thm_Gabric2026_r_two_eight
 -- name    : Gabric2026.r_two_eight
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:00:19.493991+00:00
 -- url     : https://prove2.me/theorems/48e43dd2-442e-5f3b-8e59-98d27598b29a

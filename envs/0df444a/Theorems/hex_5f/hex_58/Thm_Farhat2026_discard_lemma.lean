@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_58.Thm_Farhat2026_discard_lemma
 -- name    : Farhat2026.discard_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:30:12.107486+00:00
 -- url     : https://prove2.me/theorems/5f586d45-dd93-54b6-b505-5040495b5f34

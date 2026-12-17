@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_24.Thm_GlobalTheory_UnifNorm_norm_eq_one_of_isUnit
 -- name    : GlobalTheory.UnifNorm.norm_eq_one_of_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:14.104189+00:00
 -- url     : https://prove2.me/theorems/d624df76-5f99-5abd-8cf3-ba37dff1bb6a

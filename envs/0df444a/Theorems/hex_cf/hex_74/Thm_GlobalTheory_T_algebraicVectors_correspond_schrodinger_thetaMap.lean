@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_74.Thm_GlobalTheory_T_algebraicVectors_correspond_schrodinger_thetaMap
 -- name    : GlobalTheory.T.algebraicVectors_correspond_schrodinger_thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:02.933485+00:00
 -- url     : https://prove2.me/theorems/cf74d2c8-6bc4-5416-bf60-008964348412

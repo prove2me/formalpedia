@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e4.Thm_GlobalTheory_T_exists_compatible_maps_mod_pow_maximalIdeal_base_alt
 -- name    : GlobalTheory.T.exists_compatible_maps_mod_pow_maximalIdeal_base_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:05:52.956643+00:00
 -- url     : https://prove2.me/theorems/29e4ed20-da33-56db-9f9e-7423f7e7be93

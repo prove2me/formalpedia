@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_9d.Thm_GlobalTheory_T_exists_place_splitsCompletely_not_mem_embedding
 -- name    : GlobalTheory.T.exists_place_splitsCompletely_not_mem_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:32:27.425584+00:00
 -- url     : https://prove2.me/theorems/799d6521-88b0-5aa6-bd36-8393ca5b2795

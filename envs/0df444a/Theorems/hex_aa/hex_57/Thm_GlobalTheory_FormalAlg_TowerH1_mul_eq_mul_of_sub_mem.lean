@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_57.Thm_GlobalTheory_FormalAlg_TowerH1_mul_eq_mul_of_sub_mem
 -- name    : GlobalTheory.FormalAlg.TowerH1.mul_eq_mul_of_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:19.057562+00:00
 -- url     : https://prove2.me/theorems/aa5709cd-215f-58c9-80bb-022fa9b561f1

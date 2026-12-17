@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_68.Thm_GlobalTheory_UnitPartPt_val_vgen
 -- name    : GlobalTheory.UnitPartPt.val_vgen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:19.71384+00:00
 -- url     : https://prove2.me/theorems/ce68a865-67ee-54ce-9882-fa9bd4cbf424

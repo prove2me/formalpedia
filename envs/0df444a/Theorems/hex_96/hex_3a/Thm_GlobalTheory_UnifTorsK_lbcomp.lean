@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3a.Thm_GlobalTheory_UnifTorsK_lbcomp
 -- name    : GlobalTheory.UnifTorsK.lbcomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:27.235231+00:00
 -- url     : https://prove2.me/theorems/963af736-9efa-5847-8285-6d2b97c5aadc

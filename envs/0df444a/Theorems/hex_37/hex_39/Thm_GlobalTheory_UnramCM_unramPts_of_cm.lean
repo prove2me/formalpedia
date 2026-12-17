@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_39.Thm_GlobalTheory_UnramCM_unramPts_of_cm
 -- name    : GlobalTheory.UnramCM.unramPts_of_cm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:17.562609+00:00
 -- url     : https://prove2.me/theorems/37397ab0-070c-5c6b-a77a-9d942acf43e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e6.Thm_GlobalTheory_ChernConj_chernPart_conj
 -- name    : GlobalTheory.ChernConj.chernPart_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:29.138541+00:00
 -- url     : https://prove2.me/theorems/30e63a0d-b3f7-5c3f-b75e-6fe3afe73c22

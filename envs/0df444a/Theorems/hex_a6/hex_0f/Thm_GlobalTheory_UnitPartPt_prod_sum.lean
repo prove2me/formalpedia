@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_0f.Thm_GlobalTheory_UnitPartPt_prod_sum
 -- name    : GlobalTheory.UnitPartPt.prod_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:33.343306+00:00
 -- url     : https://prove2.me/theorems/a60f4d79-c0f2-56f1-8dc0-8d557863461f

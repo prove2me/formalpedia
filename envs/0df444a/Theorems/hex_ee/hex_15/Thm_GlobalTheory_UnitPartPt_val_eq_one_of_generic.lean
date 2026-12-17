@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_15.Thm_GlobalTheory_UnitPartPt_val_eq_one_of_generic
 -- name    : GlobalTheory.UnitPartPt.val_eq_one_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:44.322928+00:00
 -- url     : https://prove2.me/theorems/ee15e835-ab9e-5994-b5cf-098032d6ae42

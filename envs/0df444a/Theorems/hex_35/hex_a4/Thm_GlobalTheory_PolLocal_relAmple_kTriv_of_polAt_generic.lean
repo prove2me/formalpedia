@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a4.Thm_GlobalTheory_PolLocal_relAmple_kTriv_of_polAt_generic
 -- name    : GlobalTheory.PolLocal.relAmple_kTriv_of_polAt_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:48.660124+00:00
 -- url     : https://prove2.me/theorems/35a4fb7c-e8d2-5275-8108-6e7e2d571172

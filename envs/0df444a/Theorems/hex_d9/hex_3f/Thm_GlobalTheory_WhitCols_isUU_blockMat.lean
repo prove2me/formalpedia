@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_3f.Thm_GlobalTheory_WhitCols_isUU_blockMat
 -- name    : GlobalTheory.WhitCols.isUU_blockMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:08.537726+00:00
 -- url     : https://prove2.me/theorems/d93f3873-6f48-5cc4-9159-73f8a8c1b15e

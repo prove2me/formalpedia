@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_94.Thm_GlobalTheory_T_topDegreeFormCoeff_prod_det_hermitianSquare_pow_nonneg
 -- name    : GlobalTheory.T.topDegreeFormCoeff_prod_det_hermitianSquare_pow_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:54.973484+00:00
 -- url     : https://prove2.me/theorems/ca945ffe-a8c3-5167-8f3a-5420a895977b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_88.Thm_GlobalTheory_GrassTop_prod_ren_mem
 -- name    : GlobalTheory.GrassTop.prod_ren_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:41.334851+00:00
 -- url     : https://prove2.me/theorems/b188b164-64d5-5289-a341-f100ee4628a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_71.Thm_P2M_GlobalTheory_Core_Rk_IP_heckeForm_of_doubling__e7079b580362
 -- name    : P2M_GlobalTheory_Core_Rk_IP_heckeForm_of_doubling__e7079b580362
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:22.545927+00:00
 -- url     : https://prove2.me/theorems/ce71bdaa-9568-56ca-b0ba-8dc7f3fa1580

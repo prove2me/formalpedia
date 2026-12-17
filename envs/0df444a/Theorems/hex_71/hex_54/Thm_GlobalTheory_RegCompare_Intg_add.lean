@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_54.Thm_GlobalTheory_RegCompare_Intg_add
 -- name    : GlobalTheory.RegCompare.Intg.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:26.262787+00:00
 -- url     : https://prove2.me/theorems/71543be9-84ac-58e2-abdf-a617e91b79ce

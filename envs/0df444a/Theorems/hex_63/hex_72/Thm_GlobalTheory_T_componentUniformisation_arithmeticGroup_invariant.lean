@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_72.Thm_GlobalTheory_T_componentUniformisation_arithmeticGroup_invariant
 -- name    : GlobalTheory.T.componentUniformisation_arithmeticGroup_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:22.19532+00:00
 -- url     : https://prove2.me/theorems/6372ad11-2cd9-54a6-a7e9-c8238a5dc657

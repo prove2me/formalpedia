@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1c.Thm_GlobalTheory_T_root_metric_finitely_many_places
 -- name    : GlobalTheory.T.root_metric_finitely_many_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:35.863688+00:00
 -- url     : https://prove2.me/theorems/441cbab5-c706-5268-bd57-973e6ab5b25b

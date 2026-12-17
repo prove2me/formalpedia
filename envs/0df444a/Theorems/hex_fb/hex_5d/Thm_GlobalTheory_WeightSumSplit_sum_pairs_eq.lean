@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5d.Thm_GlobalTheory_WeightSumSplit_sum_pairs_eq
 -- name    : GlobalTheory.WeightSumSplit.sum_pairs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:27.853814+00:00
 -- url     : https://prove2.me/theorems/fb5d504c-0a22-56a9-9c1b-e496af7d645d

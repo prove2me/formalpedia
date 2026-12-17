@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_37.Thm_GlobalTheory_NefHodge_exists_step
 -- name    : GlobalTheory.NefHodge.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:59.92458+00:00
 -- url     : https://prove2.me/theorems/2b376659-c357-5d5d-a2b8-ec4acb0d44ba

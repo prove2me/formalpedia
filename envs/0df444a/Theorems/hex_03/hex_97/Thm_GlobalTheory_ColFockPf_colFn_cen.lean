@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_97.Thm_GlobalTheory_ColFockPf_colFn_cen
 -- name    : GlobalTheory.ColFockPf.colFn_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:14:54.345666+00:00
 -- url     : https://prove2.me/theorems/0397265d-fdc4-5bc5-990e-ed16985c56f6

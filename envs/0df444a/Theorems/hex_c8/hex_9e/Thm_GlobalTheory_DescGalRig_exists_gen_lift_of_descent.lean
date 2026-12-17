@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9e.Thm_GlobalTheory_DescGalRig_exists_gen_lift_of_descent
 -- name    : GlobalTheory.DescGalRig.exists_gen_lift_of_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:37.03448+00:00
 -- url     : https://prove2.me/theorems/c89efa10-b0fa-54fa-ab89-a381a77ea24e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9d.Thm_GlobalTheory_T_hodge_tate_glued_section
 -- name    : GlobalTheory.T.hodge_tate_glued_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:25.955646+00:00
 -- url     : https://prove2.me/theorems/3a9d0736-41d9-5a3e-9340-018fb4f25546

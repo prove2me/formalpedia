@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d0.Thm_GlobalTheory_HTIso_pull_birig
 -- name    : GlobalTheory.HTIso.pull_birig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:47.517636+00:00
 -- url     : https://prove2.me/theorems/13d0061c-b4ac-51ab-a494-3d9f870651a7

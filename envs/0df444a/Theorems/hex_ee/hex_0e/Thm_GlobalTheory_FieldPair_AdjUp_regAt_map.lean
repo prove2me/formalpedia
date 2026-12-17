@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0e.Thm_GlobalTheory_FieldPair_AdjUp_regAt_map
 -- name    : GlobalTheory.FieldPair.AdjUp.regAt_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:06.396489+00:00
 -- url     : https://prove2.me/theorems/ee0ec5cd-bcc8-5d51-bdc3-cdae539c232e

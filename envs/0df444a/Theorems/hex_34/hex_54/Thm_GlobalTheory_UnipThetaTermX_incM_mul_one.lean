@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_54.Thm_GlobalTheory_UnipThetaTermX_incM_mul_one
 -- name    : GlobalTheory.UnipThetaTermX.incM_mul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:45.631149+00:00
 -- url     : https://prove2.me/theorems/3454f11b-f359-5ccd-b71e-31e5a091304b

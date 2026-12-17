@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_48.Thm_GlobalTheory_UPoinc_USpreadU_exists_model
 -- name    : GlobalTheory.UPoinc.USpreadU.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:38.367483+00:00
 -- url     : https://prove2.me/theorems/7048e731-bc87-5e4f-846b-a247291353ea

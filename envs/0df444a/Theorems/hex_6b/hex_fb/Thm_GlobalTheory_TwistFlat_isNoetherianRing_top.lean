@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fb.Thm_GlobalTheory_TwistFlat_isNoetherianRing_top
 -- name    : GlobalTheory.TwistFlat.isNoetherianRing_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:41.818839+00:00
 -- url     : https://prove2.me/theorems/6bfbee8d-72e1-532f-9ee1-ca676c25ce99

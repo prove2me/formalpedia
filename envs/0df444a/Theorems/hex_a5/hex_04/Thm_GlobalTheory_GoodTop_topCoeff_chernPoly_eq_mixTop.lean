@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_04.Thm_GlobalTheory_GoodTop_topCoeff_chernPoly_eq_mixTop
 -- name    : GlobalTheory.GoodTop.topCoeff_chernPoly_eq_mixTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:04:58.095418+00:00
 -- url     : https://prove2.me/theorems/a504753e-9fe8-52c2-8457-5678ed4c498c

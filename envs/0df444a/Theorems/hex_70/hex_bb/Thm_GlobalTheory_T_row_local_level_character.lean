@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_bb.Thm_GlobalTheory_T_row_local_level_character
 -- name    : GlobalTheory.T.row_local_level_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:24.271987+00:00
 -- url     : https://prove2.me/theorems/70bbb8e3-616b-5f08-b164-6e03ff189daa

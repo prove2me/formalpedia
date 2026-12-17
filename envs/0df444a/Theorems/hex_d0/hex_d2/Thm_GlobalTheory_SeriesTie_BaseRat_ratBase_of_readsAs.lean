@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d2.Thm_GlobalTheory_SeriesTie_BaseRat_ratBase_of_readsAs
 -- name    : GlobalTheory.SeriesTie.BaseRat.ratBase_of_readsAs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:13.388837+00:00
 -- url     : https://prove2.me/theorems/d0d287e4-7f6b-5916-8fd5-34debb3b3e82

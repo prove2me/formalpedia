@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_56.Thm_GlobalTheory_FlagPlucker_isAmpleLB_LL_flagModel
 -- name    : GlobalTheory.FlagPlucker.isAmpleLB_LL_flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:29.992228+00:00
 -- url     : https://prove2.me/theorems/2356050c-6e46-5d35-9b4f-b6ab36297510

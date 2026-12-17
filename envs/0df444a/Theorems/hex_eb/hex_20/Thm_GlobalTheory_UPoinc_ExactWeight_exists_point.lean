@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_20.Thm_GlobalTheory_UPoinc_ExactWeight_exists_point
 -- name    : GlobalTheory.UPoinc.ExactWeight.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:24.198939+00:00
 -- url     : https://prove2.me/theorems/eb208a90-4d8b-5760-95d3-be39140c8c8f

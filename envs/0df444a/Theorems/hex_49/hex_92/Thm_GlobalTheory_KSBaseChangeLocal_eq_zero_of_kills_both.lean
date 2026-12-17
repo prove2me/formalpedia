@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_92.Thm_GlobalTheory_KSBaseChangeLocal_eq_zero_of_kills_both
 -- name    : GlobalTheory.KSBaseChangeLocal.eq_zero_of_kills_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:14:49.477488+00:00
 -- url     : https://prove2.me/theorems/49927d0d-2473-59de-8ea3-16a41530cd77

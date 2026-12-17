@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_47.Thm_GlobalTheory_UnifSlice_continuous_unflat
 -- name    : GlobalTheory.UnifSlice.continuous_unflat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:50.754793+00:00
 -- url     : https://prove2.me/theorems/68471fca-01c8-5a61-b289-c9da58fd7604

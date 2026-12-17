@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_1a.Thm_GlobalTheory_fibre_exists_finite_generizing
 -- name    : GlobalTheory.fibre_exists_finite_generizing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:12.803944+00:00
 -- url     : https://prove2.me/theorems/591ae7c5-1eaf-5b21-ac43-42520662e81e

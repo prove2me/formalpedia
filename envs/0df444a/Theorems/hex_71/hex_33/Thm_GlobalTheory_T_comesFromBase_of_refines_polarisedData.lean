@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_33.Thm_GlobalTheory_T_comesFromBase_of_refines_polarisedData
 -- name    : GlobalTheory.T.comesFromBase_of_refines_polarisedData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:34.814466+00:00
 -- url     : https://prove2.me/theorems/71335697-cb9c-545b-9b99-2085a2246480

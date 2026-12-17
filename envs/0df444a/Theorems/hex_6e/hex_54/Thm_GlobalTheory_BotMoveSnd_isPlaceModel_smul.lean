@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_54.Thm_GlobalTheory_BotMoveSnd_isPlaceModel_smul
 -- name    : GlobalTheory.BotMoveSnd.isPlaceModel_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:10:58.882836+00:00
 -- url     : https://prove2.me/theorems/6e54eb64-7c58-5e3c-86d4-d7d555cdebb3

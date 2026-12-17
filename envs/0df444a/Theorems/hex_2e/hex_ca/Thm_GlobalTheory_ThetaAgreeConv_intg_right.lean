@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ca.Thm_GlobalTheory_ThetaAgreeConv_intg_right
 -- name    : GlobalTheory.ThetaAgreeConv.intg_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:27.322632+00:00
 -- url     : https://prove2.me/theorems/2eca079c-9c6c-55e0-853f-7faf78ea0123

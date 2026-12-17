@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_78.Thm_GlobalTheory_VacComb_isModel_zero
 -- name    : GlobalTheory.VacComb.isModel_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:48.345981+00:00
 -- url     : https://prove2.me/theorems/8f7800ee-1c4d-5d99-8ee3-6f8a087635d0

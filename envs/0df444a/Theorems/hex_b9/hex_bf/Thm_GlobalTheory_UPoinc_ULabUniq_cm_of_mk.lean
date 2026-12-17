@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_bf.Thm_GlobalTheory_UPoinc_ULabUniq_cm_of_mk
 -- name    : GlobalTheory.UPoinc.ULabUniq.cm_of_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:34.694717+00:00
 -- url     : https://prove2.me/theorems/b9bf77b2-a934-57ee-b996-30c3238b769b

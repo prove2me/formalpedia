@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b0.Thm_GlobalTheory_FlagModelExists_nonempty_flagModel
 -- name    : GlobalTheory.FlagModelExists.nonempty_flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:19:29.803621+00:00
 -- url     : https://prove2.me/theorems/99b0617b-b67f-5adb-a75e-375f9f196bbc

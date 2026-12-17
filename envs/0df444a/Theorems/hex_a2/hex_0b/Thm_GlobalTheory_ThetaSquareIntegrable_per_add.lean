@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0b.Thm_GlobalTheory_ThetaSquareIntegrable_per_add
 -- name    : GlobalTheory.ThetaSquareIntegrable.per_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:07.120659+00:00
 -- url     : https://prove2.me/theorems/a20bef57-ac32-50cd-966d-e1236d13acc1

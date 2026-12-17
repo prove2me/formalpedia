@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_20.Thm_GlobalTheory_MulIsogeny_mul_isogeny
 -- name    : GlobalTheory.MulIsogeny.mul_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:12.257372+00:00
 -- url     : https://prove2.me/theorems/212016ff-1fb8-53e0-b9c7-6b4fd64d458a

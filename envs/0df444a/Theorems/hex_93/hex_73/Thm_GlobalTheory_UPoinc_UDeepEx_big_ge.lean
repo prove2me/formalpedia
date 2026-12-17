@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_73.Thm_GlobalTheory_UPoinc_UDeepEx_big_ge
 -- name    : GlobalTheory.UPoinc.UDeepEx.big_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:48.693658+00:00
 -- url     : https://prove2.me/theorems/9373a035-8da4-5743-a491-bfa8c5f3d1d9

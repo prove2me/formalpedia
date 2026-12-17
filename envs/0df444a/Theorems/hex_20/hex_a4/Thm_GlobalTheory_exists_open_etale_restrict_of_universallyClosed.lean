@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a4.Thm_GlobalTheory_exists_open_etale_restrict_of_universallyClosed
 -- name    : GlobalTheory.exists_open_etale_restrict_of_universallyClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:23.916479+00:00
 -- url     : https://prove2.me/theorems/20a49177-4a85-5239-b070-7b3abc9031f9

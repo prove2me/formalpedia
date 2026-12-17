@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_b4.Thm_GlobalTheory_posDef_im_on_ball_of_logExp
 -- name    : GlobalTheory.posDef_im_on_ball_of_logExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:31.696866+00:00
 -- url     : https://prove2.me/theorems/37b43c61-6e51-5f05-9e3c-11d6aa8a300c

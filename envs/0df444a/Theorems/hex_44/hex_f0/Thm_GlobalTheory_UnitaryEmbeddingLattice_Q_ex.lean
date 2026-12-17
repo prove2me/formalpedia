@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f0.Thm_GlobalTheory_UnitaryEmbeddingLattice_Q_ex
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.Q_ex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:56.361077+00:00
 -- url     : https://prove2.me/theorems/44f0d4d5-a6c6-5dfe-8813-6c7ae1a90a68

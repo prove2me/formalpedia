@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_af.Thm_GlobalTheory_ValOneAt_coe_sum_sub
 -- name    : GlobalTheory.ValOneAt.coe_sum_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:33.35954+00:00
 -- url     : https://prove2.me/theorems/e8af9671-bc23-5982-907d-0fda52a4a53f

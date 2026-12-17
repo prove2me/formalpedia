@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d2.Thm_GlobalTheory_TopVal_datVal_rows
 -- name    : GlobalTheory.TopVal.datVal_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:08.2866+00:00
 -- url     : https://prove2.me/theorems/7cd2ea31-b3cf-5bde-ac72-6406b7caaf01

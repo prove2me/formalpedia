@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_4d.Thm_GlobalTheory_IdGenRat_exists_sections_vanish_generate
 -- name    : GlobalTheory.IdGenRat.exists_sections_vanish_generate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:43.440019+00:00
 -- url     : https://prove2.me/theorems/194d34d0-279d-5c32-82fd-83887fa48fd1

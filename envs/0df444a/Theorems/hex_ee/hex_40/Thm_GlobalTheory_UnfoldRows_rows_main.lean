@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_40.Thm_GlobalTheory_UnfoldRows_rows_main
 -- name    : GlobalTheory.UnfoldRows.rows_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:26.83958+00:00
 -- url     : https://prove2.me/theorems/ee401fc8-bc62-5080-935e-877075b8048c

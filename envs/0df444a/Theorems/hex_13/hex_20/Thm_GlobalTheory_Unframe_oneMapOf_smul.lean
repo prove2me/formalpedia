@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_20.Thm_GlobalTheory_Unframe_oneMapOf_smul
 -- name    : GlobalTheory.Unframe.oneMapOf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:56.73306+00:00
 -- url     : https://prove2.me/theorems/1320f0ee-2142-5979-8d4f-a6695879ffbd

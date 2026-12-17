@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_6b.Thm_GlobalTheory_XCharComb_ideal_key
 -- name    : GlobalTheory.XCharComb.ideal_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:19.597564+00:00
 -- url     : https://prove2.me/theorems/d46bec3a-4332-5e05-a75d-2a334a8c0656

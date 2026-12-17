@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_35.Thm_GlobalTheory_UnramCover_unramPts_deep
 -- name    : GlobalTheory.UnramCover.unramPts_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:38.122487+00:00
 -- url     : https://prove2.me/theorems/a33508b4-291e-566b-937d-9d9cfa87f182

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_62.Thm_GlobalTheory_TopVal_Scalar_fnOf_actP
 -- name    : GlobalTheory.TopVal.Scalar.fnOf_actP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:06.442484+00:00
 -- url     : https://prove2.me/theorems/d06291d5-3a8b-5247-889c-79db88330da7

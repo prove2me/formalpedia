@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_70.Thm_GlobalTheory_FinPartAt_exists_unit
 -- name    : GlobalTheory.FinPartAt.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:14:39.250282+00:00
 -- url     : https://prove2.me/theorems/1f708b25-fc95-5fd3-8415-37d6a13da9b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2a.Thm_GlobalTheory_CompanionTheory_Ar_BT_LiftHom_spec_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.LiftHom.spec_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:50:02.862561+00:00
 -- url     : https://prove2.me/theorems/9c2a7af1-14fa-5513-88eb-247058d85f31

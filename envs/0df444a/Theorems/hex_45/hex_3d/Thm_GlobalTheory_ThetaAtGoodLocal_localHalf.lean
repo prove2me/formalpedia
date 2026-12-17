@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_3d.Thm_GlobalTheory_ThetaAtGoodLocal_localHalf
 -- name    : GlobalTheory.ThetaAtGoodLocal.localHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:23:51.20756+00:00
 -- url     : https://prove2.me/theorems/453d3484-82d1-5e57-be0a-758b0f82aad6

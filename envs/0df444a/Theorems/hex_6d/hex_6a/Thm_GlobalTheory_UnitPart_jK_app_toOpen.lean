@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6a.Thm_GlobalTheory_UnitPart_jK_app_toOpen
 -- name    : GlobalTheory.UnitPart.jK_app_toOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:19.651085+00:00
 -- url     : https://prove2.me/theorems/6d6a1af0-5316-56e3-b922-80c0cf16edc8

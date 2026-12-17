@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7f.Thm_GlobalTheory_UMin_KeySmall_level_labels
 -- name    : GlobalTheory.UMin.KeySmall.level_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:29.671289+00:00
 -- url     : https://prove2.me/theorems/fa7f862e-1fed-5178-be08-57d6e1e51c55

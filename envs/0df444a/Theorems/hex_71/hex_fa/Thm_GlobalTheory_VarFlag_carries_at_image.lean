@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fa.Thm_GlobalTheory_VarFlag_carries_at_image
 -- name    : GlobalTheory.VarFlag.carries_at_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:43.538814+00:00
 -- url     : https://prove2.me/theorems/71fa4bad-97bb-57fb-a1a3-358d77187537

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e0.Thm_GlobalTheory_DlogBasis_isCob_sum
 -- name    : GlobalTheory.DlogBasis.isCob_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:50.563669+00:00
 -- url     : https://prove2.me/theorems/91e0d2ce-ff6a-5450-8e69-ab5b221314fc

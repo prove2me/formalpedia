@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b2.Thm_GlobalTheory_HTSheaf_ptsEquiv_levPt
 -- name    : GlobalTheory.HTSheaf.ptsEquiv_levPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:34.658912+00:00
 -- url     : https://prove2.me/theorems/bcb211b7-a358-5c62-9b77-b3e5f40996c3

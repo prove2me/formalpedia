@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bb.Thm_GlobalTheory_UnifFrameChange_exists_holomorphic_frame_change
 -- name    : GlobalTheory.UnifFrameChange.exists_holomorphic_frame_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:55.347711+00:00
 -- url     : https://prove2.me/theorems/99bb4fe8-63b0-5f64-ba51-330d800bdec9

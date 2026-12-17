@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fb.Thm_GlobalTheory_ShFam_GalCarry_exists_auxiliary_data_metric
 -- name    : GlobalTheory.ShFam.GalCarry.exists_auxiliary_data_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:29.118875+00:00
 -- url     : https://prove2.me/theorems/d7fb0434-222f-55ca-84e4-e12e32e79186

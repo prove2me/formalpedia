@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_da.Thm_GlobalTheory_T_kodairaSpencer_injective_closed_interior_point
 -- name    : GlobalTheory.T.kodairaSpencer_injective_closed_interior_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:04.07174+00:00
 -- url     : https://prove2.me/theorems/23dae16b-3ae6-545e-a8e7-72dacf27fcb0

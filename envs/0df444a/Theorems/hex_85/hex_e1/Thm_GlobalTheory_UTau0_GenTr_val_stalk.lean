@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e1.Thm_GlobalTheory_UTau0_GenTr_val_stalk
 -- name    : GlobalTheory.UTau0.GenTr.val_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:06.628869+00:00
 -- url     : https://prove2.me/theorems/85e132c0-76be-5257-a8dd-48c873d30dae

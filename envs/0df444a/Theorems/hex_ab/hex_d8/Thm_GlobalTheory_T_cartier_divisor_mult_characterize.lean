@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d8.Thm_GlobalTheory_T_cartier_divisor_mult_characterize
 -- name    : GlobalTheory.T.cartier_divisor_mult_characterize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:59:53.126308+00:00
 -- url     : https://prove2.me/theorems/abd885f6-1984-5bda-be80-57996e61d8d9

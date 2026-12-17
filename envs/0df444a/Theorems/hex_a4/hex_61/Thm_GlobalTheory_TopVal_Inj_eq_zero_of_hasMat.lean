@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_61.Thm_GlobalTheory_TopVal_Inj_eq_zero_of_hasMat
 -- name    : GlobalTheory.TopVal.Inj.eq_zero_of_hasMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:34:04.914641+00:00
 -- url     : https://prove2.me/theorems/a461446f-bcd3-55c8-97ee-94fbc3ed1681

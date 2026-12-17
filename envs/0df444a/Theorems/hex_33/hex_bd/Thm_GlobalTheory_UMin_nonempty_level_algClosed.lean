@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_bd.Thm_GlobalTheory_UMin_nonempty_level_algClosed
 -- name    : GlobalTheory.UMin.nonempty_level_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:48.367937+00:00
 -- url     : https://prove2.me/theorems/33bde63d-98d9-5600-9a8f-28dc90b704c8

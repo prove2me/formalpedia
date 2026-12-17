@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5f.Thm_GlobalTheory_UPoinc_USum_exists_isTwVal_of_subsingleton
 -- name    : GlobalTheory.UPoinc.USum.exists_isTwVal_of_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:19.956295+00:00
 -- url     : https://prove2.me/theorems/015f7328-180e-5284-a8d5-b51f0234dcce

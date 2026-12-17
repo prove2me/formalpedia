@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_4e.Thm_GlobalTheory_T_exists_integralGenerator_translationBundle_monomial
 -- name    : GlobalTheory.T.exists_integralGenerator_translationBundle_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:56.597712+00:00
 -- url     : https://prove2.me/theorems/504ed08a-d8d4-5811-9271-a21699b9d76e

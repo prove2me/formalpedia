@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_38.Thm_GlobalTheory_T_rationalTorsionPoint_lift_section_torusExtension
 -- name    : GlobalTheory.T.rationalTorsionPoint_lift_section_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:42.169838+00:00
 -- url     : https://prove2.me/theorems/df38a003-9a6b-5b65-9656-acbc033be145

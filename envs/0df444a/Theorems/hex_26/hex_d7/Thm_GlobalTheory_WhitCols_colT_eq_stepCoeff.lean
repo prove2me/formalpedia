@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d7.Thm_GlobalTheory_WhitCols_colT_eq_stepCoeff
 -- name    : GlobalTheory.WhitCols.colT_eq_stepCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:49.05682+00:00
 -- url     : https://prove2.me/theorems/26d75d63-e499-5655-96d7-12b039b18c19

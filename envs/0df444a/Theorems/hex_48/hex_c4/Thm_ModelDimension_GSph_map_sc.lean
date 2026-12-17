@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c4.Thm_ModelDimension_GSph_map_sc
 -- name    : ModelDimension.GSph.map_sc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:38.427783+00:00
 -- url     : https://prove2.me/theorems/48c4587f-26ef-552c-be87-dfc4892f1e33

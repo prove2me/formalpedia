@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1e.Thm_GlobalTheory_Mean4O_OnModel_conj_symm
 -- name    : GlobalTheory.Mean4O.OnModel.conj_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:29.33683+00:00
 -- url     : https://prove2.me/theorems/361ed8ca-54c0-5858-ae04-21f5ed5c1bd8

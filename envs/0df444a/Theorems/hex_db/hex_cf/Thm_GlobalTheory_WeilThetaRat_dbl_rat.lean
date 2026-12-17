@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cf.Thm_GlobalTheory_WeilThetaRat_dbl_rat
 -- name    : GlobalTheory.WeilThetaRat.dbl_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:28.570476+00:00
 -- url     : https://prove2.me/theorems/dbcf2547-aad4-5a11-ad05-3e9b8120674f

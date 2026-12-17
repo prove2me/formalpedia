@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_72.Thm_GlobalTheory_MspanROrth_kerInf_mem_bddForms
 -- name    : GlobalTheory.MspanROrth.kerInf_mem_bddForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:08:17.548336+00:00
 -- url     : https://prove2.me/theorems/677252b0-10ed-5101-9849-05550796f80f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5d.Thm_GlobalTheory_DblLagrNondeg_nondeg
 -- name    : GlobalTheory.DblLagrNondeg.nondeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:01:47.170478+00:00
 -- url     : https://prove2.me/theorems/e55d0895-5f92-5746-b1e8-0a28bb4d7135

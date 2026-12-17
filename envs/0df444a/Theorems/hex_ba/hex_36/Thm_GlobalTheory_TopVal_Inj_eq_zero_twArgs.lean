@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_36.Thm_GlobalTheory_TopVal_Inj_eq_zero_twArgs
 -- name    : GlobalTheory.TopVal.Inj.eq_zero_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:33:05.592886+00:00
 -- url     : https://prove2.me/theorems/ba36b98b-90e2-5519-9595-ad70c98d38cc

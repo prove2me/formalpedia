@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_30.Thm_GlobalTheory_AdForm_TwDat_Is_evz_decomp
 -- name    : GlobalTheory.AdForm.TwDat.Is.evz_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:29.091004+00:00
 -- url     : https://prove2.me/theorems/4d300a59-ce29-553f-a4c0-f74c9d236051

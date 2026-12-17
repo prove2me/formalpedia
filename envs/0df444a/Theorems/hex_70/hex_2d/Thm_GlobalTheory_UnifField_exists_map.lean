@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_2d.Thm_GlobalTheory_UnifField_exists_map
 -- name    : GlobalTheory.UnifField.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:50.62065+00:00
 -- url     : https://prove2.me/theorems/702dae1a-d040-50dd-a097-69df97cacd35

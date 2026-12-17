@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_4e.Thm_GlobalTheory_BlowOpen_lift_of_isIso_over
 -- name    : GlobalTheory.BlowOpen.lift_of_isIso_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:09:32.559977+00:00
 -- url     : https://prove2.me/theorems/994e1baf-7abd-5fdf-9e5a-82df29e1c950

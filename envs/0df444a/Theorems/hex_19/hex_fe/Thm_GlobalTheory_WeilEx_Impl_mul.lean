@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_fe.Thm_GlobalTheory_WeilEx_Impl_mul
 -- name    : GlobalTheory.WeilEx.Impl.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:13.821483+00:00
 -- url     : https://prove2.me/theorems/19fec7e9-767b-50f4-aae8-6477bcb6e9f9

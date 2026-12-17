@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ca.Thm_GlobalTheory_XGeoStd_isIntegral_ite
 -- name    : GlobalTheory.XGeoStd.isIntegral_ite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:29.254564+00:00
 -- url     : https://prove2.me/theorems/f2caf583-d60d-50e6-abfc-8f4a380f2947

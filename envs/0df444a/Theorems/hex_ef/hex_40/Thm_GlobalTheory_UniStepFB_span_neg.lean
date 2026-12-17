@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_40.Thm_GlobalTheory_UniStepFB_span_neg
 -- name    : GlobalTheory.UniStepFB.span_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:32.37633+00:00
 -- url     : https://prove2.me/theorems/ef40eac6-0412-5062-ac16-08c6fdd0ffb0

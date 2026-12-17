@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_24.Thm_GlobalTheory_CosLatHalf_mem_latO_of_mem_cosSet
 -- name    : GlobalTheory.CosLatHalf.mem_latO_of_mem_cosSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:27.314357+00:00
 -- url     : https://prove2.me/theorems/e024fad6-cda2-5582-b1ad-5c22845e2ada

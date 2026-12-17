@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f5.Thm_GlobalTheory_UPel_HT_Rigid_eq_id
 -- name    : GlobalTheory.UPel.HT.Rigid.eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:44.506507+00:00
 -- url     : https://prove2.me/theorems/eaf54c17-9749-59a5-a211-033d1301ac99

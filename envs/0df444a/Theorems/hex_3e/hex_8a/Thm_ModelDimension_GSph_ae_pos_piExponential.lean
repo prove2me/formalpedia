@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8a.Thm_ModelDimension_GSph_ae_pos_piExponential
 -- name    : ModelDimension.GSph.ae_pos_piExponential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:21.724134+00:00
 -- url     : https://prove2.me/theorems/3e8abeeb-d0cf-5f71-ae7c-be18390d48cb

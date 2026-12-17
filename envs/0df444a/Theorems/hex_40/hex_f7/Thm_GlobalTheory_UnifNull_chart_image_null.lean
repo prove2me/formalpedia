@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f7.Thm_GlobalTheory_UnifNull_chart_image_null
 -- name    : GlobalTheory.UnifNull.chart_image_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:49.807011+00:00
 -- url     : https://prove2.me/theorems/40f7914a-d464-5eed-901f-fc526bec0117

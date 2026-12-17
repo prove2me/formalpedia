@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_fa.Thm_GlobalTheory_CompanionTheory_FlagSmooth_exists_gChart_of_flagCover
 -- name    : GlobalTheory.CompanionTheory.FlagSmooth.exists_gChart_of_flagCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:42.797331+00:00
 -- url     : https://prove2.me/theorems/41fa46ad-374e-5203-92ce-a3d1a88cd152

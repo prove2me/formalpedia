@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5a.Thm_GlobalTheory_T_lieFlag_eq_of_pluckerPoints_eq_field_points
 -- name    : GlobalTheory.T.lieFlag_eq_of_pluckerPoints_eq_field_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:37.180677+00:00
 -- url     : https://prove2.me/theorems/5e5ad8c1-bc24-5e26-a188-7aaf19cd4ae8

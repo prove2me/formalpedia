@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_04.Thm_GlobalTheory_WeilCont_continuous_transport_apply
 -- name    : GlobalTheory.WeilCont.continuous_transport_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:52.184145+00:00
 -- url     : https://prove2.me/theorems/2604ba17-f896-5a75-8073-ef7443472e4b

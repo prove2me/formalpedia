@@ -3511,7 +3511,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.heatCompatibility", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.ouUniqueStationary", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.thermalAttenuator", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P13.thermalEntropyTightness", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P13.thermalEntropyTightness", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.thermalFisherTightness", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P14.answer_entropy_invariance", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P14.binary_scheme", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
@@ -3521,10 +3521,10 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P14.single_database_impossible", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P14.single_message_capacity", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P14.spir_capacity", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P14.spir_capacityRegion", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P14.spir_finiteCapacity", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P14.spir_capacityRegion", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P14.spir_finiteCapacity", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P14.user_randomness_conditional_entropy", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P14.zero_error_converse", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P14.zero_error_converse", "child": "QAlgorithms_Papers_Independent_Next46_P14", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.proposition_I_2_3", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.proposition_I_3_4", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_2_4", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
@@ -3532,13 +3532,13 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_5_4", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_1", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_5", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_2", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_2", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_6", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_9", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_15", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_3", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_15", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_3", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_4", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.theorem3_12", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.theorem3_12", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.vacuumTransforms", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.beamSplitter_displacement_compatibility", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.beamSplitter_heat_compatibility", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
@@ -8773,7 +8773,7 @@
 {"parent": "QBFBackdoor.lemma_4_4_construction", "child": "QBFBackdoor_guardedSat", "via": ["statement"]}
 {"parent": "QBFBackdoor.lemma_5_4", "child": "OptimalQueuingComplexity_Restless_PSPACEComplete", "via": ["statement"]}
 {"parent": "QBFBackdoor.lemma_5_4", "child": "QBFBackdoor_encCNF", "via": ["statement"]}
-{"parent": "QBFBackdoor.lemma_5_5", "child": "QBFBackdoor_DQBF", "via": ["statement"]}
+{"parent": "QBFBackdoor.lemma_5_5", "child": "QBFBackdoor_DQBF", "via": ["solution", "statement"]}
 {"parent": "QBFBackdoor.lemma_5_7", "child": "QBFBackdoor_encCNF", "via": ["statement"]}
 {"parent": "QBFBackdoor.qbf3_falsity_pspaceComplete", "child": "OptimalQueuingComplexity_Restless_PSPACEComplete", "via": ["statement"]}
 {"parent": "QBFBackdoor.qbf3_falsity_pspaceComplete", "child": "QBFBackdoor_encCNF", "via": ["statement"]}

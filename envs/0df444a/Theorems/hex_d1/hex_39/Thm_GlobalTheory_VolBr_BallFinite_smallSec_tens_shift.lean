@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_39.Thm_GlobalTheory_VolBr_BallFinite_smallSec_tens_shift
 -- name    : GlobalTheory.VolBr.BallFinite.smallSec_tens_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:55.833594+00:00
 -- url     : https://prove2.me/theorems/d13940a1-1ad9-5667-aab2-01c528a7dcbc

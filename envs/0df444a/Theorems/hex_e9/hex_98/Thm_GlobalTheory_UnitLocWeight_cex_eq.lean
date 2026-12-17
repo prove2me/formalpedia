@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_98.Thm_GlobalTheory_UnitLocWeight_cex_eq
 -- name    : GlobalTheory.UnitLocWeight.cex_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:06.111464+00:00
 -- url     : https://prove2.me/theorems/e998abd4-ca4c-5092-8875-ffd3da2a83ce

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9e.Thm_GlobalTheory_CovTop_WtSz_at_pt
 -- name    : GlobalTheory.CovTop.WtSz.at_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:05.453481+00:00
 -- url     : https://prove2.me/theorems/3b9e41f9-d5bf-512c-bffd-85e691a4bd23

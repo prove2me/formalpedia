@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9b.Thm_GlobalTheory_VacRatio_ratio_local
 -- name    : GlobalTheory.VacRatio.ratio_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:14.010621+00:00
 -- url     : https://prove2.me/theorems/869bd602-fe04-513f-9fcd-9b3ccb57b89e

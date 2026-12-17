@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bf.Thm_GlobalTheory_VacTriv_one_suppInert
 -- name    : GlobalTheory.VacTriv.one_suppInert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:42.077482+00:00
 -- url     : https://prove2.me/theorems/d6bf5a5c-657b-5b08-85e2-f1adc1809dab

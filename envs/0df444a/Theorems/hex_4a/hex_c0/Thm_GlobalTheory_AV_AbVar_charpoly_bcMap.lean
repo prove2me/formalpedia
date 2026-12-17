@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c0.Thm_GlobalTheory_AV_AbVar_charpoly_bcMap
 -- name    : GlobalTheory.AV.AbVar.charpoly_bcMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:25:49.419306+00:00
 -- url     : https://prove2.me/theorems/4ac06f0b-64f2-56e1-a396-9b02dd14e618

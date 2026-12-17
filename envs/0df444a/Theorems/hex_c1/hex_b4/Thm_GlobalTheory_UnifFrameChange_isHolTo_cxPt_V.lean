@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b4.Thm_GlobalTheory_UnifFrameChange_isHolTo_cxPt_V
 -- name    : GlobalTheory.UnifFrameChange.isHolTo_cxPt_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:50.659963+00:00
 -- url     : https://prove2.me/theorems/c1b4aad4-5d6a-5da8-9e6d-c026895618c1

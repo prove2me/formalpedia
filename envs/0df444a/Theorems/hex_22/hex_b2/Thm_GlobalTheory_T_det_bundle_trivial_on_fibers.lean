@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b2.Thm_GlobalTheory_T_det_bundle_trivial_on_fibers
 -- name    : GlobalTheory.T.det_bundle_trivial_on_fibers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:35.232054+00:00
 -- url     : https://prove2.me/theorems/22b20934-cacb-5024-94cb-c9fed56ab3a1

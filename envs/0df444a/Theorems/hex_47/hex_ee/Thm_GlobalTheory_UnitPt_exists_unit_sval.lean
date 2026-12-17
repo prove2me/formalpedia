@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ee.Thm_GlobalTheory_UnitPt_exists_unit_sval
 -- name    : GlobalTheory.UnitPt.exists_unit_sval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:33.188088+00:00
 -- url     : https://prove2.me/theorems/47ee0670-9374-5737-a5b0-d60c704fe7f3

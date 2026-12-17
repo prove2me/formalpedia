@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_08.Thm_GlobalTheory_HodgeGenUnf_hodgeMet_gram_orth
 -- name    : GlobalTheory.HodgeGenUnf.hodgeMet_gram_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:59:53.14792+00:00
 -- url     : https://prove2.me/theorems/e7086f7b-1644-5d38-8da6-c7d847f2e537

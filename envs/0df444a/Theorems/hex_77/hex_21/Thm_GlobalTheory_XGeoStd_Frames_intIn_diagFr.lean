@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_21.Thm_GlobalTheory_XGeoStd_Frames_intIn_diagFr
 -- name    : GlobalTheory.XGeoStd.Frames.intIn_diagFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:04.178667+00:00
 -- url     : https://prove2.me/theorems/7721ff1a-53c4-5c44-9993-82c36b608083

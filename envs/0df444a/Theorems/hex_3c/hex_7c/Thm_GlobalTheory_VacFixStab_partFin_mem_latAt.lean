@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_7c.Thm_GlobalTheory_VacFixStab_partFin_mem_latAt
 -- name    : GlobalTheory.VacFixStab.partFin_mem_latAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:17.995277+00:00
 -- url     : https://prove2.me/theorems/3c7c525f-fa38-5358-9034-08202ddcadac

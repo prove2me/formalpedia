@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d6.Thm_GlobalTheory_SubQuotCurv_delExtAdj
 -- name    : GlobalTheory.SubQuotCurv.delExtAdj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:07:42.966668+00:00
 -- url     : https://prove2.me/theorems/67d681c9-b680-5e40-9511-d52b0ce4092e

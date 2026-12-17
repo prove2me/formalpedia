@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0f.Thm_GlobalTheory_T_integrally_closed_generic_extension
 -- name    : GlobalTheory.T.integrally_closed_generic_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:44.473252+00:00
 -- url     : https://prove2.me/theorems/a20f478d-348e-5f7b-b96b-e45bdaa56e2c

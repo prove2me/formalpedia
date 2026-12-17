@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6b.Thm_GlobalTheory_GoodMetric_ChernSpan_topCoeff_chern_eq_sum_rep
 -- name    : GlobalTheory.GoodMetric.ChernSpan.topCoeff_chern_eq_sum_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:28.943484+00:00
 -- url     : https://prove2.me/theorems/336baf5d-dabf-57e2-a8a5-e688a18871e1

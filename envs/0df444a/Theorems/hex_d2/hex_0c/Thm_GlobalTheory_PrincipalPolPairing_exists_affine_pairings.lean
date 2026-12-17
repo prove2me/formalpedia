@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0c.Thm_GlobalTheory_PrincipalPolPairing_exists_affine_pairings
 -- name    : GlobalTheory.PrincipalPolPairing.exists_affine_pairings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:50.623477+00:00
 -- url     : https://prove2.me/theorems/d20c0841-53bd-5f47-9fe0-32fa13a3e03b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_21.Thm_GlobalTheory_WeightSumSplit_sum_above
 -- name    : GlobalTheory.WeightSumSplit.sum_above
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:12.420473+00:00
 -- url     : https://prove2.me/theorems/912125ac-a8a7-5cdc-b7f5-6a388f396169

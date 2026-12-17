@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_de.Thm_GlobalTheory_FlatModel_htAt_discr_smul_eigen_mem_span_rows
 -- name    : GlobalTheory.FlatModel.htAt_discr_smul_eigen_mem_span_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:10.430485+00:00
 -- url     : https://prove2.me/theorems/91def20f-8211-501d-8019-1bb03714d86f

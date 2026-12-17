@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_24.Thm_GlobalTheory_ShFam_Pad_Pull_nonempty_pull
 -- name    : GlobalTheory.ShFam.Pad.Pull.nonempty_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:10:20.42061+00:00
 -- url     : https://prove2.me/theorems/b2242d6c-7d15-5c82-b9cd-77406ee2ea6e

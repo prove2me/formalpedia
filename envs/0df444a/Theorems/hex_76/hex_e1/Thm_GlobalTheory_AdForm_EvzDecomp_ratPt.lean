@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_e1.Thm_GlobalTheory_AdForm_EvzDecomp_ratPt
 -- name    : GlobalTheory.AdForm.EvzDecomp.ratPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:23.356452+00:00
 -- url     : https://prove2.me/theorems/76e1522c-3cc0-5499-bc01-9a53e2bef628

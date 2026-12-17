@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9a.Thm_GlobalTheory_ClosedImmIdeal_map_sup_comap_and_comap_map
 -- name    : GlobalTheory.ClosedImmIdeal.map_sup_comap_and_comap_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:20.695094+00:00
 -- url     : https://prove2.me/theorems/2c9a2adc-1a5f-5a02-a6e7-da781b6797b9

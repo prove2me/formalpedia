@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_50.Thm_GlobalTheory_T_valuation_integers_rank_one
 -- name    : GlobalTheory.T.valuation_integers_rank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:12.216098+00:00
 -- url     : https://prove2.me/theorems/fe50ccf3-dbe6-517f-8795-b48d47a3bd84

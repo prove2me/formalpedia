@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_6a.Thm_GlobalTheory_T_lattice_level_character_bound
 -- name    : GlobalTheory.T.lattice_level_character_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:08.748656+00:00
 -- url     : https://prove2.me/theorems/966ac4e4-fc0d-500d-a38a-a48ea7eee30f

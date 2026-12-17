@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e4.Thm_GlobalTheory_T_cover_type_lattice_comparison_alt
 -- name    : GlobalTheory.T.cover_type_lattice_comparison_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:14.915488+00:00
 -- url     : https://prove2.me/theorems/4fe4429c-18e9-5d16-a5b3-a623b2d3ac6e

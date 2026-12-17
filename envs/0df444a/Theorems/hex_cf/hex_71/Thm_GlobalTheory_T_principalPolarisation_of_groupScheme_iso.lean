@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_71.Thm_GlobalTheory_T_principalPolarisation_of_groupScheme_iso
 -- name    : GlobalTheory.T.principalPolarisation_of_groupScheme_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:58.609589+00:00
 -- url     : https://prove2.me/theorems/cf7163e7-a35a-5b0f-8e24-9bb62ac1bb2b

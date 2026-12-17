@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_84.Thm_GlobalTheory_SepPer_LipValue_lip_value
 -- name    : GlobalTheory.SepPer.LipValue.lip_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:05.36814+00:00
 -- url     : https://prove2.me/theorems/a484db07-61d0-5ba1-a6a9-aaf210b4fc6b

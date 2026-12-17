@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c6.Thm_GlobalTheory_QFChart_quasiFinite_tautChart
 -- name    : GlobalTheory.QFChart.quasiFinite_tautChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:33.365591+00:00
 -- url     : https://prove2.me/theorems/c6c65410-7cf8-5640-aa1d-b6ae62b9c33e

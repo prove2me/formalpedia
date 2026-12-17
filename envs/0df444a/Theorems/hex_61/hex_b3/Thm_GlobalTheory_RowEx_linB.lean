@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b3.Thm_GlobalTheory_RowEx_linB
 -- name    : GlobalTheory.RowEx.linB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:17.212482+00:00
 -- url     : https://prove2.me/theorems/61b305ed-5841-5a78-8308-44c92b5cec78

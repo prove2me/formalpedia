@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b6.Thm_GlobalTheory_VecsLast_isSBHalf_prodCoord
 -- name    : GlobalTheory.VecsLast.isSBHalf_prodCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:27.443565+00:00
 -- url     : https://prove2.me/theorems/73b603f6-c9c0-51ca-aad3-cd6e63bc8933

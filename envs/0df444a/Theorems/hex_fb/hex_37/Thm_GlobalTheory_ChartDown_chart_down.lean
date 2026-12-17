@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_37.Thm_GlobalTheory_ChartDown_chart_down
 -- name    : GlobalTheory.ChartDown.chart_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:05.741748+00:00
 -- url     : https://prove2.me/theorems/fb3771d4-8937-5d3f-94e7-c03930021691

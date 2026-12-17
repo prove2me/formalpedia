@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_b9.Thm_GlobalTheory_LevelPrimeUpper_levelPrime_le_at_points_alt
 -- name    : GlobalTheory.LevelPrimeUpper.levelPrime_le_at_points_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:34.666208+00:00
 -- url     : https://prove2.me/theorems/24b9ae3f-4220-5a4f-b77b-49d19d290b74

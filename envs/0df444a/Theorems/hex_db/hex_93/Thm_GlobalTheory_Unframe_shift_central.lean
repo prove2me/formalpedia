@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_93.Thm_GlobalTheory_Unframe_shift_central
 -- name    : GlobalTheory.Unframe.shift_central
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:55.227217+00:00
 -- url     : https://prove2.me/theorems/db932c4d-7b79-5654-94ac-e2af2820eddb

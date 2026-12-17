@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_1c.Thm_GlobalTheory_T_rosati_adjoint_iff_biextension_pullbacks_isomorphic
 -- name    : GlobalTheory.T.rosati_adjoint_iff_biextension_pullbacks_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:27.383498+00:00
 -- url     : https://prove2.me/theorems/3c1cd6a0-528d-5b6a-86af-20d48276cdd9

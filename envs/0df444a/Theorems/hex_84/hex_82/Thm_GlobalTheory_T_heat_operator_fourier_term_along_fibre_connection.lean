@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_82.Thm_GlobalTheory_T_heat_operator_fourier_term_along_fibre_connection
 -- name    : GlobalTheory.T.heat_operator_fourier_term_along_fibre_connection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:12.246647+00:00
 -- url     : https://prove2.me/theorems/84826b4a-a61f-5396-89cb-87c9bb480c68

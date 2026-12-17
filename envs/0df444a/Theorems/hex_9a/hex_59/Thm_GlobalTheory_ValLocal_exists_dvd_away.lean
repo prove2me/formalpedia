@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_GlobalTheory_ValLocal_exists_dvd_away
 -- name    : GlobalTheory.ValLocal.exists_dvd_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:49.182036+00:00
 -- url     : https://prove2.me/theorems/9a59886a-455e-56fa-b297-55fff8d483d9

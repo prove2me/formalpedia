@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_49.Thm_GlobalTheory_T_isIntegral_pullback_rationalSaturation_model_open
 -- name    : GlobalTheory.T.isIntegral_pullback_rationalSaturation_model_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:03.067406+00:00
 -- url     : https://prove2.me/theorems/4b493054-6fb3-59a5-b626-90398b9022e9

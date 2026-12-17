@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_dd.Thm_GlobalTheory_T_exists_semilinear_label_action_of_galois_deeper
 -- name    : GlobalTheory.T.exists_semilinear_label_action_of_galois_deeper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:37:19.438672+00:00
 -- url     : https://prove2.me/theorems/43dd684e-8982-5cda-905a-7c6ecf8c5a44

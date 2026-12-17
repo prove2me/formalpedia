@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e3.Thm_GlobalTheory_T_germ_dvd_of_sectionExpansion_dvd_closedFibre
 -- name    : GlobalTheory.T.germ_dvd_of_sectionExpansion_dvd_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:14.425584+00:00
 -- url     : https://prove2.me/theorems/dde3939b-b276-5306-942f-8d6c55950742

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_21.Thm_GlobalTheory_HeatMod_TorUniq_exists_addHom_of_kills_wt_zero
 -- name    : GlobalTheory.HeatMod.TorUniq.exists_addHom_of_kills_wt_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:56.717492+00:00
 -- url     : https://prove2.me/theorems/d521b693-3d1d-5784-8c76-b07df8da6a76

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_82.Thm_GlobalTheory_UnifTorsK_spComp
 -- name    : GlobalTheory.UnifTorsK.spComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:32.357043+00:00
 -- url     : https://prove2.me/theorems/2682ae17-6a57-5665-92ad-04f0e0bb4ce4

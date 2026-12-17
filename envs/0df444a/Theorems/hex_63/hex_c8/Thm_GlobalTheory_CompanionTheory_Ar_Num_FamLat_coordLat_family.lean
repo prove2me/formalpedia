@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c8.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamLat_coordLat_family
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamLat.coordLat_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:39.460516+00:00
 -- url     : https://prove2.me/theorems/63c8d0af-cc96-55f2-bf06-9f56af7ea1f3

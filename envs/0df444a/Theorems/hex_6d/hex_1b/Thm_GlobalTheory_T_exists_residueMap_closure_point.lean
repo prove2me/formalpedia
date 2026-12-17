@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_1b.Thm_GlobalTheory_T_exists_residueMap_closure_point
 -- name    : GlobalTheory.T.exists_residueMap_closure_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:04.578005+00:00
 -- url     : https://prove2.me/theorems/6d1b7774-0bc0-5a93-9e55-714465266e7d

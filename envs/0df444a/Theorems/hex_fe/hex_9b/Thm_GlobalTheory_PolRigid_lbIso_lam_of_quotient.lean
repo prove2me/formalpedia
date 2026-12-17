@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_9b.Thm_GlobalTheory_PolRigid_lbIso_lam_of_quotient
 -- name    : GlobalTheory.PolRigid.lbIso_lam_of_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:02.381518+00:00
 -- url     : https://prove2.me/theorems/fe9bee4d-969d-575f-910b-fdd740aecb83

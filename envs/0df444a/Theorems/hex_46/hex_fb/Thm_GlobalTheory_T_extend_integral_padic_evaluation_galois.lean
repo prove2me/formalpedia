@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fb.Thm_GlobalTheory_T_extend_integral_padic_evaluation_galois
 -- name    : GlobalTheory.T.extend_integral_padic_evaluation_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:36.385529+00:00
 -- url     : https://prove2.me/theorems/46fb0cbb-1c8d-528b-a17c-87ff5a428958

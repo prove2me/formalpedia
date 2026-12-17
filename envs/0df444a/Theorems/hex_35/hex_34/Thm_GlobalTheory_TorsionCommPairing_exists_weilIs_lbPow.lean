@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_34.Thm_GlobalTheory_TorsionCommPairing_exists_weilIs_lbPow
 -- name    : GlobalTheory.TorsionCommPairing.exists_weilIs_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:45:27.745476+00:00
 -- url     : https://prove2.me/theorems/35340cf6-4ba0-5cb0-9120-dee6e27a6cef

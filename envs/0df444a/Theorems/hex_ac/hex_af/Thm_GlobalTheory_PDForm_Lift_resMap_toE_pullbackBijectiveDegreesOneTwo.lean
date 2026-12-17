@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_af.Thm_GlobalTheory_PDForm_Lift_resMap_toE_pullbackBijectiveDegreesOneTwo
 -- name    : GlobalTheory.PDForm.Lift.resMap_toE_pullbackBijectiveDegreesOneTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:00.975499+00:00
 -- url     : https://prove2.me/theorems/acafcf09-af8b-554a-b38a-1828d23555f8

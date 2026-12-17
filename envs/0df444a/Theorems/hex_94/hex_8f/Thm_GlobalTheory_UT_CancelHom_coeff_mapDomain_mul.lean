@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_8f.Thm_GlobalTheory_UT_CancelHom_coeff_mapDomain_mul
 -- name    : GlobalTheory.UT.CancelHom.coeff_mapDomain_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:11.797101+00:00
 -- url     : https://prove2.me/theorems/948f25b0-45c3-5fd0-8410-4cba93f5dd47

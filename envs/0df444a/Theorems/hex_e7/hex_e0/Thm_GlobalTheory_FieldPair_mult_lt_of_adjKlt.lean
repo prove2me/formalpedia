@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e0.Thm_GlobalTheory_FieldPair_mult_lt_of_adjKlt
 -- name    : GlobalTheory.FieldPair.mult_lt_of_adjKlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:14.07904+00:00
 -- url     : https://prove2.me/theorems/e7e0d98a-fd43-5528-94de-31aaf52aee76

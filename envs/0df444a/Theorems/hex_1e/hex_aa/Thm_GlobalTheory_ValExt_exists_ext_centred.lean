@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_aa.Thm_GlobalTheory_ValExt_exists_ext_centred
 -- name    : GlobalTheory.ValExt.exists_ext_centred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:14.920997+00:00
 -- url     : https://prove2.me/theorems/1eaa84f1-0316-5aaf-a1e1-d67a77cac7f7

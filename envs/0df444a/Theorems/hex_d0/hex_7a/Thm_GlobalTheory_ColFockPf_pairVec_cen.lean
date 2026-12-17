@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7a.Thm_GlobalTheory_ColFockPf_pairVec_cen
 -- name    : GlobalTheory.ColFockPf.pairVec_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:32.111205+00:00
 -- url     : https://prove2.me/theorems/d07a6a99-8ee3-5fb7-8c4b-9ca06ed85eb0

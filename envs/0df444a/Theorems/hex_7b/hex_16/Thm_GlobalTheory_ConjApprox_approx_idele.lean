@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_16.Thm_GlobalTheory_ConjApprox_approx_idele
 -- name    : GlobalTheory.ConjApprox.approx_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:05.543682+00:00
 -- url     : https://prove2.me/theorems/7b16c890-01e6-5e6c-9f1d-ed94aebec29c

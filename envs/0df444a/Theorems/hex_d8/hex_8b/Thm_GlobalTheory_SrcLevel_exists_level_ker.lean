@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8b.Thm_GlobalTheory_SrcLevel_exists_level_ker
 -- name    : GlobalTheory.SrcLevel.exists_level_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:10:48.911039+00:00
 -- url     : https://prove2.me/theorems/d88bf1b6-8214-5485-9377-46e6a7e1602a

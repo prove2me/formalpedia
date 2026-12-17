@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_d4.Thm_GlobalTheory_UnifOffOrigin_eq_zero_of_isDiff_of_not_isTangent
 -- name    : GlobalTheory.UnifOffOrigin.eq_zero_of_isDiff_of_not_isTangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:55.970096+00:00
 -- url     : https://prove2.me/theorems/9ed4e101-9bbd-51cd-b5e2-3a954c12abcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f3.Thm_GlobalTheory_T_proper_after_localization
 -- name    : GlobalTheory.T.proper_after_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:17.243967+00:00
 -- url     : https://prove2.me/theorems/57f3fb68-537d-5b49-bf21-86895c1c0b80

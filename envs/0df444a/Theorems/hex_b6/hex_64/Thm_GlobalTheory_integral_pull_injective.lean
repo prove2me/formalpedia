@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_64.Thm_GlobalTheory_integral_pull_injective
 -- name    : GlobalTheory.integral_pull_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:26.977647+00:00
 -- url     : https://prove2.me/theorems/b664eeb1-0527-5676-a45f-466de85eb6a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_91.Thm_GlobalTheory_CechPoset_model_cechLB
 -- name    : GlobalTheory.CechPoset.model_cechLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:27:26.183259+00:00
 -- url     : https://prove2.me/theorems/c491b2e9-b2a1-5958-b739-3d7fd1eff4b7

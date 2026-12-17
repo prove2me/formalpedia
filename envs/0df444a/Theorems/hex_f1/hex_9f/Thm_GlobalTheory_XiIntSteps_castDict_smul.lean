@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_9f.Thm_GlobalTheory_XiIntSteps_castDict_smul
 -- name    : GlobalTheory.XiIntSteps.castDict_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:17.35256+00:00
 -- url     : https://prove2.me/theorems/f19f880b-d8b8-5055-b4f8-fdb4470b90e8

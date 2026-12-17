@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f3.Thm_GlobalTheory_VarFlag_tv_vecAt_congr
 -- name    : GlobalTheory.VarFlag.tv_vecAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:10.529388+00:00
 -- url     : https://prove2.me/theorems/d1f317eb-3929-55d7-9f6a-e93c39af2cf8

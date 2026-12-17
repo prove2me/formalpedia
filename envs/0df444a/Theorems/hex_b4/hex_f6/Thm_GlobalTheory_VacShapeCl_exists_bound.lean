@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_f6.Thm_GlobalTheory_VacShapeCl_exists_bound
 -- name    : GlobalTheory.VacShapeCl.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:39.127189+00:00
 -- url     : https://prove2.me/theorems/b4f6666a-2951-547d-93da-4784a85055d0

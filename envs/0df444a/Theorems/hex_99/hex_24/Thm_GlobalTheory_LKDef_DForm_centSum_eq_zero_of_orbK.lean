@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_24.Thm_GlobalTheory_LKDef_DForm_centSum_eq_zero_of_orbK
 -- name    : GlobalTheory.LKDef.DForm.centSum_eq_zero_of_orbK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:13:44.778583+00:00
 -- url     : https://prove2.me/theorems/9924c6ad-fe2c-5f64-ad03-95c5386341d5

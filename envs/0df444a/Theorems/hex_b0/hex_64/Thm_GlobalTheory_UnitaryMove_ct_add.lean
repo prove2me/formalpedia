@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_64.Thm_GlobalTheory_UnitaryMove_ct_add
 -- name    : GlobalTheory.UnitaryMove.ct_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:36.531426+00:00
 -- url     : https://prove2.me/theorems/b064af17-fa3a-54d3-8b6b-0570b649c3cb

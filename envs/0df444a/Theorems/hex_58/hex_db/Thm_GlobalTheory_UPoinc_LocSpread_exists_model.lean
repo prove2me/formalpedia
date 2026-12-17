@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_db.Thm_GlobalTheory_UPoinc_LocSpread_exists_model
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:59.080376+00:00
 -- url     : https://prove2.me/theorems/58db7632-8aa4-5aed-b544-2c8d05eada93

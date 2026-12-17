@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_53.Thm_PolynomialPSM_cds_communication_bound
 -- name    : PolynomialPSM.cds_communication_bound
--- status  : Open
+-- status  : Proved
 -- author  : @dmitry
 -- created : 2026-12-13T00:04:53.838893+00:00
 -- url     : https://prove2.me/theorems/8e53d478-7daf-52a8-8aa4-599ddb13adf5

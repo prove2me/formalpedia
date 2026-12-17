@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_73.Thm_GlobalTheory_T_flagCell_point_eq_of_triangular_frames
 -- name    : GlobalTheory.T.flagCell_point_eq_of_triangular_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:46:52.824581+00:00
 -- url     : https://prove2.me/theorems/2f73eda5-eef2-5caf-bc2c-40b67f133964

@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_81.hex_a5.Thm_PositivityTheory_PfSWUS_SwMatch_matchMono
+-- name    : PositivityTheory.PfSWUS.SwMatch.matchMono
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T06:05:18.769477+00:00
+-- url     : https://prove2.me/theorems/81a5332b-06bf-59c9-a99d-a2ade624f8cb
+-- title:
+--   Sw Match: match Mono
+-- statement:
+--   The Sw Match construction uses the match Mono property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/UnitarySchrodingerModel/UnitarySchrodingerLemmas/SchrodingerMatching/MatchMono.lean#L14-L16
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AutomorphicKernels/UnitarySchrodingerModel/UnitarySchrodingerLemmas/SchrodingerMatching/MatchMono.lean#L14-L16
+
+import Definitions.hex_75.hex_ba.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_Assembly
+import Definitions.hex_05.hex_38.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_PsiVal
+import Definitions.hex_03.hex_4f.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_MatrixInfinitySpan_RealConj
+import Definitions.hex_34.hex_61.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_MatrixInfinitySpan_RealMatch
+import Definitions.hex_a1.hex_3c.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_FockLatticeHeights_HWFinal
+import Definitions.hex_fa.hex_d9.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_FiniteMatchingK2_FinitePlacesMatch
+import Definitions.hex_58.hex_48.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_HaarFamilies_HaarFam
+import Definitions.hex_2d.hex_84.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_IwasawaReduction_ModOfCg
+import Definitions.hex_6a.hex_25.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_UnfoldingHoldsStatement
+import Definitions.hex_a3.hex_db.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HeightKInvarianceStatement
+import Definitions.hex_a8.hex_1b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_MatchMono
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.PfSWUS PositivityTheory.PfSWUS.SwMatch
+
+theorem PositivityTheory.PfSWUS.SwMatch.matchMono : PositivityTheory.PfSWUS.MatchMono := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ae.Thm_GlobalTheory_UnramLine_prod_block
 -- name    : GlobalTheory.UnramLine.prod_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:58.033776+00:00
 -- url     : https://prove2.me/theorems/b7ae724c-e99d-53a2-8880-56b22e4696c8

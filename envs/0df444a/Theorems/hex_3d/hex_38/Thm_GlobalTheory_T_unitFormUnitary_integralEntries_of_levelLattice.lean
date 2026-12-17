@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_38.Thm_GlobalTheory_T_unitFormUnitary_integralEntries_of_levelLattice
 -- name    : GlobalTheory.T.unitFormUnitary_integralEntries_of_levelLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:04:37.617324+00:00
 -- url     : https://prove2.me/theorems/3d387790-305e-5750-85bc-4571c32b072e

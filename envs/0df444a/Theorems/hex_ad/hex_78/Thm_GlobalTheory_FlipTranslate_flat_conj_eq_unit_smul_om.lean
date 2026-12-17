@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_78.Thm_GlobalTheory_FlipTranslate_flat_conj_eq_unit_smul_om
 -- name    : GlobalTheory.FlipTranslate.flat_conj_eq_unit_smul_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:49.290485+00:00
 -- url     : https://prove2.me/theorems/ad780786-b592-5648-85e7-ce0d05cd9d8e

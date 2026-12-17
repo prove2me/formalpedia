@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_04.Thm_GlobalTheory_UPoinc_UGalTrans_exists_conj_uWit
 -- name    : GlobalTheory.UPoinc.UGalTrans.exists_conj_uWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:39.207798+00:00
 -- url     : https://prove2.me/theorems/fc04acec-19b2-519e-a7b9-7a83d551341f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8e.Thm_GlobalTheory_VacRatio_qbar_of_pow
 -- name    : GlobalTheory.VacRatio.qbar_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:23.749248+00:00
 -- url     : https://prove2.me/theorems/138e0986-5fbe-5799-9af3-b72de2cde143

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b7.Thm_GlobalTheory_VacInertMove_ind_mem_intAf
 -- name    : GlobalTheory.VacInertMove.ind_mem_intAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:24.996421+00:00
 -- url     : https://prove2.me/theorems/82b7d533-ca2a-526d-888e-e9417b4b77cb

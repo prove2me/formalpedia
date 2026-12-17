@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cd.Thm_GlobalTheory_T_eigen_metric_smooth_of_hodge
 -- name    : GlobalTheory.T.eigen_metric_smooth_of_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:18.1627+00:00
 -- url     : https://prove2.me/theorems/1ccd0554-6aa1-5e44-b002-d357aa29352a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8b.Thm_GlobalTheory_ZH_RatModel_spMap_fractionRing_specializes
 -- name    : GlobalTheory.ZH.RatModel.spMap_fractionRing_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:01.405588+00:00
 -- url     : https://prove2.me/theorems/738b4515-5eee-571c-acd6-01f537a963dc

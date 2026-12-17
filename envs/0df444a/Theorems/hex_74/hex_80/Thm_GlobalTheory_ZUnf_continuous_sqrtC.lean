@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_80.Thm_GlobalTheory_ZUnf_continuous_sqrtC
 -- name    : GlobalTheory.ZUnf.continuous_sqrtC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:13.90561+00:00
 -- url     : https://prove2.me/theorems/748076d2-5778-5c67-be32-a70fdfcfcd68

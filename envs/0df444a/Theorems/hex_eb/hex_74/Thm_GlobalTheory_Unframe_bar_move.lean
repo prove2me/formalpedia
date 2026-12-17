@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_74.Thm_GlobalTheory_Unframe_bar_move
 -- name    : GlobalTheory.Unframe.bar_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:53.244759+00:00
 -- url     : https://prove2.me/theorems/eb740da8-73c6-55fb-b400-02d008340ed3

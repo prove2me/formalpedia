@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_81.Thm_GlobalTheory_latPair_hasVal_residue_of_transvections
 -- name    : GlobalTheory.latPair_hasVal_residue_of_transvections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:02.225428+00:00
 -- url     : https://prove2.me/theorems/df814a75-8df9-570d-a005-a6397ca2ea17

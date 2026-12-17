@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_75.Thm_PolynomialPSM_cds_communication_3497414684592
 -- name    : PolynomialPSM.cds_communication_3497414684592
--- status  : Open
+-- status  : Proved
 -- author  : @Henry Yuen
 -- created : 2026-12-16T02:57:30.112732+00:00
 -- url     : https://prove2.me/theorems/33753fe1-e794-51e8-a3ad-32d63b895b63

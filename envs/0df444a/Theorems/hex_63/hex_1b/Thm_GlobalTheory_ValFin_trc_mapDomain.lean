@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1b.Thm_GlobalTheory_ValFin_trc_mapDomain
 -- name    : GlobalTheory.ValFin.trc_mapDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:54.975569+00:00
 -- url     : https://prove2.me/theorems/631b85e3-1ae5-54c8-9b65-b1055ea0aca0

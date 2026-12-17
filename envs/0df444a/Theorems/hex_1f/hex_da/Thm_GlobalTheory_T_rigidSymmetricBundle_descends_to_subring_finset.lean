@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_da.Thm_GlobalTheory_T_rigidSymmetricBundle_descends_to_subring_finset
 -- name    : GlobalTheory.T.rigidSymmetricBundle_descends_to_subring_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:49.249995+00:00
 -- url     : https://prove2.me/theorems/1fda517d-8645-5146-8870-044567459417

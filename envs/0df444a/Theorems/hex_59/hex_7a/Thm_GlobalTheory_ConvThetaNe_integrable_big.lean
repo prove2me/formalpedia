@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7a.Thm_GlobalTheory_ConvThetaNe_integrable_big
 -- name    : GlobalTheory.ConvThetaNe.integrable_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:24.53958+00:00
 -- url     : https://prove2.me/theorems/597a57af-174e-5b18-b604-21cf740690c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_9d.Thm_GlobalTheory_T_exists_basicOpen_generating_section_all_fibres
 -- name    : GlobalTheory.T.exists_basicOpen_generating_section_all_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:02.464704+00:00
 -- url     : https://prove2.me/theorems/a69dd59a-6fbd-562f-a906-1f894c7a99d2

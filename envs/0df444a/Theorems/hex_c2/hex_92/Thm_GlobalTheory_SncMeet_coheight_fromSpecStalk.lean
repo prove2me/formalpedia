@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_92.Thm_GlobalTheory_SncMeet_coheight_fromSpecStalk
 -- name    : GlobalTheory.SncMeet.coheight_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:33.011488+00:00
 -- url     : https://prove2.me/theorems/c292c98a-137d-52c8-b0dd-139347a0a9ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2d.Thm_GlobalTheory_TopVal_to_map_pr_x_eq_pk_at
 -- name    : GlobalTheory.TopVal.to_map_pr_x_eq_pk_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:54.471301+00:00
 -- url     : https://prove2.me/theorems/502dc9d5-c027-5370-a410-ddd0c3cd6959

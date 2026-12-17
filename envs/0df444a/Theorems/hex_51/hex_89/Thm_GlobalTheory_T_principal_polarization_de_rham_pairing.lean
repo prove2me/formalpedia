@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_GlobalTheory_T_principal_polarization_de_rham_pairing
 -- name    : GlobalTheory.T.principal_polarization_de_rham_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:55:08.732114+00:00
 -- url     : https://prove2.me/theorems/518931e3-be19-5356-b797-ef40a7ff0ccf

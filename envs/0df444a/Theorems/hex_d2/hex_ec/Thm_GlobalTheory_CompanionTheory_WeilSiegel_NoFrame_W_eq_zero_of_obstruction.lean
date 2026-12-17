@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_ec.Thm_GlobalTheory_CompanionTheory_WeilSiegel_NoFrame_W_eq_zero_of_obstruction
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.NoFrame.W_eq_zero_of_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:44:14.400197+00:00
 -- url     : https://prove2.me/theorems/d2eca762-7fa4-54fa-bf77-1e5b1b6ab6db

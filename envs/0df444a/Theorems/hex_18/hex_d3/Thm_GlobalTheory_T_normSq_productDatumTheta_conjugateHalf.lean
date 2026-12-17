@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d3.Thm_GlobalTheory_T_normSq_productDatumTheta_conjugateHalf
 -- name    : GlobalTheory.T.normSq_productDatumTheta_conjugateHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:34.622718+00:00
 -- url     : https://prove2.me/theorems/18d32f6f-6d0a-5909-91bd-4161adc9f8da

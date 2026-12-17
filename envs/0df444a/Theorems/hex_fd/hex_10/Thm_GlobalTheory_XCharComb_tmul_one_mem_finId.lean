@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_10.Thm_GlobalTheory_XCharComb_tmul_one_mem_finId
 -- name    : GlobalTheory.XCharComb.tmul_one_mem_finId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:26:13.150746+00:00
 -- url     : https://prove2.me/theorems/fd10f7b3-0de3-5c07-9e71-9261f7adaf59

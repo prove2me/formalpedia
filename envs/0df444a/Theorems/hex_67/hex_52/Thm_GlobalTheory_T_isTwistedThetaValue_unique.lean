@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_52.Thm_GlobalTheory_T_isTwistedThetaValue_unique
 -- name    : GlobalTheory.T.isTwistedThetaValue_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:00.380373+00:00
 -- url     : https://prove2.me/theorems/67529ca6-f0b2-5525-81c7-547933c3f448

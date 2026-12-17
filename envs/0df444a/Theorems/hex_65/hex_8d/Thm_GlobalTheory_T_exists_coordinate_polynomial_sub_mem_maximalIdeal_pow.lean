@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8d.Thm_GlobalTheory_T_exists_coordinate_polynomial_sub_mem_maximalIdeal_pow
 -- name    : GlobalTheory.T.exists_coordinate_polynomial_sub_mem_maximalIdeal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:02.937725+00:00
 -- url     : https://prove2.me/theorems/658d6ec9-b0d3-5e0c-a046-f9a37ecdad04

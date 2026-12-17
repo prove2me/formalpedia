@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_19.Thm_GlobalTheory_FlagMod_FieldFlag_exists_atlas
 -- name    : GlobalTheory.FlagMod.FieldFlag.exists_atlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:29.385555+00:00
 -- url     : https://prove2.me/theorems/cf191e36-405a-559f-a561-9b37f5198532

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_30.Thm_GlobalTheory_UMin_exists_thG_of_polFib_field
 -- name    : GlobalTheory.UMin.exists_thG_of_polFib_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:57.922502+00:00
 -- url     : https://prove2.me/theorems/b6308763-c4d5-5357-8700-dc1c540e1b81

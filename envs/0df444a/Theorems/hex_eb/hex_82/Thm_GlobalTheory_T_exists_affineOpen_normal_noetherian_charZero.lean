@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_82.Thm_GlobalTheory_T_exists_affineOpen_normal_noetherian_charZero
 -- name    : GlobalTheory.T.exists_affineOpen_normal_noetherian_charZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:48.785341+00:00
 -- url     : https://prove2.me/theorems/eb82b3d9-c9d4-504b-88e5-d0f0a2d5a237

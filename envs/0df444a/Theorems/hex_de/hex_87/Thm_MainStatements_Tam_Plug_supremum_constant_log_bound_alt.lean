@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_87.Thm_MainStatements_Tam_Plug_supremum_constant_log_bound_alt
 -- name    : MainStatements.Tam.Plug.supremum_constant_log_bound_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:24.56427+00:00
 -- url     : https://prove2.me/theorems/de8716e9-3647-524f-98c4-003e74082366

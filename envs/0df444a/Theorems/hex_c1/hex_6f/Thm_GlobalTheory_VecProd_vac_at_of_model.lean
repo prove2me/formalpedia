@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_6f.Thm_GlobalTheory_VecProd_vac_at_of_model
 -- name    : GlobalTheory.VecProd.vac_at_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:46.048974+00:00
 -- url     : https://prove2.me/theorems/c16f5914-ac53-5149-aa3d-379607468116

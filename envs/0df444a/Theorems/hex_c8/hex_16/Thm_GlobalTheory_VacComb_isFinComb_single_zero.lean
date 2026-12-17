@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_16.Thm_GlobalTheory_VacComb_isFinComb_single_zero
 -- name    : GlobalTheory.VacComb.isFinComb_single_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:21.943322+00:00
 -- url     : https://prove2.me/theorems/c8160e85-dd05-5085-963a-5bf7edc63559

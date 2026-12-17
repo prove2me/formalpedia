@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_81.Thm_GlobalTheory_ShFam_Hor_Mark_exists_marking_const
 -- name    : GlobalTheory.ShFam.Hor.Mark.exists_marking_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:16:13.208244+00:00
 -- url     : https://prove2.me/theorems/ab8184ce-7ea2-5d76-9c8e-73d3e7c479f3

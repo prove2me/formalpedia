@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_4c.Thm_GlobalTheory_UMin_SecExtend_exists_sec_of_extends
 -- name    : GlobalTheory.UMin.SecExtend.exists_sec_of_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:05.715267+00:00
 -- url     : https://prove2.me/theorems/824ca893-b16f-594b-9616-810c4cf28766

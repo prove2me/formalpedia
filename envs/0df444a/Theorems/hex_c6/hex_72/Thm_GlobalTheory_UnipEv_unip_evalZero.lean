@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_72.Thm_GlobalTheory_UnipEv_unip_evalZero
 -- name    : GlobalTheory.UnipEv.unip_evalZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:48.119558+00:00
 -- url     : https://prove2.me/theorems/c672fb0a-659e-5903-8a83-1001984d7f39

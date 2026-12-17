@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_6a.Thm_GlobalTheory_T_recognition_degData_labels_at_every_trait
 -- name    : GlobalTheory.T.recognition_degData_labels_at_every_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:20:16.974576+00:00
 -- url     : https://prove2.me/theorems/8c6ac9e3-3310-59a7-a867-cadd11198927

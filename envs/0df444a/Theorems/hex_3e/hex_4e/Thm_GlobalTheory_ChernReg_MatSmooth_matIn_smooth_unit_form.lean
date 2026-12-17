@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_4e.Thm_GlobalTheory_ChernReg_MatSmooth_matIn_smooth_unit_form
 -- name    : GlobalTheory.ChernReg.MatSmooth.matIn_smooth_unit_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:22.008748+00:00
 -- url     : https://prove2.me/theorems/3e4ead0a-19a0-5dad-b0d1-caf16f9cdc47

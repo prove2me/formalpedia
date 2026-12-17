@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cf.Thm_GlobalTheory_T_logDerivation_extends_completed_toricChart_ring
 -- name    : GlobalTheory.T.logDerivation_extends_completed_toricChart_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:38.554164+00:00
 -- url     : https://prove2.me/theorems/94cf6aee-25de-54bd-881a-e7710574a810

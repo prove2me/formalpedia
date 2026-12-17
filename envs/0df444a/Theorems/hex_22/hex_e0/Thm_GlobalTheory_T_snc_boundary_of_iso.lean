@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e0.Thm_GlobalTheory_T_snc_boundary_of_iso
 -- name    : GlobalTheory.T.snc_boundary_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:36.966515+00:00
 -- url     : https://prove2.me/theorems/22e003e5-5016-5c27-b159-74ebcbb6094a

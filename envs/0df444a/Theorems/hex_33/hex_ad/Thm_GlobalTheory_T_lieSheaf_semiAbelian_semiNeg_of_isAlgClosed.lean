@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_GlobalTheory_T_lieSheaf_semiAbelian_semiNeg_of_isAlgClosed
 -- name    : GlobalTheory.T.lieSheaf_semiAbelian_semiNeg_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:47.546653+00:00
 -- url     : https://prove2.me/theorems/33ad31b6-1969-5cd9-a9ad-7cbc2d3702a2

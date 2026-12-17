@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7a.Thm_GlobalTheory_WeilThetaRat_member_rat
 -- name    : GlobalTheory.WeilThetaRat.member_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:27.099506+00:00
 -- url     : https://prove2.me/theorems/8d7a8feb-3e15-5cc0-a616-025d5a6c3347

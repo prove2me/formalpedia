@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8e.Thm_GlobalTheory_CMTorsionTangent_exists_deriv
 -- name    : GlobalTheory.CMTorsionTangent.exists_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:04:39.79797+00:00
 -- url     : https://prove2.me/theorems/9d8e3c47-c67c-5cb8-a522-10c9d6d6997b

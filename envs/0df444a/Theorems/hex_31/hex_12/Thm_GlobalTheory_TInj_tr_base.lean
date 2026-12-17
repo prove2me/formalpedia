@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_12.Thm_GlobalTheory_TInj_tr_base
 -- name    : GlobalTheory.TInj.tr_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:58:47.730373+00:00
 -- url     : https://prove2.me/theorems/3112340a-efd9-55bf-981a-91dcb5cad60e

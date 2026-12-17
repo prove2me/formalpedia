@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7b.Thm_GlobalTheory_USpread_lft_of_pullback
 -- name    : GlobalTheory.USpread.lft_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:54.88387+00:00
 -- url     : https://prove2.me/theorems/0d7b2c74-84cd-5127-82ee-6d41d41ccca4

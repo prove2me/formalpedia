@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b6.Thm_GlobalTheory_DualOpen_exists_same_of_smallExt
 -- name    : GlobalTheory.DualOpen.exists_same_of_smallExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:31:15.802979+00:00
 -- url     : https://prove2.me/theorems/80b6c333-a412-5773-b06c-29f086539d94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_98.Thm_GlobalTheory_T_unitaryEndomorphisms_torsion_extend_semiAbelian
 -- name    : GlobalTheory.T.unitaryEndomorphisms_torsion_extend_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:42.292809+00:00
 -- url     : https://prove2.me/theorems/8d986b8c-331d-50c3-839f-423fb47576d0

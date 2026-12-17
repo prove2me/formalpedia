@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_50.Thm_GlobalTheory_RowVacTw_vacTw
 -- name    : GlobalTheory.RowVacTw.vacTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:19:18.858433+00:00
 -- url     : https://prove2.me/theorems/9250a6d8-2615-5bc0-8649-387f3a51ae68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6b.Thm_GlobalTheory_normW_origin
 -- name    : GlobalTheory.normW_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:15.851814+00:00
 -- url     : https://prove2.me/theorems/5a6b39d4-4a58-5f9a-b013-7ae099a6db54

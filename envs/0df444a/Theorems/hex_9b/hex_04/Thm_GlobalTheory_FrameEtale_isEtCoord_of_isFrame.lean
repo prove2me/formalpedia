@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_04.Thm_GlobalTheory_FrameEtale_isEtCoord_of_isFrame
 -- name    : GlobalTheory.FrameEtale.isEtCoord_of_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:14.841774+00:00
 -- url     : https://prove2.me/theorems/9b04b4cd-e366-59bf-8d22-192ef584772e

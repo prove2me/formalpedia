@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c7.Thm_GlobalTheory_UnitLocLastRow_mulVec_mem_dLat
 -- name    : GlobalTheory.UnitLocLastRow.mulVec_mem_dLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:20.275487+00:00
 -- url     : https://prove2.me/theorems/2fc74c5d-8b72-5ebe-b109-10e06bb65160

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_40.Thm_GlobalTheory_UMin_TorsionList_exists_cover_torsion_list
 -- name    : GlobalTheory.UMin.TorsionList.exists_cover_torsion_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:28.93678+00:00
 -- url     : https://prove2.me/theorems/b640e827-07b0-5451-91c5-5a2cd2de5a0a

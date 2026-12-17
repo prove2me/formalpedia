@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_88.Thm_GlobalTheory_T_exists_positiveRiemannForm_of_relAmple_exponential
 -- name    : GlobalTheory.T.exists_positiveRiemannForm_of_relAmple_exponential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:31:48.606806+00:00
 -- url     : https://prove2.me/theorems/dd881e6b-ed6d-512a-9492-d8550862565e

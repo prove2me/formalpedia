@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_99.Thm_GlobalTheory_UPel_HT_Hecke_liftSq_mul
 -- name    : GlobalTheory.UPel.HT.Hecke.liftSq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:41.992133+00:00
 -- url     : https://prove2.me/theorems/12994b62-092f-504f-8aab-6573e81c3f58

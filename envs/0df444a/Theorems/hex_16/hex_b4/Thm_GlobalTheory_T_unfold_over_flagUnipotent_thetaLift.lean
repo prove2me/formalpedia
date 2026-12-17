@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b4.Thm_GlobalTheory_T_unfold_over_flagUnipotent_thetaLift
 -- name    : GlobalTheory.T.unfold_over_flagUnipotent_thetaLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:38:26.683839+00:00
 -- url     : https://prove2.me/theorems/16b4c6ad-fae1-5a61-b97d-6800633c830d

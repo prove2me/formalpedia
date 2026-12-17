@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_db.Thm_GlobalTheory_HermConstLift_constant_of_invariant
 -- name    : GlobalTheory.HermConstLift.constant_of_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:43.679564+00:00
 -- url     : https://prove2.me/theorems/ccdb8ec8-5e68-5782-be49-61ba76f22d11

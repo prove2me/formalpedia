@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d4.Thm_GlobalTheory_PolFan_OrbMark_mem_balForms_of_descend
 -- name    : GlobalTheory.PolFan.OrbMark.mem_balForms_of_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:19:48.246439+00:00
 -- url     : https://prove2.me/theorems/d8d442e4-0cb7-585f-a198-a6bcd66f12cd

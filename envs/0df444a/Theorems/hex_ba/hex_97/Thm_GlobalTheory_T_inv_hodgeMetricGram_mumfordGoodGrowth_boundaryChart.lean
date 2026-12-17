@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_97.Thm_GlobalTheory_T_inv_hodgeMetricGram_mumfordGoodGrowth_boundaryChart
 -- name    : GlobalTheory.T.inv_hodgeMetricGram_mumfordGoodGrowth_boundaryChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:12.418733+00:00
 -- url     : https://prove2.me/theorems/ba97605c-5eab-5fe6-9949-9ee959458d93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fa.Thm_GlobalTheory_T_chartScalarForm_adelicPoint_eq_classTransport
 -- name    : GlobalTheory.T.chartScalarForm_adelicPoint_eq_classTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:38.073291+00:00
 -- url     : https://prove2.me/theorems/c2faeaab-a46f-55d2-a1cf-120fac737dd6

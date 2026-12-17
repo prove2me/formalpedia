@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a8.Thm_GlobalTheory_VacRebase_zero_placeModel
 -- name    : GlobalTheory.VacRebase.zero_placeModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:58.145052+00:00
 -- url     : https://prove2.me/theorems/d9a8bf06-879c-5ee4-99c1-28ea60263a96

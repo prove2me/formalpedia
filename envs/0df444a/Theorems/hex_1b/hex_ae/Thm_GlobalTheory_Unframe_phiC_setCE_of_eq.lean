@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ae.Thm_GlobalTheory_Unframe_phiC_setCE_of_eq
 -- name    : GlobalTheory.Unframe.phiC_setCE_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:15.199258+00:00
 -- url     : https://prove2.me/theorems/1bae71ec-2a3e-5615-8d3e-7e5d2c40e05b

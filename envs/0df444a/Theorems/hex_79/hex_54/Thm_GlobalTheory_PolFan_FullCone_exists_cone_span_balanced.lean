@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_54.Thm_GlobalTheory_PolFan_FullCone_exists_cone_span_balanced
 -- name    : GlobalTheory.PolFan.FullCone.exists_cone_span_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:14:17.114837+00:00
 -- url     : https://prove2.me/theorems/7954e648-bd43-59e1-ad6a-f0a2c21e0618

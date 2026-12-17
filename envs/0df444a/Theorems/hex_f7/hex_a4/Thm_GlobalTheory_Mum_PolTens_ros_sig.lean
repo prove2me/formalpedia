@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a4.Thm_GlobalTheory_Mum_PolTens_ros_sig
 -- name    : GlobalTheory.Mum.PolTens.ros_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:37.023496+00:00
 -- url     : https://prove2.me/theorems/f7a4a334-479b-5f50-a116-9885aa2bf674

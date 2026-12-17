@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ee.Thm_GlobalTheory_AmpleKaehler_exists_ample_model
 -- name    : GlobalTheory.AmpleKaehler.exists_ample_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:32.227542+00:00
 -- url     : https://prove2.me/theorems/3feec201-cb3e-5186-bc51-26edebf8e9f7

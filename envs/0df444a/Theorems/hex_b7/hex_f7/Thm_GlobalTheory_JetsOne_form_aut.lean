@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_f7.Thm_GlobalTheory_JetsOne_form_aut
 -- name    : GlobalTheory.JetsOne.form_aut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:56:27.328921+00:00
 -- url     : https://prove2.me/theorems/b7f7b14c-0a81-5cf8-a262-8b054bcec5cf

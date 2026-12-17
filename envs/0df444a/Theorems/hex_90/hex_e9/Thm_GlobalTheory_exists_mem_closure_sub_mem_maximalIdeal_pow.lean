@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e9.Thm_GlobalTheory_exists_mem_closure_sub_mem_maximalIdeal_pow
 -- name    : GlobalTheory.exists_mem_closure_sub_mem_maximalIdeal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:46.168653+00:00
 -- url     : https://prove2.me/theorems/90e933db-32fc-561e-8ad7-876eece1180b

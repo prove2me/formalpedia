@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_bf.Thm_GlobalTheory_UPel_HT_unifCls_bilin
 -- name    : GlobalTheory.UPel.HT.unifCls_bilin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:26.748937+00:00
 -- url     : https://prove2.me/theorems/6cbfdfbd-0423-56b0-93e8-a3abde5d1947

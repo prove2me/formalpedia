@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_28.Thm_GlobalTheory_UnipThetaTermX_vecMulVec_split
 -- name    : GlobalTheory.UnipThetaTermX.vecMulVec_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:12.460504+00:00
 -- url     : https://prove2.me/theorems/9228132b-9863-5ff9-a27b-d341bbe9390c

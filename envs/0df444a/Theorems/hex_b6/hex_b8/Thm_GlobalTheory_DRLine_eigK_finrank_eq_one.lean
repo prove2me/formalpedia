@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_b8.Thm_GlobalTheory_DRLine_eigK_finrank_eq_one
 -- name    : GlobalTheory.DRLine.eigK_finrank_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:58:22.674106+00:00
 -- url     : https://prove2.me/theorems/b6b8d8c8-9a9c-5977-88c2-81143361d7f4

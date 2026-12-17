@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e0.Thm_GlobalTheory_VertSpanZero_snd_valR_epsMul
 -- name    : GlobalTheory.VertSpanZero.snd_valR_epsMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:34.323674+00:00
 -- url     : https://prove2.me/theorems/f0e00d7f-2708-5696-9e39-cfb55b11d80e

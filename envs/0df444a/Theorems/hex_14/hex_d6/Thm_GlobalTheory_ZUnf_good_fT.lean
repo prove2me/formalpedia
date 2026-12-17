@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d6.Thm_GlobalTheory_ZUnf_good_fT
 -- name    : GlobalTheory.ZUnf.good_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:20.858563+00:00
 -- url     : https://prove2.me/theorems/14d6f67f-b395-5c82-adc8-e9b97da8166f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_84.Thm_GlobalTheory_TChart_isRegularLocalRing_quotient_of_isComplAt
 -- name    : GlobalTheory.TChart.isRegularLocalRing_quotient_of_isComplAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:42:47.394285+00:00
 -- url     : https://prove2.me/theorems/90842889-7962-568a-96f4-401a1901495b

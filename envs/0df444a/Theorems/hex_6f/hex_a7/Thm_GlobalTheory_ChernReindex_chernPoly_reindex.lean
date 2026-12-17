@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a7.Thm_GlobalTheory_ChernReindex_chernPoly_reindex
 -- name    : GlobalTheory.ChernReindex.chernPoly_reindex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:09:24.979142+00:00
 -- url     : https://prove2.me/theorems/6fa74a34-2f1e-5d38-939c-8b07e38f9f65

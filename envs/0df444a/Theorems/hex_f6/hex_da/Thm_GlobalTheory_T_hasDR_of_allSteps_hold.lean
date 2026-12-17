@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_da.Thm_GlobalTheory_T_hasDR_of_allSteps_hold
 -- name    : GlobalTheory.T.hasDR_of_allSteps_hold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:05.431914+00:00
 -- url     : https://prove2.me/theorems/f6da28bf-9066-5f6f-9f5a-692df946a198

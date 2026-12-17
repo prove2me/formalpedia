@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_5d.Thm_GlobalTheory_VandermondeEmbeddingVanishing_div_span
 -- name    : GlobalTheory.VandermondeEmbeddingVanishing.div_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:45.999062+00:00
 -- url     : https://prove2.me/theorems/355d9a88-ae09-5943-a09d-091a1ba1a357

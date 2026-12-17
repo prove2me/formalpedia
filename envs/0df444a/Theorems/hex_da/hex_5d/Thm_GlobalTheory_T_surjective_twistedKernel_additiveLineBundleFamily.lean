@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_GlobalTheory_T_surjective_twistedKernel_additiveLineBundleFamily
 -- name    : GlobalTheory.T.surjective_twistedKernel_additiveLineBundleFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:47.731023+00:00
 -- url     : https://prove2.me/theorems/da5d266f-418a-5d65-b54f-9c280e7594de

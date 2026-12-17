@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_b3.Thm_GlobalTheory_LiftGaps_gapsAt
 -- name    : GlobalTheory.LiftGaps.gapsAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:38.640119+00:00
 -- url     : https://prove2.me/theorems/23b3c30d-1b10-532c-be93-fba8d6a73690

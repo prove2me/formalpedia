@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_60.Thm_GlobalTheory_UnitTauSymm_gam_symm_of_isUnitTau
 -- name    : GlobalTheory.UnitTauSymm.gam_symm_of_isUnitTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:33.953596+00:00
 -- url     : https://prove2.me/theorems/8b60cf81-2763-52ab-b43c-fcb59168c691

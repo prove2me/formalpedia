@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_75.Thm_GlobalTheory_UnitRead_conj_sub_one
 -- name    : GlobalTheory.UnitRead.conj_sub_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:05.876618+00:00
 -- url     : https://prove2.me/theorems/b0757505-18e8-5642-9272-81d063c33003

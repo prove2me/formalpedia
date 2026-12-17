@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8d.Thm_GlobalTheory_T_exists_ampleMultiple_sections_vanish_generate
 -- name    : GlobalTheory.T.exists_ampleMultiple_sections_vanish_generate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:37.556078+00:00
 -- url     : https://prove2.me/theorems/878dba05-3b8d-547d-8090-52a3cef34ce0

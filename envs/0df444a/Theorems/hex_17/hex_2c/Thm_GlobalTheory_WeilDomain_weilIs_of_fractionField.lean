@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_2c.Thm_GlobalTheory_WeilDomain_weilIs_of_fractionField
 -- name    : GlobalTheory.WeilDomain.weilIs_of_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:38.291902+00:00
 -- url     : https://prove2.me/theorems/172c0655-ff47-53b7-8371-b823fd73adcf

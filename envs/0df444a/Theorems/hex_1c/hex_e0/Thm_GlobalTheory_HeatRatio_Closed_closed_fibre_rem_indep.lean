@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e0.Thm_GlobalTheory_HeatRatio_Closed_closed_fibre_rem_indep
 -- name    : GlobalTheory.HeatRatio.Closed.closed_fibre_rem_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:05:10.751801+00:00
 -- url     : https://prove2.me/theorems/1ce01622-c671-51fa-9774-b2cfd7846227

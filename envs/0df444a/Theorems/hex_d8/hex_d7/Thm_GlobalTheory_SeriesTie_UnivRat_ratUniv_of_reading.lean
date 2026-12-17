@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d7.Thm_GlobalTheory_SeriesTie_UnivRat_ratUniv_of_reading
 -- name    : GlobalTheory.SeriesTie.UnivRat.ratUniv_of_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:28.138689+00:00
 -- url     : https://prove2.me/theorems/d8d750ee-8660-5ac3-8e94-bd73c2a00c60

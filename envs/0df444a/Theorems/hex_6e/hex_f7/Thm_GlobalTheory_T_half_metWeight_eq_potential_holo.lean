@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f7.Thm_GlobalTheory_T_half_metWeight_eq_potential_holo
 -- name    : GlobalTheory.T.half_metWeight_eq_potential_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:33.585486+00:00
 -- url     : https://prove2.me/theorems/6ef794fd-88d0-5462-a0e9-80c72215ce91

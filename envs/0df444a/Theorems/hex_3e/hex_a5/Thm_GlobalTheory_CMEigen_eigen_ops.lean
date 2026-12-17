@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a5.Thm_GlobalTheory_CMEigen_eigen_ops
 -- name    : GlobalTheory.CMEigen.eigen_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:47:53.692576+00:00
 -- url     : https://prove2.me/theorems/3ea50281-8675-50bc-93e4-8b381538f722

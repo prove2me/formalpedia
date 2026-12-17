@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3d.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_std_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.std_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:02.775714+00:00
 -- url     : https://prove2.me/theorems/153d9dba-195d-5478-99c3-3c71cc68c923

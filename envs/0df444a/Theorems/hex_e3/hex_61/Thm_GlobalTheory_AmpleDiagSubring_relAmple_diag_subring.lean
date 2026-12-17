@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_61.Thm_GlobalTheory_AmpleDiagSubring_relAmple_diag_subring
 -- name    : GlobalTheory.AmpleDiagSubring.relAmple_diag_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:42.397578+00:00
 -- url     : https://prove2.me/theorems/e3610f7d-c7ca-5eb4-bc1e-f4694035de1a

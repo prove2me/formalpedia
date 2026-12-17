@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_09.Thm_GlobalTheory_InvAlg_cmap_transfer
 -- name    : GlobalTheory.InvAlg.cmap_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:07:52.203029+00:00
 -- url     : https://prove2.me/theorems/6b092086-c49b-5b15-8c73-73ee85739776

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_44.Thm_GlobalTheory_UniStepFB_pX_xLast_last
 -- name    : GlobalTheory.UniStepFB.pX_xLast_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:39.780202+00:00
 -- url     : https://prove2.me/theorems/6644e048-03ed-5b0f-8ce2-2bdd13a1a532

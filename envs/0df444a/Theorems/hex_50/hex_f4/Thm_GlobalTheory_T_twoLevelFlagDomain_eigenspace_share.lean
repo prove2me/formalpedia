@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f4.Thm_GlobalTheory_T_twoLevelFlagDomain_eigenspace_share
 -- name    : GlobalTheory.T.twoLevelFlagDomain_eigenspace_share
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:46.659676+00:00
 -- url     : https://prove2.me/theorems/50f4866a-c9a8-5106-867d-771f8ac82abc

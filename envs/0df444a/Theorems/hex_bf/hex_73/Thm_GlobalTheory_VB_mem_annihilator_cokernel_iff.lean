@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_73.Thm_GlobalTheory_VB_mem_annihilator_cokernel_iff
 -- name    : GlobalTheory.VB.mem_annihilator_cokernel_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:13.517685+00:00
 -- url     : https://prove2.me/theorems/bf7365cb-df65-55d7-860b-64aebaead6b4

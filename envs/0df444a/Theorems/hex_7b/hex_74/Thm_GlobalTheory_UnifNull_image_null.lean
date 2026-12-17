@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_74.Thm_GlobalTheory_UnifNull_image_null
 -- name    : GlobalTheory.UnifNull.image_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:44.891851+00:00
 -- url     : https://prove2.me/theorems/7b743382-bd5c-537f-8f63-46835087c931

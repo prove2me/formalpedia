@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_ab.Thm_GlobalTheory_ShFam_FlagCpt_presents_detRat
 -- name    : GlobalTheory.ShFam.FlagCpt.presents_detRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:06:33.596242+00:00
 -- url     : https://prove2.me/theorems/c7ab65c8-55bc-5d35-8358-7d63733a400c

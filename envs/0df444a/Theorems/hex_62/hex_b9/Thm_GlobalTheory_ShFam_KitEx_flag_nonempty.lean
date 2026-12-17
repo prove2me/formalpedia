@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_b9.Thm_GlobalTheory_ShFam_KitEx_flag_nonempty
 -- name    : GlobalTheory.ShFam.KitEx.flag_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:11:23.553711+00:00
 -- url     : https://prove2.me/theorems/62b94cf4-7450-5e09-8efa-a5b8698f4ac6

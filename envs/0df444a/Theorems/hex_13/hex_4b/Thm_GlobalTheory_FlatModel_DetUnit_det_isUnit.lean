@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4b.Thm_GlobalTheory_FlatModel_DetUnit_det_isUnit
 -- name    : GlobalTheory.FlatModel.DetUnit.det_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:30:31.522518+00:00
 -- url     : https://prove2.me/theorems/134bbebd-a763-5240-81be-da51adc80e1d

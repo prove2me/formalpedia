@@ -1,0 +1,47 @@
+-- Prove2me | solution 1 for P2M_GlobalTheory_FrameAut_autSt_of_smallSt__f789d2175b88
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T06:00:52.71927+00:00
+-- url     : https://prove2.me/submissions/3d6595bc-ab28-47b9-a4ba-692700ee14a1
+
+import Definitions.hex_19.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphyFromSmallExponent
+import Definitions.hex_68.hex_78.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered
+import Definitions.hex_dd.hex_56.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_SmallnessCondition
+import Definitions.hex_b8.hex_d8.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AutSt
+import Definitions.hex_fa.hex_c3.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LabelsOkStatement
+import Definitions.hex_ec.hex_a3.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CofiniteLabelsAtStatement
+import Definitions.hex_d3.hex_4a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NormSqBlockValueStatement
+import Definitions.hex_92.hex_50.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_SmallPlacePrimeLocal
+import Definitions.hex_4e.hex_17.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised
+import Definitions.hex_62.hex_d6.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_AutAtOf
+import Theorems.hex_df.hex_11.Thm_GlobalTheory_FrameAut_autSt_of_alt
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_e7.hex_eb.Thm_GlobalTheory_T_exists_satake_sphericalVector_definiteUnitary
+import Theorems.hex_b6.hex_c7.Thm_GlobalTheory_T_norm_sq_emb_block_eq_q_pow_of_small_at
+import Theorems.hex_8a.hex_93.Thm_GlobalTheory_T_small_place_block_decomposition_alt
+import Theorems.hex_5f.hex_40.Thm_GlobalTheory_T_small_place_finite_set_alt
+import Theorems.hex_d9.hex_6d.Thm_GlobalTheory_T_small_place_prime_local_alt
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+set_option autoImplicit false
+open NumberField IsDedekindDomain TensorProduct
+open Formalism.BasicNotions Formalism.MainNotions Formalism.L2.DIV Formalism.L2.Indef Formalism.IndefR Formalism.IndefR.Links Formalism.L2.Pj GlobalTheory.BigTop GlobalTheory.BigOn
+open Formalism.CohomologicalDescent.LogSmallConstantBounds (Par)
+open Formalism.CohomologicalDescent.ShortWeightBounds (Wts)
+open GlobalTheory.ExpFrame GlobalTheory.ExpTie GlobalTheory.UnitaryBC GlobalTheory.CuspRep GlobalTheory.SmGL GlobalTheory.FrameAut
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory GlobalTheory.FrameAut
+namespace GlobalTheory.FrameAut
+theorem _root_.solution : _root_.GlobalTheory.ExpTie.SmallnessCondition → _root_.GlobalTheory.FrameAut.AutStAlt :=
+  _root_.GlobalTheory.FrameAut.autSt_of_alt _root_.GlobalTheory.T.small_place_block_decomposition_alt _root_.GlobalTheory.T.small_place_finite_set_alt _root_.GlobalTheory.T.norm_sq_emb_block_eq_q_pow_of_small_at GlobalTheory.T.exists_satake_sphericalVector_definiteUnitary _root_.GlobalTheory.T.small_place_prime_local_alt
+end GlobalTheory.FrameAut

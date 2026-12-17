@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_e2.Thm_GlobalTheory_MumCmp_TranslC_exists_desc_gen
 -- name    : GlobalTheory.MumCmp.TranslC.exists_desc_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:59.944399+00:00
 -- url     : https://prove2.me/theorems/72e25de6-c8f9-5bb8-9687-a0ba2c238bde

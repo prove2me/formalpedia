@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_fc.Thm_GlobalTheory_ZRep_frMapO_sub
 -- name    : GlobalTheory.ZRep.frMapO_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:13.870297+00:00
 -- url     : https://prove2.me/theorems/b9fc30dd-2e6a-51eb-8d1f-c3dcbc600bfd

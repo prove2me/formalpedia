@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fe.Thm_GlobalTheory_T_abelianScheme_endomorphism_ext_of_dense_point
 -- name    : GlobalTheory.T.abelianScheme_endomorphism_ext_of_dense_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:09.097415+00:00
 -- url     : https://prove2.me/theorems/59fe9532-1c4c-5600-8fe6-c14008c70b53

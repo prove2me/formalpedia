@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_82.Thm_GlobalTheory_UnifEndo_exists_isMonHom_of_map_lattice
 -- name    : GlobalTheory.UnifEndo.exists_isMonHom_of_map_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:17.075486+00:00
 -- url     : https://prove2.me/theorems/ef828b79-1d81-5c6d-baef-0d14a40ca4aa

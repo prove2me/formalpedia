@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_58.Thm_GlobalTheory_AbCoh_exists_finite_projective_model
 -- name    : GlobalTheory.AbCoh.exists_finite_projective_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:29.912622+00:00
 -- url     : https://prove2.me/theorems/0458f3df-53af-5477-b53b-cd08dc90a383

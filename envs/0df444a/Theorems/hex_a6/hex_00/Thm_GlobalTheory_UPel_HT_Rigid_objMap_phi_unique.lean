@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_00.Thm_GlobalTheory_UPel_HT_Rigid_objMap_phi_unique
 -- name    : GlobalTheory.UPel.HT.Rigid.objMap_phi_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:47.645093+00:00
 -- url     : https://prove2.me/theorems/a6007692-4aa0-5d9c-8956-8ebfaae1ea7f

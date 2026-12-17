@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_31.Thm_GlobalTheory_VacShapeCl_vecMulVec_neg_left
 -- name    : GlobalTheory.VacShapeCl.vecMulVec_neg_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:04.67191+00:00
 -- url     : https://prove2.me/theorems/f231d1c3-ac16-5ab8-aa54-6eee63af4935

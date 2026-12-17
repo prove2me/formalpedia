@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1b.Thm_GlobalTheory_WhitRed_exists_mirabolic
 -- name    : GlobalTheory.WhitRed.exists_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:38.221686+00:00
 -- url     : https://prove2.me/theorems/b01b8d9b-ebd8-568e-ba64-03e34635252e

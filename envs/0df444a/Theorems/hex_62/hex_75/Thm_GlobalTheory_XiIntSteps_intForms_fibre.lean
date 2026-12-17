@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_75.Thm_GlobalTheory_XiIntSteps_intForms_fibre
 -- name    : GlobalTheory.XiIntSteps.intForms_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:28.620378+00:00
 -- url     : https://prove2.me/theorems/62753f78-088a-5088-8749-54b112fc32ae

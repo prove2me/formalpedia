@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_07.Thm_GlobalTheory_USpread_affine_case
 -- name    : GlobalTheory.USpread.affine_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:42.85749+00:00
 -- url     : https://prove2.me/theorems/a107ff32-d2f2-5408-93b1-8412eebf576b

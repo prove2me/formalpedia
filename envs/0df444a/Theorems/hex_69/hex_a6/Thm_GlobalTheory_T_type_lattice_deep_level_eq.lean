@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a6.Thm_GlobalTheory_T_type_lattice_deep_level_eq
 -- name    : GlobalTheory.T.type_lattice_deep_level_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:46:30.898703+00:00
 -- url     : https://prove2.me/theorems/69a62113-7d8f-5752-870f-3aa1987711c9

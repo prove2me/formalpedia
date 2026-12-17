@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_28.Thm_GlobalTheory_T_base_change_module_tensor_action
 -- name    : GlobalTheory.T.base_change_module_tensor_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:51.17098+00:00
 -- url     : https://prove2.me/theorems/1928fa07-8f5c-5571-a6d8-62dafd27d590

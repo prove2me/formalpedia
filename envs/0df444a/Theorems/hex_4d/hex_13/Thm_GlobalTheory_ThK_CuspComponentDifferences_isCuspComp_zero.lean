@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_13.Thm_GlobalTheory_ThK_CuspComponentDifferences_isCuspComp_zero
 -- name    : GlobalTheory.ThK.CuspComponentDifferences.isCuspComp_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:57.555456+00:00
 -- url     : https://prove2.me/theorems/4d136168-319d-5a1b-960b-8650e3a440f8

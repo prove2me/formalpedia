@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_bd.Thm_GlobalTheory_T_archimedean_partial_fourier_surjective
 -- name    : GlobalTheory.T.archimedean_partial_fourier_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:53.677486+00:00
 -- url     : https://prove2.me/theorems/bdbd52cd-754b-513f-be28-162235636866

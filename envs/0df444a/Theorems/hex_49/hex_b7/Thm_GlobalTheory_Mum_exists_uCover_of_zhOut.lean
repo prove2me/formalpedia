@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b7.Thm_GlobalTheory_Mum_exists_uCover_of_zhOut
 -- name    : GlobalTheory.Mum.exists_uCover_of_zhOut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:09:16.505044+00:00
 -- url     : https://prove2.me/theorems/49b73e0d-01ab-594b-ac66-e50805868ed9

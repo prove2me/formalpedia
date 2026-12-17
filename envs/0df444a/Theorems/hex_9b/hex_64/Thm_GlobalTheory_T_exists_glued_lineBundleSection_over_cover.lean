@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_64.Thm_GlobalTheory_T_exists_glued_lineBundleSection_over_cover
 -- name    : GlobalTheory.T.exists_glued_lineBundleSection_over_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:03.522888+00:00
 -- url     : https://prove2.me/theorems/9b641860-39e4-5450-88a8-b16749e92396

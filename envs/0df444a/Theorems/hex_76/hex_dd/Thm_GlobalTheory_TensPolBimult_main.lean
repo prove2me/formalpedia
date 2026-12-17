@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_dd.Thm_GlobalTheory_TensPolBimult_main
 -- name    : GlobalTheory.TensPolBimult.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:40:47.698846+00:00
 -- url     : https://prove2.me/theorems/76dda763-cc72-59d7-b2ba-5bdb3b358b5b

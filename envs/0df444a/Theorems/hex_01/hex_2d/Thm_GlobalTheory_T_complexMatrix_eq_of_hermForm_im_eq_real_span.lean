@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2d.Thm_GlobalTheory_T_complexMatrix_eq_of_hermForm_im_eq_real_span
 -- name    : GlobalTheory.T.complexMatrix_eq_of_hermForm_im_eq_real_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:42.020318+00:00
 -- url     : https://prove2.me/theorems/012dfa40-737c-5785-b735-f17cd07c693c

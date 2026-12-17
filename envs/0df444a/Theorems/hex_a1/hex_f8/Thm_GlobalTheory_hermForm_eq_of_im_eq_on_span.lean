@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f8.Thm_GlobalTheory_hermForm_eq_of_im_eq_on_span
 -- name    : GlobalTheory.hermForm_eq_of_im_eq_on_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:19.850753+00:00
 -- url     : https://prove2.me/theorems/a1f87c8b-9381-520b-b119-67d4a8b066c0

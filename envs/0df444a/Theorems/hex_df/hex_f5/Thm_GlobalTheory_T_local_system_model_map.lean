@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f5.Thm_GlobalTheory_T_local_system_model_map
 -- name    : GlobalTheory.T.local_system_model_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:51.204586+00:00
 -- url     : https://prove2.me/theorems/dff5eea9-f086-5c82-adee-7c731992bc98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c2.Thm_GlobalTheory_ShFam_GalCarry_Symm_adlIso_symm
 -- name    : GlobalTheory.ShFam.GalCarry.Symm.adlIso_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:50:07.986491+00:00
 -- url     : https://prove2.me/theorems/90c230e4-4fbd-5a45-9f5f-271913b32e42

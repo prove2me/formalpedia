@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1b.Thm_GlobalTheory_T_chernPolyTopDensity_comp_holomorphic_normSq_det
 -- name    : GlobalTheory.T.chernPolyTopDensity_comp_holomorphic_normSq_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:17:25.94949+00:00
 -- url     : https://prove2.me/theorems/9c1bad4d-04ea-51e9-8af2-364faec258d2

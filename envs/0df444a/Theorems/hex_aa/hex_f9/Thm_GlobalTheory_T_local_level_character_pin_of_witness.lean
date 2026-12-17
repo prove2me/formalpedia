@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_f9.Thm_GlobalTheory_T_local_level_character_pin_of_witness
 -- name    : GlobalTheory.T.local_level_character_pin_of_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:13.202128+00:00
 -- url     : https://prove2.me/theorems/aaf9a75e-5823-5770-abc1-3e60881faa3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3e.Thm_GlobalTheory_T_twisted_generic_relation_exponents
 -- name    : GlobalTheory.T.twisted_generic_relation_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:31.868861+00:00
 -- url     : https://prove2.me/theorems/9f3e45ef-c0ff-5f4d-8a2f-b7568f0e4641

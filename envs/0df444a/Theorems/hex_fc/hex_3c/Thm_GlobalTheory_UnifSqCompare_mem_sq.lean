@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3c.Thm_GlobalTheory_UnifSqCompare_mem_sq
 -- name    : GlobalTheory.UnifSqCompare.mem_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:07.559978+00:00
 -- url     : https://prove2.me/theorems/fc3c0cf1-480a-5592-bfc1-ba8953cff154

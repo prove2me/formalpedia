@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a6.Thm_GlobalTheory_T_isMonHom_pullback_pr_and_unique_lift_fin_eight
 -- name    : GlobalTheory.T.isMonHom_pullback_pr_and_unique_lift_fin_eight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:36.526747+00:00
 -- url     : https://prove2.me/theorems/45a6c6b8-7345-5ee7-bc61-928f6420d152

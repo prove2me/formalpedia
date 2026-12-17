@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e1.Thm_GlobalTheory_UMin_UnifPolFib_polFib_of_unif
 -- name    : GlobalTheory.UMin.UnifPolFib.polFib_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:32.403982+00:00
 -- url     : https://prove2.me/theorems/04e12148-621b-55c2-8997-f83534214d4b

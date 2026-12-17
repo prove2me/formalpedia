@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_82.Thm_GlobalTheory_AdForm_TopMove_moved_is
 -- name    : GlobalTheory.AdForm.TopMove.moved_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:27.763311+00:00
 -- url     : https://prove2.me/theorems/cf826272-4f6f-59d3-a960-eb2bfae5ec3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_64.Thm_GlobalTheory_T_modularity_of_density
 -- name    : GlobalTheory.T.modularity_of_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:55.617786+00:00
 -- url     : https://prove2.me/theorems/a364ef09-da2c-5cfd-874d-ce3a07b64552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_df.Thm_GlobalTheory_ChartTransport_exists_chart_image
 -- name    : GlobalTheory.ChartTransport.exists_chart_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:08:35.459011+00:00
 -- url     : https://prove2.me/theorems/7adffd39-0df7-53ed-84d3-62587b687ecf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_03.Thm_GlobalTheory_T_exists_integral_multiple_extension
 -- name    : GlobalTheory.T.exists_integral_multiple_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:16:22.582978+00:00
 -- url     : https://prove2.me/theorems/1d03e4c5-be0e-5262-a3f0-38d769f8cef6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_33.Thm_GlobalTheory_MumAxes_gen_axes
 -- name    : GlobalTheory.MumAxes.gen_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:18.811632+00:00
 -- url     : https://prove2.me/theorems/9f330b33-2b4a-5a6d-8cac-cb17a21f2908

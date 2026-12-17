@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_67.Thm_GlobalTheory_T_square_theorem_pic_class_over_open
 -- name    : GlobalTheory.T.square_theorem_pic_class_over_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:00.774357+00:00
 -- url     : https://prove2.me/theorems/fb67e68d-948b-5e73-a026-3a2ad7ad7d8e

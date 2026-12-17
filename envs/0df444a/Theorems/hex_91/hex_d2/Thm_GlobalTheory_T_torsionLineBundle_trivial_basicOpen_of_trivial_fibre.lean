@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_d2.Thm_GlobalTheory_T_torsionLineBundle_trivial_basicOpen_of_trivial_fibre
 -- name    : GlobalTheory.T.torsionLineBundle_trivial_basicOpen_of_trivial_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:33.127495+00:00
 -- url     : https://prove2.me/theorems/91d250c4-1aee-5105-ba19-5994663bbb8f

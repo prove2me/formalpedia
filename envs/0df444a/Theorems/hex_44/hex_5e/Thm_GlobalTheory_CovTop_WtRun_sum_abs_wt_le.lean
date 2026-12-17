@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5e.Thm_GlobalTheory_CovTop_WtRun_sum_abs_wt_le
 -- name    : GlobalTheory.CovTop.WtRun.sum_abs_wt_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:12:38.960842+00:00
 -- url     : https://prove2.me/theorems/445e4647-866f-54e7-8a1b-5bcfcc954791

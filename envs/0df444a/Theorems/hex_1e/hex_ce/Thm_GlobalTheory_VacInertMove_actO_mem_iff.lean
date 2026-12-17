@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ce.Thm_GlobalTheory_VacInertMove_actO_mem_iff
 -- name    : GlobalTheory.VacInertMove.actO_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:52.723582+00:00
 -- url     : https://prove2.me/theorems/1ece2890-004f-5f16-8c84-310cc7535ff9

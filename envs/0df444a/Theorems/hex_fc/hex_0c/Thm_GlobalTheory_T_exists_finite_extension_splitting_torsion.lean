@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0c.Thm_GlobalTheory_T_exists_finite_extension_splitting_torsion
 -- name    : GlobalTheory.T.exists_finite_extension_splitting_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:45:17.744427+00:00
 -- url     : https://prove2.me/theorems/fc0cce2e-b9c0-5456-92e7-f20a19881a57

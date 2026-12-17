@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_7a.Thm_GlobalTheory_UnifMoveGiven_move_given
 -- name    : GlobalTheory.UnifMoveGiven.move_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:27.037709+00:00
 -- url     : https://prove2.me/theorems/e07a7a35-cc84-5e29-971d-cb60e3a9c5fc

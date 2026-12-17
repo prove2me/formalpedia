@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_93.Thm_GlobalTheory_cmPoint_herm_eq
 -- name    : GlobalTheory.cmPoint_herm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:10.407783+00:00
 -- url     : https://prove2.me/theorems/de93c866-63c9-57ee-9a4e-9d30cdc02a2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_6b.Thm_GlobalTheory_SubspaceInt_integrable_and_adm
 -- name    : GlobalTheory.SubspaceInt.integrable_and_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:15:58.247349+00:00
 -- url     : https://prove2.me/theorems/2e6ba1f4-5124-5072-9f5a-dd28a2c82a5d

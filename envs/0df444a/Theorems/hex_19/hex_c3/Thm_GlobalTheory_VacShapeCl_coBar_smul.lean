@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c3.Thm_GlobalTheory_VacShapeCl_coBar_smul
 -- name    : GlobalTheory.VacShapeCl.coBar_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:06.758622+00:00
 -- url     : https://prove2.me/theorems/19c3a9ad-b06c-5554-b3aa-15ddc78380bf

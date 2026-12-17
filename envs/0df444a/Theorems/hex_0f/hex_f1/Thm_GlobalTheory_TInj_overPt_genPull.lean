@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f1.Thm_GlobalTheory_TInj_overPt_genPull
 -- name    : GlobalTheory.TInj.overPt_genPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:04.950035+00:00
 -- url     : https://prove2.me/theorems/0ff1dc7c-c72a-54cd-96f4-5cff057e2745

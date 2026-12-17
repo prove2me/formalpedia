@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_00.Thm_GlobalTheory_SncMeet_mem_asIdeal_iff
 -- name    : GlobalTheory.SncMeet.mem_asIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:51.720102+00:00
 -- url     : https://prove2.me/theorems/0e0090d7-c99c-5741-80fc-cb352603f7f5

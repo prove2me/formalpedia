@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b8.Thm_GlobalTheory_T_trace_upper_bound_all_members
 -- name    : GlobalTheory.T.trace_upper_bound_all_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:41:36.094302+00:00
 -- url     : https://prove2.me/theorems/c6b8e6ad-d9b5-585b-8d18-4389b33c2a87

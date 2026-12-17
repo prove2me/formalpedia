@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a4.Thm_GlobalTheory_Core_Mi_FrameMove_isFrame_of_moves
 -- name    : GlobalTheory.Core.Mi.FrameMove.isFrame_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:08:47.711559+00:00
 -- url     : https://prove2.me/theorems/8ea40c62-2d2c-5775-bb7a-499b7d865b86

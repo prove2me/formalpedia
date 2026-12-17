@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_30.Thm_GlobalTheory_ChernReg_RhoSmooth_rho_cInfAt
 -- name    : GlobalTheory.ChernReg.RhoSmooth.rho_cInfAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:03.517342+00:00
 -- url     : https://prove2.me/theorems/5d3046a0-24f5-5bde-8b1d-2f1e16b5d334

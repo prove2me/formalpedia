@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_c0.Thm_GlobalTheory_T_relative_ample_canonical_trivial_local
 -- name    : GlobalTheory.T.relative_ample_canonical_trivial_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:42.188195+00:00
 -- url     : https://prove2.me/theorems/d0c0cc5b-6a90-5534-9a0e-5e77f7242ec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e6.Thm_GlobalTheory_T_valuative_lift_unique_closed_point
 -- name    : GlobalTheory.T.valuative_lift_unique_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:31.294385+00:00
 -- url     : https://prove2.me/theorems/c6e6ddc9-4f53-5d66-93f4-26d0e344c191

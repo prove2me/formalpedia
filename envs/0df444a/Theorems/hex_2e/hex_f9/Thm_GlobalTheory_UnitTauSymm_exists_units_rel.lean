@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f9.Thm_GlobalTheory_UnitTauSymm_exists_units_rel
 -- name    : GlobalTheory.UnitTauSymm.exists_units_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:03.211477+00:00
 -- url     : https://prove2.me/theorems/2ef96d35-2966-5273-8eed-e43c47fc5e59

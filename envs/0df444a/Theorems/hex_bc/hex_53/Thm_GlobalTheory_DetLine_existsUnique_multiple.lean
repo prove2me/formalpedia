@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_53.Thm_GlobalTheory_DetLine_existsUnique_multiple
 -- name    : GlobalTheory.DetLine.existsUnique_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:30.918881+00:00
 -- url     : https://prove2.me/theorems/bc53bf91-3031-579e-9b74-033835fe2389

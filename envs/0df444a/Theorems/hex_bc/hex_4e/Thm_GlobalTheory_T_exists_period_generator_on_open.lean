@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4e.Thm_GlobalTheory_T_exists_period_generator_on_open
 -- name    : GlobalTheory.T.exists_period_generator_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:06.127669+00:00
 -- url     : https://prove2.me/theorems/bc4e155f-1f4f-5f25-a6d9-3a7f1ab32c45

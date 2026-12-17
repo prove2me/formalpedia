@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_90.Thm_GlobalTheory_UPoinc_ActField_exists_factor_i
 -- name    : GlobalTheory.UPoinc.ActField.exists_factor_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:25.25888+00:00
 -- url     : https://prove2.me/theorems/c090c299-33c4-5ff5-a8a2-196771adfa86

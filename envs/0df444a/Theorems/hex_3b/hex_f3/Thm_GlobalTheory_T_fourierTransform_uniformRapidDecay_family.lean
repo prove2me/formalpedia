@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f3.Thm_GlobalTheory_T_fourierTransform_uniformRapidDecay_family
 -- name    : GlobalTheory.T.fourierTransform_uniformRapidDecay_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:45.63648+00:00
 -- url     : https://prove2.me/theorems/3bf3c812-caf5-5c3d-ba4e-07c4a5c666ef

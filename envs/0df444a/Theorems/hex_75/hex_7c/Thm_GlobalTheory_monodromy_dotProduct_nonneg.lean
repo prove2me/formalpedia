@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_7c.Thm_GlobalTheory_monodromy_dotProduct_nonneg
 -- name    : GlobalTheory.monodromy_dotProduct_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:03.02963+00:00
 -- url     : https://prove2.me/theorems/757c7564-969f-5b3c-9251-95a101c9a108

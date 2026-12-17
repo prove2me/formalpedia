@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_23.Thm_GlobalTheory_T_ringOfIntegers_aut_comm_hostConjugation
 -- name    : GlobalTheory.T.ringOfIntegers_aut_comm_hostConjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:47.817057+00:00
 -- url     : https://prove2.me/theorems/e523419b-0b88-5416-a4d6-0a4b47fe9ab0

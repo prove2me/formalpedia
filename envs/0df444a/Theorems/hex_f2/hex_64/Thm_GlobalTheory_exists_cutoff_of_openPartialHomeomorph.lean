@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_64.Thm_GlobalTheory_exists_cutoff_of_openPartialHomeomorph
 -- name    : GlobalTheory.exists_cutoff_of_openPartialHomeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:07.167731+00:00
 -- url     : https://prove2.me/theorems/f264ff36-7f4c-5178-bfa9-a981a2424134

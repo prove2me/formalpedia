@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8b.Thm_GlobalTheory_XiIntSteps_theta_twist
 -- name    : GlobalTheory.XiIntSteps.theta_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:59.655069+00:00
 -- url     : https://prove2.me/theorems/7c8b7862-4c4a-5ecd-b924-5478f035e825

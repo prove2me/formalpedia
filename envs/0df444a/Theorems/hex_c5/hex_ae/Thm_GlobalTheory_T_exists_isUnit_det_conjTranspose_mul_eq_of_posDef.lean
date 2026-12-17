@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ae.Thm_GlobalTheory_T_exists_isUnit_det_conjTranspose_mul_eq_of_posDef
 -- name    : GlobalTheory.T.exists_isUnit_det_conjTranspose_mul_eq_of_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:05.521783+00:00
 -- url     : https://prove2.me/theorems/c5ae4753-918d-5087-8ca3-cb49f0f44f76

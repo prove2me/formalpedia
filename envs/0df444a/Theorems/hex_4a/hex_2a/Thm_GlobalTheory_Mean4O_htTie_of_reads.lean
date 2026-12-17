@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_2a.Thm_GlobalTheory_Mean4O_htTie_of_reads
 -- name    : GlobalTheory.Mean4O.htTie_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:56.329078+00:00
 -- url     : https://prove2.me/theorems/4a2a7bcb-4559-5e82-8971-e97554dd1a36

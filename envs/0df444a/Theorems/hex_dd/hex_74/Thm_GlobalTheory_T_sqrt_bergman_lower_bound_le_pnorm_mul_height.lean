@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_74.Thm_GlobalTheory_T_sqrt_bergman_lower_bound_le_pnorm_mul_height
 -- name    : GlobalTheory.T.sqrt_bergman_lower_bound_le_pnorm_mul_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T05:17:58.946398+00:00
 -- url     : https://prove2.me/theorems/dd7478e2-7d36-588c-a5e1-58c6ab0ff8ed

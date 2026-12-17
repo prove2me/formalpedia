@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fc.Thm_GlobalTheory_T_witnesses_pass_along_set_division
 -- name    : GlobalTheory.T.witnesses_pass_along_set_division
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:56.281575+00:00
 -- url     : https://prove2.me/theorems/23fc9d79-f987-52cc-876d-decbc9073680

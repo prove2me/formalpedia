@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_0b.Thm_GlobalTheory_UnitLevelInt_entry_mem_of_levelVL
 -- name    : GlobalTheory.UnitLevelInt.entry_mem_of_levelVL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:44.24437+00:00
 -- url     : https://prove2.me/theorems/150b9cae-7e85-566b-bdab-e1998e79638b

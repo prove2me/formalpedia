@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0f.Thm_GlobalTheory_Adopt_metWeight_isCInf_of_potential
 -- name    : GlobalTheory.Adopt.metWeight_isCInf_of_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:09:20.428433+00:00
 -- url     : https://prove2.me/theorems/1d0fb4b5-bd71-536c-911f-f9e3fdc938c6

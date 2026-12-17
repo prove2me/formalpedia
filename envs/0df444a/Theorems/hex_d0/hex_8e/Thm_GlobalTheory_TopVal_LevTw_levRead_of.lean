@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8e.Thm_GlobalTheory_TopVal_LevTw_levRead_of
 -- name    : GlobalTheory.TopVal.LevTw.levRead_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:57.177013+00:00
 -- url     : https://prove2.me/theorems/d08e8daa-5b57-5cbf-9d68-aff694e8ae20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c4.Thm_GlobalTheory_VacInertMove_congrGroup_le
 -- name    : GlobalTheory.VacInertMove.congrGroup_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:59.466579+00:00
 -- url     : https://prove2.me/theorems/27c47c58-7db2-541b-b2d9-62bdb478cf5d

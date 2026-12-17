@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_51.Thm_GlobalTheory_ZRep_isHalf_smul
 -- name    : GlobalTheory.ZRep.isHalf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:03.594629+00:00
 -- url     : https://prove2.me/theorems/cc517e9b-3062-58c9-8bc7-b342d8696d33

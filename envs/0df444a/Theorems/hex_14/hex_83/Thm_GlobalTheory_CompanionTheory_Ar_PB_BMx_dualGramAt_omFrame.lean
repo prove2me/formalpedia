@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_83.Thm_GlobalTheory_CompanionTheory_Ar_PB_BMx_dualGramAt_omFrame
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.BMx.dualGramAt_omFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:37.537315+00:00
 -- url     : https://prove2.me/theorems/14832386-adb8-549e-9486-47c2a5d584d6

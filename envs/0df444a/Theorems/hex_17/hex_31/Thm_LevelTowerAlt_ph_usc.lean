@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_31.Thm_LevelTowerAlt_ph_usc
 -- name    : LevelTowerAlt.ph_usc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:15.639276+00:00
 -- url     : https://prove2.me/theorems/1731c551-b4ed-5d0a-b591-c1a9e9af560c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_91.Thm_GlobalTheory_T_exists_mirabolic_whittaker_reduction_cell
 -- name    : GlobalTheory.T.exists_mirabolic_whittaker_reduction_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:14.735952+00:00
 -- url     : https://prove2.me/theorems/40913857-336b-56f8-a334-0f1380170add

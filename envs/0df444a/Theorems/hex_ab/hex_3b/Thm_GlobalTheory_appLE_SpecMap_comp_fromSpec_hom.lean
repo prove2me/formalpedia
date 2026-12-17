@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_3b.Thm_GlobalTheory_appLE_SpecMap_comp_fromSpec_hom
 -- name    : GlobalTheory.appLE_SpecMap_comp_fromSpec_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:24.892996+00:00
 -- url     : https://prove2.me/theorems/ab3b8dc3-fd5f-53a2-8da5-c5de4768f70f

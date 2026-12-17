@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_65.Thm_GlobalTheory_ValFin_isReal_zero
 -- name    : GlobalTheory.ValFin.isReal_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:55.045646+00:00
 -- url     : https://prove2.me/theorems/226589fb-926a-57c4-b832-783d4aa0ea7b

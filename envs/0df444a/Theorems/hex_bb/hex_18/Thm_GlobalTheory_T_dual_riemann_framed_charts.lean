@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_18.Thm_GlobalTheory_T_dual_riemann_framed_charts
 -- name    : GlobalTheory.T.dual_riemann_framed_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:01.220142+00:00
 -- url     : https://prove2.me/theorems/bb1894b4-90b5-552f-9cfc-b996954ed80e

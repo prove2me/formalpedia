@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_75.Thm_GlobalTheory_ValArith_ord_unit
 -- name    : GlobalTheory.ValArith.ord_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:36.526846+00:00
 -- url     : https://prove2.me/theorems/93752ec0-00ba-586b-b61b-d2c1715abfee

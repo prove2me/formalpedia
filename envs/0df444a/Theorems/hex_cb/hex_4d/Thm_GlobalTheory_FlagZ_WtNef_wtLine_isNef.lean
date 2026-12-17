@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4d.Thm_GlobalTheory_FlagZ_WtNef_wtLine_isNef
 -- name    : GlobalTheory.FlagZ.WtNef.wtLine_isNef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:40.11675+00:00
 -- url     : https://prove2.me/theorems/cb4d772e-88e5-5973-8dab-aebbce6a618b

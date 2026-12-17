@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_18.Thm_GlobalTheory_T_integral_model_conjugate_embedding
 -- name    : GlobalTheory.T.integral_model_conjugate_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:28.854912+00:00
 -- url     : https://prove2.me/theorems/5d18b7b9-32a9-57b4-8c05-4152f48114b1

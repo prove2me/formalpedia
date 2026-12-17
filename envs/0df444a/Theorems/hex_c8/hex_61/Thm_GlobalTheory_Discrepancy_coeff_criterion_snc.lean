@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_61.Thm_GlobalTheory_Discrepancy_coeff_criterion_snc
 -- name    : GlobalTheory.Discrepancy.coeff_criterion_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:24.716195+00:00
 -- url     : https://prove2.me/theorems/c86130fd-b779-595e-85b4-19d0c9b43493

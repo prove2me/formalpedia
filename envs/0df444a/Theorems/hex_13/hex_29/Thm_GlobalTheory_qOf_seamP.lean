@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_29.Thm_GlobalTheory_qOf_seamP
 -- name    : GlobalTheory.qOf_seamP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:55.031686+00:00
 -- url     : https://prove2.me/theorems/1329c68b-964b-5dff-867a-0ab0ed9921d7

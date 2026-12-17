@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_98.Thm_GlobalTheory_T_isUnramifiedAtPlaceIdempotent_of_unramified_over_place
 -- name    : GlobalTheory.T.isUnramifiedAtPlaceIdempotent_of_unramified_over_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:55.804494+00:00
 -- url     : https://prove2.me/theorems/c89896c4-9334-5dc3-a7a8-ab9d1fbf55b2

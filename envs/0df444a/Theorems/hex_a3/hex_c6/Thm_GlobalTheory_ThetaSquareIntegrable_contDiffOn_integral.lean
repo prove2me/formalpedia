@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c6.Thm_GlobalTheory_ThetaSquareIntegrable_contDiffOn_integral
 -- name    : GlobalTheory.ThetaSquareIntegrable.contDiffOn_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:47:37.605183+00:00
 -- url     : https://prove2.me/theorems/a3c66a25-d1c2-5854-9640-9b28ca16d5cf

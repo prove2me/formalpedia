@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_37.Thm_GlobalTheory_T_idealSheafData_map_sup_comap_closedImmersion
 -- name    : GlobalTheory.T.idealSheafData_map_sup_comap_closedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:02.074432+00:00
 -- url     : https://prove2.me/theorems/0b373167-6048-5af0-aa93-6dd12a2db015

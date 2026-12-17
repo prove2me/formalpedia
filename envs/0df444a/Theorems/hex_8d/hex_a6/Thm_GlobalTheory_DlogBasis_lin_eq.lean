@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_a6.Thm_GlobalTheory_DlogBasis_lin_eq
 -- name    : GlobalTheory.DlogBasis.lin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:46.959689+00:00
 -- url     : https://prove2.me/theorems/8da66b16-57a2-5ed0-9e3f-6285d3013b5d

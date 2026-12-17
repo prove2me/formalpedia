@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c3.Thm_GlobalTheory_WeilEx_Jac_absE_det_unitary
 -- name    : GlobalTheory.WeilEx.Jac.absE_det_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:50.524616+00:00
 -- url     : https://prove2.me/theorems/7fc3c3d9-5c80-51f0-bc54-0cdd44d01859

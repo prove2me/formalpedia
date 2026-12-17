@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d9.Thm_P2M_GlobalTheory_T_flat_to_spec_field__14306b5ed2ca
 -- name    : P2M_GlobalTheory_T_flat_to_spec_field__14306b5ed2ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:33.019487+00:00
 -- url     : https://prove2.me/theorems/67d90bb5-4e55-5491-857c-1067cb551fab

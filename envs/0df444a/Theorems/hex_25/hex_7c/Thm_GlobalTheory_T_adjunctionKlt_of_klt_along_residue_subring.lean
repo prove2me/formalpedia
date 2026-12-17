@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_7c.Thm_GlobalTheory_T_adjunctionKlt_of_klt_along_residue_subring
 -- name    : GlobalTheory.T.adjunctionKlt_of_klt_along_residue_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:11.13969+00:00
 -- url     : https://prove2.me/theorems/257c4d41-0340-5d96-bc98-1e150e95e084

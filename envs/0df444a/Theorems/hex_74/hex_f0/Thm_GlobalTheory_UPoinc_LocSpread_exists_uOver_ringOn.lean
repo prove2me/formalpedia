@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_f0.Thm_GlobalTheory_UPoinc_LocSpread_exists_uOver_ringOn
 -- name    : GlobalTheory.UPoinc.LocSpread.exists_uOver_ringOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:26.361473+00:00
 -- url     : https://prove2.me/theorems/74f0bce9-cc28-58a2-ab8a-5a2e98d8418a

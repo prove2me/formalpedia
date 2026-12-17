@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a5.Thm_GlobalTheory_T_frame_polynomials_weight_realised_next_level
 -- name    : GlobalTheory.T.frame_polynomials_weight_realised_next_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:08:48.067609+00:00
 -- url     : https://prove2.me/theorems/9aa58809-b352-51ae-9971-aec4a2e80253

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ea.Thm_GlobalTheory_T_connectedness_statement_holds
 -- name    : GlobalTheory.T.connectedness_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:56.678533+00:00
 -- url     : https://prove2.me/theorems/e1ea3c5f-4083-53cf-9fc7-59f1e9e368fa

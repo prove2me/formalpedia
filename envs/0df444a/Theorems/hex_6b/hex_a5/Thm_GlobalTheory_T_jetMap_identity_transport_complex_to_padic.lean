@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a5.Thm_GlobalTheory_T_jetMap_identity_transport_complex_to_padic
 -- name    : GlobalTheory.T.jetMap_identity_transport_complex_to_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:18:18.357355+00:00
 -- url     : https://prove2.me/theorems/6ba5f2d2-a015-5b74-b6ad-0b53fec756ad

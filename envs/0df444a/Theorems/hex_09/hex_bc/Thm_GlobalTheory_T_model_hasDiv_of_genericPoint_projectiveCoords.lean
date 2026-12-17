@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_bc.Thm_GlobalTheory_T_model_hasDiv_of_genericPoint_projectiveCoords
 -- name    : GlobalTheory.T.model_hasDiv_of_genericPoint_projectiveCoords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:17.540288+00:00
 -- url     : https://prove2.me/theorems/09bc061d-c14a-5a2c-9004-c8a6aae2e130

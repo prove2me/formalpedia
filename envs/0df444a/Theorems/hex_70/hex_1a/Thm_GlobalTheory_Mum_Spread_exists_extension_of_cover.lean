@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1a.Thm_GlobalTheory_Mum_Spread_exists_extension_of_cover
 -- name    : GlobalTheory.Mum.Spread.exists_extension_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:31.995088+00:00
 -- url     : https://prove2.me/theorems/701a08e0-4952-52fa-9cc8-3cfbf713c6d6

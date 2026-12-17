@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_87.Thm_GlobalTheory_VacShapeCl_mem_int_iff
 -- name    : GlobalTheory.VacShapeCl.mem_int_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:59.789778+00:00
 -- url     : https://prove2.me/theorems/12872de3-b390-59ab-b108-4c3646b8131b

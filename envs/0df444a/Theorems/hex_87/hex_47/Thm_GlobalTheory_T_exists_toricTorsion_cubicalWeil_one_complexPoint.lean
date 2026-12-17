@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_47.Thm_GlobalTheory_T_exists_toricTorsion_cubicalWeil_one_complexPoint
 -- name    : GlobalTheory.T.exists_toricTorsion_cubicalWeil_one_complexPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:42.164285+00:00
 -- url     : https://prove2.me/theorems/87476aa5-1cde-5387-b66a-81689d0604da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_31.Thm_GlobalTheory_UMin_xF_props
 -- name    : GlobalTheory.UMin.xF_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:06.439274+00:00
 -- url     : https://prove2.me/theorems/643172a3-aba2-5e51-9519-58888479b4bf

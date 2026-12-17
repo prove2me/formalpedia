@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ec.Thm_GlobalTheory_FlagHodge_lbIso_detOm_Llam
 -- name    : GlobalTheory.FlagHodge.lbIso_detOm_Llam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:23.44072+00:00
 -- url     : https://prove2.me/theorems/64ecbdc5-35e3-5c44-8442-cf3f0a3b2b95

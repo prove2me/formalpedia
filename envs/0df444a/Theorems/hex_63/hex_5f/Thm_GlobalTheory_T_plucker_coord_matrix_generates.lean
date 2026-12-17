@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5f.Thm_GlobalTheory_T_plucker_coord_matrix_generates
 -- name    : GlobalTheory.T.plucker_coord_matrix_generates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:45.818717+00:00
 -- url     : https://prove2.me/theorems/635f363d-0f3a-5662-b753-a6c89fb46471

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0c.Thm_GlobalTheory_T_torsionPoint_siegelFibre_eq_levelSection
 -- name    : GlobalTheory.T.torsionPoint_siegelFibre_eq_levelSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:11.725804+00:00
 -- url     : https://prove2.me/theorems/c20c138a-c1d0-56f4-b167-f13c1e063678

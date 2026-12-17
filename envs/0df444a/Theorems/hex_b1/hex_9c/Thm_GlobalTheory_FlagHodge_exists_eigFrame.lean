@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9c.Thm_GlobalTheory_FlagHodge_exists_eigFrame
 -- name    : GlobalTheory.FlagHodge.exists_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:11:57.96118+00:00
 -- url     : https://prove2.me/theorems/b19c58de-6510-571f-b6f1-1f01b9639210

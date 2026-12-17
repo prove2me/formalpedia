@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_aa.Thm_GlobalTheory_ptRel_map
 -- name    : GlobalTheory.ptRel_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:51.146496+00:00
 -- url     : https://prove2.me/theorems/c1aad585-9155-5ab7-9899-0efd9b2fc24c

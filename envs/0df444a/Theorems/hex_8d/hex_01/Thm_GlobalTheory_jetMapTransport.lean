@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_01.Thm_GlobalTheory_jetMapTransport
 -- name    : GlobalTheory.jetMapTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:43.207833+00:00
 -- url     : https://prove2.me/theorems/8d0146fe-28f5-5afd-b6ae-350dc16a7176

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_16.Thm_GlobalTheory_ZH_RatModel_essFiniteType_int_stalk_of_arithBase
 -- name    : GlobalTheory.ZH.RatModel.essFiniteType_int_stalk_of_arithBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:12.807888+00:00
 -- url     : https://prove2.me/theorems/e716fef6-6b69-5cbf-a3e9-fd468493b1ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_78.Thm_GlobalTheory_ShFam_GalCarry_Deg_inter_eq_of_divIso
 -- name    : GlobalTheory.ShFam.GalCarry.Deg.inter_eq_of_divIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:50:16.42462+00:00
 -- url     : https://prove2.me/theorems/f978c6aa-469b-5147-abf1-bbc5e2eab78c

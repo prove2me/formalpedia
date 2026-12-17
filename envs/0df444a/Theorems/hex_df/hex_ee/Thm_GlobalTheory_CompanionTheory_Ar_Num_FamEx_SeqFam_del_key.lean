@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_del_key
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.del_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:32.237155+00:00
 -- url     : https://prove2.me/theorems/dfee0ea4-a03b-518e-96bf-906643c4a9eb

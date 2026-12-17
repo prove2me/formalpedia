@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_66.Thm_GlobalTheory_ShFam_GalCarry_RelBwd_existsUnique_source
 -- name    : GlobalTheory.ShFam.GalCarry.RelBwd.existsUnique_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:50.055639+00:00
 -- url     : https://prove2.me/theorems/2f66056c-43b0-5d37-a69b-c334ea49a09d

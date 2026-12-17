@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_12.Thm_GlobalTheory_ValArith_ord_pos
 -- name    : GlobalTheory.ValArith.ord_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:44.197909+00:00
 -- url     : https://prove2.me/theorems/2c12de4f-1e4f-56a9-b403-0324f1442f2a

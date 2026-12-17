@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_f1.Thm_GlobalTheory_UnitPartPt_eq_one_of_jK
 -- name    : GlobalTheory.UnitPartPt.eq_one_of_jK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:46.395477+00:00
 -- url     : https://prove2.me/theorems/79f19952-3d3b-5309-bffb-7fbebff9c0e1

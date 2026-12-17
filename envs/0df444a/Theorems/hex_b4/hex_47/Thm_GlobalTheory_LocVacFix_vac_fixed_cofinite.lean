@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_47.Thm_GlobalTheory_LocVacFix_vac_fixed_cofinite
 -- name    : GlobalTheory.LocVacFix.vac_fixed_cofinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:11.536501+00:00
 -- url     : https://prove2.me/theorems/b4476912-0ed8-5cae-b5cf-3114374e7aa9

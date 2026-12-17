@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a9.Thm_GlobalTheory_UMin_symTup_eq_finite
 -- name    : GlobalTheory.UMin.symTup_eq_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:00.214638+00:00
 -- url     : https://prove2.me/theorems/1da9d164-b37a-5546-a488-7d7b5fe1ee22

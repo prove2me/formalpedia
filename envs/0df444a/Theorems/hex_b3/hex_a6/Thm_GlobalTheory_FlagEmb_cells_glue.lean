@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a6.Thm_GlobalTheory_FlagEmb_cells_glue
 -- name    : GlobalTheory.FlagEmb.cells_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:16.76667+00:00
 -- url     : https://prove2.me/theorems/b3a61c81-a23a-5524-9d17-70218fecd97f

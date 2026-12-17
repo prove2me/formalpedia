@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0d.Thm_GlobalTheory_DlogBasis_dlg_res
 -- name    : GlobalTheory.DlogBasis.dlg_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:22.069433+00:00
 -- url     : https://prove2.me/theorems/bd0d3800-2dbe-55ca-ab3a-a567c689fbaf

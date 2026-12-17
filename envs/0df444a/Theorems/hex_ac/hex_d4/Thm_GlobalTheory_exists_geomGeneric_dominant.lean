@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d4.Thm_GlobalTheory_exists_geomGeneric_dominant
 -- name    : GlobalTheory.exists_geomGeneric_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:08.405038+00:00
 -- url     : https://prove2.me/theorems/acd4ca28-89cb-553b-9a01-20f312e08357

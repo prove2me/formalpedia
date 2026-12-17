@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_95.Thm_GlobalTheory_UnipHermRatInv_form_mulVec_mulVec
 -- name    : GlobalTheory.UnipHermRatInv.form_mulVec_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:30.019667+00:00
 -- url     : https://prove2.me/theorems/f0951587-a822-5b0a-88f1-13532e292d98

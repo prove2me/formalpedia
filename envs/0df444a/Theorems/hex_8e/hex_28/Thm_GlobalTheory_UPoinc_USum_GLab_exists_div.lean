@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_28.Thm_GlobalTheory_UPoinc_USum_GLab_exists_div
 -- name    : GlobalTheory.UPoinc.USum.GLab.exists_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:46.472589+00:00
 -- url     : https://prove2.me/theorems/8e2805d4-76b9-5649-9ec1-6bab623b5811

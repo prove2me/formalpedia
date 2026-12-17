@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_3d.Thm_GlobalTheory_T_polarisedAbelianPart_iso_of_bundleSquare_iso
 -- name    : GlobalTheory.T.polarisedAbelianPart_iso_of_bundleSquare_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:55.950243+00:00
 -- url     : https://prove2.me/theorems/c63d5843-e55f-5cf8-93aa-efaf7bf24a3c

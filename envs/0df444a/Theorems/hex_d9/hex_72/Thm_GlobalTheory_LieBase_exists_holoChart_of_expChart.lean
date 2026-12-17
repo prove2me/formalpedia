@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_72.Thm_GlobalTheory_LieBase_exists_holoChart_of_expChart
 -- name    : GlobalTheory.LieBase.exists_holoChart_of_expChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:35.521577+00:00
 -- url     : https://prove2.me/theorems/d9728094-5f89-5e23-9c87-d046b1438e0d

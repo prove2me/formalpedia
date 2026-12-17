@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_3c.Thm_GlobalTheory_FrameLift_exists_coords
 -- name    : GlobalTheory.FrameLift.exists_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:42.615123+00:00
 -- url     : https://prove2.me/theorems/f73cb7af-6718-5093-8886-eb5e7460dd5e

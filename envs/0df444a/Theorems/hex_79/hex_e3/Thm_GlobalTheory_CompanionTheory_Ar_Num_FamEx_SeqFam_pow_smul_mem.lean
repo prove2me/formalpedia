@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e3.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_pow_smul_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.pow_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:38.210417+00:00
 -- url     : https://prove2.me/theorems/79e3444a-7bcd-537c-85d1-527a165a8ace

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c4.Thm_GlobalTheory_TopVal_DecoPt_isPtOf_noFr
 -- name    : GlobalTheory.TopVal.DecoPt.isPtOf_noFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:38.074716+00:00
 -- url     : https://prove2.me/theorems/72c4eec1-7447-5f6a-9156-ff95d43b8134

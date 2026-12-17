@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_15.Thm_GlobalTheory_UnitGlue_EvalPt_appLE_top_top
 -- name    : GlobalTheory.UnitGlue.EvalPt.appLE_top_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:58.210866+00:00
 -- url     : https://prove2.me/theorems/0d15e2ce-6dad-5012-b2e4-bb407520e5a1

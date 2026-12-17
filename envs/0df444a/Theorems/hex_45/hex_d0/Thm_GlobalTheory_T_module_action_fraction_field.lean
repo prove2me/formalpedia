@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d0.Thm_GlobalTheory_T_module_action_fraction_field
 -- name    : GlobalTheory.T.module_action_fraction_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:54.662068+00:00
 -- url     : https://prove2.me/theorems/45d034a8-74f5-5f22-8add-d3214b6ca8f0

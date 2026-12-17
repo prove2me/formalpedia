@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5b.Thm_GlobalTheory_T_augAt_stable_W_unitary
 -- name    : GlobalTheory.T.augAt_stable_W_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:23.499578+00:00
 -- url     : https://prove2.me/theorems/445b422e-5e1d-5516-9f55-38d75d9c7704

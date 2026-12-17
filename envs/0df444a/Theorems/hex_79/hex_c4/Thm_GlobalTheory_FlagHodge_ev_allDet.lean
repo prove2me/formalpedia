@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c4.Thm_GlobalTheory_FlagHodge_ev_allDet
 -- name    : GlobalTheory.FlagHodge.ev_allDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:21.061311+00:00
 -- url     : https://prove2.me/theorems/79c43080-bac1-588e-8856-63c7eeaade51

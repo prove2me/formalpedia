@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_97.Thm_GlobalTheory_UnitaryEmbeddingLattice_cT_zero
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.cT_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:35.599477+00:00
 -- url     : https://prove2.me/theorems/37975784-bdfc-516f-865c-193451f0e6e9

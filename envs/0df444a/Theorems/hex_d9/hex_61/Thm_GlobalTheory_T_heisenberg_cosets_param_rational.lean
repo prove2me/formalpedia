@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_61.Thm_GlobalTheory_T_heisenberg_cosets_param_rational
 -- name    : GlobalTheory.T.heisenberg_cosets_param_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:06:38.807827+00:00
 -- url     : https://prove2.me/theorems/d961a0e8-cdde-5dd3-8eab-8d3cd484c1c7

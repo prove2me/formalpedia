@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_af.Thm_GlobalTheory_TwV_DelA_realises_of_wtPol
 -- name    : GlobalTheory.TwV.DelA.realises_of_wtPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:12.477146+00:00
 -- url     : https://prove2.me/theorems/b0af9b52-c1c4-5ea4-a399-a0b4b975d6ef

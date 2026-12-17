@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4b.Thm_GlobalTheory_UPel_HT_unifCls_mul
 -- name    : GlobalTheory.UPel.HT.unifCls_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:11.30923+00:00
 -- url     : https://prove2.me/theorems/4a4bdf51-2eae-5f84-b108-fd50cf5fe7e4

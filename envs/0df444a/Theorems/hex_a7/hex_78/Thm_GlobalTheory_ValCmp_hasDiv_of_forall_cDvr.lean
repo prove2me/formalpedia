@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_78.Thm_GlobalTheory_ValCmp_hasDiv_of_forall_cDvr
 -- name    : GlobalTheory.ValCmp.hasDiv_of_forall_cDvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:10.775762+00:00
 -- url     : https://prove2.me/theorems/a778f8b6-0fcf-564f-bf7d-f150ac5971a9

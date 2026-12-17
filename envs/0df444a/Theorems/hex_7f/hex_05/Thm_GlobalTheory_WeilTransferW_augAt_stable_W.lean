@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_05.Thm_GlobalTheory_WeilTransferW_augAt_stable_W
 -- name    : GlobalTheory.WeilTransferW.augAt_stable_W
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:16.247044+00:00
 -- url     : https://prove2.me/theorems/7f056647-298a-5f38-9b90-24116d24025c

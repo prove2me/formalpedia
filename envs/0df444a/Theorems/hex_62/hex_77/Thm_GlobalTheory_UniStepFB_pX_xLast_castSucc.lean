@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_77.Thm_GlobalTheory_UniStepFB_pX_xLast_castSucc
 -- name    : GlobalTheory.UniStepFB.pX_xLast_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:15.213516+00:00
 -- url     : https://prove2.me/theorems/6277bbf0-c717-5028-8059-106d7efbc850

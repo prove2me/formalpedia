@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c5.Thm_GlobalTheory_effCartier_comap_blowup_normal
 -- name    : GlobalTheory.effCartier_comap_blowup_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:55.464279+00:00
 -- url     : https://prove2.me/theorems/4fc500dc-06e8-5c84-b077-da234be62a82

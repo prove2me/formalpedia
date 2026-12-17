@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_f6.Thm_GlobalTheory_ZUnf_continuous_fT
 -- name    : GlobalTheory.ZUnf.continuous_fT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:14.099368+00:00
 -- url     : https://prove2.me/theorems/97f6c823-cd72-5986-8ede-7097862ad937

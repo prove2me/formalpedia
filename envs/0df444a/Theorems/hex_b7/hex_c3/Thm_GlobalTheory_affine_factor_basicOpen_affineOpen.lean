@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c3.Thm_GlobalTheory_affine_factor_basicOpen_affineOpen
 -- name    : GlobalTheory.affine_factor_basicOpen_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:22.014534+00:00
 -- url     : https://prove2.me/theorems/b7c372a8-060d-570e-87cc-1664cc0fd428

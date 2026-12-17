@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ac.Thm_GlobalTheory_TopFlip_MixVacSmall_mem_latPtS_iff
 -- name    : GlobalTheory.TopFlip.MixVacSmall.mem_latPtS_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:15.403282+00:00
 -- url     : https://prove2.me/theorems/75ac0b91-922d-5581-b767-5772f0c3d49b

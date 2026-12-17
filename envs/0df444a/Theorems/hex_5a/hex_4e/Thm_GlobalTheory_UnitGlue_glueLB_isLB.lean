@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4e.Thm_GlobalTheory_UnitGlue_glueLB_isLB
 -- name    : GlobalTheory.UnitGlue.glueLB_isLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:59.599258+00:00
 -- url     : https://prove2.me/theorems/5a4e5cfe-8ce8-5c34-adf1-fa70842287d4

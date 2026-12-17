@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7a.Thm_GlobalTheory_descend_of_equalised_fibreSquare
 -- name    : GlobalTheory.descend_of_equalised_fibreSquare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:10.678489+00:00
 -- url     : https://prove2.me/theorems/c97ac2df-9481-5a2e-9898-8a5b252d724e

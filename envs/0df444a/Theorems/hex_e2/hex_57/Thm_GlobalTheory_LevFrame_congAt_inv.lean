@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_57.Thm_GlobalTheory_LevFrame_congAt_inv
 -- name    : GlobalTheory.LevFrame.congAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:50:10.13963+00:00
 -- url     : https://prove2.me/theorems/e257cdae-6f0e-5088-8ba3-7c4587d5e9c8

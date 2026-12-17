@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c1.Thm_GlobalTheory_T_twoLevelCuspForms_embed_regularRepresentation_copies
 -- name    : GlobalTheory.T.twoLevelCuspForms_embed_regularRepresentation_copies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:21.520218+00:00
 -- url     : https://prove2.me/theorems/83c13f65-8b21-5256-9e97-8052d21e315c

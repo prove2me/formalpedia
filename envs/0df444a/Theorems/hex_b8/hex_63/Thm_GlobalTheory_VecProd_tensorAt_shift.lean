@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_63.Thm_GlobalTheory_VecProd_tensorAt_shift
 -- name    : GlobalTheory.VecProd.tensorAt_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:44.51561+00:00
 -- url     : https://prove2.me/theorems/b8639693-536c-5418-bdbd-2dd91baa2298

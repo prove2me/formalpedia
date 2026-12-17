@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_b4.Thm_GlobalTheory_T_semilinear_dual_basis_base_change
 -- name    : GlobalTheory.T.semilinear_dual_basis_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:33:28.876137+00:00
 -- url     : https://prove2.me/theorems/58b461c3-667e-5711-991b-80ae5e8c87e2

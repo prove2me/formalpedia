@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_0f.Thm_GlobalTheory_ChernReg_ExphOn_contDiffOn_formIn
 -- name    : GlobalTheory.ChernReg.ExphOn.contDiffOn_formIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:52.630393+00:00
 -- url     : https://prove2.me/theorems/6e0f5393-8243-52ef-a1f0-a3aa07a5eea9

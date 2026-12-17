@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8a.Thm_GlobalTheory_ThetaSquare_square_val
 -- name    : GlobalTheory.ThetaSquare.square_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:43:54.776786+00:00
 -- url     : https://prove2.me/theorems/538a72ad-ab07-5d33-b97e-8815bf4da2ae

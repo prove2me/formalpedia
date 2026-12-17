@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8a.Thm_GlobalTheory_UniStepFB_line_ratio
 -- name    : GlobalTheory.UniStepFB.line_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:58.197659+00:00
 -- url     : https://prove2.me/theorems/b08a389e-5a14-5aa9-8acd-948b70454c19

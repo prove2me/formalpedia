@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1e.Thm_GlobalTheory_exists_affine_domain_open_preimage
 -- name    : GlobalTheory.exists_affine_domain_open_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:43.876843+00:00
 -- url     : https://prove2.me/theorems/991eba9b-2add-538d-9ddb-d6b3cef00689

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_1d.Thm_GlobalTheory_VertCoeffRing_isLieBasis_tvE
 -- name    : GlobalTheory.VertCoeffRing.isLieBasis_tvE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:16:41.397452+00:00
 -- url     : https://prove2.me/theorems/d41d891c-6e35-505a-9709-76d1c15ac816

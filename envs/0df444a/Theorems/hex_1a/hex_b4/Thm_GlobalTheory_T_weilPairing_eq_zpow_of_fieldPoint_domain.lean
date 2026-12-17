@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b4.Thm_GlobalTheory_T_weilPairing_eq_zpow_of_fieldPoint_domain
 -- name    : GlobalTheory.T.weilPairing_eq_zpow_of_fieldPoint_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:23.602482+00:00
 -- url     : https://prove2.me/theorems/1ab43048-ca45-5134-ae11-f7ef6800089e

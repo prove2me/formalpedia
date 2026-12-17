@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_a1.Thm_GlobalTheory_ZH_ThetaSys_supI_closedPoint_eq
 -- name    : GlobalTheory.ZH.ThetaSys.supI_closedPoint_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:13.97138+00:00
 -- url     : https://prove2.me/theorems/3aa10c40-f51b-5926-a055-97f2d59aa46a

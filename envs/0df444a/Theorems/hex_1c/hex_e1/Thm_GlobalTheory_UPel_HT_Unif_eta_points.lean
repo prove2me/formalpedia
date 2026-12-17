@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e1.Thm_GlobalTheory_UPel_HT_Unif_eta_points
 -- name    : GlobalTheory.UPel.HT.Unif.eta_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:52.662498+00:00
 -- url     : https://prove2.me/theorems/1ce1a3b5-6d26-5525-bbce-c3a6231c8d32

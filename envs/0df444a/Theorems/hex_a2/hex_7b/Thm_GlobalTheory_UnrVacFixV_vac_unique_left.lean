@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_7b.Thm_GlobalTheory_UnrVacFixV_vac_unique_left
 -- name    : GlobalTheory.UnrVacFixV.vac_unique_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:35.351561+00:00
 -- url     : https://prove2.me/theorems/a27b0a4f-c8ee-551b-9cdc-ccee14083cc5

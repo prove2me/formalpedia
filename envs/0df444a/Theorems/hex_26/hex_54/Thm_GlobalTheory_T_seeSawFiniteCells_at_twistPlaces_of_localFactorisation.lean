@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_54.Thm_GlobalTheory_T_seeSawFiniteCells_at_twistPlaces_of_localFactorisation
 -- name    : GlobalTheory.T.seeSawFiniteCells_at_twistPlaces_of_localFactorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:32:39.878794+00:00
 -- url     : https://prove2.me/theorems/2654d45c-2f17-5989-921f-1c627818f68c

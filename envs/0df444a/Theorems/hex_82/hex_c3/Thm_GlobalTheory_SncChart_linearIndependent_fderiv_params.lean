@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c3.Thm_GlobalTheory_SncChart_linearIndependent_fderiv_params
 -- name    : GlobalTheory.SncChart.linearIndependent_fderiv_params
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:05:15.507674+00:00
 -- url     : https://prove2.me/theorems/82c326e1-889b-5909-b9c1-73012ed53eb7

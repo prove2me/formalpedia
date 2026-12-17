@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_be.Thm_GlobalTheory_UnifLamFibre_lam_congr
 -- name    : GlobalTheory.UnifLamFibre.lam_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:07.653529+00:00
 -- url     : https://prove2.me/theorems/5dbe6c0c-3b8e-597d-9997-62ffab7af6b3

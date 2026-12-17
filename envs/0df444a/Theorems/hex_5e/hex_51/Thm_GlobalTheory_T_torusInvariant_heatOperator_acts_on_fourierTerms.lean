@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_51.Thm_GlobalTheory_T_torusInvariant_heatOperator_acts_on_fourierTerms
 -- name    : GlobalTheory.T.torusInvariant_heatOperator_acts_on_fourierTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:24:46.352624+00:00
 -- url     : https://prove2.me/theorems/5e5117cf-d947-5ebb-a008-4ee31b953aa7

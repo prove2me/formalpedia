@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_90.Thm_GlobalTheory_T_refinement_isFactor_baseChange_canonicalMumfordFamily
 -- name    : GlobalTheory.T.refinement_isFactor_baseChange_canonicalMumfordFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:03.871393+00:00
 -- url     : https://prove2.me/theorems/4c90657a-cb1c-5bbe-8e99-a52aa9edab92

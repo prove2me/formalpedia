@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6a.Thm_GlobalTheory_T_heatOperator_connection_closedFibre
 -- name    : GlobalTheory.T.heatOperator_connection_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:39.357633+00:00
 -- url     : https://prove2.me/theorems/9c6af92e-851f-5231-901b-6ce8f0cf18c9

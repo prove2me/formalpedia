@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e7.Thm_GlobalTheory_NefStep_isNef_pull_LL_stepEx
 -- name    : GlobalTheory.NefStep.isNef_pull_LL_stepEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:18.833884+00:00
 -- url     : https://prove2.me/theorems/b4e71f3a-6ea8-55c9-9db7-e7fbabdcb769

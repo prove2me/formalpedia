@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0f.Thm_GlobalTheory_T_exists_thetaTerms_torusTranslate
 -- name    : GlobalTheory.T.exists_thetaTerms_torusTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:58.427608+00:00
 -- url     : https://prove2.me/theorems/000fee96-3ff9-5ece-95fa-579e38ab87c2

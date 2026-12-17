@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_74.Thm_GlobalTheory_CMTorsion_HolPt_isHolTo_spMap
 -- name    : GlobalTheory.CMTorsion.HolPt.isHolTo_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:17.289618+00:00
 -- url     : https://prove2.me/theorems/7574addd-a33d-5c73-b936-a238130744c3

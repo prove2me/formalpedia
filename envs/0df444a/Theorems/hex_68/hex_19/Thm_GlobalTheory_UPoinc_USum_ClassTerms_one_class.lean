@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_19.Thm_GlobalTheory_UPoinc_USum_ClassTerms_one_class
 -- name    : GlobalTheory.UPoinc.USum.ClassTerms.one_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:28.063001+00:00
 -- url     : https://prove2.me/theorems/68199dcd-61d2-5270-bd80-a05bbdc23bdf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f5.Thm_GlobalTheory_WeilDomain_appTop_spMap_inv
 -- name    : GlobalTheory.WeilDomain.appTop_spMap_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:47.434269+00:00
 -- url     : https://prove2.me/theorems/00f5f559-aec4-51ea-a052-d2e726d1b1c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9e.Thm_GlobalTheory_FinPl_Transfer_latO_signs
 -- name    : GlobalTheory.FinPl.Transfer.latO_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:03.402583+00:00
 -- url     : https://prove2.me/theorems/3d9e6ec9-2641-5f63-9767-92ba5fe36a38

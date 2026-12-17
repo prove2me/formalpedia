@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_GlobalTheory_Discrepancy_IsSncChart_discrep_eq_formOrd_sub_sum
 -- name    : GlobalTheory.Discrepancy.IsSncChart.discrep_eq_formOrd_sub_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:45.141878+00:00
 -- url     : https://prove2.me/theorems/7351d1c0-810b-548f-a652-db9769c72bb6

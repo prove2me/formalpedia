@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c2.Thm_GlobalTheory_T_sectionExpansion_scale_base_element
 -- name    : GlobalTheory.T.sectionExpansion_scale_base_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:49.647909+00:00
 -- url     : https://prove2.me/theorems/6dc29d64-f203-5475-bd62-5caa1570dad0

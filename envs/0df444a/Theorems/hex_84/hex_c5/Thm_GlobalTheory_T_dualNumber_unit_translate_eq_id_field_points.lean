@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c5.Thm_GlobalTheory_T_dualNumber_unit_translate_eq_id_field_points
 -- name    : GlobalTheory.T.dualNumber_unit_translate_eq_id_field_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:16.607704+00:00
 -- url     : https://prove2.me/theorems/84c5bf4a-e886-52d0-a60e-e0a16fbfff2e

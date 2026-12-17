@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_dd.Thm_GlobalTheory_ShFam_divOf_finsetSum
 -- name    : GlobalTheory.ShFam.divOf_finsetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:21.058126+00:00
 -- url     : https://prove2.me/theorems/34ddc8ba-3feb-5ba3-b595-f71061261bac

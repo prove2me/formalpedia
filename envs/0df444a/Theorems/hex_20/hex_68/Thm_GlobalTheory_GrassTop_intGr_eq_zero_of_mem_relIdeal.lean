@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_68.Thm_GlobalTheory_GrassTop_intGr_eq_zero_of_mem_relIdeal
 -- name    : GlobalTheory.GrassTop.intGr_eq_zero_of_mem_relIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:31:33.339164+00:00
 -- url     : https://prove2.me/theorems/2068fa1c-7657-5e82-af16-895aee8e1b23

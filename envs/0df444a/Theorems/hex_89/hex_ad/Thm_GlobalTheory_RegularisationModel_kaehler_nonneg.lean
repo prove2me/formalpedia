@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_ad.Thm_GlobalTheory_RegularisationModel_kaehler_nonneg
 -- name    : GlobalTheory.RegularisationModel.kaehler_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:22.021361+00:00
 -- url     : https://prove2.me/theorems/89ad269e-452f-5dea-bb60-915da2c5eb64

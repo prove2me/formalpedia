@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_0b.Thm_GlobalTheory_SeriesTie_TwistRat_exists_level
 -- name    : GlobalTheory.SeriesTie.TwistRat.exists_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:42.354476+00:00
 -- url     : https://prove2.me/theorems/710b84c1-3041-5780-8010-ce49fde98dec

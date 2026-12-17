@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_70.Thm_GlobalTheory_UnitaryEmbeddingLattice_incl_vec_mem
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.incl_vec_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:26.723401+00:00
 -- url     : https://prove2.me/theorems/f7709875-ee57-58d5-8593-d88654ffb0f4

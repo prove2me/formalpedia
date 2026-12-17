@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2f.Thm_GlobalTheory_DetLine_flat_unique
 -- name    : GlobalTheory.DetLine.flat_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:22.844596+00:00
 -- url     : https://prove2.me/theorems/5a2fe0ad-4380-592f-9281-cd59716ab585

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1b.Thm_GlobalTheory_dualBasis_baseChange
 -- name    : GlobalTheory.dualBasis_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:47.54355+00:00
 -- url     : https://prove2.me/theorems/751b7f11-7d4c-54a7-a5bd-9944abffc3a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_11.Thm_GlobalTheory_T_pushforward_ideal_regularity
 -- name    : GlobalTheory.T.pushforward_ideal_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:35.051561+00:00
 -- url     : https://prove2.me/theorems/7c11f88a-bec1-5704-95df-4ff863592bd7

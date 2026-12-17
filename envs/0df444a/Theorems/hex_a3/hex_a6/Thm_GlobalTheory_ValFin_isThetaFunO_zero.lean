@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a6.Thm_GlobalTheory_ValFin_isThetaFunO_zero
 -- name    : GlobalTheory.ValFin.isThetaFunO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:00.302806+00:00
 -- url     : https://prove2.me/theorems/a3a643c0-543b-513c-8bc7-d7dbe2cede59

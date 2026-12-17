@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_2f.Thm_GlobalTheory_T_exists_siegelObject_deeper_level_of_sections
 -- name    : GlobalTheory.T.exists_siegelObject_deeper_level_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:09.670693+00:00
 -- url     : https://prove2.me/theorems/992f92a6-5c49-5317-a847-e8049a04514e

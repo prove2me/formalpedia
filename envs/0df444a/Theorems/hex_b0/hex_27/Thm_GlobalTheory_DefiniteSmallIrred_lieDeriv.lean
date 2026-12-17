@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_27.Thm_GlobalTheory_DefiniteSmallIrred_lieDeriv
 -- name    : GlobalTheory.DefiniteSmallIrred.lieDeriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:06.60818+00:00
 -- url     : https://prove2.me/theorems/b027e881-d815-5a4f-add1-e573785d8627

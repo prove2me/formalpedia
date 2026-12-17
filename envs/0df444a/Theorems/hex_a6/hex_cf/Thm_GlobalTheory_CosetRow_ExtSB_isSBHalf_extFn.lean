@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_cf.Thm_GlobalTheory_CosetRow_ExtSB_isSBHalf_extFn
 -- name    : GlobalTheory.CosetRow.ExtSB.isSBHalf_extFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:40.944846+00:00
 -- url     : https://prove2.me/theorems/a6cf85a3-361b-57a7-a2f0-431e6c6a958e

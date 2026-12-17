@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c1.Thm_GlobalTheory_T_regular_functions_bound_close_points
 -- name    : GlobalTheory.T.regular_functions_bound_close_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:27.289386+00:00
 -- url     : https://prove2.me/theorems/32c1e456-0966-5ff9-8435-0cc0ec054883

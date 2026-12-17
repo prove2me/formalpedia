@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_1e.Thm_GlobalTheory_UPoinc_ChartAt_exists_affine_chart_ratLift
 -- name    : GlobalTheory.UPoinc.ChartAt.exists_affine_chart_ratLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:38.829603+00:00
 -- url     : https://prove2.me/theorems/a21e68a1-0d62-5d4f-81a7-3099f25b8f6e

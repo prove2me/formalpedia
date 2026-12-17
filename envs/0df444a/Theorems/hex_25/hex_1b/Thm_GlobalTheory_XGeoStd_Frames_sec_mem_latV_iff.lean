@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1b.Thm_GlobalTheory_XGeoStd_Frames_sec_mem_latV_iff
 -- name    : GlobalTheory.XGeoStd.Frames.sec_mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:32.37216+00:00
 -- url     : https://prove2.me/theorems/251b8392-5f5f-56a9-a373-ddbfb6f5e321

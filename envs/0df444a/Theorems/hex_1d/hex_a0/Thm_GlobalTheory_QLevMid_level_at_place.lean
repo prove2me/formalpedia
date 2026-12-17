@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_a0.Thm_GlobalTheory_QLevMid_level_at_place
 -- name    : GlobalTheory.QLevMid.level_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:42.477678+00:00
 -- url     : https://prove2.me/theorems/1da07f0a-c4af-5ae1-b3f3-7554840d2f4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1b.Thm_GlobalTheory_AVTower_finrank_torsion
 -- name    : GlobalTheory.AVTower.finrank_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:41.584358+00:00
 -- url     : https://prove2.me/theorems/8d1b8c3f-1e7b-59dd-b751-3a1c2fb1695a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9a.Thm_GlobalTheory_SiegFg_smooth_pull
 -- name    : GlobalTheory.SiegFg.smooth_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:54.936305+00:00
 -- url     : https://prove2.me/theorems/339a5891-4ea7-5f9b-a212-2b2dc9411740

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_2f.Thm_GlobalTheory_WeilCondUnif_lt_one_le_exp
 -- name    : GlobalTheory.WeilCondUnif.lt_one_le_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:55.590482+00:00
 -- url     : https://prove2.me/theorems/2a2fb7dc-70c6-520e-80e9-242580a9ff6d

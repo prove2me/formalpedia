@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8e.Thm_GlobalTheory_CubeTop_cubeTheorem
 -- name    : GlobalTheory.CubeTop.cubeTheorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:41.722384+00:00
 -- url     : https://prove2.me/theorems/fb8e5955-b89f-572f-8de8-6ca0888f7d73

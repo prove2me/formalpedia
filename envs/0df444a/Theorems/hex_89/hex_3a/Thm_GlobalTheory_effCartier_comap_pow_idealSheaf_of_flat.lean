@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3a.Thm_GlobalTheory_effCartier_comap_pow_idealSheaf_of_flat
 -- name    : GlobalTheory.effCartier_comap_pow_idealSheaf_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:56.210154+00:00
 -- url     : https://prove2.me/theorems/893ab13a-f2de-5383-bfc3-c34cd78c7c54

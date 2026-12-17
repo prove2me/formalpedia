@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5a.Thm_GlobalTheory_LogResConn_regAt_pull
 -- name    : GlobalTheory.LogResConn.regAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:43:37.867619+00:00
 -- url     : https://prove2.me/theorems/6d5ab850-3085-585a-b8c0-83b668d3f93a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f0.Thm_GlobalTheory_ZH_PerpKerRank_nonempty_perp_ker_equiv_hom
 -- name    : GlobalTheory.ZH.PerpKerRank.nonempty_perp_ker_equiv_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:02.629077+00:00
 -- url     : https://prove2.me/theorems/5df0af08-2b0d-511a-bd88-17d70aae95ae

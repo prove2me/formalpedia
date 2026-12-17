@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1f.Thm_GlobalTheory_T_flagSpaceComponent_carries_every_frame_flag
 -- name    : GlobalTheory.T.flagSpaceComponent_carries_every_frame_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:48:10.046038+00:00
 -- url     : https://prove2.me/theorems/411f53e9-569f-5c6c-9d6e-cc51725c3474

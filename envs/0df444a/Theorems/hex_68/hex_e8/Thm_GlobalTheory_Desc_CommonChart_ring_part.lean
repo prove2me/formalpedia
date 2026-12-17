@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e8.Thm_GlobalTheory_Desc_CommonChart_ring_part
 -- name    : GlobalTheory.Desc.CommonChart.ring_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:07:55.375733+00:00
 -- url     : https://prove2.me/theorems/68e8a060-1728-594b-8f27-5866a7c3af5a

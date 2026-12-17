@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_85.Thm_GlobalTheory_TChart_FromEx_val_trans
 -- name    : GlobalTheory.TChart.FromEx.val_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:05.653112+00:00
 -- url     : https://prove2.me/theorems/5285b8ee-02e6-59b9-9387-3bce52ce73fd

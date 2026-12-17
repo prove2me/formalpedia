@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4a.Thm_GlobalTheory_T_skew_adapted_plane_restriction
 -- name    : GlobalTheory.T.skew_adapted_plane_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:38:14.102301+00:00
 -- url     : https://prove2.me/theorems/f04a49b2-5838-58b0-b46e-c5152a90b4cf

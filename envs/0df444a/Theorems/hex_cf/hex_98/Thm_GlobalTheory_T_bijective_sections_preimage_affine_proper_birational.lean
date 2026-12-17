@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_98.Thm_GlobalTheory_T_bijective_sections_preimage_affine_proper_birational
 -- name    : GlobalTheory.T.bijective_sections_preimage_affine_proper_birational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:24.54737+00:00
 -- url     : https://prove2.me/theorems/cf9825e8-30ab-549e-9477-d2db7694c75f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a8.Thm_GlobalTheory_ShFam_Pad_GenId_exists_extension
 -- name    : GlobalTheory.ShFam.Pad.GenId.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:32.610601+00:00
 -- url     : https://prove2.me/theorems/5fa86a8d-b645-5f23-b760-3f786766d11f

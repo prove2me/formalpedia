@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_f3.Thm_GlobalTheory_BaseFrameLat_locP_mvL_comm
 -- name    : GlobalTheory.BaseFrameLat.locP_mvL_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:28.023028+00:00
 -- url     : https://prove2.me/theorems/b0f3f188-4e84-5aca-8294-d1e17c0e8d02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1b.Thm_GlobalTheory_UnitPsi_rescale_rescale
 -- name    : GlobalTheory.UnitPsi.rescale_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:37.118964+00:00
 -- url     : https://prove2.me/theorems/2d1b869d-d18b-5968-ac50-352afe4e73e8

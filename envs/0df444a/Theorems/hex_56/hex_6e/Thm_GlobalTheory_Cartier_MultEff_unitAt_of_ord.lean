@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_6e.Thm_GlobalTheory_Cartier_MultEff_unitAt_of_ord
 -- name    : GlobalTheory.Cartier.MultEff.unitAt_of_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:59.436165+00:00
 -- url     : https://prove2.me/theorems/566e190c-a6a4-54d0-9c08-8bdf5341229b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_05.Thm_GlobalTheory_T_exists_vectorField_coeffs_glued_from_affineOpens
 -- name    : GlobalTheory.T.exists_vectorField_coeffs_glued_from_affineOpens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:35.054335+00:00
 -- url     : https://prove2.me/theorems/ae0548c0-10dd-5b6e-a8ee-edf271a6ee81

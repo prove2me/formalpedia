@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7a.Thm_GlobalTheory_UTau0_GenTr_stalkMap_gm_comp
 -- name    : GlobalTheory.UTau0.GenTr.stalkMap_gm_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:05.443725+00:00
 -- url     : https://prove2.me/theorems/b17a4086-daaa-5115-a976-568607ca832f

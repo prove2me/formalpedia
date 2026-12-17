@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_7d.Thm_GlobalTheory_T_exists_monomialPeriod_unitPart_generator
 -- name    : GlobalTheory.T.exists_monomialPeriod_unitPart_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:59.630055+00:00
 -- url     : https://prove2.me/theorems/8b7d9cc7-06e2-5617-a844-440162a1dc0e

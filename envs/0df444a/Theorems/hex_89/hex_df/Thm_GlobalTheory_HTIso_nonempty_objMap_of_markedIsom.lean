@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_df.Thm_GlobalTheory_HTIso_nonempty_objMap_of_markedIsom
 -- name    : GlobalTheory.HTIso.nonempty_objMap_of_markedIsom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:19.13349+00:00
 -- url     : https://prove2.me/theorems/89df6a0f-a166-5116-a3bd-e7815c59785a

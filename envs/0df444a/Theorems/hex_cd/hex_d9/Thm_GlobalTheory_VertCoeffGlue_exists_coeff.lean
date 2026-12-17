@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d9.Thm_GlobalTheory_VertCoeffGlue_exists_coeff
 -- name    : GlobalTheory.VertCoeffGlue.exists_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:21:36.131337+00:00
 -- url     : https://prove2.me/theorems/cdd9b3a8-c4b9-5e1f-b42f-4b8b2b2a7867

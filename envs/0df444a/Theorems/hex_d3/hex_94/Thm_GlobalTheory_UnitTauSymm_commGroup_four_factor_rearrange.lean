@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_94.Thm_GlobalTheory_UnitTauSymm_commGroup_four_factor_rearrange
 -- name    : GlobalTheory.UnitTauSymm.commGroup_four_factor_rearrange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:59.829192+00:00
 -- url     : https://prove2.me/theorems/d39458bf-8810-5684-a7f6-162fe1c8d850

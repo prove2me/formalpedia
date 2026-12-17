@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c6.Thm_GlobalTheory_T_abelianVariety_intCast_smul_isogeny_degree
 -- name    : GlobalTheory.T.abelianVariety_intCast_smul_isogeny_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:23:16.34631+00:00
 -- url     : https://prove2.me/theorems/a5c6fed7-3719-597e-8a02-555a8da3984d

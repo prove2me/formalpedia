@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_03.Thm_GlobalTheory_XGeoStd_orthAt_oTop
 -- name    : GlobalTheory.XGeoStd.orthAt_oTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:04:52.5509+00:00
 -- url     : https://prove2.me/theorems/4c0307f7-a83e-51d8-8c34-9a7b75205f3b

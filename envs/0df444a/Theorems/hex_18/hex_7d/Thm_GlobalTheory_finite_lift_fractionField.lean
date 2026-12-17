@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_7d.Thm_GlobalTheory_finite_lift_fractionField
 -- name    : GlobalTheory.finite_lift_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:58.195487+00:00
 -- url     : https://prove2.me/theorems/187d23d4-19a2-5ac1-81c2-bc0fcd2c553c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_57.Thm_GlobalTheory_WeilRoot_eq_zpow_of_map_eq
 -- name    : GlobalTheory.WeilRoot.eq_zpow_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:49.715483+00:00
 -- url     : https://prove2.me/theorems/635755ea-d3eb-5df3-9696-aa3bd83aec83

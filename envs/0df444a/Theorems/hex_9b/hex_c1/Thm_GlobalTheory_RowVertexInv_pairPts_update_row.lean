@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c1.Thm_GlobalTheory_RowVertexInv_pairPts_update_row
 -- name    : GlobalTheory.RowVertexInv.pairPts_update_row
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:28:55.457724+00:00
 -- url     : https://prove2.me/theorems/9bc1aeb0-f128-5d37-85e4-07c420c2816b

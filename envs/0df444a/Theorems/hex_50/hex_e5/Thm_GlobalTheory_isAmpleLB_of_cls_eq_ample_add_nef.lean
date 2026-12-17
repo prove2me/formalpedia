@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e5.Thm_GlobalTheory_isAmpleLB_of_cls_eq_ample_add_nef
 -- name    : GlobalTheory.isAmpleLB_of_cls_eq_ample_add_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:53:46.854476+00:00
 -- url     : https://prove2.me/theorems/50e540a6-16a6-5667-98e7-8f65af9dd54f

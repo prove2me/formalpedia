@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_fe.Thm_GlobalTheory_T_tensorDegenerationData_tau_bimultiplicative
 -- name    : GlobalTheory.T.tensorDegenerationData_tau_bimultiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:11.078326+00:00
 -- url     : https://prove2.me/theorems/5dfe514b-5e6d-573e-b419-167a45229c44

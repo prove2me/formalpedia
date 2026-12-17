@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_99.Thm_GlobalTheory_UnfInv_psi_moebI_eq
 -- name    : GlobalTheory.UnfInv.psi_moebI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:57.935363+00:00
 -- url     : https://prove2.me/theorems/64998eae-2d62-5157-8d48-f348a24186d6

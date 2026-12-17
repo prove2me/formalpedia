@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_16.Thm_GlobalTheory_Schubert_RelKill_flagMap_relPoly
 -- name    : GlobalTheory.Schubert.RelKill.flagMap_relPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:18.053588+00:00
 -- url     : https://prove2.me/theorems/dc16a6bb-6696-5b1f-a37e-d5f6a4847b24

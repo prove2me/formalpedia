@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_4a.Thm_GlobalTheory_FlatModel_modSt_of_densSt
 -- name    : GlobalTheory.FlatModel.modSt_of_densSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:46.652896+00:00
 -- url     : https://prove2.me/theorems/854acb78-2ca6-55cc-9781-a1ae7f3c047c

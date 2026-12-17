@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_ca.Thm_GlobalTheory_USpread_locally_finiteType_near
 -- name    : GlobalTheory.USpread.locally_finiteType_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:04.868259+00:00
 -- url     : https://prove2.me/theorems/c2caf453-2f2b-5788-b7c9-137db9f539ab

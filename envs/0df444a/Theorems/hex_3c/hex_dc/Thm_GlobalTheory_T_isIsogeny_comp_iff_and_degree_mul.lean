@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_dc.Thm_GlobalTheory_T_isIsogeny_comp_iff_and_degree_mul
 -- name    : GlobalTheory.T.isIsogeny_comp_iff_and_degree_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:16.284698+00:00
 -- url     : https://prove2.me/theorems/3cdcaa9c-54b1-5c5b-be05-14211975269b

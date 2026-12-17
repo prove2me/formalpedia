@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_4c.Thm_GlobalTheory_TChart_exists_gens_of_dataFrom
 -- name    : GlobalTheory.TChart.exists_gens_of_dataFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:42.134944+00:00
 -- url     : https://prove2.me/theorems/eb4c9ab5-5f5a-5400-ae0b-149528109018

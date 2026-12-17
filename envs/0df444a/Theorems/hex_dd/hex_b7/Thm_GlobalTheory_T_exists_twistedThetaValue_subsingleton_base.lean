@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_b7.Thm_GlobalTheory_T_exists_twistedThetaValue_subsingleton_base
 -- name    : GlobalTheory.T.exists_twistedThetaValue_subsingleton_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:46.367654+00:00
 -- url     : https://prove2.me/theorems/ddb7f314-a097-550e-8ea0-0774ee8e3d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_f6.Thm_GlobalTheory_T_exists_heatOperator_period_defect_zero
 -- name    : GlobalTheory.T.exists_heatOperator_period_defect_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:18.256773+00:00
 -- url     : https://prove2.me/theorems/8ff6cedb-7bab-5e6d-9e89-06c0c568d0e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d5.Thm_GlobalTheory_T_gram_transform_of_coordinate_change
 -- name    : GlobalTheory.T.gram_transform_of_coordinate_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:30.585863+00:00
 -- url     : https://prove2.me/theorems/b8d5ad89-950f-5f83-b33f-6785d3a551a9

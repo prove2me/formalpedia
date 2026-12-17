@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8c.Thm_GlobalTheory_ConvThetaNe_exists_big_ne
 -- name    : GlobalTheory.ConvThetaNe.exists_big_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:19.190248+00:00
 -- url     : https://prove2.me/theorems/878c67ab-14be-5b5c-ae8f-4b8bb9dd5ed1

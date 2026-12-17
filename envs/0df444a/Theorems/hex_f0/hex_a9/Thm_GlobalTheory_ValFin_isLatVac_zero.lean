@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a9.Thm_GlobalTheory_ValFin_isLatVac_zero
 -- name    : GlobalTheory.ValFin.isLatVac_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:45.63833+00:00
 -- url     : https://prove2.me/theorems/f0a94a50-377b-5c9b-9b8d-ee7f1919665d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8d.Thm_GlobalTheory_InertLagChar_diagW_omd_point
 -- name    : GlobalTheory.InertLagChar.diagW_omd_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:27:00.241557+00:00
 -- url     : https://prove2.me/theorems/f88d1bad-be9e-5b00-85c3-833e535be5e1

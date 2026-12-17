@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_e9.Thm_GlobalTheory_VarFlagLL_co_chart
 -- name    : GlobalTheory.VarFlagLL.co_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:39.088477+00:00
 -- url     : https://prove2.me/theorems/f0e99c16-0926-5320-abf1-0d625204db4c

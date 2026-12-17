@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_44.Thm_GlobalTheory_GlobalSectionsPullback_globalSectionsDim_pullback_le_generically_finite
 -- name    : GlobalTheory.GlobalSectionsPullback.globalSectionsDim_pullback_le_generically_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:00:12.153487+00:00
 -- url     : https://prove2.me/theorems/4c4415aa-1c99-518e-bf82-a8b7ea209ac0

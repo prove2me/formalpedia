@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_61.Thm_GlobalTheory_XiSize_ord_inv
 -- name    : GlobalTheory.XiSize.ord_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:50.68774+00:00
 -- url     : https://prove2.me/theorems/bd61fb95-adbb-57f6-ad16-3b9e125f3b4c

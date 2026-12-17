@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_1b.Thm_GlobalTheory_TopVal_LevTw_chi_near_one
 -- name    : GlobalTheory.TopVal.LevTw.chi_near_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:56.040933+00:00
 -- url     : https://prove2.me/theorems/661bf4ce-7faf-56d2-ac46-2cef3821e6ce

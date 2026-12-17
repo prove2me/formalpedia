@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c7.Thm_GlobalTheory_UMin_PrimCmp_key
 -- name    : GlobalTheory.UMin.PrimCmp.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:58.554482+00:00
 -- url     : https://prove2.me/theorems/f6c71ee1-c04f-5d5f-8ffa-cebc7edc14d9

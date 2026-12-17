@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c5.Thm_GlobalTheory_T_glued_line_bundle_invertible
 -- name    : GlobalTheory.T.glued_line_bundle_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:49.407063+00:00
 -- url     : https://prove2.me/theorems/57c5673f-c96d-577d-bf5a-c0a7fd778f6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e5.Thm_GlobalTheory_T_keyDatum_fibre_of_composable_baseChange
 -- name    : GlobalTheory.T.keyDatum_fibre_of_composable_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:27.857486+00:00
 -- url     : https://prove2.me/theorems/afe5c3ca-c907-5c51-9a30-bcc7c17b845d

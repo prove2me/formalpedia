@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_eb.Thm_GlobalTheory_Discrepancy_exists_isSncChart
 -- name    : GlobalTheory.Discrepancy.exists_isSncChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:28.770387+00:00
 -- url     : https://prove2.me/theorems/a9eb38de-bed7-5f92-a6b1-64dff6d2e781

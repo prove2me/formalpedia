@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7a.Thm_GlobalTheory_UnifLamFibre_exists_factor_atPrime
 -- name    : GlobalTheory.UnifLamFibre.exists_factor_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:15.273804+00:00
 -- url     : https://prove2.me/theorems/d87a750e-d2ba-5f22-86d9-606c96d7d0de

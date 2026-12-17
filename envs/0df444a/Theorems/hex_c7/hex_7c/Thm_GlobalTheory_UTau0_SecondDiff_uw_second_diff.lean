@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7c.Thm_GlobalTheory_UTau0_SecondDiff_uw_second_diff
 -- name    : GlobalTheory.UTau0.SecondDiff.uw_second_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:49.088713+00:00
 -- url     : https://prove2.me/theorems/c77c7996-0dde-5d26-b5ed-ea81e0884324

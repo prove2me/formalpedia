@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_df.Thm_GlobalTheory_ZariskiSections_finite_appTop_restrict
 -- name    : GlobalTheory.ZariskiSections.finite_appTop_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:25.903621+00:00
 -- url     : https://prove2.me/theorems/b3df0aaa-f971-5a3b-a6d2-5d42a0934943

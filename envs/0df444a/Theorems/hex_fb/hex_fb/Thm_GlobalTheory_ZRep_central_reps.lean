@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fb.Thm_GlobalTheory_ZRep_central_reps
 -- name    : GlobalTheory.ZRep.central_reps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:19:49.136725+00:00
 -- url     : https://prove2.me/theorems/fbfb19ac-8a00-5247-b9d2-15c93abf8d13

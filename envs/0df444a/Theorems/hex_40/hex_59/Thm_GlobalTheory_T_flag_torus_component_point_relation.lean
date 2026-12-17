@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_59.Thm_GlobalTheory_T_flag_torus_component_point_relation
 -- name    : GlobalTheory.T.flag_torus_component_point_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:14.986905+00:00
 -- url     : https://prove2.me/theorems/40597dfd-5aaf-502c-b9db-db175660de4e

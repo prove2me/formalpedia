@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1e.Thm_GlobalTheory_Unframe_framePin_smul
 -- name    : GlobalTheory.Unframe.framePin_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:56.020924+00:00
 -- url     : https://prove2.me/theorems/1c1ecafe-99bb-5e61-8948-96273722d6d4

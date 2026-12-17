@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0e.Thm_GlobalTheory_genPt_mem_cover
 -- name    : GlobalTheory.genPt_mem_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:49.213997+00:00
 -- url     : https://prove2.me/theorems/040ee997-0fee-5a84-b7bf-e52e34298583

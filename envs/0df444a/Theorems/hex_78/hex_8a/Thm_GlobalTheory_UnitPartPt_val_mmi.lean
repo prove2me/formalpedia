@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8a.Thm_GlobalTheory_UnitPartPt_val_mmi
 -- name    : GlobalTheory.UnitPartPt.val_mmi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:37.184175+00:00
 -- url     : https://prove2.me/theorems/788a8362-e30a-50f7-8327-9b4ed966c5bc

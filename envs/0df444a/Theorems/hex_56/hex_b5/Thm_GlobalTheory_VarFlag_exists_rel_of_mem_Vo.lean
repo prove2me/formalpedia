@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b5.Thm_GlobalTheory_VarFlag_exists_rel_of_mem_Vo
 -- name    : GlobalTheory.VarFlag.exists_rel_of_mem_Vo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:23.681146+00:00
 -- url     : https://prove2.me/theorems/56b5a06e-247f-5b60-a57b-1a45ef2c7ce8

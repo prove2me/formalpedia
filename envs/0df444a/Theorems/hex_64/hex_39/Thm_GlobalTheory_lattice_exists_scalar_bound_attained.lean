@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_39.Thm_GlobalTheory_lattice_exists_scalar_bound_attained
 -- name    : GlobalTheory.lattice_exists_scalar_bound_attained
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:14.333484+00:00
 -- url     : https://prove2.me/theorems/64391bf8-b52d-5194-ae36-0158d183d8ad

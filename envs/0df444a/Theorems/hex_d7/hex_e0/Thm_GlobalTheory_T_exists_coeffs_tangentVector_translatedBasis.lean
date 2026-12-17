@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e0.Thm_GlobalTheory_T_exists_coeffs_tangentVector_translatedBasis
 -- name    : GlobalTheory.T.exists_coeffs_tangentVector_translatedBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:54.180052+00:00
 -- url     : https://prove2.me/theorems/d7e02eb4-cd0d-5be9-abe4-8b92a2ad7790

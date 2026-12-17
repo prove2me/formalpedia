@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_50.Thm_GlobalTheory_Poinc_TraitUniq_pull
 -- name    : GlobalTheory.Poinc.TraitUniq.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:04:27.47651+00:00
 -- url     : https://prove2.me/theorems/70505436-6089-5750-8c83-9851f935becb

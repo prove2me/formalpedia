@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_43.Thm_GlobalTheory_T_exists_stalk_map_identity_mod_maximal_of_fixed_point
 -- name    : GlobalTheory.T.exists_stalk_map_identity_mod_maximal_of_fixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:32.986934+00:00
 -- url     : https://prove2.me/theorems/10433821-228f-5881-a15a-dbf05d54e652

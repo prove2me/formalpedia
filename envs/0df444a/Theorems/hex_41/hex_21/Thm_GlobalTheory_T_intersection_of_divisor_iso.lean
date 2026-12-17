@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_21.Thm_GlobalTheory_T_intersection_of_divisor_iso
 -- name    : GlobalTheory.T.intersection_of_divisor_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:50.247395+00:00
 -- url     : https://prove2.me/theorems/4121edd3-2357-58fd-9d14-402d67b38526

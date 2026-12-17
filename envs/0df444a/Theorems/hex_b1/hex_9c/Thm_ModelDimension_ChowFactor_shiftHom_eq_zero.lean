@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_9c.Thm_ModelDimension_ChowFactor_shiftHom_eq_zero
 -- name    : ModelDimension.ChowFactor.shiftHom_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:22.718827+00:00
 -- url     : https://prove2.me/theorems/b19c6c2b-bcd1-5400-aa04-6579eb5c9872

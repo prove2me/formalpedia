@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_77.Thm_GlobalTheory_T_tangent_frame_localization_spans
 -- name    : GlobalTheory.T.tangent_frame_localization_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:16.451653+00:00
 -- url     : https://prove2.me/theorems/bf77c7ad-6bb4-57e8-a863-90d5900462bb

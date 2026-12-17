@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_94.Thm_GlobalTheory_T_mumfordBundleIso_values_eq_of_rigidified
 -- name    : GlobalTheory.T.mumfordBundleIso_values_eq_of_rigidified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:53.76602+00:00
 -- url     : https://prove2.me/theorems/9594d6e2-7d2f-50e8-83c6-51db477cecb2

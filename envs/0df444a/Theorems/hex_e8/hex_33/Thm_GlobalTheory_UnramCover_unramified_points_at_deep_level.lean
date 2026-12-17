@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_33.Thm_GlobalTheory_UnramCover_unramified_points_at_deep_level
 -- name    : GlobalTheory.UnramCover.unramified_points_at_deep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:43.043042+00:00
 -- url     : https://prove2.me/theorems/e8334bcd-ae05-5cf2-bdf1-996ae5a747e9

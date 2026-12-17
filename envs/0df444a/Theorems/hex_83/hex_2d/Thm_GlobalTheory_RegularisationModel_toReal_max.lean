@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2d.Thm_GlobalTheory_RegularisationModel_toReal_max
 -- name    : GlobalTheory.RegularisationModel.toReal_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:07.154821+00:00
 -- url     : https://prove2.me/theorems/832d9dcb-f1aa-5070-9b03-c7b56a689334

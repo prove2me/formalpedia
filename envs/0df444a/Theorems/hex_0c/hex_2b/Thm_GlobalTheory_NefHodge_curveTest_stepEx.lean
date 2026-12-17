@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2b.Thm_GlobalTheory_NefHodge_curveTest_stepEx
 -- name    : GlobalTheory.NefHodge.curveTest_stepEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:55.016176+00:00
 -- url     : https://prove2.me/theorems/0c2b7ed9-cc18-5138-8f41-ba3d7a6389ee

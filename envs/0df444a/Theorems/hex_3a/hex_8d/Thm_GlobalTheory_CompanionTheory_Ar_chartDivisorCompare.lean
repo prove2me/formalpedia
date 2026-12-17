@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_chartDivisorCompare
 -- name    : GlobalTheory.CompanionTheory.Ar.chartDivisorCompare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:07.160837+00:00
 -- url     : https://prove2.me/theorems/3a8d30ef-503e-5cbd-8caa-97f38d9b1bc9

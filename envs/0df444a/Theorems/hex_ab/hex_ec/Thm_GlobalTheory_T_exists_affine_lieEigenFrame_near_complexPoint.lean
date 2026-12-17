@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ec.Thm_GlobalTheory_T_exists_affine_lieEigenFrame_near_complexPoint
 -- name    : GlobalTheory.T.exists_affine_lieEigenFrame_near_complexPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:35.353279+00:00
 -- url     : https://prove2.me/theorems/abec5b3e-c82a-55c7-a080-996f84a28d4b

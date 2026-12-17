@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bf.Thm_GlobalTheory_T_columnTuple_stepZero_read_by_memberLevel
 -- name    : GlobalTheory.T.columnTuple_stepZero_read_by_memberLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:43.638158+00:00
 -- url     : https://prove2.me/theorems/43bfbe8b-974f-57a9-b0d4-4b65d1b35b96

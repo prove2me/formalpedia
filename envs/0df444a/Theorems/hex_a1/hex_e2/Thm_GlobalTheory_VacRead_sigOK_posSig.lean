@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_e2.Thm_GlobalTheory_VacRead_sigOK_posSig
 -- name    : GlobalTheory.VacRead.sigOK_posSig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:01.522728+00:00
 -- url     : https://prove2.me/theorems/a1e232d0-0de6-5f7d-b4e2-40ee7d66a1d5

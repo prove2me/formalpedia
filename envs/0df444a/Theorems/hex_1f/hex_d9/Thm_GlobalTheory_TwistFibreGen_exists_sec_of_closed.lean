@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_d9.Thm_GlobalTheory_TwistFibreGen_exists_sec_of_closed
 -- name    : GlobalTheory.TwistFibreGen.exists_sec_of_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:09.300661+00:00
 -- url     : https://prove2.me/theorems/1fd9babc-5268-5f91-857c-7d605cb58f95

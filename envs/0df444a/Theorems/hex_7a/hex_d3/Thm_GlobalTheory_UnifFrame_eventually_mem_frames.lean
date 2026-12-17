@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d3.Thm_GlobalTheory_UnifFrame_eventually_mem_frames
 -- name    : GlobalTheory.UnifFrame.eventually_mem_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:55.484413+00:00
 -- url     : https://prove2.me/theorems/7ad380be-8a46-5555-a632-49fdb9c643b4

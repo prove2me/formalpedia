@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_71.Thm_GlobalTheory_GrCl_CellGlue_mem_cell_of_initSpan_eq
 -- name    : GlobalTheory.GrCl.CellGlue.mem_cell_of_initSpan_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:18:28.4605+00:00
 -- url     : https://prove2.me/theorems/04710535-be60-5532-8357-330d05fc402d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f7.Thm_GlobalTheory_VecProd_tensorAt_modul
 -- name    : GlobalTheory.VecProd.tensorAt_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:05.98148+00:00
 -- url     : https://prove2.me/theorems/78f71dbb-a2f1-5807-92a3-2537f35104fa

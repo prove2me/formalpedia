@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6a.Thm_GlobalTheory_TChart_ChartDim_ringKrullDim_le_of_isAlgebraic
 -- name    : GlobalTheory.TChart.ChartDim.ringKrullDim_le_of_isAlgebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:41.945507+00:00
 -- url     : https://prove2.me/theorems/1a6ad683-6d80-5592-bc6c-1d7e27e06a79

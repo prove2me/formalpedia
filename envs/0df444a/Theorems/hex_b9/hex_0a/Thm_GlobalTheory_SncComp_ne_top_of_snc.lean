@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0a.Thm_GlobalTheory_SncComp_ne_top_of_snc
 -- name    : GlobalTheory.SncComp.ne_top_of_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:53.784631+00:00
 -- url     : https://prove2.me/theorems/b90a1815-0e7b-5318-944e-831f74dda78f

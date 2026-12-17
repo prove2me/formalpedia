@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_70.Thm_YeGoel2026_inner_cut_weights
 -- name    : YeGoel2026.inner_cut_weights
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:25:19.449956+00:00
 -- url     : https://prove2.me/theorems/0270231a-4bdb-53f3-9f7b-fcc6f51307c5

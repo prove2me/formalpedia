@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_70.Thm_GlobalTheory_TorRef_blowPolSt
 -- name    : GlobalTheory.TorRef.blowPolSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:08.742842+00:00
 -- url     : https://prove2.me/theorems/a870bc5f-e669-59c2-bb8a-36db3219ec2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_34.Thm_GlobalTheory_LgDiff_abs_lgOf_detSym_sub_le_gen
 -- name    : GlobalTheory.LgDiff.abs_lgOf_detSym_sub_le_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:59.03761+00:00
 -- url     : https://prove2.me/theorems/9134069f-111d-5fbc-9a14-c6b6686b4ec6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e7.Thm_GlobalTheory_SncMeet_exists_meet_point
 -- name    : GlobalTheory.SncMeet.exists_meet_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:50.031799+00:00
 -- url     : https://prove2.me/theorems/99e76157-2922-55c7-be9f-ea41780d2363

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_64.Thm_GlobalTheory_T_value_at_invariantField_translate_sqZero
 -- name    : GlobalTheory.T.value_at_invariantField_translate_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:56.890541+00:00
 -- url     : https://prove2.me/theorems/ca6464fa-43dd-5fcb-babe-93abeabb6d95

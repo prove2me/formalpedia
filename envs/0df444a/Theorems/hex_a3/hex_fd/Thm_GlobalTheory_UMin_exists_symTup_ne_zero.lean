@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fd.Thm_GlobalTheory_UMin_exists_symTup_ne_zero
 -- name    : GlobalTheory.UMin.exists_symTup_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:25.197152+00:00
 -- url     : https://prove2.me/theorems/a3fd9205-5799-5df1-8c38-659b374f0579

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1b.Thm_GlobalTheory_FinPl_Transfer_comb_eq_on_vacua
 -- name    : GlobalTheory.FinPl.Transfer.comb_eq_on_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:32.07923+00:00
 -- url     : https://prove2.me/theorems/481bdf6f-5ea8-5dae-964c-8e60d2156089

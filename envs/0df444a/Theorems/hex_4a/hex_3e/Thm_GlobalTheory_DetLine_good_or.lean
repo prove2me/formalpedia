@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3e.Thm_GlobalTheory_DetLine_good_or
 -- name    : GlobalTheory.DetLine.good_or
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:58.565477+00:00
 -- url     : https://prove2.me/theorems/4a3ebbfa-f0f5-5c28-bcd1-aec5c4b92662

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_32.Thm_GlobalTheory_DoublingFrame_framedCharts_of_double
 -- name    : GlobalTheory.DoublingFrame.framedCharts_of_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:34.617863+00:00
 -- url     : https://prove2.me/theorems/6a3246d6-00a0-5360-ba9b-6f98e8ec326f

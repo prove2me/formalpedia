@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_87.Thm_GlobalTheory_T_exists_endomorphism_of_lattice_preserving_linear
 -- name    : GlobalTheory.T.exists_endomorphism_of_lattice_preserving_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:08:58.602591+00:00
 -- url     : https://prove2.me/theorems/9187c285-1a98-5959-a148-42509513a61f

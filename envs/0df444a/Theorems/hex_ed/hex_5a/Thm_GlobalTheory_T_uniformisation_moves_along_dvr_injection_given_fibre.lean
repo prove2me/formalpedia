@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_5a.Thm_GlobalTheory_T_uniformisation_moves_along_dvr_injection_given_fibre
 -- name    : GlobalTheory.T.uniformisation_moves_along_dvr_injection_given_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:22.012014+00:00
 -- url     : https://prove2.me/theorems/ed5abfbf-4804-5b01-abee-27ce73853f73

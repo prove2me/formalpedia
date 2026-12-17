@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b1.Thm_GlobalTheory_LogCanon_exOf_kapBase
 -- name    : GlobalTheory.LogCanon.exOf_kapBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:26.474351+00:00
 -- url     : https://prove2.me/theorems/c7b14316-5a2e-51d8-bf45-15d29ef7973d

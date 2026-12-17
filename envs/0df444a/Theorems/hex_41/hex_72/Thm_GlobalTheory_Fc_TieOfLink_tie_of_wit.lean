@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_72.Thm_GlobalTheory_Fc_TieOfLink_tie_of_wit
 -- name    : GlobalTheory.Fc.TieOfLink.tie_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:49:04.61248+00:00
 -- url     : https://prove2.me/theorems/41723905-492e-57fc-a2bb-cf6e4bdf30f5

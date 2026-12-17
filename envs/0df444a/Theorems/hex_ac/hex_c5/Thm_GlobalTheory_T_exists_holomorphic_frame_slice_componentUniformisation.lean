@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c5.Thm_GlobalTheory_T_exists_holomorphic_frame_slice_componentUniformisation
 -- name    : GlobalTheory.T.exists_holomorphic_frame_slice_componentUniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:56.563943+00:00
 -- url     : https://prove2.me/theorems/acc5ddbb-6661-5527-8d20-dd57de10418d

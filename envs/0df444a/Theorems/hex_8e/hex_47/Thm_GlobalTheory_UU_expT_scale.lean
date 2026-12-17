@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_47.Thm_GlobalTheory_UU_expT_scale
 -- name    : GlobalTheory.UU.expT_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:51.226483+00:00
 -- url     : https://prove2.me/theorems/8e47f636-325e-5b79-b2d0-dab337c04dbb

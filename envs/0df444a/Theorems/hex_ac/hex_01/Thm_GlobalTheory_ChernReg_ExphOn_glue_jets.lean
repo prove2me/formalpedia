@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_01.Thm_GlobalTheory_ChernReg_ExphOn_glue_jets
 -- name    : GlobalTheory.ChernReg.ExphOn.glue_jets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:55.036889+00:00
 -- url     : https://prove2.me/theorems/ac01d9f3-6290-5218-9d2c-53fcb0d25fdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2a.Thm_GlobalTheory_T_uniformisedModel_transport_deeperThetaSetup
 -- name    : GlobalTheory.T.uniformisedModel_transport_deeperThetaSetup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:44.279982+00:00
 -- url     : https://prove2.me/theorems/862a9f5a-b4e8-5e73-adbd-05ad8d072622

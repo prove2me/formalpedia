@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c1.Thm_GlobalTheory_DetLine_FromHorizontal_hor_factor
 -- name    : GlobalTheory.DetLine.FromHorizontal.hor_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:15.016586+00:00
 -- url     : https://prove2.me/theorems/6dc11e4d-6bfb-50db-99f6-e41a0a67cc30

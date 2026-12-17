@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_10.Thm_GlobalTheory_T_posDef_imPart_on_polydisc_of_punctured_cover
 -- name    : GlobalTheory.T.posDef_imPart_on_polydisc_of_punctured_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:11.820225+00:00
 -- url     : https://prove2.me/theorems/b4102732-4c89-560f-8f85-af955908cf6d

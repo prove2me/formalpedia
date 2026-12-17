@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_GlobalTheory_T_exists_mumfordBundleIso_comp_cartesianHom_values
 -- name    : GlobalTheory.T.exists_mumfordBundleIso_comp_cartesianHom_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:49.91095+00:00
 -- url     : https://prove2.me/theorems/04a49ecc-3a10-59d1-ae61-a20e5d45e1f4

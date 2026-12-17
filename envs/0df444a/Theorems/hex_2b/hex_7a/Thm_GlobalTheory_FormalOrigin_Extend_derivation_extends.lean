@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_7a.Thm_GlobalTheory_FormalOrigin_Extend_derivation_extends
 -- name    : GlobalTheory.FormalOrigin.Extend.derivation_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:33.520359+00:00
 -- url     : https://prove2.me/theorems/2b7adea4-daee-5b01-aecf-38284d36f301

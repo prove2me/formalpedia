@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e5.Thm_GlobalTheory_BigOn_Exp_TwCx_cx_at_alt
 -- name    : GlobalTheory.BigOn.Exp.TwCx.cx_at_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:11.760024+00:00
 -- url     : https://prove2.me/theorems/1ee59ef3-23e7-5934-9590-4abc8c87d42c

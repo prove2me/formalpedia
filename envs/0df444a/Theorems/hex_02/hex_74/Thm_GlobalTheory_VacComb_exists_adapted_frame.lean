@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_74.Thm_GlobalTheory_VacComb_exists_adapted_frame
 -- name    : GlobalTheory.VacComb.exists_adapted_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:00.815064+00:00
 -- url     : https://prove2.me/theorems/027435bd-a006-580d-be41-4794663bcbc5

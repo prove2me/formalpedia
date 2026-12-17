@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c9.Thm_GlobalTheory_ZUnfTheta_isClosed_natLat
 -- name    : GlobalTheory.ZUnfTheta.isClosed_natLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:37.599482+00:00
 -- url     : https://prove2.me/theorems/41c914a9-67fc-5eb4-9dd6-f4d7e4d336e4

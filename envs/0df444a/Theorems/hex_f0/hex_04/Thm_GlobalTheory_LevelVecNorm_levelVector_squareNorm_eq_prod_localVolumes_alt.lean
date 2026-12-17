@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_04.Thm_GlobalTheory_LevelVecNorm_levelVector_squareNorm_eq_prod_localVolumes_alt
 -- name    : GlobalTheory.LevelVecNorm.levelVector_squareNorm_eq_prod_localVolumes_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:15:00.559206+00:00
 -- url     : https://prove2.me/theorems/f0044a99-737d-565c-9238-b070386b10b6

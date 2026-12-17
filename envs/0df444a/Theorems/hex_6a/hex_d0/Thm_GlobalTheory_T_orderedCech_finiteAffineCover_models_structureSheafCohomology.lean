@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d0.Thm_GlobalTheory_T_orderedCech_finiteAffineCover_models_structureSheafCohomology
 -- name    : GlobalTheory.T.orderedCech_finiteAffineCover_models_structureSheafCohomology
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:10:50.047828+00:00
 -- url     : https://prove2.me/theorems/6ad0c4c7-0f95-5765-8475-9015987060c8

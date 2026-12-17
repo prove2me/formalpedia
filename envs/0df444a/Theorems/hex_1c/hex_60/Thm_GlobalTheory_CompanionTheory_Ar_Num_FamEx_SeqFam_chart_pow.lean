@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_chart_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.chart_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:50.216178+00:00
 -- url     : https://prove2.me/theorems/1c60df4a-fb60-5d05-a9b7-eb486fac1a22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5b.Thm_GlobalTheory_WeilThetaRat_rat_mat
 -- name    : GlobalTheory.WeilThetaRat.rat_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:06.430855+00:00
 -- url     : https://prove2.me/theorems/bd5b8970-bc06-54ed-803e-1c81cc85104f

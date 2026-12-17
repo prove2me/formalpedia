@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_ff.Thm_GlobalTheory_T_exists_theta_line_bundle
 -- name    : GlobalTheory.T.exists_theta_line_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:00.169284+00:00
 -- url     : https://prove2.me/theorems/a2ff58f8-f726-5de3-a1f0-518bd19071c9

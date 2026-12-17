@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1f.Thm_GlobalTheory_VarFlag_carriesTri
 -- name    : GlobalTheory.VarFlag.carriesTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:53.108565+00:00
 -- url     : https://prove2.me/theorems/df1f2175-0505-5641-a609-8e0f5ea5b43c

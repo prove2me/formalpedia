@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7d.Thm_GlobalTheory_UMin_gen_of_polFib
 -- name    : GlobalTheory.UMin.gen_of_polFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:24:16.110214+00:00
 -- url     : https://prove2.me/theorems/6a7db6c9-5284-51fe-aaf5-2a9f1144ad2e

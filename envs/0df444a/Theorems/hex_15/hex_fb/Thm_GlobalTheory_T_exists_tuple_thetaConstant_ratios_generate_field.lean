@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_fb.Thm_GlobalTheory_T_exists_tuple_thetaConstant_ratios_generate_field
 -- name    : GlobalTheory.T.exists_tuple_thetaConstant_ratios_generate_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:27.036721+00:00
 -- url     : https://prove2.me/theorems/15fbcff8-a56d-5786-a26c-8bed71a6be1b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e6.Thm_GlobalTheory_Desc_BCChart_exists_tensor_fnOf
 -- name    : GlobalTheory.Desc.BCChart.exists_tensor_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:10.732588+00:00
 -- url     : https://prove2.me/theorems/a7e69a89-b2f2-5bfb-a1a3-12a742caef49

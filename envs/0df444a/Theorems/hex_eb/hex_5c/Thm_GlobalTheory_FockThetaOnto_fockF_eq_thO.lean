@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_5c.Thm_GlobalTheory_FockThetaOnto_fockF_eq_thO
 -- name    : GlobalTheory.FockThetaOnto.fockF_eq_thO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:10:32.100486+00:00
 -- url     : https://prove2.me/theorems/eb5c4c4b-3f57-5e37-be21-c1601b0e8801

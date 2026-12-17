@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_53.Thm_GlobalTheory_WtSecond_chg_act
 -- name    : GlobalTheory.WtSecond.chg_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:31.91482+00:00
 -- url     : https://prove2.me/theorems/89534425-8c7b-5cc5-aba7-b22603183b5d

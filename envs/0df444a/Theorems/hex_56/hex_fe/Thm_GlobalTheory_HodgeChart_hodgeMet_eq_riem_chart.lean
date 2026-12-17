@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fe.Thm_GlobalTheory_HodgeChart_hodgeMet_eq_riem_chart
 -- name    : GlobalTheory.HodgeChart.hodgeMet_eq_riem_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:14.736566+00:00
 -- url     : https://prove2.me/theorems/56febac7-873e-52f6-ab74-ff197c33192d

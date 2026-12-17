@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6a.Thm_GlobalTheory_WhitRed_compV_infGL
 -- name    : GlobalTheory.WhitRed.compV_infGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:23.100561+00:00
 -- url     : https://prove2.me/theorems/3b6a160d-88cd-5559-938a-adc6cf3ee801

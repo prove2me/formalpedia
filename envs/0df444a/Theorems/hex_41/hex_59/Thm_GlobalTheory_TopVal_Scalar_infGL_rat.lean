@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_59.Thm_GlobalTheory_TopVal_Scalar_infGL_rat
 -- name    : GlobalTheory.TopVal.Scalar.infGL_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:42.924306+00:00
 -- url     : https://prove2.me/theorems/41597a84-124b-58da-b2f1-899458c887bd

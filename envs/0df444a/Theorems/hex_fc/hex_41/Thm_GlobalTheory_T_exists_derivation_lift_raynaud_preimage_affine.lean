@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_41.Thm_GlobalTheory_T_exists_derivation_lift_raynaud_preimage_affine
 -- name    : GlobalTheory.T.exists_derivation_lift_raynaud_preimage_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:51.73238+00:00
 -- url     : https://prove2.me/theorems/fc411676-a8f6-55cf-aa83-89e3f41836ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a7.Thm_GlobalTheory_UnifSlice_domPt_rel_of_pt_eq
 -- name    : GlobalTheory.UnifSlice.domPt_rel_of_pt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:51.007077+00:00
 -- url     : https://prove2.me/theorems/a0a77420-7a8e-52da-9fca-cff5fbf77f86

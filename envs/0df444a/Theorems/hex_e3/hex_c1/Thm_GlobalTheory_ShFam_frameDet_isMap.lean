@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c1.Thm_GlobalTheory_ShFam_frameDet_isMap
 -- name    : GlobalTheory.ShFam.frameDet_isMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:39.345577+00:00
 -- url     : https://prove2.me/theorems/e3c19632-2c7b-512d-af13-ee8eb5916ee5

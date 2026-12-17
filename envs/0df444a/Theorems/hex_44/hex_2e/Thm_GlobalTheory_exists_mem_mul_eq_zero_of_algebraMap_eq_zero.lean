@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2e.Thm_GlobalTheory_exists_mem_mul_eq_zero_of_algebraMap_eq_zero
 -- name    : GlobalTheory.exists_mem_mul_eq_zero_of_algebraMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:15.071377+00:00
 -- url     : https://prove2.me/theorems/442e73bb-db10-5ff4-ab7c-3c9f5927735e

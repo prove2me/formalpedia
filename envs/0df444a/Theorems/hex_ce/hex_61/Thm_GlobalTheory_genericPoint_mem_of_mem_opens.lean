@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_61.Thm_GlobalTheory_genericPoint_mem_of_mem_opens
 -- name    : GlobalTheory.genericPoint_mem_of_mem_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:09.627672+00:00
 -- url     : https://prove2.me/theorems/ce613baa-3dbc-522d-b756-4c5f197e6997

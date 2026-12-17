@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_85.Thm_GlobalTheory_CdvrLiftCp_mem_range_of_norm_le
 -- name    : GlobalTheory.CdvrLiftCp.mem_range_of_norm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:53:04.064362+00:00
 -- url     : https://prove2.me/theorems/11859848-6842-54fd-9be1-d8899dd2696b

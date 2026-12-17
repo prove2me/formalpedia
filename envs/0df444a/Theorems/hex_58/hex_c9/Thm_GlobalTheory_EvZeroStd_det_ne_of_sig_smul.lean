@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c9.Thm_GlobalTheory_EvZeroStd_det_ne_of_sig_smul
 -- name    : GlobalTheory.EvZeroStd.det_ne_of_sig_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:58:40.019685+00:00
 -- url     : https://prove2.me/theorems/58c94228-e1ca-5938-a066-f4da6b81b0a8

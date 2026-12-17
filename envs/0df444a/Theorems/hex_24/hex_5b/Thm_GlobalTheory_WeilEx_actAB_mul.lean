@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5b.Thm_GlobalTheory_WeilEx_actAB_mul
 -- name    : GlobalTheory.WeilEx.actAB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:45.692086+00:00
 -- url     : https://prove2.me/theorems/245bcd45-640c-54ce-84da-220cd4ef5c31

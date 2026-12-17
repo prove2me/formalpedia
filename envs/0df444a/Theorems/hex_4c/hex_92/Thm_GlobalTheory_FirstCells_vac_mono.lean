@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_92.Thm_GlobalTheory_FirstCells_vac_mono
 -- name    : GlobalTheory.FirstCells.vac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:32:04.619807+00:00
 -- url     : https://prove2.me/theorems/4c92a230-7e9a-5203-82cd-9107eabce2f7

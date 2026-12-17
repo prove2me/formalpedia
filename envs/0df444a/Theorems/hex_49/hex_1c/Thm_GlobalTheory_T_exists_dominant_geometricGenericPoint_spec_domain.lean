@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1c.Thm_GlobalTheory_T_exists_dominant_geometricGenericPoint_spec_domain
 -- name    : GlobalTheory.T.exists_dominant_geometricGenericPoint_spec_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:51:09.44189+00:00
 -- url     : https://prove2.me/theorems/491c0958-c1c3-5fed-bbfd-d7d0527a5b19

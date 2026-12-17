@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8b.Thm_GlobalTheory_TChart_Ratio_origin_pts
 -- name    : GlobalTheory.TChart.Ratio.origin_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:40.235252+00:00
 -- url     : https://prove2.me/theorems/828b9540-950c-5978-a863-b9d1a59b3878

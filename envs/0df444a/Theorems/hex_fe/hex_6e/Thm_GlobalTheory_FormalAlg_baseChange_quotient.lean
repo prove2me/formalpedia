@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_6e.Thm_GlobalTheory_FormalAlg_baseChange_quotient
 -- name    : GlobalTheory.FormalAlg.baseChange_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:16.833584+00:00
 -- url     : https://prove2.me/theorems/fe6e0cd6-c76e-5e42-b3c8-1825a92048ac

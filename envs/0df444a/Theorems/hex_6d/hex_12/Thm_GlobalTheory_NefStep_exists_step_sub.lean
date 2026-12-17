@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_12.Thm_GlobalTheory_NefStep_exists_step_sub
 -- name    : GlobalTheory.NefStep.exists_step_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:40.121983+00:00
 -- url     : https://prove2.me/theorems/6d124120-87b8-57c8-895b-8bf0cebb4645

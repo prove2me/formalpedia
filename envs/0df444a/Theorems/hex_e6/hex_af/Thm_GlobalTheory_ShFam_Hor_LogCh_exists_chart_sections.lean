@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_af.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_chart_sections
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_chart_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:10:45.23469+00:00
 -- url     : https://prove2.me/theorems/e6af03fd-81c1-5ab3-bb1d-a75940ef65d6

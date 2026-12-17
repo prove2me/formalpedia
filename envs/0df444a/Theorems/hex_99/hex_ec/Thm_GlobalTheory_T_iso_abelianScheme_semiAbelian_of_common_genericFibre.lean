@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ec.Thm_GlobalTheory_T_iso_abelianScheme_semiAbelian_of_common_genericFibre
 -- name    : GlobalTheory.T.iso_abelianScheme_semiAbelian_of_common_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:03.170243+00:00
 -- url     : https://prove2.me/theorems/99ec3e84-0b7f-5381-9fec-0f3db9b3ff14

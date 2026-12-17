@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a6.Thm_GlobalTheory_T_isUnit_of_isUnit_constant_closedPoint_localRing
 -- name    : GlobalTheory.T.isUnit_of_isUnit_constant_closedPoint_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:30.248743+00:00
 -- url     : https://prove2.me/theorems/dfa60b07-b7bd-5442-9a75-6864055f529e

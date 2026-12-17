@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7f.Thm_GlobalTheory_isJacobsonRing_int_of_dim_one
 -- name    : GlobalTheory.isJacobsonRing_int_of_dim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:07.696307+00:00
 -- url     : https://prove2.me/theorems/227f8707-2a9d-52cd-9212-15f3688ca32b

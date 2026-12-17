@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_97.Thm_GlobalTheory_T_lineBundleIso_mumfordLambda_of_local_quotient
 -- name    : GlobalTheory.T.lineBundleIso_mumfordLambda_of_local_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:59:17.537653+00:00
 -- url     : https://prove2.me/theorems/c99764b3-51bc-5a7e-b8a8-3c55e9febae1

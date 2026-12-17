@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_18.Thm_GlobalTheory_FlagMod_FieldFlag_base_cellPt
 -- name    : GlobalTheory.FlagMod.FieldFlag.base_cellPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:10.686867+00:00
 -- url     : https://prove2.me/theorems/d0185fc3-4c8f-567f-8bcd-16345145632f

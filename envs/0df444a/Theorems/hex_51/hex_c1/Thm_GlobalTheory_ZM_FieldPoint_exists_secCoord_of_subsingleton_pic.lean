@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c1.Thm_GlobalTheory_ZM_FieldPoint_exists_secCoord_of_subsingleton_pic
 -- name    : GlobalTheory.ZM.FieldPoint.exists_secCoord_of_subsingleton_pic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:05.453105+00:00
 -- url     : https://prove2.me/theorems/51c12c92-c8ef-56ca-ace3-81cfaa6cd7cd

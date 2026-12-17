@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d3.Thm_GlobalTheory_HSApp_exists_dominant_sub
 -- name    : GlobalTheory.HSApp.exists_dominant_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:08.480993+00:00
 -- url     : https://prove2.me/theorems/84d35063-f576-54b4-b1ee-a5569c1a83a7

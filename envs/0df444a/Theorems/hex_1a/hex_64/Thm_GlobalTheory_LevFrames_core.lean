@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_64.Thm_GlobalTheory_LevFrames_core
 -- name    : GlobalTheory.LevFrames.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:32:05.26103+00:00
 -- url     : https://prove2.me/theorems/1a64883e-7a57-532d-8eb1-f61b5fd4ae6a

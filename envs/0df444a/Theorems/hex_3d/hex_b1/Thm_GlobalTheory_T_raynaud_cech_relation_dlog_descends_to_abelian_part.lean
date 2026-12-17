@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b1.Thm_GlobalTheory_T_raynaud_cech_relation_dlog_descends_to_abelian_part
 -- name    : GlobalTheory.T.raynaud_cech_relation_dlog_descends_to_abelian_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:01.187394+00:00
 -- url     : https://prove2.me/theorems/3db1ef37-f599-5fa9-9254-cf4e9c8b4003

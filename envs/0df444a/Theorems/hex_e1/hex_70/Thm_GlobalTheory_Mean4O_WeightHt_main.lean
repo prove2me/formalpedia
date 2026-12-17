@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_70.Thm_GlobalTheory_Mean4O_WeightHt_main
 -- name    : GlobalTheory.Mean4O.WeightHt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:32.617456+00:00
 -- url     : https://prove2.me/theorems/e17017a5-15e5-559b-b76a-367dd989f361

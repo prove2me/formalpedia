@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_78.Thm_GlobalTheory_UnramLine_exists_idem
 -- name    : GlobalTheory.UnramLine.exists_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:33.047268+00:00
 -- url     : https://prove2.me/theorems/3f78dbc3-035f-5c61-85f4-3c9eaf3e5dc0

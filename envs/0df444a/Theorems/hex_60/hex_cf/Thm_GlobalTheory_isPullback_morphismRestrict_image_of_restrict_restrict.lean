@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_cf.Thm_GlobalTheory_isPullback_morphismRestrict_image_of_restrict_restrict
 -- name    : GlobalTheory.isPullback_morphismRestrict_image_of_restrict_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:28.69789+00:00
 -- url     : https://prove2.me/theorems/60cf8e1a-a10e-5142-a9b4-e7b096692dcc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_70.Thm_GlobalTheory_TranslHoriz_isHoriz_of_comm
 -- name    : GlobalTheory.TranslHoriz.isHoriz_of_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:43:55.897946+00:00
 -- url     : https://prove2.me/theorems/d37044e9-9737-5549-b409-cb5d300bfb96

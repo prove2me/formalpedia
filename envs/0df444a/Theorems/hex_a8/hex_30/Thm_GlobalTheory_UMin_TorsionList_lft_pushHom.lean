@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_30.Thm_GlobalTheory_UMin_TorsionList_lft_pushHom
 -- name    : GlobalTheory.UMin.TorsionList.lft_pushHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:20.207884+00:00
 -- url     : https://prove2.me/theorems/a8303113-fba9-55f8-808b-718a1ebf5c38

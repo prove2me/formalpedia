@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c7.Thm_GlobalTheory_UPel_HT_Hecke_TateTransl_ev_neg
 -- name    : GlobalTheory.UPel.HT.Hecke.TateTransl.ev_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:38.363712+00:00
 -- url     : https://prove2.me/theorems/e3c79703-3050-5faa-af3c-74aaf7744b6f

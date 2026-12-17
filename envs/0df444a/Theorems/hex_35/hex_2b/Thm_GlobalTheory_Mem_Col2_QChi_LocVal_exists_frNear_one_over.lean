@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2b.Thm_GlobalTheory_Mem_Col2_QChi_LocVal_exists_frNear_one_over
 -- name    : GlobalTheory.Mem.Col2.QChi.LocVal.exists_frNear_one_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:43.244895+00:00
 -- url     : https://prove2.me/theorems/352bba38-278f-5ada-a9e2-6532f52d3922

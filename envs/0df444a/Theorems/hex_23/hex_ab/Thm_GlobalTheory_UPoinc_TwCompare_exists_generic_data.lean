@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_ab.Thm_GlobalTheory_UPoinc_TwCompare_exists_generic_data
 -- name    : GlobalTheory.UPoinc.TwCompare.exists_generic_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:39.718927+00:00
 -- url     : https://prove2.me/theorems/23abdea6-70a9-548e-be80-b15b732be372

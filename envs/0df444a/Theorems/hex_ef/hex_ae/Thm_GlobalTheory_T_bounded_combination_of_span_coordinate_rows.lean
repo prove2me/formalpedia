@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ae.Thm_GlobalTheory_T_bounded_combination_of_span_coordinate_rows
 -- name    : GlobalTheory.T.bounded_combination_of_span_coordinate_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:28.54809+00:00
 -- url     : https://prove2.me/theorems/efae9314-22f6-5ec8-8301-9c8ea32c62c2

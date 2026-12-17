@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2d.Thm_GlobalTheory_Heat_WtLocal_isWt_of_local
 -- name    : GlobalTheory.Heat.WtLocal.isWt_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:12.781062+00:00
 -- url     : https://prove2.me/theorems/b82df269-12fb-589d-841d-4b141fca7e98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2c.Thm_GlobalTheory_UnitPartPt_exp_id
 -- name    : GlobalTheory.UnitPartPt.exp_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:10.651642+00:00
 -- url     : https://prove2.me/theorems/892c7aed-b438-5a04-9f1c-7a8c150efd38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_50.Thm_GlobalTheory_VacShapeCl_span_eq_top_left
 -- name    : GlobalTheory.VacShapeCl.span_eq_top_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:20.345032+00:00
 -- url     : https://prove2.me/theorems/005043b6-8a72-526a-85cc-39c449c82b79

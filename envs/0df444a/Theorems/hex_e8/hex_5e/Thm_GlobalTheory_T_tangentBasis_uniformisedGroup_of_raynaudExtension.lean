@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_5e.Thm_GlobalTheory_T_tangentBasis_uniformisedGroup_of_raynaudExtension
 -- name    : GlobalTheory.T.tangentBasis_uniformisedGroup_of_raynaudExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:08.972635+00:00
 -- url     : https://prove2.me/theorems/e85e6973-3c1b-58fa-ae47-d2581047277c

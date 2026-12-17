@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_6c.Thm_GlobalTheory_Nef_semiNeg_lie_of_isAlgClosed
 -- name    : GlobalTheory.Nef.semiNeg_lie_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:32:44.129661+00:00
 -- url     : https://prove2.me/theorems/ed6c1e13-0a5c-575e-88d1-7f53c467dfaf

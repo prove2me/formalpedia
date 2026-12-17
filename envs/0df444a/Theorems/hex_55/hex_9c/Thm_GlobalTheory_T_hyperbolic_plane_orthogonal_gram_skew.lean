@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9c.Thm_GlobalTheory_T_hyperbolic_plane_orthogonal_gram_skew
 -- name    : GlobalTheory.T.hyperbolic_plane_orthogonal_gram_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:50.440581+00:00
 -- url     : https://prove2.me/theorems/559c1ad5-e896-5eb8-8b14-7393b336792c

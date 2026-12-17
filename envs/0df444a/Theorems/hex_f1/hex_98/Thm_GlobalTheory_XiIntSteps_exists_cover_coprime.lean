@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_98.Thm_GlobalTheory_XiIntSteps_exists_cover_coprime
 -- name    : GlobalTheory.XiIntSteps.exists_cover_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:52.357507+00:00
 -- url     : https://prove2.me/theorems/f198a1cc-6cc6-56d6-b221-b242b434599b

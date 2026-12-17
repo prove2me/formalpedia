@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_2c.Thm_GlobalTheory_UMin_SecExtend_gs_appLE
 -- name    : GlobalTheory.UMin.SecExtend.gs_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:03.461593+00:00
 -- url     : https://prove2.me/theorems/192cef34-a7e7-5b2a-8c59-bbe4e311a9c8

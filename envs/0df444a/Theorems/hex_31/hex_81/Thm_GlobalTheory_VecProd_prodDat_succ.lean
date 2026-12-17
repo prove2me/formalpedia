@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_81.Thm_GlobalTheory_VecProd_prodDat_succ
 -- name    : GlobalTheory.VecProd.prodDat_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:39.48932+00:00
 -- url     : https://prove2.me/theorems/3181b888-284a-5b19-ac5b-c7cc4bc0dbcf

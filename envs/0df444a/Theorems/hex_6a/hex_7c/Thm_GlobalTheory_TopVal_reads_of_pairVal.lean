@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7c.Thm_GlobalTheory_TopVal_reads_of_pairVal
 -- name    : GlobalTheory.TopVal.reads_of_pairVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:03.526501+00:00
 -- url     : https://prove2.me/theorems/6a7c50eb-28f7-50b5-ab32-be75d2b0a98d

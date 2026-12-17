@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_35.Thm_GlobalTheory_UPoinc_ActField_isNoetherianRing_O
 -- name    : GlobalTheory.UPoinc.ActField.isNoetherianRing_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:05.886344+00:00
 -- url     : https://prove2.me/theorems/5935082c-757f-52b3-9b12-0a44120b9763

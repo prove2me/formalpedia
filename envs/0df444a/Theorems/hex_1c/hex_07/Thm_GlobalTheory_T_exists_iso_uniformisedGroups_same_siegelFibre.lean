@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_07.Thm_GlobalTheory_T_exists_iso_uniformisedGroups_same_siegelFibre
 -- name    : GlobalTheory.T.exists_iso_uniformisedGroups_same_siegelFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:24.203416+00:00
 -- url     : https://prove2.me/theorems/1c079666-d357-5d22-b748-47afe7dc78fe

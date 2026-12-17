@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1c.Thm_GlobalTheory_T_boundedCuspidalHolomorphic_le_span_algebraicCuspSections
 -- name    : GlobalTheory.T.boundedCuspidalHolomorphic_le_span_algebraicCuspSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:47.03196+00:00
 -- url     : https://prove2.me/theorems/ee1c2fdb-f161-57c4-bd8e-bf34247b8129

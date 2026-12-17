@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5c.Thm_GlobalTheory_UPoinc_USum_unitOn_injective
 -- name    : GlobalTheory.UPoinc.USum.unitOn_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:11.060107+00:00
 -- url     : https://prove2.me/theorems/895c2d59-46cf-57d6-b1ff-f8db75d3977e

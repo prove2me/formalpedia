@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_af.Thm_GlobalTheory_T_complexUniformisation_exp_unique_full_level_marking
 -- name    : GlobalTheory.T.complexUniformisation_exp_unique_full_level_marking
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:40:25.232414+00:00
 -- url     : https://prove2.me/theorems/0daf488c-6d89-54d4-83f2-8e43d5032465

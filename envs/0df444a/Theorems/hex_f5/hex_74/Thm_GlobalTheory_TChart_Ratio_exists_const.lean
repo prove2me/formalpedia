@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_74.Thm_GlobalTheory_TChart_Ratio_exists_const
 -- name    : GlobalTheory.TChart.Ratio.exists_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:14.773958+00:00
 -- url     : https://prove2.me/theorems/f574448d-43b2-5605-a05f-b45245899bd0

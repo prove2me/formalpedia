@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_30.Thm_GlobalTheory_T_tensorDegenerationData_psi_pos_tendsto_zero
 -- name    : GlobalTheory.T.tensorDegenerationData_psi_pos_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:21.7753+00:00
 -- url     : https://prove2.me/theorems/2c30ec1f-3050-5b9b-8a3e-0772fe57bd73

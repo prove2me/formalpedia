@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6f.Thm_GlobalTheory_FlatModel_LiftGen_exists_lift_comb
 -- name    : GlobalTheory.FlatModel.LiftGen.exists_lift_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:22:43.941698+00:00
 -- url     : https://prove2.me/theorems/036fe4a1-18bc-5694-9d6d-4beb1439fed7

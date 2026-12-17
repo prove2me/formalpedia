@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a3.Thm_GlobalTheory_RegularisationModel_isFormPsh_coe_iff
 -- name    : GlobalTheory.RegularisationModel.isFormPsh_coe_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:10:51.636253+00:00
 -- url     : https://prove2.me/theorems/61a3f3bc-1c6b-562b-bd03-6bd7a0c211f1

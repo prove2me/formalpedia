@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c9.Thm_GlobalTheory_T_lattice_step_atlas_refinement
 -- name    : GlobalTheory.T.lattice_step_atlas_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:58.717365+00:00
 -- url     : https://prove2.me/theorems/8ec96374-5270-575b-91ab-43bd363458e3

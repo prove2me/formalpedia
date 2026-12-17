@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_be.Thm_GlobalTheory_VacFixKAt_eAt_smul_mem
 -- name    : GlobalTheory.VacFixKAt.eAt_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:16:36.847062+00:00
 -- url     : https://prove2.me/theorems/63be4492-39ac-5b81-a2b0-acc9e5d31998

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_95.Thm_GlobalTheory_TInj_exists_level_pairs
 -- name    : GlobalTheory.TInj.exists_level_pairs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:31.623747+00:00
 -- url     : https://prove2.me/theorems/6e95e9f0-6076-593c-ade0-b38df2089a22

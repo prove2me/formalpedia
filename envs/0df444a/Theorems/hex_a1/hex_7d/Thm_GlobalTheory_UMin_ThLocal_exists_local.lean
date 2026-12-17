@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_7d.Thm_GlobalTheory_UMin_ThLocal_exists_local
 -- name    : GlobalTheory.UMin.ThLocal.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:56.30249+00:00
 -- url     : https://prove2.me/theorems/a17dddfd-4e03-5d68-b929-c1b64aeee92e

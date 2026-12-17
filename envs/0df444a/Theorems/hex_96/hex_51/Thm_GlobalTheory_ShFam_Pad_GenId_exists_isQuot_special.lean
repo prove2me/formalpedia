@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_51.Thm_GlobalTheory_ShFam_Pad_GenId_exists_isQuot_special
 -- name    : GlobalTheory.ShFam.Pad.GenId.exists_isQuot_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:28.506481+00:00
 -- url     : https://prove2.me/theorems/96516edc-1261-537b-99d7-6a2b2694830c

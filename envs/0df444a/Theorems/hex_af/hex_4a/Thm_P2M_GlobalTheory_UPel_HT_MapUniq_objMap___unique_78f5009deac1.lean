@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4a.Thm_P2M_GlobalTheory_UPel_HT_MapUniq_objMap___unique_78f5009deac1
 -- name    : P2M_GlobalTheory_UPel_HT_MapUniq_objMap___unique_78f5009deac1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:08:43.787913+00:00
 -- url     : https://prove2.me/theorems/af4a73e4-782f-51ed-a4b5-ff712b2e459b

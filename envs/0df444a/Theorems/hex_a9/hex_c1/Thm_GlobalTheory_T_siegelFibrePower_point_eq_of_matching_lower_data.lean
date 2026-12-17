@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_c1.Thm_GlobalTheory_T_siegelFibrePower_point_eq_of_matching_lower_data
 -- name    : GlobalTheory.T.siegelFibrePower_point_eq_of_matching_lower_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:52.509597+00:00
 -- url     : https://prove2.me/theorems/a9c167c7-048e-59d4-9bfd-b386ba8f0542

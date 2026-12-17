@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_bc.Thm_GlobalTheory_UnitRead_read_gen
 -- name    : GlobalTheory.UnitRead.read_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:34.004851+00:00
 -- url     : https://prove2.me/theorems/dbbc2753-ae74-5467-a71e-b09e898a2fec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bb.Thm_GlobalTheory_TorsSplitField_splitTors_finite_extension
 -- name    : GlobalTheory.TorsSplitField.splitTors_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:14.990518+00:00
 -- url     : https://prove2.me/theorems/64bb6a09-9251-5728-9f8c-2dc147f18596

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_34.Thm_GlobalTheory_T_integral_model_map_over_inclusion
 -- name    : GlobalTheory.T.integral_model_map_over_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:34.721362+00:00
 -- url     : https://prove2.me/theorems/aa34ea21-2873-5271-a490-d549ace723ef

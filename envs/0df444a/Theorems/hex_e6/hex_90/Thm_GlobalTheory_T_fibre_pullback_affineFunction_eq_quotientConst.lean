@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_90.Thm_GlobalTheory_T_fibre_pullback_affineFunction_eq_quotientConst
 -- name    : GlobalTheory.T.fibre_pullback_affineFunction_eq_quotientConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:06.216812+00:00
 -- url     : https://prove2.me/theorems/e6904a06-3dac-5375-a7c4-336e8b7ee9d4

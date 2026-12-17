@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_10.Thm_GlobalTheory_Mum_TensPol_psi_pos_tendsto
 -- name    : GlobalTheory.Mum.TensPol.psi_pos_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:48.204659+00:00
 -- url     : https://prove2.me/theorems/8b10c4b3-bb9f-504b-a431-6d7588c3d30e

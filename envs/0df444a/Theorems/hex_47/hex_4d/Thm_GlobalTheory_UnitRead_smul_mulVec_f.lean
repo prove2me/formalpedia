@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4d.Thm_GlobalTheory_UnitRead_smul_mulVec_f
 -- name    : GlobalTheory.UnitRead.smul_mulVec_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:31.189169+00:00
 -- url     : https://prove2.me/theorems/474db151-9ce2-505e-80b4-191afa6a336f

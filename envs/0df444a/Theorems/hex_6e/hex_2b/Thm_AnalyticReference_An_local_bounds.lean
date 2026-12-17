@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_2b.Thm_AnalyticReference_An_local_bounds
 -- name    : AnalyticReference.An.local_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:10.573141+00:00
 -- url     : https://prove2.me/theorems/6e2b0966-db71-5bbc-a301-66bd71532d66

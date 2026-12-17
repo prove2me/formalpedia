@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_79.Thm_GlobalTheory_HSNef_Den_one_mem_H
 -- name    : GlobalTheory.HSNef.Den.one_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:48.912917+00:00
 -- url     : https://prove2.me/theorems/6b793bd0-6f46-5d82-88f1-b2411431ffc6

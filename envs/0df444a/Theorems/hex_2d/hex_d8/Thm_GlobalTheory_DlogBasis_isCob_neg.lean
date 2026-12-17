@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d8.Thm_GlobalTheory_DlogBasis_isCob_neg
 -- name    : GlobalTheory.DlogBasis.isCob_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:46.04871+00:00
 -- url     : https://prove2.me/theorems/2dd890f3-6275-546f-b4f8-7b37aa33604a

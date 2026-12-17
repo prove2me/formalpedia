@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_a2.Thm_GlobalTheory_VPrimeActGood_vact
 -- name    : GlobalTheory.VPrimeActGood.vact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:09.095479+00:00
 -- url     : https://prove2.me/theorems/8fa2a0bf-a786-5a50-80d6-b2114224bfd2

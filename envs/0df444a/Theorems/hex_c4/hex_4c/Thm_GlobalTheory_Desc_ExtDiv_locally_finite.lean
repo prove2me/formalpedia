@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4c.Thm_GlobalTheory_Desc_ExtDiv_locally_finite
 -- name    : GlobalTheory.Desc.ExtDiv.locally_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:37.31991+00:00
 -- url     : https://prove2.me/theorems/c44cd9ca-6f99-5c39-9f17-b85840c25b29

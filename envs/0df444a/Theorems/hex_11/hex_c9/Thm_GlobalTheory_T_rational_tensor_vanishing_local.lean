@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c9.Thm_GlobalTheory_T_rational_tensor_vanishing_local
 -- name    : GlobalTheory.T.rational_tensor_vanishing_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:37.941602+00:00
 -- url     : https://prove2.me/theorems/11c92381-4fb5-5485-a76d-9828a706fff8

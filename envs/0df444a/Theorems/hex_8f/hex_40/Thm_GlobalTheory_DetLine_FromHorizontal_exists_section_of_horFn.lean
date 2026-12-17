@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_40.Thm_GlobalTheory_DetLine_FromHorizontal_exists_section_of_horFn
 -- name    : GlobalTheory.DetLine.FromHorizontal.exists_section_of_horFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:59.984844+00:00
 -- url     : https://prove2.me/theorems/8f403797-2edc-5d06-96f8-70a109c3d9ad

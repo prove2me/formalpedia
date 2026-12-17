@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d3.Thm_GlobalTheory_T_lineBundleIso_of_iso_on_rational_model_components
 -- name    : GlobalTheory.T.lineBundleIso_of_iso_on_rational_model_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:50.02748+00:00
 -- url     : https://prove2.me/theorems/80d3766f-10d3-5323-8d8a-c4c0a040f069

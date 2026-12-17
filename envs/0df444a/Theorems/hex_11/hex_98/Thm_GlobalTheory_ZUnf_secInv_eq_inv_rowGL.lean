@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_98.Thm_GlobalTheory_ZUnf_secInv_eq_inv_rowGL
 -- name    : GlobalTheory.ZUnf.secInv_eq_inv_rowGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:51:20.598484+00:00
 -- url     : https://prove2.me/theorems/11980e65-b015-5353-a666-aff798538f96

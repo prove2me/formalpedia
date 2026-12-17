@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9b.Thm_GlobalTheory_UPel_HT_GeomDesc_diag_comp
 -- name    : GlobalTheory.UPel.HT.GeomDesc.diag_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:54.276507+00:00
 -- url     : https://prove2.me/theorems/609b4860-cf11-5cc9-a1d8-00f68bd2072c

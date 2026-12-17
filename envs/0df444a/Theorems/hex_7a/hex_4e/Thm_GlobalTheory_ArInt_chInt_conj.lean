@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4e.Thm_GlobalTheory_ArInt_chInt_conj
 -- name    : GlobalTheory.ArInt.chInt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:54:10.141229+00:00
 -- url     : https://prove2.me/theorems/7a4e10f2-ab57-5819-8694-6044a67c6a92

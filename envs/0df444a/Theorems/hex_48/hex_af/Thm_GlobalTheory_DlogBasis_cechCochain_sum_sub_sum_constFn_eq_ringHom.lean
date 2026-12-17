@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_af.Thm_GlobalTheory_DlogBasis_cechCochain_sum_sub_sum_constFn_eq_ringHom
 -- name    : GlobalTheory.DlogBasis.cechCochain_sum_sub_sum_constFn_eq_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:09.080703+00:00
 -- url     : https://prove2.me/theorems/48af5db8-ecbe-59b3-a18f-7f238a3eeb32

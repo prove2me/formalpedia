@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_36.Thm_GlobalTheory_WhitRed_row_mul_inv
 -- name    : GlobalTheory.WhitRed.row_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:21.354811+00:00
 -- url     : https://prove2.me/theorems/56367cc5-2e3e-5c05-8227-d6d9e9f69a22

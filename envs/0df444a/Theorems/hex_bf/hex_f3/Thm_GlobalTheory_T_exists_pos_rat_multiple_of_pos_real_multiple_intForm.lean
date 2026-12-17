@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f3.Thm_GlobalTheory_T_exists_pos_rat_multiple_of_pos_real_multiple_intForm
 -- name    : GlobalTheory.T.exists_pos_rat_multiple_of_pos_real_multiple_intForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:01.269614+00:00
 -- url     : https://prove2.me/theorems/bff33c14-ca9d-5e99-a79f-d89e069bafcb

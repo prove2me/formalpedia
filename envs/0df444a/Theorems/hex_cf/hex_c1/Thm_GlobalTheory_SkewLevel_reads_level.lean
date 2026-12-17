@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c1.Thm_GlobalTheory_SkewLevel_reads_level
 -- name    : GlobalTheory.SkewLevel.reads_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:35.65371+00:00
 -- url     : https://prove2.me/theorems/cfc110f0-9cd5-5798-9004-05929fe1ad5d

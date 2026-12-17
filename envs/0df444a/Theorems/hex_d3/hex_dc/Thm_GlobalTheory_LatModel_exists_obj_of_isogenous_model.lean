@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_dc.Thm_GlobalTheory_LatModel_exists_obj_of_isogenous_model
 -- name    : GlobalTheory.LatModel.exists_obj_of_isogenous_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:21.565789+00:00
 -- url     : https://prove2.me/theorems/d3dce878-93e3-5d96-902e-6d23873a6c40

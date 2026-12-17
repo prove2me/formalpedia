@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c4.Thm_GlobalTheory_XiBound_exists_pow_mul_mem
 -- name    : GlobalTheory.XiBound.exists_pow_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:45.756371+00:00
 -- url     : https://prove2.me/theorems/b0c4c203-546a-5323-9b84-b777c0a6b607

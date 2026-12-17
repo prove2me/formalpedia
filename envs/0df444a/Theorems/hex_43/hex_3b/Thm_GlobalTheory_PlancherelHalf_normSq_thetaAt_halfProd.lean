@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3b.Thm_GlobalTheory_PlancherelHalf_normSq_thetaAt_halfProd
 -- name    : GlobalTheory.PlancherelHalf.normSq_thetaAt_halfProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:15:49.155895+00:00
 -- url     : https://prove2.me/theorems/433bd864-b083-5be4-8fa7-9937c8ff7efb

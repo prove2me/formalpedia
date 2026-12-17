@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_05.Thm_GlobalTheory_T_exists_factor_through_isogeny_of_kills_kernel
 -- name    : GlobalTheory.T.exists_factor_through_isogeny_of_kills_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:29:07.205096+00:00
 -- url     : https://prove2.me/theorems/f6050e48-dedb-51a7-ad8b-2428e1690adb

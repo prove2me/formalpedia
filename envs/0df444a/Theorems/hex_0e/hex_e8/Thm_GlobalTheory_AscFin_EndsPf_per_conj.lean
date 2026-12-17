@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_e8.Thm_GlobalTheory_AscFin_EndsPf_per_conj
 -- name    : GlobalTheory.AscFin.EndsPf.per_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:46:15.793304+00:00
 -- url     : https://prove2.me/theorems/0ee8874c-3b90-5e26-9db0-44ad05830a64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_37.Thm_GlobalTheory_T_cocycle_polynomialDefect_bilinear_additive_parts
 -- name    : GlobalTheory.T.cocycle_polynomialDefect_bilinear_additive_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:53.543065+00:00
 -- url     : https://prove2.me/theorems/02377640-8607-5cd0-a740-70042247a3be

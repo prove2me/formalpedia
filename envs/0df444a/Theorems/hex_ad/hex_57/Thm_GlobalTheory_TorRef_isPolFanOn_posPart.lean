@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_57.Thm_GlobalTheory_TorRef_isPolFanOn_posPart
 -- name    : GlobalTheory.TorRef.isPolFanOn_posPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:11.490966+00:00
 -- url     : https://prove2.me/theorems/ad573f7d-8f7f-53a7-a36d-588a3d0983e8

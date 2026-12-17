@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_66.Thm_GlobalTheory_T_exists_star_subdivision
 -- name    : GlobalTheory.T.exists_star_subdivision
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:30.241228+00:00
 -- url     : https://prove2.me/theorems/ee66b653-2038-53d2-b189-11ba9918c848

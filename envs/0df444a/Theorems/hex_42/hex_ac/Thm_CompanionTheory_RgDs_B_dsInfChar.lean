@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ac.Thm_CompanionTheory_RgDs_B_dsInfChar
 -- name    : CompanionTheory.RgDs.B.dsInfChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:42.733561+00:00
 -- url     : https://prove2.me/theorems/42ac2de1-1e6f-5ef1-8469-08995e887772

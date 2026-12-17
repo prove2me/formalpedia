@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_5a.Thm_GlobalTheory_ShFam_Hor_LogCh_ConstForm_constForm
 -- name    : GlobalTheory.ShFam.Hor.LogCh.ConstForm.constForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:36.682484+00:00
 -- url     : https://prove2.me/theorems/985af122-f0b9-527d-b7d3-cb3c3e300eea

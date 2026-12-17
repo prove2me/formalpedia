@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1f.Thm_GlobalTheory_UMin_PrimModel_isIntegralElem_of_sq
 -- name    : GlobalTheory.UMin.PrimModel.isIntegralElem_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:17.21159+00:00
 -- url     : https://prove2.me/theorems/f61fc4ec-8130-541f-85de-48c6738693f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_12.Thm_GlobalTheory_T_isIntegral_raynaudExtension_noetherian_local
 -- name    : GlobalTheory.T.isIntegral_raynaudExtension_noetherian_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:39.236705+00:00
 -- url     : https://prove2.me/theorems/90123013-8594-551e-a7ea-a9a36c3bdc87

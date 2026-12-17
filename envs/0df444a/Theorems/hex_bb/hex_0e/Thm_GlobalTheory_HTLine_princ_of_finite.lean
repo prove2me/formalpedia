@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0e.Thm_GlobalTheory_HTLine_princ_of_finite
 -- name    : GlobalTheory.HTLine.princ_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:50:30.853143+00:00
 -- url     : https://prove2.me/theorems/bb0e182a-932e-5c8d-ae44-30210544a4dd

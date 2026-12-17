@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c5.Thm_GlobalTheory_UPel_HT_GenKer_charZero_of_hom
 -- name    : GlobalTheory.UPel.HT.GenKer.charZero_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:53.126591+00:00
 -- url     : https://prove2.me/theorems/12c5c097-3c35-53cf-9a64-1bf96d13ae54

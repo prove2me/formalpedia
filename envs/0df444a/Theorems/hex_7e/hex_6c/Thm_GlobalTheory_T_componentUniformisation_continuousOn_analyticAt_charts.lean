@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6c.Thm_GlobalTheory_T_componentUniformisation_continuousOn_analyticAt_charts
 -- name    : GlobalTheory.T.componentUniformisation_continuousOn_analyticAt_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:27:08.991589+00:00
 -- url     : https://prove2.me/theorems/7e6cf0c5-4f70-54fb-a6e4-652ce9904290

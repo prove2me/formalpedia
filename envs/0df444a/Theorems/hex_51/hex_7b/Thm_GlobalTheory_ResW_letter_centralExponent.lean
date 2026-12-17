@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7b.Thm_GlobalTheory_ResW_letter_centralExponent
 -- name    : GlobalTheory.ResW.letter_centralExponent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:48:29.928531+00:00
 -- url     : https://prove2.me/theorems/517babd6-ed22-51a2-8a27-dc690b1463ce

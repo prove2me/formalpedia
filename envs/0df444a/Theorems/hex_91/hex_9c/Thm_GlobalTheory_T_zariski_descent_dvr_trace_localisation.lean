@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9c.Thm_GlobalTheory_T_zariski_descent_dvr_trace_localisation
 -- name    : GlobalTheory.T.zariski_descent_dvr_trace_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:58.508899+00:00
 -- url     : https://prove2.me/theorems/919c0bed-86f6-5891-b549-09a64c9c94c5

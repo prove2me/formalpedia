@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1b.Thm_GlobalTheory_T_quotientPoint_characterValue_pow_isUnit
 -- name    : GlobalTheory.T.quotientPoint_characterValue_pow_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:42.658238+00:00
 -- url     : https://prove2.me/theorems/341be15e-c5f5-52aa-9ec7-094d6e3f74a8

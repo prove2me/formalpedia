@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_29.Thm_GlobalTheory_UPel_HT_GeomDesc_diag_lbIso
 -- name    : GlobalTheory.UPel.HT.GeomDesc.diag_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:52.713959+00:00
 -- url     : https://prove2.me/theorems/8729cc3c-7179-5282-ba32-aef1f5cda1a2

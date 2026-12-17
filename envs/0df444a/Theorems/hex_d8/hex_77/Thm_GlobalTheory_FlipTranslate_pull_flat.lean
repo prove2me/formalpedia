@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_77.Thm_GlobalTheory_FlipTranslate_pull_flat
 -- name    : GlobalTheory.FlipTranslate.pull_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:18:27.995186+00:00
 -- url     : https://prove2.me/theorems/d87771ed-8d7c-56bc-aab4-60b13bfc78b9

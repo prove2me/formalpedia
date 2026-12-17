@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_8b.Thm_GlobalTheory_Mean4O_OnModel_inv_of_pull
 -- name    : GlobalTheory.Mean4O.OnModel.inv_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:04.406083+00:00
 -- url     : https://prove2.me/theorems/e78b9d2f-a757-5f0e-9f0b-dc581999ff46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_f5.Thm_GlobalTheory_UPoinc_USum_TV_unique
 -- name    : GlobalTheory.UPoinc.USum.TV.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:14.098699+00:00
 -- url     : https://prove2.me/theorems/7df57cd1-15d3-507e-8f08-f327668d80ea

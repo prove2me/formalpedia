@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_48.Thm_GlobalTheory_T_boundary_form_nonlocal_maximal
 -- name    : GlobalTheory.T.boundary_form_nonlocal_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:17.133489+00:00
 -- url     : https://prove2.me/theorems/bb481a87-8c95-59d6-b48f-a3639b521263

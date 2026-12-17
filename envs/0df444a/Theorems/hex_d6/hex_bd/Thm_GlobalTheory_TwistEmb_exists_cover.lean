@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bd.Thm_GlobalTheory_TwistEmb_exists_cover
 -- name    : GlobalTheory.TwistEmb.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:43.223033+00:00
 -- url     : https://prove2.me/theorems/d6bdcd1a-2864-55b4-b0e3-9a5fe7b101f5

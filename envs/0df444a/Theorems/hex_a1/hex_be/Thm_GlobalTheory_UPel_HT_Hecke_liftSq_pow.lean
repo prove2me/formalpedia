@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_be.Thm_GlobalTheory_UPel_HT_Hecke_liftSq_pow
 -- name    : GlobalTheory.UPel.HT.Hecke.liftSq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:52.906626+00:00
 -- url     : https://prove2.me/theorems/a1bec4da-232e-556e-b66c-7fb5c1657786

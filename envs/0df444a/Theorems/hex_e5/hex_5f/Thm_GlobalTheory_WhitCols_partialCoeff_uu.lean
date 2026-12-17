@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5f.Thm_GlobalTheory_WhitCols_partialCoeff_uu
 -- name    : GlobalTheory.WhitCols.partialCoeff_uu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:29.231226+00:00
 -- url     : https://prove2.me/theorems/e55f08d1-d1fa-568e-83f5-71ff0071567d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0b.Thm_GlobalTheory_TChart_ChartDim_ringKrullDim_sections_le
 -- name    : GlobalTheory.TChart.ChartDim.ringKrullDim_sections_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:33.139851+00:00
 -- url     : https://prove2.me/theorems/230b8204-b583-51b6-a17a-b201d9fb9095

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_1c.Thm_GlobalTheory_LevProd_isCompact_upperLevelSubgroup
 -- name    : GlobalTheory.LevProd.isCompact_upperLevelSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:59:45.889718+00:00
 -- url     : https://prove2.me/theorems/291c761d-4d4b-5a69-8883-58510b6e8cbf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_82.Thm_GlobalTheory_AdForm_rd_trTo
 -- name    : GlobalTheory.AdForm.rd_trTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:36.922716+00:00
 -- url     : https://prove2.me/theorems/0682d065-b042-5f9a-8230-5d17d175dd99

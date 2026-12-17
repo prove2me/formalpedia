@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ac.Thm_GlobalTheory_VacComb_combAt_o
 -- name    : GlobalTheory.VacComb.combAt_o
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:07.867619+00:00
 -- url     : https://prove2.me/theorems/a0acb95b-06ef-5f98-8d1e-811f777559ba

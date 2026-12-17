@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_0c.Thm_GlobalTheory_LogResConn_unitAt_pull
 -- name    : GlobalTheory.LogResConn.unitAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:25.336406+00:00
 -- url     : https://prove2.me/theorems/da0cc10f-4443-5032-8d7b-6fb1443e3990

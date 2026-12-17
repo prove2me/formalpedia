@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_64.Thm_GlobalTheory_T_unitary_det_norm_one_bis
 -- name    : GlobalTheory.T.unitary_det_norm_one_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:11.060116+00:00
 -- url     : https://prove2.me/theorems/226437af-e4aa-53f0-8301-4d8d5b8ceb98

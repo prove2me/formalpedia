@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_d6.Thm_GlobalTheory_XCharComb_mem_complId_of_finId
 -- name    : GlobalTheory.XCharComb.mem_complId_of_finId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:34.238123+00:00
 -- url     : https://prove2.me/theorems/37d64521-2873-59e5-9a5d-fb1be3ea24cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_8f.Thm_GlobalTheory_T_trueColumnChoice_stepZero_charts_good
 -- name    : GlobalTheory.T.trueColumnChoice_stepZero_charts_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:00.337661+00:00
 -- url     : https://prove2.me/theorems/5e8ffbab-96a6-58c8-93fd-0a0d3ef38012

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d3.Thm_GlobalTheory_UpperGrowth_qsum_smul
 -- name    : GlobalTheory.UpperGrowth.qsum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:43.56349+00:00
 -- url     : https://prove2.me/theorems/bfd3c39f-7a4a-514f-b2c2-e898156d3273

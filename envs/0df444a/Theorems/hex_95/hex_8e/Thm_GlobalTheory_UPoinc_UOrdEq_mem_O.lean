@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8e.Thm_GlobalTheory_UPoinc_UOrdEq_mem_O
 -- name    : GlobalTheory.UPoinc.UOrdEq.mem_O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:46:05.854322+00:00
 -- url     : https://prove2.me/theorems/958e697f-97aa-56d8-a2b8-79a83ab91124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0e.Thm_GlobalTheory_T_one_measure_of_classicalTheorems
 -- name    : GlobalTheory.T.one_measure_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:24.884151+00:00
 -- url     : https://prove2.me/theorems/b50ea4c5-a821-5f10-830b-e71c1c468c24

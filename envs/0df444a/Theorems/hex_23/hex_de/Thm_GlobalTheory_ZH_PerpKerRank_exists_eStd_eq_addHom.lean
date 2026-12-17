@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_de.Thm_GlobalTheory_ZH_PerpKerRank_exists_eStd_eq_addHom
 -- name    : GlobalTheory.ZH.PerpKerRank.exists_eStd_eq_addHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:46.242115+00:00
 -- url     : https://prove2.me/theorems/23dea2ec-26a6-5d75-8578-7ade0454aff0

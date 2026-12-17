@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ff.Thm_GlobalTheory_CovTop_WtSz_wts_le
 -- name    : GlobalTheory.CovTop.WtSz.wts_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:03.049992+00:00
 -- url     : https://prove2.me/theorems/10ff442d-3a3c-5b06-a901-55741f02906f

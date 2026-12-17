@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_df.Thm_GlobalTheory_T_exists_finite_flat_cover_m_sq_torsion_sections
 -- name    : GlobalTheory.T.exists_finite_flat_cover_m_sq_torsion_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:52.682738+00:00
 -- url     : https://prove2.me/theorems/dcdfb4c1-f404-5ad5-b1b9-3cc78156f5c0

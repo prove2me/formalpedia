@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_8c.Thm_GlobalTheory_BiextPairing_lbIso_lbPow_hecke
 -- name    : GlobalTheory.BiextPairing.lbIso_lbPow_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:26.798981+00:00
 -- url     : https://prove2.me/theorems/018c7191-56ef-5992-85f1-d17a7717980c

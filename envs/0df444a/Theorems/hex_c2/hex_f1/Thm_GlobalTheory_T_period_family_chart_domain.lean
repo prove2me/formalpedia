@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_f1.Thm_GlobalTheory_T_period_family_chart_domain
 -- name    : GlobalTheory.T.period_family_chart_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:01.961647+00:00
 -- url     : https://prove2.me/theorems/c2f14c0d-bc99-5617-a9d6-80b4e302f202

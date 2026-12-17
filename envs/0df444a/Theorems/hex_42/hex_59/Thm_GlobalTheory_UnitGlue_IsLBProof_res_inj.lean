@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_59.Thm_GlobalTheory_UnitGlue_IsLBProof_res_inj
 -- name    : GlobalTheory.UnitGlue.IsLBProof.res_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:55.271569+00:00
 -- url     : https://prove2.me/theorems/4259753b-19f4-5c2d-bfa7-9bc658cd251d

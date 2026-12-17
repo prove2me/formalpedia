@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fa.Thm_GlobalTheory_CovTop_RingStep_ring_of_covering_descent_alt
 -- name    : GlobalTheory.CovTop.RingStep.ring_of_covering_descent_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:44.777938+00:00
 -- url     : https://prove2.me/theorems/67fab752-3103-57fb-83e6-c1b4ef5af229

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5b.Thm_GlobalTheory_TwistEmb_exists_twist_embedding
 -- name    : GlobalTheory.TwistEmb.exists_twist_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:04.991524+00:00
 -- url     : https://prove2.me/theorems/005b4afa-6c9c-5ab2-8076-5ca5d2d5b39a

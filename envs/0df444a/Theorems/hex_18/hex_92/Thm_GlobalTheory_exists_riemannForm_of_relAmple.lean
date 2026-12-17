@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_92.Thm_GlobalTheory_exists_riemannForm_of_relAmple
 -- name    : GlobalTheory.exists_riemannForm_of_relAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:50.121813+00:00
 -- url     : https://prove2.me/theorems/1892aa79-394f-5f72-9113-8e45afb237c1

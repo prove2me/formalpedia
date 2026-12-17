@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_be.Thm_GlobalTheory_isImmersion_of_forall_affine_surjective_appLE
 -- name    : GlobalTheory.isImmersion_of_forall_affine_surjective_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:38.931363+00:00
 -- url     : https://prove2.me/theorems/31be2b48-ee46-5dbe-a940-4d07e467060c

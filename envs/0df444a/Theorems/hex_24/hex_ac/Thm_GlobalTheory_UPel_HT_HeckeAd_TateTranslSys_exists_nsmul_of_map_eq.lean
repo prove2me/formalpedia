@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ac.Thm_GlobalTheory_UPel_HT_HeckeAd_TateTranslSys_exists_nsmul_of_map_eq
 -- name    : GlobalTheory.UPel.HT.HeckeAd.TateTranslSys.exists_nsmul_of_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:27.21579+00:00
 -- url     : https://prove2.me/theorems/24acfdf5-9cef-51b1-a930-12be094c4f8a

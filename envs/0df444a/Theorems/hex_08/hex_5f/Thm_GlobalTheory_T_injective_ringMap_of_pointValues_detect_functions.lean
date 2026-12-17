@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5f.Thm_GlobalTheory_T_injective_ringMap_of_pointValues_detect_functions
 -- name    : GlobalTheory.T.injective_ringMap_of_pointValues_detect_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:44.317611+00:00
 -- url     : https://prove2.me/theorems/085fb377-1d2d-54e3-9ba7-719cb65dc622

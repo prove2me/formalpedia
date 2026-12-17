@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_56.Thm_GlobalTheory_ChernReg_ExphOn_exists_isExph_of_isExphOn_univ
 -- name    : GlobalTheory.ChernReg.ExphOn.exists_isExph_of_isExphOn_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:32.174251+00:00
 -- url     : https://prove2.me/theorems/a05697ab-484e-5f1d-9a35-b973108a4681

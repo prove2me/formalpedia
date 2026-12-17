@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c6.Thm_GlobalTheory_ZUnfTheta_measurable_mulSec
 -- name    : GlobalTheory.ZUnfTheta.measurable_mulSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:26.952735+00:00
 -- url     : https://prove2.me/theorems/d7c61df2-726d-571b-b0b2-18f73190da82

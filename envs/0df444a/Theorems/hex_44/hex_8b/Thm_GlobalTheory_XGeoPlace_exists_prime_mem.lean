@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8b.Thm_GlobalTheory_XGeoPlace_exists_prime_mem
 -- name    : GlobalTheory.XGeoPlace.exists_prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:27.177758+00:00
 -- url     : https://prove2.me/theorems/448bebd1-3ba3-5a53-aec8-4a340ddfa4c3

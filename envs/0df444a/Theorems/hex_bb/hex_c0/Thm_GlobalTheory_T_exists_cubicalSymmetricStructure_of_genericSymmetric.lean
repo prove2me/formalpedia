@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c0.Thm_GlobalTheory_T_exists_cubicalSymmetricStructure_of_genericSymmetric
 -- name    : GlobalTheory.T.exists_cubicalSymmetricStructure_of_genericSymmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:29.12887+00:00
 -- url     : https://prove2.me/theorems/bbc0ba0c-eed9-5d57-bfed-9819293dd66d

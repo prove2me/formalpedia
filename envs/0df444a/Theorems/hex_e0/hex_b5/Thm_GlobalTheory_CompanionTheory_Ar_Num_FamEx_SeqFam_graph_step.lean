@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_SeqFam_graph_step
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.SeqFam.graph_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:26.223793+00:00
 -- url     : https://prove2.me/theorems/e0b57c34-27a0-52ac-9d0e-508aec9dea1d

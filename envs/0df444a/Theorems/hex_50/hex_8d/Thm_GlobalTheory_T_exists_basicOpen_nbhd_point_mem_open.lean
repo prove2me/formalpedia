@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8d.Thm_GlobalTheory_T_exists_basicOpen_nbhd_point_mem_open
 -- name    : GlobalTheory.T.exists_basicOpen_nbhd_point_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:40:42.906717+00:00
 -- url     : https://prove2.me/theorems/508dd22f-d880-5d20-ac24-e9a16d6f3ebe

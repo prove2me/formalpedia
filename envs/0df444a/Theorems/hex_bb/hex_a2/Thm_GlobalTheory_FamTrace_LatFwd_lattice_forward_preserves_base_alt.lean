@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a2.Thm_GlobalTheory_FamTrace_LatFwd_lattice_forward_preserves_base_alt
 -- name    : GlobalTheory.FamTrace.LatFwd.lattice_forward_preserves_base_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:20.726691+00:00
 -- url     : https://prove2.me/theorems/bba2603a-94bd-5109-9eaa-fef532cf1033

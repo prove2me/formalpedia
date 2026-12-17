@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_07.Thm_GlobalTheory_FlagMod_FieldFlag_eq_spMap_ev
 -- name    : GlobalTheory.FlagMod.FieldFlag.eq_spMap_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:42:19.297178+00:00
 -- url     : https://prove2.me/theorems/7b07a220-34ee-5f1c-b607-708f88144d60

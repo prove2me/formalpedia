@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_59.Thm_GlobalTheory_T_side_weight_export_all_data_small_has
 -- name    : GlobalTheory.T.side_weight_export_all_data_small_has
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:36:39.486348+00:00
 -- url     : https://prove2.me/theorems/b559a669-9788-5dc3-b93c-fbc52ce66add

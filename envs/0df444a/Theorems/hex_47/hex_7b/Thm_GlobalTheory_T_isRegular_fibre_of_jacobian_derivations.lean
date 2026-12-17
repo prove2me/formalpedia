@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7b.Thm_GlobalTheory_T_isRegular_fibre_of_jacobian_derivations
 -- name    : GlobalTheory.T.isRegular_fibre_of_jacobian_derivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:03.550516+00:00
 -- url     : https://prove2.me/theorems/477b5ca6-e751-51c7-9649-2779fad552df

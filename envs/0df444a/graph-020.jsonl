@@ -27441,7 +27441,7 @@
 {"parent": "LowDepthPRF.lemma_3_11", "child": "LowDepthPRF_Pseudorandom", "via": ["statement"]}
 {"parent": "LowDepthPRF.lemma_3_12", "child": "LowDepthPRF_Pseudorandom", "via": ["solution", "statement"]}
 {"parent": "LowDepthPRF.lemma_3_21", "child": "LowDepthPRF_AlmostRandom", "via": ["solution", "statement"]}
-{"parent": "LowDepthPRF.lemma_3_22", "child": "LowDepthPRF_AlmostRandom", "via": ["statement"]}
+{"parent": "LowDepthPRF.lemma_3_22", "child": "LowDepthPRF_AlmostRandom", "via": ["solution", "statement"]}
 {"parent": "LowDepthPRF.lemma_3_3", "child": "LowDepthPRF_Game", "via": ["solution", "statement"]}
 {"parent": "LowDepthPRF.lemma_3_7", "child": "LowDepthPRF_Pseudorandom", "via": ["solution", "statement"]}
 {"parent": "LowDepthPRF.lemma_4_10", "child": "LowDepthPRF_HybridFamily", "via": ["statement"]}

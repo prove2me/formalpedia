@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_5d.Thm_GlobalTheory_UnramLine_latDR_comb_mem
 -- name    : GlobalTheory.UnramLine.latDR_comb_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:46.756272+00:00
 -- url     : https://prove2.me/theorems/475df0fb-8b8f-5929-9356-b526369d090f

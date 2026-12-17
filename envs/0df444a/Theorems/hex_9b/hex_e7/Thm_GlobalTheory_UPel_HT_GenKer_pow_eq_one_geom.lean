@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e7.Thm_GlobalTheory_UPel_HT_GenKer_pow_eq_one_geom
 -- name    : GlobalTheory.UPel.HT.GenKer.pow_eq_one_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:15.317148+00:00
 -- url     : https://prove2.me/theorems/9be706b1-71f6-5f98-ae42-620cd25ad9db

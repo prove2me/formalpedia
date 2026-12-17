@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_90.Thm_GlobalTheory_T_weil_pairing_unit_scalar
 -- name    : GlobalTheory.T.weil_pairing_unit_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:24.509141+00:00
 -- url     : https://prove2.me/theorems/3d904e45-b7d1-55ae-bbca-09e51f2cc77e

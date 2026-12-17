@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1a.Thm_GlobalTheory_AbLocusPol_isProper_relAmple_kTriv_of_abLocus
 -- name    : GlobalTheory.AbLocusPol.isProper_relAmple_kTriv_of_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:04.337977+00:00
 -- url     : https://prove2.me/theorems/2f1ad3d8-fd88-5682-89cc-09bfd69c154a

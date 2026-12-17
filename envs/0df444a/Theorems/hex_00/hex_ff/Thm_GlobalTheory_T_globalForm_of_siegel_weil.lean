@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ff.Thm_GlobalTheory_T_globalForm_of_siegel_weil
 -- name    : GlobalTheory.T.globalForm_of_siegel_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:23.605486+00:00
 -- url     : https://prove2.me/theorems/00ff8861-7cdd-5c5a-9489-654a59c7cad1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ac.Thm_GlobalTheory_UTau0_uw_even_val
 -- name    : GlobalTheory.UTau0.uw_even_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:42.668561+00:00
 -- url     : https://prove2.me/theorems/17ac7546-6edf-5e74-a371-f26e0fe2b9c5

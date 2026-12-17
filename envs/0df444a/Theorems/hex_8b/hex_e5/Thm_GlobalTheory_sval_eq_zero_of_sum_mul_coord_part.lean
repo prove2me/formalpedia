@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e5.Thm_GlobalTheory_sval_eq_zero_of_sum_mul_coord_part
 -- name    : GlobalTheory.sval_eq_zero_of_sum_mul_coord_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:14.940568+00:00
 -- url     : https://prove2.me/theorems/8be5f9f1-a08f-566d-b79d-79d83e776093

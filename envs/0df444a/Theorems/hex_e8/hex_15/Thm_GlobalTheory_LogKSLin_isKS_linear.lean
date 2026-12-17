@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_15.Thm_GlobalTheory_LogKSLin_isKS_linear
 -- name    : GlobalTheory.LogKSLin.isKS_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:51.14754+00:00
 -- url     : https://prove2.me/theorems/e8155661-2bac-5692-91a0-152b7969741b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_92.Thm_GlobalTheory_TwV_DelA_oddDeg_of_realises
 -- name    : GlobalTheory.TwV.DelA.oddDeg_of_realises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:03.842603+00:00
 -- url     : https://prove2.me/theorems/de925901-4eb6-5075-afaf-e06ce08f558f

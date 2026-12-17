@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_87.Thm_GlobalTheory_T_coheight_and_multiplicity_pullback_isIso_open
 -- name    : GlobalTheory.T.coheight_and_multiplicity_pullback_isIso_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:44.756728+00:00
 -- url     : https://prove2.me/theorems/a8871745-92d4-5e53-a294-d992dd321f6f

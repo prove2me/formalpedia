@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b7.Thm_GlobalTheory_FlatModel_pairV_proj_right
 -- name    : GlobalTheory.FlatModel.pairV_proj_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:10.722943+00:00
 -- url     : https://prove2.me/theorems/0bb700e3-7001-5450-97cd-c7947038b7ba

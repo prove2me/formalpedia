@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_49.Thm_GlobalTheory_FlatInf_comap_inf_of_flat
 -- name    : GlobalTheory.FlatInf.comap_inf_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:41:59.538346+00:00
 -- url     : https://prove2.me/theorems/b9494af9-8401-5890-a1d4-c549d875881c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_53.Thm_GlobalTheory_T_weightPolynomial_div_detPow_eq_poly_of_blockMatrices
 -- name    : GlobalTheory.T.weightPolynomial_div_detPow_eq_poly_of_blockMatrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:27.697457+00:00
 -- url     : https://prove2.me/theorems/ba537eaa-f2df-570d-a58d-3f218856def1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_ac.Thm_GlobalTheory_HeatSym_vs_iff_generic
 -- name    : GlobalTheory.HeatSym.vs_iff_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:35.748365+00:00
 -- url     : https://prove2.me/theorems/abac6d45-3d44-51ce-9ef6-d6d64c2eefff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fe.Thm_GlobalTheory_UPoinc_GFib_endo_torsion_ext
 -- name    : GlobalTheory.UPoinc.GFib.endo_torsion_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:14.437829+00:00
 -- url     : https://prove2.me/theorems/58fee000-cb02-56bc-8754-5a4449c8e664

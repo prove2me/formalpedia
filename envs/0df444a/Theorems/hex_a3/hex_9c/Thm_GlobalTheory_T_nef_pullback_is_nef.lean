@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_9c.Thm_GlobalTheory_T_nef_pullback_is_nef
 -- name    : GlobalTheory.T.nef_pullback_is_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:05.775435+00:00
 -- url     : https://prove2.me/theorems/a39c08b3-f4a4-589e-ac8c-42978eee215a

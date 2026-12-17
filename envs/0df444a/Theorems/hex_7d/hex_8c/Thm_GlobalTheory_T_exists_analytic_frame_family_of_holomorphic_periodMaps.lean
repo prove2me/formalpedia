@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_8c.Thm_GlobalTheory_T_exists_analytic_frame_family_of_holomorphic_periodMaps
 -- name    : GlobalTheory.T.exists_analytic_frame_family_of_holomorphic_periodMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:22.167825+00:00
 -- url     : https://prove2.me/theorems/7d8c4152-eaa2-5906-9d23-453ca4f14334

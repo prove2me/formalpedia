@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_67.Thm_GlobalTheory_VacInertMove_isClosed_stab
 -- name    : GlobalTheory.VacInertMove.isClosed_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:26.919604+00:00
 -- url     : https://prove2.me/theorems/29670181-ac6b-5c21-ab99-506d760ac75f

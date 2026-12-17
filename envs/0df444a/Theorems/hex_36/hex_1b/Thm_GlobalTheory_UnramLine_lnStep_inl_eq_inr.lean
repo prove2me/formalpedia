@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1b.Thm_GlobalTheory_UnramLine_lnStep_inl_eq_inr
 -- name    : GlobalTheory.UnramLine.lnStep_inl_eq_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:23.98157+00:00
 -- url     : https://prove2.me/theorems/361bfd33-c134-55d9-8a25-8b879b54d29e

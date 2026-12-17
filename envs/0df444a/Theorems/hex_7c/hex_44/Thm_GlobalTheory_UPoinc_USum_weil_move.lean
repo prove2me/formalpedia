@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_44.Thm_GlobalTheory_UPoinc_USum_weil_move
 -- name    : GlobalTheory.UPoinc.USum.weil_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:19.63677+00:00
 -- url     : https://prove2.me/theorems/7c4488c6-0a26-5100-a599-82000c4032cb

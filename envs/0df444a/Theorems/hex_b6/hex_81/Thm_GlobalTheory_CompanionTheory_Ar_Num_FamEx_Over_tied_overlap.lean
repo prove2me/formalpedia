@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_81.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_tied_overlap
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.tied_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:29.65971+00:00
 -- url     : https://prove2.me/theorems/b681a948-cfac-5c2b-8eb8-b0b8ca40d9d4

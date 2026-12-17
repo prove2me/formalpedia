@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c8.Thm_GlobalTheory_T_exists_completedLocalRing_endomorphism_character_action
 -- name    : GlobalTheory.T.exists_completedLocalRing_endomorphism_character_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:15.256486+00:00
 -- url     : https://prove2.me/theorems/dcc849b1-e7e9-5bc4-a8e2-3debd2adc73e

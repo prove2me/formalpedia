@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_43.Thm_GlobalTheory_WittFracPlace_valuation_intCast_lt_one_iff
 -- name    : GlobalTheory.WittFracPlace.valuation_intCast_lt_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:53.976872+00:00
 -- url     : https://prove2.me/theorems/0f435036-0227-56a9-82a1-0da9f642d4ff

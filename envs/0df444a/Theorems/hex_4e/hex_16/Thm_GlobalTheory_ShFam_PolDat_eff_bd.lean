@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_16.Thm_GlobalTheory_ShFam_PolDat_eff_bd
 -- name    : GlobalTheory.ShFam.PolDat.eff_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:23:54.533533+00:00
 -- url     : https://prove2.me/theorems/4e16c52d-052e-5b63-8e9f-02f65449d751

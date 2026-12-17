@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_08.Thm_GlobalTheory_XGeoStd_isIntegral_mulVec
 -- name    : GlobalTheory.XGeoStd.isIntegral_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:24.012057+00:00
 -- url     : https://prove2.me/theorems/0e08b9be-428b-5022-922c-a58045a11f4a

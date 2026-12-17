@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_6d.Thm_GlobalTheory_TwV_DelA_leftSide_at_point
 -- name    : GlobalTheory.TwV.DelA.leftSide_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:35.886425+00:00
 -- url     : https://prove2.me/theorems/406d987f-46e2-5d62-a0b9-b8371b6fa51a

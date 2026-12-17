@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_30.Thm_GlobalTheory_exists_trait_finite_residueField_charZero_avoiding
 -- name    : GlobalTheory.exists_trait_finite_residueField_charZero_avoiding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:22.012582+00:00
 -- url     : https://prove2.me/theorems/54302eb8-cf58-5e7a-a511-93a58c061409

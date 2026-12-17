@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_bf.Thm_GlobalTheory_HTLine_Ratio_diff_frame
 -- name    : GlobalTheory.HTLine.Ratio.diff_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:43.011456+00:00
 -- url     : https://prove2.me/theorems/f6bfa793-89fc-5162-9dad-81fea893fa75

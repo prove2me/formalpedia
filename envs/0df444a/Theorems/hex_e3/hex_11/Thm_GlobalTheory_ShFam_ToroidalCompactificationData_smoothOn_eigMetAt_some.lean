@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_11.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_smoothOn_eigMetAt_some
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.smoothOn_eigMetAt_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:19:34.777668+00:00
 -- url     : https://prove2.me/theorems/e31165fc-eb36-5a91-9717-8689fd0b2702

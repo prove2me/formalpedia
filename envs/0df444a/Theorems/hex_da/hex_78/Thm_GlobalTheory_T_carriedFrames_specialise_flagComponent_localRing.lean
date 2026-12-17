@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_78.Thm_GlobalTheory_T_carriedFrames_specialise_flagComponent_localRing
 -- name    : GlobalTheory.T.carriedFrames_specialise_flagComponent_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:13.232713+00:00
 -- url     : https://prove2.me/theorems/da7837b7-e46e-5e09-9920-d2246cf06990

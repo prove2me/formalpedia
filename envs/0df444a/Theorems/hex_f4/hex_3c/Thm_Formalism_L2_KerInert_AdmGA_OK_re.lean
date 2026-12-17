@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_3c.Thm_Formalism_L2_KerInert_AdmGA_OK_re
 -- name    : Formalism.L2.KerInert.AdmGA.OK_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:06:44.401773+00:00
 -- url     : https://prove2.me/theorems/f43c11ad-b596-5f07-9572-672cf10dde05

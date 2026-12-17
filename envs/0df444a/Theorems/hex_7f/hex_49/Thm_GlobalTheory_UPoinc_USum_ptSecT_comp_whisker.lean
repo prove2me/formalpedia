@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_49.Thm_GlobalTheory_UPoinc_USum_ptSecT_comp_whisker
 -- name    : GlobalTheory.UPoinc.USum.ptSecT_comp_whisker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:14.609648+00:00
 -- url     : https://prove2.me/theorems/7f4906ca-7be6-573c-a332-60becbff7cc4

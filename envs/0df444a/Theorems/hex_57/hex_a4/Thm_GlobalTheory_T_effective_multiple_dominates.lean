@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a4.Thm_GlobalTheory_T_effective_multiple_dominates
 -- name    : GlobalTheory.T.effective_multiple_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:28.405489+00:00
 -- url     : https://prove2.me/theorems/57a402d4-7fc2-5b44-b62d-b827647383b1

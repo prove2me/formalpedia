@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_19.Thm_GlobalTheory_VarFlagSpec_co_of_isFrameAt
 -- name    : GlobalTheory.VarFlagSpec.co_of_isFrameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:45.871215+00:00
 -- url     : https://prove2.me/theorems/5a1996c0-d9b9-50fc-8f95-12ba814f8a2b

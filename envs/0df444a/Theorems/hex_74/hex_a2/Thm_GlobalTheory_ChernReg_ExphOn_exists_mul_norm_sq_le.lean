@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a2.Thm_GlobalTheory_ChernReg_ExphOn_exists_mul_norm_sq_le
 -- name    : GlobalTheory.ChernReg.ExphOn.exists_mul_norm_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:25.082186+00:00
 -- url     : https://prove2.me/theorems/74a29236-3510-5395-a4b3-507d1f5704f9

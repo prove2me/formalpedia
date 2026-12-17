@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_be.Thm_GlobalTheory_T_twisted_relation_valuation_extends
 -- name    : GlobalTheory.T.twisted_relation_valuation_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:13.275456+00:00
 -- url     : https://prove2.me/theorems/c7be7453-df9e-5b40-ab92-c99705c92a49

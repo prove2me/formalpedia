@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c0.Thm_GlobalTheory_TopVal_OneForm_row_of_args
 -- name    : GlobalTheory.TopVal.OneForm.row_of_args
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:33:37.001757+00:00
 -- url     : https://prove2.me/theorems/08c0e424-2a7f-5f58-a35f-fddc69b239e9

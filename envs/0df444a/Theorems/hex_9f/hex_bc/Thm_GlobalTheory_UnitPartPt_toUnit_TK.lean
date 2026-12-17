@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bc.Thm_GlobalTheory_UnitPartPt_toUnit_TK
 -- name    : GlobalTheory.UnitPartPt.toUnit_TK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:45.819981+00:00
 -- url     : https://prove2.me/theorems/9fbc8e8b-b86e-5242-ab6e-7477498f0971

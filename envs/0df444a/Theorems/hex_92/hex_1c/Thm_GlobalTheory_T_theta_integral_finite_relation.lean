@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1c.Thm_GlobalTheory_T_theta_integral_finite_relation
 -- name    : GlobalTheory.T.theta_integral_finite_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:11.881954+00:00
 -- url     : https://prove2.me/theorems/921c391f-a017-5709-be26-be65fb4f386e

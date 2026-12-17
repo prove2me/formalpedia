@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_61.hex_22.Thm_PositivityTheory_Rg_BcB_E_E3_frobenius_uniformizer_identity
+-- name    : PositivityTheory.Rg.BcB.E.E3.frobenius_uniformizer_identity
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T06:18:59.966932+00:00
+-- url     : https://prove2.me/theorems/6122b49d-048d-51ec-82be-5b6c1e6a4f14
+-- title:
+--   E3: frobenius uniformizer identity
+-- statement:
+--   The E3 construction uses the frobenius uniformizer identity property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/EigenvalueSeparation/StableEigenspaces/FrobeniusUniformizerIdentity.lean#L15-L18
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/EigenvalueSeparation/StableEigenspaces/FrobeniusUniformizerIdentity.lean#L15-L18
+
+import Definitions.hex_e7.hex_00.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_StableHulls_IsStableHull
+import Definitions.hex_b9.hex_11.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_FiniteTypes_FintypeHolds
+import Definitions.hex_12.hex_ed.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_CentralEigenvalues_CenteigHolds
+import Definitions.hex_dc.hex_65.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_CentralEigenvalues_IsStableEigenspaceCap
+import Definitions.hex_49.hex_a1.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_SizeBounds_SizetHolds
+import Definitions.hex_c6.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulInvEqOfCentral
+import Definitions.hex_5e.hex_62.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InterpolationLocalL2Bound
+import Definitions.hex_10.hex_e6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LintegralCompactLe
+import Definitions.hex_5b.hex_f4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LintegralTranslate
+import Definitions.hex_e1.hex_94.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsStableBdSub
+import Definitions.hex_2b.hex_a0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairSp
+import Definitions.hex_9d.hex_b5.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_EigenvalueSeparation_StableEigenspaces_FrobeniusUniformizerIdentity
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.E PositivityTheory.Rg.BcB.E.E3
+
+theorem PositivityTheory.Rg.BcB.E.E3.frobenius_uniformizer_identity (h : LocNonPosGlue) : PositivityTheory.Rg.BcB.E.E3 := by sorry

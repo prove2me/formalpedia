@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_32.Thm_GlobalTheory_T_mono_finite_part_pullback
 -- name    : GlobalTheory.T.mono_finite_part_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:38.429528+00:00
 -- url     : https://prove2.me/theorems/d23271df-1970-592e-8c9d-eee56168d19c

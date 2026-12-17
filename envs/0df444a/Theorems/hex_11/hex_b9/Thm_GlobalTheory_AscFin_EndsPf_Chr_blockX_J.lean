@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b9.Thm_GlobalTheory_AscFin_EndsPf_Chr_blockX_J
 -- name    : GlobalTheory.AscFin.EndsPf.Chr.blockX_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:45:55.108169+00:00
 -- url     : https://prove2.me/theorems/11b938a9-dc1e-52db-9039-6aa6af20f84d

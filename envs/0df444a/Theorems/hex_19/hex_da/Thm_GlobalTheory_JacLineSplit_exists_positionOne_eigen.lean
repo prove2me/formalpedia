@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_da.Thm_GlobalTheory_JacLineSplit_exists_positionOne_eigen
 -- name    : GlobalTheory.JacLineSplit.exists_positionOne_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:57.467168+00:00
 -- url     : https://prove2.me/theorems/19dab800-7591-5f44-a257-0b79b63f940b

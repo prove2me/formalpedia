@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fd.Thm_GlobalTheory_LocVacFix_vac_fixed_split
 -- name    : GlobalTheory.LocVacFix.vac_fixed_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:47.921109+00:00
 -- url     : https://prove2.me/theorems/6dfdc9f0-ad68-59dc-8671-4944172a134e

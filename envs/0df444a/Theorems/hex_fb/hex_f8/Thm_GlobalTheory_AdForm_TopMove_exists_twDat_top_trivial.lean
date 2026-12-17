@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f8.Thm_GlobalTheory_AdForm_TopMove_exists_twDat_top_trivial
 -- name    : GlobalTheory.AdForm.TopMove.exists_twDat_top_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:09:28.167622+00:00
 -- url     : https://prove2.me/theorems/fbf81adf-827e-5823-b278-060bd76730dd

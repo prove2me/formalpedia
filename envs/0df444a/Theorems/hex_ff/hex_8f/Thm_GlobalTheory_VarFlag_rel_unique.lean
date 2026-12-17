@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_8f.Thm_GlobalTheory_VarFlag_rel_unique
 -- name    : GlobalTheory.VarFlag.rel_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:19.363793+00:00
 -- url     : https://prove2.me/theorems/ff8f4489-bf53-52bc-b6ae-4c4ef1e15fd9

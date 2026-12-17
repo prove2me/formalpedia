@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ec.Thm_GlobalTheory_Unframe_lUnif_moveR
 -- name    : GlobalTheory.Unframe.lUnif_moveR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:48.547654+00:00
 -- url     : https://prove2.me/theorems/56ec8cf7-6227-5147-90bc-70a8d30c3ad3

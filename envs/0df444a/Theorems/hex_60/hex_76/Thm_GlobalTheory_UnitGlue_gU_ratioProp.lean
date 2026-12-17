@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_76.Thm_GlobalTheory_UnitGlue_gU_ratioProp
 -- name    : GlobalTheory.UnitGlue.gU_ratioProp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:32.538583+00:00
 -- url     : https://prove2.me/theorems/607665fc-64ef-56c2-bfaa-99815abb0c52

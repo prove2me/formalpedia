@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_d9.Thm_GlobalTheory_T_exists_genericPoint_abelianVariety_through_formalPoint
 -- name    : GlobalTheory.T.exists_genericPoint_abelianVariety_through_formalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:40:13.648863+00:00
 -- url     : https://prove2.me/theorems/a2d9a18e-926c-502e-ac8f-85eada10a835

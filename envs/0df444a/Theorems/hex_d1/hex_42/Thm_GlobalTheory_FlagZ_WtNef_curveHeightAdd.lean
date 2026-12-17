@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_42.Thm_GlobalTheory_FlagZ_WtNef_curveHeightAdd
 -- name    : GlobalTheory.FlagZ.WtNef.curveHeightAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:23:51.438916+00:00
 -- url     : https://prove2.me/theorems/d1427a86-85d1-5537-8a62-7dc2741b3922

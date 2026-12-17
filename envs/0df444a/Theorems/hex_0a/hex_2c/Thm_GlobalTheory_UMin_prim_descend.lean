@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2c.Thm_GlobalTheory_UMin_prim_descend
 -- name    : GlobalTheory.UMin.prim_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:49.435919+00:00
 -- url     : https://prove2.me/theorems/0a2c51fa-050a-52b2-9a8f-532a4af6e254

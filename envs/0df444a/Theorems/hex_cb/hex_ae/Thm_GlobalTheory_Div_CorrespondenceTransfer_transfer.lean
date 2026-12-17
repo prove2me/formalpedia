@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ae.Thm_GlobalTheory_Div_CorrespondenceTransfer_transfer
 -- name    : GlobalTheory.Div.CorrespondenceTransfer.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:00.966814+00:00
 -- url     : https://prove2.me/theorems/cbae651a-027e-538f-b5b4-94a9cbc7433f

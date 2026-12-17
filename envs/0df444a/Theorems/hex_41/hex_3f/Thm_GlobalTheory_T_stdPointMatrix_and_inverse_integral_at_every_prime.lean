@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_3f.Thm_GlobalTheory_T_stdPointMatrix_and_inverse_integral_at_every_prime
 -- name    : GlobalTheory.T.stdPointMatrix_and_inverse_integral_at_every_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:35:07.673126+00:00
 -- url     : https://prove2.me/theorems/413f832a-c8e6-5d71-a879-bb36fab53bdc

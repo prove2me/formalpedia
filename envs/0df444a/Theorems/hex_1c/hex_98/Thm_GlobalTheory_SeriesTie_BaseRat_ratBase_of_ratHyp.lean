@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_98.Thm_GlobalTheory_SeriesTie_BaseRat_ratBase_of_ratHyp
 -- name    : GlobalTheory.SeriesTie.BaseRat.ratBase_of_ratHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:21.581514+00:00
 -- url     : https://prove2.me/theorems/1c98069c-546b-5c3b-b441-12aaa72ea1be

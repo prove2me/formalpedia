@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b8.Thm_GlobalTheory_HeatV_isKS_symm_abLocus
 -- name    : GlobalTheory.HeatV.isKS_symm_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:50.245139+00:00
 -- url     : https://prove2.me/theorems/36b89602-3a1b-504a-ae25-d503d06b088e

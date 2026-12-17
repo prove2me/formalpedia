@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_76.Thm_GlobalTheory_TChart_Taut_exists_isFam_of_siegPre
 -- name    : GlobalTheory.TChart.Taut.exists_isFam_of_siegPre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:23.642483+00:00
 -- url     : https://prove2.me/theorems/8576597c-f009-5d5a-b8f3-b1b52e2bb456

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_72.Thm_GlobalTheory_derivation_prod_eq_zero_of_forall
 -- name    : GlobalTheory.derivation_prod_eq_zero_of_forall
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:48.134501+00:00
 -- url     : https://prove2.me/theorems/e272270b-8bef-5c23-a6f1-e86ed7caafa7

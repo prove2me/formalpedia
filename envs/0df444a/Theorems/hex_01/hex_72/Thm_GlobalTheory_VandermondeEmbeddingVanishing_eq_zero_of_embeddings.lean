@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_72.Thm_GlobalTheory_VandermondeEmbeddingVanishing_eq_zero_of_embeddings
 -- name    : GlobalTheory.VandermondeEmbeddingVanishing.eq_zero_of_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:51.360477+00:00
 -- url     : https://prove2.me/theorems/0172e52a-be7d-521f-af5b-3a53c1aa1e07

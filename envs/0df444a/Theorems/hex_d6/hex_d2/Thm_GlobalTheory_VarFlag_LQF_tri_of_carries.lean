@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d2.Thm_GlobalTheory_VarFlag_LQF_tri_of_carries
 -- name    : GlobalTheory.VarFlag.LQF.tri_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:05.011074+00:00
 -- url     : https://prove2.me/theorems/d6d2862b-2487-577e-b03f-e66fa2aed413

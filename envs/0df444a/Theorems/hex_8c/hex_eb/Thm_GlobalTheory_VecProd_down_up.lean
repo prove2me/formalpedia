@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_eb.Thm_GlobalTheory_VecProd_down_up
 -- name    : GlobalTheory.VecProd.down_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:25.958082+00:00
 -- url     : https://prove2.me/theorems/8ceb4f12-c296-53f2-8ffc-3ac67650e1b8

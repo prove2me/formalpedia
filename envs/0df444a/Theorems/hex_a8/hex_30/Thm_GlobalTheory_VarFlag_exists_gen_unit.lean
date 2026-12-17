@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_30.Thm_GlobalTheory_VarFlag_exists_gen_unit
 -- name    : GlobalTheory.VarFlag.exists_gen_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:18.34652+00:00
 -- url     : https://prove2.me/theorems/a830c5e8-7fa2-56c3-884b-ed273137bd9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_73.Thm_GlobalTheory_T_exists_cartier_on_normalized_blowup
 -- name    : GlobalTheory.T.exists_cartier_on_normalized_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:00.254171+00:00
 -- url     : https://prove2.me/theorems/22734469-b929-5954-97c9-c7e089fbd28c

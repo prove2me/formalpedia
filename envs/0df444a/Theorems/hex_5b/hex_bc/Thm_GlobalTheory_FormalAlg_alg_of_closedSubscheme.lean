@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bc.Thm_GlobalTheory_FormalAlg_alg_of_closedSubscheme
 -- name    : GlobalTheory.FormalAlg.alg_of_closedSubscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:31:39.821322+00:00
 -- url     : https://prove2.me/theorems/5bbce246-367a-5c5e-8908-40c8c6ef9202

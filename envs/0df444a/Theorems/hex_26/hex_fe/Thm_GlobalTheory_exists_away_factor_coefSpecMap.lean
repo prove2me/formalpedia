@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_fe.Thm_GlobalTheory_exists_away_factor_coefSpecMap
 -- name    : GlobalTheory.exists_away_factor_coefSpecMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:53:40.596362+00:00
 -- url     : https://prove2.me/theorems/26fedf8b-6432-5127-bedc-dd8a28d69561

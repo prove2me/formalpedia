@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_64.Thm_GlobalTheory_isPullback_fibreSquare_baseChange
 -- name    : GlobalTheory.isPullback_fibreSquare_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:31.774884+00:00
 -- url     : https://prove2.me/theorems/1864147c-7578-5213-a9c8-11d2b9279045

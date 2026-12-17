@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_01.Thm_GlobalTheory_T_rechart_at_unitaryClassicalTrait
 -- name    : GlobalTheory.T.rechart_at_unitaryClassicalTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:35.273951+00:00
 -- url     : https://prove2.me/theorems/ae01ade9-7d4f-5f07-b2ac-d4fee837eacd

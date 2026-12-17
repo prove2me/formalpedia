@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0f.Thm_GlobalTheory_T_algebraic_eigenvector_coordinates_holomorphic_uniformisation
 -- name    : GlobalTheory.T.algebraic_eigenvector_coordinates_holomorphic_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:29.201672+00:00
 -- url     : https://prove2.me/theorems/5b0fe8fb-cf65-58be-8aa6-4ff208aaa3b0

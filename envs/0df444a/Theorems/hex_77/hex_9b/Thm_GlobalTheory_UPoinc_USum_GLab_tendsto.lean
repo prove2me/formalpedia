@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9b.Thm_GlobalTheory_UPoinc_USum_GLab_tendsto
 -- name    : GlobalTheory.UPoinc.USum.GLab.tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:58.134481+00:00
 -- url     : https://prove2.me/theorems/779bfaac-10d6-5ee1-8840-7ed259e01328

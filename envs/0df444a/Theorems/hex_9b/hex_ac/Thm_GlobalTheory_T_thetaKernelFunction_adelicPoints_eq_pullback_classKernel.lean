@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ac.Thm_GlobalTheory_T_thetaKernelFunction_adelicPoints_eq_pullback_classKernel
 -- name    : GlobalTheory.T.thetaKernelFunction_adelicPoints_eq_pullback_classKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:18.402859+00:00
 -- url     : https://prove2.me/theorems/9baca82b-7816-5cf7-861d-cf68b21b8109

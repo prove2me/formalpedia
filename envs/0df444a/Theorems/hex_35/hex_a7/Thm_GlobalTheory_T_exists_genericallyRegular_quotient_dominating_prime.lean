@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a7.Thm_GlobalTheory_T_exists_genericallyRegular_quotient_dominating_prime
 -- name    : GlobalTheory.T.exists_genericallyRegular_quotient_dominating_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:44.543297+00:00
 -- url     : https://prove2.me/theorems/35a7ea8b-bddc-5b25-bc77-a3f1e1d522a6

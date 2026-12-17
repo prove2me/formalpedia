@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9f.Thm_GlobalTheory_DlogBasis_s1
 -- name    : GlobalTheory.DlogBasis.s1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:56.154379+00:00
 -- url     : https://prove2.me/theorems/469fcdab-6616-501e-9fb9-656b805465fd

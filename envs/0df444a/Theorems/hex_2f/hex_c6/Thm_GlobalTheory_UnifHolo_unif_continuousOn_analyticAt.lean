@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_c6.Thm_GlobalTheory_UnifHolo_unif_continuousOn_analyticAt
 -- name    : GlobalTheory.UnifHolo.unif_continuousOn_analyticAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:59.632301+00:00
 -- url     : https://prove2.me/theorems/2fc646c9-6717-5b20-8bbe-0c41b523a76a

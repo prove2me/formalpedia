@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6f.Thm_GlobalTheory_UPoinc_USum_uSame_self
 -- name    : GlobalTheory.UPoinc.USum.uSame_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:46.408125+00:00
 -- url     : https://prove2.me/theorems/156f8299-5933-5bae-89c4-e182d683dafb

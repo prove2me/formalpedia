@@ -8980,7 +8980,7 @@
 {"parent": "NoisyOWMPC.Supplement.theorem_E_9", "child": "NoisyOWMPC_Supplement_NontrivialCore", "via": ["statement"]}
 {"parent": "NoisyOWMPC.Supplement.theorem_E_9", "child": "NoisyOWMPC_Supplement_constructionE8", "via": ["statement"]}
 {"parent": "NoisyOWMPC.corollary_A_8", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
-{"parent": "NoisyOWMPC.lemma_4_6", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
+{"parent": "NoisyOWMPC.lemma_4_6", "child": "NoisyOWMPC_NoisePreserving", "via": ["solution", "statement"]}
 {"parent": "NoisyOWMPC.lemma_5_10", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_10", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
 {"parent": "NoisyOWMPC.lemma_5_10", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
@@ -9016,11 +9016,11 @@
 {"parent": "NoisyOWMPC.theorem_3_4", "child": "NoisyOWMPC_IOScheme", "via": ["statement"]}
 {"parent": "NoisyOWMPC.theorem_3_4", "child": "NoisyOWMPC_KeyedFamily", "via": ["statement"]}
 {"parent": "NoisyOWMPC.theorem_3_4", "child": "NoisyOWMPC_OWFExists", "via": ["statement"]}
-{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_IsA8Family", "via": ["statement"]}
-{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
-{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_accessTest", "via": ["statement"]}
-{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_concreteHalves", "via": ["statement"]}
-{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_releaseTest", "via": ["statement"]}
+{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_IsA8Family", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_NoisePreserving", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_accessTest", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_concreteHalves", "via": ["solution", "statement"]}
+{"parent": "NoisyOWMPC.theorem_5_22", "child": "NoisyOWMPC_releaseTest", "via": ["solution", "statement"]}
 {"parent": "NoisyOWMPC.theorem_5_24", "child": "NoisyOWMPC_NoisePreserving", "via": ["statement"]}
 {"parent": "NoisyOWMPC.theorem_5_24", "child": "NoisyOWMPC_OWFExists", "via": ["statement"]}
 {"parent": "NoisyOWMPC.theorem_5_24", "child": "NoisyOWMPC_SecErr", "via": ["statement"]}

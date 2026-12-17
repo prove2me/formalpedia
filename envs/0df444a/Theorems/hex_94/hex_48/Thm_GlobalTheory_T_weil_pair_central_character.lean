@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_48.Thm_GlobalTheory_T_weil_pair_central_character
 -- name    : GlobalTheory.T.weil_pair_central_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:09.815967+00:00
 -- url     : https://prove2.me/theorems/94489ed4-c565-59e7-907c-1340cb75e653

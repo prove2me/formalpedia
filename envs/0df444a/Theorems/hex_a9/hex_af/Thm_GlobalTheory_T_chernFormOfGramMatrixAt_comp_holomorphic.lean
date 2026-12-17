@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_af.Thm_GlobalTheory_T_chernFormOfGramMatrixAt_comp_holomorphic
 -- name    : GlobalTheory.T.chernFormOfGramMatrixAt_comp_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:49.181738+00:00
 -- url     : https://prove2.me/theorems/a9af6bb2-5408-514f-9a3f-1d44130e7186

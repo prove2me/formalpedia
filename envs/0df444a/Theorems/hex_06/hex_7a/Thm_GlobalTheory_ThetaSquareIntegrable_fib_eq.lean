@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7a.Thm_GlobalTheory_ThetaSquareIntegrable_fib_eq
 -- name    : GlobalTheory.ThetaSquareIntegrable.fib_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:34.274482+00:00
 -- url     : https://prove2.me/theorems/067a8fbf-86a7-5620-9c7a-65571eae86f8

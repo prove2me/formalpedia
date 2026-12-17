@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_14.hex_fa.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_GoodReduction_ExistsVeryAmpleFamiliesStableMatrix
+-- name    : Development_AutomorphicArithmetic_ThetaCorrespondence_GoodReduction_ExistsVeryAmpleFamiliesStableMatrix
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T07:35:00.827308+00:00
+-- url     : https://prove2.me/theorems/14fa74cf-b7de-5c3f-bbe7-21eb7b059e8b
+-- title:
+--   Exists Very Ample Families Stable Matrix
+-- statement:
+--   Definitions and structural lemmas for Exists Very Ample Families Stable Matrix, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/ThetaCorrespondence/GoodReduction/ExistsVeryAmpleFamiliesStableMatrix.lean
+
+import Mathlib
+import Definitions.hex_dd.hex_9c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__TateUnramifiedOfTorsionUnramified_0b5d84df6035189c
+import Definitions.hex_af.hex_64.Def_Development_AbelianVarietyTheory_Definitions_Degenerations_OfDerivationFnOn
+import Definitions.hex_e8.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverMorphismRestrictOfRelAmple
+import Definitions.hex_6c.hex_e0.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_TwistingSheafOneChartEqPreimageStandardChart
+import Definitions.hex_10.hex_b8.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsRegularFnIffOfIsAffineOpen
+import Definitions.hex_d7.hex_29.Def_Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_BijectiveSmulChartSec
+import Definitions.hex_27.hex_bd.Def_Development_AbelianVarietyTheory_Definitions_AbelianSchemeLaws_FirstCohomologyVanishesSpecOfIsLocalRing
+import Definitions.hex_f5.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianVarietyIsProjectiveOverRingByCharts
+import Definitions.hex_1f.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_UniformizationProofs_VeryAmpleByPw
+import Definitions.hex_87.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLineBundleExtensionOfGenericFibreDvrStatement
+import Definitions.hex_03.hex_71.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_GoodReduction_TwistedSectionsExtend
+import Definitions.hex_4c.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsGenIsoPullbackLineBundleZpowStatement
+import Definitions.hex_aa.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VeryAmplePowerOfExtensionGenericFibreAbelianModeStatement
+import Definitions.hex_c4.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsVeryAmpleBasisSectionsAbelianSchemeOverDvrStatement
+import Definitions.hex_dd.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeIsoLineBundleSectionsTransferStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj CategoryTheory.MonObj Pointwise
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.HTLat GlobalTheory.Published GlobalTheory.Published.AbVarRed IsLocalRing
+attribute [local instance] Over.cartesianMonoidalCategory
+noncomputable section
+namespace UpperTheory.Lit.Nos.C2
+open GlobalTheory
+end UpperTheory.Lit.Nos.C2
+
+

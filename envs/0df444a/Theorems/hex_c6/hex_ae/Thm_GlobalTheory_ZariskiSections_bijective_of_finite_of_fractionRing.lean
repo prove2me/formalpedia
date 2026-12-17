@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ae.Thm_GlobalTheory_ZariskiSections_bijective_of_finite_of_fractionRing
 -- name    : GlobalTheory.ZariskiSections.bijective_of_finite_of_fractionRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:24.645481+00:00
 -- url     : https://prove2.me/theorems/c6ae2099-2812-53e2-94a0-affe06891a73

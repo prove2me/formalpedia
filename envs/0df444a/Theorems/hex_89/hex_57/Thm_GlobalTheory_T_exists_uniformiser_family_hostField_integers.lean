@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_57.Thm_GlobalTheory_T_exists_uniformiser_family_hostField_integers
 -- name    : GlobalTheory.T.exists_uniformiser_family_hostField_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:15.279161+00:00
 -- url     : https://prove2.me/theorems/895781e3-abc9-5a9d-ae88-fea89dca149f

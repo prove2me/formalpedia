@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_44.Thm_GlobalTheory_UnfInv_one_mem_bor
 -- name    : GlobalTheory.UnfInv.one_mem_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:03.138135+00:00
 -- url     : https://prove2.me/theorems/8044afb0-c3c5-56ea-9a5e-5a6e00bf4075

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a2.Thm_GlobalTheory_HeatShift_shiftEq_pt
 -- name    : GlobalTheory.HeatShift.shiftEq_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:59:30.798762+00:00
 -- url     : https://prove2.me/theorems/81a2f751-3303-5eed-beba-e5921fbf8bb5

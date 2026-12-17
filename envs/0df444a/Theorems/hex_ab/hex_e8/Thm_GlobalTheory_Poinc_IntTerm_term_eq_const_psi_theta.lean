@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e8.Thm_GlobalTheory_Poinc_IntTerm_term_eq_const_psi_theta
 -- name    : GlobalTheory.Poinc.IntTerm.term_eq_const_psi_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:48:34.771426+00:00
 -- url     : https://prove2.me/theorems/abe8947d-e1f1-57c2-a5e5-7cf9f3552ec5

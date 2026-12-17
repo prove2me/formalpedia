@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ed.Thm_KhuranaMittal2026_unitCentral_of_surjective
 -- name    : KhuranaMittal2026.unitCentral_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T23:51:58.78204+00:00
 -- url     : https://prove2.me/theorems/ddedac11-c4fe-5298-bbbb-4c91c89f02a9

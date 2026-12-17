@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_44.Thm_GlobalTheory_LogBack_mem_smul_top_of_vanish
 -- name    : GlobalTheory.LogBack.mem_smul_top_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:56.85433+00:00
 -- url     : https://prove2.me/theorems/cf44df28-f571-5026-a80a-1316c80a0452

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_53.Thm_GlobalTheory_IwaPlace_UnimodNF_unimodular_congr_one
 -- name    : GlobalTheory.IwaPlace.UnimodNF.unimodular_congr_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:44:14.477755+00:00
 -- url     : https://prove2.me/theorems/54539a74-d9e6-5eed-be20-f248058291f1

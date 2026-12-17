@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6f.Thm_GlobalTheory_T_finite_morphism_valuative_lifting_normal_domain
 -- name    : GlobalTheory.T.finite_morphism_valuative_lifting_normal_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:03.627531+00:00
 -- url     : https://prove2.me/theorems/ba6fc7b6-9483-53b4-b88e-9d69630f53d5

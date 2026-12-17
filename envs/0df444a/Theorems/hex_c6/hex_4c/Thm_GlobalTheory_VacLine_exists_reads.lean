@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_4c.Thm_GlobalTheory_VacLine_exists_reads
 -- name    : GlobalTheory.VacLine.exists_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:41.828834+00:00
 -- url     : https://prove2.me/theorems/c64c79bd-4ed7-5afe-a483-4170ee669942

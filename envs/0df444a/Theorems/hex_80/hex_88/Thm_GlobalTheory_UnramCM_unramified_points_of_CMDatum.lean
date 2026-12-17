@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_88.Thm_GlobalTheory_UnramCM_unramified_points_of_CMDatum
 -- name    : GlobalTheory.UnramCM.unramified_points_of_CMDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:00.78122+00:00
 -- url     : https://prove2.me/theorems/8088411e-6d3f-5858-a0d9-9c8edc8d1160

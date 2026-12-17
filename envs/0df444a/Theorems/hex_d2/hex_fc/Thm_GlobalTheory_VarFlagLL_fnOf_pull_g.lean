@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fc.Thm_GlobalTheory_VarFlagLL_fnOf_pull_g
 -- name    : GlobalTheory.VarFlagLL.fnOf_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:17.103751+00:00
 -- url     : https://prove2.me/theorems/d2fc5527-3ed8-51f9-96c1-b638586a14a3

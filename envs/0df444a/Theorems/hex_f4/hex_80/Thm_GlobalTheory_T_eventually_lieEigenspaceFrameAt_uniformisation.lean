@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_80.Thm_GlobalTheory_T_eventually_lieEigenspaceFrameAt_uniformisation
 -- name    : GlobalTheory.T.eventually_lieEigenspaceFrameAt_uniformisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:24.710732+00:00
 -- url     : https://prove2.me/theorems/f4808e2d-6a1b-557c-8eb9-dad905793d98

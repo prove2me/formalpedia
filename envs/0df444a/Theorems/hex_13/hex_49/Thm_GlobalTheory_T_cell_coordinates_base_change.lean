@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_49.Thm_GlobalTheory_T_cell_coordinates_base_change
 -- name    : GlobalTheory.T.cell_coordinates_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:48.822304+00:00
 -- url     : https://prove2.me/theorems/1349ede1-4374-5c1b-818e-c75129934cb7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_27.Thm_AnalyticReference_An_central_chart
 -- name    : AnalyticReference.An.central_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:40.563595+00:00
 -- url     : https://prove2.me/theorems/7a27cb13-b31c-5581-ae12-c88ec38dd60d

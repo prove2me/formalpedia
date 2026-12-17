@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3e.Thm_GlobalTheory_exists_algHom_tensorInt_of_ringHom
 -- name    : GlobalTheory.exists_algHom_tensorInt_of_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:27.801393+00:00
 -- url     : https://prove2.me/theorems/a53e57a5-0f1d-51e3-aaf3-d307a7cc44a9

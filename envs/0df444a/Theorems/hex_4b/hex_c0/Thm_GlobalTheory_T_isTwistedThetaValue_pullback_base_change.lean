@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c0.Thm_GlobalTheory_T_isTwistedThetaValue_pullback_base_change
 -- name    : GlobalTheory.T.isTwistedThetaValue_pullback_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:08.611478+00:00
 -- url     : https://prove2.me/theorems/4bc036cd-52c0-5553-a65f-1af97431dfe7

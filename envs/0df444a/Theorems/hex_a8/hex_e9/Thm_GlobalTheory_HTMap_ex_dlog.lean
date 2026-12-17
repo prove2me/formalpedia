@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e9.Thm_GlobalTheory_HTMap_ex_dlog
 -- name    : GlobalTheory.HTMap.ex_dlog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:33.655831+00:00
 -- url     : https://prove2.me/theorems/a8e926d1-6cd7-5a7e-b42f-ee5e44d1c36e

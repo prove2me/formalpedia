@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_de.Thm_GlobalTheory_CoverDescRat_cover_desc_rat
 -- name    : GlobalTheory.CoverDescRat.cover_desc_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:43.530571+00:00
 -- url     : https://prove2.me/theorems/dfdee761-4e5a-51cc-9f32-a14d0e095461

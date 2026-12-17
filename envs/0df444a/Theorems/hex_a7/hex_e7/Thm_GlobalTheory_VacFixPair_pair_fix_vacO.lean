@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e7.Thm_GlobalTheory_VacFixPair_pair_fix_vacO
 -- name    : GlobalTheory.VacFixPair.pair_fix_vacO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:08.380598+00:00
 -- url     : https://prove2.me/theorems/a7e7e878-aedc-5c54-8bda-f96a0c05412d

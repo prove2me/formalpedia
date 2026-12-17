@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_48.Thm_GlobalTheory_TInj_from_pull
 -- name    : GlobalTheory.TInj.from_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:20:53.433523+00:00
 -- url     : https://prove2.me/theorems/d748fb31-b116-5c57-afc4-cef6b4a6a3b6

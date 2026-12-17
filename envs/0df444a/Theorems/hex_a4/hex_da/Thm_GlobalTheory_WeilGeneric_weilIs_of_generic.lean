@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_da.Thm_GlobalTheory_WeilGeneric_weilIs_of_generic
 -- name    : GlobalTheory.WeilGeneric.weilIs_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:49.558416+00:00
 -- url     : https://prove2.me/theorems/a4dabb17-f860-5726-a9c0-58ca8261ddfa

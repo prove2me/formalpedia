@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e1.Thm_GlobalTheory_CompanionTheory_SpreadingModels_perfAll_of_hasModel
 -- name    : GlobalTheory.CompanionTheory.SpreadingModels.perfAll_of_hasModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:47.243883+00:00
 -- url     : https://prove2.me/theorems/60e1aa62-d5f9-5644-9a43-3f9ff36f4349

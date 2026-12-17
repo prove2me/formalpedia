@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_24.Thm_GlobalTheory_TChart_PeriodAdd_isoVal_law
 -- name    : GlobalTheory.TChart.PeriodAdd.isoVal_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:29.152876+00:00
 -- url     : https://prove2.me/theorems/c72490a7-3ffc-570c-8cb8-67d04b4d663b

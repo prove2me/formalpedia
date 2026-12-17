@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_89.Thm_GlobalTheory_UnitGlueTransport_specMap_appLE
 -- name    : GlobalTheory.UnitGlueTransport.specMap_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:30.122408+00:00
 -- url     : https://prove2.me/theorems/9989cd68-f52d-5561-9344-32523f384601

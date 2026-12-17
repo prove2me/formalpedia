@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_GlobalTheory_XGeoStd_Frames_intIn_stdFr
 -- name    : GlobalTheory.XGeoStd.Frames.intIn_stdFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:10.626375+00:00
 -- url     : https://prove2.me/theorems/b94d1caa-8807-505f-bdcd-8bf977025099

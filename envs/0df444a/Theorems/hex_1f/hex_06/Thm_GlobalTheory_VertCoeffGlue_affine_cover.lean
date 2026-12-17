@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_06.Thm_GlobalTheory_VertCoeffGlue_affine_cover
 -- name    : GlobalTheory.VertCoeffGlue.affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:16.034945+00:00
 -- url     : https://prove2.me/theorems/1f06606c-c836-56c4-a130-a35cfe557fce

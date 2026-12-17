@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_91.Thm_GlobalTheory_UT_CancelHom_sumV_fibre
 -- name    : GlobalTheory.UT.CancelHom.sumV_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:53.631697+00:00
 -- url     : https://prove2.me/theorems/189102db-aa49-5a5a-95f8-bbb2d899a69a

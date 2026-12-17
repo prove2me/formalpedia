@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_59.Thm_GlobalTheory_T_specMap_comp_eq_of_comp_injective_localScheme
 -- name    : GlobalTheory.T.specMap_comp_eq_of_comp_injective_localScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:09.095493+00:00
 -- url     : https://prove2.me/theorems/a7596ef7-0086-589c-ac19-da4ec94068e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_96.Thm_GlobalTheory_XGeoPlace_exists_place
 -- name    : GlobalTheory.XGeoPlace.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:00:38.884517+00:00
 -- url     : https://prove2.me/theorems/c596aecf-1a33-5f1b-9a20-4a0e8516b33b

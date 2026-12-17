@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_76.Thm_GlobalTheory_HodgeGramGen_analyticAt_inv_lowerRightBlock_frame
 -- name    : GlobalTheory.HodgeGramGen.analyticAt_inv_lowerRightBlock_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:55:11.097606+00:00
 -- url     : https://prove2.me/theorems/1e767027-9862-5eac-9b22-5f3ea73dd2e3

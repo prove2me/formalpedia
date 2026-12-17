@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_28.Thm_GlobalTheory_WhitCols_colT_partialCoeff
 -- name    : GlobalTheory.WhitCols.colT_partialCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:52:44.695484+00:00
 -- url     : https://prove2.me/theorems/45284253-9ccd-5952-b82b-ae73b544e784

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_80.Thm_GlobalTheory_UnrOverPlaceConv_unramAt_of_unrAt_all
 -- name    : GlobalTheory.UnrOverPlaceConv.unramAt_of_unrAt_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:37.978567+00:00
 -- url     : https://prove2.me/theorems/ee8006ef-c439-5879-be5d-f9cea8e0c09a

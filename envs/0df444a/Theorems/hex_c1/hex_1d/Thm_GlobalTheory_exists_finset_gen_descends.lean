@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1d.Thm_GlobalTheory_exists_finset_gen_descends
 -- name    : GlobalTheory.exists_finset_gen_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:01.040302+00:00
 -- url     : https://prove2.me/theorems/c11db0d1-9e5c-5d02-9cad-96a0e050b361

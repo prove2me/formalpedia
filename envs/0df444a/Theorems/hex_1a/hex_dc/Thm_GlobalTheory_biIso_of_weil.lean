@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_dc.Thm_GlobalTheory_biIso_of_weil
 -- name    : GlobalTheory.biIso_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:28.669476+00:00
 -- url     : https://prove2.me/theorems/1adc0d79-758f-5e46-9193-54347dab3967

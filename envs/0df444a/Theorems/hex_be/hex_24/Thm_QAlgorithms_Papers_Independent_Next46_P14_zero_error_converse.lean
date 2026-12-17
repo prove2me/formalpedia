@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_24.Thm_QAlgorithms_Papers_Independent_Next46_P14_zero_error_converse
 -- name    : QAlgorithms.Papers.Independent.Next46.P14.zero_error_converse
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:13:33.4768+00:00
 -- url     : https://prove2.me/theorems/be2408c2-9cc2-4ffc-96db-95893c8a03f9

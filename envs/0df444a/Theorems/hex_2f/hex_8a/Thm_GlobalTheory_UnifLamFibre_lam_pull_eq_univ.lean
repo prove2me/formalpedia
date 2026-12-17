@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8a.Thm_GlobalTheory_UnifLamFibre_lam_pull_eq_univ
 -- name    : GlobalTheory.UnifLamFibre.lam_pull_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:41.359573+00:00
 -- url     : https://prove2.me/theorems/2f8a15c3-bc2d-57b5-b475-fbdf1a6982d3

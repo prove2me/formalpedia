@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e7.Thm_GlobalTheory_HeatVal_value_opV_ringOp
 -- name    : GlobalTheory.HeatVal.value_opV_ringOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:00.691548+00:00
 -- url     : https://prove2.me/theorems/81e77c65-f7c3-5fc6-9cb7-c2c25781672c

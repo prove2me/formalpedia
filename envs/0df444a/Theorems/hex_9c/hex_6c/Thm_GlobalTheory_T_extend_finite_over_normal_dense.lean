@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6c.Thm_GlobalTheory_T_extend_finite_over_normal_dense
 -- name    : GlobalTheory.T.extend_finite_over_normal_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:41.38148+00:00
 -- url     : https://prove2.me/theorems/9c6c1f2a-fa65-551e-ac6e-729c79679009

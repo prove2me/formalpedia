@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_cb.Thm_GlobalTheory_ShFam_Hor_HodgeLoc_hodge_eq_riem_chart
 -- name    : GlobalTheory.ShFam.Hor.HodgeLoc.hodge_eq_riem_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:10:31.042704+00:00
 -- url     : https://prove2.me/theorems/36cb81a6-0b6a-5aa2-84dd-7ca3a922ab43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_7a.Thm_GlobalTheory_UPel_HT_geom_descends_galoisCover
 -- name    : GlobalTheory.UPel.HT.geom_descends_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:44.226576+00:00
 -- url     : https://prove2.me/theorems/f47ad652-ed78-5e1a-9193-0661dd2dcabe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b5.Thm_GlobalTheory_T_quasiFinite_tautologicalChart_of_separation
 -- name    : GlobalTheory.T.quasiFinite_tautologicalChart_of_separation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:31.221226+00:00
 -- url     : https://prove2.me/theorems/c4b50cf5-54f5-5a56-9b21-1b3825a9ef25

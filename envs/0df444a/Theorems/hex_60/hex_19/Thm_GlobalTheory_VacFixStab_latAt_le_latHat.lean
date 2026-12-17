@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_19.Thm_GlobalTheory_VacFixStab_latAt_le_latHat
 -- name    : GlobalTheory.VacFixStab.latAt_le_latHat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:43.556655+00:00
 -- url     : https://prove2.me/theorems/60196d5c-6300-5e94-9a65-13c5e7486644

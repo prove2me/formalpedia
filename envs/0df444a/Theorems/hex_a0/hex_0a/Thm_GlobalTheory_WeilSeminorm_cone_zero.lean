@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_0a.Thm_GlobalTheory_WeilSeminorm_cone_zero
 -- name    : GlobalTheory.WeilSeminorm.cone_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:22.900129+00:00
 -- url     : https://prove2.me/theorems/a00ae9d1-f033-5286-a0e1-14a843ab7659

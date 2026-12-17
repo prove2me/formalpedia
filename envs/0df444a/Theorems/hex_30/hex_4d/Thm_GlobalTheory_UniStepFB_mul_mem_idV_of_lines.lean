@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4d.Thm_GlobalTheory_UniStepFB_mul_mem_idV_of_lines
 -- name    : GlobalTheory.UniStepFB.mul_mem_idV_of_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:05.684587+00:00
 -- url     : https://prove2.me/theorems/304dbd41-eaf0-5754-9f39-539fa11a260e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_69.Thm_GlobalTheory_UnramPoint_exists_curveOver
 -- name    : GlobalTheory.UnramPoint.exists_curveOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:13.739778+00:00
 -- url     : https://prove2.me/theorems/9d694f68-6946-5905-8bd2-0cab54bdc065

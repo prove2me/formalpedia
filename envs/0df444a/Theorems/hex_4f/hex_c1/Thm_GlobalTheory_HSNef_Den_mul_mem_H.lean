@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c1.Thm_GlobalTheory_HSNef_Den_mul_mem_H
 -- name    : GlobalTheory.HSNef.Den.mul_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:18.933371+00:00
 -- url     : https://prove2.me/theorems/4fc1655d-7003-566b-9b4e-5cd7cd193803

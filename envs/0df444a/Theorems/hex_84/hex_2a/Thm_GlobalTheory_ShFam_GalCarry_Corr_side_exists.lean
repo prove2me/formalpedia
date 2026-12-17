@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2a.Thm_GlobalTheory_ShFam_GalCarry_Corr_side_exists
 -- name    : GlobalTheory.ShFam.GalCarry.Corr.side_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:49:58.476524+00:00
 -- url     : https://prove2.me/theorems/842a9e40-4cee-5c11-9eb6-44a2efcfedf4

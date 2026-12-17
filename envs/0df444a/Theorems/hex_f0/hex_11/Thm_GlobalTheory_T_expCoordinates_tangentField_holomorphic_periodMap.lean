@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_11.Thm_GlobalTheory_T_expCoordinates_tangentField_holomorphic_periodMap
 -- name    : GlobalTheory.T.expCoordinates_tangentField_holomorphic_periodMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:27.647899+00:00
 -- url     : https://prove2.me/theorems/f0113da4-546a-5361-b4c2-2024a45e7434

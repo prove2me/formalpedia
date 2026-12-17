@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_53.Thm_GlobalTheory_Desc_BCChart_fnOf_eq_ev
 -- name    : GlobalTheory.Desc.BCChart.fnOf_eq_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:58:43.654577+00:00
 -- url     : https://prove2.me/theorems/9953d99f-6772-58a6-8f14-8bffa8dba475

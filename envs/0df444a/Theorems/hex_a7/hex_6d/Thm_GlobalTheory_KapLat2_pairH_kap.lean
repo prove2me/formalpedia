@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_6d.Thm_GlobalTheory_KapLat2_pairH_kap
 -- name    : GlobalTheory.KapLat2.pairH_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:20:39.127292+00:00
 -- url     : https://prove2.me/theorems/a76dda0d-ee95-5bda-a61e-6c3ca2614981

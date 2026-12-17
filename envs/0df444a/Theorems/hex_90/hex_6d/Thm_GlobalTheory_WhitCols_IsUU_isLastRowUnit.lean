@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_6d.Thm_GlobalTheory_WhitCols_IsUU_isLastRowUnit
 -- name    : GlobalTheory.WhitCols.IsUU.isLastRowUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:42.043291+00:00
 -- url     : https://prove2.me/theorems/906dba4a-5af0-5113-a981-03433342fd52

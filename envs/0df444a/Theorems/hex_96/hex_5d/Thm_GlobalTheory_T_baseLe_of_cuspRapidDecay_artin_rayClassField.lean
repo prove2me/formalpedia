@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5d.Thm_GlobalTheory_T_baseLe_of_cuspRapidDecay_artin_rayClassField
 -- name    : GlobalTheory.T.baseLe_of_cuspRapidDecay_artin_rayClassField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:59.980143+00:00
 -- url     : https://prove2.me/theorems/965dc778-2319-5c41-94e5-3a183d17bc90

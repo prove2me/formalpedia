@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_12.Thm_GlobalTheory_T_liftBaseChange_padicInt_injective_saturated_of_modL
 -- name    : GlobalTheory.T.liftBaseChange_padicInt_injective_saturated_of_modL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:31:16.552156+00:00
 -- url     : https://prove2.me/theorems/10125a7b-38f1-5c4a-9ed8-44845ba70202

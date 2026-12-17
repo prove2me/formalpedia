@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a5.Thm_GlobalTheory_SeriesTie_UnivRat_ratUniv_realRd
 -- name    : GlobalTheory.SeriesTie.UnivRat.ratUniv_realRd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:52:42.51449+00:00
 -- url     : https://prove2.me/theorems/97a5e545-5573-5949-86cc-d444a840e5c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e2.Thm_GlobalTheory_VolBr_Pair_rep_tens
 -- name    : GlobalTheory.VolBr.Pair.rep_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:32.174855+00:00
 -- url     : https://prove2.me/theorems/efe2690d-fec0-52f0-a4f1-4e688ea3ee11

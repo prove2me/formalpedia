@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_42.Thm_GlobalTheory_FlatCore_NonzeroCusp_exists_cuspOn_ne_zero
 -- name    : GlobalTheory.FlatCore.NonzeroCusp.exists_cuspOn_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:39.093583+00:00
 -- url     : https://prove2.me/theorems/49423332-d7aa-5240-9246-bad196f8344b

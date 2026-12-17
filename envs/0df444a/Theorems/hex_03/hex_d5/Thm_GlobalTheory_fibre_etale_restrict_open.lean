@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d5.Thm_GlobalTheory_fibre_etale_restrict_open
 -- name    : GlobalTheory.fibre_etale_restrict_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:19.533174+00:00
 -- url     : https://prove2.me/theorems/03d5fd89-986d-544f-ac88-b9beacaf8cc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1c.Thm_GlobalTheory_T_properSemiAbelian_affineOpen_baseChange_compact_cover
 -- name    : GlobalTheory.T.properSemiAbelian_affineOpen_baseChange_compact_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:15.968485+00:00
 -- url     : https://prove2.me/theorems/ed1cb6f2-4c1a-54ca-afad-ca34f7d92bb9

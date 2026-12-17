@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_c4.Thm_GlobalTheory_T_transvectionInvariant_pair_functional_residue
 -- name    : GlobalTheory.T.transvectionInvariant_pair_functional_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:02.885177+00:00
 -- url     : https://prove2.me/theorems/32c46888-1280-5c89-a1a4-a34477a5e4ac

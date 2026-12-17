@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_90.Thm_GlobalTheory_ValInj_valR_top_comp
 -- name    : GlobalTheory.ValInj.valR_top_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:22.942182+00:00
 -- url     : https://prove2.me/theorems/ef907bb3-1010-5f39-b481-d11a1b8dc548

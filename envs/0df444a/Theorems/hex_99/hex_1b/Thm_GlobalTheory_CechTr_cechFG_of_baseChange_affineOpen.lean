@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_1b.Thm_GlobalTheory_CechTr_cechFG_of_baseChange_affineOpen
 -- name    : GlobalTheory.CechTr.cechFG_of_baseChange_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:44.473627+00:00
 -- url     : https://prove2.me/theorems/991b8619-cd5e-5abb-9f6a-ceafd2e5451c

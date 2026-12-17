@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_d7.Thm_GlobalTheory_val_vp_sqrt_neg_prime
 -- name    : GlobalTheory.val_vp_sqrt_neg_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:09.620964+00:00
 -- url     : https://prove2.me/theorems/88d7f60c-9c27-5403-8e77-64eeabceeef2

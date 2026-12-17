@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ac.Thm_GlobalTheory_matUnits_univ_of_idem
 -- name    : GlobalTheory.matUnits_univ_of_idem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:43.1946+00:00
 -- url     : https://prove2.me/theorems/9eac1c37-d39a-5945-b74c-dcf86473742c

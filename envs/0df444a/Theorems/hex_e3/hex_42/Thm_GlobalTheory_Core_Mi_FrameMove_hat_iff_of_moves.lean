@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_42.Thm_GlobalTheory_Core_Mi_FrameMove_hat_iff_of_moves
 -- name    : GlobalTheory.Core.Mi.FrameMove.hat_iff_of_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:05:07.708176+00:00
 -- url     : https://prove2.me/theorems/e3427ed8-8dc1-5959-a1fa-660a9d198bcb

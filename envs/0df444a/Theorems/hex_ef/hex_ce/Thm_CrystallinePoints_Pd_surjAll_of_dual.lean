@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ce.Thm_CrystallinePoints_Pd_surjAll_of_dual
 -- name    : CrystallinePoints.Pd.surjAll_of_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:47:57.916478+00:00
 -- url     : https://prove2.me/theorems/efce9476-5796-52fd-9117-2c692cc1d19a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d6.Thm_GlobalTheory_TopVal_Inj_exists_hasMat
 -- name    : GlobalTheory.TopVal.Inj.exists_hasMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:02.497486+00:00
 -- url     : https://prove2.me/theorems/93d65e6f-1b83-56b1-9682-01c535da553b

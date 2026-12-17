@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_dc.Thm_GlobalTheory_isFlatAt_of_conj
 -- name    : GlobalTheory.isFlatAt_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:53.536793+00:00
 -- url     : https://prove2.me/theorems/69dc04d2-0bd0-5fd8-9ffa-fd76589ce82c

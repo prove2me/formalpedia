@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_db.Thm_AnalyticReference_An_sum_Iic_tele
 -- name    : AnalyticReference.An.sum_Iic_tele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:48.082606+00:00
 -- url     : https://prove2.me/theorems/b2db3bc2-54cf-5128-9b69-3dcbb662d251

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b8.Thm_GlobalTheory_HSNef_LeIff_rep_diff
 -- name    : GlobalTheory.HSNef.LeIff.rep_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:34.07065+00:00
 -- url     : https://prove2.me/theorems/69b82007-ebaf-5ced-8209-aeb2de441371

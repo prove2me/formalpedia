@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_0b.Thm_GlobalTheory_T_exists_prime_not_mem_ringKrullDim_quotient_eq_one
 -- name    : GlobalTheory.T.exists_prime_not_mem_ringKrullDim_quotient_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:30.319946+00:00
 -- url     : https://prove2.me/theorems/7b0b0026-42c0-51c5-914b-74bd54ed8bf0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_27.Thm_GlobalTheory_ZUnf_secRow_eq_rowMat
 -- name    : GlobalTheory.ZUnf.secRow_eq_rowMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:41.314203+00:00
 -- url     : https://prove2.me/theorems/3027655c-fe4d-5b65-b8c5-219a2c27f40f

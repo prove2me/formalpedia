@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_b6.Thm_GlobalTheory_PDForm_crystallineCechDeRham_degreeTwo_relation_total
 -- name    : GlobalTheory.PDForm.crystallineCechDeRham_degreeTwo_relation_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:33.85649+00:00
 -- url     : https://prove2.me/theorems/39b67d6b-29c4-57c4-8c43-387bc27116c4

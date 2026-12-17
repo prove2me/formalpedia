@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_25.Thm_GlobalTheory_WhitCols_blkU_colHom
 -- name    : GlobalTheory.WhitCols.blkU_colHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:41.81292+00:00
 -- url     : https://prove2.me/theorems/1925e8db-e1cc-585d-9b37-74accd8ccf99

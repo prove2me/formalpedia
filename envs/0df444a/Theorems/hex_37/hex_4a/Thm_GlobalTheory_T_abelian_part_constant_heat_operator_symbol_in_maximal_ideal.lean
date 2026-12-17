@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_4a.Thm_GlobalTheory_T_abelian_part_constant_heat_operator_symbol_in_maximal_ideal
 -- name    : GlobalTheory.T.abelian_part_constant_heat_operator_symbol_in_maximal_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:15.119836+00:00
 -- url     : https://prove2.me/theorems/374a6ceb-2b66-566b-87b4-ba24da83cc60

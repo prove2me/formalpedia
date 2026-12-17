@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4a.Thm_GlobalTheory_T_lift_to_local_ring_open_immersion
 -- name    : GlobalTheory.T.lift_to_local_ring_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:58.817193+00:00
 -- url     : https://prove2.me/theorems/e94a1106-9d89-5e95-9d0d-cb415543d26c

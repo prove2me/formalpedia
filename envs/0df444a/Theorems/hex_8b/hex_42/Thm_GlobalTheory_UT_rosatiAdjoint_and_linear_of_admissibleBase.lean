@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_42.Thm_GlobalTheory_UT_rosatiAdjoint_and_linear_of_admissibleBase
 -- name    : GlobalTheory.UT.rosatiAdjoint_and_linear_of_admissibleBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:06.659544+00:00
 -- url     : https://prove2.me/theorems/8b423620-87a8-5a0d-a995-6502a7e7f285

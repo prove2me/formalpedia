@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_09.Thm_GlobalTheory_LatPair_StabScal_eq_scalar_smul_of_stab
 -- name    : GlobalTheory.LatPair.StabScal.eq_scalar_smul_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:37:58.890162+00:00
 -- url     : https://prove2.me/theorems/d7096b47-2b48-55c5-8d79-c75105464dc0

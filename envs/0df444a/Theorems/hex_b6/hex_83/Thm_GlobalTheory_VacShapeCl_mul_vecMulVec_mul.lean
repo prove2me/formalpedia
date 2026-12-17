@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_83.Thm_GlobalTheory_VacShapeCl_mul_vecMulVec_mul
 -- name    : GlobalTheory.VacShapeCl.mul_vecMulVec_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:38.219312+00:00
 -- url     : https://prove2.me/theorems/b6832909-40e1-593c-9b12-c4de7b6a86b7

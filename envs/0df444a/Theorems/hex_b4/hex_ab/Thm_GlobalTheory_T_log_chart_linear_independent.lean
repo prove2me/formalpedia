@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_ab.Thm_GlobalTheory_T_log_chart_linear_independent
 -- name    : GlobalTheory.T.log_chart_linear_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:35.018403+00:00
 -- url     : https://prove2.me/theorems/b4ab846c-fb5d-5cf1-bac2-4190688d61b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d4.Thm_GlobalTheory_VacShapeCl_isConjOf_sig
 -- name    : GlobalTheory.VacShapeCl.isConjOf_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:55.501516+00:00
 -- url     : https://prove2.me/theorems/73d41cea-3dc7-528c-968c-c792818fb8a0

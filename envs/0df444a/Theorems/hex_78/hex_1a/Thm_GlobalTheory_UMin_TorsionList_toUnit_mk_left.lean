@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_1a.Thm_GlobalTheory_UMin_TorsionList_toUnit_mk_left
 -- name    : GlobalTheory.UMin.TorsionList.toUnit_mk_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:08.866474+00:00
 -- url     : https://prove2.me/theorems/781aee2e-50bd-5a9b-9cf1-26b3103b3dc1

@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_a1.hex_2b.Thm_PositivityTheory_Rg_Base1_densEq
+-- name    : PositivityTheory.Rg.Base1.densEq
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T06:23:15.850495+00:00
+-- url     : https://prove2.me/theorems/a12b59fa-7ecc-5c62-96a4-0fcd1de1873a
+-- title:
+--   Base1: dens Eq
+-- statement:
+--   The Base1 construction uses the dens Eq property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/BaseOneSide/BaseOneOf.lean#L30-L30
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/SiegelWeilProof/BaseOneSide/BaseOneOf.lean#L30-L30
+
+import Definitions.hex_0b.hex_13.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_PsiSide
+import Definitions.hex_53.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EquidistributionStatement
+import Definitions.hex_92.hex_49.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_MassOneBase_MassOne
+import Definitions.hex_a1.hex_1c.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelDensities_PlugInf
+import Definitions.hex_0d.hex_8d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TateIntegralFormulaStatement
+import Definitions.hex_32.hex_53.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CharacterSideEquidistributionStatement
+import Definitions.hex_80.hex_26.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDensityRatioFormulaStatement
+import Definitions.hex_36.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermitianExistencePrincipleStatement
+import Definitions.hex_4a.hex_61.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarFibrationFormulaStatement
+import Definitions.hex_42.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDensityOfMassOneStatement
+import Definitions.hex_cc.hex_be.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LengthFormulaOfTotalMassOneStatement
+import Definitions.hex_74.hex_45.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SimilitudeOfScalarFormulaStatement
+import Definitions.hex_fd.hex_34.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HassePrincipleHermitianStatement
+import Definitions.hex_ee.hex_24.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistenceTestFunctionsStatement
+import Definitions.hex_29.hex_63.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalDensityFormulaStatement
+import Definitions.hex_71.hex_6c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LFunctionSideEquidistributionStatement
+import Definitions.hex_8e.hex_10.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ThetaIdentityOfLocalDensitiesStatement
+import Definitions.hex_ca.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CountingFormulaOfComponentsStatement
+import Definitions.hex_91.hex_a3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SiegelWeilRankOneBaseCaseStatement
+import Definitions.hex_45.hex_3a.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_BaseOneSide_BaseOneOf
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Base1
+
+theorem PositivityTheory.Rg.Base1.densEq : PositivityTheory.SiegelWeilFormula.Gen.DensEq := by sorry

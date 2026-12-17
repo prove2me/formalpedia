@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_41.Thm_GlobalTheory_ZRank_finrank_int_eq_mul
 -- name    : GlobalTheory.ZRank.finrank_int_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:16.338004+00:00
 -- url     : https://prove2.me/theorems/d641cedb-2a71-55f0-986e-cecbeb198c14

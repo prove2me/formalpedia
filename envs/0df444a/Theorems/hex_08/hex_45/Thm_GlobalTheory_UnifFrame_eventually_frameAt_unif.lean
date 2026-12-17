@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_45.Thm_GlobalTheory_UnifFrame_eventually_frameAt_unif
 -- name    : GlobalTheory.UnifFrame.eventually_frameAt_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:21.739482+00:00
 -- url     : https://prove2.me/theorems/08458f2c-80e0-5c9b-9601-949893f90abe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_38.Thm_GlobalTheory_WhitRed_comm_of_supp
 -- name    : GlobalTheory.WhitRed.comm_of_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:25.061979+00:00
 -- url     : https://prove2.me/theorems/fc383ccd-ed25-5326-9d0f-c7e813711253

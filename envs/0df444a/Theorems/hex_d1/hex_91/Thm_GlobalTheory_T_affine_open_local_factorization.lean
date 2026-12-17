@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_91.Thm_GlobalTheory_T_affine_open_local_factorization
 -- name    : GlobalTheory.T.affine_open_local_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:52.518171+00:00
 -- url     : https://prove2.me/theorems/d1916168-6bc9-560c-ab3f-efc8fa6b9db2

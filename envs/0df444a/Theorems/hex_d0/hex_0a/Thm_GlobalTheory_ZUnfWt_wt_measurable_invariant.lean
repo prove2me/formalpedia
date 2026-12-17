@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0a.Thm_GlobalTheory_ZUnfWt_wt_measurable_invariant
 -- name    : GlobalTheory.ZUnfWt.wt_measurable_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:27.575637+00:00
 -- url     : https://prove2.me/theorems/d00a119e-f9bb-50b6-b09c-f189d4cb989d

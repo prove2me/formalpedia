@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b1.Thm_GlobalTheory_GrassTop_intGr_eq_flagDeg
 -- name    : GlobalTheory.GrassTop.intGr_eq_flagDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:05.207489+00:00
 -- url     : https://prove2.me/theorems/c1b109fc-8f65-522e-be73-3f866a57e0bb

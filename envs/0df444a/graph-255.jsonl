@@ -63470,22 +63470,22 @@
 {"parent": "GlobalTheory.AdForm.DenseHalf.half_eq_rat_add_nsmul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsNsmulMemStdHom", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.DenseHalf.half_eq_rat_add_nsmul", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.DenseHalf.half_eq_rat_add_nsmul", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RecCond", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricExistenceCoreFormsAnalyticPhaseOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricExistenceCoreFormsAnalyticPhaseOneStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JEvExists", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalRingCardinality_DataKap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GeoExV", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharTied", "via": ["statement"]}
-{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_HasDataCondition", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_RecCond", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricExistenceCoreFormsAnalyticPhaseOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DsExistsOfDiscreteSeriesExists_0140fb83f6ff0c4c", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GeometricExistenceCoreFormsAnalyticPhaseOneStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JEvExists", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ExistsParameterConditions", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "P2M_GlobalTheory_SW_RecSum_what__64d88fdf33d4", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalRingCardinality_DataKap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GeoExV", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_StableIffCarrierEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_ProjectiveLattices_ParCanon", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_LocalToGlobal_UnitaryNorms_CharTied", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.geometricExistence_core_forms_analytic_phaseOne", "child": "Formalism_SharpRestriction_Divisibility_GeneratorPowers_ThExprUniqOfChartIndep2", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPullbackTangentLiftOfModelTangentStatement", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPullbackTangentLiftOfModelTangentStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PhiAt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPullbackTangentLiftOfModelTangentStatement", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPullbackTangentLiftOfModelTangent", "via": ["statement"]}

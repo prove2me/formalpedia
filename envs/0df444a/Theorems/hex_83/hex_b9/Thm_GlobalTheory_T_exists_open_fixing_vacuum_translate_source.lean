@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b9.Thm_GlobalTheory_T_exists_open_fixing_vacuum_translate_source
 -- name    : GlobalTheory.T.exists_open_fixing_vacuum_translate_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:56.545009+00:00
 -- url     : https://prove2.me/theorems/83b918f5-7af3-58e4-bd0e-b813640d78c5

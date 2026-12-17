@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_eb.Thm_GlobalTheory_LiftClassSumPrinc_sum_eq_classSum
 -- name    : GlobalTheory.LiftClassSumPrinc.sum_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:43.502032+00:00
 -- url     : https://prove2.me/theorems/0ceb92bc-a4d5-544a-b111-ede4f95c4149

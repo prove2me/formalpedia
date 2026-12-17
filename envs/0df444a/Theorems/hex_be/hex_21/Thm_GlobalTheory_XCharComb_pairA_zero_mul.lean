@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_21.Thm_GlobalTheory_XCharComb_pairA_zero_mul
 -- name    : GlobalTheory.XCharComb.pairA_zero_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:06.473334+00:00
 -- url     : https://prove2.me/theorems/be21a3ed-c676-5976-8a26-9b4c0b2a0ce8

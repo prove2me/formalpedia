@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_aa.Thm_GlobalTheory_FlatModel_frames_changeOfBasis_det_isUnit
 -- name    : GlobalTheory.FlatModel.frames_changeOfBasis_det_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:58.137261+00:00
 -- url     : https://prove2.me/theorems/ffaa5ebf-a5a5-583d-9519-025d041946be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_84.Thm_GlobalTheory_T_exists_ring_element_of_local_field_point_values
 -- name    : GlobalTheory.T.exists_ring_element_of_local_field_point_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:38:07.239585+00:00
 -- url     : https://prove2.me/theorems/988466ab-c083-53d1-8651-78df9c5bdd4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a5.Thm_GlobalTheory_T_siegel_map_integrable_distribution
 -- name    : GlobalTheory.T.siegel_map_integrable_distribution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:32:04.16475+00:00
 -- url     : https://prove2.me/theorems/4ca5eec6-b414-5b24-a186-619aca987473

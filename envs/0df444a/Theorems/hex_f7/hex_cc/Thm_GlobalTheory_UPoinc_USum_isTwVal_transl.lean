@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_cc.Thm_GlobalTheory_UPoinc_USum_isTwVal_transl
 -- name    : GlobalTheory.UPoinc.USum.isTwVal_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:03.168696+00:00
 -- url     : https://prove2.me/theorems/f7cc7d90-e1a9-5fdf-9d66-ee4f8fa301e0

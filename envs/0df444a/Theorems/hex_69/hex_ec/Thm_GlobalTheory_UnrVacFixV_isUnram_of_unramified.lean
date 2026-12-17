@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_ec.Thm_GlobalTheory_UnrVacFixV_isUnram_of_unramified
 -- name    : GlobalTheory.UnrVacFixV.isUnram_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:43.996084+00:00
 -- url     : https://prove2.me/theorems/69ec50ed-e17c-5ab0-9194-a18465651259

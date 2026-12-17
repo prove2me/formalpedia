@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_cc.Thm_QAlgorithms_Papers_Independent_Next46_P14_capacity_parameter_dependence
 -- name    : QAlgorithms.Papers.Independent.Next46.P14.capacity_parameter_dependence
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:14:45.224917+00:00
 -- url     : https://prove2.me/theorems/7fcc63e1-ee9d-46a5-a5f4-57f810f2853e

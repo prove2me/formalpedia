@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_fc.Thm_GlobalTheory_UnifLamFibre_generic_eq
 -- name    : GlobalTheory.UnifLamFibre.generic_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:30.930871+00:00
 -- url     : https://prove2.me/theorems/affce657-bb48-5c49-8154-02b4732f0366

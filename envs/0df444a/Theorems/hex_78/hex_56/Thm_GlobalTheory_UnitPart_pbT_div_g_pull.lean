@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_56.Thm_GlobalTheory_UnitPart_pbT_div_g_pull
 -- name    : GlobalTheory.UnitPart.pbT_div_g_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:20.525491+00:00
 -- url     : https://prove2.me/theorems/7856002e-f23a-51da-bd77-d97a17db1d57

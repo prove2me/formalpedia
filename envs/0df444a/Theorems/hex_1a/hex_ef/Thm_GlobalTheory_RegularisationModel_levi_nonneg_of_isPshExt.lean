@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ef.Thm_GlobalTheory_RegularisationModel_levi_nonneg_of_isPshExt
 -- name    : GlobalTheory.RegularisationModel.levi_nonneg_of_isPshExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:11.215412+00:00
 -- url     : https://prove2.me/theorems/1aefb554-e8d9-53d0-9b34-224cc72eb3e5

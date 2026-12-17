@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b8.Thm_GlobalTheory_T_eventually_exists_lift_section_of_ample_pow_from_closed
 -- name    : GlobalTheory.T.eventually_exists_lift_section_of_ample_pow_from_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:03.077799+00:00
 -- url     : https://prove2.me/theorems/7db8f803-b31c-5a1a-a686-6c3a67e27d33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_a4.Thm_GlobalTheory_HoweNonsplitKer_howe_nonsplit_ker
 -- name    : GlobalTheory.HoweNonsplitKer.howe_nonsplit_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:17.32966+00:00
 -- url     : https://prove2.me/theorems/02a41776-ac73-52af-9fea-29959057c0a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_93.Thm_GlobalTheory_T_baseIdealSheafOfIdeal_comap_specMap_support
 -- name    : GlobalTheory.T.baseIdealSheafOfIdeal_comap_specMap_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:48.696651+00:00
 -- url     : https://prove2.me/theorems/7d933f60-e09a-5ff9-800b-dbff1eaea0cc

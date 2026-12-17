@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d9.Thm_GlobalTheory_ResPairSupp_ord_fnPull_eq_zero
 -- name    : GlobalTheory.ResPairSupp.ord_fnPull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:38.109729+00:00
 -- url     : https://prove2.me/theorems/e6d9ef86-4c2e-5415-b1aa-bd57b888c1ad

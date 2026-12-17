@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bc.Thm_GlobalTheory_Heat_Gauge_exists_gauge_heat
 -- name    : GlobalTheory.Heat.Gauge.exists_gauge_heat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:20.727004+00:00
 -- url     : https://prove2.me/theorems/64bcfee5-fd18-5796-9795-6c78dd59ce0a

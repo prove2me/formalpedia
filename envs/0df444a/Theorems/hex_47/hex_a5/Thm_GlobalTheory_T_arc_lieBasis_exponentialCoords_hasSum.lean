@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a5.Thm_GlobalTheory_T_arc_lieBasis_exponentialCoords_hasSum
 -- name    : GlobalTheory.T.arc_lieBasis_exponentialCoords_hasSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:05.307912+00:00
 -- url     : https://prove2.me/theorems/47a564ae-b3cc-5425-b2fe-9c640d03fdfd

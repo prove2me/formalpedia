@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_75.Thm_GlobalTheory_UPel_HT_Datum_exists_zsmul_eq_algebraMap
 -- name    : GlobalTheory.UPel.HT.Datum.exists_zsmul_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:10:42.648786+00:00
 -- url     : https://prove2.me/theorems/51751501-5d46-582f-a7af-b34692763df8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_48.Thm_GlobalTheory_VacFixKAt_evFin_eAt_mul
 -- name    : GlobalTheory.VacFixKAt.evFin_eAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:23.502998+00:00
 -- url     : https://prove2.me/theorems/03483e5b-b56f-5ba8-aeaf-f439606c66ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9b.Thm_GlobalTheory_FlatAnyLevel_exists_flat_unit_bdd
 -- name    : GlobalTheory.FlatAnyLevel.exists_flat_unit_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:59.045644+00:00
 -- url     : https://prove2.me/theorems/5e9b296a-ee9a-5aba-b4e7-38cf865fc4bf

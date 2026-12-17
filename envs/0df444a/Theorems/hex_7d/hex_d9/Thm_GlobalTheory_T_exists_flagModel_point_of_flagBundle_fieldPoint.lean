@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_d9.Thm_GlobalTheory_T_exists_flagModel_point_of_flagBundle_fieldPoint
 -- name    : GlobalTheory.T.exists_flagModel_point_of_flagBundle_fieldPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:05.758366+00:00
 -- url     : https://prove2.me/theorems/7dd9ad96-9197-5c5a-9b61-b081302d7b96

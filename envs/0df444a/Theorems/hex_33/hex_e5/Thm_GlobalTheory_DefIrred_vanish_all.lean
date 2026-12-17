@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e5.Thm_GlobalTheory_DefIrred_vanish_all
 -- name    : GlobalTheory.DefIrred.vanish_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:14.291475+00:00
 -- url     : https://prove2.me/theorems/33e51e61-f4d4-56e4-906a-b772916fbe93

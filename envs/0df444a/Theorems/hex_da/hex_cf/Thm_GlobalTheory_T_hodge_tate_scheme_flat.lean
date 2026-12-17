@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cf.Thm_GlobalTheory_T_hodge_tate_scheme_flat
 -- name    : GlobalTheory.T.hodge_tate_scheme_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:03.902263+00:00
 -- url     : https://prove2.me/theorems/dacf281f-2fb8-5756-a51f-d0af1c6001bc

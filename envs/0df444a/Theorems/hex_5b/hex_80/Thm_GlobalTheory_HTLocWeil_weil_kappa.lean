@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_80.Thm_GlobalTheory_HTLocWeil_weil_kappa
 -- name    : GlobalTheory.HTLocWeil.weil_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:27:35.384788+00:00
 -- url     : https://prove2.me/theorems/5b803c66-6409-577b-bcee-b3b8c93b91f0

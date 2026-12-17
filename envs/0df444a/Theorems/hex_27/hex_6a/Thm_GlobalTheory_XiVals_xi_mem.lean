@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6a.Thm_GlobalTheory_XiVals_xi_mem
 -- name    : GlobalTheory.XiVals.xi_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:39.142479+00:00
 -- url     : https://prove2.me/theorems/276a3f99-691a-577a-ada3-7ce4cd9a1079

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8e.Thm_GlobalTheory_VertCoeffRing_spMap_fstHom_surjective
 -- name    : GlobalTheory.VertCoeffRing.spMap_fstHom_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:39.368214+00:00
 -- url     : https://prove2.me/theorems/a38ec445-e763-5ec2-9c11-12e058ad92ee

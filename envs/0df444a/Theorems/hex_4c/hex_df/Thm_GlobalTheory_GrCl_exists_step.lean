@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_df.Thm_GlobalTheory_GrCl_exists_step
 -- name    : GlobalTheory.GrCl.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:04.135+00:00
 -- url     : https://prove2.me/theorems/4cdf9bf4-75b7-5697-b3f8-f6f9393add5d

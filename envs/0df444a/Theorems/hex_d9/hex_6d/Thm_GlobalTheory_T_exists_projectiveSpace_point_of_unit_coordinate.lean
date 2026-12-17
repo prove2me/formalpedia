@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_6d.Thm_GlobalTheory_T_exists_projectiveSpace_point_of_unit_coordinate
 -- name    : GlobalTheory.T.exists_projectiveSpace_point_of_unit_coordinate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:31.130026+00:00
 -- url     : https://prove2.me/theorems/d96d98af-c0e3-5dab-936e-d32e3995cd3e

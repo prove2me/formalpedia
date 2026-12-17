@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d1.Thm_GlobalTheory_UPoinc_exists_polAV_common_pullback
 -- name    : GlobalTheory.UPoinc.exists_polAV_common_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:14.480506+00:00
 -- url     : https://prove2.me/theorems/75d1f13a-300d-50ae-8cce-45c61b4979f2

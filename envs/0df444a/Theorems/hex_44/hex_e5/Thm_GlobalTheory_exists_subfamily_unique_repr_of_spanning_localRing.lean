@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e5.Thm_GlobalTheory_exists_subfamily_unique_repr_of_spanning_localRing
 -- name    : GlobalTheory.exists_subfamily_unique_repr_of_spanning_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:19.085503+00:00
 -- url     : https://prove2.me/theorems/44e56106-bb34-576a-8d8b-745d229de489

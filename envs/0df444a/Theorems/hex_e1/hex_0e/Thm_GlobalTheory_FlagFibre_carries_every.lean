@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_0e.Thm_GlobalTheory_FlagFibre_carries_every
 -- name    : GlobalTheory.FlagFibre.carries_every
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:57.065123+00:00
 -- url     : https://prove2.me/theorems/e10e2b9c-8e9a-5f28-ac09-7de5493b8a4b

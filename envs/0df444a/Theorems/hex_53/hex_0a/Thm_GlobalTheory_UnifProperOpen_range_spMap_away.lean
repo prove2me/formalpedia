@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0a.Thm_GlobalTheory_UnifProperOpen_range_spMap_away
 -- name    : GlobalTheory.UnifProperOpen.range_spMap_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:00.920191+00:00
 -- url     : https://prove2.me/theorems/530a62f1-c10c-5867-8774-10c257edb5fd

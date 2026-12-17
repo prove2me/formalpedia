@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bb.Thm_GlobalTheory_isLieBasis_of_local_restrict
 -- name    : GlobalTheory.isLieBasis_of_local_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:43.377964+00:00
 -- url     : https://prove2.me/theorems/00bb80e2-1842-5a66-addf-8fe29c3fde8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_42.Thm_QAlgorithms_Papers_Independent_Next46_P14_spir_capacity
 -- name    : QAlgorithms.Papers.Independent.Next46.P14.spir_capacity
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T13:08:48.833686+00:00
 -- url     : https://prove2.me/theorems/8742aaaf-c696-4508-8779-4678ad196eba

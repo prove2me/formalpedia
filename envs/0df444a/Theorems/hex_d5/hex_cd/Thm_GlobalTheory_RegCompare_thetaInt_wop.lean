@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cd.Thm_GlobalTheory_RegCompare_thetaInt_wop
 -- name    : GlobalTheory.RegCompare.thetaInt_wop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:36.677485+00:00
 -- url     : https://prove2.me/theorems/d5cd9ca6-eebb-5e9d-ae69-638dac3f958d

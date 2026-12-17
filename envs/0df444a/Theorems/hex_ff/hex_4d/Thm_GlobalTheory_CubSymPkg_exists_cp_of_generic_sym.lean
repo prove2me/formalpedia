@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4d.Thm_GlobalTheory_CubSymPkg_exists_cp_of_generic_sym
 -- name    : GlobalTheory.CubSymPkg.exists_cp_of_generic_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:12.622174+00:00
 -- url     : https://prove2.me/theorems/ff4d8fbc-5dc4-580f-82e0-4e27783dc231

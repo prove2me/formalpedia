@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_fc.Thm_GlobalTheory_T_thetaAutomorphicWeilData_preserved_divisionLatticeChange
 -- name    : GlobalTheory.T.thetaAutomorphicWeilData_preserved_divisionLatticeChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:46.350822+00:00
 -- url     : https://prove2.me/theorems/fbfc18bd-ca04-5c04-b52c-ce0e5101fd60

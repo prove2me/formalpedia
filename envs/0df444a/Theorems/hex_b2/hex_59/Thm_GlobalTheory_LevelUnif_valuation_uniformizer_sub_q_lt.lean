@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_59.Thm_GlobalTheory_LevelUnif_valuation_uniformizer_sub_q_lt
 -- name    : GlobalTheory.LevelUnif.valuation_uniformizer_sub_q_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:52:42.614347+00:00
 -- url     : https://prove2.me/theorems/b259f1a8-f398-58c9-9617-47c25c0fdcbc

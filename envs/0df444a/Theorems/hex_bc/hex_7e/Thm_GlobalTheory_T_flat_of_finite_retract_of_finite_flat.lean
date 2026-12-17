@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7e.Thm_GlobalTheory_T_flat_of_finite_retract_of_finite_flat
 -- name    : GlobalTheory.T.flat_of_finite_retract_of_finite_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:08.228592+00:00
 -- url     : https://prove2.me/theorems/bc7ed14d-0d56-57bf-9205-3f5a6b8fbc18

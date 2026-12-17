@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a8.Thm_GlobalTheory_GenFibreSecs_main
 -- name    : GlobalTheory.GenFibreSecs.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:18.666559+00:00
 -- url     : https://prove2.me/theorems/12a85238-22d3-5a95-87c6-8d59473ef4df

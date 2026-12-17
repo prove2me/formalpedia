@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_c0.Thm_GlobalTheory_VacShapeCl_closure_eq
 -- name    : GlobalTheory.VacShapeCl.closure_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:07:12.025642+00:00
 -- url     : https://prove2.me/theorems/48c0facd-b330-547b-9b19-3b5393affcda

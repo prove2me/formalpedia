@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_87.Thm_GlobalTheory_ConjTwist_FlatSeries_conjFun_scale
 -- name    : GlobalTheory.ConjTwist.FlatSeries.conjFun_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:11.050503+00:00
 -- url     : https://prove2.me/theorems/df87998e-00a0-572e-9151-a96e2db55933

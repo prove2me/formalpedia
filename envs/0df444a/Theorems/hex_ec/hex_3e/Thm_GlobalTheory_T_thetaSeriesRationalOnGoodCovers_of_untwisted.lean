@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3e.Thm_GlobalTheory_T_thetaSeriesRationalOnGoodCovers_of_untwisted
 -- name    : GlobalTheory.T.thetaSeriesRationalOnGoodCovers_of_untwisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:29.312427+00:00
 -- url     : https://prove2.me/theorems/ec3e5843-1084-5cd9-8df6-d1fa9a7fdf2b

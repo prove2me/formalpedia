@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_89.Thm_GlobalTheory_TopFlip_local_charts
 -- name    : GlobalTheory.TopFlip.local_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:48:22.00697+00:00
 -- url     : https://prove2.me/theorems/c7893bb6-94f0-5a0c-b963-ffc00cbc973e

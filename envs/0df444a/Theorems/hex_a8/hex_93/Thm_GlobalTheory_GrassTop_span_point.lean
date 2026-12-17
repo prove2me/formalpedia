@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_93.Thm_GlobalTheory_GrassTop_span_point
 -- name    : GlobalTheory.GrassTop.span_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:31:31.289496+00:00
 -- url     : https://prove2.me/theorems/a893804e-2c15-54f7-bbd6-331c1f610c4b

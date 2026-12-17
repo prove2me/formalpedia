@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e7.Thm_GlobalTheory_TChart_cuniq
 -- name    : GlobalTheory.TChart.cuniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:40:42.197753+00:00
 -- url     : https://prove2.me/theorems/7ee7ea61-0634-5b02-974e-84917ce5c862

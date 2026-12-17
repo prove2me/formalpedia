@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ad.Thm_GlobalTheory_VarFlag_isVariety_of_iso
 -- name    : GlobalTheory.VarFlag.isVariety_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:32.30482+00:00
 -- url     : https://prove2.me/theorems/33add341-368c-533b-9ca1-fd05a42c7b6b

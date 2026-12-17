@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1e.Thm_GlobalTheory_Cartier_MultEff_eff_supp_eq_of_mult
 -- name    : GlobalTheory.Cartier.MultEff.eff_supp_eq_of_mult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:41.325118+00:00
 -- url     : https://prove2.me/theorems/051e111c-a714-5184-94d1-a7082d64b02d

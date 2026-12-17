@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_91.Thm_GlobalTheory_LieBase_exists_analytic_frame_lift
 -- name    : GlobalTheory.LieBase.exists_analytic_frame_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:17:42.767132+00:00
 -- url     : https://prove2.me/theorems/879121ab-ea6d-5535-a06f-ba182948226a

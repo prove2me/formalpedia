@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_5f.Thm_GlobalTheory_ZmtNbhd_quasiFiniteAt_of_isolated
 -- name    : GlobalTheory.ZmtNbhd.quasiFiniteAt_of_isolated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:51.576781+00:00
 -- url     : https://prove2.me/theorems/d25fb39c-b610-5b6a-8bd3-8bd22abe9ed9

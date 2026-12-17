@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_af.Thm_GlobalTheory_PsiFourth_key
 -- name    : GlobalTheory.PsiFourth.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:19:56.881336+00:00
 -- url     : https://prove2.me/theorems/eeafa00b-d819-58d3-9538-98527a80424a

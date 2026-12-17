@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9a.Thm_GlobalTheory_T_exists_logVectorField_basis_toroidalModel_snc
 -- name    : GlobalTheory.T.exists_logVectorField_basis_toroidalModel_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:38.073091+00:00
 -- url     : https://prove2.me/theorems/769a51f9-2cd6-59d9-8258-c72144bdf129

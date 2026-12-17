@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_cc.Thm_GlobalTheory_RegCompare_Intg_sub
 -- name    : GlobalTheory.RegCompare.Intg.sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:33.822222+00:00
 -- url     : https://prove2.me/theorems/5bcca231-f890-5cc9-aefd-2efcb774dacb

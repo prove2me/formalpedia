@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_83.Thm_GlobalTheory_T_oneMapRowR_of_weakCharacterisation
 -- name    : GlobalTheory.T.oneMapRowR_of_weakCharacterisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:50:07.020178+00:00
 -- url     : https://prove2.me/theorems/bd8380c1-63de-539d-8f97-94eebb52c2aa

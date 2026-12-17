@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_48.Thm_GlobalTheory_T_harrisTaylor_pullback_abelian_map_unique_of_base_eq
 -- name    : GlobalTheory.T.harrisTaylor_pullback_abelian_map_unique_of_base_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:04.604999+00:00
 -- url     : https://prove2.me/theorems/fb4847ad-95f8-5aa3-8f84-c74f4a550f34

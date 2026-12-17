@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fe.Thm_GlobalTheory_LocMod_StdTheta_theta_of_facts
 -- name    : GlobalTheory.LocMod.StdTheta.theta_of_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:26:03.929651+00:00
 -- url     : https://prove2.me/theorems/33feddac-49ed-5bf9-9d0a-8df657f4eca8

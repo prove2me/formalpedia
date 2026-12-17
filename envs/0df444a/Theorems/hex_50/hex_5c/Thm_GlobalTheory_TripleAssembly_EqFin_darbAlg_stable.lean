@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5c.Thm_GlobalTheory_TripleAssembly_EqFin_darbAlg_stable
 -- name    : GlobalTheory.TripleAssembly.EqFin.darbAlg_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:31.336573+00:00
 -- url     : https://prove2.me/theorems/505cbd45-4e7c-540f-b35b-916a2ba0f03a

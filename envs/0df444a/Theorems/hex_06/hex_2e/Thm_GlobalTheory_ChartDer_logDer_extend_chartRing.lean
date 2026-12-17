@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_2e.Thm_GlobalTheory_ChartDer_logDer_extend_chartRing
 -- name    : GlobalTheory.ChartDer.logDer_extend_chartRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:01.852044+00:00
 -- url     : https://prove2.me/theorems/062e631a-283e-5b0b-a482-f9a9928a9fad

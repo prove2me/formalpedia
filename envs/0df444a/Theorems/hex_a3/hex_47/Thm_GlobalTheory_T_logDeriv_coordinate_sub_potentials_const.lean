@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_47.Thm_GlobalTheory_T_logDeriv_coordinate_sub_potentials_const
 -- name    : GlobalTheory.T.logDeriv_coordinate_sub_potentials_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:48.781093+00:00
 -- url     : https://prove2.me/theorems/a347ac0d-af3a-5c4d-8d68-08ec1513b8b3

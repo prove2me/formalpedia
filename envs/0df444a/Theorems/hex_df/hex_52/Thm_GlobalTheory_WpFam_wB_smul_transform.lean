@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_52.Thm_GlobalTheory_WpFam_wB_smul_transform
 -- name    : GlobalTheory.WpFam.wB_smul_transform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:52.878748+00:00
 -- url     : https://prove2.me/theorems/df525c1a-a8d6-5499-8f12-086f175ef532

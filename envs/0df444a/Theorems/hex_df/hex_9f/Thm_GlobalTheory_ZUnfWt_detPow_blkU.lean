@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_9f.Thm_GlobalTheory_ZUnfWt_detPow_blkU
 -- name    : GlobalTheory.ZUnfWt.detPow_blkU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:41.480239+00:00
 -- url     : https://prove2.me/theorems/df9fd82d-d6fd-5459-beab-c41736e69a7b

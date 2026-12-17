@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_06.Thm_GlobalTheory_diagHeis_archFourier
 -- name    : GlobalTheory.diagHeis_archFourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:09.383131+00:00
 -- url     : https://prove2.me/theorems/7f06cc7d-94a4-5038-ba04-ef1386a1c9bd

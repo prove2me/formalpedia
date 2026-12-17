@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_25.Thm_GlobalTheory_fromSpecStalk_comp_eq_spMap_germ
 -- name    : GlobalTheory.fromSpecStalk_comp_eq_spMap_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:22.068897+00:00
 -- url     : https://prove2.me/theorems/fc25f84c-9771-5c48-85ba-b2a0a6c31fa6

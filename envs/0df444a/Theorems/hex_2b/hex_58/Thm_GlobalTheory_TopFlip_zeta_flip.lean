@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_58.Thm_GlobalTheory_TopFlip_zeta_flip
 -- name    : GlobalTheory.TopFlip.zeta_flip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:51:48.910481+00:00
 -- url     : https://prove2.me/theorems/2b580f5f-d5fa-5d5f-9fe3-cebc679256c2

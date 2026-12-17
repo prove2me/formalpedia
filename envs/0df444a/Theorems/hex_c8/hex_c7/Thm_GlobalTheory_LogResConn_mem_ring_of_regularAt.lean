@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c7.Thm_GlobalTheory_LogResConn_mem_ring_of_regularAt
 -- name    : GlobalTheory.LogResConn.mem_ring_of_regularAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:05.981529+00:00
 -- url     : https://prove2.me/theorems/c8c70d30-4f2a-536e-8b6b-92005c698e3c

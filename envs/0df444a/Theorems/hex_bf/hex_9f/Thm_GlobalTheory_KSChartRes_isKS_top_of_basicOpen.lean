@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_9f.Thm_GlobalTheory_KSChartRes_isKS_top_of_basicOpen
 -- name    : GlobalTheory.KSChartRes.isKS_top_of_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:15:27.544515+00:00
 -- url     : https://prove2.me/theorems/bf9ff6bb-62a1-5944-9121-4902434a93fd

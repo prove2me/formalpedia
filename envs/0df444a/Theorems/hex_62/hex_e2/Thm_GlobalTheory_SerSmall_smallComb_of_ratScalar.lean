@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e2.Thm_GlobalTheory_SerSmall_smallComb_of_ratScalar
 -- name    : GlobalTheory.SerSmall.smallComb_of_ratScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:49.060696+00:00
 -- url     : https://prove2.me/theorems/62e25c8d-f5ef-5792-8738-0edaa79ae462

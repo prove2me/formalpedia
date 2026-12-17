@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_63.Thm_GlobalTheory_T_spread_out_relative_snc
 -- name    : GlobalTheory.T.spread_out_relative_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:15.688099+00:00
 -- url     : https://prove2.me/theorems/d663a795-7bd2-5635-b739-d9d3b2d18d38

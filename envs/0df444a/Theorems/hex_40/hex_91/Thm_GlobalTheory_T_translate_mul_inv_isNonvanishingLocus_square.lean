@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_91.Thm_GlobalTheory_T_translate_mul_inv_isNonvanishingLocus_square
 -- name    : GlobalTheory.T.translate_mul_inv_isNonvanishingLocus_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:43.649762+00:00
 -- url     : https://prove2.me/theorems/40919bc3-6449-59af-b87c-422655e03d62

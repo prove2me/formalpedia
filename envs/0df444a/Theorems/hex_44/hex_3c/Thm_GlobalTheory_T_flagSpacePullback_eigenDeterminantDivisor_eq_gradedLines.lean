@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3c.Thm_GlobalTheory_T_flagSpacePullback_eigenDeterminantDivisor_eq_gradedLines
 -- name    : GlobalTheory.T.flagSpacePullback_eigenDeterminantDivisor_eq_gradedLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:50.701132+00:00
 -- url     : https://prove2.me/theorems/443ce25c-d2e3-50ca-90e1-08ced832bd98

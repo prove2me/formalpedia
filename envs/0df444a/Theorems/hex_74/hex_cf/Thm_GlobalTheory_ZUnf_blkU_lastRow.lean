@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_cf.Thm_GlobalTheory_ZUnf_blkU_lastRow
 -- name    : GlobalTheory.ZUnf.blkU_lastRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:35.840005+00:00
 -- url     : https://prove2.me/theorems/74cf4a6d-185a-5673-844e-454eeea4c2eb

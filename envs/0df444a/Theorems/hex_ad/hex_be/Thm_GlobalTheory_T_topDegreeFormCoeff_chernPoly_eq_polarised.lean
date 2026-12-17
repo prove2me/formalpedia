@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_be.Thm_GlobalTheory_T_topDegreeFormCoeff_chernPoly_eq_polarised
 -- name    : GlobalTheory.T.topDegreeFormCoeff_chernPoly_eq_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:32.871574+00:00
 -- url     : https://prove2.me/theorems/adbed95e-720a-5a44-9003-6cfa15737f71

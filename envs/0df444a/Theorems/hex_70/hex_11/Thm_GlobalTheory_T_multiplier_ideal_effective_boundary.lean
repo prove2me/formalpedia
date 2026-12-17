@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_11.Thm_GlobalTheory_T_multiplier_ideal_effective_boundary
 -- name    : GlobalTheory.T.multiplier_ideal_effective_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:35:36.593967+00:00
 -- url     : https://prove2.me/theorems/70119f0b-b258-56a1-85ce-f768e193f3d6

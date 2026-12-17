@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a0.Thm_GlobalTheory_FlatAnyLevel_exists_flat_unit_bounded_any_level
 -- name    : GlobalTheory.FlatAnyLevel.exists_flat_unit_bounded_any_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:49.005827+00:00
 -- url     : https://prove2.me/theorems/aba0e825-96be-5291-a5f4-6f33ce05b20d

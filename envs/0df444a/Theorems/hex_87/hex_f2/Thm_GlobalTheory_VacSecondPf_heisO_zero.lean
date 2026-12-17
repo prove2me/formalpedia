@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f2.Thm_GlobalTheory_VacSecondPf_heisO_zero
 -- name    : GlobalTheory.VacSecondPf.heisO_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:11.42183+00:00
 -- url     : https://prove2.me/theorems/87f24dbe-8dcf-502e-a6cf-f876091e563c

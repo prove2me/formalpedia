@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_87.Thm_GlobalTheory_T_modelPolynomial_oddDegree_of_realisesFramePoly
 -- name    : GlobalTheory.T.modelPolynomial_oddDegree_of_realisesFramePoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:27:02.672954+00:00
 -- url     : https://prove2.me/theorems/9887bc34-f30b-55c6-a09b-0a5843ffa788

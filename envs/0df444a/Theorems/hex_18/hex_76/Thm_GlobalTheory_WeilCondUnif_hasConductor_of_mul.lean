@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_76.Thm_GlobalTheory_WeilCondUnif_hasConductor_of_mul
 -- name    : GlobalTheory.WeilCondUnif.hasConductor_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:35.667738+00:00
 -- url     : https://prove2.me/theorems/187688ed-f19c-519f-85c6-a132ad13f3f6

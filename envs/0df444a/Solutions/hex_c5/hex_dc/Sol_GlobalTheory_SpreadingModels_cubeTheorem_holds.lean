@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for GlobalTheory.SpreadingModels.cubeTheorem_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T05:53:11.453896+00:00
+-- url     : https://prove2.me/submissions/dd473cc1-608e-4075-84db-f950a41f746b
+
+import Mathlib
+import Definitions.hex_59.hex_bb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchemeModelsSpreadStatement
+import Definitions.hex_bd.hex_79.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SmoothSpreadsOutStatement
+import Definitions.hex_e8.hex_08.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsProperSpreadsOutStatement
+import Definitions.hex_9e.hex_71.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LbSpreadsStatement
+import Definitions.hex_d5.hex_65.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PerfectOfModelsStatement
+import Definitions.hex_8f.hex_26.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HasModelOfSpreadingStatement
+import Definitions.hex_6c.hex_01.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CubeTheoremOfPerfectStatement
+import Definitions.hex_f7.hex_6f.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_CubeTheorem_CubeTheoremHolds
+import Theorems.hex_bb.hex_7d.Thm_GlobalTheory_T_cube_theorem_of_perfect
+import Theorems.hex_5d.hex_80.Thm_GlobalTheory_T_has_model_of_spreading
+import Theorems.hex_68.hex_fe.Thm_GlobalTheory_T_isProper_spreads_out
+import Theorems.hex_df.hex_70.Thm_GlobalTheory_T_perfect_of_models
+import Theorems.hex_4a.hex_5d.Thm_GlobalTheory_T_scheme_models_spread
+import Theorems.hex_b8.hex_d7.Thm_GlobalTheory_T_smooth_spreads_out
+import Theorems.hex_30.hex_1e.Thm_P2M_GlobalTheory_T_line_bundle_spreads_out__aa5a51c04945
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.SpreadingModels
+namespace GlobalTheory.SpreadingModels
+theorem _root_.solution : GlobalTheory.Published.CubeTheorem :=
+  GlobalTheory.T.cube_theorem_of_perfect (GlobalTheory.T.perfect_of_models (GlobalTheory.T.has_model_of_spreading GlobalTheory.T.scheme_models_spread GlobalTheory.T.smooth_spreads_out GlobalTheory.T.isProper_spreads_out GlobalTheory.T.line_bundle_spreads_out'))
+end GlobalTheory.SpreadingModels

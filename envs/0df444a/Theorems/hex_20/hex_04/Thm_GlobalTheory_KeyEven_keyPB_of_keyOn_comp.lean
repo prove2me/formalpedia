@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_04.Thm_GlobalTheory_KeyEven_keyPB_of_keyOn_comp
 -- name    : GlobalTheory.KeyEven.keyPB_of_keyOn_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:50:46.547201+00:00
 -- url     : https://prove2.me/theorems/20046d3e-76e6-5a6e-86f0-b66225ba968d

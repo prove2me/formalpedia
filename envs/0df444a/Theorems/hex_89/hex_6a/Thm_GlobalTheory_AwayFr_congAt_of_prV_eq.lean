@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6a.Thm_GlobalTheory_AwayFr_congAt_of_prV_eq
 -- name    : GlobalTheory.AwayFr.congAt_of_prV_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:17:08.160619+00:00
 -- url     : https://prove2.me/theorems/896ad341-10a3-513c-b3b3-7d54600978e1

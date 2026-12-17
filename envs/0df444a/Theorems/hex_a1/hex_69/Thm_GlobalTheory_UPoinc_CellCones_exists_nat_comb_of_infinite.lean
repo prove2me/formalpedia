@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_69.Thm_GlobalTheory_UPoinc_CellCones_exists_nat_comb_of_infinite
 -- name    : GlobalTheory.UPoinc.CellCones.exists_nat_comb_of_infinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:46.145513+00:00
 -- url     : https://prove2.me/theorems/a169d148-4052-5c6b-83dc-262dbebdd8f0

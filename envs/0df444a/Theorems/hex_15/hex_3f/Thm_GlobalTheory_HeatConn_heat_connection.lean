@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_3f.Thm_GlobalTheory_HeatConn_heat_connection
 -- name    : GlobalTheory.HeatConn.heat_connection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:02.729562+00:00
 -- url     : https://prove2.me/theorems/153f9431-b987-5440-a792-6f068bfd1655

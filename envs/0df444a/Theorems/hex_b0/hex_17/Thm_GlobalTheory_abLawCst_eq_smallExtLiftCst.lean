@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_17.Thm_GlobalTheory_abLawCst_eq_smallExtLiftCst
 -- name    : GlobalTheory.abLawCst_eq_smallExtLiftCst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:27.83795+00:00
 -- url     : https://prove2.me/theorems/b017f375-1e9a-5712-8190-d8bab8f51e5f

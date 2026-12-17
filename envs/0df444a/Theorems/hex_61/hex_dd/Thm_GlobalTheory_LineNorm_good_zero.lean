@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_dd.Thm_GlobalTheory_LineNorm_good_zero
 -- name    : GlobalTheory.LineNorm.good_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:52:12.229804+00:00
 -- url     : https://prove2.me/theorems/61dd7eed-d24b-5c64-b17b-8a22ae710319

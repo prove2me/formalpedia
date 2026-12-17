@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f2.Thm_GlobalTheory_T_thetaWeight_and_flatExponent_size_bound
 -- name    : GlobalTheory.T.thetaWeight_and_flatExponent_size_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:39:19.574357+00:00
 -- url     : https://prove2.me/theorems/7af28109-59da-52bf-afeb-c865c40f7de1

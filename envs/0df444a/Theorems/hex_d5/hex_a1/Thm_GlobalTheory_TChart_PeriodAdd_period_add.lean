@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a1.Thm_GlobalTheory_TChart_PeriodAdd_period_add
 -- name    : GlobalTheory.TChart.PeriodAdd.period_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:07.735555+00:00
 -- url     : https://prove2.me/theorems/d5a19c44-6a81-5b4c-8d1e-090a47d0f279

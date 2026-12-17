@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_7d.Thm_GlobalTheory_HolCoordEv_coords_holomorphic
 -- name    : GlobalTheory.HolCoordEv.coords_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:52:18.358434+00:00
 -- url     : https://prove2.me/theorems/7a7d3580-49de-5c56-b6b8-0222b8fcac86

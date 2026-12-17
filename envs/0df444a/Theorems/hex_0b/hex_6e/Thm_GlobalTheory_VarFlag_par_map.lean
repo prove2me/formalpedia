@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6e.Thm_GlobalTheory_VarFlag_par_map
 -- name    : GlobalTheory.VarFlag.par_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:46.881926+00:00
 -- url     : https://prove2.me/theorems/0b6ed313-3773-5726-8b37-5fbf1da8afb6

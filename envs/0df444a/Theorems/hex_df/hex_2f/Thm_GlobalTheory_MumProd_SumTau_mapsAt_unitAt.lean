@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2f.Thm_GlobalTheory_MumProd_SumTau_mapsAt_unitAt
 -- name    : GlobalTheory.MumProd.SumTau.mapsAt_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:03.84524+00:00
 -- url     : https://prove2.me/theorems/df2f1259-4d9e-5362-831c-973f5742fd89

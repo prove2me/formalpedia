@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4c.Thm_GlobalTheory_UnitLocWeight_sum_infChar_of_isWeight
 -- name    : GlobalTheory.UnitLocWeight.sum_infChar_of_isWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:10.430504+00:00
 -- url     : https://prove2.me/theorems/ee4c167f-ff53-5893-89f6-14e73a8de002

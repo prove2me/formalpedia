@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_88.Thm_GlobalTheory_FockThetaOnto_exists_darbAlg_of_mem_algF
 -- name    : GlobalTheory.FockThetaOnto.exists_darbAlg_of_mem_algF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:01.312235+00:00
 -- url     : https://prove2.me/theorems/e4889b2f-7dfa-54c7-bd66-59bf1ca061f9

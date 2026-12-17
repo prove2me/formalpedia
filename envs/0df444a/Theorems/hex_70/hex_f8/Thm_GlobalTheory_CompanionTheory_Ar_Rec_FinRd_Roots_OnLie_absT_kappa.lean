@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_f8.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_OnLie_absT_kappa
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.OnLie.absT_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:05:55.792488+00:00
 -- url     : https://prove2.me/theorems/70f81041-b2f8-5264-a8c8-9f150f71cbe2

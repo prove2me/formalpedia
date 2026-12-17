@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_02.Thm_GlobalTheory_ValOneAt_sum_rTrans_trc
 -- name    : GlobalTheory.ValOneAt.sum_rTrans_trc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:35.09506+00:00
 -- url     : https://prove2.me/theorems/b9026293-e3f6-5098-afcf-1150ca41429f

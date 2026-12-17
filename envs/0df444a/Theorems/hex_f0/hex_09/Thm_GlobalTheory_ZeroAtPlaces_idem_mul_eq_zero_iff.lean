@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_09.Thm_GlobalTheory_ZeroAtPlaces_idem_mul_eq_zero_iff
 -- name    : GlobalTheory.ZeroAtPlaces.idem_mul_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:33.886424+00:00
 -- url     : https://prove2.me/theorems/f009747e-6742-5087-af94-ab938353130f

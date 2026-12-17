@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8e.Thm_GlobalTheory_ShFam_ConjMet_smul_gram_map_conj
 -- name    : GlobalTheory.ShFam.ConjMet.smul_gram_map_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:20.437106+00:00
 -- url     : https://prove2.me/theorems/7f8e5a0a-db6d-5f5e-8a6a-a86b4863f319

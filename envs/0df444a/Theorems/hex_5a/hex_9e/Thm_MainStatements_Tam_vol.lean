@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_MainStatements_Tam_vol
 -- name    : MainStatements.Tam.vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:09:15.439975+00:00
 -- url     : https://prove2.me/theorems/5a9e46ce-2843-55f3-82ea-acdc5d47efc7

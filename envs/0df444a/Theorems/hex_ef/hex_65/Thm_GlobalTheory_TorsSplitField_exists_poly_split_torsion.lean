@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_65.Thm_GlobalTheory_TorsSplitField_exists_poly_split_torsion
 -- name    : GlobalTheory.TorsSplitField.exists_poly_split_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:46:24.851051+00:00
 -- url     : https://prove2.me/theorems/ef653656-e0e0-5e20-ad4d-ed954cf25434

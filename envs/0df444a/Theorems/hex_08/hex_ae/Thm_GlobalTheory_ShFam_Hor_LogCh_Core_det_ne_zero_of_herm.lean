@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ae.Thm_GlobalTheory_ShFam_Hor_LogCh_Core_det_ne_zero_of_herm
 -- name    : GlobalTheory.ShFam.Hor.LogCh.Core.det_ne_zero_of_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:08:46.728735+00:00
 -- url     : https://prove2.me/theorems/08ae5510-ae23-58d4-9ed1-94466832f730

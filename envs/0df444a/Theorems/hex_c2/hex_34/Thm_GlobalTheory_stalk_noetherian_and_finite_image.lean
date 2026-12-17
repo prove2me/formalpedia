@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_34.Thm_GlobalTheory_stalk_noetherian_and_finite_image
 -- name    : GlobalTheory.stalk_noetherian_and_finite_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:04.633482+00:00
 -- url     : https://prove2.me/theorems/c2344c4a-0343-54de-a7bf-6fed0254a844

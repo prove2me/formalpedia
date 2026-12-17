@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5c.Thm_GlobalTheory_Mem_Col2_QChi_LocVal_nearAt_emb_one
 -- name    : GlobalTheory.Mem.Col2.QChi.LocVal.nearAt_emb_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:29.988658+00:00
 -- url     : https://prove2.me/theorems/9c5c03fd-ba70-5972-a6d7-4ce5896cce7a

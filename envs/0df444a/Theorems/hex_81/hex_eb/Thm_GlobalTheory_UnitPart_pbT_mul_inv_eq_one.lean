@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_eb.Thm_GlobalTheory_UnitPart_pbT_mul_inv_eq_one
 -- name    : GlobalTheory.UnitPart.pbT_mul_inv_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:46.213643+00:00
 -- url     : https://prove2.me/theorems/81eb409c-c071-5076-bbe4-b141ca6a1c05

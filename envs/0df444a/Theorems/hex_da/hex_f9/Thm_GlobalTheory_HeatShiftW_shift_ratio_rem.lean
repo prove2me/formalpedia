@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f9.Thm_GlobalTheory_HeatShiftW_shift_ratio_rem
 -- name    : GlobalTheory.HeatShiftW.shift_ratio_rem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:50.91913+00:00
 -- url     : https://prove2.me/theorems/daf9662c-1f21-5b9a-b977-2d310efa50d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_d0.Thm_GlobalTheory_UnifNull_iSup_apply_eq_zero
 -- name    : GlobalTheory.UnifNull.iSup_apply_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:13.808154+00:00
 -- url     : https://prove2.me/theorems/65d0c220-1456-5372-8d66-96d1403b192f

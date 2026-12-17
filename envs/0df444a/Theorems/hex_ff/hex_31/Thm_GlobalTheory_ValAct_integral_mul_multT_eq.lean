@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_31.Thm_GlobalTheory_ValAct_integral_mul_multT_eq
 -- name    : GlobalTheory.ValAct.integral_mul_multT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:37.04534+00:00
 -- url     : https://prove2.me/theorems/ff316941-d691-5e8f-a375-37a6826c10d7

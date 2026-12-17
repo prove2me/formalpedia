@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_52.Thm_GlobalTheory_GeomConnDesc_gen
 -- name    : GlobalTheory.GeomConnDesc.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:10.671717+00:00
 -- url     : https://prove2.me/theorems/7e5209a3-e06e-5773-a279-b6aa10076ffa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c6.Thm_GlobalTheory_RowsAtRealTB_rowsB_of_clauses_alt
 -- name    : GlobalTheory.RowsAtRealTB.rowsB_of_clauses_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:30:59.738483+00:00
 -- url     : https://prove2.me/theorems/2bc645bd-a3e2-57f7-a97e-097d29401c28

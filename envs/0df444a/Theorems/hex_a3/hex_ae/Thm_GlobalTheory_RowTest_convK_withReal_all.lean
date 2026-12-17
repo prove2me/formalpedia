@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ae.Thm_GlobalTheory_RowTest_convK_withReal_all
 -- name    : GlobalTheory.RowTest.convK_withReal_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:13.560278+00:00
 -- url     : https://prove2.me/theorems/a3ae5c48-cbc5-5ce6-a05d-86e57496c674

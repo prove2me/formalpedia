@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5f.Thm_GlobalTheory_T_genericPoints_finite_unitaryModuli_coefficientField
 -- name    : GlobalTheory.T.genericPoints_finite_unitaryModuli_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:12.736411+00:00
 -- url     : https://prove2.me/theorems/7f5f0c22-e127-5205-906f-ac2bc1981c5d

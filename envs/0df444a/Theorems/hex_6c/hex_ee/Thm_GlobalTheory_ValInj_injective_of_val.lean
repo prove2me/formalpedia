@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ee.Thm_GlobalTheory_ValInj_injective_of_val
 -- name    : GlobalTheory.ValInj.injective_of_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:20.094578+00:00
 -- url     : https://prove2.me/theorems/6cee4e0f-196d-5827-9576-bcc12974ea6e

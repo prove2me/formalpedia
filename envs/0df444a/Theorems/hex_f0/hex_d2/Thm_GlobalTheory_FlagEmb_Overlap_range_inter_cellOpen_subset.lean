@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_d2.Thm_GlobalTheory_FlagEmb_Overlap_range_inter_cellOpen_subset
 -- name    : GlobalTheory.FlagEmb.Overlap.range_inter_cellOpen_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:38:41.813516+00:00
 -- url     : https://prove2.me/theorems/f0d2d1be-9acc-51fc-a573-b23f0fe315c7

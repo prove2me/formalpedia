@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c2.Thm_GlobalTheory_T_mem_kernelOfLineBundle_of_dualPair_left_trivial
 -- name    : GlobalTheory.T.mem_kernelOfLineBundle_of_dualPair_left_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:05.49004+00:00
 -- url     : https://prove2.me/theorems/61c2b186-0d7c-5d3d-b2ce-ac68906a4334

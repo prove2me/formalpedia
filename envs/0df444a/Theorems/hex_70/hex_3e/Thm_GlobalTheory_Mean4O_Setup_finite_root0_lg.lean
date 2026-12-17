@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_3e.Thm_GlobalTheory_Mean4O_Setup_finite_root0_lg
 -- name    : GlobalTheory.Mean4O.Setup.finite_root0_lg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:16.827775+00:00
 -- url     : https://prove2.me/theorems/703e92e9-0e35-5d11-8865-6833b88df3c1

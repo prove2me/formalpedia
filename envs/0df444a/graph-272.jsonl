@@ -2372,15 +2372,15 @@
 {"parent": "GlobalTheory.TensPair.c_zsmul", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_NonemptyFiniteNormalising", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensPair.c_zsmul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InvTranspose", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TensPair.c_zsmul", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ComplementaryIdealMembershipCriterion", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TmulMemComplId", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsValuationOneElementAtGridPlaces", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalBlockDetBlockTriangular", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentSumInfPartIntegralOneSubMem", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DependenceFixed", "via": ["statement"]}
-{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdempotentSumAuxiliaryPlaces", "via": ["statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ComplementaryIdealMembershipCriterion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TmulMemComplId", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsValuationOneElementAtGridPlaces", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalBlockDetBlockTriangular", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IdempotentSumInfPartIntegralOneSubMem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_DependenceFixed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.XCharComb.tmul_one_mem_finId", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdempotentSumAuxiliaryPlaces", "via": ["solution", "statement"]}
 {"parent": "NumberField.exists_ne_zero_mem_ker_absMulHeight_le", "child": "Stephan_subspace_height_data", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.ResPlug.WeightsCompactStabilizer.principalisation_closed", "child": "Development_WeilBound_CoreStatements_ResolutionCharZero_PrincipalisationClosed", "via": ["statement"]}
 {"parent": "PositivityTheory.ResPlug.WeightsCompactStabilizer.principalisation_closed", "child": "Development_AutomorphicSpectrum_Proofs_GlobalProofs_PrincipalisationOfCharZero", "via": ["statement"]}
@@ -2652,10 +2652,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiabelianGermPrimeIdealMapStatement", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_GeometricallyIntegralIffGeometricallyConnectedOf", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiabelianGermPrimeIdealMapStatement", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FormalEnd", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemiabelianGermPrimeIdealMapStatement", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["statement"]}
-{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorPartTorusExtension", "via": ["statement"]}
-{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsToricRankOne", "via": ["statement"]}
-{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreConstOfSpecialisationInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
+{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorPartTorusExtension", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ExistsToricRankOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreConstOfSpecialisationInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.fibre_const_of_specializes_invariant", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FlatPlaceLoc_suppAt_iff__a61952c581e0", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FlatPlaceLoc_suppAt_iff__a61952c581e0", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LocalLatticeEqIffIdempotentComponentsOver", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_FlatPlaceLoc_suppAt_iff__a61952c581e0", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}

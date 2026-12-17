@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c2.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_GVal_corrW_lower_near
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.GVal.corrW_lower_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:32:47.477217+00:00
 -- url     : https://prove2.me/theorems/5bc234f7-c756-52d8-a2e0-39e3b87063ff

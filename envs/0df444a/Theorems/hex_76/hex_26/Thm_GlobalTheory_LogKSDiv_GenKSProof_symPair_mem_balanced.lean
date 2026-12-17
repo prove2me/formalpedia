@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_26.Thm_GlobalTheory_LogKSDiv_GenKSProof_symPair_mem_balanced
 -- name    : GlobalTheory.LogKSDiv.GenKSProof.symPair_mem_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:40:11.685461+00:00
 -- url     : https://prove2.me/theorems/76260f79-0952-5046-94ac-420cd2abea6a

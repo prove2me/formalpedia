@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_dc.Thm_GlobalTheory_T_trace_lower_bound_all_members
 -- name    : GlobalTheory.T.trace_lower_bound_all_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:27.016925+00:00
 -- url     : https://prove2.me/theorems/42dc514c-b2fc-5e1d-afd0-22a4a7296779

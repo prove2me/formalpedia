@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f0.Thm_GlobalTheory_FieldPair_adjKlt_of_klt_restrict
 -- name    : GlobalTheory.FieldPair.adjKlt_of_klt_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:47.895148+00:00
 -- url     : https://prove2.me/theorems/d7f082e1-c015-58cf-acea-c6a23a2b3f1f

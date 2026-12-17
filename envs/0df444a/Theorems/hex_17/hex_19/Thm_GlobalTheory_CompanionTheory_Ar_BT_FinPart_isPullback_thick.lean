@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_BT_FinPart_isPullback_thick
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.FinPart.isPullback_thick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:50:30.07296+00:00
 -- url     : https://prove2.me/theorems/1719f43f-5853-5d57-9383-edd318639e48

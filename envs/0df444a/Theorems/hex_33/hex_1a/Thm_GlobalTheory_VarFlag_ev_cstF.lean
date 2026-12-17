@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1a.Thm_GlobalTheory_VarFlag_ev_cstF
 -- name    : GlobalTheory.VarFlag.ev_cstF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:03.999808+00:00
 -- url     : https://prove2.me/theorems/331ad076-c8df-5eb0-8e93-0ac05573f258

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_92.Thm_GlobalTheory_FieldPair_AdjUp_place_ord_eq
 -- name    : GlobalTheory.FieldPair.AdjUp.place_ord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:13.218402+00:00
 -- url     : https://prove2.me/theorems/60925ba0-2304-51f9-a815-ea6aa40f266d

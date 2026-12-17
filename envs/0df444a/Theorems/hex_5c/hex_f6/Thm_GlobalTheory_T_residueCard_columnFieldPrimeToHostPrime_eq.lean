@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f6.Thm_GlobalTheory_T_residueCard_columnFieldPrimeToHostPrime_eq
 -- name    : GlobalTheory.T.residueCard_columnFieldPrimeToHostPrime_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:18:04.232334+00:00
 -- url     : https://prove2.me/theorems/5cf69624-5179-5e4e-9ef3-866e4180dbe1

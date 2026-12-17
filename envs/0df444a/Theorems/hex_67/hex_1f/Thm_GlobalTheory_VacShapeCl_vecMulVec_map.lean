@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1f.Thm_GlobalTheory_VacShapeCl_vecMulVec_map
 -- name    : GlobalTheory.VacShapeCl.vecMulVec_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:54.668927+00:00
 -- url     : https://prove2.me/theorems/671f99ac-8d3c-5f12-9350-aebf003f8b26

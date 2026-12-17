@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_62.Thm_GlobalTheory_T_good_place_induced_intertwiner_exists
 -- name    : GlobalTheory.T.good_place_induced_intertwiner_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:47:58.59699+00:00
 -- url     : https://prove2.me/theorems/5362e6d3-3734-5b7c-9e1a-6fb360b4f781

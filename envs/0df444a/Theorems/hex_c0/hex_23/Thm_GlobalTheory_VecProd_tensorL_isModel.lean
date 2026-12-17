@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_23.Thm_GlobalTheory_VecProd_tensorL_isModel
 -- name    : GlobalTheory.VecProd.tensorL_isModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:22.163222+00:00
 -- url     : https://prove2.me/theorems/c023b41b-9796-5e29-9661-f0aaca2a9b2e

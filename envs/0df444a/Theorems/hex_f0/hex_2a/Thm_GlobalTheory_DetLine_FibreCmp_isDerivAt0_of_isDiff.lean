@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_2a.Thm_GlobalTheory_DetLine_FibreCmp_isDerivAt0_of_isDiff
 -- name    : GlobalTheory.DetLine.FibreCmp.isDerivAt0_of_isDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:04.571099+00:00
 -- url     : https://prove2.me/theorems/f02a5e5b-076f-52bf-897e-d9c6481b1b3b

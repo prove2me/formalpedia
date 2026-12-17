@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_36.Thm_GlobalTheory_UnifCoordPull_exists_unif_psiCoord
 -- name    : GlobalTheory.UnifCoordPull.exists_unif_psiCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:15.270373+00:00
 -- url     : https://prove2.me/theorems/b936b1c3-dc6b-5fd8-9367-115c96d6ca61

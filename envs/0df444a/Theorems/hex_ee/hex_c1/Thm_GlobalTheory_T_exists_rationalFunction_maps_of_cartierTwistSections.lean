@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c1.Thm_GlobalTheory_T_exists_rationalFunction_maps_of_cartierTwistSections
 -- name    : GlobalTheory.T.exists_rationalFunction_maps_of_cartierTwistSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:20.539645+00:00
 -- url     : https://prove2.me/theorems/eec1d2b0-1384-5b86-8aa2-bc06d9670f89

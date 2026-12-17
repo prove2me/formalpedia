@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_85.Thm_GlobalTheory_TwistDescent_exists_sec_of_baseChange
 -- name    : GlobalTheory.TwistDescent.exists_sec_of_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:20.459845+00:00
 -- url     : https://prove2.me/theorems/e885ee4a-e6a9-5900-801a-110f858d65d7

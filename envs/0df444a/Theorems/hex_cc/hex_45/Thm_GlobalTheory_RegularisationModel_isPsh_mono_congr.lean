@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_45.Thm_GlobalTheory_RegularisationModel_isPsh_mono_congr
 -- name    : GlobalTheory.RegularisationModel.isPsh_mono_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:06.217685+00:00
 -- url     : https://prove2.me/theorems/cc451d70-1b90-575c-8125-100202ab164c

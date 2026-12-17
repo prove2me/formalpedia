@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1e.Thm_GlobalTheory_ValLocal_exists_integral_frac
 -- name    : GlobalTheory.ValLocal.exists_integral_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:21.430171+00:00
 -- url     : https://prove2.me/theorems/481e6851-84a7-52b5-9b1d-0a962b61ea54

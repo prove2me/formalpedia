@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b8.Thm_GlobalTheory_WeilSpecialise_map_unitOn
 -- name    : GlobalTheory.WeilSpecialise.map_unitOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:51.73548+00:00
 -- url     : https://prove2.me/theorems/d4b85717-c5a1-5eee-b42a-1573da9dd55e

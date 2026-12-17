@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ee.Thm_GlobalTheory_UnifFibre_fibre_gamma
 -- name    : GlobalTheory.UnifFibre.fibre_gamma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:56.859739+00:00
 -- url     : https://prove2.me/theorems/25eeddf8-5f63-5013-8293-e9e5a59ebd21

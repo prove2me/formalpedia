@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_78.Thm_GlobalTheory_T_logVectorField_mem_maxIdeal_smul_of_vanishing
 -- name    : GlobalTheory.T.logVectorField_mem_maxIdeal_smul_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:26.802345+00:00
 -- url     : https://prove2.me/theorems/2a7866cc-4e89-5ce4-9212-354a9ae66830

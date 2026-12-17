@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_9f.Thm_GlobalTheory_T_exponential_control_uniform_delta
 -- name    : GlobalTheory.T.exponential_control_uniform_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:46.806184+00:00
 -- url     : https://prove2.me/theorems/609f406e-e282-58aa-928e-1abb58284c5b

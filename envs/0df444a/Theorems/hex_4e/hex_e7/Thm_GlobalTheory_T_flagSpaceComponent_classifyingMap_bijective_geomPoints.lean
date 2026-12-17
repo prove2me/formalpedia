@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_e7.Thm_GlobalTheory_T_flagSpaceComponent_classifyingMap_bijective_geomPoints
 -- name    : GlobalTheory.T.flagSpaceComponent_classifyingMap_bijective_geomPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:04.268494+00:00
 -- url     : https://prove2.me/theorems/4ee798ee-4808-5b44-8919-067d9172ab8b

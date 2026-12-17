@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_23.Thm_GlobalTheory_residueField_exists_algebraMap_mul_eq
 -- name    : GlobalTheory.residueField_exists_algebraMap_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:19.206538+00:00
 -- url     : https://prove2.me/theorems/ab2389e3-0fab-5f87-9b22-33934707e6a1

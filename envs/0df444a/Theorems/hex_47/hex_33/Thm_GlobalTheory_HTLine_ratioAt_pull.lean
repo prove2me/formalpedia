@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_33.Thm_GlobalTheory_HTLine_ratioAt_pull
 -- name    : GlobalTheory.HTLine.ratioAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:02:33.13949+00:00
 -- url     : https://prove2.me/theorems/4733357a-2111-5951-8878-f658e9d732ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_76.Thm_GlobalTheory_FlatDenom_Cover_exists_change
 -- name    : GlobalTheory.FlatDenom.Cover.exists_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:24.620594+00:00
 -- url     : https://prove2.me/theorems/fb76d5fb-6475-53b9-ab70-df7566cac7f9

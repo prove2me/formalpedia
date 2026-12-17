@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8a.Thm_GlobalTheory_VacTriv_one_intG
 -- name    : GlobalTheory.VacTriv.one_intG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:30.460586+00:00
 -- url     : https://prove2.me/theorems/ae8a7a15-7dbe-5722-85b5-f05fc301e1b2

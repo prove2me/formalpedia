@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_b9.Thm_GlobalTheory_T_cover_statement_holds
 -- name    : GlobalTheory.T.cover_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:29.751118+00:00
 -- url     : https://prove2.me/theorems/a5b90fbf-5041-507f-93ea-3f3d6d811180

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2e.Thm_GlobalTheory_ShFam_sum_rootExp
 -- name    : GlobalTheory.ShFam.sum_rootExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:00.981762+00:00
 -- url     : https://prove2.me/theorems/5b2ecdd4-9af5-5698-8f7a-630a4cd558ab

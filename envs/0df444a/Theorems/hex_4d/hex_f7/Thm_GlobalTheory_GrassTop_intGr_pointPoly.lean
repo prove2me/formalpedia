@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f7.Thm_GlobalTheory_GrassTop_intGr_pointPoly
 -- name    : GlobalTheory.GrassTop.intGr_pointPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:45.59677+00:00
 -- url     : https://prove2.me/theorems/4df7c7c4-5adb-510f-92e6-d2b927765c42

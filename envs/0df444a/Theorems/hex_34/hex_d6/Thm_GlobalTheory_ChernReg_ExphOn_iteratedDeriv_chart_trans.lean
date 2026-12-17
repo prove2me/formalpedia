@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d6.Thm_GlobalTheory_ChernReg_ExphOn_iteratedDeriv_chart_trans
 -- name    : GlobalTheory.ChernReg.ExphOn.iteratedDeriv_chart_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:05.553757+00:00
 -- url     : https://prove2.me/theorems/34d6f5e2-d3ea-57ca-8af9-be28efdd0f8b

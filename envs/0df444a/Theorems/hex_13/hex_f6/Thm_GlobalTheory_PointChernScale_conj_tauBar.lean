@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_f6.Thm_GlobalTheory_PointChernScale_conj_tauBar
 -- name    : GlobalTheory.PointChernScale.conj_tauBar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:28.455566+00:00
 -- url     : https://prove2.me/theorems/13f62738-bd1a-5c20-ae1f-142610c6e72f

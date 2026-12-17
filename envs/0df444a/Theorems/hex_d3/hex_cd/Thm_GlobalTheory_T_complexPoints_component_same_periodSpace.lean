@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_cd.Thm_GlobalTheory_T_complexPoints_component_same_periodSpace
 -- name    : GlobalTheory.T.complexPoints_component_same_periodSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:50:30.689705+00:00
 -- url     : https://prove2.me/theorems/d3cd1403-260c-569b-bf2c-fc51d7eb273a

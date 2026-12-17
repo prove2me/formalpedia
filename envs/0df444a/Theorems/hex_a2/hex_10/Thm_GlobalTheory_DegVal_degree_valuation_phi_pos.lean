@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_10.Thm_GlobalTheory_DegVal_degree_valuation_phi_pos
 -- name    : GlobalTheory.DegVal.degree_valuation_phi_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:07:42.977783+00:00
 -- url     : https://prove2.me/theorems/a21074fc-6691-5b38-95c9-7dc27d97b50a

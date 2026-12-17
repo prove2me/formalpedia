@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bb.Thm_GlobalTheory_T_rationalPhaseThetaSeries_expands_cuspForms_smallField
 -- name    : GlobalTheory.T.rationalPhaseThetaSeries_expands_cuspForms_smallField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:29:58.070562+00:00
 -- url     : https://prove2.me/theorems/9dbb741f-2779-5753-8650-136310e67484

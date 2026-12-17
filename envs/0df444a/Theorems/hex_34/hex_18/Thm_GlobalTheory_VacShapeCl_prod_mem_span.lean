@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_18.Thm_GlobalTheory_VacShapeCl_prod_mem_span
 -- name    : GlobalTheory.VacShapeCl.prod_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:04.158257+00:00
 -- url     : https://prove2.me/theorems/34188305-4a57-5a4f-b3cb-e1413f2606c3

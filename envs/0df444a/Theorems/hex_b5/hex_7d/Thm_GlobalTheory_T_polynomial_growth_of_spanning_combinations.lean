@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7d.Thm_GlobalTheory_T_polynomial_growth_of_spanning_combinations
 -- name    : GlobalTheory.T.polynomial_growth_of_spanning_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:23.118786+00:00
 -- url     : https://prove2.me/theorems/b57d29a3-ead5-54fb-8a75-7c21386d05c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_4b.Thm_GlobalTheory_MumCmp_Uniq_nonempty_isPullDeg_of_isTwist
 -- name    : GlobalTheory.MumCmp.Uniq.nonempty_isPullDeg_of_isTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:00:07.165364+00:00
 -- url     : https://prove2.me/theorems/524b6cf2-a44e-5d71-9936-f5a51f4d8a78

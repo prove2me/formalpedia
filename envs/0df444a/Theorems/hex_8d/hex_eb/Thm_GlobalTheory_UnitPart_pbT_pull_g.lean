@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_eb.Thm_GlobalTheory_UnitPart_pbT_pull_g
 -- name    : GlobalTheory.UnitPart.pbT_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:20.024576+00:00
 -- url     : https://prove2.me/theorems/8debad83-69b5-5220-b112-6dcb53bd0a62

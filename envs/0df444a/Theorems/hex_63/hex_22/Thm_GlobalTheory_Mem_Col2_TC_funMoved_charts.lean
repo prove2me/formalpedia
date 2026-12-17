@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_22.Thm_GlobalTheory_Mem_Col2_TC_funMoved_charts
 -- name    : GlobalTheory.Mem.Col2.TC.funMoved_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:46:55.794516+00:00
 -- url     : https://prove2.me/theorems/6322161d-f3c9-50ca-9f4a-f3d01cb36b77

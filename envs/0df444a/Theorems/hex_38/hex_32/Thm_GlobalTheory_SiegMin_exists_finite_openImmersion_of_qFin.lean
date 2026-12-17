@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_32.Thm_GlobalTheory_SiegMin_exists_finite_openImmersion_of_qFin
 -- name    : GlobalTheory.SiegMin.exists_finite_openImmersion_of_qFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:41:46.358303+00:00
 -- url     : https://prove2.me/theorems/3832e3a0-c73e-581f-bbad-48f0ca7b63ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8e.Thm_GlobalTheory_UPoinc_USpread_endo_id
 -- name    : GlobalTheory.UPoinc.USpread.endo_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:59.144494+00:00
 -- url     : https://prove2.me/theorems/d48e8241-a021-5d8d-9676-a516b6a4f3fe

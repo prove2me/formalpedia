@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_53.Thm_GlobalTheory_VandermondeEmbeddingVanishing_comp_div
 -- name    : GlobalTheory.VandermondeEmbeddingVanishing.comp_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:20.276258+00:00
 -- url     : https://prove2.me/theorems/c953c956-5509-5187-90eb-e5d786451f1f

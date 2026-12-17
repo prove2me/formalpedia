@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_aa.Thm_GlobalTheory_ThetaSquareIntegrable_exists_nrm_ne_zero
 -- name    : GlobalTheory.ThetaSquareIntegrable.exists_nrm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:08.443678+00:00
 -- url     : https://prove2.me/theorems/b3aa3be1-1f1a-5e4d-8933-7914850efcd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ea.Thm_GlobalTheory_T_psi_coordinates_fourthPower_associated
 -- name    : GlobalTheory.T.psi_coordinates_fourthPower_associated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:07.318236+00:00
 -- url     : https://prove2.me/theorems/40eade95-96c0-5e0e-92c0-ed86975192dc

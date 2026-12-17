@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_91.Thm_GlobalTheory_T_chernFormPolyCoeff_reindex_frame
 -- name    : GlobalTheory.T.chernFormPolyCoeff_reindex_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:16.554946+00:00
 -- url     : https://prove2.me/theorems/4391de94-aaba-5224-ac0a-229abcd60d76

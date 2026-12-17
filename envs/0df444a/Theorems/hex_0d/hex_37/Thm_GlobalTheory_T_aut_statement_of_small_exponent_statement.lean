@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_37.Thm_GlobalTheory_T_aut_statement_of_small_exponent_statement
 -- name    : GlobalTheory.T.aut_statement_of_small_exponent_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:55.394481+00:00
 -- url     : https://prove2.me/theorems/0d3717c9-9417-5c37-ac2a-b600566004f7

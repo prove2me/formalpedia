@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_a1.Thm_GlobalTheory_T_exists_finite_basis_tangentModule_smooth_commGroupScheme
 -- name    : GlobalTheory.T.exists_finite_basis_tangentModule_smooth_commGroupScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:49.982034+00:00
 -- url     : https://prove2.me/theorems/68a176ae-f06b-5782-a879-9fdfe05012cb

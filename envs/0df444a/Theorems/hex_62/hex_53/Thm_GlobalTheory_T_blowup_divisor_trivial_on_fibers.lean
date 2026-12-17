@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_53.Thm_GlobalTheory_T_blowup_divisor_trivial_on_fibers
 -- name    : GlobalTheory.T.blowup_divisor_trivial_on_fibers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:07.087621+00:00
 -- url     : https://prove2.me/theorems/62533c22-d325-547b-af15-7e75083dcc60

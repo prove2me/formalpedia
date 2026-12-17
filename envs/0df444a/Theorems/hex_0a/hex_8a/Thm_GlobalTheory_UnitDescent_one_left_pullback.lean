@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_8a.Thm_GlobalTheory_UnitDescent_one_left_pullback
 -- name    : GlobalTheory.UnitDescent.one_left_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:12.310661+00:00
 -- url     : https://prove2.me/theorems/0a8a99bb-0cd1-52d7-856b-de09aa6513e5

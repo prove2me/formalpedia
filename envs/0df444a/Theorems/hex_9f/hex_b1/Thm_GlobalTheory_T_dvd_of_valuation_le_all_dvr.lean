@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b1.Thm_GlobalTheory_T_dvd_of_valuation_le_all_dvr
 -- name    : GlobalTheory.T.dvd_of_valuation_le_all_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:38.415488+00:00
 -- url     : https://prove2.me/theorems/9fb1005c-450e-54ea-a715-dc0b4f8ee9e1

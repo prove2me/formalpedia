@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_9f.Thm_GlobalTheory_WeilCondUnif_splitPlace_polarisationDatum_inv_integral
 -- name    : GlobalTheory.WeilCondUnif.splitPlace_polarisationDatum_inv_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:44.13675+00:00
 -- url     : https://prove2.me/theorems/059fb487-7501-5efe-8583-7b4d3f4e70ed

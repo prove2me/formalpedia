@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_33.Thm_GlobalTheory_TorRef_isCone_posPart_iff
 -- name    : GlobalTheory.TorRef.isCone_posPart_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:49:35.742145+00:00
 -- url     : https://prove2.me/theorems/443305b3-bdfa-5ad2-86cf-254301834c5c

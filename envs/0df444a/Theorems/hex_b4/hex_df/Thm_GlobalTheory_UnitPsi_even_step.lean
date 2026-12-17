@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_df.Thm_GlobalTheory_UnitPsi_even_step
 -- name    : GlobalTheory.UnitPsi.even_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:24.848432+00:00
 -- url     : https://prove2.me/theorems/b4df5a1f-084e-585e-860d-3038b4b483e8

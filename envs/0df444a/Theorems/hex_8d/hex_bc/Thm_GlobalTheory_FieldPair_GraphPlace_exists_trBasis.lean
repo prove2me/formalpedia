@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bc.Thm_GlobalTheory_FieldPair_GraphPlace_exists_trBasis
 -- name    : GlobalTheory.FieldPair.GraphPlace.exists_trBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:29.318311+00:00
 -- url     : https://prove2.me/theorems/8dbcf398-c668-5c03-b877-c2a08dc4418e

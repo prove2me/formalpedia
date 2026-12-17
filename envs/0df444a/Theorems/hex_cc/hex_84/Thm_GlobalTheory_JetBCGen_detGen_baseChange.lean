@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_84.Thm_GlobalTheory_JetBCGen_detGen_baseChange
 -- name    : GlobalTheory.JetBCGen.detGen_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:08:02.995175+00:00
 -- url     : https://prove2.me/theorems/cc8458a8-06e0-5d1f-ba4a-db6f35bd9143

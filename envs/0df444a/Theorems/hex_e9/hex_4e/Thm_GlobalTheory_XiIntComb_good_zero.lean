@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_4e.Thm_GlobalTheory_XiIntComb_good_zero
 -- name    : GlobalTheory.XiIntComb.good_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:43.687855+00:00
 -- url     : https://prove2.me/theorems/e94eba8c-5575-5490-9559-5b9fb2ca4d18

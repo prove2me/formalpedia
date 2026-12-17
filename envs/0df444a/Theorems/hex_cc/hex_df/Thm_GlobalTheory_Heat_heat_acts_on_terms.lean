@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_df.Thm_GlobalTheory_Heat_heat_acts_on_terms
 -- name    : GlobalTheory.Heat.heat_acts_on_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:00.057657+00:00
 -- url     : https://prove2.me/theorems/ccdffb26-4e23-5563-9d36-3d42fa61abba

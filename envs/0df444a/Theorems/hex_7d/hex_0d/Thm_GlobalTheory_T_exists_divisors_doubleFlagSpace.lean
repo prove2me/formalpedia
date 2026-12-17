@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_0d.Thm_GlobalTheory_T_exists_divisors_doubleFlagSpace
 -- name    : GlobalTheory.T.exists_divisors_doubleFlagSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:58.890568+00:00
 -- url     : https://prove2.me/theorems/7d0d4762-12d3-542f-9a67-f3fc91b83b0a

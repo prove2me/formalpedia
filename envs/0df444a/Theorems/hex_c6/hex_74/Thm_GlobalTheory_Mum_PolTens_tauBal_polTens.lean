@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_74.Thm_GlobalTheory_Mum_PolTens_tauBal_polTens
 -- name    : GlobalTheory.Mum.PolTens.tauBal_polTens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:48:01.306499+00:00
 -- url     : https://prove2.me/theorems/c6748277-9c31-5dee-8d65-cbd7295d1bfc

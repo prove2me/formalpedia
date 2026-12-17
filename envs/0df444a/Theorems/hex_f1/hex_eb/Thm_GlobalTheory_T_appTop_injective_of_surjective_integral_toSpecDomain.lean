@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_eb.Thm_GlobalTheory_T_appTop_injective_of_surjective_integral_toSpecDomain
 -- name    : GlobalTheory.T.appTop_injective_of_surjective_integral_toSpecDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:45.29256+00:00
 -- url     : https://prove2.me/theorems/f1eb8f3a-9f9e-56bb-9850-d940163984c0

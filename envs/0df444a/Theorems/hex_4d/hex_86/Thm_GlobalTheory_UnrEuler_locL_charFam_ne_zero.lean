@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_86.Thm_GlobalTheory_UnrEuler_locL_charFam_ne_zero
 -- name    : GlobalTheory.UnrEuler.locL_charFam_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:44.813896+00:00
 -- url     : https://prove2.me/theorems/4d867b34-385a-5064-9b99-c1d246d490fd

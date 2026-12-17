@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_72.Thm_GlobalTheory_ResW_isUnitarisable_of_isLocComp_cusp
 -- name    : GlobalTheory.ResW.isUnitarisable_of_isLocComp_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:08.219954+00:00
 -- url     : https://prove2.me/theorems/b172b38b-c6fe-525f-aa32-c723a61f7fb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2a.Thm_GlobalTheory_ConvThetaNe_int_eq
 -- name    : GlobalTheory.ConvThetaNe.int_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:56.960208+00:00
 -- url     : https://prove2.me/theorems/292a0581-988a-5e83-be4f-4c3dab2bb3eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5b.Thm_GlobalTheory_UMin_ThBdl_locSec_eq_of_genIs
 -- name    : GlobalTheory.UMin.ThBdl.locSec_eq_of_genIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:52.760298+00:00
 -- url     : https://prove2.me/theorems/8a5bd8b3-aef6-57ac-961b-8592048bee30

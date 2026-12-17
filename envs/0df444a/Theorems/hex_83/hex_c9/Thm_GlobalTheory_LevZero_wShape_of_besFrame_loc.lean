@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_c9.Thm_GlobalTheory_LevZero_wShape_of_besFrame_loc
 -- name    : GlobalTheory.LevZero.wShape_of_besFrame_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:42:03.632222+00:00
 -- url     : https://prove2.me/theorems/83c960cd-365e-5913-9f3c-9116935aca9e

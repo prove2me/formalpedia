@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_65.Thm_GlobalTheory_T_abelianPart_section_sq_eq_of_thickening_points
 -- name    : GlobalTheory.T.abelianPart_section_sq_eq_of_thickening_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:46.472219+00:00
 -- url     : https://prove2.me/theorems/7165e1d1-c16c-53d8-b2a5-e944127bb1f8

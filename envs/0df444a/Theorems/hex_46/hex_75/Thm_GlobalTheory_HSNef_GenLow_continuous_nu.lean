@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_75.Thm_GlobalTheory_HSNef_GenLow_continuous_nu
 -- name    : GlobalTheory.HSNef.GenLow.continuous_nu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:43:55.055438+00:00
 -- url     : https://prove2.me/theorems/467549f8-d35e-5739-93ab-a31c0dcfd2e4

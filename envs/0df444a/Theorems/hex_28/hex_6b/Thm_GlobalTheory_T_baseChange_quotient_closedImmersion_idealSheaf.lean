@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6b.Thm_GlobalTheory_T_baseChange_quotient_closedImmersion_idealSheaf
 -- name    : GlobalTheory.T.baseChange_quotient_closedImmersion_idealSheaf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:20.738481+00:00
 -- url     : https://prove2.me/theorems/286ba0ef-8866-5088-a5ff-006c7355a4f0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_00.Thm_GlobalTheory_T_exp_coord_bound_local
 -- name    : GlobalTheory.T.exp_coord_bound_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:23.964485+00:00
 -- url     : https://prove2.me/theorems/cf003efb-5fe6-59fb-a70b-f977e6c34e17

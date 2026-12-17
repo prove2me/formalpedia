@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_33.Thm_GlobalTheory_T_integral_model_level_p_power
 -- name    : GlobalTheory.T.integral_model_level_p_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:49.501703+00:00
 -- url     : https://prove2.me/theorems/ad33cf5b-fc39-54c7-8465-5a1cb9945011

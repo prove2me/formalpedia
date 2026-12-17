@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_48.Thm_GlobalTheory_TChart_Taut_isRegularLocalRing_and_isRelParam
 -- name    : GlobalTheory.TChart.Taut.isRegularLocalRing_and_isRelParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:15:15.561138+00:00
 -- url     : https://prove2.me/theorems/76488ba9-10bd-5b47-a9d2-30445136538c

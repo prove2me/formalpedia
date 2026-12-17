@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_15.Thm_GlobalTheory_XTermBoundQ_finsupp
 -- name    : GlobalTheory.XTermBoundQ.finsupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:37.548147+00:00
 -- url     : https://prove2.me/theorems/7915500d-2b66-5551-b7a7-44ba691a952b

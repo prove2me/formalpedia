@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_d7.Thm_GlobalTheory_ClosedFibreDvd_germ_dvd_of_expT_dvd
 -- name    : GlobalTheory.ClosedFibreDvd.germ_dvd_of_expT_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:38:11.24472+00:00
 -- url     : https://prove2.me/theorems/0ad7ead4-d567-5c28-ada4-ac4ce054f445

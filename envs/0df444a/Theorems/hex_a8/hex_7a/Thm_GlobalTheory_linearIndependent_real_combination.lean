@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7a.Thm_GlobalTheory_linearIndependent_real_combination
 -- name    : GlobalTheory.linearIndependent_real_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:18.781697+00:00
 -- url     : https://prove2.me/theorems/a87a8c8a-0549-5d73-af35-c9d5fe2f528e

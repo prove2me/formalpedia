@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_41.Thm_GlobalTheory_FinPartAt_exists_mul
 -- name    : GlobalTheory.FinPartAt.exists_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:35.568558+00:00
 -- url     : https://prove2.me/theorems/c541b7a9-fbbc-50a5-961a-ad8f349c9626

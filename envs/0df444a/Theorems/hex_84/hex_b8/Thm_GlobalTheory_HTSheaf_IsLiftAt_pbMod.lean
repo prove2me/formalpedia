@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b8.Thm_GlobalTheory_HTSheaf_IsLiftAt_pbMod
 -- name    : GlobalTheory.HTSheaf.IsLiftAt.pbMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:49:47.780518+00:00
 -- url     : https://prove2.me/theorems/84b8ebfd-6fa4-5f6e-9906-986e98d4f620

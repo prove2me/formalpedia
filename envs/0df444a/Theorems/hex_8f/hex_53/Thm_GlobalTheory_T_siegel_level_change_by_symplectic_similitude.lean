@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_53.Thm_GlobalTheory_T_siegel_level_change_by_symplectic_similitude
 -- name    : GlobalTheory.T.siegel_level_change_by_symplectic_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:21.201168+00:00
 -- url     : https://prove2.me/theorems/8f53bff6-9088-5f70-a4e1-997adbcd6cd2

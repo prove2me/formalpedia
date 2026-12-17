@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_95.Thm_GlobalTheory_ShFam_presents_pullDiv
 -- name    : GlobalTheory.ShFam.presents_pullDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:39.874786+00:00
 -- url     : https://prove2.me/theorems/d2951e44-c512-56bc-8cb6-b8272b3a93f1

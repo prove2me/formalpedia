@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6b.Thm_GlobalTheory_im_dot_mulVec_star_zsmul_left
 -- name    : GlobalTheory.im_dot_mulVec_star_zsmul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:11.826625+00:00
 -- url     : https://prove2.me/theorems/ea6b9172-b628-5adb-8bf8-e5e08daaddae

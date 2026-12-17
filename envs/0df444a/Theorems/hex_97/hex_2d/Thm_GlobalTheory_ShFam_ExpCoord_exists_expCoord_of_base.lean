@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2d.Thm_GlobalTheory_ShFam_ExpCoord_exists_expCoord_of_base
 -- name    : GlobalTheory.ShFam.ExpCoord.exists_expCoord_of_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:48:23.200117+00:00
 -- url     : https://prove2.me/theorems/972d11ad-5c98-5d6f-a1ca-155c295323af

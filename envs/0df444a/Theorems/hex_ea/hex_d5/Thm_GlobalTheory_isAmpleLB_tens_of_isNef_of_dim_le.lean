@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d5.Thm_GlobalTheory_isAmpleLB_tens_of_isNef_of_dim_le
 -- name    : GlobalTheory.isAmpleLB_tens_of_isNef_of_dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:34.559864+00:00
 -- url     : https://prove2.me/theorems/ead5f24d-2946-5dd4-9d5c-9d9fbb0d0b8f

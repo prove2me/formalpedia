@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_1b.Thm_GlobalTheory_BiextPairing_weilIs_of_hecke_lbPow
 -- name    : GlobalTheory.BiextPairing.weilIs_of_hecke_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:55.298923+00:00
 -- url     : https://prove2.me/theorems/161b5d11-17ff-57e2-bc3c-da35faf87286

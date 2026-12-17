@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_97.Thm_GlobalTheory_LKGeo_GammaUniq_map_mem
 -- name    : GlobalTheory.LKGeo.GammaUniq.map_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:42:42.223909+00:00
 -- url     : https://prove2.me/theorems/039777c9-e957-513e-84af-2ee48f97c831

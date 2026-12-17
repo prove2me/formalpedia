@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b9.Thm_GlobalTheory_UPoinc_USum_IsGenLab_weil_conj
 -- name    : GlobalTheory.UPoinc.USum.IsGenLab.weil_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:36.296235+00:00
 -- url     : https://prove2.me/theorems/6db97a18-6cdc-57a8-8c45-b675f24e7906

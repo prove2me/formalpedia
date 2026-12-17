@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_01.Thm_GlobalTheory_T_cubicalStructure_square_transport
 -- name    : GlobalTheory.T.cubicalStructure_square_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:28.184337+00:00
 -- url     : https://prove2.me/theorems/c7016703-fda6-574d-862d-a47ab2275d64

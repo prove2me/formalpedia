@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_c2.Thm_GlobalTheory_VacTriv_one_suppSplit
 -- name    : GlobalTheory.VacTriv.one_suppSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:33.24312+00:00
 -- url     : https://prove2.me/theorems/95c2f054-4f93-591e-9503-c03d405e82a3

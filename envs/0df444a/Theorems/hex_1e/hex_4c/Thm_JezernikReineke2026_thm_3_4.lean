@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_4c.Thm_JezernikReineke2026_thm_3_4
 -- name    : JezernikReineke2026.thm_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-10T02:56:36.777312+00:00
 -- url     : https://prove2.me/theorems/1e4c5240-0f5d-5d62-84bb-4bb73659976a

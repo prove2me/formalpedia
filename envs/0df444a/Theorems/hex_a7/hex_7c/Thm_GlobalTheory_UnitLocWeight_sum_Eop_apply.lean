@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_7c.Thm_GlobalTheory_UnitLocWeight_sum_Eop_apply
 -- name    : GlobalTheory.UnitLocWeight.sum_Eop_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:35.666844+00:00
 -- url     : https://prove2.me/theorems/a77c87eb-d3c8-5113-8f58-df41a3fd49d0

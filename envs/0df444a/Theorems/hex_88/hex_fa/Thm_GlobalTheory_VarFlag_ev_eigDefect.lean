@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_fa.Thm_GlobalTheory_VarFlag_ev_eigDefect
 -- name    : GlobalTheory.VarFlag.ev_eigDefect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:14:45.94836+00:00
 -- url     : https://prove2.me/theorems/88fa2e2b-8634-5eef-bfb8-3dd043b65bc0

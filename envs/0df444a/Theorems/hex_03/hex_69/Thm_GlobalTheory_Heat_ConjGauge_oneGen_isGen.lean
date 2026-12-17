@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_69.Thm_GlobalTheory_Heat_ConjGauge_oneGen_isGen
 -- name    : GlobalTheory.Heat.ConjGauge.oneGen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:49.591471+00:00
 -- url     : https://prove2.me/theorems/03693570-0594-5097-a135-601bb0447edd

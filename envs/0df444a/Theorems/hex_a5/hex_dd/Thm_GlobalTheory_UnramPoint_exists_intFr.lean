@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_dd.Thm_GlobalTheory_UnramPoint_exists_intFr
 -- name    : GlobalTheory.UnramPoint.exists_intFr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:57.67397+00:00
 -- url     : https://prove2.me/theorems/a5dd8cb4-2d3d-5b2c-8129-4c5d5ac8307a

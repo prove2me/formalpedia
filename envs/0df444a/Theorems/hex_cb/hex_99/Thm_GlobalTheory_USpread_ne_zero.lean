@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_99.Thm_GlobalTheory_USpread_ne_zero
 -- name    : GlobalTheory.USpread.ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:15.828932+00:00
 -- url     : https://prove2.me/theorems/cb993979-4564-531e-98d7-f48291d97aaf

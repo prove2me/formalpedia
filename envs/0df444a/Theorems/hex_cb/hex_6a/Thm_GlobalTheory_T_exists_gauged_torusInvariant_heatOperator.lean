@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6a.Thm_GlobalTheory_T_exists_gauged_torusInvariant_heatOperator
 -- name    : GlobalTheory.T.exists_gauged_torusInvariant_heatOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:03.917211+00:00
 -- url     : https://prove2.me/theorems/cb6acdd1-e0e4-5a8f-8b1b-140ef50ebbac

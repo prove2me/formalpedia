@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_42.Thm_GlobalTheory_TopVal_OneForm_exists_frm_isRes_recVal
 -- name    : GlobalTheory.TopVal.OneForm.exists_frm_isRes_recVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:35.732251+00:00
 -- url     : https://prove2.me/theorems/c3423e1d-6894-5258-a4f3-e25c4e1d5ea1

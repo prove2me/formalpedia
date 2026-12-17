@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3d.Thm_GlobalTheory_T_discrepancy_eq_formOrder_sub_weighted_coordOrders
 -- name    : GlobalTheory.T.discrepancy_eq_formOrder_sub_weighted_coordOrders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:00.833115+00:00
 -- url     : https://prove2.me/theorems/903dc2f2-1624-54df-a6fd-825950d54451

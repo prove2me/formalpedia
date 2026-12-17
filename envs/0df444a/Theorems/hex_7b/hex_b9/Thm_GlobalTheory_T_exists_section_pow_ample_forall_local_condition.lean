@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b9.Thm_GlobalTheory_T_exists_section_pow_ample_forall_local_condition
 -- name    : GlobalTheory.T.exists_section_pow_ample_forall_local_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:29:54.83067+00:00
 -- url     : https://prove2.me/theorems/7bb92359-3f8c-5bb5-9f02-42c664c2df9a

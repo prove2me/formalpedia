@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_11.Thm_GlobalTheory_PointFormSign_chernTop_pointPoly_nonneg
 -- name    : GlobalTheory.PointFormSign.chernTop_pointPoly_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:56.509699+00:00
 -- url     : https://prove2.me/theorems/2311cbc6-30f8-5298-8b7f-6e7fef78c29c

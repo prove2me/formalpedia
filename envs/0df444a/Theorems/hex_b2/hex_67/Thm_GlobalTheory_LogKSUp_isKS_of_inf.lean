@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_67.Thm_GlobalTheory_LogKSUp_isKS_of_inf
 -- name    : GlobalTheory.LogKSUp.isKS_of_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:12.450764+00:00
 -- url     : https://prove2.me/theorems/b2678ae0-2340-5298-b3cd-6a46cfd2a0c5

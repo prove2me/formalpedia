@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_77.Thm_GlobalTheory_T_cuspidalLetter_centralExponent_properties
 -- name    : GlobalTheory.T.cuspidalLetter_centralExponent_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:09:09.932301+00:00
 -- url     : https://prove2.me/theorems/7d771d2c-51a8-50f5-85ef-c43bb0c84d7d

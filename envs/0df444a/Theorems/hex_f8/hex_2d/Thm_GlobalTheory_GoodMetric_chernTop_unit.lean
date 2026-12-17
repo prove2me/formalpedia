@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2d.Thm_GlobalTheory_GoodMetric_chernTop_unit
 -- name    : GlobalTheory.GoodMetric.chernTop_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:35.283169+00:00
 -- url     : https://prove2.me/theorems/f82d35ea-c894-580a-9224-bda6dd830e04

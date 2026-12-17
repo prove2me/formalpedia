@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_31.Thm_GlobalTheory_UnramCharPow_charVal_pow_unit
 -- name    : GlobalTheory.UnramCharPow.charVal_pow_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:05.894348+00:00
 -- url     : https://prove2.me/theorems/9a311ad7-ef67-5101-80a6-f6f37bb4eb0e

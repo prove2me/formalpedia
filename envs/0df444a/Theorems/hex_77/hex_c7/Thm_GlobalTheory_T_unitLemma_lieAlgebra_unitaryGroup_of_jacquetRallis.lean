@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c7.Thm_GlobalTheory_T_unitLemma_lieAlgebra_unitaryGroup_of_jacquetRallis
 -- name    : GlobalTheory.T.unitLemma_lieAlgebra_unitaryGroup_of_jacquetRallis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:10.050887+00:00
 -- url     : https://prove2.me/theorems/77c7201f-d66a-54ce-90a2-9e6963f5fc6c

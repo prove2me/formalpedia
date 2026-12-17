@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b6.Thm_GlobalTheory_TopLevQ_mem_levS_top_iff_alt
 -- name    : GlobalTheory.TopLevQ.mem_levS_top_iff_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:03.025151+00:00
 -- url     : https://prove2.me/theorems/2fb68377-cef1-50ba-9692-fe8e8aca7e13

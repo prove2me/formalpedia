@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_4c.Thm_GlobalTheory_T_exists_common_int_kernel_psd_block_not_posDef
 -- name    : GlobalTheory.T.exists_common_int_kernel_psd_block_not_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:43.27269+00:00
 -- url     : https://prove2.me/theorems/f24c6bc9-aff5-5339-b61b-6985e74067cc

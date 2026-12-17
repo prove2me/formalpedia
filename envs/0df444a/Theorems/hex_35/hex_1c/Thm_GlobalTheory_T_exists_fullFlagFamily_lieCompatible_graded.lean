@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_1c.Thm_GlobalTheory_T_exists_fullFlagFamily_lieCompatible_graded
 -- name    : GlobalTheory.T.exists_fullFlagFamily_lieCompatible_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:53:47.422134+00:00
 -- url     : https://prove2.me/theorems/351cbbf7-eba1-5d42-979c-804ab6b2c466

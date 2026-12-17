@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_48.Thm_GlobalTheory_FlagChain_exists_common
 -- name    : GlobalTheory.FlagChain.exists_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:50:30.557586+00:00
 -- url     : https://prove2.me/theorems/bc482dd0-3837-5c40-b979-166063d23271

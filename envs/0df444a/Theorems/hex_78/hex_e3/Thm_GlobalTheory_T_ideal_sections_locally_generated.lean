@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e3.Thm_GlobalTheory_T_ideal_sections_locally_generated
 -- name    : GlobalTheory.T.ideal_sections_locally_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:43.149575+00:00
 -- url     : https://prove2.me/theorems/78e367a0-f438-5eac-ab25-7ff411c4b1d3

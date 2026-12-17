@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_45.Thm_GlobalTheory_NefStep_curveTest_LL_stepEx
 -- name    : GlobalTheory.NefStep.curveTest_LL_stepEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:46.324127+00:00
 -- url     : https://prove2.me/theorems/9945791a-2d70-5767-8d02-55f03ffa3f72

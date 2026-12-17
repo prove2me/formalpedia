@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_47.Thm_GlobalTheory_UPoinc_KerAb_ker_mem_and_subset_abLocus
 -- name    : GlobalTheory.UPoinc.KerAb.ker_mem_and_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:13.925508+00:00
 -- url     : https://prove2.me/theorems/b1479971-805e-5bee-a4cb-2b617c5caf50

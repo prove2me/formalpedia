@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_20.Thm_GlobalTheory_T_data_nonvanishing_all_members
 -- name    : GlobalTheory.T.data_nonvanishing_all_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:02:59.972603+00:00
 -- url     : https://prove2.me/theorems/4d20b1f7-e130-5d79-a38d-4de03584087e

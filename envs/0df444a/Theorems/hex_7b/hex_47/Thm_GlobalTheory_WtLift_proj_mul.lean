@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_47.Thm_GlobalTheory_WtLift_proj_mul
 -- name    : GlobalTheory.WtLift.proj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:53.459708+00:00
 -- url     : https://prove2.me/theorems/7b47dbab-7fec-5ef7-8fc2-0b985d8f0997

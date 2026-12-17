@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_34.Thm_GlobalTheory_T_uniformisation_bundle_genericFibre_descent
 -- name    : GlobalTheory.T.uniformisation_bundle_genericFibre_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:11.693708+00:00
 -- url     : https://prove2.me/theorems/ac344b17-2455-5d98-ba64-9b82bd8b3483

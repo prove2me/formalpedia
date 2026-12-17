@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_77.Thm_GlobalTheory_T_lift_restriction_bijective_low_degrees
 -- name    : GlobalTheory.T.lift_restriction_bijective_low_degrees
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:41.877156+00:00
 -- url     : https://prove2.me/theorems/b5770598-21de-5559-815f-419b3ff91d08
