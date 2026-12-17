@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_26.Thm_GlobalTheory_ConjGen_cf_one_of
 -- name    : GlobalTheory.ConjGen.cf_one_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:22.353748+00:00
 -- url     : https://prove2.me/theorems/e0267765-193c-54f0-876c-2b352bcff0eb

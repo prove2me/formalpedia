@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6a.Thm_GlobalTheory_T_pre_model_chart_values
 -- name    : GlobalTheory.T.pre_model_chart_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:11.177198+00:00
 -- url     : https://prove2.me/theorems/ba6aee15-8271-5755-ae71-33dab8b1e537

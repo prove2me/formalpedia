@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b8.Thm_GlobalTheory_FlagEmb_tie_glue
 -- name    : GlobalTheory.FlagEmb.tie_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:19:59.401753+00:00
 -- url     : https://prove2.me/theorems/02b848cb-9d95-5b7c-bab2-9cddb55966fc

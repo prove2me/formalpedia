@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bf.Thm_GlobalTheory_MumCmp_TranslC_c_correspond
 -- name    : GlobalTheory.MumCmp.TranslC.c_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:48:29.859645+00:00
 -- url     : https://prove2.me/theorems/30bf93fb-6c84-5fed-a2de-fba3d8e8caad

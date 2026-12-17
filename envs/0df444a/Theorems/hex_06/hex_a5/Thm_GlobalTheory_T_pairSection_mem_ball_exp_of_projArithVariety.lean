@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a5.Thm_GlobalTheory_T_pairSection_mem_ball_exp_of_projArithVariety
 -- name    : GlobalTheory.T.pairSection_mem_ball_exp_of_projArithVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:05.132484+00:00
 -- url     : https://prove2.me/theorems/06a55f10-5882-54ef-8507-ee4a7f7b6dc6

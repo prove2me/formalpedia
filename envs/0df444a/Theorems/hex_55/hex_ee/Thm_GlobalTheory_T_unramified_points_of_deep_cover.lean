@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ee.Thm_GlobalTheory_T_unramified_points_of_deep_cover
 -- name    : GlobalTheory.T.unramified_points_of_deep_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:04.842642+00:00
 -- url     : https://prove2.me/theorems/55ee8dce-2fc6-50fc-93b1-52ca0715ad90

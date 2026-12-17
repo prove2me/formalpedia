@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ca.Thm_GlobalTheory_ArInt_chInt_logSq_unit_eq_zero
 -- name    : GlobalTheory.ArInt.chInt_logSq_unit_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:02.322406+00:00
 -- url     : https://prove2.me/theorems/edcae2d5-224a-56bd-b488-27f7fbee5ead

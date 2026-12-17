@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bc.Thm_GlobalTheory_T_archTranslatedSqrtWeightedFun_good_mirabolicTop
 -- name    : GlobalTheory.T.archTranslatedSqrtWeightedFun_good_mirabolicTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:58.105589+00:00
 -- url     : https://prove2.me/theorems/a1bcdb61-8d84-55b7-9f59-8a9e3f50241b

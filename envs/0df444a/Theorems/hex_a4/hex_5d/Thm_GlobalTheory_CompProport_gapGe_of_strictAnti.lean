@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5d.Thm_GlobalTheory_CompProport_gapGe_of_strictAnti
 -- name    : GlobalTheory.CompProport.gapGe_of_strictAnti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:21.445433+00:00
 -- url     : https://prove2.me/theorems/a45d61ed-72f0-5316-9101-89e4353561a3

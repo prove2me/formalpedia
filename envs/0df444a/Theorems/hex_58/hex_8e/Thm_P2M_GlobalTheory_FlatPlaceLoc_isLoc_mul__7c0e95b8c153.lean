@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8e.Thm_P2M_GlobalTheory_FlatPlaceLoc_isLoc_mul__7c0e95b8c153
 -- name    : P2M_GlobalTheory_FlatPlaceLoc_isLoc_mul__7c0e95b8c153
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:15:56.598128+00:00
 -- url     : https://prove2.me/theorems/588e4853-60ce-5078-8866-43f9b2a7fe7a

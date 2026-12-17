@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_69.Thm_GlobalTheory_KeySecRel_locSec_eq_germ_mul
 -- name    : GlobalTheory.KeySecRel.locSec_eq_germ_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:44.488656+00:00
 -- url     : https://prove2.me/theorems/dd6965ba-280e-5082-bb45-3bf22b5d60f2

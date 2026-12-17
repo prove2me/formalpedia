@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_d3.Thm_GlobalTheory_CosDep_cosVec_dep
 -- name    : GlobalTheory.CosDep.cosVec_dep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:00:30.439322+00:00
 -- url     : https://prove2.me/theorems/10d3b075-be21-5ebb-8969-189d9b3dbcae

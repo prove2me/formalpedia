@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_c9.Thm_GlobalTheory_TwistFlat_flat_local
 -- name    : GlobalTheory.TwistFlat.flat_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:55.662858+00:00
 -- url     : https://prove2.me/theorems/2ec93c6c-fb01-56b6-9d25-43a1acdca482

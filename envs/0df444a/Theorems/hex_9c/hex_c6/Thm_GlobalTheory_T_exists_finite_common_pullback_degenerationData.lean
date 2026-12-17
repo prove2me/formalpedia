@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_c6.Thm_GlobalTheory_T_exists_finite_common_pullback_degenerationData
 -- name    : GlobalTheory.T.exists_finite_common_pullback_degenerationData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:29.603895+00:00
 -- url     : https://prove2.me/theorems/9cc6b472-d2be-5be0-8c2c-6c4b6a1395b5

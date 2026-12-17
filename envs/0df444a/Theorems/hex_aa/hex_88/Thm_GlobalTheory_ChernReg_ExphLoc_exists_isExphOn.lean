@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_88.Thm_GlobalTheory_ChernReg_ExphLoc_exists_isExphOn
 -- name    : GlobalTheory.ChernReg.ExphLoc.exists_isExphOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:55:16.587509+00:00
 -- url     : https://prove2.me/theorems/aa88780a-1783-5f07-b150-7eb506a23674

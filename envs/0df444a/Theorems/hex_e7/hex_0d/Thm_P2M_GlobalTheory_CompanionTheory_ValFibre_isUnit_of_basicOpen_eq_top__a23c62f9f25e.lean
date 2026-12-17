@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0d.Thm_P2M_GlobalTheory_CompanionTheory_ValFibre_isUnit_of_basicOpen_eq_top__a23c62f9f25e
 -- name    : P2M_GlobalTheory_CompanionTheory_ValFibre_isUnit_of_basicOpen_eq_top__a23c62f9f25e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:15:02.447949+00:00
 -- url     : https://prove2.me/theorems/e70d40f9-0b8f-5cd1-84c8-6d8c6665cc9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_33.Thm_GlobalTheory_T_exists_chart_of_open_immersion_image
 -- name    : GlobalTheory.T.exists_chart_of_open_immersion_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:03.847858+00:00
 -- url     : https://prove2.me/theorems/1b3383f1-7531-5999-b7b6-3cb9a1f8608f

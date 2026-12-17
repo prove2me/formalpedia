@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_55.Thm_GlobalTheory_Vert_Flag_nonempty_of_isFrame_top
 -- name    : GlobalTheory.Vert.Flag.nonempty_of_isFrame_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:59.005111+00:00
 -- url     : https://prove2.me/theorems/d855b64a-7095-5dfe-a6fe-497b18068cbf

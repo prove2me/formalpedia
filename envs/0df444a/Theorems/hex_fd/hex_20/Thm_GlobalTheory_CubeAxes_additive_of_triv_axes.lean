@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_20.Thm_GlobalTheory_CubeAxes_additive_of_triv_axes
 -- name    : GlobalTheory.CubeAxes.additive_of_triv_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:04.847239+00:00
 -- url     : https://prove2.me/theorems/fd20f537-aa94-5069-aa06-ca88977398be

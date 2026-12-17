@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_63.Thm_GlobalTheory_T_chartFrames_mul_adele_at_badPrime
 -- name    : GlobalTheory.T.chartFrames_mul_adele_at_badPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:29.359571+00:00
 -- url     : https://prove2.me/theorems/ea6379b3-e8be-5b1a-b169-5858eaf60172

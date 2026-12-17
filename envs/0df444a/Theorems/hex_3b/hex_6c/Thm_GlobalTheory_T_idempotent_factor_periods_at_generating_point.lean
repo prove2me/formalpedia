@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6c.Thm_GlobalTheory_T_idempotent_factor_periods_at_generating_point
 -- name    : GlobalTheory.T.idempotent_factor_periods_at_generating_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:33.759659+00:00
 -- url     : https://prove2.me/theorems/3b6ceb34-ffa8-5daa-ac6f-363c75451e97

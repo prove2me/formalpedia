@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a6.Thm_MainStatements_Tam_A_up_core
 -- name    : MainStatements.Tam.A.up_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T05:53:07.826154+00:00
 -- url     : https://prove2.me/theorems/6fa6a568-3423-560c-ac3d-ff6256f7c30c

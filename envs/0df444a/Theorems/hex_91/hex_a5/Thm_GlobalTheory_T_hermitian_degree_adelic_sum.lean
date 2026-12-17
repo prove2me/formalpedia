@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a5.Thm_GlobalTheory_T_hermitian_degree_adelic_sum
 -- name    : GlobalTheory.T.hermitian_degree_adelic_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:12.140483+00:00
 -- url     : https://prove2.me/theorems/91a51b55-2068-5466-a0ad-7c685a630724

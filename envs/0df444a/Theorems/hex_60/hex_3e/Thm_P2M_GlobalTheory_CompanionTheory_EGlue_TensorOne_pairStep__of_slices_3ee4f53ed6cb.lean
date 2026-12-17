@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_3e.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_pairStep__of_slices_3ee4f53ed6cb
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_TensorOne_pairStep__of_slices_3ee4f53ed6cb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:08:51.725071+00:00
 -- url     : https://prove2.me/theorems/603e07f7-f353-5011-bd17-ec6ff6b657b1

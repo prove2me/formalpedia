@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2e.Thm_GlobalTheory_T_torsion_group_open_immersion_lift
 -- name    : GlobalTheory.T.torsion_group_open_immersion_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:45.570429+00:00
 -- url     : https://prove2.me/theorems/032e9c1d-424b-58c9-88ba-5be59eb5f2c8

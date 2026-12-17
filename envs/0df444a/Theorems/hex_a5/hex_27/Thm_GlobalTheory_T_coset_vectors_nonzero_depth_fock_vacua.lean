@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_27.Thm_GlobalTheory_T_coset_vectors_nonzero_depth_fock_vacua
 -- name    : GlobalTheory.T.coset_vectors_nonzero_depth_fock_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:27.770894+00:00
 -- url     : https://prove2.me/theorems/a5273711-c705-57f4-9d60-83bea5c0614e

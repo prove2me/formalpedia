@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_97.Thm_GlobalTheory_T_exists_flagCell_containing_framed_point
 -- name    : GlobalTheory.T.exists_flagCell_containing_framed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:56:40.668435+00:00
 -- url     : https://prove2.me/theorems/fc97aaea-8277-5b7a-9b3c-1a519e7023cd

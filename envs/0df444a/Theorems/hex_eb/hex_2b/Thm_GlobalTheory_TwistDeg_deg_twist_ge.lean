@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2b.Thm_GlobalTheory_TwistDeg_deg_twist_ge
 -- name    : GlobalTheory.TwistDeg.deg_twist_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:06.584772+00:00
 -- url     : https://prove2.me/theorems/eb2bec54-d0bf-5189-ace8-2b29e5e2c0fb

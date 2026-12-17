@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e6.Thm_GlobalTheory_GeomConnDesc_preconnectedSpace_of_finGen
 -- name    : GlobalTheory.GeomConnDesc.preconnectedSpace_of_finGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:59.992684+00:00
 -- url     : https://prove2.me/theorems/e6e687bb-c877-5d2e-8183-e45cebae8593

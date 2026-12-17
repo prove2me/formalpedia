@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_83.Thm_P2M_GlobalTheory_FlatPlace_BesP__fe4b9ce904bf
 -- name    : P2M_GlobalTheory_FlatPlace_BesP__fe4b9ce904bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:23.590118+00:00
 -- url     : https://prove2.me/theorems/83834b3d-87c9-5114-bed6-d79173df3278

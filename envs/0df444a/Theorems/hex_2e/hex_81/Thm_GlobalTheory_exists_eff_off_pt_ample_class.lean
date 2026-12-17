@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_81.Thm_GlobalTheory_exists_eff_off_pt_ample_class
 -- name    : GlobalTheory.exists_eff_off_pt_ample_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:25.815592+00:00
 -- url     : https://prove2.me/theorems/2e819449-337f-5828-8442-4263741a5e6b

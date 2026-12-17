@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_4c.Thm_GlobalTheory_TorusLieCoord_valA_injective
 -- name    : GlobalTheory.TorusLieCoord.valA_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:17.871909+00:00
 -- url     : https://prove2.me/theorems/264cd6d9-e9c9-532c-ac53-0d904d18a393

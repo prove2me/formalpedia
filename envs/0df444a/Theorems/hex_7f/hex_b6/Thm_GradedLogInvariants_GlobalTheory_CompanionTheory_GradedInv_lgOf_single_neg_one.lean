@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b6.Thm_GradedLogInvariants_GlobalTheory_CompanionTheory_GradedInv_lgOf_single_neg_one
 -- name    : GradedLogInvariants.GlobalTheory.CompanionTheory.GradedInv.lgOf_single_neg_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:32.057798+00:00
 -- url     : https://prove2.me/theorems/7fb68ac1-764b-5e1b-98aa-f00822f53077

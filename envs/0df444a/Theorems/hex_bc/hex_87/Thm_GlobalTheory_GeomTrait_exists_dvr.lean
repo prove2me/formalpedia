@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_87.Thm_GlobalTheory_GeomTrait_exists_dvr
 -- name    : GlobalTheory.GeomTrait.exists_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:42.627588+00:00
 -- url     : https://prove2.me/theorems/bc87ee05-a8fb-5d74-8b8a-b1633146bbe7

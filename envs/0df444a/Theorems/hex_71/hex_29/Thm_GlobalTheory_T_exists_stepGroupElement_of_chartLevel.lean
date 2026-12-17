@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_29.Thm_GlobalTheory_T_exists_stepGroupElement_of_chartLevel
 -- name    : GlobalTheory.T.exists_stepGroupElement_of_chartLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:15.815621+00:00
 -- url     : https://prove2.me/theorems/71291b71-2a67-52c4-afe5-4e5450c6ed53

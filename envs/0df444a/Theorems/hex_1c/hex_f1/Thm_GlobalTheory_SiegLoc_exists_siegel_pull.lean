@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_GlobalTheory_SiegLoc_exists_siegel_pull
 -- name    : GlobalTheory.SiegLoc.exists_siegel_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:39:13.163874+00:00
 -- url     : https://prove2.me/theorems/1cf1e9f0-fe2b-5778-880d-8948e8ef835e

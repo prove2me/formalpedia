@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_94.Thm_GlobalTheory_ThetaSquareIntegrable_integral_pos
 -- name    : GlobalTheory.ThetaSquareIntegrable.integral_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:07.968452+00:00
 -- url     : https://prove2.me/theorems/2f9461a2-02e6-5a14-a070-4a300dde0c8e

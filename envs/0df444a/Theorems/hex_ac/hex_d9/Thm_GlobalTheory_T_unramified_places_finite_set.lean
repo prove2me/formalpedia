@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d9.Thm_GlobalTheory_T_unramified_places_finite_set
 -- name    : GlobalTheory.T.unramified_places_finite_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:17.42549+00:00
 -- url     : https://prove2.me/theorems/acd9677f-edc0-5aa7-bc8c-55be771b9409

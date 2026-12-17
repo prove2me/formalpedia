@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b6.Thm_GlobalTheory_T_seesaw_weil_zeta_archimedean
 -- name    : GlobalTheory.T.seesaw_weil_zeta_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:40:01.117605+00:00
 -- url     : https://prove2.me/theorems/3db645a3-98a6-56a1-814e-fd8fced36b7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_GlobalTheory_shortRadius_of_fixes_zero_section
 -- name    : GlobalTheory.shortRadius_of_fixes_zero_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:15.043005+00:00
 -- url     : https://prove2.me/theorems/3fcd5a0c-b730-595a-accc-b2160c12f5c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_06.Thm_GlobalTheory_CechPer_eq_zero_of_isPer_zero
 -- name    : GlobalTheory.CechPer.eq_zero_of_isPer_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:16:48.510583+00:00
 -- url     : https://prove2.me/theorems/e606a2ae-805c-5cbe-9d09-674853c7b9a9

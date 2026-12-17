@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c1.Thm_GlobalTheory_T_adelicMatrixCongruentOneAtPrime_inv_of_pos_depth
 -- name    : GlobalTheory.T.adelicMatrixCongruentOneAtPrime_inv_of_pos_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:04.735579+00:00
 -- url     : https://prove2.me/theorems/78c1dff5-02b9-5a86-aa3d-858d86f6ef7b

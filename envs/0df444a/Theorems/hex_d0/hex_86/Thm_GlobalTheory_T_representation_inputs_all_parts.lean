@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_86.Thm_GlobalTheory_T_representation_inputs_all_parts
 -- name    : GlobalTheory.T.representation_inputs_all_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:04.248969+00:00
 -- url     : https://prove2.me/theorems/d086751a-0c36-54ee-9b12-d09b7790e5a7

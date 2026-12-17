@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_54.Thm_P2M_GlobalTheory_Mum_NormBC_mem_primeIdealOf_iff__067df44b40c5
 -- name    : P2M_GlobalTheory_Mum_NormBC_mem_primeIdealOf_iff__067df44b40c5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:27.471151+00:00
 -- url     : https://prove2.me/theorems/a45455cf-a004-5bc3-a8c2-18aea9d14a64

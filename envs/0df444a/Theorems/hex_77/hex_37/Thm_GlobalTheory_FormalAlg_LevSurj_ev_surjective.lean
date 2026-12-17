@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_37.Thm_GlobalTheory_FormalAlg_LevSurj_ev_surjective
 -- name    : GlobalTheory.FormalAlg.LevSurj.ev_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:14.614391+00:00
 -- url     : https://prove2.me/theorems/7737adf5-f623-5221-a349-a1c9c15e7360

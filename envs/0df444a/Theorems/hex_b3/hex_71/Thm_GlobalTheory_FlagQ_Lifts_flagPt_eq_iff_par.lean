@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_71.Thm_GlobalTheory_FlagQ_Lifts_flagPt_eq_iff_par
 -- name    : GlobalTheory.FlagQ.Lifts.flagPt_eq_iff_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:36.54573+00:00
 -- url     : https://prove2.me/theorems/b371ab23-47b4-5a16-8d91-8dcc49a785a5

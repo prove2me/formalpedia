@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cf.Thm_GlobalTheory_T_exists_theta_lift_idempotent_form
 -- name    : GlobalTheory.T.exists_theta_lift_idempotent_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:44.926521+00:00
 -- url     : https://prove2.me/theorems/e9cf45df-3e6d-5ce3-904d-aa6f34059405

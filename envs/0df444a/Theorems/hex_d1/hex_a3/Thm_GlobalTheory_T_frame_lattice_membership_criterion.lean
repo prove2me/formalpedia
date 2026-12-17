@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a3.Thm_GlobalTheory_T_frame_lattice_membership_criterion
 -- name    : GlobalTheory.T.frame_lattice_membership_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:51.109022+00:00
 -- url     : https://prove2.me/theorems/d1a30bfd-2b1e-59d4-b33a-f7eb61170bb3

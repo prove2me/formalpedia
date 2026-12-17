@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1a.Thm_GlobalTheory_symm_cubical_cocycle_isThirdDifference
 -- name    : GlobalTheory.symm_cubical_cocycle_isThirdDifference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:19:27.49847+00:00
 -- url     : https://prove2.me/theorems/d31a89b3-3f12-5b46-8dcd-f87245f5f85a

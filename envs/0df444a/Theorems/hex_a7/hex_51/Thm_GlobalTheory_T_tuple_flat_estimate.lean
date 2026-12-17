@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_51.Thm_GlobalTheory_T_tuple_flat_estimate
 -- name    : GlobalTheory.T.tuple_flat_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:13.121178+00:00
 -- url     : https://prove2.me/theorems/a7519bfd-b8d6-520c-bba7-0c9f7545665d

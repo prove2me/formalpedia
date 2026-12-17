@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7e.Thm_GlobalTheory_GenSmoothCover_exists_isCov_genSmooth
 -- name    : GlobalTheory.GenSmoothCover.exists_isCov_genSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:28:23.906901+00:00
 -- url     : https://prove2.me/theorems/597ed483-d03e-58e0-879b-971cc945bec9

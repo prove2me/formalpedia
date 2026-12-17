@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_73.Thm_GlobalTheory_T_unimodular_hermitian_congr_one_at_tamePlace
 -- name    : GlobalTheory.T.unimodular_hermitian_congr_one_at_tamePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:05:58.606235+00:00
 -- url     : https://prove2.me/theorems/cf733d13-ce04-58a6-964a-3e5e94d60e42

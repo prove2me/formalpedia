@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_6b.Thm_P2M_GlobalTheory_Mum_FreeCoord_gs_comp__3f8838c927cd
 -- name    : P2M_GlobalTheory_Mum_FreeCoord_gs_comp__3f8838c927cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:25:46.732138+00:00
 -- url     : https://prove2.me/theorems/926b11e0-f45d-5f74-a0cc-deff5e31ba73

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_ed.Thm_OAI_NumberTheory_Beal_Cyclic_DegreeSix_arch
 -- name    : OAI.NumberTheory.Beal.Cyclic.DegreeSix.arch
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:57:55.872292+00:00
 -- url     : https://prove2.me/theorems/d5eddf81-1d42-56a1-9419-61fae8e1b73f
@@ -13,7 +13,7 @@
 --
 --   This is the archimedean size bound (the constant $A$ of the global cyclic inequality) for the hexagonal shape, whose exponent is $2/n_{\text{hex}}=2/3$.
 -- source:
---   https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Cyclic/DegreeSixBound.lean#L230-L257
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 2 (proof of Lemma 3). Lean: https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Cyclic/DegreeSixBound.lean#L230-L257
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

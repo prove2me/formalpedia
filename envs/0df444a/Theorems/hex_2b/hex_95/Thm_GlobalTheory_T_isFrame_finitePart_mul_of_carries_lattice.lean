@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_95.Thm_GlobalTheory_T_isFrame_finitePart_mul_of_carries_lattice
 -- name    : GlobalTheory.T.isFrame_finitePart_mul_of_carries_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:39:15.486881+00:00
 -- url     : https://prove2.me/theorems/2b95a31a-40c3-5e91-8829-e4052ffdbfd9

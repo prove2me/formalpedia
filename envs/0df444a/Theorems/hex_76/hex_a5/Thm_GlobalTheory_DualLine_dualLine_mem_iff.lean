@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a5.Thm_GlobalTheory_DualLine_dualLine_mem_iff
 -- name    : GlobalTheory.DualLine.dualLine_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:53:00.169349+00:00
 -- url     : https://prove2.me/theorems/76a52e4f-678c-5034-9315-2994b20cafd0

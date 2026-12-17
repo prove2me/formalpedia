@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b0.Thm_GlobalTheory_T_flagModel_to_flagBundle_locallyQuasiFinite
 -- name    : GlobalTheory.T.flagModel_to_flagBundle_locallyQuasiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:44:44.366541+00:00
 -- url     : https://prove2.me/theorems/6bb06837-8aee-547f-9732-38d316a06e96

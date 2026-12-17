@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c1.Thm_GlobalTheory_JSW_WhitSmooth_whit_mem_Sm
 -- name    : GlobalTheory.JSW.WhitSmooth.whit_mem_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:07.928804+00:00
 -- url     : https://prove2.me/theorems/b4c14597-f067-5e37-a121-fc7c3b55b6df

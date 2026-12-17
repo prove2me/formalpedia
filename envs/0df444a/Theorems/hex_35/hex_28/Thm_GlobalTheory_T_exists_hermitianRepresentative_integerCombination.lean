@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_28.Thm_GlobalTheory_T_exists_hermitianRepresentative_integerCombination
 -- name    : GlobalTheory.T.exists_hermitianRepresentative_integerCombination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:37.495764+00:00
 -- url     : https://prove2.me/theorems/3528e43c-4a15-5960-b42d-bf2545ebcd4d

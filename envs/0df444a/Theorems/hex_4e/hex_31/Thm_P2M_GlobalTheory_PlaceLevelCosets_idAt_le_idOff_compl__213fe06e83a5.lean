@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_31.Thm_P2M_GlobalTheory_PlaceLevelCosets_idAt_le_idOff_compl__213fe06e83a5
 -- name    : P2M_GlobalTheory_PlaceLevelCosets_idAt_le_idOff_compl__213fe06e83a5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:27:11.757939+00:00
 -- url     : https://prove2.me/theorems/4e31500d-5eee-59be-8acb-09595544c2e6

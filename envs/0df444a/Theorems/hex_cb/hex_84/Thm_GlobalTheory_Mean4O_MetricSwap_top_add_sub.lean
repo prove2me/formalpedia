@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_84.Thm_GlobalTheory_Mean4O_MetricSwap_top_add_sub
 -- name    : GlobalTheory.Mean4O.MetricSwap.top_add_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:41.452151+00:00
 -- url     : https://prove2.me/theorems/cb844d45-603d-5caf-8608-3354e8bcb9b3

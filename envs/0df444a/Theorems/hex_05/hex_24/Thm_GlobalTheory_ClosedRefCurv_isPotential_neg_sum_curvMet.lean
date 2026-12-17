@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_24.Thm_GlobalTheory_ClosedRefCurv_isPotential_neg_sum_curvMet
 -- name    : GlobalTheory.ClosedRefCurv.isPotential_neg_sum_curvMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:00.659689+00:00
 -- url     : https://prove2.me/theorems/052446bb-5740-50f7-8d53-943b8a224be2

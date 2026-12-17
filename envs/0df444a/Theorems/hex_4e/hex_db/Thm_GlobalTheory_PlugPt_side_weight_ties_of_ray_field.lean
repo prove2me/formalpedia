@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_db.Thm_GlobalTheory_PlugPt_side_weight_ties_of_ray_field
 -- name    : GlobalTheory.PlugPt.side_weight_ties_of_ray_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:10.010176+00:00
 -- url     : https://prove2.me/theorems/4edb5a40-1526-5cb9-891f-e38adb4c0ade

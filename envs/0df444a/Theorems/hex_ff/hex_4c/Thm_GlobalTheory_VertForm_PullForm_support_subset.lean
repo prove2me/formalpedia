@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4c.Thm_GlobalTheory_VertForm_PullForm_support_subset
 -- name    : GlobalTheory.VertForm.PullForm.support_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:42.479414+00:00
 -- url     : https://prove2.me/theorems/ff4cf306-fe20-53d9-bf83-fddf41ba773a

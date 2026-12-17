@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f3.Thm_GlobalTheory_UnitGlue_EvalPt_preimage_Xp_generic
 -- name    : GlobalTheory.UnitGlue.EvalPt.preimage_Xp_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:18:50.368282+00:00
 -- url     : https://prove2.me/theorems/5af3cfdd-353b-5fd3-8230-172df34dcbdd

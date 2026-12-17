@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ae.Thm_GlobalTheory_T_stalkDerivation_mem_span_invariant_semiAbelian
 -- name    : GlobalTheory.T.stalkDerivation_mem_span_invariant_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:45.815616+00:00
 -- url     : https://prove2.me/theorems/4cae8671-50c1-5e37-8203-ca23770af328

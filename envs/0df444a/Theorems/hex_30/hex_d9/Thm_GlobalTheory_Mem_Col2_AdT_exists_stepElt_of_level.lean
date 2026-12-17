@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_d9.Thm_GlobalTheory_Mem_Col2_AdT_exists_stepElt_of_level
 -- name    : GlobalTheory.Mem.Col2.AdT.exists_stepElt_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:54:42.986931+00:00
 -- url     : https://prove2.me/theorems/30d9080f-eb95-56e4-a2e1-d2549d0d860a

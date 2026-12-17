@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_7b.Thm_GlobalTheory_CoverDeg_j_genericPoint
 -- name    : GlobalTheory.CoverDeg.j_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:03.112621+00:00
 -- url     : https://prove2.me/theorems/827b0732-eedf-58b0-ade5-cab9145b5dc6

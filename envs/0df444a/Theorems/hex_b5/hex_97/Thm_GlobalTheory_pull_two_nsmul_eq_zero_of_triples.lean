@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_97.Thm_GlobalTheory_pull_two_nsmul_eq_zero_of_triples
 -- name    : GlobalTheory.pull_two_nsmul_eq_zero_of_triples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:51:31.296485+00:00
 -- url     : https://prove2.me/theorems/b59777bc-3720-5973-aa82-4a10924e3349

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ec.Thm_GlobalTheory_AffineLocusAmple_relAmple_of_affine_nonzeroLocus
 -- name    : GlobalTheory.AffineLocusAmple.relAmple_of_affine_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:22.683131+00:00
 -- url     : https://prove2.me/theorems/9fecdf59-ad1c-579c-bc7d-32a426388400

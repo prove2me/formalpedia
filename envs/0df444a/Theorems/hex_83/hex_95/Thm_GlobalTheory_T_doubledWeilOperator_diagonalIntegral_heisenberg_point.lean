@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_95.Thm_GlobalTheory_T_doubledWeilOperator_diagonalIntegral_heisenberg_point
 -- name    : GlobalTheory.T.doubledWeilOperator_diagonalIntegral_heisenberg_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:19.239649+00:00
 -- url     : https://prove2.me/theorems/8395b0c8-0cb9-5157-9568-7aea168131d1

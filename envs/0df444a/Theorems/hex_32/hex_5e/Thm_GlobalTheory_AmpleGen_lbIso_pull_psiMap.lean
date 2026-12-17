@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5e.Thm_GlobalTheory_AmpleGen_lbIso_pull_psiMap
 -- name    : GlobalTheory.AmpleGen.lbIso_pull_psiMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:38.682926+00:00
 -- url     : https://prove2.me/theorems/325ecb41-4590-5c81-bbaf-1b6dced7112e

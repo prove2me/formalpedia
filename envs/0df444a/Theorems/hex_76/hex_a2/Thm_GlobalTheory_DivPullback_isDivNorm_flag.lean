@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_a2.Thm_GlobalTheory_DivPullback_isDivNorm_flag
 -- name    : GlobalTheory.DivPullback.isDivNorm_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:32.416716+00:00
 -- url     : https://prove2.me/theorems/76a2872b-6760-5efc-b89c-7ccb5f5cfb0c

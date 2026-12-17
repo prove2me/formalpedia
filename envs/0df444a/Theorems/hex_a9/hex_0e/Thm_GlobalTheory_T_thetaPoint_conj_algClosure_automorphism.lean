@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0e.Thm_GlobalTheory_T_thetaPoint_conj_algClosure_automorphism
 -- name    : GlobalTheory.T.thetaPoint_conj_algClosure_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:43.183867+00:00
 -- url     : https://prove2.me/theorems/a90e9ec7-3fdf-57a6-a69e-b7276e9b8cc8

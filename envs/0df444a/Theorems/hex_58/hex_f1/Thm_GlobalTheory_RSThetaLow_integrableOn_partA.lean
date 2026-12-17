@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f1.Thm_GlobalTheory_RSThetaLow_integrableOn_partA
 -- name    : GlobalTheory.RSThetaLow.integrableOn_partA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:02.074757+00:00
 -- url     : https://prove2.me/theorems/58f17b7a-c792-50ac-acc2-6d7d501cb6f3

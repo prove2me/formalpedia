@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3c.Thm_GlobalTheory_LieBase_exists_holo_coord_frameAt
 -- name    : GlobalTheory.LieBase.exists_holo_coord_frameAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:34.816784+00:00
 -- url     : https://prove2.me/theorems/ad3c3272-6b90-5f7b-9d27-a4e5089bb145

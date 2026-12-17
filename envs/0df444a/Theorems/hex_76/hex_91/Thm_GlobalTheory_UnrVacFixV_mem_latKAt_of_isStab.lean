@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_91.Thm_GlobalTheory_UnrVacFixV_mem_latKAt_of_isStab
 -- name    : GlobalTheory.UnrVacFixV.mem_latKAt_of_isStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:24.951911+00:00
 -- url     : https://prove2.me/theorems/7691975d-d65f-5a85-9a84-a1b861514797

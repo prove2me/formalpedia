@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_da.Thm_GlobalTheory_TensPsi_tensorData_symmetric_pullback_and_psi_eq_tau
 -- name    : GlobalTheory.TensPsi.tensorData_symmetric_pullback_and_psi_eq_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:45:14.027075+00:00
 -- url     : https://prove2.me/theorems/74da9fc4-d61b-5a4c-8df8-8be6f793a539

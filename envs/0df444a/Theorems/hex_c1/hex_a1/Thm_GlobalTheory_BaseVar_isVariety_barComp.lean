@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_a1.Thm_GlobalTheory_BaseVar_isVariety_barComp
 -- name    : GlobalTheory.BaseVar.isVariety_barComp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:21.015275+00:00
 -- url     : https://prove2.me/theorems/c1a1358e-eab8-5f0b-ace0-4b6757e73972

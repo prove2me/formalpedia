@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_76.Thm_GlobalTheory_UPel_HT_Hecke_evc_pow_left
 -- name    : GlobalTheory.UPel.HT.Hecke.evc_pow_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:54.985518+00:00
 -- url     : https://prove2.me/theorems/4c76648e-5bd7-53d2-b10f-42e3d7a61922

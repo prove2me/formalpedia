@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ad.Thm_GlobalTheory_RealMult_QUniq_agreeAt_of_inj
 -- name    : GlobalTheory.RealMult.QUniq.agreeAt_of_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:52.649346+00:00
 -- url     : https://prove2.me/theorems/f1ad13f5-4fa6-5454-9735-ee07b2c7e9dc

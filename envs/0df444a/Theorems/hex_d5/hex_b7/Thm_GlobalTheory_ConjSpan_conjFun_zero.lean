@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b7.Thm_GlobalTheory_ConjSpan_conjFun_zero
 -- name    : GlobalTheory.ConjSpan.conjFun_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:49.150244+00:00
 -- url     : https://prove2.me/theorems/d5b7a3cf-3e5e-5562-8861-00345e79f462

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_37.Thm_GlobalTheory_FibreProj_isProjOver_closed_fibre
 -- name    : GlobalTheory.FibreProj.isProjOver_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:08.228253+00:00
 -- url     : https://prove2.me/theorems/f4372e37-330d-5b70-a815-0e8a34195751

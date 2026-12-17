@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_00.Thm_GlobalTheory_LieBase_hodgeMet_smoothOn
 -- name    : GlobalTheory.LieBase.hodgeMet_smoothOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:23.859111+00:00
 -- url     : https://prove2.me/theorems/7f000fa9-d609-5b29-ab26-0ca9fcc75cd0

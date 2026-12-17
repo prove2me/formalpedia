@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_82.Thm_GlobalTheory_CdvrLiftCp_exists_cdvr_lift
 -- name    : GlobalTheory.CdvrLiftCp.exists_cdvr_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:36.91036+00:00
 -- url     : https://prove2.me/theorems/0482e71c-364f-5eeb-a8a5-1c880223b0e3

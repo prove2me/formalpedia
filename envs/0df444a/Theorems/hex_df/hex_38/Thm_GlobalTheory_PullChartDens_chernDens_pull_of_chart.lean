@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_38.Thm_GlobalTheory_PullChartDens_chernDens_pull_of_chart
 -- name    : GlobalTheory.PullChartDens.chernDens_pull_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:45.848896+00:00
 -- url     : https://prove2.me/theorems/df38d687-b587-57c1-b302-272fd863d442

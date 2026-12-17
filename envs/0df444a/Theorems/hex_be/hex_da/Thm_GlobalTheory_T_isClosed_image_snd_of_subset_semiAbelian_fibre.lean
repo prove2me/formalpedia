@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_da.Thm_GlobalTheory_T_isClosed_image_snd_of_subset_semiAbelian_fibre
 -- name    : GlobalTheory.T.isClosed_image_snd_of_subset_semiAbelian_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:41.878062+00:00
 -- url     : https://prove2.me/theorems/bedaabe7-de69-5266-8bf9-3b588cedbf99

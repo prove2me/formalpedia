@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_86.Thm_GlobalTheory_BcLie_lieMat_map
 -- name    : GlobalTheory.BcLie.lieMat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:06.686133+00:00
 -- url     : https://prove2.me/theorems/b6868186-e078-5600-9204-e4c721586286

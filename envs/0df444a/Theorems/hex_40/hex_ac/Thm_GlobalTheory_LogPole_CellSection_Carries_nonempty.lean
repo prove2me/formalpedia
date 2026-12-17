@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ac.Thm_GlobalTheory_LogPole_CellSection_Carries_nonempty
 -- name    : GlobalTheory.LogPole.CellSection.Carries.nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:19:24.797683+00:00
 -- url     : https://prove2.me/theorems/40ac3619-7360-5f3b-9579-56e91f4b220c

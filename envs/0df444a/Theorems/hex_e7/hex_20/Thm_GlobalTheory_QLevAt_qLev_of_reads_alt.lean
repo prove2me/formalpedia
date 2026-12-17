@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_20.Thm_GlobalTheory_QLevAt_qLev_of_reads_alt
 -- name    : GlobalTheory.QLevAt.qLev_of_reads_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:19.413796+00:00
 -- url     : https://prove2.me/theorems/e720f684-6565-5aa8-81ab-61ac39a7ccd0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_f4.Thm_GlobalTheory_ThickSep_firstMinimumSq_le_weightedMajorantQuadraticForm
 -- name    : GlobalTheory.ThickSep.firstMinimumSq_le_weightedMajorantQuadraticForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:08:49.658791+00:00
 -- url     : https://prove2.me/theorems/ebf4a666-5e8a-5028-ab56-d6e74b97cc29

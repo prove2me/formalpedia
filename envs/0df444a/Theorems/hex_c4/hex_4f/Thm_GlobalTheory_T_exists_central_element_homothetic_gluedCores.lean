@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_4f.Thm_GlobalTheory_T_exists_central_element_homothetic_gluedCores
 -- name    : GlobalTheory.T.exists_central_element_homothetic_gluedCores
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:00.493019+00:00
 -- url     : https://prove2.me/theorems/c44ff491-1b52-5df2-b16e-5c1cabd70828

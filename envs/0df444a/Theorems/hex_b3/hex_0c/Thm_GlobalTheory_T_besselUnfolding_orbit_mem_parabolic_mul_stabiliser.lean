@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_0c.Thm_GlobalTheory_T_besselUnfolding_orbit_mem_parabolic_mul_stabiliser
 -- name    : GlobalTheory.T.besselUnfolding_orbit_mem_parabolic_mul_stabiliser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:36:42.162425+00:00
 -- url     : https://prove2.me/theorems/b30c4ece-0b2d-5546-ae87-e52444430c1c

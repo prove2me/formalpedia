@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9f.Thm_GlobalTheory_ZUnfTheta_zint_eq_mirabolic
 -- name    : GlobalTheory.ZUnfTheta.zint_eq_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:44.005774+00:00
 -- url     : https://prove2.me/theorems/859fbc07-ecf9-52ea-b048-4fcceae86737

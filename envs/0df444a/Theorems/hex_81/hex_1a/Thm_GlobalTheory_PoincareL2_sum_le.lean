@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_1a.Thm_GlobalTheory_PoincareL2_sum_le
 -- name    : GlobalTheory.PoincareL2.sum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:54.622877+00:00
 -- url     : https://prove2.me/theorems/811a9f50-fa17-5cc1-ade5-2cf59abea2ce

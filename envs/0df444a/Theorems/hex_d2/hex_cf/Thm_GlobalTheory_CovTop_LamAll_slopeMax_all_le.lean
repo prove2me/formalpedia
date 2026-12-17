@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_cf.Thm_GlobalTheory_CovTop_LamAll_slopeMax_all_le
 -- name    : GlobalTheory.CovTop.LamAll.slopeMax_all_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:16.709671+00:00
 -- url     : https://prove2.me/theorems/d2cf9fb3-c4d2-52ce-a5cb-3955d4b32cc6

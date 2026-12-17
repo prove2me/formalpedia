@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c0.Thm_GlobalTheory_T_weyl_kTypeTensor_eq_contragredient_translatesSpan
 -- name    : GlobalTheory.T.weyl_kTypeTensor_eq_contragredient_translatesSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:28.647934+00:00
 -- url     : https://prove2.me/theorems/bac056fc-4c9f-5c42-b009-2f231856eab3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_8f.Thm_GlobalTheory_FlatModel_FrameLoc_exists_frPt_of_chart
 -- name    : GlobalTheory.FlatModel.FrameLoc.exists_frPt_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:00:03.36149+00:00
 -- url     : https://prove2.me/theorems/578f1938-8475-51df-b169-f72abc718322

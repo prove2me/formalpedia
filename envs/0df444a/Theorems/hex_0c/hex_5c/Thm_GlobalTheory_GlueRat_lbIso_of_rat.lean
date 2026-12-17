@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_5c.Thm_GlobalTheory_GlueRat_lbIso_of_rat
 -- name    : GlobalTheory.GlueRat.lbIso_of_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:59:42.970575+00:00
 -- url     : https://prove2.me/theorems/0c5c4bf0-9b37-591a-8e6a-091f0d9ac377

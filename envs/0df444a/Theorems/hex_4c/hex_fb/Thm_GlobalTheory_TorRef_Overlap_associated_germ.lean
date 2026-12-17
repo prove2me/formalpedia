@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_fb.Thm_GlobalTheory_TorRef_Overlap_associated_germ
 -- name    : GlobalTheory.TorRef.Overlap.associated_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:34:33.503467+00:00
 -- url     : https://prove2.me/theorems/4cfbe51a-dcc2-5135-ab5b-bd49f2ac0ce3

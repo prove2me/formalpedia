@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_1d.Thm_DissipativeQC_Clock_gate_removal
 -- name    : DissipativeQC.Clock.gate_removal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:35:13.918989+00:00
 -- url     : https://prove2.me/theorems/511dc12a-20b0-433c-b2e2-c9108062798a

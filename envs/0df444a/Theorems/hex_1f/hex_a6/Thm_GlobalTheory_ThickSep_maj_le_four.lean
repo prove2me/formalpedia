@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a6.Thm_GlobalTheory_ThickSep_maj_le_four
 -- name    : GlobalTheory.ThickSep.maj_le_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:18.010238+00:00
 -- url     : https://prove2.me/theorems/1fa6aa21-d225-5e9a-b899-2f411e696d93

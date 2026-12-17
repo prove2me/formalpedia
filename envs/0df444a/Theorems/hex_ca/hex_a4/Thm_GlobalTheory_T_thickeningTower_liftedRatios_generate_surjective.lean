@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a4.Thm_GlobalTheory_T_thickeningTower_liftedRatios_generate_surjective
 -- name    : GlobalTheory.T.thickeningTower_liftedRatios_generate_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:55:14.740465+00:00
 -- url     : https://prove2.me/theorems/caa49b42-023a-5831-ab83-b6c640111e01

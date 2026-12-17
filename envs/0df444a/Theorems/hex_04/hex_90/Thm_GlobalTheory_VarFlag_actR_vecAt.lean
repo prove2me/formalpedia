@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_90.Thm_GlobalTheory_VarFlag_actR_vecAt
 -- name    : GlobalTheory.VarFlag.actR_vecAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:04:58.006638+00:00
 -- url     : https://prove2.me/theorems/0490f355-9d98-520d-9483-99d25c4b3711

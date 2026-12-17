@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c2.Thm_GlobalTheory_Core_Mi_LatMatch_loc_of_core
 -- name    : GlobalTheory.Core.Mi.LatMatch.loc_of_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:58:17.982481+00:00
 -- url     : https://prove2.me/theorems/36c2d3cf-f97a-503b-8a8f-4c84b004a2d8

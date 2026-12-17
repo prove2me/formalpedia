@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c8.Thm_Moise_manifoldBoundary_chart_invariant
 -- name    : Moise.manifoldBoundary_chart_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-11-24T21:06:55.379254+00:00
 -- url     : https://prove2.me/theorems/47c8e233-eca7-414b-a032-33e55afa38ae

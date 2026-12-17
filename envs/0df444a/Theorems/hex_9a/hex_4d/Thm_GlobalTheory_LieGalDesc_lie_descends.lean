@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_4d.Thm_GlobalTheory_LieGalDesc_lie_descends
 -- name    : GlobalTheory.LieGalDesc.lie_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:00.942483+00:00
 -- url     : https://prove2.me/theorems/9a4d4af6-4b27-5b2f-944b-dc2297b1c343

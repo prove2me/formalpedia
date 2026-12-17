@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_dd.Thm_GlobalTheory_LocAsm_unfolded_eq_of_local_eq
 -- name    : GlobalTheory.LocAsm.unfolded_eq_of_local_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:21.855988+00:00
 -- url     : https://prove2.me/theorems/46dd4c9e-c8ee-5591-8af1-a37d55f9f123

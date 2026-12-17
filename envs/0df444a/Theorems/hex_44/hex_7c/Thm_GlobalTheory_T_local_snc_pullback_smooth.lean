@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7c.Thm_GlobalTheory_T_local_snc_pullback_smooth
 -- name    : GlobalTheory.T.local_snc_pullback_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:26.962248+00:00
 -- url     : https://prove2.me/theorems/447cc660-efeb-5fd3-a8da-ebef6e5a246b

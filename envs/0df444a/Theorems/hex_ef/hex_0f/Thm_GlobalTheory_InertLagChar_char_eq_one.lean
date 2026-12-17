@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_0f.Thm_GlobalTheory_InertLagChar_char_eq_one
 -- name    : GlobalTheory.InertLagChar.char_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:40.148671+00:00
 -- url     : https://prove2.me/theorems/ef0f62da-65d6-5232-a531-f2ab925601d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_58.Thm_GlobalTheory_FlatDenom_HasBddSec_zsmul
 -- name    : GlobalTheory.FlatDenom.HasBddSec.zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:38:16.776758+00:00
 -- url     : https://prove2.me/theorems/5f58bbd7-eb3e-5739-80dc-efc7e24ef8e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1d.Thm_GlobalTheory_T_transportedPolynomial_complexPoint_evaluation
 -- name    : GlobalTheory.T.transportedPolynomial_complexPoint_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:04.55287+00:00
 -- url     : https://prove2.me/theorems/691d6921-5499-5cf1-8151-00efb86e6a54

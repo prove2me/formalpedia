@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6e.Thm_GlobalTheory_T_traceLattice_le_span_thetaSeries_awayFromOwnPrime
 -- name    : GlobalTheory.T.traceLattice_le_span_thetaSeries_awayFromOwnPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:43.873684+00:00
 -- url     : https://prove2.me/theorems/ce6eef9b-0032-5e0f-9f68-c272e42228a6

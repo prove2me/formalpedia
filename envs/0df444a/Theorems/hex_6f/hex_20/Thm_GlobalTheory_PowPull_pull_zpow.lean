@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_20.Thm_GlobalTheory_PowPull_pull_zpow
 -- name    : GlobalTheory.PowPull.pull_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:36.902468+00:00
 -- url     : https://prove2.me/theorems/6f20d41e-00e5-5407-bf9e-2339b363fbe6

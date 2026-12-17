@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c7.Thm_GlobalTheory_TopVal_pkVal_of_bWit_alt
 -- name    : GlobalTheory.TopVal.pkVal_of_bWit_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:22.814908+00:00
 -- url     : https://prove2.me/theorems/0cc71eac-dcc9-5bf5-af45-9c903afeb065

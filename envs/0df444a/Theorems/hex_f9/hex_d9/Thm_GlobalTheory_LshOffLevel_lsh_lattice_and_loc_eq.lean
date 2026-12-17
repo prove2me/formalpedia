@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d9.Thm_GlobalTheory_LshOffLevel_lsh_lattice_and_loc_eq
 -- name    : GlobalTheory.LshOffLevel.lsh_lattice_and_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:42:05.385969+00:00
 -- url     : https://prove2.me/theorems/f9d9aabc-d626-5e89-8cbb-1d2ac4e8b4b4

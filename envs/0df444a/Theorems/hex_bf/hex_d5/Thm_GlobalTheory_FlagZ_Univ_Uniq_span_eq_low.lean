@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d5.Thm_GlobalTheory_FlagZ_Univ_Uniq_span_eq_low
 -- name    : GlobalTheory.FlagZ.Univ.Uniq.span_eq_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:25.927027+00:00
 -- url     : https://prove2.me/theorems/bfd592ca-37f8-5a36-b563-50f8ca486146

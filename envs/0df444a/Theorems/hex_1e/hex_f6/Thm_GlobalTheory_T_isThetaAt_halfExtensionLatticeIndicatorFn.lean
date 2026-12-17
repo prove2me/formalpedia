@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f6.Thm_GlobalTheory_T_isThetaAt_halfExtensionLatticeIndicatorFn
 -- name    : GlobalTheory.T.isThetaAt_halfExtensionLatticeIndicatorFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:15:24.152281+00:00
 -- url     : https://prove2.me/theorems/1ef6c629-fa09-5d15-a18e-2d1261d457f3

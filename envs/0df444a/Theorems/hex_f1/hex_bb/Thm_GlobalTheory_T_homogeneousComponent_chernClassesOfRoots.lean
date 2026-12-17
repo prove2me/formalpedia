@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bb.Thm_GlobalTheory_T_homogeneousComponent_chernClassesOfRoots
 -- name    : GlobalTheory.T.homogeneousComponent_chernClassesOfRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:43.121999+00:00
 -- url     : https://prove2.me/theorems/f1bb3f0c-6fd9-55d1-9b6d-375a311b39ce

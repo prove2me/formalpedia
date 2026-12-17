@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d8.Thm_GlobalTheory_FieldEnlarge_exists_record_ge
 -- name    : GlobalTheory.FieldEnlarge.exists_record_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:44.629504+00:00
 -- url     : https://prove2.me/theorems/56d85541-8c85-5a31-831f-e42f940b4e02

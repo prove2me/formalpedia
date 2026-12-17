@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ee.Thm_GlobalTheory_invertible_of_fibres_invertible
 -- name    : GlobalTheory.invertible_of_fibres_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:46:10.277853+00:00
 -- url     : https://prove2.me/theorems/fdee1997-dec3-57da-bbc3-58e2aa79171c

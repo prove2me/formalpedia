@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b3.Thm_P2M_GlobalTheory_NormFam_exists_map_eq_of_coeff_mem_range__ded3fd3b9abe
 -- name    : P2M_GlobalTheory_NormFam_exists_map_eq_of_coeff_mem_range__ded3fd3b9abe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:56.041678+00:00
 -- url     : https://prove2.me/theorems/6eb37087-0ac3-5da0-b523-ea331a93b529

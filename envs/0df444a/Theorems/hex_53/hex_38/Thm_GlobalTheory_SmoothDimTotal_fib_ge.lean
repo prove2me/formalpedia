@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_38.Thm_GlobalTheory_SmoothDimTotal_fib_ge
 -- name    : GlobalTheory.SmoothDimTotal.fib_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:14:44.095558+00:00
 -- url     : https://prove2.me/theorems/53386b29-aa6c-5f44-b47a-c53a0d57c1a4

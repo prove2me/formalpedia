@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a4.Thm_GlobalTheory_SiegApprox_rig_descends
 -- name    : GlobalTheory.SiegApprox.rig_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:29.998511+00:00
 -- url     : https://prove2.me/theorems/a1a459ee-de5f-5bd9-9872-0bef84eacb4c

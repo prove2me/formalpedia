@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_67.Thm_GlobalTheory_SmoothDimTotal_ringKrullDim_stalk_eq_add
 -- name    : GlobalTheory.SmoothDimTotal.ringKrullDim_stalk_eq_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:43.355787+00:00
 -- url     : https://prove2.me/theorems/46672478-45c7-53b0-bdc3-caf34eadd294

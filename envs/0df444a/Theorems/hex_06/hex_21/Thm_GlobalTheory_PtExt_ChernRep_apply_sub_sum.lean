@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_21.Thm_GlobalTheory_PtExt_ChernRep_apply_sub_sum
 -- name    : GlobalTheory.PtExt.ChernRep.apply_sub_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:29.332019+00:00
 -- url     : https://prove2.me/theorems/06213a67-a85a-57c8-a453-226bc6f318b1

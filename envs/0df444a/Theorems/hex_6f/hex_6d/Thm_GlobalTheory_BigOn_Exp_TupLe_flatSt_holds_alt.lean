@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6d.Thm_GlobalTheory_BigOn_Exp_TupLe_flatSt_holds_alt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.flatSt_holds_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:50.21487+00:00
 -- url     : https://prove2.me/theorems/6f6d289b-f8c6-5dc7-87fb-631cb6c4ed51

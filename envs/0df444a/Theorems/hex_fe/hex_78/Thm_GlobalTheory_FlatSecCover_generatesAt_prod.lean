@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_78.Thm_GlobalTheory_FlatSecCover_generatesAt_prod
 -- name    : GlobalTheory.FlatSecCover.generatesAt_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:03.564981+00:00
 -- url     : https://prove2.me/theorems/fe78f0e9-085a-5670-8481-db4a9d1ae01c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_52.Thm_GlobalTheory_BotMoveSnd_isThetaAt_rescale
 -- name    : GlobalTheory.BotMoveSnd.isThetaAt_rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:10:22.693289+00:00
 -- url     : https://prove2.me/theorems/b252f35a-58f9-5d24-b0bc-f481eb61ac3f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4f.Thm_GlobalTheory_PrincipalDescent_principal_descends
 -- name    : GlobalTheory.PrincipalDescent.principal_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:44.936305+00:00
 -- url     : https://prove2.me/theorems/f04fe223-e586-50b3-8602-8b37f08eb00c

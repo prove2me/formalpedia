@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4b.Thm_GlobalTheory_SteinFibreConn_flat
 -- name    : GlobalTheory.SteinFibreConn.flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:31.271353+00:00
 -- url     : https://prove2.me/theorems/204b72de-cc01-5607-a347-daae57e2d903

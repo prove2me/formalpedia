@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_46.Thm_GlobalTheory_ThetaSizeBounds_run_params_alt
 -- name    : GlobalTheory.ThetaSizeBounds.run_params_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:04.161539+00:00
 -- url     : https://prove2.me/theorems/c24659a6-b33a-59ab-9fd7-6f95f8af23c3

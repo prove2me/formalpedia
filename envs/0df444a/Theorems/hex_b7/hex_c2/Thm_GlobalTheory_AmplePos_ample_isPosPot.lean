@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c2.Thm_GlobalTheory_AmplePos_ample_isPosPot
 -- name    : GlobalTheory.AmplePos.ample_isPosPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:36.531653+00:00
 -- url     : https://prove2.me/theorems/b7c2b88d-17fd-56b1-bed4-2e5f1a91948d

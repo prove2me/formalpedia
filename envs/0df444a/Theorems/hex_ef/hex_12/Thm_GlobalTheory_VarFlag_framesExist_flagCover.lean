@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_12.Thm_GlobalTheory_VarFlag_framesExist_flagCover
 -- name    : GlobalTheory.VarFlag.framesExist_flagCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:05:45.220176+00:00
 -- url     : https://prove2.me/theorems/ef128dd7-9b8d-52c0-b95d-61a2d749b14d

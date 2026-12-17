@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ff.Thm_UhlmannRoof_RankTwo_eq_13
 -- name    : UhlmannRoof.RankTwo.eq_13
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:34:39.332469+00:00
 -- url     : https://prove2.me/theorems/60ffe019-7232-4e37-8051-13f5d252656f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f6.Thm_GlobalTheory_VacLine_moved_vacuum_reads
 -- name    : GlobalTheory.VacLine.moved_vacuum_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:12.731584+00:00
 -- url     : https://prove2.me/theorems/fff654fd-ba80-5b52-8da2-7f43c70424ac

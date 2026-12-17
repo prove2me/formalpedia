@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_66.Thm_P2M_GlobalTheory_CechKS_prism_cup__cf9a3706f552
 -- name    : P2M_GlobalTheory_CechKS_prism_cup__cf9a3706f552
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:29.243352+00:00
 -- url     : https://prove2.me/theorems/2c66bb07-d853-5fe5-9ff5-dce80b6445a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_11.Thm_MainStatements_Tam_num
 -- name    : MainStatements.Tam.num
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:09:56.396484+00:00
 -- url     : https://prove2.me/theorems/ca11b951-b367-582b-8648-7499115624a9

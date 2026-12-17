@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_cd.Thm_GlobalTheory_T_pre_model_chart_transition
 -- name    : GlobalTheory.T.pre_model_chart_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:27.824491+00:00
 -- url     : https://prove2.me/theorems/a8cd19d5-edf7-5603-85e5-ff673c1bfc98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_9a.Thm_GlobalTheory_HodgeFlagModel_model_free
 -- name    : GlobalTheory.HodgeFlagModel.model_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:48.185513+00:00
 -- url     : https://prove2.me/theorems/1d9aa4ff-22bf-5cb8-ad83-e5e26246a61a

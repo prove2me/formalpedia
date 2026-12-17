@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d3.Thm_GlobalTheory_BigOn_Exp_TwConj_normAt_alt
 -- name    : GlobalTheory.BigOn.Exp.TwConj.normAt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:37.173486+00:00
 -- url     : https://prove2.me/theorems/fdd3efc7-5468-54b3-9e01-8590b8eaaccb

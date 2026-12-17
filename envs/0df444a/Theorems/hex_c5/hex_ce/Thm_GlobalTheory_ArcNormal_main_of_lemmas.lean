@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ce.Thm_GlobalTheory_ArcNormal_main_of_lemmas
 -- name    : GlobalTheory.ArcNormal.main_of_lemmas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:04.041935+00:00
 -- url     : https://prove2.me/theorems/c5cee7f8-cb36-51c0-a042-ecfc943f1dbf

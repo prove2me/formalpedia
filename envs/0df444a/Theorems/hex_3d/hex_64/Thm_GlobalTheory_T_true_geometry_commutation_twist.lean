@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_64.Thm_GlobalTheory_T_true_geometry_commutation_twist
 -- name    : GlobalTheory.T.true_geometry_commutation_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:49.649605+00:00
 -- url     : https://prove2.me/theorems/3d6441df-94c9-5e97-9823-038df59b442f

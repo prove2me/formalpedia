@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_cf.Thm_GlobalTheory_T_flat_descent_sections_injective_equalizer
 -- name    : GlobalTheory.T.flat_descent_sections_injective_equalizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:09.040703+00:00
 -- url     : https://prove2.me/theorems/edcf8396-c9e7-565f-81a0-9edccbae6f5a

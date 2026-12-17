@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d7.Thm_P2M_GlobalTheory_Mum_Two_hom_eq_of_over__onTorus_6bc2c32da175
 -- name    : P2M_GlobalTheory_Mum_Two_hom_eq_of_over__onTorus_6bc2c32da175
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:24:46.708717+00:00
 -- url     : https://prove2.me/theorems/a0d7fa3b-d0d8-5990-aa2b-46135428d061

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_75.Thm_GlobalTheory_Fam_PtRowsAt_ex_of_wit
 -- name    : GlobalTheory.Fam.PtRowsAt.ex_of_wit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:06.282005+00:00
 -- url     : https://prove2.me/theorems/9a757401-1c2b-5f69-8db1-0e0ad7d6e9d5

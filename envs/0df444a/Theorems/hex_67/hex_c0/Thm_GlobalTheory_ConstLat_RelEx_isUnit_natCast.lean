@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c0.Thm_GlobalTheory_ConstLat_RelEx_isUnit_natCast
 -- name    : GlobalTheory.ConstLat.RelEx.isUnit_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:18.572663+00:00
 -- url     : https://prove2.me/theorems/67c00bdc-9dfe-53a8-866b-77ad528270ab

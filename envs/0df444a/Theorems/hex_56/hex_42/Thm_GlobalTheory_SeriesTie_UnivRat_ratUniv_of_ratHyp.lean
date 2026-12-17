@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_42.Thm_GlobalTheory_SeriesTie_UnivRat_ratUniv_of_ratHyp
 -- name    : GlobalTheory.SeriesTie.UnivRat.ratUniv_of_ratHyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:17.921212+00:00
 -- url     : https://prove2.me/theorems/5642df09-f5dd-5169-a3a4-9b2f0b763a0d

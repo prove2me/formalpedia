@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_13.Thm_GlobalTheory_FrameDegSize_abs_re_logOm_le
 -- name    : GlobalTheory.FrameDegSize.abs_re_logOm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:34.47256+00:00
 -- url     : https://prove2.me/theorems/55137dfd-a5c3-5815-9b5b-c6cef5dc217d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_71.Thm_GlobalTheory_Discrepancy_mem_support_multIdeal_iff
 -- name    : GlobalTheory.Discrepancy.mem_support_multIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:28:33.739296+00:00
 -- url     : https://prove2.me/theorems/1a71632d-fdcb-502d-b2ea-f583b3736852

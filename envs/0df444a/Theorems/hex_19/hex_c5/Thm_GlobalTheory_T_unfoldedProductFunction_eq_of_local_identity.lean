@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c5.Thm_GlobalTheory_T_unfoldedProductFunction_eq_of_local_identity
 -- name    : GlobalTheory.T.unfoldedProductFunction_eq_of_local_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:17.08374+00:00
 -- url     : https://prove2.me/theorems/19c52fba-c422-5158-bb76-c029dbb4daa1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bf.Thm_GlobalTheory_TorusTateFree_tate_free_of_lattice
 -- name    : GlobalTheory.TorusTateFree.tate_free_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:43.959575+00:00
 -- url     : https://prove2.me/theorems/0fbfc242-a768-58ea-b76c-d095b590cf36

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_0a.Thm_GlobalTheory_LastLineLat_kap_lastTau_latO
 -- name    : GlobalTheory.LastLineLat.kap_lastTau_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:40:53.76956+00:00
 -- url     : https://prove2.me/theorems/660aed8f-4ac2-5bf7-bdc7-e8b5399bdf1b

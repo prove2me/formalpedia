@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_4f.Thm_P2M_GlobalTheory_LBIsoEnd_exists_comp__6a659202b1ad
 -- name    : P2M_GlobalTheory_LBIsoEnd_exists_comp__6a659202b1ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:20:31.048748+00:00
 -- url     : https://prove2.me/theorems/f64f263c-d581-5e3d-b979-6ff49b2def88

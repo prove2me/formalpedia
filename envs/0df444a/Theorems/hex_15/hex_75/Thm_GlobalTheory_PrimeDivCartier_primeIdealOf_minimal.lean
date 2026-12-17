@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_75.Thm_GlobalTheory_PrimeDivCartier_primeIdealOf_minimal
 -- name    : GlobalTheory.PrimeDivCartier.primeIdealOf_minimal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:22.159922+00:00
 -- url     : https://prove2.me/theorems/15750068-31eb-52e5-85b1-901f3a246918

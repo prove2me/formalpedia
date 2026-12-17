@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d3.Thm_GlobalTheory_CovHt_FrameCmp_smul_mem_latT
 -- name    : GlobalTheory.CovHt.FrameCmp.smul_mem_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:07.474711+00:00
 -- url     : https://prove2.me/theorems/70d3c4db-238d-5f0c-a5eb-8fbfdcf89d71

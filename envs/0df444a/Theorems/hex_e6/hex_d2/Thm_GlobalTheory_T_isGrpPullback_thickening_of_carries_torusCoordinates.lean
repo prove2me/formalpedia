@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d2.Thm_GlobalTheory_T_isGrpPullback_thickening_of_carries_torusCoordinates
 -- name    : GlobalTheory.T.isGrpPullback_thickening_of_carries_torusCoordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:32.448585+00:00
 -- url     : https://prove2.me/theorems/e6d25b95-7166-5312-bd27-99e7327ba259

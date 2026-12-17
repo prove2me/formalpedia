@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a7.Thm_GlobalTheory_DlogBasis_isCob_kap_mul
 -- name    : GlobalTheory.DlogBasis.isCob_kap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:49.837567+00:00
 -- url     : https://prove2.me/theorems/62a70035-d2dd-54ff-9900-0a1d5ef4e374

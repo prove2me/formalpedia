@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_aa.Thm_GlobalTheory_FormalAlg_LiftRatios_lifted_ratios_mod
 -- name    : GlobalTheory.FormalAlg.LiftRatios.lifted_ratios_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:28:08.785668+00:00
 -- url     : https://prove2.me/theorems/c5aaa731-df41-5377-9ca4-c435aa1b85e0

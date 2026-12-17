@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_6c.Thm_GlobalTheory_quadForm_inverse_compare
 -- name    : GlobalTheory.quadForm_inverse_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:46:30.198478+00:00
 -- url     : https://prove2.me/theorems/466ce4ff-c064-5505-9374-9119d9a7825e

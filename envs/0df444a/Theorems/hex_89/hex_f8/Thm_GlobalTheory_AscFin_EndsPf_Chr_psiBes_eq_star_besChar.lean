@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f8.Thm_GlobalTheory_AscFin_EndsPf_Chr_psiBes_eq_star_besChar
 -- name    : GlobalTheory.AscFin.EndsPf.Chr.psiBes_eq_star_besChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:51:39.170002+00:00
 -- url     : https://prove2.me/theorems/89f87513-8fae-50c0-b78f-657d5fda717e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_56.Thm_GlobalTheory_T_hodgeGram_localModel_algebraicChart_holomorphic
 -- name    : GlobalTheory.T.hodgeGram_localModel_algebraicChart_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:17.317367+00:00
 -- url     : https://prove2.me/theorems/2856f4c8-264f-5e64-81ad-ed8bebdaaea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_cb.Thm_PerfCompQPS_fixedci_instance
 -- name    : PerfCompQPS.fixedci_instance
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:30:30.158663+00:00
 -- url     : https://prove2.me/theorems/ffcbc07d-19db-5ffa-aaf6-67713cd1aaf7

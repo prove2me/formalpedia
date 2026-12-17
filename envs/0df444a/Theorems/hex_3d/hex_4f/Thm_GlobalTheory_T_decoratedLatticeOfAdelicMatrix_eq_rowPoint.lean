@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_4f.Thm_GlobalTheory_T_decoratedLatticeOfAdelicMatrix_eq_rowPoint
 -- name    : GlobalTheory.T.decoratedLatticeOfAdelicMatrix_eq_rowPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:55.055403+00:00
 -- url     : https://prove2.me/theorems/3d4fcb0a-9156-5568-a9de-b938478cfa5c

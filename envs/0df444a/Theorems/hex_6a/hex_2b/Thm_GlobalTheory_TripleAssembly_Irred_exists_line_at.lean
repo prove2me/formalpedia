@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2b.Thm_GlobalTheory_TripleAssembly_Irred_exists_line_at
 -- name    : GlobalTheory.TripleAssembly.Irred.exists_line_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:17.441856+00:00
 -- url     : https://prove2.me/theorems/6a2b183c-0186-587c-88a9-69b52279ff5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f3.Thm_GlobalTheory_VacFixKAt_mem_inertSph_KAt
 -- name    : GlobalTheory.VacFixKAt.mem_inertSph_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:20.057565+00:00
 -- url     : https://prove2.me/theorems/5cf327ce-597f-566c-a2a1-40f8537a9a20

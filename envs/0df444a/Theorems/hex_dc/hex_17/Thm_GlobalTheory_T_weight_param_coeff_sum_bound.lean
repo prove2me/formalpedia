@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_17.Thm_GlobalTheory_T_weight_param_coeff_sum_bound
 -- name    : GlobalTheory.T.weight_param_coeff_sum_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:25.757555+00:00
 -- url     : https://prove2.me/theorems/dc177232-c085-5fe5-ac8f-e35a70700c7e

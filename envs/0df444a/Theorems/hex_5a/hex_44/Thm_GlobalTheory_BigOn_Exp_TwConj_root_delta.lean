@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_44.Thm_GlobalTheory_BigOn_Exp_TwConj_root_delta
 -- name    : GlobalTheory.BigOn.Exp.TwConj.root_delta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:15.352749+00:00
 -- url     : https://prove2.me/theorems/5a4462c7-bf50-5903-a613-402cef0a0d41

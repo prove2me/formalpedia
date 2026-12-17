@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ff.Thm_GlobalTheory_FormalAlg_mapSystem
 -- name    : GlobalTheory.FormalAlg.mapSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:32:32.186766+00:00
 -- url     : https://prove2.me/theorems/66fffc9f-6800-52af-9185-f8e80b23f0ef

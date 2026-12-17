@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b3.Thm_GlobalTheory_ChernWeilLine_cInfAt_eventually
 -- name    : GlobalTheory.ChernWeilLine.cInfAt_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:25.830391+00:00
 -- url     : https://prove2.me/theorems/d6b37897-2a0c-5250-b295-0cf377748a6b

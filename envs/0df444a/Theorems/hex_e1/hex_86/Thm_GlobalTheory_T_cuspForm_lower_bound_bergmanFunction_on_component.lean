@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_86.Thm_GlobalTheory_T_cuspForm_lower_bound_bergmanFunction_on_component
 -- name    : GlobalTheory.T.cuspForm_lower_bound_bergmanFunction_on_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:13.384244+00:00
 -- url     : https://prove2.me/theorems/e186478e-3428-52a3-a1eb-aa6de7ddd618

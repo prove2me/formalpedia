@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_a7.Thm_GlobalTheory_CovHt_DividedNum_dividedWeight
 -- name    : GlobalTheory.CovHt.DividedNum.dividedWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:27.72737+00:00
 -- url     : https://prove2.me/theorems/95a7d6d2-834a-5cef-9b23-9c8397147206

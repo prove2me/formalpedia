@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4d.Thm_GlobalTheory_Mean4O_CoverInt_volume_image_compl_ptsIn
 -- name    : GlobalTheory.Mean4O.CoverInt.volume_image_compl_ptsIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:35.122486+00:00
 -- url     : https://prove2.me/theorems/b54d51d2-b37d-5945-9c1e-b86e8c0f425a

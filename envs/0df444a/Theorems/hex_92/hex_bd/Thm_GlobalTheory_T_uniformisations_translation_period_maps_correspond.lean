@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bd.Thm_GlobalTheory_T_uniformisations_translation_period_maps_correspond
 -- name    : GlobalTheory.T.uniformisations_translation_period_maps_correspond
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:34.902487+00:00
 -- url     : https://prove2.me/theorems/92bdbd8f-d32f-5423-b515-e668fb301ee1

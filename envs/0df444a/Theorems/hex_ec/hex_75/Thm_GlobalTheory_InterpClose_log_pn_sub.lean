@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_75.Thm_GlobalTheory_InterpClose_log_pn_sub
 -- name    : GlobalTheory.InterpClose.log_pn_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:54:37.394095+00:00
 -- url     : https://prove2.me/theorems/ec75f5cc-41ce-52a9-a762-c0ad0d12d82e

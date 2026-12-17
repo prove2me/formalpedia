@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_7c.Thm_GlobalTheory_UBalA_exists_balTau
 -- name    : GlobalTheory.UBalA.exists_balTau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:55:52.214947+00:00
 -- url     : https://prove2.me/theorems/117cf6d9-a860-51f1-8319-4273b308b77e

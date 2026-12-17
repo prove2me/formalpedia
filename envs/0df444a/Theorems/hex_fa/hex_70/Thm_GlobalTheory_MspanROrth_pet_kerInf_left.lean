@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_70.Thm_GlobalTheory_MspanROrth_pet_kerInf_left
 -- name    : GlobalTheory.MspanROrth.pet_kerInf_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:20:43.659873+00:00
 -- url     : https://prove2.me/theorems/fa7027e6-2aba-53fb-87d3-0e6726eb4e18

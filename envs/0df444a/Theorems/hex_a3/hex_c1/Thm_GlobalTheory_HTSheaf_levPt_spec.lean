@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c1.Thm_GlobalTheory_HTSheaf_levPt_spec
 -- name    : GlobalTheory.HTSheaf.levPt_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:23:41.926001+00:00
 -- url     : https://prove2.me/theorems/a3c19be9-c1de-59f8-9c2f-9c1eada1f9e6

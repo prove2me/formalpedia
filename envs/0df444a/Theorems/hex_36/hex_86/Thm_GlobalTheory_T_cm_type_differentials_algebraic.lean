@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_86.Thm_GlobalTheory_T_cm_type_differentials_algebraic
 -- name    : GlobalTheory.T.cm_type_differentials_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:39:06.173698+00:00
 -- url     : https://prove2.me/theorems/36864e5d-51a3-5e1a-9b24-91d1d5b5286c

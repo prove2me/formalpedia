@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_08.Thm_P2M_GlobalTheory_Mum_Two_PullLin_act_proj__d8350c222c55
 -- name    : P2M_GlobalTheory_Mum_Two_PullLin_act_proj__d8350c222c55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:16.469989+00:00
 -- url     : https://prove2.me/theorems/690883a3-f9e1-5056-9cf7-53a9a801ab90

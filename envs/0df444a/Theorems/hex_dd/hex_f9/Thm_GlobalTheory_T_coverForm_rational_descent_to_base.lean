@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f9.Thm_GlobalTheory_T_coverForm_rational_descent_to_base
 -- name    : GlobalTheory.T.coverForm_rational_descent_to_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:29:25.720369+00:00
 -- url     : https://prove2.me/theorems/ddf95e31-2803-582c-9708-f11aec7007d4

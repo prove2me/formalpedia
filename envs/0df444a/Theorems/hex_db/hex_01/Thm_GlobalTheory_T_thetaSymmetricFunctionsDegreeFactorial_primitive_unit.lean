@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_01.Thm_GlobalTheory_T_thetaSymmetricFunctionsDegreeFactorial_primitive_unit
 -- name    : GlobalTheory.T.thetaSymmetricFunctionsDegreeFactorial_primitive_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:42.125729+00:00
 -- url     : https://prove2.me/theorems/db012cbb-6d23-5c1a-a238-68421391c70f

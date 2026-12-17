@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_31.Thm_GlobalTheory_FieldDesc_exists_finite_common_pull
 -- name    : GlobalTheory.FieldDesc.exists_finite_common_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:58:47.873469+00:00
 -- url     : https://prove2.me/theorems/6531eb2a-de83-51d3-8696-ff311fa976f5

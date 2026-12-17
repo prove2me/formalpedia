@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_10.Thm_GlobalTheory_GcDual_coeffs_zero
 -- name    : GlobalTheory.GcDual.coeffs_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:44.427632+00:00
 -- url     : https://prove2.me/theorems/8810b1e3-fa27-5dc3-8ab1-39d15b1770f5

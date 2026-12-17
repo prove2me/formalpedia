@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_de.Thm_GlobalTheory_StdEltLabel_std_elt_label
 -- name    : GlobalTheory.StdEltLabel.std_elt_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:13:49.756635+00:00
 -- url     : https://prove2.me/theorems/29dec5ff-ae2b-5381-8ea0-3c8951329706

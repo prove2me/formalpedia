@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_54.Thm_GlobalTheory_AmpleTwistNef_exists_nefFib_twists
 -- name    : GlobalTheory.AmpleTwistNef.exists_nefFib_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:34.585958+00:00
 -- url     : https://prove2.me/theorems/fb546167-97b3-5582-bae0-3c131e32eae4

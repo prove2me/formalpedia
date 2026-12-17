@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_41.Thm_GlobalTheory_CovTest_exists_eval_eq_pow_lin
 -- name    : GlobalTheory.CovTest.exists_eval_eq_pow_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:27.565746+00:00
 -- url     : https://prove2.me/theorems/a141d260-afda-5b11-92d8-6d70eb9e5640

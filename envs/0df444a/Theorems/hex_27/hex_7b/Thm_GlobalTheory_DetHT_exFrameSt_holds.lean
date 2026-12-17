@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7b.Thm_GlobalTheory_DetHT_exFrameSt_holds
 -- name    : GlobalTheory.DetHT.exFrameSt_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:15.211878+00:00
 -- url     : https://prove2.me/theorems/277bab69-e786-5784-8b37-8cd7d910d56e

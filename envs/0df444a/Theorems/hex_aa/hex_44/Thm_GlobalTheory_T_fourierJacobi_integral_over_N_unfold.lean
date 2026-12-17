@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_44.Thm_GlobalTheory_T_fourierJacobi_integral_over_N_unfold
 -- name    : GlobalTheory.T.fourierJacobi_integral_over_N_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:12.573487+00:00
 -- url     : https://prove2.me/theorems/aa44764f-693c-59df-b3da-67bd5a5ad1a5

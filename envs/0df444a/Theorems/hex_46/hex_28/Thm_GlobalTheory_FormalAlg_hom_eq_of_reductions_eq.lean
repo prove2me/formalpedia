@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_28.Thm_GlobalTheory_FormalAlg_hom_eq_of_reductions_eq
 -- name    : GlobalTheory.FormalAlg.hom_eq_of_reductions_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:06.337779+00:00
 -- url     : https://prove2.me/theorems/4628ab3d-4968-5100-aaf5-aa2b93c02c3b

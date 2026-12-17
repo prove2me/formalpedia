@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_63.Thm_GlobalTheory_T_flagChartFrames_eigenFrames_localRing
 -- name    : GlobalTheory.T.flagChartFrames_eigenFrames_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:49:00.445138+00:00
 -- url     : https://prove2.me/theorems/30634fa0-a433-5c24-9950-4ca48e33b23a

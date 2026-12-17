@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_cf.Thm_GlobalTheory_AscFin_EndsPf_psi_frame
 -- name    : GlobalTheory.AscFin.EndsPf.psi_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:10.164569+00:00
 -- url     : https://prove2.me/theorems/aacf54f1-ae6c-5643-9b98-207b1bcf803f

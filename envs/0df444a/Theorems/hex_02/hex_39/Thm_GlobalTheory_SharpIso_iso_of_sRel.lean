@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_39.Thm_GlobalTheory_SharpIso_iso_of_sRel
 -- name    : GlobalTheory.SharpIso.iso_of_sRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:29.117479+00:00
 -- url     : https://prove2.me/theorems/0239dd28-29f3-53c7-841f-d95b5d590eb2

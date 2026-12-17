@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e1.Thm_GlobalTheory_TopVal_Inj_val_eq_zero
 -- name    : GlobalTheory.TopVal.Inj.val_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:37.488873+00:00
 -- url     : https://prove2.me/theorems/6ce1b047-3206-5acc-a2a5-c0d934eff2cd

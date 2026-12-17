@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_16.Thm_GlobalTheory_CarryAll_carries_everywhere
 -- name    : GlobalTheory.CarryAll.carries_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:54.800668+00:00
 -- url     : https://prove2.me/theorems/5916de74-7775-56fa-b3ee-0233209ad254

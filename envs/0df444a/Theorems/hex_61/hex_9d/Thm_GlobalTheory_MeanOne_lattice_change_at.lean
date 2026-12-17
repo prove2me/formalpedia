@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9d.Thm_GlobalTheory_MeanOne_lattice_change_at
 -- name    : GlobalTheory.MeanOne.lattice_change_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:42.882479+00:00
 -- url     : https://prove2.me/theorems/619dd95b-987a-59fe-b031-2f61ad0d8fd1

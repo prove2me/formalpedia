@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_15.Thm_GlobalTheory_T_congruent_one_mem_step_levels_character_one
 -- name    : GlobalTheory.T.congruent_one_mem_step_levels_character_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:39:02.462641+00:00
 -- url     : https://prove2.me/theorems/7a15fdaa-964e-5271-a9d0-d1edf509a16a

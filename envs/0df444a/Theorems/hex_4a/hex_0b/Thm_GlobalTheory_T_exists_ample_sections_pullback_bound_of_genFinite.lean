@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0b.Thm_GlobalTheory_T_exists_ample_sections_pullback_bound_of_genFinite
 -- name    : GlobalTheory.T.exists_ample_sections_pullback_bound_of_genFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:57.423156+00:00
 -- url     : https://prove2.me/theorems/4a0b7aa9-3d52-5f14-abf7-69cb8cdf5948

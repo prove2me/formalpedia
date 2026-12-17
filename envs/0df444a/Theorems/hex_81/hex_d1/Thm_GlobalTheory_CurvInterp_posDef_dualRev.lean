@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d1.Thm_GlobalTheory_CurvInterp_posDef_dualRev
 -- name    : GlobalTheory.CurvInterp.posDef_dualRev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:03.748686+00:00
 -- url     : https://prove2.me/theorems/81d11344-e494-5dc7-8ecf-aa7d8c7937d5

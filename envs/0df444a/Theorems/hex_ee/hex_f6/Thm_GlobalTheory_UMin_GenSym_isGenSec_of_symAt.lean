@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f6.Thm_GlobalTheory_UMin_GenSym_isGenSec_of_symAt
 -- name    : GlobalTheory.UMin.GenSym.isGenSec_of_symAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:48.513499+00:00
 -- url     : https://prove2.me/theorems/eef6f9af-fc82-552d-bdf2-ff5931db0908

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_16.Thm_GlobalTheory_T_exists_X_pow_mul_sub_mem_vanishingIdeal_reduction
 -- name    : GlobalTheory.T.exists_X_pow_mul_sub_mem_vanishingIdeal_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:54.519488+00:00
 -- url     : https://prove2.me/theorems/9e1600b9-049f-5c60-9f68-eb20fc0d55b9

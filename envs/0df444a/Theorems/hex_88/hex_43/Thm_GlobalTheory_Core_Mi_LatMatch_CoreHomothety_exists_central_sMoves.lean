@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_43.Thm_GlobalTheory_Core_Mi_LatMatch_CoreHomothety_exists_central_sMoves
 -- name    : GlobalTheory.Core.Mi.LatMatch.CoreHomothety.exists_central_sMoves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:47.387333+00:00
 -- url     : https://prove2.me/theorems/88437c8c-e8dc-5a25-8781-8957adedf6c4

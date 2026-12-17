@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a5.Thm_GlobalTheory_T_residueField_linearIndependent_closedFibre_genericPoints
 -- name    : GlobalTheory.T.residueField_linearIndependent_closedFibre_genericPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:57.497159+00:00
 -- url     : https://prove2.me/theorems/04a5afce-ad4a-53cb-a8d9-1da7757db6c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_45.Thm_GlobalTheory_ZRank_free_int_and_finrank_le
 -- name    : GlobalTheory.ZRank.free_int_and_finrank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:00.129051+00:00
 -- url     : https://prove2.me/theorems/97453069-da57-56d1-96ab-f3a22cc31177

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_5b.Thm_GlobalTheory_FlatDenom_exists_nat_vAdd
 -- name    : GlobalTheory.FlatDenom.exists_nat_vAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:36:45.515371+00:00
 -- url     : https://prove2.me/theorems/ea5b4f98-a913-54da-8382-450b9ea568b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_3f.Thm_GlobalTheory_FlagLocal_isVB_of_openImmersions
 -- name    : GlobalTheory.FlagLocal.isVB_of_openImmersions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:32.774813+00:00
 -- url     : https://prove2.me/theorems/fe3f2436-4fda-5a3e-a589-d48eabc0c5d8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_13.Thm_GlobalTheory_FormalAlg_ideal_eq_of_reduces_affine
 -- name    : GlobalTheory.FormalAlg.ideal_eq_of_reduces_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:45.032756+00:00
 -- url     : https://prove2.me/theorems/1713b54c-ea6d-5d63-987d-cf292f83adad

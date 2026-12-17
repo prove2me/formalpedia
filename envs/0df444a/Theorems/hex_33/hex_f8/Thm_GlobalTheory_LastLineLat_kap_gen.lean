@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f8.Thm_GlobalTheory_LastLineLat_kap_gen
 -- name    : GlobalTheory.LastLineLat.kap_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:17.854638+00:00
 -- url     : https://prove2.me/theorems/33f8b3d8-decc-51a7-b7f0-0a01b56ede9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_cd.Thm_GlobalTheory_CompanionTheory_Relay_intersection_datum_degree_sum
 -- name    : GlobalTheory.CompanionTheory.Relay.intersection_datum_degree_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:54.817698+00:00
 -- url     : https://prove2.me/theorems/54cdc9a7-d584-506c-b4d1-783633e6d313

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_51.Thm_GlobalTheory_CosetRow_isThetaAt_extFn
 -- name    : GlobalTheory.CosetRow.isThetaAt_extFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:03:47.592094+00:00
 -- url     : https://prove2.me/theorems/4451d134-c3f1-5ce6-a0d9-4d5e55070b26

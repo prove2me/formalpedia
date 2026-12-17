@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_79.Thm_GlobalTheory_ShFam_ParamTwo_numL_congr_supported
 -- name    : GlobalTheory.ShFam.ParamTwo.numL_congr_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:28.308529+00:00
 -- url     : https://prove2.me/theorems/54795cb1-19db-5c87-9080-dec14f2ef4a1

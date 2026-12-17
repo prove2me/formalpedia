@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_45.hex_97.Thm_MainStatements_Hodge_Free_h1Le
+-- name    : MainStatements.Hodge.Free.h1Le
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T07:52:48.618477+00:00
+-- url     : https://prove2.me/theorems/4597e458-bff4-5bf9-9167-a3d6d8eb415d
+-- title:
+--   Free: h1 Le
+-- statement:
+--   The Free construction uses the h1 Le property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/AbelianDeRham/FreeAbelianDeRham/H1StructureDimLe.lean#L19-L34
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/CompanionTheory/AutomorphicTheory/ProductFormulaTheory/AbelianDeRham/FreeAbelianDeRham/H1StructureDimLe.lean#L19-L34
+
+import Mathlib
+import Definitions.hex_a5.hex_a6.Def_CompanionTheory_AutomorphicTheory_TemperedLocalSpectra_ObstructionLifting_H1StructureDimLe
+import Definitions.hex_01.hex_62.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HtpyStOfCxSt
+import Definitions.hex_82.hex_1d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_QIsoAtRight
+import Definitions.hex_89.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConeExOfAcyclic
+import Definitions.hex_80.hex_c6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExactOfSpan
+import Definitions.hex_49.hex_f1.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFiniteCover
+import Definitions.hex_33.hex_15.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Pull1RestrictPairRestriction
+import Definitions.hex_c7.hex_05.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SteinOfBijective
+import Definitions.hex_e6.hex_d6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FirstCohomologyOfBaseZero
+import Definitions.hex_02.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsToCoindShortExact
+import Definitions.hex_0f.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TopologicalKrullDimLeOfSmooth
+import Definitions.hex_e2.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CechTripleRestrictCompositeInjectiveCohomologyFo
+import Definitions.hex_47.hex_23.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_Cup1BoundaryOfBoundary
+import Definitions.hex_03.hex_5e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FiniteAndFinrankLe
+import Definitions.hex_18.hex_d3.Def_CompanionTheory_AutomorphicTheory_ProductFormulaTheory_AbelianDeRham_FreeAbelianDeRham_H1StructureDimLe
+import Theorems.hex_6b.hex_92.Thm_GlobalTheory_CompanionTheory_Hodge_FirstCohomologyUpperBounds_h1Le
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MainStatements MainStatements.Hodge MainStatements.Hodge.Free
+
+theorem MainStatements.Hodge.Free.h1Le : CompanionTheory.ObstructionTrivialLocus.H1StructureDimLe := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1d.Thm_GlobalTheory_GoodMetric_PointChern_chernIntegral_point
 -- name    : GlobalTheory.GoodMetric.PointChern.chernIntegral_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:16.434662+00:00
 -- url     : https://prove2.me/theorems/ab1d4d3c-6a04-51de-b16d-10c5c6293b7f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_33.Thm_GlobalTheory_XiIntCore_supLattice_comb_of_baseInt
 -- name    : GlobalTheory.XiIntCore.supLattice_comb_of_baseInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:13.609534+00:00
 -- url     : https://prove2.me/theorems/663383f9-a292-5aff-84a9-d3190bfab460

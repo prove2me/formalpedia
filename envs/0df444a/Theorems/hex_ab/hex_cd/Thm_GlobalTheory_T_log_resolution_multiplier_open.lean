@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_cd.Thm_GlobalTheory_T_log_resolution_multiplier_open
 -- name    : GlobalTheory.T.log_resolution_multiplier_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:56:28.075477+00:00
 -- url     : https://prove2.me/theorems/abcdcb7e-9a84-5d3e-9f45-66dd96fe1d8a

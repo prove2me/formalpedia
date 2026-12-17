@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_38.Thm_GlobalTheory_FlatModel_eq_zero_of_pairV
 -- name    : GlobalTheory.FlatModel.eq_zero_of_pairV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:00:23.892071+00:00
 -- url     : https://prove2.me/theorems/ef387b5a-fb81-5cd3-b602-f055426d29ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_58.Thm_GlobalTheory_CMTorsion_exists_hom_of_periodic_holomorphic
 -- name    : GlobalTheory.CMTorsion.exists_hom_of_periodic_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:31:42.29118+00:00
 -- url     : https://prove2.me/theorems/1f582ef3-386b-519d-8c38-47c8b545f72a

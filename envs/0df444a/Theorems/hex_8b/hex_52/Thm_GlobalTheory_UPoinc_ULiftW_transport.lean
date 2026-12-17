@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_52.Thm_GlobalTheory_UPoinc_ULiftW_transport
 -- name    : GlobalTheory.UPoinc.ULiftW.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:52.093325+00:00
 -- url     : https://prove2.me/theorems/8b5287e3-ca02-5f1e-9514-d3697120ddd6

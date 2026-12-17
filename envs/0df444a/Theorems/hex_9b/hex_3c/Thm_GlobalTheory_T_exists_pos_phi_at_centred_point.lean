@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3c.Thm_GlobalTheory_T_exists_pos_phi_at_centred_point
 -- name    : GlobalTheory.T.exists_pos_phi_at_centred_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:17.643043+00:00
 -- url     : https://prove2.me/theorems/9b3c6952-9da1-5fc1-924a-1d2d0a652b09

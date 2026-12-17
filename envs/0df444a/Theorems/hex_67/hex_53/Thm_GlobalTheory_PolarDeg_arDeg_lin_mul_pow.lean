@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_53.Thm_GlobalTheory_PolarDeg_arDeg_lin_mul_pow
 -- name    : GlobalTheory.PolarDeg.arDeg_lin_mul_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:19.023045+00:00
 -- url     : https://prove2.me/theorems/6753990c-18ef-500c-a9aa-9bda13cdea6c

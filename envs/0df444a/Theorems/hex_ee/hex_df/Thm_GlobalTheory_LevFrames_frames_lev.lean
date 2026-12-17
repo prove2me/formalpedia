@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_df.Thm_GlobalTheory_LevFrames_frames_lev
 -- name    : GlobalTheory.LevFrames.frames_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:34:01.584429+00:00
 -- url     : https://prove2.me/theorems/eedf3131-8e35-5476-a33b-c6617c4a8c02

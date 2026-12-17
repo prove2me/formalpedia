@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_55.Thm_GlobalTheory_SwapTrue_rename_lin_comp
 -- name    : GlobalTheory.SwapTrue.rename_lin_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:08.746191+00:00
 -- url     : https://prove2.me/theorems/4a5512e8-1360-5256-802e-6edad93d76ec

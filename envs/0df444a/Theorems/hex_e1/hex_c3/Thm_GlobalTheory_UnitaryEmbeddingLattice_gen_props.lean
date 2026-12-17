@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_c3.Thm_GlobalTheory_UnitaryEmbeddingLattice_gen_props
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.gen_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:16.038728+00:00
 -- url     : https://prove2.me/theorems/e1c3f12c-8064-5c58-8814-d3ce489bf941

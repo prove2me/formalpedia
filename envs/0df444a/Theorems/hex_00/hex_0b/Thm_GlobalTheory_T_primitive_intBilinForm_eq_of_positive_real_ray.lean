@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0b.Thm_GlobalTheory_T_primitive_intBilinForm_eq_of_positive_real_ray
 -- name    : GlobalTheory.T.primitive_intBilinForm_eq_of_positive_real_ray
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:04.074979+00:00
 -- url     : https://prove2.me/theorems/000b72dc-fcb5-535d-b918-157041606d68

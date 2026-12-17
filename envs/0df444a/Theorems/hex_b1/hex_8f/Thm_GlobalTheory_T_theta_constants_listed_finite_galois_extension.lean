@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_8f.Thm_GlobalTheory_T_theta_constants_listed_finite_galois_extension
 -- name    : GlobalTheory.T.theta_constants_listed_finite_galois_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:11:02.599968+00:00
 -- url     : https://prove2.me/theorems/b18ffc8e-e8a1-5100-9e95-b91d40ab5bfd

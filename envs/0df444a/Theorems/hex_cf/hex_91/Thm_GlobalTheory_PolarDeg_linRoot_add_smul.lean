@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_91.Thm_GlobalTheory_PolarDeg_linRoot_add_smul
 -- name    : GlobalTheory.PolarDeg.linRoot_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:11.648402+00:00
 -- url     : https://prove2.me/theorems/cf91d1d5-eedb-51f1-b774-5f397fb061a3

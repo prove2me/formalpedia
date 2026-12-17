@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_72.Thm_GlobalTheory_HomFixTrivLocus_isoLocus_closed
 -- name    : GlobalTheory.HomFixTrivLocus.isoLocus_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:07:49.228657+00:00
 -- url     : https://prove2.me/theorems/a572cbb9-bb14-573f-8b74-840da77ba938

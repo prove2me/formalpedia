@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a2.Thm_GlobalTheory_T_exists_section_of_extends_over_complete_dvrs
 -- name    : GlobalTheory.T.exists_section_of_extends_over_complete_dvrs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:13.323546+00:00
 -- url     : https://prove2.me/theorems/90a286a6-925d-5dfa-8ff4-e5a78697d7a9

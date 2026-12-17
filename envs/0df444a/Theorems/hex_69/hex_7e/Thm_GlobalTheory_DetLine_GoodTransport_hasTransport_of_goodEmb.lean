@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_7e.Thm_GlobalTheory_DetLine_GoodTransport_hasTransport_of_goodEmb
 -- name    : GlobalTheory.DetLine.GoodTransport.hasTransport_of_goodEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:36:31.788623+00:00
 -- url     : https://prove2.me/theorems/697e2d8b-5d82-5954-8ea9-3614dea7f6b4

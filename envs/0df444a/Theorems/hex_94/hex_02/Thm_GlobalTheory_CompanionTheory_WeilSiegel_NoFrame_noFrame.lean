@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_02.Thm_GlobalTheory_CompanionTheory_WeilSiegel_NoFrame_noFrame
 -- name    : GlobalTheory.CompanionTheory.WeilSiegel.NoFrame.noFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:47:28.237695+00:00
 -- url     : https://prove2.me/theorems/94024f5e-ccdb-5f88-ab88-7be2c662f89e

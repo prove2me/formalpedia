@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_2f.Thm_GlobalTheory_DetHT_mono_j_int
 -- name    : GlobalTheory.DetHT.mono_j_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:46.862653+00:00
 -- url     : https://prove2.me/theorems/9b2f6562-1349-5118-bef1-1386858b725c

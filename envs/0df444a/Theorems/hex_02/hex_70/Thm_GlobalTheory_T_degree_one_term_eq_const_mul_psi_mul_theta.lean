@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_70.Thm_GlobalTheory_T_degree_one_term_eq_const_mul_psi_mul_theta
 -- name    : GlobalTheory.T.degree_one_term_eq_const_mul_psi_mul_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:09:43.838662+00:00
 -- url     : https://prove2.me/theorems/0270d0b4-9521-55d3-a2ff-d9dd60ac33a6

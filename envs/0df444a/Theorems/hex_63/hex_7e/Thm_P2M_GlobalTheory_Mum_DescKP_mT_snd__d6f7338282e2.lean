@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7e.Thm_P2M_GlobalTheory_Mum_DescKP_mT_snd__d6f7338282e2
 -- name    : P2M_GlobalTheory_Mum_DescKP_mT_snd__d6f7338282e2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:10.885831+00:00
 -- url     : https://prove2.me/theorems/637ee809-2a87-5f70-b468-d98fee670cac

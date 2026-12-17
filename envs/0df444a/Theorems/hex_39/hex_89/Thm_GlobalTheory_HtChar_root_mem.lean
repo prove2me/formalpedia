@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_89.Thm_GlobalTheory_HtChar_root_mem
 -- name    : GlobalTheory.HtChar.root_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:20.116265+00:00
 -- url     : https://prove2.me/theorems/3989eef6-932d-5622-8fdc-82ad493f7a8a

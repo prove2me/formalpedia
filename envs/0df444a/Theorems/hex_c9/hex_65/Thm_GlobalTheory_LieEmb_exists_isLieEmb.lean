@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_65.Thm_GlobalTheory_LieEmb_exists_isLieEmb
 -- name    : GlobalTheory.LieEmb.exists_isLieEmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:28:28.997243+00:00
 -- url     : https://prove2.me/theorems/c96550f7-5426-5ce6-9298-da3eaf4357d4

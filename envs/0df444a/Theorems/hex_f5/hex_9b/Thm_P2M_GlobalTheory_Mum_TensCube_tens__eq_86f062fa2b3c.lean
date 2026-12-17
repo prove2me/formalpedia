@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9b.Thm_P2M_GlobalTheory_Mum_TensCube_tens__eq_86f062fa2b3c
 -- name    : P2M_GlobalTheory_Mum_TensCube_tens__eq_86f062fa2b3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:14:52.193759+00:00
 -- url     : https://prove2.me/theorems/f59b8902-8181-55ae-8ed7-808e9bc7c2cf

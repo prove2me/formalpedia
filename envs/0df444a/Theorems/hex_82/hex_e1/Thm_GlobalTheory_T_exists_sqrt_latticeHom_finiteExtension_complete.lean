@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e1.Thm_GlobalTheory_T_exists_sqrt_latticeHom_finiteExtension_complete
 -- name    : GlobalTheory.T.exists_sqrt_latticeHom_finiteExtension_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:23.135484+00:00
 -- url     : https://prove2.me/theorems/82e1cd67-4a4d-579b-bf8c-8e497660485d

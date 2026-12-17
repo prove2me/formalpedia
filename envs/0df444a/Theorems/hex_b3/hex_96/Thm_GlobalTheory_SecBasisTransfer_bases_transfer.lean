@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_96.Thm_GlobalTheory_SecBasisTransfer_bases_transfer
 -- name    : GlobalTheory.SecBasisTransfer.bases_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:44.54933+00:00
 -- url     : https://prove2.me/theorems/b396f36a-090a-5d81-a95f-aeb68103da91

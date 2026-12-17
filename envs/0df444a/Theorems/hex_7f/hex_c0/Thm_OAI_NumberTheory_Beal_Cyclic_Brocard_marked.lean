@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_c0.Thm_OAI_NumberTheory_Beal_Cyclic_Brocard_marked
 -- name    : OAI.NumberTheory.Beal.Cyclic.Brocard.marked
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:29.777336+00:00
 -- url     : https://prove2.me/theorems/7fc01b27-d086-5c50-9dd5-adecac70491e
@@ -17,7 +17,7 @@
 --
 --   It converts the jet bounds of the Brocard configuration into the explicit per-prime gains $0.309$ (short flags) and $0.155$ (long flags) per unit of valuation.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/LowJets.lean#L71-L98
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 2 (proof of Lemma 3). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/LowJets.lean#L71-L98
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

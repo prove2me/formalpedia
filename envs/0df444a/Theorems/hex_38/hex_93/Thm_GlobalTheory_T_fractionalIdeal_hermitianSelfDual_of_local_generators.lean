@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_93.Thm_GlobalTheory_T_fractionalIdeal_hermitianSelfDual_of_local_generators
 -- name    : GlobalTheory.T.fractionalIdeal_hermitianSelfDual_of_local_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:25.691023+00:00
 -- url     : https://prove2.me/theorems/3893073a-ab9b-53cd-ae23-92d1feb3b9ed

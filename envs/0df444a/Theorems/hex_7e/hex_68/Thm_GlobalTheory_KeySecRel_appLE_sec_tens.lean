@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_68.Thm_GlobalTheory_KeySecRel_appLE_sec_tens
 -- name    : GlobalTheory.KeySecRel.appLE_sec_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:41.472482+00:00
 -- url     : https://prove2.me/theorems/7e68197f-0b3a-5da4-bd66-10a2711b62fc

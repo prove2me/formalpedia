@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_63.Thm_GlobalTheory_WittFracPlace_exists_emb_inducing
 -- name    : GlobalTheory.WittFracPlace.exists_emb_inducing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:34.938869+00:00
 -- url     : https://prove2.me/theorems/e7637dc4-c7b4-5b4c-b2e7-432add37fb3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3f.Thm_GlobalTheory_CovTest_pow_lin_add_comp_eq_zero
 -- name    : GlobalTheory.CovTest.pow_lin_add_comp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:45.400256+00:00
 -- url     : https://prove2.me/theorems/773fa668-0a20-5608-abb0-f23981dc3fcc

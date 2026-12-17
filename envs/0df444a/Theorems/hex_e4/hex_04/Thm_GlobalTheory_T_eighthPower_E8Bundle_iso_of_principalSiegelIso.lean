@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_04.Thm_GlobalTheory_T_eighthPower_E8Bundle_iso_of_principalSiegelIso
 -- name    : GlobalTheory.T.eighthPower_E8Bundle_iso_of_principalSiegelIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:37.616516+00:00
 -- url     : https://prove2.me/theorems/e404acfd-79d1-5ccf-9a58-4c90d2979a04

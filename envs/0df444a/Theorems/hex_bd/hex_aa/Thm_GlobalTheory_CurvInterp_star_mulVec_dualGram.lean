@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_aa.Thm_GlobalTheory_CurvInterp_star_mulVec_dualGram
 -- name    : GlobalTheory.CurvInterp.star_mulVec_dualGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:23:01.217576+00:00
 -- url     : https://prove2.me/theorems/bdaaa6a2-3188-51c0-afe2-3010fd336a69

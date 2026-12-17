@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_4c.Thm_GlobalTheory_VacFixKAt_mulVec_mem_latAt
 -- name    : GlobalTheory.VacFixKAt.mulVec_mem_latAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:16:12.612481+00:00
 -- url     : https://prove2.me/theorems/754c1752-4f9e-55ee-9ea4-2f68e493d888

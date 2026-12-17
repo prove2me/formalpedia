@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f3.Thm_GlobalTheory_PtExt_SurjD_cohom_of_cob
 -- name    : GlobalTheory.PtExt.SurjD.cohom_of_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:13.497721+00:00
 -- url     : https://prove2.me/theorems/61f38906-c307-589f-aa2f-da61340fa435

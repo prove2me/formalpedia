@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4c.Thm_GlobalTheory_PtExt_ChernRep_rep_triv
 -- name    : GlobalTheory.PtExt.ChernRep.rep_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:06.66507+00:00
 -- url     : https://prove2.me/theorems/474ceef0-76f9-54e8-bbc8-e08f31ea96ab

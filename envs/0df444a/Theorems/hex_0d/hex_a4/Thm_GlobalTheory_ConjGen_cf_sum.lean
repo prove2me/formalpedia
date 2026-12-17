@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a4.Thm_GlobalTheory_ConjGen_cf_sum
 -- name    : GlobalTheory.ConjGen.cf_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:50.836875+00:00
 -- url     : https://prove2.me/theorems/0da46f48-ef60-5298-b997-75d6f803dd26

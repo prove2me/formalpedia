@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_2d.Thm_GlobalTheory_CoverHodge_eq_deg_mul
 -- name    : GlobalTheory.CoverHodge.eq_deg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:44.055271+00:00
 -- url     : https://prove2.me/theorems/aa2ddc6b-c87c-52e6-b2d0-ae9a4517ba94

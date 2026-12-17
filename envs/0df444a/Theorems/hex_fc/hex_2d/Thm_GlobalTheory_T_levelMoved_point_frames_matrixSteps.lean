@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2d.Thm_GlobalTheory_T_levelMoved_point_frames_matrixSteps
 -- name    : GlobalTheory.T.levelMoved_point_frames_matrixSteps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:35.481123+00:00
 -- url     : https://prove2.me/theorems/fc2d4901-2b6e-5cd0-8f80-926c6fbba008

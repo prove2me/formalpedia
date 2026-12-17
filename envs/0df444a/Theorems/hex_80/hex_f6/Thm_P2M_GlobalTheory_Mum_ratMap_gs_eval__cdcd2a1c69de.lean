@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f6.Thm_P2M_GlobalTheory_Mum_ratMap_gs_eval__cdcd2a1c69de
 -- name    : P2M_GlobalTheory_Mum_ratMap_gs_eval__cdcd2a1c69de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:19.507841+00:00
 -- url     : https://prove2.me/theorems/80f6cc81-a285-5159-a5c7-3acbd2e33579

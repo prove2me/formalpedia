@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_22.Thm_GlobalTheory_FlagFibre_uni_inv_lower
 -- name    : GlobalTheory.FlagFibre.uni_inv_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:00.045592+00:00
 -- url     : https://prove2.me/theorems/aa22651f-b53b-5f9e-841c-3e5203045e07

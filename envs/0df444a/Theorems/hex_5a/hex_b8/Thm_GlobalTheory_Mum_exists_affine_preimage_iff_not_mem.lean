@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b8.Thm_GlobalTheory_Mum_exists_affine_preimage_iff_not_mem
 -- name    : GlobalTheory.Mum.exists_affine_preimage_iff_not_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:47.671582+00:00
 -- url     : https://prove2.me/theorems/5ab8ffb6-caea-51e8-af50-d6e9d07f0362

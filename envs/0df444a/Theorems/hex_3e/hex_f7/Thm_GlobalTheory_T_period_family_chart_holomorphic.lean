@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f7.Thm_GlobalTheory_T_period_family_chart_holomorphic
 -- name    : GlobalTheory.T.period_family_chart_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:40.520477+00:00
 -- url     : https://prove2.me/theorems/3ef7a9b9-d840-5269-b38f-4fb209be53b4

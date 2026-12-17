@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_da.Thm_GlobalTheory_FormalAlg_exists_X_pow_mul_sub_mem_vanIdeal
 -- name    : GlobalTheory.FormalAlg.exists_X_pow_mul_sub_mem_vanIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:53.634665+00:00
 -- url     : https://prove2.me/theorems/f4da452a-a6e1-5673-ae43-c7e136316fcd

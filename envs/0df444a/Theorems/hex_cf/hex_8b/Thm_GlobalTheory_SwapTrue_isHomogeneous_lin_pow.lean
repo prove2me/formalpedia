@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_8b.Thm_GlobalTheory_SwapTrue_isHomogeneous_lin_pow
 -- name    : GlobalTheory.SwapTrue.isHomogeneous_lin_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:35.649486+00:00
 -- url     : https://prove2.me/theorems/cf8b164f-2405-51a7-9d10-c9da706814b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_39.Thm_GlobalTheory_Mean4O_HermCover_wt_cInf
 -- name    : GlobalTheory.Mean4O.HermCover.wt_cInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:53.125538+00:00
 -- url     : https://prove2.me/theorems/8b396c60-432d-5bfd-8ff3-67d09368ad75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_13.Thm_GlobalTheory_MixWP_evalZero_levi_unitary
 -- name    : GlobalTheory.MixWP.evalZero_levi_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:10:16.521984+00:00
 -- url     : https://prove2.me/theorems/74130854-2de3-5ed7-9f53-0e9e16513681

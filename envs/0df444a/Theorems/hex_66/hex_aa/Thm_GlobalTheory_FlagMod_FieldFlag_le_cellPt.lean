@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_aa.Thm_GlobalTheory_FlagMod_FieldFlag_le_cellPt
 -- name    : GlobalTheory.FlagMod.FieldFlag.le_cellPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:40.931736+00:00
 -- url     : https://prove2.me/theorems/66aa37de-bfaf-5823-b2be-99bcb20210ea

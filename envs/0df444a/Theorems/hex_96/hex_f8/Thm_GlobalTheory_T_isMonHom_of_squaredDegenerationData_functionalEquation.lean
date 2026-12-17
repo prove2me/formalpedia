@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f8.Thm_GlobalTheory_T_isMonHom_of_squaredDegenerationData_functionalEquation
 -- name    : GlobalTheory.T.isMonHom_of_squaredDegenerationData_functionalEquation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:35.425486+00:00
 -- url     : https://prove2.me/theorems/96f85b69-75be-5daa-a0a6-e1dfef482c3e

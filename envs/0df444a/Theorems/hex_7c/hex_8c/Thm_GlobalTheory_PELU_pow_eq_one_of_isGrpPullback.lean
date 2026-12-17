@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_8c.Thm_GlobalTheory_PELU_pow_eq_one_of_isGrpPullback
 -- name    : GlobalTheory.PELU.pow_eq_one_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:56:38.369855+00:00
 -- url     : https://prove2.me/theorems/7c8c31d1-8d2e-50d9-83c5-290a82c81f34

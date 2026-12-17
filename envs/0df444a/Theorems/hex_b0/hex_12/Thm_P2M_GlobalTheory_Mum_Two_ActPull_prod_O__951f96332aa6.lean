@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_12.Thm_P2M_GlobalTheory_Mum_Two_ActPull_prod_O__951f96332aa6
 -- name    : P2M_GlobalTheory_Mum_Two_ActPull_prod_O__951f96332aa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:31.460612+00:00
 -- url     : https://prove2.me/theorems/b012784a-6988-5fbb-82c6-b7ed4933af2e

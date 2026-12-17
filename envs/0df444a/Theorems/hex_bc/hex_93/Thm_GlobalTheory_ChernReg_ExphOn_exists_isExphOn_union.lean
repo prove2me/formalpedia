@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_93.Thm_GlobalTheory_ChernReg_ExphOn_exists_isExphOn_union
 -- name    : GlobalTheory.ChernReg.ExphOn.exists_isExphOn_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:49.134476+00:00
 -- url     : https://prove2.me/theorems/bc93efd2-8c37-5463-beeb-c1c24c20f41c

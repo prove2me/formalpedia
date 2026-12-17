@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_6b.Thm_GlobalTheory_T_exists_local_thetaConstants_localisation
 -- name    : GlobalTheory.T.exists_local_thetaConstants_localisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:26:20.619245+00:00
 -- url     : https://prove2.me/theorems/346bf561-3a2a-578a-a4b0-fb1828696ae5

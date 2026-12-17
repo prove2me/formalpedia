@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_50.Thm_GlobalTheory_UnitRead_unit_read
 -- name    : GlobalTheory.UnitRead.unit_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:34.398844+00:00
 -- url     : https://prove2.me/theorems/5d507e59-9d84-52b6-b81c-0038a8f185cb

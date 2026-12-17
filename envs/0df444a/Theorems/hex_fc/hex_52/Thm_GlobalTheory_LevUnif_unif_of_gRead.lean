@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_52.Thm_GlobalTheory_LevUnif_unif_of_gRead
 -- name    : GlobalTheory.LevUnif.unif_of_gRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:14:19.780872+00:00
 -- url     : https://prove2.me/theorems/fc52ecb9-bd9b-5061-ac49-1ed7226b310b

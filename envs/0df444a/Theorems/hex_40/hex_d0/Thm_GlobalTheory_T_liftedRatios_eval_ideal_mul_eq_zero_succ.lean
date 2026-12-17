@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d0.Thm_GlobalTheory_T_liftedRatios_eval_ideal_mul_eq_zero_succ
 -- name    : GlobalTheory.T.liftedRatios_eval_ideal_mul_eq_zero_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:17.952717+00:00
 -- url     : https://prove2.me/theorems/40d0eccf-c816-5d01-9bfd-2921df7676e5

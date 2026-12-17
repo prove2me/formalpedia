@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f3.Thm_GlobalTheory_T_indexBoundParameterRequirements_eventually_family
 -- name    : GlobalTheory.T.indexBoundParameterRequirements_eventually_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:23.632239+00:00
 -- url     : https://prove2.me/theorems/27f379b2-2dc6-5a84-a2fb-19e98bec7e5b

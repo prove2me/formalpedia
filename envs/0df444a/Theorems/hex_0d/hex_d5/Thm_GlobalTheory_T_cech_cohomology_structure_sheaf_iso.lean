@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d5.Thm_GlobalTheory_T_cech_cohomology_structure_sheaf_iso
 -- name    : GlobalTheory.T.cech_cohomology_structure_sheaf_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:17.731427+00:00
 -- url     : https://prove2.me/theorems/0dd52c4f-06f6-5f56-8531-9bc6dda2928a

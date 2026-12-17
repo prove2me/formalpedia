@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e2.Thm_GlobalTheory_CovHtCmp_htEx_nonneg
 -- name    : GlobalTheory.CovHtCmp.htEx_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:24.044014+00:00
 -- url     : https://prove2.me/theorems/44e28d03-49cc-5459-b4e8-f97b0cbbb762

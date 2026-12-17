@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_31.Thm_GlobalTheory_T_doubling_pair_local_integral
 -- name    : GlobalTheory.T.doubling_pair_local_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:05.706432+00:00
 -- url     : https://prove2.me/theorems/23314f42-c8a3-50a0-b5d9-5ed31e5361f9

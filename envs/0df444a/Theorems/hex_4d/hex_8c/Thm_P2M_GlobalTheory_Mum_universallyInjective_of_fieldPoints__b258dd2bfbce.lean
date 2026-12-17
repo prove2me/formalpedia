@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_8c.Thm_P2M_GlobalTheory_Mum_universallyInjective_of_fieldPoints__b258dd2bfbce
 -- name    : P2M_GlobalTheory_Mum_universallyInjective_of_fieldPoints__b258dd2bfbce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:54.012009+00:00
 -- url     : https://prove2.me/theorems/4d8c7968-343b-5be9-be4f-8b52fbadb336

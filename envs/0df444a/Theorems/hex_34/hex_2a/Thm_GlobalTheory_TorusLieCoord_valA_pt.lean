@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2a.Thm_GlobalTheory_TorusLieCoord_valA_pt
 -- name    : GlobalTheory.TorusLieCoord.valA_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:15:26.925584+00:00
 -- url     : https://prove2.me/theorems/342a4434-5967-5c2f-9765-457e65b4e062

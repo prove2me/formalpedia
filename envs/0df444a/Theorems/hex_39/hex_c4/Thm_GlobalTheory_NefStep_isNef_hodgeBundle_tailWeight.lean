@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c4.Thm_GlobalTheory_NefStep_isNef_hodgeBundle_tailWeight
 -- name    : GlobalTheory.NefStep.isNef_hodgeBundle_tailWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:27:19.3569+00:00
 -- url     : https://prove2.me/theorems/39c4ff59-16d8-5f2d-adea-24f9c9057104

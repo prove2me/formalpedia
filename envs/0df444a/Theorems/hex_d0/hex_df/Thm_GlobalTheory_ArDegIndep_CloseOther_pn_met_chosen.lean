@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_df.Thm_GlobalTheory_ArDegIndep_CloseOther_pn_met_chosen
 -- name    : GlobalTheory.ArDegIndep.CloseOther.pn_met_chosen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:01.491206+00:00
 -- url     : https://prove2.me/theorems/d0df3a52-c645-582f-b6fe-a103357c5761

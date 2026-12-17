@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_bc.Thm_GlobalTheory_T_toricTorsionSection_eq_torusPoint_at_closedPointField
 -- name    : GlobalTheory.T.toricTorsionSection_eq_torusPoint_at_closedPointField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:12.446618+00:00
 -- url     : https://prove2.me/theorems/9dbcf303-9fbc-584c-979d-b05f5d0d8ac5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_38.Thm_P2M_GlobalTheory_Mum_RedVal_gs_pow__b75309edbdf1
 -- name    : P2M_GlobalTheory_Mum_RedVal_gs_pow__b75309edbdf1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:21:10.991795+00:00
 -- url     : https://prove2.me/theorems/e138e36a-d68a-5a47-89e2-323ed7ad392a

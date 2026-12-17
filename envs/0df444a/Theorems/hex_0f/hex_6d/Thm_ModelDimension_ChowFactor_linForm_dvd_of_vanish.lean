@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6d.Thm_ModelDimension_ChowFactor_linForm_dvd_of_vanish
 -- name    : ModelDimension.ChowFactor.linForm_dvd_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:03.833255+00:00
 -- url     : https://prove2.me/theorems/0f6d513a-58e1-53c1-805c-43446300f417

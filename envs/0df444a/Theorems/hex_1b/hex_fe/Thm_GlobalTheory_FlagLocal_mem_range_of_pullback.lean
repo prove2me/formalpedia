@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_fe.Thm_GlobalTheory_FlagLocal_mem_range_of_pullback
 -- name    : GlobalTheory.FlagLocal.mem_range_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:17.996422+00:00
 -- url     : https://prove2.me/theorems/1bfee77e-f7e6-5b36-96c4-bf2923f2cbf9

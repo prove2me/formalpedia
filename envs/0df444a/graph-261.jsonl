@@ -5125,21 +5125,21 @@
 {"parent": "GRHPackT209", "child": "GRHPackT149", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_s33", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPack.greenTau_eq", "child": "GRHPackT028", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslatedFiniteDatumEqStandardPairSecondMember", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsSumFrame", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeLowerBlockVectorMultipleKernelTranslate", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NegIdxOfIsStd", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfUnit", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MoveTriLat", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FrameMatrixAdjointJointAction", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsThetaAtMoveLat", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfDefinite", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_BlockTheory_DivisorBase_WeilTensorModels", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TranslatedFiniteDatumEqStandardPairSecondMember", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsSumFrame", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeLowerBlockVectorMultipleKernelTranslate", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NegIdxOfIsStd", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfUnit", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MoveTriLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FrameMatrixAdjointJointAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdempotentMulEqZeroOfOrthogonal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsThetaAtMoveLat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_RatInOfDefinite", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.BotMoveSnd.isThetaAt_rescale", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_RigDescent", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_SeesawTrivialityAbelianSchemeStatement", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_RigDescent", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_GeneratorCompatibilityCompositePullbackStatement", "via": ["statement"]}
 {"parent": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_RigDescent", "child": "CompanionTheory_SpectralGeometry_LocalGlobalProofs_StableLattices_CocycleDefinesDescendedLineBundleStatement", "via": ["statement"]}
@@ -27939,10 +27939,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldOverFlagUnipotentThetaLiftStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldOverFlagUnipotentThetaLiftStatement", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldOverFlagUnipotentThetaLiftStatement", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldOverFlagUnipotentThetaLift", "via": ["statement"]}
-{"parent": "MainStatements.Tam.num", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_TubeSt", "via": ["statement"]}
-{"parent": "MainStatements.Tam.num", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_UpperFactors_FactorUpper", "via": ["statement"]}
-{"parent": "MainStatements.Tam.num", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "MainStatements.Tam.num", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "MainStatements.Tam.num", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_TubeSt", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.num", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_UpperFactors_FactorUpper", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.num", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.num", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepLevelContainsDeepCongruenceAtBadPrimeStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepLevelContainsDeepCongruenceAtBadPrime", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_StepLevelContainsDeepCongruenceAtBadPrimeStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftsInvOne", "via": ["statement"]}
 {"parent": "GRHPackT011", "child": "GRHPackT010", "via": ["statement"]}

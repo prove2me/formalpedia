@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_f4.Thm_GlobalTheory_T_exists_finite_cones_polarized_fan_level_structure
 -- name    : GlobalTheory.T.exists_finite_cones_polarized_fan_level_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:44.123488+00:00
 -- url     : https://prove2.me/theorems/6cf4ec35-d243-5d7e-a0c2-60aa4d8e0a35

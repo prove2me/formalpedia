@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_75.Thm_GlobalTheory_T_matched_pair_descent_case_b
 -- name    : GlobalTheory.T.matched_pair_descent_case_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:06.491902+00:00
 -- url     : https://prove2.me/theorems/3275c131-02c2-5366-9799-abde4858e3d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ed.Thm_GlobalTheory_PolPartPull_rosatiAdj_pull
 -- name    : GlobalTheory.PolPartPull.rosatiAdj_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:57.671098+00:00
 -- url     : https://prove2.me/theorems/14ed6fed-eade-584a-afba-e30aa0a5af7e

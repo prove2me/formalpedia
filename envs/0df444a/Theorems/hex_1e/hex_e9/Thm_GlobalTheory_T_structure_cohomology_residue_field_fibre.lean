@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e9.Thm_GlobalTheory_T_structure_cohomology_residue_field_fibre
 -- name    : GlobalTheory.T.structure_cohomology_residue_field_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:01.187515+00:00
 -- url     : https://prove2.me/theorems/1ee9562a-f493-5aa0-9ee8-7a24e2a202ad

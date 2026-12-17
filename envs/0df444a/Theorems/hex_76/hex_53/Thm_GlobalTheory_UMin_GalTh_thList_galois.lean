@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_53.Thm_GlobalTheory_UMin_GalTh_thList_galois
 -- name    : GlobalTheory.UMin.GalTh.thList_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:58.937701+00:00
 -- url     : https://prove2.me/theorems/76531065-9973-5ba7-82a4-a03f3259f9de

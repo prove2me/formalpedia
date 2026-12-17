@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_03.Thm_GlobalTheory_BlowQF_finite_preimage_of_blowup
 -- name    : GlobalTheory.BlowQF.finite_preimage_of_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:31:49.137014+00:00
 -- url     : https://prove2.me/theorems/c4034eba-4f16-5ed9-8e08-327d20d8ee82

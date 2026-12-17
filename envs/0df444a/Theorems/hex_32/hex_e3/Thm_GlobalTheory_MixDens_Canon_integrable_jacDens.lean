@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_e3.Thm_GlobalTheory_MixDens_Canon_integrable_jacDens
 -- name    : GlobalTheory.MixDens.Canon.integrable_jacDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:02.829823+00:00
 -- url     : https://prove2.me/theorems/32e34ff3-7c04-51f5-8d6c-f5cb782c3658

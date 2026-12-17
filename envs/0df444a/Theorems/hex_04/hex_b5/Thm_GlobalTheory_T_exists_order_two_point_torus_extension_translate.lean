@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_b5.Thm_GlobalTheory_T_exists_order_two_point_torus_extension_translate
 -- name    : GlobalTheory.T.exists_order_two_point_torus_extension_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:48.622106+00:00
 -- url     : https://prove2.me/theorems/04b5eda3-da20-52a7-a671-bf0a0e9e26ae

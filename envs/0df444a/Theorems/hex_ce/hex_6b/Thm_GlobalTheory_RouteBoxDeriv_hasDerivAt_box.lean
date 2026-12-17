@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6b.Thm_GlobalTheory_RouteBoxDeriv_hasDerivAt_box
 -- name    : GlobalTheory.RouteBoxDeriv.hasDerivAt_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:30.072363+00:00
 -- url     : https://prove2.me/theorems/ce6bd347-bb16-5d4d-a1b6-2c47ddcc5f08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_38.Thm_GlobalTheory_CompProport_tendsto_zero_of_dim_lt
 -- name    : GlobalTheory.CompProport.tendsto_zero_of_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:26.154671+00:00
 -- url     : https://prove2.me/theorems/23385fb1-6ff0-50ca-bb77-648fb97e94b6

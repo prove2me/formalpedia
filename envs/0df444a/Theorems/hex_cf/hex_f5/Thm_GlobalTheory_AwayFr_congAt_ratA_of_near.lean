@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f5.Thm_GlobalTheory_AwayFr_congAt_ratA_of_near
 -- name    : GlobalTheory.AwayFr.congAt_ratA_of_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:44:20.538607+00:00
 -- url     : https://prove2.me/theorems/cff5b6a8-120d-55ae-af8d-aaf42f994fec

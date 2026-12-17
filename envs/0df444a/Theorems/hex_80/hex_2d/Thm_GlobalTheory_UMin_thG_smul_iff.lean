@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_2d.Thm_GlobalTheory_UMin_thG_smul_iff
 -- name    : GlobalTheory.UMin.thG_smul_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:16:43.228806+00:00
 -- url     : https://prove2.me/theorems/802d7c47-0e6e-5e33-9f91-dff34e0f001b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e1.Thm_GlobalTheory_ColFockPf_colFock_big
 -- name    : GlobalTheory.ColFockPf.colFock_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:14:15.734924+00:00
 -- url     : https://prove2.me/theorems/28e15efa-953b-52ff-b18a-47a1f9c756e7

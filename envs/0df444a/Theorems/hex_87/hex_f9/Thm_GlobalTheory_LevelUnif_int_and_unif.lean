@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f9.Thm_GlobalTheory_LevelUnif_int_and_unif
 -- name    : GlobalTheory.LevelUnif.int_and_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:14.742888+00:00
 -- url     : https://prove2.me/theorems/87f90911-cde4-53b6-8421-d36ab08d2baa

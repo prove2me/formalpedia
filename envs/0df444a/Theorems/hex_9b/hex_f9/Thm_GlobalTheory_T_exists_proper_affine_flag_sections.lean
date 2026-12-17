@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f9.Thm_GlobalTheory_T_exists_proper_affine_flag_sections
 -- name    : GlobalTheory.T.exists_proper_affine_flag_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:34.764805+00:00
 -- url     : https://prove2.me/theorems/9bf9755b-f26e-5a9c-8cd5-da285302bcd6

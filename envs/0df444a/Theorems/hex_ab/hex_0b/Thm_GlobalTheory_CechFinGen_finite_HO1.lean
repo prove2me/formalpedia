@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_0b.Thm_GlobalTheory_CechFinGen_finite_HO1
 -- name    : GlobalTheory.CechFinGen.finite_HO1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:40.73389+00:00
 -- url     : https://prove2.me/theorems/ab0bceb2-23fa-52fd-a960-71c7e3c83ee4

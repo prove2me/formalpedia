@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_98.Thm_GlobalTheory_Desc_setup_common
 -- name    : GlobalTheory.Desc.setup_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:20.092165+00:00
 -- url     : https://prove2.me/theorems/34981b8a-265e-5a6e-a2d2-dd2ab6bbbad3

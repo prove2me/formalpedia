@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e0.Thm_GlobalTheory_Mean4O_mem_pull_of_mem_pull_pull
 -- name    : GlobalTheory.Mean4O.mem_pull_of_mem_pull_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:06.839149+00:00
 -- url     : https://prove2.me/theorems/6ae0d7f8-090d-549b-8e1a-22afe07784b5

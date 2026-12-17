@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_48.Thm_GlobalTheory_T_starSubdivision_newCell_multiplicity_lt
 -- name    : GlobalTheory.T.starSubdivision_newCell_multiplicity_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:55.148333+00:00
 -- url     : https://prove2.me/theorems/9d48a74d-559c-5a10-8e75-b2976fcde19d

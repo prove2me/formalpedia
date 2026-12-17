@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a1.Thm_GlobalTheory_CompanionTheory_Relay_cusp_intersection_finite
 -- name    : GlobalTheory.CompanionTheory.Relay.cusp_intersection_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:49:32.933422+00:00
 -- url     : https://prove2.me/theorems/22a1308b-5e68-558a-9b2f-5a7f1bd37420

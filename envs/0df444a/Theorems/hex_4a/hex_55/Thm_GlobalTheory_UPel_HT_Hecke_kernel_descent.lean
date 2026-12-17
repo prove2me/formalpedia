@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_55.Thm_GlobalTheory_UPel_HT_Hecke_kernel_descent
 -- name    : GlobalTheory.UPel.HT.Hecke.kernel_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:35.012959+00:00
 -- url     : https://prove2.me/theorems/4a55f83b-4600-5e46-96fc-9322d5b843ca

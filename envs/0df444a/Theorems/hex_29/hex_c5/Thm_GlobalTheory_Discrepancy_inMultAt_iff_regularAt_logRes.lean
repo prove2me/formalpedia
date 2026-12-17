@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_c5.Thm_GlobalTheory_Discrepancy_inMultAt_iff_regularAt_logRes
 -- name    : GlobalTheory.Discrepancy.inMultAt_iff_regularAt_logRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:50:38.61691+00:00
 -- url     : https://prove2.me/theorems/29c523f9-9f83-5dd9-b7b4-f2ed0323df93

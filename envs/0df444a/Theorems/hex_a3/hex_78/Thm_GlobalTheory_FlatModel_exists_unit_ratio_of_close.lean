@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_78.Thm_GlobalTheory_FlatModel_exists_unit_ratio_of_close
 -- name    : GlobalTheory.FlatModel.exists_unit_ratio_of_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:49.456923+00:00
 -- url     : https://prove2.me/theorems/a378e728-7405-5117-9ec2-4764c1023bfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_29.Thm_GlobalTheory_Heat_ConjGauge_conj_gauge
 -- name    : GlobalTheory.Heat.ConjGauge.conj_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:55.012205+00:00
 -- url     : https://prove2.me/theorems/11299275-f011-59c0-b1dd-2357ab3ba129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ab.Thm_GlobalTheory_GradedLines_hp
 -- name    : GlobalTheory.GradedLines.hp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:37.283606+00:00
 -- url     : https://prove2.me/theorems/60ab2a23-173e-5539-8558-ace6c4971967

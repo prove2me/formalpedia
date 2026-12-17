@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d7.Thm_GlobalTheory_FlagMod_FieldFlag_cellpt
 -- name    : GlobalTheory.FlagMod.FieldFlag.cellpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:39.257621+00:00
 -- url     : https://prove2.me/theorems/3cd7b92b-f770-54eb-8676-9d2154cdd0c7

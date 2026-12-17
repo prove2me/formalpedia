@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a4.Thm_GlobalTheory_FlagMod_FieldFlag_le_comp_base
 -- name    : GlobalTheory.FlagMod.FieldFlag.le_comp_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:45.502333+00:00
 -- url     : https://prove2.me/theorems/29a45ba4-cb9f-5b55-adde-e61d2f913846

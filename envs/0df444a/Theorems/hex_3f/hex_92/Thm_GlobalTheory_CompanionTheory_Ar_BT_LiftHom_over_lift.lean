@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_BT_LiftHom_over_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.LiftHom.over_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:50:02.13362+00:00
 -- url     : https://prove2.me/theorems/3f92b824-f687-5407-954a-d4a98337c6be

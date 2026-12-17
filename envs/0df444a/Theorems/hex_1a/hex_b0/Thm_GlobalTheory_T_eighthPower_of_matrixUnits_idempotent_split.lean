@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_b0.Thm_GlobalTheory_T_eighthPower_of_matrixUnits_idempotent_split
 -- name    : GlobalTheory.T.eighthPower_of_matrixUnits_idempotent_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:39.18349+00:00
 -- url     : https://prove2.me/theorems/1ab0ac00-93b8-52ef-97d6-4a918bdcf54f

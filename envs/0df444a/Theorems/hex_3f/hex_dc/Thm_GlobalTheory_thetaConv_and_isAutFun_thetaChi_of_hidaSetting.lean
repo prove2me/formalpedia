@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_dc.Thm_GlobalTheory_thetaConv_and_isAutFun_thetaChi_of_hidaSetting
 -- name    : GlobalTheory.thetaConv_and_isAutFun_thetaChi_of_hidaSetting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:03.024714+00:00
 -- url     : https://prove2.me/theorems/3fdc3c51-1d1f-5094-80f8-4ac3de0a6584

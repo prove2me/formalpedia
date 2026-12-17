@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_89.Thm_GlobalTheory_Mean4O_HessInd_weight_eq
 -- name    : GlobalTheory.Mean4O.HessInd.weight_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:46.558161+00:00
 -- url     : https://prove2.me/theorems/7c89b368-d235-540b-b505-4e10f79396fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_84.Thm_GlobalTheory_T_flatTensor_depth_conditions_away_from_twist
 -- name    : GlobalTheory.T.flatTensor_depth_conditions_away_from_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:26:09.069855+00:00
 -- url     : https://prove2.me/theorems/4c84fde7-af4a-594a-9b94-ae598dc22884

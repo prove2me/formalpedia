@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e3.Thm_GlobalTheory_CoverNorm_Isom_isometric_of_norms
 -- name    : GlobalTheory.CoverNorm.Isom.isometric_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:24:33.912015+00:00
 -- url     : https://prove2.me/theorems/a2e30af0-e89d-56d4-be86-f2076bc49791

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_15.Thm_P2M_GlobalTheory_CentreCusp_rdU_eq_of_rdU_mul__3e431d6c2ba5
 -- name    : P2M_GlobalTheory_CentreCusp_rdU_eq_of_rdU_mul__3e431d6c2ba5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:07:24.972488+00:00
 -- url     : https://prove2.me/theorems/55157fd1-92f9-5b2e-9fa5-a426a7d93ec3

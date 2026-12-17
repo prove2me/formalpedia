@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_39.Thm_GlobalTheory_T_uniformization_thickening_compat
 -- name    : GlobalTheory.T.uniformization_thickening_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:47.893114+00:00
 -- url     : https://prove2.me/theorems/3a397ce5-d446-568b-887a-04d5e1f82dad

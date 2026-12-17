@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_24.Thm_GlobalTheory_LiftGaps_weights_antitone_and_gap_ge_nCol_succ
 -- name    : GlobalTheory.LiftGaps.weights_antitone_and_gap_ge_nCol_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:48.557071+00:00
 -- url     : https://prove2.me/theorems/ab245a66-a1c6-54a2-8a30-26b1e4d088e8

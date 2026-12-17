@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_dd.Thm_GlobalTheory_T_evenOnTorus_descends_along_localHom
 -- name    : GlobalTheory.T.evenOnTorus_descends_along_localHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:22.839105+00:00
 -- url     : https://prove2.me/theorems/f7dd483d-bc68-5a67-af4c-b850b2905c34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_GlobalTheory_UPoinc_act_extends_ratModel
 -- name    : GlobalTheory.UPoinc.act_extends_ratModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:20.586946+00:00
 -- url     : https://prove2.me/theorems/095913fd-1843-5ed5-ab09-23ddd7890af3

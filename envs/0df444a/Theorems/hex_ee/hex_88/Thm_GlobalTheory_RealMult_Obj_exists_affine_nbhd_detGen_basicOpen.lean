@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_88.Thm_GlobalTheory_RealMult_Obj_exists_affine_nbhd_detGen_basicOpen
 -- name    : GlobalTheory.RealMult.Obj.exists_affine_nbhd_detGen_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:55:22.532575+00:00
 -- url     : https://prove2.me/theorems/ee883213-ab79-5bac-9ef7-4190306f8cac

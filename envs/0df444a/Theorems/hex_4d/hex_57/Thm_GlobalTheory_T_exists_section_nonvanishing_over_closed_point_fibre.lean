@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_57.Thm_GlobalTheory_T_exists_section_nonvanishing_over_closed_point_fibre
 -- name    : GlobalTheory.T.exists_section_nonvanishing_over_closed_point_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:52.902941+00:00
 -- url     : https://prove2.me/theorems/4d5776d7-7d94-5461-94c5-6dbad3bcc710

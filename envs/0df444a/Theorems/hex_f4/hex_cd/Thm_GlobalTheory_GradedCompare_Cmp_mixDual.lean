@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cd.Thm_GlobalTheory_GradedCompare_Cmp_mixDual
 -- name    : GlobalTheory.GradedCompare.Cmp.mixDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:48.706368+00:00
 -- url     : https://prove2.me/theorems/f4cd657d-ead3-5a70-afc5-1a2d90162613

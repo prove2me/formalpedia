@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b4.Thm_GlobalTheory_HeatRatio_isRatio_square
 -- name    : GlobalTheory.HeatRatio.isRatio_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:02:43.022755+00:00
 -- url     : https://prove2.me/theorems/7cb4bdca-6353-51e1-a4d1-0ecd203e9306

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_de.Thm_GlobalTheory_UPel_HT_MapDesc_nonempty_objMap_of_galoisCover
 -- name    : GlobalTheory.UPel.HT.MapDesc.nonempty_objMap_of_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:38.317836+00:00
 -- url     : https://prove2.me/theorems/d2deaed4-7cd0-5bf4-b1f0-51254f1c7855

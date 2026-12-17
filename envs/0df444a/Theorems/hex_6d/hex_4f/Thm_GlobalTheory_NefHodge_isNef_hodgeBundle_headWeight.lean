@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4f.Thm_GlobalTheory_NefHodge_isNef_hodgeBundle_headWeight
 -- name    : GlobalTheory.NefHodge.isNef_hodgeBundle_headWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:22.8107+00:00
 -- url     : https://prove2.me/theorems/6d4ffaad-62f7-5a3f-a014-9c3742c1250c

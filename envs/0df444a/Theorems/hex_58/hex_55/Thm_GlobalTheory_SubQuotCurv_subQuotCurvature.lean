@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_55.Thm_GlobalTheory_SubQuotCurv_subQuotCurvature
 -- name    : GlobalTheory.SubQuotCurv.subQuotCurvature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:57:01.171656+00:00
 -- url     : https://prove2.me/theorems/58555034-b1c7-5dcb-9966-42dfe2d949f1

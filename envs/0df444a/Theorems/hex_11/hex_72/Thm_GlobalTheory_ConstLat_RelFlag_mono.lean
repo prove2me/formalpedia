@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_72.Thm_GlobalTheory_ConstLat_RelFlag_mono
 -- name    : GlobalTheory.ConstLat.RelFlag.mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:09.038722+00:00
 -- url     : https://prove2.me/theorems/11723cb3-4c49-5356-9614-ad35851f2ae9

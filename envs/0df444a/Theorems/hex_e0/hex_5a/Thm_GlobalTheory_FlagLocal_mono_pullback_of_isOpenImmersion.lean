@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_5a.Thm_GlobalTheory_FlagLocal_mono_pullback_of_isOpenImmersion
 -- name    : GlobalTheory.FlagLocal.mono_pullback_of_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:57:55.739483+00:00
 -- url     : https://prove2.me/theorems/e05a7671-9344-546a-bd1c-8532da244bc9

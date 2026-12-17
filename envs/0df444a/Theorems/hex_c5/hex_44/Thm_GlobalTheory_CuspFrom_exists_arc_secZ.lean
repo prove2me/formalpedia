@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_44.Thm_GlobalTheory_CuspFrom_exists_arc_secZ
 -- name    : GlobalTheory.CuspFrom.exists_arc_secZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:18:10.14047+00:00
 -- url     : https://prove2.me/theorems/c544015d-d339-5992-b6b9-0ad841715b6e

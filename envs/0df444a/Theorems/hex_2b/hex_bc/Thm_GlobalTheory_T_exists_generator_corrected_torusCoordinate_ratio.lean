@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_bc.Thm_GlobalTheory_T_exists_generator_corrected_torusCoordinate_ratio
 -- name    : GlobalTheory.T.exists_generator_corrected_torusCoordinate_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:18:05.788564+00:00
 -- url     : https://prove2.me/theorems/2bbc05a4-17d9-55ed-a5fc-398ada7da166

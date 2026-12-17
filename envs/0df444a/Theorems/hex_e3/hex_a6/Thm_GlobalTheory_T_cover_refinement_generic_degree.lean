@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a6.Thm_GlobalTheory_T_cover_refinement_generic_degree
 -- name    : GlobalTheory.T.cover_refinement_generic_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:41:53.700745+00:00
 -- url     : https://prove2.me/theorems/e3a628fd-cdea-5f62-82b3-7ed9e1063729

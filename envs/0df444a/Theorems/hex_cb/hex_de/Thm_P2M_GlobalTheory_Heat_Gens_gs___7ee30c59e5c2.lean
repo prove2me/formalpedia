@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_de.Thm_P2M_GlobalTheory_Heat_Gens_gs___7ee30c59e5c2
 -- name    : P2M_GlobalTheory_Heat_Gens_gs___7ee30c59e5c2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:18:21.695685+00:00
 -- url     : https://prove2.me/theorems/cbde8f0d-925b-5cc7-aee2-b0dbb967cb77

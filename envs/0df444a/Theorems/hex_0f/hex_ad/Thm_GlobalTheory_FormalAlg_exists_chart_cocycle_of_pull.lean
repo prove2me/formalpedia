@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ad.Thm_GlobalTheory_FormalAlg_exists_chart_cocycle_of_pull
 -- name    : GlobalTheory.FormalAlg.exists_chart_cocycle_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:33.947251+00:00
 -- url     : https://prove2.me/theorems/0fad62a6-5843-5ef6-8456-c589b6a68262

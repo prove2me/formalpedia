@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a8.Thm_GlobalTheory_WeilCartier_regAt_of_forall_coheight_one
 -- name    : GlobalTheory.WeilCartier.regAt_of_forall_coheight_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:43.915845+00:00
 -- url     : https://prove2.me/theorems/fda822d1-4eb2-51f5-accc-a0f90252227b

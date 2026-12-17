@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_40.Thm_GlobalTheory_CplDiv_dvd_of_norm_le_at_classical
 -- name    : GlobalTheory.CplDiv.dvd_of_norm_le_at_classical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:43:24.059487+00:00
 -- url     : https://prove2.me/theorems/99404ee7-6a7c-56f0-8480-3bcfcc8423c8

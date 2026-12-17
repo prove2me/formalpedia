@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_e2.Thm_GlobalTheory_PolFan_starMult
 -- name    : GlobalTheory.PolFan.starMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:07:00.987337+00:00
 -- url     : https://prove2.me/theorems/a3e24d39-0748-5884-a50a-3419d34c2532

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_94.Thm_GlobalTheory_AbCoh_Axes_main
 -- name    : GlobalTheory.AbCoh.Axes.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:12:20.664117+00:00
 -- url     : https://prove2.me/theorems/f5947fb7-f2ca-5035-b84e-45fe38e5fd5e

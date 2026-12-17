@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_44.Thm_GlobalTheory_DivSec_divSec_eq_zero_iff
 -- name    : GlobalTheory.DivSec.divSec_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:13:30.564512+00:00
 -- url     : https://prove2.me/theorems/5c4402ef-35a7-5612-9ec5-1be25560139d

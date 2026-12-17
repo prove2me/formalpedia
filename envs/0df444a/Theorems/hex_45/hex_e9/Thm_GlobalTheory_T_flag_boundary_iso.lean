@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e9.Thm_GlobalTheory_T_flag_boundary_iso
 -- name    : GlobalTheory.T.flag_boundary_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:33.919556+00:00
 -- url     : https://prove2.me/theorems/45e992eb-e8f0-59a9-b79b-686d5275c2b4

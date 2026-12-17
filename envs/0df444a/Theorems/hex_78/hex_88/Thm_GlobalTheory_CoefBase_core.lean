@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_88.Thm_GlobalTheory_CoefBase_core
 -- name    : GlobalTheory.CoefBase.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:50:30.771786+00:00
 -- url     : https://prove2.me/theorems/7888974e-4845-564b-8f0a-c9e5b17b39ff

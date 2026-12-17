@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c4.Thm_GlobalTheory_T_exists_holomorphicChart_of_expChart_genericFibre
 -- name    : GlobalTheory.T.exists_holomorphicChart_of_expChart_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:11.548204+00:00
 -- url     : https://prove2.me/theorems/dec43b7b-6c3d-55dd-90df-7a01908347a4

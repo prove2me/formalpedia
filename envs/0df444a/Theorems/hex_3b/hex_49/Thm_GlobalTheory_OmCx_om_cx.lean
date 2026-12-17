@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_49.Thm_GlobalTheory_OmCx_om_cx
 -- name    : GlobalTheory.OmCx.om_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:16:04.238217+00:00
 -- url     : https://prove2.me/theorems/3b49692b-7d38-5d1a-84d1-a2eafac02f7e

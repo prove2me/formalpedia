@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a5.Thm_GlobalTheory_T_last_space_moved_level_class_points_representatives
 -- name    : GlobalTheory.T.last_space_moved_level_class_points_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:03.832456+00:00
 -- url     : https://prove2.me/theorems/80a5421b-8eaa-5c86-8e67-83c7777d50c7

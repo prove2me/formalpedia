@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f0.Thm_GlobalTheory_JetsCharZero_exists_thRule_value_le_cover
 -- name    : GlobalTheory.JetsCharZero.exists_thRule_value_le_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:58:37.458481+00:00
 -- url     : https://prove2.me/theorems/41f0ec51-9970-59d8-b937-537681507e64

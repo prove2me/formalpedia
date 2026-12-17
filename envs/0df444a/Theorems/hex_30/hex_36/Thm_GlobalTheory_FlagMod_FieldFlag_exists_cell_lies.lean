@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_36.Thm_GlobalTheory_FlagMod_FieldFlag_exists_cell_lies
 -- name    : GlobalTheory.FlagMod.FieldFlag.exists_cell_lies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:35:15.392924+00:00
 -- url     : https://prove2.me/theorems/3036c34d-42c3-5af9-89c3-a285dae600f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_aa.Thm_GlobalTheory_CompanionTheory_SmallFin_nval_le_of_mul
 -- name    : GlobalTheory.CompanionTheory.SmallFin.nval_le_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:17.748803+00:00
 -- url     : https://prove2.me/theorems/d0aa18a5-aa09-5a97-8ec2-a1b87b86d752

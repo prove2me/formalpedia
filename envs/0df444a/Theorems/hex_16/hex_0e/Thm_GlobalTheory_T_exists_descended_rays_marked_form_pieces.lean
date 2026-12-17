@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0e.Thm_GlobalTheory_T_exists_descended_rays_marked_form_pieces
 -- name    : GlobalTheory.T.exists_descended_rays_marked_form_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:37.34051+00:00
 -- url     : https://prove2.me/theorems/160e714a-fa79-5b9a-8b8a-c1e1a21192ed

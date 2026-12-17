@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_72.Thm_GlobalTheory_T_preconnectedSpace_of_finGen_subfield_baseChanges
 -- name    : GlobalTheory.T.preconnectedSpace_of_finGen_subfield_baseChanges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:58.3987+00:00
 -- url     : https://prove2.me/theorems/01725cac-309d-50e5-a4fa-682e21d72018

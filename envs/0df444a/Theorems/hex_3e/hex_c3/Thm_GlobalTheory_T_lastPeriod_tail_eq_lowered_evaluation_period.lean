@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c3.Thm_GlobalTheory_T_lastPeriod_tail_eq_lowered_evaluation_period
 -- name    : GlobalTheory.T.lastPeriod_tail_eq_lowered_evaluation_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:29:19.568821+00:00
 -- url     : https://prove2.me/theorems/3ec36f36-ca8a-597e-b1e4-38332d26a852

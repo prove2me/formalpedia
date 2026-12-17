@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dd.Thm_AbelianDeRhamStructureFromPages_Adrs_abelianDeRhamStructure_of_page
 -- name    : AbelianDeRhamStructureFromPages.Adrs.abelianDeRhamStructure_of_page
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:13.301707+00:00
 -- url     : https://prove2.me/theorems/bcdda3ef-b0f0-5867-a93d-45b313776379

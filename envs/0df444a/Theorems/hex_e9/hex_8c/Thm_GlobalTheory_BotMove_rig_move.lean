@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8c.Thm_GlobalTheory_BotMove_rig_move
 -- name    : GlobalTheory.BotMove.rig_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:44.266207+00:00
 -- url     : https://prove2.me/theorems/e98ca29c-35e6-557d-8a4c-db49bb25bb81

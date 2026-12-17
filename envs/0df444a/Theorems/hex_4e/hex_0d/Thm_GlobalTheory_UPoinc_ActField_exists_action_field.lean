@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0d.Thm_GlobalTheory_UPoinc_ActField_exists_action_field
 -- name    : GlobalTheory.UPoinc.ActField.exists_action_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:08.01557+00:00
 -- url     : https://prove2.me/theorems/4e0dbd18-a87d-5061-be70-3e749f012aac

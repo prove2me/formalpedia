@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c1.Thm_GlobalTheory_FlagMod_FieldFlag_ev_comp_base
 -- name    : GlobalTheory.FlagMod.FieldFlag.ev_comp_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:42:41.620315+00:00
 -- url     : https://prove2.me/theorems/90c1d709-643a-5ecf-97fc-71ccc3e1d009

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_cc.Thm_GlobalTheory_FlagEmb_Uniq_plk_adapted
 -- name    : GlobalTheory.FlagEmb.Uniq.plk_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:57:30.898721+00:00
 -- url     : https://prove2.me/theorems/22cc38ed-25d0-5b3d-ba60-3682909dc237

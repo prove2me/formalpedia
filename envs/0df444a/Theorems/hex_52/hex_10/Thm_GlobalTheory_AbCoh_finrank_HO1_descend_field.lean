@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_10.Thm_GlobalTheory_AbCoh_finrank_HO1_descend_field
 -- name    : GlobalTheory.AbCoh.finrank_HO1_descend_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:38.724487+00:00
 -- url     : https://prove2.me/theorems/521022ec-44bb-5f75-9202-f510a2282d2a

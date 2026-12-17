@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_33.Thm_GlobalTheory_T_admissible_form_eq_mul_point_class_value
 -- name    : GlobalTheory.T.admissible_form_eq_mul_point_class_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:55.380474+00:00
 -- url     : https://prove2.me/theorems/8c339fde-1ea8-53f2-8ede-5caead096be3

@@ -1,0 +1,55 @@
+-- Prove2me | Definitions.hex_ba.hex_09.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTriangularFramesGoodPrimes
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTriangularFramesGoodPrimes
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T10:33:02.880478+00:00
+-- url     : https://prove2.me/theorems/ba0966bd-cb31-5035-82ed-cdcc4909e118
+-- title:
+--   Exists Triangular Frames Good Primes
+-- statement:
+--   Definitions and structural lemmas for Exists Triangular Frames Good Primes, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsTriangularFramesGoodPrimes.lean
+
+import Mathlib
+import Definitions.hex_a4.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntEmbCoe
+import Definitions.hex_25.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TriFrames
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_04.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRingHomOfCurve
+import Definitions.hex_19.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodReductionExtendsRegular
+import Definitions.hex_8e.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralPointClosureExtension
+import Definitions.hex_da.hex_68.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsModelRefinementGenerating
+import Definitions.hex_61.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsNormalModelOverProjective
+import Definitions.hex_2e.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsHomogeneousPolysTangentBasis
+import Definitions.hex_8d.hex_54.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TangentSectionsOnNormalModel
+import Definitions.hex_59.hex_01.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_DualGramInterpGram
+import Definitions.hex_1b.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoverRefinementExists
+import Definitions.hex_75.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SmoothOfAlgClosedUnif
+import Definitions.hex_10.hex_b8.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsRegularFnIffOfIsAffineOpen
+import Definitions.hex_98.hex_ec.Def_Development_AutomorphicArithmetic_DivisorFrames_ArithmeticVarietyNormalModel
+import Definitions.hex_36.hex_00.Def_Development_AutomorphicArithmetic_DivisorFrames_TriangularBasisFromUnitMinors
+import Definitions.hex_fd.hex_65.Def_Development_AutomorphicArithmetic_DivisorFrames_SplitEigenTangentCoordinates
+import Definitions.hex_6a.hex_81.Def_Development_AutomorphicArithmetic_DivisorFrames_TangentSectionsLineBundleUnits
+import Definitions.hex_ce.hex_fc.Def_Development_AutomorphicArithmetic_DivisorFrames_FlagComponentCoverFrameNorm
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+section Helpers
+open CategoryTheory AlgebraicGeometry Limits NumberField IsDedekindDomain
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.L2.Pj GlobalTheory GlobalTheory.Toroidal GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.TrueGeo GlobalTheory.Cartier GlobalTheory.ProjVar GlobalTheory.LineNorm GlobalTheory.Mean4O
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.TriFlag.Pf
+end GlobalTheory.TriFlag.Pf
+end Helpers
+open CategoryTheory AlgebraicGeometry Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.VB GlobalTheory.LieVB GlobalTheory.CurveRootGeometry
+open Formalism.BasicNotions Formalism.MainNotions GlobalTheory.Mean4 GlobalTheory.Mean4O
+attribute [local instance] Over.cartesianMonoidalCategory
+
+

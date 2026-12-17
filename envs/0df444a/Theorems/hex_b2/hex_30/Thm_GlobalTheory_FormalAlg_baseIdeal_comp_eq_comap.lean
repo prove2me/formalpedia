@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_30.Thm_GlobalTheory_FormalAlg_baseIdeal_comp_eq_comap
 -- name    : GlobalTheory.FormalAlg.baseIdeal_comp_eq_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:07.435635+00:00
 -- url     : https://prove2.me/theorems/b230b78d-9136-5752-ac7e-8652d7d6dfb9

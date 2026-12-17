@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9b.Thm_GlobalTheory_DetLine_FlatMul_isFlatAt_of_eq_perVal
 -- name    : GlobalTheory.DetLine.FlatMul.isFlatAt_of_eq_perVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:14.26247+00:00
 -- url     : https://prove2.me/theorems/d29b39a8-0e57-5bbf-ada7-5e2bf51ba357

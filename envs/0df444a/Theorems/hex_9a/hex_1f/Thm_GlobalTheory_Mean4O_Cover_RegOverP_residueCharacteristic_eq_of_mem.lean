@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1f.Thm_GlobalTheory_Mean4O_Cover_RegOverP_residueCharacteristic_eq_of_mem
 -- name    : GlobalTheory.Mean4O.Cover.RegOverP.residueCharacteristic_eq_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:23.306457+00:00
 -- url     : https://prove2.me/theorems/9a1f2636-3b99-5709-b319-3ccf68d5a142

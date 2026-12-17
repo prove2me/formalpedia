@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_2c.Thm_GlobalTheory_PullbackWeightZero_liepush
 -- name    : GlobalTheory.PullbackWeightZero.liepush
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:37.024964+00:00
 -- url     : https://prove2.me/theorems/352c7424-13f0-5eed-810a-b930d05a645f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e3.Thm_GlobalTheory_MixDens_det_transMat
 -- name    : GlobalTheory.MixDens.det_transMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:07.904385+00:00
 -- url     : https://prove2.me/theorems/14e32155-5d34-5367-8c22-3cdc866a07c8

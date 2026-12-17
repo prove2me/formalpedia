@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_29.Thm_GlobalTheory_CovHt_FrameCmp_pairV_inclT
 -- name    : GlobalTheory.CovHt.FrameCmp.pairV_inclT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:04.617379+00:00
 -- url     : https://prove2.me/theorems/f02904fd-b31b-50cb-8664-b444e32e1502

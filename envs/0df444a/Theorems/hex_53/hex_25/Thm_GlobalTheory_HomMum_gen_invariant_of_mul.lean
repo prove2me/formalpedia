@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_25.Thm_GlobalTheory_HomMum_gen_invariant_of_mul
 -- name    : GlobalTheory.HomMum.gen_invariant_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:05:37.92106+00:00
 -- url     : https://prove2.me/theorems/53256164-8e25-562d-b3e2-a7450c4ed385

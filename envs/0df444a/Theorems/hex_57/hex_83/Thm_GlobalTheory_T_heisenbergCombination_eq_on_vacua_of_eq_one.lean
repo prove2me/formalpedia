@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_83.Thm_GlobalTheory_T_heisenbergCombination_eq_on_vacua_of_eq_one
 -- name    : GlobalTheory.T.heisenbergCombination_eq_on_vacua_of_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:15.333305+00:00
 -- url     : https://prove2.me/theorems/5783fe10-b55b-5fa4-9c4b-d3da1c8898d4

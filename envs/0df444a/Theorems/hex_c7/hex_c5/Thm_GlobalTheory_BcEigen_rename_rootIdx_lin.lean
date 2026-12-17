@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c5.Thm_GlobalTheory_BcEigen_rename_rootIdx_lin
 -- name    : GlobalTheory.BcEigen.rename_rootIdx_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:11.293648+00:00
 -- url     : https://prove2.me/theorems/c7c5d464-18c0-5664-b42d-af7f25d7513f

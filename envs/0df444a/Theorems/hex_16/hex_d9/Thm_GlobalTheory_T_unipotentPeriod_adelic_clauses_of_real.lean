@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_d9.Thm_GlobalTheory_T_unipotentPeriod_adelic_clauses_of_real
 -- name    : GlobalTheory.T.unipotentPeriod_adelic_clauses_of_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:48.615485+00:00
 -- url     : https://prove2.me/theorems/16d91172-172e-52a7-83d0-398848becb8e

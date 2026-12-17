@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_cf.Thm_GlobalTheory_ShFam_ParamTwo_lift_two_root_symbol
 -- name    : GlobalTheory.ShFam.ParamTwo.lift_two_root_symbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:14.457595+00:00
 -- url     : https://prove2.me/theorems/30cf5571-eb5e-53b3-9a8b-f7c308f40c14

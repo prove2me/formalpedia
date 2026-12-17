@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_29.Thm_GlobalTheory_InterpClose_one_le_inv_one_sub
 -- name    : GlobalTheory.InterpClose.one_le_inv_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:07.590809+00:00
 -- url     : https://prove2.me/theorems/6b2962f8-ecbe-512f-afd4-02e0dba18e6b

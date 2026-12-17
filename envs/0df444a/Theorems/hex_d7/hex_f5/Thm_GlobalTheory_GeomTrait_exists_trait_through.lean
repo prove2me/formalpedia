@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f5.Thm_GlobalTheory_GeomTrait_exists_trait_through
 -- name    : GlobalTheory.GeomTrait.exists_trait_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:52.472815+00:00
 -- url     : https://prove2.me/theorems/d7f50601-7f08-522a-a160-ad33258f6718

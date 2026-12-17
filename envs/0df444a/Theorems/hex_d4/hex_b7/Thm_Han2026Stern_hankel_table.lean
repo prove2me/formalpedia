@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b7.Thm_Han2026Stern_hankel_table
 -- name    : Han2026Stern.hankel_table
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:39:47.763683+00:00
 -- url     : https://prove2.me/theorems/d4b7bc62-aabb-5c36-88ef-85d0e6530e40

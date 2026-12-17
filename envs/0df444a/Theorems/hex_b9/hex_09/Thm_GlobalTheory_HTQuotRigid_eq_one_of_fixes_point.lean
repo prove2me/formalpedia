@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_09.Thm_GlobalTheory_HTQuotRigid_eq_one_of_fixes_point
 -- name    : GlobalTheory.HTQuotRigid.eq_one_of_fixes_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:26.261487+00:00
 -- url     : https://prove2.me/theorems/b9096652-a284-5928-88f4-ecd5b1985deb

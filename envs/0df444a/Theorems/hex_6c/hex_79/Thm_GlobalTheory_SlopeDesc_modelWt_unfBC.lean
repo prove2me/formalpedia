@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_79.Thm_GlobalTheory_SlopeDesc_modelWt_unfBC
 -- name    : GlobalTheory.SlopeDesc.modelWt_unfBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:29:56.517969+00:00
 -- url     : https://prove2.me/theorems/6c792d29-9150-5b30-b6f1-6a1397a8d554

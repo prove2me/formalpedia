@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0a.Thm_GlobalTheory_CovHtCmp_homN_pow_mul_eq
 -- name    : GlobalTheory.CovHtCmp.homN_pow_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:19.532824+00:00
 -- url     : https://prove2.me/theorems/ea0aae85-b381-5d1e-ba88-06fbf383f77a

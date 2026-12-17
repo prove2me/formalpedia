@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1f.Thm_GlobalTheory_T_algebraise_system_in_algebraising_closedSubscheme
 -- name    : GlobalTheory.T.algebraise_system_in_algebraising_closedSubscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:11:11.030982+00:00
 -- url     : https://prove2.me/theorems/ed1fe1c6-18bb-5fdd-9ebd-44d2bd7791c3

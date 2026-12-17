@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_de.Thm_MainStatements_Tam_S_isOpen_KM
 -- name    : MainStatements.Tam.S.isOpen_KM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:27.612559+00:00
 -- url     : https://prove2.me/theorems/1edeb5b0-debd-541a-bf96-ac40bc685254

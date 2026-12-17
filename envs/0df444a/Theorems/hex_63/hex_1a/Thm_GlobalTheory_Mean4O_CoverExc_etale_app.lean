@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_1a.Thm_GlobalTheory_Mean4O_CoverExc_etale_app
 -- name    : GlobalTheory.Mean4O.CoverExc.etale_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:04.49995+00:00
 -- url     : https://prove2.me/theorems/631ac9d4-cba3-5a8f-90b1-ceb8475c8bba

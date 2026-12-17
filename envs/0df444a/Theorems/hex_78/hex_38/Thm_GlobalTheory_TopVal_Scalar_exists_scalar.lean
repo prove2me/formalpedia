@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_38.Thm_GlobalTheory_TopVal_Scalar_exists_scalar
 -- name    : GlobalTheory.TopVal.Scalar.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:31:38.061537+00:00
 -- url     : https://prove2.me/theorems/7838d00e-f426-528a-a16e-ba8d81c7771f

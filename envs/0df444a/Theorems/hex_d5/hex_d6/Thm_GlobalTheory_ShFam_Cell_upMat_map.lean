@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_d6.Thm_GlobalTheory_ShFam_Cell_upMat_map
 -- name    : GlobalTheory.ShFam.Cell.upMat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:17.876938+00:00
 -- url     : https://prove2.me/theorems/d5d62baa-0766-59c6-8e1d-13482bbe23b0

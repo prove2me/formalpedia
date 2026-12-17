@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_09.Thm_GlobalTheory_AlterationOrder_regularAlteration_order
 -- name    : GlobalTheory.AlterationOrder.regularAlteration_order
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:38.635484+00:00
 -- url     : https://prove2.me/theorems/de090cae-1522-529f-9a58-66a810479c03

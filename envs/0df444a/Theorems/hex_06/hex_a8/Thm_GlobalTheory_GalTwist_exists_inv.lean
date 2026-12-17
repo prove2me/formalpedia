@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a8.Thm_GlobalTheory_GalTwist_exists_inv
 -- name    : GlobalTheory.GalTwist.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:50:02.033487+00:00
 -- url     : https://prove2.me/theorems/06a8e5eb-16a9-59a1-a79e-31144393747b

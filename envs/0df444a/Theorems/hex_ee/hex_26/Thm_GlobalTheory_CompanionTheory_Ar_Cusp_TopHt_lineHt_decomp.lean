@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_TopHt_lineHt_decomp
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.TopHt.lineHt_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:03.787423+00:00
 -- url     : https://prove2.me/theorems/ee262915-cf17-58a9-98b7-4059594debdc

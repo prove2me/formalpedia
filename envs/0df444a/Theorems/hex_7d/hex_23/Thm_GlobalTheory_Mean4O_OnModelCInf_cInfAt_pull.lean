@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_23.Thm_GlobalTheory_Mean4O_OnModelCInf_cInfAt_pull
 -- name    : GlobalTheory.Mean4O.OnModelCInf.cInfAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:54.720118+00:00
 -- url     : https://prove2.me/theorems/7d23ec9d-61d2-5aa0-8a3a-785c43ea12d1

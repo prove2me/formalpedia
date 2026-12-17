@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_97.Thm_GlobalTheory_modelHodgeGram_blocks
 -- name    : GlobalTheory.modelHodgeGram_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:48:31.521203+00:00
 -- url     : https://prove2.me/theorems/2e977dbd-4308-5c02-93b5-6decec326c07

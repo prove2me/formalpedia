@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a1.Thm_GlobalTheory_EqCovol_selfDual_and_congr_of_isUnf
 -- name    : GlobalTheory.EqCovol.selfDual_and_congr_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:45.337787+00:00
 -- url     : https://prove2.me/theorems/31a11dce-5722-5ea4-920a-256474f9be45

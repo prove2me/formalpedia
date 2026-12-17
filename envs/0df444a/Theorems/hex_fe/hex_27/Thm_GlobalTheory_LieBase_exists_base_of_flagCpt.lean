@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_27.Thm_GlobalTheory_LieBase_exists_base_of_flagCpt
 -- name    : GlobalTheory.LieBase.exists_base_of_flagCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:22.808483+00:00
 -- url     : https://prove2.me/theorems/fe27c2a5-30d2-577e-a54a-d0e09ba03a16

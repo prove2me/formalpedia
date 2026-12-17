@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_87.Thm_GlobalTheory_T_exists_closedFibre_iso_torusExtension_baseChange
 -- name    : GlobalTheory.T.exists_closedFibre_iso_torusExtension_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:46.151459+00:00
 -- url     : https://prove2.me/theorems/31877dc5-5bd5-5cda-be15-03df3165999b

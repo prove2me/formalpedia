@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_12.Thm_CompanionTheory_RgDs_B_classUsed
 -- name    : CompanionTheory.RgDs.B.classUsed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:30.039614+00:00
 -- url     : https://prove2.me/theorems/8212a788-7485-55e1-9ee2-449c7c83d097

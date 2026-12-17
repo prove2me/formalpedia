@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_31.Thm_GlobalTheory_T_matched_maps_global_sum
 -- name    : GlobalTheory.T.matched_maps_global_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:43:34.092649+00:00
 -- url     : https://prove2.me/theorems/a03159fa-5325-5301-b79d-b14a82e890e4

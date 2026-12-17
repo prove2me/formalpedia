@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_da.Thm_P2M_GlobalTheory_Mum_DescKP_mT_fst__46a116c8500d
 -- name    : P2M_GlobalTheory_Mum_DescKP_mT_fst__46a116c8500d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:18.566491+00:00
 -- url     : https://prove2.me/theorems/04da4a01-997c-523e-8de1-c1b9b34d8c82

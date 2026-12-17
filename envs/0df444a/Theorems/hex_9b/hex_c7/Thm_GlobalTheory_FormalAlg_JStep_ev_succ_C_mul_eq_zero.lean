@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_c7.Thm_GlobalTheory_FormalAlg_JStep_ev_succ_C_mul_eq_zero
 -- name    : GlobalTheory.FormalAlg.JStep.ev_succ_C_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:45.830075+00:00
 -- url     : https://prove2.me/theorems/9bc7d441-fba2-5da8-832a-3dbf2da9478c

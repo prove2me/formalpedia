@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c9.Thm_GlobalTheory_T_localThetaSections_ratio_coordinates_overlap
 -- name    : GlobalTheory.T.localThetaSections_ratio_coordinates_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:16.206353+00:00
 -- url     : https://prove2.me/theorems/1fc9d16a-a9c4-5253-b351-6c0e563519e2

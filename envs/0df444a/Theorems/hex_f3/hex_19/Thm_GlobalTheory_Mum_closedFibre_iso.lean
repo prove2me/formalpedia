@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_19.Thm_GlobalTheory_Mum_closedFibre_iso
 -- name    : GlobalTheory.Mum.closedFibre_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:51:05.567279+00:00
 -- url     : https://prove2.me/theorems/f319fd4d-1d91-52c1-a01e-cf027d636a29

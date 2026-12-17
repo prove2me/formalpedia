@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4e.Thm_GlobalTheory_LevelUnif_int_and_unif_alt
 -- name    : GlobalTheory.LevelUnif.int_and_unif_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:14:24.40375+00:00
 -- url     : https://prove2.me/theorems/fd4e7331-b5d1-55ee-9e52-f696a3e0e155

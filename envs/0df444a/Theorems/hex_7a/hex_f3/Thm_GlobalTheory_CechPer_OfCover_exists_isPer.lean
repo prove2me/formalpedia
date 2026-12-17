@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f3.Thm_GlobalTheory_CechPer_OfCover_exists_isPer
 -- name    : GlobalTheory.CechPer.OfCover.exists_isPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:07.298583+00:00
 -- url     : https://prove2.me/theorems/7af36013-d9eb-5068-bc4f-e927891a3ecc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_17.Thm_GlobalTheory_ImageHeightNonneg_imageHeight_nonneg
 -- name    : GlobalTheory.ImageHeightNonneg.imageHeight_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:41.54975+00:00
 -- url     : https://prove2.me/theorems/1117a2ed-4cde-5cb9-b973-28eeecb31940

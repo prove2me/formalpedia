@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_69.Thm_GlobalTheory_FlatPair_flat_pair
 -- name    : GlobalTheory.FlatPair.flat_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:25:32.819095+00:00
 -- url     : https://prove2.me/theorems/7f691ee1-5eb5-5b6d-9ca7-81f56561cd6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_cd.Thm_GlobalTheory_KaehlerCmp_smoothOn_of_man
 -- name    : GlobalTheory.KaehlerCmp.smoothOn_of_man
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:47.475211+00:00
 -- url     : https://prove2.me/theorems/45cd06b9-e444-5776-a6e2-932545adea3c

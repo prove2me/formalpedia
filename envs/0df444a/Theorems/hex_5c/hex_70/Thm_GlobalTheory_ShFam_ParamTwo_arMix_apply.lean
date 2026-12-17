@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_70.Thm_GlobalTheory_ShFam_ParamTwo_arMix_apply
 -- name    : GlobalTheory.ShFam.ParamTwo.arMix_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:29.685622+00:00
 -- url     : https://prove2.me/theorems/5c70b38e-846c-5d4e-a189-8eefeb389189

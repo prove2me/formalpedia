@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a0.Thm_GlobalTheory_T_unfoldedVacua_differ_by_twist_values_largeDepth
 -- name    : GlobalTheory.T.unfoldedVacua_differ_by_twist_values_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:54.796794+00:00
 -- url     : https://prove2.me/theorems/d9a0b935-333b-5f14-8947-dc142abb2815

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_cc.Thm_GlobalTheory_CMTorsion_exists_vector_of_additive_curve_hom
 -- name    : GlobalTheory.CMTorsion.exists_vector_of_additive_curve_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:54.820794+00:00
 -- url     : https://prove2.me/theorems/16cc5e70-85d4-57e3-8462-f54e4b516617

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_eb.Thm_GlobalTheory_HodgeLocGeo_exists_frames_analytic_chart
 -- name    : GlobalTheory.HodgeLocGeo.exists_frames_analytic_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:39.763832+00:00
 -- url     : https://prove2.me/theorems/79ebdb97-9587-5579-8dcb-84ab157479f8

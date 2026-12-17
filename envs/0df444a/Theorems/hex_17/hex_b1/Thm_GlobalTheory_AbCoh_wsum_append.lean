@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_b1.Thm_GlobalTheory_AbCoh_wsum_append
 -- name    : GlobalTheory.AbCoh.wsum_append
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:16.832095+00:00
 -- url     : https://prove2.me/theorems/17b12ae6-b949-5ec4-9c87-02c71e3a1cc9

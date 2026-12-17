@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_33.Thm_GlobalTheory_T_exists_tensor_sections_embed_functionField_regular
 -- name    : GlobalTheory.T.exists_tensor_sections_embed_functionField_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:16:56.658059+00:00
 -- url     : https://prove2.me/theorems/3d334537-04dc-5ac6-9db7-25fcb90c75c1

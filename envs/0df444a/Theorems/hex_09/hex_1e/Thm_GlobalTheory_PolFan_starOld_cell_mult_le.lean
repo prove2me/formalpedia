@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1e.Thm_GlobalTheory_PolFan_starOld_cell_mult_le
 -- name    : GlobalTheory.PolFan.starOld_cell_mult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:37.849286+00:00
 -- url     : https://prove2.me/theorems/091ee853-78e0-53e5-b75a-cf907e748a68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_99.Thm_GlobalTheory_T_flagCellFrames_lastStep_eigenmodules
 -- name    : GlobalTheory.T.flagCellFrames_lastStep_eigenmodules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:47:32.889484+00:00
 -- url     : https://prove2.me/theorems/0799fb2f-cd57-5404-9b54-f819a3b6826e

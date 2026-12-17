@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_cb.Thm_GlobalTheory_CovMult_exists_spread
 -- name    : GlobalTheory.CovMult.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:04.235072+00:00
 -- url     : https://prove2.me/theorems/afcb1df3-0eb5-540a-8733-1145c30e82b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e5.Thm_GalTw_GlobalTheory_SphUnr_exists_isUnitarisable_twist
 -- name    : GalTw.GlobalTheory.SphUnr.exists_isUnitarisable_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:59:06.946919+00:00
 -- url     : https://prove2.me/theorems/57e5899e-2f92-5f72-b082-47460e76a37e

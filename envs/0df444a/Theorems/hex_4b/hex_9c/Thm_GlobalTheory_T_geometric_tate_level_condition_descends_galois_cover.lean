@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9c.Thm_GlobalTheory_T_geometric_tate_level_condition_descends_galois_cover
 -- name    : GlobalTheory.T.geometric_tate_level_condition_descends_galois_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:28.898812+00:00
 -- url     : https://prove2.me/theorems/4b9cf358-7474-5f88-83c7-0470d1fa2f56

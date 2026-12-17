@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_45.Thm_GlobalTheory_T_exists_levelSeries_translate_boundedDenominator
 -- name    : GlobalTheory.T.exists_levelSeries_translate_boundedDenominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:50.561689+00:00
 -- url     : https://prove2.me/theorems/b04596a4-863a-59ac-82db-0f6037706e3a

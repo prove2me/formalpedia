@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1a.Thm_GlobalTheory_UMin_prim_symTup_cmp
 -- name    : GlobalTheory.UMin.prim_symTup_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:44.390877+00:00
 -- url     : https://prove2.me/theorems/bf1a59a9-5dde-57d5-a3f4-0f8d88ffac8b

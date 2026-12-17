@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_0e.Thm_GlobalTheory_T_borelWeil_flagModel_detInverse_isAmple_local
 -- name    : GlobalTheory.T.borelWeil_flagModel_detInverse_isAmple_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:08:44.578482+00:00
 -- url     : https://prove2.me/theorems/e60e9fc7-1c73-51d5-a632-07aab67a7070

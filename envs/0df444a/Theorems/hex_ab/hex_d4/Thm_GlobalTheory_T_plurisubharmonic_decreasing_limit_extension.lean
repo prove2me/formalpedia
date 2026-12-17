@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_d4.Thm_GlobalTheory_T_plurisubharmonic_decreasing_limit_extension
 -- name    : GlobalTheory.T.plurisubharmonic_decreasing_limit_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:47.282177+00:00
 -- url     : https://prove2.me/theorems/abd4721d-f545-56ec-9b62-c15e66480f7a

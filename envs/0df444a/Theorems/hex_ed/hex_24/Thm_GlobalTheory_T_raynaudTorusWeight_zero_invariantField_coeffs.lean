@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_24.Thm_GlobalTheory_T_raynaudTorusWeight_zero_invariantField_coeffs
 -- name    : GlobalTheory.T.raynaudTorusWeight_zero_invariantField_coeffs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:13.201304+00:00
 -- url     : https://prove2.me/theorems/ed2488c9-e82a-538a-8e57-1a399609b8b7

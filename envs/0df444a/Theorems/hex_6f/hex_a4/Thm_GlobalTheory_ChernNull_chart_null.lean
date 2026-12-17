@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_a4.Thm_GlobalTheory_ChernNull_chart_null
 -- name    : GlobalTheory.ChernNull.chart_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:23.899148+00:00
 -- url     : https://prove2.me/theorems/6fa44496-aa42-5bdc-9586-5ec093de6203

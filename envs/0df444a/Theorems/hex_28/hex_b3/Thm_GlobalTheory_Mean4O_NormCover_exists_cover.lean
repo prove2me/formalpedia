@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b3.Thm_GlobalTheory_Mean4O_NormCover_exists_cover
 -- name    : GlobalTheory.Mean4O.NormCover.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:40:02.002571+00:00
 -- url     : https://prove2.me/theorems/28b3dbcc-18cf-5ec5-9b70-0a0bddf774bb

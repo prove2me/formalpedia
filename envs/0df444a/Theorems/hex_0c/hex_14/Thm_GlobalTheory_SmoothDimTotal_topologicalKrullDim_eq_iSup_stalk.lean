@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_14.Thm_GlobalTheory_SmoothDimTotal_topologicalKrullDim_eq_iSup_stalk
 -- name    : GlobalTheory.SmoothDimTotal.topologicalKrullDim_eq_iSup_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:04.293766+00:00
 -- url     : https://prove2.me/theorems/0c14b3a6-b037-5ce6-8b2f-cce3548de53d

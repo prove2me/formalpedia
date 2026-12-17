@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fa.Thm_GlobalTheory_FieldEnlarge_exists_record_le_fieldLL
 -- name    : GlobalTheory.FieldEnlarge.exists_record_le_fieldLL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:51:34.5877+00:00
 -- url     : https://prove2.me/theorems/07fa1b06-4edc-54f7-9225-8d2b098a8ab0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_f5.Thm_GlobalTheory_T_projectiveHomogeneousCoords_basic_properties
 -- name    : GlobalTheory.T.projectiveHomogeneousCoords_basic_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:16.775002+00:00
 -- url     : https://prove2.me/theorems/87f54db4-58cd-5f76-81f4-32b4cad68feb

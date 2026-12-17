@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_29.Thm_GlobalTheory_ConstLat_RelEx_regAt_natCast
 -- name    : GlobalTheory.ConstLat.RelEx.regAt_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:23.3146+00:00
 -- url     : https://prove2.me/theorems/c329d892-54c8-54b3-805f-7c8a3a1fab0c

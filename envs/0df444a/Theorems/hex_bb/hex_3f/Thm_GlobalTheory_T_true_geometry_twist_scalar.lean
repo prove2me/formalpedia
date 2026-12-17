@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3f.Thm_GlobalTheory_T_true_geometry_twist_scalar
 -- name    : GlobalTheory.T.true_geometry_twist_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:46.531485+00:00
 -- url     : https://prove2.me/theorems/bb3f0127-5e76-5dce-a4bf-d380edf28b75

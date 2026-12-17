@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_23.Thm_GlobalTheory_FlagFamily_exists_widePullback
 -- name    : GlobalTheory.FlagFamily.exists_widePullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:11:23.70862+00:00
 -- url     : https://prove2.me/theorems/94238902-be84-5913-979a-64262cca8019

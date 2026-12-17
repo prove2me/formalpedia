@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_1e.Thm_GlobalTheory_T_cechPicardPullback_zpow_eq_mumford_formula
 -- name    : GlobalTheory.T.cechPicardPullback_zpow_eq_mumford_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:35.202598+00:00
 -- url     : https://prove2.me/theorems/f31ef697-3288-5469-bfb0-5a310340f97a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_18.Thm_P2M_GlobalTheory_VertOrd_ord_prod__21a7ff386005
 -- name    : P2M_GlobalTheory_VertOrd_ord_prod__21a7ff386005
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:07.992869+00:00
 -- url     : https://prove2.me/theorems/8d189916-d61f-5566-8bbe-dec726078595

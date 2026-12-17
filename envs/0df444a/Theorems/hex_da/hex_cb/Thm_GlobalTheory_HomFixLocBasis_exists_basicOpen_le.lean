@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_cb.Thm_GlobalTheory_HomFixLocBasis_exists_basicOpen_le
 -- name    : GlobalTheory.HomFixLocBasis.exists_basicOpen_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:32.000583+00:00
 -- url     : https://prove2.me/theorems/dacbbee2-d511-5e20-86aa-01682236f295

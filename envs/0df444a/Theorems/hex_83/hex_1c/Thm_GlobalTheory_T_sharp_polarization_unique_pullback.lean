@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1c.Thm_GlobalTheory_T_sharp_polarization_unique_pullback
 -- name    : GlobalTheory.T.sharp_polarization_unique_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:19:36.551796+00:00
 -- url     : https://prove2.me/theorems/831c8e07-6695-5a4c-9003-a1bf071fa299

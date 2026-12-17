@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cd.Thm_GlobalTheory_T_regular_of_integral_valuation_bound
 -- name    : GlobalTheory.T.regular_of_integral_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:53.451488+00:00
 -- url     : https://prove2.me/theorems/bccdd5d2-cb52-517d-acd3-660ea72393b9

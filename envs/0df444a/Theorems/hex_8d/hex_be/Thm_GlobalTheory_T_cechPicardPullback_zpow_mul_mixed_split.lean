@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_be.Thm_GlobalTheory_T_cechPicardPullback_zpow_mul_mixed_split
 -- name    : GlobalTheory.T.cechPicardPullback_zpow_mul_mixed_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:49.026786+00:00
 -- url     : https://prove2.me/theorems/8dbe7ceb-49c6-561b-929e-fe291e84261f

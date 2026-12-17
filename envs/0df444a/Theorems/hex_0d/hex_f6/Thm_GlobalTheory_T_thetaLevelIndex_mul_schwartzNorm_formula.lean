@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f6.Thm_GlobalTheory_T_thetaLevelIndex_mul_schwartzNorm_formula
 -- name    : GlobalTheory.T.thetaLevelIndex_mul_schwartzNorm_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:07.963257+00:00
 -- url     : https://prove2.me/theorems/0df6c9db-e24f-5a3b-bf19-a2e6607cdff6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_50.Thm_GlobalTheory_FinPl_CoreIdele_lineLat_idele
 -- name    : GlobalTheory.FinPl.CoreIdele.lineLat_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:58:22.705732+00:00
 -- url     : https://prove2.me/theorems/c350ca1f-4f23-5b28-a621-f3f349c332af

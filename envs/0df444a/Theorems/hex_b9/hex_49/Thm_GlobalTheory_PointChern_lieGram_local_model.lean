@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_49.Thm_GlobalTheory_PointChern_lieGram_local_model
 -- name    : GlobalTheory.PointChern.lieGram_local_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:08.51358+00:00
 -- url     : https://prove2.me/theorems/b949e6e9-19b7-5e59-b13e-3d38a6dc69d7

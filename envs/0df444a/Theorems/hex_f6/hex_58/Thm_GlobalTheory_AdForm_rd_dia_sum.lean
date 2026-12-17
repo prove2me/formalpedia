@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_58.Thm_GlobalTheory_AdForm_rd_dia_sum
 -- name    : GlobalTheory.AdForm.rd_dia_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:47:06.775819+00:00
 -- url     : https://prove2.me/theorems/f658f70f-cced-5b6e-8bf0-21305ac05f7b

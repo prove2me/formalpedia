@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_44.Thm_GlobalTheory_CovHt_FrameCmp_smul_proj_mem
 -- name    : GlobalTheory.CovHt.FrameCmp.smul_proj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:46:23.947652+00:00
 -- url     : https://prove2.me/theorems/8044fcdf-18be-5c61-804d-0c81cd633ab0

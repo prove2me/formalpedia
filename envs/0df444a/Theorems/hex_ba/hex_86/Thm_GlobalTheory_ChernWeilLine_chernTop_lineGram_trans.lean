@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_86.Thm_GlobalTheory_ChernWeilLine_chernTop_lineGram_trans
 -- name    : GlobalTheory.ChernWeilLine.chernTop_lineGram_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:28:18.657213+00:00
 -- url     : https://prove2.me/theorems/ba86e41b-5747-50dc-83ec-ec1a55158e53

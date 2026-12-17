@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cd.Thm_QAlgorithms_Papers_Independent_Next46_P16_lemma2_1
 -- name    : QAlgorithms.Papers.Independent.Next46.P16.lemma2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T15:00:52.729987+00:00
 -- url     : https://prove2.me/theorems/13cdb1f7-8174-4fb7-a640-40179c149c74

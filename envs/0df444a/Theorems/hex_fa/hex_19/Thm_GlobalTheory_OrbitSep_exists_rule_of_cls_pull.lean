@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_19.Thm_GlobalTheory_OrbitSep_exists_rule_of_cls_pull
 -- name    : GlobalTheory.OrbitSep.exists_rule_of_cls_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:11:16.504606+00:00
 -- url     : https://prove2.me/theorems/fa19f6d7-d53a-5418-ad0a-26ce603e032c

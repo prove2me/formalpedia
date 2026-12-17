@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_05.Thm_GlobalTheory_T_locally_finite_of_tuple_conditions
 -- name    : GlobalTheory.T.locally_finite_of_tuple_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:57.614658+00:00
 -- url     : https://prove2.me/theorems/2f05b3f4-e820-5b19-846d-8eafe4df0f43

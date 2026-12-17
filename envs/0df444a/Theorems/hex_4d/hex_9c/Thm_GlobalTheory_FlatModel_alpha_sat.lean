@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9c.Thm_GlobalTheory_FlatModel_alpha_sat
 -- name    : GlobalTheory.FlatModel.alpha_sat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:55:10.21765+00:00
 -- url     : https://prove2.me/theorems/4d9c5c12-42d1-5cd7-934c-4b18f964003b

@@ -99595,7 +99595,7 @@
 {"parent": "UhlenbeckGauge.yangMills_ge_boundaryChernSimons", "child": "UhlenbeckGauge.norm_add_hodgeStar_sq", "via": ["solution"]}
 {"parent": "UhlenbeckGauge.yangMills_ge_boundaryChernSimons", "child": "uhlenbeck_gauge_box_defs", "via": ["solution", "statement"]}
 {"parent": "UhlmannRoof.RankTwo.corollary_10", "child": "UhlmannRoof_RankTwo_Model", "via": ["statement"]}
-{"parent": "UhlmannRoof.RankTwo.eq_13", "child": "UhlmannRoof_RankTwo_Model", "via": ["statement"]}
+{"parent": "UhlmannRoof.RankTwo.eq_13", "child": "UhlmannRoof_RankTwo_Model", "via": ["solution", "statement"]}
 {"parent": "UhlmannRoof.RankTwo.lemma_1", "child": "UhlmannRoof_RankTwo_Model", "via": ["statement"]}
 {"parent": "UhlmannRoof.RankTwo.lemma_2", "child": "UhlmannRoof_RankTwo_Model", "via": ["solution", "statement"]}
 {"parent": "UhlmannRoof.RankTwo.lemma_3", "child": "UhlmannRoof_RankTwo_Model", "via": ["statement"]}

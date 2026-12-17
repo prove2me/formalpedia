@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_90.Thm_GlobalTheory_TChart_ChartDim_ringKrullDim_le_add_of_flat
 -- name    : GlobalTheory.TChart.ChartDim.ringKrullDim_le_add_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:03.711728+00:00
 -- url     : https://prove2.me/theorems/93900511-5312-583c-9ed3-f1fba2675186

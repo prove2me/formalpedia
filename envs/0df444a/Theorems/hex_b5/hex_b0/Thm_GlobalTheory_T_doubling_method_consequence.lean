@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b0.Thm_GlobalTheory_T_doubling_method_consequence
 -- name    : GlobalTheory.T.doubling_method_consequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:13.705499+00:00
 -- url     : https://prove2.me/theorems/b5b04027-a2a4-57ff-813d-945d598f53c1

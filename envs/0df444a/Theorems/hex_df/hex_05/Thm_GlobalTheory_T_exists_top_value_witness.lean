@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_05.Thm_GlobalTheory_T_exists_top_value_witness
 -- name    : GlobalTheory.T.exists_top_value_witness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:46.086466+00:00
 -- url     : https://prove2.me/theorems/df053c59-7cd7-5aad-af27-d435a571204b

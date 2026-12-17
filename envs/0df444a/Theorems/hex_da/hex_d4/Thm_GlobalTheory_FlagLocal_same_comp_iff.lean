@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d4.Thm_GlobalTheory_FlagLocal_same_comp_iff
 -- name    : GlobalTheory.FlagLocal.same_comp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:13:36.317671+00:00
 -- url     : https://prove2.me/theorems/dad46dc6-48b2-5ce1-96ce-76503916fffc

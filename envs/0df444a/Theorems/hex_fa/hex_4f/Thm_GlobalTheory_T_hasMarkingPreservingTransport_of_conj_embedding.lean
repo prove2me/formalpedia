@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_4f.Thm_GlobalTheory_T_hasMarkingPreservingTransport_of_conj_embedding
 -- name    : GlobalTheory.T.hasMarkingPreservingTransport_of_conj_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:35.691591+00:00
 -- url     : https://prove2.me/theorems/fa4fc776-feb2-599a-9356-f9e12f81e90d

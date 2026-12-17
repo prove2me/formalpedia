@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6d.Thm_GlobalTheory_T_exists_section_translateTensor_fibre_nonvanishing
 -- name    : GlobalTheory.T.exists_section_translateTensor_fibre_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:04.663845+00:00
 -- url     : https://prove2.me/theorems/e26d747a-4643-56bb-beaf-71dc6f3f3ee3

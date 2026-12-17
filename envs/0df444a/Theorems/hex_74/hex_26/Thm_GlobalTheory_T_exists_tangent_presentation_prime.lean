@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_26.Thm_GlobalTheory_T_exists_tangent_presentation_prime
 -- name    : GlobalTheory.T.exists_tangent_presentation_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:43.554475+00:00
 -- url     : https://prove2.me/theorems/74265c63-c91b-51d9-b6e8-137a082ea057

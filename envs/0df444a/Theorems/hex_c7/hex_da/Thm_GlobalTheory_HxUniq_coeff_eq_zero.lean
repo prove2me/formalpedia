@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_da.Thm_GlobalTheory_HxUniq_coeff_eq_zero
 -- name    : GlobalTheory.HxUniq.coeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:14.613022+00:00
 -- url     : https://prove2.me/theorems/c7da9c3e-45fd-5cd5-9f44-ba5e02d34539

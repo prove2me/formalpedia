@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_c5.Thm_GlobalTheory_ArDegIndep_CloseOther_log_inv_one_sub_le
 -- name    : GlobalTheory.ArDegIndep.CloseOther.log_inv_one_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:24:10.63096+00:00
 -- url     : https://prove2.me/theorems/b1c5cbaf-1423-5b22-8d5e-1e983d1da0d8

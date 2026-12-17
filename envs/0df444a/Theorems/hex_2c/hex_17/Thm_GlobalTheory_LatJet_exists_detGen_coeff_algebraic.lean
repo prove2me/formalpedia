@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_17.Thm_GlobalTheory_LatJet_exists_detGen_coeff_algebraic
 -- name    : GlobalTheory.LatJet.exists_detGen_coeff_algebraic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:36:21.171385+00:00
 -- url     : https://prove2.me/theorems/2c172ca4-463d-5ab1-b592-a3e527e4a6f2

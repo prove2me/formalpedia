@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_91.Thm_GlobalTheory_RegularisationModel_conclusion_const
 -- name    : GlobalTheory.RegularisationModel.conclusion_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:40.543141+00:00
 -- url     : https://prove2.me/theorems/01915fa2-a75d-5c68-a1d9-db6107ff4381

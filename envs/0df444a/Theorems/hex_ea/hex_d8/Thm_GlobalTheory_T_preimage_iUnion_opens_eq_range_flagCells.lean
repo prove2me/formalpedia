@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_d8.Thm_GlobalTheory_T_preimage_iUnion_opens_eq_range_flagCells
 -- name    : GlobalTheory.T.preimage_iUnion_opens_eq_range_flagCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:35.509882+00:00
 -- url     : https://prove2.me/theorems/ead85d0c-4b0a-5a2a-9351-46cc440f3a53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_43.Thm_GlobalTheory_BcLie_isUnit_det_trAt
 -- name    : GlobalTheory.BcLie.isUnit_det_trAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:07:40.977731+00:00
 -- url     : https://prove2.me/theorems/4043b55a-d675-5120-b37b-a70c442ae44e

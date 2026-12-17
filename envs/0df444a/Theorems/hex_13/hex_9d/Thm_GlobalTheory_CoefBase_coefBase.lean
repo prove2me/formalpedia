@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9d.Thm_GlobalTheory_CoefBase_coefBase
 -- name    : GlobalTheory.CoefBase.coefBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:59.141115+00:00
 -- url     : https://prove2.me/theorems/139db8d5-7be0-5161-a807-0c9f64148fbb

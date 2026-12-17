@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_65.Thm_GlobalTheory_LogPole_frameVector_isCombination_tangentBasis_flagCover_point
 -- name    : GlobalTheory.LogPole.frameVector_isCombination_tangentBasis_flagCover_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:36.582187+00:00
 -- url     : https://prove2.me/theorems/ee658414-a60d-5881-b3a1-27f4bf159ca7

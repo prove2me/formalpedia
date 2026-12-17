@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_44.Thm_GlobalTheory_Mean4O_Cover_ThroughFibre_exists_algPt_through
 -- name    : GlobalTheory.Mean4O.Cover.ThroughFibre.exists_algPt_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:09.030609+00:00
 -- url     : https://prove2.me/theorems/e4449876-7ca5-5082-bcc7-3cff25a11b4b

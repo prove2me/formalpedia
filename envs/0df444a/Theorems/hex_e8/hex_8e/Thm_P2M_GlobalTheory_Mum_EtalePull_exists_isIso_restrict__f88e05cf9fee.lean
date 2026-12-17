@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8e.Thm_P2M_GlobalTheory_Mum_EtalePull_exists_isIso_restrict__f88e05cf9fee
 -- name    : P2M_GlobalTheory_Mum_EtalePull_exists_isIso_restrict__f88e05cf9fee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:22:37.476242+00:00
 -- url     : https://prove2.me/theorems/e88e8b05-a1c5-5500-bb5b-ab28e2c719b8

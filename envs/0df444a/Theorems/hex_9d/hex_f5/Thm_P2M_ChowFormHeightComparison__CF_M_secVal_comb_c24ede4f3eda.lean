@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f5.Thm_P2M_ChowFormHeightComparison__CF_M_secVal_comb_c24ede4f3eda
 -- name    : P2M_ChowFormHeightComparison__CF_M_secVal_comb_c24ede4f3eda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:00.314407+00:00
 -- url     : https://prove2.me/theorems/9df5e350-0691-5829-98f9-7cc56a3686a3

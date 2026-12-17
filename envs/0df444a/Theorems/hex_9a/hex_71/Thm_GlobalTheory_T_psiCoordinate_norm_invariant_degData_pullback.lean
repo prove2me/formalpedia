@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_71.Thm_GlobalTheory_T_psiCoordinate_norm_invariant_degData_pullback
 -- name    : GlobalTheory.T.psiCoordinate_norm_invariant_degData_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:16.279439+00:00
 -- url     : https://prove2.me/theorems/9a717918-4bcd-5c00-9646-95ddfaf32419

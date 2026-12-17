@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5c.Thm_GlobalTheory_CovHt_DividedNum_at_point
 -- name    : GlobalTheory.CovHt.DividedNum.at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:01.11323+00:00
 -- url     : https://prove2.me/theorems/645c1e34-915f-53fc-a79d-1cd9aad1b8be

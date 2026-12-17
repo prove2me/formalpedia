@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_05.Thm_GlobalTheory_PPAS_HasTheta_of_isPull
 -- name    : GlobalTheory.PPAS.HasTheta.of_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:53.974781+00:00
 -- url     : https://prove2.me/theorems/a805c518-2016-5535-af08-f0f498acaf21

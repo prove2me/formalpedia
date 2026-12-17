@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_33.Thm_GlobalTheory_BcLie_trAt_pull
 -- name    : GlobalTheory.BcLie.trAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:58.849998+00:00
 -- url     : https://prove2.me/theorems/873397a1-a88d-5e2c-b974-7c99251b171e

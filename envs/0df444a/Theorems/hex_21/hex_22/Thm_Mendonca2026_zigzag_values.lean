@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_22.Thm_Mendonca2026_zigzag_values
 -- name    : Mendonca2026.zigzag_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:43:33.345642+00:00
 -- url     : https://prove2.me/theorems/2122db03-b18b-5dbc-9f8a-73aa382c2e4b

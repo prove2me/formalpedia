@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_cb.Thm_GlobalTheory_T_theta_jet_value_bound_char_zero
 -- name    : GlobalTheory.T.theta_jet_value_bound_char_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:20:39.02138+00:00
 -- url     : https://prove2.me/theorems/64cbaae3-dc01-5273-bba5-72eca0fa8f4f

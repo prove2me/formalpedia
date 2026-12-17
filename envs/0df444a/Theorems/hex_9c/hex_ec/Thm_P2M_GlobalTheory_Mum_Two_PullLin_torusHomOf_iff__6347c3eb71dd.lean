@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ec.Thm_P2M_GlobalTheory_Mum_Two_PullLin_torusHomOf_iff__6347c3eb71dd
 -- name    : P2M_GlobalTheory_Mum_Two_PullLin_torusHomOf_iff__6347c3eb71dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:24:40.56667+00:00
 -- url     : https://prove2.me/theorems/9cec1d1c-342d-55f9-8bef-156d7c68129d

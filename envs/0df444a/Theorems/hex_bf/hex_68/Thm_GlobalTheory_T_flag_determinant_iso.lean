@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_GlobalTheory_T_flag_determinant_iso
 -- name    : GlobalTheory.T.flag_determinant_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:15.420923+00:00
 -- url     : https://prove2.me/theorems/bf68fec4-e496-59a8-98da-372cf93a530c

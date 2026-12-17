@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_7e.Thm_GlobalTheory_T_arc_admissible_base
 -- name    : GlobalTheory.T.arc_admissible_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:23:20.869673+00:00
 -- url     : https://prove2.me/theorems/477e4197-4a9d-5b03-8fe2-9e0ec8531850

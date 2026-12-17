@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7f.Thm_GlobalTheory_ConjGen_conjFun_mul_right
 -- name    : GlobalTheory.ConjGen.conjFun_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:25:11.641152+00:00
 -- url     : https://prove2.me/theorems/c37fdc67-bc04-5396-b92b-b6595bad0bdc

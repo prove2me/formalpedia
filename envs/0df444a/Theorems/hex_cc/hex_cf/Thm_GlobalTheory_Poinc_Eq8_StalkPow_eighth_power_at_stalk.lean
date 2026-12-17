@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_cf.Thm_GlobalTheory_Poinc_Eq8_StalkPow_eighth_power_at_stalk
 -- name    : GlobalTheory.Poinc.Eq8.StalkPow.eighth_power_at_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:50:13.896055+00:00
 -- url     : https://prove2.me/theorems/cccf226b-8bf1-565a-82a3-73c8a57099a3

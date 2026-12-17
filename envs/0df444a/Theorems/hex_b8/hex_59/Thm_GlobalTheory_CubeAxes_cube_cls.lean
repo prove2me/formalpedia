@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_59.Thm_GlobalTheory_CubeAxes_cube_cls
 -- name    : GlobalTheory.CubeAxes.cube_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:59:12.784268+00:00
 -- url     : https://prove2.me/theorems/b8592e1f-1f7b-5d26-b3e5-45786bebc7d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_31.Thm_ModelDimension_ChowFactor_linForm_prime
 -- name    : ModelDimension.ChowFactor.linForm_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:59.786554+00:00
 -- url     : https://prove2.me/theorems/58314d3f-2ecc-5cb9-941d-a38c492dc424

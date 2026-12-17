@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_da.Thm_GlobalTheory_UPoinc_TraitPullAct_exists_pull_act
 -- name    : GlobalTheory.UPoinc.TraitPullAct.exists_pull_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:04.135741+00:00
 -- url     : https://prove2.me/theorems/ffda0c24-567e-5688-a8d8-acae9498760f

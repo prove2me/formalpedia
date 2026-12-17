@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3e.Thm_GlobalTheory_T_nonempty_isPullDeg_of_same_torus_twist
 -- name    : GlobalTheory.T.nonempty_isPullDeg_of_same_torus_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:15.067003+00:00
 -- url     : https://prove2.me/theorems/873ef1b4-a357-5222-b0df-fd48e16637d8

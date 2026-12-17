@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f3.Thm_GlobalTheory_ChgZeroFar_phR_eq_zero
 -- name    : GlobalTheory.ChgZeroFar.phR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:35:52.41826+00:00
 -- url     : https://prove2.me/theorems/7ff34c9e-27ba-5d91-9184-219dcf665137

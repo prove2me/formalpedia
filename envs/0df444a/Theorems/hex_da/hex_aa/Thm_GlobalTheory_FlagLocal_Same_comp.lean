@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_aa.Thm_GlobalTheory_FlagLocal_Same_comp
 -- name    : GlobalTheory.FlagLocal.Same.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:15:21.077348+00:00
 -- url     : https://prove2.me/theorems/daaac740-fc53-53e4-b5ee-6dd3097084ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_71.Thm_GlobalTheory_CompanionTheory_ValFibre_exists_factor
 -- name    : GlobalTheory.CompanionTheory.ValFibre.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:50.478603+00:00
 -- url     : https://prove2.me/theorems/0c71852d-9e4d-5d48-96cc-7e7023457b46

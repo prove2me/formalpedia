@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Next46.P16.proposition3_15
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @axhoover
 -- created : 2026-12-17T06:42:32.867479+00:00
 -- url     : https://prove2.me/submissions/aa2b7375-da25-47be-aa14-394eaf996a86
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_13.hex_cd.Thm_QAlgorithms_Papers_Independent_Next46_P16_lemma2_1
 import Theorems.hex_48.hex_52.Thm_QAlgorithms_Papers_Independent_Next46_P16_theorem3_12

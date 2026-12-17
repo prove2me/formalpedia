@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f5.Thm_GlobalTheory_regularFibre_of_liftedPartialDerivations
 -- name    : GlobalTheory.regularFibre_of_liftedPartialDerivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:50:06.077819+00:00
 -- url     : https://prove2.me/theorems/71f57623-a032-510e-99a3-cd65859727c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1e.Thm_GlobalTheory_RowTest_BottomClassSum_level_all
 -- name    : GlobalTheory.RowTest.BottomClassSum.level_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:19:24.580133+00:00
 -- url     : https://prove2.me/theorems/ee1ed296-4fc3-57c2-aa10-ba07f0929e0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_61.Thm_GlobalTheory_T_lineBundleIso_of_compatible_rational_local_units
 -- name    : GlobalTheory.T.lineBundleIso_of_compatible_rational_local_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:35:58.785353+00:00
 -- url     : https://prove2.me/theorems/e461adf9-8e4d-5d10-b44f-fc7d5dc86f1c

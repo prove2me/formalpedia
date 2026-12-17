@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0c.Thm_GlobalTheory_CompanionTheory_SmallFin_exists_cdvr_point
 -- name    : GlobalTheory.CompanionTheory.SmallFin.exists_cdvr_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:27.341357+00:00
 -- url     : https://prove2.me/theorems/ee0c5f3b-0d2f-5b35-8827-3c92ba4d698a

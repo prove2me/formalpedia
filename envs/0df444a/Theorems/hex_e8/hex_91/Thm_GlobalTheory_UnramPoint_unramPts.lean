@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_91.Thm_GlobalTheory_UnramPoint_unramPts
 -- name    : GlobalTheory.UnramPoint.unramPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:16.741006+00:00
 -- url     : https://prove2.me/theorems/e8910595-1473-5c7f-93fd-6fcfecfaef09

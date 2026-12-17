@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8a.Thm_GlobalTheory_PullbackWeightZero_alg_sum
 -- name    : GlobalTheory.PullbackWeightZero.alg_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:13.313736+00:00
 -- url     : https://prove2.me/theorems/af8a66f4-3c8d-53f1-afdf-7dde24288af4

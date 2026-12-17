@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d2.Thm_GlobalTheory_T_exists_cell_of_leading_minors
 -- name    : GlobalTheory.T.exists_cell_of_leading_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:25.631279+00:00
 -- url     : https://prove2.me/theorems/eed27a66-69f4-5832-b9f5-bee015e2f3c8

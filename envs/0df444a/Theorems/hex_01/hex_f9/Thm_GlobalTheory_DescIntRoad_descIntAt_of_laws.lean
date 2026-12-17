@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f9.Thm_GlobalTheory_DescIntRoad_descIntAt_of_laws
 -- name    : GlobalTheory.DescIntRoad.descIntAt_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:07.281733+00:00
 -- url     : https://prove2.me/theorems/01f913cc-702a-5b3b-b0d3-7a9c9f5b526b

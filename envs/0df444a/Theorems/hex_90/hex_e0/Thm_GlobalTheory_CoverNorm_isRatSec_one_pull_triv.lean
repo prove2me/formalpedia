@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_e0.Thm_GlobalTheory_CoverNorm_isRatSec_one_pull_triv
 -- name    : GlobalTheory.CoverNorm.isRatSec_one_pull_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:24.818485+00:00
 -- url     : https://prove2.me/theorems/90e0724f-eb2e-5f0a-a54b-28f4a2d4c3c2

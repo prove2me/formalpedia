@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_22.Thm_GlobalTheory_abelianDualCrystal_of_dualAbelianScheme
 -- name    : GlobalTheory.abelianDualCrystal_of_dualAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:46.620999+00:00
 -- url     : https://prove2.me/theorems/5d22b7b5-710a-5d38-ad57-5e67601cce21

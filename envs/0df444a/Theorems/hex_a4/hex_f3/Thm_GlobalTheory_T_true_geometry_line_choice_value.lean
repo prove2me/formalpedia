@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f3.Thm_GlobalTheory_T_true_geometry_line_choice_value
 -- name    : GlobalTheory.T.true_geometry_line_choice_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:34.860863+00:00
 -- url     : https://prove2.me/theorems/a4f31aaf-6da5-531d-9241-af1637e09406

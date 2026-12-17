@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ed.Thm_GlobalTheory_T_mem_completedHomLattice_of_mem_latticeHomCoset
 -- name    : GlobalTheory.T.mem_completedHomLattice_of_mem_latticeHomCoset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:04.735739+00:00
 -- url     : https://prove2.me/theorems/c6ed7e90-d847-56c7-ba42-f99b5c5d7f12

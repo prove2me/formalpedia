@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cb.Thm_GlobalTheory_Core_Mi_LatMatch_rows_shape
 -- name    : GlobalTheory.Core.Mi.LatMatch.rows_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:00:51.166019+00:00
 -- url     : https://prove2.me/theorems/cfcbfc05-da4a-5a63-b029-a6d70bf9466a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d7.Thm_GlobalTheory_GcDual_span_eq_top
 -- name    : GlobalTheory.GcDual.span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:59:32.401158+00:00
 -- url     : https://prove2.me/theorems/50d755fb-2a8c-54de-9c12-08661ee5d8e4

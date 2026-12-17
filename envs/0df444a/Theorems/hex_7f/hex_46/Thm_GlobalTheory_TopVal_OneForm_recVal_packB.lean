@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_46.Thm_GlobalTheory_TopVal_OneForm_recVal_packB
 -- name    : GlobalTheory.TopVal.OneForm.recVal_packB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:12.851588+00:00
 -- url     : https://prove2.me/theorems/7f462b40-c692-5d32-9333-4b27aec48fa5

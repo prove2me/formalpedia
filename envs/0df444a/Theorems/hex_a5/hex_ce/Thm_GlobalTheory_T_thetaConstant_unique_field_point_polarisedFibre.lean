@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ce.Thm_GlobalTheory_T_thetaConstant_unique_field_point_polarisedFibre
 -- name    : GlobalTheory.T.thetaConstant_unique_field_point_polarisedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:12.209766+00:00
 -- url     : https://prove2.me/theorems/a5cea75b-8cea-5882-b6e9-718498489eac

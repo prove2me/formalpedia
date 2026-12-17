@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_6e.Thm_GlobalTheory_TwistFibreGen_exists_sec_mem_nonzeroLocus
 -- name    : GlobalTheory.TwistFibreGen.exists_sec_mem_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:00.034635+00:00
 -- url     : https://prove2.me/theorems/6b6ed139-e6f8-5f45-afd5-d9fc20e67394

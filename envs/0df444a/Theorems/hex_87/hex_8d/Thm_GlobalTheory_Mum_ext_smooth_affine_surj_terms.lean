@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_8d.Thm_GlobalTheory_Mum_ext_smooth_affine_surj_terms
 -- name    : GlobalTheory.Mum.ext_smooth_affine_surj_terms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:04:05.730929+00:00
 -- url     : https://prove2.me/theorems/878dc5fa-895b-5284-9d5e-b42bdb4e19f0

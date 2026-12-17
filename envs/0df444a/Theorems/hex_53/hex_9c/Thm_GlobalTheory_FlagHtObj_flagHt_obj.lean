@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9c.Thm_GlobalTheory_FlagHtObj_flagHt_obj
 -- name    : GlobalTheory.FlagHtObj.flagHt_obj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:58.312654+00:00
 -- url     : https://prove2.me/theorems/539ce566-076f-5c0d-b295-a40a56029de2

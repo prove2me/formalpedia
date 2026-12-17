@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b5.Thm_GlobalTheory_CompBC_preimage_irr
 -- name    : GlobalTheory.CompBC.preimage_irr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:42.658011+00:00
 -- url     : https://prove2.me/theorems/aeb5fc37-8a99-5e1c-87d3-145999f1434d

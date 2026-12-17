@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_26.Thm_GlobalTheory_T_hodgeBundle_headWeight_nef
 -- name    : GlobalTheory.T.hodgeBundle_headWeight_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:02.719842+00:00
 -- url     : https://prove2.me/theorems/e22698cb-98f4-58be-8377-4f36fc630136

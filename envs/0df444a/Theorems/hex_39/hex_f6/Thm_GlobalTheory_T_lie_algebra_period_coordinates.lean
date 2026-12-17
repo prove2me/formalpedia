@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f6.Thm_GlobalTheory_T_lie_algebra_period_coordinates
 -- name    : GlobalTheory.T.lie_algebra_period_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:03.076172+00:00
 -- url     : https://prove2.me/theorems/39f6a7cf-37d1-5256-a2ee-c164ab5e89b9

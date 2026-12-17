@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6a.Thm_GlobalTheory_VacInertMove_latVac_of_reads
 -- name    : GlobalTheory.VacInertMove.latVac_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:19.311528+00:00
 -- url     : https://prove2.me/theorems/336ad9cb-cc51-532e-ad47-22571f386185

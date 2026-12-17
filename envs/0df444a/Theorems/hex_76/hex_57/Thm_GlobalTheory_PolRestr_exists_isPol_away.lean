@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_57.Thm_GlobalTheory_PolRestr_exists_isPol_away
 -- name    : GlobalTheory.PolRestr.exists_isPol_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:19:43.5552+00:00
 -- url     : https://prove2.me/theorems/765740ef-38ec-5714-99fe-b7301404fc56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_74.Thm_GlobalTheory_CovTest_exists_iso_of_isFlagBundle
 -- name    : GlobalTheory.CovTest.exists_iso_of_isFlagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:13.904824+00:00
 -- url     : https://prove2.me/theorems/987409c6-b81f-5590-8f02-33f04dca9181

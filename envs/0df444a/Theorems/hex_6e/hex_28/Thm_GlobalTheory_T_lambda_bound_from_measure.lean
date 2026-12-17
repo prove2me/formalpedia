@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_28.Thm_GlobalTheory_T_lambda_bound_from_measure
 -- name    : GlobalTheory.T.lambda_bound_from_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:06:24.724068+00:00
 -- url     : https://prove2.me/theorems/6e28ec34-f152-59cc-9483-47bc5c6d0f2c

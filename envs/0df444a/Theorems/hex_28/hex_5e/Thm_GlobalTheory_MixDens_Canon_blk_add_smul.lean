@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5e.Thm_GlobalTheory_MixDens_Canon_blk_add_smul
 -- name    : GlobalTheory.MixDens.Canon.blk_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:13.174617+00:00
 -- url     : https://prove2.me/theorems/285e6702-e914-5023-9511-dcb7b54309d9

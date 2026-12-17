@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_7f.Thm_P2M_GlobalTheory_Mum_SecExp_exists_restrict__48c1d7c69113
 -- name    : P2M_GlobalTheory_Mum_SecExp_exists_restrict__48c1d7c69113
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:17:13.997053+00:00
 -- url     : https://prove2.me/theorems/3e7f9275-5c1c-5e03-a5af-6248a19c16bf

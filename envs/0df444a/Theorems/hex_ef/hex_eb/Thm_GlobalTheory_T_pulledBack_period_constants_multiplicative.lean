@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_eb.Thm_GlobalTheory_T_pulledBack_period_constants_multiplicative
 -- name    : GlobalTheory.T.pulledBack_period_constants_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:15.33475+00:00
 -- url     : https://prove2.me/theorems/efebbdb7-0aba-5c9c-8d16-9ae5a31963e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_99.Thm_GlobalTheory_SiegApprox_symm_descends
 -- name    : GlobalTheory.SiegApprox.symm_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:55.511425+00:00
 -- url     : https://prove2.me/theorems/0e990a9c-81a0-5f51-8b40-89534946dfcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_4b.Thm_GlobalTheory_ChernWeilLine_chernTop_pow_sum_c1
 -- name    : GlobalTheory.ChernWeilLine.chernTop_pow_sum_c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:32.713776+00:00
 -- url     : https://prove2.me/theorems/ca4b23a3-9a7d-5539-8b90-4cfef68fdc8a

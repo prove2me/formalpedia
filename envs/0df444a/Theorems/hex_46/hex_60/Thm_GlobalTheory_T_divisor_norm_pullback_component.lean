@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_60.Thm_GlobalTheory_T_divisor_norm_pullback_component
 -- name    : GlobalTheory.T.divisor_norm_pullback_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:41:23.38104+00:00
 -- url     : https://prove2.me/theorems/4660ead2-7caa-58f8-b3af-b1e67247dbf9

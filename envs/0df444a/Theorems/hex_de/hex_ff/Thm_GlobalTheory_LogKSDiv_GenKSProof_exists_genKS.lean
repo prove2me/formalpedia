@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ff.Thm_GlobalTheory_LogKSDiv_GenKSProof_exists_genKS
 -- name    : GlobalTheory.LogKSDiv.GenKSProof.exists_genKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:26:36.956487+00:00
 -- url     : https://prove2.me/theorems/deff200f-a7d3-5c91-bd2a-34a6477c2723

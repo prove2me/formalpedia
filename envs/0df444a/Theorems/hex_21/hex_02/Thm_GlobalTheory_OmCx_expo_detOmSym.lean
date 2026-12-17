@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_02.Thm_GlobalTheory_OmCx_expo_detOmSym
 -- name    : GlobalTheory.OmCx.expo_detOmSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:47.448671+00:00
 -- url     : https://prove2.me/theorems/21026023-be60-53ed-a6e9-2f07f2ef8671

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d2.Thm_GlobalTheory_TopVal_LevTw_levRead_rows
 -- name    : GlobalTheory.TopVal.LevTw.levRead_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:00.857169+00:00
 -- url     : https://prove2.me/theorems/21d2fdca-2530-5c0e-bc3b-2676e8a0a6ed

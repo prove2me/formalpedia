@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_c3.Thm_GlobalTheory_GradedLines_statement
 -- name    : GlobalTheory.GradedLines.statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:04:48.92649+00:00
 -- url     : https://prove2.me/theorems/77c3d596-34e9-5cbd-a50f-7f19113d0d82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_65.Thm_GlobalTheory_FnlAway_exists_unit_one_add_generator
 -- name    : GlobalTheory.FnlAway.exists_unit_one_add_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:35.869459+00:00
 -- url     : https://prove2.me/theorems/7065022a-f607-5129-af54-7196844b061a

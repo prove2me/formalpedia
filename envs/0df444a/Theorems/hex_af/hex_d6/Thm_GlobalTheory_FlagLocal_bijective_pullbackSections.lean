@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_d6.Thm_GlobalTheory_FlagLocal_bijective_pullbackSections
 -- name    : GlobalTheory.FlagLocal.bijective_pullbackSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:14.372486+00:00
 -- url     : https://prove2.me/theorems/afd64b09-e254-5191-b5d0-0e8d7a1c6473

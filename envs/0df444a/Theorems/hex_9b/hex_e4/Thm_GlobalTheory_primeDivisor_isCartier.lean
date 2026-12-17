@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e4.Thm_GlobalTheory_primeDivisor_isCartier
 -- name    : GlobalTheory.primeDivisor_isCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:04.220789+00:00
 -- url     : https://prove2.me/theorems/9be454d4-ba08-50ae-b7c8-3c17f1d35dba

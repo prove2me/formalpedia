@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e1.Thm_GlobalTheory_HolTorsionAny_exists_theta_local
 -- name    : GlobalTheory.HolTorsionAny.exists_theta_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:30.386642+00:00
 -- url     : https://prove2.me/theorems/11e10638-887c-5432-9576-22b950bae2ea

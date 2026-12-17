@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7e.Thm_GlobalTheory_T_exists_affine_snc_chart_cartier_single_equation
 -- name    : GlobalTheory.T.exists_affine_snc_chart_cartier_single_equation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:32.771706+00:00
 -- url     : https://prove2.me/theorems/157e7946-49d6-52ea-b791-8a9881e02430

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_26.Thm_GlobalTheory_Mum_RosatiSymmetry_rosatiAdj_symm
 -- name    : GlobalTheory.Mum.RosatiSymmetry.rosatiAdj_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:30:32.85796+00:00
 -- url     : https://prove2.me/theorems/7c26e40f-7c5d-5d57-89fa-b2f53de975d7

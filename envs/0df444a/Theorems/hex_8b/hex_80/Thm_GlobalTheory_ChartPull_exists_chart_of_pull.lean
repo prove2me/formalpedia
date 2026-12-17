@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_80.Thm_GlobalTheory_ChartPull_exists_chart_of_pull
 -- name    : GlobalTheory.ChartPull.exists_chart_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:36:06.676632+00:00
 -- url     : https://prove2.me/theorems/8b809e59-ade6-5c19-8aaf-1dcb5b7df638

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c6.Thm_GlobalTheory_WittFracPlace_exists_jcPin
 -- name    : GlobalTheory.WittFracPlace.exists_jcPin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:10:33.838287+00:00
 -- url     : https://prove2.me/theorems/1fc6e31f-0765-5b9a-b6ba-5c8a8f791ac5

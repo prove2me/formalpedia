@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_67.Thm_GlobalTheory_T_lattice_class_sums_of_terms_prescribed_norms
 -- name    : GlobalTheory.T.lattice_class_sums_of_terms_prescribed_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:36:10.996042+00:00
 -- url     : https://prove2.me/theorems/72670189-6cca-5e0c-b839-04898d98bde0

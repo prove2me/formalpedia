@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_36.Thm_GlobalTheory_Unf_FB_fjN_unfold
 -- name    : GlobalTheory.Unf.FB.fjN_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:28.407748+00:00
 -- url     : https://prove2.me/theorems/c8365113-759a-5f8e-a6dd-518746bc6ca9

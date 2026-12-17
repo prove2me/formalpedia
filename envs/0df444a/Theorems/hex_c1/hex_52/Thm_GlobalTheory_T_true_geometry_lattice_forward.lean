@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_52.Thm_GlobalTheory_T_true_geometry_lattice_forward
 -- name    : GlobalTheory.T.true_geometry_lattice_forward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:10.108298+00:00
 -- url     : https://prove2.me/theorems/c152b2f8-5ead-521f-aec7-2f7368f90b9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_54.Thm_GlobalTheory_BlockPoint_oddHarm_zero
 -- name    : GlobalTheory.BlockPoint.oddHarm_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:20.482944+00:00
 -- url     : https://prove2.me/theorems/5654ac45-a9f4-5b66-95a9-9935b1ed5637

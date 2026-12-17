@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_00.Thm_GlobalTheory_T_closed_fibre_cechCocycles_combination_coefficient_nonunit
 -- name    : GlobalTheory.T.closed_fibre_cechCocycles_combination_coefficient_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:53.893109+00:00
 -- url     : https://prove2.me/theorems/2800ccc1-03a4-5ec4-b09d-545570384de2

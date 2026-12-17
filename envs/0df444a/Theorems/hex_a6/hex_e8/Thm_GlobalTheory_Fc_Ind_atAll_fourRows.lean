@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e8.Thm_GlobalTheory_Fc_Ind_atAll_fourRows
 -- name    : GlobalTheory.Fc.Ind.atAll_fourRows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:53.592403+00:00
 -- url     : https://prove2.me/theorems/a6e8efaa-c9f5-5bc7-96e6-72f8f6b69784

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_82.Thm_Han2026Stern_shifted_table
 -- name    : Han2026Stern.shifted_table
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:42:06.580029+00:00
 -- url     : https://prove2.me/theorems/8682c7d2-2d49-5ef1-9ef9-efc34020d1db

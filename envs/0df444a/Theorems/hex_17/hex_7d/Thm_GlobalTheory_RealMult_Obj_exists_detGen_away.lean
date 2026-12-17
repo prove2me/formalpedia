@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_7d.Thm_GlobalTheory_RealMult_Obj_exists_detGen_away
 -- name    : GlobalTheory.RealMult.Obj.exists_detGen_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:04.116776+00:00
 -- url     : https://prove2.me/theorems/177d4f13-4a0b-500e-8931-c02cb79d760e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1b.Thm_GlobalTheory_KeyEven_keyValue_homog_of_fibres
 -- name    : GlobalTheory.KeyEven.keyValue_homog_of_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:32.805815+00:00
 -- url     : https://prove2.me/theorems/251b0145-e82a-5f53-96d0-d42e5a690b5b

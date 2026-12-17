@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_69.Thm_GlobalTheory_T_exists_cuspForm_pair_quotient_horizontal_generator
 -- name    : GlobalTheory.T.exists_cuspForm_pair_quotient_horizontal_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:49:13.381114+00:00
 -- url     : https://prove2.me/theorems/a5696eec-c0d3-50c3-b9aa-8f86dfc1cc5a

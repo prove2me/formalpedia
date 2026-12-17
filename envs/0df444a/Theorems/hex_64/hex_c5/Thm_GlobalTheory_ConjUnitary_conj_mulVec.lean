@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c5.Thm_GlobalTheory_ConjUnitary_conj_mulVec
 -- name    : GlobalTheory.ConjUnitary.conj_mulVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:01.010931+00:00
 -- url     : https://prove2.me/theorems/64c5b023-7456-5d84-ab2b-e0e01381da42

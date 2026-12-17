@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_91.Thm_GlobalTheory_BcUnique_DdcTrace_ddc_extTrace
 -- name    : GlobalTheory.BcUnique.DdcTrace.ddc_extTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:04.73249+00:00
 -- url     : https://prove2.me/theorems/a8915d2f-22cd-5306-9d27-1bd58b64c2e5

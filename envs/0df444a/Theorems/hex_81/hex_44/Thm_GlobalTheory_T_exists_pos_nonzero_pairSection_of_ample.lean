@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_44.Thm_GlobalTheory_T_exists_pos_nonzero_pairSection_of_ample
 -- name    : GlobalTheory.T.exists_pos_nonzero_pairSection_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:54.257938+00:00
 -- url     : https://prove2.me/theorems/8144512f-2de9-507f-9e48-4a0a7f4aa6cb

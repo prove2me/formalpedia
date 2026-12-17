@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_07.Thm_GlobalTheory_OmCx_lnN_neg_sum
 -- name    : GlobalTheory.OmCx.lnN_neg_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:25.834385+00:00
 -- url     : https://prove2.me/theorems/8b073ec6-6a2b-5546-91ce-13fe4980dbc9

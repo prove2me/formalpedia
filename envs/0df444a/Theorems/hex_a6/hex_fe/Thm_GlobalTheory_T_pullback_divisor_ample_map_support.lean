@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fe.Thm_GlobalTheory_T_pullback_divisor_ample_map_support
 -- name    : GlobalTheory.T.pullback_divisor_ample_map_support
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:55.423318+00:00
 -- url     : https://prove2.me/theorems/a6fe4569-4750-58b8-a506-7f1325ce8aad

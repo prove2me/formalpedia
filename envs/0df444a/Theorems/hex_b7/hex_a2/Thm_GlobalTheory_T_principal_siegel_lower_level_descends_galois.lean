@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a2.Thm_GlobalTheory_T_principal_siegel_lower_level_descends_galois
 -- name    : GlobalTheory.T.principal_siegel_lower_level_descends_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:26.435472+00:00
 -- url     : https://prove2.me/theorems/b7a29556-1bb1-5a30-ac5a-bfd2ff19bf96

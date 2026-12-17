@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_9d.Thm_GlobalTheory_ThetaSizeBounds_size_inequality_real
 -- name    : GlobalTheory.ThetaSizeBounds.size_inequality_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:28.093215+00:00
 -- url     : https://prove2.me/theorems/389de87e-6468-511c-818f-d4a632fe08ba

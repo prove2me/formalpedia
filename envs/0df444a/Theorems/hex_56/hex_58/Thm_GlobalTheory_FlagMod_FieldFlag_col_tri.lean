@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_58.Thm_GlobalTheory_FlagMod_FieldFlag_col_tri
 -- name    : GlobalTheory.FlagMod.FieldFlag.col_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:44:34.967531+00:00
 -- url     : https://prove2.me/theorems/56589e8e-9f0e-5f2d-b032-e99965b84c96

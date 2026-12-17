@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9d.Thm_GlobalTheory_HodgeSmooth_gram_smooth_near
 -- name    : GlobalTheory.HodgeSmooth.gram_smooth_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:47.632816+00:00
 -- url     : https://prove2.me/theorems/639d7c50-71f3-5536-82d0-772759e55bf3

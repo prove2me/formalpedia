@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_eb.Thm_GlobalTheory_MixDens_part_congr
 -- name    : GlobalTheory.MixDens.part_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:37.60577+00:00
 -- url     : https://prove2.me/theorems/98ebe0ab-ef96-5b7a-81f6-137b52ff6ea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_44.Thm_GlobalTheory_CoverNorm_generatesAt_genAt_pow
 -- name    : GlobalTheory.CoverNorm.generatesAt_genAt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:01.014482+00:00
 -- url     : https://prove2.me/theorems/4e44419a-2c06-551b-8ba5-f1dff4c85be0

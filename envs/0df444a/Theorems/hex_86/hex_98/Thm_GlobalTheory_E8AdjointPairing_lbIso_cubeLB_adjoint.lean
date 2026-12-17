@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_98.Thm_GlobalTheory_E8AdjointPairing_lbIso_cubeLB_adjoint
 -- name    : GlobalTheory.E8AdjointPairing.lbIso_cubeLB_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:20.697434+00:00
 -- url     : https://prove2.me/theorems/8698eca3-bbea-5d97-a224-2c4c73f7fbf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_33.Thm_GlobalTheory_BcEigen_rootIdx_fst_snd
 -- name    : GlobalTheory.BcEigen.rootIdx_fst_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:08.454324+00:00
 -- url     : https://prove2.me/theorems/bf332872-2f9d-575b-9f69-d9b19e40c821

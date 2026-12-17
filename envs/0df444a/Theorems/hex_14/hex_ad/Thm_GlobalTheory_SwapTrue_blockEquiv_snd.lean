@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ad.Thm_GlobalTheory_SwapTrue_blockEquiv_snd
 -- name    : GlobalTheory.SwapTrue.blockEquiv_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:57:54.786479+00:00
 -- url     : https://prove2.me/theorems/14ad996d-35b7-5bda-b4e8-57a615e3e1f5

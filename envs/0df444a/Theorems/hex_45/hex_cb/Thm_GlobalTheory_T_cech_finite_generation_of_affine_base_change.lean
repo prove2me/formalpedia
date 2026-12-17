@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_cb.Thm_GlobalTheory_T_cech_finite_generation_of_affine_base_change
 -- name    : GlobalTheory.T.cech_finite_generation_of_affine_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:22.079941+00:00
 -- url     : https://prove2.me/theorems/45cb396f-e3ba-53f3-9e90-8005d9ba4648

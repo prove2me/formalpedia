@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_bb.Thm_GlobalTheory_T_degree_hypothesis_all_members
 -- name    : GlobalTheory.T.degree_hypothesis_all_members
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:20.601768+00:00
 -- url     : https://prove2.me/theorems/6bbba922-7900-5270-904c-1ce7ee6eabbf

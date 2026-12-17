@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f9.Thm_GlobalTheory_TwistBelow_exists_eff_isGenerated
 -- name    : GlobalTheory.TwistBelow.exists_eff_isGenerated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:21.710653+00:00
 -- url     : https://prove2.me/theorems/83f911e1-735e-5acd-9958-22dc2754879b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f7.Thm_GlobalTheory_T_isPreimmersion_flat_valuationSubring_baseRing
 -- name    : GlobalTheory.T.isPreimmersion_flat_valuationSubring_baseRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:19:20.454984+00:00
 -- url     : https://prove2.me/theorems/e2f7ccfe-1a85-53fe-94d2-a5f168a63352

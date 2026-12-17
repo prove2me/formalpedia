@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_a5.Thm_GlobalTheory_generically_regular_quotient_of_finiteType_int
 -- name    : GlobalTheory.generically_regular_quotient_of_finiteType_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:47:05.775913+00:00
 -- url     : https://prove2.me/theorems/fea5fbf4-5184-5984-a62b-46292ff451f6

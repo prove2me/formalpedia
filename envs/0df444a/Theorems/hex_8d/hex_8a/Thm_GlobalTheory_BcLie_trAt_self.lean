@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8a.Thm_GlobalTheory_BcLie_trAt_self
 -- name    : GlobalTheory.BcLie.trAt_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:13.531477+00:00
 -- url     : https://prove2.me/theorems/8d8a9f60-c214-5b3b-8cb5-c2fea3541060

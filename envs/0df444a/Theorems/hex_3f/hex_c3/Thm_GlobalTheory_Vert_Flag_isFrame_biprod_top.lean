@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c3.Thm_GlobalTheory_Vert_Flag_isFrame_biprod_top
 -- name    : GlobalTheory.Vert.Flag.isFrame_biprod_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:59.00324+00:00
 -- url     : https://prove2.me/theorems/3fc3edb2-df23-50d4-aaf9-b7cb66a205d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_5a.Thm_GlobalTheory_ChernWeilLine_cInfAt_locPot
 -- name    : GlobalTheory.ChernWeilLine.cInfAt_locPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:11.047481+00:00
 -- url     : https://prove2.me/theorems/4f5ad419-c681-54b9-8d29-e6dea26d618d

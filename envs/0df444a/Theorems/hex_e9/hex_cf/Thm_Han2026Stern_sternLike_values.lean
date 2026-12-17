@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_cf.Thm_Han2026Stern_sternLike_values
 -- name    : Han2026Stern.sternLike_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:44:47.406684+00:00
 -- url     : https://prove2.me/theorems/e9cfa4db-b7f0-5cd3-a0ba-53b6e60fb243

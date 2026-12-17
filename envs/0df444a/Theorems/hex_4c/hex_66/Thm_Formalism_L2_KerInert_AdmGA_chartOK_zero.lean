@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_66.Thm_Formalism_L2_KerInert_AdmGA_chartOK_zero
 -- name    : Formalism.L2.KerInert.AdmGA.chartOK_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:56.566627+00:00
 -- url     : https://prove2.me/theorems/4c660040-c298-5806-9880-ccde57a346ec

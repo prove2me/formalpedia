@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a4.Thm_GlobalTheory_UT_sumV_cancel_hom
 -- name    : GlobalTheory.UT.sumV_cancel_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:40.272292+00:00
 -- url     : https://prove2.me/theorems/b6a4035c-8096-5b18-8498-a089992ca0e2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_9e.Thm_GlobalTheory_FlagAmple_exists_plk_nhds
 -- name    : GlobalTheory.FlagAmple.exists_plk_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:54.506832+00:00
 -- url     : https://prove2.me/theorems/f79e0718-7a5e-5bb2-87c2-3f54bfe4522d

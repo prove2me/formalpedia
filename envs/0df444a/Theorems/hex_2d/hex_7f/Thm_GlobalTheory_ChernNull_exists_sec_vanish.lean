@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7f.Thm_GlobalTheory_ChernNull_exists_sec_vanish
 -- name    : GlobalTheory.ChernNull.exists_sec_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:18.496981+00:00
 -- url     : https://prove2.me/theorems/2d7fb7f6-1668-5edd-a758-06afba3250ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2c.Thm_GlobalTheory_T_exists_affine_chart_thetaSystem_unitary_model
 -- name    : GlobalTheory.T.exists_affine_chart_thetaSystem_unitary_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:36.594954+00:00
 -- url     : https://prove2.me/theorems/322c2d9e-809c-557d-892e-37fb3dd72f2d

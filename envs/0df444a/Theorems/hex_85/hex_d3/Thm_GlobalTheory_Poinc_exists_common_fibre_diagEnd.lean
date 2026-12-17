@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d3.Thm_GlobalTheory_Poinc_exists_common_fibre_diagEnd
 -- name    : GlobalTheory.Poinc.exists_common_fibre_diagEnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:05:32.931628+00:00
 -- url     : https://prove2.me/theorems/85d3e586-d1c0-5bfb-8fe3-bbd46e5d994a

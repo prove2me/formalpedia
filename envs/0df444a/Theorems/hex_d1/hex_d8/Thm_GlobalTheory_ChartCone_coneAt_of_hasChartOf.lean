@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d8.Thm_GlobalTheory_ChartCone_coneAt_of_hasChartOf
 -- name    : GlobalTheory.ChartCone.coneAt_of_hasChartOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:58:06.035472+00:00
 -- url     : https://prove2.me/theorems/d1d84824-c34e-549f-aeff-48742fe0e5c9

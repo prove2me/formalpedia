@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_bb.Thm_GlobalTheory_T_side_weight_compatible_ray_field
 -- name    : GlobalTheory.T.side_weight_compatible_ray_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:08.63448+00:00
 -- url     : https://prove2.me/theorems/a1bb6521-5ec9-58cd-bf4a-1f86e88a1fb7

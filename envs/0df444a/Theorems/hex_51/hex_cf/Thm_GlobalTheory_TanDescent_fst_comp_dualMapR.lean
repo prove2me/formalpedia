@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cf.Thm_GlobalTheory_TanDescent_fst_comp_dualMapR
 -- name    : GlobalTheory.TanDescent.fst_comp_dualMapR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:57.562675+00:00
 -- url     : https://prove2.me/theorems/51cf9401-1b31-5251-b9ab-10a4c45b402b

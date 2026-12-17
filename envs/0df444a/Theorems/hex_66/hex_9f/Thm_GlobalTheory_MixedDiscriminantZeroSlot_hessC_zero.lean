@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9f.Thm_GlobalTheory_MixedDiscriminantZeroSlot_hessC_zero
 -- name    : GlobalTheory.MixedDiscriminantZeroSlot.hessC_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:27.588907+00:00
 -- url     : https://prove2.me/theorems/669f3b7c-e79d-597d-960c-bdbef8d0309c

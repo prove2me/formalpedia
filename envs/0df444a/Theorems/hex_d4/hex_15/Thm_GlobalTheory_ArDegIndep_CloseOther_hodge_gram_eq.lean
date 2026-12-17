@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_15.Thm_GlobalTheory_ArDegIndep_CloseOther_hodge_gram_eq
 -- name    : GlobalTheory.ArDegIndep.CloseOther.hodge_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:13.152999+00:00
 -- url     : https://prove2.me/theorems/d4159660-b009-5345-824f-09a3814aa705

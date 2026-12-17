@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_06.Thm_GlobalTheory_ConjSpan_conjFun_smul
 -- name    : GlobalTheory.ConjSpan.conjFun_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:07.427735+00:00
 -- url     : https://prove2.me/theorems/2c061755-6e4c-5f63-a99a-6abd2bc074c0

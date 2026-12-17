@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e2.Thm_GlobalTheory_ShFam_FlagCpt_lbIso_detOm_pull
 -- name    : GlobalTheory.ShFam.FlagCpt.lbIso_detOm_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:55:15.061351+00:00
 -- url     : https://prove2.me/theorems/0de2d8df-4085-51db-b84b-2303193b305b

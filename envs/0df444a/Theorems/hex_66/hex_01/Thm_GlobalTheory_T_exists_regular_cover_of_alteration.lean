@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_01.Thm_GlobalTheory_T_exists_regular_cover_of_alteration
 -- name    : GlobalTheory.T.exists_regular_cover_of_alteration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:26.357489+00:00
 -- url     : https://prove2.me/theorems/66017583-e757-5d11-be4d-4460eff73f77

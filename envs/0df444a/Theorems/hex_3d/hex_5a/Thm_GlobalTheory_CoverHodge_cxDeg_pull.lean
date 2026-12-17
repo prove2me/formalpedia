@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5a.Thm_GlobalTheory_CoverHodge_cxDeg_pull
 -- name    : GlobalTheory.CoverHodge.cxDeg_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:17.983536+00:00
 -- url     : https://prove2.me/theorems/3d5abcae-b4fd-59eb-9517-822a874b00b6

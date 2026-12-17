@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_90.Thm_GlobalTheory_FormalAlg_eq_of_sup_baseIdeal_pow_eq
 -- name    : GlobalTheory.FormalAlg.eq_of_sup_baseIdeal_pow_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:02.724094+00:00
 -- url     : https://prove2.me/theorems/0790fc3d-0232-5a0a-8fa0-fae7a5443be3

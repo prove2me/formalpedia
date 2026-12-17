@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7e.Thm_GlobalTheory_PullbackWeightZero_isWt_pbT
 -- name    : GlobalTheory.PullbackWeightZero.isWt_pbT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:54.081402+00:00
 -- url     : https://prove2.me/theorems/9f7eba16-cb39-5def-ae4c-5aaca98c3ce9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_f6.Thm_GlobalTheory_HomChgConj_continuous_of_smooth
 -- name    : GlobalTheory.HomChgConj.continuous_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:08:22.648871+00:00
 -- url     : https://prove2.me/theorems/a7f68da5-2863-54e4-a2bd-b10ee643c824

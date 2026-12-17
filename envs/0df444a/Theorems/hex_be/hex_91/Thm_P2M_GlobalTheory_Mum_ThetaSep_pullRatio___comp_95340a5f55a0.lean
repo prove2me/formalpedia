@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_91.Thm_P2M_GlobalTheory_Mum_ThetaSep_pullRatio___comp_95340a5f55a0
 -- name    : P2M_GlobalTheory_Mum_ThetaSep_pullRatio___comp_95340a5f55a0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:17:11.726702+00:00
 -- url     : https://prove2.me/theorems/be91ac42-9179-57d2-8cea-3ed017e2c59f

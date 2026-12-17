@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_5f.Thm_GlobalTheory_Mean4O_CoverInt_tChart_trans_eq
 -- name    : GlobalTheory.Mean4O.CoverInt.tChart_trans_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:00.330655+00:00
 -- url     : https://prove2.me/theorems/b85f2f4c-ca52-53ed-9f56-b546cdbd3d08

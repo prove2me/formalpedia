@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f0.Thm_MainStatements_Tam_up
 -- name    : MainStatements.Tam.up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T05:15:10.972503+00:00
 -- url     : https://prove2.me/theorems/39f06fb4-bb84-5960-82f2-14ad6757e513

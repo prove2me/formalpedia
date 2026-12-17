@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_26.Thm_GlobalTheory_T_exists_holomorphic_invertible_frame_coordinates
 -- name    : GlobalTheory.T.exists_holomorphic_invertible_frame_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:12.855096+00:00
 -- url     : https://prove2.me/theorems/282659e7-a5a9-5832-9a4e-14a52d0c6390

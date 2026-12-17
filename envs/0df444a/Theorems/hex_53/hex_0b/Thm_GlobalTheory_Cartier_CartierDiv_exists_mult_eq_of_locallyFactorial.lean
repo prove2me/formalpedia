@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0b.Thm_GlobalTheory_Cartier_CartierDiv_exists_mult_eq_of_locallyFactorial
 -- name    : GlobalTheory.Cartier.CartierDiv.exists_mult_eq_of_locallyFactorial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:20.637594+00:00
 -- url     : https://prove2.me/theorems/530b68ad-9086-546c-a680-557bcc8e0759

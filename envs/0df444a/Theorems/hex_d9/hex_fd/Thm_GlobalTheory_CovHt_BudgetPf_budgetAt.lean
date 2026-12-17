@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fd.Thm_GlobalTheory_CovHt_BudgetPf_budgetAt
 -- name    : GlobalTheory.CovHt.BudgetPf.budgetAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:56:18.6057+00:00
 -- url     : https://prove2.me/theorems/d9fded1b-0ffd-5941-8a40-ac212784aea4

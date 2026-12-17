@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ae.Thm_GlobalTheory_FlipStart_ColSB_isSBHalf_givenFn_down
 -- name    : GlobalTheory.FlipStart.ColSB.isSBHalf_givenFn_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:36.468556+00:00
 -- url     : https://prove2.me/theorems/b0ae7a65-6512-5f0e-8ee4-ca19ba6a9235

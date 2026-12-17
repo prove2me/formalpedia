@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_GlobalTheory_T_isKodairaSpencer_affineChart_of_basicOpen
 -- name    : GlobalTheory.T.isKodairaSpencer_affineChart_of_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:21.691498+00:00
 -- url     : https://prove2.me/theorems/170c2c8e-917d-5ae8-995a-9c4d1672ca4c

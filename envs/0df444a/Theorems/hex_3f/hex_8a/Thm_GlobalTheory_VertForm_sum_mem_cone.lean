@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_8a.Thm_GlobalTheory_VertForm_sum_mem_cone
 -- name    : GlobalTheory.VertForm.sum_mem_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:56.615486+00:00
 -- url     : https://prove2.me/theorems/3f8a2129-3741-5fa0-9bcc-69bc5420af31

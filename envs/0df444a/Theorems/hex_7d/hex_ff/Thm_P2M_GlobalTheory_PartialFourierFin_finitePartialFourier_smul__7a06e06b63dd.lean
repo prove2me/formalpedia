@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ff.Thm_P2M_GlobalTheory_PartialFourierFin_finitePartialFourier_smul__7a06e06b63dd
 -- name    : P2M_GlobalTheory_PartialFourierFin_finitePartialFourier_smul__7a06e06b63dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:44.204022+00:00
 -- url     : https://prove2.me/theorems/7dffe335-fcd3-54a1-bc42-2e54ab45abd5

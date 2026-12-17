@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_20.Thm_GlobalTheory_QuotSetup_exists_resolved_modification
 -- name    : GlobalTheory.QuotSetup.exists_resolved_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:27.775513+00:00
 -- url     : https://prove2.me/theorems/1b200fc0-8432-59dc-bb52-8b74c869f800

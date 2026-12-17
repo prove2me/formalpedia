@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_38.Thm_GlobalTheory_VolBr_BallFinite_exists_rep
 -- name    : GlobalTheory.VolBr.BallFinite.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:30.25812+00:00
 -- url     : https://prove2.me/theorems/0238f5a0-1a4e-561a-870a-946eec2059be

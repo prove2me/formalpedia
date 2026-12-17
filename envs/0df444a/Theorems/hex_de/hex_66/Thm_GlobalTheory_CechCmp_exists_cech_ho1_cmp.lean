@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_66.Thm_GlobalTheory_CechCmp_exists_cech_ho1_cmp
 -- name    : GlobalTheory.CechCmp.exists_cech_ho1_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:38.75138+00:00
 -- url     : https://prove2.me/theorems/de667bca-af98-52a2-8dbc-8c9e561149c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_e5.Thm_GlobalTheory_DetHT_TestPt_exists_chart
 -- name    : GlobalTheory.DetHT.TestPt.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:09.630094+00:00
 -- url     : https://prove2.me/theorems/b8e56a63-fd0c-5b99-baaf-6c16e49de990

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_65.Thm_GlobalTheory_ConstPointCone_dir_eq_zero_of_const
 -- name    : GlobalTheory.ConstPointCone.dir_eq_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:27:28.092135+00:00
 -- url     : https://prove2.me/theorems/b165263b-664e-5a9f-9bcc-3feb68bf58ea

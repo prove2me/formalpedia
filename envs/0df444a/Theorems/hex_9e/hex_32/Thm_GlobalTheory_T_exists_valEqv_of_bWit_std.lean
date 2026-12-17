@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_32.Thm_GlobalTheory_T_exists_valEqv_of_bWit_std
 -- name    : GlobalTheory.T.exists_valEqv_of_bWit_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:28.208672+00:00
 -- url     : https://prove2.me/theorems/9e32f019-edc1-5a48-a920-7f16991a73b0

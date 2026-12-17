@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6f.Thm_P2M_GlobalTheory_Desc___comp_c__a40900fc9bf9
 -- name    : P2M_GlobalTheory_Desc___comp_c__a40900fc9bf9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:00:12.092718+00:00
 -- url     : https://prove2.me/theorems/456fe533-c502-587b-888c-e93dfd51044f

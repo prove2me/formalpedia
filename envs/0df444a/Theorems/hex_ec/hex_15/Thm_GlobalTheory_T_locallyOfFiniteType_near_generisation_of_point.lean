@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_15.Thm_GlobalTheory_T_locallyOfFiniteType_near_generisation_of_point
 -- name    : GlobalTheory.T.locallyOfFiniteType_near_generisation_of_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:23.5838+00:00
 -- url     : https://prove2.me/theorems/ec15d64e-68f3-5d0f-a9ee-be8d859c60cc

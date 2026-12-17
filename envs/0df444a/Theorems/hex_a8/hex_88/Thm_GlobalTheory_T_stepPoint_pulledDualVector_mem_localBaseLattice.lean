@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_88.Thm_GlobalTheory_T_stepPoint_pulledDualVector_mem_localBaseLattice
 -- name    : GlobalTheory.T.stepPoint_pulledDualVector_mem_localBaseLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:45.004124+00:00
 -- url     : https://prove2.me/theorems/a888bc4e-90c9-56f4-9f36-42001c06fa95

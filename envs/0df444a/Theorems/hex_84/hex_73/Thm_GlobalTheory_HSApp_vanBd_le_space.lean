@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_73.Thm_GlobalTheory_HSApp_vanBd_le_space
 -- name    : GlobalTheory.HSApp.vanBd_le_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:35:51.278811+00:00
 -- url     : https://prove2.me/theorems/84736223-d88a-5059-8641-8d0771b2709d

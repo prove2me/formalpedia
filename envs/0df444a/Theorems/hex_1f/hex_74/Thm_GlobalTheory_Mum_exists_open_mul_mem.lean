@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_74.Thm_GlobalTheory_Mum_exists_open_mul_mem
 -- name    : GlobalTheory.Mum.exists_open_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:19.531148+00:00
 -- url     : https://prove2.me/theorems/1f7431c5-8301-5e7d-8742-477182033e5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c6.Thm_GlobalTheory_UMin_CrdBasic_pCrd_basic
 -- name    : GlobalTheory.UMin.CrdBasic.pCrd_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:43.899819+00:00
 -- url     : https://prove2.me/theorems/5bc6a37a-de1d-5717-960f-76b6cfc3ea54

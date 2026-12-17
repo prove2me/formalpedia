@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a5.Thm_GlobalTheory_T_skew_adapted_plane_pair_constant
 -- name    : GlobalTheory.T.skew_adapted_plane_pair_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:45.988307+00:00
 -- url     : https://prove2.me/theorems/8aa596ca-dc59-5b7d-9220-4bc04acb42ab

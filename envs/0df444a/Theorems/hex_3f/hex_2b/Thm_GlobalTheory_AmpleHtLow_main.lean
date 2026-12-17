@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2b.Thm_GlobalTheory_AmpleHtLow_main
 -- name    : GlobalTheory.AmpleHtLow.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:45.710478+00:00
 -- url     : https://prove2.me/theorems/3f2b3a0e-7458-5ae4-9514-83992d7426bd

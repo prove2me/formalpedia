@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_9d.Thm_GlobalTheory_T_lie_algebra_base_change_iso
 -- name    : GlobalTheory.T.lie_algebra_base_change_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:00:52.26341+00:00
 -- url     : https://prove2.me/theorems/da9d8eb4-48c4-5ea1-af96-0aa8aa8636eb

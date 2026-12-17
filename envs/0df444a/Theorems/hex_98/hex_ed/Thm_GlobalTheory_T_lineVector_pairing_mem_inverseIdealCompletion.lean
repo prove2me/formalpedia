@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ed.Thm_GlobalTheory_T_lineVector_pairing_mem_inverseIdealCompletion
 -- name    : GlobalTheory.T.lineVector_pairing_mem_inverseIdealCompletion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:26:54.998821+00:00
 -- url     : https://prove2.me/theorems/98ed794f-188c-5881-9aa8-878b0516a8b0

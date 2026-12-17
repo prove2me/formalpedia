@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_72.Thm_GlobalTheory_SncComp_exists_local_data
 -- name    : GlobalTheory.SncComp.exists_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:28:47.930741+00:00
 -- url     : https://prove2.me/theorems/c472b286-275d-5feb-a298-dd8f03e4e82d

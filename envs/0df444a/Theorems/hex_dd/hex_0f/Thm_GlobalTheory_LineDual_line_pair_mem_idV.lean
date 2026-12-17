@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_0f.Thm_GlobalTheory_LineDual_line_pair_mem_idV
 -- name    : GlobalTheory.LineDual.line_pair_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:13:19.74351+00:00
 -- url     : https://prove2.me/theorems/dd0fabee-3932-5573-81f2-19e9a1f1468d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7f.Thm_GlobalTheory_TorusLieCoord_pt_mem
 -- name    : GlobalTheory.TorusLieCoord.pt_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:43.334797+00:00
 -- url     : https://prove2.me/theorems/a47fb27d-f9f0-5c62-a2ef-2469b80d2994

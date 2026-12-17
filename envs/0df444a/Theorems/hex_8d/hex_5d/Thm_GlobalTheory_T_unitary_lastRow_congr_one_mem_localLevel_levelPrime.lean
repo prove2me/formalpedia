@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_5d.Thm_GlobalTheory_T_unitary_lastRow_congr_one_mem_localLevel_levelPrime
 -- name    : GlobalTheory.T.unitary_lastRow_congr_one_mem_localLevel_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:42:26.345309+00:00
 -- url     : https://prove2.me/theorems/8d5d6355-e27d-556a-98da-930b3f0bddc8

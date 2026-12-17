@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_8f.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MixedChernMeasureIntegralEqGenericFibre
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_MixedChernMeasureIntegralEqGenericFibre
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T10:31:51.230307+00:00
+-- url     : https://prove2.me/theorems/8fde0d66-7ad1-5a06-8fc2-8aad838222c2
+-- title:
+--   Mixed Chern Measure Integral Eq Generic Fibre
+-- statement:
+--   Definitions and structural lemmas for Mixed Chern Measure Integral Eq Generic Fibre, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MixedChernMeasureIntegralEqGenericFibre.lean
+
+import Mathlib
+import Definitions.hex_8b.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DensConst
+import Definitions.hex_72.hex_9b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ContinuousBcPt
+import Definitions.hex_81.hex_b2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsAmbOfIsArithVar
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_12.hex_74.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalSectionDivisorPullbackGeneric
+import Definitions.hex_ad.hex_55.Def_ReciprocityTheory_AnalyticForms_PotentialTheory_ProjectiveLineFubiniStudyFacts
+import Definitions.hex_69.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MixedChernFormDensityChangeOfChartStatement
+import Definitions.hex_01.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericFiberArithmeticVarietyIntegralProjective
+import Definitions.hex_c5.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexPointsOverRingHomIsHomeomorphBaseChangeStatement
+import Definitions.hex_b4.hex_95.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsChartDensBc
+import Definitions.hex_1d.hex_15.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_L2DbarChartMeasureTransfer
+import Definitions.hex_7f.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernPartOverProperClosedEqZero
+import Definitions.hex_2d.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolumeComplexPointsProperClosedChartField
+import Definitions.hex_12.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAffineEtaleCoordinatesGenericPoint
+import Definitions.hex_a4.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithVarComplexPointsCompact
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Set Filter Topology MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open ReciprocityTheory.AnForm.M ReciprocityTheory.AnForm.R
+open GlobalTheory GlobalTheory.Cartier GlobalTheory.CxPts GlobalTheory.Points GlobalTheory.CechPic GlobalTheory.ChartGlue GlobalTheory.Mix
+open GlobalTheory.ChartGlue
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.MixGen
+end GlobalTheory.MixGen
+
+

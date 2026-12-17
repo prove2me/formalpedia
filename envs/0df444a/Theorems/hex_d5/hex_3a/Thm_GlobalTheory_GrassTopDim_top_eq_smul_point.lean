@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3a.Thm_GlobalTheory_GrassTopDim_top_eq_smul_point
 -- name    : GlobalTheory.GrassTopDim.top_eq_smul_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:02.146618+00:00
 -- url     : https://prove2.me/theorems/d53a4305-00de-573c-948f-6a54f0edafb2

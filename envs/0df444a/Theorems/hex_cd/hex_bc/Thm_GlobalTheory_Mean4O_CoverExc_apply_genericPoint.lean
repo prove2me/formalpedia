@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_bc.Thm_GlobalTheory_Mean4O_CoverExc_apply_genericPoint
 -- name    : GlobalTheory.Mean4O.CoverExc.apply_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:36.031075+00:00
 -- url     : https://prove2.me/theorems/cdbc4723-20a6-5291-b2a6-10b9dd4ccfe3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_37.Thm_GlobalTheory_Discrepancy_isMultIdeal_iff_regularAt
 -- name    : GlobalTheory.Discrepancy.isMultIdeal_iff_regularAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:49.834879+00:00
 -- url     : https://prove2.me/theorems/f737277f-61f9-5ce1-8080-6c9f84e2155c

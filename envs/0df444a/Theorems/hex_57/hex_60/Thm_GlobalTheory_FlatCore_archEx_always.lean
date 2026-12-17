@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_60.Thm_GlobalTheory_FlatCore_archEx_always
 -- name    : GlobalTheory.FlatCore.archEx_always
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:24:00.055029+00:00
 -- url     : https://prove2.me/theorems/57603ea8-88b3-5558-b374-57a869586436

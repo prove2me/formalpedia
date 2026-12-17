@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_94.Thm_OAI_NumberTheory_Beal_Cyclic_Brocard_prime_cost
 -- name    : OAI.NumberTheory.Beal.Cyclic.Brocard.prime_cost
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:29.797796+00:00
 -- url     : https://prove2.me/theorems/35947cba-f77c-5df0-942f-d36ce32c599a
@@ -14,7 +14,7 @@
 --
 --   It bounds the primes that contribute negatively to the cyclic height sum by the primorial and by a central binomial coefficient, whose logarithms are $O(n)$.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/PrimeBook.lean#L43-L76
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 3 (proof of Lemma 4). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/PrimeBook.lean#L43-L76
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

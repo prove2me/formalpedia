@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_0d.Thm_GlobalTheory_FlagMod_FieldFlag_exists_properFlag
 -- name    : GlobalTheory.FlagMod.FieldFlag.exists_properFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:36.98503+00:00
 -- url     : https://prove2.me/theorems/fd0d0a0a-2076-5b0a-83ac-9fe431674113

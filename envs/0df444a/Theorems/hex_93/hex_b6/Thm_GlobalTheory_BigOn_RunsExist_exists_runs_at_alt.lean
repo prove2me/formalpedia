@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b6.Thm_GlobalTheory_BigOn_RunsExist_exists_runs_at_alt
 -- name    : GlobalTheory.BigOn.RunsExist.exists_runs_at_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:35.277346+00:00
 -- url     : https://prove2.me/theorems/93b667d9-1909-52eb-b13c-15878715aaa7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b1.Thm_GlobalTheory_Adopt_lgOf_single_neg_one_eq_neg
 -- name    : GlobalTheory.Adopt.lgOf_single_neg_one_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:52:18.715871+00:00
 -- url     : https://prove2.me/theorems/34b1afc7-4b9f-5a2b-94c2-a69f261c9c6b

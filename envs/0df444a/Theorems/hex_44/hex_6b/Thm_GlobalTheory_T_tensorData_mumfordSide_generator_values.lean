@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_6b.Thm_GlobalTheory_T_tensorData_mumfordSide_generator_values
 -- name    : GlobalTheory.T.tensorData_mumfordSide_generator_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:59.110617+00:00
 -- url     : https://prove2.me/theorems/446bd9ff-8010-583b-9384-72b2a1a60da2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_2f.Thm_P2M_GlobalTheory_Mum_comp_padd__633f9c535845
 -- name    : P2M_GlobalTheory_Mum_comp_padd__633f9c535845
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:20.705507+00:00
 -- url     : https://prove2.me/theorems/0c2f3ef1-47cf-5c18-8032-cc75f3d38727

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_89.Thm_GlobalTheory_AbFGSpread_sym_transfer
 -- name    : GlobalTheory.AbFGSpread.sym_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:42.616749+00:00
 -- url     : https://prove2.me/theorems/fe89e316-eff9-595c-b9bb-6391f162509d

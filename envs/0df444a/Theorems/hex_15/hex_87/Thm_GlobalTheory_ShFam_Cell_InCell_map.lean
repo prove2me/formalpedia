@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_87.Thm_GlobalTheory_ShFam_Cell_InCell_map
 -- name    : GlobalTheory.ShFam.Cell.InCell.map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:32.24413+00:00
 -- url     : https://prove2.me/theorems/1587309b-a396-5675-a39a-8e0c760181a8

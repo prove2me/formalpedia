@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_92.Thm_GlobalTheory_LogModel_coord_cont
 -- name    : GlobalTheory.LogModel.coord_cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:16.821481+00:00
 -- url     : https://prove2.me/theorems/37926754-f292-5429-8aca-8def7ebdc519

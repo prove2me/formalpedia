@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d6.Thm_GlobalTheory_T_heat_operator_values_of_sections_complete_local_ring
 -- name    : GlobalTheory.T.heat_operator_values_of_sections_complete_local_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:49.896714+00:00
 -- url     : https://prove2.me/theorems/b0d6bb4a-1c2b-5361-932e-6875b071899c

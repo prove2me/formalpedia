@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_39.Thm_GlobalTheory_T_snc_components_local_snc
 -- name    : GlobalTheory.T.snc_components_local_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:50.874111+00:00
 -- url     : https://prove2.me/theorems/d9393dc7-c679-523b-9270-3272ced00cb4

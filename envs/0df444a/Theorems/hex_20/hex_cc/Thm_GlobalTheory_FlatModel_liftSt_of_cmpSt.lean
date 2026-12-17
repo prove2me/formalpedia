@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cc.Thm_GlobalTheory_FlatModel_liftSt_of_cmpSt
 -- name    : GlobalTheory.FlatModel.liftSt_of_cmpSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:56:25.538109+00:00
 -- url     : https://prove2.me/theorems/20cc258d-46d3-5f78-92d4-54a29d2802ad

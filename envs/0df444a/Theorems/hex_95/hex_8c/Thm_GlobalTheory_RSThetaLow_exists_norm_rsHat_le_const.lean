@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_8c.Thm_GlobalTheory_RSThetaLow_exists_norm_rsHat_le_const
 -- name    : GlobalTheory.RSThetaLow.exists_norm_rsHat_le_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:07.901485+00:00
 -- url     : https://prove2.me/theorems/958c81c9-257e-56d4-a097-63d89f426ab4

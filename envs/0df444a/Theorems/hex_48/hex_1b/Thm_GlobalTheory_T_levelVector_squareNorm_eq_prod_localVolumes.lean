@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1b.Thm_GlobalTheory_T_levelVector_squareNorm_eq_prod_localVolumes
 -- name    : GlobalTheory.T.levelVector_squareNorm_eq_prod_localVolumes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:21.483584+00:00
 -- url     : https://prove2.me/theorems/481b20c2-01b8-5364-8e0e-6bddb2237cda

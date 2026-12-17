@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4d.Thm_GlobalTheory_T_integral_relation_kills_mixed_section_sums_level
 -- name    : GlobalTheory.T.integral_relation_kills_mixed_section_sums_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:22.255382+00:00
 -- url     : https://prove2.me/theorems/a74d2d8c-0a3a-5076-be51-8c6954028e66

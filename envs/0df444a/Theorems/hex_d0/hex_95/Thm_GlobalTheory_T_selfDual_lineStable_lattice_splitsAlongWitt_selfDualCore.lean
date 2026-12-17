@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_95.Thm_GlobalTheory_T_selfDual_lineStable_lattice_splitsAlongWitt_selfDualCore
 -- name    : GlobalTheory.T.selfDual_lineStable_lattice_splitsAlongWitt_selfDualCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:14.253366+00:00
 -- url     : https://prove2.me/theorems/d0952f2c-c495-5ec9-94cc-3a8efff28ebf

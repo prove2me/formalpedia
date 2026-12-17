@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_58.Thm_GlobalTheory_KSBaseChange_isKS_pull
 -- name    : GlobalTheory.KSBaseChange.isKS_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:48:00.726915+00:00
 -- url     : https://prove2.me/theorems/eb586588-4c0f-59d6-9730-ae702d5a644a

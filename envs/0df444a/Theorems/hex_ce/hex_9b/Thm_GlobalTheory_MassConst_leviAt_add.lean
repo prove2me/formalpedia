@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9b.Thm_GlobalTheory_MassConst_leviAt_add
 -- name    : GlobalTheory.MassConst.leviAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:39.684968+00:00
 -- url     : https://prove2.me/theorems/ce9bdfd3-19d5-5352-b0bd-4cbb5faf0fae

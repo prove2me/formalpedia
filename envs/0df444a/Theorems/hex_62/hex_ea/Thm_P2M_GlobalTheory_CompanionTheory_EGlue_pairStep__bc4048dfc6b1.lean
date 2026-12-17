@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ea.Thm_P2M_GlobalTheory_CompanionTheory_EGlue_pairStep__bc4048dfc6b1
 -- name    : P2M_GlobalTheory_CompanionTheory_EGlue_pairStep__bc4048dfc6b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:11:46.833589+00:00
 -- url     : https://prove2.me/theorems/62ea7dc8-7d8a-5dbb-ad3a-d1912f6a6c9d

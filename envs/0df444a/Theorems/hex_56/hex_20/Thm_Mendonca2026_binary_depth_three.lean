@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_Mendonca2026_binary_depth_three
 -- name    : Mendonca2026.binary_depth_three
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:42:48.098252+00:00
 -- url     : https://prove2.me/theorems/5620b4d3-4188-5d75-88a1-e37de6ece32e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5f.Thm_GlobalTheory_ArDegIndep_CloseOther_chg_sub
 -- name    : GlobalTheory.ArDegIndep.CloseOther.chg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:25:24.258057+00:00
 -- url     : https://prove2.me/theorems/e25f9513-9d26-5134-a654-b8826849f8f6

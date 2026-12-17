@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_76.Thm_GlobalTheory_ShFam_Hor_LogCh_kernel_lattice_of_inner
 -- name    : GlobalTheory.ShFam.Hor.LogCh.kernel_lattice_of_inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:10:02.19524+00:00
 -- url     : https://prove2.me/theorems/3d76c3a9-ac67-54a1-9cee-4588b7b31819

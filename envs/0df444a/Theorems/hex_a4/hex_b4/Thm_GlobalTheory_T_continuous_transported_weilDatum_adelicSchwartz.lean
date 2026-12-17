@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b4.Thm_GlobalTheory_T_continuous_transported_weilDatum_adelicSchwartz
 -- name    : GlobalTheory.T.continuous_transported_weilDatum_adelicSchwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:31:09.752483+00:00
 -- url     : https://prove2.me/theorems/a4b4405c-3b4d-5c72-b9f5-0e930f8971ef

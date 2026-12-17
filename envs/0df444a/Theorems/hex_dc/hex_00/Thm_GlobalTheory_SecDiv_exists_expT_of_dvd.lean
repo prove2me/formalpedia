@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_00.Thm_GlobalTheory_SecDiv_exists_expT_of_dvd
 -- name    : GlobalTheory.SecDiv.exists_expT_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:32:01.795399+00:00
 -- url     : https://prove2.me/theorems/dc0027be-2258-579c-95d3-e0639022b90a

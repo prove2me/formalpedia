@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b8.Thm_GlobalTheory_TwistFlat_same_lam_iff_locally_triv
 -- name    : GlobalTheory.TwistFlat.same_lam_iff_locally_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:07.058761+00:00
 -- url     : https://prove2.me/theorems/e7b8b037-3c7c-51b2-99d8-55b9d29cd80b

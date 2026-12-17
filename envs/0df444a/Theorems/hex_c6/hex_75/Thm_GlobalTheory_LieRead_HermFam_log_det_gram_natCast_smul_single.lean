@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_75.Thm_GlobalTheory_LieRead_HermFam_log_det_gram_natCast_smul_single
 -- name    : GlobalTheory.LieRead.HermFam.log_det_gram_natCast_smul_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:46:32.385119+00:00
 -- url     : https://prove2.me/theorems/c67526fd-64aa-52ca-8401-86bc6af17c23

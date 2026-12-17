@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9c.Thm_GlobalTheory_T_abelian_height_bounded_below
 -- name    : GlobalTheory.T.abelian_height_bounded_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:08.958071+00:00
 -- url     : https://prove2.me/theorems/d09c655e-94a2-5a45-bd4c-b24c4999a56b

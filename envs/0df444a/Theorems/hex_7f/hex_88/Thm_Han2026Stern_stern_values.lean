@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_88.Thm_Han2026Stern_stern_values
 -- name    : Han2026Stern.stern_values
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:29:38.607421+00:00
 -- url     : https://prove2.me/theorems/7f882429-d1d3-5b4c-87a3-af7a4b53e385

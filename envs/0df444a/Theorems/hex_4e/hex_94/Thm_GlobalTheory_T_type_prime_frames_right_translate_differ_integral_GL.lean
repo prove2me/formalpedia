@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_94.Thm_GlobalTheory_T_type_prime_frames_right_translate_differ_integral_GL
 -- name    : GlobalTheory.T.type_prime_frames_right_translate_differ_integral_GL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:07:18.980573+00:00
 -- url     : https://prove2.me/theorems/4e945d6a-8c92-51e1-bc00-4c155428acd8

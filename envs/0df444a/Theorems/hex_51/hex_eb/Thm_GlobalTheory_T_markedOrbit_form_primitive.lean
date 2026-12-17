@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_eb.Thm_GlobalTheory_T_markedOrbit_form_primitive
 -- name    : GlobalTheory.T.markedOrbit_form_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:20.89439+00:00
 -- url     : https://prove2.me/theorems/51eb4181-b8a1-5a65-ba83-65c3a88d7d0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0c.Thm_GlobalTheory_AmpleGenericLocal_exists_sec_fibre
 -- name    : GlobalTheory.AmpleGenericLocal.exists_sec_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:51.643811+00:00
 -- url     : https://prove2.me/theorems/c40c0dce-5277-5f80-a46e-5cad9981036d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_7f.Thm_GlobalTheory_InertLineTrans_exists_stab_line
 -- name    : GlobalTheory.InertLineTrans.exists_stab_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:54:15.422113+00:00
 -- url     : https://prove2.me/theorems/3b7fe8a3-a9f5-5d16-870a-47f4265e4fd2

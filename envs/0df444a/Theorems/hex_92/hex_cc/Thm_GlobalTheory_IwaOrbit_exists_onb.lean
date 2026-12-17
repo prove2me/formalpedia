@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_cc.Thm_GlobalTheory_IwaOrbit_exists_onb
 -- name    : GlobalTheory.IwaOrbit.exists_onb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:41.848985+00:00
 -- url     : https://prove2.me/theorems/92cc290f-a029-57af-bf12-14168bc91348

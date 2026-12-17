@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ec.Thm_GlobalTheory_ImageHeightNonneg_imageHeight_add_log_nonneg
 -- name    : GlobalTheory.ImageHeightNonneg.imageHeight_add_log_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:38.057015+00:00
 -- url     : https://prove2.me/theorems/22ec7838-938b-5f62-86f0-ce7907a0b792

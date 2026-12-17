@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_03.Thm_QAlgorithms_Papers_Independent_Next46_P16_lemma3_2
 -- name    : QAlgorithms.Papers.Independent.Next46.P16.lemma3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T15:03:05.710975+00:00
 -- url     : https://prove2.me/theorems/6f03e59d-4aca-4bf0-90c0-c4a183a7564b

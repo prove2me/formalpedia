@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_15.Thm_GlobalTheory_VertCoeffRing_evalPt_lieExp
 -- name    : GlobalTheory.VertCoeffRing.evalPt_lieExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:26.164916+00:00
 -- url     : https://prove2.me/theorems/3f150bec-222e-58c3-997d-9a902c7a43d6

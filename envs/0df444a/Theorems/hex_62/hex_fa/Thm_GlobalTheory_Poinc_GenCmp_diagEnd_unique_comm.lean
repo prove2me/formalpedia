@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fa.Thm_GlobalTheory_Poinc_GenCmp_diagEnd_unique_comm
 -- name    : GlobalTheory.Poinc.GenCmp.diagEnd_unique_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:04:59.488399+00:00
 -- url     : https://prove2.me/theorems/62fad140-80de-51e1-ad52-e15aa05b9500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_2c.Thm_GlobalTheory_CosShift_cosInd_add
 -- name    : GlobalTheory.CosShift.cosInd_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:00.835539+00:00
 -- url     : https://prove2.me/theorems/f92c74c2-6d40-5c66-8f4a-3100775b26d4

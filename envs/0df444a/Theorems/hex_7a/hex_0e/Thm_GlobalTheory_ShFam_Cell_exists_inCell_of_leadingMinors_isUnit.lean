@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0e.Thm_GlobalTheory_ShFam_Cell_exists_inCell_of_leadingMinors_isUnit
 -- name    : GlobalTheory.ShFam.Cell.exists_inCell_of_leadingMinors_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:07:45.194584+00:00
 -- url     : https://prove2.me/theorems/7a0ef2f7-eb72-5a32-8857-7b1f6902db44

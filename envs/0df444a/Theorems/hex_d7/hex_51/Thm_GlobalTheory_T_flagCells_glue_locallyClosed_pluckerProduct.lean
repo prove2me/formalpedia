@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_51.Thm_GlobalTheory_T_flagCells_glue_locallyClosed_pluckerProduct
 -- name    : GlobalTheory.T.flagCells_glue_locallyClosed_pluckerProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:25:23.997034+00:00
 -- url     : https://prove2.me/theorems/d75164c3-0aeb-59fd-82dd-c3d648733f47

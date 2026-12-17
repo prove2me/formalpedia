@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_BT_GtI_gt_i
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.GtI.gt_i
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:51:39.252408+00:00
 -- url     : https://prove2.me/theorems/4ecf63c4-7c40-5efa-8288-24ae4752e6f0

@@ -66372,7 +66372,7 @@
 {"parent": "SubsysAQEC.Sufficient.pure_state_reduction", "child": "SubsysAQEC_Sufficient_Setting", "via": ["statement"]}
 {"parent": "SubsysAQEC.Sufficient.theorem_2", "child": "SubsysAQEC_Sufficient_Setting", "via": ["statement"]}
 {"parent": "SubsysAQEC.Sufficient.tp_relation", "child": "SubsysAQEC_Sufficient_Setting", "via": ["statement"]}
-{"parent": "SubsysAQEC.Sufficient.transpose_channel_tp", "child": "SubsysAQEC_Sufficient_Setting", "via": ["statement"]}
+{"parent": "SubsysAQEC.Sufficient.transpose_channel_tp", "child": "SubsysAQEC_Sufficient_Setting", "via": ["solution", "statement"]}
 {"parent": "SubsysAQEC_Sufficient_Setting", "child": "QReversal_NearOpt_Setting", "via": ["statement"]}
 {"parent": "SubsysAQEC_Sufficient_Setting", "child": "WildeQIT_fidelity", "via": ["statement"]}
 {"parent": "SubsysAQEC_Sufficient_Setting", "child": "WildeQIT_partialTrace", "via": ["statement"]}

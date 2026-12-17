@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_55.Thm_GlobalTheory_PullbackWeightZero_valR_pbT
 -- name    : GlobalTheory.PullbackWeightZero.valR_pbT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:33.924101+00:00
 -- url     : https://prove2.me/theorems/f6555c62-a786-526b-a8b2-9a2c38744d24

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_b5.Thm_GlobalTheory_UPoinc_USum_IsGenLab_weil_one
 -- name    : GlobalTheory.UPoinc.USum.IsGenLab.weil_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:06.254024+00:00
 -- url     : https://prove2.me/theorems/8cb57908-1c3e-545e-b95b-5ca051405698

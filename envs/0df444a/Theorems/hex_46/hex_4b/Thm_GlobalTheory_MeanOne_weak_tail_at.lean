@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_4b.Thm_GlobalTheory_MeanOne_weak_tail_at
 -- name    : GlobalTheory.MeanOne.weak_tail_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:24.747138+00:00
 -- url     : https://prove2.me/theorems/464b7f45-8108-58d0-9fbe-01516154f4a9

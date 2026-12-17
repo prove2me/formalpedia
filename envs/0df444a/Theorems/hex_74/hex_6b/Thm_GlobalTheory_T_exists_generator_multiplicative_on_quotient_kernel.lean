@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6b.Thm_GlobalTheory_T_exists_generator_multiplicative_on_quotient_kernel
 -- name    : GlobalTheory.T.exists_generator_multiplicative_on_quotient_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:40.463907+00:00
 -- url     : https://prove2.me/theorems/746b0aa9-2f9a-553b-8deb-791cb68d7429

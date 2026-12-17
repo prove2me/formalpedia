@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_df.Thm_GlobalTheory_PenChart_exists_readsStd_alt
 -- name    : GlobalTheory.PenChart.exists_readsStd_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:28:55.842464+00:00
 -- url     : https://prove2.me/theorems/96df36eb-1853-5ace-903d-7b5e832faf12

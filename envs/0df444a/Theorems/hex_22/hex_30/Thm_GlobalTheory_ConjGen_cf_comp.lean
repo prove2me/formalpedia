@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_30.Thm_GlobalTheory_ConjGen_cf_comp
 -- name    : GlobalTheory.ConjGen.cf_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:58.62242+00:00
 -- url     : https://prove2.me/theorems/22304ebd-5fff-5aed-81fb-5c1cbd3448f1

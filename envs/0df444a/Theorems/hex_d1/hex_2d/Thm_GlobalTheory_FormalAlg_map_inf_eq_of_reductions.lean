@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_2d.Thm_GlobalTheory_FormalAlg_map_inf_eq_of_reductions
 -- name    : GlobalTheory.FormalAlg.map_inf_eq_of_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:00.725485+00:00
 -- url     : https://prove2.me/theorems/d12de282-94e5-5295-8e61-5d9f8ccea2b9

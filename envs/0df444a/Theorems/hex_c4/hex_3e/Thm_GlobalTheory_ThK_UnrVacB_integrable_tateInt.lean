@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_3e.Thm_GlobalTheory_ThK_UnrVacB_integrable_tateInt
 -- name    : GlobalTheory.ThK.UnrVacB.integrable_tateInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:02:54.572308+00:00
 -- url     : https://prove2.me/theorems/c43e0598-6122-5c63-a129-93ca0265d73b

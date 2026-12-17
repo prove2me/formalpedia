@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_7c.Thm_GlobalTheory_T_nonempty_moduliMap_of_marked_period_isometry
 -- name    : GlobalTheory.T.nonempty_moduliMap_of_marked_period_isometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:24.735719+00:00
 -- url     : https://prove2.me/theorems/637cd015-5592-5114-99d2-95e337d3a376

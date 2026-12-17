@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b7.Thm_GlobalTheory_T_generic_fibre_invariant_vectorFields_at_generic_point
 -- name    : GlobalTheory.T.generic_fibre_invariant_vectorFields_at_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:16.981178+00:00
 -- url     : https://prove2.me/theorems/55b7d38d-0b07-5a40-b21f-1b3cb9412be5

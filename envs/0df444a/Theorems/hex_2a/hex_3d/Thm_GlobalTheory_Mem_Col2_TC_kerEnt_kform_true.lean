@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3d.Thm_GlobalTheory_Mem_Col2_TC_kerEnt_kform_true
 -- name    : GlobalTheory.Mem.Col2.TC.kerEnt_kform_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:58:25.121139+00:00
 -- url     : https://prove2.me/theorems/2a3d2c8e-d61a-573d-afaf-35af51109277

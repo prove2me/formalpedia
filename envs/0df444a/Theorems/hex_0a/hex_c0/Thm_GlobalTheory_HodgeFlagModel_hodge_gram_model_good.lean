@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c0.Thm_GlobalTheory_HodgeFlagModel_hodge_gram_model_good
 -- name    : GlobalTheory.HodgeFlagModel.hodge_gram_model_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:48:17.193757+00:00
 -- url     : https://prove2.me/theorems/0ac01e76-42a8-5be0-813b-b49fd0be78a8

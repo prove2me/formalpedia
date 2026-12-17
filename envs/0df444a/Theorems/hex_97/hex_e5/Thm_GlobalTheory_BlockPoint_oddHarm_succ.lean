@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e5.Thm_GlobalTheory_BlockPoint_oddHarm_succ
 -- name    : GlobalTheory.BlockPoint.oddHarm_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:00.896626+00:00
 -- url     : https://prove2.me/theorems/97e5fc42-8b8c-5af4-a37f-87c519d2d01c

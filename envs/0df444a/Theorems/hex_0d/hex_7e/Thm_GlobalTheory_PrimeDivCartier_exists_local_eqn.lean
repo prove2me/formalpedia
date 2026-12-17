@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_7e.Thm_GlobalTheory_PrimeDivCartier_exists_local_eqn
 -- name    : GlobalTheory.PrimeDivCartier.exists_local_eqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:08.261255+00:00
 -- url     : https://prove2.me/theorems/0d7ed76d-d01b-5aed-9589-0595d3bfcb84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ec.Thm_GlobalTheory_XiIntSteps_intForm_descent_below
 -- name    : GlobalTheory.XiIntSteps.intForm_descent_below
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:04.362054+00:00
 -- url     : https://prove2.me/theorems/a8ecfd3e-f359-54f9-a8ab-709175ff70ed

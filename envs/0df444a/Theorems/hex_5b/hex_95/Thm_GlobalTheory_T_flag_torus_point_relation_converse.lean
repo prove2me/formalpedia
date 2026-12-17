@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_95.Thm_GlobalTheory_T_flag_torus_point_relation_converse
 -- name    : GlobalTheory.T.flag_torus_point_relation_converse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:36.761339+00:00
 -- url     : https://prove2.me/theorems/5b954136-378f-523a-bf44-d0bcce7ea2d7

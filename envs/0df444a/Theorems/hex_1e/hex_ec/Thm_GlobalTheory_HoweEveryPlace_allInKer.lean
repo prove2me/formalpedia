@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_ec.Thm_GlobalTheory_HoweEveryPlace_allInKer
 -- name    : GlobalTheory.HoweEveryPlace.allInKer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:41:20.98242+00:00
 -- url     : https://prove2.me/theorems/1eecbc2d-19b8-57fc-bb0f-a43fd302c350

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ae.Thm_GlobalTheory_T_indefinite_scale_theta_bound_right_alt
 -- name    : GlobalTheory.T.indefinite_scale_theta_bound_right_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:15.29759+00:00
 -- url     : https://prove2.me/theorems/9caee619-c9f8-5606-8975-27221e6f997a

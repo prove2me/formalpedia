@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_45.Thm_GlobalTheory_T_tangent_basis_generic_point
 -- name    : GlobalTheory.T.tangent_basis_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:10.821814+00:00
 -- url     : https://prove2.me/theorems/504530c3-81b0-5e36-b619-daad8c0aedce

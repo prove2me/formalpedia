@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bc.Thm_GlobalTheory_T_exists_affine_domain_nbhd_normal
 -- name    : GlobalTheory.T.exists_affine_domain_nbhd_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:52:52.846363+00:00
 -- url     : https://prove2.me/theorems/6ebc5649-5ced-550a-8ab8-f41463da3c1a

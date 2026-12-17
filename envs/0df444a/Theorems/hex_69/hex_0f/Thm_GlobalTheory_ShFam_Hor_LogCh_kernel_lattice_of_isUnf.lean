@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_0f.Thm_GlobalTheory_ShFam_Hor_LogCh_kernel_lattice_of_isUnf
 -- name    : GlobalTheory.ShFam.Hor.LogCh.kernel_lattice_of_isUnf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:42.451695+00:00
 -- url     : https://prove2.me/theorems/690ffcfd-9184-55b3-b08c-05fbf260a7ab

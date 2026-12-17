@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a6.Thm_GlobalTheory_T_keySection_eq_const_mul_thetaFunction_fibre
 -- name    : GlobalTheory.T.keySection_eq_const_mul_thetaFunction_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:31.842483+00:00
 -- url     : https://prove2.me/theorems/b3a65b3b-1f25-51e7-85fd-bc7729a0e6fa

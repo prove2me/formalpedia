@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_1b.Thm_GlobalTheory_T_cech_comparison_structure_h1_affine
 -- name    : GlobalTheory.T.cech_comparison_structure_h1_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:22.903764+00:00
 -- url     : https://prove2.me/theorems/e31b0649-d94a-508b-a487-5707fdedf2bc

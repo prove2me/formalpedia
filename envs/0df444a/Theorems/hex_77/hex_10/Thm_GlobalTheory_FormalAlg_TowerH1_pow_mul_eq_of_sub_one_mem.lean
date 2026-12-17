@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_10.Thm_GlobalTheory_FormalAlg_TowerH1_pow_mul_eq_of_sub_one_mem
 -- name    : GlobalTheory.FormalAlg.TowerH1.pow_mul_eq_of_sub_one_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:36.464478+00:00
 -- url     : https://prove2.me/theorems/77100054-e29f-50a2-ae07-26bd8237398b

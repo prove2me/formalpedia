@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c3.Thm_GlobalTheory_KeyEven_dvd_of_forall_fintrait
 -- name    : GlobalTheory.KeyEven.dvd_of_forall_fintrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:37:40.450063+00:00
 -- url     : https://prove2.me/theorems/21c3acf3-4a82-5ed2-b118-ebae21a22df5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_59.Thm_GlobalTheory_Mum_RosatiSymmetry_formEq_sw
 -- name    : GlobalTheory.Mum.RosatiSymmetry.formEq_sw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:02.678655+00:00
 -- url     : https://prove2.me/theorems/005986c5-56e0-59e9-9b04-39896cc50352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ae.Thm_GlobalTheory_LogDerProj_main
 -- name    : GlobalTheory.LogDerProj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:20:08.761033+00:00
 -- url     : https://prove2.me/theorems/3eaec77e-fc1e-5674-b9b7-493868d1c3c3

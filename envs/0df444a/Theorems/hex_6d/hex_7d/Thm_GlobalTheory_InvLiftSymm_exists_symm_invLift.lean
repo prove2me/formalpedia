@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_7d.Thm_GlobalTheory_InvLiftSymm_exists_symm_invLift
 -- name    : GlobalTheory.InvLiftSymm.exists_symm_invLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:00:32.683427+00:00
 -- url     : https://prove2.me/theorems/6d7d59f4-7525-5b22-b62d-c5db1c7f1418

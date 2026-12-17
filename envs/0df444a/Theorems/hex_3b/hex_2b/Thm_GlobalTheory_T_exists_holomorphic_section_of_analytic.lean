@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2b.Thm_GlobalTheory_T_exists_holomorphic_section_of_analytic
 -- name    : GlobalTheory.T.exists_holomorphic_section_of_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:55:06.451063+00:00
 -- url     : https://prove2.me/theorems/3b2b86ce-fabe-5643-a865-b720d3998195

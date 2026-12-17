@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_f9.Thm_GlobalTheory_FirstRowScalar_iter_lam_eq
 -- name    : GlobalTheory.FirstRowScalar.iter_lam_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:37:56.440486+00:00
 -- url     : https://prove2.me/theorems/dcf92740-e8da-5357-9317-0e16e5c197d0

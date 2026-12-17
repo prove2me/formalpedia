@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_69.Thm_GlobalTheory_T_inert_place_transforming_character_eq_one
 -- name    : GlobalTheory.T.inert_place_transforming_character_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:09:28.827818+00:00
 -- url     : https://prove2.me/theorems/1a6980c9-bda6-5dc0-8d98-7297d6b66ef3

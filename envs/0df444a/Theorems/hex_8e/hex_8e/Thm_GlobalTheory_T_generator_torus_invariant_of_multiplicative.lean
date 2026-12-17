@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_GlobalTheory_T_generator_torus_invariant_of_multiplicative
 -- name    : GlobalTheory.T.generator_torus_invariant_of_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:16.279426+00:00
 -- url     : https://prove2.me/theorems/8e8e0521-cca8-5827-aab6-0eb3ed04309d

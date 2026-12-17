@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_41.Thm_GlobalTheory_DivSec_isPotential_pullback
 -- name    : GlobalTheory.DivSec.isPotential_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:14.864141+00:00
 -- url     : https://prove2.me/theorems/8e41a25f-b9a8-512b-bf57-e31e50ef9837

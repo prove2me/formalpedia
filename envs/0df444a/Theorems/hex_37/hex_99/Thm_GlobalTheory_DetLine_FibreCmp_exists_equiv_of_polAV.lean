@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_99.Thm_GlobalTheory_DetLine_FibreCmp_exists_equiv_of_polAV
 -- name    : GlobalTheory.DetLine.FibreCmp.exists_equiv_of_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:20:26.948608+00:00
 -- url     : https://prove2.me/theorems/3799d242-82f1-5c93-8c7d-33e7ffa13f20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_45.Thm_GlobalTheory_T_heatOperator_period_defect_isCocycle
 -- name    : GlobalTheory.T.heatOperator_period_defect_isCocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:33.486152+00:00
 -- url     : https://prove2.me/theorems/b1456288-c258-5c92-b538-e0a8703610ff

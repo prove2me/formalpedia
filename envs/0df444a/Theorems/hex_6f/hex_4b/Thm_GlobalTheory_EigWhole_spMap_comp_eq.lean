@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_4b.Thm_GlobalTheory_EigWhole_spMap_comp_eq
 -- name    : GlobalTheory.EigWhole.spMap_comp_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:04.014939+00:00
 -- url     : https://prove2.me/theorems/6f4b6874-edf2-53e5-a1b3-0e530b47799e

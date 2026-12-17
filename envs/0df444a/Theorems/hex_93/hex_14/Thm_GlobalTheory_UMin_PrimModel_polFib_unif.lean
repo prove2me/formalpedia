@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_14.Thm_GlobalTheory_UMin_PrimModel_polFib_unif
 -- name    : GlobalTheory.UMin.PrimModel.polFib_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:17.243489+00:00
 -- url     : https://prove2.me/theorems/9314e262-3c5e-593b-b54b-c6c058028f24

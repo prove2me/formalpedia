@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ed.Thm_P2M_GlobalTheory_Mum_gs_sub__de7259c7f6ec
 -- name    : P2M_GlobalTheory_Mum_gs_sub__de7259c7f6ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:54.616163+00:00
 -- url     : https://prove2.me/theorems/65edcbec-74a3-576e-a3e5-11f43efa8317

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4a.Thm_GlobalTheory_RRTorsion_chi_homMod_add_of_genRank_eq_zero
 -- name    : GlobalTheory.RRTorsion.chi_homMod_add_of_genRank_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:04.078338+00:00
 -- url     : https://prove2.me/theorems/5d4aea26-9a67-5ee3-a627-ea3b5f962dca

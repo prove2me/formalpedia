@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e2.Thm_GlobalTheory_CompProport_exists_effCartier_compl
 -- name    : GlobalTheory.CompProport.exists_effCartier_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:42.408231+00:00
 -- url     : https://prove2.me/theorems/09e2ff0d-658f-558f-8cbc-ac4de24f58f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_b9.Thm_GlobalTheory_T_pre_model_chart_compatible
 -- name    : GlobalTheory.T.pre_model_chart_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:46:50.754815+00:00
 -- url     : https://prove2.me/theorems/20b9b1e3-e627-5846-8975-690cbb6346b7

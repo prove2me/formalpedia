@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_70.Thm_GlobalTheory_LieRead_stepLat_zero
 -- name    : GlobalTheory.LieRead.stepLat_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:55.347643+00:00
 -- url     : https://prove2.me/theorems/31707524-dce0-58f7-bb49-37391983c741

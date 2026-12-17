@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ab.Thm_MainStatements_Tam_S_stab_eq_KM_one
 -- name    : MainStatements.Tam.S.stab_eq_KM_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:45.102737+00:00
 -- url     : https://prove2.me/theorems/feabc153-d418-5b56-b40c-bc80d0b6e2ac

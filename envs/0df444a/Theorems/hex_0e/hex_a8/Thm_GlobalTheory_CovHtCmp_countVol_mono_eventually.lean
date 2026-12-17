@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a8.Thm_GlobalTheory_CovHtCmp_countVol_mono_eventually
 -- name    : GlobalTheory.CovHtCmp.countVol_mono_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:59.804422+00:00
 -- url     : https://prove2.me/theorems/0ea89793-2aff-527d-b863-ecc794be60ae

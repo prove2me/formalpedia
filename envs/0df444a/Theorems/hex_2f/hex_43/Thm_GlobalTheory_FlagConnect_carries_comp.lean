@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_43.Thm_GlobalTheory_FlagConnect_carries_comp
 -- name    : GlobalTheory.FlagConnect.carries_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:49.340966+00:00
 -- url     : https://prove2.me/theorems/2f439ed5-dd86-5a82-97c7-42a9b8f9edce

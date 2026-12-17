@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_59.Thm_GlobalTheory_VertForm_PullForm_eq_sum_fam
 -- name    : GlobalTheory.VertForm.PullForm.eq_sum_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:43.868002+00:00
 -- url     : https://prove2.me/theorems/2b59f910-0281-532e-b999-770004bb8ecc

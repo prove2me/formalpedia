@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_15.Thm_GlobalTheory_Mean4O_RootLine_exists_lb
 -- name    : GlobalTheory.Mean4O.RootLine.exists_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:07.466873+00:00
 -- url     : https://prove2.me/theorems/ec15fe4e-b05a-5250-acf3-6d3a85487c7f

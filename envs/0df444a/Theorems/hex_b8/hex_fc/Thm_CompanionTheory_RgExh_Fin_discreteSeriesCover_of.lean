@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_fc.Thm_CompanionTheory_RgExh_Fin_discreteSeriesCover_of
 -- name    : CompanionTheory.RgExh.Fin.discreteSeriesCover_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:47.230539+00:00
 -- url     : https://prove2.me/theorems/b8fcf6e4-3543-51b3-954a-7cdc6ffeaf44

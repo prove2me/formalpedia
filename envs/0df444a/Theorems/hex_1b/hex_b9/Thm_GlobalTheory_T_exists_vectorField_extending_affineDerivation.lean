@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_b9.Thm_GlobalTheory_T_exists_vectorField_extending_affineDerivation
 -- name    : GlobalTheory.T.exists_vectorField_extending_affineDerivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:11.81496+00:00
 -- url     : https://prove2.me/theorems/1bb98caa-d3d1-5584-a7ce-bc2d4d123129

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_b6.Thm_GlobalTheory_AVTower_exists_tower_and_height_eq
 -- name    : GlobalTheory.AVTower.exists_tower_and_height_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:57:28.535881+00:00
 -- url     : https://prove2.me/theorems/84b68ac1-c94a-55e8-bde4-d35a7e050d70

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_79.Thm_GlobalTheory_ColFockPf_colFock_of
 -- name    : GlobalTheory.ColFockPf.colFock_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:22.461524+00:00
 -- url     : https://prove2.me/theorems/3d7988fb-26c5-549d-b86b-1b6cb7648b91

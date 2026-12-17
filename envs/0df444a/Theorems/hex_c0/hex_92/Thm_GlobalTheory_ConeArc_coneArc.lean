@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_92.Thm_GlobalTheory_ConeArc_coneArc
 -- name    : GlobalTheory.ConeArc.coneArc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:35.063553+00:00
 -- url     : https://prove2.me/theorems/c0929ca7-263e-558c-bcea-85a5436a55fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_97.Thm_GlobalTheory_T_picard_generic_trivial_near_special
 -- name    : GlobalTheory.T.picard_generic_trivial_near_special
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:31.745138+00:00
 -- url     : https://prove2.me/theorems/7797ba2f-a3eb-5e77-9d0d-c40d6ec16344

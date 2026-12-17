@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fc.Thm_GlobalTheory_CovTest_Multisection_nonempty_flag_of_field
 -- name    : GlobalTheory.CovTest.Multisection.nonempty_flag_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:18.211022+00:00
 -- url     : https://prove2.me/theorems/e0fc1569-c3a1-5ada-8b71-80b65b40196e

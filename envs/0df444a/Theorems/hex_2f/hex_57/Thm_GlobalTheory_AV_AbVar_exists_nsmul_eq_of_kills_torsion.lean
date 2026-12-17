@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_57.Thm_GlobalTheory_AV_AbVar_exists_nsmul_eq_of_kills_torsion
 -- name    : GlobalTheory.AV.AbVar.exists_nsmul_eq_of_kills_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:12.640457+00:00
 -- url     : https://prove2.me/theorems/2f57306c-a159-5455-875a-f028423aea8d

@@ -35908,7 +35908,7 @@
 {"parent": "GEGIAMP.Relative.lemma_7_12", "child": "GEGIAMP_Relative_Scalar", "via": ["statement"]}
 {"parent": "GEGIAMP.Relative.lemma_8_13", "child": "GEGIAMP_Relative_Algorithm", "via": ["statement"]}
 {"parent": "GEGIAMP.Relative.lemma_8_15", "child": "GEGIAMP_Relative_Algorithm", "via": ["statement"]}
-{"parent": "GEGIAMP.Relative.lemma_8_16", "child": "GEGIAMP_Relative_Model", "via": ["statement"]}
+{"parent": "GEGIAMP.Relative.lemma_8_16", "child": "GEGIAMP_Relative_Model", "via": ["solution", "statement"]}
 {"parent": "GEGIAMP.Relative.lemma_8_17", "child": "GEGIAMP_Relative_Algorithm", "via": ["statement"]}
 {"parent": "GEGIAMP.Relative.lemma_9_1", "child": "GEGIAMP_Relative_Algorithm", "via": ["statement"]}
 {"parent": "GEGIAMP.Relative.lemma_9_2", "child": "GEGIAMP_Relative_Model", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_6c.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__KStable_exp_mem_Kset_ccdf1c8ad464
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__KStable_exp_mem_Kset_ccdf1c8ad464
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:14.503202+00:00
 -- url     : https://prove2.me/theorems/0e6cd5dc-0b87-5986-8ca7-f16c7f915f1e

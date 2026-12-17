@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ee.Thm_GlobalTheory_T_kodairaSpencer_descent_of_torus_invariant_lifts
 -- name    : GlobalTheory.T.kodairaSpencer_descent_of_torus_invariant_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:23.528345+00:00
 -- url     : https://prove2.me/theorems/f3ee6e34-f9b6-58a0-b9eb-2ce74c36c157

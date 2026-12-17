@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_12.Thm_GlobalTheory_CoverHodge_g_eq
 -- name    : GlobalTheory.CoverHodge.g_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:25:47.299799+00:00
 -- url     : https://prove2.me/theorems/13128ee5-a665-557e-b6cd-a18c3497f624

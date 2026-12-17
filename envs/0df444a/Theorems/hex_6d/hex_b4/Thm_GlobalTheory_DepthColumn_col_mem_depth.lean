@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b4.Thm_GlobalTheory_DepthColumn_col_mem_depth
 -- name    : GlobalTheory.DepthColumn.col_mem_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:59:50.696266+00:00
 -- url     : https://prove2.me/theorems/6db41341-51c7-551a-94fa-cbe6d225accc

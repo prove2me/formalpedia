@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_f1.Thm_GlobalTheory_T_norms_dual_bundle
 -- name    : GlobalTheory.T.norms_dual_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:39.071775+00:00
 -- url     : https://prove2.me/theorems/7bf1f430-9a17-5f63-85c7-ed6c61df05a8

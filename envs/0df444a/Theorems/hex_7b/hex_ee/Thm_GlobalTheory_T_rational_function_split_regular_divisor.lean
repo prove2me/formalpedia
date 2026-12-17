@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ee.Thm_GlobalTheory_T_rational_function_split_regular_divisor
 -- name    : GlobalTheory.T.rational_function_split_regular_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:08.366485+00:00
 -- url     : https://prove2.me/theorems/7bee2461-1bad-51b5-88a8-d6fbf34aaf38

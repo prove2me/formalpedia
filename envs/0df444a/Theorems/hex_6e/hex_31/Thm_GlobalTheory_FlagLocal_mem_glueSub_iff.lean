@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_31.Thm_GlobalTheory_FlagLocal_mem_glueSub_iff
 -- name    : GlobalTheory.FlagLocal.mem_glueSub_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:14.443207+00:00
 -- url     : https://prove2.me/theorems/6e31d4a6-24a2-525a-ab3d-d4a9091e9627

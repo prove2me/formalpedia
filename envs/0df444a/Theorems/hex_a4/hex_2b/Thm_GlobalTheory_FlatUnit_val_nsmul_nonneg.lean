@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_2b.Thm_GlobalTheory_FlatUnit_val_nsmul_nonneg
 -- name    : GlobalTheory.FlatUnit.val_nsmul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:47.84908+00:00
 -- url     : https://prove2.me/theorems/a42b8cc9-2682-5790-8ba3-70454e85be5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_32.Thm_GlobalTheory_FlagEmb_LineNorm_log_norm_add_log_grNorm
 -- name    : GlobalTheory.FlagEmb.LineNorm.log_norm_add_log_grNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:21:07.764619+00:00
 -- url     : https://prove2.me/theorems/1732816a-f88c-58cb-9494-234f6382f863

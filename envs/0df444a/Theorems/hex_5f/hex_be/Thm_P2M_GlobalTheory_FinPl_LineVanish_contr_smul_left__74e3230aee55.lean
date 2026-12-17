@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_be.Thm_P2M_GlobalTheory_FinPl_LineVanish_contr_smul_left__74e3230aee55
 -- name    : P2M_GlobalTheory_FinPl_LineVanish_contr_smul_left__74e3230aee55
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:49:14.070226+00:00
 -- url     : https://prove2.me/theorems/5fbed047-da01-58f6-865a-a7c5d0c696dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_96.Thm_GlobalTheory_LvCover_exists_cover
 -- name    : GlobalTheory.LvCover.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:18:56.58749+00:00
 -- url     : https://prove2.me/theorems/c096d5f3-a734-5e7d-83bf-b06e517cdff8

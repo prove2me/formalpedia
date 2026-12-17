@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_fb.Thm_GlobalTheory_T_thickeningTower_liftedRatios_projective_relations
 -- name    : GlobalTheory.T.thickeningTower_liftedRatios_projective_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:29.349255+00:00
 -- url     : https://prove2.me/theorems/64fbe760-f85d-575b-a3c8-2ac22a5306be

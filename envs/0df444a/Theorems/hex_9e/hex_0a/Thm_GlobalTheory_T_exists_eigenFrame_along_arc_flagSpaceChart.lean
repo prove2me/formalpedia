@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_0a.Thm_GlobalTheory_T_exists_eigenFrame_along_arc_flagSpaceChart
 -- name    : GlobalTheory.T.exists_eigenFrame_along_arc_flagSpaceChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:31:12.829927+00:00
 -- url     : https://prove2.me/theorems/9e0aeee3-e6ea-5508-b96c-940bfb74f0bd

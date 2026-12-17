@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_de.Thm_GlobalTheory_subsingleton_cohOn_preimage_iInf_nonzeroLocus
 -- name    : GlobalTheory.subsingleton_cohOn_preimage_iInf_nonzeroLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:51:23.664787+00:00
 -- url     : https://prove2.me/theorems/9bded863-27a2-50a1-9a00-c646c894ab21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_23.Thm_GlobalTheory_T_darbouxPhase_mul_box_eq_heisenbergTranslates
 -- name    : GlobalTheory.T.darbouxPhase_mul_box_eq_heisenbergTranslates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:48.762001+00:00
 -- url     : https://prove2.me/theorems/9123bd67-b890-5c6d-869b-df008de9e0ea

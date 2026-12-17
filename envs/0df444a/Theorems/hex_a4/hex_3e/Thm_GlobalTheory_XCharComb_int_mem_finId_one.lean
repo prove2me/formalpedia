@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_3e.Thm_GlobalTheory_XCharComb_int_mem_finId_one
 -- name    : GlobalTheory.XCharComb.int_mem_finId_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:41.622466+00:00
 -- url     : https://prove2.me/theorems/a43eb2de-6904-5422-979f-40f094a2d743

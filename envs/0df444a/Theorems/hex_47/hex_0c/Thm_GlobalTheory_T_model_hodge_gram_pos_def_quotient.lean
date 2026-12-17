@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_0c.Thm_GlobalTheory_T_model_hodge_gram_pos_def_quotient
 -- name    : GlobalTheory.T.model_hodge_gram_pos_def_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:55:40.570132+00:00
 -- url     : https://prove2.me/theorems/470c1044-3afd-596c-8afb-82334a72953d

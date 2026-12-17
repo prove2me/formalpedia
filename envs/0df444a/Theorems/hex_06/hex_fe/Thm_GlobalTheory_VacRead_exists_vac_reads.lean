@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fe.Thm_GlobalTheory_VacRead_exists_vac_reads
 -- name    : GlobalTheory.VacRead.exists_vac_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:09.356116+00:00
 -- url     : https://prove2.me/theorems/06fedddc-125d-5968-bb87-7e3d0167db84

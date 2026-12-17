@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c2.Thm_GlobalTheory_T_exists_symData_symRead_at_type_places
 -- name    : GlobalTheory.T.exists_symData_symRead_at_type_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:46.719572+00:00
 -- url     : https://prove2.me/theorems/85c2732b-ab5e-5d52-a4dd-fe3c49b33efa

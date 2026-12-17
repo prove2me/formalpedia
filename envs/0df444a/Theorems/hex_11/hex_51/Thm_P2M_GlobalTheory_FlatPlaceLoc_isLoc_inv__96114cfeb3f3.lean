@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_51.Thm_P2M_GlobalTheory_FlatPlaceLoc_isLoc_inv__96114cfeb3f3
 -- name    : P2M_GlobalTheory_FlatPlaceLoc_isLoc_inv__96114cfeb3f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:18:27.296229+00:00
 -- url     : https://prove2.me/theorems/1151cbdc-0302-587b-b4c9-e4f462789de4

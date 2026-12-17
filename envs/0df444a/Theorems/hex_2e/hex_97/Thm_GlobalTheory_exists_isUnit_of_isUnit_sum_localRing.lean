@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_97.Thm_GlobalTheory_exists_isUnit_of_isUnit_sum_localRing
 -- name    : GlobalTheory.exists_isUnit_of_isUnit_sum_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:56.024536+00:00
 -- url     : https://prove2.me/theorems/2e97f60d-b4fa-5da5-8193-52187510b293

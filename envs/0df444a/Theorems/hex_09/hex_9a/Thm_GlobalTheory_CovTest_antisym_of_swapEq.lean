@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9a.Thm_GlobalTheory_CovTest_antisym_of_swapEq
 -- name    : GlobalTheory.CovTest.antisym_of_swapEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:26.074492+00:00
 -- url     : https://prove2.me/theorems/099afe58-b8ee-587a-8580-4e1f922d7ca2

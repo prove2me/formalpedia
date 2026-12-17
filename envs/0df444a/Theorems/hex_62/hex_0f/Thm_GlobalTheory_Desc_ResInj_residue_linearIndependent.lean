@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_0f.Thm_GlobalTheory_Desc_ResInj_residue_linearIndependent
 -- name    : GlobalTheory.Desc.ResInj.residue_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:09:59.208686+00:00
 -- url     : https://prove2.me/theorems/620f9a81-7150-5252-8a63-1260c101b119

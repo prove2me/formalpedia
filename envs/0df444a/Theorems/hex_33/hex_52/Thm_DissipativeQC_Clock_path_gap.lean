@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_52.Thm_DissipativeQC_Clock_path_gap
 -- name    : DissipativeQC.Clock.path_gap
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:35:10.967824+00:00
 -- url     : https://prove2.me/theorems/3352b4c5-937e-4770-88ea-9b78e38828f8

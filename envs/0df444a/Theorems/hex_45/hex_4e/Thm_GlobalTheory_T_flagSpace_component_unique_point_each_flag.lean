@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_4e.Thm_GlobalTheory_T_flagSpace_component_unique_point_each_flag
 -- name    : GlobalTheory.T.flagSpace_component_unique_point_each_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:43.749792+00:00
 -- url     : https://prove2.me/theorems/454ebd00-8e0c-5fc4-9f76-da720e12e2bb

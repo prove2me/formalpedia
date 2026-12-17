@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f0.Thm_P2M_GlobalTheory_Mum_LabBC_spMap_comp__970e7978907c
 -- name    : P2M_GlobalTheory_Mum_LabBC_spMap_comp__970e7978907c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:27:05.84348+00:00
 -- url     : https://prove2.me/theorems/e9f007e2-2634-58c8-b557-dcca9b9b7912

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_c4.Thm_P2M_GlobalTheory_OpenSubgrp_comp_inv__ecc3b047ffcc
 -- name    : P2M_GlobalTheory_OpenSubgrp_comp_inv__ecc3b047ffcc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:25:48.761307+00:00
 -- url     : https://prove2.me/theorems/b5c45500-a76e-5f0d-a6fc-098df06a5c97

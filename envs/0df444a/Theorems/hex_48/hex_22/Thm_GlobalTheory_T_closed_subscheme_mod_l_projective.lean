@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_22.Thm_GlobalTheory_T_closed_subscheme_mod_l_projective
 -- name    : GlobalTheory.T.closed_subscheme_mod_l_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:47.141155+00:00
 -- url     : https://prove2.me/theorems/4822e80f-8ee8-54a4-ac0a-363c5041d3ce

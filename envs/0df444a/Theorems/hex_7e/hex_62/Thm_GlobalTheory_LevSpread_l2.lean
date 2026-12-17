@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_62.Thm_GlobalTheory_LevSpread_l2
 -- name    : GlobalTheory.LevSpread.l2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:33:07.065732+00:00
 -- url     : https://prove2.me/theorems/7e62b68b-443d-5771-8ae4-07cf0e22a19f

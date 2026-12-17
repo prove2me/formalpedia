@@ -82650,7 +82650,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4448", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "PhotonicLXEB.proposition_9", "child": "PhotonicLXEB_Dmn", "via": ["solution", "statement"]}
 {"parent": "PhotonicLXEB.proposition_9", "child": "PhotonicLXEB_poch", "via": ["solution", "statement"]}
-{"parent": "OracleDistill.lemma_2", "child": "OracleDistill_Channels", "via": ["statement"]}
+{"parent": "OracleDistill.lemma_2", "child": "OracleDistill_Channels", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp18_k4416", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.claim_F_1", "child": "ShadowTomography_QuantumLB_vnEntropy", "via": ["solution", "statement"]}
 {"parent": "SutterCapApprox.claim_F_1", "child": "SutterCapApprox_Basic", "via": ["solution", "statement"]}

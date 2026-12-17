@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0c.Thm_OAI_NumberTheory_Beal_Cyclic_Brocard_jets
 -- name    : OAI.NumberTheory.Beal.Cyclic.Brocard.jets
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:13.826213+00:00
 -- url     : https://prove2.me/theorems/970c0f6f-ce08-503b-a84f-63751da16560
@@ -13,7 +13,7 @@
 --
 --   The estimate is uniform: it holds at every prime, including $p=2$ and primes dividing $A$ or $J$ exactly once. It turns the factorisation of the two consecutive numbers $A$ and $J=A+1$ into jet bounds for the cyclic local predicate.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/LowJets.lean#L41-L60
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 2 (proof of Lemma 3). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/LowJets.lean#L41-L60
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_20.Thm_GlobalTheory_ArcNormal_exists_unif_of_arc
 -- name    : GlobalTheory.ArcNormal.exists_unif_of_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:22:51.544236+00:00
 -- url     : https://prove2.me/theorems/9d2088bb-2942-5274-bfdd-3d171b4ae46a

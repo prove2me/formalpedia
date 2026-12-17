@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_00.Thm_GlobalTheory_AwayFr_frames_away
 -- name    : GlobalTheory.AwayFr.frames_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:14:49.695728+00:00
 -- url     : https://prove2.me/theorems/aa0012a7-5990-56d3-932d-ba3c27777c0d

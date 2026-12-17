@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a2.Thm_GlobalTheory_T_unit_ratio_on_chart_overlap
 -- name    : GlobalTheory.T.unit_ratio_on_chart_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:25.623816+00:00
 -- url     : https://prove2.me/theorems/8ea29304-7844-5630-8800-0802a30b4863

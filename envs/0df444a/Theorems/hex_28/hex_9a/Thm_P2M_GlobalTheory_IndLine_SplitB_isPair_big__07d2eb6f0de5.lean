@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9a.Thm_P2M_GlobalTheory_IndLine_SplitB_isPair_big__07d2eb6f0de5
 -- name    : P2M_GlobalTheory_IndLine_SplitB_isPair_big__07d2eb6f0de5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:18:39.685978+00:00
 -- url     : https://prove2.me/theorems/289a01e7-b040-50cc-ba49-ca8e406da985

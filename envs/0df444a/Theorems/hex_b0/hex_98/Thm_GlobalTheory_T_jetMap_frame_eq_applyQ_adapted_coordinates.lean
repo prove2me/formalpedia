@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_98.Thm_GlobalTheory_T_jetMap_frame_eq_applyQ_adapted_coordinates
 -- name    : GlobalTheory.T.jetMap_frame_eq_applyQ_adapted_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:03:23.222324+00:00
 -- url     : https://prove2.me/theorems/b098ceea-c423-5ef0-961b-6cd6b60c7e6c

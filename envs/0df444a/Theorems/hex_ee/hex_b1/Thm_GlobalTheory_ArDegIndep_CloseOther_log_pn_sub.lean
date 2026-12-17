@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b1.Thm_GlobalTheory_ArDegIndep_CloseOther_log_pn_sub
 -- name    : GlobalTheory.ArDegIndep.CloseOther.log_pn_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:34.520381+00:00
 -- url     : https://prove2.me/theorems/eeb116d0-dcae-529b-861b-a270fdaca1f6

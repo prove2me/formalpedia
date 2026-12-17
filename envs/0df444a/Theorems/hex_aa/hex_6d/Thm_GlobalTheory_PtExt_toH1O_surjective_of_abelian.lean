@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6d.Thm_GlobalTheory_PtExt_toH1O_surjective_of_abelian
 -- name    : GlobalTheory.PtExt.toH1O_surjective_of_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:48:51.151966+00:00
 -- url     : https://prove2.me/theorems/aa6df92b-84f4-554f-abdc-cd05f059bb89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_aa.Thm_GlobalTheory_Mum_Rescale_cancel
 -- name    : GlobalTheory.Mum.Rescale.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:32:40.517352+00:00
 -- url     : https://prove2.me/theorems/35aa1546-f837-56e0-8b17-08b7b7faa3ab

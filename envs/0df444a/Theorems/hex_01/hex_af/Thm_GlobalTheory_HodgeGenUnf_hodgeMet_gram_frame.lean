@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_af.Thm_GlobalTheory_HodgeGenUnf_hodgeMet_gram_frame
 -- name    : GlobalTheory.HodgeGenUnf.hodgeMet_gram_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:49.41368+00:00
 -- url     : https://prove2.me/theorems/01afee9e-b2c4-53ea-9648-140d8e321401

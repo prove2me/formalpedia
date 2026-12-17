@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_82.Thm_GlobalTheory_T_flatDatum_series_unit_times_kernel_series
 -- name    : GlobalTheory.T.flatDatum_series_unit_times_kernel_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:59.752089+00:00
 -- url     : https://prove2.me/theorems/5e82f74e-a9cb-5e96-97ff-d6fcf6475514

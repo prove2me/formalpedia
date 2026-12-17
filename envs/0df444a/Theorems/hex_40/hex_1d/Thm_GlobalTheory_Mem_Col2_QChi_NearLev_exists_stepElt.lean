@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_1d.Thm_GlobalTheory_Mem_Col2_QChi_NearLev_exists_stepElt
 -- name    : GlobalTheory.Mem.Col2.QChi.NearLev.exists_stepElt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:48.950078+00:00
 -- url     : https://prove2.me/theorems/401d1454-b0c7-5f23-a241-debeed31aece

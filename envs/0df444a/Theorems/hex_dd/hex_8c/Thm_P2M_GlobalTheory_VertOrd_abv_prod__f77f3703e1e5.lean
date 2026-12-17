@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_8c.Thm_P2M_GlobalTheory_VertOrd_abv_prod__f77f3703e1e5
 -- name    : P2M_GlobalTheory_VertOrd_abv_prod__f77f3703e1e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:27.249644+00:00
 -- url     : https://prove2.me/theorems/dd8c13e2-1307-5793-8cf0-a1f66e769dfd

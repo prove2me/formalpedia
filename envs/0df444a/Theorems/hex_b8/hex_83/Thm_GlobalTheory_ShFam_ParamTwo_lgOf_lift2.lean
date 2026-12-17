@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_83.Thm_GlobalTheory_ShFam_ParamTwo_lgOf_lift2
 -- name    : GlobalTheory.ShFam.ParamTwo.lgOf_lift2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:30.718563+00:00
 -- url     : https://prove2.me/theorems/b883fd6a-d902-500d-ae82-ee8f8632cc73

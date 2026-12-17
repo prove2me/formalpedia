@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_9d.Thm_P2M_GlobalTheory_Mum_PowData_over__prod_zpow_285664ac3172
 -- name    : P2M_GlobalTheory_Mum_PowData_over__prod_zpow_285664ac3172
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:20.135917+00:00
 -- url     : https://prove2.me/theorems/8a9ddf28-4b54-5718-8fe5-f80f7b598c68

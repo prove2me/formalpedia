@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8d.Thm_GlobalTheory_QVecJoin_step_mid
 -- name    : GlobalTheory.QVecJoin.step_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:43:37.169218+00:00
 -- url     : https://prove2.me/theorems/9d8d3029-7396-5971-9e56-ce524df83b43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_9b.Thm_GlobalTheory_Adopt_metWeight_isConj_of_conj_norms
 -- name    : GlobalTheory.Adopt.metWeight_isConj_of_conj_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:27.783089+00:00
 -- url     : https://prove2.me/theorems/ee9ba512-499f-57f4-b6ed-297c8c135455

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_92.Thm_GlobalTheory_T_imageModel_sections_linear_ringOfIntegers
 -- name    : GlobalTheory.T.imageModel_sections_linear_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:36.731548+00:00
 -- url     : https://prove2.me/theorems/d9928d13-32fc-51e8-9cd7-51cc09beddd0

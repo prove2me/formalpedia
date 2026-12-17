@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d7.Thm_Formalism_L2_KerInert_AdmGA_chartOK_succ
 -- name    : Formalism.L2.KerInert.AdmGA.chartOK_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:23.061485+00:00
 -- url     : https://prove2.me/theorems/6ed70ef8-1f73-5ea6-9ee9-c24d0deb8770

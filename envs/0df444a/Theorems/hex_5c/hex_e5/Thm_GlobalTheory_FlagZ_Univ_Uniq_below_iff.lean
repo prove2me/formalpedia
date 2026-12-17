@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e5.Thm_GlobalTheory_FlagZ_Univ_Uniq_below_iff
 -- name    : GlobalTheory.FlagZ.Univ.Uniq.below_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:26.18637+00:00
 -- url     : https://prove2.me/theorems/5ce5d5ed-fcb9-5c2b-8f77-de3739cf66b7

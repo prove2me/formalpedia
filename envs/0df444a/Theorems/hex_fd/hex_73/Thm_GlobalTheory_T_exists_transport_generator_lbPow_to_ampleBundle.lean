@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_73.Thm_GlobalTheory_T_exists_transport_generator_lbPow_to_ampleBundle
 -- name    : GlobalTheory.T.exists_transport_generator_lbPow_to_ampleBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:38.962662+00:00
 -- url     : https://prove2.me/theorems/fd73165a-24dc-5d19-9ac1-5207195fa355

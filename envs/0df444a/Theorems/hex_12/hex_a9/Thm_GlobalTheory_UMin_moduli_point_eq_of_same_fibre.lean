@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_a9.Thm_GlobalTheory_UMin_moduli_point_eq_of_same_fibre
 -- name    : GlobalTheory.UMin.moduli_point_eq_of_same_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:05.217279+00:00
 -- url     : https://prove2.me/theorems/12a99cd9-38cc-5308-b981-518448560334

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_20.Thm_GlobalTheory_T_is_compact_upper_level_subgroup
 -- name    : GlobalTheory.T.is_compact_upper_level_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:25.250986+00:00
 -- url     : https://prove2.me/theorems/4420babe-e90d-54bc-b84b-ef9b47f936fc

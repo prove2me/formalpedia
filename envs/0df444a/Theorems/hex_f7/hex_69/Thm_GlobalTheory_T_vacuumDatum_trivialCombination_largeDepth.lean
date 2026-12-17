@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_69.Thm_GlobalTheory_T_vacuumDatum_trivialCombination_largeDepth
 -- name    : GlobalTheory.T.vacuumDatum_trivialCombination_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:59.150652+00:00
 -- url     : https://prove2.me/theorems/f76951d0-9e4c-5cbc-8372-53e61140ba7d

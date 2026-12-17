@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_57.Thm_GlobalTheory_T_isEtaleCoordinatesOnOpen_of_isTopFormFrame
 -- name    : GlobalTheory.T.isEtaleCoordinatesOnOpen_of_isTopFormFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:30.452635+00:00
 -- url     : https://prove2.me/theorems/7857d64c-7da4-5f0c-87b4-59e041248c51

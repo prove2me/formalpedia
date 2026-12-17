@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_90.Thm_GlobalTheory_EigDiv_exists_detDiv
 -- name    : GlobalTheory.EigDiv.exists_detDiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:53.905744+00:00
 -- url     : https://prove2.me/theorems/8890e6f2-217c-5496-8e65-19c1517b00c5

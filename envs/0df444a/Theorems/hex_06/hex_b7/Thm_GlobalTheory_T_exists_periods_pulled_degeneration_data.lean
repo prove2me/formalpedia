@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b7.Thm_GlobalTheory_T_exists_periods_pulled_degeneration_data
 -- name    : GlobalTheory.T.exists_periods_pulled_degeneration_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:57.610223+00:00
 -- url     : https://prove2.me/theorems/06b71bfe-9256-530b-beb9-b41cbbbb4b1f

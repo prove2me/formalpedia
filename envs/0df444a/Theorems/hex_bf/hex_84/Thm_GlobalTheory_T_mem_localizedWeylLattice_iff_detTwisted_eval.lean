@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_84.Thm_GlobalTheory_T_mem_localizedWeylLattice_iff_detTwisted_eval
 -- name    : GlobalTheory.T.mem_localizedWeylLattice_iff_detTwisted_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:51:52.278419+00:00
 -- url     : https://prove2.me/theorems/bf843bce-9e37-526e-88ce-c60390a91e7b

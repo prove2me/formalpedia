@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ce.Thm_GlobalTheory_CechPer_exists_isPer_of_quasiPeriodic
 -- name    : GlobalTheory.CechPer.exists_isPer_of_quasiPeriodic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:33:40.218865+00:00
 -- url     : https://prove2.me/theorems/d0cec666-f1f6-510c-8002-a091e868dd68

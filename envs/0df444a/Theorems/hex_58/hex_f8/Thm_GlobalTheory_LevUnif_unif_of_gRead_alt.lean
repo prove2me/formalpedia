@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f8.Thm_GlobalTheory_LevUnif_unif_of_gRead_alt
 -- name    : GlobalTheory.LevUnif.unif_of_gRead_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:01:11.928481+00:00
 -- url     : https://prove2.me/theorems/58f84df9-90df-5644-b06e-a7b5e70f4cb8

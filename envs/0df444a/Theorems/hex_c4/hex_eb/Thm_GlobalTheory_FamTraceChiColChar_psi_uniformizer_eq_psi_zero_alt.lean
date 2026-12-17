@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_eb.Thm_GlobalTheory_FamTraceChiColChar_psi_uniformizer_eq_psi_zero_alt
 -- name    : GlobalTheory.FamTraceChiColChar.psi_uniformizer_eq_psi_zero_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:43.416393+00:00
 -- url     : https://prove2.me/theorems/c4eb6893-d282-5b92-8a08-0fe0fb095c54

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_b8.Thm_GlobalTheory_T_continuous_transportedWeilOperator_groupVariable
 -- name    : GlobalTheory.T.continuous_transportedWeilOperator_groupVariable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:46:52.020468+00:00
 -- url     : https://prove2.me/theorems/b3b86258-e89d-5ace-a8b6-af73aa0b7371

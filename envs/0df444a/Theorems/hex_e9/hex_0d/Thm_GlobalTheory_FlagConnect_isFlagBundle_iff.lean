@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_0d.Thm_GlobalTheory_FlagConnect_isFlagBundle_iff
 -- name    : GlobalTheory.FlagConnect.isFlagBundle_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:02.879394+00:00
 -- url     : https://prove2.me/theorems/e90d845a-d927-5126-b5e7-79fde668e627

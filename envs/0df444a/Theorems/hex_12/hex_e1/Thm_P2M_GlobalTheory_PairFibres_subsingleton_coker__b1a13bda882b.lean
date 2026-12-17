@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e1.Thm_P2M_GlobalTheory_PairFibres_subsingleton_coker__b1a13bda882b
 -- name    : P2M_GlobalTheory_PairFibres_subsingleton_coker__b1a13bda882b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:04.366166+00:00
 -- url     : https://prove2.me/theorems/12e1305c-1e54-5cd0-a12a-567c3ef6dde1

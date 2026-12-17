@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_61.Thm_GlobalTheory_T_exists_cechDeRham_class_of_quasiPeriodic_functions
 -- name    : GlobalTheory.T.exists_cechDeRham_class_of_quasiPeriodic_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:00.867458+00:00
 -- url     : https://prove2.me/theorems/0f61d604-94d9-57e3-aeaa-81d077a1c889

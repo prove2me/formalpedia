@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d1.Thm_SubsysAQEC_Sufficient_transpose_channel_tp
 -- name    : SubsysAQEC.Sufficient.transpose_channel_tp
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T17:32:13.135335+00:00
 -- url     : https://prove2.me/theorems/07d1c133-4081-443b-97f3-e061bafe7210

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ca.Thm_GlobalTheory_T_thetaConstant_unique_and_linear_in_section
 -- name    : GlobalTheory.T.thetaConstant_unique_and_linear_in_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:37.095794+00:00
 -- url     : https://prove2.me/theorems/dccadba5-4a48-5e91-b634-086874d6d069

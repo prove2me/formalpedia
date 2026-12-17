@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_2a.Thm_GlobalTheory_ConstLat_expo_eigSym
 -- name    : GlobalTheory.ConstLat.expo_eigSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:58.486988+00:00
 -- url     : https://prove2.me/theorems/a92acd48-6949-56ed-8a91-6a4a60bca668

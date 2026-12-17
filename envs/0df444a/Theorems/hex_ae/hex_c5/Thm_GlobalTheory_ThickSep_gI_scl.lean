@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c5.Thm_GlobalTheory_ThickSep_gI_scl
 -- name    : GlobalTheory.ThickSep.gI_scl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:07.692963+00:00
 -- url     : https://prove2.me/theorems/aec541b1-31f1-5175-8bb7-424fdf8910f9

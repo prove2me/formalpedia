@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_fc.Thm_GlobalTheory_T_radical_principal_ideals_stay_radical_flag_component
 -- name    : GlobalTheory.T.radical_principal_ideals_stay_radical_flag_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:34.41449+00:00
 -- url     : https://prove2.me/theorems/c1fcb4dd-efeb-5f79-9880-8f6f0874e846

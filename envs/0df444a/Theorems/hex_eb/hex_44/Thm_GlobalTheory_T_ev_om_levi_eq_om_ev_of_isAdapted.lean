@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_44.Thm_GlobalTheory_T_ev_om_levi_eq_om_ev_of_isAdapted
 -- name    : GlobalTheory.T.ev_om_levi_eq_om_ev_of_isAdapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:56.184899+00:00
 -- url     : https://prove2.me/theorems/eb44d72e-941c-5eb4-8da1-3aa27c71ee79

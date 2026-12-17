@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d0.Thm_GlobalTheory_T_exists_finite_normalisation_projective_quasiFinite
 -- name    : GlobalTheory.T.exists_finite_normalisation_projective_quasiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:54.244487+00:00
 -- url     : https://prove2.me/theorems/96d0ba06-bcd9-5941-9ced-0b39a0c89ced

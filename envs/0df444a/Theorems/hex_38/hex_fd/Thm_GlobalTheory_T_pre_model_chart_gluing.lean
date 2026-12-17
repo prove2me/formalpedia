@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fd.Thm_GlobalTheory_T_pre_model_chart_gluing
 -- name    : GlobalTheory.T.pre_model_chart_gluing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:38:33.858947+00:00
 -- url     : https://prove2.me/theorems/38fd482b-0dc3-584b-a4c3-7162a744d2a4

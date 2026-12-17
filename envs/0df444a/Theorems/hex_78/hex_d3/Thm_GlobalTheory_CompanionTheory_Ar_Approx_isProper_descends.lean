@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d3.Thm_GlobalTheory_CompanionTheory_Ar_Approx_isProper_descends
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.isProper_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:06.808623+00:00
 -- url     : https://prove2.me/theorems/78d3126c-fdaf-5bec-a883-6f1d988091c2

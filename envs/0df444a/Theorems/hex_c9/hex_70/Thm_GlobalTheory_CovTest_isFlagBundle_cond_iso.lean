@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_70.Thm_GlobalTheory_CovTest_isFlagBundle_cond_iso
 -- name    : GlobalTheory.CovTest.isFlagBundle_cond_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:05.594029+00:00
 -- url     : https://prove2.me/theorems/c970794c-64b9-5faf-9499-425202fcc9b6

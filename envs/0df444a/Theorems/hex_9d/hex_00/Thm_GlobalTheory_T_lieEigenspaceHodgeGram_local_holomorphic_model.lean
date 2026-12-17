@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_00.Thm_GlobalTheory_T_lieEigenspaceHodgeGram_local_holomorphic_model
 -- name    : GlobalTheory.T.lieEigenspaceHodgeGram_local_holomorphic_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:05.33059+00:00
 -- url     : https://prove2.me/theorems/9d005d9a-b225-5c73-ba0c-84f09c74aefa

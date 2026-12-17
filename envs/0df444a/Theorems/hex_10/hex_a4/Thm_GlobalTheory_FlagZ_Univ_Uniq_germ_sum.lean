@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_a4.Thm_GlobalTheory_FlagZ_Univ_Uniq_germ_sum
 -- name    : GlobalTheory.FlagZ.Univ.Uniq.germ_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:21.860195+00:00
 -- url     : https://prove2.me/theorems/10a41035-c766-54f3-958d-b73c6b337aee

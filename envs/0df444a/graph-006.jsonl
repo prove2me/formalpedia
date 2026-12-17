@@ -52876,10 +52876,10 @@
 {"parent": "DissipativePrep_Unique_Model", "child": "QAlgorithms_Papers_Independent_Dependency50_P16", "via": ["statement"]}
 {"parent": "DissipativeQC.Clock.corner_gap", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
 {"parent": "DissipativeQC.Clock.dqc_unique_steady_state_gap", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
-{"parent": "DissipativeQC.Clock.gate_removal", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
+{"parent": "DissipativeQC.Clock.gate_removal", "child": "DissipativeQC_Clock_Model", "via": ["solution", "statement"]}
 {"parent": "DissipativeQC.Clock.identity_gap", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
-{"parent": "DissipativeQC.Clock.path_gap", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
-{"parent": "DissipativeQC.Clock.steady_state", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
+{"parent": "DissipativeQC.Clock.path_gap", "child": "DissipativeQC_Clock_Model", "via": ["solution", "statement"]}
+{"parent": "DissipativeQC.Clock.steady_state", "child": "DissipativeQC_Clock_Model", "via": ["solution", "statement"]}
 {"parent": "DissipativeQC.Clock.unique_fixed_point", "child": "DissipativeQC_Clock_Model", "via": ["statement"]}
 {"parent": "DissipativeQC_Clock_Model", "child": "DissipativeQC_Clock_Lindblad", "via": ["statement"]}
 {"parent": "DissolveCDF.lemma_3_1", "child": "DissolveCDF_Assumption11", "via": ["statement"]}

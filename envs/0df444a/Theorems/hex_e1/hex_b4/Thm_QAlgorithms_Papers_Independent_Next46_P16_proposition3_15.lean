@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b4.Thm_QAlgorithms_Papers_Independent_Next46_P16_proposition3_15
 -- name    : QAlgorithms.Papers.Independent.Next46.P16.proposition3_15
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T15:09:56.734295+00:00
 -- url     : https://prove2.me/theorems/e1b4468d-ea5f-4e62-a25d-741c298cc577

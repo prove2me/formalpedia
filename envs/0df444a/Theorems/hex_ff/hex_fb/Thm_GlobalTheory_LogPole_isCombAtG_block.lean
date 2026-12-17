@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fb.Thm_GlobalTheory_LogPole_isCombAtG_block
 -- name    : GlobalTheory.LogPole.isCombAtG_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:39.532344+00:00
 -- url     : https://prove2.me/theorems/fffb4124-bb83-5529-9f0a-f126482e9015

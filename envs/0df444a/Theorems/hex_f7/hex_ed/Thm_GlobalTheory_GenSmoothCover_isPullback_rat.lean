@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ed.Thm_GlobalTheory_GenSmoothCover_isPullback_rat
 -- name    : GlobalTheory.GenSmoothCover.isPullback_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:41.715733+00:00
 -- url     : https://prove2.me/theorems/f7ed96c7-5fef-5864-ab4d-002d2de71688

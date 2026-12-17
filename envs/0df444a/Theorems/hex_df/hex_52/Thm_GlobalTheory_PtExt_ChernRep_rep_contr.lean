@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_52.Thm_GlobalTheory_PtExt_ChernRep_rep_contr
 -- name    : GlobalTheory.PtExt.ChernRep.rep_contr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:02.204007+00:00
 -- url     : https://prove2.me/theorems/df525928-44eb-58e9-928e-72190bdeefbb

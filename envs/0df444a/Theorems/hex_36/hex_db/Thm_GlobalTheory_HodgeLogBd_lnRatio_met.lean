@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_db.Thm_GlobalTheory_HodgeLogBd_lnRatio_met
 -- name    : GlobalTheory.HodgeLogBd.lnRatio_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:22.254508+00:00
 -- url     : https://prove2.me/theorems/36db7f7c-dd2d-5980-96f4-956347c646c3

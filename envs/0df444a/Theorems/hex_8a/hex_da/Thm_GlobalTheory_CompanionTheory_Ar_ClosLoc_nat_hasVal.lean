@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_da.Thm_GlobalTheory_CompanionTheory_Ar_ClosLoc_nat_hasVal
 -- name    : GlobalTheory.CompanionTheory.Ar.ClosLoc.nat_hasVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:22.39525+00:00
 -- url     : https://prove2.me/theorems/8ada5f44-ae43-59f6-a1a6-4d146800ec25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c5.Thm_GlobalTheory_T_frame_integral_eq_coefficient_nonrepresented
 -- name    : GlobalTheory.T.frame_integral_eq_coefficient_nonrepresented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:50.192495+00:00
 -- url     : https://prove2.me/theorems/34c534f3-1ca8-571e-98fa-729b03687f43

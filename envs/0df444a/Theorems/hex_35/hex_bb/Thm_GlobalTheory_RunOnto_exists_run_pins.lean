@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_bb.Thm_GlobalTheory_RunOnto_exists_run_pins
 -- name    : GlobalTheory.RunOnto.exists_run_pins
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:02.278583+00:00
 -- url     : https://prove2.me/theorems/35bbb4ab-b483-5888-8976-5061a4aac37e

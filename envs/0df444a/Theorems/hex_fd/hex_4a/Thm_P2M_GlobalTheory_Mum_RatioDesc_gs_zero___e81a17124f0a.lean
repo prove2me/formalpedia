@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4a.Thm_P2M_GlobalTheory_Mum_RatioDesc_gs_zero___e81a17124f0a
 -- name    : P2M_GlobalTheory_Mum_RatioDesc_gs_zero___e81a17124f0a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:14.581179+00:00
 -- url     : https://prove2.me/theorems/fd4ac32c-d24f-59fd-8462-ef3b9300ad5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_69.Thm_GlobalTheory_T_ddc_bott_chern_form
 -- name    : GlobalTheory.T.ddc_bott_chern_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:37.919747+00:00
 -- url     : https://prove2.me/theorems/5869f11f-f02e-5b24-bfc2-343439c5c566

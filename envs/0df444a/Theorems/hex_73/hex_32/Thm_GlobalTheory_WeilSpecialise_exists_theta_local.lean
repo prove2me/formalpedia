@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_32.Thm_GlobalTheory_WeilSpecialise_exists_theta_local
 -- name    : GlobalTheory.WeilSpecialise.exists_theta_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:43.880772+00:00
 -- url     : https://prove2.me/theorems/7332da2e-d85d-5cb1-a14a-26df150e5e9d

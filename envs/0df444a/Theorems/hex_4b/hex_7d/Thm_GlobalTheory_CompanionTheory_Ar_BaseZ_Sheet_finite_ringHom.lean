@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_7d.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_Sheet_finite_ringHom
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.Sheet.finite_ringHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:57.869484+00:00
 -- url     : https://prove2.me/theorems/4b7d5986-8f84-5e7f-8548-d547a2ae0f29

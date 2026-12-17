@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2d.Thm_GlobalTheory_JR_Step_unitMatchAt_of_one_le_norm
 -- name    : GlobalTheory.JR.Step.unitMatchAt_of_one_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:06:55.93998+00:00
 -- url     : https://prove2.me/theorems/3b2d9076-b67a-5d80-a2bc-9404c85a4887

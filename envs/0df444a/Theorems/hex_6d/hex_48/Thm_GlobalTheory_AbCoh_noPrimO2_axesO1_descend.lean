@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_48.Thm_GlobalTheory_AbCoh_noPrimO2_axesO1_descend
 -- name    : GlobalTheory.AbCoh.noPrimO2_axesO1_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:19.213763+00:00
 -- url     : https://prove2.me/theorems/6d489fb2-27cc-5a46-91db-1084d79cd67d

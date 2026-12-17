@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d2.Thm_GlobalTheory_ArDegIndep_CloseOther_psd_smul_sub
 -- name    : GlobalTheory.ArDegIndep.CloseOther.psd_smul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:34.992931+00:00
 -- url     : https://prove2.me/theorems/c1d2f245-555d-5f6e-8601-90b26d278601

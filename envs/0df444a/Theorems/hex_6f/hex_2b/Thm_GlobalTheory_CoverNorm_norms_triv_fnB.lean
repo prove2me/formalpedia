@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2b.Thm_GlobalTheory_CoverNorm_norms_triv_fnB
 -- name    : GlobalTheory.CoverNorm.norms_triv_fnB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:07:56.135926+00:00
 -- url     : https://prove2.me/theorems/6f2b33ee-d1b9-5df7-a8f9-4634019337aa

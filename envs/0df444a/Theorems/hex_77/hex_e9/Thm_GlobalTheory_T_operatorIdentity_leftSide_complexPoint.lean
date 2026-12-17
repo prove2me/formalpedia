@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_e9.Thm_GlobalTheory_T_operatorIdentity_leftSide_complexPoint
 -- name    : GlobalTheory.T.operatorIdentity_leftSide_complexPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:14.391851+00:00
 -- url     : https://prove2.me/theorems/77e91552-7f53-546f-9a84-8e4b1c96eded

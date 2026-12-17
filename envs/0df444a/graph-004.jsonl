@@ -28572,8 +28572,8 @@
 {"parent": "CompetitionComplexity.proposition_1", "child": "CorreaThreshold_Adaptive_Setting", "via": ["statement"]}
 {"parent": "CompetitionComplexity.proposition_2", "child": "CompetitionComplexity_Gamma", "via": ["statement"]}
 {"parent": "CompetitionComplexity.proposition_2", "child": "CompetitionComplexity_Recursion", "via": ["statement"]}
-{"parent": "CompetitionComplexity.proposition_3", "child": "CompetitionComplexity_Gamma", "via": ["statement"]}
-{"parent": "CompetitionComplexity.proposition_3", "child": "CompetitionComplexity_Recursion", "via": ["statement"]}
+{"parent": "CompetitionComplexity.proposition_3", "child": "CompetitionComplexity_Gamma", "via": ["solution", "statement"]}
+{"parent": "CompetitionComplexity.proposition_3", "child": "CompetitionComplexity_Recursion", "via": ["solution", "statement"]}
 {"parent": "CompetitionComplexity.proposition_4", "child": "CompetitionComplexity_Program", "via": ["statement"]}
 {"parent": "CompetitionComplexity.proposition_5", "child": "CompetitionComplexity_ODE", "via": ["statement"]}
 {"parent": "CompetitionComplexity.proposition_5", "child": "CompetitionComplexity_Phi", "via": ["statement"]}

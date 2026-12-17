@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_fc.Thm_GlobalTheory_T_norm_coprime_lattice_multiplier
 -- name    : GlobalTheory.T.norm_coprime_lattice_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:55:38.84887+00:00
 -- url     : https://prove2.me/theorems/97fc51db-3ec2-597f-9739-2bcd9948eae1

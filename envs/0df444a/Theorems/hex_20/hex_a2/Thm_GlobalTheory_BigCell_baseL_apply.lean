@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a2.Thm_GlobalTheory_BigCell_baseL_apply
 -- name    : GlobalTheory.BigCell.baseL_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:20.114938+00:00
 -- url     : https://prove2.me/theorems/20a2d063-292f-5b1e-81b9-376ff5a2a587

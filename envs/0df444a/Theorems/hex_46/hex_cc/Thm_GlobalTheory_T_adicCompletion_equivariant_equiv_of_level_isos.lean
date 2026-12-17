@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_cc.Thm_GlobalTheory_T_adicCompletion_equivariant_equiv_of_level_isos
 -- name    : GlobalTheory.T.adicCompletion_equivariant_equiv_of_level_isos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:06.816815+00:00
 -- url     : https://prove2.me/theorems/46ccc969-be23-5d07-8a0a-ec9e779da1a2

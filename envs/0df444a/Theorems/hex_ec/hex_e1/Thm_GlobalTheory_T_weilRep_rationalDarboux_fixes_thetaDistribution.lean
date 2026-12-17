@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e1.Thm_GlobalTheory_T_weilRep_rationalDarboux_fixes_thetaDistribution
 -- name    : GlobalTheory.T.weilRep_rationalDarboux_fixes_thetaDistribution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:16:22.001155+00:00
 -- url     : https://prove2.me/theorems/ece19831-71b1-551d-8918-8954fbddf76c

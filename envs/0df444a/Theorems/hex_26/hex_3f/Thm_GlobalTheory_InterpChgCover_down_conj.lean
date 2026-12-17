@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_3f.Thm_GlobalTheory_InterpChgCover_down_conj
 -- name    : GlobalTheory.InterpChgCover.down_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:07.371795+00:00
 -- url     : https://prove2.me/theorems/263fdb96-622c-5c92-8aba-d44c1be9587f

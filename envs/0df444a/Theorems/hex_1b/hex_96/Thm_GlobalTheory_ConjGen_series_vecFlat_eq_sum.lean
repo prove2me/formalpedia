@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_96.Thm_GlobalTheory_ConjGen_series_vecFlat_eq_sum
 -- name    : GlobalTheory.ConjGen.series_vecFlat_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:27.761664+00:00
 -- url     : https://prove2.me/theorems/1b96843a-2174-50b4-9792-e218c9575166

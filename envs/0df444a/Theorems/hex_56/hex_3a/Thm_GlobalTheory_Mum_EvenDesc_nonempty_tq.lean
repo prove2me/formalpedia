@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_3a.Thm_GlobalTheory_Mum_EvenDesc_nonempty_tq
 -- name    : GlobalTheory.Mum.EvenDesc.nonempty_tq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:40.942117+00:00
 -- url     : https://prove2.me/theorems/563a6a9e-8c62-5654-892d-477e6b5663cf

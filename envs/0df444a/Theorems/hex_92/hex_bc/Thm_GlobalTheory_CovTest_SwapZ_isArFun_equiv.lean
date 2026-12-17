@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bc.Thm_GlobalTheory_CovTest_SwapZ_isArFun_equiv
 -- name    : GlobalTheory.CovTest.SwapZ.isArFun_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:16.54613+00:00
 -- url     : https://prove2.me/theorems/92bc83d7-d4f5-5395-afaf-497bb58704d8

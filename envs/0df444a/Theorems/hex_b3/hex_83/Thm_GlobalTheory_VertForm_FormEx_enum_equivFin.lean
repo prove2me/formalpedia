@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_83.Thm_GlobalTheory_VertForm_FormEx_enum_equivFin
 -- name    : GlobalTheory.VertForm.FormEx.enum_equivFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:59.466869+00:00
 -- url     : https://prove2.me/theorems/b3837cb1-3f2a-571f-8be7-679025568080

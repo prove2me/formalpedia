@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_27.Thm_GlobalTheory_BotUnitMove_exists_move
 -- name    : GlobalTheory.BotUnitMove.exists_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:55:57.271221+00:00
 -- url     : https://prove2.me/theorems/1f27497a-8518-5a57-a3f8-f003a484e2c0

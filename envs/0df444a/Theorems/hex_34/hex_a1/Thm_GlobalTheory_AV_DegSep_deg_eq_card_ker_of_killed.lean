@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a1.Thm_GlobalTheory_AV_DegSep_deg_eq_card_ker_of_killed
 -- name    : GlobalTheory.AV.DegSep.deg_eq_card_ker_of_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:41:24.687794+00:00
 -- url     : https://prove2.me/theorems/34a17394-d766-5209-8a83-c402f232e1a6

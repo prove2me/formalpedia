@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6f.Thm_GlobalTheory_FlatDenom_archSec_denom
 -- name    : GlobalTheory.FlatDenom.archSec_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:34:56.147553+00:00
 -- url     : https://prove2.me/theorems/bc6f13a8-36cc-5945-be16-477567e15841

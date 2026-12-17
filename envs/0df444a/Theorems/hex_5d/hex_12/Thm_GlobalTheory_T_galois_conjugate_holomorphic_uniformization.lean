@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_12.Thm_GlobalTheory_T_galois_conjugate_holomorphic_uniformization
 -- name    : GlobalTheory.T.galois_conjugate_holomorphic_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:13.457622+00:00
 -- url     : https://prove2.me/theorems/5d1259a7-1772-5a23-8652-af7616e081cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_aa.Thm_GlobalTheory_CompanionTheory_Ar_ClosLoc_ratio_hasVal
 -- name    : GlobalTheory.CompanionTheory.Ar.ClosLoc.ratio_hasVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:55.008237+00:00
 -- url     : https://prove2.me/theorems/0daae5f4-6b3f-52d0-86b0-81ce76ef358d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_49.Thm_GlobalTheory_BergLower_le_bergOn
 -- name    : GlobalTheory.BergLower.le_bergOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:08.161852+00:00
 -- url     : https://prove2.me/theorems/7f49bb08-633b-5af5-8152-704920ddd260

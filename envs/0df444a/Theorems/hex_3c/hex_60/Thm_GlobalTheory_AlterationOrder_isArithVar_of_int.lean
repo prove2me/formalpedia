@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_60.Thm_GlobalTheory_AlterationOrder_isArithVar_of_int
 -- name    : GlobalTheory.AlterationOrder.isArithVar_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:29.351513+00:00
 -- url     : https://prove2.me/theorems/3c601607-4f23-5b76-b611-c469a346bc54

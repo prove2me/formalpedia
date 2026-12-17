@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9c.Thm_GlobalTheory_BigOn_Exp_TupLe_Swap_flat_gen
 -- name    : GlobalTheory.BigOn.Exp.TupLe.Swap.flat_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:46.408052+00:00
 -- url     : https://prove2.me/theorems/959c07a6-99be-53c5-b105-973e3e54903b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_00.Thm_GlobalTheory_InteriorFibre_exists_polAV_of_not_mem_genBd
 -- name    : GlobalTheory.InteriorFibre.exists_polAV_of_not_mem_genBd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:31.339745+00:00
 -- url     : https://prove2.me/theorems/2500a65a-1388-5b2c-9f91-f49db7390bbb

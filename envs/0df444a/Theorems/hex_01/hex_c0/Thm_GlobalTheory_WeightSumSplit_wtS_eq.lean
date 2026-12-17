@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c0.Thm_GlobalTheory_WeightSumSplit_wtS_eq
 -- name    : GlobalTheory.WeightSumSplit.wtS_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:12.483481+00:00
 -- url     : https://prove2.me/theorems/01c06cec-41b8-5074-9cca-31cfe6c1b1b8

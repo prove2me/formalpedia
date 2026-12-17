@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_9a.Thm_GlobalTheory_ScalConj_twisted_scalar_conjugation
 -- name    : GlobalTheory.ScalConj.twisted_scalar_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:09:35.760801+00:00
 -- url     : https://prove2.me/theorems/759a2589-85b5-549d-94a6-206d71a0aef1

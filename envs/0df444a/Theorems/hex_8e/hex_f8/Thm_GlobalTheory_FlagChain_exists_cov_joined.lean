@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f8.Thm_GlobalTheory_FlagChain_exists_cov_joined
 -- name    : GlobalTheory.FlagChain.exists_cov_joined
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:49:47.802245+00:00
 -- url     : https://prove2.me/theorems/8ef8936e-be3a-59aa-8fa4-fc99c5c31074

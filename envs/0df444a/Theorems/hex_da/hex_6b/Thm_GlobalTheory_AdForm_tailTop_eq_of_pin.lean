@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_6b.Thm_GlobalTheory_AdForm_tailTop_eq_of_pin
 -- name    : GlobalTheory.AdForm.tailTop_eq_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:22:07.557488+00:00
 -- url     : https://prove2.me/theorems/da6ba82d-963c-5562-beb6-333a7d6e2b9c

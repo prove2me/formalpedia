@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bf.Thm_GlobalTheory_AscFin_EndsPf_Chr_coefX_J
 -- name    : GlobalTheory.AscFin.EndsPf.Chr.coefX_J
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:46:07.264367+00:00
 -- url     : https://prove2.me/theorems/c7bfdbf8-5a96-5785-aec9-eff260818270

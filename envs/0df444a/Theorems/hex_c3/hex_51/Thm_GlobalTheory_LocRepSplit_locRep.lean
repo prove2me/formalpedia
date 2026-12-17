@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_51.Thm_GlobalTheory_LocRepSplit_locRep
 -- name    : GlobalTheory.LocRepSplit.locRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:00.53803+00:00
 -- url     : https://prove2.me/theorems/c351eeac-cf5e-5caa-b5ab-b89b63f297b0

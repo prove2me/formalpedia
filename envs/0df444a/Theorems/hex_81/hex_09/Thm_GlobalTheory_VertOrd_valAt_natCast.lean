@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_09.Thm_GlobalTheory_VertOrd_valAt_natCast
 -- name    : GlobalTheory.VertOrd.valAt_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:28.890525+00:00
 -- url     : https://prove2.me/theorems/810969fe-8139-5fed-9530-1d7bc819b7d6

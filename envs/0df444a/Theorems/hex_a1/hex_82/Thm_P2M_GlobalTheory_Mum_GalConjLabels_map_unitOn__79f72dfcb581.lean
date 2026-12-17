@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_82.Thm_P2M_GlobalTheory_Mum_GalConjLabels_map_unitOn__79f72dfcb581
 -- name    : P2M_GlobalTheory_Mum_GalConjLabels_map_unitOn__79f72dfcb581
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:27.875588+00:00
 -- url     : https://prove2.me/theorems/a1821619-a854-5eb5-b095-f6342e4dfcc4

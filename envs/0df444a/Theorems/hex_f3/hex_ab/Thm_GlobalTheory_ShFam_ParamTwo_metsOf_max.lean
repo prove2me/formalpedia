@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_ab.Thm_GlobalTheory_ShFam_ParamTwo_metsOf_max
 -- name    : GlobalTheory.ShFam.ParamTwo.metsOf_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:19.716486+00:00
 -- url     : https://prove2.me/theorems/f3abdb5e-13fe-5cd9-b172-e5a741adaa13

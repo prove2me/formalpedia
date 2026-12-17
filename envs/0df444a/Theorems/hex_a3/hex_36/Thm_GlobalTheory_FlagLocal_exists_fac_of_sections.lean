@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_36.Thm_GlobalTheory_FlagLocal_exists_fac_of_sections
 -- name    : GlobalTheory.FlagLocal.exists_fac_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:23.57943+00:00
 -- url     : https://prove2.me/theorems/a3368765-a45a-5437-88d4-a34ce2c27afa

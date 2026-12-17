@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_97.Thm_P2M_GlobalTheory_Mum_RosatiSymmetry_formEq_sw__a404ab31d295
 -- name    : P2M_GlobalTheory_Mum_RosatiSymmetry_formEq_sw__a404ab31d295
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:49.739951+00:00
 -- url     : https://prove2.me/theorems/cb972960-4f15-5714-a20a-04f4efeacd13

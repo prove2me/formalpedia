@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c0.Thm_GlobalTheory_T_triple_geometry_unitary
 -- name    : GlobalTheory.T.triple_geometry_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:32.648854+00:00
 -- url     : https://prove2.me/theorems/41c062ff-b1ff-5ad5-8fe9-a1028b01471e

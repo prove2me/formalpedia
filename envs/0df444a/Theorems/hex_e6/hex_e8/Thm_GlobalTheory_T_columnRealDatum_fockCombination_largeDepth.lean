@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e8.Thm_GlobalTheory_T_columnRealDatum_fockCombination_largeDepth
 -- name    : GlobalTheory.T.columnRealDatum_fockCombination_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:38:45.299856+00:00
 -- url     : https://prove2.me/theorems/e6e829e3-509d-54da-9b90-2815e85ca621

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_cd.Thm_GlobalTheory_T_tangent_basis_of_split_torsion
 -- name    : GlobalTheory.T.tangent_basis_of_split_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:11.954997+00:00
 -- url     : https://prove2.me/theorems/0bcdabc2-1c65-5ce3-a405-8ecfa5cdb159

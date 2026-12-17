@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_99.Thm_GlobalTheory_FlatModel_EigSpan_eigV_le_span
 -- name    : GlobalTheory.FlatModel.EigSpan.eigV_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:56:09.23228+00:00
 -- url     : https://prove2.me/theorems/8a99e629-8220-59a2-b41c-b027a4341f86

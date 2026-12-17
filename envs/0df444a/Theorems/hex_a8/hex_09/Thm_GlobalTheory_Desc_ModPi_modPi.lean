@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_09.Thm_GlobalTheory_Desc_ModPi_modPi
 -- name    : GlobalTheory.Desc.ModPi.modPi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:09:58.283266+00:00
 -- url     : https://prove2.me/theorems/a80963ec-231f-521b-8f75-dbffa2933ecb

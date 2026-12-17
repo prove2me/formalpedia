@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_99.Thm_GlobalTheory_ShFam_ParamTwo_parOf_of_hasPar
 -- name    : GlobalTheory.ShFam.ParamTwo.parOf_of_hasPar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:23.172678+00:00
 -- url     : https://prove2.me/theorems/ff99e896-f575-590d-b438-ceedd00ce452

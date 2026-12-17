@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_51.Thm_GlobalTheory_Mean4O_HermCover_cInfAt_wgt
 -- name    : GlobalTheory.Mean4O.HermCover.cInfAt_wgt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:31.890267+00:00
 -- url     : https://prove2.me/theorems/2551ecc5-3182-5823-a777-8a85fd5d17df

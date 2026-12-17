@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fe.Thm_GlobalTheory_T_degeneration_data_normal_ring
 -- name    : GlobalTheory.T.degeneration_data_normal_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:29.498699+00:00
 -- url     : https://prove2.me/theorems/eafeaf89-8d16-564f-aa7a-1750117ba120

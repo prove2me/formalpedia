@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d2.Thm_GlobalTheory_T_isometric_of_same_norms
 -- name    : GlobalTheory.T.isometric_of_same_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:47.229831+00:00
 -- url     : https://prove2.me/theorems/89d21a83-a3b9-5191-89e7-d31f939ad18a

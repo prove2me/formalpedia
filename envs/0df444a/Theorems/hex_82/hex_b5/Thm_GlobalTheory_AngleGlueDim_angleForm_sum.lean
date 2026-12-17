@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b5.Thm_GlobalTheory_AngleGlueDim_angleForm_sum
 -- name    : GlobalTheory.AngleGlueDim.angleForm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:19.543805+00:00
 -- url     : https://prove2.me/theorems/82b5adfa-9152-5ae3-901f-c40ce9e46e61

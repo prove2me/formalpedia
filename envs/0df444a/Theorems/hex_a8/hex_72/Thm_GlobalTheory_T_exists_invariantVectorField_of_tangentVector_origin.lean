@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_72.Thm_GlobalTheory_T_exists_invariantVectorField_of_tangentVector_origin
 -- name    : GlobalTheory.T.exists_invariantVectorField_of_tangentVector_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:40:28.404596+00:00
 -- url     : https://prove2.me/theorems/a872ad92-b080-5ed8-83b6-b4b82df2cfe0

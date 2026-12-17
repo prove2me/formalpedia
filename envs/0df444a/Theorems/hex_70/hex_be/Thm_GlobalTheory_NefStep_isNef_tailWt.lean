@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_be.Thm_GlobalTheory_NefStep_isNef_tailWt
 -- name    : GlobalTheory.NefStep.isNef_tailWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:29.765587+00:00
 -- url     : https://prove2.me/theorems/70be31c7-4e82-5530-a4b0-f6b87d7a6a7e

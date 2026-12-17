@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_66.Thm_CompanionTheory_RgExh_Fin_dsClass_of
 -- name    : CompanionTheory.RgExh.Fin.dsClass_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:34:04.070768+00:00
 -- url     : https://prove2.me/theorems/fa662eab-c499-5ce6-8554-e75ece45df4f

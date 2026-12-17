@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_b3.Thm_P2M_GlobalTheory_Mum_DescKP_snd_toS_snd__f71ccd53da6e
 -- name    : P2M_GlobalTheory_Mum_DescKP_snd_toS_snd__f71ccd53da6e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:27:34.225733+00:00
 -- url     : https://prove2.me/theorems/eeb38156-ff07-5781-bc1d-2d90783bc1a9

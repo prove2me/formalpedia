@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_88.Thm_GlobalTheory_T_integerAction_extends_semiAbelian_thetaModel
 -- name    : GlobalTheory.T.integerAction_extends_semiAbelian_thetaModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:12:52.720714+00:00
 -- url     : https://prove2.me/theorems/b088c6d4-5c8d-550f-8bb0-88a55896c2ff

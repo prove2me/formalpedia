@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_08.Thm_GlobalTheory_DblDatum_exists_doubled_datum
 -- name    : GlobalTheory.DblDatum.exists_doubled_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:16:31.830649+00:00
 -- url     : https://prove2.me/theorems/b00852f9-2f48-5d45-98fd-a66cf1d8e421

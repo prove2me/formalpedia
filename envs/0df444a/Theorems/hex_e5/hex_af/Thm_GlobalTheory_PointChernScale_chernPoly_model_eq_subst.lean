@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_af.Thm_GlobalTheory_PointChernScale_chernPoly_model_eq_subst
 -- name    : GlobalTheory.PointChernScale.chernPoly_model_eq_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:52.340022+00:00
 -- url     : https://prove2.me/theorems/e5af53ba-5834-5fb6-b4ae-93160f053c16

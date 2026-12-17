@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ae.Thm_GlobalTheory_CosShift_epart
 -- name    : GlobalTheory.CosShift.epart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:05:15.387927+00:00
 -- url     : https://prove2.me/theorems/81ae04d7-b0ce-56c2-b3f1-9375b6658279

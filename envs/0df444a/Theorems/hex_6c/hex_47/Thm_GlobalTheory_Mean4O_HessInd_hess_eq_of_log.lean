@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_47.Thm_GlobalTheory_Mean4O_HessInd_hess_eq_of_log
 -- name    : GlobalTheory.Mean4O.HessInd.hess_eq_of_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:22.4133+00:00
 -- url     : https://prove2.me/theorems/6c47a21d-1002-5d31-8182-65ab41fd17fc

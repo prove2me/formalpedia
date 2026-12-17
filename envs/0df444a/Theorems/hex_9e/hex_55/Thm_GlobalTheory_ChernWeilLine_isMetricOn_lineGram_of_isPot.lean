@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_55.Thm_GlobalTheory_ChernWeilLine_isMetricOn_lineGram_of_isPot
 -- name    : GlobalTheory.ChernWeilLine.isMetricOn_lineGram_of_isPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:52.68103+00:00
 -- url     : https://prove2.me/theorems/9e55a015-9e05-59dc-9288-a6e0ee71cbbb

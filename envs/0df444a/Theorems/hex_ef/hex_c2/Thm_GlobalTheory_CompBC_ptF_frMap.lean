@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c2.Thm_GlobalTheory_CompBC_ptF_frMap
 -- name    : GlobalTheory.CompBC.ptF_frMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:38.586771+00:00
 -- url     : https://prove2.me/theorems/efc277b3-c5c3-5fb3-af09-621a5469b24e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_11.Thm_GlobalTheory_TruncFix_fix_off_bad
 -- name    : GlobalTheory.TruncFix.fix_off_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:59.705403+00:00
 -- url     : https://prove2.me/theorems/a211a45b-74ba-5efc-a89c-79bd0b561758

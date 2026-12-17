@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_a3.Thm_GlobalTheory_T_unramified_places_invariant
 -- name    : GlobalTheory.T.unramified_places_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:18:46.103248+00:00
 -- url     : https://prove2.me/theorems/2ca3d5c3-f2e0-5fcf-9440-7069f15cb152

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_83.Thm_GlobalTheory_T_exists_parameterRun_with_laws_and_pins_at_special_prime
 -- name    : GlobalTheory.T.exists_parameterRun_with_laws_and_pins_at_special_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:57.354484+00:00
 -- url     : https://prove2.me/theorems/bd831477-2db0-5412-a25f-71c9ed90574e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d2.Thm_GlobalTheory_T_hodgeMetric_uniformisation_smoothOn_interior
 -- name    : GlobalTheory.T.hodgeMetric_uniformisation_smoothOn_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:40:51.208129+00:00
 -- url     : https://prove2.me/theorems/99d2a61b-1a0d-5083-b1f8-37a5ecbb45ef

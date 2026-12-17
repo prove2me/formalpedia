@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_74.Thm_GlobalTheory_T_quadratic_form_positive_near_compact
 -- name    : GlobalTheory.T.quadratic_form_positive_near_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:07.941148+00:00
 -- url     : https://prove2.me/theorems/fb74d1af-c748-5bbb-9d47-40a7c5b988fd

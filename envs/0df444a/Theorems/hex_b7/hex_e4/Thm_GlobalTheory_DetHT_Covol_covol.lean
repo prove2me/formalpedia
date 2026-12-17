@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_e4.Thm_GlobalTheory_DetHT_Covol_covol
 -- name    : GlobalTheory.DetHT.Covol.covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:29:48.719378+00:00
 -- url     : https://prove2.me/theorems/b7e4eedf-33fd-5a04-8c32-7f3b1dceb742

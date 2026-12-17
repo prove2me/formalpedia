@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f8.Thm_GlobalTheory_UMin_OmDvr_exists_unit_of_prim
 -- name    : GlobalTheory.UMin.OmDvr.exists_unit_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:58:20.279477+00:00
 -- url     : https://prove2.me/theorems/41f8a341-37a2-5287-b98e-f14716ff3748

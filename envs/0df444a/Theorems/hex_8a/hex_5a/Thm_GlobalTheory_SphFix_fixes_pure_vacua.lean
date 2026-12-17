@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5a.Thm_GlobalTheory_SphFix_fixes_pure_vacua
 -- name    : GlobalTheory.SphFix.fixes_pure_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:43.81321+00:00
 -- url     : https://prove2.me/theorems/8a5aaad8-5393-5f3d-a529-bc82fc5e5d37

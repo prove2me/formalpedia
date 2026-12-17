@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_73.Thm_GlobalTheory_T_weight_param_coeff_sum_le_at_index
 -- name    : GlobalTheory.T.weight_param_coeff_sum_le_at_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:49.204601+00:00
 -- url     : https://prove2.me/theorems/6a73320f-f339-5d34-ae18-bf37b7963ae5

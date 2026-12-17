@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_80.Thm_GlobalTheory_RealMult_Obj_IsPullBy_existsUnique_detGen
 -- name    : GlobalTheory.RealMult.Obj.IsPullBy.existsUnique_detGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:29:59.693238+00:00
 -- url     : https://prove2.me/theorems/36806df4-8a64-5e23-98c8-815b2e27c409

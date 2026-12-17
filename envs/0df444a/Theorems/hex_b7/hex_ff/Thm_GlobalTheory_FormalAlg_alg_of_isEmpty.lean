@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ff.Thm_GlobalTheory_FormalAlg_alg_of_isEmpty
 -- name    : GlobalTheory.FormalAlg.alg_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:15.261729+00:00
 -- url     : https://prove2.me/theorems/b7ff1c70-bb9d-51ee-a83b-a2c9416cf25d

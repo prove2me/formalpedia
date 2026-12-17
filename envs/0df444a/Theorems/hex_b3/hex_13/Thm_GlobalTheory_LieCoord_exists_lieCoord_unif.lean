@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_13.Thm_GlobalTheory_LieCoord_exists_lieCoord_unif
 -- name    : GlobalTheory.LieCoord.exists_lieCoord_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:46:10.874911+00:00
 -- url     : https://prove2.me/theorems/b3133cf9-7687-5818-a0e5-915eb9d0d88f

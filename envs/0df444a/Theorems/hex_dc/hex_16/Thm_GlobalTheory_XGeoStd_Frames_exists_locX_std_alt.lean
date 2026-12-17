@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_16.Thm_GlobalTheory_XGeoStd_Frames_exists_locX_std_alt
 -- name    : GlobalTheory.XGeoStd.Frames.exists_locX_std_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:27.164293+00:00
 -- url     : https://prove2.me/theorems/dc160ed8-0642-5806-a52d-0d4f693b90e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6a.Thm_GlobalTheory_ThK_PairConv_integrableOn_mul_conj_theta
 -- name    : GlobalTheory.ThK.PairConv.integrableOn_mul_conj_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:51:05.296756+00:00
 -- url     : https://prove2.me/theorems/356a7249-2482-501d-8904-e0fd9908bbc4

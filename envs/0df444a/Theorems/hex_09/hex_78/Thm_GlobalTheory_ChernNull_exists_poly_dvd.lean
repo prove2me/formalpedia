@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_78.Thm_GlobalTheory_ChernNull_exists_poly_dvd
 -- name    : GlobalTheory.ChernNull.exists_poly_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:23.341667+00:00
 -- url     : https://prove2.me/theorems/09782e39-95ca-5c0f-b0d4-07baea462dff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_8c.Thm_GlobalTheory_AbFGSpread_sym_of_pull
 -- name    : GlobalTheory.AbFGSpread.sym_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:19.606483+00:00
 -- url     : https://prove2.me/theorems/858cf9e4-a1fc-5593-a047-8de5028c2b2d

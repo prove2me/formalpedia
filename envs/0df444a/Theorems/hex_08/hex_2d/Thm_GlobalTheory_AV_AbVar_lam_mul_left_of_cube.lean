@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2d.Thm_GlobalTheory_AV_AbVar_lam_mul_left_of_cube
 -- name    : GlobalTheory.AV.AbVar.lam_mul_left_of_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:31.482482+00:00
 -- url     : https://prove2.me/theorems/082de6d7-99f7-5736-a050-c03f0eaaeb1c

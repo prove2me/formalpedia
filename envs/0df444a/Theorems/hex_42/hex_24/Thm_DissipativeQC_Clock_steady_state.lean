@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_24.Thm_DissipativeQC_Clock_steady_state
 -- name    : DissipativeQC.Clock.steady_state
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T02:34:42.860998+00:00
 -- url     : https://prove2.me/theorems/4224e77b-9876-489d-80a8-22f539a25a02

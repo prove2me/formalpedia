@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_fe.Thm_GlobalTheory_Discrepancy_neg_one_lt_discrep_add_ord_of_logRes
 -- name    : GlobalTheory.Discrepancy.neg_one_lt_discrep_add_ord_of_logRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:25.665565+00:00
 -- url     : https://prove2.me/theorems/4ffe442b-50a3-514d-8e36-1fce4008a965

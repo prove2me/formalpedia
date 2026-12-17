@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ba.Thm_GlobalTheory_T_flag_bundle_projection_surjective
 -- name    : GlobalTheory.T.flag_bundle_projection_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:45.18407+00:00
 -- url     : https://prove2.me/theorems/03ba795b-7a9b-52ff-b0e5-2fa1ce9b70b3

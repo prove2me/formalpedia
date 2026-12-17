@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ea.Thm_GlobalTheory_ArcNormal_lieCoord_det_bounded
 -- name    : GlobalTheory.ArcNormal.lieCoord_det_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:46:50.440989+00:00
 -- url     : https://prove2.me/theorems/13ea192e-5925-5660-91b4-f3f655ebe790

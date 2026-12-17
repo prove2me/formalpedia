@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a0.Thm_GlobalTheory_DetLine_GoodTransport_exists_transport
 -- name    : GlobalTheory.DetLine.GoodTransport.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:36:58.458487+00:00
 -- url     : https://prove2.me/theorems/a0a09b2e-0454-54a4-81da-86ee3c393935

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_df.Thm_GlobalTheory_ShFam_GalCarry_corrSt
 -- name    : GlobalTheory.ShFam.GalCarry.corrSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:47:35.374082+00:00
 -- url     : https://prove2.me/theorems/7ddf5232-aca1-5f1e-a73c-7be6928ebf07

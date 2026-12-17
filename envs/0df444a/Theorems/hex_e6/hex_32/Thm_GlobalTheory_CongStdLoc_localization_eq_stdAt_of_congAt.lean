@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_32.Thm_GlobalTheory_CongStdLoc_localization_eq_stdAt_of_congAt
 -- name    : GlobalTheory.CongStdLoc.localization_eq_stdAt_of_congAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:49:08.974604+00:00
 -- url     : https://prove2.me/theorems/e63280c9-c32c-525e-85c2-f65dbd345132

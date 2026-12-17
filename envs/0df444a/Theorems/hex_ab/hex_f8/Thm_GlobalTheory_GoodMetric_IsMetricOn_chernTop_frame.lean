@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f8.Thm_GlobalTheory_GoodMetric_IsMetricOn_chernTop_frame
 -- name    : GlobalTheory.GoodMetric.IsMetricOn.chernTop_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:06.227588+00:00
 -- url     : https://prove2.me/theorems/abf8c950-2964-555c-8608-85593ed8eb4e

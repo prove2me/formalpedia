@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_d1.Thm_GlobalTheory_T_chernTopDensity_eq_polarisedTopChern
 -- name    : GlobalTheory.T.chernTopDensity_eq_polarisedTopChern
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:43.199005+00:00
 -- url     : https://prove2.me/theorems/62d1623f-c6a1-56f7-8db8-04943a87d04a

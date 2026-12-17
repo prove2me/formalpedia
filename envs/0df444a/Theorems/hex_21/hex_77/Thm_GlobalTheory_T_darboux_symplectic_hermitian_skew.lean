@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_77.Thm_GlobalTheory_T_darboux_symplectic_hermitian_skew
 -- name    : GlobalTheory.T.darboux_symplectic_hermitian_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:21.82675+00:00
 -- url     : https://prove2.me/theorems/2177ae9a-9819-5ddb-abf2-9caff9af5ebf

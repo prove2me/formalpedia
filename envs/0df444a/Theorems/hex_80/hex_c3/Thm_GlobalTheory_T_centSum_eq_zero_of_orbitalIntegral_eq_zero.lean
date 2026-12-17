@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c3.Thm_GlobalTheory_T_centSum_eq_zero_of_orbitalIntegral_eq_zero
 -- name    : GlobalTheory.T.centSum_eq_zero_of_orbitalIntegral_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:11.919764+00:00
 -- url     : https://prove2.me/theorems/80c3eeb5-fbb8-5032-84d5-8acb42a1f666

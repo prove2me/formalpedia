@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a0.Thm_GlobalTheory_T_exists_laurentArc_degenerating_on_model_convergence
 -- name    : GlobalTheory.T.exists_laurentArc_degenerating_on_model_convergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:40:10.775238+00:00
 -- url     : https://prove2.me/theorems/c2a058dc-7d85-5788-9c2f-e39c5e298d7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e2.Thm_GlobalTheory_T_weightPart_attains_bound_unique_shortest_vector
 -- name    : GlobalTheory.T.weightPart_attains_bound_unique_shortest_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:23.35225+00:00
 -- url     : https://prove2.me/theorems/b4e204ef-d488-5728-b105-6e6aea30732b

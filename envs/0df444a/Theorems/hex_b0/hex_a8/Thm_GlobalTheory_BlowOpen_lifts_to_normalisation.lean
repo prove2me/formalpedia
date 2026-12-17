@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a8.Thm_GlobalTheory_BlowOpen_lifts_to_normalisation
 -- name    : GlobalTheory.BlowOpen.lifts_to_normalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:09:42.437843+00:00
 -- url     : https://prove2.me/theorems/b0a87f23-0581-5baa-a70f-78080c0d2996

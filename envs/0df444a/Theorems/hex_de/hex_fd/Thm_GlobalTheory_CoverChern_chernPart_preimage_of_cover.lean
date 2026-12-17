@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_fd.Thm_GlobalTheory_CoverChern_chernPart_preimage_of_cover
 -- name    : GlobalTheory.CoverChern.chernPart_preimage_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:43.02452+00:00
 -- url     : https://prove2.me/theorems/defd8ad6-1604-5863-ad7e-4249683f4229

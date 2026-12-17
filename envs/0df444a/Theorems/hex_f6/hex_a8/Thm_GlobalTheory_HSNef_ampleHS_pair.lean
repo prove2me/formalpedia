@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a8.Thm_GlobalTheory_HSNef_ampleHS_pair
 -- name    : GlobalTheory.HSNef.ampleHS_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:52.195114+00:00
 -- url     : https://prove2.me/theorems/f6a8e507-53ca-545c-ac30-1b60bb295c3c

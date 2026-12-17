@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_90.Thm_GlobalTheory_T_automorphic_invariant_split_places_const
 -- name    : GlobalTheory.T.automorphic_invariant_split_places_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:27.341884+00:00
 -- url     : https://prove2.me/theorems/fa9025a8-a010-5df3-8ad7-13dd24231627

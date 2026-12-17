@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5e.Thm_GlobalTheory_T_exists_symplecticLevel_principalSiegel_algClosed
 -- name    : GlobalTheory.T.exists_symplecticLevel_principalSiegel_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:28.807755+00:00
 -- url     : https://prove2.me/theorems/4b5e4554-5551-5280-ab4c-0f85ce7698e8

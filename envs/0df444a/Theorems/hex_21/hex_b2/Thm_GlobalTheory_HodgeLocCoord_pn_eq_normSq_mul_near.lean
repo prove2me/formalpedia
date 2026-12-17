@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b2.Thm_GlobalTheory_HodgeLocCoord_pn_eq_normSq_mul_near
 -- name    : GlobalTheory.HodgeLocCoord.pn_eq_normSq_mul_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:12.108529+00:00
 -- url     : https://prove2.me/theorems/21b2b856-6efc-5e1d-9e68-3430ee1c9459

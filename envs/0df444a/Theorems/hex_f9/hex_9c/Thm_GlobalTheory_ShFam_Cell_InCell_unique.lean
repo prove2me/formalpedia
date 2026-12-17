@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_9c.Thm_GlobalTheory_ShFam_Cell_InCell_unique
 -- name    : GlobalTheory.ShFam.Cell.InCell.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:01.026609+00:00
 -- url     : https://prove2.me/theorems/f99ceb6f-72b5-5c4c-b2ce-ea57588ab012

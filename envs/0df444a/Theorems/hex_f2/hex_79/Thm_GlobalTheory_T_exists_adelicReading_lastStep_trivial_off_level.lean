@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_79.Thm_GlobalTheory_T_exists_adelicReading_lastStep_trivial_off_level
 -- name    : GlobalTheory.T.exists_adelicReading_lastStep_trivial_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:17.827459+00:00
 -- url     : https://prove2.me/theorems/f279ed8d-1ee6-5c39-a341-546e645c6e6f

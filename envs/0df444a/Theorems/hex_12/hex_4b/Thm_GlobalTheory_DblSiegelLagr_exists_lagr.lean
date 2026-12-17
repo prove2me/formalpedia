@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4b.Thm_GlobalTheory_DblSiegelLagr_exists_lagr
 -- name    : GlobalTheory.DblSiegelLagr.exists_lagr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:12:57.200816+00:00
 -- url     : https://prove2.me/theorems/124bffb1-817a-5a33-94c6-c2dade66fea4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a3.Thm_GlobalTheory_CubeCoc_cubical_add
 -- name    : GlobalTheory.CubeCoc.cubical_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:51:05.192158+00:00
 -- url     : https://prove2.me/theorems/a2a3be24-3acc-5964-a7d6-17cdc161a5cf

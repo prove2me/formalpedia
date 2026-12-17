@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_29.Thm_P2M_GlobalTheory_Mum_Two_whisker_comm__302d30892253
 -- name    : P2M_GlobalTheory_Mum_Two_whisker_comm__302d30892253
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:28.809959+00:00
 -- url     : https://prove2.me/theorems/72290c24-8885-5b81-bbb7-bc9f1fbe8ca4

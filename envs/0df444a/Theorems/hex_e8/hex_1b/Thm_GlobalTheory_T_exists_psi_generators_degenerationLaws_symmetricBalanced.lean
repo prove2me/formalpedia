@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1b.Thm_GlobalTheory_T_exists_psi_generators_degenerationLaws_symmetricBalanced
 -- name    : GlobalTheory.T.exists_psi_generators_degenerationLaws_symmetricBalanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:36:20.060371+00:00
 -- url     : https://prove2.me/theorems/e81bd71f-16df-5d08-8fdb-8a6faf321154

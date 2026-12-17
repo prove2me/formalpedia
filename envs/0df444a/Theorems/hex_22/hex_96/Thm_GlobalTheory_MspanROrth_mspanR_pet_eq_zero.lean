@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_96.Thm_GlobalTheory_MspanROrth_mspanR_pet_eq_zero
 -- name    : GlobalTheory.MspanROrth.mspanR_pet_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:23:51.992003+00:00
 -- url     : https://prove2.me/theorems/229616b6-b162-56e3-89ea-94d8b6b2c6ec

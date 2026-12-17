@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_0b.Thm_GlobalTheory_RootHom_exists_sqrt_hom
 -- name    : GlobalTheory.RootHom.exists_sqrt_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:09:49.921837+00:00
 -- url     : https://prove2.me/theorems/590b8a31-4593-5bbd-9f62-164afe7872f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_bd.Thm_GlobalTheory_EigTransport_exists_std
 -- name    : GlobalTheory.EigTransport.exists_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:08:19.848296+00:00
 -- url     : https://prove2.me/theorems/b5bd475a-2ceb-5e7e-8a91-2d44d30adc46

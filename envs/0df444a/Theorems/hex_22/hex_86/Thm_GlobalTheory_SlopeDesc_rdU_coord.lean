@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_86.Thm_GlobalTheory_SlopeDesc_rdU_coord
 -- name    : GlobalTheory.SlopeDesc.rdU_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:40.475817+00:00
 -- url     : https://prove2.me/theorems/2286edf1-0fc6-5efe-8fa7-229baabe98fe

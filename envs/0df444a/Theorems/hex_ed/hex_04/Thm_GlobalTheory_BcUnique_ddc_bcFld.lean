@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_04.Thm_GlobalTheory_BcUnique_ddc_bcFld
 -- name    : GlobalTheory.BcUnique.ddc_bcFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:55.375724+00:00
 -- url     : https://prove2.me/theorems/ed04333c-8b43-5f87-ae76-7490bff1a8e5

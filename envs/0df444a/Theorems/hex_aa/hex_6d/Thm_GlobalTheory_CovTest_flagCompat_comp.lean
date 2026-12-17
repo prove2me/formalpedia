@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6d.Thm_GlobalTheory_CovTest_flagCompat_comp
 -- name    : GlobalTheory.CovTest.flagCompat_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:44.887539+00:00
 -- url     : https://prove2.me/theorems/aa6dc687-aedd-5f7c-8bf4-6ba376dc55e9

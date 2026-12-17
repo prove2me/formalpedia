@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_23.Thm_GlobalTheory_ThetaSquareIntegrable_exists_l2Weight
 -- name    : GlobalTheory.ThetaSquareIntegrable.exists_l2Weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:07.73656+00:00
 -- url     : https://prove2.me/theorems/5923a706-163b-506a-bdc5-10e93ed89a78

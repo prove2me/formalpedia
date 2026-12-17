@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4a.Thm_DifferentiableLines_FlagIso_exists_local
 -- name    : DifferentiableLines.FlagIso.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:17:58.249298+00:00
 -- url     : https://prove2.me/theorems/e24a6f48-5440-5d12-9325-b88061c4dde3

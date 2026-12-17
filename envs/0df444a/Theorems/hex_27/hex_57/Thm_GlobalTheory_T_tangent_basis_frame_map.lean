@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_57.Thm_GlobalTheory_T_tangent_basis_frame_map
 -- name    : GlobalTheory.T.tangent_basis_frame_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:22.156328+00:00
 -- url     : https://prove2.me/theorems/275798aa-6154-5407-9d9e-57dddbb089b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_61.Thm_GlobalTheory_T_isCombAtG_base_change
 -- name    : GlobalTheory.T.isCombAtG_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:55:35.447834+00:00
 -- url     : https://prove2.me/theorems/a76140ab-85ce-5fc8-a9d3-1e7c70a4bd7a

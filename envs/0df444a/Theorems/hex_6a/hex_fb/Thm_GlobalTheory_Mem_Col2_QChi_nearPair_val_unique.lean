@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fb.Thm_GlobalTheory_Mem_Col2_QChi_nearPair_val_unique
 -- name    : GlobalTheory.Mem.Col2.QChi.nearPair_val_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:42.165588+00:00
 -- url     : https://prove2.me/theorems/6afb4d82-f0db-511d-816a-2798a8909550

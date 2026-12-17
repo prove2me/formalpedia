@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_cd.Thm_GlobalTheory_rank_le_finrank_of_injective_mod_prime
 -- name    : GlobalTheory.rank_le_finrank_of_injective_mod_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:46.434814+00:00
 -- url     : https://prove2.me/theorems/5ccde8e5-8805-55cb-beeb-adc3325f5f91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_4e.Thm_GlobalTheory_SymReadEx_exists_symData_symRead
 -- name    : GlobalTheory.SymReadEx.exists_symData_symRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:04.831954+00:00
 -- url     : https://prove2.me/theorems/a54e0f64-1c96-5236-8ceb-46b6d4dff295

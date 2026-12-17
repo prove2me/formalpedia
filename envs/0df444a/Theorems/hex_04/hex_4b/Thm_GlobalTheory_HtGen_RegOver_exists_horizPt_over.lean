@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_4b.Thm_GlobalTheory_HtGen_RegOver_exists_horizPt_over
 -- name    : GlobalTheory.HtGen.RegOver.exists_horizPt_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:18.910481+00:00
 -- url     : https://prove2.me/theorems/044b9d39-9fd2-534d-96d0-1aeb07a7500f

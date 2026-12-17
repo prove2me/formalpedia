@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_33.Thm_GlobalTheory_T_differential_zero_of_not_tangent
 -- name    : GlobalTheory.T.differential_zero_of_not_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:38.818625+00:00
 -- url     : https://prove2.me/theorems/fa33e6db-5dcb-537e-8cc7-cc8364ea5674

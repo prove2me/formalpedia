@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_db.Thm_GlobalTheory_CovHt_BudgetPf_ell_le
 -- name    : GlobalTheory.CovHt.BudgetPf.ell_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:13.756537+00:00
 -- url     : https://prove2.me/theorems/8cdbd134-7c1f-5b90-ba70-6f7e79c3b61d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_2b.Thm_GlobalTheory_MumCore_push_linComb
 -- name    : GlobalTheory.MumCore.push_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:54:40.222179+00:00
 -- url     : https://prove2.me/theorems/a02bf4f7-bc25-565c-b518-b3fb8bac6179

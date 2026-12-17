@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d2.Thm_GlobalTheory_DivSec_isSNC_pullback
 -- name    : GlobalTheory.DivSec.isSNC_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:09.190884+00:00
 -- url     : https://prove2.me/theorems/56d2bef0-5f09-5aa4-8b2d-75f752ea09d4

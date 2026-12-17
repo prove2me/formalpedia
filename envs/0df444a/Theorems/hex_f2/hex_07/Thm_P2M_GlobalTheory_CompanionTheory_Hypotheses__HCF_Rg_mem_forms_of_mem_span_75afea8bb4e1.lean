@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_07.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCF_Rg_mem_forms_of_mem_span_75afea8bb4e1
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCF_Rg_mem_forms_of_mem_span_75afea8bb4e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:18.052218+00:00
 -- url     : https://prove2.me/theorems/f207b212-81b4-5abe-abf3-57a300b49a71

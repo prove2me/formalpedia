@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ae.Thm_GlobalTheory_Mum_isClosed_image_snd_of_subset_fibre_closedPoint
 -- name    : GlobalTheory.Mum.isClosed_image_snd_of_subset_fibre_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:15:47.30699+00:00
 -- url     : https://prove2.me/theorems/2fae581e-eaf5-5b50-a49d-a2970feeced5

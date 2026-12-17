@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_61.Thm_GlobalTheory_ShFam_BaseRefine_main
 -- name    : GlobalTheory.ShFam.BaseRefine.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:46.39349+00:00
 -- url     : https://prove2.me/theorems/2c61b88a-a0c4-5700-abd2-69893fbc3df4

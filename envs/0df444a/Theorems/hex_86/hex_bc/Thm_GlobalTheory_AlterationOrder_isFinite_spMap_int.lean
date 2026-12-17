@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_bc.Thm_GlobalTheory_AlterationOrder_isFinite_spMap_int
 -- name    : GlobalTheory.AlterationOrder.isFinite_spMap_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:57.947418+00:00
 -- url     : https://prove2.me/theorems/86bc03ab-8d4e-55e3-aa7f-712d87037890

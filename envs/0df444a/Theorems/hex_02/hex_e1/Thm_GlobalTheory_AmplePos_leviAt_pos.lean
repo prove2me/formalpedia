@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e1.Thm_GlobalTheory_AmplePos_leviAt_pos
 -- name    : GlobalTheory.AmplePos.leviAt_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:49:33.77905+00:00
 -- url     : https://prove2.me/theorems/02e1b128-35b3-5ac5-ab8b-d63353285b37

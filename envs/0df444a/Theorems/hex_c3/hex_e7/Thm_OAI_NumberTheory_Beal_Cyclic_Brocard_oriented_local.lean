@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e7.Thm_OAI_NumberTheory_Beal_Cyclic_Brocard_oriented_local
 -- name    : OAI.NumberTheory.Beal.Cyclic.Brocard.oriented_local
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:17.137491+00:00
 -- url     : https://prove2.me/theorems/c3e75461-d3a2-5be4-a76b-d4765ef91656
@@ -17,7 +17,7 @@
 --
 --   This is the local hypothesis of the global cyclic height inequality for the single pair $(y+x,\,y-x)$, at every prime simultaneously.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/HeightBridge.lean#L36-L70
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 2 (proof of Lemma 3). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/HeightBridge.lean#L36-L70
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

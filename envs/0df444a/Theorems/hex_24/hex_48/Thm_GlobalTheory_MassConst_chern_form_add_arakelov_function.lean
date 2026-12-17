@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_48.Thm_GlobalTheory_MassConst_chern_form_add_arakelov_function
 -- name    : GlobalTheory.MassConst.chern_form_add_arakelov_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:57:49.288146+00:00
 -- url     : https://prove2.me/theorems/2448496c-b61c-5694-bf7f-f08037ceffea

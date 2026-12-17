@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_31.Thm_GlobalTheory_MeanOne_one_term_at
 -- name    : GlobalTheory.MeanOne.one_term_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:53.536479+00:00
 -- url     : https://prove2.me/theorems/0031927a-f9c8-52d6-8e8e-a7a9ada68091

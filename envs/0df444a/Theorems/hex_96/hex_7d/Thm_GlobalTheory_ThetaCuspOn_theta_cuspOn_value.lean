@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7d.Thm_GlobalTheory_ThetaCuspOn_theta_cuspOn_value
 -- name    : GlobalTheory.ThetaCuspOn.theta_cuspOn_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:02.817919+00:00
 -- url     : https://prove2.me/theorems/967d882e-a3a4-5b7b-bedd-7cac954d41c6

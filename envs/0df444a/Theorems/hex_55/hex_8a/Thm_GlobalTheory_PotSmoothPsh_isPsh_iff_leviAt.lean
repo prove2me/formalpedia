@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_8a.Thm_GlobalTheory_PotSmoothPsh_isPsh_iff_leviAt
 -- name    : GlobalTheory.PotSmoothPsh.isPsh_iff_leviAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:01.9465+00:00
 -- url     : https://prove2.me/theorems/558a22f1-9204-5b42-924d-0a056ca34b2e

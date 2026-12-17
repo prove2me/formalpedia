@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_08.Thm_GlobalTheory_T_exists_finset_generator_descends_subring
 -- name    : GlobalTheory.T.exists_finset_generator_descends_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:13:06.289937+00:00
 -- url     : https://prove2.me/theorems/dd081a9f-61d4-53b8-b193-5cbbe61e4b95

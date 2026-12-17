@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c1.Thm_GlobalTheory_FlagEmb_flagAt_unique
 -- name    : GlobalTheory.FlagEmb.flagAt_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:07.958633+00:00
 -- url     : https://prove2.me/theorems/f6c16af6-3e66-56d2-84a2-c8734dbf32e2

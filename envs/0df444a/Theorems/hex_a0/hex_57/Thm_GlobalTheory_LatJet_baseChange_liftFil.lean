@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_57.Thm_GlobalTheory_LatJet_baseChange_liftFil
 -- name    : GlobalTheory.LatJet.baseChange_liftFil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:46:03.186483+00:00
 -- url     : https://prove2.me/theorems/a057db46-fd2e-556a-b655-0845c2b982dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_62.Thm_GlobalTheory_T_unramified_points_deep_level
 -- name    : GlobalTheory.T.unramified_points_deep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:07:26.728988+00:00
 -- url     : https://prove2.me/theorems/3662057d-951f-5685-887f-3e98ce17d6dc

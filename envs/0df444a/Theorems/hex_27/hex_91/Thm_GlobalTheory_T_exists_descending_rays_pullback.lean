@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_91.Thm_GlobalTheory_T_exists_descending_rays_pullback
 -- name    : GlobalTheory.T.exists_descending_rays_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:38.812571+00:00
 -- url     : https://prove2.me/theorems/279113a9-729f-56a7-8771-aea2f966e2bd

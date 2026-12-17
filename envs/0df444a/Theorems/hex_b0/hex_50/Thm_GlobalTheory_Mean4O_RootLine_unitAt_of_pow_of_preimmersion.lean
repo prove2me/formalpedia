@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_50.Thm_GlobalTheory_Mean4O_RootLine_unitAt_of_pow_of_preimmersion
 -- name    : GlobalTheory.Mean4O.RootLine.unitAt_of_pow_of_preimmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:19.828029+00:00
 -- url     : https://prove2.me/theorems/b0503240-2fa6-5af8-aa1f-f5b8a5f482c5

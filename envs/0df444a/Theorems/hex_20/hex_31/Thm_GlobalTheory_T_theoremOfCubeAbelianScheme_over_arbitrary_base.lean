@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_31.Thm_GlobalTheory_T_theoremOfCubeAbelianScheme_over_arbitrary_base
 -- name    : GlobalTheory.T.theoremOfCubeAbelianScheme_over_arbitrary_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:05.268278+00:00
 -- url     : https://prove2.me/theorems/203131a9-7927-5a35-be58-bbf9570eb66d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_26.Thm_GlobalTheory_FlagEmb_preimage_iUnion_eq_range_cells
 -- name    : GlobalTheory.FlagEmb.preimage_iUnion_eq_range_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:51:35.509119+00:00
 -- url     : https://prove2.me/theorems/7c26da46-4068-54d6-8585-9ef83fdbbe70

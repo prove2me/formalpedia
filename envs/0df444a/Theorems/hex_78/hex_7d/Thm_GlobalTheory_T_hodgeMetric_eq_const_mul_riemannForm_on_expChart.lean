@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7d.Thm_GlobalTheory_T_hodgeMetric_eq_const_mul_riemannForm_on_expChart
 -- name    : GlobalTheory.T.hodgeMetric_eq_const_mul_riemannForm_on_expChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:50.006265+00:00
 -- url     : https://prove2.me/theorems/787d6eab-2aa4-5d60-933b-7c02273447c3

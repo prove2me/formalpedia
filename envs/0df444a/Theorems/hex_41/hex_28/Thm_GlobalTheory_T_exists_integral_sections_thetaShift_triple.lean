@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_28.Thm_GlobalTheory_T_exists_integral_sections_thetaShift_triple
 -- name    : GlobalTheory.T.exists_integral_sections_thetaShift_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:18.232564+00:00
 -- url     : https://prove2.me/theorems/41288f74-a345-5e9d-8094-115cec9293cf

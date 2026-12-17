@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_92.Thm_GlobalTheory_T_indefinite_scale_theta_bound_right
 -- name    : GlobalTheory.T.indefinite_scale_theta_bound_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:31.916634+00:00
 -- url     : https://prove2.me/theorems/6292e5cf-6cc6-5218-b32a-784830e84ccb

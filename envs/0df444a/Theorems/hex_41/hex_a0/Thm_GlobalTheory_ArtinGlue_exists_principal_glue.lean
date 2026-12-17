@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a0.Thm_GlobalTheory_ArtinGlue_exists_principal_glue
 -- name    : GlobalTheory.ArtinGlue.exists_principal_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:23.599492+00:00
 -- url     : https://prove2.me/theorems/41a02dcf-38af-54eb-b3ce-800a199569da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_80.Thm_GlobalTheory_HxUniq_raynaud_coeff_eq_zero
 -- name    : GlobalTheory.HxUniq.raynaud_coeff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:16.422593+00:00
 -- url     : https://prove2.me/theorems/1a80f133-7110-51f0-add7-66b93536bceb

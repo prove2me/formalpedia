@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e2.Thm_GlobalTheory_T_standardElement_splitPlace_label
 -- name    : GlobalTheory.T.standardElement_splitPlace_label
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:48.118821+00:00
 -- url     : https://prove2.me/theorems/bee2a141-b14c-5e02-ac58-34f345800177

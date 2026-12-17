@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_30.Thm_P2M_GlobalTheory_Mum_RatioDesc_scal_one__89ac9867eb96
 -- name    : P2M_GlobalTheory_Mum_RatioDesc_scal_one__89ac9867eb96
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:16.293294+00:00
 -- url     : https://prove2.me/theorems/2d307903-7fe1-56e0-967d-115d9c43b1d1

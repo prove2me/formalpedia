@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_46.Thm_GlobalTheory_BranchMapB_exists_map
 -- name    : GlobalTheory.BranchMapB.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:48:04.587553+00:00
 -- url     : https://prove2.me/theorems/11462d27-766f-500b-9dff-cfd3861372d8

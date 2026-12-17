@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_28.Thm_GlobalTheory_T_isReduction_closedSubscheme_iff_ideal_eq
 -- name    : GlobalTheory.T.isReduction_closedSubscheme_iff_ideal_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:43.192798+00:00
 -- url     : https://prove2.me/theorems/e4283f4d-577d-5972-afd9-1b09db46a3f1

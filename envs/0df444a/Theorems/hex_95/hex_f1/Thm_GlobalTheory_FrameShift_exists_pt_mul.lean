@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f1.Thm_GlobalTheory_FrameShift_exists_pt_mul
 -- name    : GlobalTheory.FrameShift.exists_pt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:21.635123+00:00
 -- url     : https://prove2.me/theorems/95f1ca03-dfa8-5843-9272-9ddbd708c0ee

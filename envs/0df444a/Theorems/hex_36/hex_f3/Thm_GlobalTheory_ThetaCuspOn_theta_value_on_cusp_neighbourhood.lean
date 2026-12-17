@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f3.Thm_GlobalTheory_ThetaCuspOn_theta_value_on_cusp_neighbourhood
 -- name    : GlobalTheory.ThetaCuspOn.theta_value_on_cusp_neighbourhood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:51:27.449586+00:00
 -- url     : https://prove2.me/theorems/36f3b54c-6995-50ff-af33-b7dde7c436f1

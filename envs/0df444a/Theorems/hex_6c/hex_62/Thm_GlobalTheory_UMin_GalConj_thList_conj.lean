@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_62.Thm_GlobalTheory_UMin_GalConj_thList_conj
 -- name    : GlobalTheory.UMin.GalConj.thList_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:54:11.438494+00:00
 -- url     : https://prove2.me/theorems/6c6296ee-fd99-5eb1-9fbe-d7107601afaf

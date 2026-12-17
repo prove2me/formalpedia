@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e7.Thm_GlobalTheory_T_lattice_data_tate_span
 -- name    : GlobalTheory.T.lattice_data_tate_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:01.261117+00:00
 -- url     : https://prove2.me/theorems/dde7678c-e6dd-53fe-81d6-b23238796959

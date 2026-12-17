@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_fe.Thm_P2M_GlobalTheory_VertOrd_ord_inv__a07e9587b61a
 -- name    : P2M_GlobalTheory_VertOrd_ord_inv__a07e9587b61a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:27.274501+00:00
 -- url     : https://prove2.me/theorems/fdfeebb5-eb24-5500-bd58-9bfd265fad42

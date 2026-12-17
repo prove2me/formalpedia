@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_4e.Thm_GlobalTheory_IndexIdeal_exists_isFrame_complex
 -- name    : GlobalTheory.IndexIdeal.exists_isFrame_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:44.982204+00:00
 -- url     : https://prove2.me/theorems/1f4e18d1-b1e6-57b8-bb9b-90a8d600f8a6

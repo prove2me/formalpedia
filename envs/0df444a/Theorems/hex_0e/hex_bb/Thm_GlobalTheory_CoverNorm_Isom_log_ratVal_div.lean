@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_bb.Thm_GlobalTheory_CoverNorm_Isom_log_ratVal_div
 -- name    : GlobalTheory.CoverNorm.Isom.log_ratVal_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:07.912737+00:00
 -- url     : https://prove2.me/theorems/0ebbd4cf-9729-51c6-b965-37dfa383c7a4

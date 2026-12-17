@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_e1.Thm_GlobalTheory_RigCube_exists_gen_theta_generic
 -- name    : GlobalTheory.RigCube.exists_gen_theta_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:35.547869+00:00
 -- url     : https://prove2.me/theorems/bde126e0-257b-5293-b84c-2e5760e3942d

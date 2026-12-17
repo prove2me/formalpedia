@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b6.Thm_GlobalTheory_T_true_geometry_psi_value
 -- name    : GlobalTheory.T.true_geometry_psi_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:43.595978+00:00
 -- url     : https://prove2.me/theorems/50b62f8a-e081-503c-80a0-b3d48117aca8

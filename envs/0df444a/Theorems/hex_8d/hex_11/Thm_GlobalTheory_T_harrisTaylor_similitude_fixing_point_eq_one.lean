@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_11.Thm_GlobalTheory_T_harrisTaylor_similitude_fixing_point_eq_one
 -- name    : GlobalTheory.T.harrisTaylor_similitude_fixing_point_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:14.576333+00:00
 -- url     : https://prove2.me/theorems/8d1153c2-d118-5792-b407-335f62fef04f

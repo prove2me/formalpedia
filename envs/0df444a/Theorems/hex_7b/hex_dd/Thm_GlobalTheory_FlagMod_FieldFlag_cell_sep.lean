@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_dd.Thm_GlobalTheory_FlagMod_FieldFlag_cell_sep
 -- name    : GlobalTheory.FlagMod.FieldFlag.cell_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:52.086525+00:00
 -- url     : https://prove2.me/theorems/7bdd4dc9-6799-5762-ada8-3c28450d27da

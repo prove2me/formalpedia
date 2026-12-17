@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_17.Thm_GlobalTheory_DetHodgeExt_lnRatio_sum
 -- name    : GlobalTheory.DetHodgeExt.lnRatio_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:23:05.136487+00:00
 -- url     : https://prove2.me/theorems/ca17d946-a1cd-59c4-b73a-45534f23f446

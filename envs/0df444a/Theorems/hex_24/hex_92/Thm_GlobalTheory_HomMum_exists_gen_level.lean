@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_92.Thm_GlobalTheory_HomMum_exists_gen_level
 -- name    : GlobalTheory.HomMum.exists_gen_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:30.101304+00:00
 -- url     : https://prove2.me/theorems/24927f4f-5a26-58b4-affd-350c7bb51ab0

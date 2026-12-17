@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_82.Thm_GlobalTheory_T_kernelEntries_hyp_of_columnSideProperties
 -- name    : GlobalTheory.T.kernelEntries_hyp_of_columnSideProperties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:50.837857+00:00
 -- url     : https://prove2.me/theorems/8e822190-1400-5784-8fe3-a930cecae05e

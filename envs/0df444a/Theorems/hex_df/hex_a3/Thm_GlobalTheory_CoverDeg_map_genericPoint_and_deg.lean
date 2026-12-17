@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a3.Thm_GlobalTheory_CoverDeg_map_genericPoint_and_deg
 -- name    : GlobalTheory.CoverDeg.map_genericPoint_and_deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:12:21.034765+00:00
 -- url     : https://prove2.me/theorems/dfa37831-56d3-5402-addd-c138e769042c

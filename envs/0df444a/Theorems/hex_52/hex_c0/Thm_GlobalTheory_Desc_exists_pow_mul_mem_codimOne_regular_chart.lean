@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c0.Thm_GlobalTheory_Desc_exists_pow_mul_mem_codimOne_regular_chart
 -- name    : GlobalTheory.Desc.exists_pow_mul_mem_codimOne_regular_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:05:09.034044+00:00
 -- url     : https://prove2.me/theorems/52c0d845-ca29-5526-bce3-c7f3c96a06b2

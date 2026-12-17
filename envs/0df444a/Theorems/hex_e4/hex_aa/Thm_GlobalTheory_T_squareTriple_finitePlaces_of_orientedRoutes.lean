@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_aa.Thm_GlobalTheory_T_squareTriple_finitePlaces_of_orientedRoutes
 -- name    : GlobalTheory.T.squareTriple_finitePlaces_of_orientedRoutes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:04.483413+00:00
 -- url     : https://prove2.me/theorems/e4aa55a2-7b3f-5ff2-8493-c95a0055bc5d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_47.Thm_GlobalTheory_LieRigid_dlg_sub
 -- name    : GlobalTheory.LieRigid.dlg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:54.48452+00:00
 -- url     : https://prove2.me/theorems/35475e23-a3c3-5b5f-abd1-e89190630a85

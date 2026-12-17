@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e9.Thm_GlobalTheory_RRTorsion_Holds_succ
 -- name    : GlobalTheory.RRTorsion.Holds.succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:46:39.598486+00:00
 -- url     : https://prove2.me/theorems/abe988a6-f047-5dc4-ad0b-6cbaa7bd6314

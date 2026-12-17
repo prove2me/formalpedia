@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_86.Thm_GlobalTheory_Mum_exists_uCover
 -- name    : GlobalTheory.Mum.exists_uCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:14.851037+00:00
 -- url     : https://prove2.me/theorems/98862f99-bec5-55eb-8ff2-cd2111b50bb6

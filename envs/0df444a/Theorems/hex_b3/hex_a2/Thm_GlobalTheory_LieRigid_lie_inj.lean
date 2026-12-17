@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a2.Thm_GlobalTheory_LieRigid_lie_inj
 -- name    : GlobalTheory.LieRigid.lie_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:33.489819+00:00
 -- url     : https://prove2.me/theorems/b3a260f0-f481-5abe-beb0-259fcf45b4fd

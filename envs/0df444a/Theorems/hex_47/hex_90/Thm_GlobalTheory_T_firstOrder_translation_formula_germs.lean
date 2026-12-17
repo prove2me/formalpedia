@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_90.Thm_GlobalTheory_T_firstOrder_translation_formula_germs
 -- name    : GlobalTheory.T.firstOrder_translation_formula_germs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:05.065273+00:00
 -- url     : https://prove2.me/theorems/479069d2-73c0-595b-9444-e82149f01404

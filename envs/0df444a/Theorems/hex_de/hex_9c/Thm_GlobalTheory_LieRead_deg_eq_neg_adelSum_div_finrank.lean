@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9c.Thm_GlobalTheory_LieRead_deg_eq_neg_adelSum_div_finrank
 -- name    : GlobalTheory.LieRead.deg_eq_neg_adelSum_div_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:57.706686+00:00
 -- url     : https://prove2.me/theorems/de9caa1e-c8dd-5fd9-9be1-bcb1a97ddbb4

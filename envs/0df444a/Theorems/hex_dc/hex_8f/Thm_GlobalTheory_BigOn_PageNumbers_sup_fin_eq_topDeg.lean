@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8f.Thm_GlobalTheory_BigOn_PageNumbers_sup_fin_eq_topDeg
 -- name    : GlobalTheory.BigOn.PageNumbers.sup_fin_eq_topDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:46.729313+00:00
 -- url     : https://prove2.me/theorems/dc8f2a18-9db9-5681-ac3f-b65fc98c39cf

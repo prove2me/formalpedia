@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_51.Thm_GlobalTheory_MetSmooth_metsmooth
 -- name    : GlobalTheory.MetSmooth.metsmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:49:04.215573+00:00
 -- url     : https://prove2.me/theorems/7a510574-d0f1-5888-86d8-452af4e2004a

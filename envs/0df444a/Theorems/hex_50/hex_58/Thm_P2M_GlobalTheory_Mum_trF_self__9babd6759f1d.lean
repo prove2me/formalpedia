@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_58.Thm_P2M_GlobalTheory_Mum_trF_self__9babd6759f1d
 -- name    : P2M_GlobalTheory_Mum_trF_self__9babd6759f1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:02.306485+00:00
 -- url     : https://prove2.me/theorems/5058f538-8510-56fb-9222-befd6617fb11

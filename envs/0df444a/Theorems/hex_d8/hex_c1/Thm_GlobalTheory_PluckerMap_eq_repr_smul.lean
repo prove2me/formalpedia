@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c1.Thm_GlobalTheory_PluckerMap_eq_repr_smul
 -- name    : GlobalTheory.PluckerMap.eq_repr_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:11.987088+00:00
 -- url     : https://prove2.me/theorems/d8c14b15-bedc-5c6e-989a-ae270d73468d

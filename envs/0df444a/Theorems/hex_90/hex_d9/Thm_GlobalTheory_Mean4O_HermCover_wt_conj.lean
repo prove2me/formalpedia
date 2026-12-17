@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d9.Thm_GlobalTheory_Mean4O_HermCover_wt_conj
 -- name    : GlobalTheory.Mean4O.HermCover.wt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:43.834638+00:00
 -- url     : https://prove2.me/theorems/90d9ef21-5df0-5c33-a5c2-28a0825196e9

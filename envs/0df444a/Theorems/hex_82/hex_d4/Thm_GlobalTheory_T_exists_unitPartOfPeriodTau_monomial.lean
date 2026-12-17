@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d4.Thm_GlobalTheory_T_exists_unitPartOfPeriodTau_monomial
 -- name    : GlobalTheory.T.exists_unitPartOfPeriodTau_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:53.621626+00:00
 -- url     : https://prove2.me/theorems/82d41648-a3f5-5ced-a797-c2beb145d3a3

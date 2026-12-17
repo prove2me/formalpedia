@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fa.Thm_GlobalTheory_InterpClose_chg_sub
 -- name    : GlobalTheory.InterpClose.chg_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:56:42.538791+00:00
 -- url     : https://prove2.me/theorems/72fa130d-2a84-5457-afb5-a3c34379c33d

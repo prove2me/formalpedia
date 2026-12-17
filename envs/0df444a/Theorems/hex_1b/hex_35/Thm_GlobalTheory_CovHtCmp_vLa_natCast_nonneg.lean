@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_35.Thm_GlobalTheory_CovHtCmp_vLa_natCast_nonneg
 -- name    : GlobalTheory.CovHtCmp.vLa_natCast_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:55.916811+00:00
 -- url     : https://prove2.me/theorems/1b35f638-1b49-5bc3-adfc-ea04c4b69dd3

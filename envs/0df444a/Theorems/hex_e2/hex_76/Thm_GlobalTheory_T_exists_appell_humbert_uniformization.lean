@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_76.Thm_GlobalTheory_T_exists_appell_humbert_uniformization
 -- name    : GlobalTheory.T.exists_appell_humbert_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:15.434123+00:00
 -- url     : https://prove2.me/theorems/e2761ffa-e35f-595c-9183-63175ab92fc4

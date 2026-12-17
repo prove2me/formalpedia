@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_d1.Thm_GlobalTheory_PlugPt_sideW_ties
 -- name    : GlobalTheory.PlugPt.sideW_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:48:01.678503+00:00
 -- url     : https://prove2.me/theorems/b6d142a8-eb22-5cfe-822a-4c51b02963bc

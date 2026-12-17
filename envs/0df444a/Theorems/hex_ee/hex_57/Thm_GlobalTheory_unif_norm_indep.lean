@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_57.Thm_GlobalTheory_unif_norm_indep
 -- name    : GlobalTheory.unif_norm_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:48:37.421809+00:00
 -- url     : https://prove2.me/theorems/ee57dbb7-cdb3-5a58-bcc7-e32036c12375

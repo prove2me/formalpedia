@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7e.Thm_GlobalTheory_T_norms_tensor_product
 -- name    : GlobalTheory.T.norms_tensor_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:41:50.074479+00:00
 -- url     : https://prove2.me/theorems/c57eb323-6f65-5f91-942d-e08da0690311

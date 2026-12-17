@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_32.Thm_GlobalTheory_ModelWtGap_colRot_bijective
 -- name    : GlobalTheory.ModelWtGap.colRot_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:02.522525+00:00
 -- url     : https://prove2.me/theorems/6f323d76-5e48-5530-8818-510755bfb322

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d0.Thm_GlobalTheory_LevelAfterExt_exists_siegPre_divPoints
 -- name    : GlobalTheory.LevelAfterExt.exists_siegPre_divPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:20:32.576264+00:00
 -- url     : https://prove2.me/theorems/70d0ac14-43a1-515d-8d7f-736276e38c84

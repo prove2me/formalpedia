@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_08.Thm_GlobalTheory_T_correspondence_statement
 -- name    : GlobalTheory.T.correspondence_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:57.804952+00:00
 -- url     : https://prove2.me/theorems/c508f7c3-2834-56c4-a3a8-41f5eaed0486

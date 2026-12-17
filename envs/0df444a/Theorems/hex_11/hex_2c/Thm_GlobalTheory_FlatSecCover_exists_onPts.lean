@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2c.Thm_GlobalTheory_FlatSecCover_exists_onPts
 -- name    : GlobalTheory.FlatSecCover.exists_onPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:07:46.816156+00:00
 -- url     : https://prove2.me/theorems/112c2fc5-3e0a-5be4-b76b-525e839c60ae

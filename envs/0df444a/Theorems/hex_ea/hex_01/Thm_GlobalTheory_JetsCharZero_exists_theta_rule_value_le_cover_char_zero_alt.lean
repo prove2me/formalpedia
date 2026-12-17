@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_01.Thm_GlobalTheory_JetsCharZero_exists_theta_rule_value_le_cover_char_zero_alt
 -- name    : GlobalTheory.JetsCharZero.exists_theta_rule_value_le_cover_char_zero_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:15:30.175733+00:00
 -- url     : https://prove2.me/theorems/ea013e32-88a3-55cc-9d6d-ec5d5c8a92e0

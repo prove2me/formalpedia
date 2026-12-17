@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d9.Thm_GlobalTheory_CompanionTheory_RSecPf_rsec_law
 -- name    : GlobalTheory.CompanionTheory.RSecPf.rsec_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:28:52.378705+00:00
 -- url     : https://prove2.me/theorems/68d9e40b-2bf5-5d7b-840a-e8e75aa61646

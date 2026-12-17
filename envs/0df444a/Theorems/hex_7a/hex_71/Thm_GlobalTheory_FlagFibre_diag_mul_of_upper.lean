@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_71.Thm_GlobalTheory_FlagFibre_diag_mul_of_upper
 -- name    : GlobalTheory.FlagFibre.diag_mul_of_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:28.24708+00:00
 -- url     : https://prove2.me/theorems/7a71e566-c978-535c-989d-47a8d3d4f9f5

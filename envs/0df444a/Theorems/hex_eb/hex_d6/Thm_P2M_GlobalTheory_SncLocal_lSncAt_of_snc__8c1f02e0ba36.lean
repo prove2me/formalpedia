@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d6.Thm_P2M_GlobalTheory_SncLocal_lSncAt_of_snc__8c1f02e0ba36
 -- name    : P2M_GlobalTheory_SncLocal_lSncAt_of_snc__8c1f02e0ba36
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:37.388488+00:00
 -- url     : https://prove2.me/theorems/ebd60896-38ce-5117-b9d5-431013c03346

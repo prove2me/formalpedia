@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c9.Thm_GlobalTheory_T_jet_family_pullback_second
 -- name    : GlobalTheory.T.jet_family_pullback_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:19:30.264087+00:00
 -- url     : https://prove2.me/theorems/e9c9f179-3daa-5609-932e-df933d6be95f

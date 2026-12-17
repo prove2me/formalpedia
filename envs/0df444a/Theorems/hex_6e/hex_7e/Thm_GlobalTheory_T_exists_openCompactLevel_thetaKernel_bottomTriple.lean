@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7e.Thm_GlobalTheory_T_exists_openCompactLevel_thetaKernel_bottomTriple
 -- name    : GlobalTheory.T.exists_openCompactLevel_thetaKernel_bottomTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:05.562041+00:00
 -- url     : https://prove2.me/theorems/6e7e670b-d09b-5786-8459-89b1894712d2

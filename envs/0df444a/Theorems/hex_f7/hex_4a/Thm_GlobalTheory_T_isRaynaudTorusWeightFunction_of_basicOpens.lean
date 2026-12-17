@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4a.Thm_GlobalTheory_T_isRaynaudTorusWeightFunction_of_basicOpens
 -- name    : GlobalTheory.T.isRaynaudTorusWeightFunction_of_basicOpens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:44.877668+00:00
 -- url     : https://prove2.me/theorems/f74a7c6a-ec00-5236-b675-26efa0592645

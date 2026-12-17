@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_26.Thm_GlobalTheory_T_blowup_boundary_divisor_cartier
 -- name    : GlobalTheory.T.blowup_boundary_divisor_cartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:20.61656+00:00
 -- url     : https://prove2.me/theorems/14265ecd-c39e-5664-8ed0-e6027dbf79cf

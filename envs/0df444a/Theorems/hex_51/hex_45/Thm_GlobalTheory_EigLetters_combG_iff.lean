@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_45.Thm_GlobalTheory_EigLetters_combG_iff
 -- name    : GlobalTheory.EigLetters.combG_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:17.543546+00:00
 -- url     : https://prove2.me/theorems/514547ea-0209-5442-b4aa-1f96bd830626

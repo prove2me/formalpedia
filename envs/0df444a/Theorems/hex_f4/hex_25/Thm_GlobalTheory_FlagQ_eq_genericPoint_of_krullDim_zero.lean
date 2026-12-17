@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_25.Thm_GlobalTheory_FlagQ_eq_genericPoint_of_krullDim_zero
 -- name    : GlobalTheory.FlagQ.eq_genericPoint_of_krullDim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:10.417209+00:00
 -- url     : https://prove2.me/theorems/f425a9e1-d88c-5877-9f81-e7db6d9dd62b

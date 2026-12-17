@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_55.Thm_GlobalTheory_FrameMove_frames_mul
 -- name    : GlobalTheory.FrameMove.frames_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:14:01.635721+00:00
 -- url     : https://prove2.me/theorems/e5555e19-926d-5b3f-8c1d-df36d56acafc

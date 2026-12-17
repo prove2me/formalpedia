@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_22.Thm_GlobalTheory_CovHt_DividedNum_zBase_pow_le_lenT
 -- name    : GlobalTheory.CovHt.DividedNum.zBase_pow_le_lenT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:44.544488+00:00
 -- url     : https://prove2.me/theorems/1e22e6f3-42eb-5886-ab2f-b111be85c4c8

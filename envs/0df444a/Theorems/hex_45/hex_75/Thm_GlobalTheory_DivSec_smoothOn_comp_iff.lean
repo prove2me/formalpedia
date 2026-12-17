@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_75.Thm_GlobalTheory_DivSec_smoothOn_comp_iff
 -- name    : GlobalTheory.DivSec.smoothOn_comp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:12:09.754925+00:00
 -- url     : https://prove2.me/theorems/4575ebd6-2634-5374-babe-cf30d096a9f6

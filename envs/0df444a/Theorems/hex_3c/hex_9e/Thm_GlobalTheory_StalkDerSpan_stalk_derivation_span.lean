@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9e.Thm_GlobalTheory_StalkDerSpan_stalk_derivation_span
 -- name    : GlobalTheory.StalkDerSpan.stalk_derivation_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:10.544487+00:00
 -- url     : https://prove2.me/theorems/3c9e7c6e-b61a-5572-a744-51cfac3c73bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_ca.Thm_GlobalTheory_Mem_Col2_QChi_nearSet_closed
 -- name    : GlobalTheory.Mem.Col2.QChi.nearSet_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:23.150374+00:00
 -- url     : https://prove2.me/theorems/dacaade9-d497-5ef1-9fde-1e1dd2c082ed

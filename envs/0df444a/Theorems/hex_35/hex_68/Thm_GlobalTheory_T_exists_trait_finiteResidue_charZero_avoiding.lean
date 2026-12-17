@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_68.Thm_GlobalTheory_T_exists_trait_finiteResidue_charZero_avoiding
 -- name    : GlobalTheory.T.exists_trait_finiteResidue_charZero_avoiding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:00.323482+00:00
 -- url     : https://prove2.me/theorems/3568edaa-37ef-5070-a3d4-cfb39978687a

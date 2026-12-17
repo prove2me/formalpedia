@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_dd.Thm_GlobalTheory_CurvInterp_norm_deriv_le_of_punctured
 -- name    : GlobalTheory.CurvInterp.norm_deriv_le_of_punctured
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:05.89441+00:00
 -- url     : https://prove2.me/theorems/eaddc7c0-98b9-545d-b3ed-2116134d29d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c3.Thm_GlobalTheory_T_restriction_statement_holds
 -- name    : GlobalTheory.T.restriction_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:33.240477+00:00
 -- url     : https://prove2.me/theorems/8cc328fb-945b-5f25-9e2c-f322573dfe33

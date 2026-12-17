@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_15.Thm_GlobalTheory_Mem_Col2_AdT_NearCong_main
 -- name    : GlobalTheory.Mem.Col2.AdT.NearCong.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:59:57.610481+00:00
 -- url     : https://prove2.me/theorems/b8155861-8217-50e8-ab89-44e8e4c9d7b6

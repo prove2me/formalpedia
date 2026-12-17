@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2e.Thm_GlobalTheory_CompanionTheory_RSecPf_rSec_of_htExist
 -- name    : GlobalTheory.CompanionTheory.RSecPf.rSec_of_htExist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-11T06:22:59.431211+00:00
 -- url     : https://prove2.me/theorems/e42ece45-de4c-59f2-916e-157746ad8d78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_e0.Thm_P2M_GlobalTheory_Mum_DescKP_embL_snd__e09c46534bed
 -- name    : P2M_GlobalTheory_Mum_DescKP_embL_snd__e09c46534bed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:20:59.037989+00:00
 -- url     : https://prove2.me/theorems/e9e0a569-d73f-5d9c-9493-a613a38c92cb

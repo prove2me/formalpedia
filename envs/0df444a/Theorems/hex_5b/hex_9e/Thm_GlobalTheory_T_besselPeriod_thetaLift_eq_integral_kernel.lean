@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9e.Thm_GlobalTheory_T_besselPeriod_thetaLift_eq_integral_kernel
 -- name    : GlobalTheory.T.besselPeriod_thetaLift_eq_integral_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:32.9867+00:00
 -- url     : https://prove2.me/theorems/5b9e385b-5aef-5339-a523-fae11ce162f3

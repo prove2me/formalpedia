@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_80.Thm_GlobalTheory_UMin_PrimTrait_thG_unique
 -- name    : GlobalTheory.UMin.PrimTrait.thG_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:36.401863+00:00
 -- url     : https://prove2.me/theorems/96802481-9def-5d73-b43c-91cda1242a28

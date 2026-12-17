@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ef.Thm_GlobalTheory_MixDens_chernPart_eq
 -- name    : GlobalTheory.MixDens.chernPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:08.824351+00:00
 -- url     : https://prove2.me/theorems/50ef98b0-b11d-5e0f-ad6a-d93bc6ce2472

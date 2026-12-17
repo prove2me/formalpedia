@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_96.Thm_GlobalTheory_Mean4O_Cover_RegOverP_isUnit_natCast_stalk_iff
 -- name    : GlobalTheory.Mean4O.Cover.RegOverP.isUnit_natCast_stalk_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:31.477287+00:00
 -- url     : https://prove2.me/theorems/30964d0a-de59-5a06-8ad1-b6f2914742b4

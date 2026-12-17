@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_11.Thm_GlobalTheory_Mum_eq_of_specializes_of_fst_eq_of_snd_eq
 -- name    : GlobalTheory.Mum.eq_of_specializes_of_fst_eq_of_snd_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:52:51.50548+00:00
 -- url     : https://prove2.me/theorems/f811a89a-6799-5e6d-9e55-6fccddfa0bec

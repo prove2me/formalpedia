@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_c0.Thm_GlobalTheory_TopVal_Inj_eq_zero_of_isRes_pkAt_eq_zero
 -- name    : GlobalTheory.TopVal.Inj.eq_zero_of_isRes_pkAt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:35.826677+00:00
 -- url     : https://prove2.me/theorems/4dc0e47a-368d-55bb-af65-572f779c2f96

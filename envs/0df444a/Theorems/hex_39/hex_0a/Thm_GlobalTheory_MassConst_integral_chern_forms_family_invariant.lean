@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0a.Thm_GlobalTheory_MassConst_integral_chern_forms_family_invariant
 -- name    : GlobalTheory.MassConst.integral_chern_forms_family_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:57:54.898483+00:00
 -- url     : https://prove2.me/theorems/390a32b6-ab8e-580c-97f8-738cdbf6e220

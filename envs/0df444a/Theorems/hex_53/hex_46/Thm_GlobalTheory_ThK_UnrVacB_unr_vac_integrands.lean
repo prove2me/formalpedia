@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_46.Thm_GlobalTheory_ThK_UnrVacB_unr_vac_integrands
 -- name    : GlobalTheory.ThK.UnrVacB.unr_vac_integrands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:05:08.31618+00:00
 -- url     : https://prove2.me/theorems/534661fe-3a82-5e0c-8468-b8ef1a5230e0

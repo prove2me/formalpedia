@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_aa.Thm_GlobalTheory_QVecJoin_step_top
 -- name    : GlobalTheory.QVecJoin.step_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:23:59.736984+00:00
 -- url     : https://prove2.me/theorems/65aa2ca9-df0e-5797-9b0b-9a7d863eb9eb

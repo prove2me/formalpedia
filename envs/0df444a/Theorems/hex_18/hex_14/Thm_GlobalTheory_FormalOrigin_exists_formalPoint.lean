@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_14.Thm_GlobalTheory_FormalOrigin_exists_formalPoint
 -- name    : GlobalTheory.FormalOrigin.exists_formalPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:25.503372+00:00
 -- url     : https://prove2.me/theorems/1814ada0-2984-56b4-83bc-397d1cc1c7c1

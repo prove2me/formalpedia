@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b2.Thm_GlobalTheory_T_jet_family_pullback_first
 -- name    : GlobalTheory.T.jet_family_pullback_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:45.707823+00:00
 -- url     : https://prove2.me/theorems/48b2fe96-4269-5fc2-ad7c-bc9c30dc0d29

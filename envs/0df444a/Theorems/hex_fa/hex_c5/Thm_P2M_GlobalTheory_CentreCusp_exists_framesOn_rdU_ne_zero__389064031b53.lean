@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_c5.Thm_P2M_GlobalTheory_CentreCusp_exists_framesOn_rdU_ne_zero__389064031b53
 -- name    : P2M_GlobalTheory_CentreCusp_exists_framesOn_rdU_ne_zero__389064031b53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:09:03.703495+00:00
 -- url     : https://prove2.me/theorems/fac5fbc8-dca5-575f-b9b3-f868a5bd5b78

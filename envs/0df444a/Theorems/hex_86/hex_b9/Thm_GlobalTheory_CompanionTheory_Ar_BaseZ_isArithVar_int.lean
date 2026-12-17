@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_isArithVar_int
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.isArithVar_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:25:44.411295+00:00
 -- url     : https://prove2.me/theorems/86b9c47d-5678-5ee0-9d7b-ccb11abf9708

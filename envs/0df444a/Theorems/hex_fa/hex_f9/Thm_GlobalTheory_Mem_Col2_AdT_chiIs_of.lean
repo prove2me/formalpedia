@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f9.Thm_GlobalTheory_Mem_Col2_AdT_chiIs_of
 -- name    : GlobalTheory.Mem.Col2.AdT.chiIs_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:30.655101+00:00
 -- url     : https://prove2.me/theorems/faf903b2-09b1-55f7-9329-7730aae4178e

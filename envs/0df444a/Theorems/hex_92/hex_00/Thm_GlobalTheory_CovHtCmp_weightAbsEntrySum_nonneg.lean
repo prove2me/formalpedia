@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_00.Thm_GlobalTheory_CovHtCmp_weightAbsEntrySum_nonneg
 -- name    : GlobalTheory.CovHtCmp.weightAbsEntrySum_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:56.670108+00:00
 -- url     : https://prove2.me/theorems/92000685-5e87-517f-a9f9-aea0fbef616e

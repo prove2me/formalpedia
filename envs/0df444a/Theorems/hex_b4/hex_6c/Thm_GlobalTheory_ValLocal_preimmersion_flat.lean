@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_6c.Thm_GlobalTheory_ValLocal_preimmersion_flat
 -- name    : GlobalTheory.ValLocal.preimmersion_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:24.015462+00:00
 -- url     : https://prove2.me/theorems/b46cd5fb-4fae-5c7d-8235-097e91aaf01d

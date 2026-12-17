@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_40.Thm_GlobalTheory_ConjUnitary_unitary_of_norm_preserving
 -- name    : GlobalTheory.ConjUnitary.unitary_of_norm_preserving
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:33.240849+00:00
 -- url     : https://prove2.me/theorems/2e401ff9-b2bb-5774-8a00-a1398659deac

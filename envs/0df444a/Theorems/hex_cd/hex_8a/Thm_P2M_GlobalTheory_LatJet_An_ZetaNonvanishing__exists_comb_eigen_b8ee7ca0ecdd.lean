@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_8a.Thm_P2M_GlobalTheory_LatJet_An_ZetaNonvanishing__exists_comb_eigen_b8ee7ca0ecdd
 -- name    : P2M_GlobalTheory_LatJet_An_ZetaNonvanishing__exists_comb_eigen_b8ee7ca0ecdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:23:38.329345+00:00
 -- url     : https://prove2.me/theorems/cd8ad217-cf7d-56d9-9fd5-f7ce6d84039a

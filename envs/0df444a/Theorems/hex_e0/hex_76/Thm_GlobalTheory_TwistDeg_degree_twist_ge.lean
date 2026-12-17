@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_76.Thm_GlobalTheory_TwistDeg_degree_twist_ge
 -- name    : GlobalTheory.TwistDeg.degree_twist_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:01.581515+00:00
 -- url     : https://prove2.me/theorems/e076404c-06d7-57a1-af9f-13c86951e83a

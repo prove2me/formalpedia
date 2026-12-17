@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_35.Thm_RightEntanglement_lemma_9
 -- name    : RightEntanglement.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:35:15.048712+00:00
 -- url     : https://prove2.me/theorems/6935443b-d7ab-5dbf-96d0-d4d5b06a36f2

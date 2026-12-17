@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_38.Thm_GlobalTheory_T_exists_level_thetaPoint_of_thetaConstants_level_square
 -- name    : GlobalTheory.T.exists_level_thetaPoint_of_thetaConstants_level_square
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:03.029042+00:00
 -- url     : https://prove2.me/theorems/ec38c952-a62f-59d9-a09d-daccb849e607

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_27.Thm_GlobalTheory_T_crystallineCechDeRham_relations_total_detect_zero
 -- name    : GlobalTheory.T.crystallineCechDeRham_relations_total_detect_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:18.733431+00:00
 -- url     : https://prove2.me/theorems/fd27f877-4843-564e-b3b5-a4ddb92dc427

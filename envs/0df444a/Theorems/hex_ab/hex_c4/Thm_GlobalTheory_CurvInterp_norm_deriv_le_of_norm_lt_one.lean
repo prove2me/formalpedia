@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c4.Thm_GlobalTheory_CurvInterp_norm_deriv_le_of_norm_lt_one
 -- name    : GlobalTheory.CurvInterp.norm_deriv_le_of_norm_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:41.609007+00:00
 -- url     : https://prove2.me/theorems/abc472b7-43b4-5e2d-902e-a230ccf30e09

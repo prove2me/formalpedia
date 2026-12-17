@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1a.Thm_GlobalTheory_T_twisted_scalar_conjugation_invariance
 -- name    : GlobalTheory.T.twisted_scalar_conjugation_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:24.172472+00:00
 -- url     : https://prove2.me/theorems/b11a760c-b532-5d53-be3a-c40f96f6920a

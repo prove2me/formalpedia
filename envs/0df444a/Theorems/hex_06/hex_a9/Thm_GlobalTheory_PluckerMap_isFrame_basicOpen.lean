@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_a9.Thm_GlobalTheory_PluckerMap_isFrame_basicOpen
 -- name    : GlobalTheory.PluckerMap.isFrame_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:12.481504+00:00
 -- url     : https://prove2.me/theorems/06a99ffb-38ea-5afb-bbd4-ebbdb371bc10

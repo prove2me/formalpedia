@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_92.Thm_GlobalTheory_HSNef_mixed_diff_nonneg
 -- name    : GlobalTheory.HSNef.mixed_diff_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:46:48.515486+00:00
 -- url     : https://prove2.me/theorems/08920f9c-0938-57ff-928a-bf8d8eb09fe7

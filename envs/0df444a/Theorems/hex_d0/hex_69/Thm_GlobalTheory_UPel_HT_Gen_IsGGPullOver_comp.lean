@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_69.Thm_GlobalTheory_UPel_HT_Gen_IsGGPullOver_comp
 -- name    : GlobalTheory.UPel.HT.Gen.IsGGPullOver.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:30.705486+00:00
 -- url     : https://prove2.me/theorems/d069a245-347f-51ef-87f3-8f92c0b27a6e

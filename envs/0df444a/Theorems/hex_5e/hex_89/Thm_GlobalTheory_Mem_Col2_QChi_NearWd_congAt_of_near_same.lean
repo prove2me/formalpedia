@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_89.Thm_GlobalTheory_Mem_Col2_QChi_NearWd_congAt_of_near_same
 -- name    : GlobalTheory.Mem.Col2.QChi.NearWd.congAt_of_near_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:51:24.980757+00:00
 -- url     : https://prove2.me/theorems/5e89ec1f-93ee-561d-90c4-7d149cfbb422

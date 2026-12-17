@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_6e.Thm_GlobalTheory_T_exists_classical_abelianPart_values_of_normalForm
 -- name    : GlobalTheory.T.exists_classical_abelianPart_values_of_normalForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:51.365706+00:00
 -- url     : https://prove2.me/theorems/4d6e79b1-ef20-5d45-a64a-46c48c052b69

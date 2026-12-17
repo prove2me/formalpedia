@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_45.Thm_GlobalTheory_FlagQ_exists_isHom_toPt
 -- name    : GlobalTheory.FlagQ.exists_isHom_toPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:30:40.117053+00:00
 -- url     : https://prove2.me/theorems/4145a0c2-0a81-5702-be15-ef85c06b917a

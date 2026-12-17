@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c3.Thm_GlobalTheory_AV_AbVar_card_torsion_pt
 -- name    : GlobalTheory.AV.AbVar.card_torsion_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:52:55.459542+00:00
 -- url     : https://prove2.me/theorems/b3c34c36-a8b0-52d7-85e7-e7a681fa8f91

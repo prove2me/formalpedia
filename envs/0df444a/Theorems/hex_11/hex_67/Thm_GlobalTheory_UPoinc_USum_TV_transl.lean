@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_67.Thm_GlobalTheory_UPoinc_USum_TV_transl
 -- name    : GlobalTheory.UPoinc.USum.TV.transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:52:45.679667+00:00
 -- url     : https://prove2.me/theorems/116779c2-b2e0-5991-8997-3e04443ee3aa

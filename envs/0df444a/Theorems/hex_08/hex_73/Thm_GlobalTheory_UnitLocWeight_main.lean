@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_73.Thm_GlobalTheory_UnitLocWeight_main
 -- name    : GlobalTheory.UnitLocWeight.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:21:28.12618+00:00
 -- url     : https://prove2.me/theorems/08739c0c-8baf-5a18-833b-2d367cec047c

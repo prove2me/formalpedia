@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2b.Thm_GlobalTheory_T_isProper_uniformisedSemiAbelian_over_open_in_abLocus
 -- name    : GlobalTheory.T.isProper_uniformisedSemiAbelian_over_open_in_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:16:37.839768+00:00
 -- url     : https://prove2.me/theorems/c52be89d-c638-556c-a566-40343d77794b

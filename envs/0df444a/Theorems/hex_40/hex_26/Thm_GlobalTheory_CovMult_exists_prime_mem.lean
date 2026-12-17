@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_26.Thm_GlobalTheory_CovMult_exists_prime_mem
 -- name    : GlobalTheory.CovMult.exists_prime_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:01.299575+00:00
 -- url     : https://prove2.me/theorems/4026645c-25ba-53fa-bc2e-b9fd6e2517dc

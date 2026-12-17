@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_26.Thm_GlobalTheory_T_harrisTaylor_pullback_abelian_map_unique
 -- name    : GlobalTheory.T.harrisTaylor_pullback_abelian_map_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:44.105489+00:00
 -- url     : https://prove2.me/theorems/bc26491c-d7df-56f5-97b1-2bffcb4c0440

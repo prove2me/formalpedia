@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4b.Thm_GlobalTheory_T_glOrbitalIntegral_unit_liftLastBasis_reduce
 -- name    : GlobalTheory.T.glOrbitalIntegral_unit_liftLastBasis_reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:44.157162+00:00
 -- url     : https://prove2.me/theorems/d94b2f3f-f02f-517e-b6ff-f3d1d443e3d1

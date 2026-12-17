@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_a6.Thm_GlobalTheory_FormalAlg_alg_tower
 -- name    : GlobalTheory.FormalAlg.alg_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:38.777771+00:00
 -- url     : https://prove2.me/theorems/64a6543e-e37e-5454-b39f-19e8ffede3fe

@@ -3530,14 +3530,14 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_2_4", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_3_9", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_5_4", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_1", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_1", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_5", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_2", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_6", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_6", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_9", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_15", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_3", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_4", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.proposition3_4", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.theorem3_12", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.vacuumTransforms", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.beamSplitter_displacement_compatibility", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}

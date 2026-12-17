@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_93.Thm_GlobalTheory_LevelIndex_levelIndexNormC
 -- name    : GlobalTheory.LevelIndex.levelIndexNormC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:37.320845+00:00
 -- url     : https://prove2.me/theorems/ce93e05b-aa35-5846-81f7-82fd2e5a2255

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_fd.Thm_GlobalTheory_Mum_Two_Mix_level
 -- name    : GlobalTheory.Mum.Two.Mix.level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:50:21.65448+00:00
 -- url     : https://prove2.me/theorems/81fd3d23-703d-5b1a-8450-271480032470

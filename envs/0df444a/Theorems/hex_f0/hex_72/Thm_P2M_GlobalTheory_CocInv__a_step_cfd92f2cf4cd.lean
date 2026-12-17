@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_72.Thm_P2M_GlobalTheory_CocInv__a_step_cfd92f2cf4cd
 -- name    : P2M_GlobalTheory_CocInv__a_step_cfd92f2cf4cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:19.63557+00:00
 -- url     : https://prove2.me/theorems/f0724016-5dcf-54fb-a900-d85f6d522a57

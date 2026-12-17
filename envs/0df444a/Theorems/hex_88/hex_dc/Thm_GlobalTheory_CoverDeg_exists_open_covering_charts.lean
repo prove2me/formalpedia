@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_dc.Thm_GlobalTheory_CoverDeg_exists_open_covering_charts
 -- name    : GlobalTheory.CoverDeg.exists_open_covering_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:59.839139+00:00
 -- url     : https://prove2.me/theorems/88dcc16a-2539-5883-84a2-a598dc5e5a60

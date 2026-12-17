@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_be.Thm_GlobalTheory_MixDens_IsDens_isFiniteMeasure_part
 -- name    : GlobalTheory.MixDens.IsDens.isFiniteMeasure_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:13.985829+00:00
 -- url     : https://prove2.me/theorems/8abef617-60d5-5d9a-b76a-b1db8d4d4fd2

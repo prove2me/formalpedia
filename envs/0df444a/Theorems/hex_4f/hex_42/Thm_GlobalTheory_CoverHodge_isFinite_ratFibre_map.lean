@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_42.Thm_GlobalTheory_CoverHodge_isFinite_ratFibre_map
 -- name    : GlobalTheory.CoverHodge.isFinite_ratFibre_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:28:28.774391+00:00
 -- url     : https://prove2.me/theorems/4f42f5a0-4e32-5e86-a09a-27df7f6e7066

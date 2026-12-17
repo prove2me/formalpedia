@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bc.Thm_GlobalTheory_T_morphism_eq_of_eq_on_thickenings
 -- name    : GlobalTheory.T.morphism_eq_of_eq_on_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:32.0797+00:00
 -- url     : https://prove2.me/theorems/d9bc3b2e-b9cd-520d-a809-02eca863616c

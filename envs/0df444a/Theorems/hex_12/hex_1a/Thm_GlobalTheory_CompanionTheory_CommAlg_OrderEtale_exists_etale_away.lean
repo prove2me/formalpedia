@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1a.Thm_GlobalTheory_CompanionTheory_CommAlg_OrderEtale_exists_etale_away
 -- name    : GlobalTheory.CompanionTheory.CommAlg.OrderEtale.exists_etale_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:29.190812+00:00
 -- url     : https://prove2.me/theorems/121a4ca7-8179-5bc9-ba7f-09f839e82bfa

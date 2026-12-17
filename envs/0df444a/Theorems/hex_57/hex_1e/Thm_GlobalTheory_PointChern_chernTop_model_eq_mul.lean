@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1e.Thm_GlobalTheory_PointChern_chernTop_model_eq_mul
 -- name    : GlobalTheory.PointChern.chernTop_model_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:09.2339+00:00
 -- url     : https://prove2.me/theorems/571e7576-4c22-5a2f-8058-9ed9cdecd485

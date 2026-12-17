@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_ac.Thm_GlobalTheory_FormalAlg_reduces_iff_ker_eq
 -- name    : GlobalTheory.FormalAlg.reduces_iff_ker_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:25.638697+00:00
 -- url     : https://prove2.me/theorems/4aaca9f2-b1e2-5c42-b085-98491c24d03b

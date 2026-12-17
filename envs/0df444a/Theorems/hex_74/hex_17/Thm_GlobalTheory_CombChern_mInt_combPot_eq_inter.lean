@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_17.Thm_GlobalTheory_CombChern_mInt_combPot_eq_inter
 -- name    : GlobalTheory.CombChern.mInt_combPot_eq_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:55.341479+00:00
 -- url     : https://prove2.me/theorems/74177b24-49da-5bac-8b67-e416b8a10bf2

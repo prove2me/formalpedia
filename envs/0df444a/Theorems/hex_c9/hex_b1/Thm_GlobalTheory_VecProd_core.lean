@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b1.Thm_GlobalTheory_VecProd_core
 -- name    : GlobalTheory.VecProd.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:47:08.934326+00:00
 -- url     : https://prove2.me/theorems/c9b1998f-f1f0-5be8-bbb3-f5c18acb7006

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4c.Thm_GlobalTheory_LogPole_CellSection_exists_section_props
 -- name    : GlobalTheory.LogPole.CellSection.exists_section_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:39:09.946478+00:00
 -- url     : https://prove2.me/theorems/7e4c8a82-9de1-5c1f-9525-b158e85046e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_e2.Thm_GlobalTheory_T_structure_cohomology_flat_base_change
 -- name    : GlobalTheory.T.structure_cohomology_flat_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:21:47.097529+00:00
 -- url     : https://prove2.me/theorems/8ae22fbc-943c-54b8-a9a3-7e9466e2c3f3

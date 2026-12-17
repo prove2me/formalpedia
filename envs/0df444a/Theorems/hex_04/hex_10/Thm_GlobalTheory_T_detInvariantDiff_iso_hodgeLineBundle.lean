@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_10.Thm_GlobalTheory_T_detInvariantDiff_iso_hodgeLineBundle
 -- name    : GlobalTheory.T.detInvariantDiff_iso_hodgeLineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:25.192485+00:00
 -- url     : https://prove2.me/theorems/0410f9f2-326a-5b5e-b3a4-2250c9b23832

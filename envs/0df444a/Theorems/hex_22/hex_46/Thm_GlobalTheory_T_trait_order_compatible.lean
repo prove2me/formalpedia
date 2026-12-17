@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_46.Thm_GlobalTheory_T_trait_order_compatible
 -- name    : GlobalTheory.T.trait_order_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:37:39.520775+00:00
 -- url     : https://prove2.me/theorems/224665de-b286-5935-9c16-0a8e9c748007

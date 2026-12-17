@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ad.Thm_GlobalTheory_Mum_iso_linComb_pull_glue
 -- name    : GlobalTheory.Mum.iso_linComb_pull_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:33:58.291239+00:00
 -- url     : https://prove2.me/theorems/6aad1d72-eb46-51fd-9cee-4ae672d2ec5d

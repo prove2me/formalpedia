@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_72.Thm_P2M_GlobalTheory_CechKS_prism_sumZ__b5b82a0aa182
 -- name    : P2M_GlobalTheory_CechKS_prism_sumZ__b5b82a0aa182
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:07:10.171725+00:00
 -- url     : https://prove2.me/theorems/18720872-02a9-5bf8-a297-e3bee4fecf37

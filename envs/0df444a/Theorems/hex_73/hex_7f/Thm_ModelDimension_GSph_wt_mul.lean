@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_7f.Thm_ModelDimension_GSph_wt_mul
 -- name    : ModelDimension.GSph.wt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:57:54.164824+00:00
 -- url     : https://prove2.me/theorems/737f6a5d-78b3-537a-af9e-be5b4d22a36c

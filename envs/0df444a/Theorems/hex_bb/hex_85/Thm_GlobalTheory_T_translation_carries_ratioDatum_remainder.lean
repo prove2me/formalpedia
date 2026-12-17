@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_85.Thm_GlobalTheory_T_translation_carries_ratioDatum_remainder
 -- name    : GlobalTheory.T.translation_carries_ratioDatum_remainder
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:36.546755+00:00
 -- url     : https://prove2.me/theorems/bb85748b-7445-58a9-9558-f93343560e98

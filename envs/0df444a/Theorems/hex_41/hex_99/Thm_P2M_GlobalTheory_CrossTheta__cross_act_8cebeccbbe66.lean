@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_99.Thm_P2M_GlobalTheory_CrossTheta__cross_act_8cebeccbbe66
 -- name    : P2M_GlobalTheory_CrossTheta__cross_act_8cebeccbbe66
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:14:59.075076+00:00
 -- url     : https://prove2.me/theorems/4199bed9-7ad9-5fd2-8e05-fc63bbafc618

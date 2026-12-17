@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_6a.Thm_GlobalTheory_Member_isEtaleCompletion_stalkClosedPointTo_comp_iso
 -- name    : GlobalTheory.Member.isEtaleCompletion_stalkClosedPointTo_comp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:14:13.851191+00:00
 -- url     : https://prove2.me/theorems/b66acbdf-73b5-5534-a97f-a6b16a3a787c

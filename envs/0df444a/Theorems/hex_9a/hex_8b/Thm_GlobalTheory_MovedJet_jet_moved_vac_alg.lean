@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8b.Thm_GlobalTheory_MovedJet_jet_moved_vac_alg
 -- name    : GlobalTheory.MovedJet.jet_moved_vac_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:28:31.828671+00:00
 -- url     : https://prove2.me/theorems/9a8b79ed-1fbe-50f6-9aa1-44efc224f26f

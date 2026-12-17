@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a8.Thm_GlobalTheory_PartialBlock_good_partialCoeff_blockGL
 -- name    : GlobalTheory.PartialBlock.good_partialCoeff_blockGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:44.637941+00:00
 -- url     : https://prove2.me/theorems/79a8cc7d-1467-5e87-9a00-e440a31f5514

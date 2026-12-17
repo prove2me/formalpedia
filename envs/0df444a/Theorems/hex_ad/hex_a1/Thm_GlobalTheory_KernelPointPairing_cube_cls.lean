@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a1.Thm_GlobalTheory_KernelPointPairing_cube_cls
 -- name    : GlobalTheory.KernelPointPairing.cube_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:49.294694+00:00
 -- url     : https://prove2.me/theorems/ada1242b-780a-59ef-b9b3-69ac43278a06

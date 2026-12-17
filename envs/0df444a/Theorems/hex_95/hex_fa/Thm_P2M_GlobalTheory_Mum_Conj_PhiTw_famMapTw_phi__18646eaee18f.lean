@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_fa.Thm_P2M_GlobalTheory_Mum_Conj_PhiTw_famMapTw_phi__18646eaee18f
 -- name    : P2M_GlobalTheory_Mum_Conj_PhiTw_famMapTw_phi__18646eaee18f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:35.091766+00:00
 -- url     : https://prove2.me/theorems/95fa13db-0d8c-5342-8846-17857d43a7b1

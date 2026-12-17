@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fd.Thm_GlobalTheory_GradedCompare_Cmp_lminor_le
 -- name    : GlobalTheory.GradedCompare.Cmp.lminor_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:30.898872+00:00
 -- url     : https://prove2.me/theorems/d2fd7086-08b6-53f3-8338-038742f6ec68

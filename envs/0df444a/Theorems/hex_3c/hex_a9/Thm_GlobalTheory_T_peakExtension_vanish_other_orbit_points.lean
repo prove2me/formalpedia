@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a9.Thm_GlobalTheory_T_peakExtension_vanish_other_orbit_points
 -- name    : GlobalTheory.T.peakExtension_vanish_other_orbit_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:46.941017+00:00
 -- url     : https://prove2.me/theorems/3ca9ab99-4ae4-547f-9fff-6de6afcee8d0

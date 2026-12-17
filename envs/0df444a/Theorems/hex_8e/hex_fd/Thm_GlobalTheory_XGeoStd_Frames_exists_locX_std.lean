@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fd.Thm_GlobalTheory_XGeoStd_Frames_exists_locX_std
 -- name    : GlobalTheory.XGeoStd.Frames.exists_locX_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:49.834068+00:00
 -- url     : https://prove2.me/theorems/8efd6a08-0fae-5f43-8939-e3d0490fbcc5

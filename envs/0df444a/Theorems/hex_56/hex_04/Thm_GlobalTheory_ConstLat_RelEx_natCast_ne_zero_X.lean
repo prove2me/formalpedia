@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_04.Thm_GlobalTheory_ConstLat_RelEx_natCast_ne_zero_X
 -- name    : GlobalTheory.ConstLat.RelEx.natCast_ne_zero_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:15.391424+00:00
 -- url     : https://prove2.me/theorems/5604141d-9f9f-5d23-8275-4f80df19c85c

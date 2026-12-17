@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_06.Thm_GlobalTheory_T_lastRowCongruenceDetWeight_measurable_invariant
 -- name    : GlobalTheory.T.lastRowCongruenceDetWeight_measurable_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:48.124048+00:00
 -- url     : https://prove2.me/theorems/0f06c352-47d5-5b2e-867e-845085509a3d

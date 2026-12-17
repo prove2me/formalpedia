@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e2.Thm_GlobalTheory_EvenOnto_even_surjective_of_representatives
 -- name    : GlobalTheory.EvenOnto.even_surjective_of_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:11.128222+00:00
 -- url     : https://prove2.me/theorems/51e2125d-797c-594c-b22f-45ed7bbf18f2

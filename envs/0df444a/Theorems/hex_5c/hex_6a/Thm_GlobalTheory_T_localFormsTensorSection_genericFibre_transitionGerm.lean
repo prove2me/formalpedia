@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6a.Thm_GlobalTheory_T_localFormsTensorSection_genericFibre_transitionGerm
 -- name    : GlobalTheory.T.localFormsTensorSection_genericFibre_transitionGerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:46.650146+00:00
 -- url     : https://prove2.me/theorems/5c6abb40-d3f5-5082-bd87-7b38b25e24da

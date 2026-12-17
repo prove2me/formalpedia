@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f5.Thm_GlobalTheory_HeckeUnif_existsUnique_linear_lift_of_hom
 -- name    : GlobalTheory.HeckeUnif.existsUnique_linear_lift_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:51.089473+00:00
 -- url     : https://prove2.me/theorems/91f57fe4-a930-5933-8c56-02f9b400a906

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_69.Thm_GlobalTheory_AlterationOrder_isArithVar_int
 -- name    : GlobalTheory.AlterationOrder.isArithVar_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:41.76499+00:00
 -- url     : https://prove2.me/theorems/02695257-213f-5d76-bff0-a94a432990f1

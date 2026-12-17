@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_77.Thm_GlobalTheory_EigLetters_eig_combG
 -- name    : GlobalTheory.EigLetters.eig_combG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:20.309399+00:00
 -- url     : https://prove2.me/theorems/ad772962-0339-57fd-b919-653bafe6d182

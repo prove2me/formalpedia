@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_e6.Thm_GlobalTheory_ThetaAdelicInv_integral_invariant
 -- name    : GlobalTheory.ThetaAdelicInv.integral_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:17:53.090363+00:00
 -- url     : https://prove2.me/theorems/c2e6f917-0492-5481-9c93-6317ebcd9676

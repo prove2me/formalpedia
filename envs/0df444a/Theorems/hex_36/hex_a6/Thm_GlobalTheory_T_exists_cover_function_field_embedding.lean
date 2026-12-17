@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a6.Thm_GlobalTheory_T_exists_cover_function_field_embedding
 -- name    : GlobalTheory.T.exists_cover_function_field_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:29.12433+00:00
 -- url     : https://prove2.me/theorems/36a6ac43-90ee-5eff-81b8-08e5e8870907

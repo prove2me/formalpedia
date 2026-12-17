@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ba.Thm_GlobalTheory_PrimeDivCartier_exists_local_generator
 -- name    : GlobalTheory.PrimeDivCartier.exists_local_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:20.772575+00:00
 -- url     : https://prove2.me/theorems/d4ba8791-2f5e-549f-ae08-60cec3e6d901

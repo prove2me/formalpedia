@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_3f.Thm_GlobalTheory_HodgeLogBd_abs_log_grSq_sub_le
 -- name    : GlobalTheory.HodgeLogBd.abs_log_grSq_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:54:11.59288+00:00
 -- url     : https://prove2.me/theorems/893f3bf7-b26b-5db7-a918-d6cb89ba7371

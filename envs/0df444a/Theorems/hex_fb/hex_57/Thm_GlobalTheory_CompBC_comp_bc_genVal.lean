@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_57.Thm_GlobalTheory_CompBC_comp_bc_genVal
 -- name    : GlobalTheory.CompBC.comp_bc_genVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:45:34.166127+00:00
 -- url     : https://prove2.me/theorems/fb57c077-bd3a-5bae-b6c0-6ab15c311d93

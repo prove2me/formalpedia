@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_a9.Thm_GlobalTheory_T_exists_tupleAdelicData_standardBasePoints
 -- name    : GlobalTheory.T.exists_tupleAdelicData_standardBasePoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:53.147324+00:00
 -- url     : https://prove2.me/theorems/c5a912b6-2c50-5916-881d-c5f04b6ae9bc

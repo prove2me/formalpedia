@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_af.Thm_GlobalTheory_Core_Mi_LatMatch_rows_trace
 -- name    : GlobalTheory.Core.Mi.LatMatch.rows_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:00:54.182473+00:00
 -- url     : https://prove2.me/theorems/6faf7bad-781f-5879-9764-8fbbb1f06a1d

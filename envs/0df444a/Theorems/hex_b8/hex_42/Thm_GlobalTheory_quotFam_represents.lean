@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_42.Thm_GlobalTheory_quotFam_represents
 -- name    : GlobalTheory.quotFam_represents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:30.045045+00:00
 -- url     : https://prove2.me/theorems/b84254db-a79c-528c-9000-76fa39b20e77

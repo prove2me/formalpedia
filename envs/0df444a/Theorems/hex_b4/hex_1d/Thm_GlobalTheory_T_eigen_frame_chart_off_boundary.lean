@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_1d.Thm_GlobalTheory_T_eigen_frame_chart_off_boundary
 -- name    : GlobalTheory.T.eigen_frame_chart_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:24.305755+00:00
 -- url     : https://prove2.me/theorems/b41d362f-2355-53a7-8df7-c920d76fe732

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c0.Thm_GlobalTheory_CoverChern_glueMeas_preimage_of_cover_on
 -- name    : GlobalTheory.CoverChern.glueMeas_preimage_of_cover_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:00.90266+00:00
 -- url     : https://prove2.me/theorems/0dc0355a-7bef-507d-b4eb-63fad5a51483

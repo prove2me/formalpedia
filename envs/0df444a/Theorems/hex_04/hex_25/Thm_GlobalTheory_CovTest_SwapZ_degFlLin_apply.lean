@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_25.Thm_GlobalTheory_CovTest_SwapZ_degFlLin_apply
 -- name    : GlobalTheory.CovTest.SwapZ.degFlLin_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:20.126487+00:00
 -- url     : https://prove2.me/theorems/0425539d-8832-5907-8fd8-470e5717ae7f

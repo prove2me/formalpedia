@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_21.Thm_GlobalTheory_HSNef_GenLow_gen_low
 -- name    : GlobalTheory.HSNef.GenLow.gen_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:10.633555+00:00
 -- url     : https://prove2.me/theorems/cd219425-baa5-5275-9210-640d278b4867

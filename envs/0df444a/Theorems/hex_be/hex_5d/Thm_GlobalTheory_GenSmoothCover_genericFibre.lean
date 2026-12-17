@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_5d.Thm_GlobalTheory_GenSmoothCover_genericFibre
 -- name    : GlobalTheory.GenSmoothCover.genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:54.241098+00:00
 -- url     : https://prove2.me/theorems/be5db57f-32ae-5dd9-ab04-862c3fbd479c

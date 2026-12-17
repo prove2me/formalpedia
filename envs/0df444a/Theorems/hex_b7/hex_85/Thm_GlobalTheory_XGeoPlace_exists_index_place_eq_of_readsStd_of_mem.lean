@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_85.Thm_GlobalTheory_XGeoPlace_exists_index_place_eq_of_readsStd_of_mem
 -- name    : GlobalTheory.XGeoPlace.exists_index_place_eq_of_readsStd_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:50.783087+00:00
 -- url     : https://prove2.me/theorems/b785f591-79fc-572f-ae49-ef7f10983833

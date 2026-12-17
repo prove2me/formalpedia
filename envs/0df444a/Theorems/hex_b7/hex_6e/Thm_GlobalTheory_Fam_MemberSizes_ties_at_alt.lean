@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_6e.Thm_GlobalTheory_Fam_MemberSizes_ties_at_alt
 -- name    : GlobalTheory.Fam.MemberSizes.ties_at_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:00.060421+00:00
 -- url     : https://prove2.me/theorems/b76ecd1d-845b-5479-b84e-712b4b3307ee

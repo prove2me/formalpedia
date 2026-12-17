@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_98.Thm_P2M_GlobalTheory_DblWeilSecond_om__right_boxC_24f610b43ff0
 -- name    : P2M_GlobalTheory_DblWeilSecond_om__right_boxC_24f610b43ff0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:38.820392+00:00
 -- url     : https://prove2.me/theorems/4b981aa9-f1aa-5fa9-becd-39753b351984

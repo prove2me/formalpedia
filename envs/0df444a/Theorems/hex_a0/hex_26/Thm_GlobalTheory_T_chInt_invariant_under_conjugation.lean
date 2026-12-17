@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_26.Thm_GlobalTheory_T_chInt_invariant_under_conjugation
 -- name    : GlobalTheory.T.chInt_invariant_under_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:38.158494+00:00
 -- url     : https://prove2.me/theorems/a02653fa-c350-5fb8-a941-635ee124edae

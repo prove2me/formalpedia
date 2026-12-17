@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_4a.Thm_GlobalTheory_DetLine_FibreCmp_exists_equiv_of_isAH
 -- name    : GlobalTheory.DetLine.FibreCmp.exists_equiv_of_isAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:37.35821+00:00
 -- url     : https://prove2.me/theorems/4f4a6d00-97f3-5b58-a194-f4f57a120853

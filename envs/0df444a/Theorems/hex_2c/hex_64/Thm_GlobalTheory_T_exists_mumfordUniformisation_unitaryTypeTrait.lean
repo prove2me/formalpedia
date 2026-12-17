@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_64.Thm_GlobalTheory_T_exists_mumfordUniformisation_unitaryTypeTrait
 -- name    : GlobalTheory.T.exists_mumfordUniformisation_unitaryTypeTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:24.295524+00:00
 -- url     : https://prove2.me/theorems/2c647741-8967-5174-9207-66e122f5b120

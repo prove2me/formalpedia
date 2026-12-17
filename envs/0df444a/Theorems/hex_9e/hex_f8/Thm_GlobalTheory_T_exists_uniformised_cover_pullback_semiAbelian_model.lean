@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f8.Thm_GlobalTheory_T_exists_uniformised_cover_pullback_semiAbelian_model
 -- name    : GlobalTheory.T.exists_uniformised_cover_pullback_semiAbelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:24.927916+00:00
 -- url     : https://prove2.me/theorems/9ef8bd33-03a0-5849-b9e6-71c5a1ea7252

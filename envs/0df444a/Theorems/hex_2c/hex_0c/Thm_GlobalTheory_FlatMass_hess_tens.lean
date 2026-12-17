@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_0c.Thm_GlobalTheory_FlatMass_hess_tens
 -- name    : GlobalTheory.FlatMass.hess_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:13:01.030509+00:00
 -- url     : https://prove2.me/theorems/2c0ca4c9-78ba-54e4-97a1-647cacba59f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_03.Thm_GlobalTheory_HtChar_ker_pow
 -- name    : GlobalTheory.HtChar.ker_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:17.518115+00:00
 -- url     : https://prove2.me/theorems/a60346dd-919d-552d-86c6-841fea025e30

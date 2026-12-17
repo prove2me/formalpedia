@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_07.Thm_GlobalTheory_Mum_exists_gen_near_of_finFlat
 -- name    : GlobalTheory.Mum.exists_gen_near_of_finFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:56.202937+00:00
 -- url     : https://prove2.me/theorems/da07ff19-54b1-5932-9fbb-18144cef3531

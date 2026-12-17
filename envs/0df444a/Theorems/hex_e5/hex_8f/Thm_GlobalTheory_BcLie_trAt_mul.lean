@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8f.Thm_GlobalTheory_BcLie_trAt_mul
 -- name    : GlobalTheory.BcLie.trAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:52.563754+00:00
 -- url     : https://prove2.me/theorems/e58fbbc5-ce4d-559a-a062-674968eecd04

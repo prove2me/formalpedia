@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_08.Thm_GlobalTheory_HeatRatio_Square_isRatio_two_mul
 -- name    : GlobalTheory.HeatRatio.Square.isRatio_two_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:34:20.393121+00:00
 -- url     : https://prove2.me/theorems/7a08bb89-619e-5696-8368-ae3b0da9c5f1

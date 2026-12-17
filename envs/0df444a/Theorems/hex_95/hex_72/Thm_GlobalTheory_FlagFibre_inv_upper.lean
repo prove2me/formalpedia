@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_72.Thm_GlobalTheory_FlagFibre_inv_upper
 -- name    : GlobalTheory.FlagFibre.inv_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:37.469109+00:00
 -- url     : https://prove2.me/theorems/95722acb-5d6a-5dfd-97c8-0458c5093332

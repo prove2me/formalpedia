@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_4e.Thm_GlobalTheory_ShFam_Pad_GenId_exists_unit
 -- name    : GlobalTheory.ShFam.Pad.GenId.exists_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:30.286598+00:00
 -- url     : https://prove2.me/theorems/664e04c4-a1d1-581e-8448-31e011332350

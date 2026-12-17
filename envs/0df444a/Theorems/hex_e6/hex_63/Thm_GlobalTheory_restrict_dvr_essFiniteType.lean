@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_63.Thm_GlobalTheory_restrict_dvr_essFiniteType
 -- name    : GlobalTheory.restrict_dvr_essFiniteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:38.860235+00:00
 -- url     : https://prove2.me/theorems/e66364ea-ef78-5466-999b-48c782aa2943

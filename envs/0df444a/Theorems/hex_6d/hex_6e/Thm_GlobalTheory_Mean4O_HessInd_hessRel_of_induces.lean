@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_6e.Thm_GlobalTheory_Mean4O_HessInd_hessRel_of_induces
 -- name    : GlobalTheory.Mean4O.HessInd.hessRel_of_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:36.623482+00:00
 -- url     : https://prove2.me/theorems/6d6eff1d-d148-58fb-9922-b8b156ff2f97

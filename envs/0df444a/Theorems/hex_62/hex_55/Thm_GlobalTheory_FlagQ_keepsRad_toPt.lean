@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_55.Thm_GlobalTheory_FlagQ_keepsRad_toPt
 -- name    : GlobalTheory.FlagQ.keepsRad_toPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:26.440563+00:00
 -- url     : https://prove2.me/theorems/62550cc0-37a8-5bce-8843-de208ec10ac9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_27.Thm_GlobalTheory_T_valuedConvolution_cancel_injective_latticeHom
 -- name    : GlobalTheory.T.valuedConvolution_cancel_injective_latticeHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:55.640481+00:00
 -- url     : https://prove2.me/theorems/44272d9a-d387-59dd-9dd7-857890c3237c

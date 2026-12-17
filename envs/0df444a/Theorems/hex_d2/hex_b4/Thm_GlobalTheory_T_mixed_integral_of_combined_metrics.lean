@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b4.Thm_GlobalTheory_T_mixed_integral_of_combined_metrics
 -- name    : GlobalTheory.T.mixed_integral_of_combined_metrics
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:12.776021+00:00
 -- url     : https://prove2.me/theorems/d2b4471b-8b62-5428-b1df-16ee696b4bc1

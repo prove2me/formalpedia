@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c1.Thm_GlobalTheory_UpperGrowth_qf_le
 -- name    : GlobalTheory.UpperGrowth.qf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:35.407379+00:00
 -- url     : https://prove2.me/theorems/6ec1f30d-a087-5132-af18-8f2c6e15442f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_05.Thm_GlobalTheory_ClassPtReps_isReps_stabOrd_top
 -- name    : GlobalTheory.ClassPtReps.isReps_stabOrd_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:02:27.184949+00:00
 -- url     : https://prove2.me/theorems/db051f7a-1458-550e-8846-6cd7618cbcff

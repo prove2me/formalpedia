@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1d.Thm_GlobalTheory_T_semiAbelianAction_eq_universal_at_fieldPoints_of_thetaModel
 -- name    : GlobalTheory.T.semiAbelianAction_eq_universal_at_fieldPoints_of_thetaModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:33.295032+00:00
 -- url     : https://prove2.me/theorems/011d3f3b-8b2e-5822-8a74-3e7d6fd09adb

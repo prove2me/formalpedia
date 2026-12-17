@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_3b.Thm_GlobalTheory_CompBC_comp_equiv
 -- name    : GlobalTheory.CompBC.comp_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:49:40.589587+00:00
 -- url     : https://prove2.me/theorems/ea3bf993-1519-56ee-9597-cadb7d84d1df

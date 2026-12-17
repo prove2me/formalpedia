@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_5a.Thm_GlobalTheory_FirstCells_locFin
 -- name    : GlobalTheory.FirstCells.locFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T22:31:54.028061+00:00
 -- url     : https://prove2.me/theorems/175a4843-5bf6-55c4-933c-2859d8cae026

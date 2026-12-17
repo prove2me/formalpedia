@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a5.Thm_GlobalTheory_CompHS_ArcBridge_arc_bridge
 -- name    : GlobalTheory.CompHS.ArcBridge.arc_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:59:00.010475+00:00
 -- url     : https://prove2.me/theorems/00a572a3-e695-54b1-af3e-2e920ed27ed9

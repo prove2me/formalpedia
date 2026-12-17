@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a8.Thm_GlobalTheory_HSNef_exists_pos_nonzero_mem_H
 -- name    : GlobalTheory.HSNef.exists_pos_nonzero_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:07.069996+00:00
 -- url     : https://prove2.me/theorems/a0a8306a-70c9-522a-95be-71bd27e14186

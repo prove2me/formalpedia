@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_61.Thm_MainStatements_Tam_S_mem_Stab_of_lev
 -- name    : MainStatements.Tam.S.mem_Stab_of_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:50.052221+00:00
 -- url     : https://prove2.me/theorems/c2610709-cf24-558a-989b-30d853c2f715

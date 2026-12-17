@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_80.Thm_GlobalTheory_T_isIso_flagModel_flagBundle_over_moduli
 -- name    : GlobalTheory.T.isIso_flagModel_flagBundle_over_moduli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:07.143233+00:00
 -- url     : https://prove2.me/theorems/e68008af-f97c-582a-b363-6c766c2b7f3d

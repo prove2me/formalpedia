@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_56.Thm_GlobalTheory_T_compactificationComponent_integral_smooth_projective
 -- name    : GlobalTheory.T.compactificationComponent_integral_smooth_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:36.60152+00:00
 -- url     : https://prove2.me/theorems/e45657c3-3127-5baa-8a60-727f3c9d38ae

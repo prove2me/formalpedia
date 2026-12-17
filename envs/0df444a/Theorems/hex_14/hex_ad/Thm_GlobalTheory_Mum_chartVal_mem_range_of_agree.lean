@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ad.Thm_GlobalTheory_Mum_chartVal_mem_range_of_agree
 -- name    : GlobalTheory.Mum.chartVal_mem_range_of_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:45.861792+00:00
 -- url     : https://prove2.me/theorems/14ad88c2-6cb6-51f4-9251-5d8ba7bf85eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8d.Thm_GlobalTheory_T_abelianSchemeDescentData_charts_common
 -- name    : GlobalTheory.T.abelianSchemeDescentData_charts_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:26:01.514486+00:00
 -- url     : https://prove2.me/theorems/b68ddd36-c628-5f98-b7b1-ab41c0348c10

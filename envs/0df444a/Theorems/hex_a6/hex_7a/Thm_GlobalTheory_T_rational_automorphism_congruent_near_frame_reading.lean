@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7a.Thm_GlobalTheory_T_rational_automorphism_congruent_near_frame_reading
 -- name    : GlobalTheory.T.rational_automorphism_congruent_near_frame_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:13:44.633185+00:00
 -- url     : https://prove2.me/theorems/a67a4525-107e-5210-9fa9-9e3d3ada8203

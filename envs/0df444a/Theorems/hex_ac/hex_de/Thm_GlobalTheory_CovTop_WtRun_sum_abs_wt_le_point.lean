@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_de.Thm_GlobalTheory_CovTop_WtRun_sum_abs_wt_le_point
 -- name    : GlobalTheory.CovTop.WtRun.sum_abs_wt_le_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:46.322378+00:00
 -- url     : https://prove2.me/theorems/acde20a7-89e6-50e0-a97b-d4639959bacf

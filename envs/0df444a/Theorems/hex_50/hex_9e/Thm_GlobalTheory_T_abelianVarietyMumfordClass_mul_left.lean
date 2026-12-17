@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9e.Thm_GlobalTheory_T_abelianVarietyMumfordClass_mul_left
 -- name    : GlobalTheory.T.abelianVarietyMumfordClass_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:07.780427+00:00
 -- url     : https://prove2.me/theorems/509efe7e-a7cb-5ce4-bb9c-dd5fe888d653

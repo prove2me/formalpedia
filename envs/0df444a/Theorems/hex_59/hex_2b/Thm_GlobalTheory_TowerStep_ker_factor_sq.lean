@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_2b.Thm_GlobalTheory_TowerStep_ker_factor_sq
 -- name    : GlobalTheory.TowerStep.ker_factor_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:06.997991+00:00
 -- url     : https://prove2.me/theorems/592ba837-e547-59bd-8433-13eaec2b72ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_0b.Thm_GlobalTheory_WtSecond_chg_weight
 -- name    : GlobalTheory.WtSecond.chg_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:30.897605+00:00
 -- url     : https://prove2.me/theorems/970bf6e8-a84c-5469-8aeb-99f45bdb8427

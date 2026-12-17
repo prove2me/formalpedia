@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9b.Thm_GlobalTheory_FinPl_SelfDualIdeal_selfDual_of_local
 -- name    : GlobalTheory.FinPl.SelfDualIdeal.selfDual_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:18:12.067171+00:00
 -- url     : https://prove2.me/theorems/ea9b64a6-5f24-54c8-bd1c-3869af1b64d9

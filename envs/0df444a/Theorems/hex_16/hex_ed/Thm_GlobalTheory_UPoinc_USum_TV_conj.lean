@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ed.Thm_GlobalTheory_UPoinc_USum_TV_conj
 -- name    : GlobalTheory.UPoinc.USum.TV.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:46.105688+00:00
 -- url     : https://prove2.me/theorems/16ed5dfe-7815-5101-a4a3-c7a4c0e644ef

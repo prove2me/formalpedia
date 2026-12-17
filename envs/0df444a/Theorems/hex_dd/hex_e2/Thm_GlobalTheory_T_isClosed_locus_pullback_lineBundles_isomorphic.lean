@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e2.Thm_GlobalTheory_T_isClosed_locus_pullback_lineBundles_isomorphic
 -- name    : GlobalTheory.T.isClosed_locus_pullback_lineBundles_isomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:57.379486+00:00
 -- url     : https://prove2.me/theorems/dde23ada-a5bb-58f9-9208-986fa6e58ff9

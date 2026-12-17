@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_43.Thm_GlobalTheory_UnifImage_image_domFlat_eq_ptsIn_openPart
 -- name    : GlobalTheory.UnifImage.image_domFlat_eq_ptsIn_openPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:54.946755+00:00
 -- url     : https://prove2.me/theorems/b6438747-5afe-5a35-84f1-d65c5b6fe6af

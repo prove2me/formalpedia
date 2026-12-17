@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_36.Thm_GlobalTheory_T_partial_coeff_good_of_cuspidal
 -- name    : GlobalTheory.T.partial_coeff_good_of_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:08.279931+00:00
 -- url     : https://prove2.me/theorems/6936a57a-dc8e-5dbd-b65b-ff7354c0f10c

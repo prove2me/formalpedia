@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a3.Thm_GlobalTheory_T_true_geometry_psi_value_alt
 -- name    : GlobalTheory.T.true_geometry_psi_value_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:27.747866+00:00
 -- url     : https://prove2.me/theorems/73a3c594-a298-5aa7-8a1a-5fbcc401ec6e

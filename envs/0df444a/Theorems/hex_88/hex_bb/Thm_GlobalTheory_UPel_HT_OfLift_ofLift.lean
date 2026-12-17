@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_bb.Thm_GlobalTheory_UPel_HT_OfLift_ofLift
 -- name    : GlobalTheory.UPel.HT.OfLift.ofLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:08.116678+00:00
 -- url     : https://prove2.me/theorems/88bbb91c-d821-5c7e-8764-46c956ff9eb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8b.Thm_GlobalTheory_BigOn_PageNumbers_le_sup_fin
 -- name    : GlobalTheory.BigOn.PageNumbers.le_sup_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:07.776725+00:00
 -- url     : https://prove2.me/theorems/6a8b39b0-ad0a-5cd7-a07a-6e82621db5a4

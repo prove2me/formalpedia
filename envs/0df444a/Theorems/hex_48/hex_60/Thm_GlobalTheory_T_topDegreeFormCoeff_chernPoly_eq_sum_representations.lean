@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_60.Thm_GlobalTheory_T_topDegreeFormCoeff_chernPoly_eq_sum_representations
 -- name    : GlobalTheory.T.topDegreeFormCoeff_chernPoly_eq_sum_representations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:23.147304+00:00
 -- url     : https://prove2.me/theorems/48608f4a-8b58-55a3-bd26-0bc55ac6f75a

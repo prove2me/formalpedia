@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7e.Thm_GlobalTheory_T_degenerationPreData_laws_of_generator_values
 -- name    : GlobalTheory.T.degenerationPreData_laws_of_generator_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:05.636776+00:00
 -- url     : https://prove2.me/theorems/807e1c7a-88fb-52da-8f26-e292faffba9e

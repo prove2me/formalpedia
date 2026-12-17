@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7f.Thm_GlobalTheory_ShFam_CurvFrames_exists_frames_nhds_spread
 -- name    : GlobalTheory.ShFam.CurvFrames.exists_frames_nhds_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:42.526075+00:00
 -- url     : https://prove2.me/theorems/7e7f1754-5506-5fdc-a2e5-33b0dffed54f

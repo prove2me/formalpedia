@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6d.Thm_GlobalTheory_T_projective_surface_flag_cover_exists
 -- name    : GlobalTheory.T.projective_surface_flag_cover_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:49.300674+00:00
 -- url     : https://prove2.me/theorems/1f6da00c-6240-56d4-90e7-2494568dd39f

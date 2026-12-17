@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_ac.Thm_GlobalTheory_TopVal_DecoPt_latOf_eq_toRow
 -- name    : GlobalTheory.TopVal.DecoPt.latOf_eq_toRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:39.042713+00:00
 -- url     : https://prove2.me/theorems/b8acb4ab-1923-556c-aabd-d540df02bfda

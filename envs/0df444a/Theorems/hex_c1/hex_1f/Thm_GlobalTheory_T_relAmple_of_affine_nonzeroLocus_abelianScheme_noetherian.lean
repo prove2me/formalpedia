@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_1f.Thm_GlobalTheory_T_relAmple_of_affine_nonzeroLocus_abelianScheme_noetherian
 -- name    : GlobalTheory.T.relAmple_of_affine_nonzeroLocus_abelianScheme_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:03.414717+00:00
 -- url     : https://prove2.me/theorems/c11fa44a-376f-591c-8d62-8bc7c793c39d

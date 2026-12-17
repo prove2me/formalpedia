@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1a.Thm_GlobalTheory_ThKBasic_thetaBasic
 -- name    : GlobalTheory.ThKBasic.thetaBasic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:54:20.67014+00:00
 -- url     : https://prove2.me/theorems/a61aa920-76ae-59aa-938e-1faaac3bd547

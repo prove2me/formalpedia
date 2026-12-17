@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_7c.Thm_GlobalTheory_ThetaSquareIntegrable_integral_eq
 -- name    : GlobalTheory.ThetaSquareIntegrable.integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:02.518953+00:00
 -- url     : https://prove2.me/theorems/ff7cdaca-b79a-55a5-a3af-c8c4f9347caf

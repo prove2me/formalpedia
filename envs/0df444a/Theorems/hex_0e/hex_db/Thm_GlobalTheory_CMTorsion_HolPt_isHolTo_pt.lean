@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_db.Thm_GlobalTheory_CMTorsion_HolPt_isHolTo_pt
 -- name    : GlobalTheory.CMTorsion.HolPt.isHolTo_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:15.923433+00:00
 -- url     : https://prove2.me/theorems/0edb2774-1be3-5253-a0ae-bde2a06ec550

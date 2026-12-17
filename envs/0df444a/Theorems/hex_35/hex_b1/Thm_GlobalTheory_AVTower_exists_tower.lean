@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_b1.Thm_GlobalTheory_AVTower_exists_tower
 -- name    : GlobalTheory.AVTower.exists_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:13:28.271533+00:00
 -- url     : https://prove2.me/theorems/35b1af4c-b55a-5820-ad4f-f546b05bb3ce

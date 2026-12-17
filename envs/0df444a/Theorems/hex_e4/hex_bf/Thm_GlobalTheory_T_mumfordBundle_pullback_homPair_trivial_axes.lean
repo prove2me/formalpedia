@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bf.Thm_GlobalTheory_T_mumfordBundle_pullback_homPair_trivial_axes
 -- name    : GlobalTheory.T.mumfordBundle_pullback_homPair_trivial_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:30.954465+00:00
 -- url     : https://prove2.me/theorems/e4bfd294-169d-56cf-b365-7062afd91a04

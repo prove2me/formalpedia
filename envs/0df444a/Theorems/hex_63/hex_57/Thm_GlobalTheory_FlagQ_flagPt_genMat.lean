@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_57.Thm_GlobalTheory_FlagQ_flagPt_genMat
 -- name    : GlobalTheory.FlagQ.flagPt_genMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:58.242734+00:00
 -- url     : https://prove2.me/theorems/63575a7e-cc2a-599a-a777-f16c15e0fa6c

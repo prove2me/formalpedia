@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cb.Thm_GlobalTheory_Mum_RatioDesc_sg_mul
 -- name    : GlobalTheory.Mum.RatioDesc.sg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:08.393778+00:00
 -- url     : https://prove2.me/theorems/dbcb9800-34ce-5856-a89f-35bb2754287e

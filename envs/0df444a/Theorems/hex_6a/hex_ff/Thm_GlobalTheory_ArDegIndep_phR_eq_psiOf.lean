@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ff.Thm_GlobalTheory_ArDegIndep_phR_eq_psiOf
 -- name    : GlobalTheory.ArDegIndep.phR_eq_psiOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:22.454026+00:00
 -- url     : https://prove2.me/theorems/6affb824-d9ce-5a34-b8c5-e5ae7463fd85

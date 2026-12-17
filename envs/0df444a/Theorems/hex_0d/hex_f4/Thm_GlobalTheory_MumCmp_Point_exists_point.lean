@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f4.Thm_GlobalTheory_MumCmp_Point_exists_point
 -- name    : GlobalTheory.MumCmp.Point.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:33:16.859714+00:00
 -- url     : https://prove2.me/theorems/0df433ac-d97f-5aca-9126-e1997cd7729a

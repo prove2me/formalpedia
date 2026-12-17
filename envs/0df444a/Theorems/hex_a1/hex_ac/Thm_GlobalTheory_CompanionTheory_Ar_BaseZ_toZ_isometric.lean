@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ac.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_toZ_isometric
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.toZ_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:06.598146+00:00
 -- url     : https://prove2.me/theorems/a1accad4-d4df-5739-8dee-d8d83e2f2dcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e8.Thm_GlobalTheory_CovTest_FlagUniq_carries_comp
 -- name    : GlobalTheory.CovTest.FlagUniq.carries_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:28:16.674955+00:00
 -- url     : https://prove2.me/theorems/5ae838cc-50c2-5c7c-8266-dbc80fd21376

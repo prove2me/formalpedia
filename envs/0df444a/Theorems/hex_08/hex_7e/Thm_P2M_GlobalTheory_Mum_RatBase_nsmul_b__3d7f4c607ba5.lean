@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7e.Thm_P2M_GlobalTheory_Mum_RatBase_nsmul_b__3d7f4c607ba5
 -- name    : P2M_GlobalTheory_Mum_RatBase_nsmul_b__3d7f4c607ba5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:25:17.389056+00:00
 -- url     : https://prove2.me/theorems/087e9a8e-b153-51bb-b779-0ba649724fad

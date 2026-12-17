@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_70.Thm_GlobalTheory_Poinc_TraitUniq_form_of_assoc
 -- name    : GlobalTheory.Poinc.TraitUniq.form_of_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:57:12.457705+00:00
 -- url     : https://prove2.me/theorems/ed7009bb-dd8e-5cbf-9802-330fec34b549

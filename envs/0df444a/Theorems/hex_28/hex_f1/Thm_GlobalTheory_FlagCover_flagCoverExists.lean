@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f1.Thm_GlobalTheory_FlagCover_flagCoverExists
 -- name    : GlobalTheory.FlagCover.flagCoverExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:52:12.086391+00:00
 -- url     : https://prove2.me/theorems/28f18124-0c9e-55ad-a6f4-82f8e2570d12

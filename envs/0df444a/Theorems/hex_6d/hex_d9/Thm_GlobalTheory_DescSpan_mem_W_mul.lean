@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d9.Thm_GlobalTheory_DescSpan_mem_W_mul
 -- name    : GlobalTheory.DescSpan.mem_W_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:27:24.288579+00:00
 -- url     : https://prove2.me/theorems/6dd94ae2-f2f2-5732-bd00-8cab57a23fb7

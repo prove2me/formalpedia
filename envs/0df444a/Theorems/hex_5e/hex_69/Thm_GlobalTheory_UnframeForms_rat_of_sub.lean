@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_69.Thm_GlobalTheory_UnframeForms_rat_of_sub
 -- name    : GlobalTheory.UnframeForms.rat_of_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:09.212136+00:00
 -- url     : https://prove2.me/theorems/5e690743-6295-50ad-a7d4-9984dfe78742

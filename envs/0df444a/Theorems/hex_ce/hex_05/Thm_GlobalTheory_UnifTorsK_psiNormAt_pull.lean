@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_05.Thm_GlobalTheory_UnifTorsK_psiNormAt_pull
 -- name    : GlobalTheory.UnifTorsK.psiNormAt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:28.220863+00:00
 -- url     : https://prove2.me/theorems/ce050b6e-88cb-59cb-9d5e-75b0003516a9

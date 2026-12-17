@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ce.Thm_GlobalTheory_VdmCoeff_apolar_lin_pow
 -- name    : GlobalTheory.VdmCoeff.apolar_lin_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:04.541312+00:00
 -- url     : https://prove2.me/theorems/24ceafa0-d7f4-59f4-a943-245cca09e01b

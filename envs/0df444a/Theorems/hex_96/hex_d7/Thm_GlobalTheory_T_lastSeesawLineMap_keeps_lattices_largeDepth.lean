@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_d7.Thm_GlobalTheory_T_lastSeesawLineMap_keeps_lattices_largeDepth
 -- name    : GlobalTheory.T.lastSeesawLineMap_keeps_lattices_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:01.503619+00:00
 -- url     : https://prove2.me/theorems/96d7cd9a-d1db-5f47-98a7-4e243e2aa62d

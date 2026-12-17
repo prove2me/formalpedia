@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5b.Thm_GlobalTheory_FlatMass_hess_zpow
 -- name    : GlobalTheory.FlatMass.hess_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:38.611927+00:00
 -- url     : https://prove2.me/theorems/965b5e37-e065-55ab-9003-ba3581919dc8

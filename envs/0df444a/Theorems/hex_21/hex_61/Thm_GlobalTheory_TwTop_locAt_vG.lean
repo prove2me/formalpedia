@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_61.Thm_GlobalTheory_TwTop_locAt_vG
 -- name    : GlobalTheory.TwTop.locAt_vG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:07.758685+00:00
 -- url     : https://prove2.me/theorems/2161d277-19c9-5260-b9e0-1c059b4824be

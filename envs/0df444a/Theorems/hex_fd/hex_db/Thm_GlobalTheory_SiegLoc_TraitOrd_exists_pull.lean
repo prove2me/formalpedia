@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_db.Thm_GlobalTheory_SiegLoc_TraitOrd_exists_pull
 -- name    : GlobalTheory.SiegLoc.TraitOrd.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:53:32.959522+00:00
 -- url     : https://prove2.me/theorems/fddb2398-f4f3-5592-9ea8-12eeeb7f3260

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_5e.Thm_GlobalTheory_BigOn_Exp_TwConj_smul_apply_of
 -- name    : GlobalTheory.BigOn.Exp.TwConj.smul_apply_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:44.436301+00:00
 -- url     : https://prove2.me/theorems/005ed0b2-1667-5ad3-b6c0-6852ca985cc2

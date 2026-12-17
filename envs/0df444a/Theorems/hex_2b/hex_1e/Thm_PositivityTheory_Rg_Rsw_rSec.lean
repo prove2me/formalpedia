@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1e.Thm_PositivityTheory_Rg_Rsw_rSec
 -- name    : PositivityTheory.Rg.Rsw.rSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:45:44.750191+00:00
 -- url     : https://prove2.me/theorems/2b1e939c-c254-5168-929a-943a17e89a52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f1.Thm_GlobalTheory_FlagFamily_isProjOver_pullback_over
 -- name    : GlobalTheory.FlagFamily.isProjOver_pullback_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:16.344962+00:00
 -- url     : https://prove2.me/theorems/2bf11962-d15c-593b-964b-d66a971b476c

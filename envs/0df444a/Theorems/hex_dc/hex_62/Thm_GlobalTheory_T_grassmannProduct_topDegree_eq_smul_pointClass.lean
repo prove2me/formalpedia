@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_62.Thm_GlobalTheory_T_grassmannProduct_topDegree_eq_smul_pointClass
 -- name    : GlobalTheory.T.grassmannProduct_topDegree_eq_smul_pointClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:56.643238+00:00
 -- url     : https://prove2.me/theorems/dc6252b0-53cb-53e3-98c1-6c4093a4524b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_f3.Thm_GlobalTheory_SiegLift_exists_level_of_forget
 -- name    : GlobalTheory.SiegLift.exists_level_of_forget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:41:36.349952+00:00
 -- url     : https://prove2.me/theorems/e5f3f1be-1ea1-53c1-8f37-2ca5c98fd627

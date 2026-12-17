@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d6.Thm_GlobalTheory_T_abVar_hom_eq_zero_of_nsmul_eq_zero
 -- name    : GlobalTheory.T.abVar_hom_eq_zero_of_nsmul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:57.697601+00:00
 -- url     : https://prove2.me/theorems/b0d69712-f6c2-55f5-b5d3-3480e1338759

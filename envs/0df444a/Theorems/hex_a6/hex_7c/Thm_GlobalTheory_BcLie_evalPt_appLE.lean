@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_7c.Thm_GlobalTheory_BcLie_evalPt_appLE
 -- name    : GlobalTheory.BcLie.evalPt_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:14:05.136598+00:00
 -- url     : https://prove2.me/theorems/a67cae3a-ffe1-5f3b-857d-5150a4138368

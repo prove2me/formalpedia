@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_80.Thm_GlobalTheory_TraitPhiOrder_order_along_trait
 -- name    : GlobalTheory.TraitPhiOrder.order_along_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:56.31448+00:00
 -- url     : https://prove2.me/theorems/a3800a38-afd1-5e45-9f8a-c13bc497b071

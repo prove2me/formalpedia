@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_00.Thm_GlobalTheory_GradedCompare_Cmp_dual
 -- name    : GlobalTheory.GradedCompare.Cmp.dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:48:05.733884+00:00
 -- url     : https://prove2.me/theorems/3300a842-3f25-586c-9dde-1fe33ba8004d

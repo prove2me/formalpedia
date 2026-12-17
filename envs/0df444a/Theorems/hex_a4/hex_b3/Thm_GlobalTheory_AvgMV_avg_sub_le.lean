@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b3.Thm_GlobalTheory_AvgMV_avg_sub_le
 -- name    : GlobalTheory.AvgMV.avg_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:28:04.001145+00:00
 -- url     : https://prove2.me/theorems/a4b3545e-e412-53cf-8653-3904fa155b3b

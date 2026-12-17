@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_5e.Thm_GlobalTheory_T_fourier_index_rational_pair_value
 -- name    : GlobalTheory.T.fourier_index_rational_pair_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:36.846486+00:00
 -- url     : https://prove2.me/theorems/e25ec04b-e330-5a99-bfb5-69c18a4103b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_52.Thm_GlobalTheory_T_unique_integral_lift_norm_p_inverse
 -- name    : GlobalTheory.T.unique_integral_lift_norm_p_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:43:36.167019+00:00
 -- url     : https://prove2.me/theorems/3952cde0-d346-5381-b878-d5b7a6cb5839

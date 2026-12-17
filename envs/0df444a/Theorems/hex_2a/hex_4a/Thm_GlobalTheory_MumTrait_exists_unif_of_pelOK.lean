@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4a.Thm_GlobalTheory_MumTrait_exists_unif_of_pelOK
 -- name    : GlobalTheory.MumTrait.exists_unif_of_pelOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:08:18.795232+00:00
 -- url     : https://prove2.me/theorems/2a4a6137-6979-5536-bd04-c96b7c55f40c

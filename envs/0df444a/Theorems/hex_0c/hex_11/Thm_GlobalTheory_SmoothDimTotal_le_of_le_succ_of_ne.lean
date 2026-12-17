@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_11.Thm_GlobalTheory_SmoothDimTotal_le_of_le_succ_of_ne
 -- name    : GlobalTheory.SmoothDimTotal.le_of_le_succ_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:32.12857+00:00
 -- url     : https://prove2.me/theorems/0c111c41-3fbc-5812-b298-3d89e0271ff1

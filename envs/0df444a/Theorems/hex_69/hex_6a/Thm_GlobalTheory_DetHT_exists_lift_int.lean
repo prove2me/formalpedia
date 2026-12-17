@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6a.Thm_GlobalTheory_DetHT_exists_lift_int
 -- name    : GlobalTheory.DetHT.exists_lift_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:48.051014+00:00
 -- url     : https://prove2.me/theorems/696a9ab8-8486-5864-8205-f13d850e5caf

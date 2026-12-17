@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_88.Thm_GlobalTheory_HSNef_le_of_rep
 -- name    : GlobalTheory.HSNef.le_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:01.927964+00:00
 -- url     : https://prove2.me/theorems/24888351-722d-5d75-8f16-b198c5b0ddeb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_30.Thm_GlobalTheory_T_balanced_form_cone_refinement
 -- name    : GlobalTheory.T.balanced_form_cone_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:33.144499+00:00
 -- url     : https://prove2.me/theorems/d23050a5-1f93-52f7-9f2e-4e27615375f1

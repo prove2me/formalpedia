@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_19.Thm_GlobalTheory_T_exists_holomorphic_frameChange_along_analyticLift
 -- name    : GlobalTheory.T.exists_holomorphic_frameChange_along_analyticLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:05.549625+00:00
 -- url     : https://prove2.me/theorems/951980a4-a689-5a03-9f6f-1f1c5c45634b

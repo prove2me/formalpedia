@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_7d.Thm_GlobalTheory_T_exists_openCompactLevel_thetaKernel_source
 -- name    : GlobalTheory.T.exists_openCompactLevel_thetaKernel_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:00.87573+00:00
 -- url     : https://prove2.me/theorems/607d5791-feb7-548b-9928-00463ef7fcf7

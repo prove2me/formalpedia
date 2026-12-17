@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_fb.Thm_GlobalTheory_ZH_PerpKerRank_perp_ker_equiv
 -- name    : GlobalTheory.ZH.PerpKerRank.perp_ker_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:53.606733+00:00
 -- url     : https://prove2.me/theorems/33fbaf1c-6613-56f3-9a8e-16c9dc64e587

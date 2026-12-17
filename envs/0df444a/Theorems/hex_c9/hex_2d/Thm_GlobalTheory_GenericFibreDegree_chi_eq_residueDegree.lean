@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_2d.Thm_GlobalTheory_GenericFibreDegree_chi_eq_residueDegree
 -- name    : GlobalTheory.GenericFibreDegree.chi_eq_residueDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:37.970269+00:00
 -- url     : https://prove2.me/theorems/c92d97b0-2273-58ae-8276-75066e52210e

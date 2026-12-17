@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f3.Thm_GlobalTheory_BcEigen_relabel_sums
 -- name    : GlobalTheory.BcEigen.relabel_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:39.590739+00:00
 -- url     : https://prove2.me/theorems/e1f3d2cc-aaf4-56d0-8c66-d7dd129023a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c9.Thm_GlobalTheory_PartialBlock_good_partialCoeff
 -- name    : GlobalTheory.PartialBlock.good_partialCoeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:13.338658+00:00
 -- url     : https://prove2.me/theorems/72c976ee-d8a1-5fe1-9202-0d498e03c7d5

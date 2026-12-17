@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_41.Thm_GlobalTheory_T_exists_thetaConstantList_algClosed
 -- name    : GlobalTheory.T.exists_thetaConstantList_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:21.804952+00:00
 -- url     : https://prove2.me/theorems/ce41d48b-029e-5a65-b464-ea35cde2d5bf

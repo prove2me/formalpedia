@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_89.Thm_GlobalTheory_FlagCover_exists_of_rank
 -- name    : GlobalTheory.FlagCover.exists_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:35.849396+00:00
 -- url     : https://prove2.me/theorems/3f893916-d6ac-5e58-8b51-4010e9cc03ca

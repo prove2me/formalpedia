@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_29.Thm_GlobalTheory_SeriesTie_TwistRat_ratTwist
 -- name    : GlobalTheory.SeriesTie.TwistRat.ratTwist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:29.321271+00:00
 -- url     : https://prove2.me/theorems/4129f4fa-f655-53e0-96e8-6cabd8186359

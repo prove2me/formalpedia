@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3d.Thm_GlobalTheory_T_valuation_lower_bound_product
 -- name    : GlobalTheory.T.valuation_lower_bound_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:12.836983+00:00
 -- url     : https://prove2.me/theorems/0d3df17f-a4c7-5918-8672-3f849c9ff466

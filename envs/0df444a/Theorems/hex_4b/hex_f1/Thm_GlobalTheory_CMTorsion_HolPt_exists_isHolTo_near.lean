@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_f1.Thm_GlobalTheory_CMTorsion_HolPt_exists_isHolTo_near
 -- name    : GlobalTheory.CMTorsion.HolPt.exists_isHolTo_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:48.457111+00:00
 -- url     : https://prove2.me/theorems/4bf18b11-3b7a-518a-a3bb-01f933fd4d22

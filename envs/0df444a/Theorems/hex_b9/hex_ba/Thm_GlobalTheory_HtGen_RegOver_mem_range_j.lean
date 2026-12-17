@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ba.Thm_GlobalTheory_HtGen_RegOver_mem_range_j
 -- name    : GlobalTheory.HtGen.RegOver.mem_range_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:12.248382+00:00
 -- url     : https://prove2.me/theorems/b9babdd9-0b30-5cd0-81d7-3f6a4dabbf29

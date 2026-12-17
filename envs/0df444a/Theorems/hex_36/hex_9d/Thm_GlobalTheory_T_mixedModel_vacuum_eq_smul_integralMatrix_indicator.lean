@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_9d.Thm_GlobalTheory_T_mixedModel_vacuum_eq_smul_integralMatrix_indicator
 -- name    : GlobalTheory.T.mixedModel_vacuum_eq_smul_integralMatrix_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:14:00.599561+00:00
 -- url     : https://prove2.me/theorems/369dea6b-1bf9-5527-aeef-8ff281183d87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_5c.Thm_GlobalTheory_T_local_character_conductor_one_exists
 -- name    : GlobalTheory.T.local_character_conductor_one_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:35:14.761052+00:00
 -- url     : https://prove2.me/theorems/5e5ccb9d-b9ca-566f-97b8-3f5bd279cbf1

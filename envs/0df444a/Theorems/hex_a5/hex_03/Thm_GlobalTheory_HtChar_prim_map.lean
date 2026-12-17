@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_03.Thm_GlobalTheory_HtChar_prim_map
 -- name    : GlobalTheory.HtChar.prim_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:08.538745+00:00
 -- url     : https://prove2.me/theorems/a5035adc-3eb7-5123-9203-22737e755d30

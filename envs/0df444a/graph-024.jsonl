@@ -67002,7 +67002,7 @@
 {"parent": "Moise.common_subdivision_of_eq_polyhedron", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.exists_subdivision_mesh_lt", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.isPLHomeomorph_symm", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
-{"parent": "Moise.manifoldBoundary_chart_invariant", "child": "Moise_Ch0_Ch1_Extra", "via": ["statement"]}
+{"parent": "Moise.manifoldBoundary_chart_invariant", "child": "Moise_Ch0_Ch1_Extra", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_jordan_curve", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}
 {"parent": "Moise.polygonal_schoenflies_2d_disk", "child": "Moise_EuclideanComplex", "via": ["solution", "statement"]}

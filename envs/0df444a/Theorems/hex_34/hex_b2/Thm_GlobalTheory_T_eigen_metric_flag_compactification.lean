@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b2.Thm_GlobalTheory_T_eigen_metric_flag_compactification
 -- name    : GlobalTheory.T.eigen_metric_flag_compactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:12.170716+00:00
 -- url     : https://prove2.me/theorems/34b24f0e-58de-54d5-9121-f0b48171f86c

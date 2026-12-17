@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9a.Thm_GlobalTheory_WeilContF_continuous_transportF_k
 -- name    : GlobalTheory.WeilContF.continuous_transportF_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:20.076708+00:00
 -- url     : https://prove2.me/theorems/9b9a48ef-fe26-5bf4-b118-3eb95f7dc80e

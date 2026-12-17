@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_9a.Thm_GlobalTheory_Core_Mi_LatMatch_wShape_chain
 -- name    : GlobalTheory.Core.Mi.LatMatch.wShape_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:15.487974+00:00
 -- url     : https://prove2.me/theorems/339a3844-dc8e-52b7-b48b-1a68ca41d1c3

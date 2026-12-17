@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_69.Thm_GlobalTheory_CompanionTheory_HCCusp_exists_oneParam
 -- name    : GlobalTheory.CompanionTheory.HCCusp.exists_oneParam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:56.196171+00:00
 -- url     : https://prove2.me/theorems/df690f26-ae79-5573-8122-1dc0e405b407

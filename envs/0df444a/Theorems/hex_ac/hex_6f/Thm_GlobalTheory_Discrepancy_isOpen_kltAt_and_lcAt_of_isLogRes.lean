@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6f.Thm_GlobalTheory_Discrepancy_isOpen_kltAt_and_lcAt_of_isLogRes
 -- name    : GlobalTheory.Discrepancy.isOpen_kltAt_and_lcAt_of_isLogRes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:50.358701+00:00
 -- url     : https://prove2.me/theorems/ac6ff97a-d722-50a3-abdc-39d0959b4881

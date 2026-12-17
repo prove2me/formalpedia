@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_71.Thm_GlobalTheory_FrameDegSize_abs_half_sub_mul_logOm_le
 -- name    : GlobalTheory.FrameDegSize.abs_half_sub_mul_logOm_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:50:52.778366+00:00
 -- url     : https://prove2.me/theorems/987135d5-9a1a-5e56-9ec3-949ac0f16590

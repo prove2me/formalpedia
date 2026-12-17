@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_90.Thm_GlobalTheory_BigOn_Exp_TwConj_root_charOf
 -- name    : GlobalTheory.BigOn.Exp.TwConj.root_charOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:49.898762+00:00
 -- url     : https://prove2.me/theorems/5a909b60-ae52-566e-826e-28f344c3f7fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_66.Thm_GlobalTheory_VecProd_step
 -- name    : GlobalTheory.VecProd.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:45:51.624252+00:00
 -- url     : https://prove2.me/theorems/5d6671fc-b3cb-557c-9c8c-e0e9aa42313c

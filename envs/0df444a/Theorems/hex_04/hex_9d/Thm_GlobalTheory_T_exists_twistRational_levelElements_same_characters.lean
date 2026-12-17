@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9d.Thm_GlobalTheory_T_exists_twistRational_levelElements_same_characters
 -- name    : GlobalTheory.T.exists_twistRational_levelElements_same_characters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:18.909488+00:00
 -- url     : https://prove2.me/theorems/049da14b-12ad-5104-9bc8-c1bb0bd02b8d

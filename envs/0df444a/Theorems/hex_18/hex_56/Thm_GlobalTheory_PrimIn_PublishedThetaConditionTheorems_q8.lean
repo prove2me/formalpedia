@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_56.Thm_GlobalTheory_PrimIn_PublishedThetaConditionTheorems_q8
 -- name    : GlobalTheory.PrimIn.PublishedThetaConditionTheorems.q8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:29.979035+00:00
 -- url     : https://prove2.me/theorems/1856c5e3-32d0-55c9-b0ba-4d579d26740d

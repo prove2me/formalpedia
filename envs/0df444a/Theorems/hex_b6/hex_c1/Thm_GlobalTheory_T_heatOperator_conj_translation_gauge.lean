@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c1.Thm_GlobalTheory_T_heatOperator_conj_translation_gauge
 -- name    : GlobalTheory.T.heatOperator_conj_translation_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:55.257478+00:00
 -- url     : https://prove2.me/theorems/b6c1f275-7506-5612-a2fd-0b26c1b3d7a1

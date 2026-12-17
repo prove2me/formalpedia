@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_2a.Thm_GlobalTheory_T_raynaudExtension_invariantField_coeffs_unique
 -- name    : GlobalTheory.T.raynaudExtension_invariantField_coeffs_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:05.885168+00:00
 -- url     : https://prove2.me/theorems/df2a0b4f-0dc8-57f5-942f-2143055a6ab1

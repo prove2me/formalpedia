@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a4.Thm_GlobalTheory_HessReg_kae_zero
 -- name    : GlobalTheory.HessReg.kae_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:18.621781+00:00
 -- url     : https://prove2.me/theorems/d6a4ef75-2679-56f2-a6d0-6ca11ae37308

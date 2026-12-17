@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_GlobalTheory_SecFlatBC_span_chart
 -- name    : GlobalTheory.SecFlatBC.span_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:28.221222+00:00
 -- url     : https://prove2.me/theorems/e3451fdb-5101-581f-b20b-2415707e0912

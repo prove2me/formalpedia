@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a1.Thm_GlobalTheory_FnlAway_fnl_eq
 -- name    : GlobalTheory.FnlAway.fnl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:09.87148+00:00
 -- url     : https://prove2.me/theorems/0aa1fe0d-e866-52a1-8735-fb9903bebc07

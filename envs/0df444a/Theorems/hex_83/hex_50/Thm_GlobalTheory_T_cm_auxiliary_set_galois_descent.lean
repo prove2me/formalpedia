@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_50.Thm_GlobalTheory_T_cm_auxiliary_set_galois_descent
 -- name    : GlobalTheory.T.cm_auxiliary_set_galois_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:22.953311+00:00
 -- url     : https://prove2.me/theorems/8350184b-bdbc-58be-80cf-5ec5cd0a9545

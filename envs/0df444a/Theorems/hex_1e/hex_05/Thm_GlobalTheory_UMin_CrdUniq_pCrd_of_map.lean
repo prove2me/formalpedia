@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_05.Thm_GlobalTheory_UMin_CrdUniq_pCrd_of_map
 -- name    : GlobalTheory.UMin.CrdUniq.pCrd_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:53:50.26917+00:00
 -- url     : https://prove2.me/theorems/1e057977-d9ae-5dc6-b5f2-16d32f4f41d6

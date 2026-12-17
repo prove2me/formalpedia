@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_19.Thm_GlobalTheory_HSApp_VanishingBound_fjZero
 -- name    : GlobalTheory.HSApp.VanishingBound.fjZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:46.070612+00:00
 -- url     : https://prove2.me/theorems/30190eb6-276c-52fe-b092-e65bc71a4569

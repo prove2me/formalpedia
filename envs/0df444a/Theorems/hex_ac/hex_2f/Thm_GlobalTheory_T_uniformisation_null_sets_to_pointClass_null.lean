@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2f.Thm_GlobalTheory_T_uniformisation_null_sets_to_pointClass_null
 -- name    : GlobalTheory.T.uniformisation_null_sets_to_pointClass_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:40.064746+00:00
 -- url     : https://prove2.me/theorems/ac2ffa9e-9a21-5593-a064-2e45b7088aaf

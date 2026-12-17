@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1b.Thm_GlobalTheory_GrCl_exists_isFlagCl
 -- name    : GlobalTheory.GrCl.exists_isFlagCl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:16.559288+00:00
 -- url     : https://prove2.me/theorems/7c1bbebc-c90a-50e4-ade7-7233f34008fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_89.Thm_GlobalTheory_HeatDescend_ksRel_of_invLifts
 -- name    : GlobalTheory.HeatDescend.ksRel_of_invLifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:55:33.965569+00:00
 -- url     : https://prove2.me/theorems/68891b47-11a9-58af-b434-91acd0470233

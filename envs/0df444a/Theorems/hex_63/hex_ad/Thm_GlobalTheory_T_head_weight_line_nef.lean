@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ad.Thm_GlobalTheory_T_head_weight_line_nef
 -- name    : GlobalTheory.T.head_weight_line_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:31.464101+00:00
 -- url     : https://prove2.me/theorems/63ada07f-9a86-53cd-b218-503dc0febb6d

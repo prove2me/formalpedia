@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_23.Thm_GlobalTheory_AmpleFibreMove_exists_fg_model
 -- name    : GlobalTheory.AmpleFibreMove.exists_fg_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:51.637043+00:00
 -- url     : https://prove2.me/theorems/c0234b19-cebd-5b9d-99c2-c0d4f491f4ab

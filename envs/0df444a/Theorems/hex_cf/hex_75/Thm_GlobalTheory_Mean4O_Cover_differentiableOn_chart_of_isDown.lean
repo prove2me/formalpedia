@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_75.Thm_GlobalTheory_Mean4O_Cover_differentiableOn_chart_of_isDown
 -- name    : GlobalTheory.Mean4O.Cover.differentiableOn_chart_of_isDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:18.945776+00:00
 -- url     : https://prove2.me/theorems/cf75da40-dd9a-53af-a541-8d880fc56374

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e5.Thm_GlobalTheory_T_exists_eigenbundleFrameAffineAtlas
 -- name    : GlobalTheory.T.exists_eigenbundleFrameAffineAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:00.835971+00:00
 -- url     : https://prove2.me/theorems/05e5b901-1690-581e-9770-d4c6a5424816

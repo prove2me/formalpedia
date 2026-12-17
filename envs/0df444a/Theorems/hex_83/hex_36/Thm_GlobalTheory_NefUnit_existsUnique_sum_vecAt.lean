@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_36.Thm_GlobalTheory_NefUnit_existsUnique_sum_vecAt
 -- name    : GlobalTheory.NefUnit.existsUnique_sum_vecAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:13.99651+00:00
 -- url     : https://prove2.me/theorems/8336ac14-3698-502a-b75b-0e322cdd9370

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_82.Thm_GlobalTheory_T_normal_model_projective_flat
 -- name    : GlobalTheory.T.normal_model_projective_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:00:27.117603+00:00
 -- url     : https://prove2.me/theorems/c0821b4f-2677-58b0-bd04-d7225dbfa434

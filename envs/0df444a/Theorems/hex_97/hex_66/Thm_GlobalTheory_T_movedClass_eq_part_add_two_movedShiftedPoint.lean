@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_66.Thm_GlobalTheory_T_movedClass_eq_part_add_two_movedShiftedPoint
 -- name    : GlobalTheory.T.movedClass_eq_part_add_two_movedShiftedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:47.904677+00:00
 -- url     : https://prove2.me/theorems/9766d37d-d696-5631-aeb8-67696c70224f

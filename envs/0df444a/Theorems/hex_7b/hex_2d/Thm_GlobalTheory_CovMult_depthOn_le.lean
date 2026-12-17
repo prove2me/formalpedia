@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_2d.Thm_GlobalTheory_CovMult_depthOn_le
 -- name    : GlobalTheory.CovMult.depthOn_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:00.242594+00:00
 -- url     : https://prove2.me/theorems/7b2de14c-36dd-53b5-acba-09317b50d875

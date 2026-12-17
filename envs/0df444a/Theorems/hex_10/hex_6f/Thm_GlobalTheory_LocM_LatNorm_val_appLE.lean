@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6f.Thm_GlobalTheory_LocM_LatNorm_val_appLE
 -- name    : GlobalTheory.LocM.LatNorm.val_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:54.715049+00:00
 -- url     : https://prove2.me/theorems/106f2897-0e3d-5541-a145-292a9f59338e

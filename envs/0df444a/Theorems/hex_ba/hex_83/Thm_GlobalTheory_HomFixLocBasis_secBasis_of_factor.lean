@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_83.Thm_GlobalTheory_HomFixLocBasis_secBasis_of_factor
 -- name    : GlobalTheory.HomFixLocBasis.secBasis_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:36.671331+00:00
 -- url     : https://prove2.me/theorems/ba83af20-7b27-53a9-a9a2-e61ec8cbb142

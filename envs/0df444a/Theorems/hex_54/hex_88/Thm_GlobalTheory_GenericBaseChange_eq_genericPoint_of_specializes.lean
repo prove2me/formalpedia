@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_88.Thm_GlobalTheory_GenericBaseChange_eq_genericPoint_of_specializes
 -- name    : GlobalTheory.GenericBaseChange.eq_genericPoint_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:24.795314+00:00
 -- url     : https://prove2.me/theorems/54884b52-8bc5-5e82-9624-13caaa874af3

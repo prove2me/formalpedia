@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_13.Thm_GlobalTheory_T_lie_condition_descends_finite_etale_galois_cover
 -- name    : GlobalTheory.T.lie_condition_descends_finite_etale_galois_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:31:10.725498+00:00
 -- url     : https://prove2.me/theorems/d4135b3e-0ad9-5440-87ba-5e14c12963c1

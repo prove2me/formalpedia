@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_28.Thm_GlobalTheory_FlatModel_htComb_lift
 -- name    : GlobalTheory.FlatModel.htComb_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:30:59.416483+00:00
 -- url     : https://prove2.me/theorems/d92802fe-3383-53e6-8521-88ff754b510b

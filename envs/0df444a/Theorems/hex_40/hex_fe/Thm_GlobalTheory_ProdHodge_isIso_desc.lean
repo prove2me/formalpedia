@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_fe.Thm_GlobalTheory_ProdHodge_isIso_desc
 -- name    : GlobalTheory.ProdHodge.isIso_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:00.920943+00:00
 -- url     : https://prove2.me/theorems/40fe8716-561d-5458-841e-138125c03666

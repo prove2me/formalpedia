@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0a.Thm_GlobalTheory_GLPath_eval_line_one
 -- name    : GlobalTheory.GLPath.eval_line_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:35.147613+00:00
 -- url     : https://prove2.me/theorems/920af956-eb54-57e3-a2e8-3f535d26c9fd

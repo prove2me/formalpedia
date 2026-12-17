@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_16.Thm_GlobalTheory_T_etaleCompletion_comp_iso
 -- name    : GlobalTheory.T.etaleCompletion_comp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:02.809688+00:00
 -- url     : https://prove2.me/theorems/fe16814b-4e50-5f4a-816b-90e611d51b74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_02.Thm_GlobalTheory_VdmFibre_sum_rev_val
 -- name    : GlobalTheory.VdmFibre.sum_rev_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:34.766281+00:00
 -- url     : https://prove2.me/theorems/1902d9da-fdb1-56be-9347-accd41fa6d71

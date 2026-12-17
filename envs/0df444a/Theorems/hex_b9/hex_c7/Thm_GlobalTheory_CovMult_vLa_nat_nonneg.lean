@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c7.Thm_GlobalTheory_CovMult_vLa_nat_nonneg
 -- name    : GlobalTheory.CovMult.vLa_nat_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:11:23.054211+00:00
 -- url     : https://prove2.me/theorems/b9c7db82-dd2e-588e-98ad-5be3203de10e

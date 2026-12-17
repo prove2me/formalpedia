@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9d.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_SymB_near_0c24554ab70c
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_SymB_near_0c24554ab70c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:11:33.425643+00:00
 -- url     : https://prove2.me/theorems/a49d67c8-9bd3-5050-a572-76ab00c29eec

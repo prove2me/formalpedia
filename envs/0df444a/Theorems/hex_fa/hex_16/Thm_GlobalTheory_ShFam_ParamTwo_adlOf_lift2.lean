@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_16.Thm_GlobalTheory_ShFam_ParamTwo_adlOf_lift2
 -- name    : GlobalTheory.ShFam.ParamTwo.adlOf_lift2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:49:12.204481+00:00
 -- url     : https://prove2.me/theorems/fa16c893-ed62-5544-b078-04cc6bff6f94

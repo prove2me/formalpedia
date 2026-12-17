@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a0.Thm_GlobalTheory_ArDegIndep_CloseOther_log_genSq
 -- name    : GlobalTheory.ArDegIndep.CloseOther.log_genSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:51.972484+00:00
 -- url     : https://prove2.me/theorems/a9a0b769-a1c3-5586-9240-fecb0998f2dd

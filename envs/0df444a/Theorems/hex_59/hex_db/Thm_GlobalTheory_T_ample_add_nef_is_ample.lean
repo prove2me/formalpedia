@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_db.Thm_GlobalTheory_T_ample_add_nef_is_ample
 -- name    : GlobalTheory.T.ample_add_nef_is_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:12.904903+00:00
 -- url     : https://prove2.me/theorems/59db080f-ee61-5d16-a874-68b6b7fe1da6

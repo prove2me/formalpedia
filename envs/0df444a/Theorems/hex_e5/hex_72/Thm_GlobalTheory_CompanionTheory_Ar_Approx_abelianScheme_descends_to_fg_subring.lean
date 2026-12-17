@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_72.Thm_GlobalTheory_CompanionTheory_Ar_Approx_abelianScheme_descends_to_fg_subring
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.abelianScheme_descends_to_fg_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:52.900979+00:00
 -- url     : https://prove2.me/theorems/e572ca18-01c4-58a6-b9e7-b2cfab57bbab

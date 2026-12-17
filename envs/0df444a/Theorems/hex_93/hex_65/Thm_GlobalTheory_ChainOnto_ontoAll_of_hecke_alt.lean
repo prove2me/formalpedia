@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_65.Thm_GlobalTheory_ChainOnto_ontoAll_of_hecke_alt
 -- name    : GlobalTheory.ChainOnto.ontoAll_of_hecke_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:25:38.668256+00:00
 -- url     : https://prove2.me/theorems/936567bf-0edb-5d20-a3cd-bc214339640b

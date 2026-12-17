@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8f.Thm_GlobalTheory_FlagZ_Univ_isIso_incl_last
 -- name    : GlobalTheory.FlagZ.Univ.isIso_incl_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:32.113666+00:00
 -- url     : https://prove2.me/theorems/808fa811-2235-582d-afe6-057ca03af4a0

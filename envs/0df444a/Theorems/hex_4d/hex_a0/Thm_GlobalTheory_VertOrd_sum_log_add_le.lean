@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a0.Thm_GlobalTheory_VertOrd_sum_log_add_le
 -- name    : GlobalTheory.VertOrd.sum_log_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:56.25055+00:00
 -- url     : https://prove2.me/theorems/4da0faad-c46a-58c7-8fd6-53707017b277

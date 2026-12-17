@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_45.Thm_GlobalTheory_GenFields_main
 -- name    : GlobalTheory.GenFields.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:43.563666+00:00
 -- url     : https://prove2.me/theorems/e1450e46-1f8a-505d-a83d-67964d1fac95

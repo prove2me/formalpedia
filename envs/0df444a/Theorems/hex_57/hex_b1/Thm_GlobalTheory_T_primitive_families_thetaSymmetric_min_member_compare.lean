@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_b1.Thm_GlobalTheory_T_primitive_families_thetaSymmetric_min_member_compare
 -- name    : GlobalTheory.T.primitive_families_thetaSymmetric_min_member_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:54.684733+00:00
 -- url     : https://prove2.me/theorems/57b146fe-cde6-500b-a0aa-a9e34c7a8a12

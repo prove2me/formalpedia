@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_1b.Thm_GlobalTheory_T_subquotient_curvature_statement
 -- name    : GlobalTheory.T.subquotient_curvature_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:11.886798+00:00
 -- url     : https://prove2.me/theorems/db1bbfb4-6170-5349-a5bc-d199a5909dde

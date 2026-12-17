@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_44.Thm_GlobalTheory_T_true_geometry_twist_value_alt
 -- name    : GlobalTheory.T.true_geometry_twist_value_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:44.352694+00:00
 -- url     : https://prove2.me/theorems/cf44ca60-19cb-5da5-87c6-b900881c3d0c

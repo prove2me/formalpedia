@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_9b.Thm_GlobalTheory_KapLat2_kap_mem_latO
 -- name    : GlobalTheory.KapLat2.kap_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:24:00.771186+00:00
 -- url     : https://prove2.me/theorems/a79b9e23-2ceb-5106-8439-c2d4f984f269

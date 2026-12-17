@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_eb.Thm_GlobalTheory_HSNef_PairFG_h_fg
 -- name    : GlobalTheory.HSNef.PairFG.h_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:56.618635+00:00
 -- url     : https://prove2.me/theorems/31ebd89e-e7f0-57cd-a989-d561e1599b73

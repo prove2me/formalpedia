@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_91.Thm_GlobalTheory_T_trait_expansionScalar_rescale_degreeOne
 -- name    : GlobalTheory.T.trait_expansionScalar_rescale_degreeOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:38.064702+00:00
 -- url     : https://prove2.me/theorems/7f918b73-1a57-50a5-b7c6-f56937fc241e

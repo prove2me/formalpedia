@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_14.Thm_GlobalTheory_UMin_CrdUniq_main
 -- name    : GlobalTheory.UMin.CrdUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:25:54.743915+00:00
 -- url     : https://prove2.me/theorems/7714c3a2-d364-5e55-9d0b-822da0b4f5c2

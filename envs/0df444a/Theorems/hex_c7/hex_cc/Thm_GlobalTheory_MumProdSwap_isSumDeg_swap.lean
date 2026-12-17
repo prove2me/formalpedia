@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_cc.Thm_GlobalTheory_MumProdSwap_isSumDeg_swap
 -- name    : GlobalTheory.MumProdSwap.isSumDeg_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:02:27.179593+00:00
 -- url     : https://prove2.me/theorems/c7ccd020-287c-5615-8456-0e397b3fd0e7

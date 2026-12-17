@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1d.Thm_GlobalTheory_CMModel_exists_curve_lattice
 -- name    : GlobalTheory.CMModel.exists_curve_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:04:30.2789+00:00
 -- url     : https://prove2.me/theorems/be1d3792-94da-5459-bf4f-778d28ae1a3e

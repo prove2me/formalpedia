@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_41.Thm_GlobalTheory_T_cechDeRham_class_eq_zero_of_periods_zero
 -- name    : GlobalTheory.T.cechDeRham_class_eq_zero_of_periods_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:40:47.120591+00:00
 -- url     : https://prove2.me/theorems/ae41a3e7-0f94-57b9-bc4c-46290a890230

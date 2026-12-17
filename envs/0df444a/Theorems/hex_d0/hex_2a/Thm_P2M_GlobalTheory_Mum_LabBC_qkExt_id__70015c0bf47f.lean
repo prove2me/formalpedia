@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2a.Thm_P2M_GlobalTheory_Mum_LabBC_qkExt_id__70015c0bf47f
 -- name    : P2M_GlobalTheory_Mum_LabBC_qkExt_id__70015c0bf47f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:50.542152+00:00
 -- url     : https://prove2.me/theorems/d02a8775-298a-517a-ad79-df5b3e2d006a

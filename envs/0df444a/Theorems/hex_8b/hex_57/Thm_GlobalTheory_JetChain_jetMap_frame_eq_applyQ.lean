@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_57.Thm_GlobalTheory_JetChain_jetMap_frame_eq_applyQ
 -- name    : GlobalTheory.JetChain.jetMap_frame_eq_applyQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T06:35:10.309137+00:00
 -- url     : https://prove2.me/theorems/8b57f809-9fc9-50ae-8080-07a1345bebd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_d9.Thm_PositivityTheory_Rg_BcB_F_RS_joinSat_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.joinSat_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:17:31.802433+00:00
 -- url     : https://prove2.me/theorems/02d95077-f81e-5df7-84e6-c86f3ad99557

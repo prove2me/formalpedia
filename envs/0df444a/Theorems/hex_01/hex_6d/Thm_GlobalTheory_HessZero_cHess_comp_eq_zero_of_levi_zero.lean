@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6d.Thm_GlobalTheory_HessZero_cHess_comp_eq_zero_of_levi_zero
 -- name    : GlobalTheory.HessZero.cHess_comp_eq_zero_of_levi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:38.917196+00:00
 -- url     : https://prove2.me/theorems/016d159d-94f5-5906-a7dc-c8fa3805d3f1

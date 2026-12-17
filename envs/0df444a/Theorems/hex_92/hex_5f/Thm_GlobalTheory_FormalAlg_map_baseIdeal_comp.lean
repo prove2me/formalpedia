@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5f.Thm_GlobalTheory_FormalAlg_map_baseIdeal_comp
 -- name    : GlobalTheory.FormalAlg.map_baseIdeal_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:03.042954+00:00
 -- url     : https://prove2.me/theorems/925fa4e1-213a-58f3-809b-9d60a7133185

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_89.Thm_GlobalTheory_AdForm_DiaChart_ptOf_gl_dia
 -- name    : GlobalTheory.AdForm.DiaChart.ptOf_gl_dia
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:03:36.958333+00:00
 -- url     : https://prove2.me/theorems/36894ef4-f2a7-5350-b4bb-0eb1a14d6cda

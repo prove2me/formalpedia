@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_81.Thm_GlobalTheory_T_isogenyDegree_eq_card_kernel_of_killed_by_invertible
 -- name    : GlobalTheory.T.isogenyDegree_eq_card_kernel_of_killed_by_invertible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:33.200517+00:00
 -- url     : https://prove2.me/theorems/8681a02e-a53f-5f33-a2d1-4e706c9a58f0

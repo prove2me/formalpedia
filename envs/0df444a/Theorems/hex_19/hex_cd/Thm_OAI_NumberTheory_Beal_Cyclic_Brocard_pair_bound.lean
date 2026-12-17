@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_cd.Thm_OAI_NumberTheory_Beal_Cyclic_Brocard_pair_bound
 -- name    : OAI.NumberTheory.Beal.Cyclic.Brocard.pair_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:20.80548+00:00
 -- url     : https://prove2.me/theorems/19cdb968-7b6e-51f4-b8fb-5b52ab452e2c
@@ -13,7 +13,7 @@
 --
 --   Combined with the numerical endpoint inequality, which reverses this inequality for $n\ge10^6$, it bounds every solution of Brocard's equation.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/PrimeBook.lean#L119-L141
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 3 (proof of Lemma 4). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/PrimeBook.lean#L119-L141
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

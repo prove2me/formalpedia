@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ab.Thm_GlobalTheory_ShFam_ParamTwo_mixE_supported
 -- name    : GlobalTheory.ShFam.ParamTwo.mixE_supported
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:32.933799+00:00
 -- url     : https://prove2.me/theorems/d0abdd16-f36e-53e4-8bb3-9172a486aed7

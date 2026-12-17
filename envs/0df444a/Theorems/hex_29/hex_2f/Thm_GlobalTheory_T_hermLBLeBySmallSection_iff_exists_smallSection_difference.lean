@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2f.Thm_GlobalTheory_T_hermLBLeBySmallSection_iff_exists_smallSection_difference
 -- name    : GlobalTheory.T.hermLBLeBySmallSection_iff_exists_smallSection_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:45.72548+00:00
 -- url     : https://prove2.me/theorems/292f0d1c-3849-5c25-bf75-7709512fbee1

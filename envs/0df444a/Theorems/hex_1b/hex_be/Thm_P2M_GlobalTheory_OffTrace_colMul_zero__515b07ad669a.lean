@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_be.Thm_P2M_GlobalTheory_OffTrace_colMul_zero__515b07ad669a
 -- name    : P2M_GlobalTheory_OffTrace_colMul_zero__515b07ad669a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:20:30.469236+00:00
 -- url     : https://prove2.me/theorems/1bbee17f-2638-545e-9883-aee831595574

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ae.Thm_GlobalTheory_UPel_HT_exists_liftScheme
 -- name    : GlobalTheory.UPel.HT.exists_liftScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:18.178551+00:00
 -- url     : https://prove2.me/theorems/6dae7e2f-163f-52cc-adf9-f3c0a575964e

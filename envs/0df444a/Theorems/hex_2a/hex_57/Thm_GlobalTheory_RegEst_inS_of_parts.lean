@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_57.Thm_GlobalTheory_RegEst_inS_of_parts
 -- name    : GlobalTheory.RegEst.inS_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:07:12.138483+00:00
 -- url     : https://prove2.me/theorems/2a5775a3-5cb2-54e2-a68b-790b5757facd

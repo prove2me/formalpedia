@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_3b.Thm_GlobalTheory_UPel_HT_unifAt_cls
 -- name    : GlobalTheory.UPel.HT.unifAt_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:15.293189+00:00
 -- url     : https://prove2.me/theorems/6f3bbfcb-2683-57ca-8f76-b901c2091ac5

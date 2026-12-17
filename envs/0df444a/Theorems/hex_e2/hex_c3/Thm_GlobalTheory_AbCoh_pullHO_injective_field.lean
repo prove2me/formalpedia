@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c3.Thm_GlobalTheory_AbCoh_pullHO_injective_field
 -- name    : GlobalTheory.AbCoh.pullHO_injective_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:18.455436+00:00
 -- url     : https://prove2.me/theorems/e2c30548-27ec-5f86-91b3-e4cd544b9dd1

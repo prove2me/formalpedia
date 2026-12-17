@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1a.Thm_GlobalTheory_GramFamily_gram_family
 -- name    : GlobalTheory.GramFamily.gram_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:25.384872+00:00
 -- url     : https://prove2.me/theorems/331a43e4-f5e7-5c13-9715-8ad9a71f8aff

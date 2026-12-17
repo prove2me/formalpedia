@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_f7.Thm_GlobalTheory_T_metric_pullback_gram_and_invariance
 -- name    : GlobalTheory.T.metric_pullback_gram_and_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:31:14.999262+00:00
 -- url     : https://prove2.me/theorems/96f7318d-faec-5d9c-b11f-f80bf67a1910

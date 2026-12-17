@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_41.Thm_GlobalTheory_UnrEuler_unrFac_nu_nat_ne_zero
 -- name    : GlobalTheory.UnrEuler.unrFac_nu_nat_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:37.903979+00:00
 -- url     : https://prove2.me/theorems/624187af-6cb2-5f8b-9dad-2f7f4567f7b2

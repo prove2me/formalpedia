@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_90.Thm_GlobalTheory_T_seesaw_weil_zeta_global
 -- name    : GlobalTheory.T.seesaw_weil_zeta_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:04.711862+00:00
 -- url     : https://prove2.me/theorems/e490d01e-85b3-58ad-a943-9fdb08c38336

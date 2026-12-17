@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_46.Thm_GlobalTheory_T_chernPolyTopDensity_unit_and_above_rank
 -- name    : GlobalTheory.T.chernPolyTopDensity_unit_and_above_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:06.138325+00:00
 -- url     : https://prove2.me/theorems/b5464eea-af3a-5b3e-a696-8468d5e85f5a

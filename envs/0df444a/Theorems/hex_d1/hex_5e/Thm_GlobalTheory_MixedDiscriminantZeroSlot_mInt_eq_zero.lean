@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_5e.Thm_GlobalTheory_MixedDiscriminantZeroSlot_mInt_eq_zero
 -- name    : GlobalTheory.MixedDiscriminantZeroSlot.mInt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:24.343426+00:00
 -- url     : https://prove2.me/theorems/d15e8f99-10e4-52f7-89c2-e52a46d3722c

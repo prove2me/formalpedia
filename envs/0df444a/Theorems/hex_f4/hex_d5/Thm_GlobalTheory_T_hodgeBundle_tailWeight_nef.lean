@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_d5.Thm_GlobalTheory_T_hodgeBundle_tailWeight_nef
 -- name    : GlobalTheory.T.hodgeBundle_tailWeight_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:24.212418+00:00
 -- url     : https://prove2.me/theorems/f4d5a0eb-3646-5e38-b2c9-b5b3acd32467

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_3d.Thm_GlobalTheory_FrameGood_frame_summands_goodBound
 -- name    : GlobalTheory.FrameGood.frame_summands_goodBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:20.377706+00:00
 -- url     : https://prove2.me/theorems/5e3df369-4e21-56a4-b3ec-95f7558c3a1c

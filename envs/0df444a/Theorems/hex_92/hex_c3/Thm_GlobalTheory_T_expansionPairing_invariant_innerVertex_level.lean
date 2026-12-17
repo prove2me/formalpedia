@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c3.Thm_GlobalTheory_T_expansionPairing_invariant_innerVertex_level
 -- name    : GlobalTheory.T.expansionPairing_invariant_innerVertex_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:45:45.780756+00:00
 -- url     : https://prove2.me/theorems/92c30895-1226-5b81-a2da-b646c7fc7eda

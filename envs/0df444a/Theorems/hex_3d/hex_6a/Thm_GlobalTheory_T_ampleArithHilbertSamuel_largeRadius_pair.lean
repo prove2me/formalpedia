@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_6a.Thm_GlobalTheory_T_ampleArithHilbertSamuel_largeRadius_pair
 -- name    : GlobalTheory.T.ampleArithHilbertSamuel_largeRadius_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:12.703489+00:00
 -- url     : https://prove2.me/theorems/3d6aba77-568c-5ba1-bff4-238352edd0f9

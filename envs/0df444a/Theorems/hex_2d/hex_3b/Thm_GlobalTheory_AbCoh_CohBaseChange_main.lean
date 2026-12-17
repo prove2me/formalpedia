@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_3b.Thm_GlobalTheory_AbCoh_CohBaseChange_main
 -- name    : GlobalTheory.AbCoh.CohBaseChange.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:10.351673+00:00
 -- url     : https://prove2.me/theorems/2d3b9da9-9386-5ab5-846c-006ec7b50741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_38.Thm_P2M_GlobalTheory_Mum_GenBundle_lbIso_pull_comp__b59f139c9d66
 -- name    : P2M_GlobalTheory_Mum_GenBundle_lbIso_pull_comp__b59f139c9d66
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:54.742739+00:00
 -- url     : https://prove2.me/theorems/2b3822b7-2086-5b77-b9ee-83f4ee93616d

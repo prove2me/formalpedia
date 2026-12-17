@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4b.Thm_GlobalTheory_FormalAlg_LiftRatios_mem_of_appLE_mem
 -- name    : GlobalTheory.FormalAlg.LiftRatios.mem_of_appLE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:48:44.304167+00:00
 -- url     : https://prove2.me/theorems/a44bc955-8c22-56cd-9f08-2440d01a6c1e

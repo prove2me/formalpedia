@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_0f.Thm_GlobalTheory_AnPer_isSeparated_left_of_isAbelianScheme
 -- name    : GlobalTheory.AnPer.isSeparated_left_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:24:25.718147+00:00
 -- url     : https://prove2.me/theorems/ce0f2bac-450a-5fbc-84de-dbbc194784e2

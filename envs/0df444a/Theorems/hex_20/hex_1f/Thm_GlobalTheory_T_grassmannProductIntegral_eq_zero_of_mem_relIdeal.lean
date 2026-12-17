@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1f.Thm_GlobalTheory_T_grassmannProductIntegral_eq_zero_of_mem_relIdeal
 -- name    : GlobalTheory.T.grassmannProductIntegral_eq_zero_of_mem_relIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:50:02.199306+00:00
 -- url     : https://prove2.me/theorems/201fa487-f900-5518-b84f-a327f7f85534

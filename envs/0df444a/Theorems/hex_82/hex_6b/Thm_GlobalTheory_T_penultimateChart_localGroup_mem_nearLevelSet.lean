@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_6b.Thm_GlobalTheory_T_penultimateChart_localGroup_mem_nearLevelSet
 -- name    : GlobalTheory.T.penultimateChart_localGroup_mem_nearLevelSet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:23.208431+00:00
 -- url     : https://prove2.me/theorems/826b3a0d-1d06-5cec-971b-ffa3a273f93e

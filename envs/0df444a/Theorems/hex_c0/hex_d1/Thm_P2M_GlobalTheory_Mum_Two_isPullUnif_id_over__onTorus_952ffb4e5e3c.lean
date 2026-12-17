@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_d1.Thm_P2M_GlobalTheory_Mum_Two_isPullUnif_id_over__onTorus_952ffb4e5e3c
 -- name    : P2M_GlobalTheory_Mum_Two_isPullUnif_id_over__onTorus_952ffb4e5e3c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:52.598458+00:00
 -- url     : https://prove2.me/theorems/c0d1a95a-5dfe-52a7-ab28-623e90979253

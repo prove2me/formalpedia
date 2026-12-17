@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a0.Thm_GlobalTheory_MixDens_Canon_integral_jacDens_eq
 -- name    : GlobalTheory.MixDens.Canon.integral_jacDens_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:51.450764+00:00
 -- url     : https://prove2.me/theorems/63a08ec5-53d1-5670-9439-a558fac25e7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_11.Thm_GlobalTheory_T_hasUnramifiedIntegralFramedPoints_of_goodPlaces
 -- name    : GlobalTheory.T.hasUnramifiedIntegralFramedPoints_of_goodPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:58.620104+00:00
 -- url     : https://prove2.me/theorems/8f11e939-475b-5e5a-a325-2de3b18bb78a

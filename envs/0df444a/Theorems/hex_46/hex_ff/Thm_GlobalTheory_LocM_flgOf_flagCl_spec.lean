@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ff.Thm_GlobalTheory_LocM_flgOf_flagCl_spec
 -- name    : GlobalTheory.LocM.flgOf_flagCl_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:16:46.98648+00:00
 -- url     : https://prove2.me/theorems/46ff8dab-a813-5f52-9518-3891cd4c5054

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_96.Thm_GlobalTheory_KernelPointPairing_lam_eq_zero
 -- name    : GlobalTheory.KernelPointPairing.lam_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:33.779+00:00
 -- url     : https://prove2.me/theorems/529600ae-c35d-5b8b-9a50-d8a691be7c42

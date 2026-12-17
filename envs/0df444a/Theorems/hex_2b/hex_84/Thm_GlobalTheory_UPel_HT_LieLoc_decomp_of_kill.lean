@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_2b.hex_84.Thm_GlobalTheory_UPel_HT_LieLoc_decomp_of_kill
+-- name    : GlobalTheory.UPel.HT.LieLoc.decomp_of_kill
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T09:09:17.846594+00:00
+-- url     : https://prove2.me/theorems/2b846ab8-d021-5c14-bf2c-f9dfda1ce403
+-- title:
+--   Lie Loc: decomp of kill
+-- statement:
+--   The Lie Loc construction uses the decomp of kill property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HarrisTaylorLieConditionOfBasicOpenCover.lean#L60-L87
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HarrisTaylorLieConditionOfBasicOpenCover.lean#L60-L87
+
+import Mathlib
+import Definitions.hex_f0.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieRankAt
+import Definitions.hex_5f.hex_c3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_LieBridgeA
+import Definitions.hex_66.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualNumberMorphismEqOfLocal
+import Definitions.hex_f1.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorLieConditionOfBasicOpenCover
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_ac.hex_68.Thm_Formalism_GradedWeylDivisibility_CoeffHom_prod
+import Theorems.hex_bc.hex_8a.Thm_Formalism_L2_Host_Frame_range
+import Theorems.hex_93.hex_95.Thm_GlobalTheory_QBox_SV_prod
+import Theorems.hex_ac.hex_b8.Thm_GlobalTheory_UT_PhiOrder_Rep_prod
+import Theorems.hex_9f.hex_03.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_Tri_prod
+import Theorems.hex_a9.hex_54.Thm_ReciprocityTheory_PGsh_Up_MulStable_prod
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.UPel GlobalTheory.UPel.HT GlobalTheory.UPel.HT.LieLoc
+open scoped TensorProduct
+variable {R' O M : Type} [CommRing R'] [CommRing O] [AddCommGroup M] [Module R' M]
+  (μ : O →+* Module.End R' M)
+
+theorem GlobalTheory.UPel.HT.LieLoc.decomp_of_kill {a : ℕ} (τ : Fin a → O →+* R')
+    (hτ : ∀ i j, i ≠ j → Ideal.span (Set.range fun x => τ i x - τ j x) = ⊤) (v : M)
+    (hv : ∀ c : Fin a → O, (List.ofFn fun i => μ (c i) - algebraMap R' _ (τ i (c i))).prod v = 0) :
+    ∃ w : Fin a → M, (∀ i c, μ c (w i) = τ i c • w i) ∧ v = ∑ i, w i := by sorry

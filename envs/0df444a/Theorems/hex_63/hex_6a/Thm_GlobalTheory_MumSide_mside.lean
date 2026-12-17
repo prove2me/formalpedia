@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6a.Thm_GlobalTheory_MumSide_mside
 -- name    : GlobalTheory.MumSide.mside
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:12:53.430153+00:00
 -- url     : https://prove2.me/theorems/636a3ce0-c452-5b3d-a464-d86538a79cdf

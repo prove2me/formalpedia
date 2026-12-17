@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_96.Thm_GlobalTheory_T_hasDerivAt_heisenbergTranslate_fockBox
 -- name    : GlobalTheory.T.hasDerivAt_heisenbergTranslate_fockBox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:42.380694+00:00
 -- url     : https://prove2.me/theorems/a2964539-d391-5dda-9274-bf212c02dacd

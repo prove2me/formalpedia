@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_36.Thm_GlobalTheory_Mean4O_fR_sub_eq_top_sub
 -- name    : GlobalTheory.Mean4O.fR_sub_eq_top_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:54.917518+00:00
 -- url     : https://prove2.me/theorems/0e36eba2-54bf-5684-9738-d1656e42495b

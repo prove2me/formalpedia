@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4c.Thm_GlobalTheory_T_chart_restrict_open
 -- name    : GlobalTheory.T.chart_restrict_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:21:41.403173+00:00
 -- url     : https://prove2.me/theorems/844cd027-3635-530a-87b5-ecc2d5abfefc

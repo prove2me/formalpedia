@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ef.Thm_GlobalTheory_BlockPoint_homog_swapG
 -- name    : GlobalTheory.BlockPoint.homog_swapG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:48.292112+00:00
 -- url     : https://prove2.me/theorems/44ef3342-fb14-5a45-be30-3967978a3754

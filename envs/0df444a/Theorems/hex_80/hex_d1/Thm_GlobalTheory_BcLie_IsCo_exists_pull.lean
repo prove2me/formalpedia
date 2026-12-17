@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_d1.Thm_GlobalTheory_BcLie_IsCo_exists_pull
 -- name    : GlobalTheory.BcLie.IsCo.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:40.107689+00:00
 -- url     : https://prove2.me/theorems/80d1f8f2-e9ae-52a4-8018-6070e5bc0c8e

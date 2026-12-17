@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_82.Thm_GlobalTheory_CovTop_LamAll_lam
 -- name    : GlobalTheory.CovTop.LamAll.lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:39.346869+00:00
 -- url     : https://prove2.me/theorems/20827b61-d96e-5060-85c5-ef4e63ff7783

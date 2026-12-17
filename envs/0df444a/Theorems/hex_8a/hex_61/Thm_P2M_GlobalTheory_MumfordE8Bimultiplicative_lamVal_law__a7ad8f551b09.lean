@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_61.Thm_P2M_GlobalTheory_MumfordE8Bimultiplicative_lamVal_law__a7ad8f551b09
 -- name    : P2M_GlobalTheory_MumfordE8Bimultiplicative_lamVal_law__a7ad8f551b09
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:25.269607+00:00
 -- url     : https://prove2.me/theorems/8a611b0c-9b6b-5ade-ae02-694edc87b5c8

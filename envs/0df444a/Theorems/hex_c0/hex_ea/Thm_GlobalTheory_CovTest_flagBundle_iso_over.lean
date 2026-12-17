@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ea.Thm_GlobalTheory_CovTest_flagBundle_iso_over
 -- name    : GlobalTheory.CovTest.flagBundle_iso_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:37.004684+00:00
 -- url     : https://prove2.me/theorems/c0eac0bd-dcb9-5c72-be4f-de44181304d0

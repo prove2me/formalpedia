@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a4.Thm_GlobalTheory_EigWhole_norm_p_lt_one_padicComplex
 -- name    : GlobalTheory.EigWhole.norm_p_lt_one_padicComplex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:31.327492+00:00
 -- url     : https://prove2.me/theorems/20a483ca-ae7b-5b8e-b618-ee1ac2852cc9

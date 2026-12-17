@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_43.Thm_GlobalTheory_HolTorsionAny_triv_step
 -- name    : GlobalTheory.HolTorsionAny.triv_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:55:23.363692+00:00
 -- url     : https://prove2.me/theorems/aa434df5-a1c1-56f5-927c-5ecebe7155a7

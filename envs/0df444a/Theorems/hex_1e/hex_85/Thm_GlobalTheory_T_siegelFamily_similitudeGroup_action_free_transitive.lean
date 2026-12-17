@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_85.Thm_GlobalTheory_T_siegelFamily_similitudeGroup_action_free_transitive
 -- name    : GlobalTheory.T.siegelFamily_similitudeGroup_action_free_transitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:35.196504+00:00
 -- url     : https://prove2.me/theorems/1e856139-8e94-544f-9a81-66152e142b79

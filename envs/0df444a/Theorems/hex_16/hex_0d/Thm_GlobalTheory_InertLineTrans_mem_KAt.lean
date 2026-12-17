@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0d.Thm_GlobalTheory_InertLineTrans_mem_KAt
 -- name    : GlobalTheory.InertLineTrans.mem_KAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:12.939101+00:00
 -- url     : https://prove2.me/theorems/160d1a8c-d924-5023-9eab-3364e36953ef

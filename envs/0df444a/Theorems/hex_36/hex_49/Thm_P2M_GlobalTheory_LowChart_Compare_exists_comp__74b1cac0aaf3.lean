@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_49.Thm_P2M_GlobalTheory_LowChart_Compare_exists_comp__74b1cac0aaf3
 -- name    : P2M_GlobalTheory_LowChart_Compare_exists_comp__74b1cac0aaf3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:20:44.066757+00:00
 -- url     : https://prove2.me/theorems/3649c7bc-1039-52e1-bd09-1c1e0a8a2628

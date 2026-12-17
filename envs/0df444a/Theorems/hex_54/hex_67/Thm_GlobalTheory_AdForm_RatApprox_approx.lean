@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_67.Thm_GlobalTheory_AdForm_RatApprox_approx
 -- name    : GlobalTheory.AdForm.RatApprox.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:40:29.985058+00:00
 -- url     : https://prove2.me/theorems/5467529d-a7be-5fe2-aa02-5d100b631e38

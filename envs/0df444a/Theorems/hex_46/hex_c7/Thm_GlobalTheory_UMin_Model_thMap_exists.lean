@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c7.Thm_GlobalTheory_UMin_Model_thMap_exists
 -- name    : GlobalTheory.UMin.Model.thMap_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:02.622219+00:00
 -- url     : https://prove2.me/theorems/46c79f8d-25be-57ea-bdc9-9ef99721df28

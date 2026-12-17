@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_70.Thm_GlobalTheory_Mem_LocDictT_mem_locW_iff_delW
 -- name    : GlobalTheory.Mem.LocDictT.mem_locW_iff_delW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:59:04.407771+00:00
 -- url     : https://prove2.me/theorems/d070e089-a577-53da-8b7e-6053e9466559

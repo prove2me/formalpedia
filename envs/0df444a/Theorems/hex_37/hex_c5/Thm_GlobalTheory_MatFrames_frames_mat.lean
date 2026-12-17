@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c5.Thm_GlobalTheory_MatFrames_frames_mat
 -- name    : GlobalTheory.MatFrames.frames_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:50.31356+00:00
 -- url     : https://prove2.me/theorems/37c5bcc0-f530-5ec6-b3fc-9c0bf00dda83

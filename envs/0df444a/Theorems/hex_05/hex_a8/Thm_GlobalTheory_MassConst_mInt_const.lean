@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_a8.Thm_GlobalTheory_MassConst_mInt_const
 -- name    : GlobalTheory.MassConst.mInt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:10.332074+00:00
 -- url     : https://prove2.me/theorems/05a8fe37-acfc-52b3-ac94-42430d1c7b82

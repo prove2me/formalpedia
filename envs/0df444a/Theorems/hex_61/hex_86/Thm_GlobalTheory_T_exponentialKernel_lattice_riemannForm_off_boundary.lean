@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_86.Thm_GlobalTheory_T_exponentialKernel_lattice_riemannForm_off_boundary
 -- name    : GlobalTheory.T.exponentialKernel_lattice_riemannForm_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:50:26.025486+00:00
 -- url     : https://prove2.me/theorems/6186cb35-d4cb-5ee7-9851-0be161935a2c

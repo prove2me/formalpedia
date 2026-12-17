@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_33.Thm_AnalyticReference_reference_geometry_holomorphic_inverse
 -- name    : AnalyticReference.reference_geometry_holomorphic_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:02.523489+00:00
 -- url     : https://prove2.me/theorems/3c330ebb-0f9d-5b12-aa02-eb92aa4894d4

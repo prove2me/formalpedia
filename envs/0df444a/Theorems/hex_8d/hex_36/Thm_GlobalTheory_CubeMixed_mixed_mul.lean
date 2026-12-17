@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_36.Thm_GlobalTheory_CubeMixed_mixed_mul
 -- name    : GlobalTheory.CubeMixed.mixed_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:19.751295+00:00
 -- url     : https://prove2.me/theorems/8d36ecb6-a64d-5c2b-9d84-e26b26bf3a99

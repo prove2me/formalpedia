@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3e.Thm_P2M_GlobalTheory_Mum_DescKP_fst_hom__27198ab0b869
 -- name    : P2M_GlobalTheory_Mum_DescKP_fst_hom__27198ab0b869
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:20:52.840478+00:00
 -- url     : https://prove2.me/theorems/d53e947a-42a6-5436-b8d9-53bbba08e248

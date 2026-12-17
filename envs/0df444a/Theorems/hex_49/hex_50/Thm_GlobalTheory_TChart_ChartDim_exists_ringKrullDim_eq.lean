@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_50.Thm_GlobalTheory_TChart_ChartDim_exists_ringKrullDim_eq
 -- name    : GlobalTheory.TChart.ChartDim.exists_ringKrullDim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:03.417479+00:00
 -- url     : https://prove2.me/theorems/49501dd1-4e0a-531d-8f24-292aafc33f89

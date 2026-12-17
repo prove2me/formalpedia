@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_96.Thm_GlobalTheory_T_value_scaling_by_monomial
 -- name    : GlobalTheory.T.value_scaling_by_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:36.456573+00:00
 -- url     : https://prove2.me/theorems/3d964b34-b6b4-573a-b4dc-b61b468ab965

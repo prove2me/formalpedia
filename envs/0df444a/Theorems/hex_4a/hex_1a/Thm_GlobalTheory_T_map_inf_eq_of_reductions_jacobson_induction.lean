@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_1a.Thm_GlobalTheory_T_map_inf_eq_of_reductions_jacobson_induction
 -- name    : GlobalTheory.T.map_inf_eq_of_reductions_jacobson_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:01.651331+00:00
 -- url     : https://prove2.me/theorems/4a1a0e7b-b5dc-54f2-838d-0439f5f3cace

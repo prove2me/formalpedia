@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2e.Thm_GlobalTheory_TanDescent_dualMapR_comp_alg
 -- name    : GlobalTheory.TanDescent.dualMapR_comp_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:19.1996+00:00
 -- url     : https://prove2.me/theorems/cf2e40aa-a5a5-5b1b-8be2-c056c21a78ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_82.Thm_GlobalTheory_Mum_Rescale_rescale
 -- name    : GlobalTheory.Mum.Rescale.rescale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:19.211932+00:00
 -- url     : https://prove2.me/theorems/7682d178-11da-51d9-9e85-2bb24d3edb05

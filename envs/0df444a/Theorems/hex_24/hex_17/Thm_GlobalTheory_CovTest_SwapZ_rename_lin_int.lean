@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_17.Thm_GlobalTheory_CovTest_SwapZ_rename_lin_int
 -- name    : GlobalTheory.CovTest.SwapZ.rename_lin_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:21.225623+00:00
 -- url     : https://prove2.me/theorems/241764bb-b5d6-5f07-b71a-be360cd29774

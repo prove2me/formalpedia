@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_05.Thm_GlobalTheory_TopVal_LevTw_levRead_twArgs
 -- name    : GlobalTheory.TopVal.LevTw.levRead_twArgs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:34:50.162306+00:00
 -- url     : https://prove2.me/theorems/f505f623-1474-59f5-a2c3-4b3ed2e2243e

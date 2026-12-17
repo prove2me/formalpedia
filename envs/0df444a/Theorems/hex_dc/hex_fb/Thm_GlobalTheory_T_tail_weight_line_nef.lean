@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_fb.Thm_GlobalTheory_T_tail_weight_line_nef
 -- name    : GlobalTheory.T.tail_weight_line_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:01.214245+00:00
 -- url     : https://prove2.me/theorems/dcfbf07c-b1a0-573f-823e-9d7538aa7e15

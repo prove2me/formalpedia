@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f0.Thm_GlobalTheory_HtGen_IntPt_w_eq_one_iff
 -- name    : GlobalTheory.HtGen.IntPt.w_eq_one_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:56.86803+00:00
 -- url     : https://prove2.me/theorems/58f071ad-8456-5b55-a474-69e924cdb0bc

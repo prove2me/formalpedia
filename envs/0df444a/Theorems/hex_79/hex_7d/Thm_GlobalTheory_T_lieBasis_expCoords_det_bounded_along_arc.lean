@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_7d.Thm_GlobalTheory_T_lieBasis_expCoords_det_bounded_along_arc
 -- name    : GlobalTheory.T.lieBasis_expCoords_det_bounded_along_arc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:33:42.510231+00:00
 -- url     : https://prove2.me/theorems/797dbd42-9935-5607-9578-733bfb940148

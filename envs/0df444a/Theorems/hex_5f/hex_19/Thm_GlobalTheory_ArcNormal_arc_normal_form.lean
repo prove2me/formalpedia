@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_19.Thm_GlobalTheory_ArcNormal_arc_normal_form
 -- name    : GlobalTheory.ArcNormal.arc_normal_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:53:59.937222+00:00
 -- url     : https://prove2.me/theorems/5f19cba7-151d-5f31-992e-b97e357b0131

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_5e.Thm_GlobalTheory_T_normalization_blowup_isIso_dense
 -- name    : GlobalTheory.T.normalization_blowup_isIso_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:56:54.307762+00:00
 -- url     : https://prove2.me/theorems/e15eb12c-edda-5770-a273-9d2d9b968f33

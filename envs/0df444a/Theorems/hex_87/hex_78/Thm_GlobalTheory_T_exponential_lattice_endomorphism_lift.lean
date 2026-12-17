@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_78.Thm_GlobalTheory_T_exponential_lattice_endomorphism_lift
 -- name    : GlobalTheory.T.exponential_lattice_endomorphism_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:49:32.648227+00:00
 -- url     : https://prove2.me/theorems/8778ac58-2470-57c5-8eb1-ef650755a034

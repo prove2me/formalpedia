@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_a1.Thm_GlobalTheory_Fam_MemberFrame_tFrame_at
 -- name    : GlobalTheory.Fam.MemberFrame.tFrame_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:53.278572+00:00
 -- url     : https://prove2.me/theorems/f7a1cc13-eb8a-5c62-bc3b-54c2d91a5758

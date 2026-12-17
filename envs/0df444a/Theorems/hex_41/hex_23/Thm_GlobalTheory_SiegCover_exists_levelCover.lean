@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_23.Thm_GlobalTheory_SiegCover_exists_levelCover
 -- name    : GlobalTheory.SiegCover.exists_levelCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:51.564636+00:00
 -- url     : https://prove2.me/theorems/4123dc8a-fb58-52f5-bd65-4128dec60a2e

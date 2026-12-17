@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_70.Thm_GlobalTheory_FlagModel_exists_flagModel
 -- name    : GlobalTheory.FlagModel.exists_flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:27.325494+00:00
 -- url     : https://prove2.me/theorems/0670045b-1507-5b13-8f73-dc6ac75c4c77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_70.Thm_GlobalTheory_VdmFibre_sign_revPerm_cast
 -- name    : GlobalTheory.VdmFibre.sign_revPerm_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:52.165715+00:00
 -- url     : https://prove2.me/theorems/da701c0a-63db-5d13-b4f5-be112d75001d

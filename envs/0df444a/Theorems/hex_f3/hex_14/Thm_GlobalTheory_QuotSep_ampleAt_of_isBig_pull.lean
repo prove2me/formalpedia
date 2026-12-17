@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_14.Thm_GlobalTheory_QuotSep_ampleAt_of_isBig_pull
 -- name    : GlobalTheory.QuotSep.ampleAt_of_isBig_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:06.708184+00:00
 -- url     : https://prove2.me/theorems/f3144b2f-320b-5838-b24e-f6e1a7b40a67

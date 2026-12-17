@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_12.Thm_GlobalTheory_LocM_LatCover_hasLatFlags_of_allSteps
 -- name    : GlobalTheory.LocM.LatCover.hasLatFlags_of_allSteps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:08.195952+00:00
 -- url     : https://prove2.me/theorems/8c12d4b3-07fe-5c0a-b1e3-1c08e113e65e

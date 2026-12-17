@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_94.Thm_GlobalTheory_ConstLat_eigSym_inr
 -- name    : GlobalTheory.ConstLat.eigSym_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:33.28755+00:00
 -- url     : https://prove2.me/theorems/f19495ba-60b4-5920-afaf-c097c002df10

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ac.Thm_GlobalTheory_FlagLocal_same_of_le_le
 -- name    : GlobalTheory.FlagLocal.same_of_le_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:21.233594+00:00
 -- url     : https://prove2.me/theorems/b3ac0ca1-7aa5-5dea-b8f1-1b1c75b569fa

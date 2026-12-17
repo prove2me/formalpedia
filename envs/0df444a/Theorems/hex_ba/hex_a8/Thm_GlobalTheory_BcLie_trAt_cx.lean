@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a8.Thm_GlobalTheory_BcLie_trAt_cx
 -- name    : GlobalTheory.BcLie.trAt_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:54.448252+00:00
 -- url     : https://prove2.me/theorems/baa82eff-1f2c-5ef9-ad23-2bd0e9a0ad37

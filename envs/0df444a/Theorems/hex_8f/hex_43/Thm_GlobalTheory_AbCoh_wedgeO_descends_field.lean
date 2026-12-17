@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_43.Thm_GlobalTheory_AbCoh_wedgeO_descends_field
 -- name    : GlobalTheory.AbCoh.wedgeO_descends_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:36.478383+00:00
 -- url     : https://prove2.me/theorems/8f4344c9-fc2c-5c19-b777-3d39eb9eb0be

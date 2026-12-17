@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d2.Thm_P2M_GlobalTheory_Mum_MulInt_cPoint_neg__d61cdcaef851
 -- name    : P2M_GlobalTheory_Mum_MulInt_cPoint_neg__d61cdcaef851
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:24.764844+00:00
 -- url     : https://prove2.me/theorems/e6d2bd1e-b163-5509-bf86-a69240b35c67

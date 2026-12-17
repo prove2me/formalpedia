@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_36.Thm_P2M_GlobalTheory_Mum_DescKP_pairU_snd__9bb1b7f8644d
 -- name    : P2M_GlobalTheory_Mum_DescKP_pairU_snd__9bb1b7f8644d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:14:48.1152+00:00
 -- url     : https://prove2.me/theorems/a436a70d-7449-532b-bad6-76f9b93b286c

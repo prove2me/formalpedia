@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_4b.Thm_P2M_GlobalTheory_Mum_RatioDesc_gs_top__7de72ce92628
 -- name    : P2M_GlobalTheory_Mum_RatioDesc_gs_top__7de72ce92628
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:32.96619+00:00
 -- url     : https://prove2.me/theorems/3f4bc51e-f8fc-5083-979a-e0f9279ed409

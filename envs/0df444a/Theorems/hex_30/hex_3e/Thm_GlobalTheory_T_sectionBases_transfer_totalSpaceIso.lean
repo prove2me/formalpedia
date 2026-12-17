@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3e.Thm_GlobalTheory_T_sectionBases_transfer_totalSpaceIso
 -- name    : GlobalTheory.T.sectionBases_transfer_totalSpaceIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:36.898646+00:00
 -- url     : https://prove2.me/theorems/303ed100-2c6f-5a40-b2c7-d8defa8efe6e

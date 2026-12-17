@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_b5.Thm_GlobalTheory_WtLift_exists_isWt_lift
 -- name    : GlobalTheory.WtLift.exists_isWt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:21.231033+00:00
 -- url     : https://prove2.me/theorems/61b5d5c3-82b0-503d-b8f0-278c4202199a

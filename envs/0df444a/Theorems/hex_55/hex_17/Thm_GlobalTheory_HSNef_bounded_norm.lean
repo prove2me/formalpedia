@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_17.Thm_GlobalTheory_HSNef_bounded_norm
 -- name    : GlobalTheory.HSNef.bounded_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:30.277458+00:00
 -- url     : https://prove2.me/theorems/55175d15-4d32-5be0-834f-fcd0cfb3dd45

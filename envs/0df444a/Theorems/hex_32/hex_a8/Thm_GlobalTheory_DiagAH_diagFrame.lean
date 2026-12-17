@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a8.Thm_GlobalTheory_DiagAH_diagFrame
 -- name    : GlobalTheory.DiagAH.diagFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:59:39.991425+00:00
 -- url     : https://prove2.me/theorems/32a81ee8-9daa-54f4-aeaf-4c608b67d1a7

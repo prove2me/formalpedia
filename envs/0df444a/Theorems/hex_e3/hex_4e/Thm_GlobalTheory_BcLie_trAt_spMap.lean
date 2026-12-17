@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4e.Thm_GlobalTheory_BcLie_trAt_spMap
 -- name    : GlobalTheory.BcLie.trAt_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:02.830918+00:00
 -- url     : https://prove2.me/theorems/e34e1274-0713-5ee1-8296-39b92d8ca084

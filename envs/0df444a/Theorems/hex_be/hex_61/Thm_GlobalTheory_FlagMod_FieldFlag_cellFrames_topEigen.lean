@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_61.Thm_GlobalTheory_FlagMod_FieldFlag_cellFrames_topEigen
 -- name    : GlobalTheory.FlagMod.FieldFlag.cellFrames_topEigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:03.554233+00:00
 -- url     : https://prove2.me/theorems/be618eb5-8964-54c7-9c05-d84845bc4796

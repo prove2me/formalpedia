@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_96.Thm_GlobalTheory_T_exists_unitaryTrait_pullback_thetaSystem
 -- name    : GlobalTheory.T.exists_unitaryTrait_pullback_thetaSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:25.643717+00:00
 -- url     : https://prove2.me/theorems/fe966bb9-2323-553c-926c-12f3058db1aa

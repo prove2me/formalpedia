@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_6b.Thm_GlobalTheory_T_chartPoint_frames_move_integralRightTranslate
 -- name    : GlobalTheory.T.chartPoint_frames_move_integralRightTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:30.763556+00:00
 -- url     : https://prove2.me/theorems/726b3559-1afb-55d2-af92-300f154ff278

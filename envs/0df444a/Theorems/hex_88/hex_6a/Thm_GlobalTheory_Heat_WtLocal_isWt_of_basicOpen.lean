@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6a.Thm_GlobalTheory_Heat_WtLocal_isWt_of_basicOpen
 -- name    : GlobalTheory.Heat.WtLocal.isWt_of_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:12.19547+00:00
 -- url     : https://prove2.me/theorems/886abf13-a1b2-5de9-b3c1-5441ac26bd68

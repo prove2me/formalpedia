@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2a.Thm_GlobalTheory_MeanOne_lower_at
 -- name    : GlobalTheory.MeanOne.lower_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:03.700482+00:00
 -- url     : https://prove2.me/theorems/442acd79-268c-51f3-9bfd-0a4a6eee42d7

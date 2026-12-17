@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_9f.Thm_GlobalTheory_CovHtCmp_even_nsmul_snd
 -- name    : GlobalTheory.CovHtCmp.even_nsmul_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:28.624989+00:00
 -- url     : https://prove2.me/theorems/bc9fbef0-3434-54a1-80f8-311c5614a449

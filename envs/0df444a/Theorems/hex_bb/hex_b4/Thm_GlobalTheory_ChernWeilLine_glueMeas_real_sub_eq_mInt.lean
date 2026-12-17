@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b4.Thm_GlobalTheory_ChernWeilLine_glueMeas_real_sub_eq_mInt
 -- name    : GlobalTheory.ChernWeilLine.glueMeas_real_sub_eq_mInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:06.718482+00:00
 -- url     : https://prove2.me/theorems/bbb4e5d3-b1af-5acf-8733-228affaaf647

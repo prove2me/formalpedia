@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_ca.Thm_GlobalTheory_GramFamily_gram_smooth
 -- name    : GlobalTheory.GramFamily.gram_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:58:30.85531+00:00
 -- url     : https://prove2.me/theorems/77cae6a2-5828-56aa-80b1-c69516a08844

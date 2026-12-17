@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2c.Thm_GlobalTheory_GradedCompare_psd_of_quad
 -- name    : GlobalTheory.GradedCompare.psd_of_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:26.4975+00:00
 -- url     : https://prove2.me/theorems/b22c5d0a-27bc-52bc-a9cb-f9df2a9a2cbd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_05.Thm_GlobalTheory_ShFam_ParamTwo_lift_two_ne_zero
 -- name    : GlobalTheory.ShFam.ParamTwo.lift_two_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:47.358419+00:00
 -- url     : https://prove2.me/theorems/c7055f97-5223-5a36-b63a-b52e4681f842

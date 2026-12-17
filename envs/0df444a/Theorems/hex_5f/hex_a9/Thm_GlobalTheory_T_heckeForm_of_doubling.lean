@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_a9.Thm_GlobalTheory_T_heckeForm_of_doubling
 -- name    : GlobalTheory.T.heckeForm_of_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:28.969044+00:00
 -- url     : https://prove2.me/theorems/5fa98298-876d-5dca-9608-38d024195cbb

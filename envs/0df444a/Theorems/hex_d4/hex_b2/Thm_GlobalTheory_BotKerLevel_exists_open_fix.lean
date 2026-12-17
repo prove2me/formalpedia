@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b2.Thm_GlobalTheory_BotKerLevel_exists_open_fix
 -- name    : GlobalTheory.BotKerLevel.exists_open_fix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:58:14.359994+00:00
 -- url     : https://prove2.me/theorems/d4b2d339-c0ea-5815-bc16-d3be063151fa

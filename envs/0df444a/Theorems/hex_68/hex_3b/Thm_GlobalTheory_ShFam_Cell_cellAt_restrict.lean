@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3b.Thm_GlobalTheory_ShFam_Cell_cellAt_restrict
 -- name    : GlobalTheory.ShFam.Cell.cellAt_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:16.404868+00:00
 -- url     : https://prove2.me/theorems/683bb14a-4694-5c14-8087-2f556a9430a0

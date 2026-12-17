@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_13.Thm_GlobalTheory_T_uniformised_complex_fibre_marked_lattice_class
 -- name    : GlobalTheory.T.uniformised_complex_fibre_marked_lattice_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:46.333903+00:00
 -- url     : https://prove2.me/theorems/ff13bdff-f8ca-5695-8996-2a411d988b4e

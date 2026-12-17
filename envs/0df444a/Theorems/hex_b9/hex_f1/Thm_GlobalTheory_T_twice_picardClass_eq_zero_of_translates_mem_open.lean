@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f1.Thm_GlobalTheory_T_twice_picardClass_eq_zero_of_translates_mem_open
 -- name    : GlobalTheory.T.twice_picardClass_eq_zero_of_translates_mem_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:00.734622+00:00
 -- url     : https://prove2.me/theorems/b9f1077a-daa5-59dd-bf8d-de3aedf1d46e

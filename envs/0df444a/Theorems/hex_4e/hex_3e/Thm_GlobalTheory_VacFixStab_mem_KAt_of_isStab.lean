@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3e.Thm_GlobalTheory_VacFixStab_mem_KAt_of_isStab
 -- name    : GlobalTheory.VacFixStab.mem_KAt_of_isStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:36.767179+00:00
 -- url     : https://prove2.me/theorems/4e3e3f12-7875-5c23-a0ec-b0e710b53781

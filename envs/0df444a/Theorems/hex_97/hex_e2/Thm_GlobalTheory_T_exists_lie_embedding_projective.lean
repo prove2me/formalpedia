@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e2.Thm_GlobalTheory_T_exists_lie_embedding_projective
 -- name    : GlobalTheory.T.exists_lie_embedding_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:34.794475+00:00
 -- url     : https://prove2.me/theorems/97e22f72-f9be-558d-8c63-167b750479dd

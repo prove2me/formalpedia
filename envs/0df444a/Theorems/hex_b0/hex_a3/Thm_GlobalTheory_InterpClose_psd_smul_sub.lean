@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a3.Thm_GlobalTheory_InterpClose_psd_smul_sub
 -- name    : GlobalTheory.InterpClose.psd_smul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:27.428105+00:00
 -- url     : https://prove2.me/theorems/b0a32b9b-8183-5c85-a161-85a6abb78eac

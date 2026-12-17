@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_43.Thm_GEGIAMP_Relative_lemma_8_16
 -- name    : GEGIAMP.Relative.lemma_8_16
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T15:51:38.09379+00:00
 -- url     : https://prove2.me/theorems/e143d726-128d-4d29-96b0-f51cdd442d1b

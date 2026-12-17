@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_65.Thm_GlobalTheory_SiegRev_scale_of_prim
 -- name    : GlobalTheory.SiegRev.scale_of_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:46:56.103516+00:00
 -- url     : https://prove2.me/theorems/6f65ec5a-e043-5790-8c12-bae157233b67

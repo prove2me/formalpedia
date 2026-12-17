@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_1e.Thm_GlobalTheory_Poinc_sharpOver_unique
 -- name    : GlobalTheory.Poinc.sharpOver_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:18.943368+00:00
 -- url     : https://prove2.me/theorems/c71e3357-953f-5ed2-b4de-c7041c92ff67

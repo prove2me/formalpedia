@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e2.Thm_GlobalTheory_T_local_heat_operator_values_ring_operator_fraction_field
 -- name    : GlobalTheory.T.local_heat_operator_values_ring_operator_fraction_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:23.823573+00:00
 -- url     : https://prove2.me/theorems/18e28688-74bb-5a1a-be1c-ccd83c09cfdd

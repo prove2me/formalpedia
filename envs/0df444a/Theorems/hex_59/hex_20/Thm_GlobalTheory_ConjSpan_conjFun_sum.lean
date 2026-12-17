@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_20.Thm_GlobalTheory_ConjSpan_conjFun_sum
 -- name    : GlobalTheory.ConjSpan.conjFun_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:08.886256+00:00
 -- url     : https://prove2.me/theorems/59201dc6-9ed7-538a-a9e7-024f2025ee5c

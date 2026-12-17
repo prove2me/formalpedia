@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_79.Thm_GlobalTheory_EigWhole_lnStep_frame
 -- name    : GlobalTheory.EigWhole.lnStep_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:17.349428+00:00
 -- url     : https://prove2.me/theorems/b579221e-7780-53a5-b4c1-c30a3ab6dbb5

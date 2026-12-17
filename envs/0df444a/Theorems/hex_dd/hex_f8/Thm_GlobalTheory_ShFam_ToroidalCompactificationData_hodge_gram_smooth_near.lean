@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f8.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_hodge_gram_smooth_near
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.hodge_gram_smooth_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:24.921621+00:00
 -- url     : https://prove2.me/theorems/ddf836fe-c113-56ad-8c7c-99c0c25aed69

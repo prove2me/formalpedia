@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a2.Thm_GlobalTheory_T_eigen_away_agree
 -- name    : GlobalTheory.T.eigen_away_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:17.275483+00:00
 -- url     : https://prove2.me/theorems/58a29c77-8eed-5f58-a7e3-c259742fd5c0

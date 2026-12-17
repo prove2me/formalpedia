@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_32.Thm_GlobalTheory_T_exists_phi_pos_of_centred_off_U0
 -- name    : GlobalTheory.T.exists_phi_pos_of_centred_off_U0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:50:48.546376+00:00
 -- url     : https://prove2.me/theorems/d9324d77-b173-5566-a1c9-be0b1425121e

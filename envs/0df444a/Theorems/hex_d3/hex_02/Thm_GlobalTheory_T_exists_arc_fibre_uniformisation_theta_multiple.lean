@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_02.Thm_GlobalTheory_T_exists_arc_fibre_uniformisation_theta_multiple
 -- name    : GlobalTheory.T.exists_arc_fibre_uniformisation_theta_multiple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:45.611898+00:00
 -- url     : https://prove2.me/theorems/d302cc24-42ce-5e50-bffc-cdaf28efb83b

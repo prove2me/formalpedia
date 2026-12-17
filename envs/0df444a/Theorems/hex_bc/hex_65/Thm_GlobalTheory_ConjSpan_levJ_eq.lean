@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_65.Thm_GlobalTheory_ConjSpan_levJ_eq
 -- name    : GlobalTheory.ConjSpan.levJ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:10.697111+00:00
 -- url     : https://prove2.me/theorems/bc65563c-9c24-5788-ba0b-80a75b59fd45

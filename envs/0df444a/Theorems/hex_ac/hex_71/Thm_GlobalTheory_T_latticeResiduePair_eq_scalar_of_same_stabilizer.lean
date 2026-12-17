@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_71.Thm_GlobalTheory_T_latticeResiduePair_eq_scalar_of_same_stabilizer
 -- name    : GlobalTheory.T.latticeResiduePair_eq_scalar_of_same_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:27:03.733481+00:00
 -- url     : https://prove2.me/theorems/ac719cab-b330-5080-abd8-ca32c1de91a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_08.Thm_GlobalTheory_MixDens_Canon_posDef_blk
 -- name    : GlobalTheory.MixDens.Canon.posDef_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:52.547481+00:00
 -- url     : https://prove2.me/theorems/ed08b639-4f33-50cc-9690-9ce67336b713

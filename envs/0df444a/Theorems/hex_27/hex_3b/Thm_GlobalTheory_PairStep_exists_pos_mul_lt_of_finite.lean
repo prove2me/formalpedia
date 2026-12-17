@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3b.Thm_GlobalTheory_PairStep_exists_pos_mul_lt_of_finite
 -- name    : GlobalTheory.PairStep.exists_pos_mul_lt_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:56.4416+00:00
 -- url     : https://prove2.me/theorems/273b82c7-734e-591d-a1af-14d5517a2106

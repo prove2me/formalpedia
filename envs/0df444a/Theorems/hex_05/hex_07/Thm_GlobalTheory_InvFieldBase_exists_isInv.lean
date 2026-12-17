@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_07.Thm_GlobalTheory_InvFieldBase_exists_isInv
 -- name    : GlobalTheory.InvFieldBase.exists_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:06.980863+00:00
 -- url     : https://prove2.me/theorems/0507fafb-0334-5a6c-96b0-ffd3120bbdc4

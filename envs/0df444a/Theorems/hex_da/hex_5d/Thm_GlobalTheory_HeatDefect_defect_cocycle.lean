@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_5d.Thm_GlobalTheory_HeatDefect_defect_cocycle
 -- name    : GlobalTheory.HeatDefect.defect_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:09:59.871737+00:00
 -- url     : https://prove2.me/theorems/da5d0b4d-3dde-59d4-91cd-656703fd3367

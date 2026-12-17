@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7e.Thm_GlobalTheory_CovTest_SwapZ_degree_permExp
 -- name    : GlobalTheory.CovTest.SwapZ.degree_permExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:22.019241+00:00
 -- url     : https://prove2.me/theorems/d67e96ef-526f-5c29-9eff-41ea824cb896

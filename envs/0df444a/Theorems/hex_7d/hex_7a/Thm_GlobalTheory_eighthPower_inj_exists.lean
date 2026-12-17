@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_7a.Thm_GlobalTheory_eighthPower_inj_exists
 -- name    : GlobalTheory.eighthPower_inj_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:57.983586+00:00
 -- url     : https://prove2.me/theorems/7d7a11f8-5dfa-554d-b68f-fca9692cdebc

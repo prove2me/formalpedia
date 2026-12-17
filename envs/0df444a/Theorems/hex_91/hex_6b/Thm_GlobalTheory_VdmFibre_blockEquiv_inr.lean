@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6b.Thm_GlobalTheory_VdmFibre_blockEquiv_inr
 -- name    : GlobalTheory.VdmFibre.blockEquiv_inr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:12.20038+00:00
 -- url     : https://prove2.me/theorems/916b87b3-903e-5dda-b056-c3c385b2a501

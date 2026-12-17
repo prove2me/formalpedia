@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_2a.Thm_GlobalTheory_ShFam_ParamTwo_mixE_max
 -- name    : GlobalTheory.ShFam.ParamTwo.mixE_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:54.031166+00:00
 -- url     : https://prove2.me/theorems/4b2a6d66-60d3-5e30-90b9-b4fca1c55a20

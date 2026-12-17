@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_61.Thm_GlobalTheory_ThK_LiftConstLeft_thLift_rat_left
 -- name    : GlobalTheory.ThK.LiftConstLeft.thLift_rat_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:34.946134+00:00
 -- url     : https://prove2.me/theorems/a961761d-3fd1-59f5-a7e7-235f91996c92

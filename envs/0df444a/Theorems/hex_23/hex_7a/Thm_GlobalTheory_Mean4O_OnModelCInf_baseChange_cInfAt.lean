@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_7a.Thm_GlobalTheory_Mean4O_OnModelCInf_baseChange_cInfAt
 -- name    : GlobalTheory.Mean4O.OnModelCInf.baseChange_cInfAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:50:42.714486+00:00
 -- url     : https://prove2.me/theorems/237a7791-c7e1-5f9e-8243-90f1f027acbc

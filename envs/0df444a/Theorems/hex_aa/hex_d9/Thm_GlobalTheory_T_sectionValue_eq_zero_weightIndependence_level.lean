@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d9.Thm_GlobalTheory_T_sectionValue_eq_zero_weightIndependence_level
 -- name    : GlobalTheory.T.sectionValue_eq_zero_weightIndependence_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:22.407991+00:00
 -- url     : https://prove2.me/theorems/aad92161-223f-5cac-9b0a-78602ea91f44

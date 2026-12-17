@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_81.Thm_GlobalTheory_T_exists_theorem_of_square_semiAbelian_genericAbelian
 -- name    : GlobalTheory.T.exists_theorem_of_square_semiAbelian_genericAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:35.320318+00:00
 -- url     : https://prove2.me/theorems/86811f77-7690-537c-9859-a386985118a6

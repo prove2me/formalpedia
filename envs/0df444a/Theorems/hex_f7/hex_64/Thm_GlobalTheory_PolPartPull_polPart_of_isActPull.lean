@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_64.Thm_GlobalTheory_PolPartPull_polPart_of_isActPull
 -- name    : GlobalTheory.PolPartPull.polPart_of_isActPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:33.344872+00:00
 -- url     : https://prove2.me/theorems/f764a9dc-dc19-5a58-9712-aea60ecb9ecb

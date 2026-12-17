@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bb.Thm_GlobalTheory_PsiSign_sign_eq
 -- name    : GlobalTheory.PsiSign.sign_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:00.70521+00:00
 -- url     : https://prove2.me/theorems/96bbccef-eb88-5a17-bf46-735ce843700f

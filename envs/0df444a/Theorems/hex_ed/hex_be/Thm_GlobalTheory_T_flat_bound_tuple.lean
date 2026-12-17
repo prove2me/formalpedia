@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_be.Thm_GlobalTheory_T_flat_bound_tuple
 -- name    : GlobalTheory.T.flat_bound_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:29.69149+00:00
 -- url     : https://prove2.me/theorems/edbed2b5-7400-5443-9a5f-5293e812e28d

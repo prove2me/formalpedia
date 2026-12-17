@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_71.Thm_GlobalTheory_MixDens_mix_chg
 -- name    : GlobalTheory.MixDens.mix_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:43.377856+00:00
 -- url     : https://prove2.me/theorems/6c7186a6-4779-5752-b988-52e1ab780e1a

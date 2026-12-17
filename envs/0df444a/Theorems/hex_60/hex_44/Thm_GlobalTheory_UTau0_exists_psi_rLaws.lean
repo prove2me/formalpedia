@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_44.Thm_GlobalTheory_UTau0_exists_psi_rLaws
 -- name    : GlobalTheory.UTau0.exists_psi_rLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:21:46.868216+00:00
 -- url     : https://prove2.me/theorems/604433a2-0086-5ec3-ba36-4722dc156c84

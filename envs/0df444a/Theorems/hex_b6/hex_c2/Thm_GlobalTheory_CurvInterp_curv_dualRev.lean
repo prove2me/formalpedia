@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c2.Thm_GlobalTheory_CurvInterp_curv_dualRev
 -- name    : GlobalTheory.CurvInterp.curv_dualRev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:21.604703+00:00
 -- url     : https://prove2.me/theorems/b6c2c0a9-9517-55d9-a94e-ebb6eeb145a0

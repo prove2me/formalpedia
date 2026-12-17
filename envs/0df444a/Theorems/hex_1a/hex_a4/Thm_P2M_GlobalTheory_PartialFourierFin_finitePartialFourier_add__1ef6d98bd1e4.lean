@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_a4.Thm_P2M_GlobalTheory_PartialFourierFin_finitePartialFourier_add__1ef6d98bd1e4
 -- name    : P2M_GlobalTheory_PartialFourierFin_finitePartialFourier_add__1ef6d98bd1e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:23:09.788487+00:00
 -- url     : https://prove2.me/theorems/1aa4249f-66c4-5cb5-b4c2-95d46a7cfe78

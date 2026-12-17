@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_42.Thm_GlobalTheory_T_jacobiFrameOfGridLattice_largeDepth
 -- name    : GlobalTheory.T.jacobiFrameOfGridLattice_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:19:23.501786+00:00
 -- url     : https://prove2.me/theorems/c742fd17-6f5e-58b2-bf3f-faa14d2c524b

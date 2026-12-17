@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e8.Thm_GlobalTheory_T_twisted_bundle_degree_lower_bound
 -- name    : GlobalTheory.T.twisted_bundle_degree_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:17:44.747783+00:00
 -- url     : https://prove2.me/theorems/97e87c5d-bfad-53d5-914b-0fe24c89196b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e0.Thm_GlobalTheory_GalTwist_modN_smul
 -- name    : GlobalTheory.GalTwist.modN_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:56:10.540377+00:00
 -- url     : https://prove2.me/theorems/d7e00c80-095e-57c9-bf47-27e20b44ff5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_6c.Thm_GlobalTheory_T_blowup_polarization_holds
 -- name    : GlobalTheory.T.blowup_polarization_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:23:19.024585+00:00
 -- url     : https://prove2.me/theorems/366cdd9a-1c74-52ed-85ce-66ba3b746ad0

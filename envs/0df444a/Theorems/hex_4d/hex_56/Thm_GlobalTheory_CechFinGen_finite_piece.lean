@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_56.Thm_GlobalTheory_CechFinGen_finite_piece
 -- name    : GlobalTheory.CechFinGen.finite_piece
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:22:40.049479+00:00
 -- url     : https://prove2.me/theorems/4d56a418-b84f-53b5-9806-af860811e00a

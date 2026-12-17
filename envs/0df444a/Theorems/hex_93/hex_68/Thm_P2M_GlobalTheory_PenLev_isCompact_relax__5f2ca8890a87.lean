@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_68.Thm_P2M_GlobalTheory_PenLev_isCompact_relax__5f2ca8890a87
 -- name    : P2M_GlobalTheory_PenLev_isCompact_relax__5f2ca8890a87
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:04.398486+00:00
 -- url     : https://prove2.me/theorems/9368b4d2-4a88-50a6-998c-3631f833995a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_22.Thm_GlobalTheory_T_lineHomAdjointTwist_mem_completedHomLattice
 -- name    : GlobalTheory.T.lineHomAdjointTwist_mem_completedHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:37.036513+00:00
 -- url     : https://prove2.me/theorems/5622d452-5b84-5eb7-bcc2-a97863b3030c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ac.Thm_GlobalTheory_Mum_exists_affine_preimage_eq_basicOpen
 -- name    : GlobalTheory.Mum.exists_affine_preimage_eq_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:01:57.541927+00:00
 -- url     : https://prove2.me/theorems/58ac0dab-9bee-506f-9031-6b88159bba0c

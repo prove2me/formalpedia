@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b2.Thm_GlobalTheory_LatTorusAct_exists_unif_act_orderC
 -- name    : GlobalTheory.LatTorusAct.exists_unif_act_orderC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:31.362485+00:00
 -- url     : https://prove2.me/theorems/bcb2d815-c088-570a-a0ee-2ae448951601

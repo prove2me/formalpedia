@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e2.Thm_GlobalTheory_HtChar_sect_of
 -- name    : GlobalTheory.HtChar.sect_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:15.285889+00:00
 -- url     : https://prove2.me/theorems/eee23b37-193d-5913-b8bd-77ad2b1f4a12

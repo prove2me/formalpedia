@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_cf.Thm_GlobalTheory_PairStep_exists_lifted_fn
 -- name    : GlobalTheory.PairStep.exists_lifted_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:30.142704+00:00
 -- url     : https://prove2.me/theorems/b2cfc80d-143f-5ce2-a9ce-96546968d433

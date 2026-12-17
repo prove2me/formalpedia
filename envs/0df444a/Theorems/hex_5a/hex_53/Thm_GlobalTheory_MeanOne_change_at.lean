@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_53.Thm_GlobalTheory_MeanOne_change_at
 -- name    : GlobalTheory.MeanOne.change_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:05.143616+00:00
 -- url     : https://prove2.me/theorems/5a5358f7-230c-5c41-a254-0d9cd4189fa8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_52.Thm_GlobalTheory_FactorTau_factor_tau_pull
 -- name    : GlobalTheory.FactorTau.factor_tau_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:03.34055+00:00
 -- url     : https://prove2.me/theorems/2a52fcc0-ac21-57c4-b108-bfc4b8913781

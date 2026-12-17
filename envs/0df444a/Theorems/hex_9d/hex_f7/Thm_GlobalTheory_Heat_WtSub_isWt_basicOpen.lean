@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_f7.Thm_GlobalTheory_Heat_WtSub_isWt_basicOpen
 -- name    : GlobalTheory.Heat.WtSub.isWt_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:34:04.378329+00:00
 -- url     : https://prove2.me/theorems/9df79896-721e-530c-98da-fb9d4af97ef0

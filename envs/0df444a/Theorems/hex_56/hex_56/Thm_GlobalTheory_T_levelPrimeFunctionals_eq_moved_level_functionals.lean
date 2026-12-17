@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_56.Thm_GlobalTheory_T_levelPrimeFunctionals_eq_moved_level_functionals
 -- name    : GlobalTheory.T.levelPrimeFunctionals_eq_moved_level_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:03.417168+00:00
 -- url     : https://prove2.me/theorems/56560be4-3f76-5dda-a3d7-3acd3998701d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_ca.Thm_GlobalTheory_CompanionTheory_Metric_integrableOn_and_setIntegral_of_embeddings
 -- name    : GlobalTheory.CompanionTheory.Metric.integrableOn_and_setIntegral_of_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:57.844122+00:00
 -- url     : https://prove2.me/theorems/c4ca163b-d78e-5a70-87dc-fee33223a980

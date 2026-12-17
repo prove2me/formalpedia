@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5e.Thm_GlobalTheory_CovHt_FrameCmp_smul_mem_wRec
 -- name    : GlobalTheory.CovHt.FrameCmp.smul_mem_wRec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:55.981829+00:00
 -- url     : https://prove2.me/theorems/f15e92d9-bfaa-56a1-9a90-21a92fc73471

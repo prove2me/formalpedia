@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_de.Thm_GlobalTheory_CMTorsionTangent_isTangent_and_isDiff
 -- name    : GlobalTheory.CMTorsionTangent.isTangent_and_isDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:06:41.27915+00:00
 -- url     : https://prove2.me/theorems/a3decca9-9c9a-5f47-b0e1-5bbb10b682e2

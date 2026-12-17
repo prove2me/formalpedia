@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c5.Thm_GlobalTheory_LevelSeries_exists_move_denomAt
 -- name    : GlobalTheory.LevelSeries.exists_move_denomAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:07:21.689843+00:00
 -- url     : https://prove2.me/theorems/91c5304a-f30b-5cc8-b1b2-450ceed27c62

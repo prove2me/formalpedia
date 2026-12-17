@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_a8.Thm_GlobalTheory_T_exists_cartierDivisor_det_lieEigenparts_toroidal
 -- name    : GlobalTheory.T.exists_cartierDivisor_det_lieEigenparts_toroidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:24.484339+00:00
 -- url     : https://prove2.me/theorems/94a87657-7249-5f3d-bfa9-e79a051140ee

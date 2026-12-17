@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8d.Thm_GlobalTheory_T_runNumericalConditions_hold_along_family
 -- name    : GlobalTheory.T.runNumericalConditions_hold_along_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:23:36.273645+00:00
 -- url     : https://prove2.me/theorems/108d5b24-6c06-5907-844c-58e9c6e46ba2

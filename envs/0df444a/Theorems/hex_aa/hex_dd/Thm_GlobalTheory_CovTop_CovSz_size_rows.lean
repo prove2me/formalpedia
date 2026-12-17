@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_dd.Thm_GlobalTheory_CovTop_CovSz_size_rows
 -- name    : GlobalTheory.CovTop.CovSz.size_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:45:07.257416+00:00
 -- url     : https://prove2.me/theorems/aaddf89a-fbbb-5a25-aa60-10afcdbea618

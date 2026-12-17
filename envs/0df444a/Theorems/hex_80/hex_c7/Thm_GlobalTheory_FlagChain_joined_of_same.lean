@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c7.Thm_GlobalTheory_FlagChain_joined_of_same
 -- name    : GlobalTheory.FlagChain.joined_of_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:20.36412+00:00
 -- url     : https://prove2.me/theorems/80c70051-2f0e-5ae8-8ab3-2581a355b8cb

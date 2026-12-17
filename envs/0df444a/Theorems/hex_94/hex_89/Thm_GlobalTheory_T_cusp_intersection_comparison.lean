@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_89.Thm_GlobalTheory_T_cusp_intersection_comparison
 -- name    : GlobalTheory.T.cusp_intersection_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:27.90647+00:00
 -- url     : https://prove2.me/theorems/94898b85-242e-5f25-8546-218bd034631d

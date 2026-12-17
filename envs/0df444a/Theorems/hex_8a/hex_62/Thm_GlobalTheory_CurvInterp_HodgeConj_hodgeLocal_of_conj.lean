@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_62.Thm_GlobalTheory_CurvInterp_HodgeConj_hodgeLocal_of_conj
 -- name    : GlobalTheory.CurvInterp.HodgeConj.hodgeLocal_of_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:03.667882+00:00
 -- url     : https://prove2.me/theorems/8a629d30-b1b5-5583-a27f-e4698807fb9a

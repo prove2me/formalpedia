@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_08.Thm_GlobalTheory_AbCoh_Axes_axesRes_injective
 -- name    : GlobalTheory.AbCoh.Axes.axesRes_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T08:52:21.019615+00:00
 -- url     : https://prove2.me/theorems/b808acd0-347e-5a21-8f74-8b9df9a051db

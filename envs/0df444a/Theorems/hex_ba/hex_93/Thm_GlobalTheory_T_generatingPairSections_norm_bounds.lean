@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_93.Thm_GlobalTheory_T_generatingPairSections_norm_bounds
 -- name    : GlobalTheory.T.generatingPairSections_norm_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:28.47823+00:00
 -- url     : https://prove2.me/theorems/ba93040d-f59a-5b58-8290-db5a28797026

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c3.Thm_GlobalTheory_BigOn_RunsExist_exists_runs_at
 -- name    : GlobalTheory.BigOn.RunsExist.exists_runs_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:42.562262+00:00
 -- url     : https://prove2.me/theorems/33c34a5b-a665-581b-8c0d-66efc46e34ef

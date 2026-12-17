@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_80.Thm_GlobalTheory_T_comesFromBase_of_pullback_injective_domains
 -- name    : GlobalTheory.T.comesFromBase_of_pullback_injective_domains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:29.027414+00:00
 -- url     : https://prove2.me/theorems/e4804c9c-b3b7-5913-b682-2a6b8073cc0d

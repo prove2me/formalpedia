@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ee.Thm_GlobalTheory_T_frames_of_right_translate_point_principal_congruence
 -- name    : GlobalTheory.T.frames_of_right_translate_point_principal_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:53.370299+00:00
 -- url     : https://prove2.me/theorems/d9eee964-18d3-50b6-9cd5-143cd323dbb8

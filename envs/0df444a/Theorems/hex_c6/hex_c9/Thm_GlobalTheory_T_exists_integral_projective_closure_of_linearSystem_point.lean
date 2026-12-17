@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c9.Thm_GlobalTheory_T_exists_integral_projective_closure_of_linearSystem_point
 -- name    : GlobalTheory.T.exists_integral_projective_closure_of_linearSystem_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:01.114573+00:00
 -- url     : https://prove2.me/theorems/c6c989dc-f136-5d4c-9312-af986aacdab5

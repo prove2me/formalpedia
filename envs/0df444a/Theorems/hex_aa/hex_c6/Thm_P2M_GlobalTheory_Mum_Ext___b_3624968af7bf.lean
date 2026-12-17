@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c6.Thm_P2M_GlobalTheory_Mum_Ext___b_3624968af7bf
 -- name    : P2M_GlobalTheory_Mum_Ext___b_3624968af7bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:21:50.483826+00:00
 -- url     : https://prove2.me/theorems/aac6db8f-3e35-5be0-b066-25f0d404a119

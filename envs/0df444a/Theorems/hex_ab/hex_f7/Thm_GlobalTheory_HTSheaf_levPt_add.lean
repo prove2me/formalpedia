@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f7.Thm_GlobalTheory_HTSheaf_levPt_add
 -- name    : GlobalTheory.HTSheaf.levPt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:41.279554+00:00
 -- url     : https://prove2.me/theorems/abf7f035-ffcd-5de8-8331-c398f4b0b23c

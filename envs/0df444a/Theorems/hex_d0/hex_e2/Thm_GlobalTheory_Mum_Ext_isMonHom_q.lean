@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e2.Thm_GlobalTheory_Mum_Ext_isMonHom_q
 -- name    : GlobalTheory.Mum.Ext.isMonHom_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:07:01.212699+00:00
 -- url     : https://prove2.me/theorems/d0e26f7d-4d48-5f43-999f-cfa1ca2363e9

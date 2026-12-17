@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ce.Thm_GlobalTheory_T_exists_charts_normal_projective
 -- name    : GlobalTheory.T.exists_charts_normal_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:36.250663+00:00
 -- url     : https://prove2.me/theorems/f7ceb7f2-a010-58df-868d-d491c49dabe8

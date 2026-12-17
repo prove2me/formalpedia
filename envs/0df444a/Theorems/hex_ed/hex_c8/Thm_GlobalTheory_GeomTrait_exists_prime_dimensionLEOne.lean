@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c8.Thm_GlobalTheory_GeomTrait_exists_prime_dimensionLEOne
 -- name    : GlobalTheory.GeomTrait.exists_prime_dimensionLEOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:13.709811+00:00
 -- url     : https://prove2.me/theorems/edc8d644-dbef-5fa9-8192-208856a8aaa9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_12.Thm_GlobalTheory_FlagChain_moves
 -- name    : GlobalTheory.FlagChain.moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:08.191157+00:00
 -- url     : https://prove2.me/theorems/9c123699-e7ec-5464-b032-b8ea3fd08d1a

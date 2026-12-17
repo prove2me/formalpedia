@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_35.Thm_GlobalTheory_T_exists_uniformised_cover_finite_ext_of_symmetric
 -- name    : GlobalTheory.T.exists_uniformised_cover_finite_ext_of_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:14.883222+00:00
 -- url     : https://prove2.me/theorems/05354743-a794-5e40-868e-f64b0d297fbe

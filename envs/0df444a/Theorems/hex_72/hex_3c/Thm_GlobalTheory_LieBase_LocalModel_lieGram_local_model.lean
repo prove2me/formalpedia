@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3c.Thm_GlobalTheory_LieBase_LocalModel_lieGram_local_model
 -- name    : GlobalTheory.LieBase.LocalModel.lieGram_local_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:17:56.095542+00:00
 -- url     : https://prove2.me/theorems/723c4942-caf3-529b-bd9e-e1e67883739c

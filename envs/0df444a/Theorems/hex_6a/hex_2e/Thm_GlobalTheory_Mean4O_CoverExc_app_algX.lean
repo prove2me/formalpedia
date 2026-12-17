@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2e.Thm_GlobalTheory_Mean4O_CoverExc_app_algX
 -- name    : GlobalTheory.Mean4O.CoverExc.app_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:18.930478+00:00
 -- url     : https://prove2.me/theorems/6a2e8ebd-6748-50d9-b54d-e38b508a10ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_dd.Thm_GlobalTheory_ValFin_valX
 -- name    : GlobalTheory.ValFin.valX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:44.289569+00:00
 -- url     : https://prove2.me/theorems/1add4509-6f6f-5cfa-a1b4-2ba6da31539d

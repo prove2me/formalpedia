@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_6c.Thm_GlobalTheory_CovTest_testVal_of_hhTest
 -- name    : GlobalTheory.CovTest.testVal_of_hhTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:14.861088+00:00
 -- url     : https://prove2.me/theorems/e86cd638-52df-5b60-b339-bdee325f68fc

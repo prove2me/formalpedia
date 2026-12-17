@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_9c.Thm_GlobalTheory_T_cm_order_uniformization_exists
 -- name    : GlobalTheory.T.cm_order_uniformization_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:19.653042+00:00
 -- url     : https://prove2.me/theorems/769c3b9f-9015-5168-8d60-6578976637f5

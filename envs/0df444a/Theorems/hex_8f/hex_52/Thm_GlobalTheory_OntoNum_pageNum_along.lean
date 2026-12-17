@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_52.Thm_GlobalTheory_OntoNum_pageNum_along
 -- name    : GlobalTheory.OntoNum.pageNum_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:30.651481+00:00
 -- url     : https://prove2.me/theorems/8f52ccbd-f869-5b4b-8402-6033233213f8

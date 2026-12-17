@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_41.Thm_GlobalTheory_T_inert_place_both_stabilisers_fix_vacuum
 -- name    : GlobalTheory.T.inert_place_both_stabilisers_fix_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:55:29.719861+00:00
 -- url     : https://prove2.me/theorems/3041f92c-c4a9-50c1-873f-c3979d61b678

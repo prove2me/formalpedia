@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ea.Thm_GlobalTheory_CurveRootGeometry_degRel_of_scalesDeg
 -- name    : GlobalTheory.CurveRootGeometry.degRel_of_scalesDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:48:52.509809+00:00
 -- url     : https://prove2.me/theorems/eceab5f3-608b-579f-ae86-a197a9b5cdff

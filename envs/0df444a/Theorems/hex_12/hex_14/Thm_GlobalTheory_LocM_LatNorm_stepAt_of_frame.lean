@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_14.Thm_GlobalTheory_LocM_LatNorm_stepAt_of_frame
 -- name    : GlobalTheory.LocM.LatNorm.stepAt_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:42.021916+00:00
 -- url     : https://prove2.me/theorems/121422f6-5804-5c18-9ed2-e76e7fde43b6

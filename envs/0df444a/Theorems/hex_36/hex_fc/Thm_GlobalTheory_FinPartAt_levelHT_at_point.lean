@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fc.Thm_GlobalTheory_FinPartAt_levelHT_at_point
 -- name    : GlobalTheory.FinPartAt.levelHT_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:40.720436+00:00
 -- url     : https://prove2.me/theorems/36fce57b-2f0c-53b4-9584-2a03eef681c7

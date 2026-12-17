@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_e7.Thm_GlobalTheory_PlaceBd_parOf_detSym
 -- name    : GlobalTheory.PlaceBd.parOf_detSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:05.378265+00:00
 -- url     : https://prove2.me/theorems/4ae789f6-10eb-5745-99d8-97660d4c92d3

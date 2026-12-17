@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_85.Thm_GlobalTheory_MumCmp_TranslRatio_exists_ratio_gen
 -- name    : GlobalTheory.MumCmp.TranslRatio.exists_ratio_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:53:10.419991+00:00
 -- url     : https://prove2.me/theorems/848547c5-5861-58c1-b305-a4492fa77960

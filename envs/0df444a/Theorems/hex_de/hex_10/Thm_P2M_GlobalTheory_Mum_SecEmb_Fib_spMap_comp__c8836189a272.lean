@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_10.Thm_P2M_GlobalTheory_Mum_SecEmb_Fib_spMap_comp__c8836189a272
 -- name    : P2M_GlobalTheory_Mum_SecEmb_Fib_spMap_comp__c8836189a272
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:07.5027+00:00
 -- url     : https://prove2.me/theorems/de106664-ea2f-5396-971a-51010030f96e

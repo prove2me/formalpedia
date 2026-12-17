@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_9e.Thm_GlobalTheory_VdmFibre_sign_blockPerm
 -- name    : GlobalTheory.VdmFibre.sign_blockPerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:38.578775+00:00
 -- url     : https://prove2.me/theorems/5a9e09c2-39d8-5c5b-8a6c-4ec6eed02718

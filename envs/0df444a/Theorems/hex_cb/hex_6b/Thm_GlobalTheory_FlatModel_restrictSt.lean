@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6b.Thm_GlobalTheory_FlatModel_restrictSt
 -- name    : GlobalTheory.FlatModel.restrictSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:15:56.848405+00:00
 -- url     : https://prove2.me/theorems/cb6b7ded-2d08-59ff-bbef-9d8eedad15a9

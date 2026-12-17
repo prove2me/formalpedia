@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_00.Thm_P2M_GlobalTheory_Mum_isGen_iff_gm__5f8a86121f22
 -- name    : P2M_GlobalTheory_Mum_isGen_iff_gm__5f8a86121f22
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:53.262489+00:00
 -- url     : https://prove2.me/theorems/ab00383c-9695-5368-a19e-f59d30cb4029

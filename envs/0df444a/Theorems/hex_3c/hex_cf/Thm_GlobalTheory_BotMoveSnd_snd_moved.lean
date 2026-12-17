@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_cf.Thm_GlobalTheory_BotMoveSnd_snd_moved
 -- name    : GlobalTheory.BotMoveSnd.snd_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:17:39.885806+00:00
 -- url     : https://prove2.me/theorems/3ccf1335-a141-5d2c-a190-ff018a098c34

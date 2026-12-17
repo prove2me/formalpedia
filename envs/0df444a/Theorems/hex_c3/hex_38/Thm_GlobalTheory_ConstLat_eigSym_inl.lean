@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_38.Thm_GlobalTheory_ConstLat_eigSym_inl
 -- name    : GlobalTheory.ConstLat.eigSym_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:58.075046+00:00
 -- url     : https://prove2.me/theorems/c3382c46-097d-5724-b707-6fe5d3602bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_94.Thm_GlobalTheory_ShFam_Cell_upMat_eq_of_isLowInv
 -- name    : GlobalTheory.ShFam.Cell.upMat_eq_of_isLowInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:48.400518+00:00
 -- url     : https://prove2.me/theorems/37945ff9-7fc2-511a-8268-4d6a31eda985

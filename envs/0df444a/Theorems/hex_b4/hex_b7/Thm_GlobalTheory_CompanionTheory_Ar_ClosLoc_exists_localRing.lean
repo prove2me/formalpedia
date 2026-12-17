@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b7.Thm_GlobalTheory_CompanionTheory_Ar_ClosLoc_exists_localRing
 -- name    : GlobalTheory.CompanionTheory.Ar.ClosLoc.exists_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:30:06.294227+00:00
 -- url     : https://prove2.me/theorems/b4b7be85-d39b-5266-af27-bd9ba4a77b19

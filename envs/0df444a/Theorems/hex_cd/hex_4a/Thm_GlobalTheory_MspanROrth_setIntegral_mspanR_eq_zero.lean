@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4a.Thm_GlobalTheory_MspanROrth_setIntegral_mspanR_eq_zero
 -- name    : GlobalTheory.MspanROrth.setIntegral_mspanR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:13.687476+00:00
 -- url     : https://prove2.me/theorems/cd4a2ea5-aa50-5f2c-b023-08f3c1ff681f

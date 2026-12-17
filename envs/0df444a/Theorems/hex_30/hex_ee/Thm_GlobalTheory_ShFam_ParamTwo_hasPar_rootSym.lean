@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ee.Thm_GlobalTheory_ShFam_ParamTwo_hasPar_rootSym
 -- name    : GlobalTheory.ShFam.ParamTwo.hasPar_rootSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:51.054484+00:00
 -- url     : https://prove2.me/theorems/30eeb500-6b5d-5b68-8841-580a5f92745c

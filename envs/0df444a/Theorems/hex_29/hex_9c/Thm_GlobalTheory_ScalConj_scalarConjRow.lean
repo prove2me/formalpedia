@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_9c.Thm_GlobalTheory_ScalConj_scalarConjRow
 -- name    : GlobalTheory.ScalConj.scalarConjRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:26:04.843488+00:00
 -- url     : https://prove2.me/theorems/299c56b5-f6de-571d-b60e-b6cfffcabea5

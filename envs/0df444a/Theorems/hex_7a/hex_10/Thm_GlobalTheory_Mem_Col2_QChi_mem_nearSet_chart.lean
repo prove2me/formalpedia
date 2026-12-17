@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_10.Thm_GlobalTheory_Mem_Col2_QChi_mem_nearSet_chart
 -- name    : GlobalTheory.Mem.Col2.QChi.mem_nearSet_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:59:15.56186+00:00
 -- url     : https://prove2.me/theorems/7a1041b0-239a-55fd-b48c-46119e7e7abe

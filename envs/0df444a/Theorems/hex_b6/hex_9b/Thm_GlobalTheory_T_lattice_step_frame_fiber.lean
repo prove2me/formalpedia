@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_9b.Thm_GlobalTheory_T_lattice_step_frame_fiber
 -- name    : GlobalTheory.T.lattice_step_frame_fiber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:46.432661+00:00
 -- url     : https://prove2.me/theorems/b69b873c-4ba5-5a02-8b16-faaff4c6c585

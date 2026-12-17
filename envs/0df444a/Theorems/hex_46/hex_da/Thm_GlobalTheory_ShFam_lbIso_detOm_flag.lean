@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_da.Thm_GlobalTheory_ShFam_lbIso_detOm_flag
 -- name    : GlobalTheory.ShFam.lbIso_detOm_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:35.75156+00:00
 -- url     : https://prove2.me/theorems/46daf5c7-73bd-5483-8b20-ea6e911df57b

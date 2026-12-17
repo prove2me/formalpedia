@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_fb.Thm_GlobalTheory_LieBase_isMetricOn_lieGram
 -- name    : GlobalTheory.LieBase.isMetricOn_lieGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:27.699468+00:00
 -- url     : https://prove2.me/theorems/2cfb9891-caab-5374-87ac-c322858d6882

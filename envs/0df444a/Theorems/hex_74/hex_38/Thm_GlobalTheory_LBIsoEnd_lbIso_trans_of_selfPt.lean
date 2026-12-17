@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_38.Thm_GlobalTheory_LBIsoEnd_lbIso_trans_of_selfPt
 -- name    : GlobalTheory.LBIsoEnd.lbIso_trans_of_selfPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:15.735431+00:00
 -- url     : https://prove2.me/theorems/74380526-4cc9-5424-beb7-a6babe35fa70

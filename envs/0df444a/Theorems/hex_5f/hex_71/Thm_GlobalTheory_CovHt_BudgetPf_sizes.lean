@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_71.Thm_GlobalTheory_CovHt_BudgetPf_sizes
 -- name    : GlobalTheory.CovHt.BudgetPf.sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:53:15.567325+00:00
 -- url     : https://prove2.me/theorems/5f7145dd-7b9b-5af2-9cef-24912913c843

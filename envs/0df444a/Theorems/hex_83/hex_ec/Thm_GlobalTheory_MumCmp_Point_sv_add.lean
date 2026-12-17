@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ec.Thm_GlobalTheory_MumCmp_Point_sv_add
 -- name    : GlobalTheory.MumCmp.Point.sv_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:15.526132+00:00
 -- url     : https://prove2.me/theorems/83ece785-8dff-59cd-841c-475af87e939f

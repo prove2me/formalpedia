@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e6.Thm_GlobalTheory_CompanionTheory_ZUnf_unfold_on
 -- name    : GlobalTheory.CompanionTheory.ZUnf.unfold_on
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:56.82957+00:00
 -- url     : https://prove2.me/theorems/78e632f6-4d9a-5c25-9471-951e6c791ea5

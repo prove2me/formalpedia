@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_da.Thm_GlobalTheory_PairStep_smooth_coordStratum
 -- name    : GlobalTheory.PairStep.smooth_coordStratum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:09.086938+00:00
 -- url     : https://prove2.me/theorems/33da7cf1-9f4d-545b-a898-0e99ef0e2e4c

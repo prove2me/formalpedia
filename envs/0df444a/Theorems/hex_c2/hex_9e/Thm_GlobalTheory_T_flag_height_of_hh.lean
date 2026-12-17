@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9e.Thm_GlobalTheory_T_flag_height_of_hh
 -- name    : GlobalTheory.T.flag_height_of_hh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:39.762559+00:00
 -- url     : https://prove2.me/theorems/c29e97df-3265-5ce3-91dd-fc2495cca00c

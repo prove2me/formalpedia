@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ec.Thm_GlobalTheory_TopVal_Inj_eq_zero_of_pkAt
 -- name    : GlobalTheory.TopVal.Inj.eq_zero_of_pkAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:09.357922+00:00
 -- url     : https://prove2.me/theorems/56ecba65-fda4-5f49-9e36-1c7296b0badb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_ef.Thm_GlobalTheory_FlagLocal_same_of_range
 -- name    : GlobalTheory.FlagLocal.same_of_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:09.750004+00:00
 -- url     : https://prove2.me/theorems/9eefc4c0-2f34-5d47-81c9-e0448be57275

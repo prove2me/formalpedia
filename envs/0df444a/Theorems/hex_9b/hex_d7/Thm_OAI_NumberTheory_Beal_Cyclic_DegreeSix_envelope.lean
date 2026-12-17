@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d7.Thm_OAI_NumberTheory_Beal_Cyclic_DegreeSix_envelope
 -- name    : OAI.NumberTheory.Beal.Cyclic.DegreeSix.envelope
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:15.871314+00:00
 -- url     : https://prove2.me/theorems/9bd71625-8b0b-538d-9603-9114e1329a96
@@ -15,7 +15,7 @@
 --
 --   This provides the finite set $R$ required by the global cyclic height inequality when it is applied to a sum of two squares roots $X=x^2$, $Y=y^2$; the set is $\{t,t^{-1}\}$.
 -- source:
---   https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Cyclic/DegreeSixBound.lean#L261-L298
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 2 (proof of Lemma 3). Lean: https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/Beal/Cyclic/DegreeSixBound.lean#L261-L298
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

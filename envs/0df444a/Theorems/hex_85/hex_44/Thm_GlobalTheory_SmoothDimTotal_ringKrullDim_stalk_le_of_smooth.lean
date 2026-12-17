@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_44.Thm_GlobalTheory_SmoothDimTotal_ringKrullDim_stalk_le_of_smooth
 -- name    : GlobalTheory.SmoothDimTotal.ringKrullDim_stalk_le_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:25:58.248484+00:00
 -- url     : https://prove2.me/theorems/8544da1a-e796-5a52-a9fe-816534a834e5

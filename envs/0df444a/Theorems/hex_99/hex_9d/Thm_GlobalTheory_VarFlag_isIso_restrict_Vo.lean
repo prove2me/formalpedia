@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9d.Thm_GlobalTheory_VarFlag_isIso_restrict_Vo
 -- name    : GlobalTheory.VarFlag.isIso_restrict_Vo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:17.316033+00:00
 -- url     : https://prove2.me/theorems/999d8510-0254-5305-a8d5-97f0872b9fc4

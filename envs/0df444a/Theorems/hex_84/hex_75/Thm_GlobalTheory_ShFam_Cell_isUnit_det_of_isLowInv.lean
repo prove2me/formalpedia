@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_75.Thm_GlobalTheory_ShFam_Cell_isUnit_det_of_isLowInv
 -- name    : GlobalTheory.ShFam.Cell.isUnit_det_of_isLowInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:27:52.277437+00:00
 -- url     : https://prove2.me/theorems/84750caf-3aa6-515b-98bf-585e0bfeba45

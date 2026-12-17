@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_52.Thm_GlobalTheory_ClosedRefCurv_mem_nbhd
 -- name    : GlobalTheory.ClosedRefCurv.mem_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:25:53.033631+00:00
 -- url     : https://prove2.me/theorems/2a523fcb-a9e1-5721-a5bf-b79be251e6eb

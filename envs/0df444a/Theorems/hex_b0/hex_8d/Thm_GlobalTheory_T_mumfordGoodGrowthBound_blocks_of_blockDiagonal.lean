@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8d.Thm_GlobalTheory_T_mumfordGoodGrowthBound_blocks_of_blockDiagonal
 -- name    : GlobalTheory.T.mumfordGoodGrowthBound_blocks_of_blockDiagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:57.503708+00:00
 -- url     : https://prove2.me/theorems/b08d4505-c702-5136-8139-e7ae45fe52c7

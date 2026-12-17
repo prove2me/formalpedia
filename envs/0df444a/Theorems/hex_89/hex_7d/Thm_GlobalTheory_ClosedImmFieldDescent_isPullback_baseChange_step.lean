@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_7d.Thm_GlobalTheory_ClosedImmFieldDescent_isPullback_baseChange_step
 -- name    : GlobalTheory.ClosedImmFieldDescent.isPullback_baseChange_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:16.424026+00:00
 -- url     : https://prove2.me/theorems/897d15b8-90fb-593e-b66b-021eeffc6867

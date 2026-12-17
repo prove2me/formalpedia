@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_dc.Thm_GlobalTheory_ClosedRefCurv_isOpen_nbhd
 -- name    : GlobalTheory.ClosedRefCurv.isOpen_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:41.651799+00:00
 -- url     : https://prove2.me/theorems/d6dcb5c4-6aba-5473-894f-d8390e755e51

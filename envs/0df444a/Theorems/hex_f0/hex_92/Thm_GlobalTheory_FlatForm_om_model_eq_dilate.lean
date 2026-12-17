@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_92.Thm_GlobalTheory_FlatForm_om_model_eq_dilate
 -- name    : GlobalTheory.FlatForm.om_model_eq_dilate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:05.274864+00:00
 -- url     : https://prove2.me/theorems/f0923dd0-db8a-54c5-947d-6fcde70e916e

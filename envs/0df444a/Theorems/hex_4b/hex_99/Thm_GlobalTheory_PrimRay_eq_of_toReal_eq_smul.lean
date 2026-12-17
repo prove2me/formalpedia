@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_99.Thm_GlobalTheory_PrimRay_eq_of_toReal_eq_smul
 -- name    : GlobalTheory.PrimRay.eq_of_toReal_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:59.657196+00:00
 -- url     : https://prove2.me/theorems/4b997471-eff1-5cc6-870b-7b6845999f27

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_45.Thm_GlobalTheory_DivSec_isSection_divSec
 -- name    : GlobalTheory.DivSec.isSection_divSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:12:15.2956+00:00
 -- url     : https://prove2.me/theorems/3c45ebfd-080d-538a-a4f6-52d70898dbb7

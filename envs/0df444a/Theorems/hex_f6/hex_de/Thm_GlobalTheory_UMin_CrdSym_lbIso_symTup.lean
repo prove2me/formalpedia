@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_de.Thm_GlobalTheory_UMin_CrdSym_lbIso_symTup
 -- name    : GlobalTheory.UMin.CrdSym.lbIso_symTup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:56:36.632218+00:00
 -- url     : https://prove2.me/theorems/f6de23f3-6629-56ee-bdb4-a18bf200a912

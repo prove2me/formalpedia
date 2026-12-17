@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_af.Thm_GlobalTheory_T_dualLattice_class_localization_eq_unimodularCompanion
 -- name    : GlobalTheory.T.dualLattice_class_localization_eq_unimodularCompanion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:47.017689+00:00
 -- url     : https://prove2.me/theorems/deafce8f-5164-51dd-8bac-a95adaab1a11

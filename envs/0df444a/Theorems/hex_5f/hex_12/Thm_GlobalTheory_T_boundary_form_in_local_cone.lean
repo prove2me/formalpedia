@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_12.Thm_GlobalTheory_T_boundary_form_in_local_cone
 -- name    : GlobalTheory.T.boundary_form_in_local_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:20.064546+00:00
 -- url     : https://prove2.me/theorems/5f12c9a3-bb71-5472-b52f-748db2dc72a0

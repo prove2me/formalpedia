@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_40.Thm_GlobalTheory_T_true_geometry_lattice_forward_alt
 -- name    : GlobalTheory.T.true_geometry_lattice_forward_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:09.70448+00:00
 -- url     : https://prove2.me/theorems/aa40c6c4-735b-514e-81d9-2f975b88b467

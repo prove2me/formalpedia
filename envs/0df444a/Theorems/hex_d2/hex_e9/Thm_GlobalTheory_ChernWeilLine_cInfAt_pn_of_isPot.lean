@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e9.Thm_GlobalTheory_ChernWeilLine_cInfAt_pn_of_isPot
 -- name    : GlobalTheory.ChernWeilLine.cInfAt_pn_of_isPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:52.932145+00:00
 -- url     : https://prove2.me/theorems/d2e93499-955a-5cfa-8676-d83d0cd4abc5

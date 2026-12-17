@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_6f.Thm_GlobalTheory_GrassComp_homogeneousComponent_chernRoots
 -- name    : GlobalTheory.GrassComp.homogeneousComponent_chernRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:44:37.847484+00:00
 -- url     : https://prove2.me/theorems/cf6f3652-6d92-54ee-b55a-66677f5fd818

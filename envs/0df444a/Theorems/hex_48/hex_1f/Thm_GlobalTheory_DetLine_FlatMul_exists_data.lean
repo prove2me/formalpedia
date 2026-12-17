@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1f.Thm_GlobalTheory_DetLine_FlatMul_exists_data
 -- name    : GlobalTheory.DetLine.FlatMul.exists_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:51.056914+00:00
 -- url     : https://prove2.me/theorems/481f9b13-8608-55d4-b5c0-72d87dff905b

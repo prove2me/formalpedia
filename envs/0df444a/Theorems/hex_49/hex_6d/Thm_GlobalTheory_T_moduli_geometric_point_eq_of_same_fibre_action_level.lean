@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6d.Thm_GlobalTheory_T_moduli_geometric_point_eq_of_same_fibre_action_level
 -- name    : GlobalTheory.T.moduli_geometric_point_eq_of_same_fibre_action_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:58:56.772983+00:00
 -- url     : https://prove2.me/theorems/496d6af2-c990-5146-b9c0-a88af8d989bf

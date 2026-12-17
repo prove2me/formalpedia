@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_71.Thm_GlobalTheory_SlopeDesc_exists_coord_cuspOn
 -- name    : GlobalTheory.SlopeDesc.exists_coord_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:21.812487+00:00
 -- url     : https://prove2.me/theorems/6471e377-5905-54c2-85bf-832ce3211dc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_f5.Thm_GlobalTheory_RealMult_ModelValBaseChange_lieCorr_unique
 -- name    : GlobalTheory.RealMult.ModelValBaseChange.lieCorr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:51:03.800963+00:00
 -- url     : https://prove2.me/theorems/59f55488-7e9e-59c2-90a9-54f8fb103a50

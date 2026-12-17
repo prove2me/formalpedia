@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_44.Thm_GlobalTheory_ShFam_IntCell_exists_integral_eigFrame
 -- name    : GlobalTheory.ShFam.IntCell.exists_integral_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:27.423619+00:00
 -- url     : https://prove2.me/theorems/a044e52c-9b2a-56ed-8983-58ba1a6c446b

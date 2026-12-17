@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_67.Thm_GlobalTheory_VacComb_model_ne_zero
 -- name    : GlobalTheory.VacComb.model_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:57.213502+00:00
 -- url     : https://prove2.me/theorems/3e67302d-5abf-5edc-a90a-a6684706eba8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_07.Thm_GlobalTheory_T_exists_torus_invariant_heat_operator_of_symmetric_relation
 -- name    : GlobalTheory.T.exists_torus_invariant_heat_operator_of_symmetric_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:38:25.747003+00:00
 -- url     : https://prove2.me/theorems/08077649-31b1-527d-be11-257c7e47059e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_71.Thm_GlobalTheory_TorRef_genFibre_normBlowup_iso
 -- name    : GlobalTheory.TorRef.genFibre_normBlowup_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:25.020121+00:00
 -- url     : https://prove2.me/theorems/4971840c-9c5b-5c56-a0d6-acd32afaed84

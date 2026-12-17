@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_87.Thm_GlobalTheory_KSBaseChange_rel_pair
 -- name    : GlobalTheory.KSBaseChange.rel_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:07:21.802073+00:00
 -- url     : https://prove2.me/theorems/788728e0-9928-5532-a914-abfee2cf42ee

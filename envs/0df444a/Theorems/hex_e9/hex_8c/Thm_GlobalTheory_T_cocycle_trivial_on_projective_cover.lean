@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_8c.Thm_GlobalTheory_T_cocycle_trivial_on_projective_cover
 -- name    : GlobalTheory.T.cocycle_trivial_on_projective_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:30:27.420691+00:00
 -- url     : https://prove2.me/theorems/e98c1c1b-473a-5c5c-a5ce-2bdb7f74aedc

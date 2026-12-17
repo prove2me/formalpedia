@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_39.Thm_GlobalTheory_Unf_besPer_lift_eq_integral_kerBF
 -- name    : GlobalTheory.Unf.besPer_lift_eq_integral_kerBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:57.195708+00:00
 -- url     : https://prove2.me/theorems/7b39f88a-b0ad-51c5-a41a-6200f0b687d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ac.Thm_GlobalTheory_Mem_Col2_QChi_nearV_inv
 -- name    : GlobalTheory.Mem.Col2.QChi.nearV_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:53:22.680118+00:00
 -- url     : https://prove2.me/theorems/eaac4fe9-ddca-53cc-aa4a-47ccb6be7792

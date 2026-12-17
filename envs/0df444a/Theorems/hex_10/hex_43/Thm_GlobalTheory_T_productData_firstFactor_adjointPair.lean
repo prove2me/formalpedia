@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_43.Thm_GlobalTheory_T_productData_firstFactor_adjointPair
 -- name    : GlobalTheory.T.productData_firstFactor_adjointPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:23.638916+00:00
 -- url     : https://prove2.me/theorems/1043f1bb-6f5e-5020-939e-97af075ee26f

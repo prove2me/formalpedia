@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_06.Thm_GlobalTheory_T_induced_rep_exists_right_translation
 -- name    : GlobalTheory.T.induced_rep_exists_right_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:04.834488+00:00
 -- url     : https://prove2.me/theorems/ff0690af-a8d7-5f3a-8704-c05574e15c00

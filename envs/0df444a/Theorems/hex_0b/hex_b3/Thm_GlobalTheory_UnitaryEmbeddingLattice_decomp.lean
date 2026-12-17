@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_b3.Thm_GlobalTheory_UnitaryEmbeddingLattice_decomp
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:12.501469+00:00
 -- url     : https://prove2.me/theorems/0bb39d29-54a8-5276-903d-08a409026a64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_27.Thm_GlobalTheory_RealMult_Obj_IsPullBy_isRapoport
 -- name    : GlobalTheory.RealMult.Obj.IsPullBy.isRapoport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:51.078954+00:00
 -- url     : https://prove2.me/theorems/3327deba-c16e-5ffb-aa85-314333871fb5

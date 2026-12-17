@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4e.Thm_GlobalTheory_CovTest_SwapZ_degFl_of_ne
 -- name    : GlobalTheory.CovTest.SwapZ.degFl_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:07.928197+00:00
 -- url     : https://prove2.me/theorems/534eb7a6-afd5-53c2-8d22-84c0f02518ad

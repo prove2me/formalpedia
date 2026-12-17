@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_40.Thm_GlobalTheory_T_fourier_jacobi_unfolding
 -- name    : GlobalTheory.T.fourier_jacobi_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:49.461661+00:00
 -- url     : https://prove2.me/theorems/df40ab2b-8e13-5e47-b1da-c2398d3896df

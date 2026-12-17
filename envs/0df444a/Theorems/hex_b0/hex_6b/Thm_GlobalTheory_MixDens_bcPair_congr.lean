@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_6b.Thm_GlobalTheory_MixDens_bcPair_congr
 -- name    : GlobalTheory.MixDens.bcPair_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:31.181673+00:00
 -- url     : https://prove2.me/theorems/b06b5398-f0fb-5ee5-8cba-a172912a9412

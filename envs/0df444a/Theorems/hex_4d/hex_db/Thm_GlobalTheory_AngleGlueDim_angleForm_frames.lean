@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_db.Thm_GlobalTheory_AngleGlueDim_angleForm_frames
 -- name    : GlobalTheory.AngleGlueDim.angleForm_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:43.213487+00:00
 -- url     : https://prove2.me/theorems/4ddb4afc-9723-5366-a31b-d4f3fc5fd0ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_55.Thm_GlobalTheory_ConjTangent_exists_conj_holUnif_tangent
 -- name    : GlobalTheory.ConjTangent.exists_conj_holUnif_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:09:59.000578+00:00
 -- url     : https://prove2.me/theorems/78552790-cb35-5f98-931c-6ecd1bc258cd

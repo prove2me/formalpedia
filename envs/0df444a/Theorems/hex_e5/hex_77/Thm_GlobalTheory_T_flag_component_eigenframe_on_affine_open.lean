@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_77.Thm_GlobalTheory_T_flag_component_eigenframe_on_affine_open
 -- name    : GlobalTheory.T.flag_component_eigenframe_on_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:24.716229+00:00
 -- url     : https://prove2.me/theorems/e5773571-4dab-5cb0-b406-f6e8dfdd3ba0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ff.Thm_GlobalTheory_T_starSubdivision_oldCell_multiplicity_le
 -- name    : GlobalTheory.T.starSubdivision_oldCell_multiplicity_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:02.255622+00:00
 -- url     : https://prove2.me/theorems/40ff999a-8b05-598e-b088-3f1dd3fb251e

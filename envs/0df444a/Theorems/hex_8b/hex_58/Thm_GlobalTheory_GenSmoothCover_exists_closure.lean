@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_58.Thm_GlobalTheory_GenSmoothCover_exists_closure
 -- name    : GlobalTheory.GenSmoothCover.exists_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:37.07875+00:00
 -- url     : https://prove2.me/theorems/8b584635-69c3-5492-ada6-af7acce73792

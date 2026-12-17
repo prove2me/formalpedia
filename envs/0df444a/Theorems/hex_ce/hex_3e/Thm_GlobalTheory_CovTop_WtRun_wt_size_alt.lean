@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3e.Thm_GlobalTheory_CovTop_WtRun_wt_size_alt
 -- name    : GlobalTheory.CovTop.WtRun.wt_size_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:49:48.253692+00:00
 -- url     : https://prove2.me/theorems/ce3e9bef-03de-56f2-ac1c-9f894c5d24da

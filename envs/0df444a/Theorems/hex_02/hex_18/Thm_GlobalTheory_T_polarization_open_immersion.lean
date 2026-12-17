@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_18.Thm_GlobalTheory_T_polarization_open_immersion
 -- name    : GlobalTheory.T.polarization_open_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:56:37.011268+00:00
 -- url     : https://prove2.me/theorems/02181dc5-5e21-5273-91d1-22837f296aa2

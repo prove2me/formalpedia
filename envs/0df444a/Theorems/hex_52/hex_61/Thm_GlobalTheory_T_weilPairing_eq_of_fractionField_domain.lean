@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_61.Thm_GlobalTheory_T_weilPairing_eq_of_fractionField_domain
 -- name    : GlobalTheory.T.weilPairing_eq_of_fractionField_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:42.370513+00:00
 -- url     : https://prove2.me/theorems/5261baf7-2664-5e6f-b658-fd9fb1d44fae

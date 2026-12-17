@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1e.Thm_GlobalTheory_T_separated_properness_fg_subalgebra
 -- name    : GlobalTheory.T.separated_properness_fg_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:22.893879+00:00
 -- url     : https://prove2.me/theorems/4f1ede25-1c66-5ed3-a9b2-9efd12ae9171

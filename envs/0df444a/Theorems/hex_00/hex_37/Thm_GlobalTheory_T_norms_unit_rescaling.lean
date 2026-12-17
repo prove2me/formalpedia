@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_37.Thm_GlobalTheory_T_norms_unit_rescaling
 -- name    : GlobalTheory.T.norms_unit_rescaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:30.272477+00:00
 -- url     : https://prove2.me/theorems/00379a83-f8db-5389-aac9-d9b111d0cd84

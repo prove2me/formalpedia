@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5b.Thm_GlobalTheory_T_klt_of_snc_coefficients
 -- name    : GlobalTheory.T.klt_of_snc_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:22.906479+00:00
 -- url     : https://prove2.me/theorems/fd5b9e28-ae5a-508a-89ca-9702a92e94b8

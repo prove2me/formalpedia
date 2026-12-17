@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b7.Thm_GlobalTheory_linForm_pow_expand
 -- name    : GlobalTheory.linForm_pow_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:17.95449+00:00
 -- url     : https://prove2.me/theorems/f4b730a3-f98a-5392-933e-fa1a0d6e4bf3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b4.Thm_GlobalTheory_ShFam_ParamTwo_hasPar_lift2
 -- name    : GlobalTheory.ShFam.ParamTwo.hasPar_lift2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:57.788985+00:00
 -- url     : https://prove2.me/theorems/b0b47dcc-0e34-54b1-8dee-07f7274b65e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0c.Thm_GlobalTheory_TwV_DelA_evD_trDY_polDY
 -- name    : GlobalTheory.TwV.DelA.evD_trDY_polDY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:41:40.465488+00:00
 -- url     : https://prove2.me/theorems/cc0ca018-e564-54d6-8049-907dbd995870

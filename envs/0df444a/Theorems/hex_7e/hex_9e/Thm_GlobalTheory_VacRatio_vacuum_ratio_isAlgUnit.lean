@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_9e.Thm_GlobalTheory_VacRatio_vacuum_ratio_isAlgUnit
 -- name    : GlobalTheory.VacRatio.vacuum_ratio_isAlgUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:53.657255+00:00
 -- url     : https://prove2.me/theorems/7e9eee0f-6648-55a5-897f-52e1e761d5f2

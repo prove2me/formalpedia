@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_ac.Thm_GlobalTheory_T_eq_of_specializes_semiAbelian_square_same_projections
 -- name    : GlobalTheory.T.eq_of_specializes_semiAbelian_square_same_projections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:56.658335+00:00
 -- url     : https://prove2.me/theorems/bdac7b55-3bb8-5e72-bfe3-2fffd8a39f00

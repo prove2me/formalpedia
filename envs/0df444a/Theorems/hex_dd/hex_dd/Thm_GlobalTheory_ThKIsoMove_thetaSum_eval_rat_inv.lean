@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_dd.Thm_GlobalTheory_ThKIsoMove_thetaSum_eval_rat_inv
 -- name    : GlobalTheory.ThKIsoMove.thetaSum_eval_rat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:44.033411+00:00
 -- url     : https://prove2.me/theorems/ddddf70c-cb33-516a-b3d1-544d7b26d49d

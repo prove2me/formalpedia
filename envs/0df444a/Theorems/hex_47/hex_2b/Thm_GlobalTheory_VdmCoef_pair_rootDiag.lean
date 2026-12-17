@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2b.Thm_GlobalTheory_VdmCoef_pair_rootDiag
 -- name    : GlobalTheory.VdmCoef.pair_rootDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:40.208211+00:00
 -- url     : https://prove2.me/theorems/472bf4d2-9a59-5798-948a-30e739a05cc8

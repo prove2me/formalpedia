@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_89.Thm_GlobalTheory_T_exists_principalSiegelObject_glue_artinFibreProduct
 -- name    : GlobalTheory.T.exists_principalSiegelObject_glue_artinFibreProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:59:10.964524+00:00
 -- url     : https://prove2.me/theorems/12896765-d761-5aed-92bb-1d6522a60806

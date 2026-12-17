@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a3.Thm_GlobalTheory_T_exists_open_translations_moving_closedPoints_into_open
 -- name    : GlobalTheory.T.exists_open_translations_moving_closedPoints_into_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:46.143491+00:00
 -- url     : https://prove2.me/theorems/92a37eed-072c-5777-aabb-7116a1f680a8

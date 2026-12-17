@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b3.Thm_GlobalTheory_T_log_residue_dominant_cartier
 -- name    : GlobalTheory.T.log_residue_dominant_cartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:40.031791+00:00
 -- url     : https://prove2.me/theorems/73b34e8f-727a-5264-861d-46fde2de8e31

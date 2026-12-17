@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3d.Thm_GlobalTheory_UnitLocLastRow_mem_Uloc
 -- name    : GlobalTheory.UnitLocLastRow.mem_Uloc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:50.794908+00:00
 -- url     : https://prove2.me/theorems/aa3d3b94-9a95-5fef-9109-77cbb11e1fa7

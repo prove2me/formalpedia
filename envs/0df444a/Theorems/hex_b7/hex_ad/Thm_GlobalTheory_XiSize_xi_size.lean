@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_ad.Thm_GlobalTheory_XiSize_xi_size
 -- name    : GlobalTheory.XiSize.xi_size
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:09.052107+00:00
 -- url     : https://prove2.me/theorems/b7ad9e69-644b-5ea1-af4d-43cf8354b5c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_49.Thm_GlobalTheory_T_elliptic_map_tangent_differential
 -- name    : GlobalTheory.T.elliptic_map_tangent_differential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:48.461048+00:00
 -- url     : https://prove2.me/theorems/3449eed0-d7b5-57f9-98a6-25580a4569db

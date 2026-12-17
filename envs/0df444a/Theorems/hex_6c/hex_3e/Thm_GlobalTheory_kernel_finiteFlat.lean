@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3e.Thm_GlobalTheory_kernel_finiteFlat
 -- name    : GlobalTheory.kernel_finiteFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:47:10.691497+00:00
 -- url     : https://prove2.me/theorems/6c3e4008-6fda-5730-b81a-0436e7cf7942

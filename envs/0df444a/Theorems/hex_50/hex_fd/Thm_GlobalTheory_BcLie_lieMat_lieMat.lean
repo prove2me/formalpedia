@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_fd.Thm_GlobalTheory_BcLie_lieMat_lieMat
 -- name    : GlobalTheory.BcLie.lieMat_lieMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:25.428481+00:00
 -- url     : https://prove2.me/theorems/50fd0907-1fa0-5a41-b337-89e2a8c4ab0e

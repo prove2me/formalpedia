@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_d6.Thm_GlobalTheory_T_flagBundle_points_eq_of_same_steps_localRing
 -- name    : GlobalTheory.T.flagBundle_points_eq_of_same_steps_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:51:06.958465+00:00
 -- url     : https://prove2.me/theorems/cfd6fbe7-4681-5d23-a14a-2b966c90f50c

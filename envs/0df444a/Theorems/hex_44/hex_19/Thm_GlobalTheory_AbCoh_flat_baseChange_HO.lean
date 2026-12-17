@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_19.Thm_GlobalTheory_AbCoh_flat_baseChange_HO
 -- name    : GlobalTheory.AbCoh.flat_baseChange_HO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T16:53:27.436725+00:00
 -- url     : https://prove2.me/theorems/44198679-118e-5850-897a-ab4c806d9657

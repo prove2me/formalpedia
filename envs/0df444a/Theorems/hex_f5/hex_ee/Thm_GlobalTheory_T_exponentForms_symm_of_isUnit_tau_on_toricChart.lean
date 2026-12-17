@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ee.Thm_GlobalTheory_T_exponentForms_symm_of_isUnit_tau_on_toricChart
 -- name    : GlobalTheory.T.exponentForms_symm_of_isUnit_tau_on_toricChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:41.021513+00:00
 -- url     : https://prove2.me/theorems/f5ee1eb5-cd47-56f4-83ab-f7ce87d3c4e9

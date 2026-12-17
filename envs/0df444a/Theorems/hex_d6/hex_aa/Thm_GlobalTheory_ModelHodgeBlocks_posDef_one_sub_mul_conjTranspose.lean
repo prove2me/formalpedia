@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_aa.Thm_GlobalTheory_ModelHodgeBlocks_posDef_one_sub_mul_conjTranspose
 -- name    : GlobalTheory.ModelHodgeBlocks.posDef_one_sub_mul_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:48:42.094419+00:00
 -- url     : https://prove2.me/theorems/d6aa2ed0-a5ce-52ad-be23-03bc076c7343

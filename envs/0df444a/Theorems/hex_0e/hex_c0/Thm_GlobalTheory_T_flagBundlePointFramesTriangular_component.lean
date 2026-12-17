@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c0.Thm_GlobalTheory_T_flagBundlePointFramesTriangular_component
 -- name    : GlobalTheory.T.flagBundlePointFramesTriangular_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:49:02.243348+00:00
 -- url     : https://prove2.me/theorems/0ec024d6-2887-5279-a5d5-b1ad716a8ac0

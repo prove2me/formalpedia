@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_8a.Thm_GlobalTheory_T_descended_birigidified_bundle_trivial_on_axes
 -- name    : GlobalTheory.T.descended_birigidified_bundle_trivial_on_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:37.174587+00:00
 -- url     : https://prove2.me/theorems/138acedb-73a5-5fb8-9f3e-2521af140cab

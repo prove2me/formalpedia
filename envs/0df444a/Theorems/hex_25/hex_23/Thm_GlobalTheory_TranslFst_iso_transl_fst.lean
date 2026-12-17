@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_23.Thm_GlobalTheory_TranslFst_iso_transl_fst
 -- name    : GlobalTheory.TranslFst.iso_transl_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:53.995036+00:00
 -- url     : https://prove2.me/theorems/2523e7e1-10fb-55fd-bd7c-1c33d65f2eae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a3.Thm_GlobalTheory_SiegAct_siegel_group_action
 -- name    : GlobalTheory.SiegAct.siegel_group_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:06.574046+00:00
 -- url     : https://prove2.me/theorems/d6a30b21-1cf1-5d8f-b40d-6079c6f9d2f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8b.Thm_GlobalTheory_ConstLat_RelFlag_ne_zero
 -- name    : GlobalTheory.ConstLat.RelFlag.ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:01.972135+00:00
 -- url     : https://prove2.me/theorems/7e8b26a0-dfb8-5d53-850a-1d494a5fea80

@@ -1,0 +1,53 @@
+-- Prove2me | Definitions.hex_3b.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionSpecialOfLocal
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionSpecialOfLocal
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T08:07:48.803933+00:00
+-- url     : https://prove2.me/theorems/3be68bf9-3344-5a63-a618-d1b9c69fc497
+-- title:
+--   Is Closed Immersion Special Of Local
+-- statement:
+--   Definitions and structural lemmas for Is Closed Immersion Special Of Local, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsClosedImmersionSpecialOfLocal.lean
+
+import Mathlib
+import Definitions.hex_06.hex_fe.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsIsoFromNormalization
+import Definitions.hex_3f.hex_7b.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LieAlgebraMaps
+import Definitions.hex_05.hex_34.Def_Development_AbelianVarietyTheory_Definitions_Divisors_KernelSt
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_80.hex_74.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DemaillyRegularisation_c3be44530b344356
+import Definitions.hex_aa.hex_0a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3
+import Definitions.hex_86.hex_7b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_91.hex_ca.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_QuasiPlurisubharmonic
+import Definitions.hex_f2.hex_e2.Def_Development_AbelianVarietyTheory_PublishedTheorems_SemiabelianTori_GeometricallyConnectedSplitTorusAff
+import Definitions.hex_28.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_LocallyOfFinitePresentationDiagMap
+import Definitions.hex_e7.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_HomBaseChangeBijectiveOfLeNilradical
+import Definitions.hex_2e.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionSplitTorusIntoTorusExtensionStatement
+import Definitions.hex_1b.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitTorusHomTrivialModPowStatement
+import Definitions.hex_45.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitTorusHomExtOfEqModMaximalIdealPowStatement
+import Definitions.hex_67.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedImmersionOfBaseChangeFieldExtStatement
+import Definitions.hex_d3.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OverSpecBaseChangeMapEqOfFieldExtensionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits MonoidalCategory CartesianMonoidalCategory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.VB GlobalTheory.LieVB GlobalTheory.QCoh GlobalTheory.CechPic GlobalTheory.NeronCurve GlobalTheory.Published
+open scoped CategoryTheory.Obj
+open MonObj
+open scoped CategoryTheory.MonObj
+open ReciprocityTheory.ChartRestriction.G.Pdiv ReciprocityTheory.ChartRestriction.G.Pdiv.AvDefs
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.TorusFibre
+open GlobalTheory.SplitTorus (torusMap bcIso)
+end GlobalTheory.TorusFibre
+
+

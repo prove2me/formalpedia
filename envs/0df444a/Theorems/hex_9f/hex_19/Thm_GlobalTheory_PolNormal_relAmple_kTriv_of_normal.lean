@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_19.Thm_GlobalTheory_PolNormal_relAmple_kTriv_of_normal
 -- name    : GlobalTheory.PolNormal.relAmple_kTriv_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:33:51.143905+00:00
 -- url     : https://prove2.me/theorems/9f19305c-0fd8-5e12-9ff3-54f7bf1ef6b7

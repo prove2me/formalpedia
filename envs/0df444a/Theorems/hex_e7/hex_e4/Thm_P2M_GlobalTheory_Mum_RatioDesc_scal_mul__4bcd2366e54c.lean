@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_e4.Thm_P2M_GlobalTheory_Mum_RatioDesc_scal_mul__4bcd2366e54c
 -- name    : P2M_GlobalTheory_Mum_RatioDesc_scal_mul__4bcd2366e54c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:16.965609+00:00
 -- url     : https://prove2.me/theorems/e7e45fd7-9588-5aa1-a09f-a537ba8320b7

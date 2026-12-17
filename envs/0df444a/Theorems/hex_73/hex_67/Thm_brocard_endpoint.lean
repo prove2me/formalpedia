@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_67.Thm_brocard_endpoint
 -- name    : brocard_endpoint
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:19.102599+00:00
 -- url     : https://prove2.me/theorems/73679fbf-4a15-5636-8563-b76b0abdd2a0
@@ -15,7 +15,7 @@
 --
 --   This is the purely numerical step of the Brocard reduction: the left side is the upper bound produced by the cyclic height inequality for the primitive sum $(X,X+1,1)$, and the inequality shows that this bound is violated once $n\ge10^6$, because $\log n!$ grows like $n\log n$ while the primorial and the central binomial coefficient only grow like $n$.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/BrocardEndpoint.lean#L61-L92
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Section 3 (proof of Lemma 4). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/BrocardEndpoint.lean#L61-L92
 
 import Definitions.hex_0a.hex_d1.Def_OAI_NumberTheory_Beal_Numerics_Raw
 import Definitions.hex_6c.hex_8a.Def_OAI_NumberTheory_Beal_Numerics_Interval

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9e.Thm_GlobalTheory_ChernNull_volume_poly_zero
 -- name    : GlobalTheory.ChernNull.volume_poly_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:56.528838+00:00
 -- url     : https://prove2.me/theorems/3e9e95bf-6fc1-586a-9cd0-91cbb2450857

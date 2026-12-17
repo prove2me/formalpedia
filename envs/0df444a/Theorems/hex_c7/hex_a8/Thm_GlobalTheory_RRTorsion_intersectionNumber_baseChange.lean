@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_a8.Thm_GlobalTheory_RRTorsion_intersectionNumber_baseChange
 -- name    : GlobalTheory.RRTorsion.intersectionNumber_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:49.440594+00:00
 -- url     : https://prove2.me/theorems/c7a87d7b-d9f2-5540-982d-5b1daec2752d

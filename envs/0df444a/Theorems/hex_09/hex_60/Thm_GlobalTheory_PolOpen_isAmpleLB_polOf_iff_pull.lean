@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_60.Thm_GlobalTheory_PolOpen_isAmpleLB_polOf_iff_pull
 -- name    : GlobalTheory.PolOpen.isAmpleLB_polOf_iff_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:35:57.590364+00:00
 -- url     : https://prove2.me/theorems/09602d1f-4480-5e82-94ad-1fdc6f85e83f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_66.Thm_MainStatements_Tam_S_mem_KM_iff
 -- name    : MainStatements.Tam.S.mem_KM_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:25.187956+00:00
 -- url     : https://prove2.me/theorems/0566a0e3-1e9f-598c-b86e-10b524037330

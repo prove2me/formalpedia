@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_37.Thm_GlobalTheory_MBLow_Cl_exists_ab_geo_of_nf
 -- name    : GlobalTheory.MBLow.Cl.exists_ab_geo_of_nf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:18.040058+00:00
 -- url     : https://prove2.me/theorems/5637cbb5-5097-52ff-a59b-fadfd78f7d2e

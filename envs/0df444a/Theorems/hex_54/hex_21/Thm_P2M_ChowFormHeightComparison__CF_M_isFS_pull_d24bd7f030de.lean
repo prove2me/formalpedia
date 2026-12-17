@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_21.Thm_P2M_ChowFormHeightComparison__CF_M_isFS_pull_d24bd7f030de
 -- name    : P2M_ChowFormHeightComparison__CF_M_isFS_pull_d24bd7f030de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:26.962136+00:00
 -- url     : https://prove2.me/theorems/5421b134-63d2-5616-8e5c-b086e4d2b5e3

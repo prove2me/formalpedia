@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a6.Thm_GlobalTheory_UPel_HT_exists_liftHom
 -- name    : GlobalTheory.UPel.HT.exists_liftHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:05.150366+00:00
 -- url     : https://prove2.me/theorems/45a6ccb8-15ef-5dce-865c-af817c2c249d

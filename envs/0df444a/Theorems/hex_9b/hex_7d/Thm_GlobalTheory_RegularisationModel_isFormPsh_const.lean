@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_7d.Thm_GlobalTheory_RegularisationModel_isFormPsh_const
 -- name    : GlobalTheory.RegularisationModel.isFormPsh_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:31.673116+00:00
 -- url     : https://prove2.me/theorems/9b7d743e-81f5-59bc-903a-6a7fe61c8347

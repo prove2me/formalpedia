@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_8b.Thm_GlobalTheory_BlockPoint_mid_X_right
 -- name    : GlobalTheory.BlockPoint.mid_X_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:25:44.515154+00:00
 -- url     : https://prove2.me/theorems/008b7abf-11d8-55e0-adb5-d60447bbff71

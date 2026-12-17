@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_10.Thm_GlobalTheory_IndexIdeal_exists_isFrame
 -- name    : GlobalTheory.IndexIdeal.exists_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:53:13.690716+00:00
 -- url     : https://prove2.me/theorems/911044ab-86c7-519f-a3a7-6e14f81f19bd

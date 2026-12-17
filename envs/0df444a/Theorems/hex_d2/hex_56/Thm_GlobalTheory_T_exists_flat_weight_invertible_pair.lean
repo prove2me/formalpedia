@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_56.Thm_GlobalTheory_T_exists_flat_weight_invertible_pair
 -- name    : GlobalTheory.T.exists_flat_weight_invertible_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:43.545938+00:00
 -- url     : https://prove2.me/theorems/d256f28a-9c88-52b4-9b17-2bec73b96120

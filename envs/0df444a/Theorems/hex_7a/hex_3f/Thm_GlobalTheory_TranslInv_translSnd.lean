@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_3f.Thm_GlobalTheory_TranslInv_translSnd
 -- name    : GlobalTheory.TranslInv.translSnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:46:38.013637+00:00
 -- url     : https://prove2.me/theorems/7a3f6baf-7879-55aa-9198-6c819e344c11

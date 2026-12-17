@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0e.Thm_GlobalTheory_UMin_exists_level_isThetaPt_of_hasTh
 -- name    : GlobalTheory.UMin.exists_level_isThetaPt_of_hasTh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:21.321547+00:00
 -- url     : https://prove2.me/theorems/b80ea25f-c1e0-5e3a-8062-39fdf51ea301

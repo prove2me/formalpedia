@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_15.Thm_GlobalTheory_MumProd_tau_sum_fst
 -- name    : GlobalTheory.MumProd.tau_sum_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:27.537863+00:00
 -- url     : https://prove2.me/theorems/c615d913-8063-562a-b4eb-3eff97cdc5a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_d2.Thm_P2M_GlobalTheory_PlaneCoordAt_vecMulVec_mulVec__917b64a20d33
 -- name    : P2M_GlobalTheory_PlaneCoordAt_vecMulVec_mulVec__917b64a20d33
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:30.125354+00:00
 -- url     : https://prove2.me/theorems/bad2f3b5-edfd-5291-b47e-48bb11eaf8ba

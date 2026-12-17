@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0d.Thm_GlobalTheory_TopVal_Inj_eq_zero_of_pkAt_eq_zero_uni
 -- name    : GlobalTheory.TopVal.Inj.eq_zero_of_pkAt_eq_zero_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:38.507503+00:00
 -- url     : https://prove2.me/theorems/040d3a18-6dc3-547d-b37f-efe7227138e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_1c.Thm_GlobalTheory_FibreNef_isNef_pull_of_nefOver
 -- name    : GlobalTheory.FibreNef.isNef_pull_of_nefOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:45.377875+00:00
 -- url     : https://prove2.me/theorems/341ccc7b-cad1-5fa3-98d4-f21b20b346fa

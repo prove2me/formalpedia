@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_47.Thm_GlobalTheory_AdForm_rd_emb_evz
 -- name    : GlobalTheory.AdForm.rd_emb_evz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:51:02.123633+00:00
 -- url     : https://prove2.me/theorems/e447e0c5-9921-5f1a-ab0d-66cbcc7a8b8b

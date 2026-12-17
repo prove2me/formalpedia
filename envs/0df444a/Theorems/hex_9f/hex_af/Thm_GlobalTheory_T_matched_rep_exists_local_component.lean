@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_af.Thm_GlobalTheory_T_matched_rep_exists_local_component
 -- name    : GlobalTheory.T.matched_rep_exists_local_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:02.308099+00:00
 -- url     : https://prove2.me/theorems/9faf3904-ac2c-5ad5-8a15-56ba3a5d65f0

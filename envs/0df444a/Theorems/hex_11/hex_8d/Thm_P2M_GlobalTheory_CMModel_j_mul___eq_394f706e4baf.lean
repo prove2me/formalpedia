@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8d.Thm_P2M_GlobalTheory_CMModel_j_mul___eq_394f706e4baf
 -- name    : P2M_GlobalTheory_CMModel_j_mul___eq_394f706e4baf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:53:40.893816+00:00
 -- url     : https://prove2.me/theorems/118d6e94-db52-5188-8df5-aa43022e9047

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_52.Thm_GlobalTheory_JSW_WhitSmooth_whit_contDiffOn
 -- name    : GlobalTheory.JSW.WhitSmooth.whit_contDiffOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:06.636425+00:00
 -- url     : https://prove2.me/theorems/c8520deb-96f8-56c0-b7d7-7c533ba294e9

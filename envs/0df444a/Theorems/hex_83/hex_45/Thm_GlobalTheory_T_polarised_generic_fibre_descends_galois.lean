@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_45.Thm_GlobalTheory_T_polarised_generic_fibre_descends_galois
 -- name    : GlobalTheory.T.polarised_generic_fibre_descends_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:12.83235+00:00
 -- url     : https://prove2.me/theorems/8345aee9-26ed-5000-9437-a5b1d7bc996b

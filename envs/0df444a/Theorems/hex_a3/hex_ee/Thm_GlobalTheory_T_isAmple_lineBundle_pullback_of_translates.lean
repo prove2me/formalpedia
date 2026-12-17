@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ee.Thm_GlobalTheory_T_isAmple_lineBundle_pullback_of_translates
 -- name    : GlobalTheory.T.isAmple_lineBundle_pullback_of_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:14.764089+00:00
 -- url     : https://prove2.me/theorems/a3ee8226-670b-5a5c-8ab4-b34840356e1e

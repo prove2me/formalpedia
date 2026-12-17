@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3a.Thm_GlobalTheory_Desc_CommonChart_ring_setup
 -- name    : GlobalTheory.Desc.CommonChart.ring_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:07:54.241593+00:00
 -- url     : https://prove2.me/theorems/303a4deb-5c5e-5a6a-a0f8-ce34734ef719

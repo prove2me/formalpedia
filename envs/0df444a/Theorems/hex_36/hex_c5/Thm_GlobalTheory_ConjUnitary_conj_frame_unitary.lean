@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c5.Thm_GlobalTheory_ConjUnitary_conj_frame_unitary
 -- name    : GlobalTheory.ConjUnitary.conj_frame_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:13:16.759081+00:00
 -- url     : https://prove2.me/theorems/36c5a3f4-c416-54c9-8946-acd844c3d83c

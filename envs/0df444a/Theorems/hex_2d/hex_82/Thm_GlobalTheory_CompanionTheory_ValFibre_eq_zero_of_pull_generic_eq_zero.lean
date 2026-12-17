@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_82.Thm_GlobalTheory_CompanionTheory_ValFibre_eq_zero_of_pull_generic_eq_zero
 -- name    : GlobalTheory.CompanionTheory.ValFibre.eq_zero_of_pull_generic_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:00.999485+00:00
 -- url     : https://prove2.me/theorems/2d826157-3b9c-5c49-80ed-f5f4f7dbe492

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_94.Thm_GlobalTheory_T_smooth_ratio_of_local_generators
 -- name    : GlobalTheory.T.smooth_ratio_of_local_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:38.59473+00:00
 -- url     : https://prove2.me/theorems/9394873f-4002-59a5-ae6d-db7b6fd0d184

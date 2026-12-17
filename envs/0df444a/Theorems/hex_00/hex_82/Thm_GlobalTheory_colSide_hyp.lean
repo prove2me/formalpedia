@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_82.Thm_GlobalTheory_colSide_hyp
 -- name    : GlobalTheory.colSide_hyp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:53.329453+00:00
 -- url     : https://prove2.me/theorems/0082b96d-136a-5bde-a023-2ba5be5f73f3

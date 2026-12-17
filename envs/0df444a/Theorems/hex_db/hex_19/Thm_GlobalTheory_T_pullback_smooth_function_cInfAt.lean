@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_19.Thm_GlobalTheory_T_pullback_smooth_function_cInfAt
 -- name    : GlobalTheory.T.pullback_smooth_function_cInfAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:08.876578+00:00
 -- url     : https://prove2.me/theorems/db1989b8-c980-5952-8616-54e8ee081090

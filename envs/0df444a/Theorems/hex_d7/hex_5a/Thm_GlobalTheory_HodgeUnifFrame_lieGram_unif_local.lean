@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_5a.Thm_GlobalTheory_HodgeUnifFrame_lieGram_unif_local
 -- name    : GlobalTheory.HodgeUnifFrame.lieGram_unif_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:40.900719+00:00
 -- url     : https://prove2.me/theorems/d75a4774-a7ae-54fd-b52b-b0f42d87ca05

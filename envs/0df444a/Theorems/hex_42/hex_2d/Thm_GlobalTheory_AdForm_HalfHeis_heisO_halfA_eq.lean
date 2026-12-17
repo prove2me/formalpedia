@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2d.Thm_GlobalTheory_AdForm_HalfHeis_heisO_halfA_eq
 -- name    : GlobalTheory.AdForm.HalfHeis.heisO_halfA_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:45:29.428326+00:00
 -- url     : https://prove2.me/theorems/422d762a-4e0c-53f3-963f-af4d6f42df37

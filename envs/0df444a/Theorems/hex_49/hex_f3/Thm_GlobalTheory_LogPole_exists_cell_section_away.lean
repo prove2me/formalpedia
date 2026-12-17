@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f3.Thm_GlobalTheory_LogPole_exists_cell_section_away
 -- name    : GlobalTheory.LogPole.exists_cell_section_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:04.367026+00:00
 -- url     : https://prove2.me/theorems/49f36535-fdec-59f6-b346-9f1ab52e6d61

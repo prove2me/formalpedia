@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_e3.Thm_GlobalTheory_HTPres_exists_pres
 -- name    : GlobalTheory.HTPres.exists_pres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:52.142606+00:00
 -- url     : https://prove2.me/theorems/39e39af8-8cfd-56f6-a89a-5d71c5c70ec1

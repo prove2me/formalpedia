@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_12.Thm_GlobalTheory_T_localisation_eq_stdAt_of_congruentOne_atPrime
 -- name    : GlobalTheory.T.localisation_eq_stdAt_of_congruentOne_atPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:34.633757+00:00
 -- url     : https://prove2.me/theorems/1e12fe76-b20e-5820-b98a-914335e63b08

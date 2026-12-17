@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_3e.Thm_GlobalTheory_SS_AbAmple_cubeCls_eq_zero
 -- name    : GlobalTheory.SS.AbAmple.cubeCls_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:40.519831+00:00
 -- url     : https://prove2.me/theorems/343edab8-c0b0-5d88-aafe-afa9918a9c89

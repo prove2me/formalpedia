@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_c1.hex_7b.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootTowerUniformHeightBound
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootTowerUniformHeightBound
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T10:05:00.087523+00:00
+-- url     : https://prove2.me/theorems/c17b7acb-1d22-5a32-a6a6-22291d1485f2
+-- title:
+--   Root Tower Uniform Height Bound
+-- statement:
+--   Definitions and structural lemmas for Root Tower Uniform Height Bound, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/RootTowerUniformHeightBound.lean
+
+import Mathlib
+import Definitions.hex_b2.hex_f7.Def_Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_GoodOrigin
+import Definitions.hex_f1.hex_68.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_SlopeBoundSt
+import Definitions.hex_61.hex_9e.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ArchBetween
+import Definitions.hex_eb.hex_ac.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_IntegralClosureHeightEqOneOfLiesOver
+import Definitions.hex_97.hex_d7.Def_Development_AutomorphicSpectrum_Statements_GeometryStatements_FlatLineGenerator
+import Definitions.hex_1f.hex_54.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_JoinModelPointsProjectStatement
+import Definitions.hex_f0.hex_f2.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootModelFlagCompareStatement
+import Definitions.hex_a2.hex_02.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_HasMultiplierLine
+import Definitions.hex_6c.hex_07.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginCompareFirstStatement
+import Definitions.hex_7a.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginCompareSecondStatement
+import Definitions.hex_74.hex_b8.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginPointCompareStatement
+import Definitions.hex_e2.hex_ce.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_LogHermitianSumBoundedStatement
+import Definitions.hex_aa.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_PotentialBoundedPshBothStatement
+import Definitions.hex_79.hex_75.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_AbelSummationBoundStatement
+import Definitions.hex_57.hex_74.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginCompareThirdStatement
+import Definitions.hex_de.hex_cb.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_JoinCoordsUnitValuesStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.Semi GlobalTheory.CompanionTheory.Ar
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.OrArch
+end GlobalTheory.CompanionTheory.Ar.OrArch
+
+

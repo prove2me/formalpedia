@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5c.Thm_GlobalTheory_T_flagCellPoint_image_and_frame
 -- name    : GlobalTheory.T.flagCellPoint_image_and_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:57:13.006682+00:00
 -- url     : https://prove2.me/theorems/fb5c2530-3125-5ec7-bd9c-26571649dd7c

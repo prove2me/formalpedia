@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_d8.Thm_GlobalTheory_TChart_Ratio_exists_norm
 -- name    : GlobalTheory.TChart.Ratio.exists_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:02.659955+00:00
 -- url     : https://prove2.me/theorems/90d8a4e5-8d01-51e3-b409-9c6ffb62efde

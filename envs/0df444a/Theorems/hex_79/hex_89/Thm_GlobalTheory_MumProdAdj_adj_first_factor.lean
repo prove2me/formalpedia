@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_89.Thm_GlobalTheory_MumProdAdj_adj_first_factor
 -- name    : GlobalTheory.MumProdAdj.adj_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:00.153618+00:00
 -- url     : https://prove2.me/theorems/7989d025-df03-5e91-b722-f2763d7a5418

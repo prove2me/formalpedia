@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_77.Thm_GlobalTheory_HomChgConj_dense_compl_bd
 -- name    : GlobalTheory.HomChgConj.dense_compl_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:18.833584+00:00
 -- url     : https://prove2.me/theorems/1477edc5-3241-5997-854a-55a8a5021977

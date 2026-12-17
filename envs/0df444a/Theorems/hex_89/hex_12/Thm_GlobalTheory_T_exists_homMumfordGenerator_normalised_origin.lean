@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_GlobalTheory_T_exists_homMumfordGenerator_normalised_origin
 -- name    : GlobalTheory.T.exists_homMumfordGenerator_normalised_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:09.493622+00:00
 -- url     : https://prove2.me/theorems/8912fa69-b27a-5e7d-813f-ced99cd1bcd9

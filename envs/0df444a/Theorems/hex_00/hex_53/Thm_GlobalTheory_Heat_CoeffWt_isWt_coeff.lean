@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_53.Thm_GlobalTheory_Heat_CoeffWt_isWt_coeff
 -- name    : GlobalTheory.Heat.CoeffWt.isWt_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:01:41.231898+00:00
 -- url     : https://prove2.me/theorems/0053c7bc-4e8e-552c-bd09-982cf8dd2b4d

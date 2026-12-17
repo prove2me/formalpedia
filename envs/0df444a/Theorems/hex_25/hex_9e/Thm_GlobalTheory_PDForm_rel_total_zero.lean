@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9e.Thm_GlobalTheory_PDForm_rel_total_zero
 -- name    : GlobalTheory.PDForm.rel_total_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:10.857578+00:00
 -- url     : https://prove2.me/theorems/259ef764-a5fb-568e-8bae-9d87858b3f86

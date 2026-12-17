@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9f.Thm_GlobalTheory_LevelChangePairing_pc_mul_right
 -- name    : GlobalTheory.LevelChangePairing.pc_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:28.545042+00:00
 -- url     : https://prove2.me/theorems/1a9fe13f-95e3-5dd5-bf9d-7bd6cff15353

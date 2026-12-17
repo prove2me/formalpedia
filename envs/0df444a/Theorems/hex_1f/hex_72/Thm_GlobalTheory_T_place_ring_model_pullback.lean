@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_72.Thm_GlobalTheory_T_place_ring_model_pullback
 -- name    : GlobalTheory.T.place_ring_model_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:34.917565+00:00
 -- url     : https://prove2.me/theorems/1f72cacc-8e68-570f-b05b-fe2cbf16ab1c

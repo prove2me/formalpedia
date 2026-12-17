@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7e.Thm_GlobalTheory_CovHt_exists_elt_balanced
 -- name    : GlobalTheory.CovHt.exists_elt_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:42.450087+00:00
 -- url     : https://prove2.me/theorems/8e7e799a-e6f6-583e-b4d6-d62c720ef819

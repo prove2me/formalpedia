@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_00.Thm_P2M_GlobalTheory_PairStep_secPull_smul__1de017140598
 -- name    : P2M_GlobalTheory_PairStep_secPull_smul__1de017140598
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:31:41.171012+00:00
 -- url     : https://prove2.me/theorems/1f001fb3-9ce9-5543-91c9-02d9c0a96e0a

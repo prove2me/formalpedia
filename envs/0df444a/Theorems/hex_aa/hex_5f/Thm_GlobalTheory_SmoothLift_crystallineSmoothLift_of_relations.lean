@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_5f.Thm_GlobalTheory_SmoothLift_crystallineSmoothLift_of_relations
 -- name    : GlobalTheory.SmoothLift.crystallineSmoothLift_of_relations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:23.030048+00:00
 -- url     : https://prove2.me/theorems/aa5f7c21-a2d8-56ad-89c9-e0e9988eeed7

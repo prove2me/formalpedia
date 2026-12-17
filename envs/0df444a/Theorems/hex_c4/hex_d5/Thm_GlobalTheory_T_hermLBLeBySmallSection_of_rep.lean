@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d5.Thm_GlobalTheory_T_hermLBLeBySmallSection_of_rep
 -- name    : GlobalTheory.T.hermLBLeBySmallSection_of_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:46.376434+00:00
 -- url     : https://prove2.me/theorems/c4d5ca6c-2d95-5890-aefe-b0f3f61f3425

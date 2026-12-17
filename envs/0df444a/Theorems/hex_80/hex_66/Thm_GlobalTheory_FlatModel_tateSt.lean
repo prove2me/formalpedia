@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_66.Thm_GlobalTheory_FlatModel_tateSt
 -- name    : GlobalTheory.FlatModel.tateSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:45:15.727301+00:00
 -- url     : https://prove2.me/theorems/8066591e-6013-5175-9b3c-945a05d83c2b

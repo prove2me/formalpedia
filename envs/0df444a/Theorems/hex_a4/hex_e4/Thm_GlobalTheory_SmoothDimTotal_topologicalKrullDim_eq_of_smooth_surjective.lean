@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e4.Thm_GlobalTheory_SmoothDimTotal_topologicalKrullDim_eq_of_smooth_surjective
 -- name    : GlobalTheory.SmoothDimTotal.topologicalKrullDim_eq_of_smooth_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:09.713137+00:00
 -- url     : https://prove2.me/theorems/a4e49dd4-d6ae-5446-a635-9206651537d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_72.Thm_GlobalTheory_MixDens_total_zero
 -- name    : GlobalTheory.MixDens.total_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:15:41.838645+00:00
 -- url     : https://prove2.me/theorems/c6720270-77fa-54e0-ab43-ed80c6552a86

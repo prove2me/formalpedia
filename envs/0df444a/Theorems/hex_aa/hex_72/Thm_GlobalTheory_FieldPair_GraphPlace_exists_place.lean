@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_72.Thm_GlobalTheory_FieldPair_GraphPlace_exists_place
 -- name    : GlobalTheory.FieldPair.GraphPlace.exists_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:49.276141+00:00
 -- url     : https://prove2.me/theorems/aa720036-baa4-529d-80ee-e490a66be16c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_75.Thm_GlobalTheory_CompProport_growth_eq_of_tendsto
 -- name    : GlobalTheory.CompProport.growth_eq_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:05.300302+00:00
 -- url     : https://prove2.me/theorems/0075f598-abb0-580c-b75b-955e40b7d7f3

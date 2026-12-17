@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f4.Thm_GlobalTheory_CurvInterp_gnorm_dualGram_star
 -- name    : GlobalTheory.CurvInterp.gnorm_dualGram_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:40.623194+00:00
 -- url     : https://prove2.me/theorems/43f4d887-ac9a-51d1-9a0e-912f7cfa0710

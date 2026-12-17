@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_bb.Thm_GlobalTheory_ShFam_ParamTwo_hasPar_wholeSym
 -- name    : GlobalTheory.ShFam.ParamTwo.hasPar_wholeSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:08:52.124731+00:00
 -- url     : https://prove2.me/theorems/5cbb1658-ee2e-58f5-b8b9-4db985241b7d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_fb.Thm_GlobalTheory_T_unramified_local_vector_split
 -- name    : GlobalTheory.T.unramified_local_vector_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:24.592092+00:00
 -- url     : https://prove2.me/theorems/8dfbbd50-14bb-550d-9037-1d5c9f5654e7

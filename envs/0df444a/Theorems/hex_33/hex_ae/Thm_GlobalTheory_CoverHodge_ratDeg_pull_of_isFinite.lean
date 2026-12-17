@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ae.Thm_GlobalTheory_CoverHodge_ratDeg_pull_of_isFinite
 -- name    : GlobalTheory.CoverHodge.ratDeg_pull_of_isFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:24:03.728627+00:00
 -- url     : https://prove2.me/theorems/33ae56eb-736a-5c37-af3d-d4ab3e5b7014

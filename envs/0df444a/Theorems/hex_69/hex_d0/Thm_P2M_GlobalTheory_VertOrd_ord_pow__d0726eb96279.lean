@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_d0.Thm_P2M_GlobalTheory_VertOrd_ord_pow__d0726eb96279
 -- name    : P2M_GlobalTheory_VertOrd_ord_pow__d0726eb96279
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:05.374486+00:00
 -- url     : https://prove2.me/theorems/69d02efa-7567-52cf-aa43-83d6ba7df55f

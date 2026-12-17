@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5e.Thm_GlobalTheory_ConjFock_latRow_fin
 -- name    : GlobalTheory.ConjFock.latRow_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:28:54.756796+00:00
 -- url     : https://prove2.me/theorems/965e76f7-955a-5927-a540-88577420004b

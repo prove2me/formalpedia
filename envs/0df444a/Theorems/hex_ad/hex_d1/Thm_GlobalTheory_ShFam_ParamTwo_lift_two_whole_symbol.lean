@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d1.Thm_GlobalTheory_ShFam_ParamTwo_lift_two_whole_symbol
 -- name    : GlobalTheory.ShFam.ParamTwo.lift_two_whole_symbol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:50.147767+00:00
 -- url     : https://prove2.me/theorems/add10956-01e8-50e8-a5c0-94123dc274dd

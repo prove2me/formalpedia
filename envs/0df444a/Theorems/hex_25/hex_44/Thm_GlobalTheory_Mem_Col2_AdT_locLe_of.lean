@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_GlobalTheory_Mem_Col2_AdT_locLe_of
 -- name    : GlobalTheory.Mem.Col2.AdT.locLe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:24.103901+00:00
 -- url     : https://prove2.me/theorems/254430dc-214f-57aa-bb2e-2a111a40ab79

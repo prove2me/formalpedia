@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_5a.Thm_GlobalTheory_TopVal_exists_jVal_smul_alt
 -- name    : GlobalTheory.TopVal.exists_jVal_smul_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:21.690208+00:00
 -- url     : https://prove2.me/theorems/f85a97ed-f94d-5dff-b6e2-a0abd11129a9

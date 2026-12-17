@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_26.Thm_GlobalTheory_VertForm_FormEx_arFun_eq_rename
 -- name    : GlobalTheory.VertForm.FormEx.arFun_eq_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:57.116088+00:00
 -- url     : https://prove2.me/theorems/3b268331-721b-5263-9cbb-b8095fdd85da

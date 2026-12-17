@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_38.Thm_GlobalTheory_CoverNorm_Isom_j_gen_specializes
 -- name    : GlobalTheory.CoverNorm.Isom.j_gen_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:15.11302+00:00
 -- url     : https://prove2.me/theorems/75380335-5774-568d-8183-de65adb7a5a1

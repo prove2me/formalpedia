@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_0f.Thm_GlobalTheory_FlagQ_eq_genericPoint_of_dim_zero
 -- name    : GlobalTheory.FlagQ.eq_genericPoint_of_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:20.759741+00:00
 -- url     : https://prove2.me/theorems/b80f16e7-82cc-5da4-a82e-f38d54a28655

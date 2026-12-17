@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_10.Thm_GlobalTheory_T_adicCompletion_ring_injective_invariants_of_module
 -- name    : GlobalTheory.T.adicCompletion_ring_injective_invariants_of_module
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:30.835489+00:00
 -- url     : https://prove2.me/theorems/6e10c550-3421-5e09-965a-15b9ae8dc982

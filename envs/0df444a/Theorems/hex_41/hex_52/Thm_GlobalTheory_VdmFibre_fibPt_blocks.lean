@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_52.Thm_GlobalTheory_VdmFibre_fibPt_blocks
 -- name    : GlobalTheory.VdmFibre.fibPt_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:50.977533+00:00
 -- url     : https://prove2.me/theorems/4152c2af-f25f-5db9-a7c1-863713a78663

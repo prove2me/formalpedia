@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d8.Thm_GlobalTheory_HolTorsionAny_exists_weilIs_pow_eq_one
 -- name    : GlobalTheory.HolTorsionAny.exists_weilIs_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:52.538131+00:00
 -- url     : https://prove2.me/theorems/4ed8d5e0-dcc1-5974-a6bc-41d4571985e2

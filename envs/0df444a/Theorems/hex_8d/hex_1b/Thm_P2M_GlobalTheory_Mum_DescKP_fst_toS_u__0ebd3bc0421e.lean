@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_1b.Thm_P2M_GlobalTheory_Mum_DescKP_fst_toS_u__0ebd3bc0421e
 -- name    : P2M_GlobalTheory_Mum_DescKP_fst_toS_u__0ebd3bc0421e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:13:17.245662+00:00
 -- url     : https://prove2.me/theorems/8d1b60b6-f1d1-5fc5-a6c8-c21164dbdbb5

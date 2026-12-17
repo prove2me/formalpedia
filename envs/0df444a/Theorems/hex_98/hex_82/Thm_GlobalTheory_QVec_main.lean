@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_82.Thm_GlobalTheory_QVec_main
 -- name    : GlobalTheory.QVec.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:15:02.292115+00:00
 -- url     : https://prove2.me/theorems/98826e56-9bea-5dca-bbec-899b32d61115

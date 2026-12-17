@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f9.Thm_GlobalTheory_T_jacquetRallisUnitMatch_step_of_one_le_norm
 -- name    : GlobalTheory.T.jacquetRallisUnitMatch_step_of_one_le_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:57.638497+00:00
 -- url     : https://prove2.me/theorems/6df9800b-ab77-5f08-8cc7-a458ce34fe4f

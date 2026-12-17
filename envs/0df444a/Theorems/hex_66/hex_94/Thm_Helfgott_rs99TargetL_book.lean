@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_94.Thm_Helfgott_rs99TargetL_book
 -- name    : Helfgott.rs99TargetL_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T13:37:07.512462+00:00
 -- url     : https://prove2.me/theorems/66948566-ed9f-5671-a1da-4e28612861c9

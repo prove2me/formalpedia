@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_24.Thm_GlobalTheory_T_norms_pullback_along_cover
 -- name    : GlobalTheory.T.norms_pullback_along_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:07.356644+00:00
 -- url     : https://prove2.me/theorems/65244205-4f92-5701-bd65-fe0b768338ff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_40.Thm_GlobalTheory_VertForm_lies_id
 -- name    : GlobalTheory.VertForm.lies_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:49.392577+00:00
 -- url     : https://prove2.me/theorems/71400fd3-923a-5275-8489-e6974ccb38d0

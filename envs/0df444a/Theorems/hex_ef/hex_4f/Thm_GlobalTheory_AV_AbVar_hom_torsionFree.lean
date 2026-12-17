@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_4f.Thm_GlobalTheory_AV_AbVar_hom_torsionFree
 -- name    : GlobalTheory.AV.AbVar.hom_torsionFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:45.797836+00:00
 -- url     : https://prove2.me/theorems/ef4fb4ef-86eb-53f6-9250-d8582b8d2916

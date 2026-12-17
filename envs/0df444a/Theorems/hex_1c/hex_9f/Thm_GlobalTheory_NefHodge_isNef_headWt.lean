@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_9f.Thm_GlobalTheory_NefHodge_isNef_headWt
 -- name    : GlobalTheory.NefHodge.isNef_headWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:22.067782+00:00
 -- url     : https://prove2.me/theorems/1c9f2330-6c4f-509c-8ed6-c96dad741b51

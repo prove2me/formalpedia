@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_34.Thm_GlobalTheory_EigLetters_eig_iffG
 -- name    : GlobalTheory.EigLetters.eig_iffG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:50.76772+00:00
 -- url     : https://prove2.me/theorems/9e342acd-4342-5e8e-8da9-95e0b3441c50

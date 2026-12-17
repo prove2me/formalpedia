@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ce.Thm_GlobalTheory_LiftGaps_lift_gaps
 -- name    : GlobalTheory.LiftGaps.lift_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:48.577653+00:00
 -- url     : https://prove2.me/theorems/ceced22e-a1c0-5b1d-891e-3899b93e8779

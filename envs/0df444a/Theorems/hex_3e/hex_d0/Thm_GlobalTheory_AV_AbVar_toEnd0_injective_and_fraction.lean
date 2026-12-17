@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_d0.Thm_GlobalTheory_AV_AbVar_toEnd0_injective_and_fraction
 -- name    : GlobalTheory.AV.AbVar.toEnd0_injective_and_fraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:53:19.720867+00:00
 -- url     : https://prove2.me/theorems/3ed0219c-5ed5-5425-a329-5d21f738ea1e

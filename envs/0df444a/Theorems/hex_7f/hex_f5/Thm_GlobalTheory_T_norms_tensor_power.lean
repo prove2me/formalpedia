@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f5.Thm_GlobalTheory_T_norms_tensor_power
 -- name    : GlobalTheory.T.norms_tensor_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:33.948368+00:00
 -- url     : https://prove2.me/theorems/7ff596bd-431b-52f5-aada-5990178e8bc5

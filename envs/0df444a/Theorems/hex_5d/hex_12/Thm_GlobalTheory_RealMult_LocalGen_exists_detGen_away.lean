@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_12.Thm_GlobalTheory_RealMult_LocalGen_exists_detGen_away
 -- name    : GlobalTheory.RealMult.LocalGen.exists_detGen_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:06.630086+00:00
 -- url     : https://prove2.me/theorems/5d121c89-0fb6-5d10-a6a8-6cf9072238f3

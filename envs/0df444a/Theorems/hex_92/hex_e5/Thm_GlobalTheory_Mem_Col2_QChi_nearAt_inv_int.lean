@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e5.Thm_GlobalTheory_Mem_Col2_QChi_nearAt_inv_int
 -- name    : GlobalTheory.Mem.Col2.QChi.nearAt_inv_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:02.249874+00:00
 -- url     : https://prove2.me/theorems/92e55ac0-2706-5f69-9121-740a80365c6a

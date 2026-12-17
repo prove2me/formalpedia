@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ce.Thm_GlobalTheory_T_divisor_det_omega_sym_sum
 -- name    : GlobalTheory.T.divisor_det_omega_sym_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:19.617478+00:00
 -- url     : https://prove2.me/theorems/46ce501f-d426-5bcb-84d0-3229c1e8ac26

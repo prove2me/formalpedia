@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_9c.Thm_GlobalTheory_T_cm_abelian_variety_uniformization_exists
 -- name    : GlobalTheory.T.cm_abelian_variety_uniformization_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:22.722717+00:00
 -- url     : https://prove2.me/theorems/659c5923-6a80-54e5-b780-c24d14e585c1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_dd.Thm_GlobalTheory_CurvInterp_schwarz_punct
 -- name    : GlobalTheory.CurvInterp.schwarz_punct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:46.87149+00:00
 -- url     : https://prove2.me/theorems/9cddb9d0-7323-5bcf-b3d2-3b9619f7547d

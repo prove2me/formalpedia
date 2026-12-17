@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a7.Thm_GlobalTheory_Mean4O_MetricSwap_num_piece_eq
 -- name    : GlobalTheory.Mean4O.MetricSwap.num_piece_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:39.134877+00:00
 -- url     : https://prove2.me/theorems/fba7c279-b1c3-58d4-8506-7b5a66494fa3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_77.Thm_GlobalTheory_MumCmp_Point_wv_mul
 -- name    : GlobalTheory.MumCmp.Point.wv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:28:04.090863+00:00
 -- url     : https://prove2.me/theorems/5577d12b-78f5-5138-bba1-13f31fdfb012

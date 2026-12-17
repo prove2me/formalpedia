@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9e.Thm_GlobalTheory_CompanionTheory_SmallFin_evR_bor
 -- name    : GlobalTheory.CompanionTheory.SmallFin.evR_bor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:59.310334+00:00
 -- url     : https://prove2.me/theorems/eb9e87b5-9cf2-5878-8f1f-df45c47c3986

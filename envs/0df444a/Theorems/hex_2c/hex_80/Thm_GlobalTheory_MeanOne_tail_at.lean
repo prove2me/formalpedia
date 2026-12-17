@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_80.Thm_GlobalTheory_MeanOne_tail_at
 -- name    : GlobalTheory.MeanOne.tail_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:41.795477+00:00
 -- url     : https://prove2.me/theorems/2c808706-c580-5f65-990d-6440bf0dc3ce

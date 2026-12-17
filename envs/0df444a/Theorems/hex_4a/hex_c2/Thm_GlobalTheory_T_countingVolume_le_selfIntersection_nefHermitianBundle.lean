@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c2.Thm_GlobalTheory_T_countingVolume_le_selfIntersection_nefHermitianBundle
 -- name    : GlobalTheory.T.countingVolume_le_selfIntersection_nefHermitianBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:10.139293+00:00
 -- url     : https://prove2.me/theorems/4ac272f9-ee4e-5569-9b9e-d45f93e506a9

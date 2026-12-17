@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_a5.Thm_GlobalTheory_CompanionTheory_Ar_BT_FinPart_finite_part_torsion
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.FinPart.finite_part_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:54:42.340585+00:00
 -- url     : https://prove2.me/theorems/a8a5ae5c-471b-56d8-ae11-b2c2aaa34290

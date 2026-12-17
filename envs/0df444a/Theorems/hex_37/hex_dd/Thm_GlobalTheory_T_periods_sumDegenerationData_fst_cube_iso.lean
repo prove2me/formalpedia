@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_dd.Thm_GlobalTheory_T_periods_sumDegenerationData_fst_cube_iso
 -- name    : GlobalTheory.T.periods_sumDegenerationData_fst_cube_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:13.02647+00:00
 -- url     : https://prove2.me/theorems/37dd562f-7366-5724-878d-5293bb34988a

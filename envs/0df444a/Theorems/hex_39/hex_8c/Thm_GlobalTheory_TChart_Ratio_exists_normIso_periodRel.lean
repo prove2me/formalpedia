@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8c.Thm_GlobalTheory_TChart_Ratio_exists_normIso_periodRel
 -- name    : GlobalTheory.TChart.Ratio.exists_normIso_periodRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:37:16.556864+00:00
 -- url     : https://prove2.me/theorems/398cd48b-4966-59aa-ab25-1b43b70d5b68

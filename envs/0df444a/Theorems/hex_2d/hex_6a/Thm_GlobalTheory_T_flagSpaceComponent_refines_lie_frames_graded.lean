@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6a.Thm_GlobalTheory_T_flagSpaceComponent_refines_lie_frames_graded
 -- name    : GlobalTheory.T.flagSpaceComponent_refines_lie_frames_graded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:18.382673+00:00
 -- url     : https://prove2.me/theorems/2d6a934d-9f47-5835-bbb8-50c3fb096fdc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_dd.Thm_GlobalTheory_CompanionTheory_ZUnf_zUnfold
 -- name    : GlobalTheory.CompanionTheory.ZUnf.zUnfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:07.813004+00:00
 -- url     : https://prove2.me/theorems/d4dd99e3-af57-5262-ab4a-b0151cf6b58d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c6.Thm_GlobalTheory_DivSec_isSection_pullback
 -- name    : GlobalTheory.DivSec.isSection_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:01.351356+00:00
 -- url     : https://prove2.me/theorems/33c6ff9d-7f81-551f-a07f-4e9aa0467af6

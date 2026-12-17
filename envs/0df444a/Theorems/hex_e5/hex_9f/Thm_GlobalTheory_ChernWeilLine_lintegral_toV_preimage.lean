@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9f.Thm_GlobalTheory_ChernWeilLine_lintegral_toV_preimage
 -- name    : GlobalTheory.ChernWeilLine.lintegral_toV_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:01.47924+00:00
 -- url     : https://prove2.me/theorems/e59f3924-df15-5095-b1ea-b36c816bc955

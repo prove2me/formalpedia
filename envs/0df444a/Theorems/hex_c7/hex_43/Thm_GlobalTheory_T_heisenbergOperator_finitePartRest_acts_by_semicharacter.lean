@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_43.Thm_GlobalTheory_T_heisenbergOperator_finitePartRest_acts_by_semicharacter
 -- name    : GlobalTheory.T.heisenbergOperator_finitePartRest_acts_by_semicharacter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:03:21.2292+00:00
 -- url     : https://prove2.me/theorems/c74327c5-b0e4-5102-89b2-2ffb99dd4d32

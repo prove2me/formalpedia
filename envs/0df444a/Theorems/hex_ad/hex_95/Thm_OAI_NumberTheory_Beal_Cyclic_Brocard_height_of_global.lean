@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_95.Thm_OAI_NumberTheory_Beal_Cyclic_Brocard_height_of_global
 -- name    : OAI.NumberTheory.Beal.Cyclic.Brocard.height_of_global
--- status  : Open
+-- status  : Proved
 -- author  : @Tariolle
 -- created : 2026-12-17T00:56:20.66303+00:00
 -- url     : https://prove2.me/theorems/ad95733b-bc62-5de1-90db-96c8bc96baf1
@@ -13,7 +13,7 @@
 --
 --   Only the global inequality is assumed; the archimedean bound, the inverse-stable envelope and the local estimates at every prime are proved. It is the arithmetic heart of the reduction of Brocard's problem to the cyclic height inequality.
 -- source:
---   https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/HeightBridge.lean#L71-L105
+--   F. Tariolle, A Lean Proof of the Brocard–Ramanujan Conjecture, https://arxiv.org/abs/2612.26449, Lemma 3 (oriented height bound). Lean: https://github.com/Tariolle/brocard-ramanujan/blob/8b32ea8c3760efc3223aad0cb3e71935fa5222fc/lean/HeightBridge.lean#L71-L105
 
 import Definitions.hex_a2.hex_5e.Def_OAI_NumberTheory_Beal_Cyclic_Cover
 import Definitions.hex_f2.hex_8a.Def_OAI_NumberTheory_Beal_Jets

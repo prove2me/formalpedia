@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b6.Thm_GlobalTheory_T_pointDerivations_eq_zero_killing_both_factors
 -- name    : GlobalTheory.T.pointDerivations_eq_zero_killing_both_factors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:45.091412+00:00
 -- url     : https://prove2.me/theorems/83b653e5-67d9-5781-a54a-769b464390db

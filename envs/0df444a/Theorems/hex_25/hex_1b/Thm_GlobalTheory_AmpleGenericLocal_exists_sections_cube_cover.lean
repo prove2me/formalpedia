@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1b.Thm_GlobalTheory_AmpleGenericLocal_exists_sections_cube_cover
 -- name    : GlobalTheory.AmpleGenericLocal.exists_sections_cube_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:51.321922+00:00
 -- url     : https://prove2.me/theorems/251bb90b-fd6f-56d1-a67d-21878cef34a2

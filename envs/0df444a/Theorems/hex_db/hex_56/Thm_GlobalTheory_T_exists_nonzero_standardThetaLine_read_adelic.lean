@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_56.Thm_GlobalTheory_T_exists_nonzero_standardThetaLine_read_adelic
 -- name    : GlobalTheory.T.exists_nonzero_standardThetaLine_read_adelic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:22.285634+00:00
 -- url     : https://prove2.me/theorems/db56aec4-ccbd-5056-8cfc-3727a8020990

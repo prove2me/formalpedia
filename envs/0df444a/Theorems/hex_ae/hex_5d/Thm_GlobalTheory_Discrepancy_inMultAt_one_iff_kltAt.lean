@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_5d.Thm_GlobalTheory_Discrepancy_inMultAt_one_iff_kltAt
 -- name    : GlobalTheory.Discrepancy.inMultAt_one_iff_kltAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:29:11.039743+00:00
 -- url     : https://prove2.me/theorems/ae5d866d-5f22-5c00-892b-d2b5114d18fa

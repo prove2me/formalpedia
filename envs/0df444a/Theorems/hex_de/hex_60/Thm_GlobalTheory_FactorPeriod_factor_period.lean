@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_60.Thm_GlobalTheory_FactorPeriod_factor_period
 -- name    : GlobalTheory.FactorPeriod.factor_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:27:11.148835+00:00
 -- url     : https://prove2.me/theorems/de609671-3894-5650-a8ce-f42631d183e9

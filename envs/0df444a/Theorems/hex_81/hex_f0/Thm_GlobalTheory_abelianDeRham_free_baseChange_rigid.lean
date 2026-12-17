@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f0.Thm_GlobalTheory_abelianDeRham_free_baseChange_rigid
 -- name    : GlobalTheory.abelianDeRham_free_baseChange_rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:48:56.457826+00:00
 -- url     : https://prove2.me/theorems/81f0c4f2-32e4-54b6-a831-d3e9830f5e3a

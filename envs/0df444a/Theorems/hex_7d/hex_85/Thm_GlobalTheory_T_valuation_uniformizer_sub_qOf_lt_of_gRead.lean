@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_85.Thm_GlobalTheory_T_valuation_uniformizer_sub_qOf_lt_of_gRead
 -- name    : GlobalTheory.T.valuation_uniformizer_sub_qOf_lt_of_gRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:27:43.823577+00:00
 -- url     : https://prove2.me/theorems/7d85e060-38d9-5580-947b-9f1bc18bbf15

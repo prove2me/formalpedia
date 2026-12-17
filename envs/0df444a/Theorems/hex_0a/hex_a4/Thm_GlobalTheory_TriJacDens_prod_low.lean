@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a4.Thm_GlobalTheory_TriJacDens_prod_low
 -- name    : GlobalTheory.TriJacDens.prod_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:17.865584+00:00
 -- url     : https://prove2.me/theorems/0aa49a46-b5ff-5feb-a2c2-4def2ec7ed5f

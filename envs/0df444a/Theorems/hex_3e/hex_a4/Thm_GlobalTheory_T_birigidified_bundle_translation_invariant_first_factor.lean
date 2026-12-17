@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a4.Thm_GlobalTheory_T_birigidified_bundle_translation_invariant_first_factor
 -- name    : GlobalTheory.T.birigidified_bundle_translation_invariant_first_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:40.139682+00:00
 -- url     : https://prove2.me/theorems/3ea46e1b-1d1b-5100-b257-6f2cc6d8c63f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7d.Thm_GlobalTheory_CoverNorm_norms_tens
 -- name    : GlobalTheory.CoverNorm.norms_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:33.203308+00:00
 -- url     : https://prove2.me/theorems/ad7d508e-87af-5705-a5d7-4f1812878136

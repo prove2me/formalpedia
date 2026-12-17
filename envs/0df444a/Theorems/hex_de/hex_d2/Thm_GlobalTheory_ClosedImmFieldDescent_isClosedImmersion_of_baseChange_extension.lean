@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d2.Thm_GlobalTheory_ClosedImmFieldDescent_isClosedImmersion_of_baseChange_extension
 -- name    : GlobalTheory.ClosedImmFieldDescent.isClosedImmersion_of_baseChange_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:46.085814+00:00
 -- url     : https://prove2.me/theorems/ded2dd09-7114-591c-856b-692a7047ea1b

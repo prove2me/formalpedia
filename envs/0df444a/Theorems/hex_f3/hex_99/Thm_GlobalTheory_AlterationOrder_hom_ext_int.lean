@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_99.Thm_GlobalTheory_AlterationOrder_hom_ext_int
 -- name    : GlobalTheory.AlterationOrder.hom_ext_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:27.034996+00:00
 -- url     : https://prove2.me/theorems/f399f2e4-5fa7-53e0-b3ec-4939559da9b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f8.Thm_GlobalTheory_AV_KerPart_exists_kerPow_primePow
 -- name    : GlobalTheory.AV.KerPart.exists_kerPow_primePow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:58:40.616839+00:00
 -- url     : https://prove2.me/theorems/8df86f61-0926-578d-a996-04111087f904

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_53.Thm_GlobalTheory_T_thetaSum_invariant_rational_unitary
 -- name    : GlobalTheory.T.thetaSum_invariant_rational_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:19:51.762958+00:00
 -- url     : https://prove2.me/theorems/fe533b96-7ef7-59a7-9a7a-1d42d6f223a1

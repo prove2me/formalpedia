@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_GlobalTheory_BotUnitMove_exists_unitary
 -- name    : GlobalTheory.BotUnitMove.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:55:39.746615+00:00
 -- url     : https://prove2.me/theorems/9b3e4dcb-e61c-5a06-b32b-6f34415387ba

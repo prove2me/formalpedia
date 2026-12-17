@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_1b.Thm_GlobalTheory_SiegTh_ThIntAll_relDim_eq_of_sharp
 -- name    : GlobalTheory.SiegTh.ThIntAll.relDim_eq_of_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:03.873259+00:00
 -- url     : https://prove2.me/theorems/b81b1d49-c966-5c30-a256-46c9704f3fd0
