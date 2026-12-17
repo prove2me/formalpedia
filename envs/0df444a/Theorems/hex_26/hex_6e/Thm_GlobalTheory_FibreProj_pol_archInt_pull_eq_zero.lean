@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_6e.Thm_GlobalTheory_FibreProj_pol_archInt_pull_eq_zero
 -- name    : GlobalTheory.FibreProj.pol_archInt_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:49:09.13971+00:00
 -- url     : https://prove2.me/theorems/266e1c12-faf6-553a-8b97-bc7da3275d5a

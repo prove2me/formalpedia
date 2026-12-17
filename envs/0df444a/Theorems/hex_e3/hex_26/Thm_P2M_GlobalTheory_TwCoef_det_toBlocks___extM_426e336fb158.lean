@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_26.Thm_P2M_GlobalTheory_TwCoef_det_toBlocks___extM_426e336fb158
 -- name    : P2M_GlobalTheory_TwCoef_det_toBlocks___extM_426e336fb158
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:05.190646+00:00
 -- url     : https://prove2.me/theorems/e3269feb-d227-5c5f-9f77-03860303ebd4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_99.Thm_GlobalTheory_T_partial_L_function_of_hypotheses
 -- name    : GlobalTheory.T.partial_L_function_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:32.924569+00:00
 -- url     : https://prove2.me/theorems/af99afdb-0315-5172-8ef3-09cbd7109761

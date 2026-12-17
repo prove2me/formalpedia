@@ -1,0 +1,30 @@
+-- Prove2me | Theorems.hex_2e.hex_40.Thm_UpperTheory_Gal_LocalSmoothExtension_cxLin_of
+-- name    : UpperTheory.Gal.LocalSmoothExtension.cxLin_of
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:19:52.026617+00:00
+-- url     : https://prove2.me/theorems/2e40a27f-0e47-5892-8afe-0b0e967f5048
+-- title:
+--   Local Smooth Extension: cx Lin of
+-- statement:
+--   The Local Smooth Extension construction uses the cx Lin of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/LefschetzSigmaSums/PCxLin.lean#L5-L53
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/LefschetzSigmaSums/PCxLin.lean#L5-L53
+
+import Mathlib
+import Definitions.hex_6d.hex_37.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_LefschetzSigmaSums_HeckeTraceSemi
+import Definitions.hex_66.hex_f1.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_LefschetzSigmaSums_PCxLin
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory.Gal.LocalSmoothExtension
+
+theorem UpperTheory.Gal.LocalSmoothExtension.cxLin_of :
+    CxFlat → CxLin := by sorry

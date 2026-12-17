@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_96.Thm_GlobalTheory_HSAmp_exists_sec_nonvanishing_finite
 -- name    : GlobalTheory.HSAmp.exists_sec_nonvanishing_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:23.215342+00:00
 -- url     : https://prove2.me/theorems/ee96da1c-3a09-516a-a8f8-d04c3acedd85

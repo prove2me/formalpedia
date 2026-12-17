@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_0d.Thm_GlobalTheory_LatChain_frame_of_content_gens
 -- name    : GlobalTheory.LatChain.frame_of_content_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:30.770998+00:00
 -- url     : https://prove2.me/theorems/020d42e2-5bf8-57ea-80e7-41c703b174ee

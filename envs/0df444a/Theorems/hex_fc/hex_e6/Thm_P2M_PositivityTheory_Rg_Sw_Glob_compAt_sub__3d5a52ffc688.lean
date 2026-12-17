@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e6.Thm_P2M_PositivityTheory_Rg_Sw_Glob_compAt_sub__3d5a52ffc688
 -- name    : P2M_PositivityTheory_Rg_Sw_Glob_compAt_sub__3d5a52ffc688
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:23.480516+00:00
 -- url     : https://prove2.me/theorems/fce6c989-167f-561b-beb5-bcd71159c077

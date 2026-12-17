@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_c3.Thm_GlobalTheory_LineForm_hs_add_two
 -- name    : GlobalTheory.LineForm.hs_add_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:31:20.82941+00:00
 -- url     : https://prove2.me/theorems/6ac304bf-591d-54be-9186-7e686d668e8d

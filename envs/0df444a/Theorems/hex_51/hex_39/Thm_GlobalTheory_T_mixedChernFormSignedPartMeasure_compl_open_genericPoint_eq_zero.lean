@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_39.Thm_GlobalTheory_T_mixedChernFormSignedPartMeasure_compl_open_genericPoint_eq_zero
 -- name    : GlobalTheory.T.mixedChernFormSignedPartMeasure_compl_open_genericPoint_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:04.372157+00:00
 -- url     : https://prove2.me/theorems/51396640-ee96-5e8e-b3b1-5c47016c7fac

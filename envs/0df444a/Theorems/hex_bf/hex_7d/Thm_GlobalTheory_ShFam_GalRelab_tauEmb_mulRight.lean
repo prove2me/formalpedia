@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7d.Thm_GlobalTheory_ShFam_GalRelab_tauEmb_mulRight
 -- name    : GlobalTheory.ShFam.GalRelab.tauEmb_mulRight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:51.915508+00:00
 -- url     : https://prove2.me/theorems/bf7dcb72-02b6-56ef-911e-beee61ce3ec3

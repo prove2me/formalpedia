@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6e.Thm_GlobalTheory_T_bertini_coordinateStrata_etaleChart_cotangent
 -- name    : GlobalTheory.T.bertini_coordinateStrata_etaleChart_cotangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:06.059124+00:00
 -- url     : https://prove2.me/theorems/a06e6f4c-26e6-5f56-8bb1-1cc706adddfa

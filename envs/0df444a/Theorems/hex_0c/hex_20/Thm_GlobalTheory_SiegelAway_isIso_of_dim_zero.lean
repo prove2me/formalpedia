@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_20.Thm_GlobalTheory_SiegelAway_isIso_of_dim_zero
 -- name    : GlobalTheory.SiegelAway.isIso_of_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:24:52.443483+00:00
 -- url     : https://prove2.me/theorems/0c200aa4-9f33-5f01-9355-ea5d46cfafca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_45.Thm_GlobalTheory_CovHt_ShortPf_log_level
 -- name    : GlobalTheory.CovHt.ShortPf.log_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:38.252149+00:00
 -- url     : https://prove2.me/theorems/d845eb3b-f9ce-52e1-8e9f-fc2912cd32b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_52.Thm_P2M_GlobalTheory_ShFam_GalCarry_LocCarry_dualMap_comp__070ef2649662
 -- name    : P2M_GlobalTheory_ShFam_GalCarry_LocCarry_dualMap_comp__070ef2649662
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:46:16.006017+00:00
 -- url     : https://prove2.me/theorems/52521b7c-7d4f-560d-9fc8-24c279246887

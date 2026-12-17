@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_8c.Thm_GlobalTheory_Mean4O_CombLocal_comb_local
 -- name    : GlobalTheory.Mean4O.CombLocal.comb_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:49.555839+00:00
 -- url     : https://prove2.me/theorems/fd8c4f94-0f84-5f45-bb98-3c66564b3072

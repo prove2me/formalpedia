@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_7b.Thm_GlobalTheory_StepLine_isometric_grLB_of_steps_pull
 -- name    : GlobalTheory.StepLine.isometric_grLB_of_steps_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:24.190311+00:00
 -- url     : https://prove2.me/theorems/f87bec73-1bae-5ae0-ae92-0cde8c0b5742

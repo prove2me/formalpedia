@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_31.Thm_GlobalTheory_HSNef_gdeg_pos_of_ample
 -- name    : GlobalTheory.HSNef.gdeg_pos_of_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:47.912761+00:00
 -- url     : https://prove2.me/theorems/7031ad94-799a-58a3-bf58-2c0cfcf3b2f8

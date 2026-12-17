@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b4.Thm_GlobalTheory_T_theta_translate_values_shift_by_root_of_unity
 -- name    : GlobalTheory.T.theta_translate_values_shift_by_root_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:00.580586+00:00
 -- url     : https://prove2.me/theorems/ccb4f6d7-d612-5ad2-8079-3ceef716e7b1

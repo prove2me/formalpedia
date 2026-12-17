@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_83.Thm_P2M_GlobalTheory_QPl_QStep_gl__embX_eq_embA_0573e196e9c6
 -- name    : P2M_GlobalTheory_QPl_QStep_gl__embX_eq_embA_0573e196e9c6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:39:53.695917+00:00
 -- url     : https://prove2.me/theorems/41833a3b-7d78-5bdc-8c64-5681ec86f6c9

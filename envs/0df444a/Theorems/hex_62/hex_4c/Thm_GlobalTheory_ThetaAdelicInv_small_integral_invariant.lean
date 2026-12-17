@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4c.Thm_GlobalTheory_ThetaAdelicInv_small_integral_invariant
 -- name    : GlobalTheory.ThetaAdelicInv.small_integral_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:18:51.562261+00:00
 -- url     : https://prove2.me/theorems/624c05a9-3bde-567c-a981-debde67fb139

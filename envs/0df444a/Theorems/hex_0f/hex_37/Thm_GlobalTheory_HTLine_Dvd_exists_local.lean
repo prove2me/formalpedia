@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_37.Thm_GlobalTheory_HTLine_Dvd_exists_local
 -- name    : GlobalTheory.HTLine.Dvd.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:17.514088+00:00
 -- url     : https://prove2.me/theorems/0f37b239-b11c-523d-8b28-02a298836869

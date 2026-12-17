@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_9d.Thm_GlobalTheory_HodgeFrameGen_val_gen_pull
 -- name    : GlobalTheory.HodgeFrameGen.val_gen_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:37:28.887655+00:00
 -- url     : https://prove2.me/theorems/bb9df1ba-21c6-5c98-81d9-524dfe8df9b6

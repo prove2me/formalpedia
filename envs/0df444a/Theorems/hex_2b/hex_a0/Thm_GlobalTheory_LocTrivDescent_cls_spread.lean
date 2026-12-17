@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_a0.Thm_GlobalTheory_LocTrivDescent_cls_spread
 -- name    : GlobalTheory.LocTrivDescent.cls_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:09.999091+00:00
 -- url     : https://prove2.me/theorems/2ba04324-42e8-5e17-9d38-bfb536ddffaa

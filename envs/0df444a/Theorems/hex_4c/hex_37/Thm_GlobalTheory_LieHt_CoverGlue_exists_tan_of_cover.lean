@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_37.Thm_GlobalTheory_LieHt_CoverGlue_exists_tan_of_cover
 -- name    : GlobalTheory.LieHt.CoverGlue.exists_tan_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:00.967921+00:00
 -- url     : https://prove2.me/theorems/4c372138-78be-5ad8-a372-17c6ff490e5c

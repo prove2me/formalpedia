@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ef.Thm_GlobalTheory_LatFlag_lineHt_castSucc
 -- name    : GlobalTheory.LatFlag.lineHt_castSucc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:51:21.29031+00:00
 -- url     : https://prove2.me/theorems/f9eff9ae-5de7-5000-b7ca-f03e5aa317bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_42.Thm_GlobalTheory_HSAmp_EllCount_bf_add_le
 -- name    : GlobalTheory.HSAmp.EllCount.bf_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:46.718123+00:00
 -- url     : https://prove2.me/theorems/944268ab-2683-5680-842b-8237e3e5dae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_95.Thm_GlobalTheory_PluckerMap_det_update_eq_repr
 -- name    : GlobalTheory.PluckerMap.det_update_eq_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:59.511559+00:00
 -- url     : https://prove2.me/theorems/40950721-e57f-54a6-a1a2-fef73c978afc

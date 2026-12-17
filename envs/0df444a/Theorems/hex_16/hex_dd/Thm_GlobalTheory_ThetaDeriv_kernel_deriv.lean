@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_dd.Thm_GlobalTheory_ThetaDeriv_kernel_deriv
 -- name    : GlobalTheory.ThetaDeriv.kernel_deriv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:23.82812+00:00
 -- url     : https://prove2.me/theorems/16ddc109-5e09-509c-b1e6-d2fbf4f846d9

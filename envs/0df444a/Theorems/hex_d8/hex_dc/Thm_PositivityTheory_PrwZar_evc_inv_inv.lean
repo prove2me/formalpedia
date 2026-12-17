@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_dc.Thm_PositivityTheory_PrwZar_evc_inv_inv
 -- name    : PositivityTheory.PrwZar.evc_inv_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:16.561261+00:00
 -- url     : https://prove2.me/theorems/d8dc07d2-6c6f-5eee-8c67-970149e0273f

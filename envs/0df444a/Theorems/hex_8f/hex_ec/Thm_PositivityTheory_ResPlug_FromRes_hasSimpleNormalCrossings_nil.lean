@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ec.Thm_PositivityTheory_ResPlug_FromRes_hasSimpleNormalCrossings_nil
 -- name    : PositivityTheory.ResPlug.FromRes.hasSimpleNormalCrossings_nil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:19.538601+00:00
 -- url     : https://prove2.me/theorems/8fec5104-e8d7-5341-b7aa-2809b6a0dbfd

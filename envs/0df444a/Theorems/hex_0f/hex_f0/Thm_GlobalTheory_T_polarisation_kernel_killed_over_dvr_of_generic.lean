@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_f0.Thm_GlobalTheory_T_polarisation_kernel_killed_over_dvr_of_generic
 -- name    : GlobalTheory.T.polarisation_kernel_killed_over_dvr_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:22.43715+00:00
 -- url     : https://prove2.me/theorems/0ff0d39f-d0f1-59d8-ae8f-51cf6061b039

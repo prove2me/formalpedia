@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d6.Thm_GlobalTheory_StepLine_gram_pullChart
 -- name    : GlobalTheory.StepLine.gram_pullChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:59.406704+00:00
 -- url     : https://prove2.me/theorems/70d6cb84-a009-5c1a-8980-b03f9bef45f7

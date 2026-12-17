@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7c.Thm_GlobalTheory_RealMult_ChartIndep_mem_preimage
 -- name    : GlobalTheory.RealMult.ChartIndep.mem_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:20.59288+00:00
 -- url     : https://prove2.me/theorems/227cc143-4d62-546a-8cf0-55d5d4c01a02

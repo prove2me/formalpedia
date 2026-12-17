@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4d.Thm_GlobalTheory_FormalPointG_exists_point_sameDerivations
 -- name    : GlobalTheory.FormalPointG.exists_point_sameDerivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:35.371555+00:00
 -- url     : https://prove2.me/theorems/f84dd7a4-d864-5289-b872-d85cf2462535

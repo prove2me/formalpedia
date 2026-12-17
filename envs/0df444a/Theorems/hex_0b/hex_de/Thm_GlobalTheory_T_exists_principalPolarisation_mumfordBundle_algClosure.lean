@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_de.Thm_GlobalTheory_T_exists_principalPolarisation_mumfordBundle_algClosure
 -- name    : GlobalTheory.T.exists_principalPolarisation_mumfordBundle_algClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:09.852659+00:00
 -- url     : https://prove2.me/theorems/0bded56d-3b02-5247-adbf-31357d1a0d93

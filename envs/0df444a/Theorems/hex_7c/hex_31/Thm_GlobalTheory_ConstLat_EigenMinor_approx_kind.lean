@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_31.Thm_GlobalTheory_ConstLat_EigenMinor_approx_kind
 -- name    : GlobalTheory.ConstLat.EigenMinor.approx_kind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:58.322173+00:00
 -- url     : https://prove2.me/theorems/7c319688-27b5-5629-8ab4-851d21582da7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cb.Thm_GlobalTheory_PullUnifId_isPullUnif_comp_id
 -- name    : GlobalTheory.PullUnifId.isPullUnif_comp_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:21.152532+00:00
 -- url     : https://prove2.me/theorems/eecbdcdc-bfdf-5d2e-9074-7d172ab72c4a

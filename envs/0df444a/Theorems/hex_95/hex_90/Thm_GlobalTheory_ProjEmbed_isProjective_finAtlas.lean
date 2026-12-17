@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_90.Thm_GlobalTheory_ProjEmbed_isProjective_finAtlas
 -- name    : GlobalTheory.ProjEmbed.isProjective_finAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:30.122633+00:00
 -- url     : https://prove2.me/theorems/9590f10f-c8b4-52c2-bf1e-132530795f59

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_3a.Thm_PositivityTheory_Rg_Sw_Glob_AW_unipArg_away
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.unipArg_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:18.556331+00:00
 -- url     : https://prove2.me/theorems/833a9980-3a91-5b61-857a-04211412ba2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_9f.Thm_PositivityTheory_HtPt_Qac_isIntegral_of_forall_mem
 -- name    : PositivityTheory.HtPt.Qac.isIntegral_of_forall_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:28.935117+00:00
 -- url     : https://prove2.me/theorems/499fde0c-b76e-542c-b6de-292f1e85e9d2

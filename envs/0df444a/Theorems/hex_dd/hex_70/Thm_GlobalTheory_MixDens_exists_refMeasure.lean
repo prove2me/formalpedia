@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_70.Thm_GlobalTheory_MixDens_exists_refMeasure
 -- name    : GlobalTheory.MixDens.exists_refMeasure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:59.674692+00:00
 -- url     : https://prove2.me/theorems/dd70e4a2-3c86-5fa7-b9a0-9019a9f852a6

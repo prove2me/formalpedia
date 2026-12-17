@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_25.Thm_GlobalTheory_CellPw_cell_identity
 -- name    : GlobalTheory.CellPw.cell_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:29:06.899202+00:00
 -- url     : https://prove2.me/theorems/5625b5aa-ad86-58a5-89c3-b5a8efbd4b16

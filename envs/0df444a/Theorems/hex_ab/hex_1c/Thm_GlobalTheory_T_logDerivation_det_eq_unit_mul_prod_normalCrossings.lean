@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1c.Thm_GlobalTheory_T_logDerivation_det_eq_unit_mul_prod_normalCrossings
 -- name    : GlobalTheory.T.logDerivation_det_eq_unit_mul_prod_normalCrossings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:05.727139+00:00
 -- url     : https://prove2.me/theorems/ab1c31c6-6c62-5b63-8ee8-e4fe38c1298c

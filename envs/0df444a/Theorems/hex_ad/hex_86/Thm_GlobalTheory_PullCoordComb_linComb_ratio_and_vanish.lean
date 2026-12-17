@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_86.Thm_GlobalTheory_PullCoordComb_linComb_ratio_and_vanish
 -- name    : GlobalTheory.PullCoordComb.linComb_ratio_and_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:58.334219+00:00
 -- url     : https://prove2.me/theorems/ad864a30-9ee5-5884-af87-2fe0b7a82c28

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5a.Thm_GlobalTheory_SqTower_bottom_lattices
 -- name    : GlobalTheory.SqTower.bottom_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:07:22.646129+00:00
 -- url     : https://prove2.me/theorems/6e5a74ef-003e-56a7-8d01-d78c899253b2

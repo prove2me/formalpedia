@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e0.Thm_GlobalTheory_ShFam_GalCarry_isArTop_of_adlIso
 -- name    : GlobalTheory.ShFam.GalCarry.isArTop_of_adlIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:49:11.717536+00:00
 -- url     : https://prove2.me/theorems/1ee0fbfb-ad17-53b1-ab42-a86eee4b8b1e

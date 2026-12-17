@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_46.Thm_GlobalTheory_HSApp_exists_semilinear_L2_independent
 -- name    : GlobalTheory.HSApp.exists_semilinear_L2_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:16:10.810071+00:00
 -- url     : https://prove2.me/theorems/6c4693bc-5a87-5700-b9ae-c244a867ecbc

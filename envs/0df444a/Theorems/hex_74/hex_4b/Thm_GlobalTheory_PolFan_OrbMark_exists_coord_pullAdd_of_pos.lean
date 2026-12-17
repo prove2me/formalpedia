@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_4b.Thm_GlobalTheory_PolFan_OrbMark_exists_coord_pullAdd_of_pos
 -- name    : GlobalTheory.PolFan.OrbMark.exists_coord_pullAdd_of_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:53.975494+00:00
 -- url     : https://prove2.me/theorems/744bd503-3c5e-5fa2-97d5-7b8170cd1378

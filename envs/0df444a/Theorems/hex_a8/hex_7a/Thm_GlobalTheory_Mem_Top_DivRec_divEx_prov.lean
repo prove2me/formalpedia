@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_7a.Thm_GlobalTheory_Mem_Top_DivRec_divEx_prov
 -- name    : GlobalTheory.Mem.Top.DivRec.divEx_prov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:51:30.594434+00:00
 -- url     : https://prove2.me/theorems/a87a4063-7f11-5366-809d-71dd39a7066e

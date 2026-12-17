@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_35.Thm_GlobalTheory_SemiAbMulFlat_flat_and_locallyQuasiFinite_pow
 -- name    : GlobalTheory.SemiAbMulFlat.flat_and_locallyQuasiFinite_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:23:42.247294+00:00
 -- url     : https://prove2.me/theorems/c735bc5e-2937-5853-81e0-9c5cc87e92e2

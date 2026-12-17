@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_99.Thm_GlobalTheory_FlagCls_BaseChange_comb_chain
 -- name    : GlobalTheory.FlagCls.BaseChange.comb_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:21.252425+00:00
 -- url     : https://prove2.me/theorems/8299c1c9-2f40-5633-9143-33d548c61c3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5e.Thm_GlobalTheory_ThK_UnrBound_int_vac
 -- name    : GlobalTheory.ThK.UnrBound.int_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:59.431792+00:00
 -- url     : https://prove2.me/theorems/1c5ecda3-eca9-50ed-a76a-dc7a92659aeb

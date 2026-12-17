@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_14.Thm_GlobalTheory_HSShortRoad_log_size_le
 -- name    : GlobalTheory.HSShortRoad.log_size_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:38.966121+00:00
 -- url     : https://prove2.me/theorems/9014cdfe-a0cb-5648-8c0f-e5a72108cdad

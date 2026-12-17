@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SmallProd_modelSmall_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SmallProd.modelSmall_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:20:03.588819+00:00
 -- url     : https://prove2.me/theorems/c77039a2-70f1-543d-bda2-f1597bac02db

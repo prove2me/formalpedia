@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_8d.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_levi_zero
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.levi_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:01.343196+00:00
 -- url     : https://prove2.me/theorems/788de8ec-6bc5-5115-864d-bdc2b75fafff

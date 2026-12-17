@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_75.Thm_GlobalTheory_T_exists_bundleSection_unit_at_closedPoint_torusChart
 -- name    : GlobalTheory.T.exists_bundleSection_unit_at_closedPoint_torusChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:38.762652+00:00
 -- url     : https://prove2.me/theorems/c875411d-b01b-5c9d-b55b-73b0d748e301

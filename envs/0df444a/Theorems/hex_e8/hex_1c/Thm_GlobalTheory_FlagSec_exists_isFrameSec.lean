@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1c.Thm_GlobalTheory_FlagSec_exists_isFrameSec
 -- name    : GlobalTheory.FlagSec.exists_isFrameSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:51:32.426583+00:00
 -- url     : https://prove2.me/theorems/e81cd51e-c3a8-511f-ae4d-ef26f3a59823

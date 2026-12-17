@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e1.Thm_GlobalTheory_T_ExistsFrameStatement
 -- name    : GlobalTheory.T.ExistsFrameStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:28.197511+00:00
 -- url     : https://prove2.me/theorems/05e17d57-10c3-5c5b-873f-3b1628562717

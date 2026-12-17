@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_34.Thm_GlobalTheory_CovHt_HtTop_ht_add_log_nonneg
 -- name    : GlobalTheory.CovHt.HtTop.ht_add_log_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:15.516387+00:00
 -- url     : https://prove2.me/theorems/9934a8b8-fc8a-5792-a67b-a1b6014b1c0a

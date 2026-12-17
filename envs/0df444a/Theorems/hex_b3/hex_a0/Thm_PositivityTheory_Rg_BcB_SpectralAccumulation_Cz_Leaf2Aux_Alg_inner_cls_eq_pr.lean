@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_a0.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Alg_inner_cls_eq_pr
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Alg.inner_cls_eq_pr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:26.325683+00:00
 -- url     : https://prove2.me/theorems/b3a03f32-3b40-5a13-9c6a-812f6c8cee50

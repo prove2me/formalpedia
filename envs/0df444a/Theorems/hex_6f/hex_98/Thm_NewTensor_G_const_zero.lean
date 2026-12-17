@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_98.Thm_NewTensor_G_const_zero
 -- name    : NewTensor.G_const_zero
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:22:25.833907+00:00
 -- url     : https://prove2.me/theorems/6f981457-e2d0-5dec-bafb-75371176af04

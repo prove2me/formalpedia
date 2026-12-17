@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ad.Thm_PositivityTheory_HtPt_Stight_D1_isPullback_map_unit
 -- name    : PositivityTheory.HtPt.Stight.D1.isPullback_map_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:11.880482+00:00
 -- url     : https://prove2.me/theorems/5ead810e-6178-51bf-a7ba-12df9a248904

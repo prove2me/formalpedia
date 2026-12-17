@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_d7.Thm_GlobalTheory_PtExt_HodgeOrth_sum_mem_F1prim
 -- name    : GlobalTheory.PtExt.HodgeOrth.sum_mem_F1prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:51.651261+00:00
 -- url     : https://prove2.me/theorems/4ed7e524-ace8-55cc-ac2a-7f7db6061b11

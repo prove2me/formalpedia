@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_93.Thm_GlobalTheory_FlagDeg_presents_comb_pull
 -- name    : GlobalTheory.FlagDeg.presents_comb_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:29.301967+00:00
 -- url     : https://prove2.me/theorems/9693866b-b331-5604-9760-67e38b51ad99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fe.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mult_tendsto
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.mult_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:33.845358+00:00
 -- url     : https://prove2.me/theorems/75fe4735-7564-5d04-a778-541ddb45290e

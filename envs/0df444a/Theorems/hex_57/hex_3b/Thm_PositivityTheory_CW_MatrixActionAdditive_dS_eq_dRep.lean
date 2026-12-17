@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_3b.Thm_PositivityTheory_CW_MatrixActionAdditive_dS_eq_dRep
 -- name    : PositivityTheory.CW.MatrixActionAdditive.dS_eq_dRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:51.272733+00:00
 -- url     : https://prove2.me/theorems/573b428b-8210-5653-bd12-804575ae6d9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d5.Thm_ChachaPolyCt_exists_heapOk_v2
 -- name    : ChachaPolyCt.exists_heapOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:39.352787+00:00
 -- url     : https://prove2.me/theorems/7ad53785-b6ce-5c90-9b31-a96bcbb72513

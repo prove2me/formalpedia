@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_91.Thm_GlobalTheory_QLastCore_comb_vac_at
 -- name    : GlobalTheory.QLastCore.comb_vac_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:51:33.943594+00:00
 -- url     : https://prove2.me/theorems/66914c81-6787-54b0-8e7f-97e215f20ad5

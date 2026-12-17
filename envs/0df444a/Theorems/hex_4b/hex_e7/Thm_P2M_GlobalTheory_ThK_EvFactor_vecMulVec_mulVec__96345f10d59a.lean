@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e7.Thm_P2M_GlobalTheory_ThK_EvFactor_vecMulVec_mulVec__96345f10d59a
 -- name    : P2M_GlobalTheory_ThK_EvFactor_vecMulVec_mulVec__96345f10d59a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:11.435714+00:00
 -- url     : https://prove2.me/theorems/4be7a852-1a3b-5665-9bea-afb0f6e23a78

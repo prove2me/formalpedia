@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_fe.Thm_GlobalTheory_ProdHodge_isCh2Deg_of_isProd
 -- name    : GlobalTheory.ProdHodge.isCh2Deg_of_isProd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:15.22922+00:00
 -- url     : https://prove2.me/theorems/bbfe639b-65da-5d49-ae50-10c4a8a3b834

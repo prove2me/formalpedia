@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_45.Thm_GlobalTheory_T_exists_affineOpen_descending_finiteFreeBaseChange
 -- name    : GlobalTheory.T.exists_affineOpen_descending_finiteFreeBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:37.443483+00:00
 -- url     : https://prove2.me/theorems/e345490b-4496-5216-8d19-451f54f20d7b

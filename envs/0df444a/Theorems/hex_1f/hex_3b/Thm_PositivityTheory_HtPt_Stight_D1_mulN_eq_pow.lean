@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3b.Thm_PositivityTheory_HtPt_Stight_D1_mulN_eq_pow
 -- name    : PositivityTheory.HtPt.Stight.D1.mulN_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:52.868487+00:00
 -- url     : https://prove2.me/theorems/1f3b75cd-9b71-5649-94bd-7b6613840a8f

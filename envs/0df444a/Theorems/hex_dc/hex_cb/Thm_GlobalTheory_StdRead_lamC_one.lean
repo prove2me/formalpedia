@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_cb.Thm_GlobalTheory_StdRead_lamC_one
 -- name    : GlobalTheory.StdRead.lamC_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:41.883479+00:00
 -- url     : https://prove2.me/theorems/dccb79fc-6e0d-5ac4-872a-e3dfaf9eed80

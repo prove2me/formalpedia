@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f6.Thm_GlobalTheory_FlatMass_chernInt_comb_update_of_norms
 -- name    : GlobalTheory.FlatMass.chernInt_comb_update_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:54.102478+00:00
 -- url     : https://prove2.me/theorems/64f62105-87df-5a0b-b7b7-36c71e6634d2

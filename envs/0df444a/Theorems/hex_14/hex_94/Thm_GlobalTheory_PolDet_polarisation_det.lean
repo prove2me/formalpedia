@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_94.Thm_GlobalTheory_PolDet_polarisation_det
 -- name    : GlobalTheory.PolDet.polarisation_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:05:50.361092+00:00
 -- url     : https://prove2.me/theorems/1494164e-2a3e-5241-b740-14c4528e75cf

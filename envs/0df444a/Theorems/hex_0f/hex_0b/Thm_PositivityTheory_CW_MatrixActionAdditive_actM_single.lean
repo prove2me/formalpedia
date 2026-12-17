@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0b.Thm_PositivityTheory_CW_MatrixActionAdditive_actM_single
 -- name    : PositivityTheory.CW.MatrixActionAdditive.actM_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:55.600985+00:00
 -- url     : https://prove2.me/theorems/0f0be151-ee28-516e-bd19-354b5e587f43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d9.Thm_GlobalTheory_FormPartition_part_balance
 -- name    : GlobalTheory.FormPartition.part_balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:08.349179+00:00
 -- url     : https://prove2.me/theorems/e9d944f1-172c-5aec-b569-064046441c58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_cc.Thm_P2M_GlobalTheory_VdmApolarPair_apolar_smul_left__8ad88a420836
 -- name    : P2M_GlobalTheory_VdmApolarPair_apolar_smul_left__8ad88a420836
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:35.642811+00:00
 -- url     : https://prove2.me/theorems/ffccb09e-7a8e-552d-91f4-c540b7c7d3d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_55.Thm_GlobalTheory_AdjMix_sum_chernDens_slide
 -- name    : GlobalTheory.AdjMix.sum_chernDens_slide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:21.777573+00:00
 -- url     : https://prove2.me/theorems/77550a64-b650-59af-a424-1a7a03a1d07c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9d.Thm_GlobalTheory_XGeoStd_exists_xgeo_alt
 -- name    : GlobalTheory.XGeoStd.exists_xgeo_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:26.489407+00:00
 -- url     : https://prove2.me/theorems/2e9d659e-ea43-56c2-ac26-9d340d5732f5

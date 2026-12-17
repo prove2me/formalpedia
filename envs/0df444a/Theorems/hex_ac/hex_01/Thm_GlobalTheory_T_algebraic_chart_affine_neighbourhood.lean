@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_01.Thm_GlobalTheory_T_algebraic_chart_affine_neighbourhood
 -- name    : GlobalTheory.T.algebraic_chart_affine_neighbourhood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:38.535402+00:00
 -- url     : https://prove2.me/theorems/ac012469-df91-5a1d-98b4-84158842a7f2

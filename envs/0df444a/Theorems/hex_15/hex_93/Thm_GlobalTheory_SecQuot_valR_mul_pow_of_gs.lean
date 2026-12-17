@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_93.Thm_GlobalTheory_SecQuot_valR_mul_pow_of_gs
 -- name    : GlobalTheory.SecQuot.valR_mul_pow_of_gs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:44:36.574364+00:00
 -- url     : https://prove2.me/theorems/15939621-b3e1-598a-9332-a4ffd13f71fe

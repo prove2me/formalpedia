@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_38.Thm_QAlgorithms_Papers_Independent_Next46_P29_direction_effective_channel
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.direction_effective_channel
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:24:45.819027+00:00
 -- url     : https://prove2.me/theorems/18385c5f-7527-4b0a-92d2-7ae589021a26

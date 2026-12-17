@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_c0.Thm_GlobalTheory_PtExt_OrthPt_exists_isCob_of_mem_fil
 -- name    : GlobalTheory.PtExt.OrthPt.exists_isCob_of_mem_fil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:14.590452+00:00
 -- url     : https://prove2.me/theorems/4ec0b0f6-6a00-5f72-b41a-9324f89cb919

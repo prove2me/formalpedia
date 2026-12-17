@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_76.Thm_RamseyOddLinked_ramsey_lower_bound
 -- name    : RamseyOddLinked.ramsey_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-13T01:21:14.007656+00:00
 -- url     : https://prove2.me/theorems/a2765186-cf17-522c-9888-6ecdad7770ff

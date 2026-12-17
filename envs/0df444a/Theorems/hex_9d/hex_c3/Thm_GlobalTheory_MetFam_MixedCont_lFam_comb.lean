@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c3.Thm_GlobalTheory_MetFam_MixedCont_lFam_comb
 -- name    : GlobalTheory.MetFam.MixedCont.lFam_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:21.010597+00:00
 -- url     : https://prove2.me/theorems/9dc3cbb1-5ec6-5feb-b9d2-6a16e2df2e41

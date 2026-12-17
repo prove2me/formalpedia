@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_5b.Thm_GlobalTheory_T_exists_ampleSections_vanishing_origin_separating
 -- name    : GlobalTheory.T.exists_ampleSections_vanishing_origin_separating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:02.787147+00:00
 -- url     : https://prove2.me/theorems/f35b9812-e1a8-55ea-a97f-d895fb57ae09

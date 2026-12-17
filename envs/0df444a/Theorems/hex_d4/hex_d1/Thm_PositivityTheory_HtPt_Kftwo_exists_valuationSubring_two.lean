@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d1.Thm_PositivityTheory_HtPt_Kftwo_exists_valuationSubring_two
 -- name    : PositivityTheory.HtPt.Kftwo.exists_valuationSubring_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:49.944432+00:00
 -- url     : https://prove2.me/theorems/d4d158fd-9848-50ab-889c-0577206027b5

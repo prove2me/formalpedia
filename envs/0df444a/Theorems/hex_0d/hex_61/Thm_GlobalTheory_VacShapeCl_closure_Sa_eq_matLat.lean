@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_61.Thm_GlobalTheory_VacShapeCl_closure_Sa_eq_matLat
 -- name    : GlobalTheory.VacShapeCl.closure_Sa_eq_matLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:04.848125+00:00
 -- url     : https://prove2.me/theorems/0d618303-e95d-5d2a-9c69-bc9d1397b94d

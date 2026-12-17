@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d7.Thm_GlobalTheory_Mean4O_CoverExc_exists_exceptional
 -- name    : GlobalTheory.Mean4O.CoverExc.exists_exceptional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:33.399837+00:00
 -- url     : https://prove2.me/theorems/6bd7cffc-b095-54bb-aaa3-a0975f53f62b

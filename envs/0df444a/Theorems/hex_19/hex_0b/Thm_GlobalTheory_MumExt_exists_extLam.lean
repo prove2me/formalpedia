@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0b.Thm_GlobalTheory_MumExt_exists_extLam
 -- name    : GlobalTheory.MumExt.exists_extLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:30.8312+00:00
 -- url     : https://prove2.me/theorems/190b6541-59ed-5baf-8cbd-fee8849c947a

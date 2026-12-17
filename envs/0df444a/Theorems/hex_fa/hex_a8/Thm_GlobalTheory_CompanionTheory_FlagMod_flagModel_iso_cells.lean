@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a8.Thm_GlobalTheory_CompanionTheory_FlagMod_flagModel_iso_cells
 -- name    : GlobalTheory.CompanionTheory.FlagMod.flagModel_iso_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:29:45.324011+00:00
 -- url     : https://prove2.me/theorems/faa84904-8753-5f19-bb12-e5e0a62e108e

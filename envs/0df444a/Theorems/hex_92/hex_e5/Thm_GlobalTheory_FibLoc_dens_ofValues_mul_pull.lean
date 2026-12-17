@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e5.Thm_GlobalTheory_FibLoc_dens_ofValues_mul_pull
 -- name    : GlobalTheory.FibLoc.dens_ofValues_mul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:46.514022+00:00
 -- url     : https://prove2.me/theorems/92e53eb8-c61f-5692-a50a-c89557a98fdc

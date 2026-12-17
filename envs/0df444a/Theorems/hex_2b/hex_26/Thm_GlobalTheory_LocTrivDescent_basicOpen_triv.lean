@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_26.Thm_GlobalTheory_LocTrivDescent_basicOpen_triv
 -- name    : GlobalTheory.LocTrivDescent.basicOpen_triv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:29.118575+00:00
 -- url     : https://prove2.me/theorems/2b2669d7-4452-5435-afe3-ac88348f483e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_57.Thm_GlobalTheory_T_mixedChernFormSignedPartMeasure_eq_of_isometric_projOver
 -- name    : GlobalTheory.T.mixedChernFormSignedPartMeasure_eq_of_isometric_projOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:21.878769+00:00
 -- url     : https://prove2.me/theorems/8d575bdb-a5b1-51da-aa34-11eb43f8a465

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ab.Thm_GlobalTheory_AbDatum_exists_conj
 -- name    : GlobalTheory.AbDatum.exists_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:27.437505+00:00
 -- url     : https://prove2.me/theorems/e6ab0582-dd3f-52dd-8118-958419f99ba2

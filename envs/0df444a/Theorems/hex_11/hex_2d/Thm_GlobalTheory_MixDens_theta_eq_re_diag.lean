@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_2d.Thm_GlobalTheory_MixDens_theta_eq_re_diag
 -- name    : GlobalTheory.MixDens.theta_eq_re_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:08.639186+00:00
 -- url     : https://prove2.me/theorems/112d88fa-903f-5034-bb01-90f229246474

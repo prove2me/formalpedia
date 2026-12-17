@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_00.Thm_GlobalTheory_Mem_Col2_AdT_adTie_true
 -- name    : GlobalTheory.Mem.Col2.AdT.adTie_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:05.044336+00:00
 -- url     : https://prove2.me/theorems/8300cc5d-97de-5a43-be56-51797176eb6f

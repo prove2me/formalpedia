@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c7.Thm_GlobalTheory_PotSmoothPsh_h_pos_of_isPot
 -- name    : GlobalTheory.PotSmoothPsh.h_pos_of_isPot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:11.699855+00:00
 -- url     : https://prove2.me/theorems/a2c71640-4521-5232-8303-0dc42dc28b64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_44.Thm_GlobalTheory_ConstLat_EigenMinor_supN_sub_of_lt
 -- name    : GlobalTheory.ConstLat.EigenMinor.supN_sub_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:59.101553+00:00
 -- url     : https://prove2.me/theorems/54449588-6fd1-53da-b97c-0a0d8a5e8640

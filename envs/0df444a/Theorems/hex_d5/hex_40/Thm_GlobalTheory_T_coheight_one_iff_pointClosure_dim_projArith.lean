@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_40.Thm_GlobalTheory_T_coheight_one_iff_pointClosure_dim_projArith
 -- name    : GlobalTheory.T.coheight_one_iff_pointClosure_dim_projArith
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:03:45.859545+00:00
 -- url     : https://prove2.me/theorems/d540ba07-62f0-5558-9296-c2deadace1e8

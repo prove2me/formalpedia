@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_81.Thm_GlobalTheory_ShareOn_run_weight_arch
 -- name    : GlobalTheory.ShareOn.run_weight_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:03:53.29788+00:00
 -- url     : https://prove2.me/theorems/4681b1db-17ab-524a-a33d-13b71337bc06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_f2.Thm_GlobalTheory_FibLoc_measurable_kernel
 -- name    : GlobalTheory.FibLoc.measurable_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:04.36009+00:00
 -- url     : https://prove2.me/theorems/66f28e99-5d40-5c84-8938-017ea1e291c2

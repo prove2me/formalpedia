@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_bc.Thm_GlobalTheory_SymmPoincare_finrank_eq_of_rankAtStalk
 -- name    : GlobalTheory.SymmPoincare.finrank_eq_of_rankAtStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:01.636785+00:00
 -- url     : https://prove2.me/theorems/60bcab01-5a9d-5ea3-962b-f06db0c0003e

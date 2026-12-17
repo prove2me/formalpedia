@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8c.Thm_P2M_GlobalTheory_ProdUnif_fam_B_pr_ca655378c499
 -- name    : P2M_GlobalTheory_ProdUnif_fam_B_pr_ca655378c499
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:11.559128+00:00
 -- url     : https://prove2.me/theorems/5c8c8432-9c84-5a5a-a494-df1e4021b41f

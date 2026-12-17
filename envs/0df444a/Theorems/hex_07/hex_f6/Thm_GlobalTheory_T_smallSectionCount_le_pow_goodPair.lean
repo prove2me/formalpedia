@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f6.Thm_GlobalTheory_T_smallSectionCount_le_pow_goodPair
 -- name    : GlobalTheory.T.smallSectionCount_le_pow_goodPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:44.986759+00:00
 -- url     : https://prove2.me/theorems/07f68ab1-396c-56e3-bc53-41bd5ec527f2

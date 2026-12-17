@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_23.Thm_Prove2MeLaplacianDiameter_spectral_count
 -- name    : Prove2MeLaplacianDiameter.spectral_count
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:34:32.781591+00:00
 -- url     : https://prove2.me/theorems/6e239a4f-4be4-57f9-9460-290bc99c88a2

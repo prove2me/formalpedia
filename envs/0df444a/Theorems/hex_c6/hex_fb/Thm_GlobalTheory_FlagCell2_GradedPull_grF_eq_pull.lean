@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_fb.Thm_GlobalTheory_FlagCell2_GradedPull_grF_eq_pull
 -- name    : GlobalTheory.FlagCell2.GradedPull.grF_eq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:53.065664+00:00
 -- url     : https://prove2.me/theorems/c6fbb89e-d9ae-52b5-874d-da715e9f6f38

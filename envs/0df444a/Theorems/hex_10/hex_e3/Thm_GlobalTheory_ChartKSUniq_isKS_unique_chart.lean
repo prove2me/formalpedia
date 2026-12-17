@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e3.Thm_GlobalTheory_ChartKSUniq_isKS_unique_chart
 -- name    : GlobalTheory.ChartKSUniq.isKS_unique_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:51.989944+00:00
 -- url     : https://prove2.me/theorems/10e3ef83-a688-5846-bfe1-48c32194da71

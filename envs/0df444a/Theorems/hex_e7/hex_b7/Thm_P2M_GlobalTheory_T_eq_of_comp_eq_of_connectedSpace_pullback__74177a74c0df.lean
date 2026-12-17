@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b7.Thm_P2M_GlobalTheory_T_eq_of_comp_eq_of_connectedSpace_pullback__74177a74c0df
 -- name    : P2M_GlobalTheory_T_eq_of_comp_eq_of_connectedSpace_pullback__74177a74c0df
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:24.651483+00:00
 -- url     : https://prove2.me/theorems/e7b7d1aa-76bd-527b-9bc6-fad0e32eacab

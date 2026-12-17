@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_29.Thm_PositivityTheory_Rg_BcB_F_Rig_RealThetaConjugation_conjPl_eq
 -- name    : PositivityTheory.Rg.BcB.F.Rig.RealThetaConjugation.conjPl_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:25.41848+00:00
 -- url     : https://prove2.me/theorems/3c291f4d-2d50-50f5-873e-9431c32ff922

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_da.Thm_P2M_GlobalTheory_ResidueEisenstein_inf_subgroupOf_of_le__26b5a6719f71
 -- name    : P2M_GlobalTheory_ResidueEisenstein_inf_subgroupOf_of_le__26b5a6719f71
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:33:12.588745+00:00
 -- url     : https://prove2.me/theorems/0edaa1d7-947e-5629-b8a7-cb8c859ebb36

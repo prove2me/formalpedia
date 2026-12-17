@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_63.Thm_GlobalTheory_RealMult_Obj_pullback_facts
 -- name    : GlobalTheory.RealMult.Obj.pullback_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:17.833582+00:00
 -- url     : https://prove2.me/theorems/e863841c-c702-5407-8635-eac5b3761ffc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_87.Thm_PositivityTheory_PrwZar_Z2_evc_pow_right
 -- name    : PositivityTheory.PrwZar.Z2.evc_pow_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:00.793561+00:00
 -- url     : https://prove2.me/theorems/e487cd8f-c8d1-5ac4-b252-e2269e1ae7d6

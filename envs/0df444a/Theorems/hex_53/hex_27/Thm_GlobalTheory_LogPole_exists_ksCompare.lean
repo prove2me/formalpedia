@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_27.Thm_GlobalTheory_LogPole_exists_ksCompare
 -- name    : GlobalTheory.LogPole.exists_ksCompare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:40:16.065817+00:00
 -- url     : https://prove2.me/theorems/5327a288-9325-5657-a47f-5fae40a0aa0e

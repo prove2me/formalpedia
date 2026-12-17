@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_86.Thm_GlobalTheory_SqDecFinite_sqDec_of_finite_extension
 -- name    : GlobalTheory.SqDecFinite.sqDec_of_finite_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:34.841125+00:00
 -- url     : https://prove2.me/theorems/f786dc69-32eb-539d-87b7-7ccba3d464b5

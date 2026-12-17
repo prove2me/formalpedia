@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_24.Thm_GlobalTheory_T_abelian_map_kills_cochain_frame
 -- name    : GlobalTheory.T.abelian_map_kills_cochain_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:20.962455+00:00
 -- url     : https://prove2.me/theorems/0c241e2b-6f1e-5ab3-a694-75ba495c2669

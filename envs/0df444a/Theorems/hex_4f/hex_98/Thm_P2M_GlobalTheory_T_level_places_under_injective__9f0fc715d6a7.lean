@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_98.Thm_P2M_GlobalTheory_T_level_places_under_injective__9f0fc715d6a7
 -- name    : P2M_GlobalTheory_T_level_places_under_injective__9f0fc715d6a7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:32.623942+00:00
 -- url     : https://prove2.me/theorems/4f98bfde-4b0b-5ff3-bcbf-69d2081590bc

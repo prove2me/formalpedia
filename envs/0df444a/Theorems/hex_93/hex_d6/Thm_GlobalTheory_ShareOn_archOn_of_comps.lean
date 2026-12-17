@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d6.Thm_GlobalTheory_ShareOn_archOn_of_comps
 -- name    : GlobalTheory.ShareOn.archOn_of_comps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:03:50.5133+00:00
 -- url     : https://prove2.me/theorems/93d6b112-8ac7-5a1f-b83d-b8cbb29ba1d7

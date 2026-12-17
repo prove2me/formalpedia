@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_typSp_tw_le
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.typSp_tw_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:15.131336+00:00
 -- url     : https://prove2.me/theorems/3d9f4c6a-271c-5c2f-b8ee-56bd6d9be7d9

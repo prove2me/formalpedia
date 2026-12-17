@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0a.Thm_P2M_GlobalTheory_SymmetricJacobianSignature_adapted_jac__2aed1940c0f7
 -- name    : P2M_GlobalTheory_SymmetricJacobianSignature_adapted_jac__2aed1940c0f7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:04.935764+00:00
 -- url     : https://prove2.me/theorems/040a4df3-22c7-5c17-86d9-7f0c9298c446

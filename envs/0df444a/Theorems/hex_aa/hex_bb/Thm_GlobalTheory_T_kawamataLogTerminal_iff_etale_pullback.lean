@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_bb.Thm_GlobalTheory_T_kawamataLogTerminal_iff_etale_pullback
 -- name    : GlobalTheory.T.kawamataLogTerminal_iff_etale_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:54.977747+00:00
 -- url     : https://prove2.me/theorems/aabb5a79-8af3-598b-b611-3bdfcbac7ac7

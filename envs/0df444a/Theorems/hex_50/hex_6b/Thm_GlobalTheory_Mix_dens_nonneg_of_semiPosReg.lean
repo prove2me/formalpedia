@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6b.Thm_GlobalTheory_Mix_dens_nonneg_of_semiPosReg
 -- name    : GlobalTheory.Mix.dens_nonneg_of_semiPosReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:19.32898+00:00
 -- url     : https://prove2.me/theorems/506b3fef-d608-5be3-bd72-7616b3860715

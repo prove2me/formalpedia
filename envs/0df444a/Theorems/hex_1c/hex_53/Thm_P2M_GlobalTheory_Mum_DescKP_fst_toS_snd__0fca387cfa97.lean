@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_53.Thm_P2M_GlobalTheory_Mum_DescKP_fst_toS_snd__0fca387cfa97
 -- name    : P2M_GlobalTheory_Mum_DescKP_fst_toS_snd__0fca387cfa97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:20:52.700052+00:00
 -- url     : https://prove2.me/theorems/1c53521e-250c-581a-9f1f-4a58216ee1e9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2e.Thm_PositivityTheory_Member_SiegelModularCharts_K6_pic_ext
 -- name    : PositivityTheory.Member.SiegelModularCharts.K6.pic_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:57.75204+00:00
 -- url     : https://prove2.me/theorems/972ec57e-db75-525e-b34c-a5bd1d0cf997

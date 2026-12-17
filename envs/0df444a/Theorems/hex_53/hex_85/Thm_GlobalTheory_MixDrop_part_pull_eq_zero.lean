@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_85.Thm_GlobalTheory_MixDrop_part_pull_eq_zero
 -- name    : GlobalTheory.MixDrop.part_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:36.67784+00:00
 -- url     : https://prove2.me/theorems/5385d848-91cb-551d-8e12-c0cbc2896064

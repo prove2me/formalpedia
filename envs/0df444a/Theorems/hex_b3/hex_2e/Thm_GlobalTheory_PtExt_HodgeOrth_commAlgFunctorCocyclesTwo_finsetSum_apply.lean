@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2e.Thm_GlobalTheory_PtExt_HodgeOrth_commAlgFunctorCocyclesTwo_finsetSum_apply
 -- name    : GlobalTheory.PtExt.HodgeOrth.commAlgFunctorCocyclesTwo_finsetSum_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:23.956488+00:00
 -- url     : https://prove2.me/theorems/b32ebfa2-eb40-5de7-b9b7-17cb7a8ebe58

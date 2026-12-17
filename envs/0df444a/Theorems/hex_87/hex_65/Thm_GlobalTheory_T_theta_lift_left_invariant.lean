@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_65.Thm_GlobalTheory_T_theta_lift_left_invariant
 -- name    : GlobalTheory.T.theta_lift_left_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:49:36.323801+00:00
 -- url     : https://prove2.me/theorems/876533b0-7b95-573c-b779-09e48f89716b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_69.Thm_GlobalTheory_CompanionTheory_MPDict_ClsRep_hasFrame_pullO
 -- name    : GlobalTheory.CompanionTheory.MPDict.ClsRep.hasFrame_pullO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:02.286599+00:00
 -- url     : https://prove2.me/theorems/78693dd4-3d75-5d32-b5c3-bdd522582bc2

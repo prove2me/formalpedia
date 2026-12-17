@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_63.Thm_GlobalTheory_T_L2_dbar_chart_measure_transfer
 -- name    : GlobalTheory.T.L2_dbar_chart_measure_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:10.673485+00:00
 -- url     : https://prove2.me/theorems/d363f60c-83a0-5476-9857-693643f493b1

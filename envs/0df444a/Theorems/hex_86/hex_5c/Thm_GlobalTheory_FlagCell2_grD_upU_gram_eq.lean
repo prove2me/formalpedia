@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_5c.Thm_GlobalTheory_FlagCell2_grD_upU_gram_eq
 -- name    : GlobalTheory.FlagCell2.grD_upU_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:39.697476+00:00
 -- url     : https://prove2.me/theorems/865c61f0-9f1f-5fdf-a50d-83e59809fbc2

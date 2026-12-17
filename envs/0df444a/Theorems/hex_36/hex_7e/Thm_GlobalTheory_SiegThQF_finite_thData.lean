@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7e.Thm_GlobalTheory_SiegThQF_finite_thData
 -- name    : GlobalTheory.SiegThQF.finite_thData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:49:45.011141+00:00
 -- url     : https://prove2.me/theorems/367e2e36-1682-5ae1-b919-8a02ae64a542

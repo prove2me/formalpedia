@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_45.Thm_GlobalTheory_RealMult_ChartIndep_eq_of_level
 -- name    : GlobalTheory.RealMult.ChartIndep.eq_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:43.414698+00:00
 -- url     : https://prove2.me/theorems/a74537e7-7093-573e-803f-e8a43189ad88

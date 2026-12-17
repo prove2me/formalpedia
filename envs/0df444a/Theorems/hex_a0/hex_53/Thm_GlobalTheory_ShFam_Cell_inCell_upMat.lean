@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_53.Thm_GlobalTheory_ShFam_Cell_inCell_upMat
 -- name    : GlobalTheory.ShFam.Cell.inCell_upMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:13.685337+00:00
 -- url     : https://prove2.me/theorems/a053b05f-b047-5ce7-8bd0-7a072d8cdab7

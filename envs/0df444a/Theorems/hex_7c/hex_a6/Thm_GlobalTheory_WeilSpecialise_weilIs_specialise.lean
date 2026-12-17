@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a6.Thm_GlobalTheory_WeilSpecialise_weilIs_specialise
 -- name    : GlobalTheory.WeilSpecialise.weilIs_specialise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:05.624582+00:00
 -- url     : https://prove2.me/theorems/7ca69670-dcc5-56f7-ad4f-c9b3478d9286

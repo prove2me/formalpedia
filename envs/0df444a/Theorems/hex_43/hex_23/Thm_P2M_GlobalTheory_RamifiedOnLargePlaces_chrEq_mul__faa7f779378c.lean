@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_23.Thm_P2M_GlobalTheory_RamifiedOnLargePlaces_chrEq_mul__faa7f779378c
 -- name    : P2M_GlobalTheory_RamifiedOnLargePlaces_chrEq_mul__faa7f779378c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:47.096213+00:00
 -- url     : https://prove2.me/theorems/4323a3d1-0e3d-5f13-81d3-30b7b1125289

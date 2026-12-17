@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_53.Thm_P2M_GlobalTheory_T_dvd_derivation_of_mem_span_prod_params__c9337123396d
 -- name    : P2M_GlobalTheory_T_dvd_derivation_of_mem_span_prod_params__c9337123396d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:47.627203+00:00
 -- url     : https://prove2.me/theorems/bc53e96e-1a8a-599b-89be-2850e9185131

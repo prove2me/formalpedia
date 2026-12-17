@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ac.Thm_GlobalTheory_T_chartValue_mem_dominating_valuationSubring
 -- name    : GlobalTheory.T.chartValue_mem_dominating_valuationSubring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:28.41349+00:00
 -- url     : https://prove2.me/theorems/e5ac9200-1fd0-55b2-a38b-cd37b3b7317b

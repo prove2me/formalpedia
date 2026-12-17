@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b6.Thm_P2M_PositivityTheory_CW_MatrixActionAdditive_actM_add__1feb710a3b80
 -- name    : P2M_PositivityTheory_CW_MatrixActionAdditive_actM_add__1feb710a3b80
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:33.40583+00:00
 -- url     : https://prove2.me/theorems/fbb65609-ed1b-50b0-a880-c4cc319abbc3

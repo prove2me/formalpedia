@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_35.Thm_GlobalTheory_VMetric_isCh2Deg_orthSum
 -- name    : GlobalTheory.VMetric.isCh2Deg_orthSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:22.155574+00:00
 -- url     : https://prove2.me/theorems/4c357a7e-b6b7-5b24-a76e-b7910b5a3c38

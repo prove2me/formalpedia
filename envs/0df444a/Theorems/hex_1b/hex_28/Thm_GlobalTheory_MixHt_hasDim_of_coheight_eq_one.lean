@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_28.Thm_GlobalTheory_MixHt_hasDim_of_coheight_eq_one
 -- name    : GlobalTheory.MixHt.hasDim_of_coheight_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:19.985859+00:00
 -- url     : https://prove2.me/theorems/1b28a514-97d7-5460-a559-f68b5ca900cd

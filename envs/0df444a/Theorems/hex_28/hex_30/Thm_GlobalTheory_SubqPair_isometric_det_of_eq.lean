@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_30.Thm_GlobalTheory_SubqPair_isometric_det_of_eq
 -- name    : GlobalTheory.SubqPair.isometric_det_of_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:51.421368+00:00
 -- url     : https://prove2.me/theorems/2830e576-2582-52eb-aace-294d965e46e0

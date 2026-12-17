@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_63.Thm_GlobalTheory_T_theta_diagonal_entry_conjugate
 -- name    : GlobalTheory.T.theta_diagonal_entry_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:22.940806+00:00
 -- url     : https://prove2.me/theorems/82638af4-be3b-5989-948c-d64631fe7f74

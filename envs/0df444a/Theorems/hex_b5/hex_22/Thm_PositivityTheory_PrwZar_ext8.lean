@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_22.Thm_PositivityTheory_PrwZar_ext8
 -- name    : PositivityTheory.PrwZar.ext8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:18.981489+00:00
 -- url     : https://prove2.me/theorems/b5224f56-7630-5ae4-8eb5-92f29d20f1f8

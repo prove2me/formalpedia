@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a4.Thm_GlobalTheory_InertScalarLeft_scalar_eq_one
 -- name    : GlobalTheory.InertScalarLeft.scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:47:15.162201+00:00
 -- url     : https://prove2.me/theorems/78a40089-1bde-59f5-bb76-f3440b05797e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7e.Thm_GlobalTheory_TwistFlat_flat_twisted_kernel
 -- name    : GlobalTheory.TwistFlat.flat_twisted_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:47:55.056555+00:00
 -- url     : https://prove2.me/theorems/dd7eb9be-9b68-59b4-8f6b-2d1b29336a14

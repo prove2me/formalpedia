@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_5c.Thm_GlobalTheory_T_local_height_bounded_by_prime_weights
 -- name    : GlobalTheory.T.local_height_bounded_by_prime_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:04:25.406437+00:00
 -- url     : https://prove2.me/theorems/f25c8663-9d35-5f0b-a0bd-7836f28cfa44

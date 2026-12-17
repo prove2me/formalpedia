@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d2.Thm_GlobalTheory_KSPtUniq_isKS_unique_at_point
 -- name    : GlobalTheory.KSPtUniq.isKS_unique_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:08:40.156384+00:00
 -- url     : https://prove2.me/theorems/9dd25802-2eb1-516b-8750-e292ed10d9e7

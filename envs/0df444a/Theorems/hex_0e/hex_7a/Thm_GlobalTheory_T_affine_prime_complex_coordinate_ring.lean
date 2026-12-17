@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7a.Thm_GlobalTheory_T_affine_prime_complex_coordinate_ring
 -- name    : GlobalTheory.T.affine_prime_complex_coordinate_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:16.024733+00:00
 -- url     : https://prove2.me/theorems/0e7aaa52-6c60-584e-88ea-01825550bd9b

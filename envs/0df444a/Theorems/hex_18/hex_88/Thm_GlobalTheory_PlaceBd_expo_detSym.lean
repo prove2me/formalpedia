@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_88.Thm_GlobalTheory_PlaceBd_expo_detSym
 -- name    : GlobalTheory.PlaceBd.expo_detSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:30.256949+00:00
 -- url     : https://prove2.me/theorems/1888f199-e5a5-561c-be80-1e41bffb2359

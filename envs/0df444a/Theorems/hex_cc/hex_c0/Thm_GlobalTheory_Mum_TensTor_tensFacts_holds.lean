@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c0.Thm_GlobalTheory_Mum_TensTor_tensFacts_holds
 -- name    : GlobalTheory.Mum.TensTor.tensFacts_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:56.094005+00:00
 -- url     : https://prove2.me/theorems/ccc08cc5-e5c3-50bb-8c26-a6c72c347c12

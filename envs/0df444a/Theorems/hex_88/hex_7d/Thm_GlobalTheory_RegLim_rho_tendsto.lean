@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_7d.Thm_GlobalTheory_RegLim_rho_tendsto
 -- name    : GlobalTheory.RegLim.rho_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:50.60907+00:00
 -- url     : https://prove2.me/theorems/887d2c89-e7e2-5b24-8370-34cdfca74549

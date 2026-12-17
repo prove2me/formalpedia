@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_0d.Thm_GlobalTheory_T_algebraic_point_lifts_finite_type
 -- name    : GlobalTheory.T.algebraic_point_lifts_finite_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:03.38467+00:00
 -- url     : https://prove2.me/theorems/500d8167-d728-54e7-b270-a8c907f3cc98

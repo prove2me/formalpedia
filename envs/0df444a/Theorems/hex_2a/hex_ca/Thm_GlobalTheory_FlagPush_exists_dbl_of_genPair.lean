@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ca.Thm_GlobalTheory_FlagPush_exists_dbl_of_genPair
 -- name    : GlobalTheory.FlagPush.exists_dbl_of_genPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:04:40.726424+00:00
 -- url     : https://prove2.me/theorems/2aca9b03-13c2-56ac-a9d9-014f2345d0e5

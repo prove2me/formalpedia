@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_58.Thm_GlobalTheory_UPoinc_ULift_labels_lift
 -- name    : GlobalTheory.UPoinc.ULift.labels_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:33.639103+00:00
 -- url     : https://prove2.me/theorems/60587569-08e3-5a4b-b6ed-6c952a759244

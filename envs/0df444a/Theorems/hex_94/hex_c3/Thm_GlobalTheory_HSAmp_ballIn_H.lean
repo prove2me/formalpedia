@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c3.Thm_GlobalTheory_HSAmp_ballIn_H
 -- name    : GlobalTheory.HSAmp.ballIn_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:42.286521+00:00
 -- url     : https://prove2.me/theorems/94c3c93f-0caa-58d6-9e04-0dc36ab55fa6

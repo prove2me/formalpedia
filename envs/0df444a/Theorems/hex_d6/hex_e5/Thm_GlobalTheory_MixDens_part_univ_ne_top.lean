@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_e5.Thm_GlobalTheory_MixDens_part_univ_ne_top
 -- name    : GlobalTheory.MixDens.part_univ_ne_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:29:23.829923+00:00
 -- url     : https://prove2.me/theorems/d6e506e4-f2f6-5b19-ad3a-7bbdd4977ac9

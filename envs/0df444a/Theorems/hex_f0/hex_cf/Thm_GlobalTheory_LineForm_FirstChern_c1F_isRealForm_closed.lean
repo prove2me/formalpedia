@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_cf.Thm_GlobalTheory_LineForm_FirstChern_c1F_isRealForm_closed
 -- name    : GlobalTheory.LineForm.FirstChern.c1F_isRealForm_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:37:39.982766+00:00
 -- url     : https://prove2.me/theorems/f0cf8e29-b6a2-5057-a4de-84e03573d48f

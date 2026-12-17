@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_c1.Thm_GlobalTheory_T_regularNonvanishingLocusSection_properties
 -- name    : GlobalTheory.T.regularNonvanishingLocusSection_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:05.822592+00:00
 -- url     : https://prove2.me/theorems/bbc14ef5-1de1-5fdf-8cf1-f9df63f9663b

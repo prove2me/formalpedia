@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b9.Thm_GlobalTheory_HSAmp_nv_rules
 -- name    : GlobalTheory.HSAmp.nv_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:01:08.105102+00:00
 -- url     : https://prove2.me/theorems/a6b9be7c-779a-538a-b102-fc0b18f568a2

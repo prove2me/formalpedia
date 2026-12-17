@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_e7.Thm_GlobalTheory_IrrAn_exists_param
 -- name    : GlobalTheory.IrrAn.exists_param
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:43:49.223853+00:00
 -- url     : https://prove2.me/theorems/ade72a3b-891c-56c2-9d0c-b3f0365e5ef7

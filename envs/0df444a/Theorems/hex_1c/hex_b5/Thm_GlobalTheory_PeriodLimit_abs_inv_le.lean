@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b5.Thm_GlobalTheory_PeriodLimit_abs_inv_le
 -- name    : GlobalTheory.PeriodLimit.abs_inv_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:05.50122+00:00
 -- url     : https://prove2.me/theorems/1cb5bd29-d0c6-5b88-8021-fbcabe3ff9d4

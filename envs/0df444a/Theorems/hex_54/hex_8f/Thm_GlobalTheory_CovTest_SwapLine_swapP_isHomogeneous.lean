@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_8f.Thm_GlobalTheory_CovTest_SwapLine_swapP_isHomogeneous
 -- name    : GlobalTheory.CovTest.SwapLine.swapP_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:35.078073+00:00
 -- url     : https://prove2.me/theorems/548f011d-2dc6-5672-b2e7-64fa37568442

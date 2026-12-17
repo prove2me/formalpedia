@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7e.Thm_GlobalTheory_T_count_volume_power_comparison
 -- name    : GlobalTheory.T.count_volume_power_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:05.600599+00:00
 -- url     : https://prove2.me/theorems/d67e3cee-0c93-52e5-83fb-d87ca5f72d9a

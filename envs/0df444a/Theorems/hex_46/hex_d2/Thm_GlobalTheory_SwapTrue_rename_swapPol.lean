@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d2.Thm_GlobalTheory_SwapTrue_rename_swapPol
 -- name    : GlobalTheory.SwapTrue.rename_swapPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:54.193788+00:00
 -- url     : https://prove2.me/theorems/46d27ea3-2792-5d2d-94ca-9134628208d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ad.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Tw_untw_cen
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Tw.untw_cen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:25.063988+00:00
 -- url     : https://prove2.me/theorems/d0ada485-7ffe-5d81-8534-1c3adb36f543

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_31.Thm_GlobalTheory_HtChar_induced_chars
 -- name    : GlobalTheory.HtChar.induced_chars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:31:22.496348+00:00
 -- url     : https://prove2.me/theorems/9c316707-8770-5e83-93f0-38267aa6ba73

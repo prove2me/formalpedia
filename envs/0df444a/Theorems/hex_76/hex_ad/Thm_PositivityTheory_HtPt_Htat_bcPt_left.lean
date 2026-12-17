@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ad.Thm_PositivityTheory_HtPt_Htat_bcPt_left
 -- name    : PositivityTheory.HtPt.Htat.bcPt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:18.106397+00:00
 -- url     : https://prove2.me/theorems/76ad73b2-60b5-5950-b44d-a9d03ed292ab

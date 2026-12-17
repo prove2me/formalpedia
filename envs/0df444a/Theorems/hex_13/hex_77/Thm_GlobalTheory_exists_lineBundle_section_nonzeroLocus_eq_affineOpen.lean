@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_77.Thm_GlobalTheory_exists_lineBundle_section_nonzeroLocus_eq_affineOpen
 -- name    : GlobalTheory.exists_lineBundle_section_nonzeroLocus_eq_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:38.342141+00:00
 -- url     : https://prove2.me/theorems/13777c4b-a412-525b-8ee6-18684a10d83e

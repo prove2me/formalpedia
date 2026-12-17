@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_2d.Thm_PositivityTheory_Rg_BcB_F_RS_b_pow_inj
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_pow_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:24:09.191634+00:00
 -- url     : https://prove2.me/theorems/032ded38-e622-5b5c-8b32-a3a52d517d47

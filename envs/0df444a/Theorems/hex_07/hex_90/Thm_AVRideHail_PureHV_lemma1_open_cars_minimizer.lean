@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_90.Thm_AVRideHail_PureHV_lemma1_open_cars_minimizer
 -- name    : AVRideHail.PureHV.lemma1_open_cars_minimizer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:33.571841+00:00
 -- url     : https://prove2.me/theorems/07901ad0-487d-424d-8812-9aa0f1590679

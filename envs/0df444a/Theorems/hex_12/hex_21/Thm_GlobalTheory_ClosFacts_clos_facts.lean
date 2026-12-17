@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_21.Thm_GlobalTheory_ClosFacts_clos_facts
 -- name    : GlobalTheory.ClosFacts.clos_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:31:04.38092+00:00
 -- url     : https://prove2.me/theorems/122107d3-a3b6-5c96-b885-41044c673aba

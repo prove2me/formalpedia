@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_33.Thm_GlobalTheory_AmpleGen_ampleVanishing
 -- name    : GlobalTheory.AmpleGen.ampleVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:47.921883+00:00
 -- url     : https://prove2.me/theorems/4f33fe35-f395-5423-824d-23bec8b239b7

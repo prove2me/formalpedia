@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_b3.Thm_GlobalTheory_CurvJet_tendsto_curv_mix
 -- name    : GlobalTheory.CurvJet.tendsto_curv_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:44:59.506978+00:00
 -- url     : https://prove2.me/theorems/3eb3cdb3-8f81-510e-a349-6cf0f6a68d2e

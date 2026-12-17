@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_cc.Thm_PositivityTheory_PrwZar_Z2_ker_memKL
 -- name    : PositivityTheory.PrwZar.Z2.ker_memKL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:32.203377+00:00
 -- url     : https://prove2.me/theorems/c1cca888-3f34-54ce-9937-2621a04eafe4

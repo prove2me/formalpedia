@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6a.Thm_PositivityTheory_ResPlug_GBnd_exists_open_isIrreducible_zero
 -- name    : PositivityTheory.ResPlug.GBnd.exists_open_isIrreducible_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:26.477348+00:00
 -- url     : https://prove2.me/theorems/a26ab621-2245-5c42-b6d6-f9f45ad18caa

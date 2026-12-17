@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b2.Thm_GlobalTheory_exists_ample_pull_sub_eff
 -- name    : GlobalTheory.exists_ample_pull_sub_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:23.824615+00:00
 -- url     : https://prove2.me/theorems/07b2d2fb-ab08-580a-a72f-9a0aeea7fa3c

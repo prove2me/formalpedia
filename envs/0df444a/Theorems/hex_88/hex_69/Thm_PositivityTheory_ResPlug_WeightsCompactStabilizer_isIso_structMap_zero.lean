@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_69.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_isIso_structMap_zero
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.isIso_structMap_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:41.672183+00:00
 -- url     : https://prove2.me/theorems/88697627-c258-544d-b940-aeb3c5e19318

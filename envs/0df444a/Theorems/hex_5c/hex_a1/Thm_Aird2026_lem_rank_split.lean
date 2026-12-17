@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a1.Thm_Aird2026_lem_rank_split
 -- name    : Aird2026.lem_rank_split
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:28:06.188869+00:00
 -- url     : https://prove2.me/theorems/5ca1d8d5-e092-5ca0-b5aa-e662950f4c09

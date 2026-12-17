@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_9f.Thm_P2M_GlobalTheory_ProdIndep_boxFam__linearIndependent_c76891030d25
 -- name    : P2M_GlobalTheory_ProdIndep_boxFam__linearIndependent_c76891030d25
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:05.383335+00:00
 -- url     : https://prove2.me/theorems/489fb0b0-413f-588c-b4e8-4ad18f92278c

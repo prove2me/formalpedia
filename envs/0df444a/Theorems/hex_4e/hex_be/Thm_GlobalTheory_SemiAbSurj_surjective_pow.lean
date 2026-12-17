@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_be.Thm_GlobalTheory_SemiAbSurj_surjective_pow
 -- name    : GlobalTheory.SemiAbSurj.surjective_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:14:17.990225+00:00
 -- url     : https://prove2.me/theorems/4ebecf52-335a-5596-a5ac-e96e36c09978

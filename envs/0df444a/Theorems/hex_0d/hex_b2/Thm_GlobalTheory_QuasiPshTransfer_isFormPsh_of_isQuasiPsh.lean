@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b2.Thm_GlobalTheory_QuasiPshTransfer_isFormPsh_of_isQuasiPsh
 -- name    : GlobalTheory.QuasiPshTransfer.isFormPsh_of_isQuasiPsh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:14.849804+00:00
 -- url     : https://prove2.me/theorems/0db2b4c4-1e4a-5337-8068-ff556f75e963

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_3e.Thm_ChachaPolyCt_heapReach_mallocOk_v2
 -- name    : ChachaPolyCt.heapReach_mallocOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:24:08.370844+00:00
 -- url     : https://prove2.me/theorems/053e0ce8-db3d-5039-8193-4ecb763fce07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_51.Thm_GlobalTheory_HorComp_noetherianSpace_genCx
 -- name    : GlobalTheory.HorComp.noetherianSpace_genCx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:05.862294+00:00
 -- url     : https://prove2.me/theorems/f851d2e1-d149-5286-8a38-bd7b17650f62

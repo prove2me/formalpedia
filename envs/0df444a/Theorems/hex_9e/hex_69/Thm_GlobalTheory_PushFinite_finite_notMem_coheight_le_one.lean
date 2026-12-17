@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_69.Thm_GlobalTheory_PushFinite_finite_notMem_coheight_le_one
 -- name    : GlobalTheory.PushFinite.finite_notMem_coheight_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:12.057897+00:00
 -- url     : https://prove2.me/theorems/9e692d23-8918-5d13-be2a-4ff6c12652c1

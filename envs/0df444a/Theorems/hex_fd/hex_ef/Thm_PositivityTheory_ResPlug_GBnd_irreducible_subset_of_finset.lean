@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ef.Thm_PositivityTheory_ResPlug_GBnd_irreducible_subset_of_finset
 -- name    : PositivityTheory.ResPlug.GBnd.irreducible_subset_of_finset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:48.195612+00:00
 -- url     : https://prove2.me/theorems/fdef9b9b-134b-5d28-93b8-1f8f3b1b272b

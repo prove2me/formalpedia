@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_6d.Thm_GlobalTheory_T_hodge_tate_local_of_kernel_at_point
 -- name    : GlobalTheory.T.hodge_tate_local_of_kernel_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:12.78499+00:00
 -- url     : https://prove2.me/theorems/f66d9478-8b53-574b-8e00-247075e52548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_a4.Thm_GlobalTheory_LogAtlas_exists_div_of_chart
 -- name    : GlobalTheory.LogAtlas.exists_div_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:05.123365+00:00
 -- url     : https://prove2.me/theorems/cda428cc-ab21-543a-b3c9-d20d58f8a557

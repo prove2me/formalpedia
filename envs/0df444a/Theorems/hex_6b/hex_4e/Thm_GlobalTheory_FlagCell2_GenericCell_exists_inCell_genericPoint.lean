@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4e.Thm_GlobalTheory_FlagCell2_GenericCell_exists_inCell_genericPoint
 -- name    : GlobalTheory.FlagCell2.GenericCell.exists_inCell_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:06:12.13834+00:00
 -- url     : https://prove2.me/theorems/6b4e1568-06e1-556e-921e-eab7aced2450

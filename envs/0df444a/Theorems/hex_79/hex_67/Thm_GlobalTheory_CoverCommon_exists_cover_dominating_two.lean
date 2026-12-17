@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_67.Thm_GlobalTheory_CoverCommon_exists_cover_dominating_two
 -- name    : GlobalTheory.CoverCommon.exists_cover_dominating_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:20.386541+00:00
 -- url     : https://prove2.me/theorems/79673999-637b-5f44-9be6-8a8661c4e20c

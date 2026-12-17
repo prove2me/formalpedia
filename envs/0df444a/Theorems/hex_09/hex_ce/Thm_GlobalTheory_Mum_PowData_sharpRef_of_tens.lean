@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ce.Thm_GlobalTheory_Mum_PowData_sharpRef_of_tens
 -- name    : GlobalTheory.Mum.PowData.sharpRef_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:03.727903+00:00
 -- url     : https://prove2.me/theorems/09ce970f-7ff7-50e3-b72e-75e680841ddb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_98.Thm_GlobalTheory_FlatPush_mem_idlAlong_map_of_flat
 -- name    : GlobalTheory.FlatPush.mem_idlAlong_map_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:09:32.565102+00:00
 -- url     : https://prove2.me/theorems/69982464-089c-5485-8503-e9c28b4c6e0c

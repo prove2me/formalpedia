@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_45.Thm_P2M_GlobalTheory_TwoTors_fst___dabc81cdfd9f
 -- name    : P2M_GlobalTheory_TwoTors_fst___dabc81cdfd9f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:37.271909+00:00
 -- url     : https://prove2.me/theorems/1a45a404-6560-5e47-ae51-9e10fb7c036c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_81.Thm_GlobalTheory_CompHS_TorFlagEx_torFlag_of_model
 -- name    : GlobalTheory.CompHS.TorFlagEx.torFlag_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:45:13.108083+00:00
 -- url     : https://prove2.me/theorems/ff816140-d77a-5942-a917-c196794cd1a0

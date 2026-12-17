@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_1f.Thm_GlobalTheory_ShFam_GalRelab_numL_rename
 -- name    : GlobalTheory.ShFam.GalRelab.numL_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:03.371105+00:00
 -- url     : https://prove2.me/theorems/981f9ede-b7c4-5ed8-8738-c47fded8e469

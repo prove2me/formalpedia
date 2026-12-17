@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_54.Thm_GlobalTheory_T_exists_chernTopPower_volumeDensity_ratio
 -- name    : GlobalTheory.T.exists_chernTopPower_volumeDensity_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:40.034701+00:00
 -- url     : https://prove2.me/theorems/b1544d91-629d-55be-a0ef-2c13fed528da

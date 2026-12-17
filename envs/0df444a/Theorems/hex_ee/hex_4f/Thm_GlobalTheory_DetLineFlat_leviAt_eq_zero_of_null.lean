@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_4f.Thm_GlobalTheory_DetLineFlat_leviAt_eq_zero_of_null
 -- name    : GlobalTheory.DetLineFlat.leviAt_eq_zero_of_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:59.760633+00:00
 -- url     : https://prove2.me/theorems/ee4fea2c-3c73-5693-a2cc-c2bde37ae382

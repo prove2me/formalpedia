@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_28.Thm_GlobalTheory_L1WeightExponents_sum_abs_exponent_le_l1_norm
 -- name    : GlobalTheory.L1WeightExponents.sum_abs_exponent_le_l1_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:44:57.981516+00:00
 -- url     : https://prove2.me/theorems/7d2815ca-a581-5317-bf0a-e649016ea873

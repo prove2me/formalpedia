@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_37.Thm_GlobalTheory_FormPartition_isFiniteMeasure_part
 -- name    : GlobalTheory.FormPartition.isFiniteMeasure_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:39:51.413786+00:00
 -- url     : https://prove2.me/theorems/01377011-7a3a-536e-a4e2-12c17ed5e5cd

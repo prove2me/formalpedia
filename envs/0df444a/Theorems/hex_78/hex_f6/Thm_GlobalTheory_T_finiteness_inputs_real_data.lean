@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_f6.Thm_GlobalTheory_T_finiteness_inputs_real_data
 -- name    : GlobalTheory.T.finiteness_inputs_real_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:35.905628+00:00
 -- url     : https://prove2.me/theorems/78f65dbe-c32d-59ea-bc59-b637d88e3d12

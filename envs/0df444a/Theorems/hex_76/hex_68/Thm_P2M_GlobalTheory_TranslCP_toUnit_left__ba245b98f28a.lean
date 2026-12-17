@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_68.Thm_P2M_GlobalTheory_TranslCP_toUnit_left__ba245b98f28a
 -- name    : P2M_GlobalTheory_TranslCP_toUnit_left__ba245b98f28a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:41.778471+00:00
 -- url     : https://prove2.me/theorems/7668ac73-6f61-5506-86e4-0e85407a685b

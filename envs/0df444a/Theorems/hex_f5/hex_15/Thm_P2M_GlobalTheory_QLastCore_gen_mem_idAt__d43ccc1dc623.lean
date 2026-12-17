@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_15.Thm_P2M_GlobalTheory_QLastCore_gen_mem_idAt__d43ccc1dc623
 -- name    : P2M_GlobalTheory_QLastCore_gen_mem_idAt__d43ccc1dc623
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:55.277952+00:00
 -- url     : https://prove2.me/theorems/f5158e35-935a-50e6-8425-75f64442e151

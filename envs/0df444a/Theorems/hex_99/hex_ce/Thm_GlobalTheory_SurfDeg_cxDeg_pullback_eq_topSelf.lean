@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ce.Thm_GlobalTheory_SurfDeg_cxDeg_pullback_eq_topSelf
 -- name    : GlobalTheory.SurfDeg.cxDeg_pullback_eq_topSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:08.036468+00:00
 -- url     : https://prove2.me/theorems/99cec4ac-a298-5da0-8854-454ff5280ad5

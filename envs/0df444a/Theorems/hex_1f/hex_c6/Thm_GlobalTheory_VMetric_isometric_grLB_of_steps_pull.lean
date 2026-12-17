@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c6.Thm_GlobalTheory_VMetric_isometric_grLB_of_steps_pull
 -- name    : GlobalTheory.VMetric.isometric_grLB_of_steps_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:59.703379+00:00
 -- url     : https://prove2.me/theorems/1fc65cd8-beec-5aec-ba11-d2892d0c0a80

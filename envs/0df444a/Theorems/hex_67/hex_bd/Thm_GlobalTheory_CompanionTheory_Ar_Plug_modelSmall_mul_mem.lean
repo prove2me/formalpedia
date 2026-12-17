@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Plug_modelSmall_mul_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.modelSmall_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:18:36.213484+00:00
 -- url     : https://prove2.me/theorems/67bd65df-0501-5ee9-a988-36dd75639232

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3a.Thm_P2M_GlobalTheory_PsiSignRel_act_comp__ae32651805ab
 -- name    : P2M_GlobalTheory_PsiSignRel_act_comp__ae32651805ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:27.293467+00:00
 -- url     : https://prove2.me/theorems/683a2c71-a133-5d22-9754-fe02a2bd5d17

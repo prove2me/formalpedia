@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_69.Thm_GlobalTheory_LeadingMinorPositivity_green_frame_indep
 -- name    : GlobalTheory.LeadingMinorPositivity.green_frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:50:58.531521+00:00
 -- url     : https://prove2.me/theorems/fa69ee37-89f8-54a6-b74c-29cdbaa39ea2

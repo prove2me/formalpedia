@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_77.Thm_QAlgorithms_Papers_Independent_Next46_P29_direction_zbit_optimal
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.direction_zbit_optimal
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:26:29.563152+00:00
 -- url     : https://prove2.me/theorems/0b77e9aa-3ed2-426c-ad7d-9b606653baf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_66.Thm_GlobalTheory_RealMult_ChartFun_eq_of_loc_away
 -- name    : GlobalTheory.RealMult.ChartFun.eq_of_loc_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:38.984438+00:00
 -- url     : https://prove2.me/theorems/5d66c7c3-ab9d-54a3-88f8-595f216f33a4

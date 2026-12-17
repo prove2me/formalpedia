@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9c.Thm_GlobalTheory_T_chern_matrix_levi_form_log
 -- name    : GlobalTheory.T.chern_matrix_levi_form_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:32.847977+00:00
 -- url     : https://prove2.me/theorems/119c885e-bfa0-5009-8008-6244c5f1836e

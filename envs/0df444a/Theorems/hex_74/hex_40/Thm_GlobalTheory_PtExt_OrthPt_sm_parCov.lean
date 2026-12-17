@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_40.Thm_GlobalTheory_PtExt_OrthPt_sm_parCov
 -- name    : GlobalTheory.PtExt.OrthPt.sm_parCov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:44.366373+00:00
 -- url     : https://prove2.me/theorems/74407c59-d2e3-5c5c-b988-484a87b22953

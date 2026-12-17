@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_d0.Thm_GlobalTheory_FrobAdjoint_exists_frob_versch
 -- name    : GlobalTheory.FrobAdjoint.exists_frob_versch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:08.353927+00:00
 -- url     : https://prove2.me/theorems/55d0ad1e-8827-5a69-9357-caaa4d6c266f

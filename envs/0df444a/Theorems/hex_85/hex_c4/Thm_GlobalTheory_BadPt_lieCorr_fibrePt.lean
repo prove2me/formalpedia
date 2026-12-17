@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c4.Thm_GlobalTheory_BadPt_lieCorr_fibrePt
 -- name    : GlobalTheory.BadPt.lieCorr_fibrePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:32.168496+00:00
 -- url     : https://prove2.me/theorems/85c4cce5-186d-5f4e-a55b-5b3e14f8c8bd

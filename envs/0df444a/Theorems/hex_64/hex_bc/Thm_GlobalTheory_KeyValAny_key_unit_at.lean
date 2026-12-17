@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_bc.Thm_GlobalTheory_KeyValAny_key_unit_at
 -- name    : GlobalTheory.KeyValAny.key_unit_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:09:08.901511+00:00
 -- url     : https://prove2.me/theorems/64bc43d8-8c08-5a01-a139-92dbca3f3c1f

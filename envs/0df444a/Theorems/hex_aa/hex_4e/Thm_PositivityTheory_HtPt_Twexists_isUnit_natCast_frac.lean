@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4e.Thm_PositivityTheory_HtPt_Twexists_isUnit_natCast_frac
 -- name    : PositivityTheory.HtPt.Twexists.isUnit_natCast_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:10.62195+00:00
 -- url     : https://prove2.me/theorems/aa4e52ac-e1bb-544c-9c2d-5bfcb129a2ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_20.Thm_GlobalTheory_T_chernTransgressionForm_holomorphic_pullback
 -- name    : GlobalTheory.T.chernTransgressionForm_holomorphic_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:51.146548+00:00
 -- url     : https://prove2.me/theorems/142061a9-4399-5705-b32a-8469e3a28688

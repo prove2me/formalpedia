@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a7.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_hasInfChar_thetaSub
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.hasInfChar_thetaSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:45.280641+00:00
 -- url     : https://prove2.me/theorems/59a73a6f-ec4c-532d-92bc-2c9e0083c728

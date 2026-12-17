@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_db.Thm_GlobalTheory_T_jacobi_density_weighted_theta_integral_zero
 -- name    : GlobalTheory.T.jacobi_density_weighted_theta_integral_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:32.748132+00:00
 -- url     : https://prove2.me/theorems/5edb7498-fa5c-540e-b17e-dc2f762ac06b

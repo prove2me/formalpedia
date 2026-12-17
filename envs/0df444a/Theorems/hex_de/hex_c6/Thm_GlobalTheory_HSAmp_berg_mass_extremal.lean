@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c6.Thm_GlobalTheory_HSAmp_berg_mass_extremal
 -- name    : GlobalTheory.HSAmp.berg_mass_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:52.527673+00:00
 -- url     : https://prove2.me/theorems/dec65dfc-18c8-512b-b81d-99145a152c37

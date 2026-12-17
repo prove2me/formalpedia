@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_14.Thm_GlobalTheory_T_weighted_sum_log_rootNorm_eq_neg_log_pairWeightNormSq
 -- name    : GlobalTheory.T.weighted_sum_log_rootNorm_eq_neg_log_pairWeightNormSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:01.115507+00:00
 -- url     : https://prove2.me/theorems/d414853f-fe13-567d-a14b-b8ac052471b9

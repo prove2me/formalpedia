@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_53.Thm_GlobalTheory_T_matched_pair_theta_finite_places
 -- name    : GlobalTheory.T.matched_pair_theta_finite_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:14.444253+00:00
 -- url     : https://prove2.me/theorems/72539876-fbab-585e-96ad-3291976b7cd0

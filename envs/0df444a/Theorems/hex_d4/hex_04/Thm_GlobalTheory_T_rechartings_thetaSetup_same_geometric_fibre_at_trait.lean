@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_04.Thm_GlobalTheory_T_rechartings_thetaSetup_same_geometric_fibre_at_trait
 -- name    : GlobalTheory.T.rechartings_thetaSetup_same_geometric_fibre_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:25.916143+00:00
 -- url     : https://prove2.me/theorems/d404cda2-002f-5f6e-9266-7bc324bf9408

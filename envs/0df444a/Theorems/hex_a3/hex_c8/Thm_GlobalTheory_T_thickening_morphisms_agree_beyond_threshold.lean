@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c8.Thm_GlobalTheory_T_thickening_morphisms_agree_beyond_threshold
 -- name    : GlobalTheory.T.thickening_morphisms_agree_beyond_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:41.501495+00:00
 -- url     : https://prove2.me/theorems/a3c89bea-73d9-5102-a380-356fbe7910b5

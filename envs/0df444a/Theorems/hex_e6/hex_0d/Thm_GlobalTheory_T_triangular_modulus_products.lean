@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_0d.Thm_GlobalTheory_T_triangular_modulus_products
 -- name    : GlobalTheory.T.triangular_modulus_products
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:31.449285+00:00
 -- url     : https://prove2.me/theorems/e60d2438-09d9-570d-9776-ee7aca70e47a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_0d.Thm_GlobalTheory_PushDiv_mult_eq_chart
 -- name    : GlobalTheory.PushDiv.mult_eq_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:43.553493+00:00
 -- url     : https://prove2.me/theorems/aa0d0300-d315-590d-aef9-a499f356ce80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_36.Thm_GlobalTheory_SlopeDesc_le_compVolSlope
 -- name    : GlobalTheory.SlopeDesc.le_compVolSlope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:27:09.849672+00:00
 -- url     : https://prove2.me/theorems/a036e4e2-3ecf-54b1-9633-9c91e5ffb00a

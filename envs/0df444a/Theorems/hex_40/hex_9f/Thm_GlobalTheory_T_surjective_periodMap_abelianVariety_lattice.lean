@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9f.Thm_GlobalTheory_T_surjective_periodMap_abelianVariety_lattice
 -- name    : GlobalTheory.T.surjective_periodMap_abelianVariety_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:13.260596+00:00
 -- url     : https://prove2.me/theorems/409f39d9-d49e-58ed-b0f7-656b7c46c7c4

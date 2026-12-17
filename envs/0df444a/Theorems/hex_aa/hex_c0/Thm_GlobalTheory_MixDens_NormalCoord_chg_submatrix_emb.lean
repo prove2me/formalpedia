@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c0.Thm_GlobalTheory_MixDens_NormalCoord_chg_submatrix_emb
 -- name    : GlobalTheory.MixDens.NormalCoord.chg_submatrix_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:45.34796+00:00
 -- url     : https://prove2.me/theorems/aac00fd6-bc68-57c5-b3d4-aa2c8ced312d

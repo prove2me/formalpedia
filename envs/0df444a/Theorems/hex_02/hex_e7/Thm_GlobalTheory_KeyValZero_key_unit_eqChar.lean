@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e7.Thm_GlobalTheory_KeyValZero_key_unit_eqChar
 -- name    : GlobalTheory.KeyValZero.key_unit_eqChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:39.492015+00:00
 -- url     : https://prove2.me/theorems/02e7954d-3688-5000-8466-85085c562811

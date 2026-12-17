@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_9b.Thm_GlobalTheory_RealMult_ChartIndep_exists_chart_detGen
 -- name    : GlobalTheory.RealMult.ChartIndep.exists_chart_detGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:57.551321+00:00
 -- url     : https://prove2.me/theorems/a59baee8-c3a4-5a97-a070-2461c97f8bc8

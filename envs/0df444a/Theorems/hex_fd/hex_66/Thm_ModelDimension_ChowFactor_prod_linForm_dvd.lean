@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_66.Thm_ModelDimension_ChowFactor_prod_linForm_dvd
 -- name    : ModelDimension.ChowFactor.prod_linForm_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:59.829708+00:00
 -- url     : https://prove2.me/theorems/fd663ff8-41ba-5939-b950-360fe8bdcf37

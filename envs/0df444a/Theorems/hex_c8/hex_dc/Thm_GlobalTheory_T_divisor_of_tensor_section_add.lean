@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_dc.Thm_GlobalTheory_T_divisor_of_tensor_section_add
 -- name    : GlobalTheory.T.divisor_of_tensor_section_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:01.518873+00:00
 -- url     : https://prove2.me/theorems/c8dce3c3-def6-5149-987e-5e6621fffa48

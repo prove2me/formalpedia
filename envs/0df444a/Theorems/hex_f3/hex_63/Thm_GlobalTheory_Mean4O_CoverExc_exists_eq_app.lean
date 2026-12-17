@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_63.Thm_GlobalTheory_Mean4O_CoverExc_exists_eq_app
 -- name    : GlobalTheory.Mean4O.CoverExc.exists_eq_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:48.272554+00:00
 -- url     : https://prove2.me/theorems/f3632931-ba7b-561c-ae8d-d999556bef40

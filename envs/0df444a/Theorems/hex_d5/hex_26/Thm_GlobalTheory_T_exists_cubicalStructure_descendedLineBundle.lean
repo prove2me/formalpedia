@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_26.Thm_GlobalTheory_T_exists_cubicalStructure_descendedLineBundle
 -- name    : GlobalTheory.T.exists_cubicalStructure_descendedLineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:32.994809+00:00
 -- url     : https://prove2.me/theorems/d5264afd-3ea3-5b5c-81b8-3394849878b0

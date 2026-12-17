@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_7b.Thm_P2M_GlobalTheory_T_fromModel_of_locMax__66a44336e96f
 -- name    : P2M_GlobalTheory_T_fromModel_of_locMax__66a44336e96f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:50.39646+00:00
 -- url     : https://prove2.me/theorems/ad7b3891-b8e8-52e4-9c01-08ea95054676

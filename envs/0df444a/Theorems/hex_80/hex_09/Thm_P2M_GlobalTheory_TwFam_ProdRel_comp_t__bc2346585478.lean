@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_09.Thm_P2M_GlobalTheory_TwFam_ProdRel_comp_t__bc2346585478
 -- name    : P2M_GlobalTheory_TwFam_ProdRel_comp_t__bc2346585478
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:32.713929+00:00
 -- url     : https://prove2.me/theorems/80092633-6c4d-5aff-95fd-9a1937dac774

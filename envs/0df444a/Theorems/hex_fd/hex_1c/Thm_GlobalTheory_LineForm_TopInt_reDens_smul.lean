@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_1c.Thm_GlobalTheory_LineForm_TopInt_reDens_smul
 -- name    : GlobalTheory.LineForm.TopInt.reDens_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:50.80362+00:00
 -- url     : https://prove2.me/theorems/fd1c9d15-f542-591e-8867-6f253bcd0d8b

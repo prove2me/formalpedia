@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d9.Thm_P2M_GlobalTheory_SqGlue_pow_ne_zero__cc84606d2a1d
 -- name    : P2M_GlobalTheory_SqGlue_pow_ne_zero__cc84606d2a1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:38.476399+00:00
 -- url     : https://prove2.me/theorems/d7d93bed-09b3-58a2-a7d2-195f2dfeba1f

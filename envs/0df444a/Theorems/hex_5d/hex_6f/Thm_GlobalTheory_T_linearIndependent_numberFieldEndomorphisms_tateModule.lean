@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6f.Thm_GlobalTheory_T_linearIndependent_numberFieldEndomorphisms_tateModule
 -- name    : GlobalTheory.T.linearIndependent_numberFieldEndomorphisms_tateModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:16.440829+00:00
 -- url     : https://prove2.me/theorems/5d6f95f8-d523-5b11-94ee-feb2aa90f813

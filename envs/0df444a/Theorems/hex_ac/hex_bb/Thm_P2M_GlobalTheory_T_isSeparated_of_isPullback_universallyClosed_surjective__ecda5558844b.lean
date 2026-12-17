@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_bb.Thm_P2M_GlobalTheory_T_isSeparated_of_isPullback_universallyClosed_surjective__ecda5558844b
 -- name    : P2M_GlobalTheory_T_isSeparated_of_isPullback_universallyClosed_surjective__ecda5558844b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:14.973544+00:00
 -- url     : https://prove2.me/theorems/acbb7b9f-c068-5d73-a6b9-0727c9aa8407

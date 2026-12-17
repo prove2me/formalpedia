@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_06.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Mult_norm_le_of_small
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Mult.norm_le_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:16:39.050479+00:00
 -- url     : https://prove2.me/theorems/a20680e7-479d-598a-a89b-5d961a269717

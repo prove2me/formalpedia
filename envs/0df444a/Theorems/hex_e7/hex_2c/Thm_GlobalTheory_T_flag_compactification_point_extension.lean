@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2c.Thm_GlobalTheory_T_flag_compactification_point_extension
 -- name    : GlobalTheory.T.flag_compactification_point_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:06:40.362191+00:00
 -- url     : https://prove2.me/theorems/e72c6673-01b9-5e78-9f79-0e5d216a9425

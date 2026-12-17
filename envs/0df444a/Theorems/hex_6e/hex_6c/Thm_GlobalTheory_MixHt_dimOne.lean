@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6c.Thm_GlobalTheory_MixHt_dimOne
 -- name    : GlobalTheory.MixHt.dimOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:01.544048+00:00
 -- url     : https://prove2.me/theorems/6e6c85c9-56eb-592e-95f5-bb9696d494c2

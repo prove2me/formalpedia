@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_99.Thm_GlobalTheory_LocFub_TopDens_dens_gen
 -- name    : GlobalTheory.LocFub.TopDens.dens_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:10.808498+00:00
 -- url     : https://prove2.me/theorems/42990ea4-1e41-591e-9a3b-c8ab9bee33bf

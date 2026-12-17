@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_dc.Thm_GlobalTheory_VdmCoef_polar
 -- name    : GlobalTheory.VdmCoef.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:15.471338+00:00
 -- url     : https://prove2.me/theorems/72dccdee-ae45-5363-bd2e-af045de2f415

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6d.Thm_GlobalTheory_RowRealInt_unfoldAt_of
 -- name    : GlobalTheory.RowRealInt.unfoldAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:09:01.578679+00:00
 -- url     : https://prove2.me/theorems/3c6ddd32-3a19-52ab-8575-3857a5c5d592

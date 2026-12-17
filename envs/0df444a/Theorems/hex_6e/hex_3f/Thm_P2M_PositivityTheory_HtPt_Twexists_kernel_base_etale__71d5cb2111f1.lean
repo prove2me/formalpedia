@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3f.Thm_P2M_PositivityTheory_HtPt_Twexists_kernel_base_etale__71d5cb2111f1
 -- name    : P2M_PositivityTheory_HtPt_Twexists_kernel_base_etale__71d5cb2111f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:46.589956+00:00
 -- url     : https://prove2.me/theorems/6e3f351a-8e52-5aef-ba48-5d7bc74723c4

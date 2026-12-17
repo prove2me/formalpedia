@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_GlobalTheory_T_jet_zeta_of_de_rham
 -- name    : GlobalTheory.T.jet_zeta_of_de_rham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:15.891923+00:00
 -- url     : https://prove2.me/theorems/d8bdf97d-ea6e-5db2-ad23-be4725d43608

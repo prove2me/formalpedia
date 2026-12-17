@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e0.Thm_GlobalTheory_CompanionTheory_MixZ_zeroLocus_measurable_null
 -- name    : GlobalTheory.CompanionTheory.MixZ.zeroLocus_measurable_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:06:25.018212+00:00
 -- url     : https://prove2.me/theorems/d9e0caa0-eaf1-50f1-99a0-b9e1442ff817

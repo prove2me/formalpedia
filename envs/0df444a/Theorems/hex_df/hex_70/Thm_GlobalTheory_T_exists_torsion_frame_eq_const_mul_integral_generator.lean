@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_70.Thm_GlobalTheory_T_exists_torsion_frame_eq_const_mul_integral_generator
 -- name    : GlobalTheory.T.exists_torsion_frame_eq_const_mul_integral_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:49:36.758821+00:00
 -- url     : https://prove2.me/theorems/df70cdf8-05d9-58cf-9380-588305c28700

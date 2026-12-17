@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_bf.Thm_GlobalTheory_T_finiteDatum_dependsOnlyAtBadPlaces_matrixStep
 -- name    : GlobalTheory.T.finiteDatum_dependsOnlyAtBadPlaces_matrixStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:18.142963+00:00
 -- url     : https://prove2.me/theorems/22bf99fa-90ec-52d3-8b05-c087ef6e4f3e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1f.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_length_quot_of_isLocalization
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.length_quot_of_isLocalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:47.459643+00:00
 -- url     : https://prove2.me/theorems/d31f8fa5-68fb-50ec-a24d-a34ab87ec23b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_58.Thm_GlobalTheory_HTQuot_obj_descends_galoisCover
 -- name    : GlobalTheory.HTQuot.obj_descends_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:12.44248+00:00
 -- url     : https://prove2.me/theorems/b658cc60-b267-5e00-b727-7deeabd35b7d

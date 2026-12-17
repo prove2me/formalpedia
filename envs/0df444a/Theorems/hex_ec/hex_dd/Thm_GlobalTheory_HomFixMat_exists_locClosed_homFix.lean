@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_dd.Thm_GlobalTheory_HomFixMat_exists_locClosed_homFix
 -- name    : GlobalTheory.HomFixMat.exists_locClosed_homFix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:47.793984+00:00
 -- url     : https://prove2.me/theorems/ecdd6639-2295-5d16-bdbf-d6395c22570f

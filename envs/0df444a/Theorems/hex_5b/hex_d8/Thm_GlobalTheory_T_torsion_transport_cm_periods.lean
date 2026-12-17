@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d8.Thm_GlobalTheory_T_torsion_transport_cm_periods
 -- name    : GlobalTheory.T.torsion_transport_cm_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:05.64935+00:00
 -- url     : https://prove2.me/theorems/5bd849c2-39cf-5a92-90a8-69bf0255d3c9

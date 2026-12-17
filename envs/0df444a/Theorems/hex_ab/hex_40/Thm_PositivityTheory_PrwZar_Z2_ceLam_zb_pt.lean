@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_40.Thm_PositivityTheory_PrwZar_Z2_ceLam_zb_pt
 -- name    : PositivityTheory.PrwZar.Z2.ceLam_zb_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:07:10.091999+00:00
 -- url     : https://prove2.me/theorems/ab4017b8-ec73-5b35-bcc6-90f503c3b8bb

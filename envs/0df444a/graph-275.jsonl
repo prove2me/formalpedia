@@ -2905,19 +2905,19 @@
 {"parent": "GlobalTheory.DefectHom.c_neg", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SiegelToroidalPolCharts_b3217ed998ffde8d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefectHom.c_neg", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_VRatioGtStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefectHom.c_neg", "child": "GlobalTheory.PsiEvenPull.c_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EpsilonPartDeformationFormClassEqCoboundaryOfLifStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineClassMemHodgeFiltrationOfCechRepZeroStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCechRepresentativeChernClassTangentValueStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLieCombIffIsCombAt", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLiftsOfCechKodairaSpencerDeformationStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamPairingPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KodairaSpencerUniqueValueAbelianSchemeField", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualMapCompDualMap", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstOrderDeformationFormLiftValuesSubStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernEqSumCupInvariantFormsStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeformationClassPullbackEqConstantAddEpsStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EpsilonPartDeformationFormClassEqCoboundaryOfLifStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystallineClassMemHodgeFiltrationOfCechRepZeroStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCechRepresentativeChernClassTangentValueStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLieCombIffIsCombAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLiftsOfCechKodairaSpencerDeformationStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeRhamPairingPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_KodairaSpencerUniqueValueAbelianSchemeField", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualMapCompDualMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstOrderDeformationFormLiftValuesSubStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernEqSumCupInvariantFormsStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CechKS.exists_const_isKSValue", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeformationClassPullbackEqConstantAddEpsStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.MovedLaw.fst_eq_one", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_NotIsCompactUnivFv", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.MovedLaw.fst_eq_one", "child": "PI.QnHermHaar.starE", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.MovedLaw.fst_eq_one", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevChiEqOne", "via": ["solution", "statement"]}

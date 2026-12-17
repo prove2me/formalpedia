@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_d0.Thm_PositivityTheory_HtPt_Stight_D1_factor_of_kernel
 -- name    : PositivityTheory.HtPt.Stight.D1.factor_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:55.148309+00:00
 -- url     : https://prove2.me/theorems/d1d00249-488d-5512-9c79-dffc70ec89b3

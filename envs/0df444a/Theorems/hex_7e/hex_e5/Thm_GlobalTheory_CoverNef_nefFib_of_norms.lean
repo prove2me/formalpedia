@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_e5.Thm_GlobalTheory_CoverNef_nefFib_of_norms
 -- name    : GlobalTheory.CoverNef.nefFib_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:22.936328+00:00
 -- url     : https://prove2.me/theorems/7ee55621-cfe2-5392-82e7-bd3dc71ee4dd

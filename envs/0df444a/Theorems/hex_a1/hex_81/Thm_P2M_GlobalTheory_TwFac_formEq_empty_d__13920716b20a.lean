@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_81.Thm_P2M_GlobalTheory_TwFac_formEq_empty_d__13920716b20a
 -- name    : P2M_GlobalTheory_TwFac_formEq_empty_d__13920716b20a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:43.631327+00:00
 -- url     : https://prove2.me/theorems/a181b412-b3a5-5da7-9134-717b6650e2f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_99.Thm_GlobalTheory_SquareAgree_kernel_maximal_thetaSubspace
 -- name    : GlobalTheory.SquareAgree.kernel_maximal_thetaSubspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:30.648194+00:00
 -- url     : https://prove2.me/theorems/0d99d2ce-f4c2-5d62-8570-d8d7c2ecdad8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4f.Thm_GlobalTheory_isRegularRing_adicCompletion_tensor_of_mvPolynomial
 -- name    : GlobalTheory.isRegularRing_adicCompletion_tensor_of_mvPolynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:10.085337+00:00
 -- url     : https://prove2.me/theorems/d04f6538-9199-5b23-af32-d85c53146866

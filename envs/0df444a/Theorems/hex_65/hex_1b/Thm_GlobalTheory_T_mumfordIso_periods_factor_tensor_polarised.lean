@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1b.Thm_GlobalTheory_T_mumfordIso_periods_factor_tensor_polarised
 -- name    : GlobalTheory.T.mumfordIso_periods_factor_tensor_polarised
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:31.198333+00:00
 -- url     : https://prove2.me/theorems/651ba8cf-1cef-580d-b54a-a4e4f3192fa6

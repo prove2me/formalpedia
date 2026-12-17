@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_70.Thm_GlobalTheory_LogPole_exists_kodaira_spencer_comparison_log_pole
 -- name    : GlobalTheory.LogPole.exists_kodaira_spencer_comparison_log_pole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:55.545367+00:00
 -- url     : https://prove2.me/theorems/0c70dc08-c659-5449-883e-9c3f14eb70c9

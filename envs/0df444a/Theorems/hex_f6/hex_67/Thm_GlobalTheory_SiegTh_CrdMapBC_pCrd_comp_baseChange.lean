@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_67.Thm_GlobalTheory_SiegTh_CrdMapBC_pCrd_comp_baseChange
 -- name    : GlobalTheory.SiegTh.CrdMapBC.pCrd_comp_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:19.16558+00:00
 -- url     : https://prove2.me/theorems/f66782e3-5c78-5618-bca0-0c6267914708

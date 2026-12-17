@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_f8.Thm_GlobalTheory_TwV_sizeLaw_of_tie
 -- name    : GlobalTheory.TwV.sizeLaw_of_tie
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:42:35.166777+00:00
 -- url     : https://prove2.me/theorems/45f81e8c-5b5a-5889-a09c-f4025caf6cb3

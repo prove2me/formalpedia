@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_58.Thm_GlobalTheory_T_weighted_integral_of_continuous
 -- name    : GlobalTheory.T.weighted_integral_of_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:28.583317+00:00
 -- url     : https://prove2.me/theorems/a558817a-1453-576e-bb87-a56ec9849acd

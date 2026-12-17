@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_16.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_sum_rev_map
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.sum_rev_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:49.452476+00:00
 -- url     : https://prove2.me/theorems/4f168887-5734-5a3b-bec8-3766fab8ef9c

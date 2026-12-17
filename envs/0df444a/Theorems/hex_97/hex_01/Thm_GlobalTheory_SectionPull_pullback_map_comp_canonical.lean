@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_01.Thm_GlobalTheory_SectionPull_pullback_map_comp_canonical
 -- name    : GlobalTheory.SectionPull.pullback_map_comp_canonical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:02.937191+00:00
 -- url     : https://prove2.me/theorems/97010cf7-9dd4-5f71-8e61-08a15fd59647

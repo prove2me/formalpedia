@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_00.Thm_Nishibuchi2026_fibIndex_dvd
 -- name    : Nishibuchi2026.fibIndex_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:27:38.104751+00:00
 -- url     : https://prove2.me/theorems/db004745-5011-5ee8-88fe-e4ae0ce03b62

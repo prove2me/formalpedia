@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_82.Thm_GlobalTheory_Tx_contDiffOn_chart_globalWhittakerCoefficient
 -- name    : GlobalTheory.Tx.contDiffOn_chart_globalWhittakerCoefficient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:52:16.46167+00:00
 -- url     : https://prove2.me/theorems/2182e028-3b89-52fd-85e0-7d32599e8052

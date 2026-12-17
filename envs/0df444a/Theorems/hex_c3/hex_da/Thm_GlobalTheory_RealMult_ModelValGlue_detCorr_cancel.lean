@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_da.Thm_GlobalTheory_RealMult_ModelValGlue_detCorr_cancel
 -- name    : GlobalTheory.RealMult.ModelValGlue.detCorr_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:43.073147+00:00
 -- url     : https://prove2.me/theorems/c3da6e93-a4ad-5924-be10-8ca53794c0dc

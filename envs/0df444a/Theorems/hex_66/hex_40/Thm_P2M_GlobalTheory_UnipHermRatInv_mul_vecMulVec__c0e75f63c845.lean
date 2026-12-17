@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_40.Thm_P2M_GlobalTheory_UnipHermRatInv_mul_vecMulVec__c0e75f63c845
 -- name    : P2M_GlobalTheory_UnipHermRatInv_mul_vecMulVec__c0e75f63c845
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:25.548521+00:00
 -- url     : https://prove2.me/theorems/66402d5b-766e-5d58-81ea-8ee220845501

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_08.Thm_GlobalTheory_MixDens_setIntegral_base
 -- name    : GlobalTheory.MixDens.setIntegral_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:24:49.224307+00:00
 -- url     : https://prove2.me/theorems/2f08bc2d-e974-5ea8-8e05-371145fdaeb1

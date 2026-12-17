@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_7b.Thm_P2M_GlobalTheory_T_weight_parameter_size_bounds__5289c8eeda41
 -- name    : P2M_GlobalTheory_T_weight_parameter_size_bounds__5289c8eeda41
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:21.598801+00:00
 -- url     : https://prove2.me/theorems/617bc6e5-3e23-5bc1-880f-6931a5082b29

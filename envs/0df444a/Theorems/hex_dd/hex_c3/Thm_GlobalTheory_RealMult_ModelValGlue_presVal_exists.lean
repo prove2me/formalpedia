@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c3.Thm_GlobalTheory_RealMult_ModelValGlue_presVal_exists
 -- name    : GlobalTheory.RealMult.ModelValGlue.presVal_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:45.023576+00:00
 -- url     : https://prove2.me/theorems/ddc3f79e-aeeb-5b41-8eb8-38a8c4f41c93

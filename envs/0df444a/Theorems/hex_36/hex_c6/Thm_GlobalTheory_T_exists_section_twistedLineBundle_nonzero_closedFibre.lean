@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_c6.Thm_GlobalTheory_T_exists_section_twistedLineBundle_nonzero_closedFibre
 -- name    : GlobalTheory.T.exists_section_twistedLineBundle_nonzero_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:40.258368+00:00
 -- url     : https://prove2.me/theorems/36c60a74-12e1-5552-9d5f-341d6fb4479d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_86.Thm_GlobalTheory_PtExt_isLieImage_iff_lieCorr
 -- name    : GlobalTheory.PtExt.isLieImage_iff_lieCorr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:39.907932+00:00
 -- url     : https://prove2.me/theorems/b7864fcd-fa01-5b28-a407-2319040a2ba8

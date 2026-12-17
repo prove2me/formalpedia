@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_75.Thm_GlobalTheory_MixDens_dbar_coeff_chg
 -- name    : GlobalTheory.MixDens.dbar_coeff_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:23.766355+00:00
 -- url     : https://prove2.me/theorems/8d7562a7-6de1-56c1-91aa-bf07106f9b59

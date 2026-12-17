@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_GlobalTheory_HomFixGlob_exists_homFixRep_of_secBases
 -- name    : GlobalTheory.HomFixGlob.exists_homFixRep_of_secBases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:49:04.649464+00:00
 -- url     : https://prove2.me/theorems/40162949-bbb6-5cc2-92c2-7f53220c9621

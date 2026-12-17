@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ae.Thm_GlobalTheory_PlaceBd_sum_vDiff_le
 -- name    : GlobalTheory.PlaceBd.sum_vDiff_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:05:57.371578+00:00
 -- url     : https://prove2.me/theorems/f9ae6ad5-599b-5c44-9da2-8f8356fdeb80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e7.Thm_GlobalTheory_passage_down_of_twist_vanishing
 -- name    : GlobalTheory.passage_down_of_twist_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:47:12.99478+00:00
 -- url     : https://prove2.me/theorems/7fe726cd-530f-5ebb-8b4d-32abcdd1a70b

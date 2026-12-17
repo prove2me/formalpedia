@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_a3.Thm_GlobalTheory_LatChain_trivOn_pow
 -- name    : GlobalTheory.LatChain.trivOn_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:00.857917+00:00
 -- url     : https://prove2.me/theorems/daa3c184-2410-527c-ab42-48fcfe2c4f9a

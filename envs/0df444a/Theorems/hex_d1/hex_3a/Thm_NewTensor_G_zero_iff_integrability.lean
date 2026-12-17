@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_NewTensor_G_zero_iff_integrability
 -- name    : NewTensor.G_zero_iff_integrability
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:24:56.491492+00:00
 -- url     : https://prove2.me/theorems/d13a21a5-7ee8-517b-a972-8572ce29d84d

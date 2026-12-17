@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d8.Thm_GlobalTheory_FibLoc_dens_sym_mul_pull
 -- name    : GlobalTheory.FibLoc.dens_sym_mul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:50.241507+00:00
 -- url     : https://prove2.me/theorems/87d8de13-3510-57f7-aeb9-752742baf276

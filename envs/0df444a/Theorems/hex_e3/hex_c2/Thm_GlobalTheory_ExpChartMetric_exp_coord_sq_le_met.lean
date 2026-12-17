@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c2.Thm_GlobalTheory_ExpChartMetric_exp_coord_sq_le_met
 -- name    : GlobalTheory.ExpChartMetric.exp_coord_sq_le_met
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:42.537993+00:00
 -- url     : https://prove2.me/theorems/e3c29c3f-5f8e-5ab5-bb15-c6c62a028ef3

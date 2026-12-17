@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_34.Thm_PositivityTheory_Rg_Sw_Glob_AW_compAt_b_zero
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.compAt_b_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:37:29.101852+00:00
 -- url     : https://prove2.me/theorems/d5340458-3e05-5f4d-b02a-e1b08f480a6c

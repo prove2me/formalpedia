@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_8c.Thm_GlobalTheory_T_exists_flat_projective_model_over_ringOfIntegers
 -- name    : GlobalTheory.T.exists_flat_projective_model_over_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:57.506944+00:00
 -- url     : https://prove2.me/theorems/758cd086-a20e-5a24-8a1e-20f18d299ed3

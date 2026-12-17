@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_10.Thm_GlobalTheory_PullSmooth_contDiffOn_repr_pull_fderiv
 -- name    : GlobalTheory.PullSmooth.contDiffOn_repr_pull_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:47.243299+00:00
 -- url     : https://prove2.me/theorems/da10d044-087e-5b43-b50e-6b3d6d121d32

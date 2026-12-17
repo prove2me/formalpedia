@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_40.Thm_GlobalTheory_T_kapX_finite_action_mem_of_isStabW
 -- name    : GlobalTheory.T.kapX_finite_action_mem_of_isStabW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:19.445649+00:00
 -- url     : https://prove2.me/theorems/d040014a-662a-577f-b024-9f3d40af4b2f

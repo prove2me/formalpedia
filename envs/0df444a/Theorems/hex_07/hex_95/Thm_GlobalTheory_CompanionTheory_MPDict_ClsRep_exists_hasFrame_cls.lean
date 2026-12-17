@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_95.Thm_GlobalTheory_CompanionTheory_MPDict_ClsRep_exists_hasFrame_cls
 -- name    : GlobalTheory.CompanionTheory.MPDict.ClsRep.exists_hasFrame_cls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:58.741737+00:00
 -- url     : https://prove2.me/theorems/07952441-c0de-5c69-bf6a-25a1e2dd3568

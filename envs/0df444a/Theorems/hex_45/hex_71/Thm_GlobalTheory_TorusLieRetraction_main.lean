@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_71.Thm_GlobalTheory_TorusLieRetraction_main
 -- name    : GlobalTheory.TorusLieRetraction.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:06.522733+00:00
 -- url     : https://prove2.me/theorems/45713064-cf54-5e62-8683-3c42c3c7a23d

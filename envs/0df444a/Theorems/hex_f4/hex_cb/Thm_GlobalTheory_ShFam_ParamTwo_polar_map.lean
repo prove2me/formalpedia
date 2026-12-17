@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_cb.Thm_GlobalTheory_ShFam_ParamTwo_polar_map
 -- name    : GlobalTheory.ShFam.ParamTwo.polar_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:45.377177+00:00
 -- url     : https://prove2.me/theorems/f4cb5ed6-e8e4-574a-900e-07a946bf4c2e

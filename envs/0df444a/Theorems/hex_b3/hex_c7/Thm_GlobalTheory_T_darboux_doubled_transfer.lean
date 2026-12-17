@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c7.Thm_GlobalTheory_T_darboux_doubled_transfer
 -- name    : GlobalTheory.T.darboux_doubled_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:29.713939+00:00
 -- url     : https://prove2.me/theorems/b3c7ea5e-292d-5d26-bec8-9d1a403296cd

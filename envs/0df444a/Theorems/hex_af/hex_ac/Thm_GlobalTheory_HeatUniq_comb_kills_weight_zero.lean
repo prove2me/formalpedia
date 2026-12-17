@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_ac.Thm_GlobalTheory_HeatUniq_comb_kills_weight_zero
 -- name    : GlobalTheory.HeatUniq.comb_kills_weight_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:43.684175+00:00
 -- url     : https://prove2.me/theorems/afac4886-32e1-5538-a96e-5042e6cf7fb8

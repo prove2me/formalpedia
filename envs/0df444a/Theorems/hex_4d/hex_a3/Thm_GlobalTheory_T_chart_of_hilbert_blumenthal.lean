@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_a3.Thm_GlobalTheory_T_chart_of_hilbert_blumenthal
 -- name    : GlobalTheory.T.chart_of_hilbert_blumenthal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:17.348232+00:00
 -- url     : https://prove2.me/theorems/4da39009-1181-5eaf-8537-ee6e0d35f41b

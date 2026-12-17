@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_a2.Thm_GlobalTheory_FinPl_supportShift
 -- name    : GlobalTheory.FinPl.supportShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:04.34949+00:00
 -- url     : https://prove2.me/theorems/afa28c2b-d8b5-535d-9dee-792dc30972b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_8d.Thm_GlobalTheory_Poinc_GLiftRechart_main
 -- name    : GlobalTheory.Poinc.GLiftRechart.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:11.07998+00:00
 -- url     : https://prove2.me/theorems/2b8d4588-0fff-58e4-93ff-a3bbaf8fcbc7

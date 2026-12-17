@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_20.Thm_GlobalTheory_CompanionTheory_ArchI_exists_modif
 -- name    : GlobalTheory.CompanionTheory.ArchI.exists_modif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:27:54.811975+00:00
 -- url     : https://prove2.me/theorems/58207b93-08b6-57a0-9d1a-e98047fc0606

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_7d.Thm_GlobalTheory_CovTest_BCFlag_pc_coh
 -- name    : GlobalTheory.CovTest.BCFlag.pc_coh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:09.585729+00:00
 -- url     : https://prove2.me/theorems/ae7d013e-80ab-5385-9bb5-4db4db738bbb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ca.Thm_GlobalTheory_LatChain_eqvGen_pull
 -- name    : GlobalTheory.LatChain.eqvGen_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:45.842731+00:00
 -- url     : https://prove2.me/theorems/7ccac182-9098-5441-9532-974c351caf95

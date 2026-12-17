@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d7.Thm_GlobalTheory_PtExt_spOver_epsHom_ptV
 -- name    : GlobalTheory.PtExt.spOver_epsHom_ptV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:56.984696+00:00
 -- url     : https://prove2.me/theorems/38d7439b-c6e0-5d3f-9d63-d3edde83c4b4

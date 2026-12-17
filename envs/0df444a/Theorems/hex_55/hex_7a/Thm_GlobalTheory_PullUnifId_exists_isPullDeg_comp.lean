@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7a.Thm_GlobalTheory_PullUnifId_exists_isPullDeg_comp
 -- name    : GlobalTheory.PullUnifId.exists_isPullDeg_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:10.495155+00:00
 -- url     : https://prove2.me/theorems/557a1a99-3011-5738-b9db-7ca5e47a3e9e

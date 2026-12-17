@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_9f.Thm_GlobalTheory_FlagDeg_gdeg_comb_grLine
 -- name    : GlobalTheory.FlagDeg.gdeg_comb_grLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:51.128178+00:00
 -- url     : https://prove2.me/theorems/889f07db-9f53-5b4e-9d3b-673e759ce7db

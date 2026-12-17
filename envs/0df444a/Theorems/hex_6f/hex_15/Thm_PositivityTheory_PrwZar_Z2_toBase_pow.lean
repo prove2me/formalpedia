@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_15.Thm_PositivityTheory_PrwZar_Z2_toBase_pow
 -- name    : PositivityTheory.PrwZar.Z2.toBase_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:40.725631+00:00
 -- url     : https://prove2.me/theorems/6f15be52-79d5-562b-b245-7c18ce3d96ae

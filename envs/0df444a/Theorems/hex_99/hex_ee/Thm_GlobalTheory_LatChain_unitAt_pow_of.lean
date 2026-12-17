@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ee.Thm_GlobalTheory_LatChain_unitAt_pow_of
 -- name    : GlobalTheory.LatChain.unitAt_pow_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:56:26.327264+00:00
 -- url     : https://prove2.me/theorems/99ee7e73-e148-5120-957f-cd727f2529d1

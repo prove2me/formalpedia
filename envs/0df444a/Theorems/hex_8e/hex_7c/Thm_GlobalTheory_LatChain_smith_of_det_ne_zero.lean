@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_7c.Thm_GlobalTheory_LatChain_smith_of_det_ne_zero
 -- name    : GlobalTheory.LatChain.smith_of_det_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:01.684765+00:00
 -- url     : https://prove2.me/theorems/8e7c32a0-1e73-56ed-9555-23117fcb4fef

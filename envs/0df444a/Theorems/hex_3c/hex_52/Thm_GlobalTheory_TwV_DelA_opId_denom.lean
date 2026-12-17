@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_52.Thm_GlobalTheory_TwV_DelA_opId_denom
 -- name    : GlobalTheory.TwV.DelA.opId_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:38.312482+00:00
 -- url     : https://prove2.me/theorems/3c52b2e8-865c-51dd-a8fa-cc819674a5fe

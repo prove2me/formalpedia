@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_2c.Thm_GlobalTheory_T_bearsFlag_unitriangular_iff_mem_cell
 -- name    : GlobalTheory.T.bearsFlag_unitriangular_iff_mem_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:59.915041+00:00
 -- url     : https://prove2.me/theorems/182c7107-2d7a-5aa0-9b8c-1c14bcb2d39a

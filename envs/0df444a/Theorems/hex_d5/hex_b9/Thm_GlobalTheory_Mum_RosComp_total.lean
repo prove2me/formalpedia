@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b9.Thm_GlobalTheory_Mum_RosComp_total
 -- name    : GlobalTheory.Mum.RosComp.total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:15.82397+00:00
 -- url     : https://prove2.me/theorems/d5b9feda-9e76-5d1c-aff7-03a332e5ac3c

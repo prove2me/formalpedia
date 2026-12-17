@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_30.Thm_GlobalTheory_MixHt_hasDim_basic
 -- name    : GlobalTheory.MixHt.hasDim_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:30:18.95949+00:00
 -- url     : https://prove2.me/theorems/4d30fe7e-5e5a-5916-9559-0acca39bb343

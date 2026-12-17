@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b4.Thm_P2M_GlobalTheory_T_maximum_estimate_statement__ece5770c5752
 -- name    : P2M_GlobalTheory_T_maximum_estimate_statement__ece5770c5752
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:09.85347+00:00
 -- url     : https://prove2.me/theorems/0cb4c2f4-f9fd-5ab0-a31a-5d77eea812eb

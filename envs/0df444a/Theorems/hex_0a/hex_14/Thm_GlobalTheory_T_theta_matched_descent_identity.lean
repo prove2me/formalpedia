@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_14.Thm_GlobalTheory_T_theta_matched_descent_identity
 -- name    : GlobalTheory.T.theta_matched_descent_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:04.59771+00:00
 -- url     : https://prove2.me/theorems/0a14674d-bc4b-5887-887b-68dc8f1e40fd

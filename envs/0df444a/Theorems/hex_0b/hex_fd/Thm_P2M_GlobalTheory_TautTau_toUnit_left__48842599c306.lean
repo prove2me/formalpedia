@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_fd.Thm_P2M_GlobalTheory_TautTau_toUnit_left__48842599c306
 -- name    : P2M_GlobalTheory_TautTau_toUnit_left__48842599c306
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:29.843168+00:00
 -- url     : https://prove2.me/theorems/0bfde6ed-553c-5562-80fb-676c7f1d2844

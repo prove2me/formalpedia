@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_de.Thm_GlobalTheory_MixHt_archInt_tens
 -- name    : GlobalTheory.MixHt.archInt_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:20.261149+00:00
 -- url     : https://prove2.me/theorems/4cde6387-d8d3-5c7a-8d32-fdeb5c90c7d9

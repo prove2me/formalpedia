@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_ab.Thm_GlobalTheory_T_harrisTaylor_levelForgetting_finite_etale_surjective
 -- name    : GlobalTheory.T.harrisTaylor_levelForgetting_finite_etale_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:38:28.33449+00:00
 -- url     : https://prove2.me/theorems/a9ab72c2-6bb6-5e84-a17b-e92d46755d28

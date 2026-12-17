@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6d.Thm_P2M_LevelTowerAlt_Comparison__root_eq_301bbcf5015c
 -- name    : P2M_LevelTowerAlt_Comparison__root_eq_301bbcf5015c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:04.741437+00:00
 -- url     : https://prove2.me/theorems/ef6daefa-a479-52c8-b56e-cf0f2db7f930

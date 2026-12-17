@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9a.Thm_GlobalTheory_HermLB_isConj_genWt
 -- name    : GlobalTheory.HermLB.isConj_genWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:06.32472+00:00
 -- url     : https://prove2.me/theorems/6e9a992e-f40f-5b67-b475-aa20be927ac0

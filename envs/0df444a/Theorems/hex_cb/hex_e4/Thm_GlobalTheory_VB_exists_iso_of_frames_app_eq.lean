@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e4.Thm_GlobalTheory_VB_exists_iso_of_frames_app_eq
 -- name    : GlobalTheory.VB.exists_iso_of_frames_app_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:57:46.687294+00:00
 -- url     : https://prove2.me/theorems/cbe4c8ba-fd62-592b-82db-8db85acf8d27

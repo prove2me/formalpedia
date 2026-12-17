@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ea.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_SymB_extend_9b2a6235e01a
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_SymB_extend_9b2a6235e01a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:10:53.935538+00:00
 -- url     : https://prove2.me/theorems/07eaf917-0e2b-59de-8b9c-aabd9203d53f

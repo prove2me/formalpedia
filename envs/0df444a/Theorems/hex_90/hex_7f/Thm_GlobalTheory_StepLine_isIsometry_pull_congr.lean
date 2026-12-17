@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_7f.Thm_GlobalTheory_StepLine_isIsometry_pull_congr
 -- name    : GlobalTheory.StepLine.isIsometry_pull_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:16.601505+00:00
 -- url     : https://prove2.me/theorems/907f0b66-16d9-5534-bf75-f2640634e4ee

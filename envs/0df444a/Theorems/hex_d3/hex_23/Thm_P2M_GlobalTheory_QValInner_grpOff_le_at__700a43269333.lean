@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_23.Thm_P2M_GlobalTheory_QValInner_grpOff_le_at__700a43269333
 -- name    : P2M_GlobalTheory_QValInner_grpOff_le_at__700a43269333
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:34:49.274482+00:00
 -- url     : https://prove2.me/theorems/d3235905-9e60-5821-be5a-60d75eda5982

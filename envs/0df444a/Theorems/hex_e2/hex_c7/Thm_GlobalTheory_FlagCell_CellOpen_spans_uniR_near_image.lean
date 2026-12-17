@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c7.Thm_GlobalTheory_FlagCell_CellOpen_spans_uniR_near_image
 -- name    : GlobalTheory.FlagCell.CellOpen.spans_uniR_near_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:35.614535+00:00
 -- url     : https://prove2.me/theorems/e2c7d4b4-c117-5f7b-9e4d-7ce838ffcb80

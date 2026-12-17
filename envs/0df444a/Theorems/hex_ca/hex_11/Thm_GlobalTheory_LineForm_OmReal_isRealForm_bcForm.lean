@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_11.Thm_GlobalTheory_LineForm_OmReal_isRealForm_bcForm
 -- name    : GlobalTheory.LineForm.OmReal.isRealForm_bcForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:58.745356+00:00
 -- url     : https://prove2.me/theorems/ca11f3c1-2ddd-54b6-8567-1a5835034143

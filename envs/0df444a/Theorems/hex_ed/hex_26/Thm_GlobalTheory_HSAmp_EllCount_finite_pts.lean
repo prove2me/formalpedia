@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_26.Thm_GlobalTheory_HSAmp_EllCount_finite_pts
 -- name    : GlobalTheory.HSAmp.EllCount.finite_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:07.008145+00:00
 -- url     : https://prove2.me/theorems/ed26a5a2-bb58-5f5e-99d0-9b28c18d493d

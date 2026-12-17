@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b4.Thm_GlobalTheory_T_geometricDegree_projectionFormula_selfInter_pow
 -- name    : GlobalTheory.T.geometricDegree_projectionFormula_selfInter_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:06.13269+00:00
 -- url     : https://prove2.me/theorems/6db47d54-73d2-5545-8904-db86495fbbf0

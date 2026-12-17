@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_24.Thm_GlobalTheory_PtExt_cohom_fv_neg_tanCoc_of_orthogonal
 -- name    : GlobalTheory.PtExt.cohom_fv_neg_tanCoc_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:02.641159+00:00
 -- url     : https://prove2.me/theorems/9f247d79-6c94-5af7-93b2-374c7dd83dc0

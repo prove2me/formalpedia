@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_03.Thm_P2M_GlobalTheory_FlatPlace_Big__a5f5a1d7805f
 -- name    : P2M_GlobalTheory_FlatPlace_Big__a5f5a1d7805f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:18:07.739737+00:00
 -- url     : https://prove2.me/theorems/68037712-43b1-5755-9c0b-0f07124e09b7

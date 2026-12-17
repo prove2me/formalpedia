@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_b3.Thm_GlobalTheory_LatChain_BlowDom_exists_cover_over_blowup
 -- name    : GlobalTheory.LatChain.BlowDom.exists_cover_over_blowup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:15.352023+00:00
 -- url     : https://prove2.me/theorems/15b30036-795d-55af-9cf0-b657d3e5d516

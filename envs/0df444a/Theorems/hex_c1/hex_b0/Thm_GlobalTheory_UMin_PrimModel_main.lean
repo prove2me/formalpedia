@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b0.Thm_GlobalTheory_UMin_PrimModel_main
 -- name    : GlobalTheory.UMin.PrimModel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:51.006832+00:00
 -- url     : https://prove2.me/theorems/c1b0a810-882a-5200-84ee-e45938220b7a

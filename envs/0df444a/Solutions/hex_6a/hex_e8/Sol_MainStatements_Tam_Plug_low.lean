@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for MainStatements.Tam.Plug.low
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T15:56:29.05598+00:00
+-- url     : https://prove2.me/submissions/36fe7832-d06e-481b-9946-75ce956cac03
+
+import Definitions.hex_fc.hex_43.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ProductMapEquality_PiCdEqMap
+import Definitions.hex_40.hex_85.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_LevelStabilisers_MemStabOfLev
+import Definitions.hex_e9.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_UpperFactors_FactorUpper
+import Definitions.hex_13.hex_58.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_InverseMultiplication_IsKMInvMul
+import Definitions.hex_9c.hex_92.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ExponentialThreeBound_LeExpThree
+import Definitions.hex_b0.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_BoxExistence_ExistsBox
+import Definitions.hex_7d.hex_15.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_MeasureSumBounds_SumMuFLe
+import Definitions.hex_d2.hex_f9.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_FormalDegreeRankTwo_FinrankEqTwoFdeg
+import Definitions.hex_cb.hex_83.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_Tube0
+import Definitions.hex_a9.hex_3f.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_Imports
+import Theorems.hex_e6.hex_14.Thm_Formalism_LT_LTL_stab
+import Theorems.hex_68.hex_a6.Thm_Formalism_MainNotions_LemmaBAlt_B2_Dat_low
+import Theorems.hex_4d.hex_51.Thm_GlobalTheory_TwU_KapLawLt_stab
+import Theorems.hex_3c.hex_00.Thm_MainStatements_Tam_low
+import Theorems.hex_ca.hex_11.Thm_MainStatements_Tam_num
+import Theorems.hex_25.hex_51.Thm_MainStatements_Tam_stab
+import Theorems.hex_5a.hex_9e.Thm_MainStatements_Tam_vol
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MainStatements MainStatements.Tam MainStatements.Tam.Plug
+namespace MainStatements.Tam.Plug
+theorem _root_.solution : LowSt := MainStatements.Tam.low MainStatements.Tam.vol MainStatements.Tam.stab MainStatements.Tam.num
+end MainStatements.Tam.Plug

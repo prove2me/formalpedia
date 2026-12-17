@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_91.Thm_GlobalTheory_CxForm_DbarLocStokes_dbarAt_eq_zero_of_eventually
 -- name    : GlobalTheory.CxForm.DbarLocStokes.dbarAt_eq_zero_of_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:58.65292+00:00
 -- url     : https://prove2.me/theorems/76919adf-1f46-5446-ac98-2c8499bbb0ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4d.Thm_GlobalTheory_PowNowhereZero_mk_tp
 -- name    : GlobalTheory.PowNowhereZero.mk_tp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:05:03.09531+00:00
 -- url     : https://prove2.me/theorems/434da1a6-130a-53f5-97b1-d708667fe002

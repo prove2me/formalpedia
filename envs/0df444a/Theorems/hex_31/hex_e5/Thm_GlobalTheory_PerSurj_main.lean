@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e5.Thm_GlobalTheory_PerSurj_main
 -- name    : GlobalTheory.PerSurj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:17.610487+00:00
 -- url     : https://prove2.me/theorems/31e5ef27-a767-52cb-b784-7c0840f880fd

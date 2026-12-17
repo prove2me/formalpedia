@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_13.Thm_GlobalTheory_HodgeFrameGen_gen_isGen
 -- name    : GlobalTheory.HodgeFrameGen.gen_isGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:12.20216+00:00
 -- url     : https://prove2.me/theorems/971366f7-e8c8-5390-a3cb-ea3b37e8b97c

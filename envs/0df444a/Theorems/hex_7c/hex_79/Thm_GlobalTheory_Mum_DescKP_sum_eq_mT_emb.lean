@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_79.Thm_GlobalTheory_Mum_DescKP_sum_eq_mT_emb
 -- name    : GlobalTheory.Mum.DescKP.sum_eq_mT_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:18.671434+00:00
 -- url     : https://prove2.me/theorems/7c799bbd-f4ae-53ef-89ad-b86f298224b0

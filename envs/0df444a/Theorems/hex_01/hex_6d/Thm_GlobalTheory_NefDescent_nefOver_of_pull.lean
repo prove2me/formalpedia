@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6d.Thm_GlobalTheory_NefDescent_nefOver_of_pull
 -- name    : GlobalTheory.NefDescent.nefOver_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:50.178556+00:00
 -- url     : https://prove2.me/theorems/016d9916-20bc-5151-8e86-5613cb47a977

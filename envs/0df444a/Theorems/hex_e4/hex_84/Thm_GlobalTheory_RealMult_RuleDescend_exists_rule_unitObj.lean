@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_84.Thm_GlobalTheory_RealMult_RuleDescend_exists_rule_unitObj
 -- name    : GlobalTheory.RealMult.RuleDescend.exists_rule_unitObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:46.006308+00:00
 -- url     : https://prove2.me/theorems/e48433a2-7d76-53f7-942a-96d43d4b2be7

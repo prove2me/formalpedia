@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockAssembly_factor
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockAssembly.factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:24:45.214364+00:00
 -- url     : https://prove2.me/theorems/da7f2588-1fa2-5e2e-b99c-6a2118fd04fc

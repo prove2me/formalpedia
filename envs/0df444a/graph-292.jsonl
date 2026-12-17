@@ -1344,38 +1344,38 @@
 {"parent": "GlobalTheory.Mum.exists_preU_even", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_UniformisationCompleteDVR", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.exists_preU_even", "child": "Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsPreUOfFibres", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mum.exists_preU_even", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "GlobalTheory.GenericIso.GenericRel.comm", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsE8WeightedBundle", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory_AnalyticForms_RegularLocalRings_FinalTheorems", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory.L2DbarEstimates.E.comm", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_E8ActionProductEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsCub.comm", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsChartMember", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBPull", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_ExistsArBaseAway", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_GoodClass", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "GlobalTheory.GenericIso.GenericRel.comm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "GlobalTheory.ThetaFn.HasAnConst.act", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsE8WeightedBundle", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory_AnalyticForms_RegularLocalRings_FinalTheorems", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory.L2DbarEstimates.E.comm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_E8ActionProductEqOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Proofs_ModuliProofs_ClsLinCombSingle", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsCub.comm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsChartMember", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBPull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_ExistsArBaseAway", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "Development_AbelianVarietyTheory_Definitions_ModuliSpaces_GoodClass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneCoordAt.piW_cA", "child": "GlobalTheory.AdelicU.IsModerate.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneCoordAt.piW_cA", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.PlaneCoordAt.piW_cA", "child": "GlobalTheory.GaugeEx.HermMod.Scales.comp", "via": ["solution", "statement"]}
@@ -1490,18 +1490,18 @@
 {"parent": "Formalism.MainNotions.G.CmpJ.PFormsCl.blockRowSubstitution_preserves_complexSpan", "child": "Formalism_SharpRestriction_GrowthBounds_ChartRank_HypFormsCl", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.CmpJ.PFormsCl.blockRowSubstitution_preserves_complexSpan", "child": "Formalism_LocalToGlobal_GroupLattices_FockModels_SwRowGenMonomial", "via": ["solution", "statement"]}
 {"parent": "Formalism.MainNotions.G.CmpJ.PFormsCl.blockRowSubstitution_preserves_complexSpan", "child": "Formalism_GradedWeylDivisibility_DualWeylDominanceOf", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPullbackUniformisationCompIdPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyIsPullDegCompOfInjective", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.ZM.SegreCoord.bc", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationDeterminedByDegenerationDataNormalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.IsGradedMap.id", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedGroupGaloisMapMul", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GalMap", "via": ["statement"]}
-{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPullbackUniformisationCompIdPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyIsPullDegCompOfInjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.ThetaAffineGlue.IsMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.Serre.IsLinearPullback.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.ZM.SegreCoord.bc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisationDeterminedByDegenerationDataNormalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.IsGradedMap.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedGroupGaloisMapMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.SS.FrobLB.Fix.id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GalMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.PullUnifId.isPullUnif_comp_id", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ProdIndep.exists_pt", "child": "GlobalTheory.ZH.TestMap.exists_pt", "via": ["statement"]}
 {"parent": "GlobalTheory.ProdIndep.exists_pt", "child": "Formalism.MainNotions.FamCore.exists_pt", "via": ["statement"]}
 {"parent": "GlobalTheory.ProdIndep.exists_pt", "child": "GlobalTheory.TorusNil.exists_pt", "via": ["statement"]}

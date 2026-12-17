@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_76.Thm_GlobalTheory_RegCoverExt_SpecMap_fnMap_fromSpecStalk
 -- name    : GlobalTheory.RegCoverExt.SpecMap_fnMap_fromSpecStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:23.59349+00:00
 -- url     : https://prove2.me/theorems/cd766eb6-3ac7-5783-8081-bd9c5305ba90

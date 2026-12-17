@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7e.Thm_GlobalTheory_SelfInterImage_adjoin_ratios_eq_top
 -- name    : GlobalTheory.SelfInterImage.adjoin_ratios_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:59.064954+00:00
 -- url     : https://prove2.me/theorems/437e859c-2a83-5fa0-9acc-bec2783ce7d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ee.Thm_GlobalTheory_Poinc_GLift_labels_lift
 -- name    : GlobalTheory.Poinc.GLift.labels_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:21.757976+00:00
 -- url     : https://prove2.me/theorems/85ee3765-30d0-5176-849c-e90378d15aa1

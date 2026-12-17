@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_f1.Thm_GlobalTheory_SelfInterImage_isSelfInter_pull_fs
 -- name    : GlobalTheory.SelfInterImage.isSelfInter_pull_fs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:31.3336+00:00
 -- url     : https://prove2.me/theorems/73f122b0-e9e8-5a09-9a7e-6ca94ccdc574

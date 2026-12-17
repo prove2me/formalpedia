@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_4f.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_form_mem_iff
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.form_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:23.295511+00:00
 -- url     : https://prove2.me/theorems/f14f9918-bbfb-54c4-99bb-01d7c8cf88c3

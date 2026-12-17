@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_ad.Thm_GlobalTheory_FlagCell2_BearsCell_bears_iff
 -- name    : GlobalTheory.FlagCell2.BearsCell.bears_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:31.094359+00:00
 -- url     : https://prove2.me/theorems/94ad4c6a-fcad-5daf-bae7-801f987dc980

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8e.Thm_GlobalTheory_KSUniq_isKS_unique_model
 -- name    : GlobalTheory.KSUniq.isKS_unique_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:29:25.945995+00:00
 -- url     : https://prove2.me/theorems/068e4e34-5c76-5efc-a96b-10f39abd072a

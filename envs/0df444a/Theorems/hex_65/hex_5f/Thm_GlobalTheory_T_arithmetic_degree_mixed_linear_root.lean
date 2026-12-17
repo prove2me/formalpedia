@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5f.Thm_GlobalTheory_T_arithmetic_degree_mixed_linear_root
 -- name    : GlobalTheory.T.arithmetic_degree_mixed_linear_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:48.609714+00:00
 -- url     : https://prove2.me/theorems/655f7fe8-42b4-5513-9aa5-0030c3066672

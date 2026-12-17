@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fa.Thm_PositivityTheory_Rg_Sw_Glob_AW_agree_mul_right
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.agree_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:53.412584+00:00
 -- url     : https://prove2.me/theorems/68fafc4a-33a3-5e87-a0cd-ce835fbafdaa

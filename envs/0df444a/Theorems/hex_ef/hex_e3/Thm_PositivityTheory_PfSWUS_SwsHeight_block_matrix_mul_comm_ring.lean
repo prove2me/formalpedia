@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e3.Thm_PositivityTheory_PfSWUS_SwsHeight_block_matrix_mul_comm_ring
 -- name    : PositivityTheory.PfSWUS.SwsHeight.block_matrix_mul_comm_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:44.204491+00:00
 -- url     : https://prove2.me/theorems/efe3a742-c93a-5e29-8e08-bc024cd56914

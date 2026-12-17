@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_f6.Thm_GlobalTheory_FrameGlue_flagOfTriv_of_modPFrames
 -- name    : GlobalTheory.FrameGlue.flagOfTriv_of_modPFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:02:48.418504+00:00
 -- url     : https://prove2.me/theorems/a2f6ed7b-a311-57c0-8dba-8dee2355b3d9

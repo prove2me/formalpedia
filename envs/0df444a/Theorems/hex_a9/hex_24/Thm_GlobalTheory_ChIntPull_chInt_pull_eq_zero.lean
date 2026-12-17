@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_24.Thm_GlobalTheory_ChIntPull_chInt_pull_eq_zero
 -- name    : GlobalTheory.ChIntPull.chInt_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:19:56.170391+00:00
 -- url     : https://prove2.me/theorems/a924b13e-85b1-50d3-90db-0556f7683cd5

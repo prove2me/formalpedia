@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c9.Thm_GlobalTheory_T_polarisedAbelian_iso_descends_from_algebraicExtension
 -- name    : GlobalTheory.T.polarisedAbelian_iso_descends_from_algebraicExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:27.123592+00:00
 -- url     : https://prove2.me/theorems/71c946f0-fde9-545a-982e-fb588986a0a8

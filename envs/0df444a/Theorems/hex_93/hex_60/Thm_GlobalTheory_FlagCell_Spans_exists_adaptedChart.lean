@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_60.Thm_GlobalTheory_FlagCell_Spans_exists_adaptedChart
 -- name    : GlobalTheory.FlagCell.Spans.exists_adaptedChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:35.999361+00:00
 -- url     : https://prove2.me/theorems/9360b271-e9a6-5fcf-9530-35d0fd681d63

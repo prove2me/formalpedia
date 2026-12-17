@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ad.Thm_ChachaPolyCt_minv_callocOk_v4
 -- name    : ChachaPolyCt.minv_callocOk_v4
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:06.458753+00:00
 -- url     : https://prove2.me/theorems/08adeca4-b961-584d-8a92-04fdcb24d7ea

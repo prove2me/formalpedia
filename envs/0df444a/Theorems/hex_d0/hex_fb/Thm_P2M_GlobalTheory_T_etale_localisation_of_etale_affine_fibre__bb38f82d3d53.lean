@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_fb.Thm_P2M_GlobalTheory_T_etale_localisation_of_etale_affine_fibre__bb38f82d3d53
 -- name    : P2M_GlobalTheory_T_etale_localisation_of_etale_affine_fibre__bb38f82d3d53
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:07.061841+00:00
 -- url     : https://prove2.me/theorems/d0fb7d73-d1de-5e8b-bcf1-49f47a49acc9

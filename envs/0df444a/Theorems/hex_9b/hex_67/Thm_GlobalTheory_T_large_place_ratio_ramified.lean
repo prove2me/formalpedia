@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_67.Thm_GlobalTheory_T_large_place_ratio_ramified
 -- name    : GlobalTheory.T.large_place_ratio_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:33.544489+00:00
 -- url     : https://prove2.me/theorems/9b67270f-5e25-5aa8-8f3b-b530b6fa1084

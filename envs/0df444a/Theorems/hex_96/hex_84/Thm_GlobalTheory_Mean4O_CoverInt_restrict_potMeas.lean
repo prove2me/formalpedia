@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_84.Thm_GlobalTheory_Mean4O_CoverInt_restrict_potMeas
 -- name    : GlobalTheory.Mean4O.CoverInt.restrict_potMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:17.566778+00:00
 -- url     : https://prove2.me/theorems/9684d811-10e4-5137-bdfb-d51a9b16ed08

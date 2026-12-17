@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_25.Thm_GlobalTheory_T_abelian_scheme_arith_variety
 -- name    : GlobalTheory.T.abelian_scheme_arith_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:25:03.486036+00:00
 -- url     : https://prove2.me/theorems/b9258d7b-8238-5519-a8a8-abc4f25a826b

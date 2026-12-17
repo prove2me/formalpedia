@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_4b.Thm_GlobalTheory_T_siegelObject_tangentShift_constancy_direction_iso
 -- name    : GlobalTheory.T.siegelObject_tangentShift_constancy_direction_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:12.091134+00:00
 -- url     : https://prove2.me/theorems/5f4b13ae-1852-5342-9998-5e0eda09ee1b

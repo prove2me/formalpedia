@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_19.Thm_GlobalTheory_SpreadModel_exists_spread
 -- name    : GlobalTheory.SpreadModel.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:59.951548+00:00
 -- url     : https://prove2.me/theorems/d8196187-5f61-55e8-92a1-b7d254084dae

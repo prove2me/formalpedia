@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_03.Thm_P2M_GlobalTheory_VB_isFrame_cokernel___4b9fec5eb8f0
 -- name    : P2M_GlobalTheory_VB_isFrame_cokernel___4b9fec5eb8f0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:02:01.859489+00:00
 -- url     : https://prove2.me/theorems/3f03c7d8-3894-5bf0-bc3c-f53e3368fa76

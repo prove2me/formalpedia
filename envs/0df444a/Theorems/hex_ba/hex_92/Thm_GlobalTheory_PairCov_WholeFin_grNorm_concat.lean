@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_92.Thm_GlobalTheory_PairCov_WholeFin_grNorm_concat
 -- name    : GlobalTheory.PairCov.WholeFin.grNorm_concat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:56.569585+00:00
 -- url     : https://prove2.me/theorems/ba925ba8-e63b-5e1d-a742-e43be8c058d2

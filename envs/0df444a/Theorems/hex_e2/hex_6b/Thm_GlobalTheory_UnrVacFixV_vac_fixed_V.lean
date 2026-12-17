@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6b.Thm_GlobalTheory_UnrVacFixV_vac_fixed_V
 -- name    : GlobalTheory.UnrVacFixV.vac_fixed_V
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:00.019191+00:00
 -- url     : https://prove2.me/theorems/e26bdfbb-00b1-5ed4-84ad-7e440204d683

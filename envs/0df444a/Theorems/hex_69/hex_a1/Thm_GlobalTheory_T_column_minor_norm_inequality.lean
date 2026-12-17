@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a1.Thm_GlobalTheory_T_column_minor_norm_inequality
 -- name    : GlobalTheory.T.column_minor_norm_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:47.144716+00:00
 -- url     : https://prove2.me/theorems/69a194bd-9d0d-519c-90a2-42b358809d8b

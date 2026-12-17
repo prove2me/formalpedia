@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_e1.Thm_GlobalTheory_FormalAlg_alg_of_isImmersion_isProjOver
 -- name    : GlobalTheory.FormalAlg.alg_of_isImmersion_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:17.009135+00:00
 -- url     : https://prove2.me/theorems/d4e10337-b287-504b-ac65-4e813d1b85e2

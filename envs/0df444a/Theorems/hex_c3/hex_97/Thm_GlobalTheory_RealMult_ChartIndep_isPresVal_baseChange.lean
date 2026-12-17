@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_97.Thm_GlobalTheory_RealMult_ChartIndep_isPresVal_baseChange
 -- name    : GlobalTheory.RealMult.ChartIndep.isPresVal_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:12.476723+00:00
 -- url     : https://prove2.me/theorems/c397cad8-13ba-52cb-b159-80030e3d914b

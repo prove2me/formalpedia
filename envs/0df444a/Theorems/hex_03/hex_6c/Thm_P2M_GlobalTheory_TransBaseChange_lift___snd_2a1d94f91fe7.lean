@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6c.Thm_P2M_GlobalTheory_TransBaseChange_lift___snd_2a1d94f91fe7
 -- name    : P2M_GlobalTheory_TransBaseChange_lift___snd_2a1d94f91fe7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:41.569496+00:00
 -- url     : https://prove2.me/theorems/036c5271-1f13-58fc-8ffa-bfbb58704c21

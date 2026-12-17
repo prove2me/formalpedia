@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f9.Thm_GlobalTheory_PtExt_sndPull_cohom_zero_of_hodgeDeRham
 -- name    : GlobalTheory.PtExt.sndPull_cohom_zero_of_hodgeDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:24.682439+00:00
 -- url     : https://prove2.me/theorems/46f9757e-e990-5317-8ebe-38182c7c8ea2

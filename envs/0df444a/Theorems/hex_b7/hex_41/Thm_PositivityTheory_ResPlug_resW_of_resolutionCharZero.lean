@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_41.Thm_PositivityTheory_ResPlug_resW_of_resolutionCharZero
 -- name    : PositivityTheory.ResPlug.resW_of_resolutionCharZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:08.807595+00:00
 -- url     : https://prove2.me/theorems/b74152f6-45d5-5869-bd31-849b35cc4a4f

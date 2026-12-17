@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_70.Thm_GlobalTheory_CoverHodge_degOmega_ch2Omega_cover
 -- name    : GlobalTheory.CoverHodge.degOmega_ch2Omega_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:08.071934+00:00
 -- url     : https://prove2.me/theorems/b6704f4c-3c76-58b7-bc36-1c0f823e8323

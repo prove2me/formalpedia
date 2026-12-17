@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b6.Thm_GlobalTheory_PowE8_exists_cp_evenOn
 -- name    : GlobalTheory.PowE8.exists_cp_evenOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:03.670591+00:00
 -- url     : https://prove2.me/theorems/afb64ee8-9246-5876-be9a-d26ca15b990a

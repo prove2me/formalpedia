@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a4.Thm_GlobalTheory_Mix_dens_update_tens
 -- name    : GlobalTheory.Mix.dens_update_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:14.977248+00:00
 -- url     : https://prove2.me/theorems/e8a4080f-f28f-5d9c-a4d1-b1c526dc389e

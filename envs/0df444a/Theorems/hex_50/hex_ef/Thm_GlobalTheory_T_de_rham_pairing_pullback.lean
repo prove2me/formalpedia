@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_ef.Thm_GlobalTheory_T_de_rham_pairing_pullback
 -- name    : GlobalTheory.T.de_rham_pairing_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:33.414419+00:00
 -- url     : https://prove2.me/theorems/50ef22bc-e5ed-5c13-9aab-81af44840af8

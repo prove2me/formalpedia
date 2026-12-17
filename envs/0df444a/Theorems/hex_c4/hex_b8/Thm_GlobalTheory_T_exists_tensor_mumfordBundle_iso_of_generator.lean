@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_b8.Thm_GlobalTheory_T_exists_tensor_mumfordBundle_iso_of_generator
 -- name    : GlobalTheory.T.exists_tensor_mumfordBundle_iso_of_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:42.664486+00:00
 -- url     : https://prove2.me/theorems/c4b8521e-f999-5496-aa37-7e5bb48f804a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_42.Thm_GlobalTheory_TanDescent_epi_dualMapR
 -- name    : GlobalTheory.TanDescent.epi_dualMapR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:47.095497+00:00
 -- url     : https://prove2.me/theorems/0742a7e8-aca2-5278-a45a-01d780ce2fb2

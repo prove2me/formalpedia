@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_77.Thm_GlobalTheory_FlagBaseChangeStable_isFlagBundle_pullback
 -- name    : GlobalTheory.FlagBaseChangeStable.isFlagBundle_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:05.757509+00:00
 -- url     : https://prove2.me/theorems/d877881e-84fc-5adc-9369-477bcdd91ac9

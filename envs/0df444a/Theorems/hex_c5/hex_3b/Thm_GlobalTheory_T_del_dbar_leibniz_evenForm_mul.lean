@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_3b.Thm_GlobalTheory_T_del_dbar_leibniz_evenForm_mul
 -- name    : GlobalTheory.T.del_dbar_leibniz_evenForm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:56.739287+00:00
 -- url     : https://prove2.me/theorems/c53b7beb-e570-5e02-b0f3-8de77c5e8a5c

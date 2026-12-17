@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_VsReg_Chart_mem_chartLatNm_of_disc
 -- name    : GlobalTheory.CompanionTheory.Ar.VsReg.Chart.mem_chartLatNm_of_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:25:33.984477+00:00
 -- url     : https://prove2.me/theorems/2b3a00c9-a581-55c9-ba2f-9f3b896a4d5e

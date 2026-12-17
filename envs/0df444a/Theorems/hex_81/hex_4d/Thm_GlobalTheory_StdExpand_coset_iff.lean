@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_4d.Thm_GlobalTheory_StdExpand_coset_iff
 -- name    : GlobalTheory.StdExpand.coset_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:14.960373+00:00
 -- url     : https://prove2.me/theorems/814d4821-84e0-5048-9736-d01e48b29324

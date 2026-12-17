@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_87.Thm_GlobalTheory_TopFrameEt_isFrame_etale
 -- name    : GlobalTheory.TopFrameEt.isFrame_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:32:13.817629+00:00
 -- url     : https://prove2.me/theorems/f987ad82-cd08-53a6-8ddf-aba7f2283869

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_1c.Thm_GlobalTheory_T_weil_shape_of_frame_moves
 -- name    : GlobalTheory.T.weil_shape_of_frame_moves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:39.398132+00:00
 -- url     : https://prove2.me/theorems/4f1cf14b-375e-5e8d-895e-12e89a6601d7

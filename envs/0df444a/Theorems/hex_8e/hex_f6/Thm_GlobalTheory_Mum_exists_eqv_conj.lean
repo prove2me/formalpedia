@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_f6.Thm_GlobalTheory_Mum_exists_eqv_conj
 -- name    : GlobalTheory.Mum.exists_eqv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:17.280453+00:00
 -- url     : https://prove2.me/theorems/8ef60c11-f540-594e-9f27-992469766f29

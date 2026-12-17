@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_4d.Thm_GlobalTheory_MixDensPull_flagMat_pull
 -- name    : GlobalTheory.MixDensPull.flagMat_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:42:48.582158+00:00
 -- url     : https://prove2.me/theorems/7e4d9d64-c1ff-52e2-bfaf-2f15ebc9fde5

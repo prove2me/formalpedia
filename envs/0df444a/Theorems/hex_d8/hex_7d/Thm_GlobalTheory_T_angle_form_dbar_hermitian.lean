@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_7d.Thm_GlobalTheory_T_angle_form_dbar_hermitian
 -- name    : GlobalTheory.T.angle_form_dbar_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:41.559391+00:00
 -- url     : https://prove2.me/theorems/d87db228-e5b3-5aef-86fe-d347a05b61f0

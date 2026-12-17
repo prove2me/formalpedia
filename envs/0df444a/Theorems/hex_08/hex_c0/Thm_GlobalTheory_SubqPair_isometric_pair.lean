@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c0.Thm_GlobalTheory_SubqPair_isometric_pair
 -- name    : GlobalTheory.SubqPair.isometric_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:12.57088+00:00
 -- url     : https://prove2.me/theorems/08c09ef8-637d-52e6-810c-9fed6403f438

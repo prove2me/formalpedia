@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d6.Thm_GlobalTheory_SubqPair_pull_quot
 -- name    : GlobalTheory.SubqPair.pull_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:06.747027+00:00
 -- url     : https://prove2.me/theorems/43d6bfea-0e37-5c53-acc5-6c8de696754c

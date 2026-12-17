@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_94.Thm_GlobalTheory_SpreadModel_app_algX
 -- name    : GlobalTheory.SpreadModel.app_algX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:24:19.138933+00:00
 -- url     : https://prove2.me/theorems/1494b9ed-226f-5157-8597-f5075f19cce3

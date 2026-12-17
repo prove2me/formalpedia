@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for ChachaPolyCt.heapReach_reallocOk_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:53:12.787463+00:00
 -- url     : https://prove2.me/submissions/8e96986a-1ea6-4c25-8fd9-690bbf6c17f6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_bb.hex_23.Def_ChachaPolyCt_HeapReach_v2
 import Definitions.hex_c0.hex_5b.Def_ChachaPolyCt_MInv_v2

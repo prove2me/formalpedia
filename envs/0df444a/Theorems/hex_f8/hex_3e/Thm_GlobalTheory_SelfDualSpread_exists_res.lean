@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3e.Thm_GlobalTheory_SelfDualSpread_exists_res
 -- name    : GlobalTheory.SelfDualSpread.exists_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:14.805463+00:00
 -- url     : https://prove2.me/theorems/f83e8da5-48d9-569f-8a2d-168a46fce7fb

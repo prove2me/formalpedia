@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_52.Thm_P2M_GlobalTheory_T_flat_of_quasiFinite_of_flat_fibres__8d98d5bf1cd5
 -- name    : P2M_GlobalTheory_T_flat_of_quasiFinite_of_flat_fibres__8d98d5bf1cd5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:39.080398+00:00
 -- url     : https://prove2.me/theorems/5e52370e-6248-52b5-a93b-7f973306b1b9

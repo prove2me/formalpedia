@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_f4.Thm_GlobalTheory_exists_cartierDiv_mult_ediv
 -- name    : GlobalTheory.exists_cartierDiv_mult_ediv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:47:27.713377+00:00
 -- url     : https://prove2.me/theorems/6df4df31-2510-55ad-a61c-cd69a397441c

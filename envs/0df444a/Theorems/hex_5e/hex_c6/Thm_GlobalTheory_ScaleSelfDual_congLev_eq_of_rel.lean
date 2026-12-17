@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_c6.Thm_GlobalTheory_ScaleSelfDual_congLev_eq_of_rel
 -- name    : GlobalTheory.ScaleSelfDual.congLev_eq_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:22:29.494135+00:00
 -- url     : https://prove2.me/theorems/5ec6bc06-6fa3-5ddb-8ac5-e534843bfa5d

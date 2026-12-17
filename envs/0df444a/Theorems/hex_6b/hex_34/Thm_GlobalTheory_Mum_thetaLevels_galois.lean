@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_34.Thm_GlobalTheory_Mum_thetaLevels_galois
 -- name    : GlobalTheory.Mum.thetaLevels_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:42.652685+00:00
 -- url     : https://prove2.me/theorems/6b344e40-45de-5832-98fb-daa1062ff032

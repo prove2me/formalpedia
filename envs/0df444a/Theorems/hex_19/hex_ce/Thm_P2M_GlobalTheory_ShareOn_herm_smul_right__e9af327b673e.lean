@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ce.Thm_P2M_GlobalTheory_ShareOn_herm_smul_right__e9af327b673e
 -- name    : P2M_GlobalTheory_ShareOn_herm_smul_right__e9af327b673e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:36:40.589487+00:00
 -- url     : https://prove2.me/theorems/19ce39af-5628-5087-b248-377a118a37e1

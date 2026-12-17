@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_d9.Thm_GlobalTheory_FibLoc_c1F_eq_matForm_hessL
 -- name    : GlobalTheory.FibLoc.c1F_eq_matForm_hessL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:18.494234+00:00
 -- url     : https://prove2.me/theorems/54d98ec3-749b-56bd-98cf-526dfd46a96a

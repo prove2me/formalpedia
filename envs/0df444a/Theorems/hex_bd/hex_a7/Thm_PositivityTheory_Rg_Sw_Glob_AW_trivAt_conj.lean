@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_a7.Thm_PositivityTheory_Rg_Sw_Glob_AW_trivAt_conj
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.trivAt_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:49.94719+00:00
 -- url     : https://prove2.me/theorems/bda7d10c-7326-59cf-b41e-644007b94b74

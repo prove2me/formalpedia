@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7e.Thm_GlobalTheory_AscFin_OneCosetFJ_oneCoset_good
 -- name    : GlobalTheory.AscFin.OneCosetFJ.oneCoset_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:00.480486+00:00
 -- url     : https://prove2.me/theorems/8d7e9153-f420-52ae-86c5-5aef178a2c49

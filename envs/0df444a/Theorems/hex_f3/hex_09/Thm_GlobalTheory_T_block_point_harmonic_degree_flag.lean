@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_09.Thm_GlobalTheory_T_block_point_harmonic_degree_flag
 -- name    : GlobalTheory.T.block_point_harmonic_degree_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:47.609462+00:00
 -- url     : https://prove2.me/theorems/f3091693-07b7-52c1-8fcd-039a0d1fdeee

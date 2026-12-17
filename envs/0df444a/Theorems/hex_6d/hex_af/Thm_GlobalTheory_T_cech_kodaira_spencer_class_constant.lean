@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_af.Thm_GlobalTheory_T_cech_kodaira_spencer_class_constant
 -- name    : GlobalTheory.T.cech_kodaira_spencer_class_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:20.917027+00:00
 -- url     : https://prove2.me/theorems/6dafcf9e-e6bf-5f4a-8cda-83486eb1ebd7

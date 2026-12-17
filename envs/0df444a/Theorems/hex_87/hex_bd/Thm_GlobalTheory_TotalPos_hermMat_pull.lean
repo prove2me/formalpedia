@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_bd.Thm_GlobalTheory_TotalPos_hermMat_pull
 -- name    : GlobalTheory.TotalPos.hermMat_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:03.30999+00:00
 -- url     : https://prove2.me/theorems/87bd2f12-fcf2-5c06-9cb1-961bd8c15398

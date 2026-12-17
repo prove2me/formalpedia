@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_c2.Thm_GlobalTheory_Mum_CubeDesc_cubicalBundle_descends
 -- name    : GlobalTheory.Mum.CubeDesc.cubicalBundle_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:36:45.332002+00:00
 -- url     : https://prove2.me/theorems/3bc2163f-529f-56ea-a3e2-c110b07c2a63

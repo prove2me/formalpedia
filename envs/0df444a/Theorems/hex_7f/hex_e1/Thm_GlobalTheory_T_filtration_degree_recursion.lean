@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_GlobalTheory_T_filtration_degree_recursion
 -- name    : GlobalTheory.T.filtration_degree_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:35.894763+00:00
 -- url     : https://prove2.me/theorems/7fe1126a-357d-5063-8ea3-5590d226a728

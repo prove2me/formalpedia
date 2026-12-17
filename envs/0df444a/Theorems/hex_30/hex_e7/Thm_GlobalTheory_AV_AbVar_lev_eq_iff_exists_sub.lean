@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e7.Thm_GlobalTheory_AV_AbVar_lev_eq_iff_exists_sub
 -- name    : GlobalTheory.AV.AbVar.lev_eq_iff_exists_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:25.57153+00:00
 -- url     : https://prove2.me/theorems/30e79c3e-b3f4-5293-8ca6-8659b765188e

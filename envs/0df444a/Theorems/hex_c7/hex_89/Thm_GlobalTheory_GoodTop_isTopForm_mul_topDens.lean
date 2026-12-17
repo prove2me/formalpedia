@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_89.Thm_GlobalTheory_GoodTop_isTopForm_mul_topDens
 -- name    : GlobalTheory.GoodTop.isTopForm_mul_topDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:05:29.617627+00:00
 -- url     : https://prove2.me/theorems/c789a6af-f5e7-5dc4-891e-3c0982842aa7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_44.Thm_GlobalTheory_SymmPoincare_skew_of_symm
 -- name    : GlobalTheory.SymmPoincare.skew_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:05.373482+00:00
 -- url     : https://prove2.me/theorems/cb44301e-283f-56f1-8798-e972b5d040fa

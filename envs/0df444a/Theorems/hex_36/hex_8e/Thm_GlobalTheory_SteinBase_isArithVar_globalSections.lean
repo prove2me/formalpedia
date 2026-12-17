@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8e.Thm_GlobalTheory_SteinBase_isArithVar_globalSections
 -- name    : GlobalTheory.SteinBase.isArithVar_globalSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:52.381485+00:00
 -- url     : https://prove2.me/theorems/368e4ff8-3689-5063-830b-f11fb0077ad1

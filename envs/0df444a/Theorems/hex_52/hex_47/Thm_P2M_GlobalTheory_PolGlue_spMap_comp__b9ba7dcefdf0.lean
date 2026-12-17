@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_47.Thm_P2M_GlobalTheory_PolGlue_spMap_comp__b9ba7dcefdf0
 -- name    : P2M_GlobalTheory_PolGlue_spMap_comp__b9ba7dcefdf0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:08.757793+00:00
 -- url     : https://prove2.me/theorems/524794ab-9d65-5cc7-9348-b17fb1e02d46

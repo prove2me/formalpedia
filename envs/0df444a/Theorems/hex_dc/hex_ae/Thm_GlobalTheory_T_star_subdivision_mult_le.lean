@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_ae.Thm_GlobalTheory_T_star_subdivision_mult_le
 -- name    : GlobalTheory.T.star_subdivision_mult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:42:45.701676+00:00
 -- url     : https://prove2.me/theorems/dcaece09-8e8e-5ab0-b3bd-b6d73e2a9654

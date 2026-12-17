@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_66.Thm_P2M_GlobalTheory_ShareOn_herm_smul_left__131815d4eee3
 -- name    : P2M_GlobalTheory_ShareOn_herm_smul_left__131815d4eee3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:09.356834+00:00
 -- url     : https://prove2.me/theorems/ce660bbe-9f89-56e8-a7ed-ff8989a93091

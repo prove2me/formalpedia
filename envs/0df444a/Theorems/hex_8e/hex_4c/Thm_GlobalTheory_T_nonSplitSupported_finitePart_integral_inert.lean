@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4c.Thm_GlobalTheory_T_nonSplitSupported_finitePart_integral_inert
 -- name    : GlobalTheory.T.nonSplitSupported_finitePart_integral_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:01:31.850729+00:00
 -- url     : https://prove2.me/theorems/8e4cf828-8e6c-57ca-9c60-f71c735340cb

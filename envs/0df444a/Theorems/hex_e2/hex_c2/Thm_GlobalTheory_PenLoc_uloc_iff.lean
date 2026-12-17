@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c2.Thm_GlobalTheory_PenLoc_uloc_iff
 -- name    : GlobalTheory.PenLoc.uloc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:24.70466+00:00
 -- url     : https://prove2.me/theorems/e2c2b579-302d-56fb-93d5-75ff3c31e820

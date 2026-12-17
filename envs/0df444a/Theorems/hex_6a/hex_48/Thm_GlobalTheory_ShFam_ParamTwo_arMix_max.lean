@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_48.Thm_GlobalTheory_ShFam_ParamTwo_arMix_max
 -- name    : GlobalTheory.ShFam.ParamTwo.arMix_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:28.268265+00:00
 -- url     : https://prove2.me/theorems/6a48c4f0-7a60-5957-9675-4d6a363ed882

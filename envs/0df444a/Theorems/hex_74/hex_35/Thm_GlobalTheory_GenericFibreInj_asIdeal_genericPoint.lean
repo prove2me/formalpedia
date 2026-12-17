@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_35.Thm_GlobalTheory_GenericFibreInj_asIdeal_genericPoint
 -- name    : GlobalTheory.GenericFibreInj.asIdeal_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:51.254195+00:00
 -- url     : https://prove2.me/theorems/7435333e-0573-51ea-b993-1a8afccf3ab4

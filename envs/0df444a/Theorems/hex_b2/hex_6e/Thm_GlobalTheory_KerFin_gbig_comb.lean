@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6e.Thm_GlobalTheory_KerFin_gbig_comb
 -- name    : GlobalTheory.KerFin.gbig_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:00.018128+00:00
 -- url     : https://prove2.me/theorems/b26e78e9-4999-5476-bc0e-ff9a41433030

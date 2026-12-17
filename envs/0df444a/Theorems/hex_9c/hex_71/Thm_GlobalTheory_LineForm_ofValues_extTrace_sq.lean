@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_71.Thm_GlobalTheory_LineForm_ofValues_extTrace_sq
 -- name    : GlobalTheory.LineForm.ofValues_extTrace_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:09.898408+00:00
 -- url     : https://prove2.me/theorems/9c712da9-d7c1-5691-ab7e-510d19b0256b

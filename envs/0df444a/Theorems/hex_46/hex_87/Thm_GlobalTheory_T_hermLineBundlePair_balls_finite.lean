@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_87.Thm_GlobalTheory_T_hermLineBundlePair_balls_finite
 -- name    : GlobalTheory.T.hermLineBundlePair_balls_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:42.157893+00:00
 -- url     : https://prove2.me/theorems/46871cb8-e7fa-54cc-9c14-fcd41d71771f

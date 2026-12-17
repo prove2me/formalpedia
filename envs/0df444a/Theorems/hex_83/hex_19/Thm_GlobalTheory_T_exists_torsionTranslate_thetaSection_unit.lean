@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_19.Thm_GlobalTheory_T_exists_torsionTranslate_thetaSection_unit
 -- name    : GlobalTheory.T.exists_torsionTranslate_thetaSection_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:29:32.044668+00:00
 -- url     : https://prove2.me/theorems/83192ede-46c1-53b7-857a-9deac8c06455

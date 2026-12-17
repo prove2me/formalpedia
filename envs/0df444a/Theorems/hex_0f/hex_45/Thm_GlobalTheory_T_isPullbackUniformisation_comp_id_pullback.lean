@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_45.Thm_GlobalTheory_T_isPullbackUniformisation_comp_id_pullback
 -- name    : GlobalTheory.T.isPullbackUniformisation_comp_id_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:18:25.378485+00:00
 -- url     : https://prove2.me/theorems/0f45b398-4811-5ae0-a8e5-b29aea281475

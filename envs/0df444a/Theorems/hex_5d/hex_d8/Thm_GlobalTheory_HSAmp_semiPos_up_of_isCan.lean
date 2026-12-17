@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_d8.Thm_GlobalTheory_HSAmp_semiPos_up_of_isCan
 -- name    : GlobalTheory.HSAmp.semiPos_up_of_isCan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:23.226484+00:00
 -- url     : https://prove2.me/theorems/5dd8fe00-5533-5abe-9b74-537080968729

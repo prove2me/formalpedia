@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7d.Thm_GlobalTheory_T_adelC_of_parameter_choice_stdV
 -- name    : GlobalTheory.T.adelC_of_parameter_choice_stdV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:35.784064+00:00
 -- url     : https://prove2.me/theorems/d27da806-eaf1-5074-819d-0e827cbdd2bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_56.Thm_GlobalTheory_ChernMassPull_mass
 -- name    : GlobalTheory.ChernMassPull.mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:07.473815+00:00
 -- url     : https://prove2.me/theorems/0256a875-1df8-56ba-9116-c310d38e7c18

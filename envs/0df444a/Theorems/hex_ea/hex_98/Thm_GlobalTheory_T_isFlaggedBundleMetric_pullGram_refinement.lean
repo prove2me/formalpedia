@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_98.Thm_GlobalTheory_T_isFlaggedBundleMetric_pullGram_refinement
 -- name    : GlobalTheory.T.isFlaggedBundleMetric_pullGram_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:54.180217+00:00
 -- url     : https://prove2.me/theorems/ea987616-3654-59b5-8249-d7f0c246ec91

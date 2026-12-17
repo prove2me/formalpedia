@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_26.Thm_P2M_GlobalTheory_TwoTors_snd___360aac8bbef7
 -- name    : P2M_GlobalTheory_TwoTors_snd___360aac8bbef7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:46.812563+00:00
 -- url     : https://prove2.me/theorems/a62672ea-75db-55b9-be06-56f7dae11173

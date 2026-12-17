@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_1b.Thm_GlobalTheory_FibLoc_cosSq_eq
 -- name    : GlobalTheory.FibLoc.cosSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:48.388858+00:00
 -- url     : https://prove2.me/theorems/b71b4e44-be63-5844-8317-442818d576e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d5.Thm_GlobalTheory_T_adapted_frame_parahoric_transition
 -- name    : GlobalTheory.T.adapted_frame_parahoric_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:51.251709+00:00
 -- url     : https://prove2.me/theorems/2dd58f04-b24d-54bf-8aab-db88548d6ad1

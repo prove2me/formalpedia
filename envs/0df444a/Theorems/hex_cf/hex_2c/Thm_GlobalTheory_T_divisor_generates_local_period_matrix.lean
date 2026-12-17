@@ -1,0 +1,85 @@
+-- Prove2me | Theorems.hex_cf.hex_2c.Thm_GlobalTheory_T_divisor_generates_local_period_matrix
+-- name    : GlobalTheory.T.divisor_generates_local_period_matrix
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T13:59:00.083565+00:00
+-- url     : https://prove2.me/theorems/cf2ca362-f79f-5af8-9a0f-3907bc56c13e
+-- title:
+--   T: divisor generates local period matrix
+-- statement:
+--   The T construction uses the divisor generates local period matrix property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DivisorGeneratesLocalPeriodMatrixStatement.lean#L18-L32
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/DivisorGeneratesLocalPeriodMatrixStatement.lean#L18-L32
+
+import Mathlib
+import Definitions.hex_1a.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DivisorGeneratesLocalPeriodMatrix
+import Mathlib
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_b9.hex_f9.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_HodgeFrameGram
+import Definitions.hex_c9.hex_15.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsFramedChartExponentialToroidalModel
+import Definitions.hex_8c.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModelHodgeGram
+import Definitions.hex_72.hex_57.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DivisorGeneratesLocalPeriodMatrixStatement
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_b4.hex_77.Thm_GlobalTheory_AddLaw_Proportional_symm
+import Theorems.hex_9f.hex_05.Thm_GlobalTheory_DivisibleUnits_target
+import Theorems.hex_e0.hex_ba.Thm_GlobalTheory_Ex_OneGen_UnivBasis_ex
+import Theorems.hex_f9.hex_9d.Thm_GlobalTheory_FibreFlat_FlatOver_target
+import Theorems.hex_8d.hex_46.Thm_GlobalTheory_FormalLog_CZ_pt
+import Theorems.hex_af.hex_16.Thm_GlobalTheory_FrameCmp_Cmp_symm
+import Theorems.hex_2e.hex_5f.Thm_GlobalTheory_FrameCmp_TraitCmp_symm
+import Theorems.hex_f2.hex_81.Thm_GlobalTheory_GradedPieces_Diag_symm
+import Theorems.hex_fe.hex_fb.Thm_GlobalTheory_LocalQuad_HermClass_Congr_det
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_cd.hex_43.Thm_GlobalTheory_NatMulMemUnitaryExistence_target
+import Theorems.hex_13.hex_6f.Thm_GlobalTheory_RepUniq_Same_symm
+import Theorems.hex_8c.hex_d8.Thm_GlobalTheory_RigidGeneric_Agr_symm
+import Theorems.hex_ab.hex_8b.Thm_GlobalTheory_SS_ArcInf_Rel_symm
+import Theorems.hex_b4.hex_6b.Thm_GlobalTheory_SS_OrdMono_chart
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_04.hex_63.Thm_GlobalTheory_Specialise_HasCoords_chart
+import Theorems.hex_73.hex_34.Thm_GlobalTheory_TUniq_GeoGood_symm
+import Theorems.hex_ff.hex_60.Thm_GlobalTheory_TorusConst_Glue_symm
+import Theorems.hex_80.hex_8d.Thm_GlobalTheory_Weight_SemiPos_chart
+import Theorems.hex_79.hex_7c.Thm_GlobalTheory_Weight_StrictPos_chart
+import Theorems.hex_71.hex_de.Thm_GlobalTheory_ZH_PowSec_GV_chart
+import Theorems.hex_94.hex_eb.Thm_GlobalTheory_ZH_PowSec_Ratio_chart
+import Theorems.hex_bc.hex_2a.Thm_P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_02.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_Sh_PTAgree_symm
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.BasicNotions.TH Formalism.L2.Theta ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Mean4 GlobalTheory.Mean4O
+open scoped ENNReal Classical
+open CategoryTheory AlgebraicGeometry ReciprocityTheory.AnForm.M GlobalTheory.Toroidal GlobalTheory.Cartier GlobalTheory.ProjVar GlobalTheory.TrueGeo GlobalTheory.CxPts GlobalTheory.ShFam
+open Filter Topology
+open Matrix
+open scoped ComplexOrder
+open GlobalTheory.HodgeLocGeo
+set_option maxHeartbeats 1000000
+
+theorem GlobalTheory.T.divisor_generates_local_period_matrix : Hypotheses2 → HypothesesH → OnObj fun D O _ T _ h => ∀ (c : O.Y.Comp) (a : Fin ((T.M c).n + 1)) (j : Fin ((T.M c).A a).n),
+  ∀ y ∈ (((T.M c).A a).chart j).target, (((T.M c).A a).chart j).symm y ∉ (T.M c).Z a →
+  ∀ f : DV.Rt D.what₂.Tau O.N → (O.var c).Fn,
+    (∀ x, (GlobalTheory.ShFam.Pad.divOf (O.Φ.C c) (O.ex x)).GeneratesAt (under ((h.man c).pt a ((((T.M c).A a).chart j).symm y))) (f x)) →
+  ∃ (Zm : D.what₂.Tau → (Fin (Formalism.MainNotions.WeightThresholdDefs.dimY O.Y) → ℂ) → Matrix (Fin O.j) (Fin (O.N - O.j)) ℂ)
+    (GW : D.what₂.Tau → (Fin (Formalism.MainNotions.WeightThresholdDefs.dimY O.Y) → ℂ) → Matrix (Fin O.j) (Fin O.j) ℂ)
+    (GΩ : D.what₂.Tau → (Fin (Formalism.MainNotions.WeightThresholdDefs.dimY O.Y) → ℂ) → Matrix (Fin (O.N - O.j)) (Fin (O.N - O.j)) ℂ)
+    (cW cΩ : D.what₂.Tau → ℝ) (g : DV.Rt D.what₂.Tau O.N → (Fin (Formalism.MainNotions.WeightThresholdDefs.dimY O.Y) → ℂ) → ℂ),
+    (∀ τ, 0 < cW τ) ∧ (∀ τ, 0 < cΩ τ) ∧ (∀ x, g x y ≠ 0) ∧
+    ∀ᶠ v in 𝓝 y, (∀ τ a b, AnalyticAt ℂ (fun w => Zm τ w a b) v) ∧ (∀ τ a b, AnalyticAt ℂ (fun w => GW τ w a b) v) ∧
+      (∀ τ a b, AnalyticAt ℂ (fun w => GΩ τ w a b) v) ∧ (∀ x, AnalyticAt ℂ (g x) v) ∧
+      (∀ τ, (1 - (Zm τ v)ᴴ * Zm τ v).PosDef) ∧ (∀ τ, IsUnit (GW τ v).det) ∧ (∀ τ, IsUnit (GΩ τ v).det) ∧
+      ∀ x, GlobalTheory.Mean4O.lnN (O.met.hm c none ((h.man c).ε a) (O.ex x)) (f x) ((h.man c).pt a ((((T.M c).A a).chart j).symm v)) =
+        Real.log ‖g x v‖ + Real.log (rootNorm O.N O.j (cW x.1) (cΩ x.1) (GW x.1 v) (GΩ x.1 v) (Zm x.1 v) x.2) / 2 := by sorry

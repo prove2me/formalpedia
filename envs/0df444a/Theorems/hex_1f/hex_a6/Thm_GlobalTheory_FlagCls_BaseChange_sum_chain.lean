@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a6.Thm_GlobalTheory_FlagCls_BaseChange_sum_chain
 -- name    : GlobalTheory.FlagCls.BaseChange.sum_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:24.677424+00:00
 -- url     : https://prove2.me/theorems/1fa6dda6-e320-56a4-92dc-e49182ef2d5d

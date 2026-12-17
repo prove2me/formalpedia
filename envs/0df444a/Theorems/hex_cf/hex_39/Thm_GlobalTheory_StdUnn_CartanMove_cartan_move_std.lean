@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_39.Thm_GlobalTheory_StdUnn_CartanMove_cartan_move_std
 -- name    : GlobalTheory.StdUnn.CartanMove.cartan_move_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:31.180692+00:00
 -- url     : https://prove2.me/theorems/cf39e79a-c1e8-55cd-987b-bcc2e8702927

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0f.Thm_P2M_GlobalTheory_T_twist_character_of_artin__e9449174b0f2
 -- name    : P2M_GlobalTheory_T_twist_character_of_artin__e9449174b0f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:14.262051+00:00
 -- url     : https://prove2.me/theorems/e40fe555-ee30-57ea-9e03-2bf1eab10dd3

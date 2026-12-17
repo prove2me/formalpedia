@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5d.Thm_GlobalTheory_UPel_HT_forget_map_finite_etale_surjective
 -- name    : GlobalTheory.UPel.HT.forget_map_finite_etale_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:23.145302+00:00
 -- url     : https://prove2.me/theorems/fd5dd3d5-c21d-5803-b507-e8467b02c0c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_be.Thm_GlobalTheory_TensEven_sym_tens
 -- name    : GlobalTheory.TensEven.sym_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:24:16.718008+00:00
 -- url     : https://prove2.me/theorems/57bea9ff-1e9e-582c-aae2-94fd9928b23a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_97.Thm_GlobalTheory_MixIso_map_chartMeas_dens
 -- name    : GlobalTheory.MixIso.map_chartMeas_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:44.58601+00:00
 -- url     : https://prove2.me/theorems/a797ac62-e04a-58d1-991b-745a9733233a

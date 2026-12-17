@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_8e.Thm_GlobalTheory_HSAmp_abs_finsum_integral_weight_sub_le
 -- name    : GlobalTheory.HSAmp.abs_finsum_integral_weight_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:22.334802+00:00
 -- url     : https://prove2.me/theorems/7f8ec216-4ed8-5342-88a3-4e660b38984b

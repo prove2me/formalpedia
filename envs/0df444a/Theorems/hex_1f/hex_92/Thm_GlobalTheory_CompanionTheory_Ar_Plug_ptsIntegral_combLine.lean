@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_92.Thm_GlobalTheory_CompanionTheory_Ar_Plug_ptsIntegral_combLine
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.ptsIntegral_combLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:03.312059+00:00
 -- url     : https://prove2.me/theorems/1f924004-1cbd-5483-a43d-5da2610315c1

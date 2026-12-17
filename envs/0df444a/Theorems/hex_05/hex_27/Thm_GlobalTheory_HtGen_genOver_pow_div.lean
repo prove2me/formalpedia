@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_27.Thm_GlobalTheory_HtGen_genOver_pow_div
 -- name    : GlobalTheory.HtGen.genOver_pow_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:11.189141+00:00
 -- url     : https://prove2.me/theorems/05273c15-a379-5fc1-a886-7161581320aa

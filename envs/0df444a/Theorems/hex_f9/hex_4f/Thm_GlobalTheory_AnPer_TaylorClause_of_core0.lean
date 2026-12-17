@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4f.Thm_GlobalTheory_AnPer_TaylorClause_of_core0
 -- name    : GlobalTheory.AnPer.TaylorClause.of_core0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:57.752318+00:00
 -- url     : https://prove2.me/theorems/f94f43ab-9c96-51d9-b36a-6a3f440523d0

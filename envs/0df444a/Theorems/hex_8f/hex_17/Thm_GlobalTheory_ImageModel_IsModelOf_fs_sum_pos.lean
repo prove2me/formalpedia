@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_17.Thm_GlobalTheory_ImageModel_IsModelOf_fs_sum_pos
 -- name    : GlobalTheory.ImageModel.IsModelOf.fs_sum_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:33.786729+00:00
 -- url     : https://prove2.me/theorems/8f171653-8039-57a2-93db-e008dba72627

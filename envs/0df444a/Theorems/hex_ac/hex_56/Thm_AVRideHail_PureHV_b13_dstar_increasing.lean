@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_56.Thm_AVRideHail_PureHV_b13_dstar_increasing
 -- name    : AVRideHail.PureHV.b13_dstar_increasing
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:21:41.178246+00:00
 -- url     : https://prove2.me/theorems/ac569689-7415-4494-80b7-3909f899b724

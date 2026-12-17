@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9d.Thm_GlobalTheory_HeatConn_Vert_vert_eq_zero
 -- name    : GlobalTheory.HeatConn.Vert.vert_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:10.866575+00:00
 -- url     : https://prove2.me/theorems/2e9dfd49-3d0d-5149-8557-8d4aabb8627f

@@ -1482,12 +1482,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetZetaOfDeRham", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PeriodComparison_70ce16d2ffafd38f", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetZetaOfDeRham", "child": "Development_AbelianVarietyTheory_Proofs_HeightProofs_IsValLineLogNormAtIffEmbedding", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_JetZetaOfDeRham", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_StepsNonvacuous", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodThetaLiftUnfoldingStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodThetaLiftUnfolding", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["statement"]}
-{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["statement"]}
+{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodThetaLiftUnfoldingStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodThetaLiftUnfolding", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.besselPeriod_thetaLift_unfolding", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPullFrame.le_left", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_DiscreteValuationRings_LBPull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPullFrame.le_left", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorusPullFrame.le_left", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
@@ -2904,43 +2904,43 @@
 {"parent": "GlobalTheory.Poinc.Sep.Labels.yy_hom", "child": "Development_AbelianVarietyTheory_Proofs_ThetaShiftProofs_ExistsPowEqOfBaseChange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Sep.Labels.yy_hom", "child": "ReciprocityTheory_AnalyticForms_RegularLocalRings_FinalTheorems", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Poinc.Sep.Labels.yy_hom", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_AllUniformizationLawsHold", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasThetaConstantsTwoLevelsMoveCartesianStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.TorsionLift.Tp.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.KS.InvHom.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.FormalPoint.IsPointOf.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasThetaConstantsTwoLevelsMoveCartesian", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.SS.FrobSub.Raises.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_MinSt2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SymTupOne", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Statements_TorsionEndomorphisms_EndDeterminedOnTorsion", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.TorsionLift.Im.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.UU.IsWt.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.ModFam.IsLev.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasThetaConstantsTwoLevelsMoveCartesianStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.TorsionLift.Tp.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.MulPull.HasGen.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.SecRingIso.IsQuot.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.KS.InvHom.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.FormalPoint.IsPointOf.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasThetaConstantsTwoLevelsMoveCartesian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.SS.FrobSub.Raises.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.AmpleSpan.EmbedsBy.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_MinSt2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SymTupOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.MulSplit.IsG.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "Development_AbelianVarietyTheory_Statements_TorsionEndomorphisms_EndDeterminedOnTorsion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.TorsionLift.Im.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.UU.IsWt.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.ModFam.IsLev.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "ReciprocityTheory.ChartRestriction.G.DVR.HasGen.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "GlobalTheory.TorusCoord.IsPointOf.pull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hasThetaConstantsTwoLevels_move_cartesian", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealMultIsogenyFiniteEtale", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_VeryAmpleByPw", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealMultIsogenyFiniteEtale", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_AbelianVarietyTorsionCardEqPowProof", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealMultIsogenyFiniteEtale", "child": "Development_AbelianVarietyTheory_Proofs_UniformizationProofs_RelAmpleIffVeryAmpleBy", "via": ["statement"]}

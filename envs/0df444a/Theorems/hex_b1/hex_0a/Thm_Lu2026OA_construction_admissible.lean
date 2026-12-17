@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_0a.Thm_Lu2026OA_construction_admissible
 -- name    : Lu2026OA.construction_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:14:05.60512+00:00
 -- url     : https://prove2.me/theorems/b10a7ca9-9bdd-5db4-9d9b-c3142463fd29

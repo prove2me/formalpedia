@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_da.Thm_GlobalTheory_SncChart_exists_chart_of_fderiv
 -- name    : GlobalTheory.SncChart.exists_chart_of_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:03:32.752018+00:00
 -- url     : https://prove2.me/theorems/e3da3c4e-6b3b-580f-825d-79d835d554a2

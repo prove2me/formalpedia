@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c3.Thm_GlobalTheory_QVal_valQr_zero
 -- name    : GlobalTheory.QVal.valQr_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:05.928998+00:00
 -- url     : https://prove2.me/theorems/09c3330f-8d3b-5f69-92f5-14d35c37238c

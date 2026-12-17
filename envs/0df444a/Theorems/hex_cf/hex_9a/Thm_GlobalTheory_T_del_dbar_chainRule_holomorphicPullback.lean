@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9a.Thm_GlobalTheory_T_del_dbar_chainRule_holomorphicPullback
 -- name    : GlobalTheory.T.del_dbar_chainRule_holomorphicPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:59:49.744142+00:00
 -- url     : https://prove2.me/theorems/cf9a77fd-91da-5a71-81e3-4f42e0e57a5e

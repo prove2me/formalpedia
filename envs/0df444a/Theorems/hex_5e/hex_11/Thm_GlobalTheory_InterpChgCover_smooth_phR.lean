@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_11.Thm_GlobalTheory_InterpChgCover_smooth_phR
 -- name    : GlobalTheory.InterpChgCover.smooth_phR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:08:43.673489+00:00
 -- url     : https://prove2.me/theorems/5e112708-1906-59b9-a877-cd1bee9bca1a

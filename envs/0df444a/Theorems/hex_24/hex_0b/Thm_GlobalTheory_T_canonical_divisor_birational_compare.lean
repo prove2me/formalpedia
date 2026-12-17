@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0b.Thm_GlobalTheory_T_canonical_divisor_birational_compare
 -- name    : GlobalTheory.T.canonical_divisor_birational_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:28:58.102093+00:00
 -- url     : https://prove2.me/theorems/240bf651-e9b2-5a3f-9848-f0ecc838f8b0

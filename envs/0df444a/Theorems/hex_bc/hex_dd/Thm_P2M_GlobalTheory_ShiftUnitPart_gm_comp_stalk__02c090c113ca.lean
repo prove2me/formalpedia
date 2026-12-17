@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_dd.Thm_P2M_GlobalTheory_ShiftUnitPart_gm_comp_stalk__02c090c113ca
 -- name    : P2M_GlobalTheory_ShiftUnitPart_gm_comp_stalk__02c090c113ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:52.557515+00:00
 -- url     : https://prove2.me/theorems/bcdd79b3-a258-51ac-83b9-73e19f3a6c83

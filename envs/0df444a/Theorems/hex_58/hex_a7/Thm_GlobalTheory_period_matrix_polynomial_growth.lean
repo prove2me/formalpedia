@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a7.Thm_GlobalTheory_period_matrix_polynomial_growth
 -- name    : GlobalTheory.period_matrix_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:46:55.478007+00:00
 -- url     : https://prove2.me/theorems/58a7b16b-7f7a-5d17-8503-f4e437a04a42

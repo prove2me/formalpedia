@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_cd.Thm_GlobalTheory_Fam_MemberSizes_sizes
 -- name    : GlobalTheory.Fam.MemberSizes.sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:28.89792+00:00
 -- url     : https://prove2.me/theorems/b5cdc317-d766-546b-a0c6-3007bc9bca33

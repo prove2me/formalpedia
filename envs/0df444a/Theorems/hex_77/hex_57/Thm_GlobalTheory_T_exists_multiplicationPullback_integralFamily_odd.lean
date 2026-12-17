@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_57.Thm_GlobalTheory_T_exists_multiplicationPullback_integralFamily_odd
 -- name    : GlobalTheory.T.exists_multiplicationPullback_integralFamily_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:26.710504+00:00
 -- url     : https://prove2.me/theorems/7757a20b-489b-54b1-86ad-18fd05e6bb29

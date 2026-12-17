@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_01.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_genericPoint_top
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.genericPoint_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:11.523492+00:00
 -- url     : https://prove2.me/theorems/fd01224a-5ba3-58d8-a911-d3e97dceaa33

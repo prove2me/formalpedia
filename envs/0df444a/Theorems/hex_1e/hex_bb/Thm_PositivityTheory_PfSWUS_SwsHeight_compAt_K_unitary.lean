@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_bb.Thm_PositivityTheory_PfSWUS_SwsHeight_compAt_K_unitary
 -- name    : PositivityTheory.PfSWUS.SwsHeight.compAt_K_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:45.349722+00:00
 -- url     : https://prove2.me/theorems/1ebb6a8b-557f-5466-900f-776ed5d5df45

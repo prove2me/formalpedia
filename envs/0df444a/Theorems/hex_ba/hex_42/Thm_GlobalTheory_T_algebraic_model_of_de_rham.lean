@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_42.Thm_GlobalTheory_T_algebraic_model_of_de_rham
 -- name    : GlobalTheory.T.algebraic_model_of_de_rham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:33.738114+00:00
 -- url     : https://prove2.me/theorems/ba42021c-7415-5332-9d13-015b38327a61

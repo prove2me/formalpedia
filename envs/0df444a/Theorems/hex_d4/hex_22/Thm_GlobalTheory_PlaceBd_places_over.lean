@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_22.Thm_GlobalTheory_PlaceBd_places_over
 -- name    : GlobalTheory.PlaceBd.places_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:30.548328+00:00
 -- url     : https://prove2.me/theorems/d42243a5-8ead-54c9-aac0-ce3b4d3d7c79

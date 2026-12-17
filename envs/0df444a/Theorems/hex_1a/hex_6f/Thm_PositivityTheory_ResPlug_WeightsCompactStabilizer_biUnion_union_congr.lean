@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_6f.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_biUnion_union_congr
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.biUnion_union_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:48.542518+00:00
 -- url     : https://prove2.me/theorems/1a6f109e-5f01-56f7-ab2f-4664ee6c6742

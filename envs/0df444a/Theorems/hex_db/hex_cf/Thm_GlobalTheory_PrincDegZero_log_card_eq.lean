@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cf.Thm_GlobalTheory_PrincDegZero_log_card_eq
 -- name    : GlobalTheory.PrincDegZero.log_card_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:41.283488+00:00
 -- url     : https://prove2.me/theorems/dbcf37e7-57da-5e43-8bb0-f0ce9ea37e33

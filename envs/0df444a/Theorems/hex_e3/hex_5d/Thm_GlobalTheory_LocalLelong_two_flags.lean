@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_5d.Thm_GlobalTheory_LocalLelong_two_flags
 -- name    : GlobalTheory.LocalLelong.two_flags
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:29.900829+00:00
 -- url     : https://prove2.me/theorems/e35d2f2d-1fc2-5ac1-ba80-4c6d63f6f1a1

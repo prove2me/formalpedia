@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1f.Thm_GlobalTheory_PullRatSec_exists_sec_pull
 -- name    : GlobalTheory.PullRatSec.exists_sec_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:43.446712+00:00
 -- url     : https://prove2.me/theorems/b21f4d8b-1d2b-513b-b706-08f491cb9534

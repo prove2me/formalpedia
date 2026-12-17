@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a4.Thm_GlobalTheory_T_stalk_local_hom_germ_factorization
 -- name    : GlobalTheory.T.stalk_local_hom_germ_factorization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:53.782549+00:00
 -- url     : https://prove2.me/theorems/0ea4f898-8081-58b3-a000-8777ecd20eee

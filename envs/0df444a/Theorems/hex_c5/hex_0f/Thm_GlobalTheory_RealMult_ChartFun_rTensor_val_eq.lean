@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_0f.Thm_GlobalTheory_RealMult_ChartFun_rTensor_val_eq
 -- name    : GlobalTheory.RealMult.ChartFun.rTensor_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:12.135577+00:00
 -- url     : https://prove2.me/theorems/c50f662d-d74f-5415-ac1d-db6e13eaca6a

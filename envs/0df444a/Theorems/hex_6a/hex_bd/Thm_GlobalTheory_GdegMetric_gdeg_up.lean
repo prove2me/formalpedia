@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_bd.Thm_GlobalTheory_GdegMetric_gdeg_up
 -- name    : GlobalTheory.GdegMetric.gdeg_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:54:11.341087+00:00
 -- url     : https://prove2.me/theorems/6abd9d8b-0698-5ac6-848d-24974d9aba74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3e.Thm_GlobalTheory_ChernCalc_curv_pow_chern_comp_holo
 -- name    : GlobalTheory.ChernCalc.curv_pow_chern_comp_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:39.684271+00:00
 -- url     : https://prove2.me/theorems/323e0095-85dc-5ea7-8675-e54d2c0b60ca

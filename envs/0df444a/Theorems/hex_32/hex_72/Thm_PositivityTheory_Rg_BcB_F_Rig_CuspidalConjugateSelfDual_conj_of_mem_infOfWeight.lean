@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_72.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_conj_of_mem_infOfWeight
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.conj_of_mem_infOfWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:32.033468+00:00
 -- url     : https://prove2.me/theorems/3272aa4e-7b66-5758-b35a-6ace208e8772

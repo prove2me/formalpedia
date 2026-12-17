@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d0.Thm_GlobalTheory_MixHt_exists_linear_of_multiadditive
 -- name    : GlobalTheory.MixHt.exists_linear_of_multiadditive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:22.057571+00:00
 -- url     : https://prove2.me/theorems/50d07146-d568-5bb2-a5a4-83e990d4bc34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_75.Thm_GlobalTheory_MixHt_amb_vertical_or_arithVar
 -- name    : GlobalTheory.MixHt.amb_vertical_or_arithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:43.525492+00:00
 -- url     : https://prove2.me/theorems/49758429-e83e-5974-8e57-2899d73e9bcf

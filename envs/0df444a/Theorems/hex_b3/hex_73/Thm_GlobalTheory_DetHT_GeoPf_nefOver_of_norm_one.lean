@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_73.Thm_GlobalTheory_DetHT_GeoPf_nefOver_of_norm_one
 -- name    : GlobalTheory.DetHT.GeoPf.nefOver_of_norm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:27:07.038897+00:00
 -- url     : https://prove2.me/theorems/b373dfb6-a8ae-56f1-b97a-bddaef8a081e

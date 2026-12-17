@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c8.Thm_GlobalTheory_RatValPull_regAt_ratVal_pull
 -- name    : GlobalTheory.RatValPull.regAt_ratVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:48:46.709527+00:00
 -- url     : https://prove2.me/theorems/90c8521a-16b3-5060-a505-029edd0cfa16

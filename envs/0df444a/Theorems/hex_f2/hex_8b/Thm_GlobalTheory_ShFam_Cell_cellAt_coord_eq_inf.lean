@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8b.Thm_GlobalTheory_ShFam_Cell_cellAt_coord_eq_inf
 -- name    : GlobalTheory.ShFam.Cell.cellAt_coord_eq_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:31.468569+00:00
 -- url     : https://prove2.me/theorems/f28bbc3d-2e5a-5388-b0b6-4692e9fec957

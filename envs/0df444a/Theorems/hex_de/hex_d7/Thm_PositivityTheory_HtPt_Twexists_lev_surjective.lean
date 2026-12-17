@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d7.Thm_PositivityTheory_HtPt_Twexists_lev_surjective
 -- name    : PositivityTheory.HtPt.Twexists.lev_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:16.095397+00:00
 -- url     : https://prove2.me/theorems/ded7050d-5c85-5748-a368-074c1062992b

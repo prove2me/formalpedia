@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_11.Thm_GlobalTheory_HSNef_lc_add_div_sub_le
 -- name    : GlobalTheory.HSNef.lc_add_div_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:30.566121+00:00
 -- url     : https://prove2.me/theorems/a411080b-40a1-5a0a-b9da-363303db6f41

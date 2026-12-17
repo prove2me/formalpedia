@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_f3.Thm_GlobalTheory_T_encard_small_sections_mul_le_quotient_power_twist
 -- name    : GlobalTheory.T.encard_small_sections_mul_le_quotient_power_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:02.250486+00:00
 -- url     : https://prove2.me/theorems/3ef3344c-39bb-5875-ba6f-f80075d374bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f1.Thm_P2M_GlobalTheory_Fc_Ind_atAll_fourRows__b162701d831d
 -- name    : P2M_GlobalTheory_Fc_Ind_atAll_fourRows__b162701d831d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:19:14.696844+00:00
 -- url     : https://prove2.me/theorems/49f18f16-d84c-56d7-8033-e9c8c3afdd08

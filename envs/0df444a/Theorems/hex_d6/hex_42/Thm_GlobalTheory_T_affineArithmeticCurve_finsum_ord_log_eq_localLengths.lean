@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_42.Thm_GlobalTheory_T_affineArithmeticCurve_finsum_ord_log_eq_localLengths
 -- name    : GlobalTheory.T.affineArithmeticCurve_finsum_ord_log_eq_localLengths
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:54.482087+00:00
 -- url     : https://prove2.me/theorems/d642b239-b239-599c-8d64-faed0bebaf97

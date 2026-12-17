@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_01.Thm_P2M_GlobalTheory_ShFam_GalCarry_qf_cast__cf505a968420
 -- name    : P2M_GlobalTheory_ShFam_GalCarry_qf_cast__cf505a968420
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:25.574041+00:00
 -- url     : https://prove2.me/theorems/930112dc-adf8-5085-a264-b07254e731f6

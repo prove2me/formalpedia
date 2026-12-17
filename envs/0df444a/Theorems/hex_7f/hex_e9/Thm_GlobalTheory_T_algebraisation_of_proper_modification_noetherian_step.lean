@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e9.Thm_GlobalTheory_T_algebraisation_of_proper_modification_noetherian_step
 -- name    : GlobalTheory.T.algebraisation_of_proper_modification_noetherian_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:30:12.70058+00:00
 -- url     : https://prove2.me/theorems/7fe9f4a0-ce33-5166-a94b-aba01c013f0c

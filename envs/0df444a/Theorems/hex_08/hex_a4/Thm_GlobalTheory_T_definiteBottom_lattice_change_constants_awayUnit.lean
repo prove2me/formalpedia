@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a4.Thm_GlobalTheory_T_definiteBottom_lattice_change_constants_awayUnit
 -- name    : GlobalTheory.T.definiteBottom_lattice_change_constants_awayUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:29:23.926039+00:00
 -- url     : https://prove2.me/theorems/08a49943-edc4-5891-a099-28817978715f

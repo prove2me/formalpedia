@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_6e.Thm_GlobalTheory_Mum_DescGrp_ext_of_pts
 -- name    : GlobalTheory.Mum.DescGrp.ext_of_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:34.804904+00:00
 -- url     : https://prove2.me/theorems/8d6eb1e9-58df-5447-9f82-451ca36d7a2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_08.Thm_GlobalTheory_StepLine_isVB_cokernel_of_succ
 -- name    : GlobalTheory.StepLine.isVB_cokernel_of_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:35.555431+00:00
 -- url     : https://prove2.me/theorems/e9087f9c-f999-506c-b90c-04fc70fd2710

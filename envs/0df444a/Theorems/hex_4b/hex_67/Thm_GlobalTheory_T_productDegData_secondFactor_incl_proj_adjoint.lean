@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_67.Thm_GlobalTheory_T_productDegData_secondFactor_incl_proj_adjoint
 -- name    : GlobalTheory.T.productDegData_secondFactor_incl_proj_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:12.225484+00:00
 -- url     : https://prove2.me/theorems/4b670ac3-91f1-5323-810f-40c784f20506

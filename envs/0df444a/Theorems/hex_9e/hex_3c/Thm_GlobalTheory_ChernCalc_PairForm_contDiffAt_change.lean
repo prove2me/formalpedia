@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3c.Thm_GlobalTheory_ChernCalc_PairForm_contDiffAt_change
 -- name    : GlobalTheory.ChernCalc.PairForm.contDiffAt_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:21.485246+00:00
 -- url     : https://prove2.me/theorems/9e3cf7db-ae48-5ffb-8398-faf2a2875cd3

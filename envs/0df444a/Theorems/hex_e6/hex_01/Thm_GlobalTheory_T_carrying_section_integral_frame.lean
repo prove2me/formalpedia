@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_01.Thm_GlobalTheory_T_carrying_section_integral_frame
 -- name    : GlobalTheory.T.carrying_section_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:50:45.91727+00:00
 -- url     : https://prove2.me/theorems/e601e534-9595-5d96-8027-8ba78888f757

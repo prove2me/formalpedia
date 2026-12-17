@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c7.Thm_GlobalTheory_QFEtale_isEtaleCompletion_of_galRigid
 -- name    : GlobalTheory.QFEtale.isEtaleCompletion_of_galRigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:35.235189+00:00
 -- url     : https://prove2.me/theorems/b7c74cc4-ebf6-5757-a435-b793c28f55c0

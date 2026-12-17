@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_aa.Thm_GlobalTheory_SiegExtend_sec_ext
 -- name    : GlobalTheory.SiegExtend.sec_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:39.049483+00:00
 -- url     : https://prove2.me/theorems/8eaa1e15-d034-5d26-b8db-b9b2c0f88d66

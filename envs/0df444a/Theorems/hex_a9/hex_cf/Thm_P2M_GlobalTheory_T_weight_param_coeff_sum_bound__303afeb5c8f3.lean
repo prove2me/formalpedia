@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_cf.Thm_P2M_GlobalTheory_T_weight_param_coeff_sum_bound__303afeb5c8f3
 -- name    : P2M_GlobalTheory_T_weight_param_coeff_sum_bound__303afeb5c8f3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:07.056025+00:00
 -- url     : https://prove2.me/theorems/a9cf63ff-88af-5177-81f3-b503d3251d93

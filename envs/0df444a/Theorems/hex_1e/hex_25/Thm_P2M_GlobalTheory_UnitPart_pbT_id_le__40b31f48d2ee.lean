@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_25.Thm_P2M_GlobalTheory_UnitPart_pbT_id_le__40b31f48d2ee
 -- name    : P2M_GlobalTheory_UnitPart_pbT_id_le__40b31f48d2ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:56.127255+00:00
 -- url     : https://prove2.me/theorems/1e255dc8-72d4-5399-ae7b-920621e2194c

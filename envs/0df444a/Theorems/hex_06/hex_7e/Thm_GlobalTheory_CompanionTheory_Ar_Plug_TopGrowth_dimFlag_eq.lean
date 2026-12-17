@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_dimFlag_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.dimFlag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:57.128903+00:00
 -- url     : https://prove2.me/theorems/067ec6e3-3571-5c18-8d4b-969fb02fa04f

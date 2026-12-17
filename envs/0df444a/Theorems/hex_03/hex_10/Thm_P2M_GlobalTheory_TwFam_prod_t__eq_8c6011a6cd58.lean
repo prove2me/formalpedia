@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_10.Thm_P2M_GlobalTheory_TwFam_prod_t__eq_8c6011a6cd58
 -- name    : P2M_GlobalTheory_TwFam_prod_t__eq_8c6011a6cd58
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:34.055705+00:00
 -- url     : https://prove2.me/theorems/0310af42-6ff0-5562-9129-71a76ede374e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a2.Thm_PositivityTheory_Rg_Rsw_Kplug_mem_section_space
 -- name    : PositivityTheory.Rg.Rsw.Kplug.mem_section_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:43.938707+00:00
 -- url     : https://prove2.me/theorems/34a241e4-3722-5f6b-832c-2958f353d080

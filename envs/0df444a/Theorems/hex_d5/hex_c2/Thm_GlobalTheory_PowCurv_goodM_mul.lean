@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c2.Thm_GlobalTheory_PowCurv_goodM_mul
 -- name    : GlobalTheory.PowCurv.goodM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:27:42.410202+00:00
 -- url     : https://prove2.me/theorems/d5c2364b-3e2a-522d-8a1f-1acc8aaef575

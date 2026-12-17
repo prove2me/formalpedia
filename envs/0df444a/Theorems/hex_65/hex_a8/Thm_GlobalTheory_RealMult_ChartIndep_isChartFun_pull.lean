@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_a8.Thm_GlobalTheory_RealMult_ChartIndep_isChartFun_pull
 -- name    : GlobalTheory.RealMult.ChartIndep.isChartFun_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:32.043515+00:00
 -- url     : https://prove2.me/theorems/65a832bb-7d5f-5898-929c-8799f73c4215

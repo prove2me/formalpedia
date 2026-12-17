@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_06.Thm_GlobalTheory_T_polarization_cover_twisted_invariant
 -- name    : GlobalTheory.T.polarization_cover_twisted_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:37.418487+00:00
 -- url     : https://prove2.me/theorems/9d067569-bb8e-5dd3-9530-58f7986a8b9c

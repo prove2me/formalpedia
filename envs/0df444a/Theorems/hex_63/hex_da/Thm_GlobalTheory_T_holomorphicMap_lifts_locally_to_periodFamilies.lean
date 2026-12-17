@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_da.Thm_GlobalTheory_T_holomorphicMap_lifts_locally_to_periodFamilies
 -- name    : GlobalTheory.T.holomorphicMap_lifts_locally_to_periodFamilies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:24:28.147767+00:00
 -- url     : https://prove2.me/theorems/63dab607-3364-58c4-bbb6-b839712922a2

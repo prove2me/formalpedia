@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_7a.Thm_GlobalTheory_GoodFock_comp_quad
 -- name    : GlobalTheory.GoodFock.comp_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:20:25.550824+00:00
 -- url     : https://prove2.me/theorems/c17a4bc4-d8f8-5132-9adc-9d0c5d653ab1

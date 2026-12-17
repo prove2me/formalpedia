@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_95.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_isAbsPow_muT
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.isAbsPow_muT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:45.548485+00:00
 -- url     : https://prove2.me/theorems/a5953c40-40a3-5473-8814-7567ba120cf0

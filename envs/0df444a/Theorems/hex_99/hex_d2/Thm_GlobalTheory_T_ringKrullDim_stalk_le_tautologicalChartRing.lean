@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d2.Thm_GlobalTheory_T_ringKrullDim_stalk_le_tautologicalChartRing
 -- name    : GlobalTheory.T.ringKrullDim_stalk_le_tautologicalChartRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:30.224413+00:00
 -- url     : https://prove2.me/theorems/99d29ad4-a50f-5927-b612-05cb21fee7f8

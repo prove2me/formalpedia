@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b8.Thm_Prove2MePlanarSubtraction_both_nonsemilinear
 -- name    : Prove2MePlanarSubtraction.both_nonsemilinear
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:53:32.643672+00:00
 -- url     : https://prove2.me/theorems/41b86d6f-9968-5d2e-96ea-b503de666a6e

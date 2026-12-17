@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_59.Thm_GlobalTheory_MixHt_finite_support_mult_mul
 -- name    : GlobalTheory.MixHt.finite_support_mult_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:14.950067+00:00
 -- url     : https://prove2.me/theorems/9e597617-a137-55f5-b777-d6ba3d5a1016

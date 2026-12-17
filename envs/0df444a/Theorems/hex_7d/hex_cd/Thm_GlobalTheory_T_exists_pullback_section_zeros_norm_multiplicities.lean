@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_cd.Thm_GlobalTheory_T_exists_pullback_section_zeros_norm_multiplicities
 -- name    : GlobalTheory.T.exists_pullback_section_zeros_norm_multiplicities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:10.417583+00:00
 -- url     : https://prove2.me/theorems/7dcdb8b5-c7ea-58b8-990e-279f5472c149

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2a.Thm_GlobalTheory_T_fibre_pullback_form_local_coordinates
 -- name    : GlobalTheory.T.fibre_pullback_form_local_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:00.529946+00:00
 -- url     : https://prove2.me/theorems/012aa60a-c632-544b-8e51-211b4cfc8bde

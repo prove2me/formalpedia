@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_db.Thm_GlobalTheory_SelfInterImage_formHeight_linSubst_eq
 -- name    : GlobalTheory.SelfInterImage.formHeight_linSubst_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:52.339563+00:00
 -- url     : https://prove2.me/theorems/a7dbaac3-663a-546b-9067-b729f46d1550

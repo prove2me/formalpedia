@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_38.Thm_GlobalTheory_T_pullback_free_module_iso
 -- name    : GlobalTheory.T.pullback_free_module_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:51:39.048484+00:00
 -- url     : https://prove2.me/theorems/d438f4ef-42ca-5316-8531-e32135f1d037

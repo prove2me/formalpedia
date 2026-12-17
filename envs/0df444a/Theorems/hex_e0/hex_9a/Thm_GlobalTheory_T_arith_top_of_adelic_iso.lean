@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9a.Thm_GlobalTheory_T_arith_top_of_adelic_iso
 -- name    : GlobalTheory.T.arith_top_of_adelic_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:19.791201+00:00
 -- url     : https://prove2.me/theorems/e09af112-6313-5b98-845a-3f310c798408

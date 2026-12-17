@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_54.Thm_GlobalTheory_BadPt_TwoLagr_adapted
 -- name    : GlobalTheory.BadPt.TwoLagr.adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:27.141502+00:00
 -- url     : https://prove2.me/theorems/d854fd96-e0b3-5f42-aec0-aef638e8e452

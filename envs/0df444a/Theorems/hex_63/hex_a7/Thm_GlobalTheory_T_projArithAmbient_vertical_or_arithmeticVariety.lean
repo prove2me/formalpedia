@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a7.Thm_GlobalTheory_T_projArithAmbient_vertical_or_arithmeticVariety
 -- name    : GlobalTheory.T.projArithAmbient_vertical_or_arithmeticVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:07.284835+00:00
 -- url     : https://prove2.me/theorems/63a7d5ec-c097-5fdd-890d-c6c4e82c9cf6

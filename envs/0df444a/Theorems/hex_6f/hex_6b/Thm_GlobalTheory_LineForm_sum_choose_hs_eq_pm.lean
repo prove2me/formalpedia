@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_6b.Thm_GlobalTheory_LineForm_sum_choose_hs_eq_pm
 -- name    : GlobalTheory.LineForm.sum_choose_hs_eq_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:38.672619+00:00
 -- url     : https://prove2.me/theorems/6f6b74be-c8f3-5014-85e2-d0c0d5eb44d3

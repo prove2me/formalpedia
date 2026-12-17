@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_d7.Thm_P2M_GlobalTheory_ThetaAtRoot_val_powFrame__b43935b4cde6
 -- name    : P2M_GlobalTheory_ThetaAtRoot_val_powFrame__b43935b4cde6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:55.001506+00:00
 -- url     : https://prove2.me/theorems/c9d7be9a-7a9e-513c-8ec7-04b4afd102fa

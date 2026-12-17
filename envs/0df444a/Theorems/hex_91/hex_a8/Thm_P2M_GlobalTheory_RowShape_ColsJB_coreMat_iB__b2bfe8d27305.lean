@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_a8.Thm_P2M_GlobalTheory_RowShape_ColsJB_coreMat_iB__b2bfe8d27305
 -- name    : P2M_GlobalTheory_RowShape_ColsJB_coreMat_iB__b2bfe8d27305
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:46.973731+00:00
 -- url     : https://prove2.me/theorems/91a8b439-7e5b-59db-bcd9-803272897c96

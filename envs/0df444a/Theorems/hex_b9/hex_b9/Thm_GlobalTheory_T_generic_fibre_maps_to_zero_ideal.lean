@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b9.Thm_GlobalTheory_T_generic_fibre_maps_to_zero_ideal
 -- name    : GlobalTheory.T.generic_fibre_maps_to_zero_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:37.319778+00:00
 -- url     : https://prove2.me/theorems/b9b9972c-330a-5cdf-9a88-a67653228b4a

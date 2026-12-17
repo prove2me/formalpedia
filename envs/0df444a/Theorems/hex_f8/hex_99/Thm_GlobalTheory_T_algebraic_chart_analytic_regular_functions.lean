@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_99.Thm_GlobalTheory_T_algebraic_chart_analytic_regular_functions
 -- name    : GlobalTheory.T.algebraic_chart_analytic_regular_functions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:29.267478+00:00
 -- url     : https://prove2.me/theorems/f899e527-879b-59dc-a00d-0ef49dd21bea

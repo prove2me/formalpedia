@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_09.Thm_GlobalTheory_T_seriesRationality_back_from_movedReadings
 -- name    : GlobalTheory.T.seriesRationality_back_from_movedReadings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:54.252073+00:00
 -- url     : https://prove2.me/theorems/5109c811-139c-5fc3-8598-2e5d96d1fa2f

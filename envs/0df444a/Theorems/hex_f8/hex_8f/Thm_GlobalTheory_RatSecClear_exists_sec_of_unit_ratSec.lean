@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8f.Thm_GlobalTheory_RatSecClear_exists_sec_of_unit_ratSec
 -- name    : GlobalTheory.RatSecClear.exists_sec_of_unit_ratSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:52.764485+00:00
 -- url     : https://prove2.me/theorems/f88f94b8-a8d9-5c73-bf70-7e34b0cc56be

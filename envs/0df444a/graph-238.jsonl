@@ -63083,7 +63083,7 @@
 {"parent": "GRHLean.hasSum_constTermAt", "child": "GRHLeanT329", "via": ["solution", "statement"]}
 {"parent": "GRHLean.hasSum_constTermAt", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.hasSum_constTermAt", "child": "GRHLeanT377", "via": ["solution", "statement"]}
-{"parent": "Prove2MePlanarSubtraction.line_has_no_eventual_period", "child": "Prove2MePlanarSubtraction", "via": ["statement"]}
+{"parent": "Prove2MePlanarSubtraction.line_has_no_eventual_period", "child": "Prove2MePlanarSubtraction", "via": ["solution", "statement"]}
 {"parent": "GRHLean.pairWeil_boxProd_target", "child": "GRHLeanT306", "via": ["solution", "statement"]}
 {"parent": "GRHLean.pairWeil_boxProd_target", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.pairWeil_boxProd_target", "child": "GRHLeanT317", "via": ["solution", "statement"]}
@@ -63251,7 +63251,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3895", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3857", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4306", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MePlanarSubtraction.both_nonsemilinear", "child": "Prove2MePlanarSubtraction", "via": ["statement"]}
+{"parent": "Prove2MePlanarSubtraction.both_nonsemilinear", "child": "Prove2MePlanarSubtraction", "via": ["solution", "statement"]}
 {"parent": "RennerSymIndep.theorem_1", "child": "RennerSymIndep_Operators", "via": ["statement"]}
 {"parent": "RennerSymIndep.theorem_1", "child": "RennerSymIndep_IIDVectors", "via": ["statement"]}
 {"parent": "RennerSymIndep.theorem_1", "child": "RennerSymIndep_SymSubspace", "via": ["statement"]}
@@ -64195,7 +64195,7 @@
 {"parent": "GRHLean.Data.exists_isMarked", "child": "GRHLeanT377", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4318", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Turing1936_Analysis", "child": "Turing1936_Defines", "via": ["statement"]}
-{"parent": "Prove2MeLiang03123.exact_normalization", "child": "Prove2MeLiang03123", "via": ["statement"]}
+{"parent": "Prove2MeLiang03123.exact_normalization", "child": "Prove2MeLiang03123", "via": ["solution", "statement"]}
 {"parent": "MeasSmoothPA_PrivacyAmp", "child": "MeasSmoothPA_Basic", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4038", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHLean.compactMean_mem_cyclicSpan", "child": "GRHLeanT339", "via": ["solution", "statement"]}
@@ -68974,7 +68974,7 @@
 {"parent": "MeasSmoothPA.lemma_5", "child": "MeasSmoothPA_Bures", "via": ["statement"]}
 {"parent": "MeasSmoothPA.lemma_5", "child": "MeasSmoothPA_Divergences", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4120", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MeLiang03102.exact_periods", "child": "Prove2MeLiang03102", "via": ["statement"]}
+{"parent": "Prove2MeLiang03102.exact_periods", "child": "Prove2MeLiang03102", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsAutFunction.apply_eq_apply_one", "child": "GRHLeanT350", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsAutFunction.apply_eq_apply_one", "child": "GRHLeanT366", "via": ["solution", "statement"]}
 {"parent": "GRHLean.IsAutFunction.apply_eq_apply_one", "child": "GRHLeanT339", "via": ["solution", "statement"]}
@@ -69920,7 +69920,7 @@
 {"parent": "NLTMGauged.proposition_24_qudit", "child": "NLTMGauged_Circuit", "via": ["statement"]}
 {"parent": "EmbSelfTest.corollary_4_6", "child": "EmbSelfTest_MatrixUnits", "via": ["statement"]}
 {"parent": "EmbSelfTest.corollary_4_6", "child": "EmbSelfTest_EmbGame", "via": ["statement"]}
-{"parent": "Prove2MePlanarSubtraction.power_of_two_line", "child": "Prove2MePlanarSubtraction", "via": ["statement"]}
+{"parent": "Prove2MePlanarSubtraction.power_of_two_line", "child": "Prove2MePlanarSubtraction", "via": ["solution", "statement"]}
 {"parent": "LatticeLindbladSim.lemma_E_2", "child": "LatticeLindbladSim_Model", "via": ["statement"]}
 {"parent": "LatticeLindbladSim.lemma_E_2", "child": "LatticeLindbladSim_Circuits", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k4558", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -76097,7 +76097,7 @@
 {"parent": "SymBreakQGT.lemma_J_15", "child": "SymBreakQGT_Basic", "via": ["solution", "statement"]}
 {"parent": "SymBreakQGT.lemma_J_15", "child": "SymBreakQGT_QLAN", "via": ["solution", "statement"]}
 {"parent": "SymBreakQGT.lemma_J_15", "child": "SymBreakQGT_SchurBlock", "via": ["solution", "statement"]}
-{"parent": "WitnessExpansion.proposition_2", "child": "WitnessExpansion_Fermion", "via": ["statement"]}
+{"parent": "WitnessExpansion.proposition_2", "child": "WitnessExpansion_Fermion", "via": ["solution", "statement"]}
 {"parent": "FueterPolyaConjecture_Statement", "child": "FueterPolyaConjecture_IntegerStatement", "via": ["statement"]}
 {"parent": "FueterPolyaConjecture_Statement", "child": "FueterPolyaConjecture_RationalCase", "via": ["statement"]}
 {"parent": "SampMinEnt.lemma_5_2", "child": "SampMinEnt_Operators", "via": ["statement"]}

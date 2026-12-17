@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b9.Thm_GlobalTheory_BcUnique_headLastMeas_symm_one
 -- name    : GlobalTheory.BcUnique.headLastMeas_symm_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:14:55.74594+00:00
 -- url     : https://prove2.me/theorems/fcb94b93-4ebc-56c2-b8f2-093c0ea4036c

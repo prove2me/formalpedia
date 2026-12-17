@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2e.Thm_GlobalTheory_StrSplitDict_dict
 -- name    : GlobalTheory.StrSplitDict.dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:31.458609+00:00
 -- url     : https://prove2.me/theorems/b32e3f72-34b3-569b-adce-394c9ab2cd85

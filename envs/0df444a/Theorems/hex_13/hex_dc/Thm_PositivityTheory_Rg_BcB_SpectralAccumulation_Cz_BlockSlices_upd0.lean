@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_dc.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockSlices_upd0
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.upd0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:27:31.599032+00:00
 -- url     : https://prove2.me/theorems/13dcb043-0677-5159-910b-f474f114125a

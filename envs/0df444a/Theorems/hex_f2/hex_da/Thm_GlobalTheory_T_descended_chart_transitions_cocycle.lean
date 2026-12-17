@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_da.Thm_GlobalTheory_T_descended_chart_transitions_cocycle
 -- name    : GlobalTheory.T.descended_chart_transitions_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:12.209943+00:00
 -- url     : https://prove2.me/theorems/f2daa023-94b5-57d8-8565-25292f930e20

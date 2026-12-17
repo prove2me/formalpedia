@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_67.Thm_GlobalTheory_ProdUnif_isBoxGen_of_section
 -- name    : GlobalTheory.ProdUnif.isBoxGen_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:21.669298+00:00
 -- url     : https://prove2.me/theorems/6d6715b2-5d8c-5de9-88ef-c05af036160e

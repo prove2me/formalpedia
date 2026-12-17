@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9e.Thm_GlobalTheory_BadPt_lattice_inf_range
 -- name    : GlobalTheory.BadPt.lattice_inf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:45:53.307089+00:00
 -- url     : https://prove2.me/theorems/a29eb11c-6262-5233-a63a-10d109736992

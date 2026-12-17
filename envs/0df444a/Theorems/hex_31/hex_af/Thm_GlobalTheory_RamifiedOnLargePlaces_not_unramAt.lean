@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_af.Thm_GlobalTheory_RamifiedOnLargePlaces_not_unramAt
 -- name    : GlobalTheory.RamifiedOnLargePlaces.not_unramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:46:25.311063+00:00
 -- url     : https://prove2.me/theorems/31af8178-70b7-55a4-8289-93493b8b827c

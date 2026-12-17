@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_4b.Thm_GlobalTheory_T_arith_variety_relative_dim_drop
 -- name    : GlobalTheory.T.arith_variety_relative_dim_drop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:56.819966+00:00
 -- url     : https://prove2.me/theorems/8d4b5170-3f94-5f4c-868e-23d86b52117d

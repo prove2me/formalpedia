@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_35.Thm_GlobalTheory_T_theta_eigen_compatibility_eighth
 -- name    : GlobalTheory.T.theta_eigen_compatibility_eighth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:44.349481+00:00
 -- url     : https://prove2.me/theorems/8035246a-38e5-57bb-81f5-953bd4eb8435

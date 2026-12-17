@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_bc.Thm_GlobalTheory_StdRead_IntLift_adjugate_mem
 -- name    : GlobalTheory.StdRead.IntLift.adjugate_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:45.477511+00:00
 -- url     : https://prove2.me/theorems/debcdca5-897c-54a5-8263-9f629d683af1

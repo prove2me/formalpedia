@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_bb.Thm_GlobalTheory_SncGenericPoints_mem_vanishingIdeal_closure
 -- name    : GlobalTheory.SncGenericPoints.mem_vanishingIdeal_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:31:23.215488+00:00
 -- url     : https://prove2.me/theorems/d9bb7ace-a80f-5353-86a0-26a62831baa7

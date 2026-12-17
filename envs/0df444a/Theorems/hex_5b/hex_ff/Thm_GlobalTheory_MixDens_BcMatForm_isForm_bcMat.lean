@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ff.Thm_GlobalTheory_MixDens_BcMatForm_isForm_bcMat
 -- name    : GlobalTheory.MixDens.BcMatForm.isForm_bcMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:31.799752+00:00
 -- url     : https://prove2.me/theorems/5bff99b7-1acb-5072-b755-7b3880ca059f

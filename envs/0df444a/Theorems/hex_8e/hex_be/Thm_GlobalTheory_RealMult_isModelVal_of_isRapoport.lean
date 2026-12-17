@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_be.Thm_GlobalTheory_RealMult_isModelVal_of_isRapoport
 -- name    : GlobalTheory.RealMult.isModelVal_of_isRapoport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:36.685489+00:00
 -- url     : https://prove2.me/theorems/8ebebafd-eab8-5303-b89b-343a84ffb5c8

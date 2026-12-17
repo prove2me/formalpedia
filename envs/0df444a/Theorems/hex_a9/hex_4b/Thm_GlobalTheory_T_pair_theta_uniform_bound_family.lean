@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_4b.Thm_GlobalTheory_T_pair_theta_uniform_bound_family
 -- name    : GlobalTheory.T.pair_theta_uniform_bound_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:19:52.124652+00:00
 -- url     : https://prove2.me/theorems/a94bf8b3-3b1a-57e1-9117-c2a469fa1276

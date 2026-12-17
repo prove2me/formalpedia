@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_0c.Thm_GlobalTheory_ThetaProjectionLie_invVT
 -- name    : GlobalTheory.ThetaProjectionLie.invVT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:04.554492+00:00
 -- url     : https://prove2.me/theorems/630c5545-d998-5585-93be-0865dfdbcb44

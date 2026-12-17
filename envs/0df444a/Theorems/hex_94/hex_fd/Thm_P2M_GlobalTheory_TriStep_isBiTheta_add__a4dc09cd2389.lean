@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_fd.Thm_P2M_GlobalTheory_TriStep_isBiTheta_add__a4dc09cd2389
 -- name    : P2M_GlobalTheory_TriStep_isBiTheta_add__a4dc09cd2389
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:38:57.012824+00:00
 -- url     : https://prove2.me/theorems/94fda06c-159c-53a8-9afe-e3e5b141c476

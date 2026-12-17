@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f8.Thm_GlobalTheory_UPel_HT_HeckeAd_TateTranslSys_exists_tateIsoO_transl_sys
 -- name    : GlobalTheory.UPel.HT.HeckeAd.TateTranslSys.exists_tateIsoO_transl_sys
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:10:18.40132+00:00
 -- url     : https://prove2.me/theorems/06f8100b-30e0-5f0d-a49d-604a7f2de7e6

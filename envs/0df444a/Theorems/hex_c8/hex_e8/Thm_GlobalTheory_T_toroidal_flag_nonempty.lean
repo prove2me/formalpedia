@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e8.Thm_GlobalTheory_T_toroidal_flag_nonempty
 -- name    : GlobalTheory.T.toroidal_flag_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:13:32.858587+00:00
 -- url     : https://prove2.me/theorems/c8e8b25c-1cf2-546f-b965-d6b2fe7bfdd6

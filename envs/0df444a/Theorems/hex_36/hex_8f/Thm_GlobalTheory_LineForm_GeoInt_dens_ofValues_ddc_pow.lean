@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_8f.Thm_GlobalTheory_LineForm_GeoInt_dens_ofValues_ddc_pow
 -- name    : GlobalTheory.LineForm.GeoInt.dens_ofValues_ddc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:28:07.674312+00:00
 -- url     : https://prove2.me/theorems/368fec93-d4b3-5b0d-9441-fa2591979ced

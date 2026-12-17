@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fc.Thm_GlobalTheory_ShFam_Cell_eq_mul_of_carries
 -- name    : GlobalTheory.ShFam.Cell.eq_mul_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:34.751462+00:00
 -- url     : https://prove2.me/theorems/14fcae3e-b994-543b-8b52-9fcefc62fcbf

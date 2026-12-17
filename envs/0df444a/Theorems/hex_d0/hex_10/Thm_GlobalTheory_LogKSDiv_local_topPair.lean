@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_10.Thm_GlobalTheory_LogKSDiv_local_topPair
 -- name    : GlobalTheory.LogKSDiv.local_topPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:53:21.310369+00:00
 -- url     : https://prove2.me/theorems/d0104a29-ed06-535b-b90f-e34373dde1df

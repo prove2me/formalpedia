@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_5a.Thm_GlobalTheory_T_arithmetic_variety_embeds_complex
 -- name    : GlobalTheory.T.arithmetic_variety_embeds_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:42.892437+00:00
 -- url     : https://prove2.me/theorems/425a52f2-b67e-51ca-aa1a-bc9708127140

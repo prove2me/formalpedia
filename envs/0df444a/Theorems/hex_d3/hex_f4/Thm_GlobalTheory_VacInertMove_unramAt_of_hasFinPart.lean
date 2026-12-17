@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f4.Thm_GlobalTheory_VacInertMove_unramAt_of_hasFinPart
 -- name    : GlobalTheory.VacInertMove.unramAt_of_hasFinPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:41.897512+00:00
 -- url     : https://prove2.me/theorems/d3f45ffa-f7cf-5fec-aa46-25d034217789

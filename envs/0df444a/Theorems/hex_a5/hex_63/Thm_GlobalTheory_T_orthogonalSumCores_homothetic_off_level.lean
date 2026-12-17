@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_63.Thm_GlobalTheory_T_orthogonalSumCores_homothetic_off_level
 -- name    : GlobalTheory.T.orthogonalSumCores_homothetic_off_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:38:00.504394+00:00
 -- url     : https://prove2.me/theorems/a5637221-68e6-5916-ab8d-974323bdb9fc

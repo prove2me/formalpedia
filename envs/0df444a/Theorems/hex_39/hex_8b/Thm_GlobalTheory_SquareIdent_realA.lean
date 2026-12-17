@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8b.Thm_GlobalTheory_SquareIdent_realA
 -- name    : GlobalTheory.SquareIdent.realA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:27.581076+00:00
 -- url     : https://prove2.me/theorems/398bd992-8b44-5165-a40d-25c59869b7af

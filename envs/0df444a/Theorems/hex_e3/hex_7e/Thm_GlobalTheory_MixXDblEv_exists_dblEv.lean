@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7e.Thm_GlobalTheory_MixXDblEv_exists_dblEv
 -- name    : GlobalTheory.MixXDblEv.exists_dblEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:58.265231+00:00
 -- url     : https://prove2.me/theorems/e37e1559-b922-56f5-bcca-4db6db9d24c8

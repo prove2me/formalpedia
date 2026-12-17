@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a3.Thm_GlobalTheory_LatChain_sum_bil_congr
 -- name    : GlobalTheory.LatChain.sum_bil_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:41.897555+00:00
 -- url     : https://prove2.me/theorems/f2a3cbf1-0742-5658-84cf-05747237f1b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2f.Thm_GlobalTheory_BdFib_exists_splitTorus_hom_normal_cover
 -- name    : GlobalTheory.BdFib.exists_splitTorus_hom_normal_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:49.525273+00:00
 -- url     : https://prove2.me/theorems/6a2fedea-4af5-5f68-b28c-441b99ac868a

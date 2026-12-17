@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for PositivityTheory.RgBcC.RealD.multFor_of_capCls
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:26:05.143628+00:00
+-- url     : https://prove2.me/submissions/8a1de1cd-8fd0-4d18-9016-dd33e71c5c66
+
+import Definitions.hex_02.hex_e3.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_MultForOf
+import Definitions.hex_01.hex_98.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CommutantReductionRealStatement
+import Definitions.hex_91.hex_7e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarActionFifthRealStatement
+import Definitions.hex_d8.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InvariantPickRealStatement
+import Definitions.hex_4e.hex_25.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviStabilityRealStatement
+import Definitions.hex_56.hex_8f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeviRelationsRealStatement
+import Definitions.hex_d6.hex_8e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SemisimpleClassificationRealStatement
+import Definitions.hex_5a.hex_52.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_RealDescent_RealLeviDescent_MultForOfCapCls
+import Theorems.hex_0d.hex_2e.Thm_GlobalTheory_T_commutant_reduction_real
+import Theorems.hex_36.hex_8d.Thm_GlobalTheory_T_invariant_pick_real
+import Theorems.hex_30.hex_1a.Thm_GlobalTheory_T_levi_relations_real
+import Theorems.hex_30.hex_d0.Thm_GlobalTheory_T_levi_stability_real
+import Theorems.hex_df.hex_75.Thm_GlobalTheory_T_scalar_action_fifth_real
+import Theorems.hex_92.hex_87.Thm_GlobalTheory_T_semisimple_classification_real
+import Theorems.hex_9d.hex_90.Thm_PositivityTheory_RgBcC_RealD_multFor_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC PositivityTheory.RgBcC.RealD
+namespace PositivityTheory.RgBcC.RealD
+theorem _root_.solution (hCC : CapCls) : MultFor :=
+  multFor_of GlobalTheory.T.invariant_pick_real GlobalTheory.T.levi_stability_real GlobalTheory.T.levi_relations_real GlobalTheory.T.semisimple_classification_real hCC GlobalTheory.T.commutant_reduction_real GlobalTheory.T.scalar_action_fifth_real
+end PositivityTheory.RgBcC.RealD

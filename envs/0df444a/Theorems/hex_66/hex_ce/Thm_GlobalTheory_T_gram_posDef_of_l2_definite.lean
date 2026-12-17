@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ce.Thm_GlobalTheory_T_gram_posDef_of_l2_definite
 -- name    : GlobalTheory.T.gram_posDef_of_l2_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:00.828338+00:00
 -- url     : https://prove2.me/theorems/66cec762-9b23-533a-99e8-f742f2c04b9c

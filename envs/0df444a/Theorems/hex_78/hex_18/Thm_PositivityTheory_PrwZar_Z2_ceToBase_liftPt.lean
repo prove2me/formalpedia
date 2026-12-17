@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_18.Thm_PositivityTheory_PrwZar_Z2_ceToBase_liftPt
 -- name    : PositivityTheory.PrwZar.Z2.ceToBase_liftPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:07.941258+00:00
 -- url     : https://prove2.me/theorems/7818cadb-c451-5805-b974-a9b7b4936506

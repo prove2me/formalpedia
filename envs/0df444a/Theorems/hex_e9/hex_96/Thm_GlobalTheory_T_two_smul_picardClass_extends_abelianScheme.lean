@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_96.Thm_GlobalTheory_T_two_smul_picardClass_extends_abelianScheme
 -- name    : GlobalTheory.T.two_smul_picardClass_extends_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:59.523601+00:00
 -- url     : https://prove2.me/theorems/e996bd4c-7ca0-5dbc-a8d9-8489f04ad491

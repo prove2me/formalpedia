@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e7.Thm_P2M_GlobalTheory_TwCoef_det_toBlocks___extM_df0145b7a29e
 -- name    : P2M_GlobalTheory_TwCoef_det_toBlocks___extM_df0145b7a29e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:06.364834+00:00
 -- url     : https://prove2.me/theorems/68e7814d-6a57-506d-8691-aa22a313c3bf

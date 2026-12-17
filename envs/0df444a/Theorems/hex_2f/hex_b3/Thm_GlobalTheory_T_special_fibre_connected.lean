@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b3.Thm_GlobalTheory_T_special_fibre_connected
 -- name    : GlobalTheory.T.special_fibre_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:20.254864+00:00
 -- url     : https://prove2.me/theorems/2fb32498-3a18-5b03-9ed7-d4abcfcdaf1d

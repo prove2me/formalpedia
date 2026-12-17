@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_95.Thm_GlobalTheory_T_exists_simultaneous_diagonalisation_posDef_hermitian
 -- name    : GlobalTheory.T.exists_simultaneous_diagonalisation_posDef_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:08.071756+00:00
 -- url     : https://prove2.me/theorems/9b95e4a3-422d-50b8-a318-27c56401caf7

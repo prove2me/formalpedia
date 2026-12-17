@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e7.Thm_GlobalTheory_T_split_local_frame_diagonal
 -- name    : GlobalTheory.T.split_local_frame_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:08.562433+00:00
 -- url     : https://prove2.me/theorems/eee7e94f-6ab7-57e8-9cad-75f4b6644aa6

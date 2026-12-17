@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5a.Thm_GlobalTheory_PolPoint_actPull_cancel
 -- name    : GlobalTheory.PolPoint.actPull_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:05.583097+00:00
 -- url     : https://prove2.me/theorems/835a3b5d-fe61-50ab-a6a0-709a2bddc88b

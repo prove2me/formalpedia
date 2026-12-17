@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_f0.Thm_P2M_GlobalTheory_ThetaCuspOn_theta_value_on_cusp_neighbourhood__10e50817788a
 -- name    : P2M_GlobalTheory_ThetaCuspOn_theta_value_on_cusp_neighbourhood__10e50817788a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:26.31503+00:00
 -- url     : https://prove2.me/theorems/19f0efbb-5598-5998-9479-3fbcabbfa12d

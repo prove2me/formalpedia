@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_58.Thm_GlobalTheory_T_exists_bigCell_chartFrame_eigenbasis
 -- name    : GlobalTheory.T.exists_bigCell_chartFrame_eigenbasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:59.309532+00:00
 -- url     : https://prove2.me/theorems/025886c9-0cfc-5fae-91d5-ef71c0d9f1f3

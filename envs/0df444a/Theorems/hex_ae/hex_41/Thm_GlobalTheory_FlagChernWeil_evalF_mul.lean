@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_41.Thm_GlobalTheory_FlagChernWeil_evalF_mul
 -- name    : GlobalTheory.FlagChernWeil.evalF_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:31.537277+00:00
 -- url     : https://prove2.me/theorems/ae41196a-a827-5c40-a493-055d4ae6af23

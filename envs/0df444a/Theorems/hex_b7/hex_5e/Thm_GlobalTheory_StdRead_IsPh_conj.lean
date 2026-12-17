@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_5e.Thm_GlobalTheory_StdRead_IsPh_conj
 -- name    : GlobalTheory.StdRead.IsPh.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:05.435359+00:00
 -- url     : https://prove2.me/theorems/b75e345b-6135-5e46-92b3-e00d6927abc3

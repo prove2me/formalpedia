@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_ea.Thm_GlobalTheory_T_isPullDeg_of_generic_finite_normal_extension
 -- name    : GlobalTheory.T.isPullDeg_of_generic_finite_normal_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:13.179963+00:00
 -- url     : https://prove2.me/theorems/8fea7777-0ae4-567c-8e61-8ebd2ff73cd5

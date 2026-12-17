@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_47.Thm_GlobalTheory_TraitRank_order_nat
 -- name    : GlobalTheory.TraitRank.order_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:58:14.187216+00:00
 -- url     : https://prove2.me/theorems/e3476431-b971-5a76-b66e-018e2bb13729

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fc.Thm_P2M_GlobalTheory_TInj_torusHomOf_id__d6356d10f140
 -- name    : P2M_GlobalTheory_TInj_torusHomOf_id__d6356d10f140
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:08.594503+00:00
 -- url     : https://prove2.me/theorems/bcfc90c7-eb6b-5322-aabb-72d45ac86546

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_e6.Thm_GlobalTheory_PolFan_OrbMark_inRCone_pullAdd_of_isCell
 -- name    : GlobalTheory.PolFan.OrbMark.inRCone_pullAdd_of_isCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:24:19.223829+00:00
 -- url     : https://prove2.me/theorems/4be6d015-3b4a-5503-b034-c9c527cbfe6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_d1.Thm_GlobalTheory_T_generic_degree_pullback_formula
 -- name    : GlobalTheory.T.generic_degree_pullback_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:59:27.450889+00:00
 -- url     : https://prove2.me/theorems/8dd1b70d-d326-593b-816f-ed4f761b7a9e

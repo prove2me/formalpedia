@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_a3.Thm_GlobalTheory_JSW_MatchedVec_matched_vectors
 -- name    : GlobalTheory.JSW.MatchedVec.matched_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:42.369591+00:00
 -- url     : https://prove2.me/theorems/bca38a82-697f-5095-861a-8bbddcb44729

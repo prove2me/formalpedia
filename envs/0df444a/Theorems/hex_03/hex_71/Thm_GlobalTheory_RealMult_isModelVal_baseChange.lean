@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_71.Thm_GlobalTheory_RealMult_isModelVal_baseChange
 -- name    : GlobalTheory.RealMult.isModelVal_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:58:18.311028+00:00
 -- url     : https://prove2.me/theorems/0371bf4f-d2df-5bb5-819b-1523208843a3

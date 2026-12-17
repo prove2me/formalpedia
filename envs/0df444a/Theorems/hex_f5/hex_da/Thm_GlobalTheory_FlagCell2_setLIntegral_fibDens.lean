@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_da.Thm_GlobalTheory_FlagCell2_setLIntegral_fibDens
 -- name    : GlobalTheory.FlagCell2.setLIntegral_fibDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:08.710569+00:00
 -- url     : https://prove2.me/theorems/f5da7a02-b895-572f-b0fc-a5db898812a3

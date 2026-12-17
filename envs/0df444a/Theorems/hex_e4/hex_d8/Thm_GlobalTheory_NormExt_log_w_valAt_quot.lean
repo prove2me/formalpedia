@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_d8.Thm_GlobalTheory_NormExt_log_w_valAt_quot
 -- name    : GlobalTheory.NormExt.log_w_valAt_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:51.819706+00:00
 -- url     : https://prove2.me/theorems/e4d8a421-8435-5b18-8124-1d112611c3e3

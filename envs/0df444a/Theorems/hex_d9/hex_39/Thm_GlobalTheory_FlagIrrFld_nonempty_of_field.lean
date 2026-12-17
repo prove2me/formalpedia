@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_39.Thm_GlobalTheory_FlagIrrFld_nonempty_of_field
 -- name    : GlobalTheory.FlagIrrFld.nonempty_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:51.85567+00:00
 -- url     : https://prove2.me/theorems/d939d24f-9eda-5d13-b752-bcb1a68fd4d0

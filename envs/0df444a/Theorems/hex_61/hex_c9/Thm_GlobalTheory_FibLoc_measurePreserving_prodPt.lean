@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_c9.Thm_GlobalTheory_FibLoc_measurePreserving_prodPt
 -- name    : GlobalTheory.FibLoc.measurePreserving_prodPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:28:26.107772+00:00
 -- url     : https://prove2.me/theorems/61c96a76-649b-526f-b64f-3b9da319ebcf

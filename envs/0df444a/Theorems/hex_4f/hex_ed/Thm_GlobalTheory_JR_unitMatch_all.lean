@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ed.Thm_GlobalTheory_JR_unitMatch_all
 -- name    : GlobalTheory.JR.unitMatch_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:39:56.282871+00:00
 -- url     : https://prove2.me/theorems/4fed8d56-9f7b-518c-85b7-7a616a11add6

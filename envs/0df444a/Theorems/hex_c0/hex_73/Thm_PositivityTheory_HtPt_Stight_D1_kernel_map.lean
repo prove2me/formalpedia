@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_73.Thm_PositivityTheory_HtPt_Stight_D1_kernel_map
 -- name    : PositivityTheory.HtPt.Stight.D1.kernel_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:53.560229+00:00
 -- url     : https://prove2.me/theorems/c0735536-f8e3-51ae-86f1-451640470f52

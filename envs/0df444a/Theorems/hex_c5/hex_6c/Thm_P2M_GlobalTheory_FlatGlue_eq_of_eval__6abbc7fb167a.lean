@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_6c.Thm_P2M_GlobalTheory_FlatGlue_eq_of_eval__6abbc7fb167a
 -- name    : P2M_GlobalTheory_FlatGlue_eq_of_eval__6abbc7fb167a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:21.121003+00:00
 -- url     : https://prove2.me/theorems/c56c89ac-3acc-553f-a550-213accfb4da2

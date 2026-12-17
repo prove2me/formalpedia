@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_26.Thm_P2M_GlobalTheory_ScaleSelfDual_ideal_smul_pass__12d20edbe91a
 -- name    : P2M_GlobalTheory_ScaleSelfDual_ideal_smul_pass__12d20edbe91a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:52.195219+00:00
 -- url     : https://prove2.me/theorems/fd26391c-4354-5088-90b8-4fc7241339f6

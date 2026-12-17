@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_26.Thm_GlobalTheory_T_closure_vanishing_lattice_eq_row_lattice_matrices
 -- name    : GlobalTheory.T.closure_vanishing_lattice_eq_row_lattice_matrices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:39.308486+00:00
 -- url     : https://prove2.me/theorems/ea262cd3-2cab-5414-9e01-87b995ea18d6

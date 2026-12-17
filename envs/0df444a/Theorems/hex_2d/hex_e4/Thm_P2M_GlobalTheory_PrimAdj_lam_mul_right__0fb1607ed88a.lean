@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e4.Thm_P2M_GlobalTheory_PrimAdj_lam_mul_right__0fb1607ed88a
 -- name    : P2M_GlobalTheory_PrimAdj_lam_mul_right__0fb1607ed88a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:31.215073+00:00
 -- url     : https://prove2.me/theorems/2de42bdd-d726-5757-8e9c-1072fc323449

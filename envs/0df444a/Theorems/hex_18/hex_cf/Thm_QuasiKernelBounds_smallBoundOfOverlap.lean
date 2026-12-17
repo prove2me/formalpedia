@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cf.Thm_QuasiKernelBounds_smallBoundOfOverlap
 -- name    : QuasiKernelBounds.smallBoundOfOverlap
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-17T13:11:56.720587+00:00
 -- url     : https://prove2.me/theorems/18cf2a2a-d996-57ec-a9df-d91c6607b564

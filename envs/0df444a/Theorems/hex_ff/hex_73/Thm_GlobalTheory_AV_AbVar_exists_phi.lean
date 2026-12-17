@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_73.Thm_GlobalTheory_AV_AbVar_exists_phi
 -- name    : GlobalTheory.AV.AbVar.exists_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:09:21.076884+00:00
 -- url     : https://prove2.me/theorems/ff7380bd-5647-5f1c-975a-30d274ab760e

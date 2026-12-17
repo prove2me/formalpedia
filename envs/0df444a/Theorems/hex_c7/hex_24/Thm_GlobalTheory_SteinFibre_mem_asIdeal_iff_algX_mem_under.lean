@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_24.Thm_GlobalTheory_SteinFibre_mem_asIdeal_iff_algX_mem_under
 -- name    : GlobalTheory.SteinFibre.mem_asIdeal_iff_algX_mem_under
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:57.119171+00:00
 -- url     : https://prove2.me/theorems/c7247890-699f-5b37-b1d1-c58e124e47f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_38.Thm_PositivityTheory_Rg_Sw_Glob_AW_exists_sch_ne
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.exists_sch_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:43.659513+00:00
 -- url     : https://prove2.me/theorems/aa38c0de-f1ec-5f9b-ba64-b8e277785c7f

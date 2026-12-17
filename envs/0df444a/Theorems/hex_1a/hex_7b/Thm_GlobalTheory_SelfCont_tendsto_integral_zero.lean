@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7b.Thm_GlobalTheory_SelfCont_tendsto_integral_zero
 -- name    : GlobalTheory.SelfCont.tendsto_integral_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:09.872721+00:00
 -- url     : https://prove2.me/theorems/1a7b1a7f-574c-5865-8d3c-75e9b729db08

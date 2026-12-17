@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_T_thetaKernel_splitPlaces_eq_jet_classicalTheta
 -- name    : GlobalTheory.T.thetaKernel_splitPlaces_eq_jet_classicalTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:21.565234+00:00
 -- url     : https://prove2.me/theorems/f61182b1-6393-551e-8c6f-6df4f29e453d

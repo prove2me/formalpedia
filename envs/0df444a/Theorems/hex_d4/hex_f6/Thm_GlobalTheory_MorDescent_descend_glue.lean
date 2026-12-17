@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f6.Thm_GlobalTheory_MorDescent_descend_glue
 -- name    : GlobalTheory.MorDescent.descend_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:49.521544+00:00
 -- url     : https://prove2.me/theorems/d4f624d7-e34d-56b9-bdf6-8c1d777518c8

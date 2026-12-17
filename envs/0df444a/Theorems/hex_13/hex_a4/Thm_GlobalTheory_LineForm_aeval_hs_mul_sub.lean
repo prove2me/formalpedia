@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a4.Thm_GlobalTheory_LineForm_aeval_hs_mul_sub
 -- name    : GlobalTheory.LineForm.aeval_hs_mul_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:38.205246+00:00
 -- url     : https://prove2.me/theorems/13a4365b-1b99-516f-9d15-152687c7a5b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_36.Thm_GlobalTheory_HessReg_hessSt
 -- name    : GlobalTheory.HessReg.hessSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:18:32.05971+00:00
 -- url     : https://prove2.me/theorems/a9361066-04a7-5450-b30f-06a0158d6fe5

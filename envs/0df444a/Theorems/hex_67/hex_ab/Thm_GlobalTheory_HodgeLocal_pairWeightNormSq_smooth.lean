@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ab.Thm_GlobalTheory_HodgeLocal_pairWeightNormSq_smooth
 -- name    : GlobalTheory.HodgeLocal.pairWeightNormSq_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:17.253534+00:00
 -- url     : https://prove2.me/theorems/67ab03ac-4967-58af-8040-7929974f475d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_72.Thm_GlobalTheory_SquareIdent_adjM_neg
 -- name    : GlobalTheory.SquareIdent.adjM_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:30:39.222481+00:00
 -- url     : https://prove2.me/theorems/6c721f2e-6577-50fd-8cd1-e6311a07687f

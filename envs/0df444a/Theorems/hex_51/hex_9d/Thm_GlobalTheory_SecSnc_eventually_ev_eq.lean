@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9d.Thm_GlobalTheory_SecSnc_eventually_ev_eq
 -- name    : GlobalTheory.SecSnc.eventually_ev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:25.063099+00:00
 -- url     : https://prove2.me/theorems/519d4c96-e6ac-5a5c-9a15-4b78d1186f9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ba.Thm_GlobalTheory_LineForm_del_dbar_comp_holo_pull
 -- name    : GlobalTheory.LineForm.del_dbar_comp_holo_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:45.058636+00:00
 -- url     : https://prove2.me/theorems/5dba62c3-9430-5238-bb11-4c242926ffea

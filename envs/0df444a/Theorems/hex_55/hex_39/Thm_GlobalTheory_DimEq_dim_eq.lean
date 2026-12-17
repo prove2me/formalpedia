@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_39.Thm_GlobalTheory_DimEq_dim_eq
 -- name    : GlobalTheory.DimEq.dim_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:34.723488+00:00
 -- url     : https://prove2.me/theorems/55399411-0416-5efc-ba95-bb6a6045a54d

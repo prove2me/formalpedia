@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_c7.Thm_GlobalTheory_T_eigen_frame_weyl_permutation
 -- name    : GlobalTheory.T.eigen_frame_weyl_permutation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:46.06565+00:00
 -- url     : https://prove2.me/theorems/bac73e5e-a441-5932-a296-fa6e49b2d27f

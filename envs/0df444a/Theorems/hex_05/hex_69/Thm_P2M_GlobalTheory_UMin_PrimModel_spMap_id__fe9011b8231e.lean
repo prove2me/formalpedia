@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_69.Thm_P2M_GlobalTheory_UMin_PrimModel_spMap_id__fe9011b8231e
 -- name    : P2M_GlobalTheory_UMin_PrimModel_spMap_id__fe9011b8231e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:09.415558+00:00
 -- url     : https://prove2.me/theorems/05698496-1b29-5009-b9e4-b2f309453f32

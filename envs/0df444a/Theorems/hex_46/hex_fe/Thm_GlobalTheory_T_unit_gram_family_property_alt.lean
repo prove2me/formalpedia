@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_fe.Thm_GlobalTheory_T_unit_gram_family_property_alt
 -- name    : GlobalTheory.T.unit_gram_family_property_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:21.297778+00:00
 -- url     : https://prove2.me/theorems/46feecd0-641e-5af0-995b-4ed48b8500ec

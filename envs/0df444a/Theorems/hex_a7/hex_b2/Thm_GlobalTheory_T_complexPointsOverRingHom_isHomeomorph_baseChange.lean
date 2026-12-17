@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b2.Thm_GlobalTheory_T_complexPointsOverRingHom_isHomeomorph_baseChange
 -- name    : GlobalTheory.T.complexPointsOverRingHom_isHomeomorph_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:36.626486+00:00
 -- url     : https://prove2.me/theorems/a7b22bb4-a751-5c39-905c-5678a8f2bc08

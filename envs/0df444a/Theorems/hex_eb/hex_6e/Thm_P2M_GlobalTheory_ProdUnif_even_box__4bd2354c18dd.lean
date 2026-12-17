@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_6e.Thm_P2M_GlobalTheory_ProdUnif_even_box__4bd2354c18dd
 -- name    : P2M_GlobalTheory_ProdUnif_even_box__4bd2354c18dd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:41.228439+00:00
 -- url     : https://prove2.me/theorems/eb6ea784-1346-5460-91f9-a4c09785b4ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_26.Thm_GlobalTheory_SemiposObj_leviAt_rsmul
 -- name    : GlobalTheory.SemiposObj.leviAt_rsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:41.077231+00:00
 -- url     : https://prove2.me/theorems/4c26798a-6c43-5502-bbc8-dd768e62ef7f

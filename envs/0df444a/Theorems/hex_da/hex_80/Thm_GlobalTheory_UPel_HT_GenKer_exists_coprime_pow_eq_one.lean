@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_80.Thm_GlobalTheory_UPel_HT_GenKer_exists_coprime_pow_eq_one
 -- name    : GlobalTheory.UPel.HT.GenKer.exists_coprime_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:10.442512+00:00
 -- url     : https://prove2.me/theorems/da8045b6-8a9b-5af1-aab5-93b8cc1ff3fa

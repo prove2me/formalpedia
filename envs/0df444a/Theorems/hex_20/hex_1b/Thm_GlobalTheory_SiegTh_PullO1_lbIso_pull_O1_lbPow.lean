@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_1b.Thm_GlobalTheory_SiegTh_PullO1_lbIso_pull_O1_lbPow
 -- name    : GlobalTheory.SiegTh.PullO1.lbIso_pull_O1_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:43:15.61144+00:00
 -- url     : https://prove2.me/theorems/201b4f58-e541-5b7b-bda0-99fc0a7ee307

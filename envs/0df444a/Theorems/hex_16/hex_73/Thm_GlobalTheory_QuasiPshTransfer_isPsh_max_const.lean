@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_73.Thm_GlobalTheory_QuasiPshTransfer_isPsh_max_const
 -- name    : GlobalTheory.QuasiPshTransfer.isPsh_max_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:44.297511+00:00
 -- url     : https://prove2.me/theorems/1673a361-b8a7-5403-b9af-2a47aafe915c

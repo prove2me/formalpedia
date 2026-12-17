@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_34.Thm_GlobalTheory_LineForm_OmReal_sesq_expand
 -- name    : GlobalTheory.LineForm.OmReal.sesq_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:37:14.439056+00:00
 -- url     : https://prove2.me/theorems/5d34086c-1ee5-52d6-b60c-63b429b1909d

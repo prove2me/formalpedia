@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_83.Thm_GlobalTheory_MixHt_mixArch_eq_zero_of_isEmpty
 -- name    : GlobalTheory.MixHt.mixArch_eq_zero_of_isEmpty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:30:00.611694+00:00
 -- url     : https://prove2.me/theorems/d683aed6-ea3e-51ec-9880-ff791948b84b

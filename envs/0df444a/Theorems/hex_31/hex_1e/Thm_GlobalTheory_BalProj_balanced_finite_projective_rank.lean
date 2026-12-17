@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1e.Thm_GlobalTheory_BalProj_balanced_finite_projective_rank
 -- name    : GlobalTheory.BalProj.balanced_finite_projective_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:39.838536+00:00
 -- url     : https://prove2.me/theorems/311e498c-6e5c-53de-bb76-3b6fd8bbccef

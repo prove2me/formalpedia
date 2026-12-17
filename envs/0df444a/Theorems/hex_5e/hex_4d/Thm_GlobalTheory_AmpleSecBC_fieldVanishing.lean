@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4d.Thm_GlobalTheory_AmpleSecBC_fieldVanishing
 -- name    : GlobalTheory.AmpleSecBC.fieldVanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:15:31.795498+00:00
 -- url     : https://prove2.me/theorems/5e4dbfa3-7cd7-5091-8255-a84274f35cd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fd.Thm_GlobalTheory_T_thetaLift_I_smul_left_eq
 -- name    : GlobalTheory.T.thetaLift_I_smul_left_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:10.837168+00:00
 -- url     : https://prove2.me/theorems/03fd588e-b23d-52c4-b272-45a2cf29fd6d

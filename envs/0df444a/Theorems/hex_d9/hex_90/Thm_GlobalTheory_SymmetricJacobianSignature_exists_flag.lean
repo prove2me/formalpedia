@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_90.Thm_GlobalTheory_SymmetricJacobianSignature_exists_flag
 -- name    : GlobalTheory.SymmetricJacobianSignature.exists_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:16:59.976987+00:00
 -- url     : https://prove2.me/theorems/d990bd0d-4514-549f-9133-e25f77e5a1af

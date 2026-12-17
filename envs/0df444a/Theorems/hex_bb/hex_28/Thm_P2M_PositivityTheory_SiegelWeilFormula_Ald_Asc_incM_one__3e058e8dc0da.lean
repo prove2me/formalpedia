@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_28.Thm_P2M_PositivityTheory_SiegelWeilFormula_Ald_Asc_incM_one__3e058e8dc0da
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_Ald_Asc_incM_one__3e058e8dc0da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:03.476409+00:00
 -- url     : https://prove2.me/theorems/bb28ad76-d5b6-5399-9968-f4f258791259

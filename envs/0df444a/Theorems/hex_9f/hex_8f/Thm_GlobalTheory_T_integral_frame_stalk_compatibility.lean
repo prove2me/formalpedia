@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8f.Thm_GlobalTheory_T_integral_frame_stalk_compatibility
 -- name    : GlobalTheory.T.integral_frame_stalk_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:14:19.586465+00:00
 -- url     : https://prove2.me/theorems/9f8f4764-db2a-5423-923a-576a6581d44b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_a7.Thm_GlobalTheory_T_chernDensity_sheet_eq
 -- name    : GlobalTheory.T.chernDensity_sheet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:13.388064+00:00
 -- url     : https://prove2.me/theorems/caa7773f-9779-5980-a441-c20cc31baf2e

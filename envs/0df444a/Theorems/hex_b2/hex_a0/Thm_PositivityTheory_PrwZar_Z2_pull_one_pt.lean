@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a0.Thm_PositivityTheory_PrwZar_Z2_pull_one_pt
 -- name    : PositivityTheory.PrwZar.Z2.pull_one_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:43.146059+00:00
 -- url     : https://prove2.me/theorems/b2a0a5e6-5917-5b55-80a5-c3fdded10848

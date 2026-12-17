@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_d1.Thm_GlobalTheory_CompanionTheory_Relay_root_origin_generic_frame_constants
 -- name    : GlobalTheory.CompanionTheory.Relay.root_origin_generic_frame_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:25:00.893132+00:00
 -- url     : https://prove2.me/theorems/aad15b22-5696-59f0-a54f-e5e1bb802a83

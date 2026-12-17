@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b9.Thm_GlobalTheory_Mum_exists_ratio_gen_closed
 -- name    : GlobalTheory.Mum.exists_ratio_gen_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:03:48.753885+00:00
 -- url     : https://prove2.me/theorems/6db97ddd-7cf7-561b-ab38-a96bcc29fb8a

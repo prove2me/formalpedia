@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ed.Thm_GlobalTheory_T_pointwise_of_tate_value_bound
 -- name    : GlobalTheory.T.pointwise_of_tate_value_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:09.541477+00:00
 -- url     : https://prove2.me/theorems/eeed889a-bc2b-57d7-a3f0-19a79bc9833e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3e.Thm_P2M_GlobalTheory_UMin_spMap_comp_eq__214d2a663d12
 -- name    : P2M_GlobalTheory_UMin_spMap_comp_eq__214d2a663d12
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:19.252695+00:00
 -- url     : https://prove2.me/theorems/513edfef-5a8e-5126-af0d-a375c43a7373

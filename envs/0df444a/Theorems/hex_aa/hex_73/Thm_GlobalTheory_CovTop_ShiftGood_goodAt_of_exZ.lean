@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_73.Thm_GlobalTheory_CovTop_ShiftGood_goodAt_of_exZ
 -- name    : GlobalTheory.CovTop.ShiftGood.goodAt_of_exZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:08.335691+00:00
 -- url     : https://prove2.me/theorems/aa73ae8f-3221-546d-9bfc-1ab6bd6f34c9

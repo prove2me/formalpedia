@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_41.Thm_GlobalTheory_HSAmp_PullPow_gdeg_pull_and_isSelfInter_pow
 -- name    : GlobalTheory.HSAmp.PullPow.gdeg_pull_and_isSelfInter_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:10:07.888381+00:00
 -- url     : https://prove2.me/theorems/0a418eb8-7aa6-5ec5-8a66-c7ae5fa65afa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_12.Thm_GlobalTheory_RegCoverExt_exists_regCover_extension
 -- name    : GlobalTheory.RegCoverExt.exists_regCover_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:31.712497+00:00
 -- url     : https://prove2.me/theorems/9f12ef56-ff28-5e4b-b0f9-93fd905e0492

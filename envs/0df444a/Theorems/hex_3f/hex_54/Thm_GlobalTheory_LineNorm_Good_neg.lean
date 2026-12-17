@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_54.Thm_GlobalTheory_LineNorm_Good_neg
 -- name    : GlobalTheory.LineNorm.Good.neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:52:05.07313+00:00
 -- url     : https://prove2.me/theorems/3f5466a6-7fb2-5727-9cc3-3150cd0a49eb

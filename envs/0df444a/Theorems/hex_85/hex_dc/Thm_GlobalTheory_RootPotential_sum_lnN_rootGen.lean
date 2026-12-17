@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dc.Thm_GlobalTheory_RootPotential_sum_lnN_rootGen
 -- name    : GlobalTheory.RootPotential.sum_lnN_rootGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:53.010619+00:00
 -- url     : https://prove2.me/theorems/85dcaf06-0696-5ea2-9b54-858713640810

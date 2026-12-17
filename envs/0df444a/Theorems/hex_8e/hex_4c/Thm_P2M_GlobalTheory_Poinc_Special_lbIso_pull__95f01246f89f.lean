@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4c.Thm_P2M_GlobalTheory_Poinc_Special_lbIso_pull__95f01246f89f
 -- name    : P2M_GlobalTheory_Poinc_Special_lbIso_pull__95f01246f89f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:16.823358+00:00
 -- url     : https://prove2.me/theorems/8e4cb436-cadb-5392-b68f-94f18a0b5353

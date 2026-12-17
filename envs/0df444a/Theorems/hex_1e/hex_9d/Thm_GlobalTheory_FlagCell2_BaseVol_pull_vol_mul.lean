@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9d.Thm_GlobalTheory_FlagCell2_BaseVol_pull_vol_mul
 -- name    : GlobalTheory.FlagCell2.BaseVol.pull_vol_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:13.764472+00:00
 -- url     : https://prove2.me/theorems/1e9d1ada-65cc-5dd6-83a7-c7e98ea72e15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_59.Thm_GlobalTheory_T_exists_uniformisedGroup_point_sameDerivations
 -- name    : GlobalTheory.T.exists_uniformisedGroup_point_sameDerivations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:30.349127+00:00
 -- url     : https://prove2.me/theorems/7b59f5dc-720e-527e-b74a-81704194fe3b

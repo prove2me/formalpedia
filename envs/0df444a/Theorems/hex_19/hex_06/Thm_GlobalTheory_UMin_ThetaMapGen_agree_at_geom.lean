@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_06.Thm_GlobalTheory_UMin_ThetaMapGen_agree_at_geom
 -- name    : GlobalTheory.UMin.ThetaMapGen.agree_at_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:44.876514+00:00
 -- url     : https://prove2.me/theorems/1906b282-5e7f-5d71-9434-b3129a2e9c27

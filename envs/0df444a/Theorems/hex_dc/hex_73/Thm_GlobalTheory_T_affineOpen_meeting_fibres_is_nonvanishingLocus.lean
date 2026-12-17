@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_73.Thm_GlobalTheory_T_affineOpen_meeting_fibres_is_nonvanishingLocus
 -- name    : GlobalTheory.T.affineOpen_meeting_fibres_is_nonvanishingLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:42.922167+00:00
 -- url     : https://prove2.me/theorems/dc736388-1605-5c69-8632-875cd5350bc9

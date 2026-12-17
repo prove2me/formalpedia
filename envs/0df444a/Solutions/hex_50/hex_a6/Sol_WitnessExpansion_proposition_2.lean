@@ -1,0 +1,1512 @@
+-- Prove2me | solution 1 for WitnessExpansion.proposition_2
+-- status  : ACCEPTED   (prove)
+-- author  : @quietlantern-001
+-- created : 2026-12-17T14:08:28.977567+00:00
+-- url     : https://prove2.me/submissions/0c11ba94-2cd0-400b-a75c-a6b7b6001bd1
+
+import Mathlib
+import Definitions.hex_1d.hex_33.Def_WitnessExpansion_Fermion
+
+set_option autoImplicit false
+
+open Matrix MeasureTheory
+open scoped Kronecker
+
+noncomputable section
+namespace WitnessExpansion
+open FermiCap.Gaussian
+
+theorem ps_mul {n : ℕ} (σ τ : Fin n → Matrix (Fin 2) (Fin 2) ℂ) :
+    pauliString σ * pauliString τ = pauliString (fun k => σ k * τ k) := by
+  ext x y
+  simp only [Matrix.mul_apply, pauliString]
+  rw [Finset.prod_congr rfl (fun k _ => (Fintype.sum_equiv (Equiv.refl _) _ _ (fun _ => rfl) : _ = _)),
+    Finset.prod_univ_sum]
+  rw [show Fintype.piFinset (fun (_ : Fin n) => (Finset.univ : Finset (Fin 2))) = Finset.univ by
+      ext z; simp]
+  refine Finset.sum_congr rfl fun z _ => ?_
+  rw [Finset.prod_mul_distrib]
+
+theorem ps_one (n : ℕ) : pauliString (fun _ : Fin n => (1 : Matrix (Fin 2) (Fin 2) ℂ)) = 1 := by
+  ext x y
+  simp only [pauliString, Matrix.one_apply]
+  by_cases h : x = y
+  · subst h; simp
+  · rw [if_neg h]
+    obtain ⟨k, hk⟩ : ∃ k, x k ≠ y k := by
+      by_contra hc; push Not at hc; exact h (funext hc)
+    exact Finset.prod_eq_zero (Finset.mem_univ k) (by simp [hk])
+
+theorem ps_transpose {n : ℕ} (σ : Fin n → Matrix (Fin 2) (Fin 2) ℂ) :
+    (pauliString σ)ᵀ = pauliString (fun k => (σ k)ᵀ) := by
+  ext x y; simp [pauliString, Matrix.transpose_apply]
+
+theorem ps_conjTranspose {n : ℕ} (σ : Fin n → Matrix (Fin 2) (Fin 2) ℂ) :
+    (pauliString σ)ᴴ = pauliString (fun k => (σ k)ᴴ) := by
+  ext x y
+  simp only [pauliString, Matrix.conjTranspose_apply, star_prod]
+
+theorem ps_smul {n : ℕ} (c : Fin n → ℂ) (σ : Fin n → Matrix (Fin 2) (Fin 2) ℂ) :
+    pauliString (fun k => c k • σ k) = (∏ k, c k) • pauliString σ := by
+  ext x y
+  simp [pauliString, Finset.prod_mul_distrib]
+
+
+
+def mjSite (n : ℕ) (p : Fin (2 * n)) (k : Fin n) : Matrix (Fin 2) (Fin 2) ℂ :=
+  if k.val < p.val / 2 then pauliZ
+  else if k.val = p.val / 2 then (if p.val % 2 = 0 then pauliX else pauliY) else 1
+
+theorem majorana_eq (n : ℕ) (p : Fin (2 * n)) : majorana n p = pauliString (mjSite n p) := rfl
+
+theorem mjSite_sq (n : ℕ) (p : Fin (2 * n)) (k : Fin n) : mjSite n p k * mjSite n p k = 1 := by
+  unfold mjSite; split_ifs <;>
+  (ext i j; fin_cases i <;> fin_cases j <;> simp [pauliX, pauliY, pauliZ, Matrix.mul_apply, Fin.sum_univ_two])
+
+theorem mjSite_herm (n : ℕ) (p : Fin (2 * n)) (k : Fin n) : (mjSite n p k)ᴴ = mjSite n p k := by
+  unfold mjSite; split_ifs <;>
+  (ext i j; fin_cases i <;> fin_cases j <;> simp [pauliX, pauliY, pauliZ, Matrix.conjTranspose_apply])
+
+theorem mjSite_T (n : ℕ) (p : Fin (2 * n)) (k : Fin n) :
+    (mjSite n p k)ᵀ = (if k.val = p.val / 2 ∧ p.val % 2 = 1 then (-1 : ℂ) else 1) • mjSite n p k := by
+  unfold mjSite; split_ifs <;> first | omega |
+  (ext i j; fin_cases i <;> fin_cases j <;> simp [pauliX, pauliY, pauliZ, Matrix.transpose_apply])
+
+theorem mjSite_anti (n : ℕ) (p q : Fin (2 * n)) (hpq : p.val ≠ q.val) (k : Fin n) :
+    mjSite n p k * mjSite n q k =
+      (if k.val = min (p.val / 2) (q.val / 2) then (-1 : ℂ) else 1) • (mjSite n q k * mjSite n p k) := by
+  unfold mjSite; split_ifs <;> first | (exfalso; omega) |
+  (ext i j; fin_cases i <;> fin_cases j <;> simp [pauliX, pauliY, pauliZ, Matrix.mul_apply, Fin.sum_univ_two])
+
+theorem maj_sq (n : ℕ) (p : Fin (2 * n)) : majorana n p * majorana n p = 1 := by
+  rw [majorana_eq, ps_mul, ← ps_one]; congr 1; funext k; exact mjSite_sq n p k
+
+theorem maj_herm (n : ℕ) (p : Fin (2 * n)) : (majorana n p)ᴴ = majorana n p := by
+  rw [majorana_eq, ps_conjTranspose]; congr 1; funext k; exact mjSite_herm n p k
+
+theorem maj_T (n : ℕ) (p : Fin (2 * n)) :
+    (majorana n p)ᵀ = (if p.val % 2 = 1 then (-1 : ℂ) else 1) • majorana n p := by
+  have hk : p.val / 2 < n := by omega
+  rw [majorana_eq, ps_transpose]
+  rw [show (fun k => (mjSite n p k)ᵀ) = fun k => (if k.val = p.val / 2 ∧ p.val % 2 = 1 then (-1 : ℂ) else 1) • mjSite n p k from
+    funext fun k => mjSite_T n p k, ps_smul]
+  congr 1
+  have : (∏ k : Fin n, (if k.val = p.val / 2 ∧ p.val % 2 = 1 then (-1 : ℂ) else 1)) =
+      ∏ k : Fin n, (if k = ⟨p.val / 2, hk⟩ then (if p.val % 2 = 1 then (-1 : ℂ) else 1) else 1) := by
+    refine Finset.prod_congr rfl fun k _ => ?_
+    by_cases h : k = ⟨p.val / 2, hk⟩
+    · subst h; simp
+    · have : k.val ≠ p.val / 2 := fun h' => h (Fin.ext h')
+      simp [h, this]
+  rw [this, Finset.prod_ite_eq']; simp
+
+theorem maj_anti (n : ℕ) (p q : Fin (2 * n)) (hpq : p ≠ q) :
+    majorana n p * majorana n q = -(majorana n q * majorana n p) := by
+  have hv : p.val ≠ q.val := fun h => hpq (Fin.ext h)
+  have hk : min (p.val / 2) (q.val / 2) < n := by have := p.2; omega
+  rw [majorana_eq, majorana_eq, ps_mul, ps_mul]
+  rw [show (fun k => mjSite n p k * mjSite n q k) = fun k =>
+    (if k.val = min (p.val / 2) (q.val / 2) then (-1 : ℂ) else 1) • (mjSite n q k * mjSite n p k) from
+    funext fun k => mjSite_anti n p q hv k, ps_smul]
+  have : (∏ k : Fin n, (if k.val = min (p.val / 2) (q.val / 2) then (-1 : ℂ) else 1)) = -1 := by
+    rw [show (∏ k : Fin n, (if k.val = min (p.val / 2) (q.val / 2) then (-1 : ℂ) else 1)) =
+      ∏ k : Fin n, (if k = ⟨min (p.val / 2) (q.val / 2), hk⟩ then (-1 : ℂ) else 1) from
+      Finset.prod_congr rfl fun k _ => by simp [Fin.ext_iff]]
+    rw [Finset.prod_ite_eq']; simp
+  rw [this, neg_smul, one_smul]
+
+
+/-! ### list-product lemmas -/
+
+theorem tri_nat (m : ℕ) : m * (m - 1) / 2 + m = (m + 1) * m / 2 := by
+  rcases m with _ | k
+  · simp
+  · have : (k + 1 + 1) * (k + 1) = (k + 1) * (k + 1 - 1) + 2 * (k + 1) := by
+      simp only [Nat.add_sub_cancel]; ring
+    rw [this, Nat.add_mul_div_left _ _ (by norm_num : 0 < 2)]
+
+theorem list_comm_prod (n : ℕ) (a : Fin (2 * n)) (l : List (Fin (2 * n)))
+    (h : ∀ b ∈ l, b ≠ a) :
+    (l.map (majorana n)).prod * majorana n a =
+      (-1 : ℂ) ^ l.length • (majorana n a * (l.map (majorana n)).prod) := by
+  induction l with
+  | nil => simp
+  | cons b l ih =>
+    have hb : b ≠ a := h b (by simp)
+    have hl : ∀ c ∈ l, c ≠ a := fun c hc => h c (by simp [hc])
+    simp only [List.map_cons, List.prod_cons, List.length_cons]
+    rw [mul_assoc, ih hl, mul_smul_comm, ← mul_assoc, ← mul_assoc,
+      show majorana n b * majorana n a = -(majorana n a * majorana n b) from maj_anti n b a hb]
+    simp [pow_succ, mul_assoc, smul_smul]
+
+theorem list_rev_prod (n : ℕ) (l : List (Fin (2 * n))) (hl : l.Nodup) :
+    ((l.map (majorana n)).reverse).prod =
+      (-1 : ℂ) ^ (l.length * (l.length - 1) / 2) • (l.map (majorana n)).prod := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    have hn := List.nodup_cons.mp hl
+    have h1 := ih hn.2
+    simp only [List.map_cons, List.reverse_cons, List.prod_append, List.prod_cons, List.prod_nil,
+      mul_one, List.length_cons]
+    rw [← List.map_reverse] at *
+    rw [h1, smul_mul_assoc, list_comm_prod n a l (fun b hb h => hn.1 (h ▸ hb)), smul_smul,
+      ← pow_add, tri_nat]
+    simp
+
+theorem list_T_prod (n : ℕ) (l : List (Fin (2 * n))) :
+    ((l.map (majorana n)).prod)ᵀ =
+      (-1 : ℂ) ^ (l.filter (fun p => p.val % 2 = 1)).length • ((l.map (majorana n)).reverse).prod := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    simp only [List.map_cons, List.prod_cons, Matrix.transpose_mul, ih, maj_T,
+      List.reverse_cons, List.prod_append, List.prod_nil, mul_one, List.filter_cons]
+    by_cases h : a.val % 2 = 1
+    · simp [h, pow_succ, smul_smul, mul_comm]
+    · simp [h]
+
+
+theorem sort_nodup' {n : ℕ} (S : Finset (Fin (2 * n))) : (S.sort (· ≤ ·)).Nodup := Finset.sort_nodup _ _
+theorem sort_len {n : ℕ} (S : Finset (Fin (2 * n))) : (S.sort (· ≤ ·)).length = S.card :=
+  Finset.length_sort _
+
+theorem sort_filter_len {n : ℕ} (S : Finset (Fin (2 * n))) (P : Fin (2 * n) → Prop) [DecidablePred P] :
+    ((S.sort (· ≤ ·)).filter (fun p => decide (P p))).length = (S.filter P).card := by
+  have h1 : ((S.sort (· ≤ ·)).filter (fun p => decide (P p))).Nodup := (sort_nodup' S).filter _
+  rw [← List.toFinset_card_of_nodup h1]
+  congr 1
+  ext x
+  simp
+
+/-- (F1) transpose sign of `γ_S`. -/
+theorem majProd_T (n : ℕ) (S : Finset (Fin (2 * n))) :
+    (majProd n S)ᵀ = (-1 : ℂ) ^ ((S.filter (fun p => p.val % 2 = 1)).card + S.card * (S.card - 1) / 2) •
+      majProd n S := by
+  unfold majProd
+  rw [list_T_prod, list_rev_prod n _ (sort_nodup' S), smul_smul, ← pow_add, sort_len,
+    sort_filter_len S (fun p => p.val % 2 = 1)]
+
+/-- (F1) adjoint sign of `γ_S`. -/
+theorem majProd_H (n : ℕ) (S : Finset (Fin (2 * n))) :
+    (majProd n S)ᴴ = (-1 : ℂ) ^ (S.card * (S.card - 1) / 2) • majProd n S := by
+  unfold majProd
+  rw [Matrix.conjTranspose_list_prod]
+  simp only [List.map_map, Function.comp_def, maj_herm]
+  rw [list_rev_prod n _ (sort_nodup' S), sort_len]
+
+
+/-! ### F2: trace orthogonality -/
+
+theorem list_prod_rev_one (n : ℕ) (l : List (Fin (2 * n))) :
+    (l.map (majorana n)).prod * ((l.map (majorana n)).reverse).prod = 1 := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    simp only [List.map_cons, List.prod_cons, List.reverse_cons, List.prod_append, List.prod_nil, mul_one]
+    calc majorana n a * (l.map (majorana n)).prod * ((l.map (majorana n)).reverse.prod * majorana n a)
+        = majorana n a * ((l.map (majorana n)).prod * (l.map (majorana n)).reverse.prod) * majorana n a := by
+          simp only [mul_assoc]
+      _ = 1 := by rw [ih, mul_one, maj_sq]
+
+theorem list_rev_prod_one (n : ℕ) (l : List (Fin (2 * n))) :
+    ((l.map (majorana n)).reverse).prod * (l.map (majorana n)).prod = 1 := by
+  have := list_prod_rev_one n l.reverse
+  simpa [List.map_reverse] using this
+
+theorem majProd_H_mul (n : ℕ) (S : Finset (Fin (2 * n))) : (majProd n S)ᴴ * majProd n S = 1 := by
+  unfold majProd
+  rw [Matrix.conjTranspose_list_prod]
+  simp only [List.map_map, Function.comp_def, maj_herm]
+  exact list_rev_prod_one n _
+
+theorem list_conj_prod (n : ℕ) (a : Fin (2 * n)) (l : List (Fin (2 * n))) (hl : l.Nodup) :
+    (l.map (majorana n)).prod * majorana n a =
+      (-1 : ℂ) ^ (l.length + (if a ∈ l then 1 else 0)) • (majorana n a * (l.map (majorana n)).prod) := by
+  induction l with
+  | nil => simp
+  | cons b l ih =>
+    have hn := List.nodup_cons.mp hl
+    simp only [List.map_cons, List.prod_cons, List.length_cons]
+    by_cases hba : b = a
+    · subst hba
+      have hnb : b ∉ l := hn.1
+      rw [mul_assoc, list_comm_prod n b l (fun c hc h => hnb (h ▸ hc)), mul_smul_comm, ← mul_assoc,
+        maj_sq]
+      simp [hnb, pow_succ]
+    · rw [mul_assoc, ih hn.2, mul_smul_comm, ← mul_assoc, ← mul_assoc,
+        show majorana n b * majorana n a = -(majorana n a * majorana n b) from maj_anti n b a hba]
+      have : (if a ∈ b :: l then 1 else 0) = (if a ∈ l then 1 else 0) := by
+        simp [Ne.symm hba]
+      rw [this, neg_mul, mul_assoc, smul_neg]
+      rw [show l.length + 1 + (if a ∈ l then 1 else 0) = (l.length + (if a ∈ l then 1 else 0)) + 1 by omega,
+        pow_succ, mul_smul]
+      simp
+
+theorem majProd_conj (n : ℕ) (S : Finset (Fin (2 * n))) (a : Fin (2 * n)) :
+    majProd n S * majorana n a =
+      (-1 : ℂ) ^ (S.card + (if a ∈ S then 1 else 0)) • (majorana n a * majProd n S) := by
+  unfold majProd
+  rw [list_conj_prod n a _ (sort_nodup' S), sort_len]
+  simp
+
+theorem trace_zero_of_anti {n : ℕ} (M : Op n) (a : Fin (2 * n))
+    (h : M * majorana n a = -(majorana n a * M)) : M.trace = 0 := by
+  have h1 : M.trace = -M.trace := by
+    calc M.trace = (M * majorana n a * majorana n a).trace := by rw [mul_assoc, maj_sq, mul_one]
+      _ = (-(majorana n a * M) * majorana n a).trace := by rw [h]
+      _ = -(majorana n a * M * majorana n a).trace := by rw [neg_mul, Matrix.trace_neg]
+      _ = -M.trace := by rw [Matrix.trace_mul_cycle, maj_sq, one_mul]
+  have : (2 : ℂ) * M.trace = 0 := by linear_combination h1
+  simpa using this
+
+theorem ite_sum_card (n : ℕ) (S : Finset (Fin (2 * n))) :
+    S.card = ∑ q : Fin (2 * n), (if q ∈ S then 1 else 0) := by
+  simp [Finset.sum_boole]
+
+theorem exists_anti_index (n : ℕ) (S T : Finset (Fin (2 * n))) (h : S ≠ T) :
+    ∃ a : Fin (2 * n), Odd ((S.card + (if a ∈ S then 1 else 0)) + (T.card + (if a ∈ T then 1 else 0))) := by
+  obtain ⟨p, hp⟩ : ∃ p, ¬ (p ∈ S ↔ p ∈ T) := by
+    by_contra hc; push Not at hc; exact h (Finset.ext hc)
+  by_cases hpar : Even (S.card + T.card)
+  · refine ⟨p, ?_⟩
+    by_cases hS : p ∈ S
+    · have hT : p ∉ T := fun x => hp ⟨fun _ => x, fun _ => hS⟩
+      simp only [hS, hT, if_true, if_false]
+      rcases hpar with ⟨k, hk⟩; exact ⟨k, by omega⟩
+    · have hT : p ∈ T := by by_contra hT; exact hp ⟨fun x => absurd x hS, fun x => absurd x hT⟩
+      simp only [hS, hT, if_true, if_false]
+      rcases hpar with ⟨k, hk⟩; exact ⟨k, by omega⟩
+  · have hodd : Odd (S.card + T.card) := Nat.not_even_iff_odd.mp hpar
+    by_contra hc
+    push Not at hc
+    have key : ∀ q : Fin (2 * n), (if q ∈ S then 1 else 0) + (if q ∈ T then 1 else 0) = 1 := by
+      intro q
+      have := hc q
+      rw [Nat.not_odd_iff_even] at this
+      rcases this with ⟨k, hk⟩
+      rcases hodd with ⟨m, hm⟩
+      by_cases hS : q ∈ S <;> by_cases hT : q ∈ T <;> simp [hS, hT] at hk ⊢ <;> omega
+    have hsum : S.card + T.card = 2 * n := by
+      rw [ite_sum_card n S, ite_sum_card n T, ← Finset.sum_add_distrib]
+      simp [key]
+    rcases hodd with ⟨m, hm⟩
+    omega
+
+theorem trace_majProd_mul_ne (n : ℕ) (S T : Finset (Fin (2 * n))) (h : S ≠ T) :
+    (majProd n S * majProd n T).trace = 0 := by
+  obtain ⟨a, ha⟩ := exists_anti_index n S T h
+  refine trace_zero_of_anti _ a ?_
+  rw [mul_assoc, majProd_conj, mul_smul_comm, ← mul_assoc, majProd_conj, smul_mul_assoc, smul_smul,
+    mul_assoc, ← pow_add]
+  have : (-1 : ℂ) ^ ((T.card + (if a ∈ T then 1 else 0)) + (S.card + (if a ∈ S then 1 else 0))) = -1 := by
+    rw [add_comm]; exact Odd.neg_one_pow ha
+  rw [this]; simp
+
+/-- (F2) trace orthogonality of the Majorana products. -/
+theorem trace_majProd_H_mul (n : ℕ) (S T : Finset (Fin (2 * n))) :
+    ((majProd n S)ᴴ * majProd n T).trace = if S = T then (2 : ℂ) ^ n else 0 := by
+  by_cases h : S = T
+  · subst h; rw [majProd_H_mul]; simp [Matrix.trace_one]
+  · rw [if_neg h, majProd_H, smul_mul_assoc, Matrix.trace_smul, trace_majProd_mul_ne n S T h, smul_zero]
+
+
+theorem majProd_linInd (n : ℕ) : LinearIndependent ℂ (fun S : Finset (Fin (2 * n)) => majProd n S) := by
+  rw [Fintype.linearIndependent_iff]
+  intro g hg T
+  have h := congrArg (fun M => ((majProd n T)ᴴ * M).trace) hg
+  simp only [Finset.mul_sum, mul_smul_comm, Matrix.trace_sum, Matrix.trace_smul, trace_majProd_H_mul,
+    mul_zero, Matrix.trace_zero, Finset.sum_ite_eq', Finset.mem_univ, if_true, smul_eq_mul] at h
+  have h2 : (2 : ℂ) ^ n ≠ 0 := pow_ne_zero _ (by norm_num)
+  have h3 : g T * (2 : ℂ) ^ n = 0 := by
+    simpa [Matrix.trace_zero, Finset.sum_ite_eq', smul_eq_mul, mul_zero] using h
+  exact (mul_eq_zero.mp h3).resolve_right h2
+
+theorem majProd_span (n : ℕ) :
+    Submodule.span ℂ (Set.range (fun S : Finset (Fin (2 * n)) => majProd n S)) = ⊤ := by
+  haveI : Nonempty (Finset (Fin (2 * n))) := ⟨∅⟩
+  apply (majProd_linInd n).span_eq_top_of_card_eq_finrank
+  rw [Module.finrank_matrix]
+  simp [Fintype.card_finset, Fintype.card_fun, pow_mul, ← pow_add, two_mul]
+
+/-- (F2) completeness of the Majorana products. -/
+theorem majProd_complete (n : ℕ) (X : Op n) :
+    X = ((2 : ℂ) ^ n)⁻¹ • ∑ S : Finset (Fin (2 * n)), ((majProd n S)ᴴ * X).trace • majProd n S := by
+  have hX : X ∈ Submodule.span ℂ (Set.range (fun S : Finset (Fin (2 * n)) => majProd n S)) := by
+    rw [majProd_span]; trivial
+  obtain ⟨c, hc⟩ := (Submodule.mem_span_range_iff_exists_fun ℂ).mp hX
+  have htr : ∀ T, ((majProd n T)ᴴ * X).trace = c T * (2 : ℂ) ^ n := by
+    intro T
+    rw [← hc]
+    simp only [Finset.mul_sum, mul_smul_comm, Matrix.trace_sum, Matrix.trace_smul,
+      trace_majProd_H_mul, smul_eq_mul, mul_ite, mul_zero, Finset.sum_ite_eq, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+  have h2 : (2 : ℂ) ^ n ≠ 0 := pow_ne_zero _ (by norm_num)
+  conv_lhs => rw [← hc]
+  rw [Finset.smul_sum]
+  refine Finset.sum_congr rfl fun S _ => ?_
+  rw [htr, smul_smul]
+  congr 1
+  field_simp
+
+
+/-! ### F3: SWAP -/
+
+/-- The swap operator on two copies of `n` qubits. -/
+def swapOp (n : ℕ) : Matrix (Qubits n × Qubits n) (Qubits n × Qubits n) ℂ :=
+  fun ab cd => if ab.1 = cd.2 ∧ ab.2 = cd.1 then 1 else 0
+
+theorem majProd_entry_sum (n : ℕ) (a b c d : Qubits n) :
+    ∑ S : Finset (Fin (2 * n)), majProd n S a c * (majProd n S)ᴴ b d =
+      (2 : ℂ) ^ n * (if a = d ∧ c = b then 1 else 0) := by
+  set X : Op n := Matrix.of fun i j => if i = d ∧ j = b then 1 else 0 with hXdef
+  have h := congrFun (congrFun (majProd_complete n X) a) c
+  have htr : ∀ S : Finset (Fin (2 * n)), ((majProd n S)ᴴ * X).trace = (majProd n S)ᴴ b d := by
+    intro S
+    simp only [Matrix.trace, Matrix.diag, Matrix.mul_apply, hXdef, Matrix.of_apply]
+    rw [Finset.sum_comm]
+    simp only [Matrix.conjTranspose_apply, Matrix.star_eq_conjTranspose]
+    rw [Finset.sum_eq_single d, Finset.sum_eq_single b]
+    · simp
+    · intro y _ hy; simp [hy]
+    · simp
+    · intro y _ hy; simp [hy]
+    · simp
+  simp only [htr, Matrix.smul_apply, Matrix.sum_apply, smul_eq_mul] at h
+  have h2 : (2 : ℂ) ^ n ≠ 0 := pow_ne_zero _ (by norm_num)
+  have h3 : (if a = d ∧ c = b then (1 : ℂ) else 0) = ((2 : ℂ) ^ n)⁻¹ *
+      ∑ x, (majProd n x)ᴴ b d * majProd n x a c := by simpa [hXdef] using h
+  rw [h3, ← mul_assoc, mul_inv_cancel₀ h2, one_mul]
+  exact Finset.sum_congr rfl (fun _ _ => mul_comm _ _)
+
+
+/-- (F3) `SWAP = 2^{-n} Σ_S γ_S ⊗ γ_S†`. -/
+theorem swap_eq (n : ℕ) :
+    swapOp n = ((2 : ℂ) ^ n)⁻¹ • ∑ S : Finset (Fin (2 * n)), (majProd n S ⊗ₖ (majProd n S)ᴴ) := by
+  ext ⟨a, b⟩ ⟨c, d⟩
+  have h := majProd_entry_sum n a b c d
+  have h2 : (2 : ℂ) ^ n ≠ 0 := pow_ne_zero _ (by norm_num)
+  simp only [Matrix.smul_apply, Matrix.sum_apply, Matrix.kroneckerMap_apply, smul_eq_mul, swapOp]
+  rw [h, ← mul_assoc, inv_mul_cancel₀ h2, one_mul]
+  by_cases h1 : a = d <;> by_cases h3 : b = c <;> simp [h1, h3, eq_comm]
+
+
+/-! ### F4 groundwork -/
+
+/-- general commutation: `γ_a γ_S = ± γ_S γ_a`. -/
+theorem maj_majProd_comm (n : ℕ) (S : Finset (Fin (2 * n))) (a : Fin (2 * n)) :
+    majorana n a * majProd n S =
+      (-1 : ℂ) ^ (S.card + (if a ∈ S then 1 else 0)) • (majProd n S * majorana n a) := by
+  rw [majProd_conj, smul_smul, ← pow_add]
+  have : (-1 : ℂ) ^ ((S.card + (if a ∈ S then 1 else 0)) + (S.card + (if a ∈ S then 1 else 0))) = 1 := by
+    rw [← two_mul, pow_mul]; simp
+  rw [this, one_smul]
+
+theorem list_majProd_comm (n : ℕ) (S : Finset (Fin (2 * n))) (l : List (Fin (2 * n))) :
+    (l.map (majorana n)).prod * majProd n S =
+      (-1 : ℂ) ^ (l.length * S.card + (l.filter (fun a => decide (a ∈ S))).length) •
+        (majProd n S * (l.map (majorana n)).prod) := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    simp only [List.map_cons, List.prod_cons, List.length_cons, List.filter_cons]
+    rw [mul_assoc, ih, mul_smul_comm, ← mul_assoc, maj_majProd_comm, smul_mul_assoc, smul_smul,
+      mul_assoc, ← pow_add]
+    by_cases ha : a ∈ S
+    · simp only [ha, decide_true, if_true, List.length_cons]
+      congr 2; ring
+    · simp only [ha, decide_false]
+      simp only [Bool.false_eq_true, if_false]
+      congr 2; ring
+
+theorem majProd_majProd_comm (n : ℕ) (T S : Finset (Fin (2 * n))) :
+    majProd n T * majProd n S =
+      (-1 : ℂ) ^ (T.card * S.card + (T ∩ S).card) • (majProd n S * majProd n T) := by
+  have h0 : majProd n T = ((T.sort (· ≤ ·)).map (majorana n)).prod := rfl
+  have h1 : majProd n T = ((T.sort (· ≤ ·)).map (majorana n)).prod := rfl
+  have := sort_filter_len T (fun a => a ∈ S)
+  rw [h0, list_majProd_comm, sort_len, this, ← h1,
+    show T.filter (fun a => a ∈ S) = T ∩ S from Finset.filter_mem_eq_inter]
+
+
+theorem majProd_mul_H (n : ℕ) (S : Finset (Fin (2 * n))) : majProd n S * (majProd n S)ᴴ = 1 := by
+  unfold majProd
+  rw [Matrix.conjTranspose_list_prod]
+  simp only [List.map_map, Function.comp_def, maj_herm]
+  exact list_prod_rev_one n _
+
+/-! parity -/
+
+theorem parity_eq (n : ℕ) : parity n = pauliString (fun _ : Fin n => pauliZ) := rfl
+
+theorem parity_sq (n : ℕ) : parity n * parity n = 1 := by
+  rw [parity_eq, ps_mul, ← ps_one]; congr 1; funext k
+  ext i j; fin_cases i <;> fin_cases j <;> simp [pauliZ, Matrix.mul_apply, Fin.sum_univ_two]
+
+theorem parity_herm (n : ℕ) : (parity n)ᴴ = parity n := by
+  rw [parity_eq, ps_conjTranspose]; congr 1; funext k
+  ext i j; fin_cases i <;> fin_cases j <;> simp [pauliZ, Matrix.conjTranspose_apply]
+
+theorem parity_T (n : ℕ) : (parity n)ᵀ = parity n := by
+  rw [parity_eq, ps_transpose]; congr 1; funext k
+  ext i j; fin_cases i <;> fin_cases j <;> simp [pauliZ, Matrix.transpose_apply]
+
+theorem parity_maj (n : ℕ) (p : Fin (2 * n)) : parity n * majorana n p = -(majorana n p * parity n) := by
+  have hk : p.val / 2 < n := by omega
+  rw [parity_eq, majorana_eq, ps_mul, ps_mul]
+  rw [show (fun k => pauliZ * mjSite n p k) = fun k =>
+    (if k = ⟨p.val / 2, hk⟩ then (-1 : ℂ) else 1) • (mjSite n p k * pauliZ) from ?_, ps_smul]
+  · rw [Finset.prod_ite_eq']; simp
+  · funext k
+    unfold mjSite
+    by_cases h1 : k = ⟨p.val / 2, hk⟩
+    · have h2 : k.val = p.val / 2 := by rw [h1]
+      have h3 : ¬ k.val < p.val / 2 := by omega
+      simp only [h1, if_true, h3, if_false]
+      split_ifs <;> first | (exfalso; omega) |
+      (ext i j; fin_cases i <;> fin_cases j <;> simp [pauliX, pauliY, pauliZ, Matrix.mul_apply, Fin.sum_univ_two])
+    · have h2 : k.val ≠ p.val / 2 := fun h => h1 (Fin.ext h)
+      simp only [h1, if_false, one_smul]
+      split_ifs <;> first | omega |
+      (ext i j; fin_cases i <;> fin_cases j <;> simp [pauliX, pauliY, pauliZ, Matrix.mul_apply, Fin.sum_univ_two])
+
+theorem list_parity_prod (n : ℕ) (l : List (Fin (2 * n))) :
+    parity n * (l.map (majorana n)).prod = (-1 : ℂ) ^ l.length • ((l.map (majorana n)).prod * parity n) := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    simp only [List.map_cons, List.prod_cons, List.length_cons]
+    rw [← mul_assoc, parity_maj, neg_mul, mul_assoc, ih, mul_smul_comm, pow_succ, mul_smul]
+    simp [mul_assoc]
+
+theorem parity_majProd (n : ℕ) (S : Finset (Fin (2 * n))) :
+    parity n * majProd n S = (-1 : ℂ) ^ S.card • (majProd n S * parity n) := by
+  unfold majProd; rw [list_parity_prod, sort_len]
+
+theorem star_ev {n : ℕ} (A : Op n) (v : Qubits n → ℂ) :
+    star (star v ⬝ᵥ (A *ᵥ v)) = star v ⬝ᵥ (Aᴴ *ᵥ v) := by
+  rw [star_dotProduct, star_star, Matrix.star_mulVec, ← Matrix.dotProduct_mulVec]
+
+theorem tr_proj {n : ℕ} (A : Op n) (v : Qubits n → ℂ) :
+    (A * proj v).trace = star v ⬝ᵥ (A *ᵥ v) := by
+  unfold proj
+  rw [Matrix.mul_vecMulVec, Matrix.trace_vecMulVec, dotProduct_comm]
+
+theorem majHerm_eq (n : ℕ) (S : Finset (Fin (2 * n))) :
+    majHerm n S = ((-Complex.I) ^ (S.card * (S.card - 1) / 2)) • majProd n S := rfl
+
+theorem majHerm_herm (n : ℕ) (S : Finset (Fin (2 * n))) : (majHerm n S)ᴴ = majHerm n S := by
+  rw [majHerm_eq, Matrix.conjTranspose_smul, majProd_H, smul_smul, star_pow]
+  congr 1
+  rw [← mul_pow]
+  congr 1
+  simp
+
+section Newton
+open Finset MvPolynomial
+/-- elementary symmetric sum of a family in a ring (sorted products). -/
+def Esym {A : Type} [Ring A] {m : ℕ} (g : Fin m → A) (k : ℕ) : A :=
+  ∑ S ∈ (Finset.univ : Finset (Fin m)).powersetCard k, ((S.sort (· ≤ ·)).map g).prod
+
+def Psum {A : Type} [Ring A] {m : ℕ} (g : Fin m → A) (k : ℕ) : A := ∑ i, g i ^ k
+
+theorem esym_newton {A : Type} [Ring A] [Algebra ℚ A] {m : ℕ} (g : Fin m → A)
+    (hc : ∀ i j, g i * g j = g j * g i) (k : ℕ) :
+    (k : A) * Esym g k = (-1) ^ (k + 1) *
+      ∑ a ∈ antidiagonal k with a.1 < k, (-1) ^ a.1 * Esym g a.1 * Psum g a.2 := by
+  classical
+  let s : Set A := Set.range g
+  have hcomm : ∀ a ∈ s, ∀ b ∈ s, a * b = b * a := by
+    rintro _ ⟨i, rfl⟩ _ ⟨j, rfl⟩; exact hc i j
+  letI : CommRing (Algebra.adjoin ℚ s) := Algebra.adjoinCommRingOfComm ℚ hcomm
+  let gt : Fin m → Algebra.adjoin ℚ s := fun i => ⟨g i, Algebra.subset_adjoin ⟨i, rfl⟩⟩
+  have hE : ∀ j, ((Algebra.adjoin ℚ s).val (aeval gt (esymm (Fin m) ℚ j)) : A) = Esym g j := by
+    intro j
+    simp only [esymm, map_sum, map_prod, aeval_X]
+    unfold Esym
+    refine sum_congr rfl (fun S _ => ?_)
+    have hn : (S.sort (· ≤ ·)).Nodup := Finset.sort_nodup _ _
+    have h2 := List.prod_toFinset gt hn
+    rw [Finset.sort_toFinset] at h2
+    rw [h2, map_list_prod, List.map_map]
+    rfl
+  have hP : ∀ j, ((Algebra.adjoin ℚ s).val (aeval gt (psum (Fin m) ℚ j)) : A) = Psum g j := by
+    intro j
+    simp [psum, Psum, map_sum, map_pow]
+    rfl
+  have key := congrArg (fun p => (Algebra.adjoin ℚ s).val (aeval gt p)) (mul_esymm_eq_sum (Fin m) ℚ k)
+  simp only [map_mul, map_sum, map_pow, map_neg, map_one, map_natCast] at key
+  simp only [hE, hP] at key
+  exact key
+
+theorem esym_zero {A : Type} [Ring A] {m : ℕ} (g : Fin m → A) : Esym g 0 = 1 := by
+  simp [Esym]
+
+theorem esym_eq_of_psum {A : Type} [Ring A] [Algebra ℚ A] {m : ℕ} (g g' : Fin m → A)
+    (hc : ∀ i j, g i * g j = g j * g i) (hc' : ∀ i j, g' i * g' j = g' j * g' i)
+    (hp : ∀ j, 1 ≤ j → Psum g j = Psum g' j) (k : ℕ) : Esym g k = Esym g' k := by
+  induction k using Nat.strong_induction_on with
+  | _ k ih =>
+    rcases Nat.eq_zero_or_pos k with rfl | hk
+    · rw [esym_zero, esym_zero]
+    · have h1 := esym_newton g hc k
+      have h2 := esym_newton g' hc' k
+      have h3 : (k : A) * Esym g k = (k : A) * Esym g' k := by
+        rw [h1, h2]
+        congr 1
+        refine Finset.sum_congr rfl (fun a ha => ?_)
+        have ha' := Finset.mem_filter.mp ha
+        have hs : a.1 + a.2 = k := Finset.HasAntidiagonal.mem_antidiagonal.mp ha'.1
+        rw [ih a.1 ha'.2, hp a.2 (by omega)]
+      have hsm : ∀ E : A, (k : A) * E = (k : ℚ) • E := by
+        intro E; rw [Algebra.smul_def, map_natCast]
+      rw [hsm, hsm] at h3
+      have hk0 : (k : ℚ) ≠ 0 := by exact_mod_cast hk.ne'
+      have := congrArg (fun x => ((k : ℚ)⁻¹) • x) h3
+      simpa [smul_smul, hk0] using this
+
+
+end Newton
+
+/-! ### doubled-space generators -/
+abbrev Op2 (n : ℕ) := Matrix (Qubits n × Qubits n) (Qubits n × Qubits n) ℂ
+
+def gD (n : ℕ) (j : Fin (2 * n)) : Op2 n := majorana n j ⊗ₖ majorana n j
+
+theorem gD_comm (n : ℕ) (i j : Fin (2 * n)) : gD n i * gD n j = gD n j * gD n i := by
+  unfold gD
+  rw [← Matrix.mul_kronecker_mul, ← Matrix.mul_kronecker_mul]
+  by_cases h : i = j
+  · subst h; rfl
+  · rw [maj_anti n i j h, maj_anti n j i (Ne.symm h)]
+    ext ⟨a, b⟩ ⟨c, d⟩
+    simp [Matrix.kroneckerMap_apply]
+
+theorem list_kron_prod (n : ℕ) (l : List (Fin (2 * n))) :
+    (l.map (gD n)).prod = (l.map (majorana n)).prod ⊗ₖ (l.map (majorana n)).prod := by
+  induction l with
+  | nil => simp
+  | cons a l ih =>
+    simp only [List.map_cons, List.prod_cons, ih, gD]
+    rw [Matrix.mul_kronecker_mul]
+
+theorem Esym_gD (n k : ℕ) :
+    Esym (gD n) k = ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, majProd n S ⊗ₖ majProd n S := by
+  unfold Esym majProd
+  exact Finset.sum_congr rfl (fun S _ => list_kron_prod n _)
+
+theorem trace_kron_sq (n : ℕ) (ρ X : Op n) :
+    ((ρ ⊗ₖ ρ) * (X ⊗ₖ X)).trace = (ρ * X).trace ^ 2 := by
+  rw [← Matrix.mul_kronecker_mul, Matrix.trace_kronecker, sq]
+
+theorem sum_kronecker' {α β : Type} [Fintype α] [DecidableEq α] [Fintype β] [DecidableEq β] {ι : Type} (s : Finset ι)
+    (f : ι → Matrix α α ℂ) (B : Matrix β β ℂ) : (∑ i ∈ s, f i) ⊗ₖ B = ∑ i ∈ s, f i ⊗ₖ B := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert a s ha ih => rw [Finset.sum_insert ha, Finset.sum_insert ha, Matrix.add_kronecker, ih]
+
+theorem kronecker_sum' {α β : Type} [Fintype α] [DecidableEq α] [Fintype β] [DecidableEq β] {ι : Type} (s : Finset ι)
+    (f : ι → Matrix α α ℂ) (B : Matrix β β ℂ) : B ⊗ₖ (∑ i ∈ s, f i) = ∑ i ∈ s, B ⊗ₖ f i := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | insert a s ha ih => rw [Finset.sum_insert ha, Finset.sum_insert ha, Matrix.kronecker_add, ih]
+
+def cjR {D : Type} [Fintype D] [DecidableEq D] (V : Matrix D D ℂ) (h1 : star V * V = 1) (h2 : V * star V = 1) :
+    Matrix D D ℂ →+* Matrix D D ℂ where
+  toFun X := star V * X * V
+  map_one' := by simp [h1]
+  map_mul' X Y := by
+    calc star V * (X * Y) * V = star V * X * (V * star V) * Y * V := by rw [h2]; simp [mul_assoc]
+      _ = _ := by simp [mul_assoc]
+  map_zero' := by simp
+  map_add' X Y := by simp [mul_add, add_mul]
+
+theorem Esym_cj {D : Type} [Fintype D] [DecidableEq D] (V : Matrix D D ℂ) (h1 : star V * V = 1)
+    (h2 : V * star V = 1) {m : ℕ} (g : Fin m → Matrix D D ℂ) (k : ℕ) :
+    Esym (fun j => cjR V h1 h2 (g j)) k = cjR V h1 h2 (Esym g k) := by
+  unfold Esym
+  rw [map_sum]
+  refine Finset.sum_congr rfl (fun S _ => ?_)
+  rw [map_list_prod, List.map_map]
+  rfl
+
+theorem sq_pow_eq {A : Type} [Ring A] (X : A) (hX : X * X = 1) (m : ℕ) :
+    X ^ m = if Even m then 1 else X := by
+  induction m with
+  | zero => simp
+  | succ m ih =>
+    rw [pow_succ, ih]
+    by_cases h : Even m
+    · have : ¬ Even (m + 1) := by simpa [Nat.even_add_one] using h
+      simp [h, this]
+    · have : Even (m + 1) := by simpa [Nat.even_add_one] using h
+      simp [h, this, hX]
+
+theorem gD_sq (n : ℕ) (j : Fin (2 * n)) : gD n j * gD n j = 1 := by
+  unfold gD
+  rw [← Matrix.mul_kronecker_mul, maj_sq, Matrix.one_kronecker_one]
+
+theorem cj_kron {n : ℕ} (U : Op n) (h1 : star U * U = 1) (h2 : U * star U = 1)
+    (hk1 : star (U ⊗ₖ U) * (U ⊗ₖ U) = 1) (hk2 : (U ⊗ₖ U) * star (U ⊗ₖ U) = 1) (X : Op n) :
+    cjR (U ⊗ₖ U) hk1 hk2 (X ⊗ₖ X) = (star U * X * U) ⊗ₖ (star U * X * U) := by
+  show star (U ⊗ₖ U) * (X ⊗ₖ X) * (U ⊗ₖ U) = _
+  rw [show star (U ⊗ₖ U) = star U ⊗ₖ star U from (Matrix.conjTranspose_kronecker U U)]
+  rw [← Matrix.mul_kronecker_mul, ← Matrix.mul_kronecker_mul]
+
+theorem kron_unit {n : ℕ} (U : Op n) (h1 : star U * U = 1) (h2 : U * star U = 1) :
+    star (U ⊗ₖ U) * (U ⊗ₖ U) = 1 ∧ (U ⊗ₖ U) * star (U ⊗ₖ U) = 1 := by
+  rw [show star (U ⊗ₖ U) = star U ⊗ₖ star U from (Matrix.conjTranspose_kronecker U U)]
+  rw [← Matrix.mul_kronecker_mul, ← Matrix.mul_kronecker_mul, h1, h2]
+  simp
+
+theorem Psum_cj {D : Type} [Fintype D] [DecidableEq D] (V : Matrix D D ℂ) (h1 : star V * V = 1)
+    (h2 : V * star V = 1) {m : ℕ} (g : Fin m → Matrix D D ℂ) (k : ℕ) :
+    Psum (fun j => cjR V h1 h2 (g j)) k = cjR V h1 h2 (Psum g k) := by
+  unfold Psum
+  rw [map_sum]
+  refine Finset.sum_congr rfl (fun j _ => ?_)
+  rw [map_pow]
+
+theorem sum_gD_conj (n : ℕ) (U : Op n) (R : Matrix (Fin (2 * n)) (Fin (2 * n)) ℝ)
+    (hR : Rᵀ * R = 1)
+    (hU : ∀ j : Fin (2 * n), star U * majorana n j * U = ∑ k, ((R j k : ℝ) : ℂ) • majorana n k)
+    (hk1 : star (U ⊗ₖ U) * (U ⊗ₖ U) = 1) (hk2 : (U ⊗ₖ U) * star (U ⊗ₖ U) = 1) (h1 : star U * U = 1) (h2 : U * star U = 1) :
+    ∑ j, cjR (U ⊗ₖ U) hk1 hk2 (gD n j) = ∑ j, gD n j := by
+  have hc : ∀ j, cjR (U ⊗ₖ U) hk1 hk2 (gD n j) =
+      ∑ k, ∑ l, (((R j k * R j l : ℝ)) : ℂ) • (majorana n k ⊗ₖ majorana n l) := by
+    intro j
+    unfold gD
+    rw [cj_kron U h1 h2 hk1 hk2, hU j]
+    simp only [sum_kronecker', kronecker_sum', Matrix.smul_kronecker, Matrix.kronecker_smul,
+      smul_smul, Finset.smul_sum]
+    rw [Finset.sum_comm]
+    refine Finset.sum_congr rfl (fun k _ => Finset.sum_congr rfl (fun l _ => ?_))
+    push_cast; ring_nf
+  simp only [hc]
+  rw [Finset.sum_comm]
+  have : ∀ k, ∑ j, ∑ l, (((R j k * R j l : ℝ)) : ℂ) • (majorana n k ⊗ₖ majorana n l) =
+      ∑ l, (if k = l then (1 : ℂ) else 0) • (majorana n k ⊗ₖ majorana n l) := by
+    intro k
+    rw [Finset.sum_comm]
+    refine Finset.sum_congr rfl (fun l _ => ?_)
+    rw [← Finset.sum_smul]
+    congr 1
+    have := congrFun (congrFun hR k) l
+    simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.one_apply] at this
+    by_cases hkl : k = l
+    · simp only [hkl, if_true] at this ⊢
+      exact_mod_cast this
+    · simp only [hkl, if_false] at this ⊢
+      exact_mod_cast this
+  simp only [this]
+  refine Finset.sum_congr rfl (fun k _ => ?_)
+  simp [gD]
+
+theorem sumsq_conj_gen (n : ℕ) (U : Op n) (h1 : star U * U = 1) (h2 : U * star U = 1)
+    (R : Matrix (Fin (2 * n)) (Fin (2 * n)) ℝ) (hR : Rᵀ * R = 1)
+    (hU : ∀ j : Fin (2 * n), star U * majorana n j * U = ∑ k, ((R j k : ℝ) : ℂ) • majorana n k)
+    (ρ : Op n) (k : ℕ) :
+    ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majProd n S * (U * ρ * star U)).trace) ^ 2 =
+    ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majProd n S * ρ).trace) ^ 2 := by
+  obtain ⟨hk1, hk2⟩ := kron_unit U h1 h2
+  set V : Op2 n := U ⊗ₖ U with hV
+  let g' : Fin (2 * n) → Op2 n := fun j => cjR V hk1 hk2 (gD n j)
+  have hcomm' : ∀ i j, g' i * g' j = g' j * g' i := by
+    intro i j
+    show cjR V hk1 hk2 (gD n i) * cjR V hk1 hk2 (gD n j) = cjR V hk1 hk2 (gD n j) * cjR V hk1 hk2 (gD n i)
+    rw [← map_mul, ← map_mul, gD_comm]
+  have hps : ∀ j, 1 ≤ j → Psum g' j = Psum (gD n) j := by
+    intro j _
+    have e1 : Psum g' j = cjR V hk1 hk2 (Psum (gD n) j) := Psum_cj V hk1 hk2 (gD n) j
+    rw [e1]
+    unfold Psum
+    simp only [sq_pow_eq _ (gD_sq n _) j]
+    by_cases hj : Even j
+    · simp only [hj, if_true, Finset.sum_const, map_nsmul, map_one]
+    · simp only [hj, if_false]
+      rw [map_sum]
+      exact sum_gD_conj n U R hR hU hk1 hk2 h1 h2
+  have hE : Esym (gD n) k = Esym g' k :=
+    (esym_eq_of_psum g' (gD n) hcomm' (gD_comm n) hps k).symm
+  have hE2 : Esym g' k = cjR V hk1 hk2 (Esym (gD n) k) := Esym_cj V hk1 hk2 (gD n) k
+  have hfix : star V * Esym (gD n) k * V = Esym (gD n) k := by
+    have : cjR V hk1 hk2 (Esym (gD n) k) = Esym (gD n) k := by rw [← hE2, hE]
+    exact this
+  have hmain : ((U * ρ * star U) ⊗ₖ (U * ρ * star U) * Esym (gD n) k).trace =
+      ((ρ ⊗ₖ ρ) * Esym (gD n) k).trace := by
+    have : (U * ρ * star U) ⊗ₖ (U * ρ * star U) = V * (ρ ⊗ₖ ρ) * star V := by
+      rw [hV, show star (U ⊗ₖ U) = star U ⊗ₖ star U from (Matrix.conjTranspose_kronecker U U),
+        ← Matrix.mul_kronecker_mul, ← Matrix.mul_kronecker_mul]
+    rw [this]
+    calc (V * (ρ ⊗ₖ ρ) * star V * Esym (gD n) k).trace
+        = ((ρ ⊗ₖ ρ) * (star V * Esym (gD n) k * V)).trace := by
+          rw [show V * (ρ ⊗ₖ ρ) * star V * Esym (gD n) k = V * ((ρ ⊗ₖ ρ) * star V * Esym (gD n) k) by
+            simp only [mul_assoc], Matrix.trace_mul_comm]
+          simp only [mul_assoc]
+      _ = _ := by rw [hfix]
+  have hexp : ∀ σ : Op n, (σ ⊗ₖ σ * Esym (gD n) k).trace =
+      ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majProd n S * σ).trace) ^ 2 := by
+    intro σ
+    rw [Esym_gD, Finset.mul_sum, Matrix.trace_sum]
+    refine Finset.sum_congr rfl (fun S _ => ?_)
+    rw [trace_kron_sq, Matrix.trace_mul_comm]
+  rw [← hexp, ← hexp]
+  exact hmain
+
+theorem sumsq_conj_G (n : ℕ) (U : unitaryGroup (Qubits n) ℂ) (hU : U ∈ gaussUnitaries n) :
+    ∀ (ρ : Op n) (k : ℕ),
+    ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k,
+        ((majProd n S * ((U : Op n) * ρ * star (U : Op n))).trace) ^ 2 =
+    ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majProd n S * ρ).trace) ^ 2 := by
+  unfold gaussUnitaries at hU
+  induction hU using Subgroup.closure_induction with
+  | mem x hx =>
+    obtain ⟨R, hR, hx⟩ := hx
+    intro ρ k
+    have h1 : star (x : Op n) * (x : Op n) = 1 := Matrix.mem_unitaryGroup_iff'.mp x.2
+    have h2 : (x : Op n) * star (x : Op n) = 1 := Matrix.mem_unitaryGroup_iff.mp x.2
+    have hRR : Rᵀ * R = 1 := (Matrix.mem_orthogonalGroup_iff' (Fin (2 * n)) ℝ).mp hR
+    exact sumsq_conj_gen n (x : Op n) h1 h2 R hRR hx ρ k
+  | one =>
+    intro ρ k
+    simp
+  | mul x y hx hy ihx ihy =>
+    intro ρ k
+    have := ihx ((y : Op n) * ρ * star (y : Op n)) k
+    rw [← ihy ρ k, ← this]
+    simp only [Subgroup.coe_mul, Submonoid.coe_mul, star_mul, mul_assoc]
+  | inv x hx ih =>
+    intro ρ k
+    have h2 : (x : Op n) * star (x : Op n) = 1 := Matrix.mem_unitaryGroup_iff.mp x.2
+    have h1 : star (x : Op n) * (x : Op n) = 1 := Matrix.mem_unitaryGroup_iff'.mp x.2
+    have := ih (star (x : Op n) * ρ * (x : Op n)) k
+    have e : (x : Op n) * (star (x : Op n) * ρ * (x : Op n)) * star (x : Op n) = ρ := by
+      calc (x : Op n) * (star (x : Op n) * ρ * (x : Op n)) * star (x : Op n)
+          = ((x : Op n) * star (x : Op n)) * ρ * ((x : Op n) * star (x : Op n)) := by simp only [mul_assoc]
+        _ = ρ := by rw [h2]; simp
+    rw [e] at this
+    rw [this]
+    have e2 : ((x⁻¹ : unitaryGroup (Qubits n) ℂ) : Op n) = star (x : Op n) := rfl
+    rw [e2]
+    simp only [star_star]
+
+theorem herm_tr_real (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (hρ : ρᴴ = ρ) :
+    (((majHerm n S * ρ).trace.re ^ 2 : ℝ) : ℂ) = ((majHerm n S * ρ).trace) ^ 2 := by
+  set x := (majHerm n S * ρ).trace with hx
+  have h : star x = x := by
+    rw [hx, ← Matrix.trace_conjTranspose, Matrix.conjTranspose_mul, hρ, majHerm_herm,
+      Matrix.trace_mul_comm]
+  have : x = (x.re : ℂ) := by
+    apply Complex.ext
+    · simp
+    · have := congrArg Complex.im h
+      simp at this ⊢
+      linarith
+  push_cast
+  rw [← this]
+
+theorem herm_sq_phase (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) :
+    ((majHerm n S * ρ).trace) ^ 2 =
+      (-1 : ℂ) ^ (S.card * (S.card - 1) / 2) * ((majProd n S * ρ).trace) ^ 2 := by
+  rw [majHerm_eq, smul_mul_assoc, Matrix.trace_smul, smul_eq_mul, mul_pow]
+  congr 1
+  rw [← pow_mul, mul_comm, pow_mul]
+  congr 1
+  simp
+
+theorem A_inv (n : ℕ) (U : unitaryGroup (Qubits n) ℂ) (hU : U ∈ gaussUnitaries n) (ρ : Op n)
+    (hρ : ρᴴ = ρ) (k : ℕ) :
+    ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k,
+        ((majHerm n S * ((U : Op n) * ρ * star (U : Op n))).trace.re) ^ 2 =
+    ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majHerm n S * ρ).trace.re) ^ 2 := by
+  have hρ' : ((U : Op n) * ρ * star (U : Op n))ᴴ = (U : Op n) * ρ * star (U : Op n) := by
+    rw [Matrix.conjTranspose_mul, Matrix.conjTranspose_mul, hρ]
+    simp [Matrix.star_eq_conjTranspose, mul_assoc]
+  apply Complex.ofReal_injective
+  push_cast
+  have e : ∀ σ : Op n, σᴴ = σ →
+      (∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, (((majHerm n S * σ).trace.re ^ 2 : ℝ) : ℂ)) =
+      (-1 : ℂ) ^ (k * (k - 1) / 2) * ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k,
+        ((majProd n S * σ).trace) ^ 2 := by
+    intro σ hσ
+    rw [Finset.mul_sum]
+    refine Finset.sum_congr rfl (fun S hS => ?_)
+    have hc : S.card = k := (Finset.mem_powersetCard.mp hS).2
+    rw [herm_tr_real n S σ hσ, herm_sq_phase, hc]
+  have := e _ hρ'
+  have h2 := e ρ hρ
+  push_cast at this h2
+  rw [this, h2, sumsq_conj_G n U hU ρ k]
+
+/-! ### L3: reflection unitaries lie in the Gaussian group -/
+
+theorem parity_conj_maj (n : ℕ) (k : Fin (2 * n)) :
+    parity n * majorana n k * parity n = -majorana n k := by
+  rw [parity_maj, neg_mul, mul_assoc, parity_sq, mul_one]
+
+theorem G_mem (n : ℕ) (h : unitaryGroup (Qubits n) ℂ) (σ : Equiv.Perm (Fin (2 * n)))
+    (s : Fin (2 * n) → ℝ) (hs : ∀ j, s j = 1 ∨ s j = -1)
+    (hh : ∀ j, star (h : Op n) * majorana n j * (h : Op n) = ((s j : ℝ) : ℂ) • majorana n (σ j)) :
+    h ∈ gaussUnitaries n := by
+  apply Subgroup.subset_closure
+  refine ⟨Matrix.of fun j k => if σ j = k then s j else 0, ?_, ?_⟩
+  · rw [Matrix.mem_orthogonalGroup_iff' (Fin (2 * n)) ℝ]
+    ext k l
+    simp only [Matrix.mul_apply, Matrix.transpose_apply, Matrix.of_apply, Matrix.one_apply]
+    by_cases hkl : k = l
+    · subst hkl
+      have : ∀ j, ((if σ j = k then s j else 0) * (if σ j = k then s j else 0) : ℝ) =
+          if σ j = k then 1 else 0 := by
+        intro j
+        by_cases hj : σ j = k
+        · rcases hs j with h1 | h1 <;> simp [hj, h1]
+        · simp [hj]
+      simp only [this]
+      have e : ∀ x, (σ x = k) ↔ (x = σ.symm k) := fun x => σ.apply_eq_iff_eq_symm_apply
+      simp only [e, Finset.sum_ite_eq', Finset.mem_univ, if_true]
+    · rw [if_neg hkl]
+      refine Finset.sum_eq_zero (fun j _ => ?_)
+      by_cases h1 : σ j = k
+      · have h2 : ¬ σ j = l := fun h2 => hkl (h1.symm.trans h2)
+        simp [h2]
+      · simp [h1]
+  · intro j
+    rw [hh j]
+    simp only [Matrix.of_apply]
+    simp [ite_smul]
+
+theorem star_gp (n : ℕ) (a : Fin (2 * n)) :
+    star (majorana n a * parity n) = parity n * majorana n a := by
+  rw [star_mul, Matrix.star_eq_conjTranspose, Matrix.star_eq_conjTranspose, maj_herm, parity_herm]
+
+theorem gp_unit (n : ℕ) (a : Fin (2 * n)) :
+    majorana n a * parity n ∈ unitaryGroup (Qubits n) ℂ := by
+  rw [Matrix.mem_unitaryGroup_iff, star_gp]
+  calc majorana n a * parity n * (parity n * majorana n a)
+      = majorana n a * (parity n * parity n) * majorana n a := by simp only [mul_assoc]
+    _ = 1 := by rw [parity_sq, mul_one, maj_sq]
+
+def flipU (n : ℕ) (a : Fin (2 * n)) : unitaryGroup (Qubits n) ℂ := ⟨_, gp_unit n a⟩
+
+theorem flipU_coe (n : ℕ) (a : Fin (2 * n)) : (flipU n a : Op n) = majorana n a * parity n := rfl
+
+theorem flip_conj_maj (n : ℕ) (a j : Fin (2 * n)) :
+    star (flipU n a : Op n) * majorana n j * (flipU n a : Op n) =
+      (((if j = a then -1 else 1 : ℝ)) : ℂ) • majorana n j := by
+  rw [flipU_coe, star_gp]
+  by_cases hj : j = a
+  · subst hj
+    have : parity n * majorana n j * majorana n j * majorana n j * parity n = parity n * majorana n j * parity n := by
+      rw [mul_assoc (parity n * majorana n j), maj_sq, mul_one]
+    calc parity n * majorana n j * majorana n j * (majorana n j * parity n)
+        = parity n * majorana n j * majorana n j * majorana n j * parity n := by simp only [mul_assoc]
+      _ = _ := this
+      _ = _ := by rw [mul_assoc, ← mul_assoc (parity n) , parity_conj_maj] ; simp
+  · have h1 : majorana n a * majorana n j = -(majorana n j * majorana n a) := maj_anti n a j (Ne.symm hj)
+    calc parity n * majorana n a * majorana n j * (majorana n a * parity n)
+        = parity n * (majorana n a * majorana n j * majorana n a) * parity n := by simp only [mul_assoc]
+      _ = parity n * (-majorana n j) * parity n := by
+          rw [h1, neg_mul, mul_assoc (majorana n j), maj_sq, mul_one]
+      _ = _ := by
+          rw [mul_neg, neg_mul, parity_conj_maj]; simp [hj]
+
+theorem flipU_mem (n : ℕ) (a : Fin (2 * n)) : flipU n a ∈ gaussUnitaries n := by
+  refine G_mem n _ (Equiv.refl _) (fun j => if j = a then -1 else 1) ?_ ?_
+  · intro j; by_cases h : j = a <;> simp [h]
+  · intro j; rw [flip_conj_maj]; rfl
+
+theorem flip_conj_majProd (n : ℕ) (a : Fin (2 * n)) (S : Finset (Fin (2 * n))) :
+    parity n * majorana n a * majProd n S * (majorana n a * parity n) =
+      (if a ∈ S then (-1 : ℂ) else 1) • majProd n S := by
+  have h1 := majProd_conj n S a
+  have h2 := parity_majProd n S
+  have e : parity n * majorana n a * majProd n S * (majorana n a * parity n) =
+      parity n * (majorana n a * (majProd n S * majorana n a)) * parity n := by simp only [mul_assoc]
+  rw [e, h1, mul_smul_comm, ← mul_assoc, maj_sq, one_mul, mul_smul_comm,
+    smul_mul_assoc, h2, smul_mul_assoc, smul_smul, mul_assoc, parity_sq, mul_one]
+  have : (-1 : ℂ) ^ (S.card + (if a ∈ S then 1 else 0)) * (-1) ^ S.card =
+      (if a ∈ S then (-1 : ℂ) else 1) := by
+    rw [mul_comm, ← pow_add, show S.card + (S.card + (if a ∈ S then 1 else 0)) =
+      2 * S.card + (if a ∈ S then 1 else 0) by ring, pow_add, pow_mul]
+    by_cases h : a ∈ S <;> simp [h]
+  rw [this]
+
+theorem flip_conj_majHerm (n : ℕ) (a : Fin (2 * n)) (S : Finset (Fin (2 * n))) :
+    star (flipU n a : Op n) * majHerm n S * (flipU n a : Op n) =
+      (if a ∈ S then (-1 : ℂ) else 1) • majHerm n S := by
+  rw [flipU_coe, star_gp, majHerm_eq]
+  simp only [mul_smul_comm, smul_mul_assoc]
+  rw [flip_conj_majProd, smul_comm]
+
+/-! ### swap reflections -/
+def cv : ℂ := (((Real.sqrt 2)⁻¹ : ℝ) : ℂ)
+
+theorem cv_sq : cv * cv = 1 / 2 := by
+  unfold cv
+  rw [← Complex.ofReal_mul]
+  have : ((Real.sqrt 2)⁻¹ * (Real.sqrt 2)⁻¹ : ℝ) = 1 / 2 := by
+    rw [← mul_inv, Real.mul_self_sqrt (by norm_num)]; norm_num
+  rw [this]; push_cast; rfl
+
+theorem cv_star : star cv = cv := by
+  unfold cv; exact Complex.conj_ofReal _
+
+def gv (n : ℕ) (a b : Fin (2 * n)) : Op n := cv • (majorana n a + majorana n b)
+
+theorem gv_herm (n : ℕ) (a b : Fin (2 * n)) : star (gv n a b) = gv n a b := by
+  unfold gv
+  rw [Matrix.star_eq_conjTranspose, Matrix.conjTranspose_smul, Matrix.conjTranspose_add, maj_herm, maj_herm, cv_star]
+
+theorem gv_sq (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) : gv n a b * gv n a b = 1 := by
+  unfold gv
+  have h1 : majorana n a * majorana n b = -(majorana n b * majorana n a) := maj_anti n a b hab
+  rw [smul_mul_assoc, mul_smul_comm, smul_smul, cv_sq]
+  have : (majorana n a + majorana n b) * (majorana n a + majorana n b) = 2 • (1 : Op n) := by
+    rw [add_mul, mul_add, mul_add, maj_sq, maj_sq, h1]; abel
+  rw [this, ← Nat.cast_smul_eq_nsmul ℂ, smul_smul]
+  norm_num
+
+theorem gv_anti (n : ℕ) (a b j : Fin (2 * n)) (ha : j ≠ a) (hb : j ≠ b) :
+    gv n a b * majorana n j = -(majorana n j * gv n a b) := by
+  unfold gv
+  rw [smul_mul_assoc, mul_smul_comm, ← smul_neg, add_mul, mul_add,
+    maj_anti n a j (Ne.symm ha), maj_anti n b j (Ne.symm hb)]
+  congr 1; abel
+
+theorem gv_conj_gen (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) :
+    gv n a b * majorana n a * gv n a b = majorana n b ∧
+    gv n a b * majorana n b * gv n a b = majorana n a := by
+  unfold gv
+  have h1 : majorana n b * majorana n a = -(majorana n a * majorana n b) := maj_anti n b a (Ne.symm hab)
+  have h2 : majorana n a * majorana n b = -(majorana n b * majorana n a) := maj_anti n a b hab
+  have sa : majorana n a * majorana n a = 1 := maj_sq n a
+  have sb : majorana n b * majorana n b = 1 := maj_sq n b
+  have key : ∀ x y : Fin (2 * n), ∀ z : Op n, cv • (majorana n a + majorana n b) * z *
+      (cv • (majorana n a + majorana n b)) = (1 / 2 : ℂ) • ((majorana n a + majorana n b) * z *
+      (majorana n a + majorana n b)) := by
+    intro x y z
+    rw [smul_mul_assoc, smul_mul_assoc, mul_smul_comm, smul_smul, cv_sq]
+  constructor
+  · rw [key a a]
+    simp only [add_mul, mul_add]
+    have t1 : majorana n a * majorana n a * majorana n a = majorana n a := by rw [sa, one_mul]
+    have t2 : majorana n a * majorana n a * majorana n b = majorana n b := by rw [sa, one_mul]
+    have t3 : majorana n b * majorana n a * majorana n a = majorana n b := by rw [mul_assoc, sa, mul_one]
+    have t4 : majorana n b * majorana n a * majorana n b = -majorana n a := by
+      rw [h1, neg_mul, mul_assoc, sb, mul_one]
+    rw [t1, t2, t3, t4]
+    have : majorana n a + majorana n b + (majorana n b + -majorana n a) = (2 : ℂ) • majorana n b := by
+      rw [two_smul]; abel
+    rw [this, smul_smul]; norm_num
+  · rw [key a a]
+    simp only [add_mul, mul_add]
+    have t1 : majorana n a * majorana n b * majorana n a = -majorana n b := by
+      rw [h2, neg_mul, mul_assoc, sa, mul_one]
+    have t2 : majorana n a * majorana n b * majorana n b = majorana n a := by rw [mul_assoc, sb, mul_one]
+    have t3 : majorana n b * majorana n b * majorana n a = majorana n a := by rw [sb, one_mul]
+    have t4 : majorana n b * majorana n b * majorana n b = majorana n b := by rw [sb, one_mul]
+    rw [t1, t2, t3, t4]
+    have : -majorana n b + majorana n a + (majorana n a + majorana n b) = (2 : ℂ) • majorana n a := by
+      rw [two_smul]; abel
+    rw [this, smul_smul]; norm_num
+
+theorem perm_prod_sign (n : ℕ) {l1 l2 : List (Fin (2 * n))} (hp : l1.Perm l2) (hn : l1.Nodup) :
+    ∃ ε : ℂ, (ε = 1 ∨ ε = -1) ∧ (l1.map (majorana n)).prod = ε • (l2.map (majorana n)).prod := by
+  induction hp with
+  | nil => exact ⟨1, Or.inl rfl, by simp⟩
+  | cons x _ ih =>
+    obtain ⟨ε, hε, h⟩ := ih (List.nodup_cons.mp hn).2
+    exact ⟨ε, hε, by simp only [List.map_cons, List.prod_cons, h, mul_smul_comm]⟩
+  | swap x y l =>
+    have hxy : y ≠ x := by
+      intro h; subst h; simp at hn
+    refine ⟨-1, Or.inr rfl, ?_⟩
+    simp only [List.map_cons, List.prod_cons, ← mul_assoc, maj_anti n y x hxy]
+    simp
+  | trans h1 h2 ih1 ih2 =>
+    obtain ⟨ε1, hε1, e1⟩ := ih1 hn
+    obtain ⟨ε2, hε2, e2⟩ := ih2 (h1.nodup_iff.mp hn)
+    refine ⟨ε1 * ε2, ?_, by rw [e1, e2, smul_smul]⟩
+    rcases hε1 with rfl | rfl <;> rcases hε2 with rfl | rfl <;> simp
+
+theorem list_prod_sign (n : ℕ) (l : List (Fin (2 * n))) (hn : l.Nodup) :
+    ∃ ε : ℂ, (ε = 1 ∨ ε = -1) ∧ (l.map (majorana n)).prod = ε • majProd n l.toFinset := by
+  unfold majProd
+  have hp : l.Perm (l.toFinset.sort (· ≤ ·)) := by
+    apply List.perm_of_nodup_nodup_toFinset_eq hn (Finset.sort_nodup _ _)
+    rw [Finset.sort_toFinset]
+  exact perm_prod_sign n hp hn
+
+theorem conj_list (n : ℕ) (h : Op n) (h1 : star h * h = 1) (h2 : h * star h = 1) (σ : Equiv.Perm (Fin (2 * n)))
+    (s : Fin (2 * n) → ℝ)
+    (hh : ∀ j, star h * majorana n j * h = ((s j : ℝ) : ℂ) • majorana n (σ j)) (l : List (Fin (2 * n))) :
+    star h * (l.map (majorana n)).prod * h =
+      (((l.map s).prod : ℝ) : ℂ) • ((l.map (fun j => majorana n (σ j))).prod) := by
+  induction l with
+  | nil => simp [h1]
+  | cons a l ih =>
+    simp only [List.map_cons, List.prod_cons]
+    calc star h * (majorana n a * (l.map (majorana n)).prod) * h
+        = (star h * majorana n a * h) * (star h * (l.map (majorana n)).prod * h) := by
+          calc star h * (majorana n a * (l.map (majorana n)).prod) * h
+              = star h * majorana n a * (h * star h) * (l.map (majorana n)).prod * h := by
+                rw [h2]; simp only [mul_assoc, mul_one]
+            _ = _ := by simp only [mul_assoc]
+      _ = _ := by
+          rw [hh a, ih, smul_mul_smul_comm]
+          push_cast; rfl
+
+theorem conj_majProd (n : ℕ) (h : Op n) (h1 : star h * h = 1) (h2 : h * star h = 1) (σ : Equiv.Perm (Fin (2 * n)))
+    (s : Fin (2 * n) → ℝ) (hs : ∀ j, s j = 1 ∨ s j = -1)
+    (hh : ∀ j, star h * majorana n j * h = ((s j : ℝ) : ℂ) • majorana n (σ j)) (S : Finset (Fin (2 * n))) :
+    ∃ ε : ℂ, (ε = 1 ∨ ε = -1) ∧ star h * majProd n S * h = ε • majProd n (S.image σ) := by
+  unfold majProd
+  rw [conj_list n h h1 h2 σ s hh]
+  have hnd : ((S.sort (· ≤ ·)).map σ).Nodup :=
+    (List.nodup_map_iff_inj_on (Finset.sort_nodup _ _)).mpr (fun x _ y _ hxy => σ.injective hxy)
+  obtain ⟨ε, hε, e⟩ := list_prod_sign n _ hnd
+  have e2 : ((S.sort (· ≤ ·)).map (fun j => majorana n (σ j))).prod =
+      (((S.sort (· ≤ ·)).map σ).map (majorana n)).prod := by simp [List.map_map, Function.comp_def]
+  have hts : ((S.sort (· ≤ ·)).map σ).toFinset = S.image σ := by
+    ext x; simp [Finset.mem_sort]
+  rw [e2, e, hts, smul_smul]
+  have hsp : ((((S.sort (· ≤ ·)).map s).prod : ℝ) : ℂ) = 1 ∨ ((((S.sort (· ≤ ·)).map s).prod : ℝ) : ℂ) = -1 := by
+    have : ∀ l : List (Fin (2 * n)), (l.map s).prod = 1 ∨ (l.map s).prod = -1 := by
+      intro l
+      induction l with
+      | nil => simp
+      | cons a l ih =>
+        simp only [List.map_cons, List.prod_cons]
+        rcases hs a with h | h <;> rcases ih with h' | h' <;> simp [h, h']
+    rcases this (S.sort (· ≤ ·)) with h | h <;> simp [h]
+  refine ⟨_, ?_, rfl⟩
+  rcases hsp with h | h <;> rcases hε with h' | h' <;> simp [h, h']
+
+theorem star_gvp (n : ℕ) (a b : Fin (2 * n)) :
+    star (gv n a b * parity n) = parity n * gv n a b := by
+  rw [star_mul, gv_herm, Matrix.star_eq_conjTranspose (parity n), parity_herm]
+
+theorem gvp_unit (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) :
+    gv n a b * parity n ∈ unitaryGroup (Qubits n) ℂ := by
+  rw [Matrix.mem_unitaryGroup_iff, star_gvp]
+  calc gv n a b * parity n * (parity n * gv n a b)
+      = gv n a b * (parity n * parity n) * gv n a b := by simp only [mul_assoc]
+    _ = 1 := by rw [parity_sq, mul_one, gv_sq n a b hab]
+
+def swapU (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) : unitaryGroup (Qubits n) ℂ := ⟨_, gvp_unit n a b hab⟩
+
+theorem swapU_coe (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) :
+    (swapU n a b hab : Op n) = gv n a b * parity n := rfl
+
+theorem swap_conj_maj (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) (j : Fin (2 * n)) :
+    star (swapU n a b hab : Op n) * majorana n j * (swapU n a b hab : Op n) =
+      (((if j = a ∨ j = b then -1 else 1 : ℝ)) : ℂ) • majorana n (Equiv.swap a b j) := by
+  rw [swapU_coe, star_gvp]
+  have e : parity n * gv n a b * majorana n j * (gv n a b * parity n) =
+      parity n * (gv n a b * majorana n j * gv n a b) * parity n := by simp only [mul_assoc]
+  rw [e]
+  by_cases ja : j = a
+  · subst ja
+    rw [(gv_conj_gen n j b hab).1, parity_conj_maj]
+    simp [Equiv.swap_apply_left]
+  · by_cases jb : j = b
+    · subst jb
+      rw [(gv_conj_gen n a j hab).2, parity_conj_maj]
+      simp [Equiv.swap_apply_right]
+    · rw [gv_anti n a b j ja jb, neg_mul, mul_assoc (majorana n j), gv_sq n a b hab, mul_one,
+        mul_neg, neg_mul, parity_conj_maj]
+      simp [ja, jb, Equiv.swap_apply_of_ne_of_ne ja jb]
+
+theorem swapU_mem (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) : swapU n a b hab ∈ gaussUnitaries n := by
+  refine G_mem n _ (Equiv.swap a b) (fun j => if j = a ∨ j = b then -1 else 1) ?_ ?_
+  · intro j; by_cases h : j = a ∨ j = b <;> simp [h]
+  · intro j; rw [swap_conj_maj]
+
+theorem swap_conj_majHerm (n : ℕ) (a b : Fin (2 * n)) (hab : a ≠ b) (S : Finset (Fin (2 * n))) :
+    ∃ ε : ℂ, (ε = 1 ∨ ε = -1) ∧
+      star (swapU n a b hab : Op n) * majHerm n S * (swapU n a b hab : Op n) =
+        ε • majHerm n (S.image (Equiv.swap a b)) := by
+  have h1 : star (swapU n a b hab : Op n) * (swapU n a b hab : Op n) = 1 :=
+    Matrix.mem_unitaryGroup_iff'.mp (swapU n a b hab).2
+  have h2 : (swapU n a b hab : Op n) * star (swapU n a b hab : Op n) = 1 :=
+    Matrix.mem_unitaryGroup_iff.mp (swapU n a b hab).2
+  obtain ⟨ε, hε, e⟩ := conj_majProd n _ h1 h2 (Equiv.swap a b)
+    (fun j => if j = a ∨ j = b then -1 else 1)
+    (by intro j; by_cases h : j = a ∨ j = b <;> simp [h]) (fun j => swap_conj_maj n a b hab j) S
+  refine ⟨ε, hε, ?_⟩
+  have hc : (S.image (Equiv.swap a b)).card = S.card :=
+    Finset.card_image_of_injective _ (Equiv.swap a b).injective
+  rw [majHerm_eq, majHerm_eq, hc, mul_smul_comm, smul_mul_assoc, e, smul_comm]
+
+theorem haarProb_isProb {D : Type} [Fintype D] [DecidableEq D] (G : Subgroup (unitaryGroup D ℂ)) :
+    IsProbabilityMeasure (haarProb G) := by
+  unfold haarProb
+  have h : (Measure.haarMeasure (⊤ : TopologicalSpace.PositiveCompacts G.topologicalClosure)) Set.univ = 1 := by
+    have := Measure.haarMeasure_self (K₀ := (⊤ : TopologicalSpace.PositiveCompacts G.topologicalClosure))
+    simpa using this
+  haveI : IsProbabilityMeasure (Measure.haarMeasure (⊤ : TopologicalSpace.PositiveCompacts G.topologicalClosure)) :=
+    ⟨h⟩
+  exact Measure.isProbabilityMeasure_map measurable_subtype_coe.aemeasurable
+
+theorem haarProb_integral_mul_left {D : Type} [Fintype D] [DecidableEq D]
+    (G : Subgroup (unitaryGroup D ℂ)) (h : unitaryGroup D ℂ) (hh : h ∈ G)
+    (f : unitaryGroup D ℂ → ℝ) (hf : Continuous f) :
+    ∫ U, f (h * U) ∂(haarProb G) = ∫ U, f U ∂(haarProb G) := by
+  unfold haarProb
+  have hm : Measurable (Subtype.val : G.topologicalClosure → unitaryGroup D ℂ) := measurable_subtype_coe
+  have hm2 : Measurable (fun U : unitaryGroup D ℂ => f (h * U)) :=
+    (hf.comp (continuous_const.mul continuous_id)).measurable
+  rw [integral_map hm.aemeasurable hm2.aestronglyMeasurable,
+    integral_map hm.aemeasurable hf.aestronglyMeasurable]
+  let g : G.topologicalClosure := ⟨h, G.le_topologicalClosure hh⟩
+  have := MeasureTheory.integral_mul_left_eq_self (μ := Measure.haarMeasure (⊤ : TopologicalSpace.PositiveCompacts G.topologicalClosure)) (fun U : G.topologicalClosure => f (U : unitaryGroup D ℂ)) g
+  simpa [g] using this
+
+
+/-! ### the witness expectation as a function on the unitary group -/
+def xs (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (U : unitaryGroup (Qubits n) ℂ) : ℝ :=
+  (star (U : Op n) * majHerm n S * (U : Op n) * ρ).trace.re
+
+theorem xs_cont (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) : Continuous (xs n S ρ) := by
+  unfold xs
+  have hU : Continuous (fun U : unitaryGroup (Qubits n) ℂ => (U : Op n)) := continuous_subtype_val
+  have : Continuous (fun U : unitaryGroup (Qubits n) ℂ => star (U : Op n) * majHerm n S * (U : Op n) * ρ) :=
+    ((hU.star.matrix_mul continuous_const).matrix_mul hU).matrix_mul continuous_const
+  exact Complex.continuous_re.comp (this.matrix_trace)
+
+theorem xs_eq (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (U : unitaryGroup (Qubits n) ℂ) :
+    xs n S ρ U = (majHerm n S * ((U : Op n) * ρ * star (U : Op n))).trace.re := by
+  unfold xs
+  congr 1
+  rw [show star (U : Op n) * majHerm n S * (U : Op n) * ρ = star (U : Op n) * (majHerm n S * (U : Op n) * ρ) by
+    simp only [mul_assoc], Matrix.trace_mul_comm]
+  simp only [mul_assoc]
+
+theorem xs_mul_unit (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (h U : unitaryGroup (Qubits n) ℂ)
+    (T : Finset (Fin (2 * n))) (ε : ℂ)
+    (e : star (h : Op n) * majHerm n S * (h : Op n) = ε • majHerm n T) (hε : ε = 1 ∨ ε = -1) :
+    (xs n S ρ (h * U)) ^ 2 = (xs n T ρ U) ^ 2 := by
+  unfold xs
+  have : star ((h * U : unitaryGroup (Qubits n) ℂ) : Op n) * majHerm n S * ((h * U : unitaryGroup (Qubits n) ℂ) : Op n) * ρ =
+      ε • (star (U : Op n) * majHerm n T * (U : Op n) * ρ) := by
+    simp only [Subgroup.coe_mul, Submonoid.coe_mul, star_mul]
+    calc star (U : Op n) * star (h : Op n) * majHerm n S * ((h : Op n) * (U : Op n)) * ρ
+        = star (U : Op n) * (star (h : Op n) * majHerm n S * (h : Op n)) * (U : Op n) * ρ := by
+          simp only [mul_assoc]
+      _ = _ := by rw [e]; simp only [mul_smul_comm, smul_mul_assoc]
+  rw [this, Matrix.trace_smul]
+  rcases hε with rfl | rfl <;> simp
+
+theorem xs_flip (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (a : Fin (2 * n)) (U : unitaryGroup (Qubits n) ℂ) :
+    xs n S ρ (flipU n a * U) = (if a ∈ S then -1 else 1) * xs n S ρ U := by
+  unfold xs
+  have : star ((flipU n a * U : unitaryGroup (Qubits n) ℂ) : Op n) * majHerm n S * ((flipU n a * U : unitaryGroup (Qubits n) ℂ) : Op n) * ρ =
+      (if a ∈ S then (-1 : ℂ) else 1) • (star (U : Op n) * majHerm n S * (U : Op n) * ρ) := by
+    simp only [Subgroup.coe_mul, Submonoid.coe_mul, star_mul]
+    calc star (U : Op n) * star (flipU n a : Op n) * majHerm n S * ((flipU n a : Op n) * (U : Op n)) * ρ
+        = star (U : Op n) * (star (flipU n a : Op n) * majHerm n S * (flipU n a : Op n)) * (U : Op n) * ρ := by
+          simp only [mul_assoc]
+      _ = _ := by rw [flip_conj_majHerm]; simp only [mul_smul_comm, smul_mul_assoc]
+  rw [this, Matrix.trace_smul]
+  by_cases h : a ∈ S <;> simp [h]
+
+theorem exists_perm_image {α : Type} [Fintype α] [DecidableEq α] (S S' : Finset α) (h : S.card = S'.card) :
+    ∃ σ : Equiv.Perm α, S.image σ = S' := by
+  have hc : Sᶜ.card = S'ᶜ.card := by rw [Finset.card_compl, Finset.card_compl, h]
+  let e1 : {x // x ∈ S} ≃ {x // x ∈ S'} := Finset.equivOfCardEq (by simpa using h)
+  let e2 : {x // x ∉ S} ≃ {x // x ∉ S'} :=
+    (Equiv.subtypeEquivRight (fun x => by simp)).trans
+      ((Finset.equivOfCardEq (s := Sᶜ) (t := S'ᶜ) hc).trans (Equiv.subtypeEquivRight (fun x => by simp)))
+  let σ : Equiv.Perm α := (Equiv.sumCompl (· ∈ S)).symm.trans
+    ((Equiv.sumCongr e1 e2).trans (Equiv.sumCompl (· ∈ S')))
+  refine ⟨σ, ?_⟩
+  have hsub : S.image σ ⊆ S' := by
+    intro y hy
+    obtain ⟨x, hx, rfl⟩ := Finset.mem_image.mp hy
+    have : σ x = (e1 ⟨x, hx⟩ : α) := by
+      simp [σ, Equiv.sumCompl, hx]
+    rw [this]; exact (e1 ⟨x, hx⟩).2
+  exact Finset.eq_of_subset_of_card_le hsub (by
+    rw [Finset.card_image_of_injective _ σ.injective, h])
+
+section integrals
+variable (n : ℕ) (ρ : Op n)
+
+theorem int_xs_zero (S : Finset (Fin (2 * n))) (hS : S.Nonempty) :
+    ∫ U, xs n S ρ U ∂(haarProb (gaussUnitaries n)) = 0 := by
+  obtain ⟨a, ha⟩ := hS
+  have h1 := haarProb_integral_mul_left (gaussUnitaries n) (flipU n a) (flipU_mem n a) (xs n S ρ) (xs_cont n S ρ)
+  simp only [xs_flip, ha, if_true] at h1
+  have : ∫ U, (-1 : ℝ) * xs n S ρ U ∂(haarProb (gaussUnitaries n)) =
+      -∫ U, xs n S ρ U ∂(haarProb (gaussUnitaries n)) := by
+    rw [integral_const_mul]; ring
+  rw [this] at h1
+  linarith
+
+theorem int_xs_sq_swap (S : Finset (Fin (2 * n))) (a b : Fin (2 * n)) (hab : a ≠ b) :
+    ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) =
+    ∫ U, (xs n (S.image (Equiv.swap a b)) ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) := by
+  have h1 := haarProb_integral_mul_left (gaussUnitaries n) (swapU n a b hab) (swapU_mem n a b hab)
+    (fun U => (xs n S ρ U) ^ 2) ((xs_cont n S ρ).pow 2)
+  obtain ⟨ε, hε, e⟩ := swap_conj_majHerm n a b hab S
+  simp only [fun U => xs_mul_unit n S ρ (swapU n a b hab) U _ ε e hε] at h1
+  exact h1.symm
+
+theorem int_xs_sq_perm (σ : Equiv.Perm (Fin (2 * n))) :
+    ∀ S : Finset (Fin (2 * n)), ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) =
+    ∫ U, (xs n (S.image σ) ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) := by
+  induction σ using Equiv.Perm.swap_induction_on with
+  | one => intro S; simp
+  | swap_mul f x y hxy ih =>
+    intro S
+    rw [ih S, int_xs_sq_swap n ρ (S.image f) x y hxy, Finset.image_image]
+    rfl
+
+theorem int_xs_sq_eq (S S' : Finset (Fin (2 * n))) (h : S.card = S'.card) :
+    ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) =
+    ∫ U, (xs n S' ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) := by
+  obtain ⟨σ, hσ⟩ := exists_perm_image S S' h
+  rw [int_xs_sq_perm n ρ σ S, hσ]
+
+end integrals
+
+theorem haarProb_integral_congr {D : Type} [Fintype D] [DecidableEq D]
+    (G : Subgroup (unitaryGroup D ℂ)) (f g : unitaryGroup D ℂ → ℝ) (hf : Continuous f)
+    (hg : Continuous g) (h : ∀ U ∈ G.topologicalClosure, f U = g U) :
+    ∫ U, f U ∂(haarProb G) = ∫ U, g U ∂(haarProb G) := by
+  unfold haarProb
+  have hm : Measurable (Subtype.val : G.topologicalClosure → unitaryGroup D ℂ) := measurable_subtype_coe
+  rw [integral_map hm.aemeasurable hf.aestronglyMeasurable, integral_map hm.aemeasurable hg.aestronglyMeasurable]
+  exact integral_congr_ae (Filter.Eventually.of_forall (fun x => h x.1 x.2))
+
+theorem sum_xs_sq_closure (n : ℕ) (ρ : Op n) (hρ : ρᴴ = ρ) (k : ℕ) (U : unitaryGroup (Qubits n) ℂ)
+    (hU : U ∈ (gaussUnitaries n).topologicalClosure) :
+    ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, (xs n T ρ U) ^ 2 =
+      ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majHerm n T * ρ).trace.re) ^ 2 := by
+  have hc : Continuous (fun U : unitaryGroup (Qubits n) ℂ =>
+      ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, (xs n T ρ U) ^ 2) :=
+    continuous_finset_sum _ (fun T _ => (xs_cont n T ρ).pow 2)
+  set Cl : Set (unitaryGroup (Qubits n) ℂ) := {U : unitaryGroup (Qubits n) ℂ | ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, (xs n T ρ U) ^ 2 =
+      ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard k, ((majHerm n T * ρ).trace.re) ^ 2} with hCl
+  have hcl : IsClosed Cl := isClosed_eq hc continuous_const
+  have hsub : ((gaussUnitaries n : Subgroup _) : Set (unitaryGroup (Qubits n) ℂ)) ⊆ Cl := by
+    intro V hV
+    show _ = _
+    simp only [xs_eq]
+    exact A_inv n V hV ρ hρ k
+  have := closure_minimal hsub hcl
+  have hU' : U ∈ closure ((gaussUnitaries n : Subgroup _) : Set (unitaryGroup (Qubits n) ℂ)) := by
+    rw [← Subgroup.topologicalClosure_coe]; exact hU
+  exact this hU'
+
+theorem wexp_eq (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (hρ : ρ.trace = 1)
+    (U : unitaryGroup (Qubits n) ℂ) :
+    wexp (1 - majHerm n S) U ρ = 1 - xs n S ρ U := by
+  unfold wexp xs
+  have h1 : star (U : Op n) * (U : Op n) = 1 := Matrix.mem_unitaryGroup_iff'.mp U.2
+  have : star (U : Op n) * (1 - majHerm n S) * (U : Op n) * ρ =
+      ρ - star (U : Op n) * majHerm n S * (U : Op n) * ρ := by
+    rw [mul_sub, sub_mul, sub_mul, mul_one, h1, one_mul]
+  rw [this, Matrix.trace_sub, hρ]
+  simp
+
+theorem int_xs_sq_formula (n : ℕ) (S : Finset (Fin (2 * n))) (ρ : Op n) (hρ : ρᴴ = ρ) :
+    ((((2 * n).choose S.card : ℕ) : ℝ)) * ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) =
+      ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card, ((majHerm n T * ρ).trace.re) ^ 2 := by
+  haveI := haarProb_isProb (gaussUnitaries n)
+  have hint : ∀ T : Finset (Fin (2 * n)), Integrable (fun U => (xs n T ρ U) ^ 2) (haarProb (gaussUnitaries n)) := by
+    intro T
+    exact ((xs_cont n T ρ).pow 2).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  have h1 : ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card,
+      ∫ U, (xs n T ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) =
+      ((((2 * n).choose S.card : ℕ) : ℝ)) * ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) := by
+    rw [Finset.sum_congr rfl (g := fun _ => ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)))]
+    · rw [Finset.sum_const, Finset.card_powersetCard, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+    · intro T hT
+      exact (int_xs_sq_eq n ρ S T (by rw [(Finset.mem_powersetCard.mp hT).2])).symm
+  rw [← h1, ← integral_finset_sum _ (fun T _ => hint T)]
+  rw [haarProb_integral_congr (gaussUnitaries n) (fun U => ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card, (xs n T ρ U) ^ 2) (fun _ => ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card,
+        ((majHerm n T * ρ).trace.re) ^ 2)
+    (continuous_finset_sum _ (fun T _ => (xs_cont n T ρ).pow 2)) continuous_const
+    (fun U hU => sum_xs_sq_closure n ρ hρ S.card U hU)]
+  simp
+
+theorem odd_trace_zero (n : ℕ) (T : Finset (Fin (2 * n))) (hT : Odd T.card) (ρ : Op n)
+    (hρ : ρ * parity n = parity n * ρ) : (majHerm n T * ρ).trace = 0 := by
+  have h1 : parity n * majHerm n T = -(majHerm n T * parity n) := by
+    rw [majHerm_eq, mul_smul_comm, parity_majProd, hT.neg_one_pow, smul_mul_assoc, neg_one_smul, smul_neg]
+  have h2 : (majHerm n T * ρ).trace = -(majHerm n T * ρ).trace := by
+    calc (majHerm n T * ρ).trace = (majHerm n T * ρ * (parity n * parity n)).trace := by
+          rw [parity_sq, mul_one]
+      _ = (majHerm n T * parity n * ρ * parity n).trace := by
+          congr 1
+          calc majHerm n T * ρ * (parity n * parity n) = majHerm n T * (ρ * parity n) * parity n := by
+                simp only [mul_assoc]
+            _ = _ := by rw [hρ]; simp only [mul_assoc]
+      _ = (parity n * (majHerm n T * parity n * ρ)).trace := Matrix.trace_mul_comm _ _
+      _ = ((parity n * majHerm n T) * parity n * ρ).trace := by simp only [mul_assoc]
+      _ = _ := by
+          rw [h1, neg_mul, neg_mul, mul_assoc (majHerm n T), parity_sq, mul_one, Matrix.trace_neg]
+  have h3 := h2
+  have : (2 : ℂ) * (majHerm n T * ρ).trace = 0 := by linear_combination h3
+  have h4 := (mul_eq_zero.mp this).resolve_left (by norm_num)
+  exact h4
+
+open scoped ComplexOrder
+
+theorem moment_formula (n : ℕ) (S : Finset (Fin (2 * n))) (hS : S.Nonempty) (ρ : Op n) (hρ : IsState ρ) :
+    weMoment (1 - majHerm n S) (gaussUnitaries n) 2 ρ =
+      1 + (((2 * n).choose S.card : ℕ) : ℝ)⁻¹ *
+        ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card, ((majHerm n T * ρ).trace.re) ^ 2 := by
+  haveI := haarProb_isProb (gaussUnitaries n)
+  have hH : ρᴴ = ρ := hρ.1.isHermitian
+  have hx : Integrable (xs n S ρ) (haarProb (gaussUnitaries n)) :=
+    (xs_cont n S ρ).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  have hx2 : Integrable (fun U => (xs n S ρ U) ^ 2) (haarProb (gaussUnitaries n)) :=
+    ((xs_cont n S ρ).pow 2).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  unfold weMoment
+  have e1 : ∀ U, (wexp (1 - majHerm n S) U ρ) ^ 2 = (1 - 2 * xs n S ρ U) + (xs n S ρ U) ^ 2 := by
+    intro U; rw [wexp_eq n S ρ hρ.2]; ring
+  simp only [e1]
+  have hs : Integrable (fun U : unitaryGroup (Qubits n) ℂ => (1:ℝ) - 2 * xs n S ρ U) (haarProb (gaussUnitaries n)) :=
+    (integrable_const (1:ℝ)).sub (hx.const_mul 2)
+  have i1 : ∫ U : unitaryGroup (Qubits n) ℂ, ((1:ℝ) - 2 * xs n S ρ U) ∂(haarProb (gaussUnitaries n)) = 1 := by
+    rw [integral_sub (integrable_const (1:ℝ)) (hx.const_mul 2), integral_const_mul, int_xs_zero n ρ S hS]
+    simp
+  rw [integral_add hs hx2, i1]
+  have hC : ((((2 * n).choose S.card : ℕ) : ℝ)) ≠ 0 := by
+    have : 0 < (2 * n).choose S.card := Nat.choose_pos (by
+      have := Finset.card_le_univ S; simpa using this)
+    exact_mod_cast this.ne'
+  have := int_xs_sq_formula n S ρ hH
+  have h2 : ∫ U, (xs n S ρ U) ^ 2 ∂(haarProb (gaussUnitaries n)) =
+      (((2 * n).choose S.card : ℕ) : ℝ)⁻¹ * ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card, ((majHerm n T * ρ).trace.re) ^ 2 := by
+    rw [← this]; field_simp
+  rw [h2]
+
+theorem parity_vac (n : ℕ) : parity n *ᵥ vac n = vac n := by
+  ext x
+  rw [Matrix.mulVec, dotProduct, Finset.sum_eq_single (0 : Qubits n)]
+  · have : parity n x 0 = if x = 0 then 1 else 0 := by
+      rw [parity_eq]
+      show ∏ k, pauliZ (x k) ((0 : Qubits n) k) = _
+      have : ∀ k, pauliZ (x k) ((0 : Qubits n) k) = if x k = 0 then 1 else 0 := by
+        intro k
+        simp only [pauliZ, Pi.zero_apply]
+        by_cases h : x k = 0 <;> simp [h]
+      simp only [this]
+      rw [Finset.prod_boole]
+      simp only [Finset.mem_univ, true_implies]
+      congr 1
+      simp [funext_iff]
+    rw [this]
+    by_cases hx : x = 0 <;> simp [hx, vac]
+  · intro y _ hy
+    simp [vac, hy]
+  · simp
+
+theorem proj_vac_comm (n : ℕ) : proj (vac n) * parity n = parity n * proj (vac n) := by
+  have h1 : parity n * proj (vac n) = proj (vac n) := by
+    unfold proj
+    rw [Matrix.mul_vecMulVec, parity_vac]
+  have h2 : proj (vac n) * parity n = proj (vac n) := by
+    have := congrArg Matrix.conjTranspose h1
+    rw [Matrix.conjTranspose_mul, parity_herm] at this
+    have hh : (proj (vac n))ᴴ = proj (vac n) := (Matrix.posSemidef_vecMulVec_self_star (vac n)).isHermitian
+    rwa [hh] at this
+  rw [h1, h2]
+
+theorem proj_vac_herm (n : ℕ) : (proj (vac n))ᴴ = proj (vac n) :=
+  (Matrix.posSemidef_vecMulVec_self_star (vac n)).isHermitian
+
+theorem proj_vac_trace (n : ℕ) : (proj (vac n)).trace = 1 := by
+  unfold proj
+  rw [Matrix.trace_vecMulVec]
+  simp [vac, dotProduct, Finset.sum_ite_eq]
+
+theorem norm_one_of_vanish (n : ℕ) (S : Finset (Fin (2 * n))) (hS : S.Nonempty) (ρ : Op n) (hρ : IsState ρ)
+    (hv : ∀ T : Finset (Fin (2 * n)), T.card = S.card → (majHerm n T * ρ).trace.re = 0) :
+    weNorm (1 - majHerm n S) (gaussUnitaries n) 2 ρ = 1 := by
+  unfold weNorm
+  rw [moment_formula n S hS ρ hρ]
+  have : ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card, ((majHerm n T * ρ).trace.re) ^ 2 = 0 := by
+    refine Finset.sum_eq_zero (fun T hT => ?_)
+    rw [hv T (Finset.mem_powersetCard.mp hT).2]; norm_num
+  rw [this]
+  simp
+
+def ZS (n : ℕ) : Set (Op n) :=
+  {σ | IsState σ ∧ ∀ T : Finset (Fin (2 * n)), Odd T.card → (majHerm n T * σ).trace.re = 0}
+
+theorem ZS_convex (n : ℕ) : Convex ℝ (ZS n) := by
+  intro x hx y hy a b ha hb hab
+  refine ⟨⟨(hx.1.1.smul ha).add (hy.1.1.smul hb), ?_⟩, ?_⟩
+  · rw [Matrix.trace_add, Matrix.trace_smul, Matrix.trace_smul, hx.1.2, hy.1.2]
+    rw [← add_smul, hab, one_smul]
+  · intro T hT
+    rw [Matrix.mul_add, Matrix.mul_smul, Matrix.mul_smul, Matrix.trace_add, Matrix.trace_smul,
+      Matrix.trace_smul]
+    simp [Complex.add_re, hx.2 T hT, hy.2 T hT]
+
+theorem gaussPure_sub_ZS (n : ℕ) : gaussPure n ⊆ ZS n := by
+  rintro σ ⟨U, hU, rfl⟩
+  have h1 : star (U : Op n) * (U : Op n) = 1 := Matrix.mem_unitaryGroup_iff'.mp U.2
+  have hpsd : (proj (vac n)).PosSemidef := Matrix.posSemidef_vecMulVec_self_star (vac n)
+  refine ⟨⟨?_, ?_⟩, ?_⟩
+  · have := hpsd.mul_mul_conjTranspose_same (U : Op n)
+    simpa [Matrix.star_eq_conjTranspose] using this
+  · rw [Matrix.trace_mul_comm, ← mul_assoc, h1, one_mul, proj_vac_trace]
+  · intro T hT
+    have hA := A_inv n U hU (proj (vac n)) (proj_vac_herm n) T.card
+    have h0 : ∑ S ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard T.card,
+        ((majHerm n S * proj (vac n)).trace.re) ^ 2 = 0 := by
+      refine Finset.sum_eq_zero (fun S hS => ?_)
+      have hSo : Odd S.card := by rw [(Finset.mem_powersetCard.mp hS).2]; exact hT
+      rw [odd_trace_zero n S hSo _ (proj_vac_comm n)]; simp
+    rw [h0] at hA
+    have hz := (Finset.sum_eq_zero_iff_of_nonneg (fun _ _ => sq_nonneg _)).mp hA T
+      (Finset.mem_powersetCard.mpr ⟨Finset.subset_univ _, rfl⟩)
+    exact pow_eq_zero_iff (two_ne_zero) |>.mp hz
+
+theorem main (n : ℕ) (S : Finset (Fin (2 * n))) (hS : Odd S.card) :
+    (∀ ρ : Op n, IsState ρ →
+      weMoment (1 - majHerm n S) (gaussUnitaries n) 2 ρ =
+        1 + (((2 * n).choose S.card : ℕ) : ℝ)⁻¹ *
+          ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card, ((majHerm n T * ρ).trace.re) ^ 2) ∧
+    weThreshold (1 - majHerm n S) (gaussUnitaries n) 2 (convGauss n) = 1 ∧
+    (∀ ρ ∈ physStates n, weNorm (1 - majHerm n S) (gaussUnitaries n) 2 ρ = 1) := by
+  have hne : S.Nonempty := Finset.card_pos.mp hS.pos
+  refine ⟨fun ρ hρ => moment_formula n S hne ρ hρ, ?_, ?_⟩
+  · have hall : ∀ σ ∈ convGauss n, weNorm (1 - majHerm n S) (gaussUnitaries n) 2 σ = 1 := by
+      intro σ hσ
+      have hZ : σ ∈ ZS n := convexHull_min (gaussPure_sub_ZS n) (ZS_convex n) hσ
+      exact norm_one_of_vanish n S hne σ hZ.1 (fun T hT => hZ.2 T (by rw [hT]; exact hS))
+    have h0 : (proj (vac n)) ∈ convGauss n := by
+      apply subset_convexHull
+      refine ⟨1, (gaussUnitaries n).one_mem, ?_⟩
+      simp
+    unfold weThreshold
+    have : (fun σ => weNorm (1 - majHerm n S) (gaussUnitaries n) 2 σ) '' convGauss n = {1} := by
+      apply Set.eq_singleton_iff_unique_mem.mpr
+      refine ⟨⟨_, h0, hall _ h0⟩, ?_⟩
+      rintro _ ⟨σ, hσ, rfl⟩
+      exact hall σ hσ
+    rw [this, csSup_singleton]
+  · rintro ρ ⟨hρ, hcomm⟩
+    exact norm_one_of_vanish n S hne ρ hρ (fun T hT => by
+      rw [odd_trace_zero n T (by rw [hT]; exact hS) ρ hcomm]; simp)
+
+end WitnessExpansion
+
+theorem solution (n : ℕ) (S : Finset (Fin (2 * n))) (hS : Odd S.card) :
+    (∀ ρ : FermiCap.Gaussian.Op n, WitnessExpansion.IsState ρ →
+      WitnessExpansion.weMoment (1 - WitnessExpansion.majHerm n S) (WitnessExpansion.gaussUnitaries n) 2 ρ =
+        1 + (((2 * n).choose S.card : ℕ) : ℝ)⁻¹ *
+          ∑ T ∈ (Finset.univ : Finset (Fin (2 * n))).powersetCard S.card,
+            ((WitnessExpansion.majHerm n T * ρ).trace.re) ^ 2) ∧
+    WitnessExpansion.weThreshold (1 - WitnessExpansion.majHerm n S) (WitnessExpansion.gaussUnitaries n) 2
+      (WitnessExpansion.convGauss n) = 1 ∧
+    (∀ ρ ∈ WitnessExpansion.physStates n,
+      WitnessExpansion.weNorm (1 - WitnessExpansion.majHerm n S) (WitnessExpansion.gaussUnitaries n) 2 ρ = 1) :=
+  WitnessExpansion.main n S hS

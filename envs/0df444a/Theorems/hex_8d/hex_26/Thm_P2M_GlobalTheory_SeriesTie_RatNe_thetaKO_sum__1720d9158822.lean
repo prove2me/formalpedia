@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_26.Thm_P2M_GlobalTheory_SeriesTie_RatNe_thetaKO_sum__1720d9158822
 -- name    : P2M_GlobalTheory_SeriesTie_RatNe_thetaKO_sum__1720d9158822
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:27.134322+00:00
 -- url     : https://prove2.me/theorems/8d262878-6bbe-55d2-880c-7f2c2904f20e

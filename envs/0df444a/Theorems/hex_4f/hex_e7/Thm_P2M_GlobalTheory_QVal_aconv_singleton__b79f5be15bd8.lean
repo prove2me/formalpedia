@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e7.Thm_P2M_GlobalTheory_QVal_aconv_singleton__b79f5be15bd8
 -- name    : P2M_GlobalTheory_QVal_aconv_singleton__b79f5be15bd8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:12.029484+00:00
 -- url     : https://prove2.me/theorems/4fe78cc4-e518-5dba-8b2c-a3ceca3c2a38

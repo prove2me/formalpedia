@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_flagDeg_reW_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.flagDeg_reW_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:15.938588+00:00
 -- url     : https://prove2.me/theorems/f713468e-be90-56f5-ab0f-0feab0a7860f

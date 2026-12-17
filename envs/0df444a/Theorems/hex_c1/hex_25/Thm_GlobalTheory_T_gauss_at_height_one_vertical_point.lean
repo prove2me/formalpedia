@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_25.Thm_GlobalTheory_T_gauss_at_height_one_vertical_point
 -- name    : GlobalTheory.T.gauss_at_height_one_vertical_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:34.687349+00:00
 -- url     : https://prove2.me/theorems/c12569a9-e1a0-57cf-912b-f4fc40b37788

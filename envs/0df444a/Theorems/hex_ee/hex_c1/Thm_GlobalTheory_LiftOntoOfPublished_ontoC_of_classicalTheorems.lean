@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c1.Thm_GlobalTheory_LiftOntoOfPublished_ontoC_of_classicalTheorems
 -- name    : GlobalTheory.LiftOntoOfPublished.ontoC_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:03.641169+00:00
 -- url     : https://prove2.me/theorems/eec163aa-f5b9-5c65-968c-b6c3aeb896ba

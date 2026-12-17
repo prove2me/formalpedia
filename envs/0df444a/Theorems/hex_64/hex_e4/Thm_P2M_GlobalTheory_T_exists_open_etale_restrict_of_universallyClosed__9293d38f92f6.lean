@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e4.Thm_P2M_GlobalTheory_T_exists_open_etale_restrict_of_universallyClosed__9293d38f92f6
 -- name    : P2M_GlobalTheory_T_exists_open_etale_restrict_of_universallyClosed__9293d38f92f6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:14.637709+00:00
 -- url     : https://prove2.me/theorems/64e46bcb-e9ed-5b04-9e86-1eb6f687f39c

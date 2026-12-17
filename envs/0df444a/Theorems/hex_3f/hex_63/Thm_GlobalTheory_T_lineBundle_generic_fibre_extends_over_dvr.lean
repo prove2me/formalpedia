@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_63.Thm_GlobalTheory_T_lineBundle_generic_fibre_extends_over_dvr
 -- name    : GlobalTheory.T.lineBundle_generic_fibre_extends_over_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:06.8524+00:00
 -- url     : https://prove2.me/theorems/3f63e124-0117-52d4-b47b-656043d86d75

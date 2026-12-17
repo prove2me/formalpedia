@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_78.Thm_GlobalTheory_RealMult_ChartFun_range_subset_rapLocus
 -- name    : GlobalTheory.RealMult.ChartFun.range_subset_rapLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:33.580646+00:00
 -- url     : https://prove2.me/theorems/83788d2e-42c2-5101-8668-fd4b9eb2a3df

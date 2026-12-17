@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_87.Thm_P2M_GlobalTheory_VertSpanZero_epsMul_zero__bb0bfc4d6ca4
 -- name    : P2M_GlobalTheory_VertSpanZero_epsMul_zero__bb0bfc4d6ca4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:35.200477+00:00
 -- url     : https://prove2.me/theorems/cc87dd82-33ab-5c8b-ace4-a8831adbad7e

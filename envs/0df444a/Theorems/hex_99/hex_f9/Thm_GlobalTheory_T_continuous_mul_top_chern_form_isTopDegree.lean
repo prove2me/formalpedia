@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f9.Thm_GlobalTheory_T_continuous_mul_top_chern_form_isTopDegree
 -- name    : GlobalTheory.T.continuous_mul_top_chern_form_isTopDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:18.858055+00:00
 -- url     : https://prove2.me/theorems/99f9b6db-7ee0-53fa-8e3a-3991f4dfd67f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_82.Thm_P2M_GlobalTheory_UPel_HT_HeckeAd_liftSq_pow__0494cd58e01f
 -- name    : P2M_GlobalTheory_UPel_HT_HeckeAd_liftSq_pow__0494cd58e01f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:21.483223+00:00
 -- url     : https://prove2.me/theorems/23821530-df8c-5b2c-a58e-542619f4447c

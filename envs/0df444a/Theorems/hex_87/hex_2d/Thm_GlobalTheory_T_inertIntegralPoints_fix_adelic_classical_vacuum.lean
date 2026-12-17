@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_2d.Thm_GlobalTheory_T_inertIntegralPoints_fix_adelic_classical_vacuum
 -- name    : GlobalTheory.T.inertIntegralPoints_fix_adelic_classical_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:17:57.505055+00:00
 -- url     : https://prove2.me/theorems/872da56a-601f-51be-b18e-aa3e96989a41

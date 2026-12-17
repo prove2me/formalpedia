@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c1.Thm_GlobalTheory_Mean4O_HessComb_hessRel_comb
 -- name    : GlobalTheory.Mean4O.HessComb.hessRel_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:30.039654+00:00
 -- url     : https://prove2.me/theorems/51c16c45-7b85-5045-8aef-2bb8780aa5d4

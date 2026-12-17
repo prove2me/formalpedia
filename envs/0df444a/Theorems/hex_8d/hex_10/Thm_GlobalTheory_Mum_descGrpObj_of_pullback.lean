@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_10.Thm_GlobalTheory_Mum_descGrpObj_of_pullback
 -- name    : GlobalTheory.Mum.descGrpObj_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:53.25367+00:00
 -- url     : https://prove2.me/theorems/8d108a5e-4d30-58df-89b5-5ccd07dabb0e

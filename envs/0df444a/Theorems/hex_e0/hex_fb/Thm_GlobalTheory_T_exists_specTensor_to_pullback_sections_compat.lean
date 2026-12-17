@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_fb.Thm_GlobalTheory_T_exists_specTensor_to_pullback_sections_compat
 -- name    : GlobalTheory.T.exists_specTensor_to_pullback_sections_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:50.781345+00:00
 -- url     : https://prove2.me/theorems/e0fb8569-f706-55a7-b782-0266526be0e6

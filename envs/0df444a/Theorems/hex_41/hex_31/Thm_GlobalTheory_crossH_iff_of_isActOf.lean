@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_31.Thm_GlobalTheory_crossH_iff_of_isActOf
 -- name    : GlobalTheory.crossH_iff_of_isActOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:54.344773+00:00
 -- url     : https://prove2.me/theorems/413126f9-9a6d-5278-97e8-5d380f6c9e13

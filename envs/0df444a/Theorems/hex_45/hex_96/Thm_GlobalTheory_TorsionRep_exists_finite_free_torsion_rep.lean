@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_96.Thm_GlobalTheory_TorsionRep_exists_finite_free_torsion_rep
 -- name    : GlobalTheory.TorsionRep.exists_finite_free_torsion_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:51:04.43058+00:00
 -- url     : https://prove2.me/theorems/45965f22-7db2-5705-8603-2a30d64c3613

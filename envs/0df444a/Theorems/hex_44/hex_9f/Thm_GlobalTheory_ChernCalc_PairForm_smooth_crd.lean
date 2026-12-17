@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_9f.Thm_GlobalTheory_ChernCalc_PairForm_smooth_crd
 -- name    : GlobalTheory.ChernCalc.PairForm.smooth_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:28:03.006485+00:00
 -- url     : https://prove2.me/theorems/449f2299-392b-53bd-9961-98b1c3dd2c94

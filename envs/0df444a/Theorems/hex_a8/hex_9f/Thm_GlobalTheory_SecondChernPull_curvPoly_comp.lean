@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_9f.Thm_GlobalTheory_SecondChernPull_curvPoly_comp
 -- name    : GlobalTheory.SecondChernPull.curvPoly_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:25.139812+00:00
 -- url     : https://prove2.me/theorems/a89f5674-bd2d-5139-b293-18f282b5d799

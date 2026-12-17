@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ce.Thm_GlobalTheory_QLastPf_comb_smul_right
 -- name    : GlobalTheory.QLastPf.comb_smul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:59.874797+00:00
 -- url     : https://prove2.me/theorems/c8ce120f-fbdd-585f-abde-530fdecaf383

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e4.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_aeval_apply_val
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.aeval_apply_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:50.172318+00:00
 -- url     : https://prove2.me/theorems/a8e49406-fb53-5ada-ac5f-0cf26c6e4bcc

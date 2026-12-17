@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d0.Thm_P2M_GlobalTheory_QVal_conv_nil__e0d52fac3317
 -- name    : P2M_GlobalTheory_QVal_conv_nil__e0d52fac3317
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:17.76717+00:00
 -- url     : https://prove2.me/theorems/1cd0d25c-906d-5913-ac2a-d054c82f10c7

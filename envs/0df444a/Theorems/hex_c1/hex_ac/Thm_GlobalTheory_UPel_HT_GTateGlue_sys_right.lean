@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ac.Thm_GlobalTheory_UPel_HT_GTateGlue_sys_right
 -- name    : GlobalTheory.UPel.HT.GTateGlue.sys_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:12:57.124817+00:00
 -- url     : https://prove2.me/theorems/c1ac17e7-b0f9-5c4b-a42a-05eb24d2c364

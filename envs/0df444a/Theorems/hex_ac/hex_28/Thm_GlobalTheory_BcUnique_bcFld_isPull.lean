@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_28.Thm_GlobalTheory_BcUnique_bcFld_isPull
 -- name    : GlobalTheory.BcUnique.bcFld_isPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:27.473514+00:00
 -- url     : https://prove2.me/theorems/ac28ba89-c717-5e89-9880-f986c3a3fe8e

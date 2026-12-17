@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_fa.Thm_GlobalTheory_AV_EffPos_inter_cons_pos
 -- name    : GlobalTheory.AV.EffPos.inter_cons_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:04.907012+00:00
 -- url     : https://prove2.me/theorems/27fa8daf-3285-5170-a724-c253b1feb6ee

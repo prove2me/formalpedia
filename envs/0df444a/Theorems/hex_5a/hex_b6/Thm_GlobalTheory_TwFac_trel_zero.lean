@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b6.Thm_GlobalTheory_TwFac_trel_zero
 -- name    : GlobalTheory.TwFac.trel_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:14.816226+00:00
 -- url     : https://prove2.me/theorems/5ab66ca0-2fe4-5993-96d9-cf7e5f9441b2

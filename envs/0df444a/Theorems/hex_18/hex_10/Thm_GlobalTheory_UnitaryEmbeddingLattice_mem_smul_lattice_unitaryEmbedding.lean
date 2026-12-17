@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_10.Thm_GlobalTheory_UnitaryEmbeddingLattice_mem_smul_lattice_unitaryEmbedding
 -- name    : GlobalTheory.UnitaryEmbeddingLattice.mem_smul_lattice_unitaryEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:55.694485+00:00
 -- url     : https://prove2.me/theorems/1810d399-01a6-5872-8256-402df76f0c9b

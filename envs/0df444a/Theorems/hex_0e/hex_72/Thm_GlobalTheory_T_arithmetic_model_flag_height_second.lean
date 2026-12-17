@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_72.Thm_GlobalTheory_T_arithmetic_model_flag_height_second
 -- name    : GlobalTheory.T.arithmetic_model_flag_height_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:16.041732+00:00
 -- url     : https://prove2.me/theorems/0e72975d-78d6-54fa-be7e-d5b524545dcd

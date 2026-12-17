@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c9.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_PreOfTreePf_leafList_good
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.PreOfTreePf.leafList_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:45.037412+00:00
 -- url     : https://prove2.me/theorems/19c90e72-43a0-5a59-be44-c58fd92a42a5

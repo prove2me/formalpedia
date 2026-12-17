@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_12.Thm_GlobalTheory_T_unitary_trait_labels_extend_to_deeper_level
 -- name    : GlobalTheory.T.unitary_trait_labels_extend_to_deeper_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:50.020135+00:00
 -- url     : https://prove2.me/theorems/38123c96-ac1b-525d-a934-4f4573e2c3d0

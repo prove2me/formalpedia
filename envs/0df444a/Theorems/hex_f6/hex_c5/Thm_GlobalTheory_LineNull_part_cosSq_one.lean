@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_c5.Thm_GlobalTheory_LineNull_part_cosSq_one
 -- name    : GlobalTheory.LineNull.part_cosSq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:16.166288+00:00
 -- url     : https://prove2.me/theorems/f6c5a9ca-7d19-5875-8b13-30fdd8c499ad

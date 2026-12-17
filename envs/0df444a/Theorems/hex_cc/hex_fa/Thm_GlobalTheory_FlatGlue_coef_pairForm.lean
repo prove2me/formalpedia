@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_fa.Thm_GlobalTheory_FlatGlue_coef_pairForm
 -- name    : GlobalTheory.FlatGlue.coef_pairForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:25.705377+00:00
 -- url     : https://prove2.me/theorems/ccfa2508-c904-5af8-8f91-324b204ee10c

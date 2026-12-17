@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_44.Thm_P2M_GlobalTheory_TensRosati_sum_right__330509a48615
 -- name    : P2M_GlobalTheory_TensRosati_sum_right__330509a48615
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:00.181283+00:00
 -- url     : https://prove2.me/theorems/c9447994-0640-5ac2-a6f9-5785cfb845d0

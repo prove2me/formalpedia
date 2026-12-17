@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_86.Thm_GlobalTheory_MixDens_norm_dbar_projection_sq_bcMat
 -- name    : GlobalTheory.MixDens.norm_dbar_projection_sq_bcMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:53.032588+00:00
 -- url     : https://prove2.me/theorems/7986593e-a11e-5309-8047-a758d6a5c6ec

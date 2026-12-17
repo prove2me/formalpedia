@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_2b.Thm_P2M_GlobalTheory_ShiftUnitPart_good_comp__04afe7037c49
 -- name    : P2M_GlobalTheory_ShiftUnitPart_good_comp__04afe7037c49
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:51.221005+00:00
 -- url     : https://prove2.me/theorems/dd2b492d-5c55-54f9-b719-cd36c25128ff

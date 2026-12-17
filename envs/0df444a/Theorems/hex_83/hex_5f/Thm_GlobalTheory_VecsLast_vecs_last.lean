@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_5f.Thm_GlobalTheory_VecsLast_vecs_last
 -- name    : GlobalTheory.VecsLast.vecs_last
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:36.725791+00:00
 -- url     : https://prove2.me/theorems/835fd78a-ad9d-5899-8e29-44845c6b6984

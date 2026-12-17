@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ea.Thm_GlobalTheory_GenFibClosure_finite_primes
 -- name    : GlobalTheory.GenFibClosure.finite_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:10.437797+00:00
 -- url     : https://prove2.me/theorems/0deafc76-10fc-5e86-8590-6d2d8c390e06

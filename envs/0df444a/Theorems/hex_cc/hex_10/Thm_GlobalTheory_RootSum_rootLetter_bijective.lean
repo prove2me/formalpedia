@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_10.Thm_GlobalTheory_RootSum_rootLetter_bijective
 -- name    : GlobalTheory.RootSum.rootLetter_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:50:49.330705+00:00
 -- url     : https://prove2.me/theorems/cc1059f3-4346-5851-9d03-503289c91b43

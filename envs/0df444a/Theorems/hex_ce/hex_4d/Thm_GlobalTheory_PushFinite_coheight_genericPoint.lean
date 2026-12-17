@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_4d.Thm_GlobalTheory_PushFinite_coheight_genericPoint
 -- name    : GlobalTheory.PushFinite.coheight_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:02.064031+00:00
 -- url     : https://prove2.me/theorems/ce4defd0-4a0b-53ee-8dd9-fb42db26b85b

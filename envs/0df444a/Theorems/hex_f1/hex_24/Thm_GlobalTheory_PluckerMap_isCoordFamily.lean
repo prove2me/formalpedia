@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_24.Thm_GlobalTheory_PluckerMap_isCoordFamily
 -- name    : GlobalTheory.PluckerMap.isCoordFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:17.758551+00:00
 -- url     : https://prove2.me/theorems/f1245bb1-1371-5232-b8c7-904988ddeba7

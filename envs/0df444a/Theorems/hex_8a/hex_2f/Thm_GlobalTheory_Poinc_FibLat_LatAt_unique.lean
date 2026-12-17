@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_2f.Thm_GlobalTheory_Poinc_FibLat_LatAt_unique
 -- name    : GlobalTheory.Poinc.FibLat.LatAt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:32.775434+00:00
 -- url     : https://prove2.me/theorems/8a2f168f-21c2-5903-b305-c1aad6e20dcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_e0.Thm_PositivityTheory_PrwZar_Z2_isClosed_originS
 -- name    : PositivityTheory.PrwZar.Z2.isClosed_originS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:08.495758+00:00
 -- url     : https://prove2.me/theorems/36e07a54-fa97-57bd-a39f-389cdfa00e98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fa.Thm_GlobalTheory_T_factorial_mul_rank_le_degree_of_indep_small_sections
 -- name    : GlobalTheory.T.factorial_mul_rank_le_degree_of_indep_small_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:50:04.675692+00:00
 -- url     : https://prove2.me/theorems/76fa17c8-a284-545a-8b1e-a4487ceb8cac

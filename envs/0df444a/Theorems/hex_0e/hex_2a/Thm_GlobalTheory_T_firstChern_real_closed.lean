@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_2a.Thm_GlobalTheory_T_firstChern_real_closed
 -- name    : GlobalTheory.T.firstChern_real_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:08:19.818577+00:00
 -- url     : https://prove2.me/theorems/0e2afc2a-53ea-5ff8-a337-234f5992bc39

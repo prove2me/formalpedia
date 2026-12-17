@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_1b.Thm_GlobalTheory_FlagZ_Loc_flagPt_inf_eq
 -- name    : GlobalTheory.FlagZ.Loc.flagPt_inf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:51.548104+00:00
 -- url     : https://prove2.me/theorems/6f1b4e97-f6a5-52a6-abce-602cf39b95bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1a.Thm_GlobalTheory_T_selfDualLattices_conjugate_at_finitePlace
 -- name    : GlobalTheory.T.selfDualLattices_conjugate_at_finitePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:17.99879+00:00
 -- url     : https://prove2.me/theorems/621a8043-6045-5579-81bf-5f14015c0df0

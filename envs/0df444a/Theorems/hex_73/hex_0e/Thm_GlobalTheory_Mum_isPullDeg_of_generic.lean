@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_0e.Thm_GlobalTheory_Mum_isPullDeg_of_generic
 -- name    : GlobalTheory.Mum.isPullDeg_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:53.079436+00:00
 -- url     : https://prove2.me/theorems/730e2681-a5b0-55ec-8edb-c8ddae34da0a

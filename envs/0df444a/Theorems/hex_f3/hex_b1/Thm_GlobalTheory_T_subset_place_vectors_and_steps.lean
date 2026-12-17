@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b1.Thm_GlobalTheory_T_subset_place_vectors_and_steps
 -- name    : GlobalTheory.T.subset_place_vectors_and_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:30.640249+00:00
 -- url     : https://prove2.me/theorems/f3b1f60b-a6cb-586d-a645-06302e4d7568

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5f.Thm_GlobalTheory_PsiEvenCoordUnit_main
 -- name    : GlobalTheory.PsiEvenCoordUnit.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:32:41.621811+00:00
 -- url     : https://prove2.me/theorems/545f3360-6d89-54ff-8a91-fd8d37f07941

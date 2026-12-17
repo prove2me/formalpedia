@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_97.Thm_GlobalTheory_SymmPoincare_skew_lagrangian
 -- name    : GlobalTheory.SymmPoincare.skew_lagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:53.275346+00:00
 -- url     : https://prove2.me/theorems/e3970798-e454-5153-b9b3-1ca09b2cebab

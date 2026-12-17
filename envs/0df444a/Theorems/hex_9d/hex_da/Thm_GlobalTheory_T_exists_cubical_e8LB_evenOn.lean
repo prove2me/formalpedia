@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_da.Thm_GlobalTheory_T_exists_cubical_e8LB_evenOn
 -- name    : GlobalTheory.T.exists_cubical_e8LB_evenOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:20.773408+00:00
 -- url     : https://prove2.me/theorems/9ddabd7f-163f-520f-bfd3-f27a06cc6879

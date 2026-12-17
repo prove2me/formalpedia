@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8a.Thm_GlobalTheory_Mean4O_CoverInt_tChart_holo_trans
 -- name    : GlobalTheory.Mean4O.CoverInt.tChart_holo_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:59.589439+00:00
 -- url     : https://prove2.me/theorems/c28a5bc7-e6d4-599b-ad8a-f438dc8fd263

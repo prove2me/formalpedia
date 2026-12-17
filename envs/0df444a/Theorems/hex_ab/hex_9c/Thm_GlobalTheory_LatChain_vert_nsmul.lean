@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9c.Thm_GlobalTheory_LatChain_vert_nsmul
 -- name    : GlobalTheory.LatChain.vert_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:58.921764+00:00
 -- url     : https://prove2.me/theorems/ab9c05ae-02c9-502f-9094-bf4ed584d2c9

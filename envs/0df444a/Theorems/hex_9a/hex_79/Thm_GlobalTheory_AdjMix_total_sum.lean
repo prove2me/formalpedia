@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_79.Thm_GlobalTheory_AdjMix_total_sum
 -- name    : GlobalTheory.AdjMix.total_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:24.089401+00:00
 -- url     : https://prove2.me/theorems/9a794111-6639-5077-9dd5-e2ce4ccab8fa

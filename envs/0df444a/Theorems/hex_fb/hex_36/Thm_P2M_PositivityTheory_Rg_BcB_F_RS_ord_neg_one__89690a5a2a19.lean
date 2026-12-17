@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_36.Thm_P2M_PositivityTheory_Rg_BcB_F_RS_ord_neg_one__89690a5a2a19
 -- name    : P2M_PositivityTheory_Rg_BcB_F_RS_ord_neg_one__89690a5a2a19
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:55.798557+00:00
 -- url     : https://prove2.me/theorems/fb3678b7-6a43-5cdb-8ad5-37ed282b4236

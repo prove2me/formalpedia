@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8c.Thm_GlobalTheory_RealMult_ChartIndep_tensorEval_comp
 -- name    : GlobalTheory.RealMult.ChartIndep.tensorEval_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:59.962485+00:00
 -- url     : https://prove2.me/theorems/808c389d-8e5f-54fe-9be2-27c56a3c38e9

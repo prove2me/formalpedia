@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b3.Thm_GlobalTheory_XCharComb_mem_complId_AA_AAbar
 -- name    : GlobalTheory.XCharComb.mem_complId_AA_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:05.427722+00:00
 -- url     : https://prove2.me/theorems/d5b3ec3a-c024-530a-a430-f6bd86db4b9f

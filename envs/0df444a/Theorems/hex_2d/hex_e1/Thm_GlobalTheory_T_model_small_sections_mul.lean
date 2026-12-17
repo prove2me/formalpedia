@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e1.Thm_GlobalTheory_T_model_small_sections_mul
 -- name    : GlobalTheory.T.model_small_sections_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:54:23.741072+00:00
 -- url     : https://prove2.me/theorems/2de10cc0-3416-5a7c-9123-3a30dbca892d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b1.Thm_GlobalTheory_MixHt_DimBasic_dim_closure_eq_zero_iff
 -- name    : GlobalTheory.MixHt.DimBasic.dim_closure_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:32.82114+00:00
 -- url     : https://prove2.me/theorems/75b1ef89-4284-50f3-9cf4-dd849952cea4

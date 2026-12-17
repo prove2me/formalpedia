@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7a.Thm_GlobalTheory_LieSmooth_HtEmb_main
 -- name    : GlobalTheory.LieSmooth.HtEmb.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:04:59.213589+00:00
 -- url     : https://prove2.me/theorems/0c7a6727-5b0d-54a4-8110-72fc7dd3ac41

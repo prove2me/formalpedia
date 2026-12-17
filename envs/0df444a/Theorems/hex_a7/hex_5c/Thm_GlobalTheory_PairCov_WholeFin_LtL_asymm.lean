@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_5c.Thm_GlobalTheory_PairCov_WholeFin_LtL_asymm
 -- name    : GlobalTheory.PairCov.WholeFin.LtL.asymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:56:39.919332+00:00
 -- url     : https://prove2.me/theorems/a75c85d2-2b3b-5384-bc3c-08d68edc8f22

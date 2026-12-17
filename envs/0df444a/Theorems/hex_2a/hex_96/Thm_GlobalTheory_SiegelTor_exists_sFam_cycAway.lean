@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_96.Thm_GlobalTheory_SiegelTor_exists_sFam_cycAway
 -- name    : GlobalTheory.SiegelTor.exists_sFam_cycAway
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:46.173291+00:00
 -- url     : https://prove2.me/theorems/2a9620a9-7885-5afd-96b6-dbd43757d698

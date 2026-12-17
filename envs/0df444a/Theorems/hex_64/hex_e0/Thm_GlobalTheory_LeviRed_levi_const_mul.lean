@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e0.Thm_GlobalTheory_LeviRed_levi_const_mul
 -- name    : GlobalTheory.LeviRed.levi_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:11.461233+00:00
 -- url     : https://prove2.me/theorems/64e0dc7f-eff5-5bd5-9384-b2c5d7fa0641

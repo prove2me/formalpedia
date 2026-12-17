@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bd.Thm_GlobalTheory_PtExt_sm_ptV
 -- name    : GlobalTheory.PtExt.sm_ptV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:14.517591+00:00
 -- url     : https://prove2.me/theorems/92bdd9df-257a-576b-ac24-ec488dc2a443

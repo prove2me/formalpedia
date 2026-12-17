@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_85.Thm_GlobalTheory_BadPt_lattice_sup_range_eq_dualSubmodule
 -- name    : GlobalTheory.BadPt.lattice_sup_range_eq_dualSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:14.334731+00:00
 -- url     : https://prove2.me/theorems/6885cbb3-cb48-50b9-8731-0bd934888cbc

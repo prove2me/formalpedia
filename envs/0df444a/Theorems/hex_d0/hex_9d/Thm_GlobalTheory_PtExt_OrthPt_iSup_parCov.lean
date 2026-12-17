@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9d.Thm_GlobalTheory_PtExt_OrthPt_iSup_parCov
 -- name    : GlobalTheory.PtExt.OrthPt.iSup_parCov
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:44.165425+00:00
 -- url     : https://prove2.me/theorems/d09d432c-6e99-5840-8999-9dc63a734db7

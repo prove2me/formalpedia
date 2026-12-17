@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_80.Thm_GlobalTheory_SemiPullBir_exists_isIso_restrict
 -- name    : GlobalTheory.SemiPullBir.exists_isIso_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:28.205956+00:00
 -- url     : https://prove2.me/theorems/d880f6fc-c2a5-55af-940a-7de99f9dae05

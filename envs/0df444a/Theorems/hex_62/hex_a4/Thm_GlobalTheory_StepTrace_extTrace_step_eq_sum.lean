@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a4.Thm_GlobalTheory_StepTrace_extTrace_step_eq_sum
 -- name    : GlobalTheory.StepTrace.extTrace_step_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:20.625978+00:00
 -- url     : https://prove2.me/theorems/62a4ea48-1812-539a-a094-442a2f6404a2

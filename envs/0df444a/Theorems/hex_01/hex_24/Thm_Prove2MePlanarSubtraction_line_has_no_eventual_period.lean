@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_24.Thm_Prove2MePlanarSubtraction_line_has_no_eventual_period
 -- name    : Prove2MePlanarSubtraction.line_has_no_eventual_period
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:53:10.480382+00:00
 -- url     : https://prove2.me/theorems/01245e3f-1f0f-5a40-8a75-0e8b78dc8386

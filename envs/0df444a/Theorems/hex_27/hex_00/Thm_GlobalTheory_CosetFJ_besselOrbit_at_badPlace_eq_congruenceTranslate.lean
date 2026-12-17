@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_00.Thm_GlobalTheory_CosetFJ_besselOrbit_at_badPlace_eq_congruenceTranslate
 -- name    : GlobalTheory.CosetFJ.besselOrbit_at_badPlace_eq_congruenceTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:39.53963+00:00
 -- url     : https://prove2.me/theorems/2700c2ed-f5bc-5ac8-9bdf-2151ec4d609d

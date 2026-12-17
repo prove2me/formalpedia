@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e5.Thm_GlobalTheory_T_analytic_equation_locus
 -- name    : GlobalTheory.T.analytic_equation_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:08.334363+00:00
 -- url     : https://prove2.me/theorems/afe59a47-702f-5e54-9dad-87685d4cf93e

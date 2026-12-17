@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e6.Thm_GlobalTheory_HorComp_OneComp_component_eq_of_chart
 -- name    : GlobalTheory.HorComp.OneComp.component_eq_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:32.983579+00:00
 -- url     : https://prove2.me/theorems/1ce6910f-04d5-5c5a-85b1-d0462b05e9cc

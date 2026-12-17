@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_5d.Thm_GlobalTheory_FlagCellDim_exists_cell
 -- name    : GlobalTheory.FlagCellDim.exists_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:28.08808+00:00
 -- url     : https://prove2.me/theorems/a85d2773-e122-5a8c-9488-f6d307289d2d

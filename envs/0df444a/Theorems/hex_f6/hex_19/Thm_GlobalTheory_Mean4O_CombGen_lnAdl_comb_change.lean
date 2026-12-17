@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_19.Thm_GlobalTheory_Mean4O_CombGen_lnAdl_comb_change
 -- name    : GlobalTheory.Mean4O.CombGen.lnAdl_comb_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:31.113194+00:00
 -- url     : https://prove2.me/theorems/f6197120-5cd3-5b7c-8e0b-d93437e8898f

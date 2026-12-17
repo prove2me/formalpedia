@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fb.Thm_GlobalTheory_SwapTrue_swapAt_eq_swap
 -- name    : GlobalTheory.SwapTrue.swapAt_eq_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:52.306574+00:00
 -- url     : https://prove2.me/theorems/0efb0c7e-2864-5030-a965-a13d60d4513c

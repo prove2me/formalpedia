@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_74.Thm_GlobalTheory_SncZero_interior_zero_eq_empty_of_isSNC
 -- name    : GlobalTheory.SncZero.interior_zero_eq_empty_of_isSNC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:10.266483+00:00
 -- url     : https://prove2.me/theorems/2074c50a-1f97-54b8-88cb-ff1b37cdaf5c

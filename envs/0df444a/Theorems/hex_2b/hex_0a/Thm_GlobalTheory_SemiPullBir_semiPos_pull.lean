@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0a.Thm_GlobalTheory_SemiPullBir_semiPos_pull
 -- name    : GlobalTheory.SemiPullBir.semiPos_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:30.655649+00:00
 -- url     : https://prove2.me/theorems/2b0ab009-0457-54d0-a07a-8f1c4f5982e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_27.Thm_GlobalTheory_T_matched_theta_local_integral_identity
 -- name    : GlobalTheory.T.matched_theta_local_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:51.373426+00:00
 -- url     : https://prove2.me/theorems/bc272c66-8170-5d5e-bd9c-5af87fa052e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7f.Thm_GlobalTheory_PushDiv_mult_pull_eq
 -- name    : GlobalTheory.PushDiv.mult_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:40.910704+00:00
 -- url     : https://prove2.me/theorems/5a7f8768-1868-5db4-8429-d88841ac5eb3

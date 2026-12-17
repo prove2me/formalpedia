@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_4c.Thm_GlobalTheory_TorRef_isPol_of_charts
 -- name    : GlobalTheory.TorRef.isPol_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:34:23.920481+00:00
 -- url     : https://prove2.me/theorems/5e4c3a35-9e90-56e4-83ae-81fa8d700464

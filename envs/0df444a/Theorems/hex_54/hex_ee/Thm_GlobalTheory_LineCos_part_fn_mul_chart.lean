@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ee.Thm_GlobalTheory_LineCos_part_fn_mul_chart
 -- name    : GlobalTheory.LineCos.part_fn_mul_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:59.624827+00:00
 -- url     : https://prove2.me/theorems/54ee6105-ea2c-5b01-8937-5be87103c49c

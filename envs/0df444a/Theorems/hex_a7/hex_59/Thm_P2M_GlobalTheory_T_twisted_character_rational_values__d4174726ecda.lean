@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_59.Thm_P2M_GlobalTheory_T_twisted_character_rational_values__d4174726ecda
 -- name    : P2M_GlobalTheory_T_twisted_character_rational_values__d4174726ecda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:21.365213+00:00
 -- url     : https://prove2.me/theorems/a759db42-3c5f-5f93-bd37-2e5b5e20e21f

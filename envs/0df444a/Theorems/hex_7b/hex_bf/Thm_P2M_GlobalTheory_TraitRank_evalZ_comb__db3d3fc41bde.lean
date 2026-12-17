@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_bf.Thm_P2M_GlobalTheory_TraitRank_evalZ_comb__db3d3fc41bde
 -- name    : P2M_GlobalTheory_TraitRank_evalZ_comb__db3d3fc41bde
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:10.965692+00:00
 -- url     : https://prove2.me/theorems/7bbfa576-0c1e-5cc6-9333-a93766eaf5bd

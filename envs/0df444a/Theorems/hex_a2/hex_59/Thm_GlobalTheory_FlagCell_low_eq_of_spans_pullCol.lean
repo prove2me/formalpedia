@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_59.Thm_GlobalTheory_FlagCell_low_eq_of_spans_pullCol
 -- name    : GlobalTheory.FlagCell.low_eq_of_spans_pullCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:39.120003+00:00
 -- url     : https://prove2.me/theorems/a25946f5-79d6-5817-a0ca-023fb85fa941

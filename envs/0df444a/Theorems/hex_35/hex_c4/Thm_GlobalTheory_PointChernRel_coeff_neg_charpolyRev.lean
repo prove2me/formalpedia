@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c4.Thm_GlobalTheory_PointChernRel_coeff_neg_charpolyRev
 -- name    : GlobalTheory.PointChernRel.coeff_neg_charpolyRev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:48.182165+00:00
 -- url     : https://prove2.me/theorems/35c41b37-4147-5625-a8db-5bce8cc51ba1

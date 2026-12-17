@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bf.Thm_GlobalTheory_TwFacVal_val_fac
 -- name    : GlobalTheory.TwFacVal.val_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:06:08.761162+00:00
 -- url     : https://prove2.me/theorems/4cbfd848-1d44-505f-93ff-2b1da0278891

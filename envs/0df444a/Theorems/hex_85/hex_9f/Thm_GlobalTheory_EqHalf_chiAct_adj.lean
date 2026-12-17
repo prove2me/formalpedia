@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9f.Thm_GlobalTheory_EqHalf_chiAct_adj
 -- name    : GlobalTheory.EqHalf.chiAct_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:28.573187+00:00
 -- url     : https://prove2.me/theorems/859f7e78-64d8-5404-ab48-7ba91540c0f1

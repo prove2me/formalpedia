@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5a.Thm_P2M_GlobalTheory_PairFibres_isPerfPair_of_fibres__c4e8c156cac8
 -- name    : P2M_GlobalTheory_PairFibres_isPerfPair_of_fibres__c4e8c156cac8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:30:57.405971+00:00
 -- url     : https://prove2.me/theorems/a35a702e-5d62-51b0-bd60-345719cdfc18

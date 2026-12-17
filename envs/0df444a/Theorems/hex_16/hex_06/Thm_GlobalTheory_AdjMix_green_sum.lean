@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_06.Thm_GlobalTheory_AdjMix_green_sum
 -- name    : GlobalTheory.AdjMix.green_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:11.562312+00:00
 -- url     : https://prove2.me/theorems/1606ada4-f771-5859-bc1c-baf08f50d70b

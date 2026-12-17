@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c0.Thm_GlobalTheory_HorComp_exists_up_mem_ptsOf_component
 -- name    : GlobalTheory.HorComp.exists_up_mem_ptsOf_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:02.657586+00:00
 -- url     : https://prove2.me/theorems/7dc072f6-fd2b-532f-99d9-7c980bd69117

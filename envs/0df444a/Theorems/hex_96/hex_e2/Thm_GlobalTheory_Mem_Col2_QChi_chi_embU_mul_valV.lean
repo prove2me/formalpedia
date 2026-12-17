@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_e2.Thm_GlobalTheory_Mem_Col2_QChi_chi_embU_mul_valV
 -- name    : GlobalTheory.Mem.Col2.QChi.chi_embU_mul_valV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:59:30.759111+00:00
 -- url     : https://prove2.me/theorems/96e2cb6f-535e-52d0-87f2-09012fb5b1ae

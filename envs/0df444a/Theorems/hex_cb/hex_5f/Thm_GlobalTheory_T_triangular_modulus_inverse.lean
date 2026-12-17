@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_5f.Thm_GlobalTheory_T_triangular_modulus_inverse
 -- name    : GlobalTheory.T.triangular_modulus_inverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:10.75981+00:00
 -- url     : https://prove2.me/theorems/cb5fcecb-b359-5ee3-a703-262c227d0e60

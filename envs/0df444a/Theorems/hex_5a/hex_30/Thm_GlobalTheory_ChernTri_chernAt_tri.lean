@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_30.Thm_GlobalTheory_ChernTri_chernAt_tri
 -- name    : GlobalTheory.ChernTri.chernAt_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:49.146618+00:00
 -- url     : https://prove2.me/theorems/5a30c637-6ccd-5c21-a7d2-799051560a46

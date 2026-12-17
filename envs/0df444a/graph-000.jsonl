@@ -9289,7 +9289,7 @@
 {"parent": "AVRideHail.PureHV.b16_price_special_cases", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
 {"parent": "AVRideHail.PureHV.lemma1_nMin_strictMono_bijOn", "child": "AVRideHail_MonopolyCapacity_Model", "via": ["solution"]}
 {"parent": "AVRideHail.PureHV.lemma1_nMin_strictMono_bijOn", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
-{"parent": "AVRideHail.PureHV.lemma1_open_cars_minimizer", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
+{"parent": "AVRideHail.PureHV.lemma1_open_cars_minimizer", "child": "AVRideHail_PureHV_Model", "via": ["solution", "statement"]}
 {"parent": "AVRideHail.PureHV.lemma2_utilization", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
 {"parent": "AVRideHailAuditF0557E82.IndependentPrice.proposition4_full_corrected", "child": "AVRideHail_IndepPlatform_Model", "via": ["statement"]}
 {"parent": "AVRideHail_IndepPlatform_Model", "child": "AVRideHail_PureHV_Model", "via": ["statement"]}
@@ -20907,7 +20907,7 @@
 {"parent": "AdvSellUpgrade.Online.theorem_1", "child": "AdvSellUpgrade_Online_Setting", "via": ["solution", "statement"]}
 {"parent": "AdvanceSales.Pricing.corollary_2", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.lemma_22", "child": "AdvanceSales_Pricing_Setting", "via": ["solution", "statement"]}
-{"parent": "AdvanceSales.Pricing.lemma_25", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
+{"parent": "AdvanceSales.Pricing.lemma_25", "child": "AdvanceSales_Pricing_Setting", "via": ["solution", "statement"]}
 {"parent": "AdvanceSales.Pricing.lemma_29", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.proposition_20", "child": "AdvanceSales_Pricing_Setting", "via": ["statement"]}
 {"parent": "AdvanceSales.Pricing.proposition_21", "child": "AdvanceSales_Pricing_Setting", "via": ["solution", "statement"]}

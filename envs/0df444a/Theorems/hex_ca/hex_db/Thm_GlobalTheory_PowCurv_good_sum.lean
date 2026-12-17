@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_GlobalTheory_PowCurv_good_sum
 -- name    : GlobalTheory.PowCurv.good_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:27.809861+00:00
 -- url     : https://prove2.me/theorems/cadb47d0-71c7-5fe2-bd8e-67591fe8daa7

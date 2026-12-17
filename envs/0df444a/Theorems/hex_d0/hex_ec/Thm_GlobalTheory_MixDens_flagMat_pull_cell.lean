@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_ec.Thm_GlobalTheory_MixDens_flagMat_pull_cell
 -- name    : GlobalTheory.MixDens.flagMat_pull_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:42:37.763845+00:00
 -- url     : https://prove2.me/theorems/d0ec667f-7485-575d-b56b-f68278929dd1

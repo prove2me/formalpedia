@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_81.Thm_GlobalTheory_T_kodaira_spencer_comparison_along_boundary
 -- name    : GlobalTheory.T.kodaira_spencer_comparison_along_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:46.530097+00:00
 -- url     : https://prove2.me/theorems/91816ef3-ec18-5162-ace6-049e38c9cb09

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_wZ_isCInf
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.wZ_isCInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:01:27.799584+00:00
 -- url     : https://prove2.me/theorems/3c29a81c-a236-5b47-8a56-28328fc8bed9

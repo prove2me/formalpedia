@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_9d.Thm_GlobalTheory_FrameGlue_PowGlue_gen_of_lies
 -- name    : GlobalTheory.FrameGlue.PowGlue.gen_of_lies
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:55.29789+00:00
 -- url     : https://prove2.me/theorems/789db374-f010-54c4-bc6f-1b98cdd343c6

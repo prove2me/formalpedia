@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_19.Thm_GlobalTheory_FormPartition_integral_sum
 -- name    : GlobalTheory.FormPartition.integral_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:03:56.130418+00:00
 -- url     : https://prove2.me/theorems/5a198ecd-d7f1-5bf7-adda-a16a02cace26

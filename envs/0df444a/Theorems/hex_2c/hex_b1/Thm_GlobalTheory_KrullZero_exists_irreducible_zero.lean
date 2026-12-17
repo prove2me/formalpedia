@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b1.Thm_GlobalTheory_KrullZero_exists_irreducible_zero
 -- name    : GlobalTheory.KrullZero.exists_irreducible_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:11:18.283488+00:00
 -- url     : https://prove2.me/theorems/2cb1cfa7-c764-57bb-b138-e079c9186023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_44.Thm_GlobalTheory_LineForm_fld_mul
 -- name    : GlobalTheory.LineForm.fld_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:10.222363+00:00
 -- url     : https://prove2.me/theorems/25445e51-e536-58a8-be5a-9a2b18b8561b

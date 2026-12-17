@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e0.Thm_GlobalTheory_CMComm_galTate_commute_of_hasCMBy
 -- name    : GlobalTheory.CMComm.galTate_commute_of_hasCMBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:50.890992+00:00
 -- url     : https://prove2.me/theorems/b0e05273-4490-5c78-9bcf-418c961ded69

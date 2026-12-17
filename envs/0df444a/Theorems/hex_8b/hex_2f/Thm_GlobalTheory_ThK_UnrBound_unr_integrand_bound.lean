@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2f.Thm_GlobalTheory_ThK_UnrBound_unr_integrand_bound
 -- name    : GlobalTheory.ThK.UnrBound.unr_integrand_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:33.092625+00:00
 -- url     : https://prove2.me/theorems/8b2fed2b-f8b2-5637-88fb-a0eeb4ccb546

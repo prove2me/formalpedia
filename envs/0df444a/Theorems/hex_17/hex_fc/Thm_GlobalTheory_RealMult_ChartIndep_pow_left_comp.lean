@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_fc.Thm_GlobalTheory_RealMult_ChartIndep_pow_left_comp
 -- name    : GlobalTheory.RealMult.ChartIndep.pow_left_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:15.747556+00:00
 -- url     : https://prove2.me/theorems/17fcbee2-bee8-5350-9d1c-35f891165336

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_42.Thm_GlobalTheory_UPel_HT_Gen_HeckeRestrict_tate_hecke
 -- name    : GlobalTheory.UPel.HT.Gen.HeckeRestrict.tate_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:40.579817+00:00
 -- url     : https://prove2.me/theorems/0142f2d7-ebc8-5b4f-98be-cd27b8520678

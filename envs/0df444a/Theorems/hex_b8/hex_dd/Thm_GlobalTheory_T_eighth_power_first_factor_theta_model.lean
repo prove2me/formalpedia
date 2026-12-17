@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_dd.Thm_GlobalTheory_T_eighth_power_first_factor_theta_model
 -- name    : GlobalTheory.T.eighth_power_first_factor_theta_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:25.733213+00:00
 -- url     : https://prove2.me/theorems/b8dd0e02-bee1-5acf-ab72-7dcd2592121b

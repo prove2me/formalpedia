@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_c3.Thm_P2M_PositivityTheory_ResPlug_isIso___restrict_5ff3a22d9570
 -- name    : P2M_PositivityTheory_ResPlug_isIso___restrict_5ff3a22d9570
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:56.28083+00:00
 -- url     : https://prove2.me/theorems/afc313c2-4c85-5dda-b527-f75b8d8d5dc1

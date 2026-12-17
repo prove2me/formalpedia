@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ec.Thm_GlobalTheory_T_morphism_local_descents_glue_union
 -- name    : GlobalTheory.T.morphism_local_descents_glue_union
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:58:51.293886+00:00
 -- url     : https://prove2.me/theorems/45ece9ba-955d-52a1-a198-2976011ddb9c

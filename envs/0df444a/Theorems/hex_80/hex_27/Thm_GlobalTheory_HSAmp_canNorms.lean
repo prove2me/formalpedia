@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_27.Thm_GlobalTheory_HSAmp_canNorms
 -- name    : GlobalTheory.HSAmp.canNorms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:23.76118+00:00
 -- url     : https://prove2.me/theorems/8027d6c3-cd5c-59a2-a8a4-05be8d121284

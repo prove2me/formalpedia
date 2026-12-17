@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_b0.Thm_GlobalTheory_DualCover_twistedKernel_affine
 -- name    : GlobalTheory.DualCover.twistedKernel_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:19.575275+00:00
 -- url     : https://prove2.me/theorems/fcb0f62e-1419-5b3f-b8b2-975fb97c17f6

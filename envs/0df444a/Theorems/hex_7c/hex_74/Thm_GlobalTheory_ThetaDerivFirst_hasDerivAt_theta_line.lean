@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_74.Thm_GlobalTheory_ThetaDerivFirst_hasDerivAt_theta_line
 -- name    : GlobalTheory.ThetaDerivFirst.hasDerivAt_theta_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:47.94981+00:00
 -- url     : https://prove2.me/theorems/7c742ede-d25d-51db-b606-fc5642d007fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2e.Thm_GlobalTheory_Mix_RegLog_cInfAt_nsq
 -- name    : GlobalTheory.Mix.RegLog.cInfAt_nsq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:27.841477+00:00
 -- url     : https://prove2.me/theorems/792e4022-7e08-565c-8ec2-0ed51312f80a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_83.Thm_GlobalTheory_HalfGeo_gram_basis
 -- name    : GlobalTheory.HalfGeo.gram_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:05.798296+00:00
 -- url     : https://prove2.me/theorems/4c83a3ff-2a0f-5580-a912-959684556933

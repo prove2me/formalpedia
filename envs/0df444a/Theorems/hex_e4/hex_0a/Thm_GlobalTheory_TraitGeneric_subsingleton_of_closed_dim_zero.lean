@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0a.Thm_GlobalTheory_TraitGeneric_subsingleton_of_closed_dim_zero
 -- name    : GlobalTheory.TraitGeneric.subsingleton_of_closed_dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:49:00.291102+00:00
 -- url     : https://prove2.me/theorems/e40a0531-2279-5c93-95c8-365bcb37be01

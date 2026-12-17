@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0c.Thm_GlobalTheory_SncForm_germ_eq_unit_mul_monomial
 -- name    : GlobalTheory.SncForm.germ_eq_unit_mul_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:32.142712+00:00
 -- url     : https://prove2.me/theorems/1d0cfff6-c496-55e1-8f7f-f52c7759d6ea

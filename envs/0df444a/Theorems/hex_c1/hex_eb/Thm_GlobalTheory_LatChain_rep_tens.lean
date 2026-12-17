@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_eb.Thm_GlobalTheory_LatChain_rep_tens
 -- name    : GlobalTheory.LatChain.rep_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:26.442514+00:00
 -- url     : https://prove2.me/theorems/c1ebdfca-0ad8-546c-ae0d-7e8407de0282

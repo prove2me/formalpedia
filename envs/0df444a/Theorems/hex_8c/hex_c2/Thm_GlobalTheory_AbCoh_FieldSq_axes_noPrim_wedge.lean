@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c2.Thm_GlobalTheory_AbCoh_FieldSq_axes_noPrim_wedge
 -- name    : GlobalTheory.AbCoh.FieldSq.axes_noPrim_wedge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:32:40.665885+00:00
 -- url     : https://prove2.me/theorems/8cc2129d-7ecd-5841-986f-9f9cf98c885d

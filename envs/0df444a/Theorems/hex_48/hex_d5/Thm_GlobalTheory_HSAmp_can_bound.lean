@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_d5.Thm_GlobalTheory_HSAmp_can_bound
 -- name    : GlobalTheory.HSAmp.can_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:38.799149+00:00
 -- url     : https://prove2.me/theorems/48d53d57-9506-59fe-99df-7086edf21115

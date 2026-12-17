@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_32.Thm_GlobalTheory_HSAmp_volDens_meas_finite_openPos
 -- name    : GlobalTheory.HSAmp.volDens_meas_finite_openPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:03.82581+00:00
 -- url     : https://prove2.me/theorems/1332bdaf-2640-5397-9635-425b6a91292b

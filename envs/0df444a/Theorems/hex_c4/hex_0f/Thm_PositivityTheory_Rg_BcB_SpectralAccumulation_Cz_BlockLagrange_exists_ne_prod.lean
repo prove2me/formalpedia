@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_0f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockLagrange_exists_ne_prod
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockLagrange.exists_ne_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:55.49054+00:00
 -- url     : https://prove2.me/theorems/c40f8db8-6a62-5dc9-ac04-c5512a27905e

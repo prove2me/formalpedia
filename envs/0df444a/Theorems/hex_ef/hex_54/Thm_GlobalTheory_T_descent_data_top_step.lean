@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_54.Thm_GlobalTheory_T_descent_data_top_step
 -- name    : GlobalTheory.T.descent_data_top_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:45.211483+00:00
 -- url     : https://prove2.me/theorems/ef5436fa-65e2-58e8-8e19-d89c61f11f4c

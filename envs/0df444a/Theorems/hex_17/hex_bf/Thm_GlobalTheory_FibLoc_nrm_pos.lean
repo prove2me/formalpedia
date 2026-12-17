@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_bf.Thm_GlobalTheory_FibLoc_nrm_pos
 -- name    : GlobalTheory.FibLoc.nrm_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:43.618565+00:00
 -- url     : https://prove2.me/theorems/17bf0af5-ab96-544a-82c8-087b4969f3ec

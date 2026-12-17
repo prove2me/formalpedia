@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_Plug_htLow
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.htLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:21.612711+00:00
 -- url     : https://prove2.me/theorems/22351689-3ca7-5448-8a65-75410ec2a9f6

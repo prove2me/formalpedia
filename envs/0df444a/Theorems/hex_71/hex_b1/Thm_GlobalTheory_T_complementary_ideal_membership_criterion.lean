@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b1.Thm_GlobalTheory_T_complementary_ideal_membership_criterion
 -- name    : GlobalTheory.T.complementary_ideal_membership_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:00.819502+00:00
 -- url     : https://prove2.me/theorems/71b162b8-e11f-59c7-91b3-cc3fe00ca6c6

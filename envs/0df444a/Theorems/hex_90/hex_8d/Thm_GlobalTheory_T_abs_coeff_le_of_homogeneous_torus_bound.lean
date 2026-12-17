@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_8d.Thm_GlobalTheory_T_abs_coeff_le_of_homogeneous_torus_bound
 -- name    : GlobalTheory.T.abs_coeff_le_of_homogeneous_torus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:28.613492+00:00
 -- url     : https://prove2.me/theorems/908da448-064b-51ba-9d77-d47bded742c3

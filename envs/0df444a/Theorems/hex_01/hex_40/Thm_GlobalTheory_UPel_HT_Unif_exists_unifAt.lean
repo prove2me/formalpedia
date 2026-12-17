@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_40.Thm_GlobalTheory_UPel_HT_Unif_exists_unifAt
 -- name    : GlobalTheory.UPel.HT.Unif.exists_unifAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:03.709997+00:00
 -- url     : https://prove2.me/theorems/01400d58-31b3-56b0-8bfa-c009e8f18124

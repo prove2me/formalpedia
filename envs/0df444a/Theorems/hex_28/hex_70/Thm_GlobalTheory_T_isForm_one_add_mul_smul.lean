@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_70.Thm_GlobalTheory_T_isForm_one_add_mul_smul
 -- name    : GlobalTheory.T.isForm_one_add_mul_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:07.101481+00:00
 -- url     : https://prove2.me/theorems/287049d5-acee-5758-a61f-565fdf0efbe1

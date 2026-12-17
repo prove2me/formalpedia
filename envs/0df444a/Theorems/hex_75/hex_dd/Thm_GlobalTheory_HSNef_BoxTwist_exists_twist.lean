@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_dd.Thm_GlobalTheory_HSNef_BoxTwist_exists_twist
 -- name    : GlobalTheory.HSNef.BoxTwist.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:14:43.987573+00:00
 -- url     : https://prove2.me/theorems/75dd1785-6b6d-52fb-ba5d-c55defbe98e5

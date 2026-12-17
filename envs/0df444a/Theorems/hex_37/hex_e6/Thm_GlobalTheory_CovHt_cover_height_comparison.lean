@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_e6.Thm_GlobalTheory_CovHt_cover_height_comparison
 -- name    : GlobalTheory.CovHt.cover_height_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:03.598154+00:00
 -- url     : https://prove2.me/theorems/37e6eea4-2105-5872-b2dd-899ab6b59252

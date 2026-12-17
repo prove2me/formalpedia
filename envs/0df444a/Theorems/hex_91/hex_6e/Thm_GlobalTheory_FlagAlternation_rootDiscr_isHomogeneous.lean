@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_6e.Thm_GlobalTheory_FlagAlternation_rootDiscr_isHomogeneous
 -- name    : GlobalTheory.FlagAlternation.rootDiscr_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:58.272221+00:00
 -- url     : https://prove2.me/theorems/916e395c-a2fb-5640-8a89-f85e4548ce2f

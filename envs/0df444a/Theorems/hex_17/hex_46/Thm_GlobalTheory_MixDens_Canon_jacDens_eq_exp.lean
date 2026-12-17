@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_46.Thm_GlobalTheory_MixDens_Canon_jacDens_eq_exp
 -- name    : GlobalTheory.MixDens.Canon.jacDens_eq_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:56.041308+00:00
 -- url     : https://prove2.me/theorems/174687ab-82f1-5ab0-9b80-0a4dd9671d93

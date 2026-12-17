@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_cc.Thm_GlobalTheory_MetFam_VFam_quot
 -- name    : GlobalTheory.MetFam.VFam.quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:50.529934+00:00
 -- url     : https://prove2.me/theorems/98cc4f24-a3ec-57a9-beb9-b29bf6fe72b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_aa.Thm_GlobalTheory_HorComp_range_up_eq_ptsOf_range_toGenCx_of_isArithVar
 -- name    : GlobalTheory.HorComp.range_up_eq_ptsOf_range_toGenCx_of_isArithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:48.350489+00:00
 -- url     : https://prove2.me/theorems/86aaac65-b4e4-5cc8-80d1-a0af2f84fd7a

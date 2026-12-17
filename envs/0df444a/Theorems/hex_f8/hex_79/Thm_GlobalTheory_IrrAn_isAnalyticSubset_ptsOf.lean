@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_79.Thm_GlobalTheory_IrrAn_isAnalyticSubset_ptsOf
 -- name    : GlobalTheory.IrrAn.isAnalyticSubset_ptsOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:45.989545+00:00
 -- url     : https://prove2.me/theorems/f8793c7f-0f6c-5427-a16e-74d0697365a9

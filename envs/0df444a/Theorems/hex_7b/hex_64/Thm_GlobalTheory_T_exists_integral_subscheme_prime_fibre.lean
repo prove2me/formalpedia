@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_64.Thm_GlobalTheory_T_exists_integral_subscheme_prime_fibre
 -- name    : GlobalTheory.T.exists_integral_subscheme_prime_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:55.844232+00:00
 -- url     : https://prove2.me/theorems/7b6457b4-7608-5f2c-ad9b-03eee83d918c

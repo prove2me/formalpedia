@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_02.Thm_P2M_GlobalTheory_TInj_val____zero_zero_7c6134489a77
 -- name    : P2M_GlobalTheory_TInj_val____zero_zero_7c6134489a77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:58.544485+00:00
 -- url     : https://prove2.me/theorems/a5026fb6-945f-56cc-9d96-751b0076c861

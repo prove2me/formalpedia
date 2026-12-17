@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_bd.Thm_GlobalTheory_T_arithmetic_variety_divisor_dimension
 -- name    : GlobalTheory.T.arithmetic_variety_divisor_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:00.010655+00:00
 -- url     : https://prove2.me/theorems/23bda8db-ed21-51b8-bae3-a8cfcecf1a16

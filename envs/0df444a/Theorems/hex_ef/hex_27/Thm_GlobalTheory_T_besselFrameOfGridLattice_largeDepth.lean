@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_27.Thm_GlobalTheory_T_besselFrameOfGridLattice_largeDepth
 -- name    : GlobalTheory.T.besselFrameOfGridLattice_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:09.812176+00:00
 -- url     : https://prove2.me/theorems/ef27cc05-d2e6-5d00-bf94-bf41ce31b2a0

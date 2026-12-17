@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_86.Thm_GlobalTheory_T_boundary_setting_height_comparison
 -- name    : GlobalTheory.T.boundary_setting_height_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:35.968311+00:00
 -- url     : https://prove2.me/theorems/25861d0e-f3a0-55d2-bae5-86978586b79c

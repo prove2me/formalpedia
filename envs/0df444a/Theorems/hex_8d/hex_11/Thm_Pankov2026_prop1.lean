@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_11.Thm_Pankov2026_prop1
 -- name    : Pankov2026.prop1
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T22:28:23.235977+00:00
 -- url     : https://prove2.me/theorems/8d118875-ac50-5982-a7c4-f8b02a632cab

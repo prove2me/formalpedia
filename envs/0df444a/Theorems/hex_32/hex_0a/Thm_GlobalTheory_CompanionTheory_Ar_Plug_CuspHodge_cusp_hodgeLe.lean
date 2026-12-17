@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_0a.Thm_GlobalTheory_CompanionTheory_Ar_Plug_CuspHodge_cusp_hodgeLe
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.CuspHodge.cusp_hodgeLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:53.933856+00:00
 -- url     : https://prove2.me/theorems/320a37c5-45f4-510f-bfda-6e89403b6981

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_b2.Thm_GlobalTheory_LineForm_OmReal_pull_ofValues
 -- name    : GlobalTheory.LineForm.OmReal.pull_ofValues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:21:39.196809+00:00
 -- url     : https://prove2.me/theorems/69b272b7-3354-5ae2-982a-e1de42d1bcc6

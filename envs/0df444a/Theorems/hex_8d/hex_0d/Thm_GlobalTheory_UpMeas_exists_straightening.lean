@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_0d.Thm_GlobalTheory_UpMeas_exists_straightening
 -- name    : GlobalTheory.UpMeas.exists_straightening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:39.675032+00:00
 -- url     : https://prove2.me/theorems/8d0dfffa-d825-51d4-ad96-5888785f9609

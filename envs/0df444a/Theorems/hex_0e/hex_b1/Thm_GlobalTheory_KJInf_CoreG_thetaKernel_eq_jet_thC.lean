@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b1.Thm_GlobalTheory_KJInf_CoreG_thetaKernel_eq_jet_thC
 -- name    : GlobalTheory.KJInf.CoreG.thetaKernel_eq_jet_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:27.027041+00:00
 -- url     : https://prove2.me/theorems/0eb18ae6-4d95-5e14-993f-81ac07a9b942

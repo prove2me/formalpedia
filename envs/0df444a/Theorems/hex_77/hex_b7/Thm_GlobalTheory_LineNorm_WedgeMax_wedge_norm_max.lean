@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_b7.Thm_GlobalTheory_LineNorm_WedgeMax_wedge_norm_max
 -- name    : GlobalTheory.LineNorm.WedgeMax.wedge_norm_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:12.502319+00:00
 -- url     : https://prove2.me/theorems/77b7599f-a398-563c-8e46-bc8ceb1b8d24

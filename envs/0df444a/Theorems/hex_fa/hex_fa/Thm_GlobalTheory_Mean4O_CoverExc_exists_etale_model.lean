@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_fa.Thm_GlobalTheory_Mean4O_CoverExc_exists_etale_model
 -- name    : GlobalTheory.Mean4O.CoverExc.exists_etale_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:00.64613+00:00
 -- url     : https://prove2.me/theorems/fafa3183-1c96-5edd-b67f-8f4039b83142

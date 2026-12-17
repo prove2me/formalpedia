@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6d.Thm_GlobalTheory_T_exists_ratio_of_expansions_proportional_at_trait
 -- name    : GlobalTheory.T.exists_ratio_of_expansions_proportional_at_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:10.039225+00:00
 -- url     : https://prove2.me/theorems/746dfa40-4dbd-5ad7-a841-124a6092afc8

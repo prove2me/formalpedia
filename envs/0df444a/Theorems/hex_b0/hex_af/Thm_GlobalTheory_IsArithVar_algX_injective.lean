@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_af.Thm_GlobalTheory_IsArithVar_algX_injective
 -- name    : GlobalTheory.IsArithVar.algX_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:18.811088+00:00
 -- url     : https://prove2.me/theorems/b0af1e64-530c-55a5-b32c-ac8264655d75

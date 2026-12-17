@@ -1,0 +1,106 @@
+-- Prove2me | solution 1 for GlobalTheory.SiegExtend.pic_local
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T13:48:41.487753+00:00
+-- url     : https://prove2.me/submissions/57a5ee87-d661-4d47-8f2d-5a5c9650f243
+
+import Mathlib
+import Definitions.hex_40.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsMumfordFamOfSubsingleton
+import Definitions.hex_5e.hex_cd.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsThetaCompact
+import Definitions.hex_f5.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelPullbackIdCompCancel
+import Definitions.hex_aa.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelAmpleOfGenericFibreNormalLocalDomainStatement
+import Definitions.hex_1e.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NondegeneratePairingOfGenericFibreStatement
+import Definitions.hex_90.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelBasisEveryGeometricPointLocalRingStatement
+import Definitions.hex_8f.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CommutatorPairingDeterminedAtGenericPointStatement
+import Definitions.hex_12.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_WeilIsGrpPullbackOfCommute
+import Definitions.hex_33.hex_31.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RegularLocalRingNormalDomain
+import Definitions.hex_5a.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaDescendsFromGenericFibre
+import Definitions.hex_10.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LabelExtends
+import Definitions.hex_62.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilIsDiagRoot
+import Definitions.hex_2a.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmEndomorphismPlaceIntegral
+import Definitions.hex_0e.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPolarisedExtensionFinite
+import Definitions.hex_c1.hex_95.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_SiegelObjectPullbackExistsAndPrincipal
+import Definitions.hex_b1.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsQProjOverOfIsIso
+import Definitions.hex_c3.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsRegularLocalRingOfFlatOfMapEqMaximalIdeal
+import Definitions.hex_e4.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_AbelianTorsionFiniteAndMulNSurjective
+import Definitions.hex_01.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsSpecialisationWithThetaPoint
+import Definitions.hex_42.hex_c5.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrystallinePull2SumCup_58eb8b9f79a66057
+import Definitions.hex_e1.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSectionTranslatesCoverSemiAbelian
+import Definitions.hex_ad.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPrincipalSiegelObjectExtensionAbelianLocus
+import Theorems.hex_37.hex_8c.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_GermFun_exists_chart
+import Theorems.hex_12.hex_72.Thm_GlobalTheory_ArtinKernel_exists_chart
+import Theorems.hex_a1.hex_97.Thm_GlobalTheory_CechPic_cls_pull
+import Theorems.hex_01.hex_b8.Thm_GlobalTheory_CechPic_pull_id
+import Theorems.hex_55.hex_b8.Thm_GlobalTheory_DenseFibreIso_exists_chart
+import Theorems.hex_89.hex_b9.Thm_GlobalTheory_DescendedPrincipal_exists_gen_of_chart
+import Theorems.hex_2d.hex_bc.Thm_GlobalTheory_EffCartierData_pull_id
+import Theorems.hex_39.hex_dc.Thm_GlobalTheory_FlagTan_exists_chart
+import Theorems.hex_0e.hex_bd.Thm_GlobalTheory_FockCompare_RealChart_exists_chart
+import Theorems.hex_2a.hex_ed.Thm_GlobalTheory_HTMap_FP_Full_at
+import Theorems.hex_86.hex_2e.Thm_GlobalTheory_HermLB_IsArithHeight_closedPoint
+import Theorems.hex_d1.hex_57.Thm_GlobalTheory_HolSecAlg_exists_chart
+import Theorems.hex_85.hex_1c.Thm_GlobalTheory_IndefiniteRowSideFullHecke_UnusedSlot36_NoCommonZero_at
+import Theorems.hex_bc.hex_3f.Thm_GlobalTheory_IsoExtend_exists_gen_of_chart
+import Theorems.hex_db.hex_a1.Thm_GlobalTheory_KeyKa_KaHol_exists_chart
+import Theorems.hex_4d.hex_99.Thm_GlobalTheory_LocalLift_exists_chart
+import Theorems.hex_af.hex_cb.Thm_GlobalTheory_LogDR_exists_chart
+import Theorems.hex_4b.hex_11.Thm_GlobalTheory_PowUnif_exists_chart
+import Theorems.hex_95.hex_c2.Thm_GlobalTheory_PsiSpread_exists_gen_of_chart
+import Theorems.hex_df.hex_85.Thm_GlobalTheory_PullHermitian_exists_chart
+import Theorems.hex_e7.hex_d1.Thm_GlobalTheory_RootConst_exists_chart
+import Theorems.hex_6f.hex_4b.Thm_GlobalTheory_SS_WeakNeronEx_exists_chart
+import Theorems.hex_06.hex_c5.Thm_GlobalTheory_SecAff_pull_id
+import Theorems.hex_de.hex_fd.Thm_GlobalTheory_SecLimit_pull_id
+import Theorems.hex_3b.hex_c4.Thm_GlobalTheory_SelfCube_exists_chart
+import Theorems.hex_a1.hex_4c.Thm_GlobalTheory_ShFam_EigLoc_exists_chart
+import Theorems.hex_74.hex_24.Thm_GlobalTheory_SheafPull_pull_id
+import Theorems.hex_2e.hex_b8.Thm_GlobalTheory_SymmetricSemicharacter_exists_chart
+import Theorems.hex_66.hex_9e.Thm_GlobalTheory_ThetaModelGroup_exists_chart
+import Theorems.hex_17.hex_f8.Thm_GlobalTheory_TorsFrameInt_exists_gen_of_chart
+import Theorems.hex_36.hex_e9.Thm_GlobalTheory_TorsionIntegral_exists_gen_of_chart
+import Theorems.hex_93.hex_60.Thm_GlobalTheory_TorusNil_exists_chart
+import Theorems.hex_ad.hex_19.Thm_GlobalTheory_Vert_VertDiv_cls_pull
+import Theorems.hex_1a.hex_df.Thm_GlobalTheory_WeilCube_exists_gen_of_chart
+import Theorems.hex_60.hex_09.Thm_GlobalTheory_ZH_ToImm_exists_chart
+import Theorems.hex_14.hex_87.Thm_GlobalTheory_ZM_CoordChart_exists_chart
+import Theorems.hex_64.hex_c0.Thm_GlobalTheory_ZM_LocalCoord_exists_chart
+import Theorems.hex_bb.hex_20.Thm_GlobalTheory_ZM_OpenFamily_exists_chart
+import Theorems.hex_20.hex_83.Thm_ReciprocityTheory_AnForm_R_exists_chart
+import Theorems.hex_0a.hex_7e.Thm_ReciprocityTheory_ChartRestriction_G_Chart_exists_chart
+import Theorems.hex_78.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_exists_chart
+import Theorems.hex_9f.hex_68.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_pull_isLB
+import Theorems.hex_63.hex_89.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_exists_chart
+import Theorems.hex_9b.hex_a5.Thm_ReciprocityTheory_ChartRestriction_G_Out_WeightPf_exists_chart
+import Theorems.hex_f6.hex_32.Thm_ReciprocityTheory_L2DbarEstimates_exists_chart
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.Vert.VertDiv.cls_pull
+
+
+
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.TorRef GlobalTheory.PolDeg GlobalTheory.Poinc
+open ReciprocityTheory.AnForm.R
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+noncomputable section
+open GlobalTheory GlobalTheory.SiegExtend
+open GlobalTheory.CechPic
+variable {O K : Type} [CommRing O] [IsDomain O] [Field K] [Algebra O K] [IsFractionRing O K]
+omit [IsDomain O] [Field K] [Algebra O K] [IsFractionRing O K]
+namespace GlobalTheory.SiegExtend
+theorem _root_.solution [IsLocalRing O] (c : Pic (Sp O)) : c = 0 := by
+  obtain ⟨D, hD, rfl⟩ := cls_surj c
+  obtain ⟨i, hi⟩ := exists_chart hD (IsLocalRing.closedPoint O)
+  have hV : D.U i = ⊤ := (IsLocalRing.closedPoint_mem_iff _).1 hi
+  have := (cls_eq_zero_iff (pull_isLB hD (𝟙 _))).2 (IsoExtend.exists_gen_of_chart hD (𝟙 _) i fun y => by
+    rw [hV]; trivial)
+  rwa [cls_pull hD, pull_id] at this
+end GlobalTheory.SiegExtend

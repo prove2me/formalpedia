@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fd.Thm_GlobalTheory_TautTau_tauCoord_of_dataFrom
 -- name    : GlobalTheory.TautTau.tauCoord_of_dataFrom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:21.111475+00:00
 -- url     : https://prove2.me/theorems/74fdaec6-b481-51d8-a33f-e77fe0fde8e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_46.Thm_GlobalTheory_BigCell_IsCell_part_preimage
 -- name    : GlobalTheory.BigCell.IsCell.part_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:08.122439+00:00
 -- url     : https://prove2.me/theorems/5b46ca65-e02e-52e4-8868-dd1d2930aa3d

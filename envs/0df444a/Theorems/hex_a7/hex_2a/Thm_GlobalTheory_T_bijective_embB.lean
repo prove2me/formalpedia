@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_2a.Thm_GlobalTheory_T_bijective_embB
 -- name    : GlobalTheory.T.bijective_embB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:59.662488+00:00
 -- url     : https://prove2.me/theorems/a72a9f46-76fe-5dad-8291-db017dc5caf3

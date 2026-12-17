@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_34.Thm_GlobalTheory_LocalLelong_delAt_mul_dbarAt
 -- name    : GlobalTheory.LocalLelong.delAt_mul_dbarAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:00.840778+00:00
 -- url     : https://prove2.me/theorems/f234ac1d-38cb-532c-8d43-e6b57526a193

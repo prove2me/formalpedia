@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_cb.Thm_GlobalTheory_HSNef_factorial_mul_card_le_gdeg_of_boxFam
 -- name    : GlobalTheory.HSNef.factorial_mul_card_le_gdeg_of_boxFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:35.354177+00:00
 -- url     : https://prove2.me/theorems/cacb4619-e424-5cc8-9550-088f68652b6d

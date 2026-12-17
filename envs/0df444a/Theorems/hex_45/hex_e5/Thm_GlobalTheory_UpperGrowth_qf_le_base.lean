@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_e5.Thm_GlobalTheory_UpperGrowth_qf_le_base
 -- name    : GlobalTheory.UpperGrowth.qf_le_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:37.321491+00:00
 -- url     : https://prove2.me/theorems/45e528d6-b626-5b93-ae04-bac05d0c8f25

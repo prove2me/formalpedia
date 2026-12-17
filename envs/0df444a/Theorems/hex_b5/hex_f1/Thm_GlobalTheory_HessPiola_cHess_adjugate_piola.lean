@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f1.Thm_GlobalTheory_HessPiola_cHess_adjugate_piola
 -- name    : GlobalTheory.HessPiola.cHess_adjugate_piola
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:57.490698+00:00
 -- url     : https://prove2.me/theorems/b5f1446b-25c0-53c7-8c94-b1b27799a92d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a6.Thm_GlobalTheory_FlatGlue_exists_isFlatAt
 -- name    : GlobalTheory.FlatGlue.exists_isFlatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:45.984784+00:00
 -- url     : https://prove2.me/theorems/5ba60b3d-b184-5bc8-8ed5-c2e04162d7e4

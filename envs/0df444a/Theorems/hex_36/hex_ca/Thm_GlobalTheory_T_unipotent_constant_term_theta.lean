@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ca.Thm_GlobalTheory_T_unipotent_constant_term_theta
 -- name    : GlobalTheory.T.unipotent_constant_term_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:58.531877+00:00
 -- url     : https://prove2.me/theorems/36ca311e-06f8-5efe-87a2-41deb81511f2

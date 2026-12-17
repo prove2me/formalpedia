@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f5.Thm_GlobalTheory_LeadingMinorPositivity_grD_conj
 -- name    : GlobalTheory.LeadingMinorPositivity.grD_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:54.688491+00:00
 -- url     : https://prove2.me/theorems/1cf5f9a2-d5f6-55a9-afb4-8c12088bf8c1

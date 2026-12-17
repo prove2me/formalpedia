@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_75.Thm_GlobalTheory_VolBr_crude_upper_lc
 -- name    : GlobalTheory.VolBr.crude_upper_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:47.386251+00:00
 -- url     : https://prove2.me/theorems/98755aad-e1c1-5a75-8c28-1876873a3d86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_dc.Thm_QuasiKernelBounds_largeBoundOfOverlap
 -- name    : QuasiKernelBounds.largeBoundOfOverlap
--- status  : Open
+-- status  : Proved
 -- author  : @username
 -- created : 2026-12-17T13:11:39.353824+00:00
 -- url     : https://prove2.me/theorems/44dcbb29-d0ce-5320-8e29-fc4407549777

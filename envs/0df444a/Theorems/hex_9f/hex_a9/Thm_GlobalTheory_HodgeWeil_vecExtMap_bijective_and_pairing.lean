@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a9.Thm_GlobalTheory_HodgeWeil_vecExtMap_bijective_and_pairing
 -- name    : GlobalTheory.HodgeWeil.vecExtMap_bijective_and_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:00.188085+00:00
 -- url     : https://prove2.me/theorems/9fa97971-f121-5ccc-90f9-605aa32c05ec

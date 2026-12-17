@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_dc.Thm_GlobalTheory_DblSiegelNZ_main
 -- name    : GlobalTheory.DblSiegelNZ.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:11:58.916226+00:00
 -- url     : https://prove2.me/theorems/fbdc0a3a-688a-56cb-96bb-b08dbb6b755d

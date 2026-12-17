@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ef.Thm_P2M_GlobalTheory_UnitGlue_pullU_reducedSpecial__eq_one_065905fbe159
 -- name    : P2M_GlobalTheory_UnitGlue_pullU_reducedSpecial__eq_one_065905fbe159
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:02.154484+00:00
 -- url     : https://prove2.me/theorems/4bef2115-0f1a-5f49-a47a-7e70facf3170

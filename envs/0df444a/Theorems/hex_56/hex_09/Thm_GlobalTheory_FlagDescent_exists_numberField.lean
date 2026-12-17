@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_09.Thm_GlobalTheory_FlagDescent_exists_numberField
 -- name    : GlobalTheory.FlagDescent.exists_numberField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:31.182495+00:00
 -- url     : https://prove2.me/theorems/56098a43-b549-5a1a-89f5-58c778804408

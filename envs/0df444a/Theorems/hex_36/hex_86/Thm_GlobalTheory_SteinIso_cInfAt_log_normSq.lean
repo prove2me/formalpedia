@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_86.Thm_GlobalTheory_SteinIso_cInfAt_log_normSq
 -- name    : GlobalTheory.SteinIso.cInfAt_log_normSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:19.893313+00:00
 -- url     : https://prove2.me/theorems/36867847-1f4d-5a3b-9bcb-298f0d91cf3d

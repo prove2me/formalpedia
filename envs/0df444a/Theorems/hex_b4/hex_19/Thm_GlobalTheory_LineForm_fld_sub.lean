@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_19.Thm_GlobalTheory_LineForm_fld_sub
 -- name    : GlobalTheory.LineForm.fld_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:37.161366+00:00
 -- url     : https://prove2.me/theorems/b419b231-1803-5cd3-aaf0-067bed6fc4fe

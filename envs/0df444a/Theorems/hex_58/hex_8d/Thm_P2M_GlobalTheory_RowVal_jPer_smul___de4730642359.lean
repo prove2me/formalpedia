@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8d.Thm_P2M_GlobalTheory_RowVal_jPer_smul___de4730642359
 -- name    : P2M_GlobalTheory_RowVal_jPer_smul___de4730642359
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:15.878672+00:00
 -- url     : https://prove2.me/theorems/588d22fa-4f31-5c08-afdf-09a2c7811268

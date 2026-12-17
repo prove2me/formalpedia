@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_91.Thm_GlobalTheory_T_exists_tateSimilitude_hecke_translate_geometric
 -- name    : GlobalTheory.T.exists_tateSimilitude_hecke_translate_geometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:42.777621+00:00
 -- url     : https://prove2.me/theorems/4191b14f-b335-5e40-bc25-2ac234e36f9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_08.Thm_GlobalTheory_FlagPath_exists_path_auto
 -- name    : GlobalTheory.FlagPath.exists_path_auto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:54:56.532538+00:00
 -- url     : https://prove2.me/theorems/980830ab-9b92-5f5e-b355-190245e5bd70

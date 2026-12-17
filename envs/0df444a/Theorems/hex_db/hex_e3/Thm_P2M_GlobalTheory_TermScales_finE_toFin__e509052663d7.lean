@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_e3.Thm_P2M_GlobalTheory_TermScales_finE_toFin__e509052663d7
 -- name    : P2M_GlobalTheory_TermScales_finE_toFin__e509052663d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:53.777477+00:00
 -- url     : https://prove2.me/theorems/dbe33e46-e8fa-5312-be78-208180966a1d

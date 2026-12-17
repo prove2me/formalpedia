@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c9.Thm_GlobalTheory_T_prime_divisors_effective_finite_disjoint
 -- name    : GlobalTheory.T.prime_divisors_effective_finite_disjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:22.254881+00:00
 -- url     : https://prove2.me/theorems/94c9bedb-262f-5af7-91c1-fd8b393982e1

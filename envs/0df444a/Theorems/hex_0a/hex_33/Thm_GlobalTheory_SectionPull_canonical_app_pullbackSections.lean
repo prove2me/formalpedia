@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_33.Thm_GlobalTheory_SectionPull_canonical_app_pullbackSections
 -- name    : GlobalTheory.SectionPull.canonical_app_pullbackSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:50.65064+00:00
 -- url     : https://prove2.me/theorems/0a33cc92-c2b9-5ba5-b3bc-2fe7109acebe

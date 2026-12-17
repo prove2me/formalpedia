@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e1.Thm_PositivityTheory_PrwZar_QiP_pw_mul
 -- name    : PositivityTheory.PrwZar.QiP.pw_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:21.560216+00:00
 -- url     : https://prove2.me/theorems/e8e1bee4-7103-50e0-96fa-151a4b22e9fa

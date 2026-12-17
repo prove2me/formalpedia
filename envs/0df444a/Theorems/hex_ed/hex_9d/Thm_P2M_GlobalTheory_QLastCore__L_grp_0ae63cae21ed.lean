@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_9d.Thm_P2M_GlobalTheory_QLastCore__L_grp_0ae63cae21ed
 -- name    : P2M_GlobalTheory_QLastCore__L_grp_0ae63cae21ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:57.287363+00:00
 -- url     : https://prove2.me/theorems/ed9da17f-25b9-537c-94ce-52845e57ed6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_40.Thm_GlobalTheory_RegOrInvModel_exists_idealSheaf_principalises_of_ne_zero
 -- name    : GlobalTheory.RegOrInvModel.exists_idealSheaf_principalises_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:43.282718+00:00
 -- url     : https://prove2.me/theorems/6140e4d4-832e-5570-ab49-45b8e65110d2

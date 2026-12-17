@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_2e.Thm_GlobalTheory_PolFan_Mark_SplitPull_isMarked_pull_iff
 -- name    : GlobalTheory.PolFan.Mark.SplitPull.isMarked_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:09:05.657863+00:00
 -- url     : https://prove2.me/theorems/552ea31a-c21c-523a-8438-6ff625a31ad7

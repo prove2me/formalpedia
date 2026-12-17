@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6f.Thm_GlobalTheory_DvrDom_exists_place_dominating
 -- name    : GlobalTheory.DvrDom.exists_place_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:24:59.586051+00:00
 -- url     : https://prove2.me/theorems/456fd84a-fc80-503f-b48d-e2b5625338d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_9c.Thm_GlobalTheory_CxForm_PullChain_delAt_dbarAt_pull_comp
 -- name    : GlobalTheory.CxForm.PullChain.delAt_dbarAt_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:13.909303+00:00
 -- url     : https://prove2.me/theorems/f59cc87e-a754-51f6-b21d-100ed9104054

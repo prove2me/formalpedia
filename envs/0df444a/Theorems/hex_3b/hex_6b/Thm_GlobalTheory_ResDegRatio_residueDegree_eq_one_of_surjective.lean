@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6b.Thm_GlobalTheory_ResDegRatio_residueDegree_eq_one_of_surjective
 -- name    : GlobalTheory.ResDegRatio.residueDegree_eq_one_of_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:16.67626+00:00
 -- url     : https://prove2.me/theorems/3b6be860-d7c8-5aa2-94f1-b88df5c99368

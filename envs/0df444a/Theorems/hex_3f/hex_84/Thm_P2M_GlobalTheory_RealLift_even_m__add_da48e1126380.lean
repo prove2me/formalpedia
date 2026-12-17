@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_84.Thm_P2M_GlobalTheory_RealLift_even_m__add_da48e1126380
 -- name    : P2M_GlobalTheory_RealLift_even_m__add_da48e1126380
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:27.190605+00:00
 -- url     : https://prove2.me/theorems/3f84d16d-0a9b-5091-b607-817024a5ac40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5c.Thm_GlobalTheory_BcUnique_DensPull_wl_mul_rho
 -- name    : GlobalTheory.BcUnique.DensPull.wl_mul_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:01.009569+00:00
 -- url     : https://prove2.me/theorems/705c5285-fc57-5433-a578-69758868fcd4

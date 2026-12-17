@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_58.Thm_GlobalTheory_SquareAgree_matchKerPPrime
 -- name    : GlobalTheory.SquareAgree.matchKerPPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:17:52.84012+00:00
 -- url     : https://prove2.me/theorems/095806ab-3c3b-5065-b87a-a782d512679f

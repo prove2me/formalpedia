@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7c.Thm_GlobalTheory_DimDeg_dim_le_and_residueDegree_ne_zero_iff
 -- name    : GlobalTheory.DimDeg.dim_le_and_residueDegree_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:28:17.957458+00:00
 -- url     : https://prove2.me/theorems/fa7ce813-3828-58c4-875b-437bf61aedce

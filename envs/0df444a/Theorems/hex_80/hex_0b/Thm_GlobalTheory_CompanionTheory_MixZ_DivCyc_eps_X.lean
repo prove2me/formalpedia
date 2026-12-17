@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_0b.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_eps_X
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.eps_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:38.991183+00:00
 -- url     : https://prove2.me/theorems/800bffeb-d784-551f-94c2-e83309af634e

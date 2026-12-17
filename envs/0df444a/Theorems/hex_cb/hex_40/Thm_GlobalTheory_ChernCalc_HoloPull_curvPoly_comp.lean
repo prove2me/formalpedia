@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_40.Thm_GlobalTheory_ChernCalc_HoloPull_curvPoly_comp
 -- name    : GlobalTheory.ChernCalc.HoloPull.curvPoly_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:38:25.331243+00:00
 -- url     : https://prove2.me/theorems/cb404a1f-1cf4-56f6-88ea-8d3486fec3f1

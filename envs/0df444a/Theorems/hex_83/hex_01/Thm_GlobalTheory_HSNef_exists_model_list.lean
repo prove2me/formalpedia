@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_01.Thm_GlobalTheory_HSNef_exists_model_list
 -- name    : GlobalTheory.HSNef.exists_model_list
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:21:38.278772+00:00
 -- url     : https://prove2.me/theorems/83016435-a090-5249-ad91-ad6d268caf1d

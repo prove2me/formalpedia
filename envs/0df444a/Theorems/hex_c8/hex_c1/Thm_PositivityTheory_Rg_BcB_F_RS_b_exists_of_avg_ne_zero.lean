@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c1.Thm_PositivityTheory_Rg_BcB_F_RS_b_exists_of_avg_ne_zero
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_exists_of_avg_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:34.906788+00:00
 -- url     : https://prove2.me/theorems/c8c114ad-cd99-5f42-a990-df15714edb33

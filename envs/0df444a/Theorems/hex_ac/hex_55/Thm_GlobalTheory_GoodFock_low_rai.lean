@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_55.Thm_GlobalTheory_GoodFock_low_rai
 -- name    : GlobalTheory.GoodFock.low_rai
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:34.259569+00:00
 -- url     : https://prove2.me/theorems/ac55c69f-2e8b-5b18-b0b4-9c60fbda053c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f2.Thm_PositivityTheory_PrwZar_kToBase_inj
 -- name    : PositivityTheory.PrwZar.kToBase_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:18.717686+00:00
 -- url     : https://prove2.me/theorems/b9f20cc5-4694-554a-b9a2-9e75177f0d85

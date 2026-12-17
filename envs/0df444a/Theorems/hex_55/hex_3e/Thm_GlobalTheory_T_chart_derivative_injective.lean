@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_3e.Thm_GlobalTheory_T_chart_derivative_injective
 -- name    : GlobalTheory.T.chart_derivative_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:06:15.710093+00:00
 -- url     : https://prove2.me/theorems/553e3270-c598-5816-8566-f3a9a02d14fc

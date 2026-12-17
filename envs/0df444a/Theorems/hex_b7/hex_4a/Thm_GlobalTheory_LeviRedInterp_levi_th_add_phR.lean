@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_4a.Thm_GlobalTheory_LeviRedInterp_levi_th_add_phR
 -- name    : GlobalTheory.LeviRedInterp.levi_th_add_phR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:54:35.486552+00:00
 -- url     : https://prove2.me/theorems/b74af586-7599-5d02-872d-7f98fce732a9

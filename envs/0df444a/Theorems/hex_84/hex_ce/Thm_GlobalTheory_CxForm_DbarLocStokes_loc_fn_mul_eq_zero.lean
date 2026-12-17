@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ce.Thm_GlobalTheory_CxForm_DbarLocStokes_loc_fn_mul_eq_zero
 -- name    : GlobalTheory.CxForm.DbarLocStokes.loc_fn_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:14.872512+00:00
 -- url     : https://prove2.me/theorems/84ce33bf-fa0c-5f75-85de-3924ba092539

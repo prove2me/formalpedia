@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_96.Thm_GlobalTheory_Mix_exists_sec_tens
 -- name    : GlobalTheory.Mix.exists_sec_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:41.13962+00:00
 -- url     : https://prove2.me/theorems/0e967d17-5015-56b8-92a2-dc9b4265e946

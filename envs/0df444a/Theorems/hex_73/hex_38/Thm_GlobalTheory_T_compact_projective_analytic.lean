@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_38.Thm_GlobalTheory_T_compact_projective_analytic
 -- name    : GlobalTheory.T.compact_projective_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:42.387354+00:00
 -- url     : https://prove2.me/theorems/73388dc9-c849-5e2b-8798-c3b19e405e38

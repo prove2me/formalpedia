@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_4c.Thm_GlobalTheory_LineNorm_good_sum
 -- name    : GlobalTheory.LineNorm.good_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:56:01.570496+00:00
 -- url     : https://prove2.me/theorems/ea4c2bb9-9dcf-555f-b056-09c68994e3ad

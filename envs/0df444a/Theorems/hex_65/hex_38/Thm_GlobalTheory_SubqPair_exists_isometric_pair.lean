@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_38.Thm_GlobalTheory_SubqPair_exists_isometric_pair
 -- name    : GlobalTheory.SubqPair.exists_isometric_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:27.442482+00:00
 -- url     : https://prove2.me/theorems/65387d6c-558b-5064-af55-0d291a0833f1

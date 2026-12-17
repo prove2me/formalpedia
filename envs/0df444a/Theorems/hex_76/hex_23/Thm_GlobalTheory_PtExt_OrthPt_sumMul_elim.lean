@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_23.Thm_GlobalTheory_PtExt_OrthPt_sumMul_elim
 -- name    : GlobalTheory.PtExt.OrthPt.sumMul_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:38.820364+00:00
 -- url     : https://prove2.me/theorems/76238bf9-a695-5d45-aa9c-12c2c644bb87

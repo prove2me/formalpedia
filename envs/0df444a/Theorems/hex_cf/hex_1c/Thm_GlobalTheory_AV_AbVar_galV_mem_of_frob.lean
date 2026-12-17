@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_1c.Thm_GlobalTheory_AV_AbVar_galV_mem_of_frob
 -- name    : GlobalTheory.AV.AbVar.galV_mem_of_frob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:27:48.649313+00:00
 -- url     : https://prove2.me/theorems/cf1cd73b-a95e-5d6c-8986-5442600a4257

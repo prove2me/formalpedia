@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_ce.Thm_GlobalTheory_DblEvNonvan_doubled_eval_nonvanishing
 -- name    : GlobalTheory.DblEvNonvan.doubled_eval_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:17:31.373493+00:00
 -- url     : https://prove2.me/theorems/74cecaa4-5623-5e4a-b64d-5d038ac88210

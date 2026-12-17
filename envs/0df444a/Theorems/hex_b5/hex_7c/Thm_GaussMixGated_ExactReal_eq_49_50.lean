@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7c.Thm_GaussMixGated_ExactReal_eq_49_50
 -- name    : GaussMixGated.ExactReal.eq_49_50
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T15:27:04.159374+00:00
 -- url     : https://prove2.me/theorems/b57cdc22-fc16-4cd1-9614-0e4c1bc073db

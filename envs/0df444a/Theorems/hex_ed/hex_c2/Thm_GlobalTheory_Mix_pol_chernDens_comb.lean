@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c2.Thm_GlobalTheory_Mix_pol_chernDens_comb
 -- name    : GlobalTheory.Mix.pol_chernDens_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:08.628842+00:00
 -- url     : https://prove2.me/theorems/edc227cf-350a-5616-a82c-3617c75054a7

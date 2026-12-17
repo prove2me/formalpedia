@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_0c.Thm_P2M_GlobalTheory_SiegFg_spMap_subtype_inclusion__69e295e82173
 -- name    : P2M_GlobalTheory_SiegFg_spMap_subtype_inclusion__69e295e82173
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:30.276618+00:00
 -- url     : https://prove2.me/theorems/120c85a8-f64d-5829-8a76-7233e8e751e4

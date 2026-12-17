@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_28.Thm_GlobalTheory_Mum_intAt_closed_of_traitReg
 -- name    : GlobalTheory.Mum.intAt_closed_of_traitReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:49.138465+00:00
 -- url     : https://prove2.me/theorems/4c281a68-cec5-5c02-a644-526e78763007

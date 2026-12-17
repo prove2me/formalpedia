@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_4f.Thm_GlobalTheory_T_lineBundlePow_sections_rationalFunctions_loci
 -- name    : GlobalTheory.T.lineBundlePow_sections_rationalFunctions_loci
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:19.800478+00:00
 -- url     : https://prove2.me/theorems/d04ff44f-7ed2-594e-829a-46703a3246cd

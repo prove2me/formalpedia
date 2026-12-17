@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_02.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_piQ_eq_algebraMap
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.piQ_eq_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:44.233879+00:00
 -- url     : https://prove2.me/theorems/9802fdbb-d530-52e0-bb97-b465b89cddbd

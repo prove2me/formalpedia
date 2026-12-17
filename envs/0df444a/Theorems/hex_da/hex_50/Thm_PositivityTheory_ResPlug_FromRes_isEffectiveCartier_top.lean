@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_50.Thm_PositivityTheory_ResPlug_FromRes_isEffectiveCartier_top
 -- name    : PositivityTheory.ResPlug.FromRes.isEffectiveCartier_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:33.324299+00:00
 -- url     : https://prove2.me/theorems/da502bae-5173-5a7a-8ede-64fc1e0b9053

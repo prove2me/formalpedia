@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_24.Thm_GlobalTheory_HSShortRoad_gapGe_wt
 -- name    : GlobalTheory.HSShortRoad.gapGe_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:23.501373+00:00
 -- url     : https://prove2.me/theorems/4624e853-15cf-5f9d-8b31-20471faeaf22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_15.Thm_GlobalTheory_T_exists_rounded_down_divisor
 -- name    : GlobalTheory.T.exists_rounded_down_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:57.186291+00:00
 -- url     : https://prove2.me/theorems/3015f747-72d3-5d39-bb8a-71bc622b4fc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_14.Thm_GlobalTheory_SiegelAway_exists_factor
 -- name    : GlobalTheory.SiegelAway.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:29.839774+00:00
 -- url     : https://prove2.me/theorems/fa1476d1-6472-5a43-971d-0e35400fd6af

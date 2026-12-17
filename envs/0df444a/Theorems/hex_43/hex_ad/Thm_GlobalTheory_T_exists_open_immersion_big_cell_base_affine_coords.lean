@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_ad.Thm_GlobalTheory_T_exists_open_immersion_big_cell_base_affine_coords
 -- name    : GlobalTheory.T.exists_open_immersion_big_cell_base_affine_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:40.393369+00:00
 -- url     : https://prove2.me/theorems/43ad6e12-43ad-5e6f-8b31-c2ed9e708b7e

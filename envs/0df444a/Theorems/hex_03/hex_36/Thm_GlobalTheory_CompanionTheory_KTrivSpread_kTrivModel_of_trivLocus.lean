@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_36.Thm_GlobalTheory_CompanionTheory_KTrivSpread_kTrivModel_of_trivLocus
 -- name    : GlobalTheory.CompanionTheory.KTrivSpread.kTrivModel_of_trivLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:24.522563+00:00
 -- url     : https://prove2.me/theorems/0336e608-fd9d-5247-9372-dbb662e5f009

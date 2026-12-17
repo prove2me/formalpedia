@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_c8.Thm_GlobalTheory_RowRealInt_exists_lhs_eq
 -- name    : GlobalTheory.RowRealInt.exists_lhs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:10:10.547609+00:00
 -- url     : https://prove2.me/theorems/8ac8270d-43ec-5d1f-88ff-7cbeff1155dc

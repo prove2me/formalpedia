@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d6.Thm_GlobalTheory_RealMult_ChartIndep_hom_away_ext
 -- name    : GlobalTheory.RealMult.ChartIndep.hom_away_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:59.273426+00:00
 -- url     : https://prove2.me/theorems/f7d6ceff-524d-5227-ac86-47585e653bd5

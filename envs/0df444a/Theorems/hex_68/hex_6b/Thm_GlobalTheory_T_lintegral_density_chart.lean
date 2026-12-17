@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_6b.Thm_GlobalTheory_T_lintegral_density_chart
 -- name    : GlobalTheory.T.lintegral_density_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:24.525867+00:00
 -- url     : https://prove2.me/theorems/686ba108-e146-519f-8aa6-2a628d4fa629

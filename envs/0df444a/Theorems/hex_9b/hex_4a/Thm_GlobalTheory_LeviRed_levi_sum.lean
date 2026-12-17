@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4a.Thm_GlobalTheory_LeviRed_levi_sum
 -- name    : GlobalTheory.LeviRed.levi_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:26.903929+00:00
 -- url     : https://prove2.me/theorems/9b4a9ab1-a630-58f4-afa9-b411e4582c65

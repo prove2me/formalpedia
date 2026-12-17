@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_65.Thm_GlobalTheory_T_adapted_plane_pair_restriction_alt
 -- name    : GlobalTheory.T.adapted_plane_pair_restriction_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:36:20.447339+00:00
 -- url     : https://prove2.me/theorems/8f65574d-bdfe-5bdd-b89c-5d28a88ba1bc

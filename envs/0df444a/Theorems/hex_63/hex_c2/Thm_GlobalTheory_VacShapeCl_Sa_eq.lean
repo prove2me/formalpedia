@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c2.Thm_GlobalTheory_VacShapeCl_Sa_eq
 -- name    : GlobalTheory.VacShapeCl.Sa_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:41.090804+00:00
 -- url     : https://prove2.me/theorems/63c26d35-ecdb-57cc-94d2-6020688bb41e

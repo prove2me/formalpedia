@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_13.Thm_GlobalTheory_VacComb_foldr_comb_ne_zero
 -- name    : GlobalTheory.VacComb.foldr_comb_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:03.976116+00:00
 -- url     : https://prove2.me/theorems/a413350d-7c84-59ce-b6fb-d657b3d99a8c

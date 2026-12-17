@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f3.Thm_PositivityTheory_PrwZar_QiP_uu_injective
 -- name    : PositivityTheory.PrwZar.QiP.uu_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:07:06.087491+00:00
 -- url     : https://prove2.me/theorems/17f39f78-7255-5125-a0bc-a117dcc98ab5

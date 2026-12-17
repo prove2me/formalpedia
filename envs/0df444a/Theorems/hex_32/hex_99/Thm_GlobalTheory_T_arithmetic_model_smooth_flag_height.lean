@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_99.Thm_GlobalTheory_T_arithmetic_model_smooth_flag_height
 -- name    : GlobalTheory.T.arithmetic_model_smooth_flag_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:11.083038+00:00
 -- url     : https://prove2.me/theorems/32991103-c3f3-5970-a60e-61be6c233fba

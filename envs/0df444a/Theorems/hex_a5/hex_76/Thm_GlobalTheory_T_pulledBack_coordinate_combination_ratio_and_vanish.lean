@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_76.Thm_GlobalTheory_T_pulledBack_coordinate_combination_ratio_and_vanish
 -- name    : GlobalTheory.T.pulledBack_coordinate_combination_ratio_and_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:08:05.179615+00:00
 -- url     : https://prove2.me/theorems/a576ff89-4ff7-5f90-a3e3-c408d1cd4575

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_71.Thm_GlobalTheory_ModelTwistLift_exists_smooth_lift
 -- name    : GlobalTheory.ModelTwistLift.exists_smooth_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:42.158088+00:00
 -- url     : https://prove2.me/theorems/82710cd2-c812-507f-a4db-a4d54ccd5f37

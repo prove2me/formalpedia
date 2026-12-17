@@ -92685,14 +92685,14 @@
 {"parent": "GlobalTheory.FlatSpanInter.smul_injective_tensor", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_MapSpanBaseChangeEquivSubmoduleOf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatSpanInter.smul_injective_tensor", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FlatSpanInter.smul_injective_tensor", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RescOne", "via": ["statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HandBFSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_RescOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HandBFSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.HermitianLattices.CumulantEstimateDefs.CumulantEstimates.inner", "via": ["statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["statement"]}
-{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombSmulLeft", "via": ["statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.FG.FormalGroupCoefficients.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Formalism.L2.Th1.B.Ph.hs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.QTw.RescTest.inner", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_CombSmulLeft", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QTw.RescTest.inner", "child": "PI.UnitaryGroupMassFormula.QmBorderFull.Four.inner", "via": ["statement"]}
 {"parent": "GlobalTheory.QTw.RescTest.inner", "child": "PI.WeylForKWork.DimensionInduction.Good.inner", "via": ["statement"]}
 {"parent": "GlobalTheory.PairKeep.res_zero_iff", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}

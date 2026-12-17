@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_95.Thm_P2M_LevelTowerAlt_Comparison__sum_last_d98df3631b48
 -- name    : P2M_LevelTowerAlt_Comparison__sum_last_d98df3631b48
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:20.807481+00:00
 -- url     : https://prove2.me/theorems/ed95737f-fe36-58bc-93bc-4f34f7573d65

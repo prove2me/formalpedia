@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_df.Thm_GlobalTheory_SubqPair_isIsometry_quot_zero
 -- name    : GlobalTheory.SubqPair.isIsometry_quot_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:33.76564+00:00
 -- url     : https://prove2.me/theorems/94df51ff-88a1-5297-a120-f3cb9e84ca07

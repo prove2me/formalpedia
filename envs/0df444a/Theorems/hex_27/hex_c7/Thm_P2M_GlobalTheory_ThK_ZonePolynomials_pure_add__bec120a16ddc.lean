@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_c7.Thm_P2M_GlobalTheory_ThK_ZonePolynomials_pure_add__bec120a16ddc
 -- name    : P2M_GlobalTheory_ThK_ZonePolynomials_pure_add__bec120a16ddc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:03.228137+00:00
 -- url     : https://prove2.me/theorems/27c73b3e-3fad-5d6e-8ee0-59300219259d

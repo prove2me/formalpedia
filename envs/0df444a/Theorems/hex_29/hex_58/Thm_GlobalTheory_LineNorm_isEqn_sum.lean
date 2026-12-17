@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_58.Thm_GlobalTheory_LineNorm_isEqn_sum
 -- name    : GlobalTheory.LineNorm.isEqn_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:36:18.943487+00:00
 -- url     : https://prove2.me/theorems/2958b81d-5479-5f53-8757-5d784dd93276

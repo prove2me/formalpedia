@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_b8.Thm_GlobalTheory_FlagCell2_fibDens_mass
 -- name    : GlobalTheory.FlagCell2.fibDens_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:07.181679+00:00
 -- url     : https://prove2.me/theorems/68b89360-f1cd-5a5e-8868-85e4e90834e5

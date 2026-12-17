@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_9f.Thm_PositivityTheory_PrwZar_evc_left_prod_pow
 -- name    : PositivityTheory.PrwZar.evc_left_prod_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:07:22.771649+00:00
 -- url     : https://prove2.me/theorems/859f937d-ff57-568d-8050-d51f89fc29d0

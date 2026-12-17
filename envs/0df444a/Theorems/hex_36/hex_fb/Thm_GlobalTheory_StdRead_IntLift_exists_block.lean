@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_fb.Thm_GlobalTheory_StdRead_IntLift_exists_block
 -- name    : GlobalTheory.StdRead.IntLift.exists_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:42.113484+00:00
 -- url     : https://prove2.me/theorems/36fb7500-8575-5ce4-bb65-d2e41861b73e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_bb.Thm_GlobalTheory_logDet_local_eq_unit_mul_prod
 -- name    : GlobalTheory.logDet_local_eq_unit_mul_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:50:34.604487+00:00
 -- url     : https://prove2.me/theorems/fabbf125-38b3-564a-b2c0-cac7a95edac3

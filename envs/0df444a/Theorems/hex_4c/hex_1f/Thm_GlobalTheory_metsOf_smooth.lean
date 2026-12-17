@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_1f.Thm_GlobalTheory_metsOf_smooth
 -- name    : GlobalTheory.metsOf_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:05.498107+00:00
 -- url     : https://prove2.me/theorems/4c1fcb47-0221-510d-a149-967dee17c427

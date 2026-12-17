@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_32.Thm_GlobalTheory_MixHt_mixArch_resArch_eq_zero_of_noCxPts
 -- name    : GlobalTheory.MixHt.mixArch_resArch_eq_zero_of_noCxPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:55.359486+00:00
 -- url     : https://prove2.me/theorems/c23286b5-edd3-5af6-882c-54e1437a487c

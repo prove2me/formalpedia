@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_56.Thm_GlobalTheory_ShFam_ParamTwo_support_sum
 -- name    : GlobalTheory.ShFam.ParamTwo.support_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:45.196996+00:00
 -- url     : https://prove2.me/theorems/51564a89-39d4-5cec-92ff-659bdae9b97f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_8f.Thm_GlobalTheory_LogModel_main
 -- name    : GlobalTheory.LogModel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:18.061778+00:00
 -- url     : https://prove2.me/theorems/628feaaa-e6b4-5aea-a16e-18005079d861

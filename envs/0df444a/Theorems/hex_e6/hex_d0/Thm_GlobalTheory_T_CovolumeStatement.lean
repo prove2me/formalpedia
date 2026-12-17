@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_d0.Thm_GlobalTheory_T_CovolumeStatement
 -- name    : GlobalTheory.T.CovolumeStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:17.931069+00:00
 -- url     : https://prove2.me/theorems/e6d0ac10-6dab-5eb7-beb1-f40eb3d3bb40

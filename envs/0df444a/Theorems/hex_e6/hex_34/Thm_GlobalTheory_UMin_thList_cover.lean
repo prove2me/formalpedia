@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_34.Thm_GlobalTheory_UMin_thList_cover
 -- name    : GlobalTheory.UMin.thList_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:37.124093+00:00
 -- url     : https://prove2.me/theorems/e6343cd2-9246-57e1-85c6-838de205aedf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c4.Thm_GlobalTheory_KaehlerCmp_kaehler_le_levi_Om
 -- name    : GlobalTheory.KaehlerCmp.kaehler_le_levi_Om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:51:33.720122+00:00
 -- url     : https://prove2.me/theorems/8fc457e9-bda1-5332-a87b-e2494b9d7bdb

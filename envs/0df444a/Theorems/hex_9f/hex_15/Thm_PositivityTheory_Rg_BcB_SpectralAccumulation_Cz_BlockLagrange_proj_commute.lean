@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_15.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockLagrange_proj_commute
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockLagrange.proj_commute
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:36.774609+00:00
 -- url     : https://prove2.me/theorems/9f157f34-ecca-5235-bdc9-c8e6dae1bcf6

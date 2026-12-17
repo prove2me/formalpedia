@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_c3.Thm_GlobalTheory_PrincipalBaseChange_exists_principal_algClosure
 -- name    : GlobalTheory.PrincipalBaseChange.exists_principal_algClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:56.467702+00:00
 -- url     : https://prove2.me/theorems/3fc31863-ba6d-574c-b812-9e469c56108c

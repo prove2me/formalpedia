@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_3e.Thm_GlobalTheory_T_exists_theta_immersion_torus_extension_projective
 -- name    : GlobalTheory.T.exists_theta_immersion_torus_extension_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:36:34.351356+00:00
 -- url     : https://prove2.me/theorems/773e7936-7241-50f0-a8f6-132fcc155bcf

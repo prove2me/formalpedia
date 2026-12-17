@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_bc.Thm_GlobalTheory_T_periodMatrix_polynomialGrowth_puncturedPolydisc
 -- name    : GlobalTheory.T.periodMatrix_polynomialGrowth_puncturedPolydisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:09.357803+00:00
 -- url     : https://prove2.me/theorems/61bcce18-efb0-5bce-8cab-e928f753592b

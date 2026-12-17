@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ce.Thm_GlobalTheory_RealMult_ChartIndep_isChartFun_smul
 -- name    : GlobalTheory.RealMult.ChartIndep.isChartFun_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:12.352306+00:00
 -- url     : https://prove2.me/theorems/d6ce0191-6d8f-5376-bb06-980cfdf4d3f7

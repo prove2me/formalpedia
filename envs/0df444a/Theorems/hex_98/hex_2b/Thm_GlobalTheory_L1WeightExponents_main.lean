@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2b.Thm_GlobalTheory_L1WeightExponents_main
 -- name    : GlobalTheory.L1WeightExponents.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:51:17.664502+00:00
 -- url     : https://prove2.me/theorems/982b3a58-cd9a-56a2-907f-31e211fef7b2

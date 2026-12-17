@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_c7.Thm_GlobalTheory_RootPotential_log_weightNormSq
 -- name    : GlobalTheory.RootPotential.log_weightNormSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:14.675887+00:00
 -- url     : https://prove2.me/theorems/b9c7e302-b50f-559a-a448-970fdd53dac3

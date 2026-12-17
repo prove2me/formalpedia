@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_90.Thm_GlobalTheory_RealMult_ChartFun_isRapoport_of_field_ext
 -- name    : GlobalTheory.RealMult.ChartFun.isRapoport_of_field_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:00.771498+00:00
 -- url     : https://prove2.me/theorems/d390ca31-9809-524d-86ee-c689fba43408

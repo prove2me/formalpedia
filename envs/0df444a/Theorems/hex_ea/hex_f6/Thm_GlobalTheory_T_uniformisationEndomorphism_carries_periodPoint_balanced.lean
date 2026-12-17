@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f6.Thm_GlobalTheory_T_uniformisationEndomorphism_carries_periodPoint_balanced
 -- name    : GlobalTheory.T.uniformisationEndomorphism_carries_periodPoint_balanced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:53.794529+00:00
 -- url     : https://prove2.me/theorems/eaf6f276-7515-57fa-814b-95f477e7f603

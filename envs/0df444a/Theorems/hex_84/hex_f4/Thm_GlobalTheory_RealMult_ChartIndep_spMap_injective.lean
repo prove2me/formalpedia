@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_f4.Thm_GlobalTheory_RealMult_ChartIndep_spMap_injective
 -- name    : GlobalTheory.RealMult.ChartIndep.spMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:44.567977+00:00
 -- url     : https://prove2.me/theorems/84f4c0cf-6f9b-5fd6-851d-63c29567059f

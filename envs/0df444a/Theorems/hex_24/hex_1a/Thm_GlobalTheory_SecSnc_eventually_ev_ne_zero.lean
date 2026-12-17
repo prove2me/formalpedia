@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1a.Thm_GlobalTheory_SecSnc_eventually_ev_ne_zero
 -- name    : GlobalTheory.SecSnc.eventually_ev_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:02.339962+00:00
 -- url     : https://prove2.me/theorems/241a59c2-7588-59d6-891b-5d51cf62263c

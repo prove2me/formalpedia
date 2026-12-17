@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2a.Thm_GlobalTheory_T_exists_localGroup_range_union_closedFibres
 -- name    : GlobalTheory.T.exists_localGroup_range_union_closedFibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:23:02.243483+00:00
 -- url     : https://prove2.me/theorems/c52ac9a7-8bf3-549a-9ab0-e030ebb38be2

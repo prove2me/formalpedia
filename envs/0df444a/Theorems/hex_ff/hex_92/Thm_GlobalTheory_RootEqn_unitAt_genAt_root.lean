@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_92.Thm_GlobalTheory_RootEqn_unitAt_genAt_root
 -- name    : GlobalTheory.RootEqn.unitAt_genAt_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:42.714873+00:00
 -- url     : https://prove2.me/theorems/ff923080-7813-594a-87fa-aecb5c1679aa

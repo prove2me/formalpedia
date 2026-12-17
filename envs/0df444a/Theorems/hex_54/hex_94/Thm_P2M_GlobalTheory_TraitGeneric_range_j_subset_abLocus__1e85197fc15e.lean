@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_94.Thm_P2M_GlobalTheory_TraitGeneric_range_j_subset_abLocus__1e85197fc15e
 -- name    : P2M_GlobalTheory_TraitGeneric_range_j_subset_abLocus__1e85197fc15e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:02.718568+00:00
 -- url     : https://prove2.me/theorems/54948102-689f-58c6-8069-23588e05fe70

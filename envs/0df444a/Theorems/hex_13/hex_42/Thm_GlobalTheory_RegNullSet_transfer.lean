@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_42.Thm_GlobalTheory_RegNullSet_transfer
 -- name    : GlobalTheory.RegNullSet.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:34.013499+00:00
 -- url     : https://prove2.me/theorems/134239a6-d9c6-5fa6-98f8-7934b5ab4342

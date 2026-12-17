@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d4.Thm_GlobalTheory_CurveIndep_mult_eq_add_ord
 -- name    : GlobalTheory.CurveIndep.mult_eq_add_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:43.679609+00:00
 -- url     : https://prove2.me/theorems/dad4c7af-3061-5a9a-b071-56eb39ac5149

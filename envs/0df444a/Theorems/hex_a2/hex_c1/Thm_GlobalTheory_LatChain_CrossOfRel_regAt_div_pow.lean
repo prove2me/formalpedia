@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c1.Thm_GlobalTheory_LatChain_CrossOfRel_regAt_div_pow
 -- name    : GlobalTheory.LatChain.CrossOfRel.regAt_div_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:16.723288+00:00
 -- url     : https://prove2.me/theorems/a2c1f22d-bb87-56d7-a7d4-6bc41ac82cd5

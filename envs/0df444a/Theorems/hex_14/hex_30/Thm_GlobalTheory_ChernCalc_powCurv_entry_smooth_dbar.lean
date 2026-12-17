@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_30.Thm_GlobalTheory_ChernCalc_powCurv_entry_smooth_dbar
 -- name    : GlobalTheory.ChernCalc.powCurv_entry_smooth_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:56.062297+00:00
 -- url     : https://prove2.me/theorems/14300bdf-f57f-57f8-8c8b-b30bf6c44128

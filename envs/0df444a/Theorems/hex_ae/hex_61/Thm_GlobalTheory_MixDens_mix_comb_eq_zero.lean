@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_61.Thm_GlobalTheory_MixDens_mix_comb_eq_zero
 -- name    : GlobalTheory.MixDens.mix_comb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:20.238282+00:00
 -- url     : https://prove2.me/theorems/ae615be3-3e17-5b9b-8f21-95631f65a568

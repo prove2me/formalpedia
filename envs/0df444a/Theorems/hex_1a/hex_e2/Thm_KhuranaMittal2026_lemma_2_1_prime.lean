@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e2.Thm_KhuranaMittal2026_lemma_2_1_prime
 -- name    : KhuranaMittal2026.lemma_2_1_prime
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T00:03:50.689467+00:00
 -- url     : https://prove2.me/theorems/1ae2a03e-00eb-5b51-909e-140d96267682

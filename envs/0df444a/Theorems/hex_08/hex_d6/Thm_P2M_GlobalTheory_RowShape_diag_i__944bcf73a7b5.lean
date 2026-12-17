@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d6.Thm_P2M_GlobalTheory_RowShape_diag_i__944bcf73a7b5
 -- name    : P2M_GlobalTheory_RowShape_diag_i__944bcf73a7b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:12.519007+00:00
 -- url     : https://prove2.me/theorems/08d6fefe-df92-5e56-b88f-997be5aa0666

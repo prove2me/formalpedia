@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2f.Thm_GlobalTheory_FlagOverField_exists_adFrame_near
 -- name    : GlobalTheory.FlagOverField.exists_adFrame_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:01.714745+00:00
 -- url     : https://prove2.me/theorems/fc2f0f3b-cb5b-5af0-9bcd-83af93b0ffd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_02.Thm_PositivityTheory_PrwZar_evc_lam_key
 -- name    : PositivityTheory.PrwZar.evc_lam_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:11.690106+00:00
 -- url     : https://prove2.me/theorems/be028ce0-c9f4-55a7-8200-f1e85c6f3828

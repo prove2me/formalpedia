@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ea.Thm_GlobalTheory_SecondChernPull_c2F_pull_eq_pullF_c2F
 -- name    : GlobalTheory.SecondChernPull.c2F_pull_eq_pullF_c2F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:07.160484+00:00
 -- url     : https://prove2.me/theorems/8eead8b7-683a-5158-a514-934b1a00c8f5

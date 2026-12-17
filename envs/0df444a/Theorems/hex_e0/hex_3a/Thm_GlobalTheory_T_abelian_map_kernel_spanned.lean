@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3a.Thm_GlobalTheory_T_abelian_map_kernel_spanned
 -- name    : GlobalTheory.T.abelian_map_kernel_spanned
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:31.205963+00:00
 -- url     : https://prove2.me/theorems/e03a3540-b2e0-52a2-9151-e17f543f0df5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_48.Thm_GlobalTheory_T_translate_integral_thetaExpansion_by_twoTorsion
 -- name    : GlobalTheory.T.translate_integral_thetaExpansion_by_twoTorsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:43.467744+00:00
 -- url     : https://prove2.me/theorems/6b482c54-bf0b-54de-865c-5089012122f6

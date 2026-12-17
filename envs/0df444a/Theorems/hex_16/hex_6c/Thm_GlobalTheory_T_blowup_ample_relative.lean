@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_6c.Thm_GlobalTheory_T_blowup_ample_relative
 -- name    : GlobalTheory.T.blowup_ample_relative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:11.895837+00:00
 -- url     : https://prove2.me/theorems/166cf25a-996a-51cb-a131-3d95bd5fc69e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_33.Thm_GlobalTheory_HSAmp_GenMap_toProj_gens
 -- name    : GlobalTheory.HSAmp.GenMap.toProj_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:51.71023+00:00
 -- url     : https://prove2.me/theorems/5b3396bd-b15e-5b49-b308-53f2e43cc31e

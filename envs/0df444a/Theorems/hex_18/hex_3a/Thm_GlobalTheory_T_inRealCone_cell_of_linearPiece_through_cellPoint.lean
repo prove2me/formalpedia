@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_3a.Thm_GlobalTheory_T_inRealCone_cell_of_linearPiece_through_cellPoint
 -- name    : GlobalTheory.T.inRealCone_cell_of_linearPiece_through_cellPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:46.622028+00:00
 -- url     : https://prove2.me/theorems/183a1c0b-162d-592c-9752-0aa7701a03c1

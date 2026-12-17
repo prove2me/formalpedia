@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_de.Thm_GlobalTheory_ThickEndo_incl_lim
 -- name    : GlobalTheory.ThickEndo.incl_lim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:33:01.880467+00:00
 -- url     : https://prove2.me/theorems/bade139d-819a-5822-947a-608c425d4139

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_9a.Thm_GlobalTheory_MixIso_map_part
 -- name    : GlobalTheory.MixIso.map_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:55.274691+00:00
 -- url     : https://prove2.me/theorems/1b9aca60-6d40-5d69-a3e5-3cf3d83bc1d4

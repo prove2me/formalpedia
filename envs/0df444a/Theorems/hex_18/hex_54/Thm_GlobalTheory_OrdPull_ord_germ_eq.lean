@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_54.Thm_GlobalTheory_OrdPull_ord_germ_eq
 -- name    : GlobalTheory.OrdPull.ord_germ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:50.521603+00:00
 -- url     : https://prove2.me/theorems/1854c241-3a9f-5117-a5e3-d770b657d01a

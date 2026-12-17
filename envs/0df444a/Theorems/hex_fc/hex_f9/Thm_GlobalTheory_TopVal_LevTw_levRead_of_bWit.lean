@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f9.Thm_GlobalTheory_TopVal_LevTw_levRead_of_bWit
 -- name    : GlobalTheory.TopVal.LevTw.levRead_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:07:29.645597+00:00
 -- url     : https://prove2.me/theorems/fcf92a76-f12c-5024-9c63-8581608725f0

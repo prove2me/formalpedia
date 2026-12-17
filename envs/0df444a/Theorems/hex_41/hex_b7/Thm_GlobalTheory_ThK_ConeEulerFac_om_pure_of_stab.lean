@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b7.Thm_GlobalTheory_ThK_ConeEulerFac_om_pure_of_stab
 -- name    : GlobalTheory.ThK.ConeEulerFac.om_pure_of_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:32:59.758285+00:00
 -- url     : https://prove2.me/theorems/41b7e69f-7dc1-529c-8235-d092f2ad8637

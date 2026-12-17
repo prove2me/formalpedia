@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e0.Thm_GlobalTheory_AdjMix_step_eq
 -- name    : GlobalTheory.AdjMix.step_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:01:21.362598+00:00
 -- url     : https://prove2.me/theorems/cde06d74-9c1c-5166-9c8d-c9342f97cdc7

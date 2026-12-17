@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_17.Thm_GlobalTheory_Desc_GaussPt_gaussAt_vert
 -- name    : GlobalTheory.Desc.GaussPt.gaussAt_vert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:35:01.434746+00:00
 -- url     : https://prove2.me/theorems/fb17fb71-16dc-59ba-853f-433a7b97794a

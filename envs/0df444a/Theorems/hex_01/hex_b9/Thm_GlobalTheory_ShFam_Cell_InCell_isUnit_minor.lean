@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b9.Thm_GlobalTheory_ShFam_Cell_InCell_isUnit_minor
 -- name    : GlobalTheory.ShFam.Cell.InCell.isUnit_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:09.356358+00:00
 -- url     : https://prove2.me/theorems/01b9251e-53f6-518e-afc5-a81698f85d20

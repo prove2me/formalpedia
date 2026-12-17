@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_79.Thm_GlobalTheory_MixHt_chernInt_eq_of_null
 -- name    : GlobalTheory.MixHt.chernInt_eq_of_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:30.693739+00:00
 -- url     : https://prove2.me/theorems/3579f4a0-9303-54ce-a31a-e31ff671fb1d

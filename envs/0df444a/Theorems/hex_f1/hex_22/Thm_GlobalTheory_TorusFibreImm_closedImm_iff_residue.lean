@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_22.Thm_GlobalTheory_TorusFibreImm_closedImm_iff_residue
 -- name    : GlobalTheory.TorusFibreImm.closedImm_iff_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:49:43.44433+00:00
 -- url     : https://prove2.me/theorems/f122d062-4c61-56ff-99aa-2f469d4bcd72

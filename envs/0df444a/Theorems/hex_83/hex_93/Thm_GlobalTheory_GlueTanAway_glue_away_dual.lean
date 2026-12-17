@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_93.Thm_GlobalTheory_GlueTanAway_glue_away_dual
 -- name    : GlobalTheory.GlueTanAway.glue_away_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:23.246143+00:00
 -- url     : https://prove2.me/theorems/8393dcdc-e2b2-53bf-841c-6222315a4d87

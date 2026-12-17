@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_c1.Thm_GlobalTheory_T_mumfordTensorPairing_factorInclusion_periods
 -- name    : GlobalTheory.T.mumfordTensorPairing_factorInclusion_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:25.447474+00:00
 -- url     : https://prove2.me/theorems/1ec18747-e3eb-55a9-bd56-68886dc58f9c

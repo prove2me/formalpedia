@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_19.Thm_P2M_LevelTowerAlt_Comparison__vbOn_congr_f6a4e395d843
 -- name    : P2M_LevelTowerAlt_Comparison__vbOn_congr_f6a4e395d843
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:56.066485+00:00
 -- url     : https://prove2.me/theorems/c4195051-9e39-552b-b6da-480a2608b838

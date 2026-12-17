@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d4.Thm_GlobalTheory_Mum_TensTor_weilQk_tens
 -- name    : GlobalTheory.Mum.TensTor.weilQk_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:51.786342+00:00
 -- url     : https://prove2.me/theorems/22d4b758-f52a-555f-874b-9779831c13bb

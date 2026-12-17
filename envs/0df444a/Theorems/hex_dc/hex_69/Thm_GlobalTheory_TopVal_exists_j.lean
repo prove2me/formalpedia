@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_69.Thm_GlobalTheory_TopVal_exists_j
 -- name    : GlobalTheory.TopVal.exists_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:10.999612+00:00
 -- url     : https://prove2.me/theorems/dc69feba-7a1b-56fb-8319-70403a1be0fc

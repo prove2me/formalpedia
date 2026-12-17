@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ce.Thm_GlobalTheory_T_proper_flat_section_eq_zero_of_thickenings
 -- name    : GlobalTheory.T.proper_flat_section_eq_zero_of_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:47.520951+00:00
 -- url     : https://prove2.me/theorems/55ce4841-8135-5ed0-b747-269232633039

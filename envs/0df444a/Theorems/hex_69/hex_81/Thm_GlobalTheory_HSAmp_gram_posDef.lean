@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_81.Thm_GlobalTheory_HSAmp_gram_posDef
 -- name    : GlobalTheory.HSAmp.gram_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:02.929979+00:00
 -- url     : https://prove2.me/theorems/6981a3f0-769f-5f87-8c1b-9dce82b24d16

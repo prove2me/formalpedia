@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8f.Thm_GlobalTheory_CovHt_FrameCmp_htCmp
 -- name    : GlobalTheory.CovHt.FrameCmp.htCmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:42:41.913238+00:00
 -- url     : https://prove2.me/theorems/f98fcca3-2bf4-5ead-b9a4-247bec55a979

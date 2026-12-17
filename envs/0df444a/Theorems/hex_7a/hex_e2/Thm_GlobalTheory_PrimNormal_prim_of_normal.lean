@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e2.Thm_GlobalTheory_PrimNormal_prim_of_normal
 -- name    : GlobalTheory.PrimNormal.prim_of_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:17.832827+00:00
 -- url     : https://prove2.me/theorems/7ae28df3-a5a3-5365-9b85-eb08cda837af

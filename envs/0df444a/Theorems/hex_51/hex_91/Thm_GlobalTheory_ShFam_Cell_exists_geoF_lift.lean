@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_91.Thm_GlobalTheory_ShFam_Cell_exists_geoF_lift
 -- name    : GlobalTheory.ShFam.Cell.exists_geoF_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:32.214116+00:00
 -- url     : https://prove2.me/theorems/5191a10c-7408-5315-a3e0-c6cb230a19f6

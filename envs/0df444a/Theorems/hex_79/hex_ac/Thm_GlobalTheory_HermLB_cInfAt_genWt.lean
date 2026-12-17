@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_ac.Thm_GlobalTheory_HermLB_cInfAt_genWt
 -- name    : GlobalTheory.HermLB.cInfAt_genWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:21:12.649304+00:00
 -- url     : https://prove2.me/theorems/79ac5a4d-d3a5-5aed-a636-fb5916a704ec

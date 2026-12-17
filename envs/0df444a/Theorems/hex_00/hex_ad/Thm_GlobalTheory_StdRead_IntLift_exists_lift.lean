@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ad.Thm_GlobalTheory_StdRead_IntLift_exists_lift
 -- name    : GlobalTheory.StdRead.IntLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:06.709461+00:00
 -- url     : https://prove2.me/theorems/00ad301b-fffa-5d18-aa1c-fc2b830777d3

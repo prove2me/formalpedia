@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_6f.Thm_GlobalTheory_TwoTors_killsSq_of
 -- name    : GlobalTheory.TwoTors.killsSq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:15.470599+00:00
 -- url     : https://prove2.me/theorems/a86f494e-0734-527d-86d3-4f625f66f23c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_5a.Thm_GlobalTheory_SelfDualSpread_exists_generic_iso
 -- name    : GlobalTheory.SelfDualSpread.exists_generic_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:25.046487+00:00
 -- url     : https://prove2.me/theorems/c05afa6d-de3a-5db8-a5c9-27a8bd8a2e66

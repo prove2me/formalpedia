@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_2a.Thm_GlobalTheory_HorComp_exists_coheight_eq_one_of_maximal
 -- name    : GlobalTheory.HorComp.exists_coheight_eq_one_of_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:57.442312+00:00
 -- url     : https://prove2.me/theorems/412a589f-5008-5cbf-9f88-f597ae3b5fc1

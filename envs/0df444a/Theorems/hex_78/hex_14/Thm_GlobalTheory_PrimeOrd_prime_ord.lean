@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_14.Thm_GlobalTheory_PrimeOrd_prime_ord
 -- name    : GlobalTheory.PrimeOrd.prime_ord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:06:03.728891+00:00
 -- url     : https://prove2.me/theorems/781450c2-8efb-5da9-a101-58e71e5fe6ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_8d.Thm_GlobalTheory_TwV_baseFrame_std_eq_compan
 -- name    : GlobalTheory.TwV.baseFrame_std_eq_compan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:05.353008+00:00
 -- url     : https://prove2.me/theorems/dc8d7769-0da6-5423-8aec-b90be93e8565

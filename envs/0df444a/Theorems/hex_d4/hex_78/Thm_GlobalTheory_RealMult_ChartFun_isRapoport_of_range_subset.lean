@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_78.Thm_GlobalTheory_RealMult_ChartFun_isRapoport_of_range_subset
 -- name    : GlobalTheory.RealMult.ChartFun.isRapoport_of_range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:35.029682+00:00
 -- url     : https://prove2.me/theorems/d478c671-46ae-5233-90e4-6e9204cd9a90

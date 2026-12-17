@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ba.Thm_GlobalTheory_CovTest_SwapLine_exists_swap_coefficients
 -- name    : GlobalTheory.CovTest.SwapLine.exists_swap_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:13.504874+00:00
 -- url     : https://prove2.me/theorems/dfba7b53-4d5e-5153-b477-b86aaac2bceb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0b.Thm_GlobalTheory_HeatPts_exists_horizontal_section
 -- name    : GlobalTheory.HeatPts.exists_horizontal_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:21:39.089343+00:00
 -- url     : https://prove2.me/theorems/e40bd3c1-bc91-5fdf-9d05-10239d99c616

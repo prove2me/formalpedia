@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_05.Thm_GlobalTheory_ShareOn_expand_weight
 -- name    : GlobalTheory.ShareOn.expand_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:14.80219+00:00
 -- url     : https://prove2.me/theorems/9a056946-f16d-571a-a523-4ca6dfe44112

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_64.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockSlices_mem_RS_of
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockSlices.mem_RS_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:30.346433+00:00
 -- url     : https://prove2.me/theorems/e5640c74-9d62-5f96-9e75-ef104cea442f

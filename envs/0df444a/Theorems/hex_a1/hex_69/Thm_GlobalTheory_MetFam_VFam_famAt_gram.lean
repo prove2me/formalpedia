@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_69.Thm_GlobalTheory_MetFam_VFam_famAt_gram
 -- name    : GlobalTheory.MetFam.VFam.famAt_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:28:57.070732+00:00
 -- url     : https://prove2.me/theorems/a16978ac-91c8-57d5-9212-c3d8e389002f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7b.Thm_GlobalTheory_QLastCore_latO_mx
 -- name    : GlobalTheory.QLastCore.latO_mx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:57.571485+00:00
 -- url     : https://prove2.me/theorems/4e7b02d7-a01f-5cec-9d8b-7c904dde3053

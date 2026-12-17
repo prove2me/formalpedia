@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_af.Thm_GlobalTheory_RootWeight_sum_neg_smul_divOf_ex_eq_Lw
 -- name    : GlobalTheory.RootWeight.sum_neg_smul_divOf_ex_eq_Lw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:02.088785+00:00
 -- url     : https://prove2.me/theorems/c9afb88d-c54c-5c97-b57d-320a5caf37b8

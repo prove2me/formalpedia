@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0e.Thm_P2M_GlobalTheory_TopFrameEt_appLE_comp_algX__32773141d8ac
 -- name    : P2M_GlobalTheory_TopFrameEt_appLE_comp_algX__32773141d8ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:53.273596+00:00
 -- url     : https://prove2.me/theorems/280e4bbd-4ccc-546a-97cd-79fb8730304c

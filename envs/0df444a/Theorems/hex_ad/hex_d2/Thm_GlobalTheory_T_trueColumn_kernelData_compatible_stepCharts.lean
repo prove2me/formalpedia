@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d2.Thm_GlobalTheory_T_trueColumn_kernelData_compatible_stepCharts
 -- name    : GlobalTheory.T.trueColumn_kernelData_compatible_stepCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:56.370953+00:00
 -- url     : https://prove2.me/theorems/add25106-3fb4-5dda-b129-84bf078020c1

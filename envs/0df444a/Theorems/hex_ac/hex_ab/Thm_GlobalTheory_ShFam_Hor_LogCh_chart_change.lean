@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ab.Thm_GlobalTheory_ShFam_Hor_LogCh_chart_change
 -- name    : GlobalTheory.ShFam.Hor.LogCh.chart_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:35.478515+00:00
 -- url     : https://prove2.me/theorems/acab5b85-dec6-50c5-99ef-4311a129e074

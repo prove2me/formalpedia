@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_c4.Thm_GlobalTheory_CompanionTheory_FlagSmooth_smooth_proj_flagStr
 -- name    : GlobalTheory.CompanionTheory.FlagSmooth.smooth_proj_flagStr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:21:50.198791+00:00
 -- url     : https://prove2.me/theorems/41c408ec-b7f7-55f6-bbbc-0c7119571c2d

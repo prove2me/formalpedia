@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_cc.Thm_P2M_GlobalTheory_StdRead_CharMul_det_mul__f87f9755d13b
 -- name    : P2M_GlobalTheory_StdRead_CharMul_det_mul__f87f9755d13b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:27.66816+00:00
 -- url     : https://prove2.me/theorems/49cc052a-6c76-553b-b659-758b97277494

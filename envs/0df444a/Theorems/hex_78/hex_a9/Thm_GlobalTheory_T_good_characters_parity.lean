@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_GlobalTheory_T_good_characters_parity
 -- name    : GlobalTheory.T.good_characters_parity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:03.573327+00:00
 -- url     : https://prove2.me/theorems/78a90a15-bb6b-50fc-84e4-9db38aafcd2d

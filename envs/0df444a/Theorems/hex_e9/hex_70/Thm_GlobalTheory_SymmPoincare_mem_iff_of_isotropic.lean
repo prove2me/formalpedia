@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_70.Thm_GlobalTheory_SymmPoincare_mem_iff_of_isotropic
 -- name    : GlobalTheory.SymmPoincare.mem_iff_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:52.604508+00:00
 -- url     : https://prove2.me/theorems/e9707277-9bb4-5090-9d88-397b4294ca53

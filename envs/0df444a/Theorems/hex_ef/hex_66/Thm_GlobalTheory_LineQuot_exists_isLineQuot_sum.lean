@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_66.Thm_GlobalTheory_LineQuot_exists_isLineQuot_sum
 -- name    : GlobalTheory.LineQuot.exists_isLineQuot_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:48.504312+00:00
 -- url     : https://prove2.me/theorems/ef669a7d-b16e-5ae6-8a32-9d644c3ddbc6

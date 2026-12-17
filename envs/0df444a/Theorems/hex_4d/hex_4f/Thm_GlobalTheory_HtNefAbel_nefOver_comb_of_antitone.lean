@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_4f.Thm_GlobalTheory_HtNefAbel_nefOver_comb_of_antitone
 -- name    : GlobalTheory.HtNefAbel.nefOver_comb_of_antitone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:10.918488+00:00
 -- url     : https://prove2.me/theorems/4d4f33b6-ac58-5b38-ac61-e4265397173a

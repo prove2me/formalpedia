@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d0.Thm_GlobalTheory_T_descended_comm_group_of_pullback_proper_surjection
 -- name    : GlobalTheory.T.descended_comm_group_of_pullback_proper_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:24.780892+00:00
 -- url     : https://prove2.me/theorems/43d0324a-44a3-56ff-a0bc-989676eeb274

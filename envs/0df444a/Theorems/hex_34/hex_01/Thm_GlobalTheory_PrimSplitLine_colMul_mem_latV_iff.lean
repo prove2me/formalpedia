@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_01.Thm_GlobalTheory_PrimSplitLine_colMul_mem_latV_iff
 -- name    : GlobalTheory.PrimSplitLine.colMul_mem_latV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:56.729568+00:00
 -- url     : https://prove2.me/theorems/34013afc-3a89-51be-8522-d6736cc8c88c

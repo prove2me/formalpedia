@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_56.Thm_GlobalTheory_ShFam_GalCarry_metAt_eigMetAt
 -- name    : GlobalTheory.ShFam.GalCarry.metAt_eigMetAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:50:06.815977+00:00
 -- url     : https://prove2.me/theorems/84569977-225f-518a-817a-fe8b8c4e88eb

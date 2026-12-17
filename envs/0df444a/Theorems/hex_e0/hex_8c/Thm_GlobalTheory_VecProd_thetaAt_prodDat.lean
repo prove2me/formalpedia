@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_8c.Thm_GlobalTheory_VecProd_thetaAt_prodDat
 -- name    : GlobalTheory.VecProd.thetaAt_prodDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:55.145582+00:00
 -- url     : https://prove2.me/theorems/e08c5bfa-4e5a-5fff-bdaa-e78ad5cd95d6

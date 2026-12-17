@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4d.Thm_PositivityTheory_Rg_Rsw_Kplug_continuation_through_chart
 -- name    : PositivityTheory.Rg.Rsw.Kplug.continuation_through_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:13.651352+00:00
 -- url     : https://prove2.me/theorems/f04da47c-9eb0-5787-8843-7799cef4f8e3

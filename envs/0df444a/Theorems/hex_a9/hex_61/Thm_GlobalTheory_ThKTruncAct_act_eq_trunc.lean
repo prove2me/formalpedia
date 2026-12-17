@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_61.Thm_GlobalTheory_ThKTruncAct_act_eq_trunc
 -- name    : GlobalTheory.ThKTruncAct.act_eq_trunc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:29:25.850971+00:00
 -- url     : https://prove2.me/theorems/a9618636-299e-5eab-9222-259ca847f0f3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_65.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT_one_sub_bl__984d1516e152
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT_one_sub_bl__984d1516e152
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:41.854925+00:00
 -- url     : https://prove2.me/theorems/08659beb-b31c-57e4-8dc1-88e942454686

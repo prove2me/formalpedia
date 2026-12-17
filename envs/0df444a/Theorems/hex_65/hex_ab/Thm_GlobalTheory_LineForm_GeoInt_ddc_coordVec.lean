@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_ab.Thm_GlobalTheory_LineForm_GeoInt_ddc_coordVec
 -- name    : GlobalTheory.LineForm.GeoInt.ddc_coordVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:12.538323+00:00
 -- url     : https://prove2.me/theorems/65ab0d41-31e5-55c5-87d7-f86bb3b1b31e

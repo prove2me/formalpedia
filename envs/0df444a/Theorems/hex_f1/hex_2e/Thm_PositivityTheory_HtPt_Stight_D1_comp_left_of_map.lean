@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_2e.Thm_PositivityTheory_HtPt_Stight_D1_comp_left_of_map
 -- name    : PositivityTheory.HtPt.Stight.D1.comp_left_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:02.598432+00:00
 -- url     : https://prove2.me/theorems/f12e8a42-df7c-5938-b9ca-4606e1766191

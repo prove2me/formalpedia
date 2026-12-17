@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_14.Thm_GlobalTheory_FlatGlue_IsFlatAt_swap
 -- name    : GlobalTheory.FlatGlue.IsFlatAt.swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:30.136752+00:00
 -- url     : https://prove2.me/theorems/fb142aa4-26be-55cd-9525-d0e19f05ab31

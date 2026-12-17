@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_88.Thm_P2M_GlobalTheory_UMin_IntTheta_sec_ext__9d7783077e27
 -- name    : P2M_GlobalTheory_UMin_IntTheta_sec_ext__9d7783077e27
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:33.718579+00:00
 -- url     : https://prove2.me/theorems/e088c198-e7db-59d8-ae15-e1bd36046cd1

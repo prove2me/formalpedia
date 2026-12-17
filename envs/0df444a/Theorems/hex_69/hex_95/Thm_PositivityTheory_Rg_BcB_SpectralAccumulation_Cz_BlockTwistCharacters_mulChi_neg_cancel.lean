@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_95.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockTwistCharacters_mulChi_neg_cancel
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockTwistCharacters.mulChi_neg_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:51.289949+00:00
 -- url     : https://prove2.me/theorems/6995eab7-ebf2-576e-8a73-9659f12be2b2

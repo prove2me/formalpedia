@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_2a.Thm_P2M_GlobalTheory_TopFrameQ_abelian__move_ff8c0d7c4c7a
 -- name    : P2M_GlobalTheory_TopFrameQ_abelian__move_ff8c0d7c4c7a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:08:42.849835+00:00
 -- url     : https://prove2.me/theorems/142a42d5-78aa-54ff-8c36-04d6e3678934

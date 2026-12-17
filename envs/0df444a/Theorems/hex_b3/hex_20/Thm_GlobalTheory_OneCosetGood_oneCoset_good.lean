@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_20.Thm_GlobalTheory_OneCosetGood_oneCoset_good
 -- name    : GlobalTheory.OneCosetGood.oneCoset_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:44.433034+00:00
 -- url     : https://prove2.me/theorems/b320c18c-3790-50f3-8a92-4a8b5cd12652

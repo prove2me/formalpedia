@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b3.Thm_GlobalTheory_T_tautologicalBase_periods_factor_mul_generator
 -- name    : GlobalTheory.T.tautologicalBase_periods_factor_mul_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:29:13.4782+00:00
 -- url     : https://prove2.me/theorems/eab30614-3956-5d03-9f68-b75625b6c46a

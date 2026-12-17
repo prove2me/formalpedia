@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_16.Thm_P2M_GlobalTheory_TopFlip_StdSnd_std_eq_prod__7ac551ec43e7
 -- name    : P2M_GlobalTheory_TopFlip_StdSnd_std_eq_prod__7ac551ec43e7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:45.580488+00:00
 -- url     : https://prove2.me/theorems/db16f1d7-d90d-5819-a8c6-f83b5a69121b

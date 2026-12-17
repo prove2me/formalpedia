@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1f.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_length_stalk
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.length_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:08.589715+00:00
 -- url     : https://prove2.me/theorems/e01f50c7-f35e-5966-b512-67d5352d7788

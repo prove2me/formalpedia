@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_48.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_tsum_GQ
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.tsum_GQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:01.358955+00:00
 -- url     : https://prove2.me/theorems/7c489c3d-08fd-5df6-9942-7a4616948234

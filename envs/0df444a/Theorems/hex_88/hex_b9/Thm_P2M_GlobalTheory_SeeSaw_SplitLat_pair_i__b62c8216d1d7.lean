@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b9.Thm_P2M_GlobalTheory_SeeSaw_SplitLat_pair_i__b62c8216d1d7
 -- name    : P2M_GlobalTheory_SeeSaw_SplitLat_pair_i__b62c8216d1d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:46.897065+00:00
 -- url     : https://prove2.me/theorems/88b9def6-a425-5b35-8910-1ff14e1ed3a5

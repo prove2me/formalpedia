@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_GlobalTheory_T_e8_act_prod_eq_one
 -- name    : GlobalTheory.T.e8_act_prod_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:19.199592+00:00
 -- url     : https://prove2.me/theorems/29e3dad1-dfd8-53de-8b21-140c5e2cb177

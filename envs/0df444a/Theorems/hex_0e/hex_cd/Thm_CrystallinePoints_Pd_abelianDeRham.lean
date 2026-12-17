@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_cd.Thm_CrystallinePoints_Pd_abelianDeRham
 -- name    : CrystallinePoints.Pd.abelianDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:41:03.718437+00:00
 -- url     : https://prove2.me/theorems/0ecdc2f5-178e-51d2-a4ab-f447976dbc75

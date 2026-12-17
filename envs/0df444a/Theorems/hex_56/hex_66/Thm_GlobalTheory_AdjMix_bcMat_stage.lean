@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_66.Thm_GlobalTheory_AdjMix_bcMat_stage
 -- name    : GlobalTheory.AdjMix.bcMat_stage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:49.766619+00:00
 -- url     : https://prove2.me/theorems/566622d0-41b0-55ca-8ae5-76c7fecfa3a6

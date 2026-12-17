@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d8.Thm_PositivityTheory_PfSWUS_HUnfold_sect_eq
 -- name    : PositivityTheory.PfSWUS.HUnfold.sect_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:24.928596+00:00
 -- url     : https://prove2.me/theorems/09d808f8-9bbd-52f8-a26d-aa9a8ca980b9

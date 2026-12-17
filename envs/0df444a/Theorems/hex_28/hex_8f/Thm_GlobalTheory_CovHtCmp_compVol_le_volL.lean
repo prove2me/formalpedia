@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_8f.Thm_GlobalTheory_CovHtCmp_compVol_le_volL
 -- name    : GlobalTheory.CovHtCmp.compVol_le_volL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:50:58.090481+00:00
 -- url     : https://prove2.me/theorems/288f49f5-f471-5d40-a0fb-6c49e70ad896

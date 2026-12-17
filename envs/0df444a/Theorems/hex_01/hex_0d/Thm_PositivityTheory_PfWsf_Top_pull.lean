@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0d.Thm_PositivityTheory_PfWsf_Top_pull
 -- name    : PositivityTheory.PfWsf.Top.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:51.203149+00:00
 -- url     : https://prove2.me/theorems/010d52d8-4954-5601-afea-906c4f36f6fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_12.Thm_GlobalTheory_LineForm_TopInt_part_balance
 -- name    : GlobalTheory.LineForm.TopInt.part_balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:16:36.247631+00:00
 -- url     : https://prove2.me/theorems/8312217f-0390-5b03-816e-3e6555db49e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_6b.Thm_P2M_GlobalTheory_ShiftUnitPart_gs_zero__ddb2de1cb284
 -- name    : P2M_GlobalTheory_ShiftUnitPart_gs_zero__ddb2de1cb284
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:52.039866+00:00
 -- url     : https://prove2.me/theorems/0f6b0594-6024-5cd9-83a5-d0286196d17d

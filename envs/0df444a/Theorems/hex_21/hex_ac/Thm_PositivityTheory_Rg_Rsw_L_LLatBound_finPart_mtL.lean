@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ac.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_finPart_mtL
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.finPart_mtL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:34.749361+00:00
 -- url     : https://prove2.me/theorems/21aca3d0-9f94-58d5-b5d2-448510166b2a

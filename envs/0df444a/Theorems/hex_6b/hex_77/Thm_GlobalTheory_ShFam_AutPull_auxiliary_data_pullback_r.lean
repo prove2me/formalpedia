@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_77.Thm_GlobalTheory_ShFam_AutPull_auxiliary_data_pullback_r
 -- name    : GlobalTheory.ShFam.AutPull.auxiliary_data_pullback_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:10.889611+00:00
 -- url     : https://prove2.me/theorems/6b77a9e2-a55e-5030-87c7-ec95c0d162fb

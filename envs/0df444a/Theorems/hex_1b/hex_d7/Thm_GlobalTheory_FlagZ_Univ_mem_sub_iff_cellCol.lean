@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d7.Thm_GlobalTheory_FlagZ_Univ_mem_sub_iff_cellCol
 -- name    : GlobalTheory.FlagZ.Univ.mem_sub_iff_cellCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:12.138892+00:00
 -- url     : https://prove2.me/theorems/1bd79749-2f67-53cd-8584-570041e92d4e

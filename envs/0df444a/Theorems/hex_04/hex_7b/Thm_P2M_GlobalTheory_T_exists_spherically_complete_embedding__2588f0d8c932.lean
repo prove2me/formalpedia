@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7b.Thm_P2M_GlobalTheory_T_exists_spherically_complete_embedding__2588f0d8c932
 -- name    : P2M_GlobalTheory_T_exists_spherically_complete_embedding__2588f0d8c932
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:27.658893+00:00
 -- url     : https://prove2.me/theorems/047b6aa6-33f1-57f9-8481-73c91dbe713b

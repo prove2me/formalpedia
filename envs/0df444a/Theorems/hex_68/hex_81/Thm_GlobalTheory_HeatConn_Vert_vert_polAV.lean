@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_81.Thm_GlobalTheory_HeatConn_Vert_vert_polAV
 -- name    : GlobalTheory.HeatConn.Vert.vert_polAV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:17:57.006513+00:00
 -- url     : https://prove2.me/theorems/6881d36c-e640-555b-afd8-a504e8d2251c

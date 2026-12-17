@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_5e.Thm_GlobalTheory_BigOn_pageSt_alt
 -- name    : GlobalTheory.BigOn.pageSt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:46:23.057489+00:00
 -- url     : https://prove2.me/theorems/085ede91-42c7-560d-9c17-711b23b512b3

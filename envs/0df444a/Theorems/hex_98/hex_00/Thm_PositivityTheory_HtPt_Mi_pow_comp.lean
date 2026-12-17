@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_00.Thm_PositivityTheory_HtPt_Mi_pow_comp
 -- name    : PositivityTheory.HtPt.Mi.pow_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:00.88827+00:00
 -- url     : https://prove2.me/theorems/98009067-715d-5542-92f0-c7787dc5d1c8

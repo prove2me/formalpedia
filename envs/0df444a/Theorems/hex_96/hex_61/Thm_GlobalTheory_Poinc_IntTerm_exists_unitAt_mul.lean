@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_61.Thm_GlobalTheory_Poinc_IntTerm_exists_unitAt_mul
 -- name    : GlobalTheory.Poinc.IntTerm.exists_unitAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:52:09.434551+00:00
 -- url     : https://prove2.me/theorems/966126ab-3457-52f5-873e-5c71e92ca382

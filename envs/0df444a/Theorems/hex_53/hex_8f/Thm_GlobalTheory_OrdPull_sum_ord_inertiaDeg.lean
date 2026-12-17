@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_8f.Thm_GlobalTheory_OrdPull_sum_ord_inertiaDeg
 -- name    : GlobalTheory.OrdPull.sum_ord_inertiaDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:33.556487+00:00
 -- url     : https://prove2.me/theorems/538ffd56-6e93-5bfa-926f-fe60646198a3

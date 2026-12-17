@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c5.Thm_P2M_GlobalTheory_UnitPartPt_prod_v__5b086fb88b3b
 -- name    : P2M_GlobalTheory_UnitPartPt_prod_v__5b086fb88b3b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:39.579738+00:00
 -- url     : https://prove2.me/theorems/01c506ef-eb0f-5ecf-be63-b9347df382d7

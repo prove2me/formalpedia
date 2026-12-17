@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_cd.Thm_GlobalTheory_Mix_semiPosReg_addFn_log_nsq
 -- name    : GlobalTheory.Mix.semiPosReg_addFn_log_nsq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:01.522781+00:00
 -- url     : https://prove2.me/theorems/b0cddbef-7223-557f-9088-1ded0c72bace

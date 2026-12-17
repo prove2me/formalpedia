@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_8d.Thm_GlobalTheory_CompanionTheory_MixZ_archIntegrableOn_of_resK
 -- name    : GlobalTheory.CompanionTheory.MixZ.archIntegrableOn_of_resK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:47.699948+00:00
 -- url     : https://prove2.me/theorems/468d863a-e592-5ab5-9177-5b56eb8db384

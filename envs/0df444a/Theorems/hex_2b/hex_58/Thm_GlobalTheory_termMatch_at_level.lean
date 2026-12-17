@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_58.Thm_GlobalTheory_termMatch_at_level
 -- name    : GlobalTheory.termMatch_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:48:32.035785+00:00
 -- url     : https://prove2.me/theorems/2b583575-22c3-56a3-9a3a-0a8377b0004f

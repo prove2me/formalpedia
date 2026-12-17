@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_c3.Thm_GlobalTheory_ShFam_Cell_frameIn_tri
 -- name    : GlobalTheory.ShFam.Cell.frameIn_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:09.260046+00:00
 -- url     : https://prove2.me/theorems/43c30334-483c-54c4-8fc8-919f82beb060

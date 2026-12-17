@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_34.Thm_P2M_GlobalTheory_SymmetricJacobianSignature_adapted_bes__c70c35ac525c
 -- name    : P2M_GlobalTheory_SymmetricJacobianSignature_adapted_bes__c70c35ac525c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:55.601693+00:00
 -- url     : https://prove2.me/theorems/5034afe1-c900-5e39-b36d-e76e48415c28

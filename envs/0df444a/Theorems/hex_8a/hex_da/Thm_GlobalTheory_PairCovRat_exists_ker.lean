@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_da.Thm_GlobalTheory_PairCovRat_exists_ker
 -- name    : GlobalTheory.PairCovRat.exists_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:20.584803+00:00
 -- url     : https://prove2.me/theorems/8ada3489-6d1c-5aae-a444-1436f7371015

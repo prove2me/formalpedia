@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_02.Thm_PositivityTheory_Rg_Sw_Glob_AW_exists_compAt
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.exists_compAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:12.872885+00:00
 -- url     : https://prove2.me/theorems/4702a1d5-a6ee-5208-a237-4ecc3d498c27

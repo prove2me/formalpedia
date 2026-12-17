@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7b.Thm_GlobalTheory_VarFlagSpec_flagSpaceComponent_stalkPoint_over_coefficientField
 -- name    : GlobalTheory.VarFlagSpec.flagSpaceComponent_stalkPoint_over_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:15:40.026674+00:00
 -- url     : https://prove2.me/theorems/147bb332-67c4-5795-8aa6-5adb07ab06c3

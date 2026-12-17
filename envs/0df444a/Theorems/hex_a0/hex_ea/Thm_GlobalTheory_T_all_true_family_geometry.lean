@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ea.Thm_GlobalTheory_T_all_true_family_geometry
 -- name    : GlobalTheory.T.all_true_family_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:56.975242+00:00
 -- url     : https://prove2.me/theorems/a0ead991-f05d-500e-973d-e9133969ac40

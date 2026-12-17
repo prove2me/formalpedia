@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_19.Thm_GlobalTheory_PluckerMap_exists_toPSpace_of_isSubbundle
 -- name    : GlobalTheory.PluckerMap.exists_toPSpace_of_isSubbundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:01.987173+00:00
 -- url     : https://prove2.me/theorems/8e19ccdc-5711-58e1-866c-946c61e683a8

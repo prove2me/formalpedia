@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a7.Thm_PositivityTheory_Rg_Rs_satakeAscent_satLike_cusp
 -- name    : PositivityTheory.Rg.Rs.satakeAscent.satLike_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:39.863401+00:00
 -- url     : https://prove2.me/theorems/48a72b8e-8bc7-5cf9-82a0-c6c2e6f4fbdf

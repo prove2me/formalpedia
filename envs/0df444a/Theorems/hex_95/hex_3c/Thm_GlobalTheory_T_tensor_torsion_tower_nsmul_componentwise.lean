@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_3c.Thm_GlobalTheory_T_tensor_torsion_tower_nsmul_componentwise
 -- name    : GlobalTheory.T.tensor_torsion_tower_nsmul_componentwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:46.170486+00:00
 -- url     : https://prove2.me/theorems/953c27de-6d48-566d-beca-24c9d273accb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_19.Thm_GlobalTheory_CompProport_exists_torFlag_charts
 -- name    : GlobalTheory.CompProport.exists_torFlag_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:29:47.979578+00:00
 -- url     : https://prove2.me/theorems/7f198ef7-ce1b-537b-929a-9721e3a24ffc

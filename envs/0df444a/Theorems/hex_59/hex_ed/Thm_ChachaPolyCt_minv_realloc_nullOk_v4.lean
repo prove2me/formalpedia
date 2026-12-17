@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ed.Thm_ChachaPolyCt_minv_realloc_nullOk_v4
 -- name    : ChachaPolyCt.minv_realloc_nullOk_v4
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:06.245367+00:00
 -- url     : https://prove2.me/theorems/59ede07b-5f4a-5d14-b398-99be14185743

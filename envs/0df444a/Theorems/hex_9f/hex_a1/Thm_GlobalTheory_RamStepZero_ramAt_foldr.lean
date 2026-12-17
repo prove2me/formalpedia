@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a1.Thm_GlobalTheory_RamStepZero_ramAt_foldr
 -- name    : GlobalTheory.RamStepZero.ramAt_foldr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:46:39.3757+00:00
 -- url     : https://prove2.me/theorems/9fa15b44-ae7f-5640-8e8b-8464ff4e4173

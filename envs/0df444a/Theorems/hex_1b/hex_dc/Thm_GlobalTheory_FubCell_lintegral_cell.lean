@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_dc.Thm_GlobalTheory_FubCell_lintegral_cell
 -- name    : GlobalTheory.FubCell.lintegral_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:26.225649+00:00
 -- url     : https://prove2.me/theorems/1bdc1801-54ea-5c05-a449-3bb4ae8ff797

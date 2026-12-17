@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_90.Thm_GlobalTheory_ArchLim_isMDens_potDens_poincarePot
 -- name    : GlobalTheory.ArchLim.isMDens_potDens_poincarePot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:46:46.461483+00:00
 -- url     : https://prove2.me/theorems/6090dddb-b874-5852-90f7-3528b79d751b

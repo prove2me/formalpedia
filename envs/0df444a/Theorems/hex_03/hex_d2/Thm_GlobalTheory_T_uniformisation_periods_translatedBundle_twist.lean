@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_d2.Thm_GlobalTheory_T_uniformisation_periods_translatedBundle_twist
 -- name    : GlobalTheory.T.uniformisation_periods_translatedBundle_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:13:46.61598+00:00
 -- url     : https://prove2.me/theorems/03d23dea-16d8-5455-b12d-9e0b569438b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_18.Thm_GlobalTheory_LatChain_TrivOn_pull
 -- name    : GlobalTheory.LatChain.TrivOn.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:29:47.786471+00:00
 -- url     : https://prove2.me/theorems/5d181bcf-d091-51ea-93a9-20c6776e49f9

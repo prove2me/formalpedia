@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_68.Thm_GlobalTheory_SymmetricJacobianSignature_isClosed_rowN
 -- name    : GlobalTheory.SymmetricJacobianSignature.isClosed_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:17:03.477477+00:00
 -- url     : https://prove2.me/theorems/e868c77e-fed4-52b0-a93e-787558ad634e

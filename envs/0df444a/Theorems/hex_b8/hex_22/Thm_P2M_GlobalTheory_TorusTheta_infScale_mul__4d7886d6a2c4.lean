@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_22.Thm_P2M_GlobalTheory_TorusTheta_infScale_mul__4d7886d6a2c4
 -- name    : P2M_GlobalTheory_TorusTheta_infScale_mul__4d7886d6a2c4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:02.952659+00:00
 -- url     : https://prove2.me/theorems/b822ebd8-aa9f-5aee-9f89-6c1f66f7c928

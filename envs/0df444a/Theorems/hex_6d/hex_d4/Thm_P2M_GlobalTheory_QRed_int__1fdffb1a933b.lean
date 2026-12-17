@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_d4.Thm_P2M_GlobalTheory_QRed_int__1fdffb1a933b
 -- name    : P2M_GlobalTheory_QRed_int__1fdffb1a933b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:54.265597+00:00
 -- url     : https://prove2.me/theorems/6dd40582-5d75-50f1-9a95-2b7c5e499f58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_e3.Thm_GlobalTheory_BcUnique_isRealForm_bcFld
 -- name    : GlobalTheory.BcUnique.isRealForm_bcFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:08:09.812578+00:00
 -- url     : https://prove2.me/theorems/74e345bd-7f60-51bb-b4ea-ad12ef70b233

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_9d.Thm_GlobalTheory_DetLineFlat_isPotential_ofFun
 -- name    : GlobalTheory.DetLineFlat.isPotential_ofFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:09.267539+00:00
 -- url     : https://prove2.me/theorems/a29d86af-d747-50d1-a33d-a2ae92d065b6

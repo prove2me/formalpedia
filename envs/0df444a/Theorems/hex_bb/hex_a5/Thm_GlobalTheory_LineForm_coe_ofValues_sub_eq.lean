@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a5.Thm_GlobalTheory_LineForm_coe_ofValues_sub_eq
 -- name    : GlobalTheory.LineForm.coe_ofValues_sub_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:54.668894+00:00
 -- url     : https://prove2.me/theorems/bba530e8-6640-548b-a933-639103a11727

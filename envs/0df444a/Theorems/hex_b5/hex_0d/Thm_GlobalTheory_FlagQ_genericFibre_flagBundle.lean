@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0d.Thm_GlobalTheory_FlagQ_genericFibre_flagBundle
 -- name    : GlobalTheory.FlagQ.genericFibre_flagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:03.137548+00:00
 -- url     : https://prove2.me/theorems/b50d41cd-8114-5208-8f13-e16f022787fe

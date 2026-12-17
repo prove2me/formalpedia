@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_77.Thm_GlobalTheory_NefDescent_nefOver_of_primeField
 -- name    : GlobalTheory.NefDescent.nefOver_of_primeField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:19.322725+00:00
 -- url     : https://prove2.me/theorems/f07795a7-4da5-588b-96d0-ecea49e55e05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_31.Thm_P2M_PositivityTheory_Xgn_LineFunctionModelRatio__exists_typeFn_62d4e1667dc6
 -- name    : P2M_PositivityTheory_Xgn_LineFunctionModelRatio__exists_typeFn_62d4e1667dc6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:12:25.586298+00:00
 -- url     : https://prove2.me/theorems/b9316e48-8fd4-5920-97b5-25a5ec3c2172

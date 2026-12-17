@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_43.Thm_PositivityTheory_HtPt_Twexists_exists_genPt
 -- name    : PositivityTheory.HtPt.Twexists.exists_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:58.024631+00:00
 -- url     : https://prove2.me/theorems/5143d314-5ebc-5958-8c95-7aa7bbd70a66

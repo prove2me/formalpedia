@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_89.Thm_GlobalTheory_ThetaAtRoot_frame_pull
 -- name    : GlobalTheory.ThetaAtRoot.frame_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:18:42.234017+00:00
 -- url     : https://prove2.me/theorems/da89d164-5a0f-558f-aa96-2597d393bc8b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_fb.Thm_GlobalTheory_Mum_PFactor_nonempty_of_tens
 -- name    : GlobalTheory.Mum.PFactor.nonempty_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:16.309486+00:00
 -- url     : https://prove2.me/theorems/3cfbf3cc-073d-58b4-93b3-1f5646708d4f

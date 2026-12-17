@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_88.Thm_GlobalTheory_RegCoverToIntegers_charZero_residueField_genericPoint
 -- name    : GlobalTheory.RegCoverToIntegers.charZero_residueField_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:23.631968+00:00
 -- url     : https://prove2.me/theorems/d188a9d8-6dbc-561f-a474-68e405a90bc5

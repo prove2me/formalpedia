@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_5c.Thm_GlobalTheory_T_arithmetic_bundle_height_limit
 -- name    : GlobalTheory.T.arithmetic_bundle_height_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:57.10999+00:00
 -- url     : https://prove2.me/theorems/9c5cf88d-78fc-56d9-8222-7e828990abb2

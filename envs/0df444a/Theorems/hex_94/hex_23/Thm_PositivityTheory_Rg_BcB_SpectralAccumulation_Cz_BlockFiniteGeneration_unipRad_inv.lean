@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_23.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_unipRad_inv
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.unipRad_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:16.673578+00:00
 -- url     : https://prove2.me/theorems/942320a8-c851-5e61-9d7a-0e668e5d4694

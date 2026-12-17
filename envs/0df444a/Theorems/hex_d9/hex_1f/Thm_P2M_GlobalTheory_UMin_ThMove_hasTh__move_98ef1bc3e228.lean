@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1f.Thm_P2M_GlobalTheory_UMin_ThMove_hasTh__move_98ef1bc3e228
 -- name    : P2M_GlobalTheory_UMin_ThMove_hasTh__move_98ef1bc3e228
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:17:56.468958+00:00
 -- url     : https://prove2.me/theorems/d91f31e1-c432-5fd8-8db9-7f4f5162ef3e

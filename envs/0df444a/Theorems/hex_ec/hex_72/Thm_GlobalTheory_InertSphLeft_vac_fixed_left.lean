@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_72.Thm_GlobalTheory_InertSphLeft_vac_fixed_left
 -- name    : GlobalTheory.InertSphLeft.vac_fixed_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:27:16.841944+00:00
 -- url     : https://prove2.me/theorems/ec725cdd-fe1c-5284-b467-1704d23b3980

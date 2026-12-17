@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_fe.Thm_GlobalTheory_LineForm_PolyId_tm_rec
 -- name    : GlobalTheory.LineForm.PolyId.tm_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:33.620695+00:00
 -- url     : https://prove2.me/theorems/38fe84be-451f-5851-9baa-69f1fa8e3100

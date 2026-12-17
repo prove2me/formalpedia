@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_ac.Thm_GlobalTheory_T_dictionaryPoints_localMatrices_largeDepth
 -- name    : GlobalTheory.T.dictionaryPoints_localMatrices_largeDepth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:57.406824+00:00
 -- url     : https://prove2.me/theorems/9fac96b0-bdc4-586b-b9e3-5bdf4566fb8c

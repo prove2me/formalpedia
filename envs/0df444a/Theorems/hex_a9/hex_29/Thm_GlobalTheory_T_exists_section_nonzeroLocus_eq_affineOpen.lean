@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_29.Thm_GlobalTheory_T_exists_section_nonzeroLocus_eq_affineOpen
 -- name    : GlobalTheory.T.exists_section_nonzeroLocus_eq_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:06.998562+00:00
 -- url     : https://prove2.me/theorems/a92978c0-06ca-5a33-9d2e-85285795b420

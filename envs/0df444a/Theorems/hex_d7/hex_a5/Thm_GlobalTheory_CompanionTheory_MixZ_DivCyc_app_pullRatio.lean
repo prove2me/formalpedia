@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a5.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_app_pullRatio
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.app_pullRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:15.033225+00:00
 -- url     : https://prove2.me/theorems/d7a5652c-1bc2-5ee0-b6b2-d1216af11f87

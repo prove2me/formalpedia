@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_73.Thm_ChachaPolyCt_minv_mallocOk_v4
 -- name    : ChachaPolyCt.minv_mallocOk_v4
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:05.430918+00:00
 -- url     : https://prove2.me/theorems/697363ea-1294-5150-b7aa-883d59aadc65

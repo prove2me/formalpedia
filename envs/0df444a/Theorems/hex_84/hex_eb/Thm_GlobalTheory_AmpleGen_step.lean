@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_eb.Thm_GlobalTheory_AmpleGen_step
 -- name    : GlobalTheory.AmpleGen.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:54:26.982393+00:00
 -- url     : https://prove2.me/theorems/84ebca96-d3e0-5842-8454-68d316c4b5c5

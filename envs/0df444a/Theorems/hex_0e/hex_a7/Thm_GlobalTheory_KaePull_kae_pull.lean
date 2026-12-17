@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a7.Thm_GlobalTheory_KaePull_kae_pull
 -- name    : GlobalTheory.KaePull.kae_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:58:01.515557+00:00
 -- url     : https://prove2.me/theorems/0ea74259-e823-5c96-b09b-e31a5d437733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d2.Thm_PositivityTheory_PrwZar_kLift_sqToBase
 -- name    : PositivityTheory.PrwZar.kLift_sqToBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:14.041749+00:00
 -- url     : https://prove2.me/theorems/11d26783-8bcc-58b8-b000-44e837bab6a1

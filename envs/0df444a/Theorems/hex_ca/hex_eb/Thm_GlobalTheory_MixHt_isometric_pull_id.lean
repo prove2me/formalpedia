@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_eb.Thm_GlobalTheory_MixHt_isometric_pull_id
 -- name    : GlobalTheory.MixHt.isometric_pull_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:58.720156+00:00
 -- url     : https://prove2.me/theorems/caeb1b64-6a5e-5ad8-a447-4c00d7355628

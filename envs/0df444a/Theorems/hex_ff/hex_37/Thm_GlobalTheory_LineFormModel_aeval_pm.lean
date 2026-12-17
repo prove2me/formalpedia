@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_37.Thm_GlobalTheory_LineFormModel_aeval_pm
 -- name    : GlobalTheory.LineFormModel.aeval_pm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:13:21.925845+00:00
 -- url     : https://prove2.me/theorems/ff37caf1-f31b-5208-baf9-4070fae33e5d

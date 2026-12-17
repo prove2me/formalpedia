@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_1a.Thm_GlobalTheory_MixDens_BcMatForm_bcMat_apply
 -- name    : GlobalTheory.MixDens.BcMatForm.bcMat_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:56.867303+00:00
 -- url     : https://prove2.me/theorems/6e1a8273-a956-51d8-827a-ac5aee6d19f8

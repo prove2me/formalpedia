@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_3e.Thm_GlobalTheory_FlagOverField_isUnit_det_of_spans
 -- name    : GlobalTheory.FlagOverField.isUnit_det_of_spans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:08.98339+00:00
 -- url     : https://prove2.me/theorems/b33e3ee3-1cf4-5c8f-8ecc-5f6ef5875132

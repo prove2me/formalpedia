@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a5.Thm_GlobalTheory_T_abelian_part_tangent_surjection
 -- name    : GlobalTheory.T.abelian_part_tangent_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:49.269024+00:00
 -- url     : https://prove2.me/theorems/e7a5eda0-3e37-59e2-9893-6aff36f0e1ac

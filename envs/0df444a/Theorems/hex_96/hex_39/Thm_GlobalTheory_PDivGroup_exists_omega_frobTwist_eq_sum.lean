@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_39.Thm_GlobalTheory_PDivGroup_exists_omega_frobTwist_eq_sum
 -- name    : GlobalTheory.PDivGroup.exists_omega_frobTwist_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:35.61156+00:00
 -- url     : https://prove2.me/theorems/9639eff3-4f82-53e1-9506-b3b1b776fa1e

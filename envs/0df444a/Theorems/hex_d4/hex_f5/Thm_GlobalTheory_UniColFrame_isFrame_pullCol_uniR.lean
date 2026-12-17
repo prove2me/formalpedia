@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f5.Thm_GlobalTheory_UniColFrame_isFrame_pullCol_uniR
 -- name    : GlobalTheory.UniColFrame.isFrame_pullCol_uniR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:01:43.400181+00:00
 -- url     : https://prove2.me/theorems/d4f5c3a4-6d3c-516d-a628-3bd063a7704b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8f.Thm_GlobalTheory_CompanionTheory_Ar_Plug_geomDeg_combLine_top
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.geomDeg_combLine_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:43:02.440652+00:00
 -- url     : https://prove2.me/theorems/438f4257-b57c-51f5-9d22-1487d00dbce4

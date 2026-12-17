@@ -88060,14 +88060,14 @@
 {"parent": "GlobalTheory.StepConst.red_iff_local", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.StepConst.red_iff_local", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1569", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittDecompositionCoreProjMulCoreEqOne", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevAtZ", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSplitLatMonoId", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCHyperbolicExtensionLatticeConjStable", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittDecompositionCoreProjMulCoreEqOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LineLatAt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_LevAtZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSplitLatMonoId", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCHyperbolicExtensionLatticeConjStable", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
 {"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
 {"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_BurGapOfHyp", "via": ["statement"]}
@@ -94136,12 +94136,12 @@
 {"parent": "GlobalTheory.AdForm.StabInv.chi_eq_chr", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.StabInv.chi_eq_chr", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.AdForm.StabInv.chi_eq_chr", "child": "Formalism.L2.Pj.OverLa.bc", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_SliceFacts", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterInvariantAdelicFormEqMulEvalZero", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarAdelicVectorsBoundsPureTensorsSlices", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLActs", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["statement"]}
-{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ExistsSchwartzOneCpt", "via": ["statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_SliceFacts", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterInvariantAdelicFormEqMulEvalZero", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHaarAdelicVectorsBoundsPureTensorsSlices", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_GaussianSeminormBounds_RealSeminormFiltration_RLActs", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LcscAdelicUnitaryGroup", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.SiegelWeilFormula.Ald.SliceP.slice0_pureA", "child": "Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ExistsSchwartzOneCpt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_CovolumeBounds_FormalLogEqSumOfMultiplicativeParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_CubeRatio", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CubeSeries.blin_add", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EqOfPderivOfBlinKill", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_89.Thm_PositivityTheory_PrwZar_QiP_counitL
 -- name    : PositivityTheory.PrwZar.QiP.counitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:41.719922+00:00
 -- url     : https://prove2.me/theorems/44892d11-7432-5b4b-873c-14ea0ce5c0c5

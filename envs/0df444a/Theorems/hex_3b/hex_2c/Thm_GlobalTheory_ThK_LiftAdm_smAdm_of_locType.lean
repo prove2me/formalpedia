@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2c.Thm_GlobalTheory_ThK_LiftAdm_smAdm_of_locType
 -- name    : GlobalTheory.ThK.LiftAdm.smAdm_of_locType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:25.439822+00:00
 -- url     : https://prove2.me/theorems/3b2cded5-76ec-5769-9997-985cd1898b9c

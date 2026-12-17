@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_78.Thm_PositivityTheory_CW_KFiniteInclusion_incl_val
 -- name    : PositivityTheory.CW.KFiniteInclusion.incl_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:13.599233+00:00
 -- url     : https://prove2.me/theorems/99783100-36f8-5944-9d38-5ae41783fd06

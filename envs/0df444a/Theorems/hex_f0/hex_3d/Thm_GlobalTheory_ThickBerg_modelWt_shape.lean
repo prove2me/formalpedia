@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3d.Thm_GlobalTheory_ThickBerg_modelWt_shape
 -- name    : GlobalTheory.ThickBerg.modelWt_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:11:35.929525+00:00
 -- url     : https://prove2.me/theorems/f03d2b34-d629-5b2d-8585-b8814805cfee

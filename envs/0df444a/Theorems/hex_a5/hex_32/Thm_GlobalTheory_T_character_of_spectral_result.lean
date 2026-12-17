@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_32.Thm_GlobalTheory_T_character_of_spectral_result
 -- name    : GlobalTheory.T.character_of_spectral_result
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:21.001623+00:00
 -- url     : https://prove2.me/theorems/a5322469-6cd6-53e4-b2fb-589fbd2cb72d

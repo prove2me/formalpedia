@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f4.Thm_GlobalTheory_UPel_HT_HeckeAd_TateTranslAt_exists_tateIsoO_of_given
 -- name    : GlobalTheory.UPel.HT.HeckeAd.TateTranslAt.exists_tateIsoO_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:30:22.356619+00:00
 -- url     : https://prove2.me/theorems/def42a09-57fd-57a1-a82e-f280ec996892

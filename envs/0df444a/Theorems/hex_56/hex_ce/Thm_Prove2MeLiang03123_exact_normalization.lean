@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ce.Thm_Prove2MeLiang03123_exact_normalization
 -- name    : Prove2MeLiang03123.exact_normalization
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:49:55.017562+00:00
 -- url     : https://prove2.me/theorems/56ce2146-3ff5-50fe-a09d-d5c401995aba

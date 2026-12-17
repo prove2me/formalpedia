@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b0.Thm_GlobalTheory_SplitVacMove_zeroAt_half
 -- name    : GlobalTheory.SplitVacMove.zeroAt_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:01:27.483815+00:00
 -- url     : https://prove2.me/theorems/a4b0b757-5648-5ae6-9093-c6c701a66d77

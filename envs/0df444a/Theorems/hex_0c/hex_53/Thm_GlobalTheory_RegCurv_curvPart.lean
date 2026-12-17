@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_53.Thm_GlobalTheory_RegCurv_curvPart
 -- name    : GlobalTheory.RegCurv.curvPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:43.565853+00:00
 -- url     : https://prove2.me/theorems/0c53cc22-70ac-5640-a17f-ffacbb552825

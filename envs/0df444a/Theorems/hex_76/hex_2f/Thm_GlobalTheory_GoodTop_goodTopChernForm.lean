@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_76.hex_2f.Thm_GlobalTheory_GoodTop_goodTopChernForm
+-- name    : GlobalTheory.GoodTop.goodTopChernForm
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T15:03:31.338325+00:00
+-- url     : https://prove2.me/theorems/762f37ee-dd4c-54c9-be97-0237a6e38e7e
+-- title:
+--   Good Top: good Top Chern Form
+-- statement:
+--   The Good Top construction uses the good Top Chern Form property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GoodMetricTopChernFormIntegralEqSmooth.lean#L20-L51
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GoodMetricTopChernFormIntegralEqSmooth.lean#L20-L51
+
+import Mathlib
+import Definitions.hex_8a.hex_cb.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__GoodTopChernForm_2267a0f4d04ce5b1
+import Definitions.hex_65.hex_79.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EndValuedForm11Coeffs
+import Definitions.hex_f2.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTopFormChartIntegralCongrOnStatement
+import Definitions.hex_09.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasTopFormChartIntegralZeroStatement
+import Definitions.hex_9c.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFiniteSumTopFormsStatement
+import Definitions.hex_92.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ContinuousMulTopChernFormIsTopDegreeStatement
+import Definitions.hex_d0.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TransgressionCorrectionIsTopDegreeFormStatement
+import Definitions.hex_d1.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGoodPatchOfComplexPointOpenPartStatement
+import Definitions.hex_fc.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPoincareGoodPatchOutsideOpenStatement
+import Definitions.hex_9c.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSmoothPartitionOfUnityComplexPointsStatement
+import Definitions.hex_b1.hex_78.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TransgressionTopChernFormGoodPatchStatement
+import Definitions.hex_00.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumTransgressionDensitiesPartitionUnityEqZeroStatement
+import Definitions.hex_85.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GoodMetricTopChernFormIntegralEqSmooth
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry MeasureTheory Filter Topology GlobalTheory GlobalTheory.Cartier GlobalTheory.ProjVar GlobalTheory.CxPts GlobalTheory.ChartGlue GlobalTheory.FlagBundle GlobalTheory.HermFrame GlobalTheory.GoodMetric GlobalTheory.GoodTop
+open ReciprocityTheory.L2DbarEstimates (V)
+open GlobalTheory GlobalTheory.GoodTop
+
+theorem GlobalTheory.GoodTop.goodTopChernForm : GlobalTheory.Published.GoodTopChernForm := by sorry

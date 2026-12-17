@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_af.Thm_P2M_GlobalTheory_ProdUnif_gm_linCombIso__da83280f0c40
 -- name    : P2M_GlobalTheory_ProdUnif_gm_linCombIso__da83280f0c40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:22.812581+00:00
 -- url     : https://prove2.me/theorems/19af291c-80c6-5e8d-8262-31b48363d617

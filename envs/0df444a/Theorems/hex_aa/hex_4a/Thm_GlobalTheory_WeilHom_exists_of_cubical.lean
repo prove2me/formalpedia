@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4a.Thm_GlobalTheory_WeilHom_exists_of_cubical
 -- name    : GlobalTheory.WeilHom.exists_of_cubical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:51.68259+00:00
 -- url     : https://prove2.me/theorems/aa4a6d2c-5aa6-568a-b588-de6978a91377

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d3.Thm_GlobalTheory_LineForm_PolarSum_re_dens_loc_smul
 -- name    : GlobalTheory.LineForm.PolarSum.re_dens_loc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:49.337822+00:00
 -- url     : https://prove2.me/theorems/6ad3a87d-b5d1-5b54-9a11-c35a10d35d61

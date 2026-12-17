@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_17.Thm_GlobalTheory_ResDegRatio_residueDegree_eq_one_of_ratios
 -- name    : GlobalTheory.ResDegRatio.residueDegree_eq_one_of_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:36.721849+00:00
 -- url     : https://prove2.me/theorems/b7174078-7347-58b3-849a-a92fe29c369a

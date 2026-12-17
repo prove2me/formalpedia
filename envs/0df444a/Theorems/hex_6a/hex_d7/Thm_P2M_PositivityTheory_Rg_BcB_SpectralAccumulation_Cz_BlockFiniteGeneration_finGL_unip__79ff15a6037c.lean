@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d7.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_finGL_unip__79ff15a6037c
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_finGL_unip__79ff15a6037c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:42.767767+00:00
 -- url     : https://prove2.me/theorems/6ad7e10b-f62e-50f4-bf0b-0412eb9eee06

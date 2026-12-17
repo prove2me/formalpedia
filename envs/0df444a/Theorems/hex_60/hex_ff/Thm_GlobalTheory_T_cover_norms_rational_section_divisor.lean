@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ff.Thm_GlobalTheory_T_cover_norms_rational_section_divisor
 -- name    : GlobalTheory.T.cover_norms_rational_section_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:29.563376+00:00
 -- url     : https://prove2.me/theorems/60ff111c-8208-5ece-b484-ea57d2c8dce8

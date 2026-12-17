@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_9c.Thm_GlobalTheory_T_inertPlace_stabilizer_fixes_vacuum_left
 -- name    : GlobalTheory.T.inertPlace_stabilizer_fixes_vacuum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:48.149763+00:00
 -- url     : https://prove2.me/theorems/199c0d2b-1ea7-5460-bc21-cafd3fdace3d

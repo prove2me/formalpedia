@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_56.Thm_GlobalTheory_TensRosati_qf_mul
 -- name    : GlobalTheory.TensRosati.qf_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:54.669105+00:00
 -- url     : https://prove2.me/theorems/2c56a9e8-3c13-5bf7-bf7c-c1a29ff2d8cd

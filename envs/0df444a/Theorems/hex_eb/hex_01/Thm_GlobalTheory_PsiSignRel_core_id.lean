@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_01.Thm_GlobalTheory_PsiSignRel_core_id
 -- name    : GlobalTheory.PsiSignRel.core_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:10.130032+00:00
 -- url     : https://prove2.me/theorems/eb011356-809e-509b-add1-e5eb101af2d2

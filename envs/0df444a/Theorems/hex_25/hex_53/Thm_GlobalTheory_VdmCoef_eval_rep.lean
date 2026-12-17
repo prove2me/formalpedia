@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_53.Thm_GlobalTheory_VdmCoef_eval_rep
 -- name    : GlobalTheory.VdmCoef.eval_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:37.159498+00:00
 -- url     : https://prove2.me/theorems/255398ba-88ae-5fb8-8322-9baebe86505a

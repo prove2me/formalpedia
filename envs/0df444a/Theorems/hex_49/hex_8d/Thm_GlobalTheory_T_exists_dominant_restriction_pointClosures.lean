@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8d.Thm_GlobalTheory_T_exists_dominant_restriction_pointClosures
 -- name    : GlobalTheory.T.exists_dominant_restriction_pointClosures
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:36.11131+00:00
 -- url     : https://prove2.me/theorems/498d3218-40a3-56e2-a88a-2a89a73344ae

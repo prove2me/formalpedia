@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_e4.Thm_GlobalTheory_MixDens_formMat_extTrace_base
 -- name    : GlobalTheory.MixDens.formMat_extTrace_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:09.410559+00:00
 -- url     : https://prove2.me/theorems/f3e4d75e-a691-5fe4-82bf-50153872f29d

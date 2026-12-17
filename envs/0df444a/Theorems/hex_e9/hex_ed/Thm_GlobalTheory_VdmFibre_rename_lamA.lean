@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ed.Thm_GlobalTheory_VdmFibre_rename_lamA
 -- name    : GlobalTheory.VdmFibre.rename_lamA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:48:43.473676+00:00
 -- url     : https://prove2.me/theorems/e9edda7c-2c38-5c84-84a5-1ae9c9460398

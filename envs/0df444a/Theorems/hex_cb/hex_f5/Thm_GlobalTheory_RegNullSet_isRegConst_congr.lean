@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f5.Thm_GlobalTheory_RegNullSet_isRegConst_congr
 -- name    : GlobalTheory.RegNullSet.isRegConst_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:39.127522+00:00
 -- url     : https://prove2.me/theorems/cbf57535-36f0-58e3-b2e8-3f401734d2d2

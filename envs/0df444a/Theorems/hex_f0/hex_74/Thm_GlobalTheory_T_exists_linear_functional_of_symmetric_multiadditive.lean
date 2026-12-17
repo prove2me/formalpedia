@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_74.Thm_GlobalTheory_T_exists_linear_functional_of_symmetric_multiadditive
 -- name    : GlobalTheory.T.exists_linear_functional_of_symmetric_multiadditive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:28.151962+00:00
 -- url     : https://prove2.me/theorems/f074cb1a-cf4f-59d4-9371-f98aa7301f0d

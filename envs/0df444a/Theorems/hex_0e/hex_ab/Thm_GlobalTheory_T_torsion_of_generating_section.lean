@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_ab.Thm_GlobalTheory_T_torsion_of_generating_section
 -- name    : GlobalTheory.T.torsion_of_generating_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:50.220685+00:00
 -- url     : https://prove2.me/theorems/0eab5277-06c3-5f8b-a778-95cb6cf46ba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e5.Thm_GlobalTheory_ShFam_Cell_IsLowInv_of_mul_eq_one
 -- name    : GlobalTheory.ShFam.Cell.IsLowInv.of_mul_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:11.0508+00:00
 -- url     : https://prove2.me/theorems/60e5ece6-b370-5c53-8325-193405dc99d8

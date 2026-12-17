@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_cc.Thm_GlobalTheory_Mean4O_Cover_induces_pull_of_comp
 -- name    : GlobalTheory.Mean4O.Cover.induces_pull_of_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:49.700629+00:00
 -- url     : https://prove2.me/theorems/38cca0c8-1f68-53f8-9c53-478bd7e022d9

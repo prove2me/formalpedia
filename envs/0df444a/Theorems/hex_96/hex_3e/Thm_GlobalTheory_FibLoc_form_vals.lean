@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3e.Thm_GlobalTheory_FibLoc_form_vals
 -- name    : GlobalTheory.FibLoc.form_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:26:26.036762+00:00
 -- url     : https://prove2.me/theorems/963e7ffc-5980-54e7-8153-832f467aeb7c

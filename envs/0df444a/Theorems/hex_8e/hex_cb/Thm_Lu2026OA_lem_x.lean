@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_cb.Thm_Lu2026OA_lem_x
 -- name    : Lu2026OA.lem_x
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:16:55.859086+00:00
 -- url     : https://prove2.me/theorems/8ecb89e4-a69c-53b7-9af3-b72287fa0eff

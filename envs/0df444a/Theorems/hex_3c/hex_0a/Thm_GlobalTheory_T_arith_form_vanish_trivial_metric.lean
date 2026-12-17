@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0a.Thm_GlobalTheory_T_arith_form_vanish_trivial_metric
 -- name    : GlobalTheory.T.arith_form_vanish_trivial_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:39.701507+00:00
 -- url     : https://prove2.me/theorems/3c0aa9ff-0fa3-50fc-8c71-13fa56739ffd

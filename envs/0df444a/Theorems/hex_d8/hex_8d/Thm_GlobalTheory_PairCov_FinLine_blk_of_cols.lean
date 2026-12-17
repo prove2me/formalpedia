@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8d.Thm_GlobalTheory_PairCov_FinLine_blk_of_cols
 -- name    : GlobalTheory.PairCov.FinLine.blk_of_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:53.737351+00:00
 -- url     : https://prove2.me/theorems/d88d4237-f1e4-5f0e-b972-72b393667bf7

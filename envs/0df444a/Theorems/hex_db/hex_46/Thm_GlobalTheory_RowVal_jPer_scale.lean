@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_46.Thm_GlobalTheory_RowVal_jPer_scale
 -- name    : GlobalTheory.RowVal.jPer_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:24.217396+00:00
 -- url     : https://prove2.me/theorems/db46f20f-77ca-52be-bf5d-e445e34760a8

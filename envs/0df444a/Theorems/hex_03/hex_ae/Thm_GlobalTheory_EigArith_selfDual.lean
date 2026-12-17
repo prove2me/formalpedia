@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ae.Thm_GlobalTheory_EigArith_selfDual
 -- name    : GlobalTheory.EigArith.selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:53.374802+00:00
 -- url     : https://prove2.me/theorems/03aefd96-ea7d-5b7f-a754-98ac5ec2fcfd

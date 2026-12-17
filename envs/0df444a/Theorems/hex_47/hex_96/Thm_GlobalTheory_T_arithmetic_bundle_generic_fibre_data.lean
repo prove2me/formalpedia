@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_96.Thm_GlobalTheory_T_arithmetic_bundle_generic_fibre_data
 -- name    : GlobalTheory.T.arithmetic_bundle_generic_fibre_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:12.518397+00:00
 -- url     : https://prove2.me/theorems/4796e263-e0b6-5457-bfc6-fd1eb164ee92

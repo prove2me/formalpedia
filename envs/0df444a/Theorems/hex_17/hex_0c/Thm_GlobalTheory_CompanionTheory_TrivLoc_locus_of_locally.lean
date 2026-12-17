@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0c.Thm_GlobalTheory_CompanionTheory_TrivLoc_locus_of_locally
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.locus_of_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:59.419005+00:00
 -- url     : https://prove2.me/theorems/170c17e0-dff7-52c4-8af9-acfaaa4d3fb4

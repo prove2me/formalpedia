@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_29.Thm_GlobalTheory_MixAdd_mixArch_add_diag
 -- name    : GlobalTheory.MixAdd.mixArch_add_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:10.768699+00:00
 -- url     : https://prove2.me/theorems/5229e8e6-ef95-5d11-8aa3-80e90fa3306e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d6.Thm_GlobalTheory_T_psiEven_coordinates_neg_differ_by_unit
 -- name    : GlobalTheory.T.psiEven_coordinates_neg_differ_by_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:13:08.450414+00:00
 -- url     : https://prove2.me/theorems/43d64241-6328-514e-a5b6-cf27304857fb

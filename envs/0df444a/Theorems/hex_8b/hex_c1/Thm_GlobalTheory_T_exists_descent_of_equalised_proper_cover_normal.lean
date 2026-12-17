@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c1.Thm_GlobalTheory_T_exists_descent_of_equalised_proper_cover_normal
 -- name    : GlobalTheory.T.exists_descent_of_equalised_proper_cover_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:05:52.718485+00:00
 -- url     : https://prove2.me/theorems/8bc137ef-fef0-5994-805c-e433382b18c7

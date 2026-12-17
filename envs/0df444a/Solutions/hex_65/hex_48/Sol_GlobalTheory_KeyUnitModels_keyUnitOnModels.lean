@@ -1,0 +1,68 @@
+-- Prove2me | solution 1 for GlobalTheory.KeyUnitModels.keyUnitOnModels
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T13:15:25.835158+00:00
+-- url     : https://prove2.me/submissions/234fc29a-057e-46d9-b367-2e12f8a17863
+
+import Mathlib
+import Definitions.hex_10.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsKeyInputAtChartPoint
+import Definitions.hex_6d.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NotPoleOfBounded
+import Definitions.hex_e7.hex_19.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsNormalAtOfUnif
+import Definitions.hex_d0.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExtendOfIntegralAtDvr
+import Definitions.hex_bc.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_ValuationRingOfUnitBall
+import Definitions.hex_ab.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalisedModelUniformisationBaseChange
+import Definitions.hex_9a.hex_ad.Def_Development_AbelianVarietyTheory_Definitions_ArchimedeanThetaValues_IsThetaL2NormSquared
+import Definitions.hex_81.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPreimmersionFlatValuationSubringBaseRingStatement
+import Definitions.hex_e5.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValuationSubringDedekindOpenImmersionStatement
+import Definitions.hex_88.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArcPropertyLocalisationBaseChangeOfModelStatement
+import Definitions.hex_cc.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SplitFibresLocalisedModelBaseChangeStatement
+import Definitions.hex_c6.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUnitThetaKeyRuleOpenModelChartStatement
+import Definitions.hex_3c.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitThetaKeyScalarGoodReductionChartStatement
+import Definitions.hex_86.hex_9d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGeneratingFrameUnitChangeToChartStatement
+import Definitions.hex_3e.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatFibrePowerAndExternalTensorSectionNonzeroCloStatement
+import Definitions.hex_85.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLineSectionsExternalTensorPowerFibreStatement
+import Definitions.hex_87.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBaseChangeRigidifiedSectionOfScalarMultiplStatement
+import Definitions.hex_6a.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralOfArcsAndGoodReductionPointsStatement
+import Definitions.hex_c2.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaKeyScalarIsUnitOnIntegralModels
+import Theorems.hex_77.hex_6d.Thm_GlobalTheory_KeyUnitModels_unitAt_valuation
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_80.hex_1f.Thm_GlobalTheory_AnalyticHom_le_preimage_mono
+import Theorems.hex_3e.hex_6b.Thm_GlobalTheory_EvenTriv_Compat_ev
+import Theorems.hex_7f.hex_ff.Thm_GlobalTheory_FlagMod_ev_spMap
+import Theorems.hex_27.hex_3e.Thm_GlobalTheory_FlagMod_le_preimage_comp
+import Theorems.hex_75.hex_97.Thm_GlobalTheory_FrameCmp_ev_spMap
+import Theorems.hex_a9.hex_34.Thm_GlobalTheory_GoodRedUnitBall_valuationRing_of_unitBall
+import Theorems.hex_44.hex_8d.Thm_GlobalTheory_KS_PtDual_ev_res
+import Theorems.hex_d8.hex_52.Thm_GlobalTheory_PsiAbelian_ev_res
+import Theorems.hex_c6.hex_14.Thm_GlobalTheory_SS_WtRat_ev_res
+import Theorems.hex_ee.hex_00.Thm_GlobalTheory_SS_WtRat_ev_spMap
+import Theorems.hex_db.hex_bd.Thm_GlobalTheory_Toroidal_IsMonomial_tau
+import Theorems.hex_31.hex_97.Thm_GlobalTheory_UnifDifferential_le_preimage_comp
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.IndefiniteRowSideFullHecke.FibreFramesOnModels
+open GlobalTheory.LocM (KeyAt)
+open GlobalTheory.FlagMod (GChart ev tau tau_le le_preimage_comp)
+open scoped LaurentSeries
+noncomputable section
+open GlobalTheory GlobalTheory.KeyUnitModels
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : Host E} {D : Datum H} {l : Level H}
+  {Xo : Moduli D l} {c : Coeff l}
+open GlobalTheory.FlagMod (ev_res ev_spMap le_preimage_mono)
+namespace GlobalTheory.KeyUnitModels
+theorem _root_.solution : KeyUnitOnModels := by
+  intro κ hκ E _ _ _ H D l Xo c O _ β Y p h₁ h₂ _ h₄ h₅ h₆ h₇
+  refine ⟨fun V K _ _ _ _ _ _ _ _ => unitAt_valuation Y h₁ h₂ h₄.2.2.1 h₅ h₆ h₇ hκ V K, fun V C _ _ _ _ _ _ _ hV => ?_⟩
+  obtain ⟨_, _, _⟩ := GlobalTheory.GoodRedUnitBall.valuationRing_of_unitBall hV
+  exact unitAt_valuation Y h₁ h₂ h₄.2.2.1 h₅ h₆ h₇ hκ V C
+end GlobalTheory.KeyUnitModels

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_58.Thm_PositivityTheory_HtPt_Stight_D1_kernelOf
 -- name    : PositivityTheory.HtPt.Stight.D1.kernelOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:11.270816+00:00
 -- url     : https://prove2.me/theorems/a6582475-f210-5219-b4bf-839501c35a1b

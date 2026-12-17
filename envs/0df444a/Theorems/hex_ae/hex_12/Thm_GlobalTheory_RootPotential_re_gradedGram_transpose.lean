@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_12.Thm_GlobalTheory_RootPotential_re_gradedGram_transpose
 -- name    : GlobalTheory.RootPotential.re_gradedGram_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:49.788778+00:00
 -- url     : https://prove2.me/theorems/ae127dc7-2e84-56a3-9c6e-0e3e39be115f

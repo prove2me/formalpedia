@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_1d.Thm_P2M_GlobalTheory_TwFam_PullRel_prod_t__998caea33902
 -- name    : P2M_GlobalTheory_TwFam_PullRel_prod_t__998caea33902
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:00.677691+00:00
 -- url     : https://prove2.me/theorems/cd1db1d3-a1dd-5774-a98f-8ca56a99d296

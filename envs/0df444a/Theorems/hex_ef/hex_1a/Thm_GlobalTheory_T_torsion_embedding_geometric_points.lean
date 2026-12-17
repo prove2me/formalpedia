@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1a.Thm_GlobalTheory_T_torsion_embedding_geometric_points
 -- name    : GlobalTheory.T.torsion_embedding_geometric_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:40:10.71183+00:00
 -- url     : https://prove2.me/theorems/ef1a38d6-6d6a-5d49-819f-b8e75f681953

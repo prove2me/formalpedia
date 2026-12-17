@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_be.Thm_GlobalTheory_T_local_affine_determinant_generator
 -- name    : GlobalTheory.T.local_affine_determinant_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:02.074012+00:00
 -- url     : https://prove2.me/theorems/7fbec845-22e8-595b-b0d3-6d87295e685d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_5a.Thm_GlobalTheory_TwistKernel_twisted_kernel
 -- name    : GlobalTheory.TwistKernel.twisted_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:55.56278+00:00
 -- url     : https://prove2.me/theorems/3c5aab9a-d80f-588c-be06-ce4674282fcb

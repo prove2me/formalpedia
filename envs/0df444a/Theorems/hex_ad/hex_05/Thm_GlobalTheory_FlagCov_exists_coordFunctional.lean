@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_05.Thm_GlobalTheory_FlagCov_exists_coordFunctional
 -- name    : GlobalTheory.FlagCov.exists_coordFunctional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:00.821156+00:00
 -- url     : https://prove2.me/theorems/ad05bdad-f94e-5fb6-a7c5-163d9ca9ebd2

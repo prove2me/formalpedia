@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_fa.Thm_GlobalTheory_ProdUnifExists_expands_box
 -- name    : GlobalTheory.ProdUnifExists.expands_box
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:24:06.194328+00:00
 -- url     : https://prove2.me/theorems/22fa74c7-03b3-59cc-a544-62409996f2a6

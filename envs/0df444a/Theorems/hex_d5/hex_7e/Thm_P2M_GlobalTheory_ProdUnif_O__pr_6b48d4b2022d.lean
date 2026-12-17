@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7e.Thm_P2M_GlobalTheory_ProdUnif_O__pr_6b48d4b2022d
 -- name    : P2M_GlobalTheory_ProdUnif_O__pr_6b48d4b2022d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:15.135285+00:00
 -- url     : https://prove2.me/theorems/d57e268d-e518-5621-b1be-967d43414672

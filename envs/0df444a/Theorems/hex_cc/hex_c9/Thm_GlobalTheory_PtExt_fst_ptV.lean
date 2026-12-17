@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_c9.Thm_GlobalTheory_PtExt_fst_ptV
 -- name    : GlobalTheory.PtExt.fst_ptV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:11.128996+00:00
 -- url     : https://prove2.me/theorems/ccc98fe0-52d3-57c6-8d39-a57b9a0fe3d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e0.Thm_P2M_GlobalTheory_QLastPf_heisO_smul__6d93d3267be1
 -- name    : P2M_GlobalTheory_QLastPf_heisO_smul__6d93d3267be1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:39:52.878951+00:00
 -- url     : https://prove2.me/theorems/0fe08fbd-e6eb-567d-a02b-066c49a59d0d

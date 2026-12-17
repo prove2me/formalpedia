@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9d.Thm_GlobalTheory_FibLoc_part_eq_chartMeas
 -- name    : GlobalTheory.FibLoc.part_eq_chartMeas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:07.303059+00:00
 -- url     : https://prove2.me/theorems/ae9d11c3-b614-5417-94c7-936da1d87ed1

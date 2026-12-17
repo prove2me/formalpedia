@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_65.Thm_GlobalTheory_HodgeChgCont_continuousOn_psi_chart
 -- name    : GlobalTheory.HodgeChgCont.continuousOn_psi_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:18:50.242127+00:00
 -- url     : https://prove2.me/theorems/f265522a-d580-5fc4-9689-2f262fd2bb00

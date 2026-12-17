@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_18.Thm_GlobalTheory_MixNull_part_compl_null
 -- name    : GlobalTheory.MixNull.part_compl_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:43.058727+00:00
 -- url     : https://prove2.me/theorems/b6185752-cfad-5f0f-959f-51573b3e4d98

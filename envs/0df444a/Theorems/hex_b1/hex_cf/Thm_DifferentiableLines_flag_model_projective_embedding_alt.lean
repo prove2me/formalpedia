@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_cf.Thm_DifferentiableLines_flag_model_projective_embedding_alt
 -- name    : DifferentiableLines.flag_model_projective_embedding_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:29.122539+00:00
 -- url     : https://prove2.me/theorems/b1cfe7da-68a2-5928-99e5-ec280d53ca83

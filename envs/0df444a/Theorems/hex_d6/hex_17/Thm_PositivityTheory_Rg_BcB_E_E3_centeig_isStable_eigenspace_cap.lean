@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_17.Thm_PositivityTheory_Rg_BcB_E_E3_centeig_isStable_eigenspace_cap
 -- name    : PositivityTheory.Rg.BcB.E.E3.centeig.isStable_eigenspace_cap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:54.076528+00:00
 -- url     : https://prove2.me/theorems/d617352c-3ec3-5988-a2cd-2354c528ac75

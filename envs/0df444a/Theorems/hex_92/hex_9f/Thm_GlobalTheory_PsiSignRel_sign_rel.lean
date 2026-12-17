@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_9f.Thm_GlobalTheory_PsiSignRel_sign_rel
 -- name    : GlobalTheory.PsiSignRel.sign_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:58.026571+00:00
 -- url     : https://prove2.me/theorems/929f0e6b-3199-59b4-8a15-91227a9e36c9

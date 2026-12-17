@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_c3.Thm_PositivityTheory_PrwZar_Z2_ceEMap_inv
 -- name    : PositivityTheory.PrwZar.Z2.ceEMap_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:00.67149+00:00
 -- url     : https://prove2.me/theorems/eac30eb7-0d4e-5835-bd43-c090e1a3c669

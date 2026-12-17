@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_a3.Thm_GlobalTheory_Mix_part_eq_of_isom
 -- name    : GlobalTheory.Mix.part_eq_of_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:26.638126+00:00
 -- url     : https://prove2.me/theorems/a3a30304-4b42-57bc-a1de-4606e2bda8e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_62.Thm_P2M_GlobalTheory_DepthUnf_depthK_of_sumOKK__c4e2d66eccc5
 -- name    : P2M_GlobalTheory_DepthUnf_depthK_of_sumOKK__c4e2d66eccc5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:21:23.497567+00:00
 -- url     : https://prove2.me/theorems/58620605-c7cc-51d5-9a39-9e5a194024b7

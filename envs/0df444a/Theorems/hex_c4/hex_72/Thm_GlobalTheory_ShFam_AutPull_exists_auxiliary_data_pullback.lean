@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_72.Thm_GlobalTheory_ShFam_AutPull_exists_auxiliary_data_pullback
 -- name    : GlobalTheory.ShFam.AutPull.exists_auxiliary_data_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:43.756586+00:00
 -- url     : https://prove2.me/theorems/c472621a-c1b9-523a-b450-974a6f091d65

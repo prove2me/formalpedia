@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a0.Thm_P2M_GlobalTheory_TensEven_inv_tens__ab1ef2977d89
 -- name    : P2M_GlobalTheory_TensEven_inv_tens__ab1ef2977d89
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:19.173436+00:00
 -- url     : https://prove2.me/theorems/45a0ff84-7c1f-527a-86a0-d66af26a4326

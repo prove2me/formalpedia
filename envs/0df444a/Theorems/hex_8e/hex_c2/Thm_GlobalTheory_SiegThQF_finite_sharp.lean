@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c2.Thm_GlobalTheory_SiegThQF_finite_sharp
 -- name    : GlobalTheory.SiegThQF.finite_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:48:39.720588+00:00
 -- url     : https://prove2.me/theorems/8ec26a08-2062-5cfc-bb0d-663a46ace0d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_15.Thm_GlobalTheory_T_formalClosedSubschemes_algebraise_of_projective
 -- name    : GlobalTheory.T.formalClosedSubschemes_algebraise_of_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:18.071744+00:00
 -- url     : https://prove2.me/theorems/50152c12-4963-53da-a16f-552579e6ea94

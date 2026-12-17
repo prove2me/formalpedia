@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1e.Thm_GlobalTheory_GrpDescent_mul_descends
 -- name    : GlobalTheory.GrpDescent.mul_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:40:57.970134+00:00
 -- url     : https://prove2.me/theorems/131efcfd-28fa-52d3-86d2-49e95179d984

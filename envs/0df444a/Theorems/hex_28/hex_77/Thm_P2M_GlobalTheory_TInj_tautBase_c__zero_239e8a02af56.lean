@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_77.Thm_P2M_GlobalTheory_TInj_tautBase_c__zero_239e8a02af56
 -- name    : P2M_GlobalTheory_TInj_tautBase_c__zero_239e8a02af56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:42.611138+00:00
 -- url     : https://prove2.me/theorems/2877c561-0497-5cfa-bfec-30016a59fc78

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_0f.Thm_P2M_GlobalTheory_PsiSignRel_act_natCast__c55c41cf326c
 -- name    : P2M_GlobalTheory_PsiSignRel_act_natCast__c55c41cf326c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:09.074195+00:00
 -- url     : https://prove2.me/theorems/a90f70dd-4209-5aef-8c48-087fb25bb404

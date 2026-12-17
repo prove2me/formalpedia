@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fb.Thm_GlobalTheory_T_pow_flat_locallyQuasiFinite
 -- name    : GlobalTheory.T.pow_flat_locallyQuasiFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:54.764962+00:00
 -- url     : https://prove2.me/theorems/b3fb43ea-84c3-5a58-bfd4-c442a16b5bd8

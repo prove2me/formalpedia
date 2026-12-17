@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_15.Thm_GlobalTheory_GoodFock_annih_ptF
 -- name    : GlobalTheory.GoodFock.annih_ptF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:06.991144+00:00
 -- url     : https://prove2.me/theorems/8315f1c6-955f-514a-81d3-34a4fb306fb4

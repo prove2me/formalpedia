@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_10.Thm_GlobalTheory_Mum_AdjEnd_keepsIota
 -- name    : GlobalTheory.Mum.AdjEnd.keepsIota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:38.586775+00:00
 -- url     : https://prove2.me/theorems/b81018eb-176c-5587-9953-3bcf4580e856

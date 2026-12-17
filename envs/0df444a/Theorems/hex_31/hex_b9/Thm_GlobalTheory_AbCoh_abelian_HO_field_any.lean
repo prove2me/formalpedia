@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b9.Thm_GlobalTheory_AbCoh_abelian_HO_field_any
 -- name    : GlobalTheory.AbCoh.abelian_HO_field_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:05.00597+00:00
 -- url     : https://prove2.me/theorems/31b9755d-676b-5b5a-8f54-d302464d38b4

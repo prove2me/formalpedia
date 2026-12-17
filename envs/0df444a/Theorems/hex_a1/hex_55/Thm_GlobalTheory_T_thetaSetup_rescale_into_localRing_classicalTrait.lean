@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_55.Thm_GlobalTheory_T_thetaSetup_rescale_into_localRing_classicalTrait
 -- name    : GlobalTheory.T.thetaSetup_rescale_into_localRing_classicalTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:53.312152+00:00
 -- url     : https://prove2.me/theorems/a155ae72-63a7-5e3c-b920-6194020006d9

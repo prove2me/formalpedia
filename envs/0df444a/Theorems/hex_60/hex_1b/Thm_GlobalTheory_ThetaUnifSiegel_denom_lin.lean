@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_1b.Thm_GlobalTheory_ThetaUnifSiegel_denom_lin
 -- name    : GlobalTheory.ThetaUnifSiegel.denom_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:07.091386+00:00
 -- url     : https://prove2.me/theorems/601b452d-fd3e-5a7a-bb2d-81187e525570

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a1.Thm_GlobalTheory_FinitePartTower_exists_finTower
 -- name    : GlobalTheory.FinitePartTower.exists_finTower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:49:14.251323+00:00
 -- url     : https://prove2.me/theorems/d1a10c0b-ae5d-53f4-8ffc-18f4bb720ea2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e9.Thm_GlobalTheory_SteinIso_ratVal_pow
 -- name    : GlobalTheory.SteinIso.ratVal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:48.739398+00:00
 -- url     : https://prove2.me/theorems/e4e96b2c-1d53-5650-9b34-0407730026ea

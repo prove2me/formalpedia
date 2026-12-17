@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_63.Thm_GlobalTheory_T_contDiffAt_flagCellGradedLinePotential
 -- name    : GlobalTheory.T.contDiffAt_flagCellGradedLinePotential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:16.867878+00:00
 -- url     : https://prove2.me/theorems/5d6395ac-358d-5801-a305-a65eab991d1e

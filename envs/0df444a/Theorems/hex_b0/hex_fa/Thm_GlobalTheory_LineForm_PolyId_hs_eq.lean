@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_fa.Thm_GlobalTheory_LineForm_PolyId_hs_eq
 -- name    : GlobalTheory.LineForm.PolyId.hs_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:03.767689+00:00
 -- url     : https://prove2.me/theorems/b0fa22d3-c6a6-5463-afe5-97755cb02774

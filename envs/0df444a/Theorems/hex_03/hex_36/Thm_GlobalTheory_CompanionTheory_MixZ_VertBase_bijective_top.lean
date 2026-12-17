@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_36.Thm_GlobalTheory_CompanionTheory_MixZ_VertBase_bijective_top
 -- name    : GlobalTheory.CompanionTheory.MixZ.VertBase.bijective_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:02.723663+00:00
 -- url     : https://prove2.me/theorems/0336fc04-96c1-5d4f-b593-f3cfe2b35dae

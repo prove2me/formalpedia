@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_af.Thm_GlobalTheory_T_family_metrics_smooth
 -- name    : GlobalTheory.T.family_metrics_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:53.865037+00:00
 -- url     : https://prove2.me/theorems/d1af3d83-cbf5-51a1-a145-091d87f666ed

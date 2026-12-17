@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c2.Thm_GlobalTheory_Discrepancy_exists_poly_neg_one_lt_discrep_member
 -- name    : GlobalTheory.Discrepancy.exists_poly_neg_one_lt_discrep_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:14.684732+00:00
 -- url     : https://prove2.me/theorems/15c2acdb-0ead-5446-a228-594fbab0a8ab

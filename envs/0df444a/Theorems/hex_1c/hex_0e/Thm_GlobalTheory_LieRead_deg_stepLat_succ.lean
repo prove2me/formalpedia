@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0e.Thm_GlobalTheory_LieRead_deg_stepLat_succ
 -- name    : GlobalTheory.LieRead.deg_stepLat_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:01.665798+00:00
 -- url     : https://prove2.me/theorems/1c0e274f-9529-5d2e-9ce8-beca7f9a1430

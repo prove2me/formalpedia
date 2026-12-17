@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1c.Thm_GlobalTheory_ConstLat_EigenMinor_supN_mulVec_le
 -- name    : GlobalTheory.ConstLat.EigenMinor.supN_mulVec_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:00.178902+00:00
 -- url     : https://prove2.me/theorems/151c7ea7-dfe1-5d0a-8c5b-f6ba002e89f4

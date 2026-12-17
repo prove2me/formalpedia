@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_92.Thm_GlobalTheory_LocTrivDescent_locTriv_of_noetherian
 -- name    : GlobalTheory.LocTrivDescent.locTriv_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:00.217471+00:00
 -- url     : https://prove2.me/theorems/2792d25f-bb39-54c4-85b3-e47f25cd4a4a

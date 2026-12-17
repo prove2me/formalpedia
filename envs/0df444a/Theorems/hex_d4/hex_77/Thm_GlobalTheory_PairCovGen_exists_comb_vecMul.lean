@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_77.Thm_GlobalTheory_PairCovGen_exists_comb_vecMul
 -- name    : GlobalTheory.PairCovGen.exists_comb_vecMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:02.59759+00:00
 -- url     : https://prove2.me/theorems/d477dd16-2b42-5548-9feb-0e7597c2e5f9

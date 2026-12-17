@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_38.Thm_P2M_GlobalTheory_SecQuot_valR_congr__5137457d02c0
 -- name    : P2M_GlobalTheory_SecQuot_valR_congr__5137457d02c0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:37.28155+00:00
 -- url     : https://prove2.me/theorems/1438e743-7ecf-5022-959f-52a03c71facc

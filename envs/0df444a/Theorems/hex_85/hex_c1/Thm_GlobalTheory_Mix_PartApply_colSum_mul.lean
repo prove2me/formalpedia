@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_c1.Thm_GlobalTheory_Mix_PartApply_colSum_mul
 -- name    : GlobalTheory.Mix.PartApply.colSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:39.84151+00:00
 -- url     : https://prove2.me/theorems/85c17c21-af0a-5827-b12d-6358110d66fc

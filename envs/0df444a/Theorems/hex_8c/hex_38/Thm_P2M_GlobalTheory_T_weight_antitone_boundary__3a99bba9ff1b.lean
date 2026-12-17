@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_38.Thm_P2M_GlobalTheory_T_weight_antitone_boundary__3a99bba9ff1b
 -- name    : P2M_GlobalTheory_T_weight_antitone_boundary__3a99bba9ff1b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:30.641055+00:00
 -- url     : https://prove2.me/theorems/8c38c887-d571-564a-aeb0-81feff5ff1f1

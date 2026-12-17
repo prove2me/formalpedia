@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a2.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_exists_point_of_mem_divSupp
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.exists_point_of_mem_divSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:39.443661+00:00
 -- url     : https://prove2.me/theorems/aea21c6e-ada2-5b69-b372-0b0b7b1d71cf

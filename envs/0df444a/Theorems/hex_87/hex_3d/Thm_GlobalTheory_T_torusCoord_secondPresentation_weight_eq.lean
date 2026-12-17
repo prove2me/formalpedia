@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3d.Thm_GlobalTheory_T_torusCoord_secondPresentation_weight_eq
 -- name    : GlobalTheory.T.torusCoord_secondPresentation_weight_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:39.723482+00:00
 -- url     : https://prove2.me/theorems/873d59ee-904f-5ff3-8490-767709d4d323

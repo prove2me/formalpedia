@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_93.Thm_GlobalTheory_T_chernForm_triangular_eq_esymm_firstChernForms
 -- name    : GlobalTheory.T.chernForm_triangular_eq_esymm_firstChernForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:35.055843+00:00
 -- url     : https://prove2.me/theorems/1b93f01c-827c-540e-b5a5-e1b063b2585c

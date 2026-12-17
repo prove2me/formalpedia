@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4d.Thm_GlobalTheory_T_exists_quadratic_extension_reads_of_true
 -- name    : GlobalTheory.T.exists_quadratic_extension_reads_of_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:56.923038+00:00
 -- url     : https://prove2.me/theorems/434dca96-1574-5138-8abf-2328c1d1e808

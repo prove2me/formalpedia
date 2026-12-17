@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c3.Thm_GlobalTheory_AdjMix_isDens_chernDens
 -- name    : GlobalTheory.AdjMix.isDens_chernDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:22.572539+00:00
 -- url     : https://prove2.me/theorems/8bc35b25-e7b5-5d4c-b9f8-13cf759231dc

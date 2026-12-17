@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_cb.Thm_P2M_GlobalTheory_ThickEndo_homEquiv_symm_mul__ef1ace973978
 -- name    : P2M_GlobalTheory_ThickEndo_homEquiv_symm_mul__ef1ace973978
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:23.671429+00:00
 -- url     : https://prove2.me/theorems/e4cb52a3-8dff-5b7e-8eed-1862336dbf2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_08.Thm_GlobalTheory_Mum_exists_ratio_of_exp_one_trait
 -- name    : GlobalTheory.Mum.exists_ratio_of_exp_one_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:01.813246+00:00
 -- url     : https://prove2.me/theorems/f008ef86-865a-549d-b7df-d43b892b3710

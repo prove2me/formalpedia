@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ee.Thm_GlobalTheory_StdRead_IntLift_toE_injective
 -- name    : GlobalTheory.StdRead.IntLift.toE_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:28.715095+00:00
 -- url     : https://prove2.me/theorems/d4ee9897-5823-585d-97d1-3e633fec19e5

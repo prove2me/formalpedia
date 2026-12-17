@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_P2M_GlobalTheory_ThK_EvFactor_incM_one__461d831dbc56
 -- name    : P2M_GlobalTheory_ThK_EvFactor_incM_one__461d831dbc56
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:01.163315+00:00
 -- url     : https://prove2.me/theorems/348f9d2d-f92f-5c81-9559-4ceed5f9e7dc

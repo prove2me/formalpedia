@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_29.Thm_GlobalTheory_Mum_exists_transl_pkg
 -- name    : GlobalTheory.Mum.exists_transl_pkg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:24.81158+00:00
 -- url     : https://prove2.me/theorems/022981ef-1404-59ab-bec3-b36ef302d8bc

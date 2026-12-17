@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.exists_heapOk_v2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:33:22.595732+00:00
 -- url     : https://prove2.me/submissions/693ec6f6-72d5-4b08-907f-079ca1408021
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_05.hex_3e.Thm_ChachaPolyCt_heapReach_mallocOk_v2
 import Theorems.hex_cd.hex_2c.Thm_ChachaPolyCt_heapReach_callocOk_v2

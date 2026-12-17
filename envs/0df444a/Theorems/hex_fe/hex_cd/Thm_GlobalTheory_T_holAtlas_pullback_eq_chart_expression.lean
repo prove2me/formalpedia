@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_cd.Thm_GlobalTheory_T_holAtlas_pullback_eq_chart_expression
 -- name    : GlobalTheory.T.holAtlas_pullback_eq_chart_expression
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:33.626038+00:00
 -- url     : https://prove2.me/theorems/fecd90e3-be86-5581-8192-b432d4aabb78

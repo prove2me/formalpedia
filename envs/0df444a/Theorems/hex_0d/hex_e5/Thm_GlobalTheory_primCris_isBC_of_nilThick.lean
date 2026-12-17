@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e5.Thm_GlobalTheory_primCris_isBC_of_nilThick
 -- name    : GlobalTheory.primCris_isBC_of_nilThick
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:04.706486+00:00
 -- url     : https://prove2.me/theorems/0de57354-5d26-53b6-b08f-8236f3ea95a6

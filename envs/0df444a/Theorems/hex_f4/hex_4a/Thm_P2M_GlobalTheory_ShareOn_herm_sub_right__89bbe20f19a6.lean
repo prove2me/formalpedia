@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4a.Thm_P2M_GlobalTheory_ShareOn_herm_sub_right__89bbe20f19a6
 -- name    : P2M_GlobalTheory_ShareOn_herm_sub_right__89bbe20f19a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:31.876559+00:00
 -- url     : https://prove2.me/theorems/f44aae53-17e3-5205-a0ea-99a91916bd4d

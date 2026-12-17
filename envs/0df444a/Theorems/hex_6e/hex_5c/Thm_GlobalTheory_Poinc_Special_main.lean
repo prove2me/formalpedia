@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5c.Thm_GlobalTheory_Poinc_Special_main
 -- name    : GlobalTheory.Poinc.Special.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:59:16.792264+00:00
 -- url     : https://prove2.me/theorems/6e5c268a-9c71-5303-b717-695439390435

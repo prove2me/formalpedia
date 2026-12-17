@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_19.Thm_GlobalTheory_T_archIntegrable_of_projArithAmbient
 -- name    : GlobalTheory.T.archIntegrable_of_projArithAmbient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:56.101592+00:00
 -- url     : https://prove2.me/theorems/af19ea26-d9c3-579e-8663-d41e431f2a75

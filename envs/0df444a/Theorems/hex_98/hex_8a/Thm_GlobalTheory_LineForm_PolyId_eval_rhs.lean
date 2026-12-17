@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_8a.Thm_GlobalTheory_LineForm_PolyId_eval_rhs
 -- name    : GlobalTheory.LineForm.PolyId.eval_rhs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:18.004294+00:00
 -- url     : https://prove2.me/theorems/988a9f31-a6f3-54a0-8abc-c0594aae6274

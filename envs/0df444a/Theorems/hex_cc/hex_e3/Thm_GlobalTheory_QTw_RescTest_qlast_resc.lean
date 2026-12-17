@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e3.Thm_GlobalTheory_QTw_RescTest_qlast_resc
 -- name    : GlobalTheory.QTw.RescTest.qlast_resc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:20.491156+00:00
 -- url     : https://prove2.me/theorems/cce35f10-6764-5e22-986b-d1e185c30f5a

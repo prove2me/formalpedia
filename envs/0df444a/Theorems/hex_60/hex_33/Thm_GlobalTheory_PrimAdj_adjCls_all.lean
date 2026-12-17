@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_33.Thm_GlobalTheory_PrimAdj_adjCls_all
 -- name    : GlobalTheory.PrimAdj.adjCls_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:20.407862+00:00
 -- url     : https://prove2.me/theorems/60338dff-1d66-52c9-a2c0-5fab3e625fbe

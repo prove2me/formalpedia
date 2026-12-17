@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4f.Thm_GlobalTheory_T_integrally_closed_point_extension
 -- name    : GlobalTheory.T.integrally_closed_point_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:37.099673+00:00
 -- url     : https://prove2.me/theorems/334f3d0a-ba63-5a1a-b8c1-cd5712533752

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b0.Thm_GlobalTheory_FlagCell2_row_levi_det_of
 -- name    : GlobalTheory.FlagCell2.row_levi_det_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:11.647616+00:00
 -- url     : https://prove2.me/theorems/e0b0592e-f05d-544a-8067-7e110be12ef5

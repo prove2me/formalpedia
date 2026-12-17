@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_02.Thm_GlobalTheory_MixHt_exists_finset_resCyc
 -- name    : GlobalTheory.MixHt.exists_finset_resCyc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:58.337301+00:00
 -- url     : https://prove2.me/theorems/db027f3f-2723-5655-9795-f0fd4a623ad2

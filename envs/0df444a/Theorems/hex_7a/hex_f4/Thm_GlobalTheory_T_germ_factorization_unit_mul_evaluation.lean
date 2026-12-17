@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f4.Thm_GlobalTheory_T_germ_factorization_unit_mul_evaluation
 -- name    : GlobalTheory.T.germ_factorization_unit_mul_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:36.046308+00:00
 -- url     : https://prove2.me/theorems/7af49252-5cfb-56dc-a4f6-0fa8d2e49317

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_53.Thm_PositivityTheory_ResPlug_GEndGen_isLocallyGeneratedByNonZeroDivisor_of_span_singleton
 -- name    : PositivityTheory.ResPlug.GEndGen.isLocallyGeneratedByNonZeroDivisor_of_span_singleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:09.214908+00:00
 -- url     : https://prove2.me/theorems/5a531dd2-da66-5b79-8afd-29d75ebb63c5

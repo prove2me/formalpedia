@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_c0.Thm_P2M_GlobalTheory_T_ringKrullDim_le_of_isEtaleCompletion__2f0ef97b0077
 -- name    : P2M_GlobalTheory_T_ringKrullDim_le_of_isEtaleCompletion__2f0ef97b0077
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:46.251476+00:00
 -- url     : https://prove2.me/theorems/aec02cb5-09b5-54b4-9637-df5289217b92

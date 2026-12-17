@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_ed.Thm_GlobalTheory_PullTop_repr_map_eq_zero
 -- name    : GlobalTheory.PullTop.repr_map_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:52.530573+00:00
 -- url     : https://prove2.me/theorems/b0ed21fa-88fb-51fa-a065-ebcf9c68b73d

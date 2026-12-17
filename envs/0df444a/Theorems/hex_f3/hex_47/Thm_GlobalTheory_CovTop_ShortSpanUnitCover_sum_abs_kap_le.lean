@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_47.Thm_GlobalTheory_CovTop_ShortSpanUnitCover_sum_abs_kap_le
 -- name    : GlobalTheory.CovTop.ShortSpanUnitCover.sum_abs_kap_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:02.077918+00:00
 -- url     : https://prove2.me/theorems/f3477b63-7bf6-52a0-8eb6-a64cf4c03135

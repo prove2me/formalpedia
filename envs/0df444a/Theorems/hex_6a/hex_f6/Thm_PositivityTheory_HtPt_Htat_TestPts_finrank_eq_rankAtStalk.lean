@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f6.Thm_PositivityTheory_HtPt_Htat_TestPts_finrank_eq_rankAtStalk
 -- name    : PositivityTheory.HtPt.Htat.TestPts.finrank_eq_rankAtStalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:52.560676+00:00
 -- url     : https://prove2.me/theorems/6af6b7a8-7039-5fc1-9fb5-b596e29befbf

@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for ChachaPolyCt.minv_mallocImplZOk_nested_v4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-17T10:59:49.06223+00:00
 -- url     : https://prove2.me/submissions/16e2ce44-7999-4159-b57b-c4eee7c412d2
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Std.Tactic.BVDecide
 import Theorems.hex_56.hex_57.Thm_Arm64Ct_treach_step

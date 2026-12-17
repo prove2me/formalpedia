@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_10.Thm_P2M_GlobalTheory_ProdIndep_exists_test__58758f14cb89
 -- name    : P2M_GlobalTheory_ProdIndep_exists_test__58758f14cb89
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:14.571753+00:00
 -- url     : https://prove2.me/theorems/19105442-84f5-5804-8d09-6fc83524b2fa

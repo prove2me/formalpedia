@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_90.Thm_GlobalTheory_VdmApolarPair_bb_perm
 -- name    : GlobalTheory.VdmApolarPair.bb_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:31.282216+00:00
 -- url     : https://prove2.me/theorems/fc90c485-0f24-516e-915a-542d8ff1626a

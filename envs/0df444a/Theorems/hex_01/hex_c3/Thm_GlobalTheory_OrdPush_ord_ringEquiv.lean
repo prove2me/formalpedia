@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c3.Thm_GlobalTheory_OrdPush_ord_ringEquiv
 -- name    : GlobalTheory.OrdPush.ord_ringEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:58.942821+00:00
 -- url     : https://prove2.me/theorems/01c39380-590e-562f-93a1-603a77bfc794

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_20.Thm_GlobalTheory_T_foldr_splitPlaceSecondCombinations_vacuum_ne_zero
 -- name    : GlobalTheory.T.foldr_splitPlaceSecondCombinations_vacuum_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:38:24.460653+00:00
 -- url     : https://prove2.me/theorems/de20923a-33aa-510f-acc3-addf9fb2e122

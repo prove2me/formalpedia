@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_ca.Thm_GlobalTheory_RegCoverToIntegers_residueDegree_fst_ne_zero
 -- name    : GlobalTheory.RegCoverToIntegers.residueDegree_fst_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:55.513196+00:00
 -- url     : https://prove2.me/theorems/24ca5ed2-cd75-56cc-8aca-ce1d5bf712a6

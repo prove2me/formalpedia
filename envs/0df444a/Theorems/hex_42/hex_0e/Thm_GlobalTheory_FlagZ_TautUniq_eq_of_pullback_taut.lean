@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0e.Thm_GlobalTheory_FlagZ_TautUniq_eq_of_pullback_taut
 -- name    : GlobalTheory.FlagZ.TautUniq.eq_of_pullback_taut
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:54:23.131763+00:00
 -- url     : https://prove2.me/theorems/420e75f2-4ad9-5938-8608-53d6296ffcb0

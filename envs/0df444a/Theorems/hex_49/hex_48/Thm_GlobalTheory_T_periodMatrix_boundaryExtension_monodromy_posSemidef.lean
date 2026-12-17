@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_48.Thm_GlobalTheory_T_periodMatrix_boundaryExtension_monodromy_posSemidef
 -- name    : GlobalTheory.T.periodMatrix_boundaryExtension_monodromy_posSemidef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:41.513677+00:00
 -- url     : https://prove2.me/theorems/4948c444-2ec7-5a4f-b2a4-3eaf5b008429

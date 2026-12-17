@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_c0.Thm_GlobalTheory_T_arithmetic_model_flag_height_first
 -- name    : GlobalTheory.T.arithmetic_model_flag_height_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:08.992756+00:00
 -- url     : https://prove2.me/theorems/07c05c0f-528a-5351-8fda-204f5b1a24d2

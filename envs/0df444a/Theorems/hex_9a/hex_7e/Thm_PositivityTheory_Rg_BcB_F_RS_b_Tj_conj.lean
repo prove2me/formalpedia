@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7e.Thm_PositivityTheory_Rg_BcB_F_RS_b_Tj_conj
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_Tj_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:05.097528+00:00
 -- url     : https://prove2.me/theorems/9a7ea3a1-d051-501f-bb42-80eb33397e60

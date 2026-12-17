@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6b.Thm_PositivityTheory_PfSWUS_SwsHeight_compAt_mul
 -- name    : PositivityTheory.PfSWUS.SwsHeight.compAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:58.253099+00:00
 -- url     : https://prove2.me/theorems/856bd371-9b52-5dee-8e98-50df7a2946bb

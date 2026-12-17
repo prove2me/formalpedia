@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_73.Thm_PositivityTheory_Rg_Sw_Glob_AW_mat_w_conj
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.mat_w_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:00.139807+00:00
 -- url     : https://prove2.me/theorems/ea739bec-0ee1-5bee-b624-280826b01d86

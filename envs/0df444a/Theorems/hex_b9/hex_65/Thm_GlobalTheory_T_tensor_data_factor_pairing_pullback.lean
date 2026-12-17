@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_65.Thm_GlobalTheory_T_tensor_data_factor_pairing_pullback
 -- name    : GlobalTheory.T.tensor_data_factor_pairing_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:10.197572+00:00
 -- url     : https://prove2.me/theorems/b96529b2-7b38-58f6-bf41-d7b2eff94cfe

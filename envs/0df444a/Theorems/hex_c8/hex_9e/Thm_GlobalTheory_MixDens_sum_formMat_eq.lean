@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_9e.Thm_GlobalTheory_MixDens_sum_formMat_eq
 -- name    : GlobalTheory.MixDens.sum_formMat_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:47:40.346047+00:00
 -- url     : https://prove2.me/theorems/c89eb3e0-6e21-51cb-9f2d-4c8a9e05f118

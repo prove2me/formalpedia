@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_3a.Thm_Lu2026OA_thm_dm
 -- name    : Lu2026OA.thm_dm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:13:52.33068+00:00
 -- url     : https://prove2.me/theorems/3a3a1234-abac-5134-ab49-39d3b0c9514d

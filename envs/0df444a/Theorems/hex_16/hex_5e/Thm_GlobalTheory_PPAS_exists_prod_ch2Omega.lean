@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_5e.Thm_GlobalTheory_PPAS_exists_prod_ch2Omega
 -- name    : GlobalTheory.PPAS.exists_prod_ch2Omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:00.588787+00:00
 -- url     : https://prove2.me/theorems/165efc86-f9c9-5fc8-b76f-ca30e4e5e69e

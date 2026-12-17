@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d2.Thm_P2M_PositivityTheory_ResPlug_GBnd_closure_inter_open_eq__e388bea79340
 -- name    : P2M_PositivityTheory_ResPlug_GBnd_closure_inter_open_eq__e388bea79340
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:53.179836+00:00
 -- url     : https://prove2.me/theorems/0ed2c931-419a-5c8a-aec2-e03b6472ef74

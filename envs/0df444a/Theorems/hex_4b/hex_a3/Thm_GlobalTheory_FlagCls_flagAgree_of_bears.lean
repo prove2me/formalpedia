@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_a3.Thm_GlobalTheory_FlagCls_flagAgree_of_bears
 -- name    : GlobalTheory.FlagCls.flagAgree_of_bears
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:19.637653+00:00
 -- url     : https://prove2.me/theorems/4ba3c5a9-c7d6-5b77-9110-8250bc3dab5f

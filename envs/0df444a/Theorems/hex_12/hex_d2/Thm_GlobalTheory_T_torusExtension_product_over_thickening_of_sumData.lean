@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d2.Thm_GlobalTheory_T_torusExtension_product_over_thickening_of_sumData
 -- name    : GlobalTheory.T.torusExtension_product_over_thickening_of_sumData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:46:30.126013+00:00
 -- url     : https://prove2.me/theorems/12d2cd7f-d927-51d6-bb9f-e11f79655e91

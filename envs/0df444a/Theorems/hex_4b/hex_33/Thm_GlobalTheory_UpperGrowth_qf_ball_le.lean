@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_33.Thm_GlobalTheory_UpperGrowth_qf_ball_le
 -- name    : GlobalTheory.UpperGrowth.qf_ball_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:16:55.53349+00:00
 -- url     : https://prove2.me/theorems/4b33d454-698e-5765-824b-250a3aab7de1

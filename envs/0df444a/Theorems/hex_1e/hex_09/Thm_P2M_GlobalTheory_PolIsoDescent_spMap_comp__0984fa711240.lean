@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_09.Thm_P2M_GlobalTheory_PolIsoDescent_spMap_comp__0984fa711240
 -- name    : P2M_GlobalTheory_PolIsoDescent_spMap_comp__0984fa711240
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:58.651045+00:00
 -- url     : https://prove2.me/theorems/1e093cb3-5fac-5c8a-add5-3b5e4087d8a4

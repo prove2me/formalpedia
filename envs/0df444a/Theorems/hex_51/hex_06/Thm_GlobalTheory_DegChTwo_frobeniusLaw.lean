@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_06.Thm_GlobalTheory_DegChTwo_frobeniusLaw
 -- name    : GlobalTheory.DegChTwo.frobeniusLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:19.19633+00:00
 -- url     : https://prove2.me/theorems/510692b2-7db5-5c37-9cc0-6b3d6356eaaf

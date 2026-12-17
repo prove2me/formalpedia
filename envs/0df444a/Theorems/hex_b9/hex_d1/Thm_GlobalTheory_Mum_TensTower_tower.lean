@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_d1.Thm_GlobalTheory_Mum_TensTower_tower
 -- name    : GlobalTheory.Mum.TensTower.tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:20.792315+00:00
 -- url     : https://prove2.me/theorems/b9d103af-0e2b-5a42-817f-06aeab975fcb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_5a.Thm_GlobalTheory_LatChain_VEq_pull
 -- name    : GlobalTheory.LatChain.VEq.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:08.791571+00:00
 -- url     : https://prove2.me/theorems/8a5a3a1c-61f6-5250-a3ec-00ed90d61e80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_81.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_eps_X_chart
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.eps_X_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:27.156013+00:00
 -- url     : https://prove2.me/theorems/7d811429-8c6e-5868-badb-7df73a07a169

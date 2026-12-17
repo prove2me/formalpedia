@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c8.Thm_GlobalTheory_AV_QuadSum_pull_sum_smul
 -- name    : GlobalTheory.AV.QuadSum.pull_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:34.709246+00:00
 -- url     : https://prove2.me/theorems/47c88548-8468-5d27-bed8-b9ad54874566

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_bb.Thm_P2M_GlobalTheory_RootSum_tau_inj__1d683ffd9e0f
 -- name    : P2M_GlobalTheory_RootSum_tau_inj__1d683ffd9e0f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:02.115488+00:00
 -- url     : https://prove2.me/theorems/79bb6b32-ed9d-556b-b7ff-8f6efb845a51

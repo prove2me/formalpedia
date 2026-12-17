@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_f8.Thm_GlobalTheory_SpecialConn_connectedSpace_specialFibre
 -- name    : GlobalTheory.SpecialConn.connectedSpace_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:35.155035+00:00
 -- url     : https://prove2.me/theorems/bef8f63c-9c14-5fb2-a733-d43e05a526d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_19.Thm_GlobalTheory_LineForm_ddc_sinSq_mul_extTrace_sub
 -- name    : GlobalTheory.LineForm.ddc_sinSq_mul_extTrace_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:15.097539+00:00
 -- url     : https://prove2.me/theorems/1b19e9dd-b554-55b6-a4a1-fa6efa9584ec

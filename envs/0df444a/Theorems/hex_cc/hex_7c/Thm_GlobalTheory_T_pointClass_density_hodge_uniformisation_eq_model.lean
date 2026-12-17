@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_7c.Thm_GlobalTheory_T_pointClass_density_hodge_uniformisation_eq_model
 -- name    : GlobalTheory.T.pointClass_density_hodge_uniformisation_eq_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:24.413541+00:00
 -- url     : https://prove2.me/theorems/cc7c9237-271f-54dd-8c3c-0b9f37f4dda6

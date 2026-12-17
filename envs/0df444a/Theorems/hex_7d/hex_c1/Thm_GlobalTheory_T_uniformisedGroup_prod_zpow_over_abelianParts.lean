@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c1.Thm_GlobalTheory_T_uniformisedGroup_prod_zpow_over_abelianParts
 -- name    : GlobalTheory.T.uniformisedGroup_prod_zpow_over_abelianParts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:56.664168+00:00
 -- url     : https://prove2.me/theorems/7dc1da3e-bf12-51d1-839f-226af6361d73

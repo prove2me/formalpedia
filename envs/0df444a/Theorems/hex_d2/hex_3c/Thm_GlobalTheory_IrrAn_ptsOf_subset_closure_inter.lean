@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3c.Thm_GlobalTheory_IrrAn_ptsOf_subset_closure_inter
 -- name    : GlobalTheory.IrrAn.ptsOf_subset_closure_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:42.664488+00:00
 -- url     : https://prove2.me/theorems/d23c8ebc-b701-5053-adfb-a731f1efabdb

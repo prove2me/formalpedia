@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_45.Thm_GlobalTheory_ThetaSteep_tau_bound
 -- name    : GlobalTheory.ThetaSteep.tau_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:06:52.83503+00:00
 -- url     : https://prove2.me/theorems/fd45844e-ed45-5e7a-93b4-26919d7cceee

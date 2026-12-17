@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_f9.Thm_P2M_GlobalTheory_T_torus_coord_squares_correspond__0f97732c86a6
 -- name    : P2M_GlobalTheory_T_torus_coord_squares_correspond__0f97732c86a6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:52.194605+00:00
 -- url     : https://prove2.me/theorems/c0f92b60-bdf4-509a-b448-573f46148cd0

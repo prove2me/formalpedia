@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2c.Thm_GlobalTheory_XCharComb_idem_mem_finId
 -- name    : GlobalTheory.XCharComb.idem_mem_finId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:41:17.56411+00:00
 -- url     : https://prove2.me/theorems/422cd148-0f59-586b-830c-16cdd63bb5de

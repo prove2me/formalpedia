@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_29.Thm_GlobalTheory_RealMult_ChartIndep_exists_local_level
 -- name    : GlobalTheory.RealMult.ChartIndep.exists_local_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:22.23705+00:00
 -- url     : https://prove2.me/theorems/282919fe-9078-54f8-a4a7-62bd746ac804

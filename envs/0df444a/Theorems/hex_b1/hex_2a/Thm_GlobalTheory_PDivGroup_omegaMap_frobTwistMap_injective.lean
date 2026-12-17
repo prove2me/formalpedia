@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2a.Thm_GlobalTheory_PDivGroup_omegaMap_frobTwistMap_injective
 -- name    : GlobalTheory.PDivGroup.omegaMap_frobTwistMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:22.374503+00:00
 -- url     : https://prove2.me/theorems/b12a76a4-8d75-5f6e-960a-71798f9ef02d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_04.Thm_GlobalTheory_PtsHoriz_transl_horizontal
 -- name    : GlobalTheory.PtsHoriz.transl_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:19.190882+00:00
 -- url     : https://prove2.me/theorems/6004dc59-4f08-5635-ab06-89873913458c

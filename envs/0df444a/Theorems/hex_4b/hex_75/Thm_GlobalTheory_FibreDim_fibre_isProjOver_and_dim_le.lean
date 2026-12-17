@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_75.Thm_GlobalTheory_FibreDim_fibre_isProjOver_and_dim_le
 -- name    : GlobalTheory.FibreDim.fibre_isProjOver_and_dim_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:39.340623+00:00
 -- url     : https://prove2.me/theorems/4b75c692-a2e6-535a-8f1a-04a29bd9766d

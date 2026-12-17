@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_8e.Thm_GlobalTheory_FrobAdjoint_frob_adjoint_verschiebung
 -- name    : GlobalTheory.FrobAdjoint.frob_adjoint_verschiebung
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:09:04.025102+00:00
 -- url     : https://prove2.me/theorems/308e4da9-a524-5149-8fcb-7bcb5d4240e0

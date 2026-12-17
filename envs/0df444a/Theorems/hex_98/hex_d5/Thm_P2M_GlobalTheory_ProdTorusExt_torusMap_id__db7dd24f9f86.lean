@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_d5.Thm_P2M_GlobalTheory_ProdTorusExt_torusMap_id__db7dd24f9f86
 -- name    : P2M_GlobalTheory_ProdTorusExt_torusMap_id__db7dd24f9f86
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:13.131523+00:00
 -- url     : https://prove2.me/theorems/98d5df65-bae2-5dfe-bb2c-3d8f6b92f578

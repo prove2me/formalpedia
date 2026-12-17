@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_74.Thm_GlobalTheory_HodgeGradInt_grad_le_int
 -- name    : GlobalTheory.HodgeGradInt.grad_le_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:27:06.303326+00:00
 -- url     : https://prove2.me/theorems/de74564a-2a53-5147-9cea-63d9ebca2334

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_04.Thm_GlobalTheory_T_trivial_locus_local_to_global
 -- name    : GlobalTheory.T.trivial_locus_local_to_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:10.072622+00:00
 -- url     : https://prove2.me/theorems/df047ac6-742e-5f52-9c7c-1010f96f639b

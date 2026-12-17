@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c0.Thm_GlobalTheory_RealMult_ChartIndep_level_rigid
 -- name    : GlobalTheory.RealMult.ChartIndep.level_rigid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:11.913761+00:00
 -- url     : https://prove2.me/theorems/90c0db0d-70cd-5fee-986b-58bc910c2e4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f9.Thm_P2M_GlobalTheory_SiegTh_PullO1_valR_resG__c0a7e668218e
 -- name    : P2M_GlobalTheory_SiegTh_PullO1_valR_resG__c0a7e668218e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:48:11.299512+00:00
 -- url     : https://prove2.me/theorems/07f94ddc-d085-54e9-8faa-3deede57be8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d3.Thm_GlobalTheory_LieFilt_IntForm_norm_mul_le_one
 -- name    : GlobalTheory.LieFilt.IntForm.norm_mul_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:33.138947+00:00
 -- url     : https://prove2.me/theorems/70d31c17-b941-50e4-9fff-b6ac675c2c8b

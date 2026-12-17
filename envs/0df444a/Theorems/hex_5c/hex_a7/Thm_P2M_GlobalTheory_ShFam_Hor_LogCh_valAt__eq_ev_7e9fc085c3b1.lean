@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a7.Thm_P2M_GlobalTheory_ShFam_Hor_LogCh_valAt__eq_ev_7e9fc085c3b1
 -- name    : P2M_GlobalTheory_ShFam_Hor_LogCh_valAt__eq_ev_7e9fc085c3b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:02.579949+00:00
 -- url     : https://prove2.me/theorems/5ca7315a-109d-5bc2-93f0-cb382c510da4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_1e.Thm_GlobalTheory_ArchLim_ChTwoDens_continuousOn_ch2Dens
 -- name    : GlobalTheory.ArchLim.ChTwoDens.continuousOn_ch2Dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:16.971375+00:00
 -- url     : https://prove2.me/theorems/791e0ca6-6ee2-50f7-9e89-dbe01adc403c

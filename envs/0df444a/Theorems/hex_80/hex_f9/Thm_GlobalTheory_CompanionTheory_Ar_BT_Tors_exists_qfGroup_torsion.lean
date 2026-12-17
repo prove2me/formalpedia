@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f9.Thm_GlobalTheory_CompanionTheory_Ar_BT_Tors_exists_qfGroup_torsion
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.Tors.exists_qfGroup_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:19:15.16367+00:00
 -- url     : https://prove2.me/theorems/80f9bdd5-1b50-52c7-b050-bae68a4f3a6b

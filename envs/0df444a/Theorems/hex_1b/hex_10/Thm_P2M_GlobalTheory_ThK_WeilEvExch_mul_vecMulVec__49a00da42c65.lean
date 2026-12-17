@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_10.Thm_P2M_GlobalTheory_ThK_WeilEvExch_mul_vecMulVec__49a00da42c65
 -- name    : P2M_GlobalTheory_ThK_WeilEvExch_mul_vecMulVec__49a00da42c65
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:19.532432+00:00
 -- url     : https://prove2.me/theorems/1b10cedd-7916-54da-8041-7c3288be507f

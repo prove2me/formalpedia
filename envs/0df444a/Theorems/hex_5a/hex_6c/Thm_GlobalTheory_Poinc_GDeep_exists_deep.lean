@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_6c.Thm_GlobalTheory_Poinc_GDeep_exists_deep
 -- name    : GlobalTheory.Poinc.GDeep.exists_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:34:19.102954+00:00
 -- url     : https://prove2.me/theorems/5a6caf91-087c-5d14-a49e-ed24ff948951

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_59.Thm_GlobalTheory_HorComp_OneComp_component_unique
 -- name    : GlobalTheory.HorComp.OneComp.component_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:24.080768+00:00
 -- url     : https://prove2.me/theorems/ee5911c5-cee1-59a9-9189-cba3dc2ff50f

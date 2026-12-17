@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_43.Thm_GlobalTheory_RegCurv_smooth_alg
 -- name    : GlobalTheory.RegCurv.smooth_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:41.909486+00:00
 -- url     : https://prove2.me/theorems/c143b9d5-62ae-551c-a4d1-35d3e1dd345b

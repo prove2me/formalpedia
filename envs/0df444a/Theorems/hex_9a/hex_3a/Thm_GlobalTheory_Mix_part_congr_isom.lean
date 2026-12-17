@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_3a.Thm_GlobalTheory_Mix_part_congr_isom
 -- name    : GlobalTheory.Mix.part_congr_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:03.217968+00:00
 -- url     : https://prove2.me/theorems/9a3a12d9-b653-54e1-96ff-dea7ab90f2f8

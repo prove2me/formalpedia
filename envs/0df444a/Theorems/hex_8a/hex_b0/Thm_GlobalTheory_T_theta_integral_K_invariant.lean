@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_b0.Thm_GlobalTheory_T_theta_integral_K_invariant
 -- name    : GlobalTheory.T.theta_integral_K_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:09:41.753201+00:00
 -- url     : https://prove2.me/theorems/8ab0fd99-3f6a-5001-bee1-42401be484f3

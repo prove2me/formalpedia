@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5c.Thm_PositivityTheory_HtPt_Kftwo_lieMult_comp
 -- name    : PositivityTheory.HtPt.Kftwo.lieMult_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:15.689325+00:00
 -- url     : https://prove2.me/theorems/335c5971-ebba-5cb7-9fd6-bc86355382a2

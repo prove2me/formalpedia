@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d2.Thm_GlobalTheory_SncZero_interior_zero_boundary
 -- name    : GlobalTheory.SncZero.interior_zero_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:53.93254+00:00
 -- url     : https://prove2.me/theorems/82d2a79d-b849-51c9-865a-10cccf2ad402

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a3.Thm_GlobalTheory_LineNorm_good_diff
 -- name    : GlobalTheory.LineNorm.good_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:52:42.843235+00:00
 -- url     : https://prove2.me/theorems/96a378dd-4b9d-54ee-9fd4-e25ea05f597a

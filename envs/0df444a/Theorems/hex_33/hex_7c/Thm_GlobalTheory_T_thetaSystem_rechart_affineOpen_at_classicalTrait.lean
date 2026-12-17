@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7c.Thm_GlobalTheory_T_thetaSystem_rechart_affineOpen_at_classicalTrait
 -- name    : GlobalTheory.T.thetaSystem_rechart_affineOpen_at_classicalTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:34.919138+00:00
 -- url     : https://prove2.me/theorems/337c50bb-5306-5ac8-a4df-7c28724948b7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_12.Thm_GlobalTheory_LatChain_exists_vert_isEqn
 -- name    : GlobalTheory.LatChain.exists_vert_isEqn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:53.459553+00:00
 -- url     : https://prove2.me/theorems/9212936c-deca-57c2-99cb-0182bb35ae7d

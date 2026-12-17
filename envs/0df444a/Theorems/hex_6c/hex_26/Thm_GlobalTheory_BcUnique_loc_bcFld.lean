@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_26.Thm_GlobalTheory_BcUnique_loc_bcFld
 -- name    : GlobalTheory.BcUnique.loc_bcFld
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:48.870021+00:00
 -- url     : https://prove2.me/theorems/6c26a914-5427-5555-a213-25a5fbc0d26b

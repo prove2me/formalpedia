@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8e.Thm_GlobalTheory_FlatModel_ptSt_of_steps
 -- name    : GlobalTheory.FlatModel.ptSt_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:00:13.767588+00:00
 -- url     : https://prove2.me/theorems/248e1883-d4dc-564a-9929-f53fe9f2c51a

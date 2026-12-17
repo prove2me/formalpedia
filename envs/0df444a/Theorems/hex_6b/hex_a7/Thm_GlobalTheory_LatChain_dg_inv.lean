@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a7.Thm_GlobalTheory_LatChain_dg_inv
 -- name    : GlobalTheory.LatChain.dg_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:06:15.237921+00:00
 -- url     : https://prove2.me/theorems/6ba7c010-b3e0-5ae0-846b-c47a716aa4e3

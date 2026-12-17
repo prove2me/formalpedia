@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_37.Thm_GlobalTheory_ResDegRatio_residue_germ_appLE_mem
 -- name    : GlobalTheory.ResDegRatio.residue_germ_appLE_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:34.561189+00:00
 -- url     : https://prove2.me/theorems/a7375d94-7745-5c1f-b018-bb5d0d3584af

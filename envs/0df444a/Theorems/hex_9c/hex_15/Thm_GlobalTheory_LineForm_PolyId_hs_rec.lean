@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_15.Thm_GlobalTheory_LineForm_PolyId_hs_rec
 -- name    : GlobalTheory.LineForm.PolyId.hs_rec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:31:49.937528+00:00
 -- url     : https://prove2.me/theorems/9c1507ee-40ee-5b07-9d03-def1f7f60eeb

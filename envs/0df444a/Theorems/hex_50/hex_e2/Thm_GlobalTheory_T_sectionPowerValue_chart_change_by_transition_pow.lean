@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e2.Thm_GlobalTheory_T_sectionPowerValue_chart_change_by_transition_pow
 -- name    : GlobalTheory.T.sectionPowerValue_chart_change_by_transition_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:30.385648+00:00
 -- url     : https://prove2.me/theorems/50e2fa2a-34e7-5af2-a3ac-d590477f626b

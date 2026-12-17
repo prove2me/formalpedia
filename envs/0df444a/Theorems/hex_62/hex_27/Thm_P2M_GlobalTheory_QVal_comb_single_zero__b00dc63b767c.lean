@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_27.Thm_P2M_GlobalTheory_QVal_comb_single_zero__b00dc63b767c
 -- name    : P2M_GlobalTheory_QVal_comb_single_zero__b00dc63b767c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:33.561493+00:00
 -- url     : https://prove2.me/theorems/62279d51-24e8-5570-bff5-79ceaa08d79f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_fe.Thm_GlobalTheory_MumCmp_isTwist_of_translate
 -- name    : GlobalTheory.MumCmp.isTwist_of_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:57:02.280349+00:00
 -- url     : https://prove2.me/theorems/70fe09f1-0229-53ed-9377-edf76b422011

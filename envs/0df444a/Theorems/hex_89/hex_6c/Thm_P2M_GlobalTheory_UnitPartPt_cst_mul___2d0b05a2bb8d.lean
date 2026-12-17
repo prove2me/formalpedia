@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6c.Thm_P2M_GlobalTheory_UnitPartPt_cst_mul___2d0b05a2bb8d
 -- name    : P2M_GlobalTheory_UnitPartPt_cst_mul___2d0b05a2bb8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:08.365296+00:00
 -- url     : https://prove2.me/theorems/896cac72-117d-5801-ac6c-d15b5d6bd57c

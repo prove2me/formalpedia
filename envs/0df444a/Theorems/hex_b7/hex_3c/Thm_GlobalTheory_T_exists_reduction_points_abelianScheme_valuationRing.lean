@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3c.Thm_GlobalTheory_T_exists_reduction_points_abelianScheme_valuationRing
 -- name    : GlobalTheory.T.exists_reduction_points_abelianScheme_valuationRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:37.385212+00:00
 -- url     : https://prove2.me/theorems/b73c3b2b-e7fd-5d8e-a2f3-4eac99a12934

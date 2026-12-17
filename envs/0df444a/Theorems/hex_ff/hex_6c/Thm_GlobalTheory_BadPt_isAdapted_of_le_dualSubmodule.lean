@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_6c.Thm_GlobalTheory_BadPt_isAdapted_of_le_dualSubmodule
 -- name    : GlobalTheory.BadPt.isAdapted_of_le_dualSubmodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:45:15.547482+00:00
 -- url     : https://prove2.me/theorems/ff6c34c9-a2c7-5f03-a511-fcbfc80a111a

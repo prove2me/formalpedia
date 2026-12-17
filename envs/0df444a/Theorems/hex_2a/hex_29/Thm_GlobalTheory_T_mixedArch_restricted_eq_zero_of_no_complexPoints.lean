@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_29.Thm_GlobalTheory_T_mixedArch_restricted_eq_zero_of_no_complexPoints
 -- name    : GlobalTheory.T.mixedArch_restricted_eq_zero_of_no_complexPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:06.565505+00:00
 -- url     : https://prove2.me/theorems/2a29c8f0-4783-5394-a3fe-0201382df0b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_c3.Thm_GlobalTheory_T_torFlag_nonempty_of_one_le_dimFlag
 -- name    : GlobalTheory.T.torFlag_nonempty_of_one_le_dimFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:35.655715+00:00
 -- url     : https://prove2.me/theorems/ecc395cd-c3f6-5575-855b-9bf601aaa3a4

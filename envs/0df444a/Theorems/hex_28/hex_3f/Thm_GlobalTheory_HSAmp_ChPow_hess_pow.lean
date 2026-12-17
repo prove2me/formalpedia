@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3f.Thm_GlobalTheory_HSAmp_ChPow_hess_pow
 -- name    : GlobalTheory.HSAmp.ChPow.hess_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:08.335882+00:00
 -- url     : https://prove2.me/theorems/283fb899-ffa6-52a3-b010-0b8bd08ec064

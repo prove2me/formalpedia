@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_84.Thm_GlobalTheory_MixDens_IsCell_part_add_part
 -- name    : GlobalTheory.MixDens.IsCell.part_add_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:43:55.887771+00:00
 -- url     : https://prove2.me/theorems/3184d56d-3245-5085-ab13-af7206369e3f

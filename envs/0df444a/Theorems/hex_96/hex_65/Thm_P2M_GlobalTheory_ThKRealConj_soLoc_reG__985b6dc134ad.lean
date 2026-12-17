@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_65.Thm_P2M_GlobalTheory_ThKRealConj_soLoc_reG__985b6dc134ad
 -- name    : P2M_GlobalTheory_ThKRealConj_soLoc_reG__985b6dc134ad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:51.329036+00:00
 -- url     : https://prove2.me/theorems/96655f0d-a7b4-53ae-bd40-2feba6a5030d

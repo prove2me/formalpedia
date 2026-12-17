@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_06.Thm_GlobalTheory_LieRead_latRank_stepLat
 -- name    : GlobalTheory.LieRead.latRank_stepLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:39.39382+00:00
 -- url     : https://prove2.me/theorems/6d06d71b-ba5b-5c6b-848f-2666f3c451c6

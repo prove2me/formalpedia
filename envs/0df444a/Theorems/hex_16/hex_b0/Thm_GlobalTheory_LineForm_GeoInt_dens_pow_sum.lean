@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b0.Thm_GlobalTheory_LineForm_GeoInt_dens_pow_sum
 -- name    : GlobalTheory.LineForm.GeoInt.dens_pow_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:43.721438+00:00
 -- url     : https://prove2.me/theorems/16b0649b-f641-5c53-b1e8-d54f0f44c4ce

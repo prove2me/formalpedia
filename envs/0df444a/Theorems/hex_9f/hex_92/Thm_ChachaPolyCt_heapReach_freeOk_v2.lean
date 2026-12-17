@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_92.Thm_ChachaPolyCt_heapReach_freeOk_v2
 -- name    : ChachaPolyCt.heapReach_freeOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:24:07.639817+00:00
 -- url     : https://prove2.me/theorems/9f92762e-7af7-5b00-88a1-5f0809db0511

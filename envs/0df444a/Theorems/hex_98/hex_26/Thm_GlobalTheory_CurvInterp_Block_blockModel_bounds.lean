@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_26.Thm_GlobalTheory_CurvInterp_Block_blockModel_bounds
 -- name    : GlobalTheory.CurvInterp.Block.blockModel_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:20:11.340228+00:00
 -- url     : https://prove2.me/theorems/98267d43-72d3-5e1b-a642-48c9b9282f98

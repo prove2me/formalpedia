@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_fa.Thm_GlobalTheory_Mean4O_Cover_RegOverP_exists_horizPt_over
 -- name    : GlobalTheory.Mean4O.Cover.RegOverP.exists_horizPt_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:43.789713+00:00
 -- url     : https://prove2.me/theorems/b3fa05db-379f-5688-b8cb-0eddb3db2de1

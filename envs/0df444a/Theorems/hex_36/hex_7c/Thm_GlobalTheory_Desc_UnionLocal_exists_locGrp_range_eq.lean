@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7c.Thm_GlobalTheory_Desc_UnionLocal_exists_locGrp_range_eq
 -- name    : GlobalTheory.Desc.UnionLocal.exists_locGrp_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:13:07.925258+00:00
 -- url     : https://prove2.me/theorems/367cbcd9-01bc-50db-8f53-8eff3f78a046

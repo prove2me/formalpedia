@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_74.Thm_GlobalTheory_T_homogeneousForm_killed_by_power_of_tripleChart_product
 -- name    : GlobalTheory.T.homogeneousForm_killed_by_power_of_tripleChart_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:30.421852+00:00
 -- url     : https://prove2.me/theorems/3c74fe1b-5a60-51d6-b944-16054b4b150e

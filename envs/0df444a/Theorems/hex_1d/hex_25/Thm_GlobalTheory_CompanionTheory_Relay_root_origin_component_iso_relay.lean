@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_25.Thm_GlobalTheory_CompanionTheory_Relay_root_origin_component_iso_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.root_origin_component_iso_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:54.384687+00:00
 -- url     : https://prove2.me/theorems/1d256f87-c944-5fd6-b963-a909798c5a50

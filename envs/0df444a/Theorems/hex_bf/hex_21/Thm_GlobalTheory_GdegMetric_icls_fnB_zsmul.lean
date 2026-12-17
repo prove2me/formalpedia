@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_21.Thm_GlobalTheory_GdegMetric_icls_fnB_zsmul
 -- name    : GlobalTheory.GdegMetric.icls_fnB_zsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:50:10.342589+00:00
 -- url     : https://prove2.me/theorems/bf215512-1bba-5f6b-a4ff-34fe18389c83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_41.Thm_GlobalTheory_OrdPush_ord_isLocalization
 -- name    : GlobalTheory.OrdPush.ord_isLocalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:42.794173+00:00
 -- url     : https://prove2.me/theorems/f8414914-1017-5d67-ade0-d3cf8875bf7a

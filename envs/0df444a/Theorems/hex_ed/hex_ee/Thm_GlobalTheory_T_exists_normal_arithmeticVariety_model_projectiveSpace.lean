@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ee.Thm_GlobalTheory_T_exists_normal_arithmeticVariety_model_projectiveSpace
 -- name    : GlobalTheory.T.exists_normal_arithmeticVariety_model_projectiveSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:09:30.710258+00:00
 -- url     : https://prove2.me/theorems/edee7126-cf9b-5ae1-9bf7-e0ad582649d6

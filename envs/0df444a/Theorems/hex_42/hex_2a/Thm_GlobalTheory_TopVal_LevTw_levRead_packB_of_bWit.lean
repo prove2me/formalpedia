@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_2a.Thm_GlobalTheory_TopVal_LevTw_levRead_packB_of_bWit
 -- name    : GlobalTheory.TopVal.LevTw.levRead_packB_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:59.999984+00:00
 -- url     : https://prove2.me/theorems/422a0727-1420-5789-8633-e0e57d79a797

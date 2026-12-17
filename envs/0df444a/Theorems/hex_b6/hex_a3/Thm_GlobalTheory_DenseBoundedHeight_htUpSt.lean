@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a3.Thm_GlobalTheory_DenseBoundedHeight_htUpSt
 -- name    : GlobalTheory.DenseBoundedHeight.htUpSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:46.927693+00:00
 -- url     : https://prove2.me/theorems/b6a3fe61-3a16-5f7c-ba09-5d1a690b3beb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_24.Thm_GlobalTheory_IntFib_isClosed_fib
 -- name    : GlobalTheory.IntFib.isClosed_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:04:51.46949+00:00
 -- url     : https://prove2.me/theorems/d224c684-9741-569b-ab20-7e87c0a4127a

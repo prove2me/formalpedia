@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e7.Thm_GlobalTheory_SncComp_smooth_component
 -- name    : GlobalTheory.SncComp.smooth_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:25.050495+00:00
 -- url     : https://prove2.me/theorems/04e7dfc6-4f2d-5ba5-880b-2b7c8c9c5026

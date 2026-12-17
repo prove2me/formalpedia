@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_de.Thm_GlobalTheory_ShFam_CurvFrames_contDiffOn_comp_pt_symm
 -- name    : GlobalTheory.ShFam.CurvFrames.contDiffOn_comp_pt_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:43.17182+00:00
 -- url     : https://prove2.me/theorems/a8de19f4-c7a9-5311-8314-faba2f00d63a

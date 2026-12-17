@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6b.Thm_GlobalTheory_Mean4O_CoverInt_potDens_chartRule
 -- name    : GlobalTheory.Mean4O.CoverInt.potDens_chartRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:52.644478+00:00
 -- url     : https://prove2.me/theorems/8e6b7fd1-d850-5d7a-8b5d-a555a1e5f3a1

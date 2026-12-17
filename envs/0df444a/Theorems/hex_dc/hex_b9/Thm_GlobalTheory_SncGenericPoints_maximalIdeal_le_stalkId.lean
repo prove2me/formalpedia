@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b9.Thm_GlobalTheory_SncGenericPoints_maximalIdeal_le_stalkId
 -- name    : GlobalTheory.SncGenericPoints.maximalIdeal_le_stalkId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:16.538857+00:00
 -- url     : https://prove2.me/theorems/dcb97386-1b99-5169-bb0c-671aa5e92fe3

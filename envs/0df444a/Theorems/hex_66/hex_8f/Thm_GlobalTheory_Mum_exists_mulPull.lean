@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_8f.Thm_GlobalTheory_Mum_exists_mulPull
 -- name    : GlobalTheory.Mum.exists_mulPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:00:01.994307+00:00
 -- url     : https://prove2.me/theorems/668f1865-6f6f-5a92-af63-32eb0e80e57a

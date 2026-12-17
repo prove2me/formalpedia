@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_8d.Thm_PositivityTheory_HtPt_Kftwo_exists_isFibreOf_pull
 -- name    : PositivityTheory.HtPt.Kftwo.exists_isFibreOf_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:21.799654+00:00
 -- url     : https://prove2.me/theorems/828dbfde-92b4-5188-9104-761dbc4051bd

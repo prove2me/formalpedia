@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.minv_mallocOk_v4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:45:07.116159+00:00
 -- url     : https://prove2.me/submissions/ed705945-396d-443a-8893-2b5ffd2e7eb7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Std.Tactic.BVDecide
 import Theorems.hex_56.hex_57.Thm_Arm64Ct_treach_step

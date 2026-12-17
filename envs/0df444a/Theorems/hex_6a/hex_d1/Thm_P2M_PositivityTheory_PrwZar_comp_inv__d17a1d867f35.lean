@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_d1.Thm_P2M_PositivityTheory_PrwZar_comp_inv__d17a1d867f35
 -- name    : P2M_PositivityTheory_PrwZar_comp_inv__d17a1d867f35
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:25.483473+00:00
 -- url     : https://prove2.me/theorems/6ad1b9b3-f2da-53e2-92ad-6c4f456f4bb1

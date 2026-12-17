@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_06.Thm_P2M_GlobalTheory_ScalarSelfDual_trace_single_mul__dcc48773862c
 -- name    : P2M_GlobalTheory_ScalarSelfDual_trace_single_mul__dcc48773862c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:27.63249+00:00
 -- url     : https://prove2.me/theorems/bb062e1d-1b99-5a94-a2bd-9fb0a88ee0d4

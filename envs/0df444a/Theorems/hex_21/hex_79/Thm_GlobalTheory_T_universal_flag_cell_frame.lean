@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_79.Thm_GlobalTheory_T_universal_flag_cell_frame
 -- name    : GlobalTheory.T.universal_flag_cell_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:07.491703+00:00
 -- url     : https://prove2.me/theorems/2179f877-cf89-564b-be17-7a5e41bd9b7a

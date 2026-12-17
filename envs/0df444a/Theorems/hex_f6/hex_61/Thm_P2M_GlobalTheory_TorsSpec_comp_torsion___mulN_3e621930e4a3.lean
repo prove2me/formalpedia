@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_61.Thm_P2M_GlobalTheory_TorsSpec_comp_torsion___mulN_3e621930e4a3
 -- name    : P2M_GlobalTheory_TorsSpec_comp_torsion___mulN_3e621930e4a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:26.435877+00:00
 -- url     : https://prove2.me/theorems/f6615a10-3a4e-5867-85eb-d6221932afb4

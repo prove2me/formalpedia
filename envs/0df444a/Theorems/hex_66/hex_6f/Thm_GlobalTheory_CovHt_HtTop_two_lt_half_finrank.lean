@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_6f.Thm_GlobalTheory_CovHt_HtTop_two_lt_half_finrank
 -- name    : GlobalTheory.CovHt.HtTop.two_lt_half_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:09.071485+00:00
 -- url     : https://prove2.me/theorems/666f79d0-78fb-58b3-af54-4f62a048e692

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3c.Thm_GlobalTheory_T_unramified_factor_ne_zero
 -- name    : GlobalTheory.T.unramified_factor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:17:53.301487+00:00
 -- url     : https://prove2.me/theorems/e23c34e4-8f4b-5e80-940d-017ef1097f29

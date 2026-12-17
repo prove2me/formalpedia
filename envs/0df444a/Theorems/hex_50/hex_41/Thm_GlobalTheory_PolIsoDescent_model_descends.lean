@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_41.Thm_GlobalTheory_PolIsoDescent_model_descends
 -- name    : GlobalTheory.PolIsoDescent.model_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:25:18.636256+00:00
 -- url     : https://prove2.me/theorems/50415a2e-4892-59a7-b271-e1bc96a84cac

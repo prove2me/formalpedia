@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_GlobalTheory_T_polarized_data_places_unramified
 -- name    : GlobalTheory.T.polarized_data_places_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:12.559521+00:00
 -- url     : https://prove2.me/theorems/ccead960-6836-5731-b3c8-d1ca306ff5c0

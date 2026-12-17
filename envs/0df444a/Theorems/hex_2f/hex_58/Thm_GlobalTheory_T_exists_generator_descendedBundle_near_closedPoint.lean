@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_58.Thm_GlobalTheory_T_exists_generator_descendedBundle_near_closedPoint
 -- name    : GlobalTheory.T.exists_generator_descendedBundle_near_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:37.670702+00:00
 -- url     : https://prove2.me/theorems/2f584211-9b96-5c3c-a55c-1b085f5a91a6

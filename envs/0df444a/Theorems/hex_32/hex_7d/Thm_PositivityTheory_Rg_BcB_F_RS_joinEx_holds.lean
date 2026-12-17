@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_7d.Thm_PositivityTheory_Rg_BcB_F_RS_joinEx_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.joinEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:33:30.316311+00:00
 -- url     : https://prove2.me/theorems/327d61b5-fa64-5967-ad8b-70261f7fe474

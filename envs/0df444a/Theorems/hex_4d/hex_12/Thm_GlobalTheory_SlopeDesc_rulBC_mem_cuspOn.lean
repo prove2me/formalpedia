@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_12.Thm_GlobalTheory_SlopeDesc_rulBC_mem_cuspOn
 -- name    : GlobalTheory.SlopeDesc.rulBC_mem_cuspOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:39.194792+00:00
 -- url     : https://prove2.me/theorems/4d1247d8-065d-54ec-9d28-f53be1d9e984

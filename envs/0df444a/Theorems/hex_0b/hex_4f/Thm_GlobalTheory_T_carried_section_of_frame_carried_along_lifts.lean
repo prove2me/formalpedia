@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4f.Thm_GlobalTheory_T_carried_section_of_frame_carried_along_lifts
 -- name    : GlobalTheory.T.carried_section_of_frame_carried_along_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:24.959763+00:00
 -- url     : https://prove2.me/theorems/0b4f163a-40af-5995-9484-e2d90415605a

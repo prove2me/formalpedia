@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_40.Thm_GlobalTheory_T_matched_pair_theta_lattice_sum
 -- name    : GlobalTheory.T.matched_pair_theta_lattice_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:17:12.216061+00:00
 -- url     : https://prove2.me/theorems/dc40877b-224f-51a9-91e5-d2bc2e69e89d

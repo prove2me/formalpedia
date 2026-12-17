@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6a.Thm_GlobalTheory_T_exists_bertini_poly_discrepancy_snc_boundary
 -- name    : GlobalTheory.T.exists_bertini_poly_discrepancy_snc_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:20.024146+00:00
 -- url     : https://prove2.me/theorems/d86a5c77-4d26-5e70-b645-2648dbe8b1d5

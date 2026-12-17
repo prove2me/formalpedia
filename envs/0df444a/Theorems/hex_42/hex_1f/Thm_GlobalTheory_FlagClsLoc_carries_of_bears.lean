@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1f.Thm_GlobalTheory_FlagClsLoc_carries_of_bears
 -- name    : GlobalTheory.FlagClsLoc.carries_of_bears
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:04:22.535583+00:00
 -- url     : https://prove2.me/theorems/421f4297-9e0a-5a41-8e98-3b22b02c9b65

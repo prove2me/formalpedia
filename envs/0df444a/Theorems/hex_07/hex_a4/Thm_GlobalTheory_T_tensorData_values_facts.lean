@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a4.Thm_GlobalTheory_T_tensorData_values_facts
 -- name    : GlobalTheory.T.tensorData_values_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:00.918596+00:00
 -- url     : https://prove2.me/theorems/07a48973-c21d-5b1b-bdc1-248ffb3abe29

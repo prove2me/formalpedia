@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_66.Thm_P2M_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_e8_transpose__70f21705f53b
 -- name    : P2M_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_e8_transpose__70f21705f53b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:03.765644+00:00
 -- url     : https://prove2.me/theorems/616682b6-bc09-5d53-829d-cd55ae4b1fa4

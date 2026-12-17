@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a6.Thm_GlobalTheory_PrimeOrd_ord_eq_zero_or_of_coprime
 -- name    : GlobalTheory.PrimeOrd.ord_eq_zero_or_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:52.273051+00:00
 -- url     : https://prove2.me/theorems/cea6462e-aec1-5aca-8e91-088257b33e43

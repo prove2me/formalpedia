@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c2.Thm_P2M_GlobalTheory_Poinc_Sep_Spz_spread__of_trait_0ad7c882f5f1
 -- name    : P2M_GlobalTheory_Poinc_Sep_Spz_spread__of_trait_0ad7c882f5f1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:27:25.895538+00:00
 -- url     : https://prove2.me/theorems/c6c2ad9f-1b7e-5603-909d-83e68819073e

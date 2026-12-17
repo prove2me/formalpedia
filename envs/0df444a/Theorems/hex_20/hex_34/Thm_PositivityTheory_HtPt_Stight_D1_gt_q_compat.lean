@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_34.Thm_PositivityTheory_HtPt_Stight_D1_gt_q_compat
 -- name    : PositivityTheory.HtPt.Stight.D1.gt_q_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:50.108993+00:00
 -- url     : https://prove2.me/theorems/20346f38-3089-5e46-a581-0f3c9610fc10

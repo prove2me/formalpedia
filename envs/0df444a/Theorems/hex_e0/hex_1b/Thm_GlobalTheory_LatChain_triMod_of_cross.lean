@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_1b.Thm_GlobalTheory_LatChain_triMod_of_cross
 -- name    : GlobalTheory.LatChain.triMod_of_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:23.033994+00:00
 -- url     : https://prove2.me/theorems/e01bc730-6d3a-5934-9271-a632a6f9c258

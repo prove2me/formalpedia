@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e6.Thm_GlobalTheory_LineNorm_Good_nsmul
 -- name    : GlobalTheory.LineNorm.Good.nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:52.328546+00:00
 -- url     : https://prove2.me/theorems/18e6e0be-2f4d-5521-bf1b-4420405525cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_27.Thm_GlobalTheory_Mem_Top_DivRec_divEx_of_ox
 -- name    : GlobalTheory.Mem.Top.DivRec.divEx_of_ox
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:44:57.603517+00:00
 -- url     : https://prove2.me/theorems/e9271800-a998-56a4-ad69-3b66997196dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_50.Thm_PositivityTheory_HtPt_Qac_exists_isFibreOf_pull_local
 -- name    : PositivityTheory.HtPt.Qac.exists_isFibreOf_pull_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:14.052941+00:00
 -- url     : https://prove2.me/theorems/1750c000-8c44-5fd8-9530-a4932192c684

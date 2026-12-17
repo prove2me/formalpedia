@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b3.Thm_GlobalTheory_ShFam_ParamTwo_powerset_map
 -- name    : GlobalTheory.ShFam.ParamTwo.powerset_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:47.580493+00:00
 -- url     : https://prove2.me/theorems/41b34de3-57a7-5395-b0e3-6d1f47b87f51

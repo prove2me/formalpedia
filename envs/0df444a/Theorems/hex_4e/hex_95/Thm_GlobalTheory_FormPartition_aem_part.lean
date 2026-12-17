@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_95.Thm_GlobalTheory_FormPartition_aem_part
 -- name    : GlobalTheory.FormPartition.aem_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:04:12.14139+00:00
 -- url     : https://prove2.me/theorems/4e954246-9417-5c08-bbc2-bc3658635cc1

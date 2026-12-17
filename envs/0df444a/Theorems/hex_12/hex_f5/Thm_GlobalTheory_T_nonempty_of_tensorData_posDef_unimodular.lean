@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f5.Thm_GlobalTheory_T_nonempty_of_tensorData_posDef_unimodular
 -- name    : GlobalTheory.T.nonempty_of_tensorData_posDef_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:26.620558+00:00
 -- url     : https://prove2.me/theorems/12f559ec-ec7d-59d8-8cc6-4a244f4fa0e9

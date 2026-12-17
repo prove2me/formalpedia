@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_eb.Thm_GlobalTheory_MixDens_ThetaFrame_logMinorDer_eq
 -- name    : GlobalTheory.MixDens.ThetaFrame.logMinorDer_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:36.158486+00:00
 -- url     : https://prove2.me/theorems/8eeb7648-6bc0-5b8e-8fdd-9009552dfae6

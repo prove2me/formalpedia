@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_79.Thm_GlobalTheory_RowReal_periodsOnLine_big
 -- name    : GlobalTheory.RowReal.periodsOnLine_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:17:37.44986+00:00
 -- url     : https://prove2.me/theorems/397995ad-d25f-5a5a-962f-313685176315

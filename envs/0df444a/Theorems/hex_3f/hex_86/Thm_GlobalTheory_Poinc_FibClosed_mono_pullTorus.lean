@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_86.Thm_GlobalTheory_Poinc_FibClosed_mono_pullTorus
 -- name    : GlobalTheory.Poinc.FibClosed.mono_pullTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:06.191269+00:00
 -- url     : https://prove2.me/theorems/3f86f720-e02b-5cb6-8b05-25e0d40eed16

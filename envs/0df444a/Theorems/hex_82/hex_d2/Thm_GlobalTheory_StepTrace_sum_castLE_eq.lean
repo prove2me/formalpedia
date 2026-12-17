@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d2.Thm_GlobalTheory_StepTrace_sum_castLE_eq
 -- name    : GlobalTheory.StepTrace.sum_castLE_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:16.781484+00:00
 -- url     : https://prove2.me/theorems/82d2bad1-d03e-5453-a50a-b54f3f173d25

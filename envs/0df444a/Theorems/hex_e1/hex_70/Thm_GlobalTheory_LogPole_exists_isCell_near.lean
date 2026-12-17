@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_70.Thm_GlobalTheory_LogPole_exists_isCell_near
 -- name    : GlobalTheory.LogPole.exists_isCell_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:29.002577+00:00
 -- url     : https://prove2.me/theorems/e170addc-d6bc-5653-a8cd-1801f34d44e0

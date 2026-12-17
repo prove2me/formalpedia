@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_50.Thm_GlobalTheory_T_extension_result
 -- name    : GlobalTheory.T.extension_result
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:12.807556+00:00
 -- url     : https://prove2.me/theorems/6250bd09-90a6-5cfc-9bdd-9edd7f750d3c

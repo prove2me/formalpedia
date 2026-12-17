@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cc.Thm_GlobalTheory_SiegelAway_exists_siegel_point
 -- name    : GlobalTheory.SiegelAway.exists_siegel_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:06.268598+00:00
 -- url     : https://prove2.me/theorems/77ccb122-441b-58f2-978b-a0aabeb525a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_3c.Thm_GlobalTheory_ConstLatRel_valMat_const_mul
 -- name    : GlobalTheory.ConstLatRel.valMat_const_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:16.449861+00:00
 -- url     : https://prove2.me/theorems/d53c8aa3-e1fd-56a0-9f36-17da64978988

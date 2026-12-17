@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_8b.Thm_P2M_GlobalTheory_TwFacVal_prod_t__e6fa13141722
 -- name    : P2M_GlobalTheory_TwFacVal_prod_t__e6fa13141722
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:38:32.32878+00:00
 -- url     : https://prove2.me/theorems/ca8b6b9a-edf0-571e-b482-bd940c291d58

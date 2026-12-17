@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a1.Thm_GlobalTheory_TotalPos_repr_pair_sum
 -- name    : GlobalTheory.TotalPos.repr_pair_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:53.761486+00:00
 -- url     : https://prove2.me/theorems/bfa18023-450e-5d42-8148-1f28f52376e0

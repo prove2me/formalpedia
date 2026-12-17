@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_62.Thm_GlobalTheory_FlagGlue_FPt_exists_glue
 -- name    : GlobalTheory.FlagGlue.FPt.exists_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:03.550757+00:00
 -- url     : https://prove2.me/theorems/7a623351-6339-586d-a12d-237356fad89a

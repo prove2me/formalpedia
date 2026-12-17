@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_44.Thm_P2M_GlobalTheory_T_exists_levelPoint_pow_eq__dcc8c23e7223
 -- name    : P2M_GlobalTheory_T_exists_levelPoint_pow_eq__dcc8c23e7223
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:17.213179+00:00
 -- url     : https://prove2.me/theorems/b744be14-a067-5b3b-b253-89d6a486b02d

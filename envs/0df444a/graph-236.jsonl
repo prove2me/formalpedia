@@ -82583,7 +82583,7 @@
 {"parent": "GlobalTheory.ShFam.OpenReg.eig_iff", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.OpenReg.eig_iff", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3225", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "Prove2MeCutFamilyBSharpThreshold.sharp_threshold", "child": "Prove2MeCutFamilyBSharpThreshold", "via": ["statement"]}
+{"parent": "Prove2MeCutFamilyBSharpThreshold.sharp_threshold", "child": "Prove2MeCutFamilyBSharpThreshold", "via": ["solution", "statement"]}
 {"parent": "GRHLean.finMean_comp_surjective", "child": "GRHLeanT339", "via": ["solution", "statement"]}
 {"parent": "GRHLean.finMean_comp_surjective", "child": "GRHLeanT370", "via": ["solution", "statement"]}
 {"parent": "GRHLean.finMean_comp_surjective", "child": "GRHLeanT377", "via": ["solution", "statement"]}

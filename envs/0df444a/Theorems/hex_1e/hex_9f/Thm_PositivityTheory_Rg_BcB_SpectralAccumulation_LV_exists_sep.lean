@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_exists_sep
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.LV.exists_sep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:33:32.543484+00:00
 -- url     : https://prove2.me/theorems/1e9f4920-dba2-5897-bd6c-05c9a1fc7a56

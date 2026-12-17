@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_de.Thm_GlobalTheory_T_furtherPlace_penultimateChart_character_inverseValue
 -- name    : GlobalTheory.T.furtherPlace_penultimateChart_character_inverseValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:10.37077+00:00
 -- url     : https://prove2.me/theorems/ccde151a-b88f-598d-a0c4-c5d3298a8731

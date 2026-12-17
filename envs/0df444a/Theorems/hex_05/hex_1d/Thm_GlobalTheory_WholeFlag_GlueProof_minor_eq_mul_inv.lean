@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_1d.Thm_GlobalTheory_WholeFlag_GlueProof_minor_eq_mul_inv
 -- name    : GlobalTheory.WholeFlag.GlueProof.minor_eq_mul_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:08.026665+00:00
 -- url     : https://prove2.me/theorems/051dfce3-c072-5c49-8aaf-668ce36dc691

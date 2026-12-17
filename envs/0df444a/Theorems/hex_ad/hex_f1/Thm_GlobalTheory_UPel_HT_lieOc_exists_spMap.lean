@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f1.Thm_GlobalTheory_UPel_HT_lieOc_exists_spMap
 -- name    : GlobalTheory.UPel.HT.lieOc_exists_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:27.618912+00:00
 -- url     : https://prove2.me/theorems/adf1f6c0-ffa5-55cb-b06e-76243feb188e

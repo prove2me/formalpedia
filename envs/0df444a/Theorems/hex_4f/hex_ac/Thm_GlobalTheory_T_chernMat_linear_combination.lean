@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ac.Thm_GlobalTheory_T_chernMat_linear_combination
 -- name    : GlobalTheory.T.chernMat_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:06.554362+00:00
 -- url     : https://prove2.me/theorems/4facfa31-f2dc-5f78-8f1c-538b5ee6a672

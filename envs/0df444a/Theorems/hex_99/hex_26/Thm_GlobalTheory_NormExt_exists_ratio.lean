@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_26.Thm_GlobalTheory_NormExt_exists_ratio
 -- name    : GlobalTheory.NormExt.exists_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:31.937716+00:00
 -- url     : https://prove2.me/theorems/9926ba98-3b60-59d7-a242-931aa48c4160

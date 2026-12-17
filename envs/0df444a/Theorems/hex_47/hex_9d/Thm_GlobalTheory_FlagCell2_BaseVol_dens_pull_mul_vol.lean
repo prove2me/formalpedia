@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9d.Thm_GlobalTheory_FlagCell2_BaseVol_dens_pull_mul_vol
 -- name    : GlobalTheory.FlagCell2.BaseVol.dens_pull_mul_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:05:33.495895+00:00
 -- url     : https://prove2.me/theorems/479d731e-b551-56db-a4ef-5b35dd0b390f

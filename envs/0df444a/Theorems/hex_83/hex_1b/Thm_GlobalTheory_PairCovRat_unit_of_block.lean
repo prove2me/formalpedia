@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1b.Thm_GlobalTheory_PairCovRat_unit_of_block
 -- name    : GlobalTheory.PairCovRat.unit_of_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:31.257621+00:00
 -- url     : https://prove2.me/theorems/831b1ccd-d110-5489-b877-8a9293227d44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_91.Thm_P2M_GlobalTheory_ShFam_Lv_relab____768bc771c0bf
 -- name    : P2M_GlobalTheory_ShFam_Lv_relab____768bc771c0bf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:58.753618+00:00
 -- url     : https://prove2.me/theorems/069127be-2840-5d5e-ba0d-a8b6e60179d2

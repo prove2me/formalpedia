@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_27.Thm_GlobalTheory_T_all_true_family_geometry_alt
 -- name    : GlobalTheory.T.all_true_family_geometry_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:08.619922+00:00
 -- url     : https://prove2.me/theorems/5f2712c3-a5f8-5824-9dab-68ef992520c4

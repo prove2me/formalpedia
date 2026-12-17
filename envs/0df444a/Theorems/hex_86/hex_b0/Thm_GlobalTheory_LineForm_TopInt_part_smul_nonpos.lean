@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_b0.Thm_GlobalTheory_LineForm_TopInt_part_smul_nonpos
 -- name    : GlobalTheory.LineForm.TopInt.part_smul_nonpos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:27.726478+00:00
 -- url     : https://prove2.me/theorems/86b0039d-1030-5b46-828c-647204f29469

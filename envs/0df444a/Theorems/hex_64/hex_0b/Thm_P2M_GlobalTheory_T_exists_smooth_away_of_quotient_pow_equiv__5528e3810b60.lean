@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_0b.Thm_P2M_GlobalTheory_T_exists_smooth_away_of_quotient_pow_equiv__5528e3810b60
 -- name    : P2M_GlobalTheory_T_exists_smooth_away_of_quotient_pow_equiv__5528e3810b60
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:49:10.894156+00:00
 -- url     : https://prove2.me/theorems/640bb377-12fa-52cd-b3a9-f24dd6c0182f

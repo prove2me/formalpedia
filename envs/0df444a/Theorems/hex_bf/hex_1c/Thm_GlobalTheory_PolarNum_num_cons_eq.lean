@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_1c.Thm_GlobalTheory_PolarNum_num_cons_eq
 -- name    : GlobalTheory.PolarNum.num_cons_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:05:53.815376+00:00
 -- url     : https://prove2.me/theorems/bf1c5f43-ea0b-524f-ab61-122ca36901e6

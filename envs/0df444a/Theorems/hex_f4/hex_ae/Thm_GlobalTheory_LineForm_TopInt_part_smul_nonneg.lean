@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ae.Thm_GlobalTheory_LineForm_TopInt_part_smul_nonneg
 -- name    : GlobalTheory.LineForm.TopInt.part_smul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:50.625213+00:00
 -- url     : https://prove2.me/theorems/f4ae2281-2ef2-5e4d-a359-7bde1f194e78

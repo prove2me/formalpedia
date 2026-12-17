@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_42.Thm_P2M_GlobalTheory_XiIntSteps_sum_mem_intForms__e6889731b62a
 -- name    : P2M_GlobalTheory_XiIntSteps_sum_mem_intForms__e6889731b62a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:34.579019+00:00
 -- url     : https://prove2.me/theorems/7642f72b-1dea-5d09-b699-e4bdfa35a73d

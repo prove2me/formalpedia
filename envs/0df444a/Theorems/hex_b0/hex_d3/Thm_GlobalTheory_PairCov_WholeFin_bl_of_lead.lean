@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_d3.Thm_GlobalTheory_PairCov_WholeFin_bl_of_lead
 -- name    : GlobalTheory.PairCov.WholeFin.bl_of_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:26.858726+00:00
 -- url     : https://prove2.me/theorems/b0d3599f-f410-5a09-a5ba-384965880a40

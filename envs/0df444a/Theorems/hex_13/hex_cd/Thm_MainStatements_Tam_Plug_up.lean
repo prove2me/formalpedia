@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_13.hex_cd.Thm_MainStatements_Tam_Plug_up
+-- name    : MainStatements.Tam.Plug.up
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:02:29.329427+00:00
+-- url     : https://prove2.me/theorems/13cd69fd-5bd5-5cce-85cd-1d59d0bb7533
+-- title:
+--   Plug: up
+-- statement:
+--   The Plug construction uses the up property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/TubeMeasures/DisjointTubes/ConstantSupremum/Imports.lean#L13-L13
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/TubeMeasures/DisjointTubes/ConstantSupremum/Imports.lean#L13-L13
+
+import Definitions.hex_fc.hex_43.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ProductMapEquality_PiCdEqMap
+import Definitions.hex_40.hex_85.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_LevelStabilisers_MemStabOfLev
+import Definitions.hex_e9.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_UpperFactors_FactorUpper
+import Definitions.hex_13.hex_58.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_InverseMultiplication_IsKMInvMul
+import Definitions.hex_9c.hex_92.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ExponentialThreeBound_LeExpThree
+import Definitions.hex_b0.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_BoxExistence_ExistsBox
+import Definitions.hex_7d.hex_15.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_MeasureSumBounds_SumMuFLe
+import Definitions.hex_d2.hex_f9.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_FormalDegreeRankTwo_FinrankEqTwoFdeg
+import Definitions.hex_cb.hex_83.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_Tube0
+import Definitions.hex_a9.hex_3f.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_Imports
+import Theorems.hex_65.hex_67.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_up
+import Theorems.hex_68.hex_88.Thm_Formalism_G0_AllButLESmithP_up
+import Theorems.hex_2c.hex_4f.Thm_Formalism_IndefR_CxPass_LevelOperators_Hyp_up
+import Theorems.hex_c3.hex_73.Thm_Formalism_InvariantFactorPaths_GelfandTsetlinBases_Pieri_up
+import Theorems.hex_59.hex_86.Thm_Formalism_L2_Forms_FormsTied_up
+import Theorems.hex_c6.hex_7e.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_up
+import Theorems.hex_86.hex_b0.Thm_Formalism_MainNotions_Lnk_up
+import Theorems.hex_57.hex_5b.Thm_GlobalTheory_CommonField_HomOf_up
+import Theorems.hex_19.hex_2e.Thm_GlobalTheory_Ex_OneGen_ThG_up
+import Theorems.hex_1a.hex_16.Thm_GlobalTheory_TateIsoFieldExt_up
+import Theorems.hex_39.hex_f0.Thm_MainStatements_Tam_up
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MainStatements MainStatements.Tam MainStatements.Tam.Plug
+
+theorem MainStatements.Tam.Plug.up : UpSt := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_98.Thm_GlobalTheory_SteinFibreConn_mem_maximalIdeal_iff
 -- name    : GlobalTheory.SteinFibreConn.mem_maximalIdeal_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:32.166754+00:00
 -- url     : https://prove2.me/theorems/9398874b-1a1f-5721-bf5f-ab5d37860353

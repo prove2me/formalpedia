@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d9.Thm_GlobalTheory_OrdPush_inertiaDeg_isLocalization
 -- name    : GlobalTheory.OrdPush.inertiaDeg_isLocalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:57.320246+00:00
 -- url     : https://prove2.me/theorems/3cd98c15-9ff4-5540-b7c7-171fbd4953f8

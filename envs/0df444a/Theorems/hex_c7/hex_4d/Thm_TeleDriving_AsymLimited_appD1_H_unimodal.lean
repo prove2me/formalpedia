@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4d.Thm_TeleDriving_AsymLimited_appD1_H_unimodal
 -- name    : TeleDriving.AsymLimited.appD1_H_unimodal
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T08:29:33.512984+00:00
 -- url     : https://prove2.me/theorems/c74d7149-d44c-40ff-bc95-31b42ddc2024

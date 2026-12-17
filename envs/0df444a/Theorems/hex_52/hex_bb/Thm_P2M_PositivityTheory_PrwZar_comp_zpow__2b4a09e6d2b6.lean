@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bb.Thm_P2M_PositivityTheory_PrwZar_comp_zpow__2b4a09e6d2b6
 -- name    : P2M_PositivityTheory_PrwZar_comp_zpow__2b4a09e6d2b6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:16.838534+00:00
 -- url     : https://prove2.me/theorems/52bbf684-2c7f-5c5f-bd4a-ea4b0bb3b68c

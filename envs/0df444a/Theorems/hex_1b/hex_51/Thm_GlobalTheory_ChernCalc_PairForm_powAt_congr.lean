@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_51.Thm_GlobalTheory_ChernCalc_PairForm_powAt_congr
 -- name    : GlobalTheory.ChernCalc.PairForm.powAt_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:29:45.310481+00:00
 -- url     : https://prove2.me/theorems/1b512dc8-1740-51a4-ad5b-8788138c549e

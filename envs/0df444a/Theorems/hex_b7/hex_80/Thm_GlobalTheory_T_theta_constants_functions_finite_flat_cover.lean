@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_80.Thm_GlobalTheory_T_theta_constants_functions_finite_flat_cover
 -- name    : GlobalTheory.T.theta_constants_functions_finite_flat_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:19.095581+00:00
 -- url     : https://prove2.me/theorems/b7800e41-0aac-53d2-aa6d-2489882213d6

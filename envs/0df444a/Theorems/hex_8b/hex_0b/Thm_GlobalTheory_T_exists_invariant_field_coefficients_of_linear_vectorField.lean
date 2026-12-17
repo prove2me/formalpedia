@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0b.Thm_GlobalTheory_T_exists_invariant_field_coefficients_of_linear_vectorField
 -- name    : GlobalTheory.T.exists_invariant_field_coefficients_of_linear_vectorField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:02.590111+00:00
 -- url     : https://prove2.me/theorems/8b0b46d7-d948-52e0-a9e9-737d987718b8

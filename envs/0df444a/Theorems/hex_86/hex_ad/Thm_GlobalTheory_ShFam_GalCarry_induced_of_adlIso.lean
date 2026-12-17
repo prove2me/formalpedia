@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_ad.Thm_GlobalTheory_ShFam_GalCarry_induced_of_adlIso
 -- name    : GlobalTheory.ShFam.GalCarry.induced_of_adlIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:49:42.76598+00:00
 -- url     : https://prove2.me/theorems/86adf2e4-e12f-5235-b563-ca72f364995b

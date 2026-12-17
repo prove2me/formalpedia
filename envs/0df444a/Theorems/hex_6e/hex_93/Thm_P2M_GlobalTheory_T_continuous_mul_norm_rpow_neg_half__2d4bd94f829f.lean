@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_93.Thm_P2M_GlobalTheory_T_continuous_mul_norm_rpow_neg_half__2d4bd94f829f
 -- name    : P2M_GlobalTheory_T_continuous_mul_norm_rpow_neg_half__2d4bd94f829f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:06.060205+00:00
 -- url     : https://prove2.me/theorems/6e9343f6-6817-5300-9a9c-b09248508041

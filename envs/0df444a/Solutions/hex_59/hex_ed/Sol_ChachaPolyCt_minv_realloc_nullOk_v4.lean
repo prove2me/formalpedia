@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.minv_realloc_nullOk_v4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:45:07.250388+00:00
 -- url     : https://prove2.me/submissions/b697722b-356f-48b8-9d85-fdff4a11c470
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Std.Tactic.BVDecide
 import Theorems.hex_56.hex_57.Thm_Arm64Ct_treach_step

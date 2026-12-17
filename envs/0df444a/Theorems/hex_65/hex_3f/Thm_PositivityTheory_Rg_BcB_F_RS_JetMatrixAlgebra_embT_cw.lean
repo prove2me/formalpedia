@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3f.Thm_PositivityTheory_Rg_BcB_F_RS_JetMatrixAlgebra_embT_cw
 -- name    : PositivityTheory.Rg.BcB.F.RS.JetMatrixAlgebra.embT_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:05.0132+00:00
 -- url     : https://prove2.me/theorems/653ff8fa-3219-5226-9949-899e9c956f14

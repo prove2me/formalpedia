@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_24.Thm_GlobalTheory_PullSmooth_repr_mul
 -- name    : GlobalTheory.PullSmooth.repr_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:55.837541+00:00
 -- url     : https://prove2.me/theorems/4e24c446-4924-59e7-a5c1-f3fe76b70416

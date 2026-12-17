@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2c.Thm_GlobalTheory_FlagCell2_CellDens_cellPot_add
 -- name    : GlobalTheory.FlagCell2.CellDens.cellPot_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:21.077492+00:00
 -- url     : https://prove2.me/theorems/942c745e-5e61-5e7d-b0f3-c483b9b6d949

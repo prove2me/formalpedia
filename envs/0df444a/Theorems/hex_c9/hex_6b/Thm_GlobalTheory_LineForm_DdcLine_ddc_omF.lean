@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6b.Thm_GlobalTheory_LineForm_DdcLine_ddc_omF
 -- name    : GlobalTheory.LineForm.DdcLine.ddc_omF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:41:19.206177+00:00
 -- url     : https://prove2.me/theorems/c96b2933-62f1-5700-9ba4-2b38da802ed5

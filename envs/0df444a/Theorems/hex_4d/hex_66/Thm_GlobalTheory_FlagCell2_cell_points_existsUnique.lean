@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_66.Thm_GlobalTheory_FlagCell2_cell_points_existsUnique
 -- name    : GlobalTheory.FlagCell2.cell_points_existsUnique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:45.391492+00:00
 -- url     : https://prove2.me/theorems/4d663208-ce84-5f4b-b7c5-9921a50fb6bc

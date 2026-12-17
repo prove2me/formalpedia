@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_11.Thm_GlobalTheory_FibLoc_etale_snoc
 -- name    : GlobalTheory.FibLoc.etale_snoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:55.250615+00:00
 -- url     : https://prove2.me/theorems/bb11aa1a-b047-5fb3-8cf9-bd987ff12c59

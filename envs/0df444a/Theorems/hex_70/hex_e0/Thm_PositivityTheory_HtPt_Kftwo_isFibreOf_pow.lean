@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e0.Thm_PositivityTheory_HtPt_Kftwo_isFibreOf_pow
 -- name    : PositivityTheory.HtPt.Kftwo.isFibreOf_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:43.090208+00:00
 -- url     : https://prove2.me/theorems/70e05d51-00d9-5956-bf27-7c3030d26d2e

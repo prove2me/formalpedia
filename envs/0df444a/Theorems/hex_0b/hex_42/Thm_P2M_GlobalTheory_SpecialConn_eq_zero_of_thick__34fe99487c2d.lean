@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_42.Thm_P2M_GlobalTheory_SpecialConn_eq_zero_of_thick__34fe99487c2d
 -- name    : P2M_GlobalTheory_SpecialConn_eq_zero_of_thick__34fe99487c2d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:54.101487+00:00
 -- url     : https://prove2.me/theorems/0b422bd8-38fc-5e3c-8c34-cdb25b599074

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_60.Thm_GlobalTheory_NormExact_ReadEx_exists_reads
 -- name    : GlobalTheory.NormExact.ReadEx.exists_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:39:28.080583+00:00
 -- url     : https://prove2.me/theorems/aa603e27-e18b-50d5-970f-096e972ae717

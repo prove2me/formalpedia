@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_4a.Thm_GlobalTheory_LineForm_GeoInt_mem_span_pow_lin
 -- name    : GlobalTheory.LineForm.GeoInt.mem_span_pow_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:58.102357+00:00
 -- url     : https://prove2.me/theorems/9b4aa2d9-0c44-533a-b1eb-f66ea8b881a5

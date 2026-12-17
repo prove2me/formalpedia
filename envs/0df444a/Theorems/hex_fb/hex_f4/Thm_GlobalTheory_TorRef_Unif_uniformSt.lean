@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_f4.Thm_GlobalTheory_TorRef_Unif_uniformSt
 -- name    : GlobalTheory.TorRef.Unif.uniformSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:34:46.263102+00:00
 -- url     : https://prove2.me/theorems/fbf4ba69-8d34-5570-b929-c94b99a42977

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_10.Thm_GlobalTheory_CechKS_exists_constant_cech_kodaira_spencer_value
 -- name    : GlobalTheory.CechKS.exists_constant_cech_kodaira_spencer_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:23:43.375825+00:00
 -- url     : https://prove2.me/theorems/2910e10f-4c61-5a4d-9913-942796d19eb1

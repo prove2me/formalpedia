@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_3a.Thm_GlobalTheory_T_flag_variety_lift_unique
 -- name    : GlobalTheory.T.flag_variety_lift_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:46:13.050041+00:00
 -- url     : https://prove2.me/theorems/383a5d52-e8d3-5057-a0ea-b2f0b98f0cc4

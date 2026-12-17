@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_c2.Thm_GlobalTheory_MixDens_BcMatForm_continuousOn_bcMat
 -- name    : GlobalTheory.MixDens.BcMatForm.continuousOn_bcMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:13.878584+00:00
 -- url     : https://prove2.me/theorems/78c2cb0b-0d87-5d64-90db-f69fc0fa4671

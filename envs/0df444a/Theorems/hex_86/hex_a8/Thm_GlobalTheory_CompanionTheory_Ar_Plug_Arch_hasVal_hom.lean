@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Arch_hasVal_hom
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Arch.hasVal_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:16.538197+00:00
 -- url     : https://prove2.me/theorems/86a8b44b-8282-5c2e-aa79-b6015f12f31c

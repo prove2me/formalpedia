@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b8.Thm_GlobalTheory_T_globalWhittakerCoeff_eq_iteratedColumnTransform
 -- name    : GlobalTheory.T.globalWhittakerCoeff_eq_iteratedColumnTransform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:14:14.805412+00:00
 -- url     : https://prove2.me/theorems/6ab8c0ab-7c31-56f4-a0f4-0d52943679c2

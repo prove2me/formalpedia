@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c3.Thm_GlobalTheory_TwV_AwayCpl_ptAway_cpl
 -- name    : GlobalTheory.TwV.AwayCpl.ptAway_cpl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:12:31.27842+00:00
 -- url     : https://prove2.me/theorems/39c3d46c-9a3c-5ceb-805b-8be63b497282

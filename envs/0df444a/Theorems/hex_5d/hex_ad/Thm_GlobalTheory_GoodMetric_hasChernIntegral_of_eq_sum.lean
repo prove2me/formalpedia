@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_ad.Thm_GlobalTheory_GoodMetric_hasChernIntegral_of_eq_sum
 -- name    : GlobalTheory.GoodMetric.hasChernIntegral_of_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:18:21.765711+00:00
 -- url     : https://prove2.me/theorems/5dad1cc1-861f-5f24-9cac-e21019e44a36

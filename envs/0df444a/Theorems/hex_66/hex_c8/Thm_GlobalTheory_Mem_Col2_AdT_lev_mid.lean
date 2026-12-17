@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c8.Thm_GlobalTheory_Mem_Col2_AdT_lev_mid
 -- name    : GlobalTheory.Mem.Col2.AdT.lev_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:30:00.074566+00:00
 -- url     : https://prove2.me/theorems/66c8bece-22a3-5a01-b9ff-2261a5aad7eb

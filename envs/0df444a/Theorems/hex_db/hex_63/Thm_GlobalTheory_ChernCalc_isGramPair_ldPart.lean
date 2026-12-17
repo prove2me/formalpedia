@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_63.Thm_GlobalTheory_ChernCalc_isGramPair_ldPart
 -- name    : GlobalTheory.ChernCalc.isGramPair_ldPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:16.687482+00:00
 -- url     : https://prove2.me/theorems/db63c18b-1eac-5cdb-a067-534f7921567d

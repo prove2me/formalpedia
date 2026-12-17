@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_eb.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_vdm_inst
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.vdm_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:18.511262+00:00
 -- url     : https://prove2.me/theorems/2deb6bbf-59a2-52dd-bc16-205fe5f382ca

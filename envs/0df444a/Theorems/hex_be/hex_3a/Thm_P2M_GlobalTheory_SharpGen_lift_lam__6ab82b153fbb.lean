@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3a.Thm_P2M_GlobalTheory_SharpGen_lift_lam__6ab82b153fbb
 -- name    : P2M_GlobalTheory_SharpGen_lift_lam__6ab82b153fbb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:31.337472+00:00
 -- url     : https://prove2.me/theorems/be3a47e4-414f-5c55-9df5-2c8c50bd71db

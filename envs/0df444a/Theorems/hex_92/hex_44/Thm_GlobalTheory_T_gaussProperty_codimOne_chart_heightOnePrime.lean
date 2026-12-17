@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_44.Thm_GlobalTheory_T_gaussProperty_codimOne_chart_heightOnePrime
 -- name    : GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:19.171898+00:00
 -- url     : https://prove2.me/theorems/924494db-f2a8-5864-9c69-749e3a01c786

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_90.Thm_GlobalTheory_CompanionTheory_Ar_Ht_CloseGen_exists_locRing
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.CloseGen.exists_locRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:36.370134+00:00
 -- url     : https://prove2.me/theorems/0d9088e5-f74c-5086-a90a-2055b37d2d5f

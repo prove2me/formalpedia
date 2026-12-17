@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_54.Thm_GlobalTheory_SiegelAway_isGrpPullback_unit
 -- name    : GlobalTheory.SiegelAway.isGrpPullback_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:09.749087+00:00
 -- url     : https://prove2.me/theorems/5554b0b8-bbbe-5ab7-952d-5ba672a98dc9

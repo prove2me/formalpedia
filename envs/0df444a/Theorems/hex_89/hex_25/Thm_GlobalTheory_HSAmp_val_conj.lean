@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_25.Thm_GlobalTheory_HSAmp_val_conj
 -- name    : GlobalTheory.HSAmp.val_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:23.23149+00:00
 -- url     : https://prove2.me/theorems/892531ca-d662-5bf4-be94-753b48fe2f0c

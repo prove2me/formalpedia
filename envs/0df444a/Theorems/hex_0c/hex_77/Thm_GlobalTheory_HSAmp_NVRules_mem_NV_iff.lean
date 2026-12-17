@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_77.Thm_GlobalTheory_HSAmp_NVRules_mem_NV_iff
 -- name    : GlobalTheory.HSAmp.NVRules.mem_NV_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:10:12.607371+00:00
 -- url     : https://prove2.me/theorems/0c772dfb-d22a-51d3-b9dc-1b80271d64fe

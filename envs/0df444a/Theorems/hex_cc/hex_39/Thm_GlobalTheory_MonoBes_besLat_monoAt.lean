@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_39.Thm_GlobalTheory_MonoBes_besLat_monoAt
 -- name    : GlobalTheory.MonoBes.besLat_monoAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:19:51.280704+00:00
 -- url     : https://prove2.me/theorems/cc39c4f1-407b-5357-892a-171c04b951ba

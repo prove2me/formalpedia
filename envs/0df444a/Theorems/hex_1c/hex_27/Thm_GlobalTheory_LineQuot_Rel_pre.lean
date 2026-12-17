@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_27.Thm_GlobalTheory_LineQuot_Rel_pre
 -- name    : GlobalTheory.LineQuot.Rel.pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:28.174918+00:00
 -- url     : https://prove2.me/theorems/1c276d3a-88dc-53e9-bece-f15d81d28180

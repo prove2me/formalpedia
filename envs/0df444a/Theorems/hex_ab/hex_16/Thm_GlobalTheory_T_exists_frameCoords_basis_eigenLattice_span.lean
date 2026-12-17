@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_16.Thm_GlobalTheory_T_exists_frameCoords_basis_eigenLattice_span
 -- name    : GlobalTheory.T.exists_frameCoords_basis_eigenLattice_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:06.185991+00:00
 -- url     : https://prove2.me/theorems/ab169d15-5875-5f51-bcff-30186bb7b053

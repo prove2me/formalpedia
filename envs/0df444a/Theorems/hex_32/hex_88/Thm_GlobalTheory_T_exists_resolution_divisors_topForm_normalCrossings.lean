@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_88.Thm_GlobalTheory_T_exists_resolution_divisors_topForm_normalCrossings
 -- name    : GlobalTheory.T.exists_resolution_divisors_topForm_normalCrossings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:32.47434+00:00
 -- url     : https://prove2.me/theorems/3288613b-c501-511d-97a5-889cb27b6fec

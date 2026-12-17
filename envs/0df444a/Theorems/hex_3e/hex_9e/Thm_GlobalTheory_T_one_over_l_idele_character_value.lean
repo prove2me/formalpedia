@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_9e.Thm_GlobalTheory_T_one_over_l_idele_character_value
 -- name    : GlobalTheory.T.one_over_l_idele_character_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:31.389489+00:00
 -- url     : https://prove2.me/theorems/3e9e375f-b43a-5e69-a567-89cdaed64f35

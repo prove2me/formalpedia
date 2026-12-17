@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f3.Thm_P2M_GlobalTheory_UPel_HT_HeckeAd_liftSq_mul__c37366e9d288
 -- name    : P2M_GlobalTheory_UPel_HT_HeckeAd_liftSq_mul__c37366e9d288
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:36.52288+00:00
 -- url     : https://prove2.me/theorems/9af329be-82e8-5979-813c-6aa0af4f9374

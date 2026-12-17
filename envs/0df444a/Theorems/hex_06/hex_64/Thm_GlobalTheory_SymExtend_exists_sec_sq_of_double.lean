@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_64.Thm_GlobalTheory_SymExtend_exists_sec_sq_of_double
 -- name    : GlobalTheory.SymExtend.exists_sec_sq_of_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:06:35.164791+00:00
 -- url     : https://prove2.me/theorems/0664df51-e073-58e7-a922-9ad7285e366e

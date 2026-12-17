@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_8f.Thm_PositivityTheory_PrwZar_XB_isFinite_map_g4map
 -- name    : PositivityTheory.PrwZar.XB.isFinite_map_g4map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:00.287364+00:00
 -- url     : https://prove2.me/theorems/5c8f3d3e-d179-5b61-98b9-cf049636a42b

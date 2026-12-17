@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_32.Thm_GlobalTheory_RealMult_isRapoport_of_level
 -- name    : GlobalTheory.RealMult.isRapoport_of_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:54.013691+00:00
 -- url     : https://prove2.me/theorems/4e32ac74-b9b9-540e-b386-29060d9e4d79

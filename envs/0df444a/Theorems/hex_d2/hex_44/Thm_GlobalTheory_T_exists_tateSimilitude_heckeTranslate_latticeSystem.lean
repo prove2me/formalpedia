@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_44.Thm_GlobalTheory_T_exists_tateSimilitude_heckeTranslate_latticeSystem
 -- name    : GlobalTheory.T.exists_tateSimilitude_heckeTranslate_latticeSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:47.637499+00:00
 -- url     : https://prove2.me/theorems/d2441361-bca1-506b-8acf-ad68124db428

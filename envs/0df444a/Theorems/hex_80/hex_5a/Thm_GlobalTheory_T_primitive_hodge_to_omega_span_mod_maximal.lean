@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5a.Thm_GlobalTheory_T_primitive_hodge_to_omega_span_mod_maximal
 -- name    : GlobalTheory.T.primitive_hodge_to_omega_span_mod_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:53.564976+00:00
 -- url     : https://prove2.me/theorems/805aec4d-3d1d-53ca-9d37-96bc07740dfb

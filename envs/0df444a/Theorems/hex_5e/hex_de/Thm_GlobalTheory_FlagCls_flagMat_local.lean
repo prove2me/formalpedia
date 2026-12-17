@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_de.Thm_GlobalTheory_FlagCls_flagMat_local
 -- name    : GlobalTheory.FlagCls.flagMat_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:18.508642+00:00
 -- url     : https://prove2.me/theorems/5ede3a3d-6ec1-514a-933c-bb5cafeff41d

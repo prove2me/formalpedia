@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c9.Thm_GlobalTheory_InertLocalPoint_suppInert_and_intG
 -- name    : GlobalTheory.InertLocalPoint.suppInert_and_intG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:27:39.711785+00:00
 -- url     : https://prove2.me/theorems/5dc9c37f-6dc7-518f-814b-1b9d13d4ccfa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_af.Thm_GlobalTheory_T_fourierJacobiLevel_oneCoset_at_goodPlace
 -- name    : GlobalTheory.T.fourierJacobiLevel_oneCoset_at_goodPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:19.793227+00:00
 -- url     : https://prove2.me/theorems/1eafda1b-3e1b-53f0-9809-3db98ec10d2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_38.Thm_P2M_GlobalTheory_T_lie_skew_adjoint_l2__09c73a8f8600
 -- name    : P2M_GlobalTheory_T_lie_skew_adjoint_l2__09c73a8f8600
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:31.482193+00:00
 -- url     : https://prove2.me/theorems/123833bd-99b8-5f1a-8713-0f158f1d98d4

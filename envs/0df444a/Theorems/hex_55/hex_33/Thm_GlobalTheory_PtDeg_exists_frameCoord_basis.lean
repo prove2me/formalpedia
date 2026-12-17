@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_33.Thm_GlobalTheory_PtDeg_exists_frameCoord_basis
 -- name    : GlobalTheory.PtDeg.exists_frameCoord_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:23.373424+00:00
 -- url     : https://prove2.me/theorems/55330a21-fdd0-57ff-9009-912446b6e59f

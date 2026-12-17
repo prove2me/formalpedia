@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_81.Thm_GlobalTheory_FormPotBridge_smoothOn_image
 -- name    : GlobalTheory.FormPotBridge.smoothOn_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:08:15.894799+00:00
 -- url     : https://prove2.me/theorems/a881df33-1c4e-5377-9275-2c374ca3a275

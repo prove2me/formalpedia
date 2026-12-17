@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_6e.Thm_GlobalTheory_HSNef_lc_nearby_le
 -- name    : GlobalTheory.HSNef.lc_nearby_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:01.482735+00:00
 -- url     : https://prove2.me/theorems/a46e5225-b337-5bf4-b1b4-40b508be5d4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b8.Thm_P2M_GlobalTheory_PtDeg_FrameExact_comb_comb__5f4e636cf2a3
 -- name    : P2M_GlobalTheory_PtDeg_FrameExact_comb_comb__5f4e636cf2a3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:59.23062+00:00
 -- url     : https://prove2.me/theorems/f7b83ce8-522b-582c-8f0f-f9ff1f35a1f8

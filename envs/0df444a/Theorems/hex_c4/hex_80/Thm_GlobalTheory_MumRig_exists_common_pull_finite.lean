@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_80.Thm_GlobalTheory_MumRig_exists_common_pull_finite
 -- name    : GlobalTheory.MumRig.exists_common_pull_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:17:48.219803+00:00
 -- url     : https://prove2.me/theorems/c4802b68-3113-5ec9-b499-2b4a79400023

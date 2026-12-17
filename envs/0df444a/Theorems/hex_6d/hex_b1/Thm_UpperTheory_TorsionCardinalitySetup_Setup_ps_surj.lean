@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b1.Thm_UpperTheory_TorsionCardinalitySetup_Setup_ps_surj
 -- name    : UpperTheory.TorsionCardinalitySetup.Setup.ps_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:26.003418+00:00
 -- url     : https://prove2.me/theorems/6db1fb26-920f-5b0a-b7f4-e80aa6f8294e

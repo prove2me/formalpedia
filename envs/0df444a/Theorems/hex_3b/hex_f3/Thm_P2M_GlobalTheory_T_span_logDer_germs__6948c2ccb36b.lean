@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_f3.Thm_P2M_GlobalTheory_T_span_logDer_germs__6948c2ccb36b
 -- name    : P2M_GlobalTheory_T_span_logDer_germs__6948c2ccb36b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:33:40.703876+00:00
 -- url     : https://prove2.me/theorems/3bf34f4d-589f-565d-a878-e827ee4e602c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_72.Thm_P2M_GlobalTheory_RowRealInt_exists_mul_of_cellVan__2f37120464de
 -- name    : P2M_GlobalTheory_RowRealInt_exists_mul_of_cellVan__2f37120464de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:33:02.363002+00:00
 -- url     : https://prove2.me/theorems/00726212-394d-5b23-8d5d-2c3a383af806

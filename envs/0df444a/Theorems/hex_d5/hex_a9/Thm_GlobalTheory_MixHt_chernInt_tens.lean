@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a9.Thm_GlobalTheory_MixHt_chernInt_tens
 -- name    : GlobalTheory.MixHt.chernInt_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:42:59.139127+00:00
 -- url     : https://prove2.me/theorems/d5a9fe49-8ae8-5b1e-a7c9-523283050190

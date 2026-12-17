@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d8.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_capR_eq
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.capR_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:33:21.727834+00:00
 -- url     : https://prove2.me/theorems/76d82bc7-a32b-5e6c-a772-5b69eb755d7f

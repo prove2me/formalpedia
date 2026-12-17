@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5a.Thm_GlobalTheory_MumDescent_cocycle
 -- name    : GlobalTheory.MumDescent.cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:08.052508+00:00
 -- url     : https://prove2.me/theorems/015a4d75-9920-5296-b5d2-99adc5c42ea2

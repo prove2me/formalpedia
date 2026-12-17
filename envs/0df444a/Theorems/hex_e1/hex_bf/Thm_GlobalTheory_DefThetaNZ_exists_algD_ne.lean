@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_bf.Thm_GlobalTheory_DefThetaNZ_exists_algD_ne
 -- name    : GlobalTheory.DefThetaNZ.exists_algD_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:14.921036+00:00
 -- url     : https://prove2.me/theorems/e1bfa021-d3d5-5e4a-9572-9d49b1507c91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8e.Thm_GlobalTheory_HSAmp_homogComb_eq_zero
 -- name    : GlobalTheory.HSAmp.homogComb_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:13:22.292582+00:00
 -- url     : https://prove2.me/theorems/118ed813-3c36-55ce-bd21-cb35e59f1ea5

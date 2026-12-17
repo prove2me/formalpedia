@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_4f.Thm_PositivityTheory_HtPt_Htat_TestPts_isProper_snd_comp
 -- name    : PositivityTheory.HtPt.Htat.TestPts.isProper_snd_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:55.806286+00:00
 -- url     : https://prove2.me/theorems/594f6346-4d4a-5d8e-89d9-3e0385c49349

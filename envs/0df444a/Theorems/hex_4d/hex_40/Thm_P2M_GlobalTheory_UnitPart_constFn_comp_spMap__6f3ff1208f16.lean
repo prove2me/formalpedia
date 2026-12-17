@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_40.Thm_P2M_GlobalTheory_UnitPart_constFn_comp_spMap__6f3ff1208f16
 -- name    : P2M_GlobalTheory_UnitPart_constFn_comp_spMap__6f3ff1208f16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:39.481287+00:00
 -- url     : https://prove2.me/theorems/4d405926-444d-5bd5-99d0-947334257e2a

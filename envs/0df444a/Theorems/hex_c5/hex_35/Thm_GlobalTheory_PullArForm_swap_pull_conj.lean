@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_35.Thm_GlobalTheory_PullArForm_swap_pull_conj
 -- name    : GlobalTheory.PullArForm.swap_pull_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:27.710665+00:00
 -- url     : https://prove2.me/theorems/c53590ab-d96b-5228-a086-b4a3c3698229

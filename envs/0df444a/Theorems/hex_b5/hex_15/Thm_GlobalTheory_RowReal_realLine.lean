@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_15.Thm_GlobalTheory_RowReal_realLine
 -- name    : GlobalTheory.RowReal.realLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:50:06.984946+00:00
 -- url     : https://prove2.me/theorems/b515a29c-0bde-5132-a4d2-bc1e2c9e6f51

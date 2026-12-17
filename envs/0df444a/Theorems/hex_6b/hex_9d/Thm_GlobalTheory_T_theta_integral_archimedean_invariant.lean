@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_9d.Thm_GlobalTheory_T_theta_integral_archimedean_invariant
 -- name    : GlobalTheory.T.theta_integral_archimedean_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:56:00.771914+00:00
 -- url     : https://prove2.me/theorems/6b9da6d1-34b6-5cfb-a171-0b0b216607e9

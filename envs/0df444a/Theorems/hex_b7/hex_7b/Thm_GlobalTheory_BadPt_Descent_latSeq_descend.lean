@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_7b.Thm_GlobalTheory_BadPt_Descent_latSeq_descend
 -- name    : GlobalTheory.BadPt.Descent.latSeq_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:41.035637+00:00
 -- url     : https://prove2.me/theorems/b77b3eaa-c510-5eb5-8741-50a75ab4818c

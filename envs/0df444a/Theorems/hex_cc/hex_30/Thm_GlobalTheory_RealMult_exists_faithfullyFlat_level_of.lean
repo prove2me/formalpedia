@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_30.Thm_GlobalTheory_RealMult_exists_faithfullyFlat_level_of
 -- name    : GlobalTheory.RealMult.exists_faithfullyFlat_level_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:57:22.784485+00:00
 -- url     : https://prove2.me/theorems/cc301957-2251-52da-b4e8-dd6380164d2e

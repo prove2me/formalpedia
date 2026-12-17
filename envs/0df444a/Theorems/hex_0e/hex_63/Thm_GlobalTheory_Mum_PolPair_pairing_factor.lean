@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_63.Thm_GlobalTheory_Mum_PolPair_pairing_factor
 -- name    : GlobalTheory.Mum.PolPair.pairing_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:46:22.330537+00:00
 -- url     : https://prove2.me/theorems/0e63c528-61d5-5c11-9564-d870859c5c95

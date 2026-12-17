@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_79.Thm_GlobalTheory_T_marked_form_pieces_in_every_cell_cone
 -- name    : GlobalTheory.T.marked_form_pieces_in_every_cell_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:27.563947+00:00
 -- url     : https://prove2.me/theorems/a679617b-1b1b-52e1-8b92-cf7ad8392278

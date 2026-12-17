@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_6d.Thm_GlobalTheory_RatSecClear_exists_sec_of_generic
 -- name    : GlobalTheory.RatSecClear.exists_sec_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:13.123595+00:00
 -- url     : https://prove2.me/theorems/386d7edd-bf72-5485-ae15-919382386ba9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_cb.Thm_GlobalTheory_Mix_part_le_add_of_dens_add
 -- name    : GlobalTheory.Mix.part_le_add_of_dens_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:27.591471+00:00
 -- url     : https://prove2.me/theorems/55cb4131-f8ab-5806-8dec-9b042fc66d0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_69.Thm_GlobalTheory_LieSmooth_grIdeal_fg_ne_bot
 -- name    : GlobalTheory.LieSmooth.grIdeal_fg_ne_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:08:27.33819+00:00
 -- url     : https://prove2.me/theorems/2369fb7d-b7cc-5cd8-816c-0675465fe283

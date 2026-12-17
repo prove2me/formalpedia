@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d4.Thm_GlobalTheory_T_iwasawa_decomposition_selfDual_wittSplit_at_place
 -- name    : GlobalTheory.T.iwasawa_decomposition_selfDual_wittSplit_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:40.929674+00:00
 -- url     : https://prove2.me/theorems/b4d43da2-d50b-5d9d-87b2-afa80a52aafa

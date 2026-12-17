@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_6e.Thm_GlobalTheory_Mean4O_CoverInt_locDens_eq_potDens
 -- name    : GlobalTheory.Mean4O.CoverInt.locDens_eq_potDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:03.930593+00:00
 -- url     : https://prove2.me/theorems/c76e3151-7d3a-5cc5-8467-5e36a5921b86

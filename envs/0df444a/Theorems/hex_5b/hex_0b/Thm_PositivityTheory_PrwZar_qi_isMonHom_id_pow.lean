@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0b.Thm_PositivityTheory_PrwZar_qi_isMonHom_id_pow
 -- name    : PositivityTheory.PrwZar.qi_isMonHom_id_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:39.285479+00:00
 -- url     : https://prove2.me/theorems/5b0b898c-4c28-5b67-8ae7-1f672baef773

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_42.Thm_GlobalTheory_SiegelAway_exists_section
 -- name    : GlobalTheory.SiegelAway.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:01.024303+00:00
 -- url     : https://prove2.me/theorems/5a4248eb-069f-5d2f-ae35-16ae92afd72f

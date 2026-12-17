@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_c9.Thm_GlobalTheory_UPel_HT_Hecke_weilIs_heckeSub_geom
 -- name    : GlobalTheory.UPel.HT.Hecke.weilIs_heckeSub_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:47.006945+00:00
 -- url     : https://prove2.me/theorems/b8c9ed2b-cf40-5191-b14f-894f318be245

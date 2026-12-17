@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e1.Thm_GlobalTheory_OrdPull_sum_ord_fnMap
 -- name    : GlobalTheory.OrdPull.sum_ord_fnMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:56:14.970987+00:00
 -- url     : https://prove2.me/theorems/b9e13005-5e2c-57a4-8d8a-11149e8b8ec9

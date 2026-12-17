@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_04.Thm_GlobalTheory_ArLieBase_exists_isEigProj
 -- name    : GlobalTheory.ArLieBase.exists_isEigProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:49.248483+00:00
 -- url     : https://prove2.me/theorems/3c04f5e7-cbcf-5bf1-b602-6f4705340095

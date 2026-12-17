@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_3b.Thm_GlobalTheory_PotSmoothPsh_levi_nonneg_of_chart
 -- name    : GlobalTheory.PotSmoothPsh.levi_nonneg_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:47.040371+00:00
 -- url     : https://prove2.me/theorems/aa3b0521-464f-5e74-a22f-3316f0a5ed78

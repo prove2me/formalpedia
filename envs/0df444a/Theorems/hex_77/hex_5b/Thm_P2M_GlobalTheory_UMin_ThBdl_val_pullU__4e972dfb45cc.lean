@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_5b.Thm_P2M_GlobalTheory_UMin_ThBdl_val_pullU__4e972dfb45cc
 -- name    : P2M_GlobalTheory_UMin_ThBdl_val_pullU__4e972dfb45cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:20.13415+00:00
 -- url     : https://prove2.me/theorems/775b0643-1616-5864-ba08-f9edc4b94348

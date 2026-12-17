@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_47.Thm_GlobalTheory_ScaleSelfDual_cong_iff_rel
 -- name    : GlobalTheory.ScaleSelfDual.cong_iff_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:03.870538+00:00
 -- url     : https://prove2.me/theorems/2b47de33-73ac-56cb-ba69-e62be07f455d

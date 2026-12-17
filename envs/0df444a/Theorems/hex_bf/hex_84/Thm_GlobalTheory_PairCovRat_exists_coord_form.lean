@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_84.Thm_GlobalTheory_PairCovRat_exists_coord_form
 -- name    : GlobalTheory.PairCovRat.exists_coord_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:20.962819+00:00
 -- url     : https://prove2.me/theorems/bf841279-c725-5951-949c-722a72d934ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_eb.Thm_P2M_GlobalTheory_UMin_SymRing_symTup_perm__88d61864597a
 -- name    : P2M_GlobalTheory_UMin_SymRing_symTup_perm__88d61864597a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:18.252195+00:00
 -- url     : https://prove2.me/theorems/88eba19c-e3b0-57a2-9fc3-fe8da0d72f9b

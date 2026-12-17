@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_15.Thm_PositivityTheory_Rg_BcB_F_RS_b_tor_mul_apply
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_tor_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:31.950822+00:00
 -- url     : https://prove2.me/theorems/36154ee2-02f5-539f-8a50-4502f7fbcc1a

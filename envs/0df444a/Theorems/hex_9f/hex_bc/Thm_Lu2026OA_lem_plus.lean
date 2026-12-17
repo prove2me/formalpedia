@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_bc.Thm_Lu2026OA_lem_plus
 -- name    : Lu2026OA.lem_plus
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:17:32.570632+00:00
 -- url     : https://prove2.me/theorems/9fbc0eb0-1634-5389-89fc-ba08dc461693

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1c.Thm_GlobalTheory_Mix_mInt_cons_ofFun_symm
 -- name    : GlobalTheory.Mix.mInt_cons_ofFun_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:48.176122+00:00
 -- url     : https://prove2.me/theorems/491c7015-f6d1-5627-a537-8ecea011d365

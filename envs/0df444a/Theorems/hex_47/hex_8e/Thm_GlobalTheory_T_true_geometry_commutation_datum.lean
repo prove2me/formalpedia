@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_8e.Thm_GlobalTheory_T_true_geometry_commutation_datum
 -- name    : GlobalTheory.T.true_geometry_commutation_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:59.266483+00:00
 -- url     : https://prove2.me/theorems/478e9dfa-6c5a-5fb9-801e-f9d0dc0ed8a0

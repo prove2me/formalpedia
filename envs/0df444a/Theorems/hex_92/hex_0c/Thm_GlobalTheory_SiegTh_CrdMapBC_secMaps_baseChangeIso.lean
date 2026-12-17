@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_0c.Thm_GlobalTheory_SiegTh_CrdMapBC_secMaps_baseChangeIso
 -- name    : GlobalTheory.SiegTh.CrdMapBC.secMaps_baseChangeIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:00.099484+00:00
 -- url     : https://prove2.me/theorems/920cb786-f446-5297-bdd1-3228f3350b85

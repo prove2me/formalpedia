@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_bb.Thm_GlobalTheory_TChart_SwapIso_isoVal_swap
 -- name    : GlobalTheory.TChart.SwapIso.isoVal_swap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:37.366486+00:00
 -- url     : https://prove2.me/theorems/13bb8e8b-28b3-5458-b216-d5334ce15e23

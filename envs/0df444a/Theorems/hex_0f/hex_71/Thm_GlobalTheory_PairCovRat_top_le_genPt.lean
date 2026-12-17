@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_71.Thm_GlobalTheory_PairCovRat_top_le_genPt
 -- name    : GlobalTheory.PairCovRat.top_le_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:32.068481+00:00
 -- url     : https://prove2.me/theorems/0f713ba0-970f-564c-b58b-9e3e3dff75ce

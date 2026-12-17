@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_a6.Thm_GlobalTheory_T_compactification_change_preserves_algebraic_values
 -- name    : GlobalTheory.T.compactification_change_preserves_algebraic_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:05.602487+00:00
 -- url     : https://prove2.me/theorems/d6a6a1d7-0679-51e9-8ab6-c9bdcc0961ce

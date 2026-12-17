@@ -1,0 +1,61 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.SwEis.Hd.eisStrong
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:26:03.646112+00:00
+-- url     : https://prove2.me/submissions/3a6c4e40-6320-4858-bd77-597341b0a179
+
+import Definitions.hex_f0.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_SchwartzBruhatMajorants_SiegelMultOf
+import Definitions.hex_42.hex_72.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_IwasawaUnipotent_IwaU
+import Definitions.hex_6c.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_StandardSectionExistsStatement
+import Definitions.hex_bd.hex_48.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChartSectionExistsStatement
+import Definitions.hex_bf.hex_06.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ScalarSectionExistsStatement
+import Definitions.hex_88.hex_10.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinIwasawaEstimateStatement
+import Definitions.hex_ea.hex_c0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinFarEstimateStatement
+import Definitions.hex_77.hex_7a.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinGluingStatement
+import Definitions.hex_33.hex_89.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EisensteinTopologyStatement
+import Definitions.hex_11.hex_b9.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_StrongEisensteinBounds_Strong
+import Theorems.hex_4a.hex_62.Thm_GlobalTheory_CompanionTheory_EisDict_dict
+import Theorems.hex_b1.hex_80.Thm_GlobalTheory_CompanionTheory_RgEisExt_extLaw
+import Theorems.hex_54.hex_fa.Thm_GlobalTheory_CompanionTheory_RgEisSec_secLaw
+import Theorems.hex_14.hex_c4.Thm_GlobalTheory_CompanionTheory_RgEisTop_grpTop
+import Theorems.hex_30.hex_ff.Thm_GlobalTheory_CompanionTheory_RgEis_bdetLaw
+import Theorems.hex_e5.hex_1e.Thm_GlobalTheory_CompanionTheory_RgEis_dictInf
+import Theorems.hex_bb.hex_43.Thm_GlobalTheory_CompanionTheory_RgEis_htLip
+import Theorems.hex_84.hex_12.Thm_GlobalTheory_CompanionTheory_StdGoodAd_stdGood
+import Theorems.hex_07.hex_68.Thm_GlobalTheory_T_chart_section_exists
+import Theorems.hex_8d.hex_ae.Thm_GlobalTheory_T_eisenstein_far_estimate
+import Theorems.hex_9b.hex_86.Thm_GlobalTheory_T_eisenstein_gluing
+import Theorems.hex_eb.hex_07.Thm_GlobalTheory_T_eisenstein_iwasawa_estimate
+import Theorems.hex_3b.hex_fb.Thm_GlobalTheory_T_eisenstein_topology
+import Theorems.hex_50.hex_d7.Thm_GlobalTheory_T_scalar_section_exists
+import Theorems.hex_49.hex_7e.Thm_GlobalTheory_T_standard_section_exists
+import Theorems.hex_b9.hex_f8.Thm_PositivityTheory_RgEis_Hd_bdetLaw
+import Theorems.hex_71.hex_68.Thm_PositivityTheory_RgEis_Hd_cmGood_of
+import Theorems.hex_0c.hex_c8.Thm_PositivityTheory_RgEis_Hd_dict
+import Theorems.hex_fd.hex_4d.Thm_PositivityTheory_RgEis_Hd_dictInf
+import Theorems.hex_fc.hex_14.Thm_PositivityTheory_RgEis_Hd_extLaw
+import Theorems.hex_ed.hex_8a.Thm_PositivityTheory_RgEis_Hd_grpTop
+import Theorems.hex_2d.hex_dc.Thm_PositivityTheory_RgEis_Hd_htLip
+import Theorems.hex_39.hex_57.Thm_PositivityTheory_RgEis_Hd_parLaw_of
+import Theorems.hex_1a.hex_dc.Thm_PositivityTheory_RgEis_Hd_secLaw
+import Theorems.hex_75.hex_db.Thm_PositivityTheory_RgEis_Hd_sgAll
+import Theorems.hex_ad.hex_60.Thm_PositivityTheory_RgEis_Hd_stdGood
+import Theorems.hex_10.hex_f5.Thm_PositivityTheory_RgEis_Hd_wallLaw_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.SwEis PositivityTheory.Rg.SwEis.Hd
+open PositivityTheory.RgEis.Hd
+namespace PositivityTheory.Rg.SwEis.Hd
+theorem _root_.solution : PositivityTheory.Rg.Sw.Glob.EisStrong :=
+  GlobalTheory.T.eisenstein_topology dict dictInf (cmGood_of stdGood dict dictInf) grpTop bdetLaw extLaw (parLaw_of bdetLaw extLaw grpTop)
+    sgAll GlobalTheory.T.standard_section_exists (GlobalTheory.T.eisenstein_iwasawa_estimate (GlobalTheory.T.chart_section_exists dict dictInf GlobalTheory.T.standard_section_exists)) (GlobalTheory.T.scalar_section_exists secLaw (wallLaw_of secLaw))
+    (GlobalTheory.T.eisenstein_far_estimate htLip) GlobalTheory.T.eisenstein_gluing
+end PositivityTheory.Rg.SwEis.Hd

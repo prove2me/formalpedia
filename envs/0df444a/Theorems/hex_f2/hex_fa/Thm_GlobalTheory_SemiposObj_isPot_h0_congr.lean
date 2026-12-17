@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_fa.Thm_GlobalTheory_SemiposObj_isPot_h0_congr
 -- name    : GlobalTheory.SemiposObj.isPot_h0_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:25.016533+00:00
 -- url     : https://prove2.me/theorems/f2fa1c29-02d1-5b0c-9191-87bcf1a69240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_da.Thm_GlobalTheory_MixHt_dim_le_zero_of_fib_of_subset_affine
 -- name    : GlobalTheory.MixHt.dim_le_zero_of_fib_of_subset_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:47:47.573482+00:00
 -- url     : https://prove2.me/theorems/f6dada82-382d-5ae5-89cb-f25b90b09946

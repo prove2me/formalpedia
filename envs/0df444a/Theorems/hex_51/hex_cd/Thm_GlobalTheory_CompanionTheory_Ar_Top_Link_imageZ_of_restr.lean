@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cd.Thm_GlobalTheory_CompanionTheory_Ar_Top_Link_imageZ_of_restr
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.Link.imageZ_of_restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:15.725065+00:00
 -- url     : https://prove2.me/theorems/51cd2562-6257-5c01-a99e-6af0e21ef6f9

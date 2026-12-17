@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_d3.Thm_GlobalTheory_HSAmp_TrBasis_trBasis_of_integral_ratR
 -- name    : GlobalTheory.HSAmp.TrBasis.trBasis_of_integral_ratR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:06:01.50681+00:00
 -- url     : https://prove2.me/theorems/1cd30137-32df-5e03-a715-a9e16a4ca865

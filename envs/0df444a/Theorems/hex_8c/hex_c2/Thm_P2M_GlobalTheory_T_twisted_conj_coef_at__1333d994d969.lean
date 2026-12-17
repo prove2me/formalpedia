@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c2.Thm_P2M_GlobalTheory_T_twisted_conj_coef_at__1333d994d969
 -- name    : P2M_GlobalTheory_T_twisted_conj_coef_at__1333d994d969
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:41.185313+00:00
 -- url     : https://prove2.me/theorems/8cc2e437-71ff-516a-a3ef-496b1253971d

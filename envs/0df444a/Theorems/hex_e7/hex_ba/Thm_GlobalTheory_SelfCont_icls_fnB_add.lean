@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ba.Thm_GlobalTheory_SelfCont_icls_fnB_add
 -- name    : GlobalTheory.SelfCont.icls_fnB_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:34.733249+00:00
 -- url     : https://prove2.me/theorems/e7ba23fc-cdb4-599b-be08-ef3b66dd2a15

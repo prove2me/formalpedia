@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_54.Thm_GlobalTheory_T_goodPlace_oneCoset_of_besselLevel
 -- name    : GlobalTheory.T.goodPlace_oneCoset_of_besselLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:56.25026+00:00
 -- url     : https://prove2.me/theorems/0e54dc7a-3879-5df2-8014-5eef032104e7

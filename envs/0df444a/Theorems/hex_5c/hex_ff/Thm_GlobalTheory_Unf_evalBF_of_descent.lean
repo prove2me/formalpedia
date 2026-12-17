@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ff.Thm_GlobalTheory_Unf_evalBF_of_descent
 -- name    : GlobalTheory.Unf.evalBF_of_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:39.571414+00:00
 -- url     : https://prove2.me/theorems/5cffacc8-1a1f-5aa0-bc0d-5ffe1de150a2

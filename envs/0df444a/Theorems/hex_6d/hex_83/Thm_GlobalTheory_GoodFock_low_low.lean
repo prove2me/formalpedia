@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_83.Thm_GlobalTheory_GoodFock_low_low
 -- name    : GlobalTheory.GoodFock.low_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:16.237485+00:00
 -- url     : https://prove2.me/theorems/6d839416-3683-5bb4-a75d-d38a112bfc43

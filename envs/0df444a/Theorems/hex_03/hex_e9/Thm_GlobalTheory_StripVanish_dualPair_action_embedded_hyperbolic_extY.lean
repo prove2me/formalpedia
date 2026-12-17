@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e9.Thm_GlobalTheory_StripVanish_dualPair_action_embedded_hyperbolic_extY
 -- name    : GlobalTheory.StripVanish.dualPair_action_embedded_hyperbolic_extY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:40.001486+00:00
 -- url     : https://prove2.me/theorems/03e949eb-ea95-5756-8a9e-a847788a8294

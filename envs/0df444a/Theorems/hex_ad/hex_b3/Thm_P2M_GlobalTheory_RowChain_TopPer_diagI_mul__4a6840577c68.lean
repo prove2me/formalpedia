@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b3.Thm_P2M_GlobalTheory_RowChain_TopPer_diagI_mul__4a6840577c68
 -- name    : P2M_GlobalTheory_RowChain_TopPer_diagI_mul__4a6840577c68
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:21.566052+00:00
 -- url     : https://prove2.me/theorems/adb3d106-a66b-59a7-a16a-befe0d2f7215

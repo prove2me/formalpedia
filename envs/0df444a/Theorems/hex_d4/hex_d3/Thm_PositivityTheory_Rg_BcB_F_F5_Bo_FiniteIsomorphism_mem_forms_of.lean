@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d3.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_FiniteIsomorphism_mem_forms_of
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.FiniteIsomorphism.mem_forms_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:40.056142+00:00
 -- url     : https://prove2.me/theorems/d4d3eace-40df-5149-8cee-f0ea4267be46

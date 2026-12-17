@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_36.Thm_GlobalTheory_GoodMetric_chernTop_frame_chart_trans
 -- name    : GlobalTheory.GoodMetric.chernTop_frame_chart_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:35.702566+00:00
 -- url     : https://prove2.me/theorems/1636a861-d78b-5e7f-ba6a-1fddfa28caaf

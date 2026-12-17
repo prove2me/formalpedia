@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_b7.Thm_GlobalTheory_Mix_part_neg_eq_zero_of_semiPosReg
 -- name    : GlobalTheory.Mix.part_neg_eq_zero_of_semiPosReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:43.590559+00:00
 -- url     : https://prove2.me/theorems/c9b75830-e291-56e7-8c3a-23c0425418c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2a.Thm_GlobalTheory_CentreCusp_exists_ne_zero_par
 -- name    : GlobalTheory.CentreCusp.exists_ne_zero_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:27.863998+00:00
 -- url     : https://prove2.me/theorems/732a453a-d95c-545b-bdf2-67136948d903

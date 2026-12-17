@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fe.Thm_GlobalTheory_T_bergman_function_total_mass_extremal
 -- name    : GlobalTheory.T.bergman_function_total_mass_extremal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:40.870885+00:00
 -- url     : https://prove2.me/theorems/79fe8ebd-bb43-5146-b472-658e91e9bfef

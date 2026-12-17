@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ab.Thm_GlobalTheory_CxForm_pullback_eq_chart
 -- name    : GlobalTheory.CxForm.pullback_eq_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:39.63806+00:00
 -- url     : https://prove2.me/theorems/2eab5a9c-a831-5c20-a85b-55862ecd81d8

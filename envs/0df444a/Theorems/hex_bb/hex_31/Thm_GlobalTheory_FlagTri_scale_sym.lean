@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_31.Thm_GlobalTheory_FlagTri_scale_sym
 -- name    : GlobalTheory.FlagTri.scale_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:58.008232+00:00
 -- url     : https://prove2.me/theorems/bb314e8c-6dd8-5302-92b9-35499153cf24

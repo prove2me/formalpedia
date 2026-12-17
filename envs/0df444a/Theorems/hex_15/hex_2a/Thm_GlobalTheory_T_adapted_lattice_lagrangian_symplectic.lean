@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_2a.Thm_GlobalTheory_T_adapted_lattice_lagrangian_symplectic
 -- name    : GlobalTheory.T.adapted_lattice_lagrangian_symplectic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:07.145376+00:00
 -- url     : https://prove2.me/theorems/152ab3b0-6893-56f4-834a-03613b23c0fd

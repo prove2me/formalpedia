@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_1e.Thm_GlobalTheory_T_cls_pullO_one_comp_eq_pull
 -- name    : GlobalTheory.T.cls_pullO_one_comp_eq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:43.144716+00:00
 -- url     : https://prove2.me/theorems/f41e09ca-d12c-5dc7-a5c0-7f330ed3bf83

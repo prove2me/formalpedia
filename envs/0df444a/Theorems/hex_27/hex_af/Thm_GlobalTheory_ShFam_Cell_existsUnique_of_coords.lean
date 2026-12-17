@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_af.Thm_GlobalTheory_ShFam_Cell_existsUnique_of_coords
 -- name    : GlobalTheory.ShFam.Cell.existsUnique_of_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:02.920397+00:00
 -- url     : https://prove2.me/theorems/27af3782-5dc9-5f5f-982a-fe976d00708d

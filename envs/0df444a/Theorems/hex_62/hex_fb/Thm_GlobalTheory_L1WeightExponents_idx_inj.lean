@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_fb.Thm_GlobalTheory_L1WeightExponents_idx_inj
 -- name    : GlobalTheory.L1WeightExponents.idx_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:52:00.70113+00:00
 -- url     : https://prove2.me/theorems/62fbf5f1-27e0-5463-b63d-35d542bdb407

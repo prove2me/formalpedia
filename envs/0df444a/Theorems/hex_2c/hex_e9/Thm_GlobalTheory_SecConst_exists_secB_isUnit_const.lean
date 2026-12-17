@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e9.Thm_GlobalTheory_SecConst_exists_secB_isUnit_const
 -- name    : GlobalTheory.SecConst.exists_secB_isUnit_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:33.41509+00:00
 -- url     : https://prove2.me/theorems/2ce92db8-0257-587b-a465-d233084e3dc5

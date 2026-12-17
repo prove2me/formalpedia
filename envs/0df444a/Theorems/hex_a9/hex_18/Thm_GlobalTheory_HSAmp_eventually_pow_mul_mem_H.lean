@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_18.Thm_GlobalTheory_HSAmp_eventually_pow_mul_mem_H
 -- name    : GlobalTheory.HSAmp.eventually_pow_mul_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:52.435479+00:00
 -- url     : https://prove2.me/theorems/a9187ef3-a1f4-5ee0-a4a1-46913bce4b4b

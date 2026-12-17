@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_85.Thm_GlobalTheory_SymmPoincare_isPerfect_of_symm
 -- name    : GlobalTheory.SymmPoincare.isPerfect_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:21.704289+00:00
 -- url     : https://prove2.me/theorems/22859a23-4977-5893-b406-4b76f79cff13

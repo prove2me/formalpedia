@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ff.Thm_GlobalTheory_SecIdeal_exists_local_generator_of_sec
 -- name    : GlobalTheory.SecIdeal.exists_local_generator_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:27:15.333675+00:00
 -- url     : https://prove2.me/theorems/72ffebb4-cff9-59b0-9caf-59340b157698

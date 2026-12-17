@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_64.Thm_GlobalTheory_UnifDensTransport_chernTop_pointPoly_transport
 -- name    : GlobalTheory.UnifDensTransport.chernTop_pointPoly_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:33.703649+00:00
 -- url     : https://prove2.me/theorems/256419a4-e193-5191-8d6f-c5227236ca88

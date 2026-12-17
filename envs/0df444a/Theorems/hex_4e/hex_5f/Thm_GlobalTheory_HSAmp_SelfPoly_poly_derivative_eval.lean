@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5f.Thm_GlobalTheory_HSAmp_SelfPoly_poly_derivative_eval
 -- name    : GlobalTheory.HSAmp.SelfPoly.poly_derivative_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:11.435178+00:00
 -- url     : https://prove2.me/theorems/4e5fd06c-9789-58a6-8337-fcc43ae51569

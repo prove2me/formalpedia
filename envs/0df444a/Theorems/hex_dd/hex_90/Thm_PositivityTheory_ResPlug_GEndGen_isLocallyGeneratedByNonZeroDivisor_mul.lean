@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_90.Thm_PositivityTheory_ResPlug_GEndGen_isLocallyGeneratedByNonZeroDivisor_mul
 -- name    : PositivityTheory.ResPlug.GEndGen.isLocallyGeneratedByNonZeroDivisor_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:36.352293+00:00
 -- url     : https://prove2.me/theorems/dd905399-1c7f-524e-85d6-0eb22f144a04

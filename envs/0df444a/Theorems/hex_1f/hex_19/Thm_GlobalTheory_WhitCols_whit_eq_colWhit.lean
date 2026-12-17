@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_19.Thm_GlobalTheory_WhitCols_whit_eq_colWhit
 -- name    : GlobalTheory.WhitCols.whit_eq_colWhit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:48.26497+00:00
 -- url     : https://prove2.me/theorems/1f195c45-4b01-5b7c-bb00-8e539aab7849

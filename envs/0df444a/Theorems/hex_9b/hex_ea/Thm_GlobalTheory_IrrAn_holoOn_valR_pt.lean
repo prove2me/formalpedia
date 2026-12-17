@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ea.Thm_GlobalTheory_IrrAn_holoOn_valR_pt
 -- name    : GlobalTheory.IrrAn.holoOn_valR_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:40.338901+00:00
 -- url     : https://prove2.me/theorems/9bea84aa-bcde-5e7b-8b97-d7af2bc41645

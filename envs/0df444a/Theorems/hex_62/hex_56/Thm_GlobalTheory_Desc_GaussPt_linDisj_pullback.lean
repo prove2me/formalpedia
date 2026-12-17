@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_56.Thm_GlobalTheory_Desc_GaussPt_linDisj_pullback
 -- name    : GlobalTheory.Desc.GaussPt.linDisj_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:03.200634+00:00
 -- url     : https://prove2.me/theorems/6256c84a-5aac-5279-be82-0cbbab368e6d

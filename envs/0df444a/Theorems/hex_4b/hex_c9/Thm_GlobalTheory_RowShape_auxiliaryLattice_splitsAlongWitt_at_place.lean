@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_c9.Thm_GlobalTheory_RowShape_auxiliaryLattice_splitsAlongWitt_at_place
 -- name    : GlobalTheory.RowShape.auxiliaryLattice_splitsAlongWitt_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:57.087873+00:00
 -- url     : https://prove2.me/theorems/4bc9ef5d-3d95-58bf-802d-f0b214d8b713

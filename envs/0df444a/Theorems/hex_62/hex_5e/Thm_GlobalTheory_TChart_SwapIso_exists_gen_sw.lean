@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_5e.Thm_GlobalTheory_TChart_SwapIso_exists_gen_sw
 -- name    : GlobalTheory.TChart.SwapIso.exists_gen_sw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:54.168088+00:00
 -- url     : https://prove2.me/theorems/625e5fba-18a4-53b5-bde2-e60321709e89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_27.Thm_GlobalTheory_Mix_ChartChange_dens_trans
 -- name    : GlobalTheory.Mix.ChartChange.dens_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:21.791371+00:00
 -- url     : https://prove2.me/theorems/2f276de4-dd45-5b2e-a56e-ebadff1cb646

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_5a.Thm_PositivityTheory_Rg_BcB_F_RS_weightJoin_holds
 -- name    : PositivityTheory.Rg.BcB.F.RS.weightJoin_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:16:02.320773+00:00
 -- url     : https://prove2.me/theorems/105a0814-d06b-56ee-a256-0d65b89621c9

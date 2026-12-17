@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b2.Thm_GlobalTheory_PullDiv_exists_pullCart_agree
 -- name    : GlobalTheory.PullDiv.exists_pullCart_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:22.828688+00:00
 -- url     : https://prove2.me/theorems/cfb25462-c337-5983-b39a-506af8968b5d

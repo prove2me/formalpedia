@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_9c.Thm_GlobalTheory_FlagBaseChange_isFlagBundle_pullback_snd
 -- name    : GlobalTheory.FlagBaseChange.isFlagBundle_pullback_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:04.570412+00:00
 -- url     : https://prove2.me/theorems/399c937c-4f6a-58a2-b4a9-680aca542bbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_97.Thm_GlobalTheory_ResPairSupp_exists_resolution_supp
 -- name    : GlobalTheory.ResPairSupp.exists_resolution_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:09.259478+00:00
 -- url     : https://prove2.me/theorems/3797a800-86d9-5f9e-9a2c-6fe2b0541d13

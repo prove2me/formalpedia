@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_ce.Thm_GlobalTheory_ProdTorusExt_isIso_lift_torusMap
 -- name    : GlobalTheory.ProdTorusExt.isIso_lift_torusMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:23:16.568962+00:00
 -- url     : https://prove2.me/theorems/e9ce9fb1-3e3e-5610-8b6c-3db504018359

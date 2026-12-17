@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d0.Thm_GlobalTheory_T_torsion_transport_cm_conjugation
 -- name    : GlobalTheory.T.torsion_transport_cm_conjugation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:30.080654+00:00
 -- url     : https://prove2.me/theorems/1dd00a65-0c92-520f-a104-218827ba95b0

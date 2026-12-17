@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b1.Thm_GlobalTheory_T_chartBaseFrame_badPrime_eq_companion_lattice
 -- name    : GlobalTheory.T.chartBaseFrame_badPrime_eq_companion_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:42.772426+00:00
 -- url     : https://prove2.me/theorems/c5b15e83-fe95-5e86-9d97-0b8fec51cb8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_89.Thm_GlobalTheory_LineForm_TopInt_reDens_add
 -- name    : GlobalTheory.LineForm.TopInt.reDens_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:33:00.442462+00:00
 -- url     : https://prove2.me/theorems/16899e5c-6662-560b-a326-2ac570fbe4a9

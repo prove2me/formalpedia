@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_8d.Thm_GlobalTheory_BotIntertw_reads_of_fock
 -- name    : GlobalTheory.BotIntertw.reads_of_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:59:31.407023+00:00
 -- url     : https://prove2.me/theorems/fc8db2b9-7c55-5192-ad61-e0b4b9a15248

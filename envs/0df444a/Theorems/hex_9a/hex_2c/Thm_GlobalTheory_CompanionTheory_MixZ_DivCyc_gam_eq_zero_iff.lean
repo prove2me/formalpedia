@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_2c.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_gam_eq_zero_iff
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.gam_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:45.737356+00:00
 -- url     : https://prove2.me/theorems/9a2cb6d1-c477-535f-a4e8-e4707f09b086

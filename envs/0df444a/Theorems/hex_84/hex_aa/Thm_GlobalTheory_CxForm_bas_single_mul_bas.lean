@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_aa.Thm_GlobalTheory_CxForm_bas_single_mul_bas
 -- name    : GlobalTheory.CxForm.bas_single_mul_bas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:20.84617+00:00
 -- url     : https://prove2.me/theorems/84aaaca1-3770-58be-86d2-7d78a154e57c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_91.Thm_GlobalTheory_FrobAdjoint_evc_mul_right
 -- name    : GlobalTheory.FrobAdjoint.evc_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:24.987516+00:00
 -- url     : https://prove2.me/theorems/ca915c95-fa05-570c-b8ef-b02851f82e6d

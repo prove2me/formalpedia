@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f5.Thm_GlobalTheory_Mum_etale_near_of_etale_fibre
 -- name    : GlobalTheory.Mum.etale_near_of_etale_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:52.019798+00:00
 -- url     : https://prove2.me/theorems/b5f54b9a-620c-5281-b84c-37ca5435c203

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_a5.Thm_GlobalTheory_ChernCalc_PairForm_smooth_change
 -- name    : GlobalTheory.ChernCalc.PairForm.smooth_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:29:28.828485+00:00
 -- url     : https://prove2.me/theorems/01a57054-53bc-5f8c-a896-0a4f5c2670df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_35.Thm_GlobalTheory_PushFinite_dim_closure_add_one_le
 -- name    : GlobalTheory.PushFinite.dim_closure_add_one_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:15.785522+00:00
 -- url     : https://prove2.me/theorems/693522a7-6686-5f20-9935-c9fbe1c5bbca

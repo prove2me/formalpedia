@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d3.Thm_GlobalTheory_LineNorm_good_mix
 -- name    : GlobalTheory.LineNorm.good_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:02:33.546152+00:00
 -- url     : https://prove2.me/theorems/acd345b6-40c5-5135-8702-21388ce48385

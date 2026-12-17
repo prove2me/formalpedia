@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_30.Thm_GlobalTheory_ResidueEisenstein_measure_shell_le
 -- name    : GlobalTheory.ResidueEisenstein.measure_shell_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:01:07.744639+00:00
 -- url     : https://prove2.me/theorems/a830bef7-3514-589c-93c4-09a8f95833f2

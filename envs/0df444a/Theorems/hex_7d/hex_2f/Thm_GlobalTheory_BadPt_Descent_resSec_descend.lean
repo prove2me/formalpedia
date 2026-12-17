@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_2f.Thm_GlobalTheory_BadPt_Descent_resSec_descend
 -- name    : GlobalTheory.BadPt.Descent.resSec_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:40.471193+00:00
 -- url     : https://prove2.me/theorems/7d2fbd4e-a12b-5df6-aa29-c1c58a642730

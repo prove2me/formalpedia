@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_0d.Thm_GlobalTheory_T_adapted_plane_pair_vacuum
 -- name    : GlobalTheory.T.adapted_plane_pair_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:21.011044+00:00
 -- url     : https://prove2.me/theorems/010d9934-f7f8-5411-8d02-481a29675e93

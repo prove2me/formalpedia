@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_02.Thm_GlobalTheory_T_etale_polynomial_base_change_iff
 -- name    : GlobalTheory.T.etale_polynomial_base_change_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:36:42.666907+00:00
 -- url     : https://prove2.me/theorems/2502054a-8f9b-5fcb-91d5-7366fd5e98e3

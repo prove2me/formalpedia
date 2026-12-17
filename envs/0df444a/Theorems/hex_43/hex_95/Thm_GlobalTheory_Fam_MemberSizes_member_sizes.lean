@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_95.Thm_GlobalTheory_Fam_MemberSizes_member_sizes
 -- name    : GlobalTheory.Fam.MemberSizes.member_sizes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:41.376482+00:00
 -- url     : https://prove2.me/theorems/439543a4-47fc-576c-8e4d-2080230f7bd1

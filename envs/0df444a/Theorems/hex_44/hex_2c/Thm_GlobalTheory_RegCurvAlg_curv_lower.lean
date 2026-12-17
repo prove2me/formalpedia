@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_2c.Thm_GlobalTheory_RegCurvAlg_curv_lower
 -- name    : GlobalTheory.RegCurvAlg.curv_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:58.223277+00:00
 -- url     : https://prove2.me/theorems/442c6710-edd6-577a-88a4-380bbb51de2c

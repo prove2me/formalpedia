@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_53.Thm_PositivityTheory_PrwZar_QiP_pts_killed
 -- name    : PositivityTheory.PrwZar.QiP.pts_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:46.188378+00:00
 -- url     : https://prove2.me/theorems/e353a934-6dcf-590f-84ca-6e0fc3b5c911

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_3a.Thm_PositivityTheory_PrwZar_relAmple_of_two_smul
 -- name    : PositivityTheory.PrwZar.relAmple_of_two_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:11.812894+00:00
 -- url     : https://prove2.me/theorems/633a89d4-e089-50d2-9131-0cbc27cee713

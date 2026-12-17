@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_84.Thm_GlobalTheory_LatChain_coh_step
 -- name    : GlobalTheory.LatChain.coh_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:38.44148+00:00
 -- url     : https://prove2.me/theorems/95842bd1-d7b2-5898-8daf-308c074e6461

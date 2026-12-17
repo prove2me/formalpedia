@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_27.Thm_GlobalTheory_ThetaDvr_TorRank_tt_equiv_fin_of_unif
 -- name    : GlobalTheory.ThetaDvr.TorRank.tt_equiv_fin_of_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:58.344796+00:00
 -- url     : https://prove2.me/theorems/8f275a5e-5b8a-5f6e-a589-d9beafd0fef1

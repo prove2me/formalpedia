@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6c.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockAssembly_eq_zero_of_levi
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockAssembly.eq_zero_of_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:04.643487+00:00
 -- url     : https://prove2.me/theorems/d36cba0e-3194-5be6-83f9-86202d76ab33

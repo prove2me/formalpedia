@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_8b.Thm_GlobalTheory_EtaleSep_sections_separate_fibre
 -- name    : GlobalTheory.EtaleSep.sections_separate_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:40:47.253054+00:00
 -- url     : https://prove2.me/theorems/c48b7859-386f-5efd-854c-92172ab680ba

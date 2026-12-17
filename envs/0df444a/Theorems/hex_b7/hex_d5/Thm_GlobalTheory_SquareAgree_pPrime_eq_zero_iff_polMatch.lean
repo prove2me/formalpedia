@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d5.Thm_GlobalTheory_SquareAgree_pPrime_eq_zero_iff_polMatch
 -- name    : GlobalTheory.SquareAgree.pPrime_eq_zero_iff_polMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:54.768481+00:00
 -- url     : https://prove2.me/theorems/b7d5e548-d916-5abf-8cca-1c0dda0d0b2a

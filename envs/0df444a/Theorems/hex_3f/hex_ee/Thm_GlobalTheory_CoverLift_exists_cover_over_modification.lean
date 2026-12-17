@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ee.Thm_GlobalTheory_CoverLift_exists_cover_over_modification
 -- name    : GlobalTheory.CoverLift.exists_cover_over_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:27.202509+00:00
 -- url     : https://prove2.me/theorems/3fee5bb7-c67c-5a4f-935f-97ec2356a16c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_de.Thm_GlobalTheory_HSShortRoad_bound_le
 -- name    : GlobalTheory.HSShortRoad.bound_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:10.173865+00:00
 -- url     : https://prove2.me/theorems/34de2139-dd82-5d24-b8f3-863cc9c27e23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_13.Thm_GlobalTheory_LineForm_mul_sub_mul_of_add_eq
 -- name    : GlobalTheory.LineForm.mul_sub_mul_of_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:55.628414+00:00
 -- url     : https://prove2.me/theorems/f813372d-734e-5bc4-ac05-77f8351cf619

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9b.Thm_GlobalTheory_Mix_locDens_locPot_eq_dens
 -- name    : GlobalTheory.Mix.locDens_locPot_eq_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:31.254426+00:00
 -- url     : https://prove2.me/theorems/6e9b01e2-9d12-58dc-b681-26684c6f1ea7

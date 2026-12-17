@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b2.Thm_GlobalTheory_T_norm_sq_semilinear_le_latticeFrame_norm_sq
 -- name    : GlobalTheory.T.norm_sq_semilinear_le_latticeFrame_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:22.6902+00:00
 -- url     : https://prove2.me/theorems/95b20cd4-9f6d-5b59-bbeb-44512f659494

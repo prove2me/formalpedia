@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9b.Thm_GlobalTheory_T_twistedKernel_finite_flat_surjective_over_base
 -- name    : GlobalTheory.T.twistedKernel_finite_flat_surjective_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:39.215433+00:00
 -- url     : https://prove2.me/theorems/e19b93db-37ca-5836-8a3d-6e5d93afd871

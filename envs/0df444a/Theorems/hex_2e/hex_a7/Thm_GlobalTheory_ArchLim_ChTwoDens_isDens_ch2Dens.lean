@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a7.Thm_GlobalTheory_ArchLim_ChTwoDens_isDens_ch2Dens
 -- name    : GlobalTheory.ArchLim.ChTwoDens.isDens_ch2Dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:23:13.29749+00:00
 -- url     : https://prove2.me/theorems/2ea7bc83-b76c-5493-9cc2-abbae3c01ebb

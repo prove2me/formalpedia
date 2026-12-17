@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_43.Thm_GlobalTheory_FlagCls_agreeAt_of_frame
 -- name    : GlobalTheory.FlagCls.agreeAt_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:48:28.911405+00:00
 -- url     : https://prove2.me/theorems/44430e33-0d3d-520c-b56d-7a4868fabe78

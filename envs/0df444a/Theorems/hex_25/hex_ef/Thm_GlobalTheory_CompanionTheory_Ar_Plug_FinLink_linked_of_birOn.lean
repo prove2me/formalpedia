@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ef.Thm_GlobalTheory_CompanionTheory_Ar_Plug_FinLink_linked_of_birOn
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.FinLink.linked_of_birOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:55.785986+00:00
 -- url     : https://prove2.me/theorems/25efbf52-105b-5bfa-bc55-24ec49f19083

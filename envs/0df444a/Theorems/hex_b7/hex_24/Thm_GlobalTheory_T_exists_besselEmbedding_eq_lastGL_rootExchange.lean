@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_24.Thm_GlobalTheory_T_exists_besselEmbedding_eq_lastGL_rootExchange
 -- name    : GlobalTheory.T.exists_besselEmbedding_eq_lastGL_rootExchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:19.318023+00:00
 -- url     : https://prove2.me/theorems/b724905e-a48d-5edb-9e89-4c5bc1dba49b

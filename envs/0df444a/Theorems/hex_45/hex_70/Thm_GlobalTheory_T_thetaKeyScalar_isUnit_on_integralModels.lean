@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_70.Thm_GlobalTheory_T_thetaKeyScalar_isUnit_on_integralModels
 -- name    : GlobalTheory.T.thetaKeyScalar_isUnit_on_integralModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:49:23.902808+00:00
 -- url     : https://prove2.me/theorems/4570e475-6bde-5b32-9d8e-4b47b17dc31e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_50.Thm_GlobalTheory_SelfCont_icls_fnB_mul
 -- name    : GlobalTheory.SelfCont.icls_fnB_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:41.919991+00:00
 -- url     : https://prove2.me/theorems/9c50d127-524f-5c13-be02-23808410fcfc

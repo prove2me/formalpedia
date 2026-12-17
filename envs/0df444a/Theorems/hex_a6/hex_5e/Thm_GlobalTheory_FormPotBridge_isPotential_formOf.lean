@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_5e.Thm_GlobalTheory_FormPotBridge_isPotential_formOf
 -- name    : GlobalTheory.FormPotBridge.isPotential_formOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:10:27.333238+00:00
 -- url     : https://prove2.me/theorems/a65e8867-0297-5bcf-9a15-2769c69c09de

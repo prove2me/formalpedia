@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_da.Thm_GlobalTheory_T_flagCellCoordinates_contDiffAt_etaleChart
 -- name    : GlobalTheory.T.flagCellCoordinates_contDiffAt_etaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:31.9063+00:00
 -- url     : https://prove2.me/theorems/10da0538-24bf-5b8e-9bed-e37dada656a2

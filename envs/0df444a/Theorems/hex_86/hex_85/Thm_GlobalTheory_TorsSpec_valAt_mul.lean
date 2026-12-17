@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_85.Thm_GlobalTheory_TorsSpec_valAt_mul
 -- name    : GlobalTheory.TorsSpec.valAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:06.669283+00:00
 -- url     : https://prove2.me/theorems/8685aee2-c194-5e67-a6e6-ed0c51fc7161

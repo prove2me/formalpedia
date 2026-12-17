@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_57.Thm_GlobalTheory_SiegelAway_exists_semiAbelian_model_away
 -- name    : GlobalTheory.SiegelAway.exists_semiAbelian_model_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:03.382139+00:00
 -- url     : https://prove2.me/theorems/41579397-5961-5376-844f-4c3c07cf2a2a

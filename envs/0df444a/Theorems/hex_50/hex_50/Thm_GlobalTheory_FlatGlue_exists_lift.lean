@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_50.Thm_GlobalTheory_FlatGlue_exists_lift
 -- name    : GlobalTheory.FlatGlue.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:47.668959+00:00
 -- url     : https://prove2.me/theorems/50507e87-a91e-5ea1-a866-438fa4aa57f3

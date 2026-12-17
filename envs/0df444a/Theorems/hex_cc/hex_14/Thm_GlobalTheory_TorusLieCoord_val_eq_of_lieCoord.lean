@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_14.Thm_GlobalTheory_TorusLieCoord_val_eq_of_lieCoord
 -- name    : GlobalTheory.TorusLieCoord.val_eq_of_lieCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:35.783559+00:00
 -- url     : https://prove2.me/theorems/cc1447b2-0200-5860-bad2-bedfd12feb7d

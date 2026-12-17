@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e8.Thm_GlobalTheory_SymmetricJacobianSignature_rowN_local
 -- name    : GlobalTheory.SymmetricJacobianSignature.rowN_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:29.063881+00:00
 -- url     : https://prove2.me/theorems/22e85075-e50e-5ee0-8607-ba8cfa81581c

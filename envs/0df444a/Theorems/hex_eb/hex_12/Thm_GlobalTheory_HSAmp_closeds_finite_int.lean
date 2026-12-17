@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_12.Thm_GlobalTheory_HSAmp_closeds_finite_int
 -- name    : GlobalTheory.HSAmp.closeds_finite_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:06:16.061486+00:00
 -- url     : https://prove2.me/theorems/eb12b44a-e7f7-5ee3-85e8-6f2f66829d4d

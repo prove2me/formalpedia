@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_d6.Thm_GlobalTheory_CentreCusp_exists_ne_zero_flat
 -- name    : GlobalTheory.CentreCusp.exists_ne_zero_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:16.186481+00:00
 -- url     : https://prove2.me/theorems/b4d6eb1f-ad1d-5c71-b33e-0d43fc344cd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_18.Thm_GlobalTheory_LatChain_reads_pull
 -- name    : GlobalTheory.LatChain.reads_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:36.325804+00:00
 -- url     : https://prove2.me/theorems/1218b361-b881-5a4a-9487-932b80bd7a77

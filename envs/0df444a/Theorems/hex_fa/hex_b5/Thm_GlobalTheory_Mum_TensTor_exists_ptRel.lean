@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b5.Thm_GlobalTheory_Mum_TensTor_exists_ptRel
 -- name    : GlobalTheory.Mum.TensTor.exists_ptRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:39.951883+00:00
 -- url     : https://prove2.me/theorems/fab5a83b-0325-5187-9b27-5921d0f407dd

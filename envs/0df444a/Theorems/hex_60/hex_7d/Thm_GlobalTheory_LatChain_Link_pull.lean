@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_7d.Thm_GlobalTheory_LatChain_Link_pull
 -- name    : GlobalTheory.LatChain.Link.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:10.374721+00:00
 -- url     : https://prove2.me/theorems/607d706a-b546-5d14-b3bd-6958e7d82f34

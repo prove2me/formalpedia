@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_99.Thm_GlobalTheory_MixDens_IsDens_part_eq_withDensity
 -- name    : GlobalTheory.MixDens.IsDens.part_eq_withDensity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:30:30.681971+00:00
 -- url     : https://prove2.me/theorems/c199f3e8-8623-5697-b5da-637905e7cc9d

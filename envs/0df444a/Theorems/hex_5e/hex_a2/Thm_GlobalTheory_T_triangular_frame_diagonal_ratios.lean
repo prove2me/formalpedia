@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a2.Thm_GlobalTheory_T_triangular_frame_diagonal_ratios
 -- name    : GlobalTheory.T.triangular_frame_diagonal_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:27.251585+00:00
 -- url     : https://prove2.me/theorems/5ea28820-e1ab-5362-9d00-17f043c5c075

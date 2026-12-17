@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_d1.Thm_PositivityTheory_ResPlug_isReduced_of_effCartier
 -- name    : PositivityTheory.ResPlug.isReduced_of_effCartier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:04.081561+00:00
 -- url     : https://prove2.me/theorems/15d1d7c8-3003-5486-bcdb-e8c0511752b4

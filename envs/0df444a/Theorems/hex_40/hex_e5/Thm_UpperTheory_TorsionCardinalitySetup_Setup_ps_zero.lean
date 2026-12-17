@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e5.Thm_UpperTheory_TorsionCardinalitySetup_Setup_ps_zero
 -- name    : UpperTheory.TorsionCardinalitySetup.Setup.ps_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:37.15577+00:00
 -- url     : https://prove2.me/theorems/40e5f858-532a-563e-8c63-0530397fd948

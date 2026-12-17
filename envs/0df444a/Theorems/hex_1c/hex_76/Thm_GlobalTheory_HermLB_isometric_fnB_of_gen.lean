@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_76.Thm_GlobalTheory_HermLB_isometric_fnB_of_gen
 -- name    : GlobalTheory.HermLB.isometric_fnB_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:36.880286+00:00
 -- url     : https://prove2.me/theorems/1c763b7c-6a93-593c-a2dc-0d323d2bdb18

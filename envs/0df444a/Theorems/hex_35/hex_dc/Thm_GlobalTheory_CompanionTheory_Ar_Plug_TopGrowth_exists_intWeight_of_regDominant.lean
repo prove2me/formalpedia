@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_exists_intWeight_of_regDominant
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.exists_intWeight_of_regDominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:48.096594+00:00
 -- url     : https://prove2.me/theorems/35dc033b-4975-57cf-bc63-c531e057474c

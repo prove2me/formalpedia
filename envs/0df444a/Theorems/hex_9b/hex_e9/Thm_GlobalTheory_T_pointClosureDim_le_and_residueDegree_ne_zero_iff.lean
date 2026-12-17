@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e9.Thm_GlobalTheory_T_pointClosureDim_le_and_residueDegree_ne_zero_iff
 -- name    : GlobalTheory.T.pointClosureDim_le_and_residueDegree_ne_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:04.73148+00:00
 -- url     : https://prove2.me/theorems/9be9c9f3-ef72-50ab-aae4-e84b715b0c3b

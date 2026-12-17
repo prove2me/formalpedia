@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_bd.Thm_GlobalTheory_PairCov_exists_isFrameSecX
 -- name    : GlobalTheory.PairCov.exists_isFrameSecX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:24.31228+00:00
 -- url     : https://prove2.me/theorems/e5bd4baf-dc07-5a3f-81a5-89af1e3becf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_78.Thm_GlobalTheory_HSApp_gapGe_sub_smul
 -- name    : GlobalTheory.HSApp.gapGe_sub_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:41.908046+00:00
 -- url     : https://prove2.me/theorems/a47864e9-9c07-5464-93fe-fe63808ebfb0

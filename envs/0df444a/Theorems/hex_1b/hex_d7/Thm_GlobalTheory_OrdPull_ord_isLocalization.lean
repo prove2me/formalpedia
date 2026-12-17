@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d7.Thm_GlobalTheory_OrdPull_ord_isLocalization
 -- name    : GlobalTheory.OrdPull.ord_isLocalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:31:35.636055+00:00
 -- url     : https://prove2.me/theorems/1bd7206a-fc7b-5e70-9277-4bc04c02289e

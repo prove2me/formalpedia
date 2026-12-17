@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ec.Thm_GlobalTheory_GoodMetric_isGood_polyRep
 -- name    : GlobalTheory.GoodMetric.isGood_polyRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:13:19.747647+00:00
 -- url     : https://prove2.me/theorems/05ec101b-0576-5ee2-afff-86a855962dfd

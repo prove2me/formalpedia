@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_70.Thm_P2M_GlobalTheory_UMin_PrimModel_spMap_comp__442208bf6329
 -- name    : P2M_GlobalTheory_UMin_PrimModel_spMap_comp__442208bf6329
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:10.735982+00:00
 -- url     : https://prove2.me/theorems/d770c226-b1de-5989-9700-5b04a3d31030

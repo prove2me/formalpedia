@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_98.Thm_GlobalTheory_LineForm_isRealForm_omF
 -- name    : GlobalTheory.LineForm.isRealForm_omF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:13.040858+00:00
 -- url     : https://prove2.me/theorems/8a9808c1-128f-51c4-88c3-2c754c0a4d93

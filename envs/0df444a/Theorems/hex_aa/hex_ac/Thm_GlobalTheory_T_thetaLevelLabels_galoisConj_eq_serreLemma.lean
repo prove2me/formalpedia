@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ac.Thm_GlobalTheory_T_thetaLevelLabels_galoisConj_eq_serreLemma
 -- name    : GlobalTheory.T.thetaLevelLabels_galoisConj_eq_serreLemma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:41.00841+00:00
 -- url     : https://prove2.me/theorems/aaac02e4-8afa-55e2-8ba0-b2fb91ff97bd

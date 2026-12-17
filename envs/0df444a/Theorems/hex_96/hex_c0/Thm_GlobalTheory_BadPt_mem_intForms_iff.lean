@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c0.Thm_GlobalTheory_BadPt_mem_intForms_iff
 -- name    : GlobalTheory.BadPt.mem_intForms_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:10.154762+00:00
 -- url     : https://prove2.me/theorems/96c0a71b-f712-59e1-8a7d-7f9776c86a29

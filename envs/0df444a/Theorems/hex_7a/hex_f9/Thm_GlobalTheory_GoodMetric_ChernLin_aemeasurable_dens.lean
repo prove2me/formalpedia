@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_f9.Thm_GlobalTheory_GoodMetric_ChernLin_aemeasurable_dens
 -- name    : GlobalTheory.GoodMetric.ChernLin.aemeasurable_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:02:53.340487+00:00
 -- url     : https://prove2.me/theorems/7af91b2e-0adb-5883-b795-63d4087e1a2a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_67.Thm_GlobalTheory_TraitLift_exists_lift
 -- name    : GlobalTheory.TraitLift.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T05:24:04.1709+00:00
 -- url     : https://prove2.me/theorems/60675bb1-ce14-5b68-b2ab-6b25cc06b0d8

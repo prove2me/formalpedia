@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_60.Thm_GlobalTheory_CompanionTheory_KTrivSpread_kTriv_of_ker
 -- name    : GlobalTheory.CompanionTheory.KTrivSpread.kTriv_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:52.023056+00:00
 -- url     : https://prove2.me/theorems/9a60a69d-3737-5e6a-8f2a-9a7ff7795515

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ed.Thm_GlobalTheory_FlagSec_coeff_eq
 -- name    : GlobalTheory.FlagSec.coeff_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:00:35.397817+00:00
 -- url     : https://prove2.me/theorems/3aed31b9-7ee2-51a0-b346-51252e739b62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_39.Thm_GlobalTheory_PrincDegZero_log_card_residueField
 -- name    : GlobalTheory.PrincDegZero.log_card_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:54.060735+00:00
 -- url     : https://prove2.me/theorems/91392643-34bb-5589-b241-dabcb139cb05

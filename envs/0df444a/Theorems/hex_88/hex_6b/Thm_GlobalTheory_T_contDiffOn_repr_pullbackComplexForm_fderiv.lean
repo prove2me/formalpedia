@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6b.Thm_GlobalTheory_T_contDiffOn_repr_pullbackComplexForm_fderiv
 -- name    : GlobalTheory.T.contDiffOn_repr_pullbackComplexForm_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:58.503295+00:00
 -- url     : https://prove2.me/theorems/886b2a76-0ced-520a-84b7-470793ddf815

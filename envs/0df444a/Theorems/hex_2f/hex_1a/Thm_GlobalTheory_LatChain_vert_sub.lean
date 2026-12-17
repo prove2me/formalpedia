@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_1a.Thm_GlobalTheory_LatChain_vert_sub
 -- name    : GlobalTheory.LatChain.vert_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:00.889488+00:00
 -- url     : https://prove2.me/theorems/2f1a6b4b-8f84-50c2-9667-2dc50ba8ef5f

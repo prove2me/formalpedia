@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_ac.Thm_GlobalTheory_ValReduction_reduction_points
 -- name    : GlobalTheory.ValReduction.reduction_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:03.473792+00:00
 -- url     : https://prove2.me/theorems/ffac8791-5c9d-55ba-bf79-d98876cf5589

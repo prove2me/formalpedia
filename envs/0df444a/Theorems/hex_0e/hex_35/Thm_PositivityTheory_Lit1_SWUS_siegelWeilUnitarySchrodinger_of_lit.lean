@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_35.Thm_PositivityTheory_Lit1_SWUS_siegelWeilUnitarySchrodinger_of_lit
 -- name    : PositivityTheory.Lit1.SWUS.siegelWeilUnitarySchrodinger_of_lit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:10.890614+00:00
 -- url     : https://prove2.me/theorems/0e35703f-de7b-5a0a-9c96-738a4f3de3b6

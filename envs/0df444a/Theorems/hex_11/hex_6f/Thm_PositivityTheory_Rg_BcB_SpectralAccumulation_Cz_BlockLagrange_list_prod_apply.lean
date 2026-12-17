@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_6f.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockLagrange_list_prod_apply
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockLagrange.list_prod_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:25.514187+00:00
 -- url     : https://prove2.me/theorems/116f95f7-c6ce-5be7-8518-3066cfeb1f9f

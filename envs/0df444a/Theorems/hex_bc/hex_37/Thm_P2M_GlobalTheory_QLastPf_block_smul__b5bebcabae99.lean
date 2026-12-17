@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_37.Thm_P2M_GlobalTheory_QLastPf_block_smul__b5bebcabae99
 -- name    : P2M_GlobalTheory_QLastPf_block_smul__b5bebcabae99
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:15.692972+00:00
 -- url     : https://prove2.me/theorems/bc37721b-4c8a-5a64-8d12-86da75b3f76e

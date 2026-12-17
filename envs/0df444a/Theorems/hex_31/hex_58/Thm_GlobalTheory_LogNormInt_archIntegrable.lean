@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_58.Thm_GlobalTheory_LogNormInt_archIntegrable
 -- name    : GlobalTheory.LogNormInt.archIntegrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:56.915923+00:00
 -- url     : https://prove2.me/theorems/315804b1-5059-5f21-a0b5-53c1699fa2c7

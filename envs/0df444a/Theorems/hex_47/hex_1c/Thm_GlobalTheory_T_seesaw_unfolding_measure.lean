@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_1c.Thm_GlobalTheory_T_seesaw_unfolding_measure
 -- name    : GlobalTheory.T.seesaw_unfolding_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:39.118957+00:00
 -- url     : https://prove2.me/theorems/471c1b5c-adcc-5326-a990-f741e48d8caf

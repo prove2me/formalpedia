@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_1f.Thm_GlobalTheory_T_uniform_holds
 -- name    : GlobalTheory.T.uniform_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:46.011037+00:00
 -- url     : https://prove2.me/theorems/fb1f8e56-09cc-5386-834b-b2692b619972

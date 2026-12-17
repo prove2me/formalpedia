@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_11.Thm_GlobalTheory_MixHt_archIntegrable_of_isAmb
 -- name    : GlobalTheory.MixHt.archIntegrable_of_isAmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:07.511419+00:00
 -- url     : https://prove2.me/theorems/e3116338-138d-5f9e-ac14-e39f61f95b69

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_10.Thm_Liu2026_two_kraus_code
 -- name    : Liu2026.two_kraus_code
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:34:46.571248+00:00
 -- url     : https://prove2.me/theorems/f4107c41-e7eb-5bb5-bb92-a55ed5bfd152

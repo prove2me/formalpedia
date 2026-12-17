@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ff.Thm_GlobalTheory_T_algebraic_point_fibre_over_number_field
 -- name    : GlobalTheory.T.algebraic_point_fibre_over_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:23.787679+00:00
 -- url     : https://prove2.me/theorems/60fffbe4-e920-58f1-b312-ac15ccdbb685

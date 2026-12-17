@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d7.Thm_GlobalTheory_GenericFibreInj_isDominant
 -- name    : GlobalTheory.GenericFibreInj.isDominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:59:05.008657+00:00
 -- url     : https://prove2.me/theorems/8fd7e12a-99b7-5446-882c-82395a77c542

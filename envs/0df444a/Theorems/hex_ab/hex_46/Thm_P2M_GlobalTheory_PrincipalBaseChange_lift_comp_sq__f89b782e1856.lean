@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_46.Thm_P2M_GlobalTheory_PrincipalBaseChange_lift_comp_sq__f89b782e1856
 -- name    : P2M_GlobalTheory_PrincipalBaseChange_lift_comp_sq__f89b782e1856
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:42.313365+00:00
 -- url     : https://prove2.me/theorems/ab465150-f994-5aa2-930c-6f94f181c229

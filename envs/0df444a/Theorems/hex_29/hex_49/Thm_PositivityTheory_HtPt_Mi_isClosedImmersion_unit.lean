@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_49.Thm_PositivityTheory_HtPt_Mi_isClosedImmersion_unit
 -- name    : PositivityTheory.HtPt.Mi.isClosedImmersion_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:31.13424+00:00
 -- url     : https://prove2.me/theorems/29496ad6-31b0-52ec-a458-202564081bec

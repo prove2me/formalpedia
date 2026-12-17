@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a2.Thm_GlobalTheory_FlagValuationRings_ch2Deg_eq_zero
 -- name    : GlobalTheory.FlagValuationRings.ch2Deg_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:54:05.42783+00:00
 -- url     : https://prove2.me/theorems/f6a2d278-d9f8-5685-94f0-4a560ca971e4

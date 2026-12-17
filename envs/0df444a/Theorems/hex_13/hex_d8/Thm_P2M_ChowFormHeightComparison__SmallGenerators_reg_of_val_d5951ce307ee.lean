@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d8.Thm_P2M_ChowFormHeightComparison__SmallGenerators_reg_of_val_d5951ce307ee
 -- name    : P2M_ChowFormHeightComparison__SmallGenerators_reg_of_val_d5951ce307ee
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:13:45.553571+00:00
 -- url     : https://prove2.me/theorems/13d8c92f-8ab2-556c-981b-160b914f739f

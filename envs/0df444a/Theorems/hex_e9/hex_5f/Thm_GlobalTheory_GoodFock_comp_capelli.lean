@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5f.Thm_GlobalTheory_GoodFock_comp_capelli
 -- name    : GlobalTheory.GoodFock.comp_capelli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:28.660003+00:00
 -- url     : https://prove2.me/theorems/e95f3348-480e-5303-a5f6-292d09fa1c03

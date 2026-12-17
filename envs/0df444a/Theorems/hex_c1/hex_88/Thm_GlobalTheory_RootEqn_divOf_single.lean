@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_88.Thm_GlobalTheory_RootEqn_divOf_single
 -- name    : GlobalTheory.RootEqn.divOf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:00.730433+00:00
 -- url     : https://prove2.me/theorems/c188f8b7-d62e-5706-816a-22d64c69bb28

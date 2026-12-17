@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_79.Thm_P2M_GlobalTheory_LatJet_An_ZetaNonvanishing__low_anti_dbbca8998cdf
 -- name    : P2M_GlobalTheory_LatJet_An_ZetaNonvanishing__low_anti_dbbca8998cdf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:24:29.297392+00:00
 -- url     : https://prove2.me/theorems/6679dc92-5f0f-53fa-963f-46f33dc91610

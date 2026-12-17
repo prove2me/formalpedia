@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a7.Thm_PositivityTheory_HtPt_Twexists_qfGroup_of_kernel
 -- name    : PositivityTheory.HtPt.Twexists.qfGroup_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:07.554717+00:00
 -- url     : https://prove2.me/theorems/fba7db7b-66ea-5109-b2b5-f2f8d5865b99

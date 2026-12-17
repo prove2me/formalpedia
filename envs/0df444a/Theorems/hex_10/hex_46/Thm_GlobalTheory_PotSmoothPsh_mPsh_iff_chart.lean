@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_46.Thm_GlobalTheory_PotSmoothPsh_mPsh_iff_chart
 -- name    : GlobalTheory.PotSmoothPsh.mPsh_iff_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:05.90347+00:00
 -- url     : https://prove2.me/theorems/1046e503-36d9-50c5-ae0d-6f455682f5d7

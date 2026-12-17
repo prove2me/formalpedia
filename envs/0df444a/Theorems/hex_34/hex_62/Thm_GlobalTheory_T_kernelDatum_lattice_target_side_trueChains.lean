@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_62.Thm_GlobalTheory_T_kernelDatum_lattice_target_side_trueChains
 -- name    : GlobalTheory.T.kernelDatum_lattice_target_side_trueChains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:43.933819+00:00
 -- url     : https://prove2.me/theorems/34628aac-7478-5a76-8ea1-0ef53f70781e

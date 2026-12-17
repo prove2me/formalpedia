@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_52.Thm_GlobalTheory_IsArithVar_asIdeal_eq_bot_of_under_eq_bot
 -- name    : GlobalTheory.IsArithVar.asIdeal_eq_bot_of_under_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:23:13.878314+00:00
 -- url     : https://prove2.me/theorems/f352d530-f2f7-5a67-9899-eb8305d504d3

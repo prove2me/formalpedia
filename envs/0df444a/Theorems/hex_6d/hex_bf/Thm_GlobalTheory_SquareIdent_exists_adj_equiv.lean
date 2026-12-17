@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bf.Thm_GlobalTheory_SquareIdent_exists_adj_equiv
 -- name    : GlobalTheory.SquareIdent.exists_adj_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:30:48.959686+00:00
 -- url     : https://prove2.me/theorems/6dbf1775-12df-5c19-936b-ecbb95deeb7c

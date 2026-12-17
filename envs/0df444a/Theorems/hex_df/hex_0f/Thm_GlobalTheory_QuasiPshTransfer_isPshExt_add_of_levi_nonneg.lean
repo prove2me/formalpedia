@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_0f.Thm_GlobalTheory_QuasiPshTransfer_isPshExt_add_of_levi_nonneg
 -- name    : GlobalTheory.QuasiPshTransfer.isPshExt_add_of_levi_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:13.95954+00:00
 -- url     : https://prove2.me/theorems/df0f819e-2da5-5cd9-84ce-00c4659671c9

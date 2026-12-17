@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_65.Thm_GlobalTheory_CompanionTheory_Relay_frame_chart_nonzero_denominator
 -- name    : GlobalTheory.CompanionTheory.Relay.frame_chart_nonzero_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:16.336151+00:00
 -- url     : https://prove2.me/theorems/ea659edb-225b-5329-84f6-4441ccdeb19e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fb.Thm_GlobalTheory_FlagCellDim_exists_chart_le
 -- name    : GlobalTheory.FlagCellDim.exists_chart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:45.881616+00:00
 -- url     : https://prove2.me/theorems/c5fbdf7c-4bb9-5c83-9c38-f8c26e349cc0

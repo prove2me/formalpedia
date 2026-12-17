@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_32.Thm_GlobalTheory_SiegTanShift_shift
 -- name    : GlobalTheory.SiegTanShift.shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:40.882485+00:00
 -- url     : https://prove2.me/theorems/d33219ba-fb8f-5b5b-a084-549fe74793ee

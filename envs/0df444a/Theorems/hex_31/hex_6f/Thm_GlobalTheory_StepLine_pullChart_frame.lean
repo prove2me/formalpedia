@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_6f.Thm_GlobalTheory_StepLine_pullChart_frame
 -- name    : GlobalTheory.StepLine.pullChart_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:48.919011+00:00
 -- url     : https://prove2.me/theorems/316f1e27-e277-5398-870e-e88297dd3629

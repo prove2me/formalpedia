@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_97.Thm_GlobalTheory_T_log_count_radius_one_lower_bound_ample_semiPos
 -- name    : GlobalTheory.T.log_count_radius_one_lower_bound_ample_semiPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:46:19.97156+00:00
 -- url     : https://prove2.me/theorems/9a97c7b9-3a79-5351-af31-ca7149dfd78d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_9c.Thm_GlobalTheory_SecondChernPull_chernAt_comp_holo
 -- name    : GlobalTheory.SecondChernPull.chernAt_comp_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:44.007786+00:00
 -- url     : https://prove2.me/theorems/549ce373-540b-5209-9b05-adf831366e89

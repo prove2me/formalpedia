@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_72.Thm_GlobalTheory_T_selfIntersection_mono_of_height_nef
 -- name    : GlobalTheory.T.selfIntersection_mono_of_height_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:49.181136+00:00
 -- url     : https://prove2.me/theorems/ac72cdea-6d48-57ff-a505-85f03662c50b

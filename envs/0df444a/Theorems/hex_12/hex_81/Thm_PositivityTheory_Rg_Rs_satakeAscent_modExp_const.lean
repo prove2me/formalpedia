@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_81.Thm_PositivityTheory_Rg_Rs_satakeAscent_modExp_const
 -- name    : PositivityTheory.Rg.Rs.satakeAscent.modExp_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:41:06.445653+00:00
 -- url     : https://prove2.me/theorems/1281fc60-0de3-5f00-b982-a57b1a275ea1

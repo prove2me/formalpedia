@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b5.Thm_GlobalTheory_LineNorm_Chart_locMax_flag
 -- name    : GlobalTheory.LineNorm.Chart.locMax_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:08.087482+00:00
 -- url     : https://prove2.me/theorems/7eb5b401-23d4-53b4-9823-e876e5ac8772

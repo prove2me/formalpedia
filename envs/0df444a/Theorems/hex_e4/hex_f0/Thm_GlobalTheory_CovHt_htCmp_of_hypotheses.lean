@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f0.Thm_GlobalTheory_CovHt_htCmp_of_hypotheses
 -- name    : GlobalTheory.CovHt.htCmp_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:13.156402+00:00
 -- url     : https://prove2.me/theorems/e4f00be4-3553-52ef-a71e-283af435bb09

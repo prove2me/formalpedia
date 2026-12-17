@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_22.Thm_GlobalTheory_T_exists_matchedWhittakerVectors_shintaniRelations
 -- name    : GlobalTheory.T.exists_matchedWhittakerVectors_shintaniRelations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:01.023488+00:00
 -- url     : https://prove2.me/theorems/132263bb-2683-5592-837a-15c992a97f6b

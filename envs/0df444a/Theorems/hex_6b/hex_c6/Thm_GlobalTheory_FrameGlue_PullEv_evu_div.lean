@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c6.Thm_GlobalTheory_FrameGlue_PullEv_evu_div
 -- name    : GlobalTheory.FrameGlue.PullEv.evu_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:00.250491+00:00
 -- url     : https://prove2.me/theorems/6bc65cae-165d-5f9b-92ff-30557063a762

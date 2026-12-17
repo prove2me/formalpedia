@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_cf.Thm_GlobalTheory_SelfCont_tendsto_chInt
 -- name    : GlobalTheory.SelfCont.tendsto_chInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:45.299325+00:00
 -- url     : https://prove2.me/theorems/99cfaf45-309a-56a0-aa16-38f5225ca0f7

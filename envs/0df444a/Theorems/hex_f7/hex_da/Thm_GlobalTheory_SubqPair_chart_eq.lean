@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_da.Thm_GlobalTheory_SubqPair_chart_eq
 -- name    : GlobalTheory.SubqPair.chart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:00.708751+00:00
 -- url     : https://prove2.me/theorems/f7da0fa4-84f6-553e-9916-b52d2c9726b0

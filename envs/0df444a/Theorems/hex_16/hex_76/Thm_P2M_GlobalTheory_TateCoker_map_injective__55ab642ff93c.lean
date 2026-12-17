@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_76.Thm_P2M_GlobalTheory_TateCoker_map_injective__55ab642ff93c
 -- name    : P2M_GlobalTheory_TateCoker_map_injective__55ab642ff93c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:38:23.217484+00:00
 -- url     : https://prove2.me/theorems/16767ee3-2f7f-5144-874a-f2929e5d9429

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6b.Thm_GlobalTheory_T_locallyIntegral_of_regular_at_all_traits
 -- name    : GlobalTheory.T.locallyIntegral_of_regular_at_all_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:16.421752+00:00
 -- url     : https://prove2.me/theorems/226b19a3-2182-528c-a59c-b4058e7f232e

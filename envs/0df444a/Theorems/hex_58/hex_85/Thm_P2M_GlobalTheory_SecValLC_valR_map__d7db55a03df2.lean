@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_85.Thm_P2M_GlobalTheory_SecValLC_valR_map__d7db55a03df2
 -- name    : P2M_GlobalTheory_SecValLC_valR_map__d7db55a03df2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:58.8984+00:00
 -- url     : https://prove2.me/theorems/58853cb5-32d0-5a23-9b83-779ec828799c

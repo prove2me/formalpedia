@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_e1.Thm_GlobalTheory_T_alternating_functional_low_degree
 -- name    : GlobalTheory.T.alternating_functional_low_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:26.384666+00:00
 -- url     : https://prove2.me/theorems/c6e11db7-c78f-5720-af2a-dd1ce0daa27b

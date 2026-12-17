@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_1e.Thm_PositivityTheory_Rg_BcB_F_RS_ordL_unif
 -- name    : PositivityTheory.Rg.BcB.F.RS.ordL_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:22.889722+00:00
 -- url     : https://prove2.me/theorems/fe1ef3f8-244c-5d47-b8a0-ef8b8e92fd6e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7b.Thm_GlobalTheory_WtSecond_wt_second
 -- name    : GlobalTheory.WtSecond.wt_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:58.640725+00:00
 -- url     : https://prove2.me/theorems/9a7b0a7c-448d-5d70-a7eb-c8e417b81efb

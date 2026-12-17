@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_24.Thm_GlobalTheory_LineForm_PolarSum_part_zero_smul
 -- name    : GlobalTheory.LineForm.PolarSum.part_zero_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:59.702488+00:00
 -- url     : https://prove2.me/theorems/c524c018-7091-5969-8d49-fa1ef1939cd2

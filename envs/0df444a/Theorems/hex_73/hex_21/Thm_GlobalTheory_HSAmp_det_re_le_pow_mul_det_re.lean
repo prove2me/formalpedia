@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_21.Thm_GlobalTheory_HSAmp_det_re_le_pow_mul_det_re
 -- name    : GlobalTheory.HSAmp.det_re_le_pow_mul_det_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:01.718553+00:00
 -- url     : https://prove2.me/theorems/73216550-0c40-57f3-a370-bfa766a7ca6d

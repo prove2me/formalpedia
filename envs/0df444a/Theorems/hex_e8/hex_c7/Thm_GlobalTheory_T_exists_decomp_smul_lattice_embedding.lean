@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c7.Thm_GlobalTheory_T_exists_decomp_smul_lattice_embedding
 -- name    : GlobalTheory.T.exists_decomp_smul_lattice_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:10:01.007069+00:00
 -- url     : https://prove2.me/theorems/e8c7b4f5-1a48-541c-a323-72825a4e4fe3

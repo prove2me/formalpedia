@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b0.Thm_GlobalTheory_T_arithmetic_mixed_volume_parameter_max_two
 -- name    : GlobalTheory.T.arithmetic_mixed_volume_parameter_max_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:24.771483+00:00
 -- url     : https://prove2.me/theorems/3db0ce09-f1e6-545d-94c6-a61a00cad1d1

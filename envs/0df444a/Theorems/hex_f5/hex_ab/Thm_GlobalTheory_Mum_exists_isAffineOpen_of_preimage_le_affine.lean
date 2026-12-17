@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ab.Thm_GlobalTheory_Mum_exists_isAffineOpen_of_preimage_le_affine
 -- name    : GlobalTheory.Mum.exists_isAffineOpen_of_preimage_le_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:05.245519+00:00
 -- url     : https://prove2.me/theorems/f5abc347-7ed4-574f-8866-bf193d935297

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_83.Thm_GlobalTheory_CompanionTheory_MixZ_VertBase_isAffineOpen_top
 -- name    : GlobalTheory.CompanionTheory.MixZ.VertBase.isAffineOpen_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:52.836168+00:00
 -- url     : https://prove2.me/theorems/e683c2a0-72a6-5ce2-b827-c253020081ab

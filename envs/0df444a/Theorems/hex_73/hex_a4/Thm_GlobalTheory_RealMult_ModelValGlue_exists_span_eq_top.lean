@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_a4.Thm_GlobalTheory_RealMult_ModelValGlue_exists_span_eq_top
 -- name    : GlobalTheory.RealMult.ModelValGlue.exists_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:43.565742+00:00
 -- url     : https://prove2.me/theorems/73a4feb5-aae8-5a96-8d44-f69e33e424a7

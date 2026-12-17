@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_85.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_volL_eq_of_growth
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.volL_eq_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:14.064713+00:00
 -- url     : https://prove2.me/theorems/e185142b-4c21-58ef-b4cd-8ba70302ffe0

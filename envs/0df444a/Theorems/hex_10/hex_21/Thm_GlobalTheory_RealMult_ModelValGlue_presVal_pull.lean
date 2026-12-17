@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_21.Thm_GlobalTheory_RealMult_ModelValGlue_presVal_pull
 -- name    : GlobalTheory.RealMult.ModelValGlue.presVal_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:37.418593+00:00
 -- url     : https://prove2.me/theorems/10210fb4-dd15-5a3e-a785-661025939133

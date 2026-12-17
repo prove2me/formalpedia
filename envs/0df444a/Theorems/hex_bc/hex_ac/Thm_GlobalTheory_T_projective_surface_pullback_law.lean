@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ac.Thm_GlobalTheory_T_projective_surface_pullback_law
 -- name    : GlobalTheory.T.projective_surface_pullback_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:55.317555+00:00
 -- url     : https://prove2.me/theorems/bcac8ef4-1d78-5840-a8f9-2d60c77623b0

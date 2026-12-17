@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6e.Thm_GlobalTheory_FlatModel_htLocSt_of_hodgeTateKernel
 -- name    : GlobalTheory.FlatModel.htLocSt_of_hodgeTateKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:24.873576+00:00
 -- url     : https://prove2.me/theorems/8e6e41e9-a52b-564e-85b8-5feb06479175

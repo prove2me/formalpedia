@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_10.Thm_P2M_GlobalTheory_ShiftUnitPart_val_comp_stalk__e17822b0d394
 -- name    : P2M_GlobalTheory_ShiftUnitPart_val_comp_stalk__e17822b0d394
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:34:01.439489+00:00
 -- url     : https://prove2.me/theorems/4510e01a-4b56-54a2-b444-d164b755843f

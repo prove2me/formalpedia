@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_50.Thm_GlobalTheory_T_abelianVariety_structureSheaf_cohomology_anyField
 -- name    : GlobalTheory.T.abelianVariety_structureSheaf_cohomology_anyField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:55:44.677809+00:00
 -- url     : https://prove2.me/theorems/c8503409-eb4f-58a0-92ba-4c1480c94514

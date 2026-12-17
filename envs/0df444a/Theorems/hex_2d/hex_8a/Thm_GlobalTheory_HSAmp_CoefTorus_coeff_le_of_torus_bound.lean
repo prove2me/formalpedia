@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_8a.Thm_GlobalTheory_HSAmp_CoefTorus_coeff_le_of_torus_bound
 -- name    : GlobalTheory.HSAmp.CoefTorus.coeff_le_of_torus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:13.164689+00:00
 -- url     : https://prove2.me/theorems/2d8a54b4-bfda-592e-aeda-d79b87b590ac

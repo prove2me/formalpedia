@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ec.Thm_GlobalTheory_T_root_origin_compare_third
 -- name    : GlobalTheory.T.root_origin_compare_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:46.21773+00:00
 -- url     : https://prove2.me/theorems/84ec3710-9653-551b-a968-305b0ef68c35

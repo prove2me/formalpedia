@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b7.Thm_GlobalTheory_InducesIsom_main
 -- name    : GlobalTheory.InducesIsom.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:53.732001+00:00
 -- url     : https://prove2.me/theorems/a7b78031-2b49-5d35-b455-7b923b353e41

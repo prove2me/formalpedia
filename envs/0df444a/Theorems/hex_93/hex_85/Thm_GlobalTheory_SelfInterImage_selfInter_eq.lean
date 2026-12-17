@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_85.Thm_GlobalTheory_SelfInterImage_selfInter_eq
 -- name    : GlobalTheory.SelfInterImage.selfInter_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:09.974482+00:00
 -- url     : https://prove2.me/theorems/938515dc-9beb-5ada-b7e0-ecf54cfca0ee

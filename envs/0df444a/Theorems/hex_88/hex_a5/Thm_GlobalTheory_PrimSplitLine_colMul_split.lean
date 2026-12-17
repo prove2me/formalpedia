@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a5.Thm_GlobalTheory_PrimSplitLine_colMul_split
 -- name    : GlobalTheory.PrimSplitLine.colMul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:17:07.806759+00:00
 -- url     : https://prove2.me/theorems/88a5d7ed-032e-5ff4-a00d-e84388e9132e

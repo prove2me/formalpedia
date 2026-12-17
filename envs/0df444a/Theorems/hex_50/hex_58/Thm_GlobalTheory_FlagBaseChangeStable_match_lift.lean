@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_58.Thm_GlobalTheory_FlagBaseChangeStable_match_lift
 -- name    : GlobalTheory.FlagBaseChangeStable.match_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:07.087387+00:00
 -- url     : https://prove2.me/theorems/5058b49d-ed1e-5371-ab20-0e33bf065283

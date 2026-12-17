@@ -1,0 +1,633 @@
+-- Prove2me | solution 1 for QAlgorithms.Papers.Independent.Next46.P29.direction_scalar_sectors
+-- status  : ACCEPTED   (prove)
+-- author  : @axhoover
+-- created : 2026-12-17T13:43:42.87705+00:00
+-- url     : https://prove2.me/submissions/b4a07ec1-d0f8-45d7-87a4-d6677f4b4b1a
+
+import Definitions.hex_b9.hex_53.Def_QAlgorithms_Papers_Independent_Next46_P29
+noncomputable section
+
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Manifold ContDiff Matrix.Norms.L2Operator
+namespace Spin
+open QAlgorithms.Papers.Independent.Information100.P34 (dephasing)
+open QAlgorithms.Papers.Independent.Information100.P71 (IsSubchannel)
+variable {k : ℕ}
+abbrev H (k : ℕ) := Fin (k+1) × Fin 2
+def tot (i : H k) := i.1.val + i.2.val
+def wt (i : H k) : ℝ := if i.2 = 0 then (k:ℝ)+1-i.1.val else i.1.val+1
+lemma wp (i : H k) : 0 ≤ wt i := by
+  have h : (i.1.val:ℝ) ≤ k := by exact_mod_cast Nat.lt_succ_iff.mp i.1.isLt
+  unfold wt; split <;> linarith
+lemma diagP (i : H k) : spinPlus k i i = (k+1:ℂ)⁻¹ * (wt i:ℂ) := by
+  obtain ⟨n,a⟩ := i
+  fin_cases a <;>
+    simp [spinPlus,spinCoupling,Matrix.kronecker,Matrix.kroneckerMap_apply,spinZ,Matrix.single_apply,wt] <;> ring_nf <;> simp
+lemma plus (i j : H k) : spinPlus k i j =
+    if tot i = tot j then (k+1:ℂ)⁻¹ * (Real.sqrt (wt i):ℂ) * (Real.sqrt (wt j):ℂ) else 0 := by
+  by_cases he : i=j
+  · subst j
+    rw [diagP,if_pos rfl,mul_assoc,← Complex.ofReal_mul,Real.mul_self_sqrt (wp _)]
+  obtain ⟨n,a⟩ := i
+  obtain ⟨m,b⟩ := j
+  fin_cases a <;> fin_cases b <;>
+    simp [spinPlus,spinCoupling,Matrix.kronecker,Matrix.kroneckerMap_apply,spinZ,Matrix.single_apply,wt,
+      Matrix.one_apply,Matrix.diagonal_apply,spinRaise,tot,apply_ite (starRingEnd ℂ)] at he ⊢
+  · simp [he,show n.val ≠ m.val by omega] <;> omega
+  · by_cases h : n.val = m.val+1
+    · rw [if_pos h,if_pos h,h]
+      push_cast
+      rw [Real.sqrt_mul (by positivity)]
+      ring_nf
+      push_cast; ring
+    · simp [h]
+  · by_cases h : m.val = n.val+1
+    · rw [if_pos h,if_pos h.symm,h]
+      push_cast
+      rw [Real.sqrt_mul (by positivity)]
+      ring_nf
+      push_cast; ring
+    · simp [h,Ne.symm h]
+  · simp [he,show n.val ≠ m.val by omega]
+def col (k : ℕ) : Matrix (H k) (Fin (k+2)) ℂ :=
+  Matrix.of fun i n => if tot i = n.val then (Real.sqrt (wt i):ℂ) else 0
+lemma pGram (k : ℕ) : spinPlus k = (k+1:ℂ)⁻¹ • (col k * (col k)ᴴ) := by
+  ext i j
+  let n : Fin (k+2) := ⟨tot i, by unfold tot; omega⟩
+  have e (m : Fin (k+2)) : tot i = m.val ↔ n=m := by rw [Fin.ext_iff]
+  rw [plus,Matrix.smul_apply,Matrix.mul_apply,Finset.sum_eq_single n]
+  · by_cases h : tot i = tot j <;> simp [h,col,n,eq_comm (a:=tot j),mul_assoc]
+  · intro b _ hb; simp [col,e,Ne.symm hb]
+  · simp
+lemma colNorm (k : ℕ) : (col k)ᴴ * col k = (k+1:ℂ) • 1 := by
+  ext i j
+  rw [Matrix.mul_apply]
+  by_cases h : i=j
+  · subst j
+    have e (x : H k) : (col k)ᴴ i x * col k x i =
+        if tot x = i.val then (wt x:ℂ) else 0 := by
+      by_cases hx : tot x = i.val
+      · simp [col,hx,← Complex.ofReal_mul,Real.mul_self_sqrt (wp x)]
+      · simp [col,hx]
+    simp_rw [e]
+    rw [Fintype.sum_prod_type,Matrix.smul_apply,Matrix.one_apply_eq,smul_eq_mul,mul_one]
+    simp only [Fin.sum_univ_two,tot,Fin.val_zero,Fin.val_one,Nat.add_zero,Finset.sum_add_distrib]
+    have a : (∑ x : Fin (k+1), if x.val = i.val then (wt (x,0):ℂ) else 0) =
+        ((k:ℂ)+1-i.val) := by
+      by_cases hi : i.val < k+1
+      · let t : Fin (k+1) := ⟨i.val,hi⟩
+        have eq (x : Fin (k+1)) : x.val=i.val ↔ x=t := by rw [Fin.ext_iff]
+        simp [eq,t,wt]
+      · have eq (x : Fin (k+1)) : x.val ≠ i.val := by omega
+        have ei : i.val=k+1 := by omega
+        rw [Finset.sum_eq_zero (fun x _ => if_neg (eq x)),ei]; push_cast; ring
+    have b : (∑ x : Fin (k+1), if x.val+1=i.val then (wt (x,1):ℂ) else 0) = (i.val:ℂ) := by
+      by_cases hi : i.val = 0
+      · simp [hi]
+      · let t : Fin (k+1) := ⟨i.val-1,by omega⟩
+        have eq (x : Fin (k+1)) : x.val+1=i.val ↔ x=t := by rw [Fin.ext_iff]; dsimp [t]; omega
+        simp [eq,t,wt,Nat.cast_sub (show 1 ≤ i.val by omega)]
+    exact (congrArg₂ (· + ·) a b).trans (by ring)
+  · rw [Matrix.smul_apply,Matrix.one_apply_ne h,smul_zero]
+    refine Finset.sum_eq_zero fun x _ => ?_
+    by_cases hx : tot x = i.val
+    · simp [col,show tot x ≠ j.val by omega]
+    · simp [col,hx]
+lemma herm (k : ℕ) : (spinPlus k)ᴴ = spinPlus k := by
+  rw [pGram,Matrix.conjTranspose_smul,Matrix.conjTranspose_mul,Matrix.conjTranspose_conjTranspose]
+  simp
+lemma idem (k : ℕ) : spinPlus k * spinPlus k = spinPlus k := by
+  have h : (k+1:ℂ) ≠ 0 := by exact_mod_cast (Nat.succ_ne_zero k)
+  rw [pGram,Matrix.smul_mul,Matrix.mul_smul,← Matrix.mul_assoc,Matrix.mul_assoc (col k),colNorm,
+    Matrix.mul_smul,Matrix.mul_one,Matrix.smul_mul,inv_smul_smul₀ h]
+lemma plusPos (k : ℕ) : (spinPlus k).PosSemidef := by
+  have h := Matrix.posSemidef_self_mul_conjTranspose (spinPlus k)
+  rwa [herm,idem] at h
+lemma minusPos (k : ℕ) : (spinMinus k).PosSemidef := by
+  have h := Matrix.posSemidef_self_mul_conjTranspose (spinMinus k)
+  simpa [spinMinus,herm,Matrix.sub_mul,Matrix.mul_sub,idem] using h
+lemma traceP (k : ℕ) : (spinPlus k).trace = k+2 := by
+  have h : (k+1:ℂ) ≠ 0 := by exact_mod_cast (Nat.succ_ne_zero k)
+  rw [pGram,Matrix.trace_smul,Matrix.trace_mul_comm,colNorm,Matrix.trace_smul,Matrix.trace_one,
+    Fintype.card_fin,inv_smul_smul₀ h]; push_cast; rfl
+lemma traceM (k : ℕ) : (spinMinus k).trace = k := by
+  rw [spinMinus,Matrix.trace_sub,traceP,Matrix.trace_one,Fintype.card_prod,Fintype.card_fin,Fintype.card_fin]
+  push_cast; ring
+end Spin
+
+end
+noncomputable section
+
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real
+namespace Spin
+def ph (t x : ℝ) := Complex.exp (Complex.I * (t:ℂ) * (x:ℂ))
+lemma ph0 (x : ℝ) : ph 0 x = 1 := by simp [ph]
+lemma phadd (t u x : ℝ) : ph t x * ph u x = ph (t+u) x := by
+  simp [ph,← Complex.exp_add]; congr 1; ring
+lemma phstar (t x : ℝ) : conj (ph t x) = ph (-t) x := by
+  simp [ph,← Complex.exp_conj]
+lemma pp (t u x : ℝ) : ph t x * conj (ph u x) = ph (t-u) x := by
+  rw [phstar,phadd,sub_eq_add_neg]
+lemma osc (n m l : ℕ) (hl : 0 < l) :
+    (∫ x in Set.Icc 0 (l * (2 * π)), ph ((n:ℝ)-m) x) =
+      if n=m then ((l * (2 * π):ℝ):ℂ) else 0 := by
+  rw [integral_Icc_eq_integral_Ioc,← intervalIntegral.integral_of_le (by positivity)]
+  split
+  · subst m; simp [ph0]
+  · rename_i h
+    have e : (n:ℂ) ≠ m := by exact_mod_cast h
+    have hz : Complex.I * (((n:ℝ)-m:ℝ):ℂ) ≠ 0 := by
+      push_cast; exact mul_ne_zero Complex.I_ne_zero (sub_ne_zero.mpr e)
+    unfold ph
+    rw [integral_exp_mul_complex hz]
+    have he : Complex.I * (((n:ℝ)-m:ℝ):ℂ) * ((l * (2 * π):ℝ):ℂ) =
+        ↑(n*l:ℕ) * (2 * (π:ℂ) * Complex.I) - ↑(m*l:ℕ) * (2 * (π:ℂ) * Complex.I) := by
+      push_cast; ring
+    rw [he,Complex.exp_sub,Complex.exp_nat_mul,Complex.exp_nat_mul,Complex.exp_two_pi_mul_I]
+    simp
+lemma beta (n m : ℕ) :
+    ((∫ x in (0:ℝ)..1, x^n * (1-x)^m : ℝ):ℂ) =
+      (n.factorial:ℂ) * m.factorial / ((n+m+1).factorial:ℂ) := by
+  have e := Complex.betaIntegral_eq_Gamma_mul_div (n+1) (m+1) (by simp; positivity) (by simp; positivity)
+  rw [show (n+1:ℂ)+(m+1) = (↑(n+m+1:ℕ):ℂ)+1 by push_cast; ring,
+    Complex.Gamma_nat_eq_factorial,Complex.Gamma_nat_eq_factorial,Complex.Gamma_nat_eq_factorial] at e
+  rw [← e,Complex.betaIntegral,← intervalIntegral.integral_ofReal]
+  simp [Complex.cpow_natCast]
+lemma polar (k n : ℕ) (hn : n ≤ k) :
+    (∫ b in Set.Icc 0 π, Real.sin b *
+      (Real.sin (b/2)^n * Real.cos (b/2)^(k-n))^2) =
+      2 / ((k+1:ℝ) * k.choose n) := by
+  let f := fun b : ℝ => Real.sin (b/2)^2
+  let g := fun x : ℝ => x^n * (1-x)^(k-n)
+  have h (b : ℝ) : HasDerivAt f (Real.sin b / 2) b := by
+    have e := (((hasDerivAt_id' b).div_const 2).sin.pow 2)
+    convert! e using 1
+    rw [show Real.sin b = 2 * Real.sin (b/2) * Real.cos (b/2) by
+      rw [← Real.sin_two_mul,show (2:ℝ)*(b/2)=b by ring]]
+    norm_num; ring
+  have e := intervalIntegral.integral_comp_mul_deriv (a:=0) (b:=π) (f:=f) (g:=g)
+    (f':=fun b => Real.sin b/2) (fun b _ => h b) (by fun_prop) (by unfold g; fun_prop)
+  rw [integral_Icc_eq_integral_Ioc,← intervalIntegral.integral_of_le Real.pi_pos.le]
+  have aux (b : ℝ) : Real.sin b * (Real.sin (b/2)^n * Real.cos (b/2)^(k-n))^2 =
+      2 * ((g ∘ f) b * (Real.sin b / 2)) := by
+    simp only [Function.comp_apply,g,f,← Real.cos_sq',mul_pow,← pow_mul]
+    rw [Nat.mul_comm n 2,Nat.mul_comm (k-n) 2]; ring
+  simp_rw [aux]
+  rw [intervalIntegral.integral_const_mul,e,show f 0 = 0 by simp [f],show f π = 1 by simp [f]]
+  apply Complex.ofReal_injective
+  rw [Complex.ofReal_mul,beta n (k-n)]
+  rw [Nat.add_sub_of_le hn,Nat.factorial_succ]
+  have eq : (k.choose n:ℂ) * n.factorial * (k-n).factorial = k.factorial := by
+    exact_mod_cast Nat.choose_mul_factorial_mul_factorial hn
+  have hc : (k.choose n : ℂ) ≠ 0 := by exact_mod_cast (Nat.choose_pos hn).ne'
+  have hk : (k.factorial : ℂ) ≠ 0 := by exact_mod_cast (Nat.factorial_pos k).ne'
+  have hn' : (k+1:ℂ) ≠ 0 := by exact_mod_cast Nat.succ_ne_zero k
+  push_cast
+  field_simp
+  linear_combination eq
+end Spin
+
+end
+noncomputable section
+
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real
+namespace Spin
+lemma count (k n : ℕ) : (Finset.univ.filter fun b : Qubits k => hammingWeight b = n).card =
+    k.choose n := by
+  have e : k.choose n = (Finset.univ.powersetCard n : Finset (Finset (Fin k))).card := by
+    simp
+  rw [e]
+  refine Finset.card_bij (fun b _ => Finset.univ.filter fun i => b i = true) ?_ ?_ ?_
+  · intro b hb
+    rw [Finset.mem_filter] at hb; simpa [Finset.mem_powersetCard,hammingWeight] using hb
+  · intro a _ b _ he
+    funext i
+    have hi := Finset.ext_iff.mp he i
+    simp at hi
+    exact hi
+  · intro t ht
+    refine ⟨fun i => decide (i ∈ t),?_,?_⟩
+    · rw [Finset.mem_filter]; simpa [hammingWeight,Finset.mem_powersetCard] using ht
+    · ext; simp
+def amp (k n : ℕ) (V : Matrix (Fin 2) (Fin 2) ℂ) :=
+  (Real.sqrt (k.choose n) : ℂ) * (V 1 0 ^ n * V 0 0 ^ (k-n))
+lemma orbit (k : ℕ) (V : Matrix (Fin 2) (Fin 2) ℂ) (n : Fin (k+1)) :
+    act (spinMatrix k V) (directionKet k) n = amp k n.val V := by
+  let z : Qubits k := fun _ => false
+  have hz (b : Qubits k) : hammingWeight b = 0 ↔ b = z := by
+    simp [hammingWeight,z,Finset.filter_eq_empty_iff,funext_iff]
+  have hw (b : Qubits k) : (∏ i, V (if b i then 1 else 0) 0) =
+      V 1 0 ^ hammingWeight b * V 0 0 ^ (k-hammingWeight b) := by
+    have e := Finset.card_filter_add_card_filter_not (s:=Finset.univ) (fun i => b i = true)
+    rw [Finset.card_univ,Fintype.card_fin] at e
+    simp_rw [apply_ite (fun i => V i 0)]
+    rw [Finset.prod_ite,Finset.prod_const,Finset.prod_const]
+    unfold hammingWeight
+    rw [← Nat.eq_sub_of_add_eq' e]
+  change ((spinMatrix k V) *ᵥ (directionKet k)) n = _
+  have hk (i : Fin (k+1)) : directionKet k i = if i.val=0 then 1 else 0 := by
+    simp only [directionKet,ket,EuclideanSpace.single_apply,Fin.ext_iff]
+  have eb (i : Fin (k+1)) : i.val = 0 ↔ i = ⟨0,Nat.zero_lt_succ k⟩ := by rw [Fin.ext_iff]
+  simp only [Matrix.mulVec,dotProduct,hk,eb,mul_ite,mul_one,mul_zero,Finset.sum_ite_eq',Finset.mem_univ,if_true]
+  rw [spinMatrix,Matrix.mul_apply,Finset.sum_eq_single z]
+  · have ez : spinBasis k z ⟨0,Nat.zero_lt_succ k⟩ = 1 := by simp [spinBasis,hz]
+    rw [ez,mul_one,Matrix.mul_apply]
+    let w : ℂ := (Real.sqrt (k.choose n.val) : ℂ)
+    have he (b : Qubits k) :
+        (spinBasis k)ᴴ n b * (∏ i, V (if b i then 1 else 0) (if z i then 1 else 0)) =
+        if hammingWeight b = n.val then w⁻¹ * (V 1 0 ^ n.val * V 0 0 ^ (k-n.val)) else 0 := by
+      by_cases h : hammingWeight b = n.val <;> simp [spinBasis,h,z,w,hw]
+    simp only [Matrix.of_apply,he,← Finset.sum_filter,Finset.sum_const,count,nsmul_eq_mul]
+    have ew : (k.choose n.val:ℂ) = w*w := by
+      unfold w; rw [← Complex.ofReal_mul,Real.mul_self_sqrt (by positivity)]; simp
+    have hn : w ≠ 0 := by
+      have : (k.choose n.val:ℂ) ≠ 0 := by exact_mod_cast (Nat.choose_pos (by omega : n.val ≤ k)).ne'
+      rw [ew] at this; exact left_ne_zero_of_mul this
+    change _ = w * _
+    rw [ew]; field_simp
+  · intro b _ hb; simp [spinBasis,hz,hb]
+  · simp
+end Spin
+
+end
+noncomputable section
+
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real
+namespace Spin
+abbrev plane (f : ℝ → ℝ → ℂ) :=
+  (16 * π ^ 2)⁻¹ • ∫ a in Set.Icc 0 (2 * π),
+    ∫ b in Set.Icc 0 π, ((4*π:ℝ):ℂ) * (Real.sin b:ℂ) * f a b
+def coord (k n : ℕ) (a b : ℝ) :=
+    ph (n - (k:ℝ)/2) a * ((Real.sqrt (k.choose n) * (Real.sin (b/2)^n * Real.cos (b/2)^(k-n)):ℝ):ℂ)
+lemma coordC (k n : ℕ) : Continuous (fun x : ℝ × ℝ => coord k n x.1 x.2) := by
+  unfold coord ph; fun_prop
+lemma pc (f : ℝ → ℝ → ℂ) (hf : Continuous f.uncurry) :
+    Continuous (fun a => ∫ b in Set.Icc 0 π, ((4*π:ℝ):ℂ) * (Real.sin b:ℂ) * f a b) := by
+  apply continuous_parametric_integral_of_continuous _ isCompact_Icc
+  exact (continuous_const.mul (Complex.continuous_ofReal.comp (Real.continuous_sin.comp continuous_snd))).mul hf
+lemma padd (f g : ℝ → ℝ → ℂ) (hf : Continuous f.uncurry) (hg : Continuous g.uncurry) :
+    plane (fun a b => f a b + g a b) = plane f + plane g := by
+  have h (f : ℝ → ℝ → ℂ) (hf : Continuous f.uncurry) (a : ℝ) :
+      IntegrableOn (fun b => ((4*π:ℝ):ℂ) * (Real.sin b:ℂ) * f a b) (Set.Icc 0 π) :=
+    ((continuous_const.mul (Complex.continuous_ofReal.comp Real.continuous_sin)).mul
+      (hf.comp (continuous_const.prodMk continuous_id))).integrableOn_Icc
+  unfold plane
+  simp_rw [mul_add,integral_add (h f hf _) (h g hg _)]
+  rw [integral_add (pc f hf).integrableOn_Icc (pc g hg).integrableOn_Icc,smul_add]
+lemma pscale (c : ℂ) (f : ℝ → ℝ → ℂ) :
+    plane (fun a b => c * f a b) = c * plane f := by
+  unfold plane
+  simp_rw [mul_left_comm _ c (f _ _),integral_const_mul]
+  rw [mul_smul_comm]
+lemma moment (k n m : ℕ) (hn : n ≤ k) :
+    plane (fun a b => coord k n a b * conj (coord k m a b)) =
+      if n=m then (k+1:ℂ)⁻¹ else 0 := by
+  let f (l : ℕ) (b : ℝ) := Real.sqrt (k.choose l) * (Real.sin (b/2)^l * Real.cos (b/2)^(k-l))
+  have e (a b : ℝ) : ((4*π:ℝ):ℂ) * (Real.sin b:ℂ) * (coord k n a b * conj (coord k m a b)) =
+      ph ((n:ℝ)-m) a * (((4*π:ℝ):ℂ) * ((Real.sin b * (f n b * f m b):ℝ):ℂ)) := by
+    unfold coord f
+    rw [map_mul,Complex.conj_ofReal,show (n:ℝ)-m=(n-k/2:ℝ)-(m-k/2:ℝ) by ring,← pp (n-k/2:ℝ) (m-k/2:ℝ)]
+    push_cast; ring
+  unfold plane
+  simp_rw [e,integral_const_mul,integral_mul_const]
+  rw [show 2*π=1*(2*π:ℝ) by ring]
+  have ho := osc n m 1 (by decide)
+  simp only [Nat.cast_one,one_mul] at ho
+  rw [one_mul,ho]
+  split
+  · subst m
+    have ef (b : ℝ) : f n b * f n b = (k.choose n:ℝ) * (Real.sin (b/2)^n * Real.cos (b/2)^(k-n))^2 := by
+      unfold f; rw [← sq,mul_pow,Real.sq_sqrt (Nat.cast_nonneg _)]
+    simp_rw [ef]
+    have ep := polar k n hn
+    simp_rw [mul_left_comm (Real.sin _) (k.choose n : ℝ),integral_complex_ofReal,integral_const_mul,ep]
+    have hc : (k.choose n:ℂ) ≠ 0 := by exact_mod_cast (Nat.choose_pos hn).ne'
+    have hp : (π:ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+    rw [Complex.real_smul]; push_cast; field_simp; ring
+  · simp
+end Spin
+
+end
+noncomputable section
+
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real
+namespace Spin
+variable {k : ℕ}
+def u (a b : ℝ) (i j : Fin 2) := ph ((i.val:ℝ)-1/2) a * yRotation b i j
+lemma rowU (a b c : ℝ) (i j : Fin 2) : eulerFundamental a b c i j =
+    u a b i j * ph ((j.val:ℝ)-1/2) c := by
+  have e (x : ℝ) (l : Fin 2) :
+      (if l = 0 then Complex.exp (-Complex.I * x / 2) else Complex.exp (Complex.I * x / 2)) =
+        ph ((l.val:ℝ)-1/2) x := by
+    fin_cases l <;> simp [ph] <;> congr 1 <;> ring
+  rw [eulerFundamental,zRotation,zRotation,Matrix.mul_diagonal,Matrix.diagonal_mul,e,e]; rfl
+lemma rows (a b : ℝ) (i j : Fin 2) :
+    u a b i 0 * conj (u a b j 0) + u a b i 1 * conj (u a b j 1) =
+      if i=j then 1 else 0 := by
+  have h : (Real.sin (b/2):ℂ)^2 + (Real.cos (b/2):ℂ)^2 = 1 := by exact_mod_cast Real.sin_sq_add_cos_sq (b/2)
+  have e (t : ℝ) : ph t a * conj (ph t a) = 1 := by rw [pp,sub_self,ph0]
+  unfold u
+  rw [map_mul,map_mul,mul_mul_mul_comm,mul_mul_mul_comm (ph _ _) (yRotation b i 1),← mul_add]
+  by_cases h' : i=j
+  · subst j; rw [e,one_mul]; fin_cases i <;> simp [yRotation,-Complex.ofReal_cos,-Complex.ofReal_sin,-Complex.ofReal_div] <;> linear_combination h
+  · fin_cases i <;> fin_cases j <;> simp_all [yRotation,-Complex.ofReal_cos,-Complex.ofReal_sin,-Complex.ofReal_div] <;> first | ring1 | (right; ring)
+lemma phpow (n : ℕ) (t x : ℝ) : ph t x ^ n = ph (n*t) x := by
+  induction n with
+  | zero => simp [ph0]
+  | succ n ih => rw [pow_succ,ih,phadd]; push_cast; ring_nf
+lemma ampE (a b c : ℝ) (n : Fin (k+1)) :
+    amp k n.val (eulerFundamental a b c) = coord k n.val a b * ph (-(k:ℝ)/2) c := by
+  have hn : n.val ≤ k := by omega
+  have e : (u a b 1 0)^n.val * (u a b 0 0)^(k-n.val) =
+      ph ((n.val:ℝ)-k/2) a * ((Real.sin (b/2)^n.val * Real.cos (b/2)^(k-n.val):ℝ):ℂ) := by
+    simp only [u,yRotation,Fin.val_one,Fin.val_zero,one_ne_zero,if_false,if_true,mul_pow]
+    rw [mul_mul_mul_comm,phpow,phpow,phadd,Nat.cast_sub hn]
+    push_cast
+    ring_nf
+  rw [amp,rowU,rowU,mul_pow,mul_pow,mul_mul_mul_comm (u a b 1 0 ^ _),e,phpow,phpow,phadd]
+  simp only [Fin.val_zero,Nat.cast_zero,Nat.cast_sub hn,coord,Complex.ofReal_mul]
+  ring_nf
+def base (x : H k) (i : Fin 2) (a b : ℝ) := coord k x.1.val a b * u a b x.2 i
+lemma rowK (x : H k) (i : Fin 2) (a b c : ℝ) :
+    directionKraus k a b c x i = base x i a b * ph ((i.val:ℝ)-(k+1)/2) c := by
+  rw [directionKraus,orbit,ampE,rowU,mul_mul_mul_comm,phadd,base]; ring_nf
+def idx (x : H k) : Fin (k+2) := ⟨tot x,by unfold tot; omega⟩
+lemma scale (x : H k) : (k.choose x.1.val:ℝ) = wt x / (k+1:ℝ) * ((k+1).choose (tot x) : ℝ) := by
+  obtain ⟨n,i⟩ := x
+  have hn : n.val ≤ k+1 := by omega
+  fin_cases i
+  · simp [wt,tot]
+    have h := congrArg (Nat.cast (R:=ℝ)) (Nat.choose_mul_succ_eq k n.val)
+    push_cast [Nat.cast_sub hn] at h
+    field_simp
+    linear_combination h
+  · simp [wt,tot]
+    have h := congrArg (Nat.cast (R:=ℝ)) (Nat.add_one_mul_choose_eq k n.val)
+    push_cast at h
+    field_simp
+    linear_combination h
+lemma base0 (x : H k) (a b : ℝ) : base x 0 a b =
+    ((Real.sqrt (wt x) / Real.sqrt (k+1):ℝ):ℂ) * coord (k+1) (tot x) a b := by
+  have sqr : Real.sqrt (k.choose x.1.val:ℝ) =
+      Real.sqrt (wt x) / Real.sqrt (k+1) * Real.sqrt ((k+1).choose (tot x)) := by
+    rw [scale,Real.sqrt_mul (div_nonneg (wp x) (by positivity)),Real.sqrt_div (wp x)]
+  unfold base coord u
+  rw [sqr,mul_mul_mul_comm (ph _ a) _ (ph _ a),phadd]
+  obtain ⟨n,i⟩ := x
+  fin_cases i
+  · simp only [tot,Fin.val_zero,zero_add,add_zero,yRotation,if_true]
+    rw [show k+1-n.val = k-n.val+1 by omega,pow_succ]
+    push_cast; ring_nf
+  · simp only [tot,Fin.val_one,yRotation,one_ne_zero,if_false,if_true,Nat.add_sub_add_right,pow_succ]
+    push_cast; ring_nf
+end Spin
+
+end
+noncomputable section
+
+set_option maxHeartbeats 1800000
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real Matrix.Norms.L2Operator
+namespace Spin
+variable {k : ℕ}
+abbrev Triple {E : Type} (f : ℝ → ℝ → ℝ → E) := fun p : (ℝ × ℝ) × ℝ => f p.1.1 p.1.2 p.2
+lemma avgL {E : Type} [NormedAddCommGroup E] [NormedSpace ℝ E] [CompleteSpace E]
+    (f : ℝ → ℝ → ℝ → E) (hf : Continuous (Triple f)) (R : E →L[ℝ] ℂ) :
+    R (su2Average f) = su2Average (fun a b c => R (f a b c)) := by
+  let g := fun a b c => Real.sin b • f a b c
+  let h := fun a b => ∫ c in Set.Icc 0 (4*π), g a b c
+  let v := fun a => ∫ b in Set.Icc 0 π, h a b
+  have hg : Continuous (Triple g) := (Real.continuous_sin.comp
+    (continuous_snd.comp continuous_fst)).smul hf
+  have hh : Continuous h.uncurry := by
+    exact continuous_parametric_integral_of_continuous
+      (f:=fun x : ℝ × ℝ => g x.1 x.2) hg isCompact_Icc
+  have hv : Continuous v := continuous_parametric_integral_of_continuous hh isCompact_Icc
+  have i (a b : ℝ) : IntegrableOn (g a b) (Set.Icc 0 (4*π)) :=
+    (hg.comp ((continuous_const (y:=(a,b))).prodMk continuous_id)).integrableOn_Icc
+  have j (a : ℝ) : IntegrableOn (h a) (Set.Icc 0 π) :=
+    (hh.comp ((continuous_const (y:=a)).prodMk continuous_id)).integrableOn_Icc
+  unfold su2Average
+  rw [map_smul,← R.integral_comp_comm hv.integrableOn_Icc]
+  congr 1
+  apply integral_congr_ae
+  filter_upwards with a
+  unfold v
+  rw [← R.integral_comp_comm (j a)]
+  apply integral_congr_ae
+  filter_upwards with b
+  unfold h
+  rw [← R.integral_comp_comm (i a b)]
+  simp only [g,map_smul]
+lemma mapAvg {A : Type} [Fintype A] [DecidableEq A]
+    (f : ℝ → ℝ → ℝ → Matrix A A ℂ) (hf : Continuous (Triple f))
+    (L : Matrix A A ℂ →ₗ[ℂ] ℂ) :
+    L (su2Average f) = su2Average (fun a b c => L (f a b c)) :=
+  avgL f hf (L.toContinuousLinearMap.restrictScalars ℝ)
+lemma cInt (k i j : ℕ) (a z : ℂ) (b : ℝ) :
+    (∫ c in Set.Icc 0 (4*π), Real.sin b •
+      ((a * ph ((i:ℝ)-(k+1)/2) c) * conj (z * ph ((j:ℝ)-(k+1)/2) c))) =
+    if i=j then ((4*π:ℝ):ℂ) * Real.sin b * (a * conj z) else 0 := by
+  have e (c : ℝ) : Real.sin b • ((a * ph ((i:ℝ)-(k+1)/2) c) * conj (z * ph ((j:ℝ)-(k+1)/2) c)) =
+      ((Real.sin b : ℂ) * (a * conj z)) * ph ((i:ℝ)-j) c := by
+    rw [Complex.real_smul,map_mul,mul_mul_mul_comm a,pp,sub_sub_sub_cancel_right]; ring
+  simp_rw [e,integral_const_mul]
+  have h := osc i j 2 (by decide)
+  rw [show (↑(2:ℕ):ℝ)*(2*π) = 4*π by push_cast; ring] at h
+  rw [h]; split <;> ring
+end Spin
+
+end
+noncomputable section
+
+set_option maxHeartbeats 1800000
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real Matrix.Norms.L2Operator
+namespace Spin
+variable {k : ℕ}
+lemma contK (k : ℕ) : Continuous (Triple (directionKraus k)) := by
+  apply continuous_matrix
+  intro i j
+  simp only [Triple,rowK,base,u,ph,coord,yRotation]
+  split_ifs <;> fun_prop
+lemma innerC (x y : H k) (X : Matrix (Fin 2) (Fin 2) ℂ) (a b : ℝ) :
+    (∫ c in Set.Icc 0 (4*π), Real.sin b •
+      (directionKraus k a b c * X * (directionKraus k a b c)ᴴ) x y) =
+    ((4*π:ℝ):ℂ) * (Real.sin b:ℂ) *
+      ((X 0 0 - X 1 1) * (base x 0 a b * conj (base y 0 a b)) +
+        ((if x.2=y.2 then 1 else 0 : ℂ) * X 1 1) *
+          (coord k x.1.val a b * conj (coord k y.1.val a b))) := by
+  let F := fun (i j : Fin 2) (c : ℝ) => Real.sin b •
+    (directionKraus k a b c x i * X i j * conj (directionKraus k a b c y j))
+  have hf (i j) : IntegrableOn (F i j) (Set.Icc 0 (4*π)) := by
+    apply Continuous.integrableOn_Icc
+    simp only [F,rowK,ph]
+    fun_prop
+  have eq (i j : Fin 2) : (∫ c in Set.Icc 0 (4*π), F i j c) =
+      if i=j then ((4*π:ℝ):ℂ) * (Real.sin b:ℂ) * (base x i a b * X i j * conj (base y j a b)) else 0 := by
+    unfold F
+    simp_rw [rowK,mul_right_comm (base x i a b) _ (X i j),cInt,Fin.ext_iff]
+  have e (c) : Real.sin b • (directionKraus k a b c * X * (directionKraus k a b c)ᴴ) x y =
+      ∑ j, ∑ i, F i j c := by
+    simp only [Matrix.mul_apply,Matrix.conjTranspose_apply,Finset.sum_mul,F,Finset.smul_sum,starRingEnd_apply]
+  simp_rw [e]
+  rw [integral_finsetSum Finset.univ (fun j _ => integrable_finsetSum _ fun i _ => hf i j)]
+  simp_rw [fun j => integral_finsetSum Finset.univ (fun i _ => hf i j),eq,Finset.sum_ite_eq',Finset.mem_univ,if_true,Fin.sum_univ_two]
+  rw [← rows a b x.2 y.2]
+  simp only [base,map_mul]; ring
+lemma avgZero (x y : H k) :
+    plane (fun a b => base x 0 a b * conj (base y 0 a b)) =
+      (k+2:ℂ)⁻¹ * spinPlus k x y := by
+  have rearr (u v : ℝ) (p q : ℂ) : (u:ℂ) * p * conj ((v:ℂ) * q) = ((u:ℂ) * v) * (p * conj q) := by rw [map_mul,Complex.conj_ofReal,mul_mul_mul_comm]
+  simp_rw [base0,rearr]
+  rw [pscale,moment _ _ _ (by unfold tot; omega),plus]
+  split
+  · have he : (Real.sqrt (k+1:ℝ):ℂ) ^ 2 = (k+1:ℂ) := by
+      rw [← Complex.ofReal_pow,Real.sq_sqrt (by positivity)]; simp
+    push_cast
+    rw [div_mul_div_comm,← sq,he]
+    ring
+  · simp
+lemma enc (k : ℕ) (X : Matrix (Fin 2) (Fin 2) ℂ) :
+    directionEncoding k X =
+      ((X 0 0 - X 1 1) / (k+2:ℂ)) • spinPlus k + (X 1 1 / (k+1:ℂ)) • 1 := by
+  have hk := contK k
+  have hc : Continuous (Triple (fun a b c => directionKraus k a b c * X * (directionKraus k a b c)ᴴ)) :=
+    (hk.matrix_mul continuous_const).matrix_mul hk.matrix_conjTranspose
+  ext x y
+  have h := mapAvg _ hc (Matrix.entryLinearMap ℂ ℂ x y)
+  rw [directionEncoding]
+  refine h.trans ?_
+  simp only [su2Average,Matrix.entryLinearMap_apply,innerC,Matrix.add_apply,Matrix.smul_apply,smul_eq_mul]
+  have hb (x : H k) : Continuous (fun p : ℝ × ℝ => base x 0 p.1 p.2) := by
+    unfold base u yRotation coord ph; split_ifs <;> fun_prop
+  have f := padd (fun a b => (X 0 0 - X 1 1) * (base x 0 a b * conj (base y 0 a b)))
+    (fun a b => ((if x.2=y.2 then 1 else 0 : ℂ) * X 1 1) *
+      (coord k x.1.val a b * conj (coord k y.1.val a b)))
+    (continuous_const.mul ((hb x).mul (hb y).star))
+    (continuous_const.mul ((coordC _ _).mul (coordC _ _).star))
+  refine f.trans ?_
+  rw [pscale,pscale,avgZero,moment _ _ _ (by omega)]
+  by_cases e : x.1=y.1 <;> by_cases e' : x.2=y.2 <;>
+    simp [Matrix.one_apply,Prod.ext_iff,← Fin.ext_iff,e,e'] <;> ring
+end Spin
+
+end
+noncomputable section
+
+open MeasureTheory QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+open scoped Matrix ComplexConjugate ComplexOrder Real Matrix.Norms.L2Operator
+namespace Spin
+lemma cyc {A B : Type} [Fintype A] [Fintype B] (X : Matrix A A ℂ) (V : Matrix A B ℂ)
+    (Y : Matrix B B ℂ) :
+    (X * (V * Y * Vᴴ)).trace = (Vᴴ * X * V * Y).trace := by
+  rw [← Matrix.mul_assoc,← Matrix.mul_assoc,Matrix.trace_mul_cycle]
+  simp only [Matrix.mul_assoc]
+def pairing {A : Type} [Fintype A] (X : Matrix A A ℂ) : Matrix A A ℂ →ₗ[ℂ] ℂ :=
+  { toFun := fun Y => (X * Y).trace
+    map_add' := by intros; simp [Matrix.mul_add]
+    map_smul' := by intros; simp }
+lemma dual (k : ℕ) (X : Matrix (Fin 2) (Fin 2) ℂ) (Y : Matrix (H k) (H k) ℂ) :
+    (X * directionRecovery k Y).trace =
+      (k+1:ℂ) * (Y * directionEncoding k X).trace := by
+  have h := contK k
+  have hf : Continuous (Triple (fun a b c => directionKraus k a b c * X * (directionKraus k a b c)ᴴ)) :=
+    (h.matrix_mul continuous_const).matrix_mul h.matrix_conjTranspose
+  have hg : Continuous (Triple (fun a b c => (directionKraus k a b c)ᴴ * Y * directionKraus k a b c)) :=
+    (h.matrix_conjTranspose.matrix_mul continuous_const).matrix_mul h
+  rw [directionRecovery,Matrix.mul_smul,Matrix.trace_smul,smul_eq_mul]
+  congr 1
+  refine (mapAvg _ hg (pairing X)).trans (Eq.trans ?_ (mapAvg _ hf (pairing Y)).symm)
+  congr 1
+  funext a b c
+  change (X * ((directionKraus k a b c)ᴴ * Y * directionKraus k a b c)).trace =
+    (Y * (directionKraus k a b c * X * (directionKraus k a b c)ᴴ)).trace
+  rw [cyc,Matrix.trace_mul_comm]
+lemma nz (k : ℕ) : (k+1:ℂ) ≠ 0 := by exact_mod_cast Nat.succ_ne_zero k
+lemma nz' (k : ℕ) : (k+2:ℂ) ≠ 0 := by exact_mod_cast Nat.succ_ne_zero (k+1)
+lemma recov (k : ℕ) (Y : Matrix (H k) (H k) ℂ) :
+    directionRecovery k Y = ((spinPlus k * Y).trace) • directionPlusState k +
+        ((spinMinus k * Y).trace) • Matrix.single 1 1 1 := by
+  ext i j
+  have h := dual k (Matrix.single j i 1) Y
+  rw [Matrix.trace_single_mul,one_smul,enc,Matrix.mul_add,Matrix.mul_smul,Matrix.mul_smul,
+    Matrix.mul_one,Matrix.trace_add,Matrix.trace_smul,Matrix.trace_smul,Matrix.trace_mul_comm Y] at h
+  rw [h,spinMinus,Matrix.sub_mul,Matrix.one_mul,Matrix.trace_sub]
+  have h1 := nz k
+  have h2 := nz' k
+  fin_cases i <;> fin_cases j <;>
+    simp [directionPlusState] <;> field_simp <;> ring
+lemma empty : spinMinus 0 = 0 := by
+  ext ⟨i,a⟩ ⟨j,b⟩
+  fin_cases i; fin_cases j; fin_cases a <;> fin_cases b <;>
+    simp [spinMinus,plus,tot,wt]
+end Spin
+
+end
+noncomputable section
+
+open MeasureTheory
+
+open scoped Matrix ComplexConjugate ComplexOrder Manifold ContDiff Matrix.Norms.L2Operator
+
+open QAlgorithms QAlgorithms.Papers.Independent.Next46.P29
+
+open QAlgorithms.Papers.Independent.Information100.P56 (IsIrreducible)
+
+open QAlgorithms.Papers.Independent.Information100.P63 (mixed)
+
+open QAlgorithms.Papers.Independent.Information100.P34 (dephasing)
+
+open QAlgorithms.Papers.Independent.Information100.P71 (IsSubchannel)
+
+attribute [local instance] Classical.decEq Classical.propDecidable
+
+
+theorem solution (k : ℕ) (rho : Matrix (Fin 2) (Fin 2) ℂ)
+    (hrho : IsDensityMatrix rho) :
+    directionEncoding k rho =
+      (((k : ℂ) * rho 0 0 + 1) / ((k + 1 : ℂ) * (k + 2))) • spinPlus k +
+      (if k = 0 then 0 else
+        (((k : ℂ) * rho 1 1) / ((k + 1 : ℂ) * (k : ℂ))) • spinMinus k) ∧
+    (spinPlus k * directionEncoding k rho).trace =
+      ((k : ℂ) * rho 0 0 + 1) / (k + 1 : ℂ) ∧
+    (spinMinus k * directionEncoding k rho).trace =
+      (k : ℂ) * rho 1 1 / (k + 1 : ℂ) ∧
+    (∀ Y, directionRecovery k Y =
+      ((spinPlus k * Y).trace) • directionPlusState k +
+        ((spinMinus k * Y).trace) • Matrix.single 1 1 1) := by
+  have ht : rho 0 0 + rho 1 1 = 1 := by
+    simpa [Matrix.trace, Matrix.diag, Fin.sum_univ_two] using hrho.2
+  have h1 := Spin.nz k
+  have h2 := Spin.nz' k
+  refine ⟨?_, ?_, ?_, Spin.recov k⟩
+  · have hm : (if k = 0 then 0 else
+        (((k : ℂ) * rho 1 1) / ((k + 1 : ℂ) * (k : ℂ))) • spinMinus k) =
+        (rho 1 1 / (k+1:ℂ)) • spinMinus k := by
+      split
+      · subst k; simp [Spin.empty]
+      · rename_i h
+        have hn : (k:ℂ) ≠ 0 := by exact_mod_cast h
+        congr 1
+        field_simp
+    have coef : ((k:ℂ) * rho 0 0 + 1) / ((k+1:ℂ) * (k+2)) =
+        (rho 0 0 - rho 1 1) / (k+2:ℂ) + rho 1 1 / (k+1:ℂ) := by
+      field_simp
+      linear_combination -ht
+    rw [hm,Spin.enc,spinMinus,smul_sub,coef,add_smul]
+    abel
+  · rw [Spin.enc,Matrix.mul_add,Matrix.mul_smul,Matrix.mul_smul,Spin.idem,
+      Matrix.mul_one,Matrix.trace_add,Matrix.trace_smul,Matrix.trace_smul,Spin.traceP,smul_eq_mul,smul_eq_mul]
+    field_simp
+    linear_combination ht
+  · have e : spinMinus k * spinPlus k = 0 := by
+      rw [spinMinus,Matrix.sub_mul,Matrix.one_mul,Spin.idem,sub_self]
+    rw [Spin.enc,Matrix.mul_add,Matrix.mul_smul,Matrix.mul_smul,e,smul_zero,zero_add,
+      Matrix.mul_one,Matrix.trace_smul,Spin.traceM,smul_eq_mul]
+    ring
+
+end

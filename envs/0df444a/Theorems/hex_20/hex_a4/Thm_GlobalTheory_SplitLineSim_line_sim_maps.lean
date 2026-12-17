@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a4.Thm_GlobalTheory_SplitLineSim_line_sim_maps
 -- name    : GlobalTheory.SplitLineSim.line_sim_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:04:54.230485+00:00
 -- url     : https://prove2.me/theorems/20a4caf6-e0cb-59fc-ba18-070de219a569

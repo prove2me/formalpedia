@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1a.Thm_P2M_GlobalTheory_UMin_ThBdl_val_res__86e91f98b5fd
 -- name    : P2M_GlobalTheory_UMin_ThBdl_val_res__86e91f98b5fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:50.562339+00:00
 -- url     : https://prove2.me/theorems/2a1a75c5-3249-551e-975c-69c6070d7000

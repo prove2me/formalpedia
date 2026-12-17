@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8a.Thm_GlobalTheory_LiePull_lieBasis_of_tanBasis
 -- name    : GlobalTheory.LiePull.lieBasis_of_tanBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:44.988811+00:00
 -- url     : https://prove2.me/theorems/3d8aae8c-5131-506c-8b9a-0512b67e3cef

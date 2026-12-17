@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bd.Thm_GlobalTheory_RegCurvAlg_thW_eq_sum
 -- name    : GlobalTheory.RegCurvAlg.thW_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:32.749939+00:00
 -- url     : https://prove2.me/theorems/3ebd473c-ee69-52cc-af7b-389ccdd9e044

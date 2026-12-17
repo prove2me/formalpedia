@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3d.Thm_GlobalTheory_T_exists_prime_divisors_snc_boundary
 -- name    : GlobalTheory.T.exists_prime_divisors_snc_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:06.288552+00:00
 -- url     : https://prove2.me/theorems/273df523-ad2e-59ad-ad27-e141b65ba86a

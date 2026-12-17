@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_93.Thm_GlobalTheory_RegBd_bdPart_of_low
 -- name    : GlobalTheory.RegBd.bdPart_of_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:49.630064+00:00
 -- url     : https://prove2.me/theorems/6d9348f4-7d7b-50d4-9518-5afb20ac2e78

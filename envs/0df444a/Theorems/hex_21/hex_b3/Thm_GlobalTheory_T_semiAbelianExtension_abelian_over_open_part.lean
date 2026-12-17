@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b3.Thm_GlobalTheory_T_semiAbelianExtension_abelian_over_open_part
 -- name    : GlobalTheory.T.semiAbelianExtension_abelian_over_open_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:35.651679+00:00
 -- url     : https://prove2.me/theorems/21b3466b-f5a0-5e2e-8be7-515fc0c9b4ed

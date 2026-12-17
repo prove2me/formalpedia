@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_62.Thm_GlobalTheory_SlopeDesc_rank_cuspOn_eq
 -- name    : GlobalTheory.SlopeDesc.rank_cuspOn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:44.191935+00:00
 -- url     : https://prove2.me/theorems/ec62b878-e3a6-5296-a64c-5e3f79851b6e

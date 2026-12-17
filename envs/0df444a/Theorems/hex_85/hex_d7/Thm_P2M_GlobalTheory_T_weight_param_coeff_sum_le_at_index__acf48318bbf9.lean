@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d7.Thm_P2M_GlobalTheory_T_weight_param_coeff_sum_le_at_index__acf48318bbf9
 -- name    : P2M_GlobalTheory_T_weight_param_coeff_sum_le_at_index__acf48318bbf9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:47.456301+00:00
 -- url     : https://prove2.me/theorems/85d7e336-a30a-5203-8b18-77d21a6e8ae4

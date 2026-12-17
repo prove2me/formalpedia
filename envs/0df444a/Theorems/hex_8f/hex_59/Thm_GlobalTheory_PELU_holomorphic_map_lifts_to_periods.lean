@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_59.Thm_GlobalTheory_PELU_holomorphic_map_lifts_to_periods
 -- name    : GlobalTheory.PELU.holomorphic_map_lifts_to_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:44.826354+00:00
 -- url     : https://prove2.me/theorems/8f59a38c-453c-5742-86ad-9e54e6acf77c

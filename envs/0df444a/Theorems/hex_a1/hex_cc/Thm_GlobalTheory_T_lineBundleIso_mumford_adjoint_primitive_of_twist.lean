@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cc.Thm_GlobalTheory_T_lineBundleIso_mumford_adjoint_primitive_of_twist
 -- name    : GlobalTheory.T.lineBundleIso_mumford_adjoint_primitive_of_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:33:08.776771+00:00
 -- url     : https://prove2.me/theorems/a1cc804f-7411-58e1-8b25-45f45b44e105

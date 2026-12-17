@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_87.Thm_GlobalTheory_VertForm_arForm_rad_rules
 -- name    : GlobalTheory.VertForm.arForm_rad_rules
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:14.056253+00:00
 -- url     : https://prove2.me/theorems/b787f274-a0cb-50da-89f4-6234e69b26de

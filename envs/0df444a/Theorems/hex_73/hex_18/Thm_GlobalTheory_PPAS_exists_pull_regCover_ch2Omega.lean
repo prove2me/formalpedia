@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_18.Thm_GlobalTheory_PPAS_exists_pull_regCover_ch2Omega
 -- name    : GlobalTheory.PPAS.exists_pull_regCover_ch2Omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:54.07025+00:00
 -- url     : https://prove2.me/theorems/73187a76-b2ef-5428-8a19-fb3eae76263f

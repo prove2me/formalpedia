@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_78.Thm_GlobalTheory_T_auxiliary_data_base_change
 -- name    : GlobalTheory.T.auxiliary_data_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:46.121492+00:00
 -- url     : https://prove2.me/theorems/597840d1-d070-50e4-ad92-275ec41575df

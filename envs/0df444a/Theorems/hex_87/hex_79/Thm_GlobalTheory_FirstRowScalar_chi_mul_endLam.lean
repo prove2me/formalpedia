@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_79.Thm_GlobalTheory_FirstRowScalar_chi_mul_endLam
 -- name    : GlobalTheory.FirstRowScalar.chi_mul_endLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:33:21.317493+00:00
 -- url     : https://prove2.me/theorems/8779b3b7-83f0-598b-a59a-30d0ab6cd742

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ef.Thm_GlobalTheory_TwFam_PullRel_formEq_pull
 -- name    : GlobalTheory.TwFam.PullRel.formEq_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:05:21.383671+00:00
 -- url     : https://prove2.me/theorems/6defcddb-d587-576d-acad-ed4641e07a74

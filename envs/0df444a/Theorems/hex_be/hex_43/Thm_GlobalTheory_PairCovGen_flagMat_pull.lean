@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_43.Thm_GlobalTheory_PairCovGen_flagMat_pull
 -- name    : GlobalTheory.PairCovGen.flagMat_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:21.943366+00:00
 -- url     : https://prove2.me/theorems/be43a0f8-00e6-546d-9d56-4b1c2d02a14c

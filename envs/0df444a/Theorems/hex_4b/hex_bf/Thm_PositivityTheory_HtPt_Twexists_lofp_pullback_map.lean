@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_bf.Thm_PositivityTheory_HtPt_Twexists_lofp_pullback_map
 -- name    : PositivityTheory.HtPt.Twexists.lofp_pullback_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:31.490892+00:00
 -- url     : https://prove2.me/theorems/4bbf906d-4b5f-50f4-9fd6-5ff47d725092

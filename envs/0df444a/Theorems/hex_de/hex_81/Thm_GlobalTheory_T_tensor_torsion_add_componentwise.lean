@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_81.Thm_GlobalTheory_T_tensor_torsion_add_componentwise
 -- name    : GlobalTheory.T.tensor_torsion_add_componentwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:38.304187+00:00
 -- url     : https://prove2.me/theorems/de81919c-39a3-585c-96a3-c23f3af5b053

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_42.Thm_GlobalTheory_T_last_row_column_product_data_have_vectors
 -- name    : GlobalTheory.T.last_row_column_product_data_have_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:29:48.502206+00:00
 -- url     : https://prove2.me/theorems/81421ab0-6d2a-5021-acc3-41ba2d424841

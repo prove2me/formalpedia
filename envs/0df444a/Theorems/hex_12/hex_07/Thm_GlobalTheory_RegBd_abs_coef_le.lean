@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_07.Thm_GlobalTheory_RegBd_abs_coef_le
 -- name    : GlobalTheory.RegBd.abs_coef_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:15.471593+00:00
 -- url     : https://prove2.me/theorems/1207f3b2-529a-56ed-a8a6-97987258bc09

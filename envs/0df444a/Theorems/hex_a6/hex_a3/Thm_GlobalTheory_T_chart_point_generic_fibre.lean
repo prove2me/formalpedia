@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_a3.Thm_GlobalTheory_T_chart_point_generic_fibre
 -- name    : GlobalTheory.T.chart_point_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:10.7371+00:00
 -- url     : https://prove2.me/theorems/a6a34d1d-ab2c-5390-a7e9-d5c0385c48bc

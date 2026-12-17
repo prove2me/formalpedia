@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2f.Thm_NewTensor_G_antisymm
 -- name    : NewTensor.G_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:08:01.952493+00:00
 -- url     : https://prove2.me/theorems/9d2f7d37-4ed3-534a-9a66-09ddc1797cb5

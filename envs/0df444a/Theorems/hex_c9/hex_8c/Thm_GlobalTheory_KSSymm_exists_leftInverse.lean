@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8c.Thm_GlobalTheory_KSSymm_exists_leftInverse
 -- name    : GlobalTheory.KSSymm.exists_leftInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:56:16.560164+00:00
 -- url     : https://prove2.me/theorems/c98c30cd-777a-5af4-8e71-644b8843c90f

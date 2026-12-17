@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_29.Thm_GlobalTheory_FinPl_exists_selfDual_mono_idele
 -- name    : GlobalTheory.FinPl.exists_selfDual_mono_idele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:14:48.086099+00:00
 -- url     : https://prove2.me/theorems/ca29e812-8b0b-517c-9b6d-0025ae57abc7

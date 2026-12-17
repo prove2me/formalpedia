@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d5.Thm_GlobalTheory_ChernReal_c2F_isRealForm_closed
 -- name    : GlobalTheory.ChernReal.c2F_isRealForm_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:47.159602+00:00
 -- url     : https://prove2.me/theorems/67d5ee36-7d9c-5809-8435-efc37eb3d3d0

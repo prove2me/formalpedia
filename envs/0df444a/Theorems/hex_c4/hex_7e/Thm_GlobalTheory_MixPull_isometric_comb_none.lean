@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7e.Thm_GlobalTheory_MixPull_isometric_comb_none
 -- name    : GlobalTheory.MixPull.isometric_comb_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:43:46.603351+00:00
 -- url     : https://prove2.me/theorems/c47e9aaa-3011-5789-841d-62e0f59c6745

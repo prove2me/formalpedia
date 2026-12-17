@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_95.Thm_P2M_GlobalTheory_QVal_trc_single_one__0661216c03d2
 -- name    : P2M_GlobalTheory_QVal_trc_single_one__0661216c03d2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:08.877797+00:00
 -- url     : https://prove2.me/theorems/3395bb21-782f-5f0d-83fd-85c9dad3da4d

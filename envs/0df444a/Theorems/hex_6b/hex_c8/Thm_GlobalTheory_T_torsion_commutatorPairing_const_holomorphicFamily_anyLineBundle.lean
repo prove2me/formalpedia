@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c8.Thm_GlobalTheory_T_torsion_commutatorPairing_const_holomorphicFamily_anyLineBundle
 -- name    : GlobalTheory.T.torsion_commutatorPairing_const_holomorphicFamily_anyLineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:52.172862+00:00
 -- url     : https://prove2.me/theorems/6bc8450b-e460-5f06-86da-f5937b671067

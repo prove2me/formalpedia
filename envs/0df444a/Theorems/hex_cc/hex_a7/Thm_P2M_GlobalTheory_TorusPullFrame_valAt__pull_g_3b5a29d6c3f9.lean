@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a7.Thm_P2M_GlobalTheory_TorusPullFrame_valAt__pull_g_3b5a29d6c3f9
 -- name    : P2M_GlobalTheory_TorusPullFrame_valAt__pull_g_3b5a29d6c3f9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:37.669489+00:00
 -- url     : https://prove2.me/theorems/cca7b4a6-b666-5b49-ae48-25dc11b38743

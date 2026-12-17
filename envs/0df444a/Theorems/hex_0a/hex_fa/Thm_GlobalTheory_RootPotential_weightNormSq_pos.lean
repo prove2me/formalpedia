@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_fa.Thm_GlobalTheory_RootPotential_weightNormSq_pos
 -- name    : GlobalTheory.RootPotential.weightNormSq_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:24.392485+00:00
 -- url     : https://prove2.me/theorems/0afad345-2b3c-565b-b6a0-e8551f2e6383

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_83.Thm_GlobalTheory_LieDim_dim_eq_length
 -- name    : GlobalTheory.LieDim.dim_eq_length
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:54:34.941299+00:00
 -- url     : https://prove2.me/theorems/e9833458-18fd-585d-a925-20c4b87c099e

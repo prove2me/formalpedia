@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_42.Thm_P2M_GlobalTheory_ShFam_ConjMet_gen_eq__90fae951557d
 -- name    : P2M_GlobalTheory_ShFam_ConjMet_gen_eq__90fae951557d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:28:36.205597+00:00
 -- url     : https://prove2.me/theorems/8b427a6f-4225-584a-a539-cfeb8df8fd19

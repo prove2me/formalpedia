@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_25.Thm_GlobalTheory_T_bijective_mulVec_of_isTanMat_of_isEigBasis
 -- name    : GlobalTheory.T.bijective_mulVec_of_isTanMat_of_isEigBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:30.129513+00:00
 -- url     : https://prove2.me/theorems/37254e44-7728-5d99-9437-1e8fbb3b3c2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_28.Thm_Liu2026_opsys_anticlique
 -- name    : Liu2026.opsys_anticlique
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:59:46.400932+00:00
 -- url     : https://prove2.me/theorems/042849a1-0410-526f-8889-bbb53a94d2fa

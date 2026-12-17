@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ab.Thm_GlobalTheory_LieFilt_intAdapted_minor
 -- name    : GlobalTheory.LieFilt.intAdapted_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:44.178077+00:00
 -- url     : https://prove2.me/theorems/c0ab6730-e32e-5c3e-8b94-d81fa2460990

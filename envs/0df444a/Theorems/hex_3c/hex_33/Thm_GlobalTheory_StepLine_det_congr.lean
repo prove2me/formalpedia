@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_33.Thm_GlobalTheory_StepLine_det_congr
 -- name    : GlobalTheory.StepLine.det_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:21.889569+00:00
 -- url     : https://prove2.me/theorems/3c33c9b1-dbd8-5962-96d0-35df8e58b921

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e2.Thm_GlobalTheory_T_arithmetic_self_intersection_twist_pow
 -- name    : GlobalTheory.T.arithmetic_self_intersection_twist_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:52.377098+00:00
 -- url     : https://prove2.me/theorems/bce268af-8d18-51ce-bc99-c8f5e0850df0

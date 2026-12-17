@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_48.Thm_PositivityTheory_ResPlug_GEndGen_exists_span_singleton_comap
 -- name    : PositivityTheory.ResPlug.GEndGen.exists_span_singleton_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:59.699551+00:00
 -- url     : https://prove2.me/theorems/4548cd8e-b35d-5ae0-9f13-b010de326980

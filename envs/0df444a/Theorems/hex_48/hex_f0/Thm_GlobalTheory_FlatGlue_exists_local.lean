@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f0.Thm_GlobalTheory_FlatGlue_exists_local
 -- name    : GlobalTheory.FlatGlue.exists_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:36.237166+00:00
 -- url     : https://prove2.me/theorems/48f074f8-65f2-58da-a601-7cf41d7b94e6

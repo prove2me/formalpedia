@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_5e.Thm_GlobalTheory_PointChernRel_relation_top_zero
 -- name    : GlobalTheory.PointChernRel.relation_top_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:18:45.335231+00:00
 -- url     : https://prove2.me/theorems/855ec0d0-8873-589a-8e19-f1b335748dde

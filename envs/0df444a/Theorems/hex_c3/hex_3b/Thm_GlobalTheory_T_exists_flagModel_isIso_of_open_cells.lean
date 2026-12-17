@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3b.Thm_GlobalTheory_T_exists_flagModel_isIso_of_open_cells
 -- name    : GlobalTheory.T.exists_flagModel_isIso_of_open_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:40:10.86721+00:00
 -- url     : https://prove2.me/theorems/c33b18ac-ee33-5db9-bb05-7dd51fdb9c85

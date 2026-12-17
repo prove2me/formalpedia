@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_98.Thm_P2M_GlobalTheory_ThK_ZonePolynomials_pure_smul__6246eb2438c8
 -- name    : P2M_GlobalTheory_ThK_ZonePolynomials_pure_smul__6246eb2438c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:03.946726+00:00
 -- url     : https://prove2.me/theorems/2398858e-b775-541f-b5f6-41985fa2e207

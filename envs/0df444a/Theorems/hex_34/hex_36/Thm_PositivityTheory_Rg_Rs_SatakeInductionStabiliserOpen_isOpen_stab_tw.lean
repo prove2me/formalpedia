@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_36.Thm_PositivityTheory_Rg_Rs_SatakeInductionStabiliserOpen_isOpen_stab_tw
 -- name    : PositivityTheory.Rg.Rs.SatakeInductionStabiliserOpen.isOpen_stab_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:40.357018+00:00
 -- url     : https://prove2.me/theorems/3436c2a2-bd81-5ae6-a3df-e7af90f076e1

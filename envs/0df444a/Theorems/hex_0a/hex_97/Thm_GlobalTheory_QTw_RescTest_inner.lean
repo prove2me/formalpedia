@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_97.Thm_GlobalTheory_QTw_RescTest_inner
 -- name    : GlobalTheory.QTw.RescTest.inner
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:36:53.146575+00:00
 -- url     : https://prove2.me/theorems/0a97eb6d-3dc9-526f-a739-9e1806fe5cba

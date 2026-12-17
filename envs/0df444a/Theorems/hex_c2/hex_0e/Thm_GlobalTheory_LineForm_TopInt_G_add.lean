@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_0e.Thm_GlobalTheory_LineForm_TopInt_G_add
 -- name    : GlobalTheory.LineForm.TopInt.G_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:08.236729+00:00
 -- url     : https://prove2.me/theorems/c20e6c74-8fa2-5b7f-b984-952d99e3c2bc

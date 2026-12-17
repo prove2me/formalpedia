@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6b.Thm_GlobalTheory_T_arFun_aeval_gr_sum_eq_zero_of_flagBundle_rank_two
 -- name    : GlobalTheory.T.arFun_aeval_gr_sum_eq_zero_of_flagBundle_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:53.675601+00:00
 -- url     : https://prove2.me/theorems/506b8f21-4625-5bcc-86b6-5552990ab6b6

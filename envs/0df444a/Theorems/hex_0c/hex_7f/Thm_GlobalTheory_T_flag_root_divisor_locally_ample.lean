@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7f.Thm_GlobalTheory_T_flag_root_divisor_locally_ample
 -- name    : GlobalTheory.T.flag_root_divisor_locally_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:01.439063+00:00
 -- url     : https://prove2.me/theorems/0c7f1946-8e1b-5336-944a-1a648ac7bc56

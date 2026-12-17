@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c0.Thm_GlobalTheory_FibLoc_pull_vol
 -- name    : GlobalTheory.FibLoc.pull_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:30:57.150896+00:00
 -- url     : https://prove2.me/theorems/51c04269-cfbd-57c7-896d-95f6344627e5

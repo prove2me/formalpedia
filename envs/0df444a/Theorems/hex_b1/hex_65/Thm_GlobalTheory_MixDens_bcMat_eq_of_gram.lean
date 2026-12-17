@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_65.Thm_GlobalTheory_MixDens_bcMat_eq_of_gram
 -- name    : GlobalTheory.MixDens.bcMat_eq_of_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:41:02.525534+00:00
 -- url     : https://prove2.me/theorems/b165c7e5-d36c-5e97-a3a7-89869923b1fa

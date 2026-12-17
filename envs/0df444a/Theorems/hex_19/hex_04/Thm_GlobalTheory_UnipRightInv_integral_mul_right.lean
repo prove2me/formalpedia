@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_04.Thm_GlobalTheory_UnipRightInv_integral_mul_right
 -- name    : GlobalTheory.UnipRightInv.integral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:01.840681+00:00
 -- url     : https://prove2.me/theorems/1904e18f-d7d4-5ceb-9830-c956a18c4a56

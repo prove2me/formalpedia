@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_08.Thm_PositivityTheory_HtPt_Twexists_exists_levHom
 -- name    : PositivityTheory.HtPt.Twexists.exists_levHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:42.140702+00:00
 -- url     : https://prove2.me/theorems/6308fbae-8afb-5075-ab43-86404f64c03c

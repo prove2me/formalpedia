@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7d.Thm_GlobalTheory_FlagMove_flagMat_map
 -- name    : GlobalTheory.FlagMove.flagMat_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:50:34.37006+00:00
 -- url     : https://prove2.me/theorems/307ddb4c-a59a-5c48-b93f-7975d56a182a

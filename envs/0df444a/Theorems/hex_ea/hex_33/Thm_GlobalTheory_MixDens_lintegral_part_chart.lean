@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_33.Thm_GlobalTheory_MixDens_lintegral_part_chart
 -- name    : GlobalTheory.MixDens.lintegral_part_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:27.386253+00:00
 -- url     : https://prove2.me/theorems/ea33680d-cc41-5759-849a-dd84142eac7b

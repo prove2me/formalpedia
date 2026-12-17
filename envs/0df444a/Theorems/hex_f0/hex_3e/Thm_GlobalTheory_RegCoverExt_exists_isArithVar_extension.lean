@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3e.Thm_GlobalTheory_RegCoverExt_exists_isArithVar_extension
 -- name    : GlobalTheory.RegCoverExt.exists_isArithVar_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:44.989106+00:00
 -- url     : https://prove2.me/theorems/f03e2dec-9a2e-5d3f-9a65-b6790af25b5f

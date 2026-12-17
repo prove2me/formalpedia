@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_60.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockFiniteGeneration_ecurve_zero
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockFiniteGeneration.ecurve_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:49.879571+00:00
 -- url     : https://prove2.me/theorems/6d607446-78f4-5847-8969-3c3a8c1fcc58

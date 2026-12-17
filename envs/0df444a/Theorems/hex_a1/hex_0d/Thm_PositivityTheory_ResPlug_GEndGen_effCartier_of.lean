@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0d.Thm_PositivityTheory_ResPlug_GEndGen_effCartier_of
 -- name    : PositivityTheory.ResPlug.GEndGen.effCartier_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:11.473692+00:00
 -- url     : https://prove2.me/theorems/a10d2374-2b5b-514a-b218-aafce8557a50

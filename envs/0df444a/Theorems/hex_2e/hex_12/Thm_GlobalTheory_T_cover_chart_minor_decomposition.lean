@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_12.Thm_GlobalTheory_T_cover_chart_minor_decomposition
 -- name    : GlobalTheory.T.cover_chart_minor_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:29.584492+00:00
 -- url     : https://prove2.me/theorems/2e124880-b259-5c18-8942-9c9d99cea479

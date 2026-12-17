@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_26.Thm_P2M_GlobalTheory_UMin_ThMove_hasTh__rig_80d1a6b772db
 -- name    : P2M_GlobalTheory_UMin_ThMove_hasTh__rig_80d1a6b772db
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:42.743994+00:00
 -- url     : https://prove2.me/theorems/4c26da2d-b0e1-51af-9347-0c373b6293f8

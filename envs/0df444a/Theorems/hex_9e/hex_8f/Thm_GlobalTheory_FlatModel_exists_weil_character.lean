@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8f.Thm_GlobalTheory_FlatModel_exists_weil_character
 -- name    : GlobalTheory.FlatModel.exists_weil_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:27:02.445771+00:00
 -- url     : https://prove2.me/theorems/9e8f8edf-2b65-54e8-aff9-ea29d76e3333

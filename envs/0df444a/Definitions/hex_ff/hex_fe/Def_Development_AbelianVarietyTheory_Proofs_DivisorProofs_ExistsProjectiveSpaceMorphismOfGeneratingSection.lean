@@ -1,0 +1,40 @@
+-- Prove2me | Definitions.hex_ff.hex_fe.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsProjectiveSpaceMorphismOfGeneratingSection
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsProjectiveSpaceMorphismOfGeneratingSection
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T14:16:06.280791+00:00
+-- url     : https://prove2.me/theorems/fffe0ced-b053-5413-843a-854bb591465a
+-- title:
+--   Exists Projective Space Morphism Of Generating Section
+-- statement:
+--   Definitions and structural lemmas for Exists Projective Space Morphism Of Generating Section, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsProjectiveSpaceMorphismOfGeneratingSection.lean
+
+import Mathlib
+import Definitions.hex_46.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsRatioOfWeight
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_e8.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_CovolumeBounds_IsProjOverMorphismRestrictOfRelAmple
+import Definitions.hex_55.hex_71.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_ExistsValuationSubringDominatingSubring
+import Definitions.hex_0b.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SectionQuotientsTranscendenceBasisBasepointFreeStatement
+import Definitions.hex_12.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankQuotientSubfieldEqMulRankOrderStatement
+import Definitions.hex_e7.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProjectiveSpaceOrderArithVarietyFubiniStudyDegreStatement
+import Definitions.hex_b4.hex_16.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProjArithCharZeroFunctionFieldInjectiveConstantsStatement
+import Definitions.hex_56.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMorphismProjSpaceBasepointFreeSectionsStatement
+import Definitions.hex_e8.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapGenericPointEqOfAlgIndependentQuotientsStatement
+import Definitions.hex_fc.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ResidueDegreeGenericPointEqFinrankQuotientsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSAmp
+namespace GlobalTheory.HSAmp
+end GlobalTheory.HSAmp
+
+

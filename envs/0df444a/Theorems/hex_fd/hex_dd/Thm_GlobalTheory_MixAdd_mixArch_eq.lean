@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_dd.Thm_GlobalTheory_MixAdd_mixArch_eq
 -- name    : GlobalTheory.MixAdd.mixArch_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:30.857062+00:00
 -- url     : https://prove2.me/theorems/fddd755f-b5df-5a56-b7d4-bbf81c4b148b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_e8.Thm_GlobalTheory_Mum_pairing_factor
 -- name    : GlobalTheory.Mum.pairing_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:22:23.329273+00:00
 -- url     : https://prove2.me/theorems/fce82b48-4619-5eab-8605-3219b2d8f315

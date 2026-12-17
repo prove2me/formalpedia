@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_21.Thm_GlobalTheory_SteinFibreConn_isPreconnected_setOf_under_eq
 -- name    : GlobalTheory.SteinFibreConn.isPreconnected_setOf_under_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:15.413068+00:00
 -- url     : https://prove2.me/theorems/81218bf0-c694-5f4d-8972-9b74fe77550b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d6.Thm_GlobalTheory_T_smallSectionCount_nearPowers_le
 -- name    : GlobalTheory.T.smallSectionCount_nearPowers_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:58.835352+00:00
 -- url     : https://prove2.me/theorems/add6d213-1dd4-55ed-8063-843e45075a7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_02.Thm_PositivityTheory_ResPlug_GBnd_isRadical_span_coord
 -- name    : PositivityTheory.ResPlug.GBnd.isRadical_span_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:02.379585+00:00
 -- url     : https://prove2.me/theorems/7b02cc48-f71c-500f-b96a-2e3a3652e607

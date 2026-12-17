@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a8.Thm_GlobalTheory_Mum_SecEmb_core
 -- name    : GlobalTheory.Mum.SecEmb.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:58.048764+00:00
 -- url     : https://prove2.me/theorems/f6a8aa12-f413-5cb2-b94d-4a572534060c

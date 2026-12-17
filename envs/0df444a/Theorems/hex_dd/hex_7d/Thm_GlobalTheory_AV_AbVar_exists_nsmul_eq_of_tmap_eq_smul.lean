@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_7d.Thm_GlobalTheory_AV_AbVar_exists_nsmul_eq_of_tmap_eq_smul
 -- name    : GlobalTheory.AV.AbVar.exists_nsmul_eq_of_tmap_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:46.61499+00:00
 -- url     : https://prove2.me/theorems/dd7d3fad-c67d-56ea-9f06-176c29ad3bc1

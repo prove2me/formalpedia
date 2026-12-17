@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_06.Thm_GlobalTheory_RealMult_RuleDescend_exists_rule_unitObj_of_covers
 -- name    : GlobalTheory.RealMult.RuleDescend.exists_rule_unitObj_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:02.267573+00:00
 -- url     : https://prove2.me/theorems/0c0686db-41df-5e9e-82b0-406ed28f00e8

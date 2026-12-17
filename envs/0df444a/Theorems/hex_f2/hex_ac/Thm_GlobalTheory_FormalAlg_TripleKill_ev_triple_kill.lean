@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ac.Thm_GlobalTheory_FormalAlg_TripleKill_ev_triple_kill
 -- name    : GlobalTheory.FormalAlg.TripleKill.ev_triple_kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:16:20.525469+00:00
 -- url     : https://prove2.me/theorems/f2ac02cf-4db2-54d8-a2d2-5527affcb666

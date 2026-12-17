@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_cd.Thm_PositivityTheory_PfSWUS_SwMatch_whit_side
 -- name    : PositivityTheory.PfSWUS.SwMatch.whit_side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:40.780331+00:00
 -- url     : https://prove2.me/theorems/8acd780c-b482-5666-91d5-4cf61780e204

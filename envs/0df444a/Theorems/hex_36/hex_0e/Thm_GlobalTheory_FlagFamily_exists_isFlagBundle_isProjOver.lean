@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_0e.Thm_GlobalTheory_FlagFamily_exists_isFlagBundle_isProjOver
 -- name    : GlobalTheory.FlagFamily.exists_isFlagBundle_isProjOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:45.623279+00:00
 -- url     : https://prove2.me/theorems/360e794a-26dd-5421-a99c-ffba12bdc964

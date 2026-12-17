@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7a.Thm_GlobalTheory_T_firstRow_data_have_depth
 -- name    : GlobalTheory.T.firstRow_data_have_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:58.931771+00:00
 -- url     : https://prove2.me/theorems/4c7ad7c5-81e4-52ad-bf93-5a010ffaf322

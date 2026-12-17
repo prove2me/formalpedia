@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_d4.Thm_GlobalTheory_T_hasPointClosureDim_basic_projArithAmbient
 -- name    : GlobalTheory.T.hasPointClosureDim_basic_projArithAmbient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:02.030005+00:00
 -- url     : https://prove2.me/theorems/76d4cfea-f695-5bcc-baa6-909df3f13953

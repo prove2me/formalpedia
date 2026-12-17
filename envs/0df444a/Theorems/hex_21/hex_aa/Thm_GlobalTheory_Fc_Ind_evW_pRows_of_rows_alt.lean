@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_aa.Thm_GlobalTheory_Fc_Ind_evW_pRows_of_rows_alt
 -- name    : GlobalTheory.Fc.Ind.evW_pRows_of_rows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:48:24.859497+00:00
 -- url     : https://prove2.me/theorems/21aadf25-1219-519b-9e6b-7bb3e9e304a8

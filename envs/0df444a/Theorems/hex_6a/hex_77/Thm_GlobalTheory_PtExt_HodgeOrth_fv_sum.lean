@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_77.Thm_GlobalTheory_PtExt_HodgeOrth_fv_sum
 -- name    : GlobalTheory.PtExt.HodgeOrth.fv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:37.722624+00:00
 -- url     : https://prove2.me/theorems/6a77562a-00c5-50c1-95fd-482583d8241a

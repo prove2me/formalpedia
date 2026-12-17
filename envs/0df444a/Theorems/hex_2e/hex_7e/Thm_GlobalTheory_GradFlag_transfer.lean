@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_7e.Thm_GlobalTheory_GradFlag_transfer
 -- name    : GlobalTheory.GradFlag.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:13.622868+00:00
 -- url     : https://prove2.me/theorems/2e7eb487-529d-5743-a7db-69bb4c3d8722

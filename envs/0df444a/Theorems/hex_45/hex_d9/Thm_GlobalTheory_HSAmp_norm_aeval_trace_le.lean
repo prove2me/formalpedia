@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d9.Thm_GlobalTheory_HSAmp_norm_aeval_trace_le
 -- name    : GlobalTheory.HSAmp.norm_aeval_trace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:41.020626+00:00
 -- url     : https://prove2.me/theorems/45d9dea6-b04f-595b-8e4f-f741779682f2

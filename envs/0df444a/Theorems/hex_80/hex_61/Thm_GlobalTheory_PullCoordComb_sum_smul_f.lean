@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_61.Thm_GlobalTheory_PullCoordComb_sum_smul_f
 -- name    : GlobalTheory.PullCoordComb.sum_smul_f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:37.761327+00:00
 -- url     : https://prove2.me/theorems/8061553c-561a-5d93-b485-ab19af846399

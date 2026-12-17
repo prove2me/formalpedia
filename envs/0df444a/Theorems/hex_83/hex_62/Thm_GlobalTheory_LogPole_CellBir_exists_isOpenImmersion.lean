@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_62.Thm_GlobalTheory_LogPole_CellBir_exists_isOpenImmersion
 -- name    : GlobalTheory.LogPole.CellBir.exists_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:50:02.413219+00:00
 -- url     : https://prove2.me/theorems/8362bb26-a262-53cc-83e8-808f484aaa7d

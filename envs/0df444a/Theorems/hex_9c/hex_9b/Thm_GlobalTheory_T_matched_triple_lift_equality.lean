@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_9b.Thm_GlobalTheory_T_matched_triple_lift_equality
 -- name    : GlobalTheory.T.matched_triple_lift_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:09.452251+00:00
 -- url     : https://prove2.me/theorems/9c9bc9f4-6ad8-57cc-922a-07575cbb6b62

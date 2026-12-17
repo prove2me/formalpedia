@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_4a.Thm_GlobalTheory_RealSep_toUX_blk
 -- name    : GlobalTheory.RealSep.toUX_blk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:45.34093+00:00
 -- url     : https://prove2.me/theorems/ab4ac173-1ee2-5924-a07c-ae1f5bf4bb98

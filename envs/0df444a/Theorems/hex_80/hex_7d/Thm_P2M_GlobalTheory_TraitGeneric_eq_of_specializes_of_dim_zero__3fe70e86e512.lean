@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7d.Thm_P2M_GlobalTheory_TraitGeneric_eq_of_specializes_of_dim_zero__3fe70e86e512
 -- name    : P2M_GlobalTheory_TraitGeneric_eq_of_specializes_of_dim_zero__3fe70e86e512
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:50.018476+00:00
 -- url     : https://prove2.me/theorems/807d8cde-ccee-5f14-b2c8-4bd9cf13f5ef

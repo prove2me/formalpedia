@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_f8.Thm_GlobalTheory_FlagZ_TautCell_exists_isFrame_step_cell
 -- name    : GlobalTheory.FlagZ.TautCell.exists_isFrame_step_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:52:49.009163+00:00
 -- url     : https://prove2.me/theorems/54f8b3d8-e682-5203-a90a-5bd48c86c5d4

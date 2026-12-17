@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_78.Thm_GlobalTheory_NormExt_main
 -- name    : GlobalTheory.NormExt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:59:52.440271+00:00
 -- url     : https://prove2.me/theorems/6d78880f-c92f-5496-9d91-482884b7908f

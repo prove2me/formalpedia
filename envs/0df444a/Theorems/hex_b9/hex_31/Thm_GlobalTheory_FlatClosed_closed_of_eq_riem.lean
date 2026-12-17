@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_31.Thm_GlobalTheory_FlatClosed_closed_of_eq_riem
 -- name    : GlobalTheory.FlatClosed.closed_of_eq_riem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:50:34.788988+00:00
 -- url     : https://prove2.me/theorems/b9311ede-dd54-55d0-85fd-3265ef4caf6e

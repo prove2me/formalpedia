@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_60.Thm_GlobalTheory_PairCov_isIso_pullback_of_matches
 -- name    : GlobalTheory.PairCov.isIso_pullback_of_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:50.86802+00:00
 -- url     : https://prove2.me/theorems/1360de17-e09f-5160-931e-481ef8e1d7d6

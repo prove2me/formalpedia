@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_35.Thm_GlobalTheory_T_seesaw_unfolding_integrable
 -- name    : GlobalTheory.T.seesaw_unfolding_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:35:09.436194+00:00
 -- url     : https://prove2.me/theorems/0e3509f0-7d68-505a-9011-170245198104

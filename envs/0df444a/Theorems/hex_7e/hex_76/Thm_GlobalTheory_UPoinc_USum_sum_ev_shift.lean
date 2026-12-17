@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_76.Thm_GlobalTheory_UPoinc_USum_sum_ev_shift
 -- name    : GlobalTheory.UPoinc.USum.sum_ev_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:52.736552+00:00
 -- url     : https://prove2.me/theorems/7e76992b-ec90-5073-86e5-dc84b1d93706

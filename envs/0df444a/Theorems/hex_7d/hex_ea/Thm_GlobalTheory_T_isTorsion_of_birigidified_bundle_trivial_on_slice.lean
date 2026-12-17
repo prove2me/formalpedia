@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ea.Thm_GlobalTheory_T_isTorsion_of_birigidified_bundle_trivial_on_slice
 -- name    : GlobalTheory.T.isTorsion_of_birigidified_bundle_trivial_on_slice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:31:57.199215+00:00
 -- url     : https://prove2.me/theorems/7deacdcb-dbba-5082-bbd9-fe66a4f4381a

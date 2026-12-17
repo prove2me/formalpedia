@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9c.Thm_GlobalTheory_T_exists_locallyClosed_represents_fixedPullback_homs
 -- name    : GlobalTheory.T.exists_locallyClosed_represents_fixedPullback_homs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:59.934566+00:00
 -- url     : https://prove2.me/theorems/709cf03b-df89-530c-9dc4-951b4ac6e7af

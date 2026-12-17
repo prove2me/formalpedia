@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a3.Thm_GlobalTheory_T_common_refinement_covers
 -- name    : GlobalTheory.T.common_refinement_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:57.997486+00:00
 -- url     : https://prove2.me/theorems/80a3afa7-6bd6-5039-976f-1513c624a852

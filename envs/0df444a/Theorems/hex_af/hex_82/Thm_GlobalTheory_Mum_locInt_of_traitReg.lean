@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_82.Thm_GlobalTheory_Mum_locInt_of_traitReg
 -- name    : GlobalTheory.Mum.locInt_of_traitReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:24:20.309485+00:00
 -- url     : https://prove2.me/theorems/af826d9c-acfb-5885-96fc-cf2521b48478

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_35.Thm_GlobalTheory_SubqPair_pull_restrict
 -- name    : GlobalTheory.SubqPair.pull_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:58.244934+00:00
 -- url     : https://prove2.me/theorems/bf351f0a-4dfc-56d7-9c1d-a7338da96526

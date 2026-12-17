@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8d.Thm_GlobalTheory_TwoSeq_transpose_comp_restriction_eq_iff
 -- name    : GlobalTheory.TwoSeq.transpose_comp_restriction_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:07.404139+00:00
 -- url     : https://prove2.me/theorems/6d8d902a-deed-5e06-8a7a-ded2dbfd6c78

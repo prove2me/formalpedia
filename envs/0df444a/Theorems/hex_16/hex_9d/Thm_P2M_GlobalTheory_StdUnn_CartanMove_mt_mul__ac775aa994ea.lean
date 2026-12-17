@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9d.Thm_P2M_GlobalTheory_StdUnn_CartanMove_mt_mul__ac775aa994ea
 -- name    : P2M_GlobalTheory_StdUnn_CartanMove_mt_mul__ac775aa994ea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:58.075707+00:00
 -- url     : https://prove2.me/theorems/169d37e2-bc78-54cc-806f-bf73461b4898

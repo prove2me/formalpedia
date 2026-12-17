@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c1.Thm_GlobalTheory_LieCover_exists_cover_lieCoordLat
 -- name    : GlobalTheory.LieCover.exists_cover_lieCoordLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:51.703874+00:00
 -- url     : https://prove2.me/theorems/4ac137b1-876a-54f0-8e16-504767efbbd1

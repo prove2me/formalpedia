@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7e.Thm_GlobalTheory_T_diagonal_invariant_form_unique
 -- name    : GlobalTheory.T.diagonal_invariant_form_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:30.550741+00:00
 -- url     : https://prove2.me/theorems/537e38e5-e355-505d-85a6-a4b0166a15ae

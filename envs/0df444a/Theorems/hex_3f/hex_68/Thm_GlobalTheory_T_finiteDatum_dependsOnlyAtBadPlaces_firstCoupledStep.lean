@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_68.Thm_GlobalTheory_T_finiteDatum_dependsOnlyAtBadPlaces_firstCoupledStep
 -- name    : GlobalTheory.T.finiteDatum_dependsOnlyAtBadPlaces_firstCoupledStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:46:29.062931+00:00
 -- url     : https://prove2.me/theorems/3f68e43c-06e5-5ba9-860b-9ea2d407de5e

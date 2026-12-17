@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6b.Thm_GlobalTheory_MBLow_ArchProof_arch_of_rule4
 -- name    : GlobalTheory.MBLow.ArchProof.arch_of_rule4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:07:49.784485+00:00
 -- url     : https://prove2.me/theorems/6e6b22d7-d21f-537c-b7bc-47bb7ada36bd

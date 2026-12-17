@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ec.Thm_GlobalTheory_LineForm_integral_fn_mul
 -- name    : GlobalTheory.LineForm.integral_fn_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:24:56.202433+00:00
 -- url     : https://prove2.me/theorems/39ec4dde-eb66-50bf-8cc6-12b9ab7427ba

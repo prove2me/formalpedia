@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_79.Thm_GlobalTheory_PullTop_repr_pull_univ
 -- name    : GlobalTheory.PullTop.repr_pull_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:02.813088+00:00
 -- url     : https://prove2.me/theorems/9179e59a-73c0-50d5-8d0b-c37fc3619de9

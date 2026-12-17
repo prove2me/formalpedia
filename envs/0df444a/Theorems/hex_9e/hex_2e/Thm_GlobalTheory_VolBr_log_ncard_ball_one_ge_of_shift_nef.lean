@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_2e.Thm_GlobalTheory_VolBr_log_ncard_ball_one_ge_of_shift_nef
 -- name    : GlobalTheory.VolBr.log_ncard_ball_one_ge_of_shift_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:08.686541+00:00
 -- url     : https://prove2.me/theorems/9e2e7129-4f5b-503b-920d-1385718a29c4

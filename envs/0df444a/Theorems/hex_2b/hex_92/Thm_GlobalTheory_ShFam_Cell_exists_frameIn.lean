@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_92.Thm_GlobalTheory_ShFam_Cell_exists_frameIn
 -- name    : GlobalTheory.ShFam.Cell.exists_frameIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:10.698936+00:00
 -- url     : https://prove2.me/theorems/2b921e62-008c-5edc-9be6-0445f950cdd4

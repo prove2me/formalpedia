@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_2d.Thm_P2M_GlobalTheory_TwoTors_tpt___d15d980887ab
 -- name    : P2M_GlobalTheory_TwoTors_tpt___d15d980887ab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:48.94661+00:00
 -- url     : https://prove2.me/theorems/272dae20-d67f-546c-bb56-a602fea418de

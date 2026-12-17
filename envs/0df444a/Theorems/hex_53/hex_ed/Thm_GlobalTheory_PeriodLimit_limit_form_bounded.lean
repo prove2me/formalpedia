@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ed.Thm_GlobalTheory_PeriodLimit_limit_form_bounded
 -- name    : GlobalTheory.PeriodLimit.limit_form_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:36.110588+00:00
 -- url     : https://prove2.me/theorems/53edff0c-bd29-5e75-9028-7efda31d1f28

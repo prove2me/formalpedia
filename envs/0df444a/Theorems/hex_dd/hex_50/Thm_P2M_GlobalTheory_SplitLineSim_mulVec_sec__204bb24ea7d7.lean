@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_50.Thm_P2M_GlobalTheory_SplitLineSim_mulVec_sec__204bb24ea7d7
 -- name    : P2M_GlobalTheory_SplitLineSim_mulVec_sec__204bb24ea7d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:22.37125+00:00
 -- url     : https://prove2.me/theorems/dd501d3c-4682-579c-8bdb-3d4279eb29e0

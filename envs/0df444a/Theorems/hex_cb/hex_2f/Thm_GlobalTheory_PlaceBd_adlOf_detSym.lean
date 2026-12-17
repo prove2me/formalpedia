@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_2f.Thm_GlobalTheory_PlaceBd_adlOf_detSym
 -- name    : GlobalTheory.PlaceBd.adlOf_detSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:27.957992+00:00
 -- url     : https://prove2.me/theorems/cb2f7e0b-f081-5a07-b351-cdf1456f886d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_b3.Thm_GlobalTheory_NormalModel_exists_normal_model
 -- name    : GlobalTheory.NormalModel.exists_normal_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:12.442415+00:00
 -- url     : https://prove2.me/theorems/96b3f84b-fedb-5bf0-aa91-173cd304f976

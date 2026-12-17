@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_49.Thm_GlobalTheory_HalfGeo_fullSt
 -- name    : GlobalTheory.HalfGeo.fullSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:59:46.701481+00:00
 -- url     : https://prove2.me/theorems/7a49a628-7b05-52be-97b1-c470f220f197

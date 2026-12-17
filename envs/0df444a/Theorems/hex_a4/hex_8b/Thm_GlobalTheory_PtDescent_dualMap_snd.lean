@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_8b.Thm_GlobalTheory_PtDescent_dualMap_snd
 -- name    : GlobalTheory.PtDescent.dualMap_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:19.13863+00:00
 -- url     : https://prove2.me/theorems/a48babc2-aa80-5c66-af58-d236c1a03d41

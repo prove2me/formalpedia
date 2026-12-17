@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_06.Thm_GlobalTheory_SiegelAway_exists_point
 -- name    : GlobalTheory.SiegelAway.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:08.078701+00:00
 -- url     : https://prove2.me/theorems/4f06dccc-34a5-5013-bed9-00b2e8690cde

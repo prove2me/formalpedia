@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_1a.Thm_P2M_GlobalTheory_PolFan_inRCone_of_interior_linearOn__cb14e97f32e1
 -- name    : P2M_GlobalTheory_PolFan_inRCone_of_interior_linearOn__cb14e97f32e1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:25.210642+00:00
 -- url     : https://prove2.me/theorems/1a1ad1b7-d32e-569c-867f-58719ef75f83

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_36.Thm_GlobalTheory_Mum_DescKP_sum_eq_of_sum_eq
 -- name    : GlobalTheory.Mum.DescKP.sum_eq_of_sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:35:18.237151+00:00
 -- url     : https://prove2.me/theorems/bd369eba-07e3-5d0c-8c62-c94a923dcbd9

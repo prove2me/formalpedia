@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_d4.Thm_GlobalTheory_PeriodLimit_null_of_tendsto
 -- name    : GlobalTheory.PeriodLimit.null_of_tendsto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:32.569755+00:00
 -- url     : https://prove2.me/theorems/63d40835-4fd6-5fc1-8678-b4462be3b969

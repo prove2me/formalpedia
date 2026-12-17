@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a6.Thm_PositivityTheory_Rg_BcB_F_Rig_GalX_mem_infOfWeight
 -- name    : PositivityTheory.Rg.BcB.F.Rig.GalX.mem_infOfWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:20.308526+00:00
 -- url     : https://prove2.me/theorems/0aa60681-5627-5c9f-acb5-f8e7efda4169

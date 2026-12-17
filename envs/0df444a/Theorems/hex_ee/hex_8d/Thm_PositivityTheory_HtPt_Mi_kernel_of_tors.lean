@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_8d.Thm_PositivityTheory_HtPt_Mi_kernel_of_tors
 -- name    : PositivityTheory.HtPt.Mi.kernel_of_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:50:04.578703+00:00
 -- url     : https://prove2.me/theorems/ee8d63d7-0849-5037-b326-bc282996b209

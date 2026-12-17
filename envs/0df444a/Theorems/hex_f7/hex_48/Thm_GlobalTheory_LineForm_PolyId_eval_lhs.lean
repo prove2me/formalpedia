@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_48.Thm_GlobalTheory_LineForm_PolyId_eval_lhs
 -- name    : GlobalTheory.LineForm.PolyId.eval_lhs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:50.325855+00:00
 -- url     : https://prove2.me/theorems/f748ab61-d0df-54f3-8528-0c52668ceea3

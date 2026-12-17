@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_51.Thm_GlobalTheory_GoodTop_corrTop_holoChart_trans
 -- name    : GlobalTheory.GoodTop.corrTop_holoChart_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:16:08.824637+00:00
 -- url     : https://prove2.me/theorems/f851857e-26c5-5f3a-b929-c6bd561c681b

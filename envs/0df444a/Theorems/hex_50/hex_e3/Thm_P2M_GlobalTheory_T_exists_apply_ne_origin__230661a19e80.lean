@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_e3.Thm_P2M_GlobalTheory_T_exists_apply_ne_origin__230661a19e80
 -- name    : P2M_GlobalTheory_T_exists_apply_ne_origin__230661a19e80
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:47.427734+00:00
 -- url     : https://prove2.me/theorems/50e3743a-3a20-5ceb-b8b5-d17cda6cdebe

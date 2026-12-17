@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_98.Thm_GlobalTheory_VolBr_BallFinite_bl_finite
 -- name    : GlobalTheory.VolBr.BallFinite.bl_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:58.554561+00:00
 -- url     : https://prove2.me/theorems/0c984738-e847-5bfe-a3b8-4ade0eaba3b7

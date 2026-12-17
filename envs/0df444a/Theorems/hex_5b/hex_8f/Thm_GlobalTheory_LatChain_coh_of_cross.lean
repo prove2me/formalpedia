@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_8f.Thm_GlobalTheory_LatChain_coh_of_cross
 -- name    : GlobalTheory.LatChain.coh_of_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:53.334786+00:00
 -- url     : https://prove2.me/theorems/5b8f2989-2482-50c8-8d90-1c2715dfd5f1

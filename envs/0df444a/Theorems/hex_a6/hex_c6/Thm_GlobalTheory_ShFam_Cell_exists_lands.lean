@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c6.Thm_GlobalTheory_ShFam_Cell_exists_lands
 -- name    : GlobalTheory.ShFam.Cell.exists_lands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:33.690291+00:00
 -- url     : https://prove2.me/theorems/a6c6554a-5e60-582d-a7e4-f0c6449475db

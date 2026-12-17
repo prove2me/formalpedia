@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_73.Thm_Lu2026OA_lem_sum
 -- name    : Lu2026OA.lem_sum
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:17:08.759382+00:00
 -- url     : https://prove2.me/theorems/51730785-0a29-512d-88fb-d5aa198e7cad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c7.Thm_GlobalTheory_TwistGen_exists_sec_nonzeroLocus_closedFibre
 -- name    : GlobalTheory.TwistGen.exists_sec_nonzeroLocus_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:31.620414+00:00
 -- url     : https://prove2.me/theorems/c9c7eda4-a8c7-564e-a1a7-ef9bf640188a

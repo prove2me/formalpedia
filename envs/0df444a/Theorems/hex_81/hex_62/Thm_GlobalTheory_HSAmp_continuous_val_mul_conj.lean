@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_62.Thm_GlobalTheory_HSAmp_continuous_val_mul_conj
 -- name    : GlobalTheory.HSAmp.continuous_val_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:43:23.270826+00:00
 -- url     : https://prove2.me/theorems/8162d0b6-4e71-554e-9cbb-c5596db181d5

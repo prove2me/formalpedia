@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_d8.Thm_GlobalTheory_IrrAn_subset_or_subset_of_locIdent
 -- name    : GlobalTheory.IrrAn.subset_or_subset_of_locIdent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:39.117103+00:00
 -- url     : https://prove2.me/theorems/a9d895e8-9b70-5c2a-8fad-07603e01fd28

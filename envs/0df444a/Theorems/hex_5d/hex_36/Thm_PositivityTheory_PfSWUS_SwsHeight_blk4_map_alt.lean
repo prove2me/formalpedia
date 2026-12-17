@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_36.Thm_PositivityTheory_PfSWUS_SwsHeight_blk4_map_alt
 -- name    : PositivityTheory.PfSWUS.SwsHeight.blk4_map_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:55.534796+00:00
 -- url     : https://prove2.me/theorems/5d36f822-733c-5159-b186-563dab56bc65

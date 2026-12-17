@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_ec.Thm_GlobalTheory_RegOrInvModel_exists_model_regAt_or_regAt_inv
 -- name    : GlobalTheory.RegOrInvModel.exists_model_regAt_or_regAt_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:02.549488+00:00
 -- url     : https://prove2.me/theorems/30ec6eeb-773b-571e-aa2b-4491be7d4323

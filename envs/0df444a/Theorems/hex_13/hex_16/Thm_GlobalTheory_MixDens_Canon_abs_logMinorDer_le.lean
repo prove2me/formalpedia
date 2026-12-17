@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_16.Thm_GlobalTheory_MixDens_Canon_abs_logMinorDer_le
 -- name    : GlobalTheory.MixDens.Canon.abs_logMinorDer_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:41.332561+00:00
 -- url     : https://prove2.me/theorems/1316a424-d9a6-555b-b066-83e273fc7b2a

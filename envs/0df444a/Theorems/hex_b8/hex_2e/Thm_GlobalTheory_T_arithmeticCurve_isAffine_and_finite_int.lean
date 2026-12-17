@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2e.Thm_GlobalTheory_T_arithmeticCurve_isAffine_and_finite_int
 -- name    : GlobalTheory.T.arithmeticCurve_isAffine_and_finite_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:39.700083+00:00
 -- url     : https://prove2.me/theorems/b82e38dd-1fb4-5622-917e-29f68a4b1b3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_da.Thm_GlobalTheory_T_unitDetCharIndicator_mul_integralFrame
 -- name    : GlobalTheory.T.unitDetCharIndicator_mul_integralFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:45:29.396471+00:00
 -- url     : https://prove2.me/theorems/bedaec79-157c-57bd-855e-9c27b70f0442

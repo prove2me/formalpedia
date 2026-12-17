@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c9.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_good_smul
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.good_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:30.570481+00:00
 -- url     : https://prove2.me/theorems/edc96239-f060-5223-9918-0115d019b7c2

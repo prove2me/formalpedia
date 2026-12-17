@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bc.Thm_GlobalTheory_Poinc_FibClosed_isClosedImmersion_of_isTorPart
 -- name    : GlobalTheory.Poinc.FibClosed.isClosedImmersion_of_isTorPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:56.414607+00:00
 -- url     : https://prove2.me/theorems/5bbc0c1e-ebc6-5b41-bbf5-073bb97d73fa

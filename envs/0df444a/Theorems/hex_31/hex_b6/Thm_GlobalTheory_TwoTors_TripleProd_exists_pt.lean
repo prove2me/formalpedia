@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b6.Thm_GlobalTheory_TwoTors_TripleProd_exists_pt
 -- name    : GlobalTheory.TwoTors.TripleProd.exists_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:46:14.228412+00:00
 -- url     : https://prove2.me/theorems/31b650f2-7509-5cd3-8403-a9ca388018d2

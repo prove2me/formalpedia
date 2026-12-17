@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_51.Thm_GlobalTheory_ShareOn_sub_mem_natSMul_of_unitary
 -- name    : GlobalTheory.ShareOn.sub_mem_natSMul_of_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:08:36.823081+00:00
 -- url     : https://prove2.me/theorems/6c510f61-b76a-5ecb-9520-7f1a61f758ff

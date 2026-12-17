@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_77.Thm_GlobalTheory_SecValLC_secM_valR_transition
 -- name    : GlobalTheory.SecValLC.secM_valR_transition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:42:40.519189+00:00
 -- url     : https://prove2.me/theorems/5d775c4a-c259-5b3b-8fe6-9433fef94736

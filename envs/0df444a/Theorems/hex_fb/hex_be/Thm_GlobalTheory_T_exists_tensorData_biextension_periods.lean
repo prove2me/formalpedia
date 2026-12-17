@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_be.Thm_GlobalTheory_T_exists_tensorData_biextension_periods
 -- name    : GlobalTheory.T.exists_tensorData_biextension_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:26.652083+00:00
 -- url     : https://prove2.me/theorems/fbbe0aa8-cdac-5f72-aa1f-bd714136a008

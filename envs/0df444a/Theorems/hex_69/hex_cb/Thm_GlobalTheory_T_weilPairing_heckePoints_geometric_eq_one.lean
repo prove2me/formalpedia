@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_cb.Thm_GlobalTheory_T_weilPairing_heckePoints_geometric_eq_one
 -- name    : GlobalTheory.T.weilPairing_heckePoints_geometric_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:09.948484+00:00
 -- url     : https://prove2.me/theorems/69cb1eb2-4c8f-5b9b-a7f3-aca2d19799c1

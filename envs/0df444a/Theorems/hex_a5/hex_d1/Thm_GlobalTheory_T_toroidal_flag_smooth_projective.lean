@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d1.Thm_GlobalTheory_T_toroidal_flag_smooth_projective
 -- name    : GlobalTheory.T.toroidal_flag_smooth_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:07:41.973026+00:00
 -- url     : https://prove2.me/theorems/a5d1aac8-c7cb-5d35-bc9f-c73d7cbf26e7

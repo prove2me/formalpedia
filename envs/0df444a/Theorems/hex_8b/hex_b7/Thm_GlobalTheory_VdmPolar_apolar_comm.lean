@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b7.Thm_GlobalTheory_VdmPolar_apolar_comm
 -- name    : GlobalTheory.VdmPolar.apolar_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:09.982371+00:00
 -- url     : https://prove2.me/theorems/8bb7e796-3e07-5d23-8030-5f08c147751c

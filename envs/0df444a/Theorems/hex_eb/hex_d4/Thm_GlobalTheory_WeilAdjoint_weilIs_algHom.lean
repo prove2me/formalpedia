@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_d4.Thm_GlobalTheory_WeilAdjoint_weilIs_algHom
 -- name    : GlobalTheory.WeilAdjoint.weilIs_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:42:58.392668+00:00
 -- url     : https://prove2.me/theorems/ebd49d8e-0f35-5b8b-92be-57e94775661e

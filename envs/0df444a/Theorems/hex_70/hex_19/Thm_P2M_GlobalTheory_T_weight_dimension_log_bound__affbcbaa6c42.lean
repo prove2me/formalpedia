@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_19.Thm_P2M_GlobalTheory_T_weight_dimension_log_bound__affbcbaa6c42
 -- name    : P2M_GlobalTheory_T_weight_dimension_log_bound__affbcbaa6c42
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:20.263187+00:00
 -- url     : https://prove2.me/theorems/701985b7-ba79-5c7a-8324-e5bdc14b16a3

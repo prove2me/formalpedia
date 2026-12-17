@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9f.Thm_GlobalTheory_RatSecClear_exists_secs_nonvanishing
 -- name    : GlobalTheory.RatSecClear.exists_secs_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:19.089921+00:00
 -- url     : https://prove2.me/theorems/ea9f7a94-7ad2-544f-a1a8-56f1d13a82b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_60.Thm_GlobalTheory_Poinc_FibLat_latAt_of_isLab
 -- name    : GlobalTheory.Poinc.FibLat.latAt_of_isLab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:29.827495+00:00
 -- url     : https://prove2.me/theorems/7960dd91-4c63-5372-b15d-ee88ba612fec

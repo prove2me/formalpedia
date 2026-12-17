@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fc.Thm_P2M_PositivityTheory_RgUd_TP_Nil_Four_supp_congr__a9a35466d6ca
 -- name    : P2M_PositivityTheory_RgUd_TP_Nil_Four_supp_congr__a9a35466d6ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:56.515309+00:00
 -- url     : https://prove2.me/theorems/9ffc30fd-7f66-5766-98e1-d29a9ca18073

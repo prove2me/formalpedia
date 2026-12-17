@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_5a.Thm_GlobalTheory_GradFlag_gradSt_of_local
 -- name    : GlobalTheory.GradFlag.gradSt_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:43:43.545225+00:00
 -- url     : https://prove2.me/theorems/a35a5ed6-fee1-5f54-a8ee-189c8cec348c

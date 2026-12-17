@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_6d.Thm_Prove2MePlanarSubtraction_power_of_two_line
 -- name    : Prove2MePlanarSubtraction.power_of_two_line
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:52:47.608477+00:00
 -- url     : https://prove2.me/theorems/fa6dc651-9bcf-5fdd-868c-82b8298722fe

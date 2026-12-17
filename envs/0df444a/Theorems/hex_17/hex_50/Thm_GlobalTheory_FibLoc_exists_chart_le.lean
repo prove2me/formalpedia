@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_50.Thm_GlobalTheory_FibLoc_exists_chart_le
 -- name    : GlobalTheory.FibLoc.exists_chart_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:53.648378+00:00
 -- url     : https://prove2.me/theorems/175096c5-e0d2-5085-b235-75bc9b786056

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_47.Thm_GlobalTheory_ProdTorusExt_main
 -- name    : GlobalTheory.ProdTorusExt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:08:56.888171+00:00
 -- url     : https://prove2.me/theorems/36470e9c-b1be-553a-b12e-12800df91da6

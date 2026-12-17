@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_63.Thm_GlobalTheory_StdExpand_int_of_hat
 -- name    : GlobalTheory.StdExpand.int_of_hat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:12.621487+00:00
 -- url     : https://prove2.me/theorems/1863fad9-4daa-59d4-b216-53abb8473d4d

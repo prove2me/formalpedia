@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_be.Thm_P2M_LevelTowerAlt_Comparison__prod_last_3a585acae483
 -- name    : P2M_LevelTowerAlt_Comparison__prod_last_3a585acae483
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:05.851309+00:00
 -- url     : https://prove2.me/theorems/80be110f-2b3b-591b-969e-80c056c73f44

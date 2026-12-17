@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_e1.Thm_GlobalTheory_LogHermHess_leviForm_log_affForm
 -- name    : GlobalTheory.LogHermHess.leviForm_log_affForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:35.967743+00:00
 -- url     : https://prove2.me/theorems/aae1e4cc-ab16-5c72-967f-29d5d6ef029e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_41.Thm_GlobalTheory_Mum_eq_of_germRatioAgree
 -- name    : GlobalTheory.Mum.eq_of_germRatioAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:51:50.433882+00:00
 -- url     : https://prove2.me/theorems/264195e2-a3b7-54f3-815b-2537b386048f

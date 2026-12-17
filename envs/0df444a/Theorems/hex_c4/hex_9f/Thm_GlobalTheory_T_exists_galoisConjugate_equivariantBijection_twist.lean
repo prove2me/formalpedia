@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9f.Thm_GlobalTheory_T_exists_galoisConjugate_equivariantBijection_twist
 -- name    : GlobalTheory.T.exists_galoisConjugate_equivariantBijection_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:53.654756+00:00
 -- url     : https://prove2.me/theorems/c49f2c61-84d1-5e72-bb30-7d981cac331a

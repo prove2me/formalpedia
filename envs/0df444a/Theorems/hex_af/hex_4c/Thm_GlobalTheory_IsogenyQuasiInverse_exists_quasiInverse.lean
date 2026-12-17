@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_4c.Thm_GlobalTheory_IsogenyQuasiInverse_exists_quasiInverse
 -- name    : GlobalTheory.IsogenyQuasiInverse.exists_quasiInverse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:01:55.003779+00:00
 -- url     : https://prove2.me/theorems/af4c1d43-1ced-5d85-953a-f3f85802a9ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b3.Thm_GlobalTheory_T_adapted_frames_agree_on_overlap
 -- name    : GlobalTheory.T.adapted_frames_agree_on_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:45.353071+00:00
 -- url     : https://prove2.me/theorems/c3b3d723-4952-52ef-91be-44eb9a80d9d4

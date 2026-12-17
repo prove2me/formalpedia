@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_27.Thm_GlobalTheory_T_local_system_model_exists
 -- name    : GlobalTheory.T.local_system_model_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:59.558094+00:00
 -- url     : https://prove2.me/theorems/9b271c57-59c6-5bf4-8ca9-592fa1f4498d

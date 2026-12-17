@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c2.Thm_GlobalTheory_Mum_ChartDescent_exists_descent
 -- name    : GlobalTheory.Mum.ChartDescent.exists_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:19:17.993721+00:00
 -- url     : https://prove2.me/theorems/c4c2cb15-c5cd-5e6c-bb7f-d183299e8913

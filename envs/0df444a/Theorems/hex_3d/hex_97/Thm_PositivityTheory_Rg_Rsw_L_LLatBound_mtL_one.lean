@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_97.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_mtL_one
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.mtL_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:46:52.871698+00:00
 -- url     : https://prove2.me/theorems/3d972196-ff99-56c7-848f-74d5b1755149

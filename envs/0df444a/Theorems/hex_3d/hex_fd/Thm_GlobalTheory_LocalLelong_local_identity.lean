@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_fd.Thm_GlobalTheory_LocalLelong_local_identity
 -- name    : GlobalTheory.LocalLelong.local_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:44.952557+00:00
 -- url     : https://prove2.me/theorems/3dfdd182-5bbe-5bfa-b069-a45a7554c557

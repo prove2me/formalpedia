@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_67.Thm_GlobalTheory_SiegLev_sFam_down
 -- name    : GlobalTheory.SiegLev.sFam_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:52.536155+00:00
 -- url     : https://prove2.me/theorems/1167ab6f-aea2-5e7a-be37-64bc3abaee5a

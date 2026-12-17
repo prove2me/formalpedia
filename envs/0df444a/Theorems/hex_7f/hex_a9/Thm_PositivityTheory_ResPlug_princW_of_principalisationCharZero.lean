@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_a9.Thm_PositivityTheory_ResPlug_princW_of_principalisationCharZero
 -- name    : PositivityTheory.ResPlug.princW_of_principalisationCharZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:09.191061+00:00
 -- url     : https://prove2.me/theorems/7fa9aa6d-153c-58a2-a1a8-e7b703e2dd1f

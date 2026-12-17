@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e0.Thm_GlobalTheory_LogNormInt_exists_integrableOn
 -- name    : GlobalTheory.LogNormInt.exists_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:03.454766+00:00
 -- url     : https://prove2.me/theorems/69e0bb1a-ce8e-59d3-9b66-c7e43f63a9c0

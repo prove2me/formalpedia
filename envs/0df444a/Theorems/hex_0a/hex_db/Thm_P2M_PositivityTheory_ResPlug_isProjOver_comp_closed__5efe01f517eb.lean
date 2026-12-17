@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_db.Thm_P2M_PositivityTheory_ResPlug_isProjOver_comp_closed__5efe01f517eb
 -- name    : P2M_PositivityTheory_ResPlug_isProjOver_comp_closed__5efe01f517eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:07.631735+00:00
 -- url     : https://prove2.me/theorems/0adb188b-8da3-5046-86fa-52233c98af84

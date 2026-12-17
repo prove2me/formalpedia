@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_10.Thm_GlobalTheory_ImageModel_isNef_shift_of_isShortGen
 -- name    : GlobalTheory.ImageModel.isNef_shift_of_isShortGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:42:10.636617+00:00
 -- url     : https://prove2.me/theorems/32108539-49ab-567f-97e7-3982b723051a

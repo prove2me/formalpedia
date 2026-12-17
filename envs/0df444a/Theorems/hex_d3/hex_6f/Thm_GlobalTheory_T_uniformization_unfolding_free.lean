@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6f.Thm_GlobalTheory_T_uniformization_unfolding_free
 -- name    : GlobalTheory.T.uniformization_unfolding_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:16.668195+00:00
 -- url     : https://prove2.me/theorems/d36f3f1c-7215-57e5-b821-2d8a5dbf8ca1

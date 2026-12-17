@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c3.Thm_GlobalTheory_LineForm_PolyId_eval_hs_mul
 -- name    : GlobalTheory.LineForm.PolyId.eval_hs_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:57.119456+00:00
 -- url     : https://prove2.me/theorems/5bc3164a-67a3-50e9-b376-80f3779f6b7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_29.Thm_PositivityTheory_ResPlug_WeightsCompactStabilizer_blowup_top_of_isIso
 -- name    : PositivityTheory.ResPlug.WeightsCompactStabilizer.blowup_top_of_isIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:08.442937+00:00
 -- url     : https://prove2.me/theorems/fb2938c5-cab1-58d7-85c3-74671ad75250

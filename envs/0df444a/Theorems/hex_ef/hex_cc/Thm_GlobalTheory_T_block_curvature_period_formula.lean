@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_cc.Thm_GlobalTheory_T_block_curvature_period_formula
 -- name    : GlobalTheory.T.block_curvature_period_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:02.183237+00:00
 -- url     : https://prove2.me/theorems/efcc45bd-c4b2-5c42-9405-ece304ce49ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_d4.Thm_PositivityTheory_PrwZar_XB_isIso_inv_left
 -- name    : PositivityTheory.PrwZar.XB.isIso_inv_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:03:50.866902+00:00
 -- url     : https://prove2.me/theorems/27d4b4dd-f82b-5a86-8ad6-15dc764c6505

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_12.Thm_GlobalTheory_SemiAbMulFlat_flat_of_flatOver_fields
 -- name    : GlobalTheory.SemiAbMulFlat.flat_of_flatOver_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:31:10.129741+00:00
 -- url     : https://prove2.me/theorems/12127043-e8a0-5805-ac8f-33759a001734

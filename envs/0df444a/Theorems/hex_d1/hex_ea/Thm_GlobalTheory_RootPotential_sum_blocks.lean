@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ea.Thm_GlobalTheory_RootPotential_sum_blocks
 -- name    : GlobalTheory.RootPotential.sum_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:55.815946+00:00
 -- url     : https://prove2.me/theorems/d1ead561-b493-5927-a16c-d78d9fe0878a

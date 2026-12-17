@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_20.Thm_GlobalTheory_T_thetaConstants_primitive_at_uniformisedTrait
 -- name    : GlobalTheory.T.thetaConstants_primitive_at_uniformisedTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:25:25.397907+00:00
 -- url     : https://prove2.me/theorems/3420595a-0531-54be-b8a4-453e043d829d

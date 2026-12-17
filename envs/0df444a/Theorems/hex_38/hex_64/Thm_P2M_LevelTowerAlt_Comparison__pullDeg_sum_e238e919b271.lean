@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_64.Thm_P2M_LevelTowerAlt_Comparison__pullDeg_sum_e238e919b271
 -- name    : P2M_LevelTowerAlt_Comparison__pullDeg_sum_e238e919b271
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:12.59032+00:00
 -- url     : https://prove2.me/theorems/3864403c-1bd6-5ba0-b156-abb63da7d012

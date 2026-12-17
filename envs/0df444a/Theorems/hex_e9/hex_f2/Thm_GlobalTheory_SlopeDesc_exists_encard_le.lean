@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f2.Thm_GlobalTheory_SlopeDesc_exists_encard_le
 -- name    : GlobalTheory.SlopeDesc.exists_encard_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:32.727459+00:00
 -- url     : https://prove2.me/theorems/e9f2270a-bd17-59de-b6d2-122c936f8208

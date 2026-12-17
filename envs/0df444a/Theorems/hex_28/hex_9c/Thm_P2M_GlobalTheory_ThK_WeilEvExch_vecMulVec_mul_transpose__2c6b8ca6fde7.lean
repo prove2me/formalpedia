@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_9c.Thm_P2M_GlobalTheory_ThK_WeilEvExch_vecMulVec_mul_transpose__2c6b8ca6fde7
 -- name    : P2M_GlobalTheory_ThK_WeilEvExch_vecMulVec_mul_transpose__2c6b8ca6fde7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:18.021061+00:00
 -- url     : https://prove2.me/theorems/289c3424-ac74-5941-ac2d-fc7d08b61c2c

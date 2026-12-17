@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_40.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_mem_ptIdeal_iff_gam
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.mem_ptIdeal_iff_gam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:17.591758+00:00
 -- url     : https://prove2.me/theorems/8a408202-128f-5a50-b2b0-64034a4e2fb4

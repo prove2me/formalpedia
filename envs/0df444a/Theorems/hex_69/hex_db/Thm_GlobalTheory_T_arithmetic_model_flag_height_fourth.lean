@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_db.Thm_GlobalTheory_T_arithmetic_model_flag_height_fourth
 -- name    : GlobalTheory.T.arithmetic_model_flag_height_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:23.559918+00:00
 -- url     : https://prove2.me/theorems/69db4d8f-1ad1-5677-8fe3-863557102f58

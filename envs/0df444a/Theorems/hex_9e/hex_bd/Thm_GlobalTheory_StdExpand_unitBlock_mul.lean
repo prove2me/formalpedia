@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_bd.Thm_GlobalTheory_StdExpand_unitBlock_mul
 -- name    : GlobalTheory.StdExpand.unitBlock_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:59.095225+00:00
 -- url     : https://prove2.me/theorems/9ebde988-bfb0-58f4-a672-a567b973acb4

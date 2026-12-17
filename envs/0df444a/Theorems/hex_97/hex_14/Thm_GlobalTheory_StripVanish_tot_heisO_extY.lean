@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_14.Thm_GlobalTheory_StripVanish_tot_heisO_extY
 -- name    : GlobalTheory.StripVanish.tot_heisO_extY
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:00.010121+00:00
 -- url     : https://prove2.me/theorems/97149dc4-029f-5568-803e-bb2eceef9dcb

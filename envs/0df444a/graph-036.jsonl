@@ -3778,10 +3778,10 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_two_decoders", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.cartesian_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.cartesian_partial_depolarization", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_effective_channel", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_no_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_scalar_sectors", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_zbit_optimal", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_effective_channel", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_no_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_scalar_sectors", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_zbit_optimal", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.phase_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.phase_number_sectors", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.phase_partial_dephasing", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}

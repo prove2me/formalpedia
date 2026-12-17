@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9a.Thm_PositivityTheory_DualRT_toPO_toH1O
 -- name    : PositivityTheory.DualRT.toPO_toH1O
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:25.301425+00:00
 -- url     : https://prove2.me/theorems/4b9afd7f-d121-5c9e-ad0d-7c2c8be4d466

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_53.Thm_GlobalTheory_FnEmb_nonempty_functionField_ringHom_complex
 -- name    : GlobalTheory.FnEmb.nonempty_functionField_ringHom_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:50:10.47595+00:00
 -- url     : https://prove2.me/theorems/c55393c1-2682-512e-9daf-b054ad0dcded

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a0.Thm_GlobalTheory_TanDescent_isTan_desc
 -- name    : GlobalTheory.TanDescent.isTan_desc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:49:03.219929+00:00
 -- url     : https://prove2.me/theorems/43a07248-dc86-57af-9625-168beb2447cc

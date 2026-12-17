@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_75.Thm_GlobalTheory_SiegTh_PullO1_secCoord_vals
 -- name    : GlobalTheory.SiegTh.PullO1.secCoord_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:15.561071+00:00
 -- url     : https://prove2.me/theorems/97759810-e2a9-5a1c-bec2-c4514ef4278e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_Plug_cusp_mem_chartLatNm
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.cusp_mem_chartLatNm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:25.997874+00:00
 -- url     : https://prove2.me/theorems/ac10ab73-d169-5c70-a86e-08533169ab83

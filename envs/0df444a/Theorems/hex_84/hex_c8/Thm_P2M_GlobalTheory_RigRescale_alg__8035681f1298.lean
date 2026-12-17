@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c8.Thm_P2M_GlobalTheory_RigRescale_alg__8035681f1298
 -- name    : P2M_GlobalTheory_RigRescale_alg__8035681f1298
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:23.643296+00:00
 -- url     : https://prove2.me/theorems/84c85d45-a49f-5420-aac6-505c8d5791bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_02.Thm_GlobalTheory_SemiposObj_isPsh_iff_leviAt
 -- name    : GlobalTheory.SemiposObj.isPsh_iff_leviAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:54.92249+00:00
 -- url     : https://prove2.me/theorems/dd026f59-0d15-50f8-964f-882ab3a4e3a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_aa.Thm_GlobalTheory_JR_unitMatch_of_weilField
 -- name    : GlobalTheory.JR.unitMatch_of_weilField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:11:46.847747+00:00
 -- url     : https://prove2.me/theorems/50aa7060-0f00-5489-b858-e154b7bc8657

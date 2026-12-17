@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_f0.Thm_GlobalTheory_UMin_PrimTrait_main
 -- name    : GlobalTheory.UMin.PrimTrait.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:14.855183+00:00
 -- url     : https://prove2.me/theorems/eff04dfd-a6c8-5fa4-917c-00ed6ba329d9

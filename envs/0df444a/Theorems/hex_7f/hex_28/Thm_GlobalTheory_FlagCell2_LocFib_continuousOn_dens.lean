@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_28.Thm_GlobalTheory_FlagCell2_LocFib_continuousOn_dens
 -- name    : GlobalTheory.FlagCell2.LocFib.continuousOn_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:30:31.847459+00:00
 -- url     : https://prove2.me/theorems/7f284929-794b-5646-a8e5-b8ef71c476e2

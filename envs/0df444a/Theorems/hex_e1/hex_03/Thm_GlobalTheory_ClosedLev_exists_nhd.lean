@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_03.Thm_GlobalTheory_ClosedLev_exists_nhd
 -- name    : GlobalTheory.ClosedLev.exists_nhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:05.027943+00:00
 -- url     : https://prove2.me/theorems/e103d65d-7b01-55a3-9b6d-825929039971

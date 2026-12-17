@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e1.Thm_GlobalTheory_ImageModel_smallSec_shift_of_isShortGen
 -- name    : GlobalTheory.ImageModel.smallSec_shift_of_isShortGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:37.731272+00:00
 -- url     : https://prove2.me/theorems/cfe1b4a8-f286-5b19-b73a-ed7943ea2e04

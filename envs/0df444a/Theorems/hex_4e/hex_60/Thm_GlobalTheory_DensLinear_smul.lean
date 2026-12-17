@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_60.Thm_GlobalTheory_DensLinear_smul
 -- name    : GlobalTheory.DensLinear.smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:06:15.661589+00:00
 -- url     : https://prove2.me/theorems/4e60e4b9-d796-5d18-846d-80691cf41769

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_35.Thm_PositivityTheory_ResPlug_GBnd_exists_coords_containing
 -- name    : PositivityTheory.ResPlug.GBnd.exists_coords_containing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:12:19.115711+00:00
 -- url     : https://prove2.me/theorems/5935d336-4a60-5afa-8778-2e49f76860be

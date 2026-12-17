@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7f.Thm_GlobalTheory_ModelAlgProof_modelAlg
 -- name    : GlobalTheory.ModelAlgProof.modelAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:46:54.152194+00:00
 -- url     : https://prove2.me/theorems/767f7a19-cc84-54ab-bc65-810afd562260

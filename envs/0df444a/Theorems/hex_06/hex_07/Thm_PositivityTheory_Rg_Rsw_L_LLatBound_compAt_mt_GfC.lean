@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_07.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_compAt_mt_GfC
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.compAt_mt_GfC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:46:56.006177+00:00
 -- url     : https://prove2.me/theorems/0607621f-8de2-53c1-8a86-7e3645186a91

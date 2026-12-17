@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_bb.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockAssembly_RS_cent
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockAssembly.RS_cent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:29.571866+00:00
 -- url     : https://prove2.me/theorems/2cbb0134-c2cb-519c-8b26-28bf4af6c881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_4c.Thm_P2M_GlobalTheory_RealMult_LevFlat_spMap_eq__4bc6d9c8a42b
 -- name    : P2M_GlobalTheory_RealMult_LevFlat_spMap_eq__4bc6d9c8a42b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:14.267948+00:00
 -- url     : https://prove2.me/theorems/4a4c87d7-cc94-5301-9482-e66b2a122bc4

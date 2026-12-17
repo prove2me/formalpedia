@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_bd.Thm_GlobalTheory_FlagBaseChangeStable_match_fst
 -- name    : GlobalTheory.FlagBaseChangeStable.match_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:18.82012+00:00
 -- url     : https://prove2.me/theorems/25bd7a0a-d7fe-5407-bc3e-ef8390540559

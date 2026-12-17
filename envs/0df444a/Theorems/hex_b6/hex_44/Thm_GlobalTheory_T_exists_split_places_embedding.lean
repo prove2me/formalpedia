@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_44.Thm_GlobalTheory_T_exists_split_places_embedding
 -- name    : GlobalTheory.T.exists_split_places_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:54.977486+00:00
 -- url     : https://prove2.me/theorems/b644832a-b612-5a03-9293-1652cb131f41

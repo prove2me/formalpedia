@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_82.Thm_GlobalTheory_T_thetaAt_seesawProductDatum_eq_vacuumCombinations
 -- name    : GlobalTheory.T.thetaAt_seesawProductDatum_eq_vacuumCombinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:06.108783+00:00
 -- url     : https://prove2.me/theorems/0b82ceeb-17b3-5fa3-8b11-da41240d3845

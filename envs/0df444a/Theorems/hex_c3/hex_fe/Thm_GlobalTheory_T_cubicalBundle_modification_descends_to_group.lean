@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_fe.Thm_GlobalTheory_T_cubicalBundle_modification_descends_to_group
 -- name    : GlobalTheory.T.cubicalBundle_modification_descends_to_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:54.691463+00:00
 -- url     : https://prove2.me/theorems/c3fea0d7-d882-53d8-9dab-539a014c8fec

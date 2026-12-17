@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_81.Thm_GlobalTheory_T_hasRatio_of_hasDR_galois
 -- name    : GlobalTheory.T.hasRatio_of_hasDR_galois
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:35.856492+00:00
 -- url     : https://prove2.me/theorems/ee81f65d-9574-5d4e-8a2e-f7e425aa5541

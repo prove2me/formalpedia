@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_7f.Thm_GlobalTheory_T_cell_ray_in_cone_of_marked_form_pieces
 -- name    : GlobalTheory.T.cell_ray_in_cone_of_marked_form_pieces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:26.084879+00:00
 -- url     : https://prove2.me/theorems/3d7fbe59-bee9-5057-b7a0-64c9de6c2866

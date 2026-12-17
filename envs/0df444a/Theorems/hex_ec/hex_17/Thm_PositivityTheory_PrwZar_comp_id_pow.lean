@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_17.Thm_PositivityTheory_PrwZar_comp_id_pow
 -- name    : PositivityTheory.PrwZar.comp_id_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:38.980387+00:00
 -- url     : https://prove2.me/theorems/ec17e19f-e0db-5e5a-a959-a28eebcc4051

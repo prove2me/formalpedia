@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_9e.Thm_GlobalTheory_StripVanish_measurable_pointHU
 -- name    : GlobalTheory.StripVanish.measurable_pointHU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:03.906293+00:00
 -- url     : https://prove2.me/theorems/c59e6884-b9a6-5bce-ad8d-d102c35b64f4

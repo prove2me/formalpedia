@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_45.Thm_GlobalTheory_T_tensorData_cubicalStructure_values
 -- name    : GlobalTheory.T.tensorData_cubicalStructure_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:29.836856+00:00
 -- url     : https://prove2.me/theorems/314543b6-42e5-5d41-9beb-73c32d459c76

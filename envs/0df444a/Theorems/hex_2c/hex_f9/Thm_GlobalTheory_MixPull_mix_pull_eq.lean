@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_f9.Thm_GlobalTheory_MixPull_mix_pull_eq
 -- name    : GlobalTheory.MixPull.mix_pull_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:40.745518+00:00
 -- url     : https://prove2.me/theorems/2cf98a32-1166-5196-a976-bbe40ccfd783

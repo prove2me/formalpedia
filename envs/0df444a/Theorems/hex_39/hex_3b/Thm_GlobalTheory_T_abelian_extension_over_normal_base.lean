@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3b.Thm_GlobalTheory_T_abelian_extension_over_normal_base
 -- name    : GlobalTheory.T.abelian_extension_over_normal_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:45.306461+00:00
 -- url     : https://prove2.me/theorems/393b0605-5bf1-55dd-9b4b-108876662760

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ad.Thm_PositivityTheory_HtPt_Mi_isMonHom_of_mul
 -- name    : PositivityTheory.HtPt.Mi.isMonHom_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:55.58359+00:00
 -- url     : https://prove2.me/theorems/f1add488-116c-5953-b8e2-126155ce352b

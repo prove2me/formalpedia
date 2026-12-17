@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_12.Thm_GlobalTheory_PPAS_exists_isHodge_ch2Omega
 -- name    : GlobalTheory.PPAS.exists_isHodge_ch2Omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:24:57.892854+00:00
 -- url     : https://prove2.me/theorems/89128224-d3e0-5190-a9b8-204ac07c66da

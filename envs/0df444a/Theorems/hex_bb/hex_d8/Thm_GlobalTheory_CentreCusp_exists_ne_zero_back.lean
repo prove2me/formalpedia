@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d8.Thm_GlobalTheory_CentreCusp_exists_ne_zero_back
 -- name    : GlobalTheory.CentreCusp.exists_ne_zero_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:02:25.271957+00:00
 -- url     : https://prove2.me/theorems/bbd8d48c-aeaa-507e-9d6e-11ac704aa026

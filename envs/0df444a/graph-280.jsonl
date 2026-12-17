@@ -17107,8 +17107,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0988", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1533", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0465", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.DrvTok.cmd_open_v3", "child": "ChachaPolyCt_DrvTok_v2", "via": ["statement"]}
-{"parent": "ChachaPolyCt.DrvTok.cmd_open_v3", "child": "ChachaPolyCt_Heap_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.DrvTok.cmd_open_v3", "child": "ChachaPolyCt_DrvTok_v2", "via": ["solution", "statement"]}
+{"parent": "ChachaPolyCt.DrvTok.cmd_open_v3", "child": "ChachaPolyCt_Heap_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1669", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1746", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k1729", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -17226,8 +17226,8 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0251", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0363", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0529", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "ChachaPolyCt.DrvTok.cmd_seal_v3", "child": "ChachaPolyCt_DrvTok_v2", "via": ["statement"]}
-{"parent": "ChachaPolyCt.DrvTok.cmd_seal_v3", "child": "ChachaPolyCt_Heap_v2", "via": ["statement"]}
+{"parent": "ChachaPolyCt.DrvTok.cmd_seal_v3", "child": "ChachaPolyCt_DrvTok_v2", "via": ["solution", "statement"]}
+{"parent": "ChachaPolyCt.DrvTok.cmd_seal_v3", "child": "ChachaPolyCt_Heap_v2", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0867", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1328", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k0489", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -67987,9 +67987,9 @@
 {"parent": "GlobalTheory.LatPair.StabScal.scal_comm", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatPair.StabScal.scal_comm", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_NoTransvectionInvariantPairOnScaledKernelStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LatPair.StabScal.scal_comm", "child": "PI.QnCovHatW.scal", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrime", "via": ["statement"]}
-{"parent": "GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SubsetSpanBy", "via": ["statement"]}
-{"parent": "GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrimeStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SubsetSpanBy", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.gaussProperty_codimOne_chart_heightOnePrime", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaussPropertyCodimOneChartHeightOnePrimeStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2278", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k1450", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2883", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -81099,249 +81099,249 @@
 {"parent": "WSubmissionThreeSumLightScaleArray", "child": "WSubmissionThreeSumLightArray", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3186", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k3116", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.sectionsOn.equivOfSMul_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mem_coactionWeightSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_rt0_eq_I_mul_sqrt_seven", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.primeIdealOf_pointOfPrime", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secCast", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorRef.tr_rfl", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.L2DbarEstimates.Y.fn_hom_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_symm", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.coe_expandConv", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorRef.mem_pre", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coe_symplecticGroupMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_toAffineLift", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.gaussAddValFrac_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineY", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.topSelf_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafPull.closedEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bcris.logTeich_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GrSum.map_of", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Inertia.negIndex_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.locCubeMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.sectionsBaseLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SqZero.ptsMap_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_obj", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.constDerivEval_X", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.hypDatum_q", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafPull.pushEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Twist.zfun_zpull", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.evLoc_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Twist.zfun_zpowSec", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Forms.coe_levelEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_refl", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbHZeroEquiv_symm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.coe_expandConvLaurent", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.rs_self", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.torusCoord_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.evalPair_X", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AugCot.mvPolynomialBasis_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ProjSpace.ptEquiv_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UU.mem_kSubgroup", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineX", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.tupleCoface_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.thetaLevelBasis_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.tupleCoface_last", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.tupleContraction_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.interSheaf_map_hom_app", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.FreeQuotient.coe_toInvariantsTensor", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_cohOn_map___8dd9b9fe2c60", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdRPlus.mapEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Inertia.posIndex_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.lineDerivList_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalisationOfEtaleAffineFibreStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbAug_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_symm_im", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mvEvalAdic_C", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mvEvalAdic_X", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.map_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.appLE_rs", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocalLattice.hermPairing_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secOfFn", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_cohOn___map_6ba3242e7e5e", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.IsLatticeEmb.extend_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.symm_symm", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.map_zero_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.orthogonalQuotientForm_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originW", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_powSecMk", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mvEvalAdic_coe", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineY", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Wick.dividedContraction_one", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.pderivEval_X", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originZ", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_map", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.toInter_app_hom_app", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.rationalPart_baseChange", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coe_modNEquivTorsion_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Descent.freeIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ChartRing.evalAdic_X", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ChartRing.evalAdic_C", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.locCubeMap_app_toLocCube", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_ChartRing_evFrac__apply_1d354619b41f", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.laurentEval_single", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_symm_zeroOver", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UnivPol.pol_L", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.realExtBilin_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Serre.mulChar_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coh.sigmaEquiv_lof", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.structureRingHom_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AugCot.baseChangeAug_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorusExt.qkMk_g", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.stalkLinear_add", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coh.disjointEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.contract_smul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.EigenSplit.coe_eigenBaseChangeEquiv_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.ExtProd.secMulHom_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.rs_rs", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_symm_zeroOver", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.Qcqs.appLinearBase_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_QuasiCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LB.pullbackIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.FiniteFlatKilled.postcomp_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.stalkLinearEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UnivPol.pol_g", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Serre.IsTensor.ofRetract_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.evalPair_C", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.BaseChangeComponents.incl_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powerSeriesPrimeX_asIdeal", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UnivPol.pol_A", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originMap_originW", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originMap_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdR.map_algebraMap_padic", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreEtaleRestrictOpenStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalizationTensorPrimeComapCompatStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.trivialCoaction_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_trans", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_C", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.toAbSheaf_map_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AugCot.baseChangeEquiv_tmul_d", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.pointOfPrime_primeIdealOf", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coe_unitsAddMonoidAlgebraEquiv", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PrincipalDatum.act_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineMap_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mem_siegelUpperCoords", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.quotientEquivOfMapEq_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_w0_eq_halfSqrtNegSeven", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.lineDerivList_nil", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.biprodSectionsEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.interNumOn_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.CMLattice.embAll_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleAwayOfBijectiveMapBaseChangeStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.frob_logFlat", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.toAbSheaf_obj_obj", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_rt", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_X", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.rs_appLE", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.expandConv_u", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.presheafCechHZeroEquiv_symm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_symm_re", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.res_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdRPlus.thetaC_wittSection", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secPow", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.restrictPoints_val", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.hypDatum_p", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Cube.SemiHom.homology_cechClass", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_inl", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbCubeMap_app_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.CechOne.kerEquiv_val", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_SheafLES_map___ee3a67e9aebf", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.thetaLevelCharBasis_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.mem_rationalPart", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HopfQuot.ev_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secMul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_hochschildD__trivialCoaction_d0af9f793cf0", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.frob_algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.realExt_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.riemannThetaJointForm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_some", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.twist_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Ainf.ofWitt_teichmuller", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_d", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.cechLBBaseChangeIso_hom", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineX", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_inr", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorusExt.qkMk_y", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SkewModel.hypForm_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbHMap_id", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LevelTwist.twist_ev", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.DiffVanish.map", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.H.dualEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Idele.adelicMulEquiv_mk", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ProjSpace.gradedMap_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_apply", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originMap_originZ", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.stalkLinear_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_SheafLES___map_026ec4bafb10", "via": ["statement"]}
-{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleNearPointOfEtaleOnFibreSmooth", "via": ["statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.sectionsOn.equivOfSMul_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mem_coactionWeightSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_rt0_eq_I_mul_sqrt_seven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.primeIdealOf_pointOfPrime", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secCast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorRef.tr_rfl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_natCast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.L2DbarEstimates.Y.fn_hom_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.coe_expandConv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorRef.mem_pre", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.monodromy_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coe_symplecticGroupMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.AinfInv.liftFracWitt_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_toAffineLift", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.gaussAddValFrac_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineY", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.topSelf_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_inv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.frob_algebraMap_padic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_generic_freeness__a4725f454720", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_logFlat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafPull.closedEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bcris.logTeich_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GrSum.map_of", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Inertia.negIndex_neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.locCubeMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.sectionsBaseLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SqZero.ptsMap_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_obj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_pic_groupAlgebra_of_isIntegrallyClosed__4f9bdb8fe068", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.constDerivEval_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.hypDatum_q", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_free_tensor_of_isUnit__5f2cbf569555", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafPull.pushEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Twist.zfun_zpull", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.HC.Frame.iotaInv_iota", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.evLoc_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Twist.zfun_zpowSec", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_augCot_properties__915c04dc6773", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Forms.coe_levelEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_refl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbHZeroEquiv_symm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.coe_expandConvLaurent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.rs_self", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.torusCoord_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.evalPair_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.fracWittLift_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.MainNotions.S.Loc.Pt.cast_blocks", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AugCot.mvPolynomialBasis_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ProjSpace.ptEquiv_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UU.mem_kSubgroup", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.tupleCoface_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.thetaLevelBasis_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.tupleCoface_last", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.thetaC_padicAlgClToBdRPlus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.tupleContraction_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.interSheaf_map_hom_app", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.FreeQuotient.coe_toInvariantsTensor", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_cohOn_map___8dd9b9fe2c60", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdRPlus.mapEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Inertia.posIndex_neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.lineDerivList_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalisationOfEtaleAffineFibreStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbAug_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_invertible_sheaves_and_modules__69adcfd085e9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.GaloisCohomology.scalRep_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_symm_im", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mvEvalAdic_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mvEvalAdic_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.map_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.appLE_rs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocalLattice.hermPairing_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secOfFn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_cohOn___map_6ba3242e7e5e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.IsLatticeEmb.extend_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.symm_symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_sign_action_map_comm__d7dbb2638972", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.map_zero_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_Qk17_isPrecomplete_finite_module__f12f74bf6019", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.orthogonalQuotientForm_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_powSecMk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mvEvalAdic_coe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_cc", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineMap_affineY", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Wick.dividedContraction_one", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.pderivEval_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_originZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.interSheaf_obj_obj_map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_mul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Kempf.toInter_app_hom_app", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.rationalPart_baseChange", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coe_modNEquivTorsion_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_sub", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.monodromy_logFlat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Descent.freeIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.VB.IsVB.pullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_algebraMap_padic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ChartRing.evalAdic_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ChartRing.evalAdic_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.locCubeMap_app_toLocCube", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_ChartRing_evFrac__apply_1d354619b41f", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.laurentEval_single", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_symm_zeroOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UnivPol.pol_L", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.realExtBilin_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Serre.mulChar_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_algEquiv_pi_henselianLocalRing__cbd881570b99", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_CommonMajorizingLattice_majLattice_common__06b6d465f20d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.awayMap_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coh.sigmaEquiv_lof", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.structureRingHom_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_neg", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AugCot.baseChangeAug_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorusExt.qkMk_g", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_flat_spanBaseChange_inf_subspace__a8d93c9fa254", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.map_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.stalkLinear_add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coh.disjointEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdR.map_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.OCK.coe_ofInteger", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.FormalIsogeny.FiniteReduction.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.homAppLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.contract_smul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.EigenSplit.coe_eigenBaseChangeEquiv_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.ExtProd.secMulHom_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.rs_rs", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_symm_zeroOver", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.Qcqs.appLinearBase_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_QuasiCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LB.pullbackIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.resBasicOpen_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.FiniteFlatKilled.postcomp_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.stalkLinearEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_add", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.germLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UnivPol.pol_g", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Serre.IsTensor.ofRetract_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.evalPair_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.BaseChangeComponents.incl_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powerSeriesPrimeX_asIdeal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.UnivPol.pol_A", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originMap_originW", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originMap_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdR.map_algebraMap_padic", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreEtaleRestrictOpenStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalizationTensorPrimeComapCompatStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.trivialCoaction_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_trans", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_C", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.toAbSheaf_map_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AugCot.baseChangeEquiv_tmul_d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.pointOfPrime_primeIdealOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.coe_unitsAddMonoidAlgebraEquiv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PrincipalDatum.act_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineMap_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdR.map_refl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SegreCoord.RankOne.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originFnEquiv_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.mem_siegelUpperCoords", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.quotientEquivOfMapEq_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_w0_eq_halfSqrtNegSeven", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.lineDerivList_nil", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.biprodSectionsEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.interNumOn_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.CMLattice.embAll_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.GradedWeylDivisibility.rowDivL_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsEtaleAwayOfBijectiveMapBaseChangeStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.frob_logFlat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.resLinear_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.toAbSheaf_obj_obj", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_rt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.BoundedPowerSeriesDisc.evalBounded_X", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_ReciprocityTheory_L2DbarEstimates_Y_grow__0127ce8a0150", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.KuennethOne.rs_appLE", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Conv.expandConv_u", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.presheafCechHZeroEquiv_symm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_symm_re", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SheafLES.res_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.BdRPlus.thetaC_wittSection", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.restrictPoints_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Ainf.theta_xi", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.hypDatum_p", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Cube.SemiHom.homology_cechClass", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_etale_lift_of_isSeparable__dcb8f7dde308", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_inl", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbCubeMap_app_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.CechOne.kerEquiv_val", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.projectivePointEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_SheafLES_map___ee3a67e9aebf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.thetaLevelCharBasis_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.FrobeniusOrbits.galEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.mem_rationalPart", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_complex_normed_instance_compat__9bf716f68154", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_exists_pow_smul_mem_range_of_surjective_baseChange__8fa7102229f8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HopfQuot.ev_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.powFn_secMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_hochschildD__trivialCoaction_d0af9f793cf0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Bst.frob_algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LocM.At.GIso.iso_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_intCast", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.realExt_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.riemannThetaJointForm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.ofAffinePoint_some", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.GaloisDescent.twist_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Reformulated.AutPerF.Ainf.ofWitt_teichmuller", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.HostModel.host_d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.cechLBBaseChangeIso_hom", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.AbLaw.SecOnR.baseChangeEquiv_tmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affineFnEquiv_affineX", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.HC.Frame.iota_iotaInv", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.PeriodVol.reImCoord_inr", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.TorusExt.qkMk_y", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.SkewModel.hypForm_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.cechAbHMap_id", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.LevelTwist.twist_ev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.DiffVanish.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Formalism.H.dualEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Idele.adelicMulEquiv_mk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.ProjSpace.gradedMap_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.Specialise.Specializes.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.affinePointEquiv_apply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.WeierstrassCurve.originMap_originZ", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "GlobalTheory.QCoh.stalkLinear_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "ReciprocityTheory.ChartRestriction.G.FD.HermitianTraceFormVanishing.cc_eq_zero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "P2M_GlobalTheory_SheafLES___map_026ec4bafb10", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mum.etale_near_of_etale_fibre", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleNearPointOfEtaleOnFibreSmooth", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2838", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k1942", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "P2M_GroundTheory_Heights__Heights_Inter_ArithmeticIntersectionHorizontal_full_69777cfba02c", "child": "P2M_GroundTheory_Heights__Heights_FlagBundles_GramSumOfMinors_full_993ad6432229", "via": ["statement"]}

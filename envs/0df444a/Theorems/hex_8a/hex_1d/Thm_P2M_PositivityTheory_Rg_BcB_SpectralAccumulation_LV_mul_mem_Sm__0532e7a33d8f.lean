@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1d.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mul_mem_Sm__0532e7a33d8f
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_LV_mul_mem_Sm__0532e7a33d8f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:41.804769+00:00
 -- url     : https://prove2.me/theorems/8a1d7f55-9b67-50df-9794-405d5959e3f1

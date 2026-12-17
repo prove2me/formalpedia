@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e6.Thm_GlobalTheory_FormPartition_part_add_le
 -- name    : GlobalTheory.FormPartition.part_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:57.250845+00:00
 -- url     : https://prove2.me/theorems/06e67fcd-9d9f-51bb-a989-0a91416551f4

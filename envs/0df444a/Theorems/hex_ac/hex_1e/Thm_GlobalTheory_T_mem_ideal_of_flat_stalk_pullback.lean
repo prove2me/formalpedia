@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1e.Thm_GlobalTheory_T_mem_ideal_of_flat_stalk_pullback
 -- name    : GlobalTheory.T.mem_ideal_of_flat_stalk_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:56:18.838031+00:00
 -- url     : https://prove2.me/theorems/ac1e0f24-fc82-5f11-9ccb-b9b1b6fd7f5c

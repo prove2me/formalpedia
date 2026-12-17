@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a5.Thm_GlobalTheory_ShFam_Hor_LogCh_PerExt_periodMatrix_extension
 -- name    : GlobalTheory.ShFam.Hor.LogCh.PerExt.periodMatrix_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:08:54.775942+00:00
 -- url     : https://prove2.me/theorems/93a5c4fb-0877-5a16-845d-6b68c941581a

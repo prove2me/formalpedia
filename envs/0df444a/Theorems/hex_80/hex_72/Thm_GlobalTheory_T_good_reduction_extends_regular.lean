@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_72.Thm_GlobalTheory_T_good_reduction_extends_regular
 -- name    : GlobalTheory.T.good_reduction_extends_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:07:13.117481+00:00
 -- url     : https://prove2.me/theorems/8072b8fd-754c-5495-80a1-20af7b21ba24

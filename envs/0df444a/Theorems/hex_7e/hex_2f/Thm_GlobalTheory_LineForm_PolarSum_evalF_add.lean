@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2f.Thm_GlobalTheory_LineForm_PolarSum_evalF_add
 -- name    : GlobalTheory.LineForm.PolarSum.evalF_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:53.251493+00:00
 -- url     : https://prove2.me/theorems/7e2f543d-1428-5810-8535-b4278bfb5094

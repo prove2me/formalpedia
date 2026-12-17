@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_f1.Thm_GlobalTheory_UPel_HT_ES_KerPowDescent_kernel_primePower_descent
 -- name    : GlobalTheory.UPel.HT.ES.KerPowDescent.kernel_primePower_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:29.398982+00:00
 -- url     : https://prove2.me/theorems/d8f1e2a3-bf88-5fd3-9c3c-f69dba4d95da

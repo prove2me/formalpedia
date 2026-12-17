@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6a.Thm_GlobalTheory_LieSmooth_grNorm_latC_eq_inv_iSup
 -- name    : GlobalTheory.LieSmooth.grNorm_latC_eq_inv_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:44:47.082511+00:00
 -- url     : https://prove2.me/theorems/aa6a4094-4f3e-5c6b-9fdd-530a30a1925e

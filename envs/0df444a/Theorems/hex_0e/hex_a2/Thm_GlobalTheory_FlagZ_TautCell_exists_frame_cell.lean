@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a2.Thm_GlobalTheory_FlagZ_TautCell_exists_frame_cell
 -- name    : GlobalTheory.FlagZ.TautCell.exists_frame_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:38.118803+00:00
 -- url     : https://prove2.me/theorems/0ea24ac7-0253-5f79-9406-5c78b4b17184

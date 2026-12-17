@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_16.Thm_GlobalTheory_T_isPerfectPair_of_geometric_fibres
 -- name    : GlobalTheory.T.isPerfectPair_of_geometric_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:05.940001+00:00
 -- url     : https://prove2.me/theorems/c5162d0f-bb9e-5bb1-b0be-a383b93d6000

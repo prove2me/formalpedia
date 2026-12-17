@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_3a.Thm_GlobalTheory_DensLinear_densInt_sum
 -- name    : GlobalTheory.DensLinear.densInt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:23.337111+00:00
 -- url     : https://prove2.me/theorems/c93a837a-9582-51a6-b95e-d03c26e4a0fc

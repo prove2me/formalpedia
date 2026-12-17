@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c4.Thm_GlobalTheory_RealMult_Rule_eq_of_eq_on_level_twelve
 -- name    : GlobalTheory.RealMult.Rule.eq_of_eq_on_level_twelve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:55:14.542933+00:00
 -- url     : https://prove2.me/theorems/01c42fbe-082f-5c65-b042-d2e47b3f96e1

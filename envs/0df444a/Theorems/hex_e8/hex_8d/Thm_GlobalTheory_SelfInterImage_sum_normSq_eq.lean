@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8d.Thm_GlobalTheory_SelfInterImage_sum_normSq_eq
 -- name    : GlobalTheory.SelfInterImage.sum_normSq_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:00.735557+00:00
 -- url     : https://prove2.me/theorems/e88d31bd-15c2-5b46-bdbc-47314b743589

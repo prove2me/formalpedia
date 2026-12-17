@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f3.Thm_GlobalTheory_RealMult_exists_rule_allObj_of_three_two
 -- name    : GlobalTheory.RealMult.exists_rule_allObj_of_three_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:35.405134+00:00
 -- url     : https://prove2.me/theorems/71f3392f-64ed-56f1-9a7b-1ce4fa447bff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_38.Thm_GlobalTheory_SiegExtend_exists_bundle
 -- name    : GlobalTheory.SiegExtend.exists_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:48.415079+00:00
 -- url     : https://prove2.me/theorems/b038f5bc-4dfa-526d-92ec-7d32b57a01ac

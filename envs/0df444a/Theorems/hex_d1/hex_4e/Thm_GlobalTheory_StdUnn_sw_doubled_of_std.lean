@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_4e.Thm_GlobalTheory_StdUnn_sw_doubled_of_std
 -- name    : GlobalTheory.StdUnn.sw_doubled_of_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:39:47.986365+00:00
 -- url     : https://prove2.me/theorems/d14e6a78-5f1b-5116-818b-e7e567e1491f

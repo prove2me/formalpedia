@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_cd.Thm_GlobalTheory_FlatGlue_flat_form_chart_independent
 -- name    : GlobalTheory.FlatGlue.flat_form_chart_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:09.858392+00:00
 -- url     : https://prove2.me/theorems/d6cdcf00-03ae-5c4d-9f41-3b8fe815861a

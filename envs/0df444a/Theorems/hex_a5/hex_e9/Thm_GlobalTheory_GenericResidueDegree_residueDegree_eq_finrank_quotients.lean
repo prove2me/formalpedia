@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e9.Thm_GlobalTheory_GenericResidueDegree_residueDegree_eq_finrank_quotients
 -- name    : GlobalTheory.GenericResidueDegree.residueDegree_eq_finrank_quotients
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:04.53186+00:00
 -- url     : https://prove2.me/theorems/a5e9b3a5-9f12-535e-a1b9-beccff6e930c

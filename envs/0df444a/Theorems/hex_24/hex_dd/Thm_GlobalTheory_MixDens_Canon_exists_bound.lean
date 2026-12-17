@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_dd.Thm_GlobalTheory_MixDens_Canon_exists_bound
 -- name    : GlobalTheory.MixDens.Canon.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:21.302483+00:00
 -- url     : https://prove2.me/theorems/24dddd4c-4999-55f3-b27b-b50a26c79cb2

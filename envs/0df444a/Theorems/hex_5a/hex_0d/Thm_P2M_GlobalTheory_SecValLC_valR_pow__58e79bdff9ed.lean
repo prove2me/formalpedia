@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0d.Thm_P2M_GlobalTheory_SecValLC_valR_pow__58e79bdff9ed
 -- name    : P2M_GlobalTheory_SecValLC_valR_pow__58e79bdff9ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:38.221129+00:00
 -- url     : https://prove2.me/theorems/5a0d89f1-942f-5406-8bd1-7452213792b8

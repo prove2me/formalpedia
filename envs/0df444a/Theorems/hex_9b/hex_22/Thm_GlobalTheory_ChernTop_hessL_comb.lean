@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_22.Thm_GlobalTheory_ChernTop_hessL_comb
 -- name    : GlobalTheory.ChernTop.hessL_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:17.298755+00:00
 -- url     : https://prove2.me/theorems/9b224755-fe58-5021-ae05-3961ed48aeab

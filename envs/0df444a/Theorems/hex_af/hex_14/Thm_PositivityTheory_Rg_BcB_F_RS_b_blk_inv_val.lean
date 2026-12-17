@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_14.Thm_PositivityTheory_Rg_BcB_F_RS_b_blk_inv_val
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_blk_inv_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:22.425421+00:00
 -- url     : https://prove2.me/theorems/af142be3-18b7-5516-b74f-aab026ca766d

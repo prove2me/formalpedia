@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_29.Thm_P2M_GlobalTheory_TermMatch_gs_sub__765a99bed9aa
 -- name    : P2M_GlobalTheory_TermMatch_gs_sub__765a99bed9aa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:04.40918+00:00
 -- url     : https://prove2.me/theorems/5329e42d-e8d8-52dc-8cc2-4afd77eb7969

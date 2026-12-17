@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_02.Thm_GlobalTheory_SeeSaw_SplitLat_isSelfDualC_splitL
 -- name    : GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:12:40.319421+00:00
 -- url     : https://prove2.me/theorems/23022e59-153a-5e5f-8b4e-66e3a5de3a1b

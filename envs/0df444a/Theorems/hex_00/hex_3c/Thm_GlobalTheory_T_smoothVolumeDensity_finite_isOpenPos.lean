@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_3c.Thm_GlobalTheory_T_smoothVolumeDensity_finite_isOpenPos
 -- name    : GlobalTheory.T.smoothVolumeDensity_finite_isOpenPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:00.290684+00:00
 -- url     : https://prove2.me/theorems/003ca777-a5e2-5885-aef1-97fac0f792d8

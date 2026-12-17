@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_97.Thm_GlobalTheory_ImageModelSemi_semiPos_of_isModelOf
 -- name    : GlobalTheory.ImageModelSemi.semiPos_of_isModelOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:45.466984+00:00
 -- url     : https://prove2.me/theorems/f197a592-1e9b-5044-990f-85bd4c5a49b5

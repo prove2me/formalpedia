@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_26.Thm_P2M_GlobalTheory_TorusTheta_infScale_one__a02e8dcf64a2
 -- name    : P2M_GlobalTheory_TorusTheta_infScale_one__a02e8dcf64a2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:16.089484+00:00
 -- url     : https://prove2.me/theorems/3c2611d3-f4d3-53d1-bfa5-ae682f2f24d6

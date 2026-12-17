@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d9.Thm_GlobalTheory_LineForm_PolarSum_evalF_smul
 -- name    : GlobalTheory.LineForm.PolarSum.evalF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:31:52.939227+00:00
 -- url     : https://prove2.me/theorems/8bd9eab4-2741-547d-89d6-27a4cd22380c

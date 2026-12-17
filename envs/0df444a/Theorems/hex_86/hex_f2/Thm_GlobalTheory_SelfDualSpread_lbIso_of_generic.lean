@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f2.Thm_GlobalTheory_SelfDualSpread_lbIso_of_generic
 -- name    : GlobalTheory.SelfDualSpread.lbIso_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:37.622206+00:00
 -- url     : https://prove2.me/theorems/86f26eec-8c52-5c50-9e80-64523ee1804a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_cc.Thm_GlobalTheory_ShFam_Pad_w_mul_exp_cmp_iff
 -- name    : GlobalTheory.ShFam.Pad.w_mul_exp_cmp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:47.207207+00:00
 -- url     : https://prove2.me/theorems/37cc0a19-56ef-5a27-aa43-393b8838bc56

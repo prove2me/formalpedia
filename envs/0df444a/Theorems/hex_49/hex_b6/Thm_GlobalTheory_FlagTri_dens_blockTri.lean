@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_b6.Thm_GlobalTheory_FlagTri_dens_blockTri
 -- name    : GlobalTheory.FlagTri.dens_blockTri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:19.032002+00:00
 -- url     : https://prove2.me/theorems/49b6a090-c407-5afb-989e-362264b4530c

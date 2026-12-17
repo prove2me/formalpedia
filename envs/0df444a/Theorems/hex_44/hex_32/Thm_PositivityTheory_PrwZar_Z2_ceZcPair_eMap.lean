@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_32.Thm_PositivityTheory_PrwZar_Z2_ceZcPair_eMap
 -- name    : PositivityTheory.PrwZar.Z2.ceZcPair_eMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:18.204098+00:00
 -- url     : https://prove2.me/theorems/4432ea77-7de6-5b90-99bf-aac73adc0e15

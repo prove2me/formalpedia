@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_42.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_dehomog_surj
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.dehomog_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:45.800638+00:00
 -- url     : https://prove2.me/theorems/ea42ab2a-63dd-510c-9de2-96c50a3ab6fd

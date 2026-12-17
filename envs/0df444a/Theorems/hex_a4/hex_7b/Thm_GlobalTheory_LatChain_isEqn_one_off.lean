@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7b.Thm_GlobalTheory_LatChain_isEqn_one_off
 -- name    : GlobalTheory.LatChain.isEqn_one_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:57.364918+00:00
 -- url     : https://prove2.me/theorems/a47babc9-c6a5-5e85-a1f3-ff559ba9ee1d

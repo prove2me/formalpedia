@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_03.Thm_GlobalTheory_T_compactCommuting_cartanInvolution_moved_standard
 -- name    : GlobalTheory.T.compactCommuting_cartanInvolution_moved_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:38:12.640061+00:00
 -- url     : https://prove2.me/theorems/a403e7d5-8391-5b43-b416-7c188269e17c

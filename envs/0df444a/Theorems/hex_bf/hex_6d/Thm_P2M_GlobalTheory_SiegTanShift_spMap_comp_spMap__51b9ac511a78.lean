@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6d.Thm_P2M_GlobalTheory_SiegTanShift_spMap_comp_spMap__51b9ac511a78
 -- name    : P2M_GlobalTheory_SiegTanShift_spMap_comp_spMap__51b9ac511a78
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:26.996843+00:00
 -- url     : https://prove2.me/theorems/bf6d5f1c-7224-5469-927a-1e848227aa82

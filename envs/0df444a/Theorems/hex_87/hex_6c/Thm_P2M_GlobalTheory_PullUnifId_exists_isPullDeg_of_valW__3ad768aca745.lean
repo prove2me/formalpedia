@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_6c.Thm_P2M_GlobalTheory_PullUnifId_exists_isPullDeg_of_valW__3ad768aca745
 -- name    : P2M_GlobalTheory_PullUnifId_exists_isPullDeg_of_valW__3ad768aca745
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:18.788135+00:00
 -- url     : https://prove2.me/theorems/876c53b3-c2cd-5b35-9cf8-6ac90b2f1e0d

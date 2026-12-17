@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e8.Thm_GlobalTheory_HtGen_PointDet_sum_comb_extend
 -- name    : GlobalTheory.HtGen.PointDet.sum_comb_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:43.667054+00:00
 -- url     : https://prove2.me/theorems/f7e886f5-fe5b-5d42-9423-f90d6b046795

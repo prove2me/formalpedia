@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_11.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__HCF_Rg_finite_of_cusp_of_constTerm_72f9edef4a58
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__HCF_Rg_finite_of_cusp_of_constTerm_72f9edef4a58
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:44.420865+00:00
 -- url     : https://prove2.me/theorems/16112862-3d04-5c87-92b4-52fcdbfdd485

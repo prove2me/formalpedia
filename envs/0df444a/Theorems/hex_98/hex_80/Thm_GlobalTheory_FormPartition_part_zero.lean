@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_80.Thm_GlobalTheory_FormPartition_part_zero
 -- name    : GlobalTheory.FormPartition.part_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:50.521774+00:00
 -- url     : https://prove2.me/theorems/98806fa5-a410-50a1-a09e-69b6c4fdc0b6

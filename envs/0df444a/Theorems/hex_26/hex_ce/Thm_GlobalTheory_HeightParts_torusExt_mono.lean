@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ce.Thm_GlobalTheory_HeightParts_torusExt_mono
 -- name    : GlobalTheory.HeightParts.torusExt_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:15.004024+00:00
 -- url     : https://prove2.me/theorems/26cef7d4-e2c3-5535-bc5f-841f5380fba5

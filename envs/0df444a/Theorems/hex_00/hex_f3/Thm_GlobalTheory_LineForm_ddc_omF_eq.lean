@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_f3.Thm_GlobalTheory_LineForm_ddc_omF_eq
 -- name    : GlobalTheory.LineForm.ddc_omF_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:39.870391+00:00
 -- url     : https://prove2.me/theorems/00f36c8f-90f5-5ba8-9892-0445be3e8181

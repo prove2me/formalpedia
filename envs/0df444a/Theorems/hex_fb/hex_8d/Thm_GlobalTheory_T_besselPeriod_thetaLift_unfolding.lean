@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_8d.Thm_GlobalTheory_T_besselPeriod_thetaLift_unfolding
 -- name    : GlobalTheory.T.besselPeriod_thetaLift_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:54:43.248471+00:00
 -- url     : https://prove2.me/theorems/fb8d7ef1-af61-581f-b772-31ebfbfaaa4a

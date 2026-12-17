@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_8e.Thm_P2M_GlobalTheory_RealMult_LevFlat_spMap_eq__c3c75b527aac
 -- name    : P2M_GlobalTheory_RealMult_LevFlat_spMap_eq__c3c75b527aac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:59.585551+00:00
 -- url     : https://prove2.me/theorems/318eb377-51a1-53c0-bf86-021830bb418a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b8.Thm_GlobalTheory_T_theta_jet_cusp_value_bound
 -- name    : GlobalTheory.T.theta_jet_cusp_value_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:22.42597+00:00
 -- url     : https://prove2.me/theorems/a7b8fcb3-ccf6-506a-95ed-8c9c23a7e081

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_d8.Thm_GlobalTheory_RealMult_ModelValGlue_eq_of_loc
 -- name    : GlobalTheory.RealMult.ModelValGlue.eq_of_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:15.328861+00:00
 -- url     : https://prove2.me/theorems/41d88e3f-2ccc-5959-a1eb-b78b1c0d4dba

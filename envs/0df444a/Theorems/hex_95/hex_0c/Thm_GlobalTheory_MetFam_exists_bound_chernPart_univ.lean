@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0c.Thm_GlobalTheory_MetFam_exists_bound_chernPart_univ
 -- name    : GlobalTheory.MetFam.exists_bound_chernPart_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:43.13447+00:00
 -- url     : https://prove2.me/theorems/950c4a77-2492-5b38-a205-07a7a0e9b75d

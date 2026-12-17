@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_8f.Thm_GlobalTheory_ThetaDvr_TorRank_rkAt_tt_equiv
 -- name    : GlobalTheory.ThetaDvr.TorRank.rkAt_tt_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:08.827648+00:00
 -- url     : https://prove2.me/theorems/f48f5cc1-9c85-5b60-a204-0be3957de629

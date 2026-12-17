@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_63.Thm_GlobalTheory_GoodFock_ptF_raiO
 -- name    : GlobalTheory.GoodFock.ptF_raiO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:37.760705+00:00
 -- url     : https://prove2.me/theorems/a063c90a-aa17-5219-8775-e10be1563e75

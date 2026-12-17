@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_26.Thm_GlobalTheory_MixHt_recVal_tens
 -- name    : GlobalTheory.MixHt.recVal_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:49.774332+00:00
 -- url     : https://prove2.me/theorems/92265813-c2cb-563e-8409-684e0a0c7830

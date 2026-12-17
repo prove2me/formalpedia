@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ce.Thm_GlobalTheory_SteinBase_ringKrullDim_integers
 -- name    : GlobalTheory.SteinBase.ringKrullDim_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:09.235157+00:00
 -- url     : https://prove2.me/theorems/17cefc4b-100e-5abd-a91a-ff7d7a35f228

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_5e.Thm_GlobalTheory_T_exists_homogeneous_polys_tangent_basis
 -- name    : GlobalTheory.T.exists_homogeneous_polys_tangent_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:05.777648+00:00
 -- url     : https://prove2.me/theorems/c65e94f2-a78a-5088-b259-b6b99dd61066

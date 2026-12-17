@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_98.Thm_GlobalTheory_DualEigFrame_dualGram_tanMat
 -- name    : GlobalTheory.DualEigFrame.dualGram_tanMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:46.820544+00:00
 -- url     : https://prove2.me/theorems/8a98d870-b9f4-54fb-b2f4-1c0f7d18102f

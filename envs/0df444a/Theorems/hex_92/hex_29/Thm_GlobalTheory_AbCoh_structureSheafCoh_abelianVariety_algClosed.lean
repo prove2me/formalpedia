@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_29.Thm_GlobalTheory_AbCoh_structureSheafCoh_abelianVariety_algClosed
 -- name    : GlobalTheory.AbCoh.structureSheafCoh_abelianVariety_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:55:08.091778+00:00
 -- url     : https://prove2.me/theorems/9229dec8-8e8e-5073-a22b-7b4be744ecde

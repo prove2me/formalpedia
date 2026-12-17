@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_86.Thm_GlobalTheory_jointInj_tensor_of_rat_and_zmod
 -- name    : GlobalTheory.jointInj_tensor_of_rat_and_zmod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:50:40.639494+00:00
 -- url     : https://prove2.me/theorems/da867474-37f7-570a-8a1c-331b81a2b78d

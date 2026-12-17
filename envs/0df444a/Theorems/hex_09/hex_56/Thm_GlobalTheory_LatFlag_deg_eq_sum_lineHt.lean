@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_56.Thm_GlobalTheory_LatFlag_deg_eq_sum_lineHt
 -- name    : GlobalTheory.LatFlag.deg_eq_sum_lineHt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:16.072718+00:00
 -- url     : https://prove2.me/theorems/09560278-8312-5f47-ac87-d273f05cccc3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_86.Thm_GlobalTheory_Mum_exists_eqv_rational
 -- name    : GlobalTheory.Mum.exists_eqv_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:04:12.132188+00:00
 -- url     : https://prove2.me/theorems/d386b58b-e71d-5913-8c05-f7287723cf4e

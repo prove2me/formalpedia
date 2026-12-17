@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_79.Thm_PositivityTheory_HtPt_Stight_D1_finiteMulAbelian
 -- name    : PositivityTheory.HtPt.Stight.D1.finiteMulAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:08.365806+00:00
 -- url     : https://prove2.me/theorems/6b79ed0e-4b94-5bed-bf5c-851da104a794

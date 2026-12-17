@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f6.Thm_GlobalTheory_SuppP_suppP
 -- name    : GlobalTheory.SuppP.suppP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:42.731469+00:00
 -- url     : https://prove2.me/theorems/edf694c7-a3d8-500a-aa8a-48b57c90ea4e

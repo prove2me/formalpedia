@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_fd.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_psi_ip_symm
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.psi_ip_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:07.227017+00:00
 -- url     : https://prove2.me/theorems/f8fd5a9f-56be-5e35-9775-ea6c04405c34

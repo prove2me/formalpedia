@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b2.Thm_GlobalTheory_T_geometric_point_extends_character
 -- name    : GlobalTheory.T.geometric_point_extends_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:49:15.705691+00:00
 -- url     : https://prove2.me/theorems/9fb2ebfa-a84f-5a1d-b759-8ae02859515d

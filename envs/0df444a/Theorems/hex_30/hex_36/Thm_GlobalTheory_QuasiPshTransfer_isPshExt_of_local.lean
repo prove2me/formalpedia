@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_36.Thm_GlobalTheory_QuasiPshTransfer_isPshExt_of_local
 -- name    : GlobalTheory.QuasiPshTransfer.isPshExt_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:38.916858+00:00
 -- url     : https://prove2.me/theorems/30365be1-5286-5328-9843-5dcdb684b8ff

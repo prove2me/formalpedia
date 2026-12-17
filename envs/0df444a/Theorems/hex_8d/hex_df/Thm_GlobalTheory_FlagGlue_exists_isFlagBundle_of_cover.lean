@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_df.Thm_GlobalTheory_FlagGlue_exists_isFlagBundle_of_cover
 -- name    : GlobalTheory.FlagGlue.exists_isFlagBundle_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:54:44.346482+00:00
 -- url     : https://prove2.me/theorems/8ddfccd5-20b5-53f9-90fb-9106e6e0e2cb

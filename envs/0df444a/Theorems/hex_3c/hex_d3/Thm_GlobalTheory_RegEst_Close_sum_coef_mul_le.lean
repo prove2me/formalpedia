@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d3.Thm_GlobalTheory_RegEst_Close_sum_coef_mul_le
 -- name    : GlobalTheory.RegEst.Close.sum_coef_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:49.862417+00:00
 -- url     : https://prove2.me/theorems/3cd37a70-f330-510e-b436-217d1cb95091

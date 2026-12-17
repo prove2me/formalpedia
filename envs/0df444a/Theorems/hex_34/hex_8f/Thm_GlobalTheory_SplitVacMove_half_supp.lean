@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_SplitVacMove_half_supp
 -- name    : GlobalTheory.SplitVacMove.half_supp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:05:58.110224+00:00
 -- url     : https://prove2.me/theorems/348fa749-d85e-51e7-8ee1-ea711faf6d9d

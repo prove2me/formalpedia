@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_58.Thm_P2M_PositivityTheory_CW_MatrixActionAdditive_actM_smul__a8d13dc7c022
 -- name    : P2M_PositivityTheory_CW_MatrixActionAdditive_actM_smul__a8d13dc7c022
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:00.876069+00:00
 -- url     : https://prove2.me/theorems/39589d66-9c01-5e68-9f7e-05ea4d52de50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_60.Thm_P2M_GlobalTheory_PtDeg_FrameExact_comb_sum__a9e717bb8937
 -- name    : P2M_GlobalTheory_PtDeg_FrameExact_comb_sum__a9e717bb8937
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:56.524113+00:00
 -- url     : https://prove2.me/theorems/59607c71-f57e-590f-82bf-999789c79f6e

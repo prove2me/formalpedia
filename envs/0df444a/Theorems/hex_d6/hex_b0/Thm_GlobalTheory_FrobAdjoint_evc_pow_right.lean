@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b0.Thm_GlobalTheory_FrobAdjoint_evc_pow_right
 -- name    : GlobalTheory.FrobAdjoint.evc_pow_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:16.188344+00:00
 -- url     : https://prove2.me/theorems/d6b02645-247b-51c9-aec3-9e481d3e25c0

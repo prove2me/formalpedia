@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_3b.Thm_GlobalTheory_T_affineArithmeticCurve_sum_complexPoints_log_eq_ringHoms
 -- name    : GlobalTheory.T.affineArithmeticCurve_sum_complexPoints_log_eq_ringHoms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:02.082827+00:00
 -- url     : https://prove2.me/theorems/193b0e38-d28d-575f-9a02-831098c0b41c

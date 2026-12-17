@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_b2.Thm_GlobalTheory_UMin_ThUniq_exists_perm_pts
 -- name    : GlobalTheory.UMin.ThUniq.exists_perm_pts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:52.707056+00:00
 -- url     : https://prove2.me/theorems/81b22788-0278-577d-87e8-ce99a3b2fcd9

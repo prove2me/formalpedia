@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_10.Thm_GlobalTheory_UnrLocA_lemmaU
 -- name    : GlobalTheory.UnrLocA.lemmaU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:17.840301+00:00
 -- url     : https://prove2.me/theorems/bf102202-970c-5c00-bba1-ea76361c3eea

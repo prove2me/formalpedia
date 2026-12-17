@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f8.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_regDominant_reW
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.regDominant_reW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:36.639693+00:00
 -- url     : https://prove2.me/theorems/caf8bbc3-652c-562b-8514-a699c610ac14

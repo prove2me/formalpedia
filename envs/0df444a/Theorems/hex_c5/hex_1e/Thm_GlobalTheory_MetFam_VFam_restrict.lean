@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_1e.Thm_GlobalTheory_MetFam_VFam_restrict
 -- name    : GlobalTheory.MetFam.VFam.restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:28.979826+00:00
 -- url     : https://prove2.me/theorems/c51e750e-4303-5cb2-bc4f-c4c67167c4c2

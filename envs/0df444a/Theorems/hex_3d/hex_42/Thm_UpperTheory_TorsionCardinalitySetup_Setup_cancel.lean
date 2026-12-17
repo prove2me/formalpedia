@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_42.Thm_UpperTheory_TorsionCardinalitySetup_Setup_cancel
 -- name    : UpperTheory.TorsionCardinalitySetup.Setup.cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:54.552231+00:00
 -- url     : https://prove2.me/theorems/3d425e00-1861-51d9-8692-faa04e7f9fa5

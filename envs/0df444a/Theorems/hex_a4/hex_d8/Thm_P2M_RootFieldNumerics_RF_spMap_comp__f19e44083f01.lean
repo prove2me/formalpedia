@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_d8.Thm_P2M_RootFieldNumerics_RF_spMap_comp__f19e44083f01
 -- name    : P2M_RootFieldNumerics_RF_spMap_comp__f19e44083f01
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:42.303147+00:00
 -- url     : https://prove2.me/theorems/a4d82176-649a-55e2-8b9f-d5386b78d478

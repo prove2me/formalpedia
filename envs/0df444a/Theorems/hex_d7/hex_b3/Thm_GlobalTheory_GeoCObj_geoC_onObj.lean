@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b3.Thm_GlobalTheory_GeoCObj_geoC_onObj
 -- name    : GlobalTheory.GeoCObj.geoC_onObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:48:44.897251+00:00
 -- url     : https://prove2.me/theorems/d7b3b3c8-f827-5bd3-bc8f-3e4b8c6a7eed

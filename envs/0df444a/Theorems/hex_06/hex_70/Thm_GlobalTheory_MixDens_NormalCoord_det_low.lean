@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_70.Thm_GlobalTheory_MixDens_NormalCoord_det_low
 -- name    : GlobalTheory.MixDens.NormalCoord.det_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:38:03.028311+00:00
 -- url     : https://prove2.me/theorems/0670263c-c0b1-585a-a0e5-8942aa883bb5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_42.Thm_GlobalTheory_StdRead_CharMul_unitChar_mul
 -- name    : GlobalTheory.StdRead.CharMul.unitChar_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:33.554732+00:00
 -- url     : https://prove2.me/theorems/c2422c69-af1c-58d5-807b-206eb1da3234

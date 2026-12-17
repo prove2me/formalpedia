@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_6a.Thm_P2M_GlobalTheory_PointChernRel_coeff_comp_neg_X__b3f4a50d22c1
 -- name    : P2M_GlobalTheory_PointChernRel_coeff_comp_neg_X__b3f4a50d22c1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:00.96859+00:00
 -- url     : https://prove2.me/theorems/006a6a54-2f4a-5bba-86c7-272df8f8080d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_fe.Thm_GlobalTheory_T_structureSheafCohomology_abelianVariety_algClosed
 -- name    : GlobalTheory.T.structureSheafCohomology_abelianVariety_algClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:18:09.145013+00:00
 -- url     : https://prove2.me/theorems/a6fe5d95-5f15-54e9-8e21-50d36624d9df

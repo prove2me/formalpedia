@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_43.Thm_GlobalTheory_MixDens_chernMat_comb
 -- name    : GlobalTheory.MixDens.chernMat_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:06:27.014307+00:00
 -- url     : https://prove2.me/theorems/ea43e320-6740-553d-9649-0754b3368097

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fa.Thm_GlobalTheory_SquareIdent_isDatum_of_isDatumA
 -- name    : GlobalTheory.SquareIdent.isDatum_of_isDatumA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:36:24.351727+00:00
 -- url     : https://prove2.me/theorems/c2fa0179-d68b-58ec-bbd8-0ca514ea8b37

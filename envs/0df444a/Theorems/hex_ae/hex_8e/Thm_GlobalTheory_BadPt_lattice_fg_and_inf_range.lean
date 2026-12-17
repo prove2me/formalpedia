@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_8e.Thm_GlobalTheory_BadPt_lattice_fg_and_inf_range
 -- name    : GlobalTheory.BadPt.lattice_fg_and_inf_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:35.172764+00:00
 -- url     : https://prove2.me/theorems/ae8ecc82-0168-5f47-8062-310a22bc5c00

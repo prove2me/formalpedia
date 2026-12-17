@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d6.Thm_GlobalTheory_T_torusRank_eq_rank_thetaGroupOfPoint_perp
 -- name    : GlobalTheory.T.torusRank_eq_rank_thetaGroupOfPoint_perp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:30:46.667679+00:00
 -- url     : https://prove2.me/theorems/d6d6f51a-1976-525b-86e4-2542bec35e56

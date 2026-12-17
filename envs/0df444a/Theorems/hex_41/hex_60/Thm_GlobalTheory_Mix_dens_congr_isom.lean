@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_60.Thm_GlobalTheory_Mix_dens_congr_isom
 -- name    : GlobalTheory.Mix.dens_congr_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:48.449142+00:00
 -- url     : https://prove2.me/theorems/4160dfff-f41c-5716-842e-8391f4e6fc48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4a.Thm_GlobalTheory_T_second_chern_density_chart_formula
 -- name    : GlobalTheory.T.second_chern_density_chart_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:35.870913+00:00
 -- url     : https://prove2.me/theorems/ff4a39a5-3c74-5699-ada2-66a138a0be73

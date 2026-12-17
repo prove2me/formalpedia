@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_c4.Thm_GlobalTheory_specTensor_to_pullback
 -- name    : GlobalTheory.specTensor_to_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:26.640475+00:00
 -- url     : https://prove2.me/theorems/19c46425-95a2-5cb8-8755-58400f03bd64

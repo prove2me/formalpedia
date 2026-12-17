@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_OrIso_isMultiHomog_rename
 -- name    : GlobalTheory.CompanionTheory.Ar.OrIso.isMultiHomog_rename
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:08.279102+00:00
 -- url     : https://prove2.me/theorems/baf3cc95-b61e-52cf-9b64-1643b9db399c

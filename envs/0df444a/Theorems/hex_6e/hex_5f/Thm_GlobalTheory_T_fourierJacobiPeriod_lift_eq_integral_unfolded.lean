@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5f.Thm_GlobalTheory_T_fourierJacobiPeriod_lift_eq_integral_unfolded
 -- name    : GlobalTheory.T.fourierJacobiPeriod_lift_eq_integral_unfolded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:24.762488+00:00
 -- url     : https://prove2.me/theorems/6e5f5381-cf02-5688-9d2a-07951f268302

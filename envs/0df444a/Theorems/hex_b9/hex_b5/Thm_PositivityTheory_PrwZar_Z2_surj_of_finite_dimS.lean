@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b5.Thm_PositivityTheory_PrwZar_Z2_surj_of_finite_dimS
 -- name    : PositivityTheory.PrwZar.Z2.surj_of_finite_dimS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:32.13874+00:00
 -- url     : https://prove2.me/theorems/b9b512f5-ca3a-5391-96c8-e30ce93fbb73

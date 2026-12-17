@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f6.Thm_GlobalTheory_CMIdeal_ideal_of_frames
 -- name    : GlobalTheory.CMIdeal.ideal_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:24:20.835402+00:00
 -- url     : https://prove2.me/theorems/72f6a5e8-67b7-51be-9f2f-b59bea7aa2e5

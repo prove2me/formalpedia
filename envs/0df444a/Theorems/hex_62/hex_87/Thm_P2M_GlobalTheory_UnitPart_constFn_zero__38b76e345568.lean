@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_87.Thm_P2M_GlobalTheory_UnitPart_constFn_zero__38b76e345568
 -- name    : P2M_GlobalTheory_UnitPart_constFn_zero__38b76e345568
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:17.19531+00:00
 -- url     : https://prove2.me/theorems/628799a5-3ee7-525e-a7f4-e77f4fefb8e5

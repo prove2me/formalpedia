@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_2a.Thm_GlobalTheory_PtDescent_dualMap_eq_dualMapR
 -- name    : GlobalTheory.PtDescent.dualMap_eq_dualMapR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:06.801438+00:00
 -- url     : https://prove2.me/theorems/b12af13c-64eb-588b-94ae-e2324ae6eda5

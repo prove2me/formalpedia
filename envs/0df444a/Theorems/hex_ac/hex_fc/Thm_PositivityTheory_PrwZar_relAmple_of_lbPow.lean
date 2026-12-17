@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fc.Thm_PositivityTheory_PrwZar_relAmple_of_lbPow
 -- name    : PositivityTheory.PrwZar.relAmple_of_lbPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:42.972718+00:00
 -- url     : https://prove2.me/theorems/acfcc0b3-88b4-5a57-9e5a-982e39db129a

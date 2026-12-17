@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_f7.Thm_GlobalTheory_Mean4O_CoverInt_potDens_trans
 -- name    : GlobalTheory.Mean4O.CoverInt.potDens_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:59.595651+00:00
 -- url     : https://prove2.me/theorems/62f7606d-95c5-58d1-9e63-5b9fd795639d

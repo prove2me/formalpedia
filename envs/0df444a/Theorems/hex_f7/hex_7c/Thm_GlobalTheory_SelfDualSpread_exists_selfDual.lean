@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_7c.Thm_GlobalTheory_SelfDualSpread_exists_selfDual
 -- name    : GlobalTheory.SelfDualSpread.exists_selfDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:26.451729+00:00
 -- url     : https://prove2.me/theorems/f77cb960-15a2-593a-802d-370ad38ad2a0

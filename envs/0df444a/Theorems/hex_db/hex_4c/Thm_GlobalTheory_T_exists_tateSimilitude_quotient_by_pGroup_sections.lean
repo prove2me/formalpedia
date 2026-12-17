@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_4c.Thm_GlobalTheory_T_exists_tateSimilitude_quotient_by_pGroup_sections
 -- name    : GlobalTheory.T.exists_tateSimilitude_quotient_by_pGroup_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:17.493128+00:00
 -- url     : https://prove2.me/theorems/db4ca296-0957-5c03-b16b-eff18f0524c3

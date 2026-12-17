@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d6.Thm_P2M_GlobalTheory_PsiEvenCoordUnit_alg__a25d92d4fe92
 -- name    : P2M_GlobalTheory_PsiEvenCoordUnit_alg__a25d92d4fe92
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:28.252489+00:00
 -- url     : https://prove2.me/theorems/46d6dc11-2299-5c3f-be64-06e4e0a7bd1b

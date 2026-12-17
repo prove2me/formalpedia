@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ff.Thm_GlobalTheory_KerConst_isPullback_const_ker
 -- name    : GlobalTheory.KerConst.isPullback_const_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:44:26.523803+00:00
 -- url     : https://prove2.me/theorems/8aff5b61-bf18-50cd-8965-33266131ea65

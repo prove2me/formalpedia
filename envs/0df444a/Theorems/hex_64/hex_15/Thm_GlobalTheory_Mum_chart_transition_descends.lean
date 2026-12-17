@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_15.Thm_GlobalTheory_Mum_chart_transition_descends
 -- name    : GlobalTheory.Mum.chart_transition_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:28.356718+00:00
 -- url     : https://prove2.me/theorems/64158b37-16db-57d7-b613-3bb836b5ab5e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b5.Thm_GlobalTheory_T_exists_thetaSystem_moved_to_affineOpen
 -- name    : GlobalTheory.T.exists_thetaSystem_moved_to_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:43:42.973817+00:00
 -- url     : https://prove2.me/theorems/56b5bb12-dffe-55a6-968c-da372be7f037

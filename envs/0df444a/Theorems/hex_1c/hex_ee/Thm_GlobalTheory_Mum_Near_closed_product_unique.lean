@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ee.Thm_GlobalTheory_Mum_Near_closed_product_unique
 -- name    : GlobalTheory.Mum.Near.closed_product_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:20:08.846651+00:00
 -- url     : https://prove2.me/theorems/1cee5690-712c-5384-ae84-ecc9ca6935bb

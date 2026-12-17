@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ed.Thm_GlobalTheory_RelAmpleSep_exists_sec_sep_origin
 -- name    : GlobalTheory.RelAmpleSep.exists_sec_sep_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:00:30.197693+00:00
 -- url     : https://prove2.me/theorems/f6ed24d7-88b0-5ad3-93dd-878c89a5bacd

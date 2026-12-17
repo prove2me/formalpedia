@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e4.Thm_GlobalTheory_HSAmp_NVRules_unitAt_of_pow
 -- name    : GlobalTheory.HSAmp.NVRules.unitAt_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:14.773609+00:00
 -- url     : https://prove2.me/theorems/d9e4188a-5b0f-5fee-99a2-7da386bd1705

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_7e.Thm_GlobalTheory_SquareAgree_KerPMax_kernel_maximal
 -- name    : GlobalTheory.SquareAgree.KerPMax.kernel_maximal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:46.61556+00:00
 -- url     : https://prove2.me/theorems/4a7e3bdd-cbb7-5e22-bd0b-8a2c37eeb5c0

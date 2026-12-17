@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_0c.Thm_GlobalTheory_T_seesaw_left_restriction_unipotent
 -- name    : GlobalTheory.T.seesaw_left_restriction_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:22.557081+00:00
 -- url     : https://prove2.me/theorems/a70c678f-6d47-5047-9fc9-8a925658a4a2

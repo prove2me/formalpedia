@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_02.Thm_GlobalTheory_CMFaithful_linearIndependent_actTate
 -- name    : GlobalTheory.CMFaithful.linearIndependent_actTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:50.312592+00:00
 -- url     : https://prove2.me/theorems/3e0228f8-a35b-5af9-abdc-38ad22f6695a

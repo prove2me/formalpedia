@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c0.Thm_GlobalTheory_SecondChernPull_coe_aeval_sym_subst
 -- name    : GlobalTheory.SecondChernPull.coe_aeval_sym_subst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:44.484115+00:00
 -- url     : https://prove2.me/theorems/0ac031d4-f5e7-513b-aa24-fa7cbeb850cd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_98.Thm_GlobalTheory_CompanionTheory_TrivLoc_trivLocus
 -- name    : GlobalTheory.CompanionTheory.TrivLoc.trivLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:10.596249+00:00
 -- url     : https://prove2.me/theorems/94986753-623d-5f7b-b108-f9ba4641439f

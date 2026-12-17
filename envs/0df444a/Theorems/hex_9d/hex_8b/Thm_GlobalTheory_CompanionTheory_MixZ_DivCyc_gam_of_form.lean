@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_8b.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_gam_of_form
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.gam_of_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:27.389483+00:00
 -- url     : https://prove2.me/theorems/9d8b5454-6dfe-5d9d-863b-60e02e03f314

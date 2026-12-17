@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f1.Thm_GlobalTheory_CombPot_exists_pot_comb
 -- name    : GlobalTheory.CombPot.exists_pot_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:00.105403+00:00
 -- url     : https://prove2.me/theorems/9bf1d142-e1b1-5391-bb51-f832af62160e

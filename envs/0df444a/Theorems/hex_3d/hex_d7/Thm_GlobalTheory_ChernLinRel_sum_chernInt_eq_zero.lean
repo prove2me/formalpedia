@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d7.Thm_GlobalTheory_ChernLinRel_sum_chernInt_eq_zero
 -- name    : GlobalTheory.ChernLinRel.sum_chernInt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:12.211099+00:00
 -- url     : https://prove2.me/theorems/3dd7852b-dec3-54ff-9ae0-c30867d1df7f

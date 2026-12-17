@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_1a.Thm_GlobalTheory_T_smoothWeightedLineBundle_isometry_calculus
 -- name    : GlobalTheory.T.smoothWeightedLineBundle_isometry_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:55.858491+00:00
 -- url     : https://prove2.me/theorems/ee1a0544-2c66-5655-b311-0364da3cb870

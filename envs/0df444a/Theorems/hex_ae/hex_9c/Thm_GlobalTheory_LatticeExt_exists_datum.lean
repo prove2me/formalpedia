@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_9c.Thm_GlobalTheory_LatticeExt_exists_datum
 -- name    : GlobalTheory.LatticeExt.exists_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:56.473573+00:00
 -- url     : https://prove2.me/theorems/ae9c73ac-8b67-57f0-af64-c252bb3c241d

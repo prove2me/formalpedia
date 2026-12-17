@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_20.Thm_GlobalTheory_LineForm_PolyId_eq_zero_of_symm_real
 -- name    : GlobalTheory.LineForm.PolyId.eq_zero_of_symm_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:14.328137+00:00
 -- url     : https://prove2.me/theorems/be201693-e824-5d97-a7ca-09f3f5758704

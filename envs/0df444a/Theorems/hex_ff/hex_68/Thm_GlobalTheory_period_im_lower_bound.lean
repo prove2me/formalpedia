@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_68.Thm_GlobalTheory_period_im_lower_bound
 -- name    : GlobalTheory.period_im_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:10.470591+00:00
 -- url     : https://prove2.me/theorems/ff685462-b147-5430-90e2-76241b733db9

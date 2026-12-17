@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5c.Thm_GlobalTheory_LineForm_PolarSum_integrable_part_smul
 -- name    : GlobalTheory.LineForm.PolarSum.integrable_part_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:12.987996+00:00
 -- url     : https://prove2.me/theorems/af5cd47f-6f04-5412-8dc1-218acda467b5

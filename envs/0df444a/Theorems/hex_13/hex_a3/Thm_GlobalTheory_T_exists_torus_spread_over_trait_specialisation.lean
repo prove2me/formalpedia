@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a3.Thm_GlobalTheory_T_exists_torus_spread_over_trait_specialisation
 -- name    : GlobalTheory.T.exists_torus_spread_over_trait_specialisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:30.848138+00:00
 -- url     : https://prove2.me/theorems/13a34c84-0705-5517-9bb2-298d7199e225

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c8.Thm_GlobalTheory_SwapTrue_exists_adj
 -- name    : GlobalTheory.SwapTrue.exists_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:58.654369+00:00
 -- url     : https://prove2.me/theorems/71c8a5d0-cb9d-5ec9-9af4-2e9e33cba1c7

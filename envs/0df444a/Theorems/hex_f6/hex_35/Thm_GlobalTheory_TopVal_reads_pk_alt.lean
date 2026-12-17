@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_35.Thm_GlobalTheory_TopVal_reads_pk_alt
 -- name    : GlobalTheory.TopVal.reads_pk_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:04.180222+00:00
 -- url     : https://prove2.me/theorems/f6355c3c-b569-586d-a3ae-8c20f0b8f0fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_4e.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_flagDeg_reW_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.flagDeg_reW_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:35.504482+00:00
 -- url     : https://prove2.me/theorems/244e2b43-51f8-545c-ac8c-3d263c8fe347

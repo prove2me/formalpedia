@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a9.Thm_GlobalTheory_HSAmp_SelfPoly_eval_mul_pow_expand
 -- name    : GlobalTheory.HSAmp.SelfPoly.eval_mul_pow_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:13.718059+00:00
 -- url     : https://prove2.me/theorems/36a952fa-2c6e-5fe8-af21-ab5d18049d80

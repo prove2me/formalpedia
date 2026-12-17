@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_45.Thm_GlobalTheory_CompanionTheory_Ar_Approx_isIso_app_of_isAbelianScheme
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.isIso_app_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:34:44.20058+00:00
 -- url     : https://prove2.me/theorems/6f454c67-a8d1-582a-9c0f-1a50b32f8f28

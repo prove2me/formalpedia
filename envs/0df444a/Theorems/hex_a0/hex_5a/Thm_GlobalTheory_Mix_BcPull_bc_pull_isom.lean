@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5a.Thm_GlobalTheory_Mix_BcPull_bc_pull_isom
 -- name    : GlobalTheory.Mix.BcPull.bc_pull_isom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:35.843495+00:00
 -- url     : https://prove2.me/theorems/a05a8899-ba48-573a-8b5d-5b6ba3367296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_d8.Thm_PositivityTheory_Rg_Rs_satakeAscent_sum_rev
 -- name    : PositivityTheory.Rg.Rs.satakeAscent.sum_rev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:35:27.932299+00:00
 -- url     : https://prove2.me/theorems/d6d88497-5146-55a0-8d7a-d44e85a3f066

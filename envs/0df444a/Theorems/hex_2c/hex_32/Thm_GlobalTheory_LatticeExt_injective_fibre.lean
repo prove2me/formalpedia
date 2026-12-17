@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_32.Thm_GlobalTheory_LatticeExt_injective_fibre
 -- name    : GlobalTheory.LatticeExt.injective_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:09.341639+00:00
 -- url     : https://prove2.me/theorems/2c3212cc-7022-5fca-af9e-781485f1ab98

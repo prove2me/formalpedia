@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c1.Thm_GlobalTheory_SquareAgree_ker_p_iff_polMatch_zero
 -- name    : GlobalTheory.SquareAgree.ker_p_iff_polMatch_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:22:52.533499+00:00
 -- url     : https://prove2.me/theorems/b3c13751-87f5-5d6b-bc95-87a276f73be5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3e.Thm_GlobalTheory_ChernCalc_transAt_comp_holo
 -- name    : GlobalTheory.ChernCalc.transAt_comp_holo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:21.219595+00:00
 -- url     : https://prove2.me/theorems/643ee587-092f-5c2c-b22d-df27f6037d81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_b8.Thm_GlobalTheory_T_etaleChart_holomorphic_coordinate_change
 -- name    : GlobalTheory.T.etaleChart_holomorphic_coordinate_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:43.921911+00:00
 -- url     : https://prove2.me/theorems/87b83e7e-6fe6-5868-b67a-34728732f1d0

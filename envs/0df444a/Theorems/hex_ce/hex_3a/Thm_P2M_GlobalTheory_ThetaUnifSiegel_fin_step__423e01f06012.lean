@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_3a.Thm_P2M_GlobalTheory_ThetaUnifSiegel_fin_step__423e01f06012
 -- name    : P2M_GlobalTheory_ThetaUnifSiegel_fin_step__423e01f06012
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:42.351663+00:00
 -- url     : https://prove2.me/theorems/ce3aa148-af84-57cd-8532-f222fb5ff2ab

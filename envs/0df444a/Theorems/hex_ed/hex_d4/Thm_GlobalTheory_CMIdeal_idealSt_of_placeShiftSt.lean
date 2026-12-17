@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_d4.Thm_GlobalTheory_CMIdeal_idealSt_of_placeShiftSt
 -- name    : GlobalTheory.CMIdeal.idealSt_of_placeShiftSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:22:06.688543+00:00
 -- url     : https://prove2.me/theorems/edd4c262-7413-519c-9bde-f9407bdac591

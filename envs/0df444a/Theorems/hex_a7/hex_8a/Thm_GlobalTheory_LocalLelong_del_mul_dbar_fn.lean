@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_8a.Thm_GlobalTheory_LocalLelong_del_mul_dbar_fn
 -- name    : GlobalTheory.LocalLelong.del_mul_dbar_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:44.615366+00:00
 -- url     : https://prove2.me/theorems/a78a0126-bf79-56a2-9d3d-d30e58ccb56e

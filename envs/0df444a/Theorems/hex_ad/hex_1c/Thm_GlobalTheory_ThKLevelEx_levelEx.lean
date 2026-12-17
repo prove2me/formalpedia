@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1c.Thm_GlobalTheory_ThKLevelEx_levelEx
 -- name    : GlobalTheory.ThKLevelEx.levelEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:59:59.491063+00:00
 -- url     : https://prove2.me/theorems/ad1cd924-edf1-574c-b0db-cd388d96860d

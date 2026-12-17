@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f4.Thm_GlobalTheory_T_keyRule_complex_existence_jets_key_value
 -- name    : GlobalTheory.T.keyRule_complex_existence_jets_key_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:32:03.486567+00:00
 -- url     : https://prove2.me/theorems/05f4ca52-ef76-5b05-be0f-7a6f089c6d49

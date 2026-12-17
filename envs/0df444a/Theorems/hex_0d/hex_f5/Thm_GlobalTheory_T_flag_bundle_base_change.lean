@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_f5.Thm_GlobalTheory_T_flag_bundle_base_change
 -- name    : GlobalTheory.T.flag_bundle_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:20:59.813517+00:00
 -- url     : https://prove2.me/theorems/0df5df8d-35c5-551d-ba20-268ea840ee27

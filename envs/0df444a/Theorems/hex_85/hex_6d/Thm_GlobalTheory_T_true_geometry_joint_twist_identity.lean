@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_6d.Thm_GlobalTheory_T_true_geometry_joint_twist_identity
 -- name    : GlobalTheory.T.true_geometry_joint_twist_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:37.82522+00:00
 -- url     : https://prove2.me/theorems/856da238-7085-57e7-8ebf-6c75b5d499f9

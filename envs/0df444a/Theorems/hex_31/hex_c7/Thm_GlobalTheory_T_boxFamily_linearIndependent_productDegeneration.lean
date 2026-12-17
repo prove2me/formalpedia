@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_c7.Thm_GlobalTheory_T_boxFamily_linearIndependent_productDegeneration
 -- name    : GlobalTheory.T.boxFamily_linearIndependent_productDegeneration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:47.939712+00:00
 -- url     : https://prove2.me/theorems/31c70bd8-7e93-5646-a83c-c867fb48dd0b

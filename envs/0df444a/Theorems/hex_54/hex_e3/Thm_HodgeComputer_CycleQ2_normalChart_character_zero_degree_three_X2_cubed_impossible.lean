@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e3.Thm_HodgeComputer_CycleQ2_normalChart_character_zero_degree_three_X2_cubed_impossible
 -- name    : HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-01T10:23:27.264504+00:00
 -- url     : https://prove2.me/theorems/54e36c9a-5495-5ea4-8ee2-bdd5428e01ea

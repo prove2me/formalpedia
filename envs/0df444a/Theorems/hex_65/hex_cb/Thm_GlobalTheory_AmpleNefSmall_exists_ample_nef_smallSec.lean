@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_cb.Thm_GlobalTheory_AmpleNefSmall_exists_ample_nef_smallSec
 -- name    : GlobalTheory.AmpleNefSmall.exists_ample_nef_smallSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:34:23.989149+00:00
 -- url     : https://prove2.me/theorems/65cb1c44-e5e7-5699-b5c5-718fb3543f5f

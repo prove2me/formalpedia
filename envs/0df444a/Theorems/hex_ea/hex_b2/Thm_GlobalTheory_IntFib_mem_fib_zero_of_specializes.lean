@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_b2.Thm_GlobalTheory_IntFib_mem_fib_zero_of_specializes
 -- name    : GlobalTheory.IntFib.mem_fib_zero_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:18.965865+00:00
 -- url     : https://prove2.me/theorems/eab27e3f-445e-5474-994a-6c6fe1d465f8

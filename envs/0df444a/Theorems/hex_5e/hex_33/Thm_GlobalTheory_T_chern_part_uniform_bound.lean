@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_33.Thm_GlobalTheory_T_chern_part_uniform_bound
 -- name    : GlobalTheory.T.chern_part_uniform_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:39.752035+00:00
 -- url     : https://prove2.me/theorems/5e33b8f8-7409-5985-a91e-942a41a9d8a7

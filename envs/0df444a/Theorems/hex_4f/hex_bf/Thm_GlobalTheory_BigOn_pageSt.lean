@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_bf.Thm_GlobalTheory_BigOn_pageSt
 -- name    : GlobalTheory.BigOn.pageSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:17.167306+00:00
 -- url     : https://prove2.me/theorems/4fbf83bc-070c-5f4e-9e0d-f08ce4f8c381

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3a.Thm_GlobalTheory_CechPer_span_periods_eq_top_and_finrank
 -- name    : GlobalTheory.CechPer.span_periods_eq_top_and_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:32.940242+00:00
 -- url     : https://prove2.me/theorems/7e3ade88-c137-5a0b-9d30-757c923b2b95

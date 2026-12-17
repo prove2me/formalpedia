@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_f8.Thm_GlobalTheory_RegNullSet_exists_rho_eq
 -- name    : GlobalTheory.RegNullSet.exists_rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:38.790243+00:00
 -- url     : https://prove2.me/theorems/def8b739-1a3a-5688-9680-61934f8f2f49

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_d0.Thm_GlobalTheory_SecSnc_eventually_ev_eq_zero_iff
 -- name    : GlobalTheory.SecSnc.eventually_ev_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:53.099735+00:00
 -- url     : https://prove2.me/theorems/59d0678f-06bd-5abd-a422-e945e21112da

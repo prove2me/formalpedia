@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_23.Thm_GlobalTheory_RealMult_isRapoport_of_field
 -- name    : GlobalTheory.RealMult.isRapoport_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:17.802907+00:00
 -- url     : https://prove2.me/theorems/6623a493-1168-527f-9381-451f251fa6da

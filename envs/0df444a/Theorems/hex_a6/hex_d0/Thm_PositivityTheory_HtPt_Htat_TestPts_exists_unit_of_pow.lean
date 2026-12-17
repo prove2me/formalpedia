@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_d0.Thm_PositivityTheory_HtPt_Htat_TestPts_exists_unit_of_pow
 -- name    : PositivityTheory.HtPt.Htat.TestPts.exists_unit_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:12.59017+00:00
 -- url     : https://prove2.me/theorems/a6d0e017-f0a5-567a-bacf-e482d60a9e0c

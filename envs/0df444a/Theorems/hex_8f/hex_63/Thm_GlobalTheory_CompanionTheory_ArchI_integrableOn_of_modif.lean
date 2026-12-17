@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_63.Thm_GlobalTheory_CompanionTheory_ArchI_integrableOn_of_modif
 -- name    : GlobalTheory.CompanionTheory.ArchI.integrableOn_of_modif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:15.582699+00:00
 -- url     : https://prove2.me/theorems/8f636610-db5b-528f-9af4-50670c2dad1f

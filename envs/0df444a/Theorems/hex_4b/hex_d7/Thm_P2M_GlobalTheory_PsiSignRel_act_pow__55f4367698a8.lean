@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_d7.Thm_P2M_GlobalTheory_PsiSignRel_act_pow__55f4367698a8
 -- name    : P2M_GlobalTheory_PsiSignRel_act_pow__55f4367698a8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:09.895065+00:00
 -- url     : https://prove2.me/theorems/4bd7ae86-fb0a-5cad-9b16-75fa0bbca781

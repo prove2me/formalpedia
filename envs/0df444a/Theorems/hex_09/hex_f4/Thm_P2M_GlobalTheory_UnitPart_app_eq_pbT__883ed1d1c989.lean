@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_f4.Thm_P2M_GlobalTheory_UnitPart_app_eq_pbT__883ed1d1c989
 -- name    : P2M_GlobalTheory_UnitPart_app_eq_pbT__883ed1d1c989
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:54.335841+00:00
 -- url     : https://prove2.me/theorems/09f4f7bb-b098-5b52-9e12-c99a844dfb7e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_ff.Thm_P2M_GlobalTheory_QVal_aconv_nil__affb280016eb
 -- name    : P2M_GlobalTheory_QVal_aconv_nil__affb280016eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:10.486625+00:00
 -- url     : https://prove2.me/theorems/ecff38a1-a415-5eef-bd3f-79a6c7edb551

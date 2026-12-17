@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_0f.Thm_GlobalTheory_RealSep_I_eq_zero
 -- name    : GlobalTheory.RealSep.I_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:34.17038+00:00
 -- url     : https://prove2.me/theorems/850f32ef-428f-5400-9d8d-065a45ce7ebb

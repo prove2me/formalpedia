@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_43.Thm_GlobalTheory_ThetaJetsT_exists_cusp_with_theta_jet_value_le
 -- name    : GlobalTheory.ThetaJetsT.exists_cusp_with_theta_jet_value_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:28.946366+00:00
 -- url     : https://prove2.me/theorems/ee434364-7a28-5c1c-9e0c-75f6a2fb1c72

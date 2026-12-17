@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_37.Thm_P2M_LevelTowerAlt_Comparison__lv_kappa_000b77e2871d
 -- name    : P2M_LevelTowerAlt_Comparison__lv_kappa_000b77e2871d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:28.669278+00:00
 -- url     : https://prove2.me/theorems/8937a2a0-2918-50ec-9dcd-d6cb17339f05

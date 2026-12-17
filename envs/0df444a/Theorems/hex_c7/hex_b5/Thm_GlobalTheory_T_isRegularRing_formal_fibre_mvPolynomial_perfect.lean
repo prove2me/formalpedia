@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b5.Thm_GlobalTheory_T_isRegularRing_formal_fibre_mvPolynomial_perfect
 -- name    : GlobalTheory.T.isRegularRing_formal_fibre_mvPolynomial_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:22.249475+00:00
 -- url     : https://prove2.me/theorems/c7b52dcd-a287-5ff3-aedc-6d855263aeb6

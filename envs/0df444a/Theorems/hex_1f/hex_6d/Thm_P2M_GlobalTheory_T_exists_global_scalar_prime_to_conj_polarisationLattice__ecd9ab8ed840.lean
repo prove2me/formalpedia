@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6d.Thm_P2M_GlobalTheory_T_exists_global_scalar_prime_to_conj_polarisationLattice__ecd9ab8ed840
 -- name    : P2M_GlobalTheory_T_exists_global_scalar_prime_to_conj_polarisationLattice__ecd9ab8ed840
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:15.874894+00:00
 -- url     : https://prove2.me/theorems/1f6d095d-0b26-5ef5-a262-c2db614b8494

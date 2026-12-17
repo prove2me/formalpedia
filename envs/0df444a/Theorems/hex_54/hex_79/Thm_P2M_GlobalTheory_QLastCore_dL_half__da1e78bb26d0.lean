@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_79.Thm_P2M_GlobalTheory_QLastCore_dL_half__da1e78bb26d0
 -- name    : P2M_GlobalTheory_QLastCore_dL_half__da1e78bb26d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:36:34.867396+00:00
 -- url     : https://prove2.me/theorems/54791ee4-53eb-5204-801e-3d9c31fd60d1

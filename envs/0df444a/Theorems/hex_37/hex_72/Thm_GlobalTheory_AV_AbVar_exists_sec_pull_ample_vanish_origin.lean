@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_72.Thm_GlobalTheory_AV_AbVar_exists_sec_pull_ample_vanish_origin
 -- name    : GlobalTheory.AV.AbVar.exists_sec_pull_ample_vanish_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:13:45.098152+00:00
 -- url     : https://prove2.me/theorems/37725611-bc8d-52bf-8245-56dcd97d7d59

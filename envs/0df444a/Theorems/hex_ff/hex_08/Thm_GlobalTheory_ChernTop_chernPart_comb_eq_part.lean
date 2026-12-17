@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_08.Thm_GlobalTheory_ChernTop_chernPart_comb_eq_part
 -- name    : GlobalTheory.ChernTop.chernPart_comb_eq_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:13.519632+00:00
 -- url     : https://prove2.me/theorems/ff088204-9c6d-5d5a-874a-c8ff4cd03a66

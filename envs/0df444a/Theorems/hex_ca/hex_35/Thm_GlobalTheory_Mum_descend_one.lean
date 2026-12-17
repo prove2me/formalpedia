@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_35.Thm_GlobalTheory_Mum_descend_one
 -- name    : GlobalTheory.Mum.descend_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:17.425214+00:00
 -- url     : https://prove2.me/theorems/ca35cdac-ba74-56dd-abfa-016b7e39bfc8

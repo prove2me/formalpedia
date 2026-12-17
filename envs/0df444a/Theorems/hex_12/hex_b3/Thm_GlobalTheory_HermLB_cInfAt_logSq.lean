@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_b3.Thm_GlobalTheory_HermLB_cInfAt_logSq
 -- name    : GlobalTheory.HermLB.cInfAt_logSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:21:53.577786+00:00
 -- url     : https://prove2.me/theorems/12b38121-34f7-5a5b-9c5a-7b29f75289b8

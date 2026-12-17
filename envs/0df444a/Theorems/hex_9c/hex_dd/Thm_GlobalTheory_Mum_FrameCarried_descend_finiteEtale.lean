@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_dd.Thm_GlobalTheory_Mum_FrameCarried_descend_finiteEtale
 -- name    : GlobalTheory.Mum.FrameCarried.descend_finiteEtale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:33.810843+00:00
 -- url     : https://prove2.me/theorems/9cddcfe5-89f4-5468-b43f-0070a4803c04

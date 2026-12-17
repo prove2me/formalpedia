@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_e2.Thm_GlobalTheory_TorusTheta_lintegral_infScale_pi
 -- name    : GlobalTheory.TorusTheta.lintegral_infScale_pi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:37.567971+00:00
 -- url     : https://prove2.me/theorems/25e2b16b-9f11-52e9-932b-40e92d75b3e3

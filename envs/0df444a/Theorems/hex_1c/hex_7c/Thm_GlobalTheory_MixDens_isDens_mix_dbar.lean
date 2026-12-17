@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7c.Thm_GlobalTheory_MixDens_isDens_mix_dbar
 -- name    : GlobalTheory.MixDens.isDens_mix_dbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:29:39.547108+00:00
 -- url     : https://prove2.me/theorems/1c7c5fa9-3de8-5a29-ac67-41913b5293db

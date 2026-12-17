@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_16.Thm_GlobalTheory_SymmPoincare_isCorrForm_of_iso
 -- name    : GlobalTheory.SymmPoincare.isCorrForm_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:20.588069+00:00
 -- url     : https://prove2.me/theorems/b6163c42-7ba3-52d4-aa16-96a069e9ad15

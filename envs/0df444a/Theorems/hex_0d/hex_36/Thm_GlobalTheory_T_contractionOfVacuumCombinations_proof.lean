@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_36.Thm_GlobalTheory_T_contractionOfVacuumCombinations_proof
 -- name    : GlobalTheory.T.contractionOfVacuumCombinations_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:52.878478+00:00
 -- url     : https://prove2.me/theorems/0d3686d3-ea66-54b4-9536-b9a45a4ae7c7

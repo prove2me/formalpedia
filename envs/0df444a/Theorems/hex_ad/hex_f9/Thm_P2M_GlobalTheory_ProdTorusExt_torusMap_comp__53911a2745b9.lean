@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_f9.Thm_P2M_GlobalTheory_ProdTorusExt_torusMap_comp__53911a2745b9
 -- name    : P2M_GlobalTheory_ProdTorusExt_torusMap_comp__53911a2745b9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:49.263005+00:00
 -- url     : https://prove2.me/theorems/adf983ae-cec8-5e4b-9a7a-c95189e9e0ba

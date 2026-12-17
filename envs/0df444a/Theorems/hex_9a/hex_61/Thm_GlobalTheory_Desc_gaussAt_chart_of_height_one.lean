@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_61.Thm_GlobalTheory_Desc_gaussAt_chart_of_height_one
 -- name    : GlobalTheory.Desc.gaussAt_chart_of_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:19:24.720061+00:00
 -- url     : https://prove2.me/theorems/9a61e045-3a54-5a0c-ad92-b4c346f71f9b

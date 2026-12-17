@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a1.Thm_P2M_GlobalTheory_TopAgree_frGL_mul__eb47b41a8f16
 -- name    : P2M_GlobalTheory_TopAgree_frGL_mul__eb47b41a8f16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:57.992455+00:00
 -- url     : https://prove2.me/theorems/46a1010c-bd07-595e-a085-13c7585d9f35

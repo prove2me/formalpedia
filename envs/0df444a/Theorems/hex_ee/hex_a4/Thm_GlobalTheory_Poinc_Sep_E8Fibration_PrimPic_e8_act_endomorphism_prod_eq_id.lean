@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a4.Thm_GlobalTheory_Poinc_Sep_E8Fibration_PrimPic_e8_act_endomorphism_prod_eq_id
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.PrimPic.e8_act_endomorphism_prod_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:56:21.192491+00:00
 -- url     : https://prove2.me/theorems/eea472bd-cccb-5e6e-bed1-4c74588a1f6c

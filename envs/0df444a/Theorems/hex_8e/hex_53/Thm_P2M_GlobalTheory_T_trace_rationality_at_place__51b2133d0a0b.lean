@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_53.Thm_P2M_GlobalTheory_T_trace_rationality_at_place__51b2133d0a0b
 -- name    : P2M_GlobalTheory_T_trace_rationality_at_place__51b2133d0a0b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:35.444338+00:00
 -- url     : https://prove2.me/theorems/8e53b93c-fae0-5122-8de8-b1384e314571

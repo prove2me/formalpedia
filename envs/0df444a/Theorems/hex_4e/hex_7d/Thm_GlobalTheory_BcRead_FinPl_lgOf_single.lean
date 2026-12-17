@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7d.Thm_GlobalTheory_BcRead_FinPl_lgOf_single
 -- name    : GlobalTheory.BcRead.FinPl.lgOf_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:40.77359+00:00
 -- url     : https://prove2.me/theorems/4e7dcc54-3258-56ac-8430-607e3848abf4

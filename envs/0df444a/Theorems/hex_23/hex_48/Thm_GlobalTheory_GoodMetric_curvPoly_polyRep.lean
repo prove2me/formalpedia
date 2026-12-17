@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_48.Thm_GlobalTheory_GoodMetric_curvPoly_polyRep
 -- name    : GlobalTheory.GoodMetric.curvPoly_polyRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:42.247482+00:00
 -- url     : https://prove2.me/theorems/23485ce0-82d8-5587-976c-7b1c9596a6e0

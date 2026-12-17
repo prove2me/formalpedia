@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_52.Thm_GlobalTheory_FlagZ_Loc_flagPt_eq_of_adapted_ovl
 -- name    : GlobalTheory.FlagZ.Loc.flagPt_eq_of_adapted_ovl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:32.060546+00:00
 -- url     : https://prove2.me/theorems/825258f5-3366-5289-907f-22cb9e9c85b3

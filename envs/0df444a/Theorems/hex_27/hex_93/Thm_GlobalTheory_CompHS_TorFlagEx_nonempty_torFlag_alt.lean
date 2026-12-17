@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_93.Thm_GlobalTheory_CompHS_TorFlagEx_nonempty_torFlag_alt
 -- name    : GlobalTheory.CompHS.TorFlagEx.nonempty_torFlag_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:41.008732+00:00
 -- url     : https://prove2.me/theorems/2793c33e-7d67-5ff4-b58d-e852d6cfe5d6

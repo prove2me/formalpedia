@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_02.Thm_GlobalTheory_SpreadModel_gen_specializes
 -- name    : GlobalTheory.SpreadModel.gen_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:17.786908+00:00
 -- url     : https://prove2.me/theorems/8902557a-2547-519e-9c9f-9f056b0df581

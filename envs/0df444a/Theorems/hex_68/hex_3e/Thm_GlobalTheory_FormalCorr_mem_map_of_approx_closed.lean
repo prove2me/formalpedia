@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3e.Thm_GlobalTheory_FormalCorr_mem_map_of_approx_closed
 -- name    : GlobalTheory.FormalCorr.mem_map_of_approx_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:10:27.086146+00:00
 -- url     : https://prove2.me/theorems/683e146f-3b94-5ef7-80d4-2fc7bb94365d

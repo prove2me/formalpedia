@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b9.Thm_GlobalTheory_ScalarSelfDual_int_iff_dual
 -- name    : GlobalTheory.ScalarSelfDual.int_iff_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:44:06.770268+00:00
 -- url     : https://prove2.me/theorems/14b9f832-1bf6-55a4-8bf5-7184b2e320b0

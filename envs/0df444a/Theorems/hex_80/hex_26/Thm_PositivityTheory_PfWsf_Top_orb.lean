@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_26.Thm_PositivityTheory_PfWsf_Top_orb
 -- name    : PositivityTheory.PfWsf.Top.orb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:45.159248+00:00
 -- url     : https://prove2.me/theorems/8026ba4e-62a2-5fe5-a49d-1d036e9f023c

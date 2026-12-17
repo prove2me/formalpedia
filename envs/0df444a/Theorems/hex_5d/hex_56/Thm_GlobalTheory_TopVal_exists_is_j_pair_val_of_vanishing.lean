@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_56.Thm_GlobalTheory_TopVal_exists_is_j_pair_val_of_vanishing
 -- name    : GlobalTheory.TopVal.exists_is_j_pair_val_of_vanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:51:10.697569+00:00
 -- url     : https://prove2.me/theorems/5d564bdc-024f-5870-b817-3b9051d4d576

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_27.Thm_GlobalTheory_T_log_card_smallSections_ge_of_shift_nef
 -- name    : GlobalTheory.T.log_card_smallSections_ge_of_shift_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:10:05.617252+00:00
 -- url     : https://prove2.me/theorems/fb27825c-838b-5505-ad0c-ff509ac7ab23

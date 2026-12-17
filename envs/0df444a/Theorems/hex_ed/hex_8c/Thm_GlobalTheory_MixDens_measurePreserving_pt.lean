@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_8c.Thm_GlobalTheory_MixDens_measurePreserving_pt
 -- name    : GlobalTheory.MixDens.measurePreserving_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:14.401056+00:00
 -- url     : https://prove2.me/theorems/ed8c5caa-1776-5b1e-a1cf-56c878c781c3

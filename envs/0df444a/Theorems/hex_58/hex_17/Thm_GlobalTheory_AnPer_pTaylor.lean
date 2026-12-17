@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_17.Thm_GlobalTheory_AnPer_pTaylor
 -- name    : GlobalTheory.AnPer.pTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:24:26.779158+00:00
 -- url     : https://prove2.me/theorems/5817df69-6bce-523c-83f4-427b63217795

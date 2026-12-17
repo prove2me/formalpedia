@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_8b.Thm_GlobalTheory_T_tangent_basis_integral_change
 -- name    : GlobalTheory.T.tangent_basis_integral_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:21:19.062209+00:00
 -- url     : https://prove2.me/theorems/938bd5fb-5757-5e5c-a80b-8304891face3

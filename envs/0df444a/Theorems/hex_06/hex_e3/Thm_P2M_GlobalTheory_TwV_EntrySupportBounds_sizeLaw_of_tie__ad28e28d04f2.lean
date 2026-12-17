@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e3.Thm_P2M_GlobalTheory_TwV_EntrySupportBounds_sizeLaw_of_tie__ad28e28d04f2
 -- name    : P2M_GlobalTheory_TwV_EntrySupportBounds_sizeLaw_of_tie__ad28e28d04f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:06.98048+00:00
 -- url     : https://prove2.me/theorems/06e37c32-282b-5d20-bdc9-507b7a5646a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_9e.Thm_GlobalTheory_FlatGlue_isType_pairForm
 -- name    : GlobalTheory.FlatGlue.isType_pairForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:49.889571+00:00
 -- url     : https://prove2.me/theorems/7a9ef354-fc4f-51cd-af6f-da51751c5dac

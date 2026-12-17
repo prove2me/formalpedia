@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f8.Thm_GlobalTheory_BadPt_FrobSpan_lattice_inf_span_frobenius
 -- name    : GlobalTheory.BadPt.FrobSpan.lattice_inf_span_frobenius
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:02.355481+00:00
 -- url     : https://prove2.me/theorems/cbf80ebc-6eec-5430-991a-1f2459ef488c

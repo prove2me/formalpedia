@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e3.Thm_GlobalTheory_HSApp_hasGram_nrm_of_good
 -- name    : GlobalTheory.HSApp.hasGram_nrm_of_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:40.696027+00:00
 -- url     : https://prove2.me/theorems/f6e37f49-9596-5b00-9906-8c001e6bdce2

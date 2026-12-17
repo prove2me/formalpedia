@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_63.Thm_GlobalTheory_ChernCalc_PairForm_germ_change
 -- name    : GlobalTheory.ChernCalc.PairForm.germ_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:19.549481+00:00
 -- url     : https://prove2.me/theorems/a663b847-588c-5360-8199-bd877d044a8a

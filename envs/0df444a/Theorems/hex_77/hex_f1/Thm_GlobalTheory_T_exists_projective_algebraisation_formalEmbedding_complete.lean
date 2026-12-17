@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f1.Thm_GlobalTheory_T_exists_projective_algebraisation_formalEmbedding_complete
 -- name    : GlobalTheory.T.exists_projective_algebraisation_formalEmbedding_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:08.420483+00:00
 -- url     : https://prove2.me/theorems/77f1df24-f6c2-5368-8a28-769feb9d7e81

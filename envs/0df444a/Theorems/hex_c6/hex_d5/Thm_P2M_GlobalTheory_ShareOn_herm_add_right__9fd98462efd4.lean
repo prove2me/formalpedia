@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d5.Thm_P2M_GlobalTheory_ShareOn_herm_add_right__9fd98462efd4
 -- name    : P2M_GlobalTheory_ShareOn_herm_add_right__9fd98462efd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:21.305967+00:00
 -- url     : https://prove2.me/theorems/c6d54413-d068-5d3b-886a-81b2cd55b6db

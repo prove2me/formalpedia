@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_c9.Thm_GlobalTheory_DetLineFlat_leviAt_add_congr
 -- name    : GlobalTheory.DetLineFlat.leviAt_add_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:26.425981+00:00
 -- url     : https://prove2.me/theorems/1fc9962f-85dd-5f41-81e1-0ecbdd97976a

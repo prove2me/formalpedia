@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_82.Thm_GlobalTheory_TChart_ChartDim_ringKrullDim_stalk_le
 -- name    : GlobalTheory.TChart.ChartDim.ringKrullDim_stalk_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:22:31.960269+00:00
 -- url     : https://prove2.me/theorems/a982f6cb-95e8-50f2-81ee-5d942f1fd3dd

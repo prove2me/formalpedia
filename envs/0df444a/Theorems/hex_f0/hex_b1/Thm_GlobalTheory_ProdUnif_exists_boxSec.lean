@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b1.Thm_GlobalTheory_ProdUnif_exists_boxSec
 -- name    : GlobalTheory.ProdUnif.exists_boxSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:50:12.985399+00:00
 -- url     : https://prove2.me/theorems/f0b11d41-9d98-5f7a-8b81-64eb79b26e89

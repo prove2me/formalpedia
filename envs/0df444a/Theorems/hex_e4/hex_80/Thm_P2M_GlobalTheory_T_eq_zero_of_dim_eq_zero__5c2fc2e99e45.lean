@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_80.Thm_P2M_GlobalTheory_T_eq_zero_of_dim_eq_zero__5c2fc2e99e45
 -- name    : P2M_GlobalTheory_T_eq_zero_of_dim_eq_zero__5c2fc2e99e45
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:05.844846+00:00
 -- url     : https://prove2.me/theorems/e480e391-0590-5078-b5e8-681aaf024526

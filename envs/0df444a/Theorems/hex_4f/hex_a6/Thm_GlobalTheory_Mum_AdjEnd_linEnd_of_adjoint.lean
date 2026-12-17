@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a6.Thm_GlobalTheory_Mum_AdjEnd_linEnd_of_adjoint
 -- name    : GlobalTheory.Mum.AdjEnd.linEnd_of_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:22:45.132877+00:00
 -- url     : https://prove2.me/theorems/4fa665a8-c49d-53aa-9cdf-2cfb98ed3ba9

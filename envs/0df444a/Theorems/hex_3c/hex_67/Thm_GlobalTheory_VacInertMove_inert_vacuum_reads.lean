@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_67.Thm_GlobalTheory_VacInertMove_inert_vacuum_reads
 -- name    : GlobalTheory.VacInertMove.inert_vacuum_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:17.429806+00:00
 -- url     : https://prove2.me/theorems/3c67f4a7-5c7e-5402-9075-8a5353e322b4

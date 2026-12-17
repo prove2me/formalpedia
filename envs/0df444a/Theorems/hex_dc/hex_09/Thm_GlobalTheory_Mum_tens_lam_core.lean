@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_09.Thm_GlobalTheory_Mum_tens_lam_core
 -- name    : GlobalTheory.Mum.tens_lam_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:56.488844+00:00
 -- url     : https://prove2.me/theorems/dc094d61-9b31-5e4d-9f70-cf85b0f2e469

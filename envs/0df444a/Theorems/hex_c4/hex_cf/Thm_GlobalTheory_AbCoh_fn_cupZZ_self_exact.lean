@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_cf.Thm_GlobalTheory_AbCoh_fn_cupZZ_self_exact
 -- name    : GlobalTheory.AbCoh.fn_cupZZ_self_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:23.832362+00:00
 -- url     : https://prove2.me/theorems/c4cf7437-63c1-5696-9d5b-1498a090e3f3

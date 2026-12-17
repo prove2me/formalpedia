@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_85.Thm_GlobalTheory_HodgeFrameGen_pull_g_eq
 -- name    : GlobalTheory.HodgeFrameGen.pull_g_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:08.411335+00:00
 -- url     : https://prove2.me/theorems/9c85bff0-25d8-5ff2-8980-2570b6b7e554

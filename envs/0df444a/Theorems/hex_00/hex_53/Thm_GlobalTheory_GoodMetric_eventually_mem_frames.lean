@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_53.Thm_GlobalTheory_GoodMetric_eventually_mem_frames
 -- name    : GlobalTheory.GoodMetric.eventually_mem_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:15.689948+00:00
 -- url     : https://prove2.me/theorems/005338dc-913b-502b-b7c3-5478caf242d1

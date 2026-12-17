@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_P2M_GlobalTheory_RamStepZero_sOp_ramAt_other__20a57624dd84
 -- name    : P2M_GlobalTheory_RamStepZero_sOp_ramAt_other__20a57624dd84
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:33.230482+00:00
 -- url     : https://prove2.me/theorems/72286457-74c8-52fd-a676-0e3a19d0cc0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_2f.Thm_Hlawka290_bridge_interpolated_58_231
 -- name    : Hlawka290.bridge_interpolated_58_231
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-17T13:43:54.605217+00:00
 -- url     : https://prove2.me/theorems/ac2ff737-ad2d-5337-8fd6-78e13b259d7a

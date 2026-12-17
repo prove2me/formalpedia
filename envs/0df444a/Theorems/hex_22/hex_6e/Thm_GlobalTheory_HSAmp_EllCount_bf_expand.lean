@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_6e.Thm_GlobalTheory_HSAmp_EllCount_bf_expand
 -- name    : GlobalTheory.HSAmp.EllCount.bf_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:16.415865+00:00
 -- url     : https://prove2.me/theorems/226e4331-45b9-54cb-b1ee-659e0d35d77d

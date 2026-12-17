@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_56.Thm_GlobalTheory_T_nearOpen_sum_eq_embedding_descendedMultiplication
 -- name    : GlobalTheory.T.nearOpen_sum_eq_embedding_descendedMultiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:15.357841+00:00
 -- url     : https://prove2.me/theorems/4656838d-a7c2-51c9-abd7-3e195ec66a29

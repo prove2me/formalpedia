@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_03.Thm_GlobalTheory_T_nonsplit_unipotent_factor
 -- name    : GlobalTheory.T.nonsplit_unipotent_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:15.631561+00:00
 -- url     : https://prove2.me/theorems/4a03f208-ccb9-50ac-becc-1b5ae8f57c18

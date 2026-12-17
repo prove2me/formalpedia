@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_05.Thm_GlobalTheory_PairCov_WholeFin_lt_iff_ltL
 -- name    : GlobalTheory.PairCov.WholeFin.lt_iff_ltL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:20.016539+00:00
 -- url     : https://prove2.me/theorems/6e0560ea-0e7b-56f8-a03b-5d1d3638a818

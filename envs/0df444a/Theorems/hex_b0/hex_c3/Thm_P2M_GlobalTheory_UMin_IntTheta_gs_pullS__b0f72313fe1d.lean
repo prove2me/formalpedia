@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c3.Thm_P2M_GlobalTheory_UMin_IntTheta_gs_pullS__b0f72313fe1d
 -- name    : P2M_GlobalTheory_UMin_IntTheta_gs_pullS__b0f72313fe1d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:13.950439+00:00
 -- url     : https://prove2.me/theorems/b0c33ba3-f470-5575-aebd-a3eb6c5f5156

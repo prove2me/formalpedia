@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_eb.Thm_GlobalTheory_T_memberTerms_isThetaTerms_torsionFrames
 -- name    : GlobalTheory.T.memberTerms_isThetaTerms_torsionFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:50.675431+00:00
 -- url     : https://prove2.me/theorems/f4eb163a-18cc-50c7-bab3-cd7e0ef83ca3

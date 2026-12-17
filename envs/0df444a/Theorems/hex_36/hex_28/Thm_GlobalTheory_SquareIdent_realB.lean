@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_28.Thm_GlobalTheory_SquareIdent_realB
 -- name    : GlobalTheory.SquareIdent.realB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:07:18.348494+00:00
 -- url     : https://prove2.me/theorems/36280a14-064b-515e-976e-0a9202dce3c1

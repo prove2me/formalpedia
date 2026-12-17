@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e9.Thm_GlobalTheory_T_algebraic_chart_irreducible_component_local
 -- name    : GlobalTheory.T.algebraic_chart_irreducible_component_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:35.957578+00:00
 -- url     : https://prove2.me/theorems/18e926f8-fa20-5082-809d-59a2c1a27485

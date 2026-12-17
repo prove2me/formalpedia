@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_aa.Thm_GlobalTheory_T_spherical_local_factor_norm_sq
 -- name    : GlobalTheory.T.spherical_local_factor_norm_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:36:22.301762+00:00
 -- url     : https://prove2.me/theorems/8faaa0e7-b546-5321-a476-21a2ab3d94d1

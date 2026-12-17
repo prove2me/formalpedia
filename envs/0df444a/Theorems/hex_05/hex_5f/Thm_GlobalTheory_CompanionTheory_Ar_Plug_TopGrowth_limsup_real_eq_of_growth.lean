@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5f.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TopGrowth_limsup_real_eq_of_growth
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TopGrowth.limsup_real_eq_of_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:10.001946+00:00
 -- url     : https://prove2.me/theorems/055f97e8-8b91-50f9-824d-e48f0bfe5c8c

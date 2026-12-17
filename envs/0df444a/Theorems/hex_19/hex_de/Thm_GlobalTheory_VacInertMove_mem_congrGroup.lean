@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_de.Thm_GlobalTheory_VacInertMove_mem_congrGroup
 -- name    : GlobalTheory.VacInertMove.mem_congrGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:02.057491+00:00
 -- url     : https://prove2.me/theorems/19ded856-d40b-5f78-a52d-32150db84954

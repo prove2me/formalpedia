@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_2b.Thm_GlobalTheory_T_mixedArchIntegral_additive_and_diagonal
 -- name    : GlobalTheory.T.mixedArchIntegral_additive_and_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:28.577595+00:00
 -- url     : https://prove2.me/theorems/f52b7d0b-9639-5d7f-81b1-23a6f9642c69

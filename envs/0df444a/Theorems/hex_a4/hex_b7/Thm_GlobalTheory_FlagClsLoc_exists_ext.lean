@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b7.Thm_GlobalTheory_FlagClsLoc_exists_ext
 -- name    : GlobalTheory.FlagClsLoc.exists_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:06.997868+00:00
 -- url     : https://prove2.me/theorems/a4b7242d-8c96-5240-ba01-c3995cfc4972

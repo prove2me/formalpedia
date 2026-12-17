@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_d9.Thm_GlobalTheory_MixDens_green_density
 -- name    : GlobalTheory.MixDens.green_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:06.811303+00:00
 -- url     : https://prove2.me/theorems/8cd9ac59-aec6-5979-aca2-b0be6c0b81bc

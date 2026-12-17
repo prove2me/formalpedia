@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b6.Thm_P2M_GlobalTheory_TorRef_RefineCones_toReal_mem_psdCone__d4e233786070
 -- name    : P2M_GlobalTheory_TorRef_RefineCones_toReal_mem_psdCone__d4e233786070
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:53.595231+00:00
 -- url     : https://prove2.me/theorems/f4b65b5c-30a4-52bc-a2d4-ef14769dea6b

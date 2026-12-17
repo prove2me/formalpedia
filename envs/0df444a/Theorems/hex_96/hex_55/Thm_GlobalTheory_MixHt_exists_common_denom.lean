@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_55.Thm_GlobalTheory_MixHt_exists_common_denom
 -- name    : GlobalTheory.MixHt.exists_common_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:32:22.953582+00:00
 -- url     : https://prove2.me/theorems/9655556b-d9a0-5afe-93e8-d6f85b2e2d43

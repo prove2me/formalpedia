@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_73.Thm_GlobalTheory_TwFam_PullRel_main
 -- name    : GlobalTheory.TwFam.PullRel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:56:24.841454+00:00
 -- url     : https://prove2.me/theorems/0a73d6a6-64d2-5644-940a-c0e2aab8d2da

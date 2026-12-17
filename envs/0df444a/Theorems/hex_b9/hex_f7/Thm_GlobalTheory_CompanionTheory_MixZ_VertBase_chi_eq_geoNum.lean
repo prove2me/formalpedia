@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_f7.Thm_GlobalTheory_CompanionTheory_MixZ_VertBase_chi_eq_geoNum
 -- name    : GlobalTheory.CompanionTheory.MixZ.VertBase.chi_eq_geoNum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:14.578136+00:00
 -- url     : https://prove2.me/theorems/b9f78faf-2df0-5176-9e65-6987840406af

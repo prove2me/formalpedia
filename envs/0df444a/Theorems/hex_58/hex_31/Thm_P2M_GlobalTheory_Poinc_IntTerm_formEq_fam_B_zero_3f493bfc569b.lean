@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_31.Thm_P2M_GlobalTheory_Poinc_IntTerm_formEq_fam_B_zero_3f493bfc569b
 -- name    : P2M_GlobalTheory_Poinc_IntTerm_formEq_fam_B_zero_3f493bfc569b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:16:03.338573+00:00
 -- url     : https://prove2.me/theorems/583113ae-7bbf-50b0-bc9e-8e8b3da1e724

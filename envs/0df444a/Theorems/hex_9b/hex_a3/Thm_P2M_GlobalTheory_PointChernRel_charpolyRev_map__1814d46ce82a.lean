@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_a3.Thm_P2M_GlobalTheory_PointChernRel_charpolyRev_map__1814d46ce82a
 -- name    : P2M_GlobalTheory_PointChernRel_charpolyRev_map__1814d46ce82a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:10.967776+00:00
 -- url     : https://prove2.me/theorems/9ba3c953-bbe7-5288-8900-1fa01262032f

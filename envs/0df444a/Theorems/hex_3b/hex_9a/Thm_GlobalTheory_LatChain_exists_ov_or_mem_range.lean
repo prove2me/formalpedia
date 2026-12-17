@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_9a.Thm_GlobalTheory_LatChain_exists_ov_or_mem_range
 -- name    : GlobalTheory.LatChain.exists_ov_or_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:47.808177+00:00
 -- url     : https://prove2.me/theorems/3b9a6a5d-7dd2-506f-9601-df79ad1314b6

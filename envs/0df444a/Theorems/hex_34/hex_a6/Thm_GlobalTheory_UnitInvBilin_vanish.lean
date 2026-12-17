@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a6.Thm_GlobalTheory_UnitInvBilin_vanish
 -- name    : GlobalTheory.UnitInvBilin.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:38.447479+00:00
 -- url     : https://prove2.me/theorems/34a644dc-4296-5bd8-8012-6f20db93ddd0

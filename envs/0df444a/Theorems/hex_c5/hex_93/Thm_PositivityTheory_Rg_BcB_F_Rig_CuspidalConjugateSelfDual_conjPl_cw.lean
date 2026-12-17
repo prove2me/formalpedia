@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_93.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_conjPl_cw
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.conjPl_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:56.045875+00:00
 -- url     : https://prove2.me/theorems/c593215a-d167-54ee-9a47-f6debd15ebb2

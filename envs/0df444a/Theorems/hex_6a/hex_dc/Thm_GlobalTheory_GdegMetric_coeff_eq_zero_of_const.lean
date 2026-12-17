@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_dc.Thm_GlobalTheory_GdegMetric_coeff_eq_zero_of_const
 -- name    : GlobalTheory.GdegMetric.coeff_eq_zero_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:27.294492+00:00
 -- url     : https://prove2.me/theorems/6adc361b-9df8-5aac-a688-1ae6c7a429a5

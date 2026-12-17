@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c5.Thm_GlobalTheory_ShFam_ParamTwo_arMix_eq_max_two
 -- name    : GlobalTheory.ShFam.ParamTwo.arMix_eq_max_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:54.355739+00:00
 -- url     : https://prove2.me/theorems/14c553ac-5311-5f54-9683-edd163445ade

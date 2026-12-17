@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fa.Thm_GlobalTheory_CechKS_exists_const_isKSValue
 -- name    : GlobalTheory.CechKS.exists_const_isKSValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:16:35.962361+00:00
 -- url     : https://prove2.me/theorems/effa7879-cc59-5431-88da-c09981a9e274

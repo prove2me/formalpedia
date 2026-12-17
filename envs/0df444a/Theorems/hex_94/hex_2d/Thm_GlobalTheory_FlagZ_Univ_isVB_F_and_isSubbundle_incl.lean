@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_2d.Thm_GlobalTheory_FlagZ_Univ_isVB_F_and_isSubbundle_incl
 -- name    : GlobalTheory.FlagZ.Univ.isVB_F_and_isSubbundle_incl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:27.328604+00:00
 -- url     : https://prove2.me/theorems/942d60e8-d465-56d6-a37d-129351fd96b6

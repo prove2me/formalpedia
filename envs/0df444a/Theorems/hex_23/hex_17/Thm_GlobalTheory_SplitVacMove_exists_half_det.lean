@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_17.Thm_GlobalTheory_SplitVacMove_exists_half_det
 -- name    : GlobalTheory.SplitVacMove.exists_half_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:39.752503+00:00
 -- url     : https://prove2.me/theorems/23173488-be5f-5361-8e96-178cba76e382

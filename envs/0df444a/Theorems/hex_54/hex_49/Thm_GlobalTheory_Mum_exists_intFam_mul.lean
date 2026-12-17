@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_49.Thm_GlobalTheory_Mum_exists_intFam_mul
 -- name    : GlobalTheory.Mum.exists_intFam_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:22.165578+00:00
 -- url     : https://prove2.me/theorems/5449fa87-9d02-570d-b4b7-7b2f685af666

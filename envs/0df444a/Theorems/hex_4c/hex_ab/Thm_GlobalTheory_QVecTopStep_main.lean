@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ab.Thm_GlobalTheory_QVecTopStep_main
 -- name    : GlobalTheory.QVecTopStep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:44.575519+00:00
 -- url     : https://prove2.me/theorems/4cabfdf5-89a6-5631-8b0b-fa12b4bf45d2

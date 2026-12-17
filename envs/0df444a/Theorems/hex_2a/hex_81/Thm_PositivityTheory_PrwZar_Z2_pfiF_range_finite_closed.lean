@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_81.Thm_PositivityTheory_PrwZar_Z2_pfiF_range_finite_closed
 -- name    : PositivityTheory.PrwZar.Z2.pfiF_range_finite_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:21.101694+00:00
 -- url     : https://prove2.me/theorems/2a81e06e-1719-56e1-b288-48a74495c1ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_9b.Thm_GlobalTheory_HSAmp_linearIndependent_vals
 -- name    : GlobalTheory.HSAmp.linearIndependent_vals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:26.150847+00:00
 -- url     : https://prove2.me/theorems/e49ba3a2-62b9-52a6-899b-0fca0954ce29

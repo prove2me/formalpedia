@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_db.Thm_PositivityTheory_PrwZar_evc_right_pow_prod
 -- name    : PositivityTheory.PrwZar.evc_right_pow_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:01.596321+00:00
 -- url     : https://prove2.me/theorems/7fdb1d64-ee31-5da7-91e8-6b43c0198a76

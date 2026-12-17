@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_b2.Thm_P2M_ChowFormHeightComparison__GenericDenseBound_norm_le_of_emb_0fa20661f5fa
 -- name    : P2M_ChowFormHeightComparison__GenericDenseBound_norm_le_of_emb_0fa20661f5fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:57.432633+00:00
 -- url     : https://prove2.me/theorems/dcb25270-ce31-56d1-9f68-7e34a7be707e

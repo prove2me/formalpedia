@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e9.Thm_GlobalTheory_HtGen_CoverChart_pairDet_div_eq
 -- name    : GlobalTheory.HtGen.CoverChart.pairDet_div_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:24.997571+00:00
 -- url     : https://prove2.me/theorems/0de9c59f-946d-565a-bf2e-835588549748

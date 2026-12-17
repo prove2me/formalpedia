@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_6d.Thm_GlobalTheory_FlagAlternation_eval_chernRoots_eq_degFl
 -- name    : GlobalTheory.FlagAlternation.eval_chernRoots_eq_degFl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:25.743074+00:00
 -- url     : https://prove2.me/theorems/7b6df24d-1e6f-5a7f-ba6d-31962a51d54c

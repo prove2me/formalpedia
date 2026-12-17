@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_08.Thm_GlobalTheory_Discrepancy_CanonIso_not_mem_supp_sub_pullCart
 -- name    : GlobalTheory.Discrepancy.CanonIso.not_mem_supp_sub_pullCart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:45.084631+00:00
 -- url     : https://prove2.me/theorems/100848c3-13bf-5de4-82ed-01a69d1f32eb

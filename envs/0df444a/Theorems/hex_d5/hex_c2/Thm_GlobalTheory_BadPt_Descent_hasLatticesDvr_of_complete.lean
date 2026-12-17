@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c2.Thm_GlobalTheory_BadPt_Descent_hasLatticesDvr_of_complete
 -- name    : GlobalTheory.BadPt.Descent.hasLatticesDvr_of_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:45:37.329477+00:00
 -- url     : https://prove2.me/theorems/d5c21146-b7dd-518b-9c4b-c9f05454d191

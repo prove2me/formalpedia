@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1d.Thm_P2M_GlobalTheory_ZH_abLocus_of_over__7a88daa20753
 -- name    : P2M_GlobalTheory_ZH_abLocus_of_over__7a88daa20753
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:49.340279+00:00
 -- url     : https://prove2.me/theorems/091d0b8f-18e4-5e44-8612-0b2075c44fcd

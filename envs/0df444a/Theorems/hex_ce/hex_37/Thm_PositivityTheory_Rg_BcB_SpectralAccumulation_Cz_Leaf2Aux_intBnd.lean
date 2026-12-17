@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_37.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_intBnd
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.intBnd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:36:23.104685+00:00
 -- url     : https://prove2.me/theorems/ce3734bb-8d70-5965-861a-94f6cc8d6706

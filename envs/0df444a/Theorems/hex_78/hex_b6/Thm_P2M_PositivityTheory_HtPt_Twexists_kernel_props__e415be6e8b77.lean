@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_b6.Thm_P2M_PositivityTheory_HtPt_Twexists_kernel_props__e415be6e8b77
 -- name    : P2M_PositivityTheory_HtPt_Twexists_kernel_props__e415be6e8b77
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:37.067889+00:00
 -- url     : https://prove2.me/theorems/78b696a1-1765-5252-81a3-50a78b461ec0

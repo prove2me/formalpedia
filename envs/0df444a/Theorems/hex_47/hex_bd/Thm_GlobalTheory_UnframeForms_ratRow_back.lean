@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_bd.Thm_GlobalTheory_UnframeForms_ratRow_back
 -- name    : GlobalTheory.UnframeForms.ratRow_back
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:35.362934+00:00
 -- url     : https://prove2.me/theorems/47bd7882-c9f9-5c47-ae14-a9f228ad7241

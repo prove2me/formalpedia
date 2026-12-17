@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f8.Thm_GlobalTheory_T_torsion_transport_cm_uniformization
 -- name    : GlobalTheory.T.torsion_transport_cm_uniformization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:07.408094+00:00
 -- url     : https://prove2.me/theorems/33f84be7-006b-580f-8237-814d179ef034

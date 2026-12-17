@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_1f.Thm_PositivityTheory_Rg_Rs_PrIrr_isStable_sInf
 -- name    : PositivityTheory.Rg.Rs.PrIrr.isStable_sInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:44.256972+00:00
 -- url     : https://prove2.me/theorems/d01f69a0-ee40-52fd-96d8-6799d05f4093

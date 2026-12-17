@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_08.Thm_GlobalTheory_FlagGlue_isSheaf_flagFunctor
 -- name    : GlobalTheory.FlagGlue.isSheaf_flagFunctor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:59:40.375407+00:00
 -- url     : https://prove2.me/theorems/0c08a445-72fd-5d6f-b763-b983ff5588d2

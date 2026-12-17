@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_98.Thm_GlobalTheory_TorusSpread_near_of_isConstructible
 -- name    : GlobalTheory.TorusSpread.near_of_isConstructible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:50:58.907076+00:00
 -- url     : https://prove2.me/theorems/b6980a11-e77e-5e5a-91e5-f6b7fa32d097

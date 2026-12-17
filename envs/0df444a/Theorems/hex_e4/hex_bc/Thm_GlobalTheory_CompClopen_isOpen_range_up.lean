@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bc.Thm_GlobalTheory_CompClopen_isOpen_range_up
 -- name    : GlobalTheory.CompClopen.isOpen_range_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:49.420274+00:00
 -- url     : https://prove2.me/theorems/e4bc3fbb-08d8-5b03-8a6a-1f5efc728b12

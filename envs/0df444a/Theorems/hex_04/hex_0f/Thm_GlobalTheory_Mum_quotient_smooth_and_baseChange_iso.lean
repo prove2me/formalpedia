@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_0f.Thm_GlobalTheory_Mum_quotient_smooth_and_baseChange_iso
 -- name    : GlobalTheory.Mum.quotient_smooth_and_baseChange_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:00:36.76982+00:00
 -- url     : https://prove2.me/theorems/040faa97-df0a-5e20-827e-17a8f663839d

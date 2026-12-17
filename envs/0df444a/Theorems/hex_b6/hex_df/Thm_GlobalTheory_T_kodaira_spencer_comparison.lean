@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_df.Thm_GlobalTheory_T_kodaira_spencer_comparison
 -- name    : GlobalTheory.T.kodaira_spencer_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:16.830486+00:00
 -- url     : https://prove2.me/theorems/b6dff6ef-6112-59a0-bf26-242ad990efc1

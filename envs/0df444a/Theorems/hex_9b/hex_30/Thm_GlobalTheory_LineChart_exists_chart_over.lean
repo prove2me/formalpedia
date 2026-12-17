@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_30.Thm_GlobalTheory_LineChart_exists_chart_over
 -- name    : GlobalTheory.LineChart.exists_chart_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:25.391151+00:00
 -- url     : https://prove2.me/theorems/9b307582-19f3-571a-8b41-6b74db3bdc5e

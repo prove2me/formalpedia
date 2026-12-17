@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0a.Thm_GlobalTheory_FamChars_weilOK_of_rank_one_gram
 -- name    : GlobalTheory.FamChars.weilOK_of_rank_one_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:22.137903+00:00
 -- url     : https://prove2.me/theorems/8a0a2933-a535-5e04-bfd9-abf4cf73183a

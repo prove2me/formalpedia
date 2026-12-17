@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b9.Thm_GlobalTheory_RatValPull_map_fnOf
 -- name    : GlobalTheory.RatValPull.map_fnOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:36.519695+00:00
 -- url     : https://prove2.me/theorems/adb9f4c6-a7b2-5abc-aea5-74e31139bf0e

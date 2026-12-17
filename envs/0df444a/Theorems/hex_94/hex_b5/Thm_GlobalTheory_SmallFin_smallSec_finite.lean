@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_b5.Thm_GlobalTheory_SmallFin_smallSec_finite
 -- name    : GlobalTheory.SmallFin.smallSec_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:59.106008+00:00
 -- url     : https://prove2.me/theorems/94b5b91c-79a5-5810-84d9-73b6d3020d21

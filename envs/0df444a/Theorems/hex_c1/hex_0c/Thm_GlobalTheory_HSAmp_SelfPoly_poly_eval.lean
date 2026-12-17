@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_0c.Thm_GlobalTheory_HSAmp_SelfPoly_poly_eval
 -- name    : GlobalTheory.HSAmp.SelfPoly.poly_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:27.657914+00:00
 -- url     : https://prove2.me/theorems/c10c10ba-0ba7-5e13-ac05-5c8f56810baf

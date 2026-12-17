@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_cd.Thm_P2M_GlobalTheory_ThickEndo_homEquiv_symm_left__4e24bb9d4f3d
 -- name    : P2M_GlobalTheory_ThickEndo_homEquiv_symm_left__4e24bb9d4f3d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:30.230747+00:00
 -- url     : https://prove2.me/theorems/2acdc863-c57f-5d73-9517-a17eb3b4dd82

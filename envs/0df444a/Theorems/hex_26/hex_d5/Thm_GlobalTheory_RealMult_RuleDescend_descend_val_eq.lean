@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_d5.Thm_GlobalTheory_RealMult_RuleDescend_descend_val_eq
 -- name    : GlobalTheory.RealMult.RuleDescend.descend_val_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:30.085491+00:00
 -- url     : https://prove2.me/theorems/26d5f82b-b81e-5e51-8b65-23a60e54428a

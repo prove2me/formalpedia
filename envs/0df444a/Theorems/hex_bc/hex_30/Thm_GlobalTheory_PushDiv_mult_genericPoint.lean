@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_GlobalTheory_PushDiv_mult_genericPoint
 -- name    : GlobalTheory.PushDiv.mult_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:05.327832+00:00
 -- url     : https://prove2.me/theorems/bc30b1cd-1aee-5c10-8382-ba33dba75361

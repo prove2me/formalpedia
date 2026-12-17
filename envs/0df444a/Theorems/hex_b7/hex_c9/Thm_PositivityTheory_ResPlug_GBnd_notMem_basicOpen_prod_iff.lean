@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c9.Thm_PositivityTheory_ResPlug_GBnd_notMem_basicOpen_prod_iff
 -- name    : PositivityTheory.ResPlug.GBnd.notMem_basicOpen_prod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:46.786418+00:00
 -- url     : https://prove2.me/theorems/b7c9fe83-bf51-5b56-8585-4445460537ea

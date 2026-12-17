@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_67.Thm_GlobalTheory_PDivGroup_exists_rigExtMap_verschiebung_eq_sum
 -- name    : GlobalTheory.PDivGroup.exists_rigExtMap_verschiebung_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:37:09.531613+00:00
 -- url     : https://prove2.me/theorems/1567328e-1f4e-57be-9667-6ce15098ec59

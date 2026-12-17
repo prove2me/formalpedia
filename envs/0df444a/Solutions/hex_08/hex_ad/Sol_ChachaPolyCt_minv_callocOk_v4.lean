@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.minv_callocOk_v4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:45:09.289717+00:00
 -- url     : https://prove2.me/submissions/09b691d5-2b12-4e5b-9825-94c6b268b0a6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_84.hex_87.Def_ChachaPolyCt_Leaf
 import Std.Tactic.BVDecide

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b9.Thm_QAlgorithms_Papers_Independent_Next46_P29_direction_scalar_sectors
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.direction_scalar_sectors
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:25:24.062986+00:00
 -- url     : https://prove2.me/theorems/e0b9cf47-4b72-47c1-9a31-3c36691f4b9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_52.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Lim5_re_twists
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Lim5.re_twists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:31:39.503579+00:00
 -- url     : https://prove2.me/theorems/5552bd24-3fb5-5232-9ec2-d266abd54b6c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_0c.Thm_GlobalTheory_ProjEmbed_fderiv_mem_span_eq_zero
 -- name    : GlobalTheory.ProjEmbed.fderiv_mem_span_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:51.921133+00:00
 -- url     : https://prove2.me/theorems/530cc657-10cc-5988-9eaf-b1e8cfc66849

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c5.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_FiniteDiscreteTypes_isoV_symm
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.FiniteDiscreteTypes.isoV_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:30.760439+00:00
 -- url     : https://prove2.me/theorems/35c56dc7-a48b-51df-845a-03a103862855

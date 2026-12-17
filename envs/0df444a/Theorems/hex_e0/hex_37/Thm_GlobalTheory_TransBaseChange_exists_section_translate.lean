@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_37.Thm_GlobalTheory_TransBaseChange_exists_section_translate
 -- name    : GlobalTheory.TransBaseChange.exists_section_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:51:24.873867+00:00
 -- url     : https://prove2.me/theorems/e037d2d0-81cf-5ef7-8fa9-5dff75d5ef90

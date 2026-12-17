@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e7.Thm_GlobalTheory_T_riemann_roch_hom_dual_average
 -- name    : GlobalTheory.T.riemann_roch_hom_dual_average
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:56:25.845485+00:00
 -- url     : https://prove2.me/theorems/6be79ad1-e3a0-5a24-91f8-55708b68110f

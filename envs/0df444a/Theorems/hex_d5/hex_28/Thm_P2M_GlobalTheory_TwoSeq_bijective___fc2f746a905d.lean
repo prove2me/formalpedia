@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_28.Thm_P2M_GlobalTheory_TwoSeq_bijective___fc2f746a905d
 -- name    : P2M_GlobalTheory_TwoSeq_bijective___fc2f746a905d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:02.304935+00:00
 -- url     : https://prove2.me/theorems/d52865d3-c6d5-58b4-a56b-c46ea638bc3e

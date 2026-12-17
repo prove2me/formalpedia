@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_64.Thm_GlobalTheory_GridFrameExistence_gridFr_unique
 -- name    : GlobalTheory.GridFrameExistence.gridFr_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:21:51.648431+00:00
 -- url     : https://prove2.me/theorems/c2641b49-5edf-5b58-8433-29bc49d177d1

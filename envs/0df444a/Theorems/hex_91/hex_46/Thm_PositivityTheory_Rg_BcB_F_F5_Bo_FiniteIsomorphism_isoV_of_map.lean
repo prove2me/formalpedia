@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_46.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_FiniteIsomorphism_isoV_of_map
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.FiniteIsomorphism.isoV_of_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:14.970806+00:00
 -- url     : https://prove2.me/theorems/91469f6a-41c2-54b2-8906-419c350de5cd

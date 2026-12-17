@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_96.Thm_GlobalTheory_Mix_mInt_half
 -- name    : GlobalTheory.Mix.mInt_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:20.746025+00:00
 -- url     : https://prove2.me/theorems/3d96b6bb-282f-5b6f-86b5-9b22778c84f4

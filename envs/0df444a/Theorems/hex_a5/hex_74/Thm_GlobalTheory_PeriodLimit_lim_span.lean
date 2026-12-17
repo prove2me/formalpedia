@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_74.Thm_GlobalTheory_PeriodLimit_lim_span
 -- name    : GlobalTheory.PeriodLimit.lim_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:45.30782+00:00
 -- url     : https://prove2.me/theorems/a5745714-81c5-556c-8414-44ebc2701b91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dc.Thm_GlobalTheory_RamStepZero_sOp_ramAt_other
 -- name    : GlobalTheory.RamStepZero.sOp_ramAt_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:46:15.89717+00:00
 -- url     : https://prove2.me/theorems/c9dceda3-cdfa-52f2-8b5a-88d824dafe63

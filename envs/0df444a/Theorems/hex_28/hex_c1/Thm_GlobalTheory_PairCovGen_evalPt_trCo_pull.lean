@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c1.Thm_GlobalTheory_PairCovGen_evalPt_trCo_pull
 -- name    : GlobalTheory.PairCovGen.evalPt_trCo_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:12.110751+00:00
 -- url     : https://prove2.me/theorems/28c1a358-e731-5fc0-9059-a20fe1387ec5

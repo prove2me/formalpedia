@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_98.Thm_GlobalTheory_T_alternating_pderiv_difference
 -- name    : GlobalTheory.T.alternating_pderiv_difference
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:21.202239+00:00
 -- url     : https://prove2.me/theorems/7d985bd2-3c54-5227-b872-4b5c58fad1d7

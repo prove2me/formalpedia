@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_9e.Thm_GlobalTheory_SepPer_LongSum_long_sum
 -- name    : GlobalTheory.SepPer.LongSum.long_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:54.877884+00:00
 -- url     : https://prove2.me/theorems/999eace3-6e90-5391-91f3-fa8e4f018ded

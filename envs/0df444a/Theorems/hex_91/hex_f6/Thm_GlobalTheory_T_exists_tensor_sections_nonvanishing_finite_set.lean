@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f6.Thm_GlobalTheory_T_exists_tensor_sections_nonvanishing_finite_set
 -- name    : GlobalTheory.T.exists_tensor_sections_nonvanishing_finite_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:32.108039+00:00
 -- url     : https://prove2.me/theorems/91f6b992-4b5c-5242-9370-4da0d956aefd

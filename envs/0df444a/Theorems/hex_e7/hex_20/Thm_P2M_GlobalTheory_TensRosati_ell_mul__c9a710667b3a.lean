@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_20.Thm_P2M_GlobalTheory_TensRosati_ell_mul__c9a710667b3a
 -- name    : P2M_GlobalTheory_TensRosati_ell_mul__c9a710667b3a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:39.22337+00:00
 -- url     : https://prove2.me/theorems/e7206b8a-bdc3-5032-b2ea-31e26990a88e

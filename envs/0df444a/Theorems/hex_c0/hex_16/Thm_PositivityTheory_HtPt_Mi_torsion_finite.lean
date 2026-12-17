@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_16.Thm_PositivityTheory_HtPt_Mi_torsion_finite
 -- name    : PositivityTheory.HtPt.Mi.torsion_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:43:01.485564+00:00
 -- url     : https://prove2.me/theorems/c0168710-48c1-58fd-89db-4a710024b606

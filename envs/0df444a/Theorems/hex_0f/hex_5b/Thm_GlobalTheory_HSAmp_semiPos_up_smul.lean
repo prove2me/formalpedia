@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_5b.Thm_GlobalTheory_HSAmp_semiPos_up_smul
 -- name    : GlobalTheory.HSAmp.semiPos_up_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:13:43.400343+00:00
 -- url     : https://prove2.me/theorems/0f5b9c57-88cc-5be6-9327-54ba3ea20842

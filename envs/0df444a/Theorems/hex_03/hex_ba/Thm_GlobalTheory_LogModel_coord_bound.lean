@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_ba.Thm_GlobalTheory_LogModel_coord_bound
 -- name    : GlobalTheory.LogModel.coord_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:35.895154+00:00
 -- url     : https://prove2.me/theorems/03ba6590-fcb6-5d04-8363-47d283d34b0a

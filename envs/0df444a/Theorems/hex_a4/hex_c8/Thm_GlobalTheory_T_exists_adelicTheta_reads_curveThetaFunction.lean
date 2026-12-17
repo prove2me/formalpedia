@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c8.Thm_GlobalTheory_T_exists_adelicTheta_reads_curveThetaFunction
 -- name    : GlobalTheory.T.exists_adelicTheta_reads_curveThetaFunction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:15:53.910583+00:00
 -- url     : https://prove2.me/theorems/a4c8eec0-7dee-56a9-8b0e-1a0d40189dfc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_b0.Thm_GlobalTheory_T_inertPlace_latticeStabilizer_vacuumScalar_eq_one
 -- name    : GlobalTheory.T.inertPlace_latticeStabilizer_vacuumScalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:17.386538+00:00
 -- url     : https://prove2.me/theorems/a6b0bad7-4c80-5513-9ba9-aa3aff922d88

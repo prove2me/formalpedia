@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_5b.Thm_GlobalTheory_PullCh_pullbackLaw
 -- name    : GlobalTheory.PullCh.pullbackLaw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:34:13.031615+00:00
 -- url     : https://prove2.me/theorems/465b00ab-5941-5b68-b1c1-203bdcaffa78

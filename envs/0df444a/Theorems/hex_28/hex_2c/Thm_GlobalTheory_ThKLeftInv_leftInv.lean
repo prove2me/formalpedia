@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2c.Thm_GlobalTheory_ThKLeftInv_leftInv
 -- name    : GlobalTheory.ThKLeftInv.leftInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:43.823772+00:00
 -- url     : https://prove2.me/theorems/282c616b-b24c-59f8-9896-925e6f5c14a8

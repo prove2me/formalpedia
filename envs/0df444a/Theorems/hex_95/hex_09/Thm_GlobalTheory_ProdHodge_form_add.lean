@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_09.Thm_GlobalTheory_ProdHodge_form_add
 -- name    : GlobalTheory.ProdHodge.form_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:45.373498+00:00
 -- url     : https://prove2.me/theorems/95092f4b-cd32-504a-8f12-1a17a0f3d3b2

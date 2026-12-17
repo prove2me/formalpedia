@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_68.Thm_GlobalTheory_LineQuot_map_biproduct_ext
 -- name    : GlobalTheory.LineQuot.map_biproduct_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:54.060747+00:00
 -- url     : https://prove2.me/theorems/9968bda1-4085-53da-84ba-e5a2e5bf1eea

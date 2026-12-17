@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_35.Thm_P2M_GlobalTheory_T_injective_of_finite_of_ringKrullDim_le__3cc5e2286ac2
 -- name    : P2M_GlobalTheory_T_injective_of_finite_of_ringKrullDim_le__3cc5e2286ac2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:51.596713+00:00
 -- url     : https://prove2.me/theorems/f4355f38-d257-59d3-b180-d574cbb9ea72

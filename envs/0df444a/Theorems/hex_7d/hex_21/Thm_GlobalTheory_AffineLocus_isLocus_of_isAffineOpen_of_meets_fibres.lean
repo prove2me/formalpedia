@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_21.Thm_GlobalTheory_AffineLocus_isLocus_of_isAffineOpen_of_meets_fibres
 -- name    : GlobalTheory.AffineLocus.isLocus_of_isAffineOpen_of_meets_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:56.744258+00:00
 -- url     : https://prove2.me/theorems/7d21a613-f0c0-588c-91d6-14d910a56594

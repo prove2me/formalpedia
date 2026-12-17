@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e2.Thm_GlobalTheory_T_chernPolyTopDensity_grassmannRelation_origin_zero
 -- name    : GlobalTheory.T.chernPolyTopDensity_grassmannRelation_origin_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:23.90097+00:00
 -- url     : https://prove2.me/theorems/a4e2e995-e3f6-5bae-9844-01e74f8fa437

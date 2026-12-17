@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c0.Thm_GlobalTheory_MumDesc_exists_polAV_field
 -- name    : GlobalTheory.MumDesc.exists_polAV_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:01:25.276599+00:00
 -- url     : https://prove2.me/theorems/fbc04a92-e128-5485-b5ee-0e144f78fece

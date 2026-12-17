@@ -49292,14 +49292,14 @@
 {"parent": "StatUnlearn.shiftedGaussianShell_eq_ball", "child": "StatUnlearn.mahalanobis_triangle", "via": ["solution"]}
 {"parent": "StatUnlearn.tof_comm_of_map_involution", "child": "su_tof", "via": ["solution", "statement"]}
 {"parent": "StatUnlearn.tof_le_tof_comp", "child": "su_tof", "via": ["solution", "statement"]}
-{"parent": "StateIndepNRM.eq_1", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.eq_11", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.eq_4", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.eq_7", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.eq_8", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.instance_bound", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.lemma_1", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
-{"parent": "StateIndepNRM.scaled_upper_bound", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
+{"parent": "StateIndepNRM.eq_1", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.eq_11", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.eq_4", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.eq_7", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.eq_8", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.instance_bound", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.lemma_1", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
+{"parent": "StateIndepNRM.scaled_upper_bound", "child": "StateIndepNRM_mtsPolicy", "via": ["solution", "statement"]}
 {"parent": "StateIndepNRM.theorem_1", "child": "StateIndepNRM_mtsPolicy", "via": ["statement"]}
 {"parent": "StateIndepNRM_IsAdmissible", "child": "StateIndepNRM_Instance", "via": ["statement"]}
 {"parent": "StateIndepNRM_IsAdmissible", "child": "StateIndepNRM_IsPoissonDemand", "via": ["statement"]}

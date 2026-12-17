@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_e2.Thm_P2M_GlobalTheory_VacRebase_idAt_mono__9a583e1c2d74
 -- name    : P2M_GlobalTheory_VacRebase_idAt_mono__9a583e1c2d74
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:42.683906+00:00
 -- url     : https://prove2.me/theorems/33e2dbf7-e78a-52ad-a45f-28fc41347b3f

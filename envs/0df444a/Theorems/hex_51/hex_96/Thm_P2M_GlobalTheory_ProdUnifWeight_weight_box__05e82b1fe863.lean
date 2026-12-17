@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_96.Thm_P2M_GlobalTheory_ProdUnifWeight_weight_box__05e82b1fe863
 -- name    : P2M_GlobalTheory_ProdUnifWeight_weight_box__05e82b1fe863
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:07.933595+00:00
 -- url     : https://prove2.me/theorems/5196ded4-21ba-5b8a-95e0-b85d0580a178

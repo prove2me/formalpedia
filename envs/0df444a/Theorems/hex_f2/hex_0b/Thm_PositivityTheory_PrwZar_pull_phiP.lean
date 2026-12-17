@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0b.Thm_PositivityTheory_PrwZar_pull_phiP
 -- name    : PositivityTheory.PrwZar.pull_phiP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:05.816937+00:00
 -- url     : https://prove2.me/theorems/f20bf5fa-50f7-5255-a785-05e715ff2aae

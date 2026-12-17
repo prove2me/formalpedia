@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_e0.Thm_GlobalTheory_AdjMix_total_add_sub
 -- name    : GlobalTheory.AdjMix.total_add_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:07.606068+00:00
 -- url     : https://prove2.me/theorems/04e08af0-eac9-5da3-a067-a49dc84b5f53

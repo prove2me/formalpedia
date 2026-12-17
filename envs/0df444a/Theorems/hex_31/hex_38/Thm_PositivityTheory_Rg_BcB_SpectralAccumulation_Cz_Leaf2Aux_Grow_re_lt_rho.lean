@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_38.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_Leaf2Aux_Grow_re_lt_rho
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.Leaf2Aux.Grow.re_lt_rho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:25.174285+00:00
 -- url     : https://prove2.me/theorems/3138d00a-fd11-5284-9da6-4170c44c8499

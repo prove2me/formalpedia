@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_7d.Thm_GlobalTheory_PSpaceDeg_isArithVar
 -- name    : GlobalTheory.PSpaceDeg.isArithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:54.6474+00:00
 -- url     : https://prove2.me/theorems/957d8163-5fb3-510e-9342-0b01106e0c89

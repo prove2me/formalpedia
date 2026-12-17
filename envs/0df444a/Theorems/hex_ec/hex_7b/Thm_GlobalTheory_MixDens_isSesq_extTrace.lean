@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7b.Thm_GlobalTheory_MixDens_isSesq_extTrace
 -- name    : GlobalTheory.MixDens.isSesq_extTrace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:47:44.188196+00:00
 -- url     : https://prove2.me/theorems/ec7b11df-ac7c-5967-b66b-3e87e31466e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b1.Thm_GlobalTheory_PshTrans_contDiffAt_e_of_finChart
 -- name    : GlobalTheory.PshTrans.contDiffAt_e_of_finChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:29.790501+00:00
 -- url     : https://prove2.me/theorems/11b12a45-d8b2-5f1c-8c3a-963221d89e3c

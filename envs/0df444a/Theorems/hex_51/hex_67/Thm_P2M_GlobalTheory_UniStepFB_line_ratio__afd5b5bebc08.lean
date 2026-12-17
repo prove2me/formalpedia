@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_67.Thm_P2M_GlobalTheory_UniStepFB_line_ratio__afd5b5bebc08
 -- name    : P2M_GlobalTheory_UniStepFB_line_ratio__afd5b5bebc08
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:57.857487+00:00
 -- url     : https://prove2.me/theorems/516723f5-f3ea-5643-baf9-4ba461adf939

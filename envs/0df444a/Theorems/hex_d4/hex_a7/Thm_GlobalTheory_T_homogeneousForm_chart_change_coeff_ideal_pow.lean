@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a7.Thm_GlobalTheory_T_homogeneousForm_chart_change_coeff_ideal_pow
 -- name    : GlobalTheory.T.homogeneousForm_chart_change_coeff_ideal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:59:48.309958+00:00
 -- url     : https://prove2.me/theorems/d4a7cf6e-32d1-5dd2-b0ff-1641ee18dd4e

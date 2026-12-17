@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ff.Thm_GlobalTheory_T_exists_torusInvariant_derivationLifts_raynaudCover
 -- name    : GlobalTheory.T.exists_torusInvariant_derivationLifts_raynaudCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:37.566114+00:00
 -- url     : https://prove2.me/theorems/6dff0836-3327-5588-93ba-6e7a65d63476

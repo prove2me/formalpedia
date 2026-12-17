@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_41.Thm_P2M_GlobalTheory_UMin_IntTheta_pullS_comp__a1a724b5d8d0
 -- name    : P2M_GlobalTheory_UMin_IntTheta_pullS_comp__a1a724b5d8d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:23.817807+00:00
 -- url     : https://prove2.me/theorems/cc4137b8-9333-5909-a6d0-9470cac66287

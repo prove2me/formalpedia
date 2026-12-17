@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_42.Thm_GlobalTheory_MetFam_lFam_grLB
 -- name    : GlobalTheory.MetFam.lFam_grLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:13.821675+00:00
 -- url     : https://prove2.me/theorems/16428c5d-d87d-5096-89ef-b5f9a0663598

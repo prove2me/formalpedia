@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b6.Thm_P2M_GlobalTheory_TermMatch_gs_zero__6efa64c15cc2
 -- name    : P2M_GlobalTheory_TermMatch_gs_zero__6efa64c15cc2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:37:23.098778+00:00
 -- url     : https://prove2.me/theorems/6fb642fb-e6bc-55e2-9199-441f70ed7cb7

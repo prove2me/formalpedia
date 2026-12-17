@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_af.Thm_GlobalTheory_T_card_bounded_homogeneous_int_form_families
 -- name    : GlobalTheory.T.card_bounded_homogeneous_int_form_families
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:08.63228+00:00
 -- url     : https://prove2.me/theorems/71af2266-ab7f-513e-9506-f58fbcfba690

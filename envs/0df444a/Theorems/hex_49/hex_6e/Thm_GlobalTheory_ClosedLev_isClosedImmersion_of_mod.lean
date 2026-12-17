@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_6e.Thm_GlobalTheory_ClosedLev_isClosedImmersion_of_mod
 -- name    : GlobalTheory.ClosedLev.isClosedImmersion_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:34.056806+00:00
 -- url     : https://prove2.me/theorems/496e261c-fc9e-58c9-bb08-8702b4e91762

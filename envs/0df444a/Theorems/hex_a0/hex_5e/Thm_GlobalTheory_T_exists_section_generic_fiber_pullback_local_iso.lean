@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5e.Thm_GlobalTheory_T_exists_section_generic_fiber_pullback_local_iso
 -- name    : GlobalTheory.T.exists_section_generic_fiber_pullback_local_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:30.658751+00:00
 -- url     : https://prove2.me/theorems/a05e9b0b-0df2-5dee-b9a3-c5a7e10696c2

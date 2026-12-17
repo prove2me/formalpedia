@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_15.Thm_P2M_PositivityTheory_SiegelWeilFormula_KAway_sigma_sigma__da27f75eff40
 -- name    : P2M_PositivityTheory_SiegelWeilFormula_KAway_sigma_sigma__da27f75eff40
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:02.411477+00:00
 -- url     : https://prove2.me/theorems/e31587ca-84a7-5f28-aafe-d22e22e7891f

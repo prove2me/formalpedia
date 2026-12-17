@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3a.Thm_GlobalTheory_T_thetaSectionCrossRelation_iff_of_thetaAction
 -- name    : GlobalTheory.T.thetaSectionCrossRelation_iff_of_thetaAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:48.426204+00:00
 -- url     : https://prove2.me/theorems/ec3afcb3-6c1e-5f71-9cbf-44f097ad2c6a

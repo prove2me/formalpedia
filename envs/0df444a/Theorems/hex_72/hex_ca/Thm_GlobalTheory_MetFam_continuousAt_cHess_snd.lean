@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ca.Thm_GlobalTheory_MetFam_continuousAt_cHess_snd
 -- name    : GlobalTheory.MetFam.continuousAt_cHess_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:22:36.410148+00:00
 -- url     : https://prove2.me/theorems/72ca55d4-e7ee-5264-a635-a870f8cb9f7d

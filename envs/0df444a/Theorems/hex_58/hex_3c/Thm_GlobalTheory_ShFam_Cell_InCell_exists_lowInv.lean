@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_3c.Thm_GlobalTheory_ShFam_Cell_InCell_exists_lowInv
 -- name    : GlobalTheory.ShFam.Cell.InCell.exists_lowInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:32.680998+00:00
 -- url     : https://prove2.me/theorems/583caa5b-b647-5f6c-934e-3e4e055330b6

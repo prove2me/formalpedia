@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_75.Thm_GlobalTheory_MixFun_exists_functional_archInt
 -- name    : GlobalTheory.MixFun.exists_functional_archInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:19.763478+00:00
 -- url     : https://prove2.me/theorems/05750840-8dce-5d7e-afdc-b29fb6ceaa94

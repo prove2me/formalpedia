@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_48.Thm_GlobalTheory_FlatGlue_coef_eq
 -- name    : GlobalTheory.FlatGlue.coef_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:51.123859+00:00
 -- url     : https://prove2.me/theorems/7148e8c2-a00c-599c-bc2f-e8926b614135

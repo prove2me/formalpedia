@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_20.Thm_GlobalTheory_T_group_unit_descends_proper_surjection
 -- name    : GlobalTheory.T.group_unit_descends_proper_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:01:14.339719+00:00
 -- url     : https://prove2.me/theorems/15202453-e2e8-50e9-9e80-d0a3a39ea628

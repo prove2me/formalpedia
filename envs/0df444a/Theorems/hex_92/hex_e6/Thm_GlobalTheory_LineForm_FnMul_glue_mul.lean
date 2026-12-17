@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e6.Thm_GlobalTheory_LineForm_FnMul_glue_mul
 -- name    : GlobalTheory.LineForm.FnMul.glue_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:07.921121+00:00
 -- url     : https://prove2.me/theorems/92e60de7-ce86-5b52-9abb-b2e48c24f471

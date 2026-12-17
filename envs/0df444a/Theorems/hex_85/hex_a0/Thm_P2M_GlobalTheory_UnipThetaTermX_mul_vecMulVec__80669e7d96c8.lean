@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a0.Thm_P2M_GlobalTheory_UnipThetaTermX_mul_vecMulVec__80669e7d96c8
 -- name    : P2M_GlobalTheory_UnipThetaTermX_mul_vecMulVec__80669e7d96c8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:09.755744+00:00
 -- url     : https://prove2.me/theorems/85a0301e-3a3b-54ba-91a3-2349b406f122

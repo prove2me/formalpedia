@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_73.Thm_GlobalTheory_HSAmpGen_exists_finite_homogeneous_generators
 -- name    : GlobalTheory.HSAmpGen.exists_finite_homogeneous_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:46.618749+00:00
 -- url     : https://prove2.me/theorems/a07320da-1008-5571-a8cc-f050b83f6548

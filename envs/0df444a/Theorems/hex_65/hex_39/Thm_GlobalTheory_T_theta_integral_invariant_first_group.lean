@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_39.Thm_GlobalTheory_T_theta_integral_invariant_first_group
 -- name    : GlobalTheory.T.theta_integral_invariant_first_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:32.993639+00:00
 -- url     : https://prove2.me/theorems/6539dc4b-bebe-5abf-8259-f580f5ff2103

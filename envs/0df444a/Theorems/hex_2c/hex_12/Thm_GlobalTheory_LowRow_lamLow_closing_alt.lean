@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_12.Thm_GlobalTheory_LowRow_lamLow_closing_alt
 -- name    : GlobalTheory.LowRow.lamLow_closing_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:43.643721+00:00
 -- url     : https://prove2.me/theorems/2c124d26-d9b9-5390-8a8d-4c7e314fb4b4

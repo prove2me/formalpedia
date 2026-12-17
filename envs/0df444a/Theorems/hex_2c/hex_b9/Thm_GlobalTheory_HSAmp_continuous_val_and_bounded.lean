@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b9.Thm_GlobalTheory_HSAmp_continuous_val_and_bounded
 -- name    : GlobalTheory.HSAmp.continuous_val_and_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:18.912218+00:00
 -- url     : https://prove2.me/theorems/2cb92469-f19b-5f4f-9ab6-25ab4f35bcfe

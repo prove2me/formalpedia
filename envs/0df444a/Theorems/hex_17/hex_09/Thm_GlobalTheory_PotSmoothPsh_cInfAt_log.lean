@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_09.Thm_GlobalTheory_PotSmoothPsh_cInfAt_log
 -- name    : GlobalTheory.PotSmoothPsh.cInfAt_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:23.797039+00:00
 -- url     : https://prove2.me/theorems/1709d97e-a495-5a9f-925f-e1d65931768e

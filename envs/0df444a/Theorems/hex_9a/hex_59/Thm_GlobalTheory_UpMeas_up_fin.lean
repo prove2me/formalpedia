@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_59.Thm_GlobalTheory_UpMeas_up_fin
 -- name    : GlobalTheory.UpMeas.up_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:09.005518+00:00
 -- url     : https://prove2.me/theorems/9a59a66f-de02-58da-a323-06ea8ef6ca11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_71.Thm_GlobalTheory_ClopenPush_isPotential_pot_of_lifts
 -- name    : GlobalTheory.ClopenPush.isPotential_pot_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:50.269755+00:00
 -- url     : https://prove2.me/theorems/07717957-dc58-54d0-8b00-b7f777d598b1

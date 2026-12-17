@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1f.Thm_GlobalTheory_T_jacquetRallisUnitMatch_of_weilRep_quadratic
 -- name    : GlobalTheory.T.jacquetRallisUnitMatch_of_weilRep_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:45.407986+00:00
 -- url     : https://prove2.me/theorems/761fa17f-9e06-5f51-9cd9-aca9f8d898b2

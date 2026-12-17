@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_68.Thm_PositivityTheory_HtPt_Kftwo_nonzeroClosed_of_primitive
 -- name    : PositivityTheory.HtPt.Kftwo.nonzeroClosed_of_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:08.26064+00:00
 -- url     : https://prove2.me/theorems/91688830-dfb0-5f33-b4a2-45c2b59da1e4

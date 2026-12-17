@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_0a.Thm_GlobalTheory_ShFam_GalRelab_support_rootSym
 -- name    : GlobalTheory.ShFam.GalRelab.support_rootSym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:35.218034+00:00
 -- url     : https://prove2.me/theorems/1f0aeb74-8e99-54ca-b51a-9ca066cae1a2

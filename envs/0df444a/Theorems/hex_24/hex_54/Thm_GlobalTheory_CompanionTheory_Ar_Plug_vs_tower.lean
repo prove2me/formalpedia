@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_Plug_vs_tower
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.vs_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:30.878682+00:00
 -- url     : https://prove2.me/theorems/24540dba-7ac5-548c-a48f-1c94b6d677ad

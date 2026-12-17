@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d2.Thm_GlobalTheory_ImageModel_exists_isModelOf
 -- name    : GlobalTheory.ImageModel.exists_isModelOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:24:54.953572+00:00
 -- url     : https://prove2.me/theorems/51d29f12-2e21-5784-acc0-95827d0b0cf9

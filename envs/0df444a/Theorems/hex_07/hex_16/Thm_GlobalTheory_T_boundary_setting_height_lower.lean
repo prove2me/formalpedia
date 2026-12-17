@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_16.Thm_GlobalTheory_T_boundary_setting_height_lower
 -- name    : GlobalTheory.T.boundary_setting_height_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:26.314464+00:00
 -- url     : https://prove2.me/theorems/0716f106-122a-5b5b-87ee-271a5e3e0e87

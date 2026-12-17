@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_95.Thm_GlobalTheory_DblBox_eq_smul_integral_bx
 -- name    : GlobalTheory.DblBox.eq_smul_integral_bx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:09.538876+00:00
 -- url     : https://prove2.me/theorems/7f958d46-d663-54d8-8374-555ddf3620dd

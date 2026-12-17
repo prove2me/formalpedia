@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_c3.Thm_GlobalTheory_AdjMix_isSq_sub
 -- name    : GlobalTheory.AdjMix.isSq_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:25.625345+00:00
 -- url     : https://prove2.me/theorems/a2c39075-6e7d-5ceb-8a2a-2a746e5b004c

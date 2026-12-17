@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ea.Thm_GlobalTheory_LineForm_PolarSum_part_smul
 -- name    : GlobalTheory.LineForm.PolarSum.part_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:29:05.343368+00:00
 -- url     : https://prove2.me/theorems/88ea3450-3a0b-5f8d-89f5-97538f1d6a69

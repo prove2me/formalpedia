@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c9.Thm_GlobalTheory_T_chern_top_chart_independent
 -- name    : GlobalTheory.T.chern_top_chart_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:40.634413+00:00
 -- url     : https://prove2.me/theorems/aac95a6f-7b6e-5e1d-aefe-4518935da76f

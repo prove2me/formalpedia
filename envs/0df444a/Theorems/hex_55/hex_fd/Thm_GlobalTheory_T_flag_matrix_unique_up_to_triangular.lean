@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fd.Thm_GlobalTheory_T_flag_matrix_unique_up_to_triangular
 -- name    : GlobalTheory.T.flag_matrix_unique_up_to_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:01:34.92681+00:00
 -- url     : https://prove2.me/theorems/55fd8147-583d-57fa-843f-d98e8f38e563

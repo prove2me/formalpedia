@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8c.Thm_P2M_GlobalTheory_T_exists_basicOpen_between_finset_and_open__edbdc14ee498
 -- name    : P2M_GlobalTheory_T_exists_basicOpen_between_finset_and_open__edbdc14ee498
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:24.550097+00:00
 -- url     : https://prove2.me/theorems/e38c01a1-a6f2-5304-a879-344a002c1229

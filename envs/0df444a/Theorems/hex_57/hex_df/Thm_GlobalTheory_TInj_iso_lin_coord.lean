@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_df.Thm_GlobalTheory_TInj_iso_lin_coord
 -- name    : GlobalTheory.TInj.iso_lin_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:16.381489+00:00
 -- url     : https://prove2.me/theorems/57dff243-bec0-5876-a7f9-0093b9d0b1e1

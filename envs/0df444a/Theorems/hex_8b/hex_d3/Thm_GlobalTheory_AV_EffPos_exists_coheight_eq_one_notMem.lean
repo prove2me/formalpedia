@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_d3.Thm_GlobalTheory_AV_EffPos_exists_coheight_eq_one_notMem
 -- name    : GlobalTheory.AV.EffPos.exists_coheight_eq_one_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:21.108922+00:00
 -- url     : https://prove2.me/theorems/8bd3e714-24e5-5d38-aaf7-6a4051eaaf4b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_60.Thm_P2M_GlobalTheory_UnitGlue_mem_generic__preimage_Xp_2080aa6b9124
 -- name    : P2M_GlobalTheory_UnitGlue_mem_generic__preimage_Xp_2080aa6b9124
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:56.977031+00:00
 -- url     : https://prove2.me/theorems/636000a8-3004-57bc-ba36-3317a6db8ba6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_d4.Thm_P2M_GlobalTheory_ShareOn_herm_sub_left__b43f46dbdd85
 -- name    : P2M_GlobalTheory_ShareOn_herm_sub_left__b43f46dbdd85
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:30.757424+00:00
 -- url     : https://prove2.me/theorems/a7d479da-1322-5a09-b77e-42a1c385b4e7

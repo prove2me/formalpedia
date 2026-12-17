@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ba.Thm_GlobalTheory_MixDens_IsDens_total_eq_integral
 -- name    : GlobalTheory.MixDens.IsDens.total_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:02.747633+00:00
 -- url     : https://prove2.me/theorems/eebafb81-4aad-51b7-9c6b-a57e03734ccf

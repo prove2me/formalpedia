@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_ee.Thm_GlobalTheory_SiegOpen_isIso_stalkMap_of_isHom
 -- name    : GlobalTheory.SiegOpen.isIso_stalkMap_of_isHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:55.277301+00:00
 -- url     : https://prove2.me/theorems/b3ee551c-7671-5e04-94c0-1fff272c3bac

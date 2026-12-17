@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Arch_exists_frame_of_hom
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Arch.exists_frame_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:47.519175+00:00
 -- url     : https://prove2.me/theorems/29fd01eb-1faa-5475-9564-d58b3cd0b427

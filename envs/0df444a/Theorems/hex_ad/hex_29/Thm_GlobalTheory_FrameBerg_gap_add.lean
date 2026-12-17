@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_29.Thm_GlobalTheory_FrameBerg_gap_add
 -- name    : GlobalTheory.FrameBerg.gap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:06:12.181517+00:00
 -- url     : https://prove2.me/theorems/ad2904f1-802b-51ae-8827-c0fe734a8aa6

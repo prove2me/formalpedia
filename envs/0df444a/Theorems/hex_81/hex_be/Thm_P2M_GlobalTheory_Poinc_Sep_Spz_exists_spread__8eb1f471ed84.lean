@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_be.Thm_P2M_GlobalTheory_Poinc_Sep_Spz_exists_spread__8eb1f471ed84
 -- name    : P2M_GlobalTheory_Poinc_Sep_Spz_exists_spread__8eb1f471ed84
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:34.493096+00:00
 -- url     : https://prove2.me/theorems/81bebb73-8eda-5d22-9dc9-fcae59e7a1ed

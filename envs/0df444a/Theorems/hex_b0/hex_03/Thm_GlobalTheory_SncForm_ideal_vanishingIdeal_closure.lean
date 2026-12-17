@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_03.Thm_GlobalTheory_SncForm_ideal_vanishingIdeal_closure
 -- name    : GlobalTheory.SncForm.ideal_vanishingIdeal_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:31.726729+00:00
 -- url     : https://prove2.me/theorems/b003accd-0502-58a2-a723-449190e38fc9

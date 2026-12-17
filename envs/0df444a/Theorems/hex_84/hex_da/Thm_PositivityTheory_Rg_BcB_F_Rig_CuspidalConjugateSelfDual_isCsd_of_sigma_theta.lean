@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_da.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_isCsd_of_sigma_theta
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.isCsd_of_sigma_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:34.646017+00:00
 -- url     : https://prove2.me/theorems/84da7375-9704-58d3-8502-f10a5b81ae16

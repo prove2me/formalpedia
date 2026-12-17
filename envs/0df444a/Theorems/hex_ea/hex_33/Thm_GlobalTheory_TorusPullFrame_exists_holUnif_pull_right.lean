@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_33.Thm_GlobalTheory_TorusPullFrame_exists_holUnif_pull_right
 -- name    : GlobalTheory.TorusPullFrame.exists_holUnif_pull_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:18.996768+00:00
 -- url     : https://prove2.me/theorems/ea336a78-b913-5265-bd5e-be6b210f2047

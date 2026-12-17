@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1e.Thm_GlobalTheory_DetLineFlat_leviEq_zero_of_pshOff
 -- name    : GlobalTheory.DetLineFlat.leviEq_zero_of_pshOff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:49.155501+00:00
 -- url     : https://prove2.me/theorems/571e0047-26b9-5215-9027-14ca8c8087df

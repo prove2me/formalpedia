@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_24.Thm_GlobalTheory_T_unit_gram_family_property
 -- name    : GlobalTheory.T.unit_gram_family_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:43.19683+00:00
 -- url     : https://prove2.me/theorems/cb24ec5f-07f0-5306-8ed2-5ed8ed47267f

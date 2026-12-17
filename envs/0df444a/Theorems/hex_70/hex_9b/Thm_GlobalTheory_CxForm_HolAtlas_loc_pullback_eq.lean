@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9b.Thm_GlobalTheory_CxForm_HolAtlas_loc_pullback_eq
 -- name    : GlobalTheory.CxForm.HolAtlas.loc_pullback_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:09.508735+00:00
 -- url     : https://prove2.me/theorems/709b3292-afce-57fb-9632-a96c1359ad77

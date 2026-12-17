@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2d.Thm_P2M_GlobalTheory_T_nonempty_ringHom_complex_of_fg__ea5910d2ae67
 -- name    : P2M_GlobalTheory_T_nonempty_ringHom_complex_of_fg__ea5910d2ae67
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:45.341486+00:00
 -- url     : https://prove2.me/theorems/eb2d26e6-829d-5b07-b176-b392a019c400

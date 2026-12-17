@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_47.Thm_GlobalTheory_LieSmooth_finsum_sum_log_iSup_eq_idealLog
 -- name    : GlobalTheory.LieSmooth.finsum_sum_log_iSup_eq_idealLog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:17.735374+00:00
 -- url     : https://prove2.me/theorems/3e475666-678d-50ee-920d-dab6cba44a76

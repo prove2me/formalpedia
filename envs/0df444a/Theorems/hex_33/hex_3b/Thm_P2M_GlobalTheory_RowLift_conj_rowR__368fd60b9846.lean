@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_3b.Thm_P2M_GlobalTheory_RowLift_conj_rowR__368fd60b9846
 -- name    : P2M_GlobalTheory_RowLift_conj_rowR__368fd60b9846
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:54.200623+00:00
 -- url     : https://prove2.me/theorems/333b11da-8889-507a-83c7-c81e386ce563

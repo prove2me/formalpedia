@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b3.Thm_Liu2026_complex_form
 -- name    : Liu2026.complex_form
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T22:32:34.233813+00:00
 -- url     : https://prove2.me/theorems/2eb3a330-ac44-5cba-a9f5-088e3b6421ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2e.Thm_GlobalTheory_CovHt_ShortPf_weight_rows
 -- name    : GlobalTheory.CovHt.ShortPf.weight_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:37.450508+00:00
 -- url     : https://prove2.me/theorems/eb2e14e6-cc66-5586-a529-4f06cf4aca0b

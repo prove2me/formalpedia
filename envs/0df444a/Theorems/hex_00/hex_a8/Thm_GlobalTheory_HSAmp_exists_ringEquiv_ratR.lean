@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a8.Thm_GlobalTheory_HSAmp_exists_ringEquiv_ratR
 -- name    : GlobalTheory.HSAmp.exists_ringEquiv_ratR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:04:13.812285+00:00
 -- url     : https://prove2.me/theorems/00a8fd53-09b7-5153-889e-bd38a1d866af

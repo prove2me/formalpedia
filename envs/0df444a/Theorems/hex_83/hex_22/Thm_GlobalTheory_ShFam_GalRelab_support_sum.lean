@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_22.Thm_GlobalTheory_ShFam_GalRelab_support_sum
 -- name    : GlobalTheory.ShFam.GalRelab.support_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:26.778481+00:00
 -- url     : https://prove2.me/theorems/8322d472-a0f3-53b3-9ef3-d7ce8b2afdbe

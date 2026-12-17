@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_31.Thm_P2M_GlobalTheory_Poinc_Sep_ThetaTerms_isThetaTerms__of_terms_9b6c338e1e48
 -- name    : P2M_GlobalTheory_Poinc_Sep_ThetaTerms_isThetaTerms__of_terms_9b6c338e1e48
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:33:04.746043+00:00
 -- url     : https://prove2.me/theorems/c8319afd-7558-5e82-90f2-5a80a0d73e98

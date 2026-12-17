@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_5b.Thm_PositivityTheory_ResPlug_GBnd_linearIndependent_toCotangent_of_span
 -- name    : PositivityTheory.ResPlug.GBnd.linearIndependent_toCotangent_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:25.368079+00:00
 -- url     : https://prove2.me/theorems/b35ba119-34b0-52e5-9180-9dac707e2136

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_02.Thm_P2M_GlobalTheory_UnitPartPt_cst_one___9a9966ce8823
 -- name    : P2M_GlobalTheory_UnitPartPt_cst_one___9a9966ce8823
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:17.882584+00:00
 -- url     : https://prove2.me/theorems/2102d016-9814-5235-a759-8776f8f56760

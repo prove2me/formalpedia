@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f6.Thm_GlobalTheory_RealMult_ModelValGlue_tensorEval_comp
 -- name    : GlobalTheory.RealMult.ModelValGlue.tensorEval_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:48.957533+00:00
 -- url     : https://prove2.me/theorems/6bf69331-a520-580f-b1da-b0acb1468e65

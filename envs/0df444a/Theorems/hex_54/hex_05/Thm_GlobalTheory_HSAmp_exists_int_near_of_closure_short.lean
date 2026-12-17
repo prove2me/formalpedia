@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_05.Thm_GlobalTheory_HSAmp_exists_int_near_of_closure_short
 -- name    : GlobalTheory.HSAmp.exists_int_near_of_closure_short
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:11:58.057463+00:00
 -- url     : https://prove2.me/theorems/5405f317-c664-57d6-920d-4bcf47c1eeb3

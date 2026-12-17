@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_3c.Thm_GlobalTheory_T_cusp_intersection_finite
 -- name    : GlobalTheory.T.cusp_intersection_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:06.373146+00:00
 -- url     : https://prove2.me/theorems/3f3c1c28-6d81-5c95-b6b9-60598bbbc534

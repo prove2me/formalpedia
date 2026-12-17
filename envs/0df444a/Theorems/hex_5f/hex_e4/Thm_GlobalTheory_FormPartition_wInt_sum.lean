@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_e4.Thm_GlobalTheory_FormPartition_wInt_sum
 -- name    : GlobalTheory.FormPartition.wInt_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:08:20.515638+00:00
 -- url     : https://prove2.me/theorems/5fe43c99-8290-5456-b0f5-dc86f93a34ea

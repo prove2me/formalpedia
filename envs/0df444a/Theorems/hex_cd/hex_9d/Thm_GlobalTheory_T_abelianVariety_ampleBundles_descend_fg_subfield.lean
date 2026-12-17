@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9d.Thm_GlobalTheory_T_abelianVariety_ampleBundles_descend_fg_subfield
 -- name    : GlobalTheory.T.abelianVariety_ampleBundles_descend_fg_subfield
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:13.062279+00:00
 -- url     : https://prove2.me/theorems/cd9d24b2-2779-5871-8d5b-41ffdbb0acca

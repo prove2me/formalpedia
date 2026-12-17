@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_bc.Thm_GlobalTheory_FlagCovDeg_residueDegree_eq_mul
 -- name    : GlobalTheory.FlagCovDeg.residueDegree_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:37:46.715099+00:00
 -- url     : https://prove2.me/theorems/71bce84d-1a1c-5f59-bba4-17e6fea38ca0

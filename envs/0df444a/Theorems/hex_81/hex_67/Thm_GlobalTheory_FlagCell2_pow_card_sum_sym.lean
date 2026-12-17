@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_67.Thm_GlobalTheory_FlagCell2_pow_card_sum_sym
 -- name    : GlobalTheory.FlagCell2.pow_card_sum_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:48.437557+00:00
 -- url     : https://prove2.me/theorems/81675384-69b7-5e98-9ba9-b3ffa6cb7805

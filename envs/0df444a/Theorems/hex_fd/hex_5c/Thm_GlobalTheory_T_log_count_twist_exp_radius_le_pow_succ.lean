@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_5c.Thm_GlobalTheory_T_log_count_twist_exp_radius_le_pow_succ
 -- name    : GlobalTheory.T.log_count_twist_exp_radius_le_pow_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:19.184294+00:00
 -- url     : https://prove2.me/theorems/fd5c2f73-2e72-5039-bc2b-db6d25b51e82

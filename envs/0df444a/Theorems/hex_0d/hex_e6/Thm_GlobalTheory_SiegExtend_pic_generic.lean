@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e6.Thm_GlobalTheory_SiegExtend_pic_generic
 -- name    : GlobalTheory.SiegExtend.pic_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:52.734383+00:00
 -- url     : https://prove2.me/theorems/0de6ce7b-7b7e-5e24-a591-2a6e6af5573f

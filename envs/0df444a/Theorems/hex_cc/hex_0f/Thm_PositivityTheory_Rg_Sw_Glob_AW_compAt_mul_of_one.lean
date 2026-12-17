@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_0f.Thm_PositivityTheory_Rg_Sw_Glob_AW_compAt_mul_of_one
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.compAt_mul_of_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:16.128005+00:00
 -- url     : https://prove2.me/theorems/cc0f0e9d-5ef2-5237-b703-b3df84edf8b1

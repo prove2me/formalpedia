@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_90.Thm_GlobalTheory_AV_AbVar_IsogTate_tmap_injective_of_vmap_injective
 -- name    : GlobalTheory.AV.AbVar.IsogTate.tmap_injective_of_vmap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:02.971411+00:00
 -- url     : https://prove2.me/theorems/4890465d-83a0-5324-8fe1-45d910f37d05

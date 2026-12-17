@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_73.Thm_PositivityTheory_Rg_BcB_F_Rig_CuspidalConjugateSelfDual_hasInfChar_of_sigma
 -- name    : PositivityTheory.Rg.BcB.F.Rig.CuspidalConjugateSelfDual.hasInfChar_of_sigma
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:44.561495+00:00
 -- url     : https://prove2.me/theorems/a373484c-b251-5642-a651-18c2467739ff

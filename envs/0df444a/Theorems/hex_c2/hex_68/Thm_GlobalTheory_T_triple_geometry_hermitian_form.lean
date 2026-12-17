@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_68.Thm_GlobalTheory_T_triple_geometry_hermitian_form
 -- name    : GlobalTheory.T.triple_geometry_hermitian_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:27.218567+00:00
 -- url     : https://prove2.me/theorems/c2680cf9-8114-5b22-bc91-2497fc5fe299

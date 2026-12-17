@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_2b.Thm_GlobalTheory_QuasiPshTransfer_isPsh_mono
 -- name    : GlobalTheory.QuasiPshTransfer.isPsh_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:05:46.233247+00:00
 -- url     : https://prove2.me/theorems/572b2d49-9372-5cd6-be8a-af0b6da3e18b

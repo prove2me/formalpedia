@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_1e.Thm_P2M_GlobalTheory_SecValLC_valR_mul__2d390d435e05
 -- name    : P2M_GlobalTheory_SecValLC_valR_mul__2d390d435e05
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:56.571367+00:00
 -- url     : https://prove2.me/theorems/441e59a6-1619-5210-9f13-43d13ea25aa3

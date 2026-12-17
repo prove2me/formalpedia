@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f9.Thm_GlobalTheory_SlopeDesc_decr_nsmul
 -- name    : GlobalTheory.SlopeDesc.decr_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:35.491711+00:00
 -- url     : https://prove2.me/theorems/94f976a7-fc8e-5b3a-964b-e6c93b8c6768

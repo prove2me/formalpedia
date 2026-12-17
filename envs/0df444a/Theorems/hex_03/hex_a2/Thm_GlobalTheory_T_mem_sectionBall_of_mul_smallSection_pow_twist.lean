@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_a2.Thm_GlobalTheory_T_mem_sectionBall_of_mul_smallSection_pow_twist
 -- name    : GlobalTheory.T.mem_sectionBall_of_mul_smallSection_pow_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:00.040332+00:00
 -- url     : https://prove2.me/theorems/03a2a702-1ad3-5156-917d-45adf87dbe17

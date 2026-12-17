@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_a6.Thm_GlobalTheory_FibLoc_sym_mul_sym
 -- name    : GlobalTheory.FibLoc.sym_mul_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:49.938281+00:00
 -- url     : https://prove2.me/theorems/8ca62376-8b54-5f02-9283-8538752e22b2

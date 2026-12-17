@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_c3.Thm_GlobalTheory_HSApp_log_ofAdd_neg
 -- name    : GlobalTheory.HSApp.log_ofAdd_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:09:41.229239+00:00
 -- url     : https://prove2.me/theorems/dec3d5e4-17b9-5f2f-a7f8-2a9027471e5e

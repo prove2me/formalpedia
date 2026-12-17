@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9d.Thm_P2M_LevelTowerAlt_Comparison__pull_cst__6c2796764419
 -- name    : P2M_LevelTowerAlt_Comparison__pull_cst__6c2796764419
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:41.257982+00:00
 -- url     : https://prove2.me/theorems/049d4eaa-77ab-54e8-92fe-476c432fc9c1

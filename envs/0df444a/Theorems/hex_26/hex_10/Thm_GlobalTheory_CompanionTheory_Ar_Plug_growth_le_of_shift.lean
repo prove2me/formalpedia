@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_10.Thm_GlobalTheory_CompanionTheory_Ar_Plug_growth_le_of_shift
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.growth_le_of_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:42.867081+00:00
 -- url     : https://prove2.me/theorems/2610ae7d-21b7-593c-a837-0fc41ff8da15

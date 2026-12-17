@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_b0.Thm_GlobalTheory_PELU_exists_finite_representatives
 -- name    : GlobalTheory.PELU.exists_finite_representatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:16.810785+00:00
 -- url     : https://prove2.me/theorems/0fb084ec-e004-5ec0-b429-11723cae9a2a

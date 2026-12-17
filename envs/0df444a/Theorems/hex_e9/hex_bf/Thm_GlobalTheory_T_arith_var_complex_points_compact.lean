@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_bf.Thm_GlobalTheory_T_arith_var_complex_points_compact
 -- name    : GlobalTheory.T.arith_var_complex_points_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:56.470656+00:00
 -- url     : https://prove2.me/theorems/e9bf842f-b92f-52a4-b84a-d71329f5f0e7

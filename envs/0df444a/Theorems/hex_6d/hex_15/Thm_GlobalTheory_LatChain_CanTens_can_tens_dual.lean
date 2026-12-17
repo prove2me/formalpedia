@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_15.Thm_GlobalTheory_LatChain_CanTens_can_tens_dual
 -- name    : GlobalTheory.LatChain.CanTens.can_tens_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:08.089876+00:00
 -- url     : https://prove2.me/theorems/6d15fb7f-b573-5a06-8adb-4cd58d854254

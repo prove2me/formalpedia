@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_df.Thm_GlobalTheory_HSApp_isLocalHom_of_centred
 -- name    : GlobalTheory.HSApp.isLocalHom_of_centred
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:25.087938+00:00
 -- url     : https://prove2.me/theorems/c9dfa566-6256-5d47-adbf-b5b1a8eb022a

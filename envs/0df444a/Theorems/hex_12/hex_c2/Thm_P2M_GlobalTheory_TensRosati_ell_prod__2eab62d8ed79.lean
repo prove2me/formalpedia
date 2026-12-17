@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c2.Thm_P2M_GlobalTheory_TensRosati_ell_prod__2eab62d8ed79
 -- name    : P2M_GlobalTheory_TensRosati_ell_prod__2eab62d8ed79
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:56.396381+00:00
 -- url     : https://prove2.me/theorems/12c24f0c-f5da-5ae0-bac4-43f9520b539e

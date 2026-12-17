@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_73.Thm_GlobalTheory_Poinc_IntTerm_FrameInt_exists_frRel
 -- name    : GlobalTheory.Poinc.IntTerm.FrameInt.exists_frRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:47:11.5278+00:00
 -- url     : https://prove2.me/theorems/35733361-5a9b-5b8a-9eb1-ddb3ced2b14e

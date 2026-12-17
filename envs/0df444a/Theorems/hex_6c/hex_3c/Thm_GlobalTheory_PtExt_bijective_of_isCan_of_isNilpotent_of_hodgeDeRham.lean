@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3c.Thm_GlobalTheory_PtExt_bijective_of_isCan_of_isNilpotent_of_hodgeDeRham
 -- name    : GlobalTheory.PtExt.bijective_of_isCan_of_isNilpotent_of_hodgeDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:38.87121+00:00
 -- url     : https://prove2.me/theorems/6c3c4077-01f9-5106-b201-08911203af9b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bf.Thm_GlobalTheory_SpreadTorSection_trait_section
 -- name    : GlobalTheory.SpreadTorSection.trait_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:00:47.562262+00:00
 -- url     : https://prove2.me/theorems/f9bf7c84-a84d-5fb9-86df-194e7952fd51

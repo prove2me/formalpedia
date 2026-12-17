@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1c.Thm_GlobalTheory_SiegExtend_zero_case
 -- name    : GlobalTheory.SiegExtend.zero_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:04.991672+00:00
 -- url     : https://prove2.me/theorems/6a1ceef0-fb55-59fe-9bdb-3ac809b5fe5d

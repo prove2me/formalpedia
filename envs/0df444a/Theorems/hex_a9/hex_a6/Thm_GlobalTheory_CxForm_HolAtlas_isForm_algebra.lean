@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a6.Thm_GlobalTheory_CxForm_HolAtlas_isForm_algebra
 -- name    : GlobalTheory.CxForm.HolAtlas.isForm_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:35.41255+00:00
 -- url     : https://prove2.me/theorems/a9a6806e-55e8-5f9e-980c-e036ed09eea1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_97.Thm_GlobalTheory_T_exists_bigCell_point_basicOpen_affineSpace_coords
 -- name    : GlobalTheory.T.exists_bigCell_point_basicOpen_affineSpace_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:07.069474+00:00
 -- url     : https://prove2.me/theorems/029781e0-c195-5f33-8b2a-358eb338386a

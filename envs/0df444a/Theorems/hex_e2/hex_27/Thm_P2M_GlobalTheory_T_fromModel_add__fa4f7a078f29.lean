@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_27.Thm_P2M_GlobalTheory_T_fromModel_add__fa4f7a078f29
 -- name    : P2M_GlobalTheory_T_fromModel_add__fa4f7a078f29
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:35.208569+00:00
 -- url     : https://prove2.me/theorems/e227402d-4976-5eef-b59f-614224e3a92b

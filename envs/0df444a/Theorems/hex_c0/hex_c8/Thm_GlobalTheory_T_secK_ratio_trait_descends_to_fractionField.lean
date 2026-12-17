@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_c8.Thm_GlobalTheory_T_secK_ratio_trait_descends_to_fractionField
 -- name    : GlobalTheory.T.secK_ratio_trait_descends_to_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:52.236223+00:00
 -- url     : https://prove2.me/theorems/c0c86795-d29d-5583-8dbe-dd7bba8b1066

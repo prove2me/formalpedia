@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_9b.Thm_GlobalTheory_T_thickeningTower_lift_sections_one_level
 -- name    : GlobalTheory.T.thickeningTower_lift_sections_one_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:04.447608+00:00
 -- url     : https://prove2.me/theorems/de9b38d2-487a-5355-aef6-42e213098cf4

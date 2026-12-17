@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b5.Thm_GlobalTheory_BadPt_rigExtMap_verschiebung_lattice
 -- name    : GlobalTheory.BadPt.rigExtMap_verschiebung_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:27.732529+00:00
 -- url     : https://prove2.me/theorems/99b50d2a-dcf7-56b4-8913-f4135c0585fc

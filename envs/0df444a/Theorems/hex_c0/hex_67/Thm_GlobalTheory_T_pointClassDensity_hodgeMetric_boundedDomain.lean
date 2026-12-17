@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_67.Thm_GlobalTheory_T_pointClassDensity_hodgeMetric_boundedDomain
 -- name    : GlobalTheory.T.pointClassDensity_hodgeMetric_boundedDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:56.786195+00:00
 -- url     : https://prove2.me/theorems/c0677b37-f8e9-5cff-8c09-901c0d97e088

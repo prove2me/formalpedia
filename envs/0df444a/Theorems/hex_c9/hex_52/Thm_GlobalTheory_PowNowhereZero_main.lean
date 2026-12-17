@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_52.Thm_GlobalTheory_PowNowhereZero_main
 -- name    : GlobalTheory.PowNowhereZero.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:51.859606+00:00
 -- url     : https://prove2.me/theorems/c952a312-5cb3-5511-a058-e57de7377dd3

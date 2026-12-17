@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a1.Thm_GlobalTheory_MixHt_PolForm_exists_perm_of_expv_eq
 -- name    : GlobalTheory.MixHt.PolForm.exists_perm_of_expv_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:33.047823+00:00
 -- url     : https://prove2.me/theorems/1fa17bc7-38b9-5783-bed2-a352c614b4e4

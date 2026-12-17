@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_67.Thm_GlobalTheory_FlagCls_flagMat_of_isFrameSecX
 -- name    : GlobalTheory.FlagCls.flagMat_of_isFrameSecX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:11.489478+00:00
 -- url     : https://prove2.me/theorems/ef67adbe-0c2e-50be-8bf5-92d7540a351c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_16.Thm_P2M_GlobalTheory_Poinc_GDeep_spMap_comp__eee9f19e0e8d
 -- name    : P2M_GlobalTheory_Poinc_GDeep_spMap_comp__eee9f19e0e8d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:18:18.119985+00:00
 -- url     : https://prove2.me/theorems/c9161feb-559a-56e8-a4c6-ab77b5c81c70

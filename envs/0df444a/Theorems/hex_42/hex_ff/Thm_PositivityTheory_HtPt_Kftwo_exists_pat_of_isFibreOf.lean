@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ff.Thm_PositivityTheory_HtPt_Kftwo_exists_pat_of_isFibreOf
 -- name    : PositivityTheory.HtPt.Kftwo.exists_pat_of_isFibreOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:07.671478+00:00
 -- url     : https://prove2.me/theorems/42ff3e19-7b97-5ef1-aff9-ddf4d2bdf33c

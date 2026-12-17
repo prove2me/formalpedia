@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_16.Thm_GlobalTheory_FirstRowScalar_scalar
 -- name    : GlobalTheory.FirstRowScalar.scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:42:53.511543+00:00
 -- url     : https://prove2.me/theorems/6c1663fb-1805-5014-ac0a-ad0962da4cf9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_19.Thm_GlobalTheory_T_continuousOn_mixedChernFormDensityInChart
 -- name    : GlobalTheory.T.continuousOn_mixedChernFormDensityInChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:07.167699+00:00
 -- url     : https://prove2.me/theorems/2e19d9ae-d8e3-5195-aa8e-32790b1992dc

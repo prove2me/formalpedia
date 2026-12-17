@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ec.Thm_GlobalTheory_PushDiv_map_ne_genericPoint
 -- name    : GlobalTheory.PushDiv.map_ne_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:24.602608+00:00
 -- url     : https://prove2.me/theorems/9bece094-24db-5e77-9d27-0bb502393ae7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_9f.Thm_GlobalTheory_ShFam_Cell_inCell_of_mul_left
 -- name    : GlobalTheory.ShFam.Cell.inCell_of_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:31.506622+00:00
 -- url     : https://prove2.me/theorems/319fa962-ae5b-50d9-afc7-9d485bd57c9c

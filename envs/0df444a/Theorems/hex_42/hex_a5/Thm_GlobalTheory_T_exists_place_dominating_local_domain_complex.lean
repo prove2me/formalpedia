@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_a5.Thm_GlobalTheory_T_exists_place_dominating_local_domain_complex
 -- name    : GlobalTheory.T.exists_place_dominating_local_domain_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:10.486475+00:00
 -- url     : https://prove2.me/theorems/42a5f67a-ca1a-57b9-93f1-c96633b53049

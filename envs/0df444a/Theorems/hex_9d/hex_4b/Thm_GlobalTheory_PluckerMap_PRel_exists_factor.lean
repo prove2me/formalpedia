@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_4b.Thm_GlobalTheory_PluckerMap_PRel_exists_factor
 -- name    : GlobalTheory.PluckerMap.PRel.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:50.686492+00:00
 -- url     : https://prove2.me/theorems/9d4bc3dd-e9f9-5205-9c26-4e00cfd7f36c

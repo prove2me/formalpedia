@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_c9.Thm_GlobalTheory_CovTest_gdegPull
 -- name    : GlobalTheory.CovTest.gdegPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:37:19.134548+00:00
 -- url     : https://prove2.me/theorems/54c9f1d7-066a-5921-9dec-2ddfacd3f8b7

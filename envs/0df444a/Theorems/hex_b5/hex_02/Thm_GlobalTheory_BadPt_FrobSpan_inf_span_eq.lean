@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_02.Thm_GlobalTheory_BadPt_FrobSpan_inf_span_eq
 -- name    : GlobalTheory.BadPt.FrobSpan.inf_span_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:30.556222+00:00
 -- url     : https://prove2.me/theorems/b502cfbe-e0bd-5bee-a36b-d50e8f61e04b

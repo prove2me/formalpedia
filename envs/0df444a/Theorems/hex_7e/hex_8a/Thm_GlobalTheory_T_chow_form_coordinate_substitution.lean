@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_8a.Thm_GlobalTheory_T_chow_form_coordinate_substitution
 -- name    : GlobalTheory.T.chow_form_coordinate_substitution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:02.169592+00:00
 -- url     : https://prove2.me/theorems/7e8ae052-7884-54dc-afcc-6986d5b725ca

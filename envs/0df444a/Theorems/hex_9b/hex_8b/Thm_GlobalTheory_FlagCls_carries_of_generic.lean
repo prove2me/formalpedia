@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_8b.Thm_GlobalTheory_FlagCls_carries_of_generic
 -- name    : GlobalTheory.FlagCls.carries_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:10.236935+00:00
 -- url     : https://prove2.me/theorems/9b8b670f-f822-5e56-a556-12d4106c3f63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5d.Thm_GlobalTheory_SteinFibreConn_isPreconnected_of_complete
 -- name    : GlobalTheory.SteinFibreConn.isPreconnected_of_complete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:37.451294+00:00
 -- url     : https://prove2.me/theorems/735dc9bb-754d-5865-8a53-10d4526fda24

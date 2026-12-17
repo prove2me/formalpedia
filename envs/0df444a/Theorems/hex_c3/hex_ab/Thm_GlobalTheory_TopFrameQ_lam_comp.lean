@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ab.Thm_GlobalTheory_TopFrameQ_lam_comp
 -- name    : GlobalTheory.TopFrameQ.lam_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T05:45:34.819326+00:00
 -- url     : https://prove2.me/theorems/c3abee76-c5ce-5a1c-9dda-aace7523b1f1

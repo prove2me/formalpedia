@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_46.Thm_PositivityTheory_PrwZar_Z2_lam_self_add_inv
 -- name    : PositivityTheory.PrwZar.Z2.lam_self_add_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:24.647156+00:00
 -- url     : https://prove2.me/theorems/8046b2cf-1de6-5176-a44e-38b54dde06bd

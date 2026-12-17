@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a3.Thm_GlobalTheory_UnfBessel_unfBF
 -- name    : GlobalTheory.UnfBessel.unfBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:02.60349+00:00
 -- url     : https://prove2.me/theorems/66a374c6-672d-5300-a297-e8dbec9ce28a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_22.Thm_GlobalTheory_PeriodLimit_mem_of_int_kernel
 -- name    : GlobalTheory.PeriodLimit.mem_of_int_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:54.035487+00:00
 -- url     : https://prove2.me/theorems/f522945c-73a6-59ed-9349-c7230e6f5cd5

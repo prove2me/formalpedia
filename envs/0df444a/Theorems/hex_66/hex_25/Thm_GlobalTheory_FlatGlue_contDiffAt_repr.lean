@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_25.Thm_GlobalTheory_FlatGlue_contDiffAt_repr
 -- name    : GlobalTheory.FlatGlue.contDiffAt_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:28.450864+00:00
 -- url     : https://prove2.me/theorems/66252cad-338f-594d-bbaf-f93eef861593

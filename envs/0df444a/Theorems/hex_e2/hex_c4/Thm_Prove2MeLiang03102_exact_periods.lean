@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_Prove2MeLiang03102_exact_periods
 -- name    : Prove2MeLiang03102.exact_periods
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:50:16.113422+00:00
 -- url     : https://prove2.me/theorems/e2c414b6-51e4-5f08-9974-9937c632f9c4

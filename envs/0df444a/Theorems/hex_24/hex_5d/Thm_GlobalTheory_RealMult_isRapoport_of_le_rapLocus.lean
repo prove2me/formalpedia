@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_5d.Thm_GlobalTheory_RealMult_isRapoport_of_le_rapLocus
 -- name    : GlobalTheory.RealMult.isRapoport_of_le_rapLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:54:19.872093+00:00
 -- url     : https://prove2.me/theorems/245d04d2-be70-5ed6-bffb-70550c93829e

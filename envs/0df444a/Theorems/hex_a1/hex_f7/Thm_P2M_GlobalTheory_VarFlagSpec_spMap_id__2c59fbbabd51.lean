@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_f7.Thm_P2M_GlobalTheory_VarFlagSpec_spMap_id__2c59fbbabd51
 -- name    : P2M_GlobalTheory_VarFlagSpec_spMap_id__2c59fbbabd51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:11.198036+00:00
 -- url     : https://prove2.me/theorems/a1f7c676-d809-52dc-a0c1-b3b8a9c215e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_35.Thm_GlobalTheory_QVal_value_zero_eq
 -- name    : GlobalTheory.QVal.value_zero_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:00.90861+00:00
 -- url     : https://prove2.me/theorems/5d357c5a-6818-5b25-b5ff-f4d872ff2b40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_52.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_PreOfTreePf_leafList_sum
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.PreOfTreePf.leafList_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:42.821978+00:00
 -- url     : https://prove2.me/theorems/075266a6-0494-5931-bc2c-fa0a1fdb94a7

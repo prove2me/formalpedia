@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_95.Thm_GlobalTheory_Mean4O_Cover_RegOverP_regAt_of_values_over
 -- name    : GlobalTheory.Mean4O.Cover.RegOverP.regAt_of_values_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:22.301352+00:00
 -- url     : https://prove2.me/theorems/41955162-0f1c-5583-8698-64a05313aa7f

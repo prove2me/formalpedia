@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_b3.Thm_P2M_GlobalTheory_RatUnipTheta_smul_vecMulVec__f6d0b02a1c8b
 -- name    : P2M_GlobalTheory_RatUnipTheta_smul_vecMulVec__f6d0b02a1c8b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:07.807843+00:00
 -- url     : https://prove2.me/theorems/4bb313c6-569e-5da0-9323-2adeb2d87c5b

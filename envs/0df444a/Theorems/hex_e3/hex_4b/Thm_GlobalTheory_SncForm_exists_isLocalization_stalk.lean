@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_4b.Thm_GlobalTheory_SncForm_exists_isLocalization_stalk
 -- name    : GlobalTheory.SncForm.exists_isLocalization_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:14.55954+00:00
 -- url     : https://prove2.me/theorems/e34b7b77-41b1-599d-88b0-d7cac863c34d

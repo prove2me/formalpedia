@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5f.Thm_GlobalTheory_SmoothComp_smooth_comp
 -- name    : GlobalTheory.SmoothComp.smooth_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:27:21.497136+00:00
 -- url     : https://prove2.me/theorems/d95f9fe6-e227-57e8-9150-5e3b88e547b1

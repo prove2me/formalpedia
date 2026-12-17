@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f7.Thm_P2M_GlobalTheory_RowChain_TopPer_ratV_smul__820346d2416d
 -- name    : P2M_GlobalTheory_RowChain_TopPer_ratV_smul__820346d2416d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:26.524896+00:00
 -- url     : https://prove2.me/theorems/1ef74ca9-e329-544d-8eef-275e641f0220

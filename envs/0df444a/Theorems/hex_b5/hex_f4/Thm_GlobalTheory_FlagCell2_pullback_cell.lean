@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f4.Thm_GlobalTheory_FlagCell2_pullback_cell
 -- name    : GlobalTheory.FlagCell2.pullback_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:25.445076+00:00
 -- url     : https://prove2.me/theorems/b5f443c0-7d26-5d46-a285-6e7f743308d7

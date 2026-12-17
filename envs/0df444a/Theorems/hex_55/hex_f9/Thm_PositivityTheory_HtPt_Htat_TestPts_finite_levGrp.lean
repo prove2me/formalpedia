@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f9.Thm_PositivityTheory_HtPt_Htat_TestPts_finite_levGrp
 -- name    : PositivityTheory.HtPt.Htat.TestPts.finite_levGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:45.486679+00:00
 -- url     : https://prove2.me/theorems/55f961cc-c271-557f-8b43-b5955605adc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_f1.Thm_GlobalTheory_BcUnique_integral_eq_integral_last_head
 -- name    : GlobalTheory.BcUnique.integral_eq_integral_last_head
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:13:52.937164+00:00
 -- url     : https://prove2.me/theorems/7ff1b0d2-2e01-57ab-87aa-46bbb1cd7a2a

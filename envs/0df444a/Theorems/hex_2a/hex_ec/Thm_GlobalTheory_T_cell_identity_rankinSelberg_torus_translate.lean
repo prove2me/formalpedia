@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ec.Thm_GlobalTheory_T_cell_identity_rankinSelberg_torus_translate
 -- name    : GlobalTheory.T.cell_identity_rankinSelberg_torus_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:22.581917+00:00
 -- url     : https://prove2.me/theorems/2aeca4b8-e441-5a61-8619-836b01a40b4f

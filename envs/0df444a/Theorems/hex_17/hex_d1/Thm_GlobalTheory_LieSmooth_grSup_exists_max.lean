@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d1.Thm_GlobalTheory_LieSmooth_grSup_exists_max
 -- name    : GlobalTheory.LieSmooth.grSup_exists_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:36:39.756232+00:00
 -- url     : https://prove2.me/theorems/17d194cb-dbc9-5998-955d-dbc06870e5ad

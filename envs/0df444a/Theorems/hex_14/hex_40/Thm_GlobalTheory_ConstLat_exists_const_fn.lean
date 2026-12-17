@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_40.Thm_GlobalTheory_ConstLat_exists_const_fn
 -- name    : GlobalTheory.ConstLat.exists_const_fn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:08.060747+00:00
 -- url     : https://prove2.me/theorems/1440ba8a-b515-5be4-820d-170d774970f4

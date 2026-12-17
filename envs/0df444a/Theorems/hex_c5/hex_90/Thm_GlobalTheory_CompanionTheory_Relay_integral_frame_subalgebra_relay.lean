@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_90.Thm_GlobalTheory_CompanionTheory_Relay_integral_frame_subalgebra_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.integral_frame_subalgebra_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:33.064488+00:00
 -- url     : https://prove2.me/theorems/c5907f03-0baa-5080-a5fa-1202cb64eaac

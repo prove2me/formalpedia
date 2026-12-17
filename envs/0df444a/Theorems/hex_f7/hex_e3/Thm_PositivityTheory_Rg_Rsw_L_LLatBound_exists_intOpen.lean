@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e3.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_exists_intOpen
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.exists_intOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:40:27.335622+00:00
 -- url     : https://prove2.me/theorems/f7e3eb84-b9f8-5459-a894-97b409fec9a8

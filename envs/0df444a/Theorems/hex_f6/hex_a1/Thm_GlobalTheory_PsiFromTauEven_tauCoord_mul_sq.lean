@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a1.Thm_GlobalTheory_PsiFromTauEven_tauCoord_mul_sq
 -- name    : GlobalTheory.PsiFromTauEven.tauCoord_mul_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:50.954024+00:00
 -- url     : https://prove2.me/theorems/f6a1a370-731d-5486-a298-9b0251e2f5a2

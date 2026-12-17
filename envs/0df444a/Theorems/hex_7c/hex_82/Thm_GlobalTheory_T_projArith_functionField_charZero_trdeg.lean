@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_82.Thm_GlobalTheory_T_projArith_functionField_charZero_trdeg
 -- name    : GlobalTheory.T.projArith_functionField_charZero_trdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:04.821497+00:00
 -- url     : https://prove2.me/theorems/7c82ee62-9f4a-59f5-9e2f-186bc493b1ae

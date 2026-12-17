@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_92.Thm_GlobalTheory_PairCov_isUnit_det_of_isEigBasis
 -- name    : GlobalTheory.PairCov.isUnit_det_of_isEigBasis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:11.982012+00:00
 -- url     : https://prove2.me/theorems/8792b948-52b2-57b4-8031-409818a5666a

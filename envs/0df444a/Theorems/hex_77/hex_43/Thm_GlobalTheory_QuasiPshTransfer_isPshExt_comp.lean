@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_43.Thm_GlobalTheory_QuasiPshTransfer_isPshExt_comp
 -- name    : GlobalTheory.QuasiPshTransfer.isPshExt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:38.339519+00:00
 -- url     : https://prove2.me/theorems/77439dfb-c02e-55ff-89a2-224a4bf23215

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_6b.Thm_GlobalTheory_T_GL_columns_isFrame
 -- name    : GlobalTheory.T.GL_columns_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:01.626037+00:00
 -- url     : https://prove2.me/theorems/ae6b33e0-0e80-5645-8797-1c4a36a6e180

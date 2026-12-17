@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f8.Thm_GlobalTheory_UPoinc_USum_exists_parts
 -- name    : GlobalTheory.UPoinc.USum.exists_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:24.722032+00:00
 -- url     : https://prove2.me/theorems/42f80d8b-b97c-52bd-a64c-2e8bcb9d1c4a

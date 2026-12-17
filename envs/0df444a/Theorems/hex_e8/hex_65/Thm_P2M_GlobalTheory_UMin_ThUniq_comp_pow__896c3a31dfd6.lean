@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_65.Thm_P2M_GlobalTheory_UMin_ThUniq_comp_pow__896c3a31dfd6
 -- name    : P2M_GlobalTheory_UMin_ThUniq_comp_pow__896c3a31dfd6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:35.297613+00:00
 -- url     : https://prove2.me/theorems/e865a3d9-97ad-596f-b659-d903ef4030f0

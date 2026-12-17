@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_35.Thm_GlobalTheory_CycPush_pull_congr
 -- name    : GlobalTheory.CycPush.pull_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:46.0092+00:00
 -- url     : https://prove2.me/theorems/4235a999-6ae4-5160-99d3-a233d3e27e2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_8d.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_commute_span
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.commute_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:42.886788+00:00
 -- url     : https://prove2.me/theorems/ea8dcc1f-18f2-543e-be48-0c314c39560a

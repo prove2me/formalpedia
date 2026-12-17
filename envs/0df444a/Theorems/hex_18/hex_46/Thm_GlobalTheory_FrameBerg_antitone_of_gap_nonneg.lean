@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_46.Thm_GlobalTheory_FrameBerg_antitone_of_gap_nonneg
 -- name    : GlobalTheory.FrameBerg.antitone_of_gap_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:55.49432+00:00
 -- url     : https://prove2.me/theorems/18466d44-0222-5024-86e3-9096428b018f

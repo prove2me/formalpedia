@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_db.Thm_PositivityTheory_Rg_Rsw_L_LPartFT_trace_inner_jn
 -- name    : PositivityTheory.Rg.Rsw.L.LPartFT.trace_inner_jn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:39:32.306972+00:00
 -- url     : https://prove2.me/theorems/34db00f7-7e6c-56ff-8a72-01ff90a40807

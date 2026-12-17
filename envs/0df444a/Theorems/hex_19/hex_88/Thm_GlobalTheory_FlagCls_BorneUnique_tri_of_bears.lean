@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_88.Thm_GlobalTheory_FlagCls_BorneUnique_tri_of_bears
 -- name    : GlobalTheory.FlagCls.BorneUnique.tri_of_bears
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:04.000782+00:00
 -- url     : https://prove2.me/theorems/1988077a-0b61-57a6-ada5-8d4860cf0170

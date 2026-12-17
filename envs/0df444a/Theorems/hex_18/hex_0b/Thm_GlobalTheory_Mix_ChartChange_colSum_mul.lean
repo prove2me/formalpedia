@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_0b.Thm_GlobalTheory_Mix_ChartChange_colSum_mul
 -- name    : GlobalTheory.Mix.ChartChange.colSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:19.127289+00:00
 -- url     : https://prove2.me/theorems/180b1a20-2a0e-5bd3-8871-8315f325e817

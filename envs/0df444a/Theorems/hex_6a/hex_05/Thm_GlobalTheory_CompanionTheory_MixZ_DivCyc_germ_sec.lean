@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_05.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_germ_sec
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.germ_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:41:34.903728+00:00
 -- url     : https://prove2.me/theorems/6a05abcd-ea13-50c0-a628-7f759d4c75ad

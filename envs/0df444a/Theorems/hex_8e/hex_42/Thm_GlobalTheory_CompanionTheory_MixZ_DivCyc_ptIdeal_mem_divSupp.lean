@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_42.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_ptIdeal_mem_divSupp
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.ptIdeal_mem_divSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:56.808333+00:00
 -- url     : https://prove2.me/theorems/8e42b203-d7f7-5517-8247-7141bb0da4ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_bf.Thm_PositivityTheory_Rg_Sw_Glob_AW_mem_closure_AG
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.mem_closure_AG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:15.349657+00:00
 -- url     : https://prove2.me/theorems/abbf8844-1720-5251-93a3-4fbf5fb08b64

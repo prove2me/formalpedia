@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_55.Thm_GlobalTheory_ResidueEisenstein_semiLat_frameGrp
 -- name    : GlobalTheory.ResidueEisenstein.semiLat_frameGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:59:21.232481+00:00
 -- url     : https://prove2.me/theorems/1b551a0b-34d6-560b-9ac1-33c1e6484b94

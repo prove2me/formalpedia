@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_24.Thm_GlobalTheory_PullbackForm_smooth_pullback
 -- name    : GlobalTheory.PullbackForm.smooth_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:55.432189+00:00
 -- url     : https://prove2.me/theorems/39245d53-6b87-5ec9-b9bf-44d225369563

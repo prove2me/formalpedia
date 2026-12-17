@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_75.Thm_GlobalTheory_LieFreeAway_tan_free_away
 -- name    : GlobalTheory.LieFreeAway.tan_free_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:54.811483+00:00
 -- url     : https://prove2.me/theorems/7a75ac4e-100c-58cb-b686-2be61a580204

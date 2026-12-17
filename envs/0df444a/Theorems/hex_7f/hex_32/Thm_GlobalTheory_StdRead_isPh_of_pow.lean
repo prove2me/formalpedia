@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_32.Thm_GlobalTheory_StdRead_isPh_of_pow
 -- name    : GlobalTheory.StdRead.isPh_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:11.718874+00:00
 -- url     : https://prove2.me/theorems/7f321335-1cbf-5381-8ad1-8477998f43de

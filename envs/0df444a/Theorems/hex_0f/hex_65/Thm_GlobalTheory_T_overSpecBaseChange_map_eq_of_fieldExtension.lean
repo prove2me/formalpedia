@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_65.Thm_GlobalTheory_T_overSpecBaseChange_map_eq_of_fieldExtension
 -- name    : GlobalTheory.T.overSpecBaseChange_map_eq_of_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:07:51.853483+00:00
 -- url     : https://prove2.me/theorems/0f65ffb3-1b53-5e76-9ac5-2ad0bfe792c8

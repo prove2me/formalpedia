@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_08.Thm_P2M_GlobalTheory_TorusDilate_proj_zero_mem_adm__a61915cff445
 -- name    : P2M_GlobalTheory_TorusDilate_proj_zero_mem_adm__a61915cff445
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:22.426351+00:00
 -- url     : https://prove2.me/theorems/520865d0-fd1e-5a54-9240-e224f56ec344

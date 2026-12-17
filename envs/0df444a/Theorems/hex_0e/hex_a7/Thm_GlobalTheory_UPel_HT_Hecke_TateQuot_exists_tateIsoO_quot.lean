@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a7.Thm_GlobalTheory_UPel_HT_Hecke_TateQuot_exists_tateIsoO_quot
 -- name    : GlobalTheory.UPel.HT.Hecke.TateQuot.exists_tateIsoO_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:22.382366+00:00
 -- url     : https://prove2.me/theorems/0ea75269-d879-5270-8c89-28e7d913d773

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_40.Thm_GlobalTheory_GoodFock_rai_rai
 -- name    : GlobalTheory.GoodFock.rai_rai
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:19.872759+00:00
 -- url     : https://prove2.me/theorems/3e4032e6-2b73-55a7-ad5d-0a085c595e52

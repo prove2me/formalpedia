@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_c3.Thm_GlobalTheory_CurveProd_product_formula_curve
 -- name    : GlobalTheory.CurveProd.product_formula_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:09:17.710483+00:00
 -- url     : https://prove2.me/theorems/2dc37c9a-fe83-54ba-a34a-0b8081d7108d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_ed.Thm_GlobalTheory_ChernCalc_chernFld_ldPart_eq_esymm_grF
 -- name    : GlobalTheory.ChernCalc.chernFld_ldPart_eq_esymm_grF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:49.08852+00:00
 -- url     : https://prove2.me/theorems/21ed85a2-aeb5-5f5a-a874-5aa4a2e78948

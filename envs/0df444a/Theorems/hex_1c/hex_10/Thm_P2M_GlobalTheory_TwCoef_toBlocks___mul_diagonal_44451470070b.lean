@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_10.Thm_P2M_GlobalTheory_TwCoef_toBlocks___mul_diagonal_44451470070b
 -- name    : P2M_GlobalTheory_TwCoef_toBlocks___mul_diagonal_44451470070b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:46.656595+00:00
 -- url     : https://prove2.me/theorems/1c10d8a4-7253-5369-acbf-456ff5d323fc

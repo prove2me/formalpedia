@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_4d.Thm_GlobalTheory_AV_AbVar_lev_linearMap_eq
 -- name    : GlobalTheory.AV.AbVar.lev_linearMap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:06:54.142202+00:00
 -- url     : https://prove2.me/theorems/b84ddfdf-3865-5dae-8ae6-4e37ba4ebd96

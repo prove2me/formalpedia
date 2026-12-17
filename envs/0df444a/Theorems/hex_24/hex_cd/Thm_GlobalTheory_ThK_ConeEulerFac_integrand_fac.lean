@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_cd.Thm_GlobalTheory_ThK_ConeEulerFac_integrand_fac
 -- name    : GlobalTheory.ThK.ConeEulerFac.integrand_fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:32.87938+00:00
 -- url     : https://prove2.me/theorems/24cde6fd-005f-5bca-9a5f-df19e6f7b5f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_73.Thm_GlobalTheory_PenLoc_bc_prV_of_mem_UPts
 -- name    : GlobalTheory.PenLoc.bc_prV_of_mem_UPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:54.524239+00:00
 -- url     : https://prove2.me/theorems/0873b817-9c79-5902-b43f-94a9f919bbaa

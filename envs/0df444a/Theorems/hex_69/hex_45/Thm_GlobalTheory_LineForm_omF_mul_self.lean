@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_45.Thm_GlobalTheory_LineForm_omF_mul_self
 -- name    : GlobalTheory.LineForm.omF_mul_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:26.477059+00:00
 -- url     : https://prove2.me/theorems/6945770e-8806-55e6-9b93-14d95baa967d

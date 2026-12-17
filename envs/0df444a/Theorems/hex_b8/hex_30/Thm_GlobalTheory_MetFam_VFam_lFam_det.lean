@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_30.Thm_GlobalTheory_MetFam_VFam_lFam_det
 -- name    : GlobalTheory.MetFam.VFam.lFam_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:53.280547+00:00
 -- url     : https://prove2.me/theorems/b8306579-9dcb-53f1-9324-3c52d79ee5b1

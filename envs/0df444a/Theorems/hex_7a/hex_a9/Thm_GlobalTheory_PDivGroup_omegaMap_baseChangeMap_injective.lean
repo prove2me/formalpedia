@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a9.Thm_GlobalTheory_PDivGroup_omegaMap_baseChangeMap_injective
 -- name    : GlobalTheory.PDivGroup.omegaMap_baseChangeMap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:40.406502+00:00
 -- url     : https://prove2.me/theorems/7aa92f20-06aa-5baf-9b8f-b7f8ca506c12

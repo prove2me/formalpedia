@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_6a.Thm_GlobalTheory_MixDens_Canon_measurable_logMinorDer
 -- name    : GlobalTheory.MixDens.Canon.measurable_logMinorDer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:43.28158+00:00
 -- url     : https://prove2.me/theorems/7d6a9365-4513-516f-95e2-650b618ace72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_14.Thm_GlobalTheory_FubIdent_core
 -- name    : GlobalTheory.FubIdent.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:44:23.656574+00:00
 -- url     : https://prove2.me/theorems/f1149770-53b1-5398-a89b-329d20fb12bf

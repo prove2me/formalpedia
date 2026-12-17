@@ -32311,13 +32311,13 @@
 {"parent": "LownerHeinzCore.Spectral.operatorConcaveOn_ratio_add_t_Ici", "child": "Quantum_TraceInequality_LownerHeinz_Spectral", "via": ["solution", "statement"]}
 {"parent": "LownerHeinzCore.Spectral.operatorConcaveOn_ratio_add_t_Ici", "child": "LownerHeinzCore.operatorConcaveOn_ratio_add_t_Ici", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp05_k0495", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2Character", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerNormalChart", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2SparseSource", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2GradedLinear", "via": ["statement"]}
-{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2Character", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerNormalChart", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2SparseSource", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2NumeratorCharacter", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2GradedLinear", "via": ["solution", "statement"]}
+{"parent": "HodgeComputer.CycleQ2.normalChart_character_zero_degree_three_X2_cubed_impossible", "child": "HodgeComputerCycleQ2ChartDivergence", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp04_k4454", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MuTw.muVal_res", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BijectiveMultiplicativeGroupSectionsUnits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.EtC.MuTw.muVal_res", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_DivisorSupportCondition", "via": ["solution", "statement"]}

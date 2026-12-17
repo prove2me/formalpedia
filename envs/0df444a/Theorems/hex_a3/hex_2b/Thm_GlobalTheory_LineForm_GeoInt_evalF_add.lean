@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_2b.Thm_GlobalTheory_LineForm_GeoInt_evalF_add
 -- name    : GlobalTheory.LineForm.GeoInt.evalF_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:27.054095+00:00
 -- url     : https://prove2.me/theorems/a32bd268-fcad-5bd6-9cfb-8b1b332999e5

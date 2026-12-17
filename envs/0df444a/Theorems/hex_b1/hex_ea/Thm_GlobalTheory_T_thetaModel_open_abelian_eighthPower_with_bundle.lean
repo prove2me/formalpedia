@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ea.Thm_GlobalTheory_T_thetaModel_open_abelian_eighthPower_with_bundle
 -- name    : GlobalTheory.T.thetaModel_open_abelian_eighthPower_with_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:57:21.07549+00:00
 -- url     : https://prove2.me/theorems/b1ea80c1-b606-5da1-8f81-bd0949a350f3

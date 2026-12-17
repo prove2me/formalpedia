@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_8c.Thm_P2M_LevelTowerAlt_Comparison__lv_down_da3ca42be737
 -- name    : P2M_LevelTowerAlt_Comparison__lv_down_da3ca42be737
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:28.900057+00:00
 -- url     : https://prove2.me/theorems/ad8c1596-143f-51eb-922b-3e434fbd6f4c

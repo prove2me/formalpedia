@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_70.Thm_GlobalTheory_PushDiv_hasDim_lt
 -- name    : GlobalTheory.PushDiv.hasDim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:26.300486+00:00
 -- url     : https://prove2.me/theorems/cb70f975-3dbb-5127-b33e-8daed37f059b

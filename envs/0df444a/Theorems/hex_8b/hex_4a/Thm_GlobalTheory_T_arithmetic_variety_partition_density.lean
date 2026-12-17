@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_4a.Thm_GlobalTheory_T_arithmetic_variety_partition_density
 -- name    : GlobalTheory.T.arithmetic_variety_partition_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:59.919199+00:00
 -- url     : https://prove2.me/theorems/8b4af621-4d5d-5471-9e51-6946b9a57a72

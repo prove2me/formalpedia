@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_fe.Thm_GlobalTheory_ShFam_GalCarry_LocCarry_spMap_dualMap_comp
 -- name    : GlobalTheory.ShFam.GalCarry.LocCarry.spMap_dualMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:21.757101+00:00
 -- url     : https://prove2.me/theorems/31fedb7e-0ae0-5ca9-84d4-169c8d00ecd8

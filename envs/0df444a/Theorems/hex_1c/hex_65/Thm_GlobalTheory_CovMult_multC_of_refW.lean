@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_65.Thm_GlobalTheory_CovMult_multC_of_refW
 -- name    : GlobalTheory.CovMult.multC_of_refW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:21.386924+00:00
 -- url     : https://prove2.me/theorems/1c6589ea-9813-52ac-be1e-5f1ad5df1c47

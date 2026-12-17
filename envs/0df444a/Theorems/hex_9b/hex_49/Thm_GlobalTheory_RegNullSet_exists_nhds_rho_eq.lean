@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_49.Thm_GlobalTheory_RegNullSet_exists_nhds_rho_eq
 -- name    : GlobalTheory.RegNullSet.exists_nhds_rho_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:51.429091+00:00
 -- url     : https://prove2.me/theorems/9b493f24-26fd-556c-a578-2a4229940fda

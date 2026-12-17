@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_dd.Thm_ChachaPolyCt_ml2_allocSlotOk_v3
 -- name    : ChachaPolyCt.ml2_allocSlotOk_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-17T10:14:29.906986+00:00
 -- url     : https://prove2.me/theorems/afddfa81-006b-52f7-9ff2-fd0a292c52c0

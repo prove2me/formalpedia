@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_bc.Thm_GlobalTheory_StepLine_grMet_eq
 -- name    : GlobalTheory.StepLine.grMet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:01.009108+00:00
 -- url     : https://prove2.me/theorems/16bc731c-6619-511c-bc96-2cff283cd4f8

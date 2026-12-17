@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_27.Thm_GlobalTheory_T_adaptedFullFlag_frame_change_diagonal_units
 -- name    : GlobalTheory.T.adaptedFullFlag_frame_change_diagonal_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:26.616662+00:00
 -- url     : https://prove2.me/theorems/d527488c-b9a3-5e3e-8fed-0313e53caa1b

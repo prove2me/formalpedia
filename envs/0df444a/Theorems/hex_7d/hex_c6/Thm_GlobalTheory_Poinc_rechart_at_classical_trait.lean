@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c6.Thm_GlobalTheory_Poinc_rechart_at_classical_trait
 -- name    : GlobalTheory.Poinc.rechart_at_classical_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:22.137481+00:00
 -- url     : https://prove2.me/theorems/7dc67cc9-c4b9-577b-b9fd-317d1d729768

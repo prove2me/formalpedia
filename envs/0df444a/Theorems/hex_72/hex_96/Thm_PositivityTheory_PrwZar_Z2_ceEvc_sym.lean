@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_96.Thm_PositivityTheory_PrwZar_Z2_ceEvc_sym
 -- name    : PositivityTheory.PrwZar.Z2.ceEvc_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:06.015515+00:00
 -- url     : https://prove2.me/theorems/72965e7e-1143-5659-9b86-84648f62b987

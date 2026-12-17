@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5c.Thm_P2M_GlobalTheory_T_exists_cp_descent__95a2a6c194b1
 -- name    : P2M_GlobalTheory_T_exists_cp_descent__95a2a6c194b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:53.760031+00:00
 -- url     : https://prove2.me/theorems/015c1770-2eff-5f1a-8072-6563daf02363

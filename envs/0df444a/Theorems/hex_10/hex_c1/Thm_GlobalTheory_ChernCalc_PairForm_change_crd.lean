@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c1.Thm_GlobalTheory_ChernCalc_PairForm_change_crd
 -- name    : GlobalTheory.ChernCalc.PairForm.change_crd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:43.882146+00:00
 -- url     : https://prove2.me/theorems/10c17dc5-0060-5dc9-8886-ff491de13f89

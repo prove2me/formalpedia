@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_c9.Thm_GlobalTheory_DenseBoundedHeight_ample_bounded
 -- name    : GlobalTheory.DenseBoundedHeight.ample_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:28:57.708006+00:00
 -- url     : https://prove2.me/theorems/67c97491-376d-5924-91aa-5ef3b6bb6a7a

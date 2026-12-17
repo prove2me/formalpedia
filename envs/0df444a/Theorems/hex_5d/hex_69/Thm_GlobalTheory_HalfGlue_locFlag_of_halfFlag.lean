@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_69.Thm_GlobalTheory_HalfGlue_locFlag_of_halfFlag
 -- name    : GlobalTheory.HalfGlue.locFlag_of_halfFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:25:01.278511+00:00
 -- url     : https://prove2.me/theorems/5d69c197-7ae2-5fe6-a64d-37a041e0a6f2

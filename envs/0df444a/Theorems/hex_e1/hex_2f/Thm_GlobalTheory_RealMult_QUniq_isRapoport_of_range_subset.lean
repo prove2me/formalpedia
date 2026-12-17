@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_2f.Thm_GlobalTheory_RealMult_QUniq_isRapoport_of_range_subset
 -- name    : GlobalTheory.RealMult.QUniq.isRapoport_of_range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:07.942718+00:00
 -- url     : https://prove2.me/theorems/e12f60bb-b5a3-5051-8109-46c502b81fd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_80.Thm_PositivityTheory_PrwZar_kEvc_sym
 -- name    : PositivityTheory.PrwZar.kEvc_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:53.463807+00:00
 -- url     : https://prove2.me/theorems/d080abb4-3eeb-572f-843a-894ad6aa770a

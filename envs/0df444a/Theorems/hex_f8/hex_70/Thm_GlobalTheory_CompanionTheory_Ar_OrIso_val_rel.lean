@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_OrIso_val_rel
 -- name    : GlobalTheory.CompanionTheory.Ar.OrIso.val_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:01:39.472056+00:00
 -- url     : https://prove2.me/theorems/f870854c-b6ce-5579-8a40-65ca036df2a1

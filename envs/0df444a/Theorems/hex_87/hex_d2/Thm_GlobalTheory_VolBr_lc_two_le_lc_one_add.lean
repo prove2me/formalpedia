@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_d2.Thm_GlobalTheory_VolBr_lc_two_le_lc_one_add
 -- name    : GlobalTheory.VolBr.lc_two_le_lc_one_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:11.857472+00:00
 -- url     : https://prove2.me/theorems/87d2a84a-22a8-5b23-bc39-c0a227623da3

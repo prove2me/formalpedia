@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_31.Thm_GlobalTheory_T_log_count_nearby_powers_second_bundle_le
 -- name    : GlobalTheory.T.log_count_nearby_powers_second_bundle_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:53.242428+00:00
 -- url     : https://prove2.me/theorems/9a318061-cb23-51c0-941b-192c8b8ec005

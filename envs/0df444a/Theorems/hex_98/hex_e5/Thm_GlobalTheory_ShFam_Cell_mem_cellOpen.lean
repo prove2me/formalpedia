@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e5.Thm_GlobalTheory_ShFam_Cell_mem_cellOpen
 -- name    : GlobalTheory.ShFam.Cell.mem_cellOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:25.085426+00:00
 -- url     : https://prove2.me/theorems/98e5d543-774c-58f5-8ea9-779f6c1de116

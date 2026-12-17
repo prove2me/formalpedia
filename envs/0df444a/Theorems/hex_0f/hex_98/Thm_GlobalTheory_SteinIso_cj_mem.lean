@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_98.Thm_GlobalTheory_SteinIso_cj_mem
 -- name    : GlobalTheory.SteinIso.cj_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:08.471535+00:00
 -- url     : https://prove2.me/theorems/0f9887e7-2dd5-535a-a97e-d683b707ac8c

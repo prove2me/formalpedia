@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_62.Thm_PositivityTheory_Rg_Rsw_Kplug_residue_vanishes_of_siegel_eisenstein
 -- name    : PositivityTheory.Rg.Rsw.Kplug.residue_vanishes_of_siegel_eisenstein
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:29:14.313759+00:00
 -- url     : https://prove2.me/theorems/6662913f-eb0a-580b-853c-22d5c926f16d

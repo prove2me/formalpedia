@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_2b.Thm_GlobalTheory_RealMult_GlueTwo_goodAt_rap_two
 -- name    : GlobalTheory.RealMult.GlueTwo.goodAt_rap_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:56.021497+00:00
 -- url     : https://prove2.me/theorems/882bbf6e-4fa2-5dbd-b15f-2e8fde346424

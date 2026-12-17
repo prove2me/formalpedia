@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_93.Thm_GlobalTheory_ShFam_Cell_exists_valuationRing_dominating_geo
 -- name    : GlobalTheory.ShFam.Cell.exists_valuationRing_dominating_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:24:09.708968+00:00
 -- url     : https://prove2.me/theorems/4c9367d3-436b-5da1-a7af-b5bae7d8cfb5

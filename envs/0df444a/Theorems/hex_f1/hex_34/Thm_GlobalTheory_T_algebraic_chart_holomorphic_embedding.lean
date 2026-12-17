@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_34.Thm_GlobalTheory_T_algebraic_chart_holomorphic_embedding
 -- name    : GlobalTheory.T.algebraic_chart_holomorphic_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:26.511969+00:00
 -- url     : https://prove2.me/theorems/f134beee-aab0-539f-8474-e213e8c3b273

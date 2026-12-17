@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_89.Thm_AdvanceSales_Pricing_lemma_25
 -- name    : AdvanceSales.Pricing.lemma_25
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:44:57.324596+00:00
 -- url     : https://prove2.me/theorems/dd897cf4-ba8b-4e52-af3d-4c3d0e69e560

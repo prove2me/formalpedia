@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_59.Thm_GlobalTheory_T_exists_logResolution_projective_of_principalisation
 -- name    : GlobalTheory.T.exists_logResolution_projective_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:26.090478+00:00
 -- url     : https://prove2.me/theorems/7859885c-db4d-5eae-9a4b-50a480ac4f9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_aa.Thm_P2M_GlobalTheory_T_side_weight_rays_of_ray_rec__6697d502185c
 -- name    : P2M_GlobalTheory_T_side_weight_rays_of_ray_rec__6697d502185c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:00.425188+00:00
 -- url     : https://prove2.me/theorems/e1aaaeab-70dc-56f7-8fcd-2d0b62df7a8a

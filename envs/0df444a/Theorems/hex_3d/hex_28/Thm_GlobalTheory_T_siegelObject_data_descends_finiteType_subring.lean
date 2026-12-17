@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_28.Thm_GlobalTheory_T_siegelObject_data_descends_finiteType_subring
 -- name    : GlobalTheory.T.siegelObject_data_descends_finiteType_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:05.383025+00:00
 -- url     : https://prove2.me/theorems/3d288366-34e2-506e-ba9b-75e91f64f0e8

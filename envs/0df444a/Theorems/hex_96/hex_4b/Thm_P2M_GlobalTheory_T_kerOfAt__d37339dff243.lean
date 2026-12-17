@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_4b.Thm_P2M_GlobalTheory_T_kerOfAt__d37339dff243
 -- name    : P2M_GlobalTheory_T_kerOfAt__d37339dff243
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:28.924996+00:00
 -- url     : https://prove2.me/theorems/964b3433-3f7f-54b4-a6c0-a458635a2ed7

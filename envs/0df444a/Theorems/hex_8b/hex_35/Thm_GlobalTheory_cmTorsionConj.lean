@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_35.Thm_GlobalTheory_cmTorsionConj
 -- name    : GlobalTheory.cmTorsionConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:46:51.084697+00:00
 -- url     : https://prove2.me/theorems/8b354dc7-8080-5111-9c57-b6d24f523e7f

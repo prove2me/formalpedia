@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_ed.Thm_GlobalTheory_MatrixCocycle_exists_frames
 -- name    : GlobalTheory.MatrixCocycle.exists_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:06.560964+00:00
 -- url     : https://prove2.me/theorems/55ed701b-cf91-5906-be8f-d8369a9d29d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_6e.Thm_GlobalTheory_CycPush_dim_le_of_dominant
 -- name    : GlobalTheory.CycPush.dim_le_of_dominant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:35:48.679417+00:00
 -- url     : https://prove2.me/theorems/886ee447-e4e5-5ad4-97c5-c91a33e83bc3

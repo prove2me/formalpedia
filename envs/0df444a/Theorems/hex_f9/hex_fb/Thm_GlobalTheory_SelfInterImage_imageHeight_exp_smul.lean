@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_fb.Thm_GlobalTheory_SelfInterImage_imageHeight_exp_smul
 -- name    : GlobalTheory.SelfInterImage.imageHeight_exp_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:54.797843+00:00
 -- url     : https://prove2.me/theorems/f9fb34f0-70cd-5d8d-8230-5add9e24f3f5

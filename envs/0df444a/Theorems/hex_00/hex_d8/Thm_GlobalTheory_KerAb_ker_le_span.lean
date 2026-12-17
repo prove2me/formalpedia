@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d8.Thm_GlobalTheory_KerAb_ker_le_span
 -- name    : GlobalTheory.KerAb.ker_le_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:39:47.388849+00:00
 -- url     : https://prove2.me/theorems/00d8a79d-b165-5df7-9fa9-9ca28df8758a

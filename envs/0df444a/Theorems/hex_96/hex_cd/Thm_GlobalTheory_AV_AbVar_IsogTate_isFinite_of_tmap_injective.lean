@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_cd.Thm_GlobalTheory_AV_AbVar_IsogTate_isFinite_of_tmap_injective
 -- name    : GlobalTheory.AV.AbVar.IsogTate.isFinite_of_tmap_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:18.345696+00:00
 -- url     : https://prove2.me/theorems/96cdbdd6-d522-51ea-9555-f427270cb9ec

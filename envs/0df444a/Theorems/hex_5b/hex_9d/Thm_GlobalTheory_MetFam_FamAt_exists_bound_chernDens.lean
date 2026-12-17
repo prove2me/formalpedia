@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_9d.Thm_GlobalTheory_MetFam_FamAt_exists_bound_chernDens
 -- name    : GlobalTheory.MetFam.FamAt.exists_bound_chernDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:56.338307+00:00
 -- url     : https://prove2.me/theorems/5b9dc616-9ca8-510d-85e6-d8b7e30c80b4

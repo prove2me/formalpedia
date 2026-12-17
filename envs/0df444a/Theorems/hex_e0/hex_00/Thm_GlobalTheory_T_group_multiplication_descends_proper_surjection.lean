@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_00.Thm_GlobalTheory_T_group_multiplication_descends_proper_surjection
 -- name    : GlobalTheory.T.group_multiplication_descends_proper_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:02:46.904269+00:00
 -- url     : https://prove2.me/theorems/e000431f-d576-5ad9-8aa4-70793220ab19

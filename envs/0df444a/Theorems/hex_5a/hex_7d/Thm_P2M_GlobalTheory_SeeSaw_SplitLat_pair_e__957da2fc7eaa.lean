@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7d.Thm_P2M_GlobalTheory_SeeSaw_SplitLat_pair_e__957da2fc7eaa
 -- name    : P2M_GlobalTheory_SeeSaw_SplitLat_pair_e__957da2fc7eaa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:11.220289+00:00
 -- url     : https://prove2.me/theorems/5a7dcdd2-745c-59b1-819a-82759bc7c8c4

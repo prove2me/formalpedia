@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ea.Thm_PositivityTheory_PfSWUS_SwsHeight_block_matrix_injective
 -- name    : PositivityTheory.PfSWUS.SwsHeight.block_matrix_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:44.203735+00:00
 -- url     : https://prove2.me/theorems/9dea7708-8f7d-5ae3-a329-ff8862c10a3e

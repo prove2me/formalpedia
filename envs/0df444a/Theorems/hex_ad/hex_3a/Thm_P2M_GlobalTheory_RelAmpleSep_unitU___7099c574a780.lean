@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3a.Thm_P2M_GlobalTheory_RelAmpleSep_unitU___7099c574a780
 -- name    : P2M_GlobalTheory_RelAmpleSep_unitU___7099c574a780
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:26.453486+00:00
 -- url     : https://prove2.me/theorems/ad3aeab2-c576-50ce-b709-df504fb1c686

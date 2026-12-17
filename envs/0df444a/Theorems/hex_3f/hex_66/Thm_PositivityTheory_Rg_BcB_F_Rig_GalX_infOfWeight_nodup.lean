@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_66.Thm_PositivityTheory_Rg_BcB_F_Rig_GalX_infOfWeight_nodup
 -- name    : PositivityTheory.Rg.BcB.F.Rig.GalX.infOfWeight_nodup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:26:45.02807+00:00
 -- url     : https://prove2.me/theorems/3f665f73-3802-5d49-a606-3722ad55765b

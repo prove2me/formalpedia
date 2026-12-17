@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_63.Thm_GlobalTheory_VacComb_comb_o_ne_zero
 -- name    : GlobalTheory.VacComb.comb_o_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:15.744918+00:00
 -- url     : https://prove2.me/theorems/3463c9fe-7c3b-53d5-bd1e-23de7231e510

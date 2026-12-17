@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_65.Thm_GlobalTheory_FibLoc_dens_fibre
 -- name    : GlobalTheory.FibLoc.dens_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:28:59.147431+00:00
 -- url     : https://prove2.me/theorems/20652e09-5185-57f5-8673-fe18cadc3f97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_09.Thm_GlobalTheory_BaseKaehler_hermMat_c1F_posDef
 -- name    : GlobalTheory.BaseKaehler.hermMat_c1F_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:03.966017+00:00
 -- url     : https://prove2.me/theorems/d709037c-36a8-5e35-b079-fb1e0dbacab6

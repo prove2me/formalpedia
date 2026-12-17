@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_8e.Thm_GlobalTheory_HSAmp_GenMap_exists_secs
 -- name    : GlobalTheory.HSAmp.GenMap.exists_secs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:57:01.078829+00:00
 -- url     : https://prove2.me/theorems/108e5272-c550-52ab-848e-03010c0ab880

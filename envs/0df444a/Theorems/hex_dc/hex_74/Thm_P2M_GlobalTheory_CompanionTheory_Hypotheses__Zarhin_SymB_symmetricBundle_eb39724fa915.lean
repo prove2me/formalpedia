@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_74.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_SymB_symmetricBundle_eb39724fa915
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__Zarhin_SymB_symmetricBundle_eb39724fa915
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:11:30.991628+00:00
 -- url     : https://prove2.me/theorems/dc740395-5b74-5324-8767-d178c06f01bf

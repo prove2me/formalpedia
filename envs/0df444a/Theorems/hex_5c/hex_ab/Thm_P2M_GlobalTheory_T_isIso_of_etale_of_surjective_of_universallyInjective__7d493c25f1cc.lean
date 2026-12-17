@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_ab.Thm_P2M_GlobalTheory_T_isIso_of_etale_of_surjective_of_universallyInjective__7d493c25f1cc
 -- name    : P2M_GlobalTheory_T_isIso_of_etale_of_surjective_of_universallyInjective__7d493c25f1cc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:32:37.135782+00:00
 -- url     : https://prove2.me/theorems/5cab0cc3-2d07-57c0-9dc0-60ec84474b4c

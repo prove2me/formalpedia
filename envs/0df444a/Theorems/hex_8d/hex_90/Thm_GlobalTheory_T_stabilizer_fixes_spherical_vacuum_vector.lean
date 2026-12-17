@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_90.Thm_GlobalTheory_T_stabilizer_fixes_spherical_vacuum_vector
 -- name    : GlobalTheory.T.stabilizer_fixes_spherical_vacuum_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:55.288577+00:00
 -- url     : https://prove2.me/theorems/8d900bd2-c40e-5aa4-af72-6f6379400a1a

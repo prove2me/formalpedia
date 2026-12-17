@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_cb.Thm_P2M_GlobalTheory_CentreCusp_cuspOn_cancel__7f23ad209777
 -- name    : P2M_GlobalTheory_CentreCusp_cuspOn_cancel__7f23ad209777
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:06.698187+00:00
 -- url     : https://prove2.me/theorems/35cbe951-4da7-59c2-8da6-6b7f20cb2af0

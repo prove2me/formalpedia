@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_2d.Thm_GlobalTheory_AffModel_main
 -- name    : GlobalTheory.AffModel.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:03.908791+00:00
 -- url     : https://prove2.me/theorems/6f2d51de-532e-5b11-9fc5-f62bcf0f1909

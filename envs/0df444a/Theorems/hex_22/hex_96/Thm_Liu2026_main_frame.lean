@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_96.Thm_Liu2026_main_frame
 -- name    : Liu2026.main_frame
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:29:23.468523+00:00
 -- url     : https://prove2.me/theorems/2296e8fb-3c25-50d2-a9bd-232b15c9a92b

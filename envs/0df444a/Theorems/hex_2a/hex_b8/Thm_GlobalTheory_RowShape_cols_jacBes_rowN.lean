@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b8.Thm_GlobalTheory_RowShape_cols_jacBes_rowN
 -- name    : GlobalTheory.RowShape.cols_jacBes_rowN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:11:58.96658+00:00
 -- url     : https://prove2.me/theorems/2ab8e796-f211-5f85-8f98-03419ff6eec4

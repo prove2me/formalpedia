@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_64.Thm_GlobalTheory_Mix_secVal_prodSec
 -- name    : GlobalTheory.Mix.secVal_prodSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:23:47.911763+00:00
 -- url     : https://prove2.me/theorems/1e64b34f-79f4-5966-89a2-76c52adc58d0

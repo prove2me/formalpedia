@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_85.Thm_GlobalTheory_T_exists_cell_lands_of_eigFrame
 -- name    : GlobalTheory.T.exists_cell_lands_of_eigFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:29:03.258882+00:00
 -- url     : https://prove2.me/theorems/b5855d95-84bf-5fa0-874d-d5c473c4e71e

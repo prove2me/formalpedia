@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_41.Thm_GlobalTheory_PairCovRat_isRatSec_frameSec
 -- name    : GlobalTheory.PairCovRat.isRatSec_frameSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:45.659569+00:00
 -- url     : https://prove2.me/theorems/2e4119d2-6fc6-5323-88db-d61909a0b400

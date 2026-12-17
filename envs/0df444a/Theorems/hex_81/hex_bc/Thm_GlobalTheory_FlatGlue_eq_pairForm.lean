@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_bc.Thm_GlobalTheory_FlatGlue_eq_pairForm
 -- name    : GlobalTheory.FlatGlue.eq_pairForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:40.602474+00:00
 -- url     : https://prove2.me/theorems/81bc5aaf-43d0-5686-99cc-5e5d64f7fd51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e1.Thm_GlobalTheory_T_sectionValueUnitFrame_eq_localFunction_unitScalar
 -- name    : GlobalTheory.T.sectionValueUnitFrame_eq_localFunction_unitScalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:19:03.244227+00:00
 -- url     : https://prove2.me/theorems/d0e1d501-c50c-5e06-aceb-87a1bbf309c7

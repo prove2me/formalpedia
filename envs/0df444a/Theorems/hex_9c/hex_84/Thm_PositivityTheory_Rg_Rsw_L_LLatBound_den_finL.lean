@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_84.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_den_finL
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.den_finL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:05.772602+00:00
 -- url     : https://prove2.me/theorems/9c84f77e-4ba9-5780-b6e5-53115090e551

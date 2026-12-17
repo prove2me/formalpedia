@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_fc.Thm_GlobalTheory_FibLoc_chartMeas_prod
 -- name    : GlobalTheory.FibLoc.chartMeas_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:21.015689+00:00
 -- url     : https://prove2.me/theorems/a5fcee20-ef3d-5ed7-aa9d-43a381d87773

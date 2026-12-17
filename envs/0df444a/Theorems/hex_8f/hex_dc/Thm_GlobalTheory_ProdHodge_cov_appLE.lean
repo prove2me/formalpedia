@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_dc.Thm_GlobalTheory_ProdHodge_cov_appLE
 -- name    : GlobalTheory.ProdHodge.cov_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:07.977958+00:00
 -- url     : https://prove2.me/theorems/8fdc68f8-ce93-5dcc-bb75-214720eaea2c

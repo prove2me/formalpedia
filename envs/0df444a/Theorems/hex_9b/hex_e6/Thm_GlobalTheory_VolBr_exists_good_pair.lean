@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e6.Thm_GlobalTheory_VolBr_exists_good_pair
 -- name    : GlobalTheory.VolBr.exists_good_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:52:57.572085+00:00
 -- url     : https://prove2.me/theorems/9be6bc03-809b-5d69-a607-0f7e0e0f79b3

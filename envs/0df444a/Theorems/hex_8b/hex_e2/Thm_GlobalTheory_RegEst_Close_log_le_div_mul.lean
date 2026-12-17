@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_e2.Thm_GlobalTheory_RegEst_Close_log_le_div_mul
 -- name    : GlobalTheory.RegEst.Close.log_le_div_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:39.989103+00:00
 -- url     : https://prove2.me/theorems/8be2cc0c-20f0-5906-a77c-a124ae6f7605

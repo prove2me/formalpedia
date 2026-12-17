@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c0.Thm_P2M_GlobalTheory_SplitVacMove_cA_cA__2f7284b37a8a
 -- name    : P2M_GlobalTheory_SplitVacMove_cA_cA__2f7284b37a8a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:51.797808+00:00
 -- url     : https://prove2.me/theorems/96c094d6-e618-5d22-b912-a827e3157dfa

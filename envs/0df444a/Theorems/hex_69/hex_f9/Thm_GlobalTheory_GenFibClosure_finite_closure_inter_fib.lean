@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_f9.Thm_GlobalTheory_GenFibClosure_finite_closure_inter_fib
 -- name    : GlobalTheory.GenFibClosure.finite_closure_inter_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:33.289528+00:00
 -- url     : https://prove2.me/theorems/69f95333-87b7-5165-9947-189e71f2ceb5

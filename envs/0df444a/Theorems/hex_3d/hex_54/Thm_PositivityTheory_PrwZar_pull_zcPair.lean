@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_54.Thm_PositivityTheory_PrwZar_pull_zcPair
 -- name    : PositivityTheory.PrwZar.pull_zcPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:51.653737+00:00
 -- url     : https://prove2.me/theorems/3d5459e9-d93c-5984-8bc3-1d5c3965d042

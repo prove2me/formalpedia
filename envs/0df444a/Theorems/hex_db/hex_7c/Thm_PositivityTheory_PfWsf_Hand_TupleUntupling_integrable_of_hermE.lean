@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7c.Thm_PositivityTheory_PfWsf_Hand_TupleUntupling_integrable_of_hermE
 -- name    : PositivityTheory.PfWsf.Hand.TupleUntupling.integrable_of_hermE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:02.395119+00:00
 -- url     : https://prove2.me/theorems/db7c455a-0229-5739-854f-494839c1ab90

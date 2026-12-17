@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7a.Thm_GlobalTheory_AbCohRing_rankAtStalk_HO1
 -- name    : GlobalTheory.AbCohRing.rankAtStalk_HO1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:50:38.156229+00:00
 -- url     : https://prove2.me/theorems/847a01ad-6340-5195-8c61-befa0f08092b

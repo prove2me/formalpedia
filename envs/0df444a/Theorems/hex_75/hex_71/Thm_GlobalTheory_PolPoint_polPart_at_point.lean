@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_71.Thm_GlobalTheory_PolPoint_polPart_at_point
 -- name    : GlobalTheory.PolPoint.polPart_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:32.99395+00:00
 -- url     : https://prove2.me/theorems/7571e6c0-4a69-5ee5-b9e6-3d2c05b1ad12

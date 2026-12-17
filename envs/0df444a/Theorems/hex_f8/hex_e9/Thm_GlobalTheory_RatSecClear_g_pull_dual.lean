@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_e9.Thm_GlobalTheory_RatSecClear_g_pull_dual
 -- name    : GlobalTheory.RatSecClear.g_pull_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:10.223252+00:00
 -- url     : https://prove2.me/theorems/f8e939f5-9c34-595c-8e01-ddd804c2486c

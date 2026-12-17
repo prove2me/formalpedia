@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_17.Thm_PositivityTheory_Member_SiegelModularCharts_K6_isReduced_source
 -- name    : PositivityTheory.Member.SiegelModularCharts.K6.isReduced_source
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:23.851241+00:00
 -- url     : https://prove2.me/theorems/af1754b1-2413-5fe9-8001-a9d23603c573

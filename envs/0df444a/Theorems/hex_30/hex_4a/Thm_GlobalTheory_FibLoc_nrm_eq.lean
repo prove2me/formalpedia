@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_4a.Thm_GlobalTheory_FibLoc_nrm_eq
 -- name    : GlobalTheory.FibLoc.nrm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:49.700313+00:00
 -- url     : https://prove2.me/theorems/304a9ac0-189e-565b-959e-4e7bb1b8b0be

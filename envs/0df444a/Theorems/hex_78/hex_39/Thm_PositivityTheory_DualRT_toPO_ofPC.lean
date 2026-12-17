@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_39.Thm_PositivityTheory_DualRT_toPO_ofPC
 -- name    : PositivityTheory.DualRT.toPO_ofPC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:51.770356+00:00
 -- url     : https://prove2.me/theorems/7839a20b-db91-5d42-b45b-01abdcd94654

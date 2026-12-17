@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6c.Thm_GlobalTheory_T_exists_rescaled_iso_preserving_rigidification
 -- name    : GlobalTheory.T.exists_rescaled_iso_preserving_rigidification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:41:46.652307+00:00
 -- url     : https://prove2.me/theorems/ab6cc908-feac-5cb5-85f6-585a28d75be1

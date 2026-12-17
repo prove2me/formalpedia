@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_dc.Thm_GlobalTheory_ShFam_Cell_exists_isCoord
 -- name    : GlobalTheory.ShFam.Cell.exists_isCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:56:52.324479+00:00
 -- url     : https://prove2.me/theorems/03dc10ec-afd5-5211-9471-ea9941494666

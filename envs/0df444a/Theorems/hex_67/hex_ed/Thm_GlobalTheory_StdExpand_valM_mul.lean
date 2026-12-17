@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ed.Thm_GlobalTheory_StdExpand_valM_mul
 -- name    : GlobalTheory.StdExpand.valM_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:33.336904+00:00
 -- url     : https://prove2.me/theorems/67edc807-bd49-5861-b2d2-a6081a48c6d3

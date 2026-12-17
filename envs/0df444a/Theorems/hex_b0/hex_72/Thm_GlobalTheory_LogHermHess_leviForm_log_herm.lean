@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_72.Thm_GlobalTheory_LogHermHess_leviForm_log_herm
 -- name    : GlobalTheory.LogHermHess.leviForm_log_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:45.895042+00:00
 -- url     : https://prove2.me/theorems/b072c435-de30-53eb-9a7e-c24c77c77b5c

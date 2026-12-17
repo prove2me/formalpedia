@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_66.Thm_GlobalTheory_HTGeomExt_tateIsoO_geom_of_generic
 -- name    : GlobalTheory.HTGeomExt.tateIsoO_geom_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:31:06.717172+00:00
 -- url     : https://prove2.me/theorems/7f66dfe2-93c8-5700-a330-c30e42ad3436

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_b4.Thm_GlobalTheory_T_continuous_hermSectionValue_mul_conj_and_norm_bounded
 -- name    : GlobalTheory.T.continuous_hermSectionValue_mul_conj_and_norm_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:22.734986+00:00
 -- url     : https://prove2.me/theorems/3fb4c1a8-9d48-5194-976a-0d51ae8354bd

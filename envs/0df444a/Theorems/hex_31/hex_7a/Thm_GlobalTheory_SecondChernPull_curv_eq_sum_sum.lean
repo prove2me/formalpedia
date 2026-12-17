@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_7a.Thm_GlobalTheory_SecondChernPull_curv_eq_sum_sum
 -- name    : GlobalTheory.SecondChernPull.curv_eq_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:53.750578+00:00
 -- url     : https://prove2.me/theorems/317a2ce7-4762-5e54-b556-ba700927f992

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_b0.Thm_GlobalTheory_LatticeExt_gen_injective
 -- name    : GlobalTheory.LatticeExt.gen_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:54:01.788477+00:00
 -- url     : https://prove2.me/theorems/feb07b2e-d9d2-5859-b6f0-a3ebcbd0de08

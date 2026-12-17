@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_78.Thm_P2M_GlobalTheory_ThK_ZonePolynomials_I_om_one__76ad1f40b918
 -- name    : P2M_GlobalTheory_ThK_ZonePolynomials_I_om_one__76ad1f40b918
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:24.464648+00:00
 -- url     : https://prove2.me/theorems/0a781ad5-2265-528e-b083-10061da4d9c4

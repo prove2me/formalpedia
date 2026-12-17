@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d5.Thm_GlobalTheory_LatChain_dg_inv_mul_dg
 -- name    : GlobalTheory.LatChain.dg_inv_mul_dg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:12.18459+00:00
 -- url     : https://prove2.me/theorems/4cd5b80b-7a15-54b8-ada5-b74c8fb60141

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_08.Thm_P2M_PositivityTheory_Rg_Rsw_L_LPartFT_mat_emb__cde8d7534d10
 -- name    : P2M_PositivityTheory_Rg_Rsw_L_LPartFT_mat_emb__cde8d7534d10
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:26.200106+00:00
 -- url     : https://prove2.me/theorems/1b082abb-dda2-5cf2-9903-a47a71699feb

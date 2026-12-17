@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_75.Thm_P2M_SquareStatements_exists_base__0f9e56918a2a
 -- name    : P2M_SquareStatements_exists_base__0f9e56918a2a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:55.536601+00:00
 -- url     : https://prove2.me/theorems/4d754104-bf44-54b1-8b25-4a6dff5d2f9a

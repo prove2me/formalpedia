@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_19.Thm_GlobalTheory_RealMult_ChartFun_isChartFun_of_restrictsToVal
 -- name    : GlobalTheory.RealMult.ChartFun.isChartFun_of_restrictsToVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:30.393617+00:00
 -- url     : https://prove2.me/theorems/6b19f18d-ea69-5761-ba87-56f461868e9a

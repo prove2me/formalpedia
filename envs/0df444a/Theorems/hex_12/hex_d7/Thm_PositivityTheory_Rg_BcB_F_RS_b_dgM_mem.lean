@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d7.Thm_PositivityTheory_Rg_BcB_F_RS_b_dgM_mem
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_dgM_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:21.463322+00:00
 -- url     : https://prove2.me/theorems/12d7a9f1-4fc4-5545-88bb-3830069bd55f

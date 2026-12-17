@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_39.Thm_GlobalTheory_T_closedFibre_product_coordinate_independent
 -- name    : GlobalTheory.T.closedFibre_product_coordinate_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:21.361641+00:00
 -- url     : https://prove2.me/theorems/913931d2-7cd3-5c37-8ea2-9942198dec76

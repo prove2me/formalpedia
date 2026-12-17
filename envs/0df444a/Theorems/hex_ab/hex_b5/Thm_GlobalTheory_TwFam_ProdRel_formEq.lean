@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b5.Thm_GlobalTheory_TwFam_ProdRel_formEq
 -- name    : GlobalTheory.TwFam.ProdRel.formEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:51.117494+00:00
 -- url     : https://prove2.me/theorems/abb58393-5c7b-59b4-9a10-1e98ce8c7703

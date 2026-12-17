@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bd.Thm_PositivityTheory_Rg_BcB_F_RS_b_val_det_of_Tj
 -- name    : PositivityTheory.Rg.BcB.F.RS.b_val_det_of_Tj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:30.720855+00:00
 -- url     : https://prove2.me/theorems/b2bd128d-26d4-5609-beed-2bf52336eade

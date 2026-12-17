@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_81.Thm_GlobalTheory_MixHt_DimBasic_dim_pspace_le
 -- name    : GlobalTheory.MixHt.DimBasic.dim_pspace_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:46.365958+00:00
 -- url     : https://prove2.me/theorems/27817e70-eeed-5e7b-bd3d-ac64d3f72f4d

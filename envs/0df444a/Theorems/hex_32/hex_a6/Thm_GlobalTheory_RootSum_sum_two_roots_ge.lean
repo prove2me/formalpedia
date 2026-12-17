@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a6.Thm_GlobalTheory_RootSum_sum_two_roots_ge
 -- name    : GlobalTheory.RootSum.sum_two_roots_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:07:02.314775+00:00
 -- url     : https://prove2.me/theorems/32a6fa89-8dbe-5fe6-8e3f-b6310c2bd415

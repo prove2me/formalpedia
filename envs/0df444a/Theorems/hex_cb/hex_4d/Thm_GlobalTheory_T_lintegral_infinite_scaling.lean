@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4d.Thm_GlobalTheory_T_lintegral_infinite_scaling
 -- name    : GlobalTheory.T.lintegral_infinite_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:44:21.937023+00:00
 -- url     : https://prove2.me/theorems/cb4d60f1-6ac3-581d-8595-e44c03cadeeb

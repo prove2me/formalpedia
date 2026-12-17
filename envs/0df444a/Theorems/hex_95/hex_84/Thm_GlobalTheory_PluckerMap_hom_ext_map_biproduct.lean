@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_84.Thm_GlobalTheory_PluckerMap_hom_ext_map_biproduct
 -- name    : GlobalTheory.PluckerMap.hom_ext_map_biproduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:15.091624+00:00
 -- url     : https://prove2.me/theorems/958419d1-da07-5a5a-917c-cd5b048597cb

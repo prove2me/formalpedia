@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c5.Thm_GlobalTheory_VMetric_IsCInfNorm_exists_isCh2Deg
 -- name    : GlobalTheory.VMetric.IsCInfNorm.exists_isCh2Deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:54:05.40578+00:00
 -- url     : https://prove2.me/theorems/5ac52585-93b5-53d8-bc7b-1d661f629c7c

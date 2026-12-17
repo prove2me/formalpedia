@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_92.Thm_P2M_GlobalTheory_T_exists_common_field_extension__a0003982c0ff
 -- name    : P2M_GlobalTheory_T_exists_common_field_extension__a0003982c0ff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:49:38.780917+00:00
 -- url     : https://prove2.me/theorems/62923632-6cf4-5724-93c7-c0090a114846

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_1b.Thm_GlobalTheory_PullbackForm_compat_pullback
 -- name    : GlobalTheory.PullbackForm.compat_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:10:12.36824+00:00
 -- url     : https://prove2.me/theorems/d21b08db-0ddb-5a3b-8aae-ed46a71c8c5e

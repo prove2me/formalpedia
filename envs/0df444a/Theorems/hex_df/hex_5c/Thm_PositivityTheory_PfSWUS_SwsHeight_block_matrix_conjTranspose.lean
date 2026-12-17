@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_5c.Thm_PositivityTheory_PfSWUS_SwsHeight_block_matrix_conjTranspose
 -- name    : PositivityTheory.PfSWUS.SwsHeight.block_matrix_conjTranspose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:44.177559+00:00
 -- url     : https://prove2.me/theorems/df5c84ee-fe37-5112-a2ea-4bb956719227

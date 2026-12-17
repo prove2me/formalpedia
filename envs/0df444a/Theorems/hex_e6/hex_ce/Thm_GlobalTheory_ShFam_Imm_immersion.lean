@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ce.Thm_GlobalTheory_ShFam_Imm_immersion
 -- name    : GlobalTheory.ShFam.Imm.immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:37:16.324184+00:00
 -- url     : https://prove2.me/theorems/e6ce3c03-6bf9-517f-be32-8cd17f341f1a

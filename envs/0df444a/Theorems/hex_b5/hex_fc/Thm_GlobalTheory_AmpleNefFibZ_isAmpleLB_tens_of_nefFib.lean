@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fc.Thm_GlobalTheory_AmpleNefFibZ_isAmpleLB_tens_of_nefFib
 -- name    : GlobalTheory.AmpleNefFibZ.isAmpleLB_tens_of_nefFib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:33:39.797605+00:00
 -- url     : https://prove2.me/theorems/b5fc7c94-d37d-5362-8e07-4eb69c41a597

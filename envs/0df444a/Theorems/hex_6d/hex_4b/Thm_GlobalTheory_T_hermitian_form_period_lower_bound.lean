@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_4b.Thm_GlobalTheory_T_hermitian_form_period_lower_bound
 -- name    : GlobalTheory.T.hermitian_form_period_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:02.441593+00:00
 -- url     : https://prove2.me/theorems/6d4bd0f7-2c65-5f9d-8783-286da480fe16

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ca.Thm_GlobalTheory_CompanionTheory_MixZ_archIntEq_of_integrable
 -- name    : GlobalTheory.CompanionTheory.MixZ.archIntEq_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:05:09.808539+00:00
 -- url     : https://prove2.me/theorems/e6ca52a7-53c7-5412-968e-37aa21576d8a

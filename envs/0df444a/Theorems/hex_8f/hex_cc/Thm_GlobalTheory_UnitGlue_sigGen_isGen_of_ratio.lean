@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cc.Thm_GlobalTheory_UnitGlue_sigGen_isGen_of_ratio
 -- name    : GlobalTheory.UnitGlue.sigGen_isGen_of_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:59.715665+00:00
 -- url     : https://prove2.me/theorems/8fcc8f27-c4d8-558f-8a3b-40f3c564f497

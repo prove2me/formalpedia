@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_bf.Thm_GlobalTheory_TopAgree_mul_moved
 -- name    : GlobalTheory.TopAgree.mul_moved
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:15.196463+00:00
 -- url     : https://prove2.me/theorems/59bfe6d3-b047-5150-a237-24b7d0d7fb81

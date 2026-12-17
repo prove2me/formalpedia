@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_af.Thm_GlobalTheory_OtherInterpLog_cmp_interp_other
 -- name    : GlobalTheory.OtherInterpLog.cmp_interp_other
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:51.6893+00:00
 -- url     : https://prove2.me/theorems/beaf2025-3009-5fc1-bec8-bf3e92511359

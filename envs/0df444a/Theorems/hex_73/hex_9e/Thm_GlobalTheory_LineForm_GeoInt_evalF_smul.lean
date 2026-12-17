@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9e.Thm_GlobalTheory_LineForm_GeoInt_evalF_smul
 -- name    : GlobalTheory.LineForm.GeoInt.evalF_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:28.009371+00:00
 -- url     : https://prove2.me/theorems/739e2237-f87f-5e54-abad-afce9500ed5b

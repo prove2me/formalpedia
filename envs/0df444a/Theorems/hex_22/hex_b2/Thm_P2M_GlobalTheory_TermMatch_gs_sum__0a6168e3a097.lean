@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b2.Thm_P2M_GlobalTheory_TermMatch_gs_sum__0a6168e3a097
 -- name    : P2M_GlobalTheory_TermMatch_gs_sum__0a6168e3a097
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:39.306485+00:00
 -- url     : https://prove2.me/theorems/22b2fe37-8e47-52d9-9383-4a075151a955

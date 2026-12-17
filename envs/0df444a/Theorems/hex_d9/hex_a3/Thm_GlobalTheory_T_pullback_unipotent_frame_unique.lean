@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a3.Thm_GlobalTheory_T_pullback_unipotent_frame_unique
 -- name    : GlobalTheory.T.pullback_unipotent_frame_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:54.628496+00:00
 -- url     : https://prove2.me/theorems/d9a32c6c-5665-58a7-a703-27b5e6edcd58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_02.Thm_PositivityTheory_Rg_BcB_F_F5_Bo_FiniteIsomorphism_isoV_symm
 -- name    : PositivityTheory.Rg.BcB.F.F5.Bo.FiniteIsomorphism.isoV_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:33.701783+00:00
 -- url     : https://prove2.me/theorems/f302dc31-cf5b-58b3-80cf-f3d59369f8e1

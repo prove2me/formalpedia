@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f8.Thm_GlobalTheory_Poinc_Sep_E8Fibration_eighthPowerFibre_thetaObj
 -- name    : GlobalTheory.Poinc.Sep.E8Fibration.eighthPowerFibre_thetaObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:54:37.040641+00:00
 -- url     : https://prove2.me/theorems/35f8ab1b-5bf1-586a-9710-ee4961e303b2

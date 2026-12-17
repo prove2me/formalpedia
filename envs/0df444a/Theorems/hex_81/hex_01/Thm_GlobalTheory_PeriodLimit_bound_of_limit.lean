@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_01.Thm_GlobalTheory_PeriodLimit_bound_of_limit
 -- name    : GlobalTheory.PeriodLimit.bound_of_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:50.641248+00:00
 -- url     : https://prove2.me/theorems/8101e16d-5a64-5b90-b1e0-70dbef5b1738

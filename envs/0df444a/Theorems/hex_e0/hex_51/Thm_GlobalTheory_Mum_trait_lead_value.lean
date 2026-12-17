@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_51.Thm_GlobalTheory_Mum_trait_lead_value
 -- name    : GlobalTheory.Mum.trait_lead_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:29:09.283504+00:00
 -- url     : https://prove2.me/theorems/e051d94c-b475-5220-b0df-5b87703b2155

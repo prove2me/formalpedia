@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_71.Thm_GlobalTheory_IndLineSplitA_main
 -- name    : GlobalTheory.IndLineSplitA.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:52:49.142264+00:00
 -- url     : https://prove2.me/theorems/97718746-f1f5-5de3-b43d-6aa538886a81

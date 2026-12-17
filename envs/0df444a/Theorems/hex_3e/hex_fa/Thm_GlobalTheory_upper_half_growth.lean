@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fa.Thm_GlobalTheory_upper_half_growth
 -- name    : GlobalTheory.upper_half_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:17.455772+00:00
 -- url     : https://prove2.me/theorems/3efa1e85-34ac-54ad-b9df-f0d90e6b3f68

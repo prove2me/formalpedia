@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_37.Thm_GlobalTheory_VacFixKAt_vacFixed
 -- name    : GlobalTheory.VacFixKAt.vacFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:38:12.803575+00:00
 -- url     : https://prove2.me/theorems/7937bfc8-184e-592c-a624-64e2421f00b7

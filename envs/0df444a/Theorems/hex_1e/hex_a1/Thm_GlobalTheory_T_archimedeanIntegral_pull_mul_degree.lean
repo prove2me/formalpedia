@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a1.Thm_GlobalTheory_T_archimedeanIntegral_pull_mul_degree
 -- name    : GlobalTheory.T.archimedeanIntegral_pull_mul_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:39.137816+00:00
 -- url     : https://prove2.me/theorems/1ea1035c-5f94-5c26-b9d1-f04b4d07a7a6

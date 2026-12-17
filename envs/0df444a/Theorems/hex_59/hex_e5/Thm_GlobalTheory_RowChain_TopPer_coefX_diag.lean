@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e5.Thm_GlobalTheory_RowChain_TopPer_coefX_diag
 -- name    : GlobalTheory.RowChain.TopPer.coefX_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:03:07.451189+00:00
 -- url     : https://prove2.me/theorems/59e59f00-2804-576e-aae1-27f0ca56be35

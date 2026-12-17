@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a5.Thm_GlobalTheory_PolGlue_exists_charts_of_pol
 -- name    : GlobalTheory.PolGlue.exists_charts_of_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:20:59.763097+00:00
 -- url     : https://prove2.me/theorems/2ea5dc6e-dbe1-5375-9fda-e165d444e21a

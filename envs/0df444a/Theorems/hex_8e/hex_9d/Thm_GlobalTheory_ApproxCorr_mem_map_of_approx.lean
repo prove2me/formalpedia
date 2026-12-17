@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9d.Thm_GlobalTheory_ApproxCorr_mem_map_of_approx
 -- name    : GlobalTheory.ApproxCorr.mem_map_of_approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:27.135188+00:00
 -- url     : https://prove2.me/theorems/8e9d7731-005f-5c45-81b7-7ee596c3449e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_31.Thm_GlobalTheory_LineForm_pullback_evalF
 -- name    : GlobalTheory.LineForm.pullback_evalF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:34.69085+00:00
 -- url     : https://prove2.me/theorems/593119d1-13ba-5322-b92e-7d296e6f5a60

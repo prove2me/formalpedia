@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_98.Thm_GlobalTheory_tate_map_coker_card
 -- name    : GlobalTheory.tate_map_coker_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:48:47.237786+00:00
 -- url     : https://prove2.me/theorems/0998e31a-06dc-5f18-9471-1bec04a0113e

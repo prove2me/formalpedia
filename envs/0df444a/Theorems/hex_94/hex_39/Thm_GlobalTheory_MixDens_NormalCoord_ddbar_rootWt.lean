@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_39.Thm_GlobalTheory_MixDens_NormalCoord_ddbar_rootWt
 -- name    : GlobalTheory.MixDens.NormalCoord.ddbar_rootWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:46:37.729138+00:00
 -- url     : https://prove2.me/theorems/9439cfe2-962c-57f8-9e19-328720c9d718

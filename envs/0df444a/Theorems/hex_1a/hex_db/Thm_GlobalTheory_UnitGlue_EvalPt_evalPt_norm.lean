@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_db.Thm_GlobalTheory_UnitGlue_EvalPt_evalPt_norm
 -- name    : GlobalTheory.UnitGlue.EvalPt.evalPt_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:02.193668+00:00
 -- url     : https://prove2.me/theorems/1adbebab-5ae4-517a-9615-0e1e86c3006c

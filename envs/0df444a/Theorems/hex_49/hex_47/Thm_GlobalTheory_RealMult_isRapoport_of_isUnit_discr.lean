@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_47.Thm_GlobalTheory_RealMult_isRapoport_of_isUnit_discr
 -- name    : GlobalTheory.RealMult.isRapoport_of_isUnit_discr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:58:35.452651+00:00
 -- url     : https://prove2.me/theorems/49476ffe-bf0a-57f7-b1fd-c176d60b8353

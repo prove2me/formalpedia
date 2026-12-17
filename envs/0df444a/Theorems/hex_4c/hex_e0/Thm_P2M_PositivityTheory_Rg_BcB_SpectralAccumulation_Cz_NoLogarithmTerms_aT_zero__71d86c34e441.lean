@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e0.Thm_P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_aT_zero__71d86c34e441
 -- name    : P2M_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_aT_zero__71d86c34e441
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:12.317076+00:00
 -- url     : https://prove2.me/theorems/4ce06cb9-5d45-50f8-8f09-3f5aecf2dfe9

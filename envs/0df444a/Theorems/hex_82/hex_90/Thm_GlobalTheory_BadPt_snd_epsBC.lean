@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_90.Thm_GlobalTheory_BadPt_snd_epsBC
 -- name    : GlobalTheory.BadPt.snd_epsBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:11.364837+00:00
 -- url     : https://prove2.me/theorems/82900f70-c86b-5c36-9f8a-f0419d443164

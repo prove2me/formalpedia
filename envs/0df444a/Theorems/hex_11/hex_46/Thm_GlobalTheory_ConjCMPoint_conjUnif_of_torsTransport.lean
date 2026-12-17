@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_46.Thm_GlobalTheory_ConjCMPoint_conjUnif_of_torsTransport
 -- name    : GlobalTheory.ConjCMPoint.conjUnif_of_torsTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:03:26.181505+00:00
 -- url     : https://prove2.me/theorems/114659aa-cb68-5002-8d90-5102e7aa1560

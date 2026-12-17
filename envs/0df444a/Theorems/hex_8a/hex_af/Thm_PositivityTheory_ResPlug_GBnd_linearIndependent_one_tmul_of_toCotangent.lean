@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_af.Thm_PositivityTheory_ResPlug_GBnd_linearIndependent_one_tmul_of_toCotangent
 -- name    : PositivityTheory.ResPlug.GBnd.linearIndependent_one_tmul_of_toCotangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:43.619257+00:00
 -- url     : https://prove2.me/theorems/8aafde98-c41f-5140-98ec-32db5d49d232

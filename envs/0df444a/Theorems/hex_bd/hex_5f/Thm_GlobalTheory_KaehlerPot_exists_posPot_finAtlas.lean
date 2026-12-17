@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_5f.Thm_GlobalTheory_KaehlerPot_exists_posPot_finAtlas
 -- name    : GlobalTheory.KaehlerPot.exists_posPot_finAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:26.850383+00:00
 -- url     : https://prove2.me/theorems/bd5f9489-b352-5803-aa97-bf85714ce08d

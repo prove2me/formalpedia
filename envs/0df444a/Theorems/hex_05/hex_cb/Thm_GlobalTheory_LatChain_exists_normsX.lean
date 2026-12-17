@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_cb.Thm_GlobalTheory_LatChain_exists_normsX
 -- name    : GlobalTheory.LatChain.exists_normsX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:23.157935+00:00
 -- url     : https://prove2.me/theorems/05cb1906-801b-5568-b073-2b8f9ff102de

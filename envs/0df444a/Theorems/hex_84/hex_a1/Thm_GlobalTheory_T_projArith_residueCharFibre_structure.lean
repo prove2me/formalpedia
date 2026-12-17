@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a1.Thm_GlobalTheory_T_projArith_residueCharFibre_structure
 -- name    : GlobalTheory.T.projArith_residueCharFibre_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:33.119293+00:00
 -- url     : https://prove2.me/theorems/84a1d636-2296-58ad-af05-e1847fd8798a

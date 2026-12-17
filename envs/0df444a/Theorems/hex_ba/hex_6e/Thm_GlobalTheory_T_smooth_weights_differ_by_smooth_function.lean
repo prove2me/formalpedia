@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_6e.Thm_GlobalTheory_T_smooth_weights_differ_by_smooth_function
 -- name    : GlobalTheory.T.smooth_weights_differ_by_smooth_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:46:31.221616+00:00
 -- url     : https://prove2.me/theorems/ba6e263e-07a6-529f-a7fb-e511f3a92f18

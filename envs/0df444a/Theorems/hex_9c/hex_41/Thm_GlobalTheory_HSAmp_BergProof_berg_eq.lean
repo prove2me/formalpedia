@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_41.Thm_GlobalTheory_HSAmp_BergProof_berg_eq
 -- name    : GlobalTheory.HSAmp.BergProof.berg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:53.129429+00:00
 -- url     : https://prove2.me/theorems/9c41a7e6-821e-5110-9f54-e644332f5c42

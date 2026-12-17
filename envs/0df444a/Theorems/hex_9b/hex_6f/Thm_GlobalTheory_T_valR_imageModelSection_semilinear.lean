@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6f.Thm_GlobalTheory_T_valR_imageModelSection_semilinear
 -- name    : GlobalTheory.T.valR_imageModelSection_semilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:50:56.709336+00:00
 -- url     : https://prove2.me/theorems/9b6f5810-b8ec-5c98-85cc-2a4380026673

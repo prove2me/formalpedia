@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_da.Thm_GlobalTheory_HSAmp_ValAdd_val_add
 -- name    : GlobalTheory.HSAmp.ValAdd.val_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:42.76887+00:00
 -- url     : https://prove2.me/theorems/c2da00da-9148-5ab8-b6d8-927770d70019

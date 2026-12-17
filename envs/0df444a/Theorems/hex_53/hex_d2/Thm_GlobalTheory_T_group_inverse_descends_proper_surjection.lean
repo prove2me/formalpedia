@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d2.Thm_GlobalTheory_T_group_inverse_descends_proper_surjection
 -- name    : GlobalTheory.T.group_inverse_descends_proper_surjection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:40.18543+00:00
 -- url     : https://prove2.me/theorems/53d2bcb3-8903-5079-9c41-2db519a2e991

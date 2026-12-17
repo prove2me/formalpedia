@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_a8.Thm_PositivityTheory_HtPt_Kftwo_isFibreOf_trans
 -- name    : PositivityTheory.HtPt.Kftwo.isFibreOf_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:39.168683+00:00
 -- url     : https://prove2.me/theorems/5ea82045-e016-5904-bd23-0daafa8f353a

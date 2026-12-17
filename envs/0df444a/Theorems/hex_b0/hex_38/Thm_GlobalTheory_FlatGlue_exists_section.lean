@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_38.Thm_GlobalTheory_FlatGlue_exists_section
 -- name    : GlobalTheory.FlatGlue.exists_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:42.526485+00:00
 -- url     : https://prove2.me/theorems/b0386989-af7d-5810-8043-0e30c9e4901e

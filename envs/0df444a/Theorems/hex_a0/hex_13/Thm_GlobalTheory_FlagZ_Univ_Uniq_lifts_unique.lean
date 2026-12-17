@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_13.Thm_GlobalTheory_FlagZ_Univ_Uniq_lifts_unique
 -- name    : GlobalTheory.FlagZ.Univ.Uniq.lifts_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:20.78479+00:00
 -- url     : https://prove2.me/theorems/a0134d9a-fbb7-5c1e-b04c-73ffb95e082e

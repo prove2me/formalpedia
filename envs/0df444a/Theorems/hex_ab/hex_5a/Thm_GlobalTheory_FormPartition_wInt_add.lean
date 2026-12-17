@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5a.Thm_GlobalTheory_FormPartition_wInt_add
 -- name    : GlobalTheory.FormPartition.wInt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:06:12.072486+00:00
 -- url     : https://prove2.me/theorems/ab5a6386-373e-58dd-9472-94eb1af44f26

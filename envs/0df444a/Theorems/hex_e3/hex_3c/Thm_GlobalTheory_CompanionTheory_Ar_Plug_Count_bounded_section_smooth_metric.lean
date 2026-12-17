@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3c.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Count_bounded_section_smooth_metric
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Count.bounded_section_smooth_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:25.969476+00:00
 -- url     : https://prove2.me/theorems/e33cb9f7-fefb-5600-aeda-5ffd21715a17

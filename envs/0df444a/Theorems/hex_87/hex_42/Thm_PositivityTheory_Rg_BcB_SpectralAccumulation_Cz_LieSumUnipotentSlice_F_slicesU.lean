@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_42.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_LieSumUnipotentSlice_F_slicesU
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.LieSumUnipotentSlice.F_slicesU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:38.730419+00:00
 -- url     : https://prove2.me/theorems/8742621f-c68e-556a-8c08-82df334e871f

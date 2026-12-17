@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_59.Thm_GlobalTheory_T_exists_oddMultiplication_pullback_thetaFamily_degree_sq
 -- name    : GlobalTheory.T.exists_oddMultiplication_pullback_thetaFamily_degree_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:26.679276+00:00
 -- url     : https://prove2.me/theorems/0d592e30-3f3d-5d22-9967-dfe0c970d20f

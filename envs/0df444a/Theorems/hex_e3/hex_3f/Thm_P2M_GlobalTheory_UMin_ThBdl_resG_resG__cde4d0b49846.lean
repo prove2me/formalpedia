@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_3f.Thm_P2M_GlobalTheory_UMin_ThBdl_resG_resG__cde4d0b49846
 -- name    : P2M_GlobalTheory_UMin_ThBdl_resG_resG__cde4d0b49846
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:15.654349+00:00
 -- url     : https://prove2.me/theorems/e33f5c17-32b9-54de-bfcb-b728f3d068d4

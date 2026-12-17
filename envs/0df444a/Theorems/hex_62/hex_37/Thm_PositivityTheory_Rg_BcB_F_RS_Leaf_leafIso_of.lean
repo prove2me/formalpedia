@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_37.Thm_PositivityTheory_Rg_BcB_F_RS_Leaf_leafIso_of
 -- name    : PositivityTheory.Rg.BcB.F.RS.Leaf.leafIso_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:01.106706+00:00
 -- url     : https://prove2.me/theorems/62374469-a935-51ed-a664-de16af3334e7

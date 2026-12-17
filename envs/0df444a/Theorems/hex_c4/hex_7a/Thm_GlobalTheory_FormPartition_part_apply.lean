@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7a.Thm_GlobalTheory_FormPartition_part_apply
 -- name    : GlobalTheory.FormPartition.part_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:53.430118+00:00
 -- url     : https://prove2.me/theorems/c47ab674-02b4-5884-b5af-9af36becdc9e

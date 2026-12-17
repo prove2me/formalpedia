@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_cc.Thm_GlobalTheory_Mum_TensTor_exists_components_of_unimodular
 -- name    : GlobalTheory.Mum.TensTor.exists_components_of_unimodular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:26:47.255544+00:00
 -- url     : https://prove2.me/theorems/85ccd472-59df-5b46-94b4-62da4ed156c8

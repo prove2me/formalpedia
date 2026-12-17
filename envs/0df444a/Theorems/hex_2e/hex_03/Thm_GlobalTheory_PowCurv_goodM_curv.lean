@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_03.Thm_GlobalTheory_PowCurv_goodM_curv
 -- name    : GlobalTheory.PowCurv.goodM_curv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:49.404791+00:00
 -- url     : https://prove2.me/theorems/2e03671c-8d3a-5543-a52a-8a02a6abdbb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_5c.Thm_P2M_GlobalTheory_TwoTors_TripleProd_pt_t__da8a834635b5
 -- name    : P2M_GlobalTheory_TwoTors_TripleProd_pt_t__da8a834635b5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:53:39.254697+00:00
 -- url     : https://prove2.me/theorems/0e5cada0-77d4-5c1b-9d3a-4fda5ae5afe6

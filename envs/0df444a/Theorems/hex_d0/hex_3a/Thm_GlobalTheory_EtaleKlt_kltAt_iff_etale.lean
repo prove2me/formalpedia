@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3a.Thm_GlobalTheory_EtaleKlt_kltAt_iff_etale
 -- name    : GlobalTheory.EtaleKlt.kltAt_iff_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:00:50.611026+00:00
 -- url     : https://prove2.me/theorems/d03a743a-fdaa-520c-aff8-ba420cc18113

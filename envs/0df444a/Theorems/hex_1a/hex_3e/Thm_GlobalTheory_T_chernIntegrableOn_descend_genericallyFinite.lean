@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_3e.Thm_GlobalTheory_T_chernIntegrableOn_descend_genericallyFinite
 -- name    : GlobalTheory.T.chernIntegrableOn_descend_genericallyFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:48.192419+00:00
 -- url     : https://prove2.me/theorems/1a3ea6e7-7609-5792-a2ba-6b3fc3076993

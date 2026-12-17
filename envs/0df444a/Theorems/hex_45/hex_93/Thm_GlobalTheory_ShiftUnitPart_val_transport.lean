@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_93.Thm_GlobalTheory_ShiftUnitPart_val_transport
 -- name    : GlobalTheory.ShiftUnitPart.val_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:53.995678+00:00
 -- url     : https://prove2.me/theorems/4593a709-0e37-5519-b473-4ed25c105834

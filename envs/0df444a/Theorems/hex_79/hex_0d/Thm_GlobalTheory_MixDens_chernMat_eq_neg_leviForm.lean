@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0d.Thm_GlobalTheory_MixDens_chernMat_eq_neg_leviForm
 -- name    : GlobalTheory.MixDens.chernMat_eq_neg_leviForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:51.839481+00:00
 -- url     : https://prove2.me/theorems/790d58d7-5229-5621-851c-4e3e6d4bec0d

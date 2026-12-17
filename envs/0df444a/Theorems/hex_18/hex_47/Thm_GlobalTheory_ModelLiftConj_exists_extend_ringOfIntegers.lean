@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_47.Thm_GlobalTheory_ModelLiftConj_exists_extend_ringOfIntegers
 -- name    : GlobalTheory.ModelLiftConj.exists_extend_ringOfIntegers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:14.197929+00:00
 -- url     : https://prove2.me/theorems/1847895d-45dd-5586-9b1a-4f4e2335b422

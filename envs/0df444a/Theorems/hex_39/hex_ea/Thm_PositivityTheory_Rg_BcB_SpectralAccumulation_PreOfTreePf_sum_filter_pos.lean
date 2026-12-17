@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_ea.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_PreOfTreePf_sum_filter_pos
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.PreOfTreePf.sum_filter_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:35:48.107203+00:00
 -- url     : https://prove2.me/theorems/39ea236b-11ff-5c29-a9a6-96232c2ecf08

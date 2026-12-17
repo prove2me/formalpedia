@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_17.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_isMultiHomog_coord
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.isMultiHomog_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:20.634062+00:00
 -- url     : https://prove2.me/theorems/79176a99-d444-544d-98db-0939ec3fab3b

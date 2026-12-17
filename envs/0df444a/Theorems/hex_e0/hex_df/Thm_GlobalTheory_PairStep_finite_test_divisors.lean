@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_df.Thm_GlobalTheory_PairStep_finite_test_divisors
 -- name    : GlobalTheory.PairStep.finite_test_divisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:20.310579+00:00
 -- url     : https://prove2.me/theorems/e0df4970-ccd0-55b2-a80b-aa77daa0e041

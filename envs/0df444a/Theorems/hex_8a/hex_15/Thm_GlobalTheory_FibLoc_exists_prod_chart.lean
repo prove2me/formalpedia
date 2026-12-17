@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_15.Thm_GlobalTheory_FibLoc_exists_prod_chart
 -- name    : GlobalTheory.FibLoc.exists_prod_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:55.359355+00:00
 -- url     : https://prove2.me/theorems/8a15b06d-2111-5c57-b60f-4f0cc933014d

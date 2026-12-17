@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_d9.Thm_GlobalTheory_T_thickening_group_hom_extends
 -- name    : GlobalTheory.T.thickening_group_hom_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:02:33.177577+00:00
 -- url     : https://prove2.me/theorems/46d98396-ae92-57f6-8c42-ed33b16b716e

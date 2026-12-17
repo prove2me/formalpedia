@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1c.Thm_GlobalTheory_ShFam_ConjMet_hodge_conj
 -- name    : GlobalTheory.ShFam.ConjMet.hodge_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:21:12.801143+00:00
 -- url     : https://prove2.me/theorems/931cf0eb-9441-5ad9-aab2-0b1efdee4023

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_61.Thm_GlobalTheory_T_exists_complexUniformisation_harrisTaylor
 -- name    : GlobalTheory.T.exists_complexUniformisation_harrisTaylor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:46.927133+00:00
 -- url     : https://prove2.me/theorems/6b617d75-4a78-5f7c-b320-bff76c838bb6

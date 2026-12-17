@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_eb.Thm_P2M_GlobalTheory_T_exists_darbAlg_thO_eq_fockF__f0dc4df0d8ae
 -- name    : P2M_GlobalTheory_T_exists_darbAlg_thO_eq_fockF__f0dc4df0d8ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:12.130092+00:00
 -- url     : https://prove2.me/theorems/7feb3134-83cf-582a-b450-4d17a7ca8a3d

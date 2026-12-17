@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_03.Thm_GlobalTheory_LatChain_bil_congr
 -- name    : GlobalTheory.LatChain.bil_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:13.647897+00:00
 -- url     : https://prove2.me/theorems/bd03e85e-e90d-5145-96c0-8ee6486c4a3d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_d2.Thm_PositivityTheory_Rg_Sw_Glob_AW_exists_change_tau
 -- name    : PositivityTheory.Rg.Sw.Glob.AW.exists_change_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:37:15.662934+00:00
 -- url     : https://prove2.me/theorems/9ad22b95-5dae-5105-8aca-c7c629799cf5

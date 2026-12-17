@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_74.Thm_GlobalTheory_PluckerMap_exists_prel
 -- name    : GlobalTheory.PluckerMap.exists_prel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:00.766797+00:00
 -- url     : https://prove2.me/theorems/4874ff5d-ba74-526b-b500-0108db0d9640

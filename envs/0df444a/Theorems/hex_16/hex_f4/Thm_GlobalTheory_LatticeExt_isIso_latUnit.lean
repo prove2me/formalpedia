@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f4.Thm_GlobalTheory_LatticeExt_isIso_latUnit
 -- name    : GlobalTheory.LatticeExt.isIso_latUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:15:19.469665+00:00
 -- url     : https://prove2.me/theorems/16f451ba-911a-5336-9184-b52b57a6d3a1

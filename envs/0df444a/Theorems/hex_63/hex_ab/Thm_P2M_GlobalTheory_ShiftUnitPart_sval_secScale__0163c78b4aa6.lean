@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ab.Thm_P2M_GlobalTheory_ShiftUnitPart_sval_secScale__0163c78b4aa6
 -- name    : P2M_GlobalTheory_ShiftUnitPart_sval_secScale__0163c78b4aa6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:51.590897+00:00
 -- url     : https://prove2.me/theorems/63ab7bba-7fc1-5ffa-9f5c-18aa8bbbf0ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cb.Thm_GlobalTheory_T_ideal_from_place_shift
 -- name    : GlobalTheory.T.ideal_from_place_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:08.346637+00:00
 -- url     : https://prove2.me/theorems/9ecb66c5-a755-531e-b8b0-795784839750

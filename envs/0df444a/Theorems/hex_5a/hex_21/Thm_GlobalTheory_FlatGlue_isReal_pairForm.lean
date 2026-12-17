@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_21.Thm_GlobalTheory_FlatGlue_isReal_pairForm
 -- name    : GlobalTheory.FlatGlue.isReal_pairForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:38.367517+00:00
 -- url     : https://prove2.me/theorems/5a2162d8-1093-5f48-bafb-63a18705308a

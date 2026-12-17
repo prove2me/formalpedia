@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_a5.Thm_GlobalTheory_HSShortRoad_sum_univ_inst
 -- name    : GlobalTheory.HSShortRoad.sum_univ_inst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:02.099396+00:00
 -- url     : https://prove2.me/theorems/0aa5e0f1-50d2-59eb-ae03-ef35c43554fb

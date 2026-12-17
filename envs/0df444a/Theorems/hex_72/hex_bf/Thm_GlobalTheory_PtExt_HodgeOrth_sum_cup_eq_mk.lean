@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_bf.Thm_GlobalTheory_PtExt_HodgeOrth_sum_cup_eq_mk
 -- name    : GlobalTheory.PtExt.HodgeOrth.sum_cup_eq_mk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:49.609039+00:00
 -- url     : https://prove2.me/theorems/72bf1159-2861-54ec-9dea-8542440a97a1

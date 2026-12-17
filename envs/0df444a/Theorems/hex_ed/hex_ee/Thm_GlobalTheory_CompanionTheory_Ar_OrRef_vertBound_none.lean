@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_OrRef_vertBound_none
 -- name    : GlobalTheory.CompanionTheory.Ar.OrRef.vertBound_none
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:36:05.479795+00:00
 -- url     : https://prove2.me/theorems/edee3ee4-b828-5c1e-af46-ff0472611e3d

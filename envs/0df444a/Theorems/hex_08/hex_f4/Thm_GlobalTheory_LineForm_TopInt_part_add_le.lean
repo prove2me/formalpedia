@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_f4.Thm_GlobalTheory_LineForm_TopInt_part_add_le
 -- name    : GlobalTheory.LineForm.TopInt.part_add_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:34.485963+00:00
 -- url     : https://prove2.me/theorems/08f4bb35-6f6d-5a01-9004-b4debb4f74c5

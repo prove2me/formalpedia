@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_b2.Thm_GlobalTheory_T_frame_assignment_morphism
 -- name    : GlobalTheory.T.frame_assignment_morphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:31:28.421202+00:00
 -- url     : https://prove2.me/theorems/cfb224d1-1348-5c49-b297-5eb66227ddca

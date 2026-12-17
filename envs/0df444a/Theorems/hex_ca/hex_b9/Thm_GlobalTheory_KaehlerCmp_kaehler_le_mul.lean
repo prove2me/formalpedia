@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b9.Thm_GlobalTheory_KaehlerCmp_kaehler_le_mul
 -- name    : GlobalTheory.KaehlerCmp.kaehler_le_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:42:32.913934+00:00
 -- url     : https://prove2.me/theorems/cab92482-4b1c-5338-895d-eb389d08ce46

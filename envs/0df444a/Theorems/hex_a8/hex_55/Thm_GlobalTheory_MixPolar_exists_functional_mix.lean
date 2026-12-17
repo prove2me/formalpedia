@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_55.Thm_GlobalTheory_MixPolar_exists_functional_mix
 -- name    : GlobalTheory.MixPolar.exists_functional_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:33.622807+00:00
 -- url     : https://prove2.me/theorems/a85562f1-aac6-52e0-a211-1927d0f19a5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fe.Thm_GlobalTheory_T_twisted_metric_at_all_radii
 -- name    : GlobalTheory.T.twisted_metric_at_all_radii
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:21.903222+00:00
 -- url     : https://prove2.me/theorems/52fe2e9f-a5dd-5e8c-9d2e-370a04079bdd

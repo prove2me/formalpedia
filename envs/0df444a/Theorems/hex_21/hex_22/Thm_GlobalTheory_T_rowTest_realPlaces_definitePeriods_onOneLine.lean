@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_22.Thm_GlobalTheory_T_rowTest_realPlaces_definitePeriods_onOneLine
 -- name    : GlobalTheory.T.rowTest_realPlaces_definitePeriods_onOneLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:20.250824+00:00
 -- url     : https://prove2.me/theorems/2122ba49-52ca-5cbb-baa1-e13e76bf08d1

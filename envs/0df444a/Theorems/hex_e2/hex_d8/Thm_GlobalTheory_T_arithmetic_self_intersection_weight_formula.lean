@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d8.Thm_GlobalTheory_T_arithmetic_self_intersection_weight_formula
 -- name    : GlobalTheory.T.arithmetic_self_intersection_weight_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:48.082457+00:00
 -- url     : https://prove2.me/theorems/e2d8fd23-9da8-5663-b5ee-985223c4ea51

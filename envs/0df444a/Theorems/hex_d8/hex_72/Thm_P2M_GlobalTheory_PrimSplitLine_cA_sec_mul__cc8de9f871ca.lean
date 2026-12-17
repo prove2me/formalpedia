@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_72.Thm_P2M_GlobalTheory_PrimSplitLine_cA_sec_mul__cc8de9f871ca
 -- name    : P2M_GlobalTheory_PrimSplitLine_cA_sec_mul__cc8de9f871ca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:37:21.63572+00:00
 -- url     : https://prove2.me/theorems/d8729953-c824-5d86-a2e5-5a40225bef0d

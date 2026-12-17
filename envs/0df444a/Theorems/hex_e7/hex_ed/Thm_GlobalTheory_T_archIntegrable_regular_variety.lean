@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ed.Thm_GlobalTheory_T_archIntegrable_regular_variety
 -- name    : GlobalTheory.T.archIntegrable_regular_variety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:37.200078+00:00
 -- url     : https://prove2.me/theorems/e7ed5688-bcc4-5f09-8baf-b0adb97c4467

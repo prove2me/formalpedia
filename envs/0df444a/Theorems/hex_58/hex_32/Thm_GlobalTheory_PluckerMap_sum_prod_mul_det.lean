@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_32.Thm_GlobalTheory_PluckerMap_sum_prod_mul_det
 -- name    : GlobalTheory.PluckerMap.sum_prod_mul_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:37.943263+00:00
 -- url     : https://prove2.me/theorems/5832abf2-0456-51b2-9f38-ec2f2f0b9070

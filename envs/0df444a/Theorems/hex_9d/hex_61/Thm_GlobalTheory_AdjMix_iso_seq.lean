@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_61.Thm_GlobalTheory_AdjMix_iso_seq
 -- name    : GlobalTheory.AdjMix.iso_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:54:32.410914+00:00
 -- url     : https://prove2.me/theorems/9d615900-233a-51d4-abea-93b99bdf43a3

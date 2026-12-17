@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_fc.Thm_Prove2MeCutFamilyBSharpThreshold_sharp_threshold
 -- name    : Prove2MeCutFamilyBSharpThreshold.sharp_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:31.322504+00:00
 -- url     : https://prove2.me/theorems/6dfcad42-fb19-5d60-80fc-2b44593e674f

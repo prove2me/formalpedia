@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7f.Thm_GlobalTheory_T_config_a_theta_unfolding
 -- name    : GlobalTheory.T.config_a_theta_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:39:06.099319+00:00
 -- url     : https://prove2.me/theorems/337ff689-2319-5196-8df7-2256e52e7c83

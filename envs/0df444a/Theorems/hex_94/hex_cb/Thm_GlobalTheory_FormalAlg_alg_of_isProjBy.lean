@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_cb.Thm_GlobalTheory_FormalAlg_alg_of_isProjBy
 -- name    : GlobalTheory.FormalAlg.alg_of_isProjBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:05.017761+00:00
 -- url     : https://prove2.me/theorems/94cb442d-333e-5606-aa3e-0e45c06632e7

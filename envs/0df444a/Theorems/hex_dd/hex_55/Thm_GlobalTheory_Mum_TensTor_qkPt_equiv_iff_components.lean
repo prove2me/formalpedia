@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_55.Thm_GlobalTheory_Mum_TensTor_qkPt_equiv_iff_components
 -- name    : GlobalTheory.Mum.TensTor.qkPt_equiv_iff_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:31:14.861892+00:00
 -- url     : https://prove2.me/theorems/dd55fdc9-cfcd-5f5a-b50c-f79cba911dad

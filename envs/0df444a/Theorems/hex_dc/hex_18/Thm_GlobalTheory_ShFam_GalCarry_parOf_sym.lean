@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_18.Thm_GlobalTheory_ShFam_GalCarry_parOf_sym
 -- name    : GlobalTheory.ShFam.GalCarry.parOf_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:47.158117+00:00
 -- url     : https://prove2.me/theorems/dc1875d1-d3eb-56b2-abc8-e8a544b95935

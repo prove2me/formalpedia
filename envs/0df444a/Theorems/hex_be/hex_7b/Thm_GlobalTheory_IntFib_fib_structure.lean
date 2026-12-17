@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7b.Thm_GlobalTheory_IntFib_fib_structure
 -- name    : GlobalTheory.IntFib.fib_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:17:33.939086+00:00
 -- url     : https://prove2.me/theorems/be7bfc94-b01b-570d-a7cb-dbd1d7f0f2bf

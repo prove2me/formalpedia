@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_55.Thm_GlobalTheory_T_fourierJacobi_period_unfolding_of_witt_descent
 -- name    : GlobalTheory.T.fourierJacobi_period_unfolding_of_witt_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:36.882513+00:00
 -- url     : https://prove2.me/theorems/e4553674-bd69-5880-9a49-ed55a15bfc0f

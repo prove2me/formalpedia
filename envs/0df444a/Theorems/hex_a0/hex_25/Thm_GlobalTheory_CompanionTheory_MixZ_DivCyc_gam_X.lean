@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_25.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_gam_X
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.gam_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:58.187781+00:00
 -- url     : https://prove2.me/theorems/a0257469-1976-57b1-816a-f04774b088bf

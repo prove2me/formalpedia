@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_35.Thm_ChachaPolyCt_heapReach_reallocOk_v2
 -- name    : ChachaPolyCt.heapReach_reallocOk_v2
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:54.14016+00:00
 -- url     : https://prove2.me/theorems/08358bb8-143a-5d5c-ad76-00cf446340e2

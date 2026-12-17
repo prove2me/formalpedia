@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_67.Thm_GlobalTheory_T_elliptic_curve_map_to_abelian
 -- name    : GlobalTheory.T.elliptic_curve_map_to_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:45.867031+00:00
 -- url     : https://prove2.me/theorems/3f67ce2c-da40-558b-b5dc-a9d0cfe95e99

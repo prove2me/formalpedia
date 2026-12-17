@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_e6.Thm_PositivityTheory_PrwZar_one_comp_prj
 -- name    : PositivityTheory.PrwZar.one_comp_prj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:59.213744+00:00
 -- url     : https://prove2.me/theorems/afe6297e-d4f2-5c83-ab9c-6028683493b4

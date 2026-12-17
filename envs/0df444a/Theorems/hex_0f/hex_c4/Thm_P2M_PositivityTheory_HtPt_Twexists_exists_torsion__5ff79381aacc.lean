@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c4.Thm_P2M_PositivityTheory_HtPt_Twexists_exists_torsion__5ff79381aacc
 -- name    : P2M_PositivityTheory_HtPt_Twexists_exists_torsion__5ff79381aacc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:56:20.358965+00:00
 -- url     : https://prove2.me/theorems/0fc4a03f-bead-59e2-bebd-3d413d8bd6c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_07.Thm_GlobalTheory_T_boundary_setting_height_upper
 -- name    : GlobalTheory.T.boundary_setting_height_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:45.781755+00:00
 -- url     : https://prove2.me/theorems/98077d9c-a984-5987-959e-482e2770352a

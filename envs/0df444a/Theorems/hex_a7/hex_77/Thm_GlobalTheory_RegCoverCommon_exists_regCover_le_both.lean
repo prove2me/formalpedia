@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_77.Thm_GlobalTheory_RegCoverCommon_exists_regCover_le_both
 -- name    : GlobalTheory.RegCoverCommon.exists_regCover_le_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:43.833584+00:00
 -- url     : https://prove2.me/theorems/a777074d-059a-58bd-8667-69c93e1d729b

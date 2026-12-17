@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a8.Thm_Liu2026_main_proj
 -- name    : Liu2026.main_proj
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T20:32:44.747127+00:00
 -- url     : https://prove2.me/theorems/dfa8d9e6-5ae9-52b7-99df-b1008cf56c82

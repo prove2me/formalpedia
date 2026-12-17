@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_2b.Thm_GlobalTheory_QLastCore_sum_om_vac_at
 -- name    : GlobalTheory.QLastCore.sum_om_vac_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:52:40.723906+00:00
 -- url     : https://prove2.me/theorems/e62b22be-8fda-5321-8dc9-f4da2650e685

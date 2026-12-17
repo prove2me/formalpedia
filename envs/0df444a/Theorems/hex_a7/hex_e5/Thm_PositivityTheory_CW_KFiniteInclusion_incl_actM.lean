@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_e5.Thm_PositivityTheory_CW_KFiniteInclusion_incl_actM
 -- name    : PositivityTheory.CW.KFiniteInclusion.incl_actM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:49.321381+00:00
 -- url     : https://prove2.me/theorems/a7e56c98-cf1c-55bb-be44-5e168ad7e7a6

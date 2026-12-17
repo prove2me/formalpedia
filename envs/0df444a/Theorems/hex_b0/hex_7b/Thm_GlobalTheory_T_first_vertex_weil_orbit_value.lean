@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_7b.Thm_GlobalTheory_T_first_vertex_weil_orbit_value
 -- name    : GlobalTheory.T.first_vertex_weil_orbit_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:13.337774+00:00
 -- url     : https://prove2.me/theorems/b07ba607-3c96-5c1c-8584-5e42be1c6ccc

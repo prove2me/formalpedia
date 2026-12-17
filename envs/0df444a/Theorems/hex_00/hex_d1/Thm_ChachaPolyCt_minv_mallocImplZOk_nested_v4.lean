@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d1.Thm_ChachaPolyCt_minv_mallocImplZOk_nested_v4
 -- name    : ChachaPolyCt.minv_mallocImplZOk_nested_v4
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-15T02:28:06.589992+00:00
 -- url     : https://prove2.me/theorems/00d140ad-7fd5-5d46-97b3-2fd8f9ed22c5

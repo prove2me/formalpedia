@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ca.Thm_GlobalTheory_StepTrace_emb_inj
 -- name    : GlobalTheory.StepTrace.emb_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:19.269216+00:00
 -- url     : https://prove2.me/theorems/c6ca024d-49d6-52d8-8033-242a300f56d0

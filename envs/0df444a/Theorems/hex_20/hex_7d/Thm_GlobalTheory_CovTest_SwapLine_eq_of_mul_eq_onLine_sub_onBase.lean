@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_7d.Thm_GlobalTheory_CovTest_SwapLine_eq_of_mul_eq_onLine_sub_onBase
 -- name    : GlobalTheory.CovTest.SwapLine.eq_of_mul_eq_onLine_sub_onBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:17.235823+00:00
 -- url     : https://prove2.me/theorems/207d5d09-fdc4-5cd3-8a0b-132b81fcb58e

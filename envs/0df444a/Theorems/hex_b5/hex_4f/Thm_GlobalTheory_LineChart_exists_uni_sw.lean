@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_4f.Thm_GlobalTheory_LineChart_exists_uni_sw
 -- name    : GlobalTheory.LineChart.exists_uni_sw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:14.329439+00:00
 -- url     : https://prove2.me/theorems/b54fea6b-9afc-58e7-a91b-700735d7b464

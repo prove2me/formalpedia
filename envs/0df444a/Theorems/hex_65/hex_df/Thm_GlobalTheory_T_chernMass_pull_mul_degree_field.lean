@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_df.Thm_GlobalTheory_T_chernMass_pull_mul_degree_field
 -- name    : GlobalTheory.T.chernMass_pull_mul_degree_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:48.288467+00:00
 -- url     : https://prove2.me/theorems/65df60c2-cbfa-59f1-bb55-cb6868cf7f5f

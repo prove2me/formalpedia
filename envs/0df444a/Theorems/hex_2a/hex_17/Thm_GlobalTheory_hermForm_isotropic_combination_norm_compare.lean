@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_17.Thm_GlobalTheory_hermForm_isotropic_combination_norm_compare
 -- name    : GlobalTheory.hermForm_isotropic_combination_norm_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:39.972457+00:00
 -- url     : https://prove2.me/theorems/2a17bfeb-1446-5aeb-a364-8f08944d4d41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_fc.Thm_GlobalTheory_LogPole_CellNear_exists_frameMat
 -- name    : GlobalTheory.LogPole.CellNear.exists_frameMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:23:48.762742+00:00
 -- url     : https://prove2.me/theorems/effc9252-279e-5fa7-8992-5671c3dc0e11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a0.Thm_P2M_GlobalTheory_ShFam_GalCarry_valAt_mul__81889f76ce29
 -- name    : P2M_GlobalTheory_ShFam_GalCarry_valAt_mul__81889f76ce29
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:08.507558+00:00
 -- url     : https://prove2.me/theorems/baa02d09-0c8e-5e48-9dae-3056021e45c7

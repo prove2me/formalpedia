@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e5.Thm_P2M_GlobalTheory_T_wZ_isCInf__face47f23dea
 -- name    : P2M_GlobalTheory_T_wZ_isCInf__face47f23dea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:09:12.256708+00:00
 -- url     : https://prove2.me/theorems/3de54872-e4b8-5ff5-b224-6f68dd40499f

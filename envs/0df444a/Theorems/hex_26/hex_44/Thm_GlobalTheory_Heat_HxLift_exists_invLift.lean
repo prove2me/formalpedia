@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_44.Thm_GlobalTheory_Heat_HxLift_exists_invLift
 -- name    : GlobalTheory.Heat.HxLift.exists_invLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:01.907562+00:00
 -- url     : https://prove2.me/theorems/2644f163-0f53-52eb-891d-41c0eefd21c2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_57.Thm_GlobalTheory_LatFlag_deg_eq_sum_lineHt_of_span
 -- name    : GlobalTheory.LatFlag.deg_eq_sum_lineHt_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:53:50.589556+00:00
 -- url     : https://prove2.me/theorems/a057c048-ca8c-5277-91e5-b900fcf174a9

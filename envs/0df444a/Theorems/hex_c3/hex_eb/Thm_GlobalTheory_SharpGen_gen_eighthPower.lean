@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_eb.Thm_GlobalTheory_SharpGen_gen_eighthPower
 -- name    : GlobalTheory.SharpGen.gen_eighthPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:54.827926+00:00
 -- url     : https://prove2.me/theorems/c3ebd97d-c616-5bf0-b4b8-362254fab24b

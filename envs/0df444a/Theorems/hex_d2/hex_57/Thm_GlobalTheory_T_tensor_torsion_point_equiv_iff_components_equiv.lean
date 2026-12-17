@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_57.Thm_GlobalTheory_T_tensor_torsion_point_equiv_iff_components_equiv
 -- name    : GlobalTheory.T.tensor_torsion_point_equiv_iff_components_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:51.539215+00:00
 -- url     : https://prove2.me/theorems/d25770e8-fa82-515a-8ab9-a9fcb0bc7883

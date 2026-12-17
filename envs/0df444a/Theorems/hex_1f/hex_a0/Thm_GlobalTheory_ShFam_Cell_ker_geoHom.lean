@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a0.Thm_GlobalTheory_ShFam_Cell_ker_geoHom
 -- name    : GlobalTheory.ShFam.Cell.ker_geoHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:38.896094+00:00
 -- url     : https://prove2.me/theorems/1fa08b89-be5e-5857-b4b8-aecf5034dd29

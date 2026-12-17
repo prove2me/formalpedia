@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_28.Thm_GlobalTheory_MixHt_mixArch_iso_symm_congr
 -- name    : GlobalTheory.MixHt.mixArch_iso_symm_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:37.604892+00:00
 -- url     : https://prove2.me/theorems/e128d2eb-67cf-5734-8446-e4545cdd1e7e

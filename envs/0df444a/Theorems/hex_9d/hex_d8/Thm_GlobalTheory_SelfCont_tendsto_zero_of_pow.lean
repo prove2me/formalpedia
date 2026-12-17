@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d8.Thm_GlobalTheory_SelfCont_tendsto_zero_of_pow
 -- name    : GlobalTheory.SelfCont.tendsto_zero_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:55.512588+00:00
 -- url     : https://prove2.me/theorems/9dd804dc-c153-5bfb-89f2-c9259b205a7c

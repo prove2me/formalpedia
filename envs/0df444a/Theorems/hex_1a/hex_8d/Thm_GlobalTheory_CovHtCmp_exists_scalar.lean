@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_8d.Thm_GlobalTheory_CovHtCmp_exists_scalar
 -- name    : GlobalTheory.CovHtCmp.exists_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:10.968799+00:00
 -- url     : https://prove2.me/theorems/1a8d646c-f36c-5f78-9fcd-4cf614175ee3

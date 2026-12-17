@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d4.Thm_GlobalTheory_SemiPosUp_levi_pull_nonneg
 -- name    : GlobalTheory.SemiPosUp.levi_pull_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:00.40327+00:00
 -- url     : https://prove2.me/theorems/6cd43159-ffcc-5c76-962e-da195567eef6

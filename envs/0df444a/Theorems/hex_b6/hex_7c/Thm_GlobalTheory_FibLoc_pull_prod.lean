@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_7c.Thm_GlobalTheory_FibLoc_pull_prod
 -- name    : GlobalTheory.FibLoc.pull_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:08.301996+00:00
 -- url     : https://prove2.me/theorems/b67cb948-2989-522f-aff6-3dc3a94cb707

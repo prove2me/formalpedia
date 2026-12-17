@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_48.Thm_GlobalTheory_KeyUnitModels_keyUnitOnModels
 -- name    : GlobalTheory.KeyUnitModels.keyUnitOnModels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:08.874477+00:00
 -- url     : https://prove2.me/theorems/6548b4ad-361e-5f67-81d9-57fc793c1158

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_de.Thm_GlobalTheory_FlagOverField_adFrame_par
 -- name    : GlobalTheory.FlagOverField.adFrame_par
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:43.268632+00:00
 -- url     : https://prove2.me/theorems/d9de9a19-6f80-5a45-ab2e-253476e1b0b8

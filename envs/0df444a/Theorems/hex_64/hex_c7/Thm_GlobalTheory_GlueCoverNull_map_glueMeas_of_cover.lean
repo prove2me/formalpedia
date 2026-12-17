@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_c7.Thm_GlobalTheory_GlueCoverNull_map_glueMeas_of_cover
 -- name    : GlobalTheory.GlueCoverNull.map_glueMeas_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:14.658876+00:00
 -- url     : https://prove2.me/theorems/64c73126-8476-5e6f-8ad4-6b6d04916da2

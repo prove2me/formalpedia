@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_d2.Thm_P2M_GlobalTheory_ScaleSelfDual_fg_of_le_fg__db8c3a0dd179
 -- name    : P2M_GlobalTheory_ScaleSelfDual_fg_of_le_fg__db8c3a0dd179
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:02.738316+00:00
 -- url     : https://prove2.me/theorems/13d29406-bf5a-5ade-824a-86a8f12978fe

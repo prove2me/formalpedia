@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ce.Thm_P2M_GlobalTheory_ProdUnif_compat_box__fcfb71868bc4
 -- name    : P2M_GlobalTheory_ProdUnif_compat_box__fcfb71868bc4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:08.715492+00:00
 -- url     : https://prove2.me/theorems/7ece8141-6af6-571e-be15-998cb6a330bc

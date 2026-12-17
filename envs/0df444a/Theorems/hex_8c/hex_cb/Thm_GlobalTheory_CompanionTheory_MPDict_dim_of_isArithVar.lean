@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_cb.Thm_GlobalTheory_CompanionTheory_MPDict_dim_of_isArithVar
 -- name    : GlobalTheory.CompanionTheory.MPDict.dim_of_isArithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:11.436295+00:00
 -- url     : https://prove2.me/theorems/8ccb018a-d15c-5062-8e3e-246aabad251d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_a8.Thm_GlobalTheory_T_weil_vacuum_not_mem_augmentation_inert_place
 -- name    : GlobalTheory.T.weil_vacuum_not_mem_augmentation_inert_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:15:49.50549+00:00
 -- url     : https://prove2.me/theorems/d3a8e181-44b1-571d-8e37-605be9bf832e

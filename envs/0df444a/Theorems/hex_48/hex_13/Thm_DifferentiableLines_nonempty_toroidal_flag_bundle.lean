@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_13.Thm_DifferentiableLines_nonempty_toroidal_flag_bundle
 -- name    : DifferentiableLines.nonempty_toroidal_flag_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:13:28.013719+00:00
 -- url     : https://prove2.me/theorems/48137ebe-683d-5b94-9b22-c82b7745952a

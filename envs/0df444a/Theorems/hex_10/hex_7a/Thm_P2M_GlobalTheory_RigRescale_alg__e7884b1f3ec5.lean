@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_7a.Thm_P2M_GlobalTheory_RigRescale_alg__e7884b1f3ec5
 -- name    : P2M_GlobalTheory_RigRescale_alg__e7884b1f3ec5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:13.385554+00:00
 -- url     : https://prove2.me/theorems/107aa086-3179-5ae0-a2fd-80d4aa616617

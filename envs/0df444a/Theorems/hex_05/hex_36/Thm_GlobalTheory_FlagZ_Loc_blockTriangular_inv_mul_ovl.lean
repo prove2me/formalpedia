@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_36.Thm_GlobalTheory_FlagZ_Loc_blockTriangular_inv_mul_ovl
 -- name    : GlobalTheory.FlagZ.Loc.blockTriangular_inv_mul_ovl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:10.636542+00:00
 -- url     : https://prove2.me/theorems/05361fa8-af96-5530-b781-26e9508f31d3

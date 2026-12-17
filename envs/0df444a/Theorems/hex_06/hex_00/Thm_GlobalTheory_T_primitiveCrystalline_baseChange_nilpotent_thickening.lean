@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_00.Thm_GlobalTheory_T_primitiveCrystalline_baseChange_nilpotent_thickening
 -- name    : GlobalTheory.T.primitiveCrystalline_baseChange_nilpotent_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:02.17433+00:00
 -- url     : https://prove2.me/theorems/0600ca92-e5e5-5d7d-87e7-f77ded78217c

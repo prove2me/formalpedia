@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_df.Thm_GlobalTheory_T_fire_realBound_thR_frames_at_all
 -- name    : GlobalTheory.T.fire_realBound_thR_frames_at_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:32.209369+00:00
 -- url     : https://prove2.me/theorems/17df049e-daeb-58d8-a988-dcd9632785d7

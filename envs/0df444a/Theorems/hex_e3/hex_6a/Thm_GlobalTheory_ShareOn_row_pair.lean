@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_6a.Thm_GlobalTheory_ShareOn_row_pair
 -- name    : GlobalTheory.ShareOn.row_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:29:34.161025+00:00
 -- url     : https://prove2.me/theorems/e36acae6-a839-58e3-8c78-efb6c209ff41

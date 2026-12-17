@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_44.Thm_GlobalTheory_FlatPush_tmul_mem_of_germ
 -- name    : GlobalTheory.FlatPush.tmul_mem_of_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:22:49.288781+00:00
 -- url     : https://prove2.me/theorems/eb44278a-89b0-5ccd-9979-d29bbd3dac79

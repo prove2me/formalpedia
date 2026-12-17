@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_2d.Thm_P2M_GlobalTheory_TopFrameQ_abelian__smul_mem_cfeb7f27d97b
 -- name    : P2M_GlobalTheory_TopFrameQ_abelian__smul_mem_cfeb7f27d97b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:37:22.103277+00:00
 -- url     : https://prove2.me/theorems/712d8162-cfbf-5a3d-809b-a2febb7f3a70

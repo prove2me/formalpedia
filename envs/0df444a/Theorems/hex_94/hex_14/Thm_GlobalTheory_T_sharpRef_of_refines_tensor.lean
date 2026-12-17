@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_14.Thm_GlobalTheory_T_sharpRef_of_refines_tensor
 -- name    : GlobalTheory.T.sharpRef_of_refines_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:22.474091+00:00
 -- url     : https://prove2.me/theorems/941473e6-652c-5f3a-a16c-7cc6114c1be2

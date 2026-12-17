@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_18.Thm_GlobalTheory_T_chern_density_frame_indep_chart_jacobian_factor
 -- name    : GlobalTheory.T.chern_density_frame_indep_chart_jacobian_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:43.284049+00:00
 -- url     : https://prove2.me/theorems/a0180435-88a2-5d53-bd2e-f0dd86667f16

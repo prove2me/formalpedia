@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_24.Thm_GlobalTheory_Mix_isom_calculus
 -- name    : GlobalTheory.Mix.isom_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:27.577029+00:00
 -- url     : https://prove2.me/theorems/342471e1-c5c4-5394-a3fa-d0ac5423a448

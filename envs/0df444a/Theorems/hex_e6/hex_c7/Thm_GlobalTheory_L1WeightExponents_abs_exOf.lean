@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c7.Thm_GlobalTheory_L1WeightExponents_abs_exOf
 -- name    : GlobalTheory.L1WeightExponents.abs_exOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:41:49.536774+00:00
 -- url     : https://prove2.me/theorems/e6c778c7-ab89-5af6-8a81-1961000ea417

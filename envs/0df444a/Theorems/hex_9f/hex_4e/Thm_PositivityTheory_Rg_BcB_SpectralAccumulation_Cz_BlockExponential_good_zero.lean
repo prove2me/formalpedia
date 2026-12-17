@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4e.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockExponential_good_zero
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockExponential.good_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:47.057105+00:00
 -- url     : https://prove2.me/theorems/9f4e4ac9-bcb1-521c-8fec-5f6960ea3343

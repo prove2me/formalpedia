@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_69.Thm_GlobalTheory_LatChain_triMod_inv
 -- name    : GlobalTheory.LatChain.triMod_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:03.201358+00:00
 -- url     : https://prove2.me/theorems/b669f1dc-cea5-54c5-b020-77154877d8fb

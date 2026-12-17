@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_5b.Thm_P2M_GlobalTheory_TraitLift_eq_of_stalkClosedPointTo__69ae4b47986a
 -- name    : P2M_GlobalTheory_TraitLift_eq_of_stalkClosedPointTo__69ae4b47986a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:36:03.357561+00:00
 -- url     : https://prove2.me/theorems/f65b1f39-e14e-5366-bd35-5e8f3e0d240d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6e.Thm_GlobalTheory_ImageModel_IsModelOf_fs_shift
 -- name    : GlobalTheory.ImageModel.IsModelOf.fs_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:38.879789+00:00
 -- url     : https://prove2.me/theorems/436ef408-5c1c-562b-aca9-360db1e5e03f

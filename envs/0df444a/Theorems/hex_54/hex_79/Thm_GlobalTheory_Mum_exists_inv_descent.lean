@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_79.Thm_GlobalTheory_Mum_exists_inv_descent
 -- name    : GlobalTheory.Mum.exists_inv_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:57.840038+00:00
 -- url     : https://prove2.me/theorems/54796879-904f-5192-9527-24eaac4ac621

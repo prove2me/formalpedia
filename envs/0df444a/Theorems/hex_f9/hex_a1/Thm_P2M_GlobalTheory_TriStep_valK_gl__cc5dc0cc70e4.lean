@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a1.Thm_P2M_GlobalTheory_TriStep_valK_gl__cc5dc0cc70e4
 -- name    : P2M_GlobalTheory_TriStep_valK_gl__cc5dc0cc70e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:37:54.543932+00:00
 -- url     : https://prove2.me/theorems/f9a169d5-406e-5057-a960-281cb2e65ae2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_45.Thm_GlobalTheory_ChernCalc_grWeight_frame_indep
 -- name    : GlobalTheory.ChernCalc.grWeight_frame_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:01:12.743857+00:00
 -- url     : https://prove2.me/theorems/d645a44a-0857-5677-afc5-bbc07fe23f81

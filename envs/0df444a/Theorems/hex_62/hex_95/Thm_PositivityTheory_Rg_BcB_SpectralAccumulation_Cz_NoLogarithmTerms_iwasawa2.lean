@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_95.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_iwasawa2
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.iwasawa2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:23.3141+00:00
 -- url     : https://prove2.me/theorems/6295d77f-bf6c-5626-975d-1fabf94d16fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_78.Thm_GlobalTheory_RealMult_ModelValGlue_existsUnique_isModelVal
 -- name    : GlobalTheory.RealMult.ModelValGlue.existsUnique_isModelVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:58.575481+00:00
 -- url     : https://prove2.me/theorems/1a787812-0185-5e2d-8592-95261499f6f2

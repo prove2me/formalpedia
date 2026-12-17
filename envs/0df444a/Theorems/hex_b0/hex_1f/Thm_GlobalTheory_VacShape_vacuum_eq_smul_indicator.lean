@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1f.Thm_GlobalTheory_VacShape_vacuum_eq_smul_indicator
 -- name    : GlobalTheory.VacShape.vacuum_eq_smul_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:21.914194+00:00
 -- url     : https://prove2.me/theorems/b01fd918-03fe-5588-aa3a-fbb3206c64bc

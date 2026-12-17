@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_05.Thm_GlobalTheory_T_finiteness_inputs_real_data_three
 -- name    : GlobalTheory.T.finiteness_inputs_real_data_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:18:55.235395+00:00
 -- url     : https://prove2.me/theorems/7e05dd6c-2190-5145-8917-25f99a581807

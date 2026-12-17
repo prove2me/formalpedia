@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_e4.Thm_GlobalTheory_MixHt_logNorm_tens_mul
 -- name    : GlobalTheory.MixHt.logNorm_tens_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:35.698211+00:00
 -- url     : https://prove2.me/theorems/30e44be6-c76a-53b8-9b9b-74c9f97d27b9

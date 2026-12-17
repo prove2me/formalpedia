@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a2.Thm_GlobalTheory_T_linear_independence_of_cuspidal_lifts
 -- name    : GlobalTheory.T.linear_independence_of_cuspidal_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:06.14762+00:00
 -- url     : https://prove2.me/theorems/4ca29d70-e5ed-5d79-b185-ee90906cbcdb

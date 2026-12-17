@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6b.Thm_GlobalTheory_TotalPos_eq_sum_of_isType
 -- name    : GlobalTheory.TotalPos.eq_sum_of_isType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:45.920482+00:00
 -- url     : https://prove2.me/theorems/026bf1f0-8948-5e84-ac3d-97f69d8603da

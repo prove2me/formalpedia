@@ -1,0 +1,40 @@
+-- Prove2me | Theorems.hex_eb.hex_7c.Thm_UpperTheory_Gal_TP_Skew_lineEx_holds
+-- name    : UpperTheory.Gal.TP.Skew.lineEx_holds
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T16:19:18.492289+00:00
+-- url     : https://prove2.me/theorems/eb7c2289-a46f-5fb3-ac38-e7b22ca14cb7
+-- title:
+--   Skew: line Ex holds
+-- statement:
+--   The Skew construction uses the line Ex holds property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/CartanIdeles/SpacesExHolds.lean#L17-L17
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/ThetaParseval/CartanIdeles/SpacesExHolds.lean#L17-L17
+
+import Definitions.hex_4f.hex_5f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_ConjAut
+import Definitions.hex_27.hex_cf.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_IdeleStep
+import Definitions.hex_f1.hex_bf.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_OrdEmb
+import Definitions.hex_98.hex_9f.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_InvFun
+import Definitions.hex_b8.hex_a3.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_OrdAut
+import Definitions.hex_a5.hex_25.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_OrdLine
+import Definitions.hex_a7.hex_1b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_MemOrd
+import Definitions.hex_ec.hex_96.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_MemDual
+import Definitions.hex_62.hex_6c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_LineEx
+import Definitions.hex_dc.hex_5d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_PosEx
+import Definitions.hex_8c.hex_10.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_StdHerm
+import Definitions.hex_8f.hex_c7.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_LineSkew
+import Definitions.hex_83.hex_19.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_BaseEx
+import Definitions.hex_56.hex_50.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_ThetaParseval_CartanIdeles_SpacesExHolds
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Gal UpperTheory.Gal.TP UpperTheory.Gal.TP.Skew
+
+theorem UpperTheory.Gal.TP.Skew.lineEx_holds : LineEx := by sorry

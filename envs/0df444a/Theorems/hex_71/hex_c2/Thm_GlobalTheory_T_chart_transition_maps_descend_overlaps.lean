@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_c2.Thm_GlobalTheory_T_chart_transition_maps_descend_overlaps
 -- name    : GlobalTheory.T.chart_transition_maps_descend_overlaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:38.673486+00:00
 -- url     : https://prove2.me/theorems/71c2f83a-74c8-5883-abe2-9f75746fb8f5

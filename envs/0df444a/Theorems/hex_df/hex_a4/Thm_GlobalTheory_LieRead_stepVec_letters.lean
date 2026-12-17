@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a4.Thm_GlobalTheory_LieRead_stepVec_letters
 -- name    : GlobalTheory.LieRead.stepVec_letters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:16.170691+00:00
 -- url     : https://prove2.me/theorems/dfa4ef2a-27ed-571b-b8b4-14d72cbbfe5f

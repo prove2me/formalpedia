@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_8c.Thm_GlobalTheory_SemiPosUp_semiPos_pull_of_etale
 -- name    : GlobalTheory.SemiPosUp.semiPos_pull_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:01.325622+00:00
 -- url     : https://prove2.me/theorems/808cc6f2-c7d3-58b3-af7c-c835a65f2d01

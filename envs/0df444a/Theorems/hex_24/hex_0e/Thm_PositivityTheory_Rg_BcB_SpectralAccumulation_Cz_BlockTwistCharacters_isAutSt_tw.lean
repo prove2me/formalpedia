@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_0e.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_BlockTwistCharacters_isAutSt_tw
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.BlockTwistCharacters.isAutSt_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:30:54.294491+00:00
 -- url     : https://prove2.me/theorems/240e8818-b5ee-5c3b-9490-a516f120fb7c

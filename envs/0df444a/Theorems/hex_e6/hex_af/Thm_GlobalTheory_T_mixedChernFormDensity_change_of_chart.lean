@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_af.Thm_GlobalTheory_T_mixedChernFormDensity_change_of_chart
 -- name    : GlobalTheory.T.mixedChernFormDensity_change_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:15.705136+00:00
 -- url     : https://prove2.me/theorems/e6afb087-9be9-520c-98c9-400c52f36674

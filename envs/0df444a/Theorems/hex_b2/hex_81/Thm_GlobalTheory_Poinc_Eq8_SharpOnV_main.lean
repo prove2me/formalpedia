@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_81.Thm_GlobalTheory_Poinc_Eq8_SharpOnV_main
 -- name    : GlobalTheory.Poinc.Eq8.SharpOnV.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:55:21.725723+00:00
 -- url     : https://prove2.me/theorems/b281570e-413f-57d1-8025-c4ff37b5f796

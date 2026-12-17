@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_75.Thm_GlobalTheory_ScaleSelfDual_isSelfDualC_scaleLat
 -- name    : GlobalTheory.ScaleSelfDual.isSelfDualC_scaleLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-10T21:47:18.634111+00:00
 -- url     : https://prove2.me/theorems/6e7592bd-b2b3-5147-9dc3-1800b7c10797

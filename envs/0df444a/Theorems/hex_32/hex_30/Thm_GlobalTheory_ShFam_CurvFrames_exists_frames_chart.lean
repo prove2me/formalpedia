@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_30.Thm_GlobalTheory_ShFam_CurvFrames_exists_frames_chart
 -- name    : GlobalTheory.ShFam.CurvFrames.exists_frames_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:48.235792+00:00
 -- url     : https://prove2.me/theorems/3230469b-dfad-5641-b25b-d21dbf405254

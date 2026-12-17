@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_15.Thm_GlobalTheory_LineNorm_WedgeMax_of_covectors
 -- name    : GlobalTheory.LineNorm.WedgeMax.of_covectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:11.883049+00:00
 -- url     : https://prove2.me/theorems/c7154323-6efe-5bf0-80ae-eba161a9f053

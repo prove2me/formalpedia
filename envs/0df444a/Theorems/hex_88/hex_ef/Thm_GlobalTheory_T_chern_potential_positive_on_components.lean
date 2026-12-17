@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ef.Thm_GlobalTheory_T_chern_potential_positive_on_components
 -- name    : GlobalTheory.T.chern_potential_positive_on_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:38.4413+00:00
 -- url     : https://prove2.me/theorems/88effc14-0477-5966-b30c-85d326e532cb

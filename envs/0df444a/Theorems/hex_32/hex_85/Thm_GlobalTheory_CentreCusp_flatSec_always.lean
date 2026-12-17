@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_CentreCusp_flatSec_always
 -- name    : GlobalTheory.CentreCusp.flatSec_always
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:05.617257+00:00
 -- url     : https://prove2.me/theorems/328585c2-51eb-503c-aec9-d13a6e5b626b

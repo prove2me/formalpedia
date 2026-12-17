@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_6c.Thm_GlobalTheory_MixDens_mix_diagonal
 -- name    : GlobalTheory.MixDens.mix_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:48:41.972287+00:00
 -- url     : https://prove2.me/theorems/016c2d6c-a417-5c63-aa88-5ee674be3eb4

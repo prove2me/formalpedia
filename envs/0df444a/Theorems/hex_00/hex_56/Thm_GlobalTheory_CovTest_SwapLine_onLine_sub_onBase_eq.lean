@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_56.Thm_GlobalTheory_CovTest_SwapLine_onLine_sub_onBase_eq
 -- name    : GlobalTheory.CovTest.SwapLine.onLine_sub_onBase_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:34.470172+00:00
 -- url     : https://prove2.me/theorems/00565169-8ebc-59ec-b1db-90ba8c572ee5

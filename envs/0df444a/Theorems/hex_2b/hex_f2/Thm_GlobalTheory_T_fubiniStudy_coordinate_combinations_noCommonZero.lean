@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f2.Thm_GlobalTheory_T_fubiniStudy_coordinate_combinations_noCommonZero
 -- name    : GlobalTheory.T.fubiniStudy_coordinate_combinations_noCommonZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:34.911846+00:00
 -- url     : https://prove2.me/theorems/2bf2a797-e975-5e33-a189-17d98f1bd628

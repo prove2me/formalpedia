@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_70.Thm_P2M_GlobalTheory_T_type_primes_disjoint__c954bfa96b9d
 -- name    : P2M_GlobalTheory_T_type_primes_disjoint__c954bfa96b9d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:12.673204+00:00
 -- url     : https://prove2.me/theorems/877031c6-3a39-5739-a7e3-d87b814436e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f0.Thm_GlobalTheory_CompanionTheory_MixZ_VertBase_isField_top
 -- name    : GlobalTheory.CompanionTheory.MixZ.VertBase.isField_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:10.112462+00:00
 -- url     : https://prove2.me/theorems/cff064a0-df4e-5b9f-84b1-2b81123d15b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_dc.Thm_GlobalTheory_T_deRham_to_rigidified_extension_bijective_p_nilpotent
 -- name    : GlobalTheory.T.deRham_to_rigidified_extension_bijective_p_nilpotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:04.255351+00:00
 -- url     : https://prove2.me/theorems/4adc38b1-73dd-5bd8-b447-eb06a7839265

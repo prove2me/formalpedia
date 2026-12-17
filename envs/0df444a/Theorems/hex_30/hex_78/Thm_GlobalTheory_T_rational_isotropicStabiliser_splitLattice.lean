@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_78.Thm_GlobalTheory_T_rational_isotropicStabiliser_splitLattice
 -- name    : GlobalTheory.T.rational_isotropicStabiliser_splitLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:26.259683+00:00
 -- url     : https://prove2.me/theorems/307889c9-da41-5881-bae3-43f0ce6f50f2

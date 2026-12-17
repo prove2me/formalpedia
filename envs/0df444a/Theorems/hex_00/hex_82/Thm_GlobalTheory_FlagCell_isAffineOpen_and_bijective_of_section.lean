@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_82.Thm_GlobalTheory_FlagCell_isAffineOpen_and_bijective_of_section
 -- name    : GlobalTheory.FlagCell.isAffineOpen_and_bijective_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:33.023097+00:00
 -- url     : https://prove2.me/theorems/008250e3-f6b0-5b80-a5b6-aebc8b6c1b8e

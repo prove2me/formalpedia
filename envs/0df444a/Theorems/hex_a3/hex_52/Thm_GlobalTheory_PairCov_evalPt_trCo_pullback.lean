@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_52.Thm_GlobalTheory_PairCov_evalPt_trCo_pullback
 -- name    : GlobalTheory.PairCov.evalPt_trCo_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:11.535134+00:00
 -- url     : https://prove2.me/theorems/a3522b66-6107-523d-9817-f369d0d3b2ca

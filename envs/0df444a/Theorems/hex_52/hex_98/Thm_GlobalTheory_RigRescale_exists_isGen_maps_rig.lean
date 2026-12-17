@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_98.Thm_GlobalTheory_RigRescale_exists_isGen_maps_rig
 -- name    : GlobalTheory.RigRescale.exists_isGen_maps_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:57.507613+00:00
 -- url     : https://prove2.me/theorems/52984dac-bdec-5367-a30e-0c5a95baafb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_94.Thm_PositivityTheory_Rg_BcB_F_RS_JetMatrixAlgebra_pairRtT_cw
 -- name    : PositivityTheory.Rg.BcB.F.RS.JetMatrixAlgebra.pairRtT_cw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:09:26.416258+00:00
 -- url     : https://prove2.me/theorems/b794c2d5-c4a4-5587-8095-a000b5ad1776

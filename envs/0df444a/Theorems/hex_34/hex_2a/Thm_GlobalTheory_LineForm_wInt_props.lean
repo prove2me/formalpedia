@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2a.Thm_GlobalTheory_LineForm_wInt_props
 -- name    : GlobalTheory.LineForm.wInt_props
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:39.687982+00:00
 -- url     : https://prove2.me/theorems/342aacaa-befa-5a32-9d83-38602a0d3b8e

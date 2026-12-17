@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_0a.Thm_GlobalTheory_StripVanish_integral_strip_eq_zero
 -- name    : GlobalTheory.StripVanish.integral_strip_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:40.327883+00:00
 -- url     : https://prove2.me/theorems/420a5bf3-3ba2-5ae9-9b2e-dd8b9159581e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_27.Thm_GlobalTheory_Unf_FB_per_lift_eq_integral_unfF
 -- name    : GlobalTheory.Unf.FB.per_lift_eq_integral_unfF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:14:52.664936+00:00
 -- url     : https://prove2.me/theorems/3127062b-4f87-509a-9d0e-32666aa8d11d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b0.Thm_P2M_GlobalTheory_SpreadTorSection_spMap_injective__34d709987959
 -- name    : P2M_GlobalTheory_SpreadTorSection_spMap_injective__34d709987959
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:44.302648+00:00
 -- url     : https://prove2.me/theorems/3cb0a945-db56-5286-83cc-b306bb98cac8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4c.Thm_GlobalTheory_NefOfGen_nef_of_gen
 -- name    : GlobalTheory.NefOfGen.nef_of_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:14.079543+00:00
 -- url     : https://prove2.me/theorems/9c4cb16c-1b7c-51fa-8898-32c2cfdbbf2b

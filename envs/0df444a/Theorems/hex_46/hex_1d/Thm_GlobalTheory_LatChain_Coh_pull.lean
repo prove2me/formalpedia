@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_1d.Thm_GlobalTheory_LatChain_Coh_pull
 -- name    : GlobalTheory.LatChain.Coh.pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:20:30.520622+00:00
 -- url     : https://prove2.me/theorems/461d8577-0929-516f-bd82-8ab78c73333d

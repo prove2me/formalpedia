@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ed.Thm_PositivityTheory_PrwZar_zcPair_positionB
 -- name    : PositivityTheory.PrwZar.zcPair_positionB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:50:34.833339+00:00
 -- url     : https://prove2.me/theorems/d1ed9dbc-62fd-5aaa-b24e-ccb0439a5103

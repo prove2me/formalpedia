@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_a8.Thm_GlobalTheory_CycPush_isProjOver_comp
 -- name    : GlobalTheory.CycPush.isProjOver_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:40.141341+00:00
 -- url     : https://prove2.me/theorems/18a8def3-2abc-57f5-82b5-45441c6f5fa5

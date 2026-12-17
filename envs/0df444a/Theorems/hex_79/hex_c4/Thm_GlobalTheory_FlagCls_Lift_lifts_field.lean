@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c4.Thm_GlobalTheory_FlagCls_Lift_lifts_field
 -- name    : GlobalTheory.FlagCls.Lift.lifts_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:36.294276+00:00
 -- url     : https://prove2.me/theorems/79c43edf-b1db-5cd2-9d6d-08a6020065a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_ca.Thm_GlobalTheory_LieSmooth_inf_span_castLE_lineHt
 -- name    : GlobalTheory.LieSmooth.inf_span_castLE_lineHt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:40.596985+00:00
 -- url     : https://prove2.me/theorems/7bca7f21-39a8-5743-b9f3-cc82e23802c0

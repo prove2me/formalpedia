@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e7.Thm_GlobalTheory_LocFub_TopDens_dens_mul_pull_vol
 -- name    : GlobalTheory.LocFub.TopDens.dens_mul_pull_vol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:46.536598+00:00
 -- url     : https://prove2.me/theorems/eae766bb-913a-5007-9406-15f5e18d82b1

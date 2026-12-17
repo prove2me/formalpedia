@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_ca.Thm_GlobalTheory_AV_AbVar_mem_galHomT_iff
 -- name    : GlobalTheory.AV.AbVar.mem_galHomT_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:31.363186+00:00
 -- url     : https://prove2.me/theorems/efca35a4-4b36-59fa-8270-c308444f4020

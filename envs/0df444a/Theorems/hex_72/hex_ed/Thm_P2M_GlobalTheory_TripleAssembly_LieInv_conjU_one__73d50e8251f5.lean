@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ed.Thm_P2M_GlobalTheory_TripleAssembly_LieInv_conjU_one__73d50e8251f5
 -- name    : P2M_GlobalTheory_TripleAssembly_LieInv_conjU_one__73d50e8251f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:16.083519+00:00
 -- url     : https://prove2.me/theorems/72ed3c94-a608-5886-bbe8-eeec4f114783

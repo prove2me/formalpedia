@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_f0.Thm_GlobalTheory_T_psi_eq_tau_from_sign_relation_four_torsion
 -- name    : GlobalTheory.T.psi_eq_tau_from_sign_relation_four_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:16.008778+00:00
 -- url     : https://prove2.me/theorems/faf0c6f9-1f28-5e0f-b9da-795db6d351c6

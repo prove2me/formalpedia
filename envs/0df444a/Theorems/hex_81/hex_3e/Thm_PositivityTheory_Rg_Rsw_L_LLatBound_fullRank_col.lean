@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_3e.Thm_PositivityTheory_Rg_Rsw_L_LLatBound_fullRank_col
 -- name    : PositivityTheory.Rg.Rsw.L.LLatBound.fullRank_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:26:04.944931+00:00
 -- url     : https://prove2.me/theorems/813e8f3c-c1e6-5609-a19e-74da195b0855

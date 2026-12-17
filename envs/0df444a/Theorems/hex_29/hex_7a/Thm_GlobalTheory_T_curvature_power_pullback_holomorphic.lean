@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7a.Thm_GlobalTheory_T_curvature_power_pullback_holomorphic
 -- name    : GlobalTheory.T.curvature_power_pullback_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:30.093116+00:00
 -- url     : https://prove2.me/theorems/297acdb6-dae0-51ea-9f83-d653b9315e84

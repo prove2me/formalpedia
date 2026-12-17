@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_8d.Thm_P2M_GlobalTheory_SecQuot_gs_appLE__01acc800bf02
 -- name    : P2M_GlobalTheory_SecQuot_gs_appLE__01acc800bf02
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:36.750488+00:00
 -- url     : https://prove2.me/theorems/918d8802-7018-53a5-948e-118a003ba82f

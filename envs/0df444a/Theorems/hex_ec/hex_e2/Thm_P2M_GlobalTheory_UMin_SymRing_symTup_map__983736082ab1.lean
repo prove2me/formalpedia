@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e2.Thm_P2M_GlobalTheory_UMin_SymRing_symTup_map__983736082ab1
 -- name    : P2M_GlobalTheory_UMin_SymRing_symTup_map__983736082ab1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:27.26057+00:00
 -- url     : https://prove2.me/theorems/ece27eff-69b8-5060-bfdd-9baa8f589b15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8c.Thm_GlobalTheory_InvAlg_invariants_of_trivial_on_thickenings
 -- name    : GlobalTheory.InvAlg.invariants_of_trivial_on_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:40.607555+00:00
 -- url     : https://prove2.me/theorems/3a8ced33-452c-51fd-bc6a-67917681421f

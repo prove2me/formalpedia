@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_35.Thm_P2M_GlobalTheory_PolFan_Mark_SplitPull_isMarked_pull_iff__6324be9af0a1
 -- name    : P2M_GlobalTheory_PolFan_Mark_SplitPull_isMarked_pull_iff__6324be9af0a1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:46.87702+00:00
 -- url     : https://prove2.me/theorems/ef35ea2f-6020-54de-846e-e16ea1b9e811

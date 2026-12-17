@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_9f.Thm_P2M_GlobalTheory_ThetaMove_ptSec_transl__4cf8e5cff89c
 -- name    : P2M_GlobalTheory_ThetaMove_ptSec_transl__4cf8e5cff89c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:55:31.148599+00:00
 -- url     : https://prove2.me/theorems/739ffc84-42ba-57d4-bf65-72636a026ebd

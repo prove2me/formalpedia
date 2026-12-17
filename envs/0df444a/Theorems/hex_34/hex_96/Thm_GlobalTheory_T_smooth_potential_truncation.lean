@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_96.Thm_GlobalTheory_T_smooth_potential_truncation
 -- name    : GlobalTheory.T.smooth_potential_truncation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:59.930915+00:00
 -- url     : https://prove2.me/theorems/3496a569-fbec-5593-8e11-7a3e9b4dd5fe

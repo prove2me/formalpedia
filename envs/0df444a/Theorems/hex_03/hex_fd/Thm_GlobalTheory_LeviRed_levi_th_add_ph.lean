@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_fd.Thm_GlobalTheory_LeviRed_levi_th_add_ph
 -- name    : GlobalTheory.LeviRed.levi_th_add_ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:53:51.297996+00:00
 -- url     : https://prove2.me/theorems/03fdf644-c099-5033-990c-31afa196092d

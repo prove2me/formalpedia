@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_7d.Thm_PositivityTheory_PfSWUS_HMass_siegelDensitiesLowA_of_sch
 -- name    : PositivityTheory.PfSWUS.HMass.siegelDensitiesLowA_of_sch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:37.412878+00:00
 -- url     : https://prove2.me/theorems/e97d03ba-2a4d-5577-a4d4-c2aa6e6b19b8

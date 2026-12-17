@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_8f.Thm_GlobalTheory_HermFrame_conn_sum_bound_on_compact
 -- name    : GlobalTheory.HermFrame.conn_sum_bound_on_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:21:38.177486+00:00
 -- url     : https://prove2.me/theorems/898fbca4-e559-5f5a-8770-f0e6f24b9c16

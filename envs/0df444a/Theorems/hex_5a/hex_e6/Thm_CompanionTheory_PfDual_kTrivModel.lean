@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_e6.Thm_CompanionTheory_PfDual_kTrivModel
 -- name    : CompanionTheory.PfDual.kTrivModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:47:20.057524+00:00
 -- url     : https://prove2.me/theorems/5ae60908-5710-5998-9da4-98d0e3c81793

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_70.Thm_GlobalTheory_LowCoef_exists_low_coef
 -- name    : GlobalTheory.LowCoef.exists_low_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:49.704547+00:00
 -- url     : https://prove2.me/theorems/587060c1-88f9-5376-bcb3-b27648f79e39

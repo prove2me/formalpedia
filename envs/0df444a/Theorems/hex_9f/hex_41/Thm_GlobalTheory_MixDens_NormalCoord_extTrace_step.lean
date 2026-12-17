@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_41.Thm_GlobalTheory_MixDens_NormalCoord_extTrace_step
 -- name    : GlobalTheory.MixDens.NormalCoord.extTrace_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:44:37.926144+00:00
 -- url     : https://prove2.me/theorems/9f412096-7ccc-561a-b200-79cec9d7b08c

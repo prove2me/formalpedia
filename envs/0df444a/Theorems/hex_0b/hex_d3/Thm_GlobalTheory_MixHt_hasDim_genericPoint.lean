@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_d3.Thm_GlobalTheory_MixHt_hasDim_genericPoint
 -- name    : GlobalTheory.MixHt.hasDim_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:29.661994+00:00
 -- url     : https://prove2.me/theorems/0bd3868d-975b-533e-aeaa-32d19668f555

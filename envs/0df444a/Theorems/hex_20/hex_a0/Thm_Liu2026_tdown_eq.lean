@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a0.Thm_Liu2026_tdown_eq
 -- name    : Liu2026.tdown_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:01:28.121362+00:00
 -- url     : https://prove2.me/theorems/20a003d3-2176-58df-9500-d63678119cca

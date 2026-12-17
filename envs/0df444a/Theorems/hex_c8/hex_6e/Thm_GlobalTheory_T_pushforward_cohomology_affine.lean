@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_6e.Thm_GlobalTheory_T_pushforward_cohomology_affine
 -- name    : GlobalTheory.T.pushforward_cohomology_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:07.091162+00:00
 -- url     : https://prove2.me/theorems/c86e78d8-207c-5bc7-8fe3-73110c322774

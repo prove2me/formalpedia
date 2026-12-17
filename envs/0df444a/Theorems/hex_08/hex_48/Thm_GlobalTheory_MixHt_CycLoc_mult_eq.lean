@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_48.Thm_GlobalTheory_MixHt_CycLoc_mult_eq
 -- name    : GlobalTheory.MixHt.CycLoc.mult_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:48.779281+00:00
 -- url     : https://prove2.me/theorems/08489957-6657-5ac8-b53d-3e8bb6b8548a

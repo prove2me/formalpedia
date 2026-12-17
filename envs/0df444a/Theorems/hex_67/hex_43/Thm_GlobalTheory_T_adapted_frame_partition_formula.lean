@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_43.Thm_GlobalTheory_T_adapted_frame_partition_formula
 -- name    : GlobalTheory.T.adapted_frame_partition_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:56.480617+00:00
 -- url     : https://prove2.me/theorems/67438945-abeb-570b-8dd5-dcde344e896f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_a5.Thm_GlobalTheory_BoundaryNull_volume_chart_image_closed
 -- name    : GlobalTheory.BoundaryNull.volume_chart_image_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:04.945571+00:00
 -- url     : https://prove2.me/theorems/48a59d84-6467-58ac-a816-31609382cc7b

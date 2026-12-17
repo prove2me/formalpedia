@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_00.Thm_GlobalTheory_SelfCont_isometric_comb_raise
 -- name    : GlobalTheory.SelfCont.isometric_comb_raise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:57.2209+00:00
 -- url     : https://prove2.me/theorems/7d00c21f-2a00-5c5b-97f1-10319aa388f8

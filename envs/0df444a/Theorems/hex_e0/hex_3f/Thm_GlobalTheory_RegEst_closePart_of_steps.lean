@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_3f.Thm_GlobalTheory_RegEst_closePart_of_steps
 -- name    : GlobalTheory.RegEst.closePart_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:19:39.239624+00:00
 -- url     : https://prove2.me/theorems/e03fbaef-9b12-56a7-bf4b-96fb96f57cf2

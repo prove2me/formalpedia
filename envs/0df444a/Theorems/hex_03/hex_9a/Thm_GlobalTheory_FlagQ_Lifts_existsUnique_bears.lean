@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_9a.Thm_GlobalTheory_FlagQ_Lifts_existsUnique_bears
 -- name    : GlobalTheory.FlagQ.Lifts.existsUnique_bears
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:39.596477+00:00
 -- url     : https://prove2.me/theorems/039ac604-2a45-5b1a-9834-c001fecd12e8

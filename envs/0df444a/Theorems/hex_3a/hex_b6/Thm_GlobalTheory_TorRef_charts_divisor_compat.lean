@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_b6.Thm_GlobalTheory_TorRef_charts_divisor_compat
 -- name    : GlobalTheory.TorRef.charts_divisor_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:31:55.636882+00:00
 -- url     : https://prove2.me/theorems/3ab6d65d-13c2-515f-9a1b-af61c421de0c

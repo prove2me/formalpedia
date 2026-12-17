@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_61.Thm_PositivityTheory_HtPt_Kftwo_sqRig_rig
 -- name    : PositivityTheory.HtPt.Kftwo.sqRig_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:44.461369+00:00
 -- url     : https://prove2.me/theorems/0e61105a-d82f-5416-80a7-663a75576187

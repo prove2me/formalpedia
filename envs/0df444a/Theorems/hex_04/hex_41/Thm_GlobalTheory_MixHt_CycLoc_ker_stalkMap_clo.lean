@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_41.Thm_GlobalTheory_MixHt_CycLoc_ker_stalkMap_clo
 -- name    : GlobalTheory.MixHt.CycLoc.ker_stalkMap_clo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:01.252671+00:00
 -- url     : https://prove2.me/theorems/04410821-ba4d-5cb1-9766-aecc0ba0c429

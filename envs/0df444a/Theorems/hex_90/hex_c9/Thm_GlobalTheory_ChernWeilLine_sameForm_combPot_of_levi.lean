@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c9.Thm_GlobalTheory_ChernWeilLine_sameForm_combPot_of_levi
 -- name    : GlobalTheory.ChernWeilLine.sameForm_combPot_of_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:43:43.784474+00:00
 -- url     : https://prove2.me/theorems/90c9faa7-0590-5ac0-ad1e-ffc48b537688

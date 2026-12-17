@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_36.Thm_GlobalTheory_MixHtVert_dim_zero
 -- name    : GlobalTheory.MixHtVert.dim_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:34:40.2551+00:00
 -- url     : https://prove2.me/theorems/1d369f7f-4678-5822-94a1-7707b6938124

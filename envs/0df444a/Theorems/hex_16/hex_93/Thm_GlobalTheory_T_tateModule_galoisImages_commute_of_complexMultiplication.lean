@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_93.Thm_GlobalTheory_T_tateModule_galoisImages_commute_of_complexMultiplication
 -- name    : GlobalTheory.T.tateModule_galoisImages_commute_of_complexMultiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:33:26.339432+00:00
 -- url     : https://prove2.me/theorems/1693692c-a5be-5183-a4a5-e27e271ee992

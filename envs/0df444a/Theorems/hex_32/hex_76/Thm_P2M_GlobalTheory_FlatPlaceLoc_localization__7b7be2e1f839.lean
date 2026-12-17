@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_76.Thm_P2M_GlobalTheory_FlatPlaceLoc_localization__7b7be2e1f839
 -- name    : P2M_GlobalTheory_FlatPlaceLoc_localization__7b7be2e1f839
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:07:35.487661+00:00
 -- url     : https://prove2.me/theorems/3276276f-5664-507e-870c-9d2d19a30f5a

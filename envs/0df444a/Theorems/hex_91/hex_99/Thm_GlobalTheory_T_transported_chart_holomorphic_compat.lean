@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_99.Thm_GlobalTheory_T_transported_chart_holomorphic_compat
 -- name    : GlobalTheory.T.transported_chart_holomorphic_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:25.043372+00:00
 -- url     : https://prove2.me/theorems/91997792-b9e3-587e-913d-3f5d1d3ab89b

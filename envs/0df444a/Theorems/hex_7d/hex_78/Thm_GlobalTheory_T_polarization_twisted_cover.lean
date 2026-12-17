@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_78.Thm_GlobalTheory_T_polarization_twisted_cover
 -- name    : GlobalTheory.T.polarization_twisted_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:16.728754+00:00
 -- url     : https://prove2.me/theorems/7d784e3c-400b-53c5-ab6d-6bff85e4ab54

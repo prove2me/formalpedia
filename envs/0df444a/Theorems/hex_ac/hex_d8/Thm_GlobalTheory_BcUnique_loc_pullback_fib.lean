@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d8.Thm_GlobalTheory_BcUnique_loc_pullback_fib
 -- name    : GlobalTheory.BcUnique.loc_pullback_fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:13.547663+00:00
 -- url     : https://prove2.me/theorems/acd82ca6-c514-59b9-8cf6-638caae32de3

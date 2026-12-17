@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_75.Thm_GlobalTheory_SelfInterImage_semilinear_gen
 -- name    : GlobalTheory.SelfInterImage.semilinear_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:15.000959+00:00
 -- url     : https://prove2.me/theorems/7875bd64-b40d-5474-a175-b31e0b60da57

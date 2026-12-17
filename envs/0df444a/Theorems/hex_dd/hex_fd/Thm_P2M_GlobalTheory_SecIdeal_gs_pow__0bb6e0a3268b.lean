@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fd.Thm_P2M_GlobalTheory_SecIdeal_gs_pow__0bb6e0a3268b
 -- name    : P2M_GlobalTheory_SecIdeal_gs_pow__0bb6e0a3268b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:16.484946+00:00
 -- url     : https://prove2.me/theorems/ddfd51fb-13aa-5d83-82ef-50e2f0f622c3

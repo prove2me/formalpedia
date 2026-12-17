@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e7.Thm_GlobalTheory_T_e45_final_gluing
 -- name    : GlobalTheory.T.e45_final_gluing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:06.966061+00:00
 -- url     : https://prove2.me/theorems/73e736a0-aaa1-50a4-9757-865288f45e70

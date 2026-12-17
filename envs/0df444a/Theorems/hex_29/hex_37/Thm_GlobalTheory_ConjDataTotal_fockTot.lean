@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_37.Thm_GlobalTheory_ConjDataTotal_fockTot
 -- name    : GlobalTheory.ConjDataTotal.fockTot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:32:04.356951+00:00
 -- url     : https://prove2.me/theorems/29372d08-e237-5fe2-bb2b-403302c0bbf2
