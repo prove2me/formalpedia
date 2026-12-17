@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_4b.Thm_GlobalTheory_FibTheta_lineCurv_unitary
 -- name    : GlobalTheory.FibTheta.lineCurv_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:32.810669+00:00
 -- url     : https://prove2.me/theorems/f54b1e2a-db24-5703-a599-cc636c9ca33f

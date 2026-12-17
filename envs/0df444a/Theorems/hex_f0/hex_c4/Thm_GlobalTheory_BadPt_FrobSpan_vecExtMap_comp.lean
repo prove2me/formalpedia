@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c4.Thm_GlobalTheory_BadPt_FrobSpan_vecExtMap_comp
 -- name    : GlobalTheory.BadPt.FrobSpan.vecExtMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:33.895301+00:00
 -- url     : https://prove2.me/theorems/f0c4d843-100d-5604-8776-14461818796f

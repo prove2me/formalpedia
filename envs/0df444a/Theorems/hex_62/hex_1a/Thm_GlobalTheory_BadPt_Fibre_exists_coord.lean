@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1a.Thm_GlobalTheory_BadPt_Fibre_exists_coord
 -- name    : GlobalTheory.BadPt.Fibre.exists_coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:08.478553+00:00
 -- url     : https://prove2.me/theorems/621a2480-28e6-566d-92ff-6234cd23a26e

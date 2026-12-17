@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_0f.Thm_GlobalTheory_FlagCell2_SchurRow_row_ge
 -- name    : GlobalTheory.FlagCell2.SchurRow.row_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:19.588517+00:00
 -- url     : https://prove2.me/theorems/bf0f58ea-28eb-5439-bf0e-6c87be0cafa0

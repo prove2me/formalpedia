@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_aa.Thm_GlobalTheory_FormPartition_isForm_sum
 -- name    : GlobalTheory.FormPartition.isForm_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:11.80762+00:00
 -- url     : https://prove2.me/theorems/a3aaa8a8-7d6d-5371-8e31-008217b95f95

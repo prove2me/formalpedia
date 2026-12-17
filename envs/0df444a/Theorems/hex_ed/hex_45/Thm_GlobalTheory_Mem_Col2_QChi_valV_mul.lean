@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_45.Thm_GlobalTheory_Mem_Col2_QChi_valV_mul
 -- name    : GlobalTheory.Mem.Col2.QChi.valV_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:56:11.224189+00:00
 -- url     : https://prove2.me/theorems/ed450a91-057c-5d6e-ab0d-4c4994bc7e23

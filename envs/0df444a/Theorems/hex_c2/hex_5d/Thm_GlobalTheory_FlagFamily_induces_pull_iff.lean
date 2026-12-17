@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5d.Thm_GlobalTheory_FlagFamily_induces_pull_iff
 -- name    : GlobalTheory.FlagFamily.induces_pull_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:55.16239+00:00
 -- url     : https://prove2.me/theorems/c25d483c-921a-561f-9168-2423105e31df

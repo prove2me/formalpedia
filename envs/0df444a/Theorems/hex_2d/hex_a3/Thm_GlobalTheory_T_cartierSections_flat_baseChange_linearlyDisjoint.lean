@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a3.Thm_GlobalTheory_T_cartierSections_flat_baseChange_linearlyDisjoint
 -- name    : GlobalTheory.T.cartierSections_flat_baseChange_linearlyDisjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:18:46.693626+00:00
 -- url     : https://prove2.me/theorems/2da3bb8b-fe68-536b-bcf7-3bc36938a58f

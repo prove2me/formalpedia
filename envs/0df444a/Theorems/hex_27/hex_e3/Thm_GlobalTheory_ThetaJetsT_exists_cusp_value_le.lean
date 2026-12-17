@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e3.Thm_GlobalTheory_ThetaJetsT_exists_cusp_value_le
 -- name    : GlobalTheory.ThetaJetsT.exists_cusp_value_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:43:54.420909+00:00
 -- url     : https://prove2.me/theorems/27e34743-1353-5e52-a67a-ca09072942c8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0b.Thm_GlobalTheory_FormalAlg_exists_projective_of_formal_embedding
 -- name    : GlobalTheory.FormalAlg.exists_projective_of_formal_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:51.519602+00:00
 -- url     : https://prove2.me/theorems/3c0b03be-8c08-53c9-a91b-0c10edaf5762

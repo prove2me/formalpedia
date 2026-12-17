@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_12.Thm_GlobalTheory_FlagBundle_FrameChange_par_iff
 -- name    : GlobalTheory.FlagBundle.FrameChange.par_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:28.003489+00:00
 -- url     : https://prove2.me/theorems/5c12fb42-281c-5e2b-aeb6-8d92f79c4bc3

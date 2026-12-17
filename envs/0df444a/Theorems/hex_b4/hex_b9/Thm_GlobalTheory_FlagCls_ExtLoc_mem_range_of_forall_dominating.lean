@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b9.Thm_GlobalTheory_FlagCls_ExtLoc_mem_range_of_forall_dominating
 -- name    : GlobalTheory.FlagCls.ExtLoc.mem_range_of_forall_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:57.263889+00:00
 -- url     : https://prove2.me/theorems/b4b931e5-e954-504d-b104-714d05ddefb7

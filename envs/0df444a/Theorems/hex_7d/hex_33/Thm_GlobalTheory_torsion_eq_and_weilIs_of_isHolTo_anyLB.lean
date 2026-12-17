@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_33.Thm_GlobalTheory_torsion_eq_and_weilIs_of_isHolTo_anyLB
 -- name    : GlobalTheory.torsion_eq_and_weilIs_of_isHolTo_anyLB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:56:25.846644+00:00
 -- url     : https://prove2.me/theorems/7d336773-6ae8-5434-b3c9-16d19516f082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_52.Thm_Sublemma_OEIS_oeis_a055837
 -- name    : Sublemma.OEIS.oeis_a055837
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:15:59.121107+00:00
 -- url     : https://prove2.me/theorems/3152926b-dd4c-571f-b92e-f472b9af772a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_14.Thm_GlobalTheory_FlagCell_exists_flag_spans_of_frame
 -- name    : GlobalTheory.FlagCell.exists_flag_spans_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:29.073996+00:00
 -- url     : https://prove2.me/theorems/4d14b503-7175-51fa-bd13-181feba93488

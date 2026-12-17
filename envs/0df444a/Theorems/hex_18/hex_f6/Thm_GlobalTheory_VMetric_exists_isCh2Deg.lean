@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f6.Thm_GlobalTheory_VMetric_exists_isCh2Deg
 -- name    : GlobalTheory.VMetric.exists_isCh2Deg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:37.09557+00:00
 -- url     : https://prove2.me/theorems/18f6e015-a833-5498-a8ce-db83987e1365

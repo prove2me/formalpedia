@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_75.Thm_GlobalTheory_FlagDescent_exists_finset_factor
 -- name    : GlobalTheory.FlagDescent.exists_finset_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:44.590159+00:00
 -- url     : https://prove2.me/theorems/d5758648-35cc-59ed-bf9e-f2aefdf2bd56

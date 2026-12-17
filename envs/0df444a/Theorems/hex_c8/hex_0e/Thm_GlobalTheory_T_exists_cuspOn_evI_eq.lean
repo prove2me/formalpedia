@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_0e.Thm_GlobalTheory_T_exists_cuspOn_evI_eq
 -- name    : GlobalTheory.T.exists_cuspOn_evI_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:09:59.168593+00:00
 -- url     : https://prove2.me/theorems/c80e37bf-6158-54c4-970f-61d5d8df6e17

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_bd.Thm_GlobalTheory_PullbackForm_isOpen_dom
 -- name    : GlobalTheory.PullbackForm.isOpen_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:52.231391+00:00
 -- url     : https://prove2.me/theorems/72bd1ac8-1e18-5881-93c2-4eea130a6dfb

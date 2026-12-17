@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_5d.Thm_GlobalTheory_CompanionTheory_Ar_Plug_form_mul_pow_mem_chartLat
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.form_mul_pow_mem_chartLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:27.420488+00:00
 -- url     : https://prove2.me/theorems/335dca54-e4d1-583f-ab70-f7eb4061719f

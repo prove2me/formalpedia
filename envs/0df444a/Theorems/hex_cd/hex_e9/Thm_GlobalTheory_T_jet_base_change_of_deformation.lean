@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_e9.Thm_GlobalTheory_T_jet_base_change_of_deformation
 -- name    : GlobalTheory.T.jet_base_change_of_deformation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:48.181269+00:00
 -- url     : https://prove2.me/theorems/cde9e37a-3c1d-5331-96af-6ad79c81112d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f6.Thm_GlobalTheory_BadPt_FrobSpan_absFrob_rigExtMap
 -- name    : GlobalTheory.BadPt.FrobSpan.absFrob_rigExtMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:43.347066+00:00
 -- url     : https://prove2.me/theorems/25f6a7e0-1059-559a-bf32-9911d87ee6ad

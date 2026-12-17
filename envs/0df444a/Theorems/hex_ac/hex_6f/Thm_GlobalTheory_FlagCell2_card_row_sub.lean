@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6f.Thm_GlobalTheory_FlagCell2_card_row_sub
 -- name    : GlobalTheory.FlagCell2.card_row_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:02.179115+00:00
 -- url     : https://prove2.me/theorems/ac6f5f4e-b463-5b3a-92d8-c496bcd4b28a

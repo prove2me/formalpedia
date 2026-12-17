@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_30.Thm_GlobalTheory_KSUniq_pull_diff
 -- name    : GlobalTheory.KSUniq.pull_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:59:15.488632+00:00
 -- url     : https://prove2.me/theorems/e4305efa-f59e-5b16-b420-bcae09c8a55a

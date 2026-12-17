@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0b.Thm_GlobalTheory_BadPt_Descent_Lat_add
 -- name    : GlobalTheory.BadPt.Descent.Lat.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:59.479483+00:00
 -- url     : https://prove2.me/theorems/e20b003f-b631-506d-864d-26c22f71a95f

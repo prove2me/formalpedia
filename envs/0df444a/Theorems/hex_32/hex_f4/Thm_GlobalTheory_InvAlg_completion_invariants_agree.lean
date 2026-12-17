@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_f4.Thm_GlobalTheory_InvAlg_completion_invariants_agree
 -- name    : GlobalTheory.InvAlg.completion_invariants_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:51:36.353099+00:00
 -- url     : https://prove2.me/theorems/32f4e016-3ce8-5d5e-94b6-6e85f4873d33

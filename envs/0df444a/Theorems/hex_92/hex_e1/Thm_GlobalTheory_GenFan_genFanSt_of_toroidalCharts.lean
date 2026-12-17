@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e1.Thm_GlobalTheory_GenFan_genFanSt_of_toroidalCharts
 -- name    : GlobalTheory.GenFan.genFanSt_of_toroidalCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:33:43.360691+00:00
 -- url     : https://prove2.me/theorems/92e121dd-be63-53be-a44a-0a3b7b9ee45d

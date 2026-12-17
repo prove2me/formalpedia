@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_22.Thm_GlobalTheory_FlagCell2_isOpen_inCell_and_regAt
 -- name    : GlobalTheory.FlagCell2.isOpen_inCell_and_regAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:23.162674+00:00
 -- url     : https://prove2.me/theorems/b1224786-67ca-52d2-9e38-49053da11215

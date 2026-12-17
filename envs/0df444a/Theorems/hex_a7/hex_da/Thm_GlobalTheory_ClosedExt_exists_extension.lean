@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_da.Thm_GlobalTheory_ClosedExt_exists_extension
 -- name    : GlobalTheory.ClosedExt.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:45:50.738729+00:00
 -- url     : https://prove2.me/theorems/a7da57ea-89f8-5b0e-b158-83e9af5becf8

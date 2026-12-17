@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_dd.Thm_GlobalTheory_DualEigFrame_form_dualGram_cols
 -- name    : GlobalTheory.DualEigFrame.form_dualGram_cols
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:29.286717+00:00
 -- url     : https://prove2.me/theorems/eedd4a82-0fb7-5ca1-bfed-3301b1ffc62d

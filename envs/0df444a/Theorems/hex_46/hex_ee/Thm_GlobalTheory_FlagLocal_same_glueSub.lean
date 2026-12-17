@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ee.Thm_GlobalTheory_FlagLocal_same_glueSub
 -- name    : GlobalTheory.FlagLocal.same_glueSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:26.755483+00:00
 -- url     : https://prove2.me/theorems/46ee07ec-6fed-5a57-a74c-17c97becbaf9

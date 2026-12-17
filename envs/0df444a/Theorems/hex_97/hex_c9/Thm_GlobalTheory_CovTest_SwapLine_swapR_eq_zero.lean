@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_c9.Thm_GlobalTheory_CovTest_SwapLine_swapR_eq_zero
 -- name    : GlobalTheory.CovTest.SwapLine.swapR_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:26:06.795263+00:00
 -- url     : https://prove2.me/theorems/97c9ec97-abdc-573b-a971-6426b1c5abb4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_94.Thm_GlobalTheory_FlagDeg_dim_eq_of_smooth
 -- name    : GlobalTheory.FlagDeg.dim_eq_of_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:53.464836+00:00
 -- url     : https://prove2.me/theorems/f094a9c7-ef85-5452-8d1f-0e4588b391ee

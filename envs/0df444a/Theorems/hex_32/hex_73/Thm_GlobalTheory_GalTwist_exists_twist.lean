@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_73.Thm_GlobalTheory_GalTwist_exists_twist
 -- name    : GlobalTheory.GalTwist.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:50:48.271678+00:00
 -- url     : https://prove2.me/theorems/3273b49a-eda3-5f34-9c77-2b04e6220213

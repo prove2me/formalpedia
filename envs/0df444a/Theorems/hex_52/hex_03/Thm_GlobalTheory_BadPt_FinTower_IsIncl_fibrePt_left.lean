@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_03.Thm_GlobalTheory_BadPt_FinTower_IsIncl_fibrePt_left
 -- name    : GlobalTheory.BadPt.FinTower.IsIncl.fibrePt_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:05.24948+00:00
 -- url     : https://prove2.me/theorems/52038093-b0bf-5aa3-a25a-efff74d520b1

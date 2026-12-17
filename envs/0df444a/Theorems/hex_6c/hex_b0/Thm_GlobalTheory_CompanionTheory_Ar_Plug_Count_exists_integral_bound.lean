@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b0.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Count_exists_integral_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Count.exists_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:32.454536+00:00
 -- url     : https://prove2.me/theorems/6cb0a15f-e9a4-58db-b3bb-62ba73044580

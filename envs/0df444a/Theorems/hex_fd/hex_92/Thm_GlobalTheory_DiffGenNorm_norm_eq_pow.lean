@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_92.Thm_GlobalTheory_DiffGenNorm_norm_eq_pow
 -- name    : GlobalTheory.DiffGenNorm.norm_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:34.261488+00:00
 -- url     : https://prove2.me/theorems/fd92f93e-9172-5202-b771-37c30c28ca31

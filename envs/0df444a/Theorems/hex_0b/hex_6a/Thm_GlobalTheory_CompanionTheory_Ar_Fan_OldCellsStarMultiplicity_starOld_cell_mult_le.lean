@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_6a.Thm_GlobalTheory_CompanionTheory_Ar_Fan_OldCellsStarMultiplicity_starOld_cell_mult_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.OldCellsStarMultiplicity.starOld_cell_mult_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:25.428992+00:00
 -- url     : https://prove2.me/theorems/0b6a1e8c-c807-5b52-8583-65463ff54b67

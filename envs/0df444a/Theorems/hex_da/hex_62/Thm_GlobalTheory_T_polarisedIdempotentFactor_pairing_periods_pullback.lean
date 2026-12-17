@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_62.Thm_GlobalTheory_T_polarisedIdempotentFactor_pairing_periods_pullback
 -- name    : GlobalTheory.T.polarisedIdempotentFactor_pairing_periods_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:15.669572+00:00
 -- url     : https://prove2.me/theorems/da628efd-f41d-5548-9e30-10df4d45a8e9

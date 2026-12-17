@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_00.Thm_GlobalTheory_BigOn_compareOffOwn_atRuns_alt
 -- name    : GlobalTheory.BigOn.compareOffOwn_atRuns_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:50.532846+00:00
 -- url     : https://prove2.me/theorems/2900b853-0300-5015-9905-70173b8a0575

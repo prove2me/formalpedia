@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_a1.Thm_GlobalTheory_CovMult_exists_bound
 -- name    : GlobalTheory.CovMult.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:19.364321+00:00
 -- url     : https://prove2.me/theorems/74a18b4e-dd49-5f96-8a4e-d09c58d89dc3

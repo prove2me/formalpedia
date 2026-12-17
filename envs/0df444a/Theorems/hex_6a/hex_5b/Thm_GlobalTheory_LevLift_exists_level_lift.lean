@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_5b.Thm_GlobalTheory_LevLift_exists_level_lift
 -- name    : GlobalTheory.LevLift.exists_level_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:15.457866+00:00
 -- url     : https://prove2.me/theorems/6a5bc924-83d8-542e-a5a0-292a08181310

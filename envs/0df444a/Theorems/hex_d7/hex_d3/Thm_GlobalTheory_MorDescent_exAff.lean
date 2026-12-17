@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_d3.Thm_GlobalTheory_MorDescent_exAff
 -- name    : GlobalTheory.MorDescent.exAff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:49:47.575526+00:00
 -- url     : https://prove2.me/theorems/d7d3b515-5f5d-5ecd-af57-c0cc79a4a71b

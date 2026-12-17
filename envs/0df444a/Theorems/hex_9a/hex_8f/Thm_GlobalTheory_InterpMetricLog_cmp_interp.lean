@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_8f.Thm_GlobalTheory_InterpMetricLog_cmp_interp
 -- name    : GlobalTheory.InterpMetricLog.cmp_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:39.569714+00:00
 -- url     : https://prove2.me/theorems/9a8fc3d1-4756-5480-971a-20f64d1b2b30

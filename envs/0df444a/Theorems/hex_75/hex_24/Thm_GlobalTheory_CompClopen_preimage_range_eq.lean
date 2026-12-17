@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_24.Thm_GlobalTheory_CompClopen_preimage_range_eq
 -- name    : GlobalTheory.CompClopen.preimage_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:05.411639+00:00
 -- url     : https://prove2.me/theorems/75243cc8-80af-534b-aef1-0fdbeddc9b02

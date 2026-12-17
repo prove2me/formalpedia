@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a3.Thm_GlobalTheory_LatJet_An_germEx_of_chart_holLift
 -- name    : GlobalTheory.LatJet.An.germEx_of_chart_holLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:36:16.087384+00:00
 -- url     : https://prove2.me/theorems/eca34122-ddb2-5889-856a-32a122494e65

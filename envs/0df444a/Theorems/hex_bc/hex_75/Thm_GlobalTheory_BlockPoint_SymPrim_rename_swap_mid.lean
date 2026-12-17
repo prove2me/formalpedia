@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_75.Thm_GlobalTheory_BlockPoint_SymPrim_rename_swap_mid
 -- name    : GlobalTheory.BlockPoint.SymPrim.rename_swap_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:05.316816+00:00
 -- url     : https://prove2.me/theorems/bc75f900-60f0-5bfa-b33e-0c111a730f29

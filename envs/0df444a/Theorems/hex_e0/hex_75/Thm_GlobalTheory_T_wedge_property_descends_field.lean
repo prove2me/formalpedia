@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_75.Thm_GlobalTheory_T_wedge_property_descends_field
 -- name    : GlobalTheory.T.wedge_property_descends_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:47.652141+00:00
 -- url     : https://prove2.me/theorems/e075dd07-9545-51b1-ad97-1c0fc14cb5f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_fd.Thm_GlobalTheory_T_point_result_of_integrality
 -- name    : GlobalTheory.T.point_result_of_integrality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:18.073057+00:00
 -- url     : https://prove2.me/theorems/acfd8554-d204-55c8-9115-c093695289d1

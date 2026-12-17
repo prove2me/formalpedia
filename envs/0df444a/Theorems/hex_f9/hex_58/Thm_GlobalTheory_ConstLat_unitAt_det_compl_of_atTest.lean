@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_58.Thm_GlobalTheory_ConstLat_unitAt_det_compl_of_atTest
 -- name    : GlobalTheory.ConstLat.unitAt_det_compl_of_atTest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:22.830341+00:00
 -- url     : https://prove2.me/theorems/f9581211-c6d9-5cea-9a49-033d508cb713

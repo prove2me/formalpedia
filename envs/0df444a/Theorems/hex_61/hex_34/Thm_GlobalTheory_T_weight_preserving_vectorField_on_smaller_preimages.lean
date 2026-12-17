@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_34.Thm_GlobalTheory_T_weight_preserving_vectorField_on_smaller_preimages
 -- name    : GlobalTheory.T.weight_preserving_vectorField_on_smaller_preimages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:34.357639+00:00
 -- url     : https://prove2.me/theorems/6134671a-d290-59ee-beb6-e665bacaeb5e

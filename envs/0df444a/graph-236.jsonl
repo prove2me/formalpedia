@@ -61003,8 +61003,8 @@
 {"parent": "GlobalTheory.MixSupport.mixS_support_integral", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_MixedCoordinateSupportIntegralAtLevel", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MixSupport.mixS_support_integral", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
 {"parent": "AntiSymCheap.theorem_14", "child": "AntiSymCheap_CliffordT", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.proposition_10", "child": "CatalyticLorenzRE_Pairs", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.proposition_10", "child": "CatalyticLorenzRE_Functionals", "via": ["statement"]}
+{"parent": "CatalyticLorenzRE.proposition_10", "child": "CatalyticLorenzRE_Pairs", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.proposition_10", "child": "CatalyticLorenzRE_Functionals", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BesselQuot.besGrp_quotient", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BesselQuot.besGrp_quotient", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_ThetaIdentityOfMapsAll", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BesselQuot.besGrp_quotient", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselGroupSemidirectProductRational", "via": ["solution", "statement"]}
@@ -92664,9 +92664,9 @@
 {"parent": "GlobalTheory.GlueDense.exists_glue_of_flat_dense", "child": "P2M_UpperTheory_Reformulated_B_JumpSetsAlt_algebra_smulCommClass_complex__5a4bc5fe7431", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GlueDense.exists_glue_of_flat_dense", "child": "P2M_GlobalTheory_normal_domain_height_one__5612c3bf64ed", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3390", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "CatalyticLorenzRE.eq_20", "child": "CatalyticLorenzRE_Curves", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.eq_20", "child": "CatalyticLorenzRE_Pairs", "via": ["statement"]}
-{"parent": "CatalyticLorenzRE.eq_20", "child": "CatalyticLorenzRE_Functionals", "via": ["statement"]}
+{"parent": "CatalyticLorenzRE.eq_20", "child": "CatalyticLorenzRE_Curves", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.eq_20", "child": "CatalyticLorenzRE_Pairs", "via": ["solution", "statement"]}
+{"parent": "CatalyticLorenzRE.eq_20", "child": "CatalyticLorenzRE_Functionals", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp17_k3808", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "InfoCausalityTLM_Information", "child": "FuchsVdGraaf_entropy", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryAdelicTwistDiagonalAtPrimesStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsUnitaryAdelicTwistDiagonalAtPrimes", "via": ["statement"]}

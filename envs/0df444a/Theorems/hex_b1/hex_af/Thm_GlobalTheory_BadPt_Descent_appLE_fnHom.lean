@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_af.Thm_GlobalTheory_BadPt_Descent_appLE_fnHom
 -- name    : GlobalTheory.BadPt.Descent.appLE_fnHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:42:04.469929+00:00
 -- url     : https://prove2.me/theorems/b1af2461-8552-56fb-83c2-894260a6f907

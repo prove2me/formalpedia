@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_2b.Thm_GlobalTheory_T_cartier_ratio_local_norm
 -- name    : GlobalTheory.T.cartier_ratio_local_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:06.110691+00:00
 -- url     : https://prove2.me/theorems/f22bcb7c-6881-5b03-b188-3744daa8ccd8

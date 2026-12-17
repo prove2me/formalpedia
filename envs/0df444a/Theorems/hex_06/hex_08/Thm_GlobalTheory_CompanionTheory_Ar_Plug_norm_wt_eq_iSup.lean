@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_CompanionTheory_Ar_Plug_norm_wt_eq_iSup
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.norm_wt_eq_iSup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:25:20.85117+00:00
 -- url     : https://prove2.me/theorems/0608878a-0972-538c-ab51-17afcdcf0af1

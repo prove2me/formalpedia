@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_56.Thm_GlobalTheory_RescaleBimult_exists_rescale_tauBimult
 -- name    : GlobalTheory.RescaleBimult.exists_rescale_tauBimult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:27.353026+00:00
 -- url     : https://prove2.me/theorems/2a564f67-2b19-5572-be75-38ce13d71fb7

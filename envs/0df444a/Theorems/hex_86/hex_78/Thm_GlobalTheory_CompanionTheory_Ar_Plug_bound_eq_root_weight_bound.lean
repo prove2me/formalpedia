@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_78.Thm_GlobalTheory_CompanionTheory_Ar_Plug_bound_eq_root_weight_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.bound_eq_root_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:18:06.430955+00:00
 -- url     : https://prove2.me/theorems/86780451-8378-5d98-a91a-b806cd329e8d

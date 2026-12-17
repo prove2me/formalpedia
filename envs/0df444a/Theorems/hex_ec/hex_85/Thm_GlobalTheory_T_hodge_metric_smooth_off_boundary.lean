@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_85.Thm_GlobalTheory_T_hodge_metric_smooth_off_boundary
 -- name    : GlobalTheory.T.hodge_metric_smooth_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:37.249609+00:00
 -- url     : https://prove2.me/theorems/ec85f6d9-fb05-532f-8db3-8dc4d6f67927

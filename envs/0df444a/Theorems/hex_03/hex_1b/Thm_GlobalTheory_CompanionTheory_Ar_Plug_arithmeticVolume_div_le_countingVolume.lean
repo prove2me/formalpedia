@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1b.Thm_GlobalTheory_CompanionTheory_Ar_Plug_arithmeticVolume_div_le_countingVolume
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.arithmeticVolume_div_le_countingVolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:08.209598+00:00
 -- url     : https://prove2.me/theorems/031b1b5a-0356-5cdf-a414-9850f2f0e2fc

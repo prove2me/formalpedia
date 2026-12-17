@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5a.Thm_GlobalTheory_EqHalf_Equi_dual_zpow
 -- name    : GlobalTheory.EqHalf.Equi.dual_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:47.987479+00:00
 -- url     : https://prove2.me/theorems/615a9bab-89b7-55a5-ac35-65e371570c58

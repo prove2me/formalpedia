@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_ce.Thm_GlobalTheory_T_budget_of_size_and_weight
 -- name    : GlobalTheory.T.budget_of_size_and_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:27:50.603243+00:00
 -- url     : https://prove2.me/theorems/c0ce1139-35fd-542d-b1fe-adf7faa3f485

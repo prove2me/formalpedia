@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_63.Thm_GlobalTheory_Poinc_FibLat_Compat_unique
 -- name    : GlobalTheory.Poinc.FibLat.Compat.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:24.108257+00:00
 -- url     : https://prove2.me/theorems/bc63b635-6169-5800-b63c-136a39e1c007

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_3a.Thm_GlobalTheory_T_top_chern_density_holomorphic_chart_etale
 -- name    : GlobalTheory.T.top_chern_density_holomorphic_chart_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:10:39.663575+00:00
 -- url     : https://prove2.me/theorems/863ac3ce-f8ad-5a26-9196-0ad868847797

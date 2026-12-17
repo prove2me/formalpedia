@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_fb.Thm_GlobalTheory_T_elliptic_map_uniformization_line
 -- name    : GlobalTheory.T.elliptic_map_uniformization_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:42.569301+00:00
 -- url     : https://prove2.me/theorems/39fb4b92-c0d0-5b47-b2f2-4033f1349bbb

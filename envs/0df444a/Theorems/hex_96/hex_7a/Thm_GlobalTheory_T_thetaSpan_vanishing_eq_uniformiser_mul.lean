@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7a.Thm_GlobalTheory_T_thetaSpan_vanishing_eq_uniformiser_mul
 -- name    : GlobalTheory.T.thetaSpan_vanishing_eq_uniformiser_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:44.852492+00:00
 -- url     : https://prove2.me/theorems/967a7b0e-ce0c-5775-8d62-38ca7a72adc0

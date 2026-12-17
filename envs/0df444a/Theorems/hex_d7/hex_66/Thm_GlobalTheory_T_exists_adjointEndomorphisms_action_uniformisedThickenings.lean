@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_66.Thm_GlobalTheory_T_exists_adjointEndomorphisms_action_uniformisedThickenings
 -- name    : GlobalTheory.T.exists_adjointEndomorphisms_action_uniformisedThickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:21.241021+00:00
 -- url     : https://prove2.me/theorems/d7669d9e-6925-5ad0-8207-2bc3b5d098fc

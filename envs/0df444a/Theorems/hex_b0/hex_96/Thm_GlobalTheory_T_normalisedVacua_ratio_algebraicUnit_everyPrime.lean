@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_96.Thm_GlobalTheory_T_normalisedVacua_ratio_algebraicUnit_everyPrime
 -- name    : GlobalTheory.T.normalisedVacua_ratio_algebraicUnit_everyPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:01:01.001855+00:00
 -- url     : https://prove2.me/theorems/b096642a-9037-5d99-a00e-feb7331a3c91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c1.Thm_GlobalTheory_BadPt_exists_der
 -- name    : GlobalTheory.BadPt.exists_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:14.194567+00:00
 -- url     : https://prove2.me/theorems/9ec1838d-94f9-52f3-979a-b2b68e22aa8c

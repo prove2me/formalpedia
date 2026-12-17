@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_50.Thm_GlobalTheory_CechKS_isRep_chern_tanVal
 -- name    : GlobalTheory.CechKS.isRep_chern_tanVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:26.308883+00:00
 -- url     : https://prove2.me/theorems/61500385-226f-5ef2-9734-a8c1b331324a

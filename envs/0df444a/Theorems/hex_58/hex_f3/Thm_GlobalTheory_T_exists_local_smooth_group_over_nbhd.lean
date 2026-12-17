@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_f3.Thm_GlobalTheory_T_exists_local_smooth_group_over_nbhd
 -- name    : GlobalTheory.T.exists_local_smooth_group_over_nbhd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:16.800624+00:00
 -- url     : https://prove2.me/theorems/58f394ea-403c-5fb2-acfa-5609afd2c96e

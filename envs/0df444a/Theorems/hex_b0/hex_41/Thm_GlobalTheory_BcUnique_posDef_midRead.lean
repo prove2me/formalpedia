@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_41.Thm_GlobalTheory_BcUnique_posDef_midRead
 -- name    : GlobalTheory.BcUnique.posDef_midRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:05:54.007533+00:00
 -- url     : https://prove2.me/theorems/b041f129-3571-5dff-bb36-79fde83ca6f8

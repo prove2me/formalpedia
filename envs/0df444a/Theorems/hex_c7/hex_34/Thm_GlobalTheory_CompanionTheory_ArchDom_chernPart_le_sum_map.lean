@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_34.Thm_GlobalTheory_CompanionTheory_ArchDom_chernPart_le_sum_map
 -- name    : GlobalTheory.CompanionTheory.ArchDom.chernPart_le_sum_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:22.539186+00:00
 -- url     : https://prove2.me/theorems/c73415e6-e940-5409-95e3-6bf1c5d193e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f7.Thm_GlobalTheory_TwoSeq_star_sec_ext
 -- name    : GlobalTheory.TwoSeq.star_sec_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:40.789853+00:00
 -- url     : https://prove2.me/theorems/c7f7d8d9-4910-55c2-ba45-054199cc5278

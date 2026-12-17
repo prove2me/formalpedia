@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_81.Thm_GlobalTheory_BigOn_compareOffOwn_atRuns
 -- name    : GlobalTheory.BigOn.compareOffOwn_atRuns
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:54.996864+00:00
 -- url     : https://prove2.me/theorems/df81aecd-da06-558a-8985-c0878f249a85

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_78.Thm_GlobalTheory_FlagBlockDim_dimGr_add_sum
 -- name    : GlobalTheory.FlagBlockDim.dimGr_add_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:00.260528+00:00
 -- url     : https://prove2.me/theorems/c678b18a-65d1-5335-92bf-52482ada595f

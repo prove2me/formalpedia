@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_80.Thm_GlobalTheory_ConstLat_MinorQuot_exists_le_colMinor_insert
 -- name    : GlobalTheory.ConstLat.MinorQuot.exists_le_colMinor_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:00:18.651487+00:00
 -- url     : https://prove2.me/theorems/6280a655-d3af-5776-9009-a9a69f8c0967

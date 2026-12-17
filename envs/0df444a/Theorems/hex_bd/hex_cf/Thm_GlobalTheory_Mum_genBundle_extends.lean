@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_cf.Thm_GlobalTheory_Mum_genBundle_extends
 -- name    : GlobalTheory.Mum.genBundle_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:47:38.495167+00:00
 -- url     : https://prove2.me/theorems/bdcffe8c-c8c9-5271-b78e-96cab160b253

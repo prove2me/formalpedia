@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3f.Thm_GlobalTheory_AbDatum_Adjoint_main
 -- name    : GlobalTheory.AbDatum.Adjoint.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:06:50.108315+00:00
 -- url     : https://prove2.me/theorems/e53f50e5-98a2-5ae5-a754-72156d60d0f5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_02.Thm_GlobalTheory_BadPt_Descent_toCpl_mem_iff
 -- name    : GlobalTheory.BadPt.Descent.toCpl_mem_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:38.286587+00:00
 -- url     : https://prove2.me/theorems/df02ef2f-8e24-5af5-b074-53f2a9322e06

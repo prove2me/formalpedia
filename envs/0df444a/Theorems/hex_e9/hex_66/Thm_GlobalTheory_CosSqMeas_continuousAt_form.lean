@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_66.Thm_GlobalTheory_CosSqMeas_continuousAt_form
 -- name    : GlobalTheory.CosSqMeas.continuousAt_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:24.173587+00:00
 -- url     : https://prove2.me/theorems/e966755d-eabf-5d17-8c22-dd180e94a906

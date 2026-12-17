@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_51.Thm_GlobalTheory_Core_Mi_LatMatch_coreOff_homothetic
 -- name    : GlobalTheory.Core.Mi.LatMatch.coreOff_homothetic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:50:32.224508+00:00
 -- url     : https://prove2.me/theorems/2d51544a-08b3-5162-833c-8368fb0d8d26

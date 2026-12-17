@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_28.Thm_GlobalTheory_BlockPoint_OddTerm_geoFun_base
 -- name    : GlobalTheory.BlockPoint.OddTerm.geoFun_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:59:57.680283+00:00
 -- url     : https://prove2.me/theorems/ef288e37-a4cd-588c-88af-cf09dc51ed12

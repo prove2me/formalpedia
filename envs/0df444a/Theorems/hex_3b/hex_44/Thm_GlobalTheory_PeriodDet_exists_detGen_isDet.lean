@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_44.Thm_GlobalTheory_PeriodDet_exists_detGen_isDet
 -- name    : GlobalTheory.PeriodDet.exists_detGen_isDet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:48.599227+00:00
 -- url     : https://prove2.me/theorems/3b440967-a6fe-53ae-9c50-05a3bbb5ad27

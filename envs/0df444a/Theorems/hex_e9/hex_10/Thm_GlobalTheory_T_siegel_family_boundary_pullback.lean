@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_10.Thm_GlobalTheory_T_siegel_family_boundary_pullback
 -- name    : GlobalTheory.T.siegel_family_boundary_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:00.799679+00:00
 -- url     : https://prove2.me/theorems/e9108275-93e6-52d6-8edd-2785f17fae65

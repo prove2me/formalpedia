@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_83.Thm_GlobalTheory_BigCell_NormalCoord_sesq_sum_sum
 -- name    : GlobalTheory.BigCell.NormalCoord.sesq_sum_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:17.300979+00:00
 -- url     : https://prove2.me/theorems/5b8376dc-7720-52b9-85ae-9e07fc73c8ba

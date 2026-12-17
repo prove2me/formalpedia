@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fe.Thm_GlobalTheory_MumProdSwap_adj_snd
 -- name    : GlobalTheory.MumProdSwap.adj_snd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:49:49.30932+00:00
 -- url     : https://prove2.me/theorems/8afe8fbe-30f3-5eaa-89ca-0211e4b86a3f

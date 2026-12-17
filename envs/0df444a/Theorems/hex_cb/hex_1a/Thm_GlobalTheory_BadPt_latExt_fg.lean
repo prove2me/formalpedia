@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_1a.Thm_GlobalTheory_BadPt_latExt_fg
 -- name    : GlobalTheory.BadPt.latExt_fg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:55.963002+00:00
 -- url     : https://prove2.me/theorems/cb1a4e2b-233f-5be0-b63f-f9ba75837aad

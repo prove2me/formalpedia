@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a6.Thm_GlobalTheory_ConstLat_EigenMinor_sum_lt_of_nonarch
 -- name    : GlobalTheory.ConstLat.EigenMinor.sum_lt_of_nonarch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:18.067408+00:00
 -- url     : https://prove2.me/theorems/f3a611e7-a620-5d79-b489-b44cd8d41720

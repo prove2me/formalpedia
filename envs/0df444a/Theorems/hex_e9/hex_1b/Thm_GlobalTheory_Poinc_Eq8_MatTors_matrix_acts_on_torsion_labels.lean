@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1b.Thm_GlobalTheory_Poinc_Eq8_MatTors_matrix_acts_on_torsion_labels
 -- name    : GlobalTheory.Poinc.Eq8.MatTors.matrix_acts_on_torsion_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:22.089321+00:00
 -- url     : https://prove2.me/theorems/e91b6a86-d6c3-5eb5-a640-2e3bc0be5589

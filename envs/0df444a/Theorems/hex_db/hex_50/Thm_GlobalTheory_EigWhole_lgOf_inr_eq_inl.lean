@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_50.Thm_GlobalTheory_EigWhole_lgOf_inr_eq_inl
 -- name    : GlobalTheory.EigWhole.lgOf_inr_eq_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:26:03.235554+00:00
 -- url     : https://prove2.me/theorems/db50a96d-054a-524c-a3eb-b891753ea105

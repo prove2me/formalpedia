@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a4.Thm_GlobalTheory_T_exists_effective_QDivisor_offPoint_ampleClass
 -- name    : GlobalTheory.T.exists_effective_QDivisor_offPoint_ampleClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:18.02927+00:00
 -- url     : https://prove2.me/theorems/5ca40886-5b9d-5e7f-9742-ff4b9fee2e51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e6.Thm_GlobalTheory_ArchIntAlter_mem_offSupp_pull
 -- name    : GlobalTheory.ArchIntAlter.mem_offSupp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:22.054892+00:00
 -- url     : https://prove2.me/theorems/05e6afab-0f36-5905-bb3e-0b225fc873b6

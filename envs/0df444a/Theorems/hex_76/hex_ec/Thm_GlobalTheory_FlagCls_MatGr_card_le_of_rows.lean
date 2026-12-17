@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_ec.Thm_GlobalTheory_FlagCls_MatGr_card_le_of_rows
 -- name    : GlobalTheory.FlagCls.MatGr.card_le_of_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:07.334486+00:00
 -- url     : https://prove2.me/theorems/76ecbdea-622b-544d-bf70-3a42b3a8605c

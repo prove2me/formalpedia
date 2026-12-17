@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_cd.Thm_GlobalTheory_BadPt_Descent_fnHom_bijective
 -- name    : GlobalTheory.BadPt.Descent.fnHom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:13.49702+00:00
 -- url     : https://prove2.me/theorems/21cd1afa-dd99-5382-ab28-01f157ab4539

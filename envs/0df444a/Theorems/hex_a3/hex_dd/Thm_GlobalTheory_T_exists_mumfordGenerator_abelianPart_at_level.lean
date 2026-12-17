@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_dd.Thm_GlobalTheory_T_exists_mumfordGenerator_abelianPart_at_level
 -- name    : GlobalTheory.T.exists_mumfordGenerator_abelianPart_at_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:14.298572+00:00
 -- url     : https://prove2.me/theorems/a3dd2c03-61e8-5677-baec-8f476f67b45d

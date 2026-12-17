@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_12.Thm_GlobalTheory_FibreNef_interNum_nonneg_of_nefOver
 -- name    : GlobalTheory.FibreNef.interNum_nonneg_of_nefOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:26.618857+00:00
 -- url     : https://prove2.me/theorems/a61202c2-f840-58f4-9ebf-c9f2e5ef056e

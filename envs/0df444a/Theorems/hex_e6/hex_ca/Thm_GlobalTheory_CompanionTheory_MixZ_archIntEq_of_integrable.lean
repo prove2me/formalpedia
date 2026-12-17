@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_e6.hex_ca.Thm_GlobalTheory_CompanionTheory_MixZ_archIntEq_of_integrable
+-- name    : GlobalTheory.CompanionTheory.MixZ.archIntEq_of_integrable
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:05:09.808539+00:00
+-- url     : https://prove2.me/theorems/e6ca52a7-53c7-5412-968e-37aa21576d8a
+-- title:
+--   Mix Z: arch Int Eq of integrable
+-- statement:
+--   The Mix Z construction uses the arch Int Eq of integrable property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ArchimedeanIntegralEq.lean#L96-L209
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/BlockDecomposition/ArchimedeanIntegralEq.lean#L96-L209
+
+import Mathlib
+import Definitions.hex_53.hex_50.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RatiosEqOfSameOrbit
+import Definitions.hex_0f.hex_33.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterBridgeA
+import Definitions.hex_71.hex_1a.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterGood
+import Definitions.hex_8b.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MixedCyclePointDictionaryStatement
+import Definitions.hex_10.hex_68.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ComplexPointLiftsToMulticoneStatement
+import Definitions.hex_90.hex_b7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MulticonePointDescendsToSubvarietyStatement
+import Definitions.hex_25.hex_44.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PointsEqIffSameTorusOrbitStatement
+import Definitions.hex_20.hex_c5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HypersurfaceComplexPointsMeasurableNullStatement
+import Definitions.hex_95.hex_39.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ComplexPointsSecondCountableStatement
+import Definitions.hex_93.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArithmeticVarietyGenericallyEtaleCoordinatesStatement
+import Definitions.hex_97.hex_93.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsFormNonvanishingOnChartStatement
+import Definitions.hex_1b.hex_d9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProjectionRegularOnNonvanishingChartStatement
+import Definitions.hex_ed.hex_ed.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_BadProjectionLocusNullStatement
+import Definitions.hex_82.hex_d2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IrregularProjectionImageNullStatement
+import Definitions.hex_18.hex_99.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LocalChartSheetDecompositionStatement
+import Definitions.hex_92.hex_6d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RationalSectionLogNormOnSheetStatement
+import Definitions.hex_e1.hex_ad.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DensityChartIntegralFormulaStatement
+import Definitions.hex_31.hex_57.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SheetIntegralProjectionFormulaStatement
+import Definitions.hex_59.hex_45.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SheetDensityLogNormFormulaStatement
+import Definitions.hex_11.hex_fa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ChernPartNullSetZeroStatement
+import Definitions.hex_6e.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ArchimedeanIntegralEq
+import Theorems.hex_97.hex_b2.Thm_GlobalTheory_CommonField_HomOf_fibre
+import Theorems.hex_26.hex_63.Thm_GlobalTheory_TUniq_Compat_fibre
+import Theorems.hex_29.hex_ea.Thm_GlobalTheory_UT_SumV_fibre
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry Limits TopologicalSpace MvPolynomial MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.AbLaw GlobalTheory.CechPic GlobalTheory.ProjSpace GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.ArInt GlobalTheory.Points GlobalTheory.ChartGlue
+open GroundTheory.Arith.SchemeCoh GroundTheory.Arith.SchemeCoh.ProjSpace
+open GlobalTheory.CompanionTheory.MPDict GlobalTheory.CompanionTheory.MixZ
+open ReciprocityTheory.ChartRestriction.G.Geo (mcPts IsMultiHomog SameOrbit segre fibre IsGoodProj IsSheet HermLine IsSmoothHerm sheetDensity maDensity ptsIntegral ptsIntegralAt pot)
+open ReciprocityTheory.ChartRestriction.G.AI.I2 (IsRatSectionOn logNormRat)
+noncomputable section
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.MixZ
+open ArchEq
+
+theorem GlobalTheory.CompanionTheory.MixZ.archIntEq_of_integrable : ArchIntegrableOn → ArchIntEq := by sorry

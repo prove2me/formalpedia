@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d1.Thm_GlobalTheory_T_finitePartRationalTensor_zeroAtPrime_iff_placeIdem
 -- name    : GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T05:08:14.538506+00:00
 -- url     : https://prove2.me/theorems/5ad1e765-3978-518c-8dd5-42bf3d88e5e3

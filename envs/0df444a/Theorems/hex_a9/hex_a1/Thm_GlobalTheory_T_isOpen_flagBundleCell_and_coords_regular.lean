@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_a1.Thm_GlobalTheory_T_isOpen_flagBundleCell_and_coords_regular
 -- name    : GlobalTheory.T.isOpen_flagBundleCell_and_coords_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:07.931878+00:00
 -- url     : https://prove2.me/theorems/a9a11d9a-be1c-5713-a0e8-0a7d7404a9dd

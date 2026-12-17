@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_70.Thm_GlobalTheory_BadPt_lattice_stable
 -- name    : GlobalTheory.BadPt.lattice_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:41.234691+00:00
 -- url     : https://prove2.me/theorems/0b70b187-9a88-552d-b844-733fd74f0fb8

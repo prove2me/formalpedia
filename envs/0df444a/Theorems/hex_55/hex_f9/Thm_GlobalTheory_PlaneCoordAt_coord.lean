@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_f9.Thm_GlobalTheory_PlaneCoordAt_coord
 -- name    : GlobalTheory.PlaneCoordAt.coord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:52.397484+00:00
 -- url     : https://prove2.me/theorems/55f95b6d-2fb1-5532-bc75-b363cef4ad1a

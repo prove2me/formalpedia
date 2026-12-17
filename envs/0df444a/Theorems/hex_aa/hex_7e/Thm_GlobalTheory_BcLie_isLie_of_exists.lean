@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_7e.Thm_GlobalTheory_BcLie_isLie_of_exists
 -- name    : GlobalTheory.BcLie.isLie_of_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:10.760228+00:00
 -- url     : https://prove2.me/theorems/aa7e2e49-fc1e-5177-905a-665ba1d39d9d

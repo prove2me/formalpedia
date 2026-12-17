@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_cf.Thm_GlobalTheory_T_true_geometry_final_volume_alt
 -- name    : GlobalTheory.T.true_geometry_final_volume_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:17.602885+00:00
 -- url     : https://prove2.me/theorems/07cfdeaa-ee64-566e-a1e0-89e4d56cf549

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_da.Thm_GlobalTheory_ArchLim_ChTwoDens_chTwo_frame
 -- name    : GlobalTheory.ArchLim.ChTwoDens.chTwo_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:10.090103+00:00
 -- url     : https://prove2.me/theorems/46da48ac-9819-56f1-99ac-249fd7ac00d1

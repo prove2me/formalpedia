@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_Plug_exists_form_basis
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.exists_form_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:48.381296+00:00
 -- url     : https://prove2.me/theorems/cfcf4d0f-d52d-5087-99b4-be1d864a84ee

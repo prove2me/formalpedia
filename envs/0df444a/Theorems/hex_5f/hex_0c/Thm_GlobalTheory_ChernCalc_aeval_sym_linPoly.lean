@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_0c.Thm_GlobalTheory_ChernCalc_aeval_sym_linPoly
 -- name    : GlobalTheory.ChernCalc.aeval_sym_linPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:12.946041+00:00
 -- url     : https://prove2.me/theorems/5f0c092e-3fc8-5a9c-9229-f30739faf7db

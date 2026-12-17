@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_4f.Thm_GlobalTheory_MorDescent_descend
 -- name    : GlobalTheory.MorDescent.descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:21.73251+00:00
 -- url     : https://prove2.me/theorems/654fe512-2187-50f4-9cd7-62f531b33e12

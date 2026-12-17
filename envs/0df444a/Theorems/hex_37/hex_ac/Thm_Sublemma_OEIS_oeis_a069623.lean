@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_ac.Thm_Sublemma_OEIS_oeis_a069623
 -- name    : Sublemma.OEIS.oeis_a069623
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:17.379486+00:00
 -- url     : https://prove2.me/theorems/37ac832f-9e25-5ac5-9f8c-f9488fed4a4a

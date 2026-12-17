@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_26.Thm_GlobalTheory_DegRec_degAt_recursion
 -- name    : GlobalTheory.DegRec.degAt_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:56.298979+00:00
 -- url     : https://prove2.me/theorems/2626b54a-7981-5fa6-b99b-aceeb62c3414

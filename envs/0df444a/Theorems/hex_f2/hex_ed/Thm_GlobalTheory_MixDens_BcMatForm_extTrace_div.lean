@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ed.Thm_GlobalTheory_MixDens_BcMatForm_extTrace_div
 -- name    : GlobalTheory.MixDens.BcMatForm.extTrace_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:19.22555+00:00
 -- url     : https://prove2.me/theorems/f2edbd1e-0ff3-5b95-be4a-31bf2ba5bd86

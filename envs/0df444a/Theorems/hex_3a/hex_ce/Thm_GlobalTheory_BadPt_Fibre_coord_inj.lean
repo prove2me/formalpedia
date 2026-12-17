@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ce.Thm_GlobalTheory_BadPt_Fibre_coord_inj
 -- name    : GlobalTheory.BadPt.Fibre.coord_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:06.700605+00:00
 -- url     : https://prove2.me/theorems/3ace4c4f-f940-5b33-9b55-8f19b11c4e4b

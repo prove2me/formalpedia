@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_22.Thm_GlobalTheory_AbDatum_form_comp_hom
 -- name    : GlobalTheory.AbDatum.form_comp_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:14.832483+00:00
 -- url     : https://prove2.me/theorems/6922881e-5c5e-54e7-8c1f-19a09d0f7a1e

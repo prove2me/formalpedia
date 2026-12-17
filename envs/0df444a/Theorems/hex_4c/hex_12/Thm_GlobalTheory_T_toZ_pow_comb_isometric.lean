@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_12.Thm_GlobalTheory_T_toZ_pow_comb_isometric
 -- name    : GlobalTheory.T.toZ_pow_comb_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:02.078128+00:00
 -- url     : https://prove2.me/theorems/4c1284c5-7190-5f82-b440-61ab2b034dbe

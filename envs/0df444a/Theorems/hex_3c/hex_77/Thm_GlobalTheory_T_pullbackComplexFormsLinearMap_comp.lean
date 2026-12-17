@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_77.Thm_GlobalTheory_T_pullbackComplexFormsLinearMap_comp
 -- name    : GlobalTheory.T.pullbackComplexFormsLinearMap_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:39.547476+00:00
 -- url     : https://prove2.me/theorems/3c776612-3978-5676-847a-c070f71769d2

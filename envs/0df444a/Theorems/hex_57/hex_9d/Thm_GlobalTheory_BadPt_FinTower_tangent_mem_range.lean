@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_9d.Thm_GlobalTheory_BadPt_FinTower_tangent_mem_range
 -- name    : GlobalTheory.BadPt.FinTower.tangent_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:58.825535+00:00
 -- url     : https://prove2.me/theorems/579d7017-56aa-5301-ac55-ea3fd4ee567e

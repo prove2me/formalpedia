@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_1d.Thm_GlobalTheory_T_exists_shift_smallSectionCount_regime_from_radius_one
 -- name    : GlobalTheory.T.exists_shift_smallSectionCount_regime_from_radius_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:45.033824+00:00
 -- url     : https://prove2.me/theorems/eb1ded29-5e0d-54d5-b3e2-45ac31a8281d

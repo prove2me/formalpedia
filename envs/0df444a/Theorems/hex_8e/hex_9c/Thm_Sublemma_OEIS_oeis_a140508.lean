@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_9c.Thm_Sublemma_OEIS_oeis_a140508
 -- name    : Sublemma.OEIS.oeis_a140508
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:55.702204+00:00
 -- url     : https://prove2.me/theorems/8e9c78d8-470f-5daf-acba-8bc14812a3c8

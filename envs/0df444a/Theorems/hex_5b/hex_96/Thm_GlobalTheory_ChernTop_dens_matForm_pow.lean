@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_96.Thm_GlobalTheory_ChernTop_dens_matForm_pow
 -- name    : GlobalTheory.ChernTop.dens_matForm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:21.904596+00:00
 -- url     : https://prove2.me/theorems/5b96af1a-b300-51ce-8409-f9c1689d8cb5

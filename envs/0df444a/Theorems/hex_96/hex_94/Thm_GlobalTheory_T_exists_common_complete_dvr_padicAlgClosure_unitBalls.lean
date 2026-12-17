@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_94.Thm_GlobalTheory_T_exists_common_complete_dvr_padicAlgClosure_unitBalls
 -- name    : GlobalTheory.T.exists_common_complete_dvr_padicAlgClosure_unitBalls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:30.970437+00:00
 -- url     : https://prove2.me/theorems/9694ae8b-a1b7-5aa8-84ff-8296807a9520

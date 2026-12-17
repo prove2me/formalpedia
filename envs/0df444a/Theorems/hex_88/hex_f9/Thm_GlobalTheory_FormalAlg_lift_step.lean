@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f9.Thm_GlobalTheory_FormalAlg_lift_step
 -- name    : GlobalTheory.FormalAlg.lift_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:21.733016+00:00
 -- url     : https://prove2.me/theorems/88f9ea78-fe17-5035-ab03-66f22dbe8ed1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_14.Thm_GlobalTheory_CurvInterp_dualRev_bounds
 -- name    : GlobalTheory.CurvInterp.dualRev_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:57:27.535806+00:00
 -- url     : https://prove2.me/theorems/8314cdd7-f132-5240-bcd7-8369ab167d4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_d0.Thm_GlobalTheory_FlagDescent_subsingleton_primeSpectrum
 -- name    : GlobalTheory.FlagDescent.subsingleton_primeSpectrum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:06.44058+00:00
 -- url     : https://prove2.me/theorems/ddd0a6bb-a0f1-585b-a178-d5c3d7a52dfc

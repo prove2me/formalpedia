@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ad.Thm_GlobalTheory_Mum_SecExp_exists_intFam
 -- name    : GlobalTheory.Mum.SecExp.exists_intFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:32.691034+00:00
 -- url     : https://prove2.me/theorems/28ad6b87-8e06-5398-be9c-da4168a6ad9b

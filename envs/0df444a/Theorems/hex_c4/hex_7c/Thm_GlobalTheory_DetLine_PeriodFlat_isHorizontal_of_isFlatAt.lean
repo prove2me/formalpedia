@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7c.Thm_GlobalTheory_DetLine_PeriodFlat_isHorizontal_of_isFlatAt
 -- name    : GlobalTheory.DetLine.PeriodFlat.isHorizontal_of_isFlatAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:43:52.71099+00:00
 -- url     : https://prove2.me/theorems/c47c020a-a582-5a40-a6e4-51309c0691d7

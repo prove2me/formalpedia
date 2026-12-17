@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a6.Thm_GlobalTheory_BadPt_Descent_exists_mul_mem
 -- name    : GlobalTheory.BadPt.Descent.exists_mul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:31.771456+00:00
 -- url     : https://prove2.me/theorems/3fa642ca-5f95-56e1-9662-fad10a6780f9

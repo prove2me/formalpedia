@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f3.Thm_GlobalTheory_T_exists_invariant_vectorField_semiAbelian_triple_affine
 -- name    : GlobalTheory.T.exists_invariant_vectorField_semiAbelian_triple_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:30:03.915813+00:00
 -- url     : https://prove2.me/theorems/0af35e9e-9c99-50c1-9ff3-c315224abf8b

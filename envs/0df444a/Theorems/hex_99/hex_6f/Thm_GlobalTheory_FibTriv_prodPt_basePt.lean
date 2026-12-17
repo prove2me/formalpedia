@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_6f.Thm_GlobalTheory_FibTriv_prodPt_basePt
 -- name    : GlobalTheory.FibTriv.prodPt_basePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:21:01.756195+00:00
 -- url     : https://prove2.me/theorems/996f7e27-36f3-595c-8340-348d1f200dc8

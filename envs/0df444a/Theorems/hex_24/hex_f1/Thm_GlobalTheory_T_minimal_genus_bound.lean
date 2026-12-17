@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f1.Thm_GlobalTheory_T_minimal_genus_bound
 -- name    : GlobalTheory.T.minimal_genus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:15.110991+00:00
 -- url     : https://prove2.me/theorems/24f1833a-e0b1-5a4b-8cbc-0cbd036b178e

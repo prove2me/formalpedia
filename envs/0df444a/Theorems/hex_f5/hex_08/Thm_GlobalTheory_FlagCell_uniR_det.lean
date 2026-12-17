@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_08.Thm_GlobalTheory_FlagCell_uniR_det
 -- name    : GlobalTheory.FlagCell.uniR_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:50.019103+00:00
 -- url     : https://prove2.me/theorems/f50838ac-e544-502b-a6f7-ffcb4803f0bf

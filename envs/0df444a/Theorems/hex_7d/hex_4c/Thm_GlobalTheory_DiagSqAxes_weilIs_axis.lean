@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_4c.Thm_GlobalTheory_DiagSqAxes_weilIs_axis
 -- name    : GlobalTheory.DiagSqAxes.weilIs_axis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:58.973587+00:00
 -- url     : https://prove2.me/theorems/7d4c6919-b7a8-5448-a576-fc42e5c12e80

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_e2.Thm_GlobalTheory_T_thetaLine_translate_off_lattice_kills_contraction
 -- name    : GlobalTheory.T.thetaLine_translate_off_lattice_kills_contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:43.427503+00:00
 -- url     : https://prove2.me/theorems/02e26ca6-776d-5e8c-92e7-0ee34d7464fc

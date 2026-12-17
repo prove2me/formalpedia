@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_fa.Thm_GlobalTheory_FlagCell_CellOpen_res_pullCol
 -- name    : GlobalTheory.FlagCell.CellOpen.res_pullCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:13.18885+00:00
 -- url     : https://prove2.me/theorems/ddfa67a6-bc51-51d4-bb83-4c226ba1518b

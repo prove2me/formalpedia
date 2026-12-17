@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_05.Thm_GlobalTheory_IrrAn_ptsOf_nonempty
 -- name    : GlobalTheory.IrrAn.ptsOf_nonempty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:41.948295+00:00
 -- url     : https://prove2.me/theorems/630539ad-d8fa-5721-b7ea-15712cb9bd51

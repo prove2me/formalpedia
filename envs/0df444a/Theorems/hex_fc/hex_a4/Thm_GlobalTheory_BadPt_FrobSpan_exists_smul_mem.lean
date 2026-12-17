@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a4.Thm_GlobalTheory_BadPt_FrobSpan_exists_smul_mem
 -- name    : GlobalTheory.BadPt.FrobSpan.exists_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:29.266731+00:00
 -- url     : https://prove2.me/theorems/fca44970-9ee0-5605-afa0-109a73d0eee0

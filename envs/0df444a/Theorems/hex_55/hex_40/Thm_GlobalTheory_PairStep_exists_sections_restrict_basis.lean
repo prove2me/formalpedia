@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_40.Thm_GlobalTheory_PairStep_exists_sections_restrict_basis
 -- name    : GlobalTheory.PairStep.exists_sections_restrict_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:19.084632+00:00
 -- url     : https://prove2.me/theorems/55407901-ac6d-512b-baea-1faa00e9f34a

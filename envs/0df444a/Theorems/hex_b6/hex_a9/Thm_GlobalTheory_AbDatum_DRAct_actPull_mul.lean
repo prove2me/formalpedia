@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a9.Thm_GlobalTheory_AbDatum_DRAct_actPull_mul
 -- name    : GlobalTheory.AbDatum.DRAct.actPull_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:37.330131+00:00
 -- url     : https://prove2.me/theorems/b6a95878-9263-5657-b862-b620f7958d23

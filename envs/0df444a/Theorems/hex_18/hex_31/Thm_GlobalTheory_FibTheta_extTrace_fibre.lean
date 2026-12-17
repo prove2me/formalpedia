@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_31.Thm_GlobalTheory_FibTheta_extTrace_fibre
 -- name    : GlobalTheory.FibTheta.extTrace_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:38.327223+00:00
 -- url     : https://prove2.me/theorems/18315007-b8e5-557d-abfd-863bc4b72569

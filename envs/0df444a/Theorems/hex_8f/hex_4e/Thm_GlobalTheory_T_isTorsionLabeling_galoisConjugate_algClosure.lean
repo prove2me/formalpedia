@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4e.Thm_GlobalTheory_T_isTorsionLabeling_galoisConjugate_algClosure
 -- name    : GlobalTheory.T.isTorsionLabeling_galoisConjugate_algClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:30.891473+00:00
 -- url     : https://prove2.me/theorems/8f4e2fd1-2197-5d17-a612-01f8c2adbbfa

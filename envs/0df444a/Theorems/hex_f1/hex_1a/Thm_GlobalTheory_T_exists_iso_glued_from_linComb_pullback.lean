@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1a.Thm_GlobalTheory_T_exists_iso_glued_from_linComb_pullback
 -- name    : GlobalTheory.T.exists_iso_glued_from_linComb_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:22:06.621487+00:00
 -- url     : https://prove2.me/theorems/f11a51b8-a6a3-52e0-9233-c74c02330a78

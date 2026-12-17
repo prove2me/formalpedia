@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_95.Thm_GlobalTheory_EigArith_w_le_one
 -- name    : GlobalTheory.EigArith.w_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:13.822509+00:00
 -- url     : https://prove2.me/theorems/0c95cf56-129c-5599-835c-3acc4a7fdc9f

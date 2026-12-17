@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_aa.Thm_GlobalTheory_PtExt_sum_mul_eq_zero_of_isCob
 -- name    : GlobalTheory.PtExt.sum_mul_eq_zero_of_isCob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:06.226371+00:00
 -- url     : https://prove2.me/theorems/68aa9832-2a48-5687-b65b-213e54e6729f

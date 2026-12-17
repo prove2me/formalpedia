@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_59.Thm_GlobalTheory_Mum_exists_transIso_linComb
 -- name    : GlobalTheory.Mum.exists_transIso_linComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:33:07.536258+00:00
 -- url     : https://prove2.me/theorems/3e590055-fae2-54e1-9fcd-2bbfe9f81dd2

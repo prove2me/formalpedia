@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8f.Thm_GlobalTheory_DblSiegelX_avg_integrable_adm
 -- name    : GlobalTheory.DblSiegelX.avg_integrable_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:25.579266+00:00
 -- url     : https://prove2.me/theorems/428f6827-78e3-5f92-a033-a4eff715bc4f

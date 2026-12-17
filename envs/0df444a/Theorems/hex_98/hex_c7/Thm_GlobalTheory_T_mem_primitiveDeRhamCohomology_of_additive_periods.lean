@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c7.Thm_GlobalTheory_T_mem_primitiveDeRhamCohomology_of_additive_periods
 -- name    : GlobalTheory.T.mem_primitiveDeRhamCohomology_of_additive_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:37.898829+00:00
 -- url     : https://prove2.me/theorems/98c76652-2d04-500e-ba29-ea32b91e4140

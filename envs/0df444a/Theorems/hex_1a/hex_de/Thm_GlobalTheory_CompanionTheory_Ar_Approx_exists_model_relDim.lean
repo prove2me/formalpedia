@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_de.Thm_GlobalTheory_CompanionTheory_Ar_Approx_exists_model_relDim
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.exists_model_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:15.092483+00:00
 -- url     : https://prove2.me/theorems/1ade8681-402c-5b86-918a-b215ed85db2a

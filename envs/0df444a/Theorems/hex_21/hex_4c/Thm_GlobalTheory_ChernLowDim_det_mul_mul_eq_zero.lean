@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4c.Thm_GlobalTheory_ChernLowDim_det_mul_mul_eq_zero
 -- name    : GlobalTheory.ChernLowDim.det_mul_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:07.020981+00:00
 -- url     : https://prove2.me/theorems/214cb9cd-4a7b-5a02-bc82-71c428f2d7d6

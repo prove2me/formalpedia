@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_a2.Thm_GlobalTheory_FibTriv_lineVec_ne_zero
 -- name    : GlobalTheory.FibTriv.lineVec_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:22.886318+00:00
 -- url     : https://prove2.me/theorems/f2a29a59-b246-5f28-a4a2-521f9271ce89

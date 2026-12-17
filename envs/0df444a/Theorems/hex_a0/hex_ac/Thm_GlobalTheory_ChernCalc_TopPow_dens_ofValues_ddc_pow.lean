@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_ac.Thm_GlobalTheory_ChernCalc_TopPow_dens_ofValues_ddc_pow
 -- name    : GlobalTheory.ChernCalc.TopPow.dens_ofValues_ddc_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:30.707755+00:00
 -- url     : https://prove2.me/theorems/a0acc90c-fbaa-5e43-8cd9-8f9a85925472

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_a4.Thm_GlobalTheory_BotSmallDict_vac_const
 -- name    : GlobalTheory.BotSmallDict.vac_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:02.27139+00:00
 -- url     : https://prove2.me/theorems/13a46620-2084-5585-83b8-9248762bd6a2

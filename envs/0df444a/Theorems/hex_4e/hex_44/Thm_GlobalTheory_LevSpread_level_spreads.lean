@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_44.Thm_GlobalTheory_LevSpread_level_spreads
 -- name    : GlobalTheory.LevSpread.level_spreads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:03.109885+00:00
 -- url     : https://prove2.me/theorems/4e4419ae-82fc-53d8-aa87-1be007ef81a3

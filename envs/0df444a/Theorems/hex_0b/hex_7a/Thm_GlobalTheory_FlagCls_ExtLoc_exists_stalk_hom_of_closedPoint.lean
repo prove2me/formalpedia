@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_7a.Thm_GlobalTheory_FlagCls_ExtLoc_exists_stalk_hom_of_closedPoint
 -- name    : GlobalTheory.FlagCls.ExtLoc.exists_stalk_hom_of_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:03.635663+00:00
 -- url     : https://prove2.me/theorems/0b7aa74a-0469-5c8c-8343-5cf5b0cbc1ec

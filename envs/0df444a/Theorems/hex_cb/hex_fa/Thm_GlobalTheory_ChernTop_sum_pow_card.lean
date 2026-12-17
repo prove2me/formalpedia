@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_fa.Thm_GlobalTheory_ChernTop_sum_pow_card
 -- name    : GlobalTheory.ChernTop.sum_pow_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:45:38.531675+00:00
 -- url     : https://prove2.me/theorems/cbfaa8b4-8840-5d78-9217-7a6140b06988

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_50.Thm_GlobalTheory_GradedCompare_Cmp_abs_log_lminor
 -- name    : GlobalTheory.GradedCompare.Cmp.abs_log_lminor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:55:18.235573+00:00
 -- url     : https://prove2.me/theorems/025008ae-050f-5487-a6a4-b63291b97978

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_22.Thm_GlobalTheory_ThKLeftInv_left_invariant
 -- name    : GlobalTheory.ThKLeftInv.left_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:30.550913+00:00
 -- url     : https://prove2.me/theorems/d622588e-0f92-59ba-8874-1de27ef00b4f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6a.Thm_GlobalTheory_CompanionTheory_Ar_SingCmp_hodge_move
 -- name    : GlobalTheory.CompanionTheory.Ar.SingCmp.hodge_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:46:04.840479+00:00
 -- url     : https://prove2.me/theorems/286afeda-b43d-5bb0-9b8f-967c2c98a2eb

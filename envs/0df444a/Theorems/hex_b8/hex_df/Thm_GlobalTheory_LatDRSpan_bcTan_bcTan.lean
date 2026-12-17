@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_df.Thm_GlobalTheory_LatDRSpan_bcTan_bcTan
 -- name    : GlobalTheory.LatDRSpan.bcTan_bcTan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:32.863488+00:00
 -- url     : https://prove2.me/theorems/b8dfade6-aa32-5344-90d7-8428f69f185c

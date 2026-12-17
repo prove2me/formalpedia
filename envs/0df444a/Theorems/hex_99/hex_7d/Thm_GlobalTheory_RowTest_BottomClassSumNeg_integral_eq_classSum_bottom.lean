@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_7d.Thm_GlobalTheory_RowTest_BottomClassSumNeg_integral_eq_classSum_bottom
 -- name    : GlobalTheory.RowTest.BottomClassSumNeg.integral_eq_classSum_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:21:41.587185+00:00
 -- url     : https://prove2.me/theorems/997dffae-0ce4-518b-a431-ace1ecc08688

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_36.Thm_GlobalTheory_JR_UnitStep_unitMatch_succ
 -- name    : GlobalTheory.JR.UnitStep.unitMatch_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:44.536375+00:00
 -- url     : https://prove2.me/theorems/8136c8bd-0ce0-5607-9508-f2406abe2b18

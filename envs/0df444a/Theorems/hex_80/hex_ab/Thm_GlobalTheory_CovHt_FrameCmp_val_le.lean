@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ab.Thm_GlobalTheory_CovHt_FrameCmp_val_le
 -- name    : GlobalTheory.CovHt.FrameCmp.val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:57.749699+00:00
 -- url     : https://prove2.me/theorems/80ab6ded-ef09-5d7d-a578-1cbd39fe977c

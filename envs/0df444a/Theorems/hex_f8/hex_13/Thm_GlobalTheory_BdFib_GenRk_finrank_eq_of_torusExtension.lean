@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_13.Thm_GlobalTheory_BdFib_GenRk_finrank_eq_of_torusExtension
 -- name    : GlobalTheory.BdFib.GenRk.finrank_eq_of_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:00.208005+00:00
 -- url     : https://prove2.me/theorems/f813f662-7363-5b22-adff-29d602325274

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_37.Thm_GlobalTheory_CxForm_PullDelClosed_delAt_dbarAt_pull_fderiv
 -- name    : GlobalTheory.CxForm.PullDelClosed.delAt_dbarAt_pull_fderiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:12.056974+00:00
 -- url     : https://prove2.me/theorems/fe37f24c-e522-5f65-aa2a-df40ae1f6a54

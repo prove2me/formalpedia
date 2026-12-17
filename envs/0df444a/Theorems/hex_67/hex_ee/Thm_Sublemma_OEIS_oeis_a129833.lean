@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_ee.Thm_Sublemma_OEIS_oeis_a129833
 -- name    : Sublemma.OEIS.oeis_a129833
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:43.360848+00:00
 -- url     : https://prove2.me/theorems/67eedd0d-e7a7-5fe9-b6fa-b04242b642ef

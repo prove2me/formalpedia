@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_27.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SmallProd_valLe_mul
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SmallProd.valLe_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:14:32.621718+00:00
 -- url     : https://prove2.me/theorems/3f27093d-0f94-5639-92ee-68b9aa9d48d4

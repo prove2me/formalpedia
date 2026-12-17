@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_27.Thm_GlobalTheory_GrFilt_exists_isFrame_subP
 -- name    : GlobalTheory.GrFilt.exists_isFrame_subP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:12.676062+00:00
 -- url     : https://prove2.me/theorems/e1277f7c-f343-5d88-bf11-487888235203

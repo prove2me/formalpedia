@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Plug_LowHeightBounds_htLow_all
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.LowHeightBounds.htLow_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:18:00.208046+00:00
 -- url     : https://prove2.me/theorems/95ee5b10-1316-5ad8-b70b-ff0cd089407c

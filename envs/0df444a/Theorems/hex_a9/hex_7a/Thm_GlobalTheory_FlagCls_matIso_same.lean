@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7a.Thm_GlobalTheory_FlagCls_matIso_same
 -- name    : GlobalTheory.FlagCls.matIso_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:18.409637+00:00
 -- url     : https://prove2.me/theorems/a97a99cf-fa1a-591e-8951-4a143b5a93a5

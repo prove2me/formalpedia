@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c8.Thm_GlobalTheory_ChernCalc_topCoeff_eq_zero_of_isHomogeneous
 -- name    : GlobalTheory.ChernCalc.topCoeff_eq_zero_of_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:50.376076+00:00
 -- url     : https://prove2.me/theorems/f9c8b615-5278-55c8-b87d-5f15e29f4eab

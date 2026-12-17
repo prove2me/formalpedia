@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_c3.Thm_GlobalTheory_FlagCell_ae_leading_minors_mul_uni_ne_zero
 -- name    : GlobalTheory.FlagCell.ae_leading_minors_mul_uni_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:30.394932+00:00
 -- url     : https://prove2.me/theorems/14c3b84e-daec-53cd-8152-394f6976ec33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8f.Thm_GlobalTheory_T_completion_galoisInvariants_agree_mod_maxIdeal_pow
 -- name    : GlobalTheory.T.completion_galoisInvariants_agree_mod_maxIdeal_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:37.926732+00:00
 -- url     : https://prove2.me/theorems/8f8ffb03-500d-5709-876a-9e4507a0fc86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_5e.Thm_GlobalTheory_BlockPoint_SymPrim_dif_mid
 -- name    : GlobalTheory.BlockPoint.SymPrim.dif_mid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:41.299144+00:00
 -- url     : https://prove2.me/theorems/4c5ec452-958d-5de6-ac98-406b645316d4

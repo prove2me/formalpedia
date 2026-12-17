@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b4.Thm_GlobalTheory_EtaleKlt_divOver_restrict
 -- name    : GlobalTheory.EtaleKlt.divOver_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:02.569502+00:00
 -- url     : https://prove2.me/theorems/c1b467e4-7287-507f-975b-0e6fa1338c73

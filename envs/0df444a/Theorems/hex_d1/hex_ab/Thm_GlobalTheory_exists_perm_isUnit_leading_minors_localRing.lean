@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ab.Thm_GlobalTheory_exists_perm_isUnit_leading_minors_localRing
 -- name    : GlobalTheory.exists_perm_isUnit_leading_minors_localRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:38.240583+00:00
 -- url     : https://prove2.me/theorems/d1aba265-f4aa-5be5-9af8-c1f14c2fae41

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_81.Thm_GlobalTheory_FibTheta_lineCurv_chg
 -- name    : GlobalTheory.FibTheta.lineCurv_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:34.363486+00:00
 -- url     : https://prove2.me/theorems/a381147f-7831-57e5-a6ab-64876be8bb05

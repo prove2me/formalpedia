@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_91.Thm_GlobalTheory_AV_AbVar_pull_zsmul_of_symm
 -- name    : GlobalTheory.AV.AbVar.pull_zsmul_of_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:36.499484+00:00
 -- url     : https://prove2.me/theorems/10913bf9-8f5f-5283-bbe0-db6403e8293c

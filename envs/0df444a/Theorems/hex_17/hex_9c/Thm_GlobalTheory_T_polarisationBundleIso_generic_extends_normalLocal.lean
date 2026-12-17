@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_9c.Thm_GlobalTheory_T_polarisationBundleIso_generic_extends_normalLocal
 -- name    : GlobalTheory.T.polarisationBundleIso_generic_extends_normalLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:27.857689+00:00
 -- url     : https://prove2.me/theorems/179ca303-8936-5702-8351-04eb96f3b0c4

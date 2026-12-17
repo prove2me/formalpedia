@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ee.Thm_GlobalTheory_DualHeight_topSelf_dual
 -- name    : GlobalTheory.DualHeight.topSelf_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:52.808739+00:00
 -- url     : https://prove2.me/theorems/1bee7d55-6365-55a8-ace3-f89c6d4e0071

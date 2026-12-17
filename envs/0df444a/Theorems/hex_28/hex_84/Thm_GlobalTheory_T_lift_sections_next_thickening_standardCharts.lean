@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_84.Thm_GlobalTheory_T_lift_sections_next_thickening_standardCharts
 -- name    : GlobalTheory.T.lift_sections_next_thickening_standardCharts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:55:17.997213+00:00
 -- url     : https://prove2.me/theorems/288455d7-c492-5efa-921d-1d6ee980c301

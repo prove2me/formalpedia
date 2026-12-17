@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e2.Thm_GlobalTheory_T_chartValue_mem_range_of_agree_traitExtension
 -- name    : GlobalTheory.T.chartValue_mem_range_of_agree_traitExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:37:20.622602+00:00
 -- url     : https://prove2.me/theorems/f6e2b57d-8efe-5b2b-b603-d82bfbad2828

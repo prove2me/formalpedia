@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_5e.Thm_GlobalTheory_FlagCls_ExtLoc_extends_of_forall_dominating
 -- name    : GlobalTheory.FlagCls.ExtLoc.extends_of_forall_dominating
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:07.46017+00:00
 -- url     : https://prove2.me/theorems/3a5edae4-72a0-5ca0-9fbe-58b5e1dce3c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_29.Thm_GlobalTheory_FinPl_LineVanish_vanish
 -- name    : GlobalTheory.FinPl.LineVanish.vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:57:59.471472+00:00
 -- url     : https://prove2.me/theorems/8129e0de-bde8-5f8f-93c2-43f54868d75c

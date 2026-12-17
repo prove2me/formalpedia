@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_c6.Thm_WitnessExpansion_proposition_3
 -- name    : WitnessExpansion.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:47:12.660599+00:00
 -- url     : https://prove2.me/theorems/cbc6bdfb-0204-56f6-9b38-b0cfe36a5875

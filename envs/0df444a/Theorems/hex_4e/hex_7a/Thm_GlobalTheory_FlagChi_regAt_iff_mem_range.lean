@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_7a.Thm_GlobalTheory_FlagChi_regAt_iff_mem_range
 -- name    : GlobalTheory.FlagChi.regAt_iff_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:21.70079+00:00
 -- url     : https://prove2.me/theorems/4e7aab32-8e31-5b03-8f9d-f54192cade9f

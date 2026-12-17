@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c5.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_relational_encoding
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_relational_encoding
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:16:47.37571+00:00
 -- url     : https://prove2.me/theorems/81c5f1a9-55cd-4526-8bb9-323214604422

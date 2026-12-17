@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fa.Thm_GlobalTheory_CechPer_mem_primDR_of_isPer
 -- name    : GlobalTheory.CechPer.mem_primDR_of_isPer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:16.592724+00:00
 -- url     : https://prove2.me/theorems/e6fa1113-a7ef-5c29-9c31-3cf96e4a98fa

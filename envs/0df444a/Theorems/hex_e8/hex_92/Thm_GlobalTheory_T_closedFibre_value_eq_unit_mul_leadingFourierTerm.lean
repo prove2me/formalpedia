@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_92.Thm_GlobalTheory_T_closedFibre_value_eq_unit_mul_leadingFourierTerm
 -- name    : GlobalTheory.T.closedFibre_value_eq_unit_mul_leadingFourierTerm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:02.40563+00:00
 -- url     : https://prove2.me/theorems/e892fc01-c7c5-5928-aae9-a75ed7822b87

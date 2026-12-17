@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_61.Thm_GlobalTheory_FlagCls_coordAt_id_pullbackSections
 -- name    : GlobalTheory.FlagCls.coordAt_id_pullbackSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:24.443136+00:00
 -- url     : https://prove2.me/theorems/0f61885b-e4ba-5bcb-9a70-25df67fee061

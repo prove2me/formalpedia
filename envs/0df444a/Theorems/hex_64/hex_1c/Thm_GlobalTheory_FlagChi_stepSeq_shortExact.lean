@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_1c.Thm_GlobalTheory_FlagChi_stepSeq_shortExact
 -- name    : GlobalTheory.FlagChi.stepSeq_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:12.736549+00:00
 -- url     : https://prove2.me/theorems/641c8f21-5397-5515-a8cd-f6ab006c735f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_75.Thm_GlobalTheory_ThAutSmall_left_inv
 -- name    : GlobalTheory.ThAutSmall.left_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:31:09.657833+00:00
 -- url     : https://prove2.me/theorems/9875ae86-ea94-57b2-9ce2-7f83ba3b71eb

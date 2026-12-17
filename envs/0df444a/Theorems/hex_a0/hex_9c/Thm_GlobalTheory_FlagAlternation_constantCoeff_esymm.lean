@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_9c.Thm_GlobalTheory_FlagAlternation_constantCoeff_esymm
 -- name    : GlobalTheory.FlagAlternation.constantCoeff_esymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:16.405955+00:00
 -- url     : https://prove2.me/theorems/a09c4abb-ab0f-5daa-a53e-2bc1c878a260

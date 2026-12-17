@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f4.Thm_GlobalTheory_BadPt_Fibre_tv_omegaBase
 -- name    : GlobalTheory.BadPt.Fibre.tv_omegaBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:35.607341+00:00
 -- url     : https://prove2.me/theorems/a3f41bb0-bba4-5759-8846-242e2f89d564

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_da.Thm_GlobalTheory_FlagCls_isNormalScheme_of_isPreimmersion_of_flat
 -- name    : GlobalTheory.FlagCls.isNormalScheme_of_isPreimmersion_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:06.807363+00:00
 -- url     : https://prove2.me/theorems/9dda0dd6-037f-5268-8a8b-b776995b6981

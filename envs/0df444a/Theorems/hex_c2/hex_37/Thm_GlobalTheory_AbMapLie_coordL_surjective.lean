@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_37.Thm_GlobalTheory_AbMapLie_coordL_surjective
 -- name    : GlobalTheory.AbMapLie.coordL_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:58:58.254002+00:00
 -- url     : https://prove2.me/theorems/c2371553-0071-5a13-94ea-7712985bbd89

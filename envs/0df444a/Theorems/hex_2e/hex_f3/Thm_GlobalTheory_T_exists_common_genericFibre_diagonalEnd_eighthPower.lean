@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f3.Thm_GlobalTheory_T_exists_common_genericFibre_diagonalEnd_eighthPower
 -- name    : GlobalTheory.T.exists_common_genericFibre_diagonalEnd_eighthPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:24.817548+00:00
 -- url     : https://prove2.me/theorems/2ef3efdd-2632-5f48-8f73-e9f4df1fd390

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_ae.Thm_GlobalTheory_CovHt_FrameCmp_exists_frBor
 -- name    : GlobalTheory.CovHt.FrameCmp.exists_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:46.927228+00:00
 -- url     : https://prove2.me/theorems/ceae94bf-866b-5799-a582-5d007a4e598a

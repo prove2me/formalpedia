@@ -98105,14 +98105,14 @@
 {"parent": "RamanujanPetersson.SpaceFillA.exists_spaceFillingCurve_map_pi1geo_eq", "child": "RPLib_FX_SpFA_002", "via": ["solution", "statement"]}
 {"parent": "RoulletRioul2026.conv_unif_pert", "child": "RoulletRioul2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_3_part_1_lower_b52999369", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "GlobalTheory.DoubleCosetComm.InDC.theta", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "GlobalTheory.PairingLevels.Rep.theta", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairThetaUniformBoundFamily", "via": ["statement"]}
-{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "GlobalTheory.DoubleCosetComm.InDC.theta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsNatMulIntegralOfIsCompact", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "GlobalTheory.PairingLevels.Rep.theta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairThetaUniformBoundFamily", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.ExtendedRiemannHypothesis.Resonance.Tangent.ec64359_4088_1_3624_q846", "child": "OAIQ846ER042", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.InvFun.eval_resInt", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TorRef.InvFun.eval_resInt", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLinForms", "via": ["solution", "statement"]}
@@ -99055,11 +99055,11 @@
 {"parent": "GlobalTheory.ShFam.Pad.Pull.comb_iff", "child": "P2M_GlobalTheory_exists_baseChange_injective_of_dense__4624a04d1828", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Pad.Pull.comb_iff", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_IsBlockMetricDiagForm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ShFam.Pad.Pull.comb_iff", "child": "GlobalTheory.TwistBC.comb_iff", "via": ["statement"]}
-{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftLeftInvariant", "via": ["statement"]}
-{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["statement"]}
-{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
+{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaLiftLeftInvariant", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfComponentTensorAdelicFunctionEq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaBasicPropertiesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ThKRatInv.ratInv", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfCover.divisor_half_generated_on_cover", "child": "PI.TCS.TrE.span", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfCover.divisor_half_generated_on_cover", "child": "Formalism.FourierDecayAlt.P.CapelliAbstractCharacter.star", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.HalfCover.divisor_half_generated_on_cover", "child": "Formalism.FourierDecayAlt.P.DeterminantVectorSums.star", "via": ["solution", "statement"]}

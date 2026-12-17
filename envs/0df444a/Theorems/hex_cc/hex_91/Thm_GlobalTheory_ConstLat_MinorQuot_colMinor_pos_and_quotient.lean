@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_91.Thm_GlobalTheory_ConstLat_MinorQuot_colMinor_pos_and_quotient
 -- name    : GlobalTheory.ConstLat.MinorQuot.colMinor_pos_and_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:10:46.53302+00:00
 -- url     : https://prove2.me/theorems/cc915f97-5856-569d-9934-1521c42ffbc3

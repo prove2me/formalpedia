@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fa.Thm_GlobalTheory_FlagCell2_upU_row_eq
 -- name    : GlobalTheory.FlagCell2.upU_row_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:42.614956+00:00
 -- url     : https://prove2.me/theorems/32fa4da8-1cb5-5ab0-9639-d5c707e9d61c

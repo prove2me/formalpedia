@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_16.Thm_GlobalTheory_FlagZ_TautUniq_isFrame_pullStd
 -- name    : GlobalTheory.FlagZ.TautUniq.isFrame_pullStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:31.375598+00:00
 -- url     : https://prove2.me/theorems/0d161c32-1203-59bb-b9bc-e3ab120b8c85

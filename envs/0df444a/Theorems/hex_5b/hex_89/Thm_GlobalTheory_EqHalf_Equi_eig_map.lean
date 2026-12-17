@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_89.Thm_GlobalTheory_EqHalf_Equi_eig_map
 -- name    : GlobalTheory.EqHalf.Equi.eig_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:22.033487+00:00
 -- url     : https://prove2.me/theorems/5b89ab50-d545-5d29-9fe0-26d02473f9b5

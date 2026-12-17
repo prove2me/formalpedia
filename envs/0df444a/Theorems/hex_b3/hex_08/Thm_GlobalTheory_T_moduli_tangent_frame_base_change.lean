@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_08.Thm_GlobalTheory_T_moduli_tangent_frame_base_change
 -- name    : GlobalTheory.T.moduli_tangent_frame_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:35.025589+00:00
 -- url     : https://prove2.me/theorems/b3089123-5080-5127-a130-ff6272c00c44

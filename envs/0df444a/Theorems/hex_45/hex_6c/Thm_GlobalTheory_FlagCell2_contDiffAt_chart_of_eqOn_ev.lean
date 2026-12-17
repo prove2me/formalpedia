@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6c.Thm_GlobalTheory_FlagCell2_contDiffAt_chart_of_eqOn_ev
 -- name    : GlobalTheory.FlagCell2.contDiffAt_chart_of_eqOn_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:16.523495+00:00
 -- url     : https://prove2.me/theorems/456c2794-0def-5ddf-ba00-7d22b40841a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_59.Thm_GlobalTheory_MumProd_adj_inl
 -- name    : GlobalTheory.MumProd.adj_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:29.605162+00:00
 -- url     : https://prove2.me/theorems/5559ab06-c1e2-5f99-9b23-959614a22daf

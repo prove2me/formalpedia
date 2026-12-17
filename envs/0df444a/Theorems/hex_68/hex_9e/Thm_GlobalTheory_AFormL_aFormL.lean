@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_9e.Thm_GlobalTheory_AFormL_aFormL
 -- name    : GlobalTheory.AFormL.aFormL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:08.97718+00:00
 -- url     : https://prove2.me/theorems/689e4b56-fc70-5ffb-9973-11f1b8f44ab8

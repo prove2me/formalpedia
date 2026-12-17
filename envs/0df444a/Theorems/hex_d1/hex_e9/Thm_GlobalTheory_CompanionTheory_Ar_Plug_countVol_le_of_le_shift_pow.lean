@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_e9.Thm_GlobalTheory_CompanionTheory_Ar_Plug_countVol_le_of_le_shift_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.countVol_le_of_le_shift_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:21:56.948482+00:00
 -- url     : https://prove2.me/theorems/d1e901b3-58b7-5920-9f77-eee1fce214bc

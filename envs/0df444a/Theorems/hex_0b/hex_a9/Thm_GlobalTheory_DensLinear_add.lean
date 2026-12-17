@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_a9.Thm_GlobalTheory_DensLinear_add
 -- name    : GlobalTheory.DensLinear.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:30:30.985625+00:00
 -- url     : https://prove2.me/theorems/0ba92ffd-f003-5792-9d91-82b625d9e1a1

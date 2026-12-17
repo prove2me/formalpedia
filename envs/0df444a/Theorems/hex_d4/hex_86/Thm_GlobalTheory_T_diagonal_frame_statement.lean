@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_86.Thm_GlobalTheory_T_diagonal_frame_statement
 -- name    : GlobalTheory.T.diagonal_frame_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:20.008559+00:00
 -- url     : https://prove2.me/theorems/d4860378-39ed-5058-9b49-6b697e5dc98c

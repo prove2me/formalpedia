@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_0b.Thm_GlobalTheory_T_carried_flag_triangular_frame
 -- name    : GlobalTheory.T.carried_flag_triangular_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:32.497851+00:00
 -- url     : https://prove2.me/theorems/a50b79cd-1254-50e8-9459-5e8b626fe062

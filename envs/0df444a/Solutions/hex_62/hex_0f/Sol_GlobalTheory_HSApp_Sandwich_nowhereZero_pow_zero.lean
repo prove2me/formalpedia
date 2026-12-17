@@ -1,0 +1,120 @@
+-- Prove2me | solution 1 for GlobalTheory.HSApp.Sandwich.nowhereZero_pow_zero
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:35:07.267254+00:00
+-- url     : https://prove2.me/submissions/3f4b24b5-52ad-4494-a251-21806a4a4586
+
+import Mathlib
+import Definitions.hex_0d.hex_28.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379
+import Definitions.hex_8e.hex_d3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CuspIso
+import Definitions.hex_e2.hex_ca.Def_Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen
+import Definitions.hex_3f.hex_19.Def_Development_AbelianVarietyTheory_Definitions_Divisors_P22
+import Definitions.hex_b8.hex_ba.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_7d.hex_36.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DenseInterior_23def473f6482931
+import Definitions.hex_6c.hex_22.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__CrysToDRBijective_ca93d872d6a16924
+import Definitions.hex_77.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalIdealWeightSectionStatement
+import Definitions.hex_e7.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FreeOnOpenCuspIso
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+import Theorems.hex_aa.hex_42.Thm_Formalism_BaseCaseIdentities_OrdGE_pow
+import Theorems.hex_2f.hex_74.Thm_Formalism_FG_InjVAux_Good_pow
+import Theorems.hex_99.hex_db.Thm_Formalism_GradedWeylDivisibility_CoeffHom_pow
+import Theorems.hex_66.hex_df.Thm_Formalism_L2_FormalSeriesBounds_VF_Ge_pow
+import Theorems.hex_37.hex_8c.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_GermFun_exists_chart
+import Theorems.hex_d3.hex_6d.Thm_GlobalTheory_AffineThickening_Lifts_pow
+import Theorems.hex_2b.hex_fc.Thm_GlobalTheory_AmpleBig_IsLocalFn_pow
+import Theorems.hex_d5.hex_a4.Thm_GlobalTheory_AmpleLocal_Sc_pow
+import Theorems.hex_8d.hex_76.Thm_GlobalTheory_ArcPts_Special_exists_chart
+import Theorems.hex_12.hex_72.Thm_GlobalTheory_ArtinKernel_exists_chart
+import Theorems.hex_93.hex_91.Thm_GlobalTheory_Cartier_IsRegularFn_pow
+import Theorems.hex_be.hex_1c.Thm_GlobalTheory_CompHS_Cartier_germ_pow
+import Theorems.hex_55.hex_b8.Thm_GlobalTheory_DenseFibreIso_exists_chart
+import Theorems.hex_44.hex_02.Thm_GlobalTheory_Ex_NumD_Hom_Rel_pow
+import Theorems.hex_de.hex_32.Thm_GlobalTheory_Ex_Roots_pow
+import Theorems.hex_ce.hex_e5.Thm_GlobalTheory_Ex_TwNest_Mult_pow
+import Theorems.hex_9f.hex_f7.Thm_GlobalTheory_FibreFrame_exists_chart
+import Theorems.hex_39.hex_dc.Thm_GlobalTheory_FlagTan_exists_chart
+import Theorems.hex_0e.hex_bd.Thm_GlobalTheory_FockCompare_RealChart_exists_chart
+import Theorems.hex_ca.hex_b9.Thm_GlobalTheory_HasQExpansion_pow
+import Theorems.hex_d1.hex_57.Thm_GlobalTheory_HolSecAlg_exists_chart
+import Theorems.hex_7b.hex_f4.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ZeroWeightSections_IsSecZ_pow
+import Theorems.hex_32.hex_27.Thm_GlobalTheory_IsGenerated_pow
+import Theorems.hex_ff.hex_5a.Thm_GlobalTheory_KeyFam_Val_pow
+import Theorems.hex_db.hex_a1.Thm_GlobalTheory_KeyKa_KaHol_exists_chart
+import Theorems.hex_62.hex_0b.Thm_GlobalTheory_KeyRoot_IsVal_pow
+import Theorems.hex_43.hex_05.Thm_GlobalTheory_LocM_Mdl_exists_chart
+import Theorems.hex_4d.hex_99.Thm_GlobalTheory_LocalLift_exists_chart
+import Theorems.hex_af.hex_cb.Thm_GlobalTheory_LogDR_exists_chart
+import Theorems.hex_73.hex_dc.Thm_GlobalTheory_MulSplit_IsG_pow
+import Theorems.hex_11.hex_75.Thm_GlobalTheory_PairingLevels_Rep_pow
+import Theorems.hex_4b.hex_11.Thm_GlobalTheory_PowUnif_exists_chart
+import Theorems.hex_2e.hex_28.Thm_GlobalTheory_ProjVar_Var_HasVal_pow
+import Theorems.hex_df.hex_85.Thm_GlobalTheory_PullHermitian_exists_chart
+import Theorems.hex_bb.hex_da.Thm_GlobalTheory_RelExp_HolAt_pow
+import Theorems.hex_e7.hex_d1.Thm_GlobalTheory_RootConst_exists_chart
+import Theorems.hex_08.hex_f7.Thm_GlobalTheory_SS_FrobLB_Fix_pow
+import Theorems.hex_6f.hex_4b.Thm_GlobalTheory_SS_WeakNeronEx_exists_chart
+import Theorems.hex_3b.hex_c4.Thm_GlobalTheory_SelfCube_exists_chart
+import Theorems.hex_6d.hex_2a.Thm_GlobalTheory_ShFam_Descent_exists_chart
+import Theorems.hex_a1.hex_4c.Thm_GlobalTheory_ShFam_EigLoc_exists_chart
+import Theorems.hex_b7.hex_df.Thm_GlobalTheory_ShFam_OrbitUnip_LinGrowth_pow
+import Theorems.hex_9c.hex_39.Thm_GlobalTheory_SimilUnit_IsVal_pow
+import Theorems.hex_fb.hex_e2.Thm_GlobalTheory_Specialise_Specializes_pow
+import Theorems.hex_2e.hex_b8.Thm_GlobalTheory_SymmetricSemicharacter_exists_chart
+import Theorems.hex_83.hex_95.Thm_GlobalTheory_TateTower_LevelIso_pow
+import Theorems.hex_be.hex_f9.Thm_GlobalTheory_TauTwist_IsScalarForm_pow
+import Theorems.hex_8f.hex_d6.Thm_GlobalTheory_ThetaBundleSym_HasFactor_pow
+import Theorems.hex_d9.hex_f5.Thm_GlobalTheory_ThetaCompare_Reg_pow
+import Theorems.hex_66.hex_9e.Thm_GlobalTheory_ThetaModelGroup_exists_chart
+import Theorems.hex_97.hex_ba.Thm_GlobalTheory_TorsionLift_Im_pow
+import Theorems.hex_93.hex_60.Thm_GlobalTheory_TorusNil_exists_chart
+import Theorems.hex_a6.hex_7e.Thm_GlobalTheory_UT_CoefField_HE_pow
+import Theorems.hex_a2.hex_5e.Thm_GlobalTheory_UT_CoefVal_HV_pow
+import Theorems.hex_29.hex_86.Thm_GlobalTheory_UT_PhiOrder_Rep_pow
+import Theorems.hex_02.hex_ef.Thm_GlobalTheory_UT_SymFrame_GRep_pow
+import Theorems.hex_98.hex_bd.Thm_GlobalTheory_Vanishing_nowhereZero_of_exists
+import Theorems.hex_77.hex_f0.Thm_GlobalTheory_VolPoly_IsSec_pow
+import Theorems.hex_4d.hex_1e.Thm_GlobalTheory_Weight_StrictPos_pow
+import Theorems.hex_f0.hex_7e.Thm_GlobalTheory_ZH_FrameNorm_Reg_pow
+import Theorems.hex_79.hex_93.Thm_GlobalTheory_ZH_PowSec_Reg_pow
+import Theorems.hex_60.hex_09.Thm_GlobalTheory_ZH_ToImm_exists_chart
+import Theorems.hex_14.hex_87.Thm_GlobalTheory_ZM_CoordChart_exists_chart
+import Theorems.hex_64.hex_c0.Thm_GlobalTheory_ZM_LocalCoord_exists_chart
+import Theorems.hex_bb.hex_20.Thm_GlobalTheory_ZM_OpenFamily_exists_chart
+import Theorems.hex_20.hex_83.Thm_ReciprocityTheory_AnForm_R_exists_chart
+import Theorems.hex_0a.hex_7e.Thm_ReciprocityTheory_ChartRestriction_G_Chart_exists_chart
+import Theorems.hex_78.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_exists_chart
+import Theorems.hex_63.hex_89.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_exists_chart
+import Theorems.hex_9b.hex_a5.Thm_ReciprocityTheory_ChartRestriction_G_Out_WeightPf_exists_chart
+import Theorems.hex_10.hex_a4.Thm_ReciprocityTheory_L2DbarEstimates_Y_hy
+import Theorems.hex_f6.hex_32.Thm_ReciprocityTheory_L2DbarEstimates_exists_chart
+import Theorems.hex_e6.hex_f8.Thm_ReciprocityTheory_PGsh_Up_MulStable_pow
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory Formalism.L2.Pj Formalism.BasicNotions
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory GlobalTheory.CechPic GlobalTheory.Vanishing GlobalTheory.HermTools GlobalTheory.Adelic GlobalTheory.CompHS GlobalTheory.CovTop
+open GlobalTheory.AllWt (Psi wtOf cuspOn latOn normOn petOn GoodOn GoodW bergOn framesOn)
+open GlobalTheory.FlagMod (FlagCover)
+open GlobalTheory.FlagTan (dimFlag)
+open GlobalTheory.HSApp
+open GlobalTheory GlobalTheory.HSApp GlobalTheory.HSApp.Sandwich
+variable {E : Type} [Field E] [NumberField E] [IsCMField E] {H : ReciprocityTheory.ChartRestriction.G.Geo.Tor.Host E} {Dw : Datum H}
+  {l : Level H} {Xo : Moduli Dw l} {c : Coeff l} {TF : TorFlag Xo c} {Z : Comp Xo c} {r : ℕ}
+  {U : ∀ σ : c.F →+* ℂ, Unf Xo c σ r} {P : WtPar Dw} (R : Choice TF.X Z U P)
+namespace GlobalTheory.HSApp.Sandwich
+theorem _root_.solution : NowhereZero (H0.ofSec R.str ⊤ (R.Δ₁.pow 0)) := nowhereZero_of_exists fun y hy => by
+  obtain ⟨i, hi⟩ := exists_chart R.Δ₁.isLB y
+  exact ⟨fun _ => i, mem_zpow_U.2 hi, by rw [R.Δ₁.germ_pow R.str 0 i y hy hi, pow_zero]; exact isUnit_one⟩
+end GlobalTheory.HSApp.Sandwich

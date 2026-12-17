@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_e2.Thm_GlobalTheory_FlagCell_exists_minors_ne_zero
 -- name    : GlobalTheory.FlagCell.exists_minors_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:08.078244+00:00
 -- url     : https://prove2.me/theorems/2ce2c406-330f-575c-b0fd-36836ffd5872

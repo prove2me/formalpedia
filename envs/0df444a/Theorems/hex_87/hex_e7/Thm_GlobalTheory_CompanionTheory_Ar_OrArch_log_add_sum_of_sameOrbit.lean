@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e7.Thm_GlobalTheory_CompanionTheory_Ar_OrArch_log_add_sum_of_sameOrbit
 -- name    : GlobalTheory.CompanionTheory.Ar.OrArch.log_add_sum_of_sameOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:19:55.683152+00:00
 -- url     : https://prove2.me/theorems/87e755f3-86c8-5f63-8402-cd427b62aaa6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_24.Thm_GlobalTheory_FormalAlg_isSystem_tower
 -- name    : GlobalTheory.FormalAlg.isSystem_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:32:20.668499+00:00
 -- url     : https://prove2.me/theorems/94243dd6-1416-5b9b-a983-701a3ae99235

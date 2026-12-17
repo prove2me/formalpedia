@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f5.Thm_P2M_GlobalTheory_Mum_NormLam_lbIso_cubeLB__5360862660c7
 -- name    : P2M_GlobalTheory_Mum_NormLam_lbIso_cubeLB__5360862660c7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:26:03.699429+00:00
 -- url     : https://prove2.me/theorems/9ff5aa98-2856-54b9-82a8-89dd0e2fc995

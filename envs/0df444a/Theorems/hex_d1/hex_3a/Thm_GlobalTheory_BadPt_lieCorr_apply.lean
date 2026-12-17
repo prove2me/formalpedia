@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_GlobalTheory_BadPt_lieCorr_apply
 -- name    : GlobalTheory.BadPt.lieCorr_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:20.853482+00:00
 -- url     : https://prove2.me/theorems/d13a2319-e694-5568-a84e-c0d63973ae0d

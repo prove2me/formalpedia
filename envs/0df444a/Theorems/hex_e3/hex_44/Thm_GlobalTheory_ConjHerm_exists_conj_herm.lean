@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_44.Thm_GlobalTheory_ConjHerm_exists_conj_herm
 -- name    : GlobalTheory.ConjHerm.exists_conj_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:38:08.787589+00:00
 -- url     : https://prove2.me/theorems/e3449e30-0ba8-5e03-8d47-eb1137948b2f

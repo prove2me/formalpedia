@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e8.Thm_GlobalTheory_T_finite_siegelPoints_e8ThetaPower
 -- name    : GlobalTheory.T.finite_siegelPoints_e8ThetaPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:52:58.253767+00:00
 -- url     : https://prove2.me/theorems/82e8faeb-7a99-5575-a4de-c7a6b3795aa5

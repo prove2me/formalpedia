@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ba.Thm_GlobalTheory_CompanionTheory_Ar_Plug_integer_weights_vocab
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.integer_weights_vocab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:05:38.583187+00:00
 -- url     : https://prove2.me/theorems/f4ba5e1b-4b8c-567e-b12d-5797d00c5b3b

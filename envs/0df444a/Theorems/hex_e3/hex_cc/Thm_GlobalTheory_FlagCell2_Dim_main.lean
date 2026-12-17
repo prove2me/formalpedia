@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_cc.Thm_GlobalTheory_FlagCell2_Dim_main
 -- name    : GlobalTheory.FlagCell2.Dim.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:34.045839+00:00
 -- url     : https://prove2.me/theorems/e3cc94a4-aee7-588a-8546-33ff17bfab67

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a6.Thm_GlobalTheory_FlagChi_coord_regular
 -- name    : GlobalTheory.FlagChi.coord_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:27.047082+00:00
 -- url     : https://prove2.me/theorems/8aa64660-926d-5125-9d57-765f23faf99a

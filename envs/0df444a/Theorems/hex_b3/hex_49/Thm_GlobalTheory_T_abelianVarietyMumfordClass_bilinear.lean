@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_49.Thm_GlobalTheory_T_abelianVarietyMumfordClass_bilinear
 -- name    : GlobalTheory.T.abelianVarietyMumfordClass_bilinear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:53.999398+00:00
 -- url     : https://prove2.me/theorems/b3494148-239c-554c-bb9c-ed004a5a8435

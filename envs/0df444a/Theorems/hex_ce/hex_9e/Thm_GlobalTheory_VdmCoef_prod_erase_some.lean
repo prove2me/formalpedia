@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_9e.Thm_GlobalTheory_VdmCoef_prod_erase_some
 -- name    : GlobalTheory.VdmCoef.prod_erase_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:13.170809+00:00
 -- url     : https://prove2.me/theorems/ce9ef9f3-a3fd-542c-b885-a1731c156e7e

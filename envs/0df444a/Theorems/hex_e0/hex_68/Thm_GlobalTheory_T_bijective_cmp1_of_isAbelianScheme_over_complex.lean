@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_68.Thm_GlobalTheory_T_bijective_cmp1_of_isAbelianScheme_over_complex
 -- name    : GlobalTheory.T.bijective_cmp1_of_isAbelianScheme_over_complex
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:23:05.735484+00:00
 -- url     : https://prove2.me/theorems/e068014d-d0be-58af-9891-5580561bf359

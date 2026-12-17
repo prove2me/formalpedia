@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_4d.Thm_GlobalTheory_ClopenPush_liftsFns_of_isClosedImmersion
 -- name    : GlobalTheory.ClopenPush.liftsFns_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:27.508622+00:00
 -- url     : https://prove2.me/theorems/7c4d9dc2-5739-58ce-94ba-9ccdc8cedebc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_5e.Thm_GlobalTheory_BadPt_TwoLagr_exists_inv
 -- name    : GlobalTheory.BadPt.TwoLagr.exists_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:32.840391+00:00
 -- url     : https://prove2.me/theorems/2d5e9a82-61dd-53cc-adf1-6ecb490f472a

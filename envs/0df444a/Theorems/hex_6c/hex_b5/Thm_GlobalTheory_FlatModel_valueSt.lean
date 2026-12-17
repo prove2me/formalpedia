@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b5.Thm_GlobalTheory_FlatModel_valueSt
 -- name    : GlobalTheory.FlatModel.valueSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:57:09.609976+00:00
 -- url     : https://prove2.me/theorems/6cb5ff25-f197-57fb-b439-f69b3d2c6df9

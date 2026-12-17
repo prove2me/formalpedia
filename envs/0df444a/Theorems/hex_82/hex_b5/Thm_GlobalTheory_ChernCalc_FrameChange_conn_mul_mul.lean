@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_b5.Thm_GlobalTheory_ChernCalc_FrameChange_conn_mul_mul
 -- name    : GlobalTheory.ChernCalc.FrameChange.conn_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:09.923692+00:00
 -- url     : https://prove2.me/theorems/82b57577-6f27-5e28-8a56-2d8a82aedc91

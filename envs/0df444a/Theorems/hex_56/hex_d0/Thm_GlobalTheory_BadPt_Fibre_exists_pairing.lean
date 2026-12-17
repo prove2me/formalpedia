@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d0.Thm_GlobalTheory_BadPt_Fibre_exists_pairing
 -- name    : GlobalTheory.BadPt.Fibre.exists_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:59.292555+00:00
 -- url     : https://prove2.me/theorems/56d096f2-c214-504b-85e1-b373bb1a7aeb

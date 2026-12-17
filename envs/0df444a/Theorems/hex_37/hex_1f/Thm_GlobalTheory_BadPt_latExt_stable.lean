@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_1f.Thm_GlobalTheory_BadPt_latExt_stable
 -- name    : GlobalTheory.BadPt.latExt_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:15.716075+00:00
 -- url     : https://prove2.me/theorems/371f5097-3231-551d-9781-60ef17ab911d

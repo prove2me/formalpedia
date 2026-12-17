@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_59.Thm_GlobalTheory_InertVacLag_vac_not_mem_augAt
 -- name    : GlobalTheory.InertVacLag.vac_not_mem_augAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:25:25.23293+00:00
 -- url     : https://prove2.me/theorems/3a59c4ac-8144-5be9-8cab-fc78db8953de

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b6.Thm_GlobalTheory_GenRes_exists_birational_genSmooth
 -- name    : GlobalTheory.GenRes.exists_birational_genSmooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:39.092491+00:00
 -- url     : https://prove2.me/theorems/deb6a343-f921-5e4d-a2f5-67f82f41c370

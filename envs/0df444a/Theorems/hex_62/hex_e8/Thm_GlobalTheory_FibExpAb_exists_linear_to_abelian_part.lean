@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e8.Thm_GlobalTheory_FibExpAb_exists_linear_to_abelian_part
 -- name    : GlobalTheory.FibExpAb.exists_linear_to_abelian_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:20.837895+00:00
 -- url     : https://prove2.me/theorems/62e8ac0c-fda2-5bce-a182-f9a6b6020a6e

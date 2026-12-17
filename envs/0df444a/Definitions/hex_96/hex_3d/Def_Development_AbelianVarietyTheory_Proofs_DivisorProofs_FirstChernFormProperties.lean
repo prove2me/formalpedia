@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_96.hex_3d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernFormProperties
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernFormProperties
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T10:55:57.366516+00:00
+-- url     : https://prove2.me/theorems/963df98f-ccd8-508b-9cda-616bd9614e0f
+-- title:
+--   First Chern Form Properties
+-- statement:
+--   Definitions and structural lemmas for First Chern Form Properties, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FirstChernFormProperties.lean
+
+import Mathlib
+import Definitions.hex_ea.hex_cd.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LineSCShortExact
+import Definitions.hex_62.hex_41.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernRealClosedStatement
+import Definitions.hex_ab.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernTensorAddStatement
+import Definitions.hex_64.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernDualNegStatement
+import Definitions.hex_96.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernIsometricEqStatement
+import Definitions.hex_8c.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagOmegaFormRealStatement
+import Definitions.hex_b4.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernRealClosedStatement
+import Definitions.hex_aa.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernFlagIndependentStatement
+import Definitions.hex_6a.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagOmegaFormSqZeroStatement
+import Definitions.hex_be.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GradedFirstChernSumIndepStatement
+import Definitions.hex_20.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DdcOmegaFormEqC2SubC1ProductStatement
+import Definitions.hex_c6.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PointsMapHolomorphicStatement
+import Definitions.hex_11.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstChernFormPullbackStatement
+import Definitions.hex_13.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernFormPullbackStatement
+import Definitions.hex_22.hex_96.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumFirstChernGradedPullbackStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry MvPolynomial MeasureTheory
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxForm GlobalTheory.CxPts GlobalTheory.VB GlobalTheory.Cartier GlobalTheory.CovTest GlobalTheory.CovTest.SwapLine GlobalTheory.LineForm
+open scoped Classical
+namespace GlobalTheory.LineForm
+end GlobalTheory.LineForm
+
+

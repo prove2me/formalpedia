@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_10.Thm_GlobalTheory_FlagCls_matIso_mem_span
 -- name    : GlobalTheory.FlagCls.matIso_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:17.665305+00:00
 -- url     : https://prove2.me/theorems/2c106c80-7e2d-5723-b05f-b4e5d7fa9df1

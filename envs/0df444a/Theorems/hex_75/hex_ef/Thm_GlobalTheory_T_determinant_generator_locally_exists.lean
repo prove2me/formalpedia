@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ef.Thm_GlobalTheory_T_determinant_generator_locally_exists
 -- name    : GlobalTheory.T.determinant_generator_locally_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:18.724938+00:00
 -- url     : https://prove2.me/theorems/75ef8158-e500-5be0-a53c-5295864a8bb2

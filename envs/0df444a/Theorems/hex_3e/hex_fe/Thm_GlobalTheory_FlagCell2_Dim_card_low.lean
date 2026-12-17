@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fe.Thm_GlobalTheory_FlagCell2_Dim_card_low
 -- name    : GlobalTheory.FlagCell2.Dim.card_low
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:51.488906+00:00
 -- url     : https://prove2.me/theorems/3efe3028-1906-560b-905e-3b6d9e33a45d

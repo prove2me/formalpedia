@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_01.Thm_GlobalTheory_BigNZ_DatReal_datum_real
 -- name    : GlobalTheory.BigNZ.DatReal.datum_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:18.70796+00:00
 -- url     : https://prove2.me/theorems/39018aa6-b25c-5840-b271-844cea9523f0

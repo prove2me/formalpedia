@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e4.Thm_GlobalTheory_T_pair_first_step
 -- name    : GlobalTheory.T.pair_first_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:04:04.180938+00:00
 -- url     : https://prove2.me/theorems/b3e41735-143f-5d1d-944f-422d9ed44529

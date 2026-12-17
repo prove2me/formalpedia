@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_04.Thm_GlobalTheory_BadPt_exists_isIncl
 -- name    : GlobalTheory.BadPt.exists_isIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:42:23.920236+00:00
 -- url     : https://prove2.me/theorems/ec047694-269f-5544-bae8-b53ba2c68f79

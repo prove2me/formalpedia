@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a9.Thm_PositivityTheory_Rg_Rsw_fjEis
 -- name    : PositivityTheory.Rg.Rsw.fjEis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:07:38.619804+00:00
 -- url     : https://prove2.me/theorems/09a99154-a1b9-539c-b00c-56f73d61517d

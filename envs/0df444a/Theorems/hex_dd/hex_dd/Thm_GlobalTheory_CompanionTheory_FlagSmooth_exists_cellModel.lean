@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_dd.Thm_GlobalTheory_CompanionTheory_FlagSmooth_exists_cellModel
 -- name    : GlobalTheory.CompanionTheory.FlagSmooth.exists_cellModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:17.400477+00:00
 -- url     : https://prove2.me/theorems/dddd8d63-8e2e-5def-a442-23c20061ce34

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_cInfAt_sheet_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.cInfAt_sheet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:47.818921+00:00
 -- url     : https://prove2.me/theorems/ab9f2847-26d9-56d9-abd9-6325b5c18df8

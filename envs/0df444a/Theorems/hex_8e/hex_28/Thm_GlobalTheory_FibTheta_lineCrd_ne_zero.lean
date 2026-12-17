@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_28.Thm_GlobalTheory_FibTheta_lineCrd_ne_zero
 -- name    : GlobalTheory.FibTheta.lineCrd_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:42.977727+00:00
 -- url     : https://prove2.me/theorems/8e280d70-b219-5249-ba19-97238dede282

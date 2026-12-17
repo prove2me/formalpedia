@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b0.Thm_GlobalTheory_T_integral_model_map_extension
 -- name    : GlobalTheory.T.integral_model_map_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:44:45.31992+00:00
 -- url     : https://prove2.me/theorems/83b0b25b-5f04-5201-8078-80c8b5b7a502

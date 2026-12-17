@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9d.Thm_GlobalTheory_EqHalf_nonempty_basis
 -- name    : GlobalTheory.EqHalf.nonempty_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:13.086998+00:00
 -- url     : https://prove2.me/theorems/639d3edc-3104-54cf-9a91-c69a0a1fc4b5

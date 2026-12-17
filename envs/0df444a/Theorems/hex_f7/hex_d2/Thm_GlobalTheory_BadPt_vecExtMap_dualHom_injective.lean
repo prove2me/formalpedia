@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d2.Thm_GlobalTheory_BadPt_vecExtMap_dualHom_injective
 -- name    : GlobalTheory.BadPt.vecExtMap_dualHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:17.083697+00:00
 -- url     : https://prove2.me/theorems/f7d2f7fe-1881-5f2f-b7ea-d2dce6d585f3

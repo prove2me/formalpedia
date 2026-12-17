@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_f7.Thm_GlobalTheory_T_auxiliary_set_l_adic_place
 -- name    : GlobalTheory.T.auxiliary_set_l_adic_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:24:49.999601+00:00
 -- url     : https://prove2.me/theorems/fdf7d8d2-477e-5515-b9d4-720d5012c6c8

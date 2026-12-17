@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a9.Thm_GlobalTheory_EqHalf_mem_cmSet_iff
 -- name    : GlobalTheory.EqHalf.mem_cmSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:17.044478+00:00
 -- url     : https://prove2.me/theorems/e7a93c8d-2af8-5b29-a24b-899d0828c5a5

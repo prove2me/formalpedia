@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9b.Thm_GlobalTheory_T_exists_clear_denominators_ampleHermLineBundle
 -- name    : GlobalTheory.T.exists_clear_denominators_ampleHermLineBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:24.211402+00:00
 -- url     : https://prove2.me/theorems/9f9bad68-f8e8-5e34-bf2b-fd1ebf8e7ec9

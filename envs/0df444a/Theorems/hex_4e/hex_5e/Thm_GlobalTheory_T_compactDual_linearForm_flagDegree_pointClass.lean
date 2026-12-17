@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_5e.Thm_GlobalTheory_T_compactDual_linearForm_flagDegree_pointClass
 -- name    : GlobalTheory.T.compactDual_linearForm_flagDegree_pointClass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:14.949657+00:00
 -- url     : https://prove2.me/theorems/4e5eff7f-44ab-5c76-a4fe-165c947b91e2

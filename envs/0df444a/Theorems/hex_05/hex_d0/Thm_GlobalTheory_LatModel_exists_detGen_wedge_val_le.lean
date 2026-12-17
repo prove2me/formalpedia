@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_d0.Thm_GlobalTheory_LatModel_exists_detGen_wedge_val_le
 -- name    : GlobalTheory.LatModel.exists_detGen_wedge_val_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:14:26.652556+00:00
 -- url     : https://prove2.me/theorems/05d0ee5c-7d49-5faa-aa05-6142cf38aeb2

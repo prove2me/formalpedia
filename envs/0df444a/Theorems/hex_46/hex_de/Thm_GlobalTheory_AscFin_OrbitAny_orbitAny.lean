@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_de.Thm_GlobalTheory_AscFin_OrbitAny_orbitAny
 -- name    : GlobalTheory.AscFin.OrbitAny.orbitAny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:46:58.084774+00:00
 -- url     : https://prove2.me/theorems/46dec280-b002-5c04-9ef2-db53b8409688

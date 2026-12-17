@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_b2.Thm_GlobalTheory_Mum_endData_symm_and_ofOAct
 -- name    : GlobalTheory.Mum.endData_symm_and_ofOAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:31:53.753104+00:00
 -- url     : https://prove2.me/theorems/36b20cca-a6ef-51dc-836a-5a91b2768048

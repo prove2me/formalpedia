@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_38.Thm_GlobalTheory_FlagCov_evalPt_genPt_comp
 -- name    : GlobalTheory.FlagCov.evalPt_genPt_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:32.796755+00:00
 -- url     : https://prove2.me/theorems/7d38d6ef-0342-52c5-953b-618af0c6d7dc

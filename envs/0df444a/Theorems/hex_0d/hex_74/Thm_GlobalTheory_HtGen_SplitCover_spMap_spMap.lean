@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_74.Thm_GlobalTheory_HtGen_SplitCover_spMap_spMap
 -- name    : GlobalTheory.HtGen.SplitCover.spMap_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:18.9545+00:00
 -- url     : https://prove2.me/theorems/0d74a911-424f-5e35-b993-7365e34a7b77

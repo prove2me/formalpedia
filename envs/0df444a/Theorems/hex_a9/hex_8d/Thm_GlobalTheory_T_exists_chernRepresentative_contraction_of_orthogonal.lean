@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_8d.Thm_GlobalTheory_T_exists_chernRepresentative_contraction_of_orthogonal
 -- name    : GlobalTheory.T.exists_chernRepresentative_contraction_of_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:57:19.760094+00:00
 -- url     : https://prove2.me/theorems/a98da6e3-15f2-50a6-8b9e-65e5abd63671

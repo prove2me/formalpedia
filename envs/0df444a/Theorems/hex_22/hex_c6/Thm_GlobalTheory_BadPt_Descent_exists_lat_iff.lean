@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_c6.Thm_GlobalTheory_BadPt_Descent_exists_lat_iff
 -- name    : GlobalTheory.BadPt.Descent.exists_lat_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:12.905014+00:00
 -- url     : https://prove2.me/theorems/22c6f00b-4b51-5da2-ba83-c6e4fa07563a

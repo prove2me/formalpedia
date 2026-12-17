@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c3.Thm_GlobalTheory_CompanionTheory_MixZ_measurableSet_ev_eq_zero
 -- name    : GlobalTheory.CompanionTheory.MixZ.measurableSet_ev_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:56.171486+00:00
 -- url     : https://prove2.me/theorems/93c331bc-1ab2-5027-a056-f397ac4c7189

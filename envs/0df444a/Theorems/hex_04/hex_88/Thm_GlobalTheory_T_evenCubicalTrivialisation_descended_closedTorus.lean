@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_88.Thm_GlobalTheory_T_evenCubicalTrivialisation_descended_closedTorus
 -- name    : GlobalTheory.T.evenCubicalTrivialisation_descended_closedTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:02.060561+00:00
 -- url     : https://prove2.me/theorems/0488ca03-0c14-575c-aecd-8e9db614b7f6

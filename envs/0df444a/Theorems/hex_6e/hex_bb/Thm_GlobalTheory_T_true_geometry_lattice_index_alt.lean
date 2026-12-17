@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_bb.Thm_GlobalTheory_T_true_geometry_lattice_index_alt
 -- name    : GlobalTheory.T.true_geometry_lattice_index_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:34.606921+00:00
 -- url     : https://prove2.me/theorems/6ebb484d-bde1-54cf-8ded-3e5b104798a5

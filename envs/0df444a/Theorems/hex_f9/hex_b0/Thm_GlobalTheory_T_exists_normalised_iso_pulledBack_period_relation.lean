@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b0.Thm_GlobalTheory_T_exists_normalised_iso_pulledBack_period_relation
 -- name    : GlobalTheory.T.exists_normalised_iso_pulledBack_period_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:25.508663+00:00
 -- url     : https://prove2.me/theorems/f9b060e2-e43c-55d4-90da-6c935d199565

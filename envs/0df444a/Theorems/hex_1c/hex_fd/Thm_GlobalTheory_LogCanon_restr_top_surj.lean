@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fd.Thm_GlobalTheory_LogCanon_restr_top_surj
 -- name    : GlobalTheory.LogCanon.restr_top_surj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:06.49932+00:00
 -- url     : https://prove2.me/theorems/1cfd27f7-bf83-5c26-aba6-dd2445c8b258

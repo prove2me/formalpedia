@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Count_small_shift
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Count.small_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:14.910522+00:00
 -- url     : https://prove2.me/theorems/fe94e631-071a-5d83-bf05-493a51bb1d85

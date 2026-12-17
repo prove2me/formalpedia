@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_bc.Thm_GlobalTheory_BadPt_FrobSpan_omegaMap_injective_of_antisymm
 -- name    : GlobalTheory.BadPt.FrobSpan.omegaMap_injective_of_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:11.958399+00:00
 -- url     : https://prove2.me/theorems/30bc9bfb-ce1a-5c05-8678-bb5289626dfc

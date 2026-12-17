@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_57.Thm_GlobalTheory_BadPt_Fibre_frob_span
 -- name    : GlobalTheory.BadPt.Fibre.frob_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:26.411502+00:00
 -- url     : https://prove2.me/theorems/5757cd1b-862a-5a2e-a00f-75433bb0609e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8a.Thm_GlobalTheory_DetLine_PeriodFlat_exists_reading
 -- name    : GlobalTheory.DetLine.PeriodFlat.exists_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:55.63599+00:00
 -- url     : https://prove2.me/theorems/cb8a7ad2-c2b8-5a1a-870e-c9e3325ce86b

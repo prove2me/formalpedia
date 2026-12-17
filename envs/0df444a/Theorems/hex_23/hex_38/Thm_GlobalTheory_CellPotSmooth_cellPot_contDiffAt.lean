@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_38.Thm_GlobalTheory_CellPotSmooth_cellPot_contDiffAt
 -- name    : GlobalTheory.CellPotSmooth.cellPot_contDiffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:03.437157+00:00
 -- url     : https://prove2.me/theorems/2338a5a5-0321-5837-8c6d-a86ac4829607

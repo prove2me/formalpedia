@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_ea.Thm_GlobalTheory_FamTrace_uloc_T_of_inLevG_alt
 -- name    : GlobalTheory.FamTrace.uloc_T_of_inLevG_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:54:33.215173+00:00
 -- url     : https://prove2.me/theorems/f9ea5052-74b2-5977-b830-0156bc8e7195

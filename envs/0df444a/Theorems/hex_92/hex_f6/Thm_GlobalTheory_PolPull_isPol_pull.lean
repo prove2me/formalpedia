@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_f6.Thm_GlobalTheory_PolPull_isPol_pull
 -- name    : GlobalTheory.PolPull.isPol_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:15:44.657906+00:00
 -- url     : https://prove2.me/theorems/92f6f36e-75c5-5830-adb0-b183d98c88cc

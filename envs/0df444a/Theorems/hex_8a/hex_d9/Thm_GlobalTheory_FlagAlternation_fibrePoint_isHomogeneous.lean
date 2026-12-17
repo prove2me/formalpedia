@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_d9.Thm_GlobalTheory_FlagAlternation_fibrePoint_isHomogeneous
 -- name    : GlobalTheory.FlagAlternation.fibrePoint_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:01.976142+00:00
 -- url     : https://prove2.me/theorems/8ad9b163-0d49-570b-9af4-b4201f512f42

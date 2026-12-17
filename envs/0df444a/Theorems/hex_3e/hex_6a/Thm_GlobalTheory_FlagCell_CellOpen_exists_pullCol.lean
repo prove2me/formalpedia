@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_6a.Thm_GlobalTheory_FlagCell_CellOpen_exists_pullCol
 -- name    : GlobalTheory.FlagCell.CellOpen.exists_pullCol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:56.470495+00:00
 -- url     : https://prove2.me/theorems/3e6a9e7f-365b-5af8-b739-5870a7868d58

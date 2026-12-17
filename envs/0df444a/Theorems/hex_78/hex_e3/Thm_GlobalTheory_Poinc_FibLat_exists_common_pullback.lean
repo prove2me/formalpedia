@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_e3.Thm_GlobalTheory_Poinc_FibLat_exists_common_pullback
 -- name    : GlobalTheory.Poinc.FibLat.exists_common_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:59.86296+00:00
 -- url     : https://prove2.me/theorems/78e3faa8-55d5-5e46-90ad-e8eea95519d9

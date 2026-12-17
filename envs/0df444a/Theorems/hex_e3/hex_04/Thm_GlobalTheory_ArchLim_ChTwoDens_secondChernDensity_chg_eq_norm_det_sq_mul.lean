@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_04.Thm_GlobalTheory_ArchLim_ChTwoDens_secondChernDensity_chg_eq_norm_det_sq_mul
 -- name    : GlobalTheory.ArchLim.ChTwoDens.secondChernDensity_chg_eq_norm_det_sq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:23:21.195355+00:00
 -- url     : https://prove2.me/theorems/e304baae-b50c-5b5c-b206-f778ccf27197

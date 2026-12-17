@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_c0.Thm_GlobalTheory_FlagMod_FieldFlag_flagCells_frames_triangular_common
 -- name    : GlobalTheory.FlagMod.FieldFlag.flagCells_frames_triangular_common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:43.822436+00:00
 -- url     : https://prove2.me/theorems/5ac0ce0b-d106-5824-99de-aa7f90ce73e3

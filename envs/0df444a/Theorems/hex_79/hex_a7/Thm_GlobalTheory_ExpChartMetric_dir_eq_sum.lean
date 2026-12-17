@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_a7.Thm_GlobalTheory_ExpChartMetric_dir_eq_sum
 -- name    : GlobalTheory.ExpChartMetric.dir_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:42.40348+00:00
 -- url     : https://prove2.me/theorems/79a75329-9273-5270-b752-5be2abd224f9

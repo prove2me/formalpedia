@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_db.Thm_GlobalTheory_TwoSeq_resQ_app
 -- name    : GlobalTheory.TwoSeq.resQ_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:23.448034+00:00
 -- url     : https://prove2.me/theorems/92dbe02e-6304-5765-9b04-4712e49fb144

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_cb.Thm_GlobalTheory_ArithCurve_isAffine_and_finite
 -- name    : GlobalTheory.ArithCurve.isAffine_and_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:39:09.026474+00:00
 -- url     : https://prove2.me/theorems/91cb1b89-48fa-581d-9704-a8e3f3705a68

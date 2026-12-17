@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_91.Thm_GlobalTheory_ChernTopDens_kappa_div
 -- name    : GlobalTheory.ChernTopDens.kappa_div
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:24.025486+00:00
 -- url     : https://prove2.me/theorems/a5918564-2b09-5096-aa44-fa49846ec135

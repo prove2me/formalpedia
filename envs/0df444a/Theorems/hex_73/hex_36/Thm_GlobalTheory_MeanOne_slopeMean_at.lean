@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_36.Thm_GlobalTheory_MeanOne_slopeMean_at
 -- name    : GlobalTheory.MeanOne.slopeMean_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:59:25.351786+00:00
 -- url     : https://prove2.me/theorems/7336586b-5ea7-5595-9e89-44b5d06ab4dd

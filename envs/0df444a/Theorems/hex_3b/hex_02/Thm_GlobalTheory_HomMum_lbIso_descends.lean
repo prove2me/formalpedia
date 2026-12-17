@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_02.Thm_GlobalTheory_HomMum_lbIso_descends
 -- name    : GlobalTheory.HomMum.lbIso_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:24:58.703456+00:00
 -- url     : https://prove2.me/theorems/3b021c7a-7cf1-535d-9d55-e7202cef8b91

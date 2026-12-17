@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_fc.Thm_GlobalTheory_FlagCell2_exists_posDef_grD
 -- name    : GlobalTheory.FlagCell2.exists_posDef_grD
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:53.401487+00:00
 -- url     : https://prove2.me/theorems/92fc4b36-f6e5-52bc-ac19-4450370d67e6

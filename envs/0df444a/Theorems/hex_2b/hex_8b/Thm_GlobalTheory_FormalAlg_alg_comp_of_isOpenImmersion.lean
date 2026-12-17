@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_8b.Thm_GlobalTheory_FormalAlg_alg_comp_of_isOpenImmersion
 -- name    : GlobalTheory.FormalAlg.alg_comp_of_isOpenImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:39.699878+00:00
 -- url     : https://prove2.me/theorems/2b8bd9ef-f059-5470-a44d-60f4999ff1d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_3f.Thm_GlobalTheory_T_good_reduction_statement_holds
 -- name    : GlobalTheory.T.good_reduction_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:21:35.531989+00:00
 -- url     : https://prove2.me/theorems/ec3f3dfa-7d9d-5af7-9fd6-60659ac43e6f

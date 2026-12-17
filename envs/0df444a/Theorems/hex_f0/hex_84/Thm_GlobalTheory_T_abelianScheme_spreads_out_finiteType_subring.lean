@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_84.Thm_GlobalTheory_T_abelianScheme_spreads_out_finiteType_subring
 -- name    : GlobalTheory.T.abelianScheme_spreads_out_finiteType_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:59:51.352881+00:00
 -- url     : https://prove2.me/theorems/f084cc84-8771-5c77-b659-70d27fa7ec24

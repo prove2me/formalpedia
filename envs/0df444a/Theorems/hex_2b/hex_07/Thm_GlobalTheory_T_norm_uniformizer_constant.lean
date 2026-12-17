@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_07.Thm_GlobalTheory_T_norm_uniformizer_constant
 -- name    : GlobalTheory.T.norm_uniformizer_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:56.279974+00:00
 -- url     : https://prove2.me/theorems/2b078b4d-8460-5131-857c-e524974619c5

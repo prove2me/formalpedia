@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_42.Thm_GlobalTheory_PlugPt_rowE_part_ties
 -- name    : GlobalTheory.PlugPt.rowE_part_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:19.959487+00:00
 -- url     : https://prove2.me/theorems/bb42876a-08da-5aff-b076-271ce5386648

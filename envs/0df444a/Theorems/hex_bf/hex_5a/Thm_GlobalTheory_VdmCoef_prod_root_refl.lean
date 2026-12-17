@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_5a.Thm_GlobalTheory_VdmCoef_prod_root_refl
 -- name    : GlobalTheory.VdmCoef.prod_root_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:05.853971+00:00
 -- url     : https://prove2.me/theorems/bf5a6dbc-26f8-5f35-b340-4b63f613b932

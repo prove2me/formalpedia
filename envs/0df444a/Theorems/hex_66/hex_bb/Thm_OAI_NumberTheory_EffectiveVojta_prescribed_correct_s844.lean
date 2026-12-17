@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_bb.Thm_OAI_NumberTheory_EffectiveVojta_prescribed_correct_s844
 -- name    : OAI.NumberTheory.EffectiveVojta.prescribed_correct_s844
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T18:05:43.918499+00:00
 -- url     : https://prove2.me/theorems/66bb5689-3fcd-5222-a8ac-1c64fdf86b69

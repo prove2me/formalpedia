@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ff.Thm_GlobalTheory_SncComp_relSnc_components
 -- name    : GlobalTheory.SncComp.relSnc_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:36.46234+00:00
 -- url     : https://prove2.me/theorems/4cfff9ab-99e2-5c21-8b0a-b748fb6faef0

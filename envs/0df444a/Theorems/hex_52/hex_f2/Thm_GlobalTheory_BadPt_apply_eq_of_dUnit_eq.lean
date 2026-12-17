@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f2.Thm_GlobalTheory_BadPt_apply_eq_of_dUnit_eq
 -- name    : GlobalTheory.BadPt.apply_eq_of_dUnit_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:21.734483+00:00
 -- url     : https://prove2.me/theorems/52f28b0a-717a-53a4-9aef-c2870ccc3e80

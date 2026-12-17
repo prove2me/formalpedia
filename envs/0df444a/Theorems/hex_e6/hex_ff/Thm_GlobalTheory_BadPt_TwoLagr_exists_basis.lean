@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ff.Thm_GlobalTheory_BadPt_TwoLagr_exists_basis
 -- name    : GlobalTheory.BadPt.TwoLagr.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:53.546033+00:00
 -- url     : https://prove2.me/theorems/e6ff2634-bb3a-59cc-a664-9c22cabedf1e

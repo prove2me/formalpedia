@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_cd.Thm_GlobalTheory_CompanionTheory_ArchDom_measurableSet_inter_preimage
 -- name    : GlobalTheory.CompanionTheory.ArchDom.measurableSet_inter_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:53.44029+00:00
 -- url     : https://prove2.me/theorems/6fcd4261-4633-5e5b-904d-5aa3c714f449

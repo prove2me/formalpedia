@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_17.Thm_GlobalTheory_T_exists_chart_cocycle_of_pullback_power_standard
 -- name    : GlobalTheory.T.exists_chart_cocycle_of_pullback_power_standard
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:53.175652+00:00
 -- url     : https://prove2.me/theorems/d817a9dd-017e-50d5-81d8-3963c2f72b87

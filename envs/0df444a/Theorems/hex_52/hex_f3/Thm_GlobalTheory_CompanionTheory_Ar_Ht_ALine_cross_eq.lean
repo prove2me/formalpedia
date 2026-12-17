@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f3.Thm_GlobalTheory_CompanionTheory_Ar_Ht_ALine_cross_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.ALine.cross_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:39.860935+00:00
 -- url     : https://prove2.me/theorems/52f33362-91e9-5a51-8b37-d95bf363cf60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_57.Thm_GlobalTheory_Mum_secK_ratio_descends
 -- name    : GlobalTheory.Mum.secK_ratio_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:12.701683+00:00
 -- url     : https://prove2.me/theorems/26572e3d-407e-5f93-a6ac-0c734ec6b338

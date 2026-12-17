@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0a.Thm_GlobalTheory_T_de_rham_to_h1_structure_surjective_abelian
 -- name    : GlobalTheory.T.de_rham_to_h1_structure_surjective_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:28:22.322631+00:00
 -- url     : https://prove2.me/theorems/840a3400-a39d-5b23-aef1-a8d29052311c

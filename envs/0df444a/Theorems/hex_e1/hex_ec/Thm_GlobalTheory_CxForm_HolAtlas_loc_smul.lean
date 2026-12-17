@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ec.Thm_GlobalTheory_CxForm_HolAtlas_loc_smul
 -- name    : GlobalTheory.CxForm.HolAtlas.loc_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:17.734008+00:00
 -- url     : https://prove2.me/theorems/e1ecd0e7-031e-5430-bf58-618f4385d836

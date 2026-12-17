@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3a.Thm_GlobalTheory_T_mumfordGoodGrowthBound_frameChange_orthogonalSummands
 -- name    : GlobalTheory.T.mumfordGoodGrowthBound_frameChange_orthogonalSummands
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:04.410746+00:00
 -- url     : https://prove2.me/theorems/5c3a9bb2-4a10-5140-be26-a533153465f8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_c9.Thm_GlobalTheory_ChernReg_exists_isExph
 -- name    : GlobalTheory.ChernReg.exists_isExph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:57.239423+00:00
 -- url     : https://prove2.me/theorems/ebc9f241-3667-5ab5-a5de-12874aace28b

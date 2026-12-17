@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_6f.Thm_GlobalTheory_FlagChi_epi_stepProj
 -- name    : GlobalTheory.FlagChi.epi_stepProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:50.192729+00:00
 -- url     : https://prove2.me/theorems/c96fa351-91a8-537a-a4cd-0f0a786ec20c

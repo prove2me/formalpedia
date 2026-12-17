@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_60.Thm_GlobalTheory_EigProjPoly_exists_scaled_eigProj
 -- name    : GlobalTheory.EigProjPoly.exists_scaled_eigProj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:23.532635+00:00
 -- url     : https://prove2.me/theorems/a2607fdb-dd3d-53a4-9d20-b2a4b81aa5bc

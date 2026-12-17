@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_31.Thm_GlobalTheory_DetHT_RegLoc_main
 -- name    : GlobalTheory.DetHT.RegLoc.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:40.672727+00:00
 -- url     : https://prove2.me/theorems/493154a4-d5a0-5bc2-86f9-ecd5c38d56fb

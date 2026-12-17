@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_c4.Thm_GlobalTheory_HodgeLocGeo_isHodgeFrame_model
 -- name    : GlobalTheory.HodgeLocGeo.isHodgeFrame_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:16:09.603244+00:00
 -- url     : https://prove2.me/theorems/81c4a673-198c-55e8-b09b-ab8adb3f44fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_17.Thm_GlobalTheory_T_integral_model_level_p_power_tangent
 -- name    : GlobalTheory.T.integral_model_level_p_power_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:08.265294+00:00
 -- url     : https://prove2.me/theorems/fb178a1b-ff74-59ed-9fc6-34ee9889c08a

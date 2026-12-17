@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0c.Thm_GlobalTheory_Poinc_exists_rechart_affine
 -- name    : GlobalTheory.Poinc.exists_rechart_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:02:25.820798+00:00
 -- url     : https://prove2.me/theorems/d20ca692-1f70-51ac-8a6b-9cc67a793552

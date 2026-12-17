@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d5.Thm_GlobalTheory_FlagCellDens_main
 -- name    : GlobalTheory.FlagCellDens.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:37.744439+00:00
 -- url     : https://prove2.me/theorems/53d54015-05e9-56ca-a967-956b68df37a3

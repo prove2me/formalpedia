@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_51.Thm_GlobalTheory_CxForm_delAt_dbarAt_linear_local
 -- name    : GlobalTheory.CxForm.delAt_dbarAt_linear_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:33:05.094361+00:00
 -- url     : https://prove2.me/theorems/2b51dcc4-f53f-5ba1-9a4d-cfc1c80119b8

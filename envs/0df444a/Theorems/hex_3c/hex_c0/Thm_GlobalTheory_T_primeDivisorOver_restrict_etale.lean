@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_c0.Thm_GlobalTheory_T_primeDivisorOver_restrict_etale
 -- name    : GlobalTheory.T.primeDivisorOver_restrict_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:33.590565+00:00
 -- url     : https://prove2.me/theorems/3cc046e2-ad8b-5853-a298-4233180b360a

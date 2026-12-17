@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_01.Thm_GlobalTheory_HSNef_MpDivTwist_mem_Bl_of_mul_pow_twist
 -- name    : GlobalTheory.HSNef.MpDivTwist.mem_Bl_of_mul_pow_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:06:56.357863+00:00
 -- url     : https://prove2.me/theorems/bc019ca7-19ed-5827-bfd9-76cbf45bde3c

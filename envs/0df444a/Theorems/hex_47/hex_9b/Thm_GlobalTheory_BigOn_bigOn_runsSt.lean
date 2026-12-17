@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9b.Thm_GlobalTheory_BigOn_bigOn_runsSt
 -- name    : GlobalTheory.BigOn.bigOn_runsSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:59.785821+00:00
 -- url     : https://prove2.me/theorems/479b5f0d-27e6-57b5-ae20-5f78de8d7600

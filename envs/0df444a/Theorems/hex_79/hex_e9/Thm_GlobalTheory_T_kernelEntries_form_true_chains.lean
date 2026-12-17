@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e9.Thm_GlobalTheory_T_kernelEntries_form_true_chains
 -- name    : GlobalTheory.T.kernelEntries_form_true_chains
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:33.672623+00:00
 -- url     : https://prove2.me/theorems/79e9731d-dc2d-530e-bac7-b552f1f80e85

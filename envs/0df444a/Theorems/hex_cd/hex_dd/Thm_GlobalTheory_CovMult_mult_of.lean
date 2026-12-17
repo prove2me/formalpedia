@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_dd.Thm_GlobalTheory_CovMult_mult_of
 -- name    : GlobalTheory.CovMult.mult_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:04.578971+00:00
 -- url     : https://prove2.me/theorems/cddd02c8-8c46-5f66-8a86-451b34b9d201

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_50.Thm_GlobalTheory_DiagUniq_eq_smul_lDiag
 -- name    : GlobalTheory.DiagUniq.eq_smul_lDiag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:18:00.988402+00:00
 -- url     : https://prove2.me/theorems/1f507ba2-5415-5445-ac4d-ecf226065daa

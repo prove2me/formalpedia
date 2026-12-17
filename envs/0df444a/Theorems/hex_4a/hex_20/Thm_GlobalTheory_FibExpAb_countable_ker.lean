@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_20.Thm_GlobalTheory_FibExpAb_countable_ker
 -- name    : GlobalTheory.FibExpAb.countable_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:27.655304+00:00
 -- url     : https://prove2.me/theorems/4a205a52-d6ee-575a-bc08-41be10080cd2

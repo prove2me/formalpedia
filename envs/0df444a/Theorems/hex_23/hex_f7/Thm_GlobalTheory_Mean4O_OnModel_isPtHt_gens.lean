@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_f7.Thm_GlobalTheory_Mean4O_OnModel_isPtHt_gens
 -- name    : GlobalTheory.Mean4O.OnModel.isPtHt_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:42.458344+00:00
 -- url     : https://prove2.me/theorems/23f798c2-350e-5844-9ae7-3856ccb7cfdf

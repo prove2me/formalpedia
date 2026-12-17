@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_a5.hex_65.Thm_GlobalTheory_AV_AbVar_exists_frob_pow_pair
+-- name    : GlobalTheory.AV.AbVar.exists_frob_pow_pair
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:26:05.232173+00:00
+-- url     : https://prove2.me/theorems/a565fa02-43a5-52d4-b5e2-d2d53f9874ef
+-- title:
+--   Ab Var: exists frob pow pair
+-- statement:
+--   The Ab Var construction uses the exists frob pow pair property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GaloisEquivariantIffFrobeniusCommute.lean#L24-L38
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GaloisEquivariantIffFrobeniusCommute.lean#L24-L38
+
+import Mathlib
+import Definitions.hex_10.hex_56.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne
+import Definitions.hex_65.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusTateGaloisActionStatement
+import Definitions.hex_00.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePointsFixedFrobeniusPowerStatement
+import Definitions.hex_d5.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TlLevSurjKer
+import Definitions.hex_de.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateModuleFreeFinrankTwoMulDim
+import Definitions.hex_57.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GaloisEquivariantIffFrobeniusCommute
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj AlgebraicGeometry
+open scoped CategoryTheory.Obj CategoryTheory.MonObj TensorProduct
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.HTLat GlobalTheory.Published.AbVarRed GlobalTheory.CechPic GlobalTheory.AV GlobalTheory.AV.AbVar
+attribute [local instance] Over.cartesianMonoidalCategory
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.AV GlobalTheory.AV.AbVar
+variable {K : Type} [Field K] [Fintype K]
+local notation "Fr" K => FiniteField.frobeniusAlgEquivOfAlgebraic K (AlgebraicClosure K)
+
+theorem GlobalTheory.AV.AbVar.exists_frob_pow_pair (σ : Gal K) (A B : AbVar K) (x : A.Pt) (y : B.Pt) :
+    ∃ m : ℕ, specAut σ ≫ x = specAut ((Fr K) ^ m) ≫ x ∧ specAut σ ≫ y = specAut ((Fr K) ^ m) ≫ y := by sorry

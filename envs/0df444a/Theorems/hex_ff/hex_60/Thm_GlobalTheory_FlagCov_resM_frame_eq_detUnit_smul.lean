@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_60.Thm_GlobalTheory_FlagCov_resM_frame_eq_detUnit_smul
 -- name    : GlobalTheory.FlagCov.resM_frame_eq_detUnit_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:28.850616+00:00
 -- url     : https://prove2.me/theorems/ff608113-8ac2-5a8f-aba5-aa550d03d235

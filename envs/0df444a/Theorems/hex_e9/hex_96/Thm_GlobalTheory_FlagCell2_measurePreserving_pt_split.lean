@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_96.Thm_GlobalTheory_FlagCell2_measurePreserving_pt_split
 -- name    : GlobalTheory.FlagCell2.measurePreserving_pt_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:58.290202+00:00
 -- url     : https://prove2.me/theorems/e996a488-5977-5703-9266-f72bcc8cdc99

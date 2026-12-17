@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_31.Thm_GlobalTheory_T_chartFunctional_eq_of_agree_under_levelPrime
 -- name    : GlobalTheory.T.chartFunctional_eq_of_agree_under_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:09.752306+00:00
 -- url     : https://prove2.me/theorems/0231f195-28d6-5958-9408-87edd7a7be08

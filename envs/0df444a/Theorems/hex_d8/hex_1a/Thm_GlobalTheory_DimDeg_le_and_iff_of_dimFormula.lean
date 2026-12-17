@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1a.Thm_GlobalTheory_DimDeg_le_and_iff_of_dimFormula
 -- name    : GlobalTheory.DimDeg.le_and_iff_of_dimFormula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:30.582193+00:00
 -- url     : https://prove2.me/theorems/d81aa864-1202-567d-8e22-23324231cba9

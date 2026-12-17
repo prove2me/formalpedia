@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_23.Thm_GlobalTheory_BigOn_Exp_TwCx_twGen_cx
 -- name    : GlobalTheory.BigOn.Exp.TwCx.twGen_cx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:41.174626+00:00
 -- url     : https://prove2.me/theorems/ec23aaac-a2f5-5b25-acca-f5261e828e89

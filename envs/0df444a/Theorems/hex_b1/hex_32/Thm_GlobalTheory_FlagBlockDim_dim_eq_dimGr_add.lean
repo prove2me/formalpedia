@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_32.Thm_GlobalTheory_FlagBlockDim_dim_eq_dimGr_add
 -- name    : GlobalTheory.FlagBlockDim.dim_eq_dimGr_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:17:02.0657+00:00
 -- url     : https://prove2.me/theorems/b1323cbd-8b5d-5ccf-a120-af6f7b003028

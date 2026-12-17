@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_2d.Thm_GlobalTheory_T_cm_abelian_variety_period_normalization
 -- name    : GlobalTheory.T.cm_abelian_variety_period_normalization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:03.391576+00:00
 -- url     : https://prove2.me/theorems/b92dd946-8aed-5ed2-9797-6bc827d73cfc

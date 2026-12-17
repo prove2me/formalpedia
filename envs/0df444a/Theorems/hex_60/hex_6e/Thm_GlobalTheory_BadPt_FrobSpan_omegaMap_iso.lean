@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6e.Thm_GlobalTheory_BadPt_FrobSpan_omegaMap_iso
 -- name    : GlobalTheory.BadPt.FrobSpan.omegaMap_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:39.445262+00:00
 -- url     : https://prove2.me/theorems/606e0d9e-88d5-52a0-9c2a-96947e0b9412

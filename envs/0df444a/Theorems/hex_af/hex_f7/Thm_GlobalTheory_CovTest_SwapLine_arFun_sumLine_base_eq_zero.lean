@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f7.Thm_GlobalTheory_CovTest_SwapLine_arFun_sumLine_base_eq_zero
 -- name    : GlobalTheory.CovTest.SwapLine.arFun_sumLine_base_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:43.756513+00:00
 -- url     : https://prove2.me/theorems/aff791e6-76dd-5d32-9dfc-c1eab07a0ae4

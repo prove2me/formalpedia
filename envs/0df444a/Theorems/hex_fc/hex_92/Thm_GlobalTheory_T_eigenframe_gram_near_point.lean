@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_92.Thm_GlobalTheory_T_eigenframe_gram_near_point
 -- name    : GlobalTheory.T.eigenframe_gram_near_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:10.613428+00:00
 -- url     : https://prove2.me/theorems/fc929c6e-75c0-5acb-86c8-263101b5ca29

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4d.Thm_GlobalTheory_BadPt_Descent_fn_mem_range_iff
 -- name    : GlobalTheory.BadPt.Descent.fn_mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:21.757698+00:00
 -- url     : https://prove2.me/theorems/384df6ee-9544-5a6c-bf26-fe84352fe134

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_51.Thm_GlobalTheory_BlockChTwoSum_sum_chTwo_blocks_eq_zero
 -- name    : GlobalTheory.BlockChTwoSum.sum_chTwo_blocks_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:01:37.008727+00:00
 -- url     : https://prove2.me/theorems/a951af8c-0a1a-59f2-9a13-81ce803c0c55

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_75.Thm_GlobalTheory_PlaceLevelCosets_levCoset_of_places
 -- name    : GlobalTheory.PlaceLevelCosets.levCoset_of_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:56.608553+00:00
 -- url     : https://prove2.me/theorems/4b75e3ad-c077-54ac-b6b7-16c150db2bd0

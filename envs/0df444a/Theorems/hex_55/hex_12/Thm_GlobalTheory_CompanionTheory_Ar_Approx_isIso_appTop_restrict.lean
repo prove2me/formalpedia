@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_12.Thm_GlobalTheory_CompanionTheory_Ar_Approx_isIso_appTop_restrict
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.isIso_appTop_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:54.243246+00:00
 -- url     : https://prove2.me/theorems/5512b70d-2a85-511e-8676-3df4ebb1c475

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_28.Thm_GlobalTheory_T_eq_zero_of_invariantDerivatives_vanish_semiAbelian
 -- name    : GlobalTheory.T.eq_zero_of_invariantDerivatives_vanish_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:38.319487+00:00
 -- url     : https://prove2.me/theorems/59284494-f5d4-5645-b1d9-45f978fbeb77

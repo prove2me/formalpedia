@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_c7.Thm_GlobalTheory_BadPt_Fibre_exists_equiv
 -- name    : GlobalTheory.BadPt.Fibre.exists_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:11.094948+00:00
 -- url     : https://prove2.me/theorems/63c777bd-7263-584c-bcf1-105f6e4d20b4

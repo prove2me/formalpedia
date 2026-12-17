@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_50.Thm_GlobalTheory_ThetaIntCont_cont_inv
 -- name    : GlobalTheory.ThetaIntCont.cont_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:14.598105+00:00
 -- url     : https://prove2.me/theorems/b350a16f-2b9c-5a64-888a-2369fc20e315

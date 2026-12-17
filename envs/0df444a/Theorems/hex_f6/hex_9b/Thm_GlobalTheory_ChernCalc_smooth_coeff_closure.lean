@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_9b.Thm_GlobalTheory_ChernCalc_smooth_coeff_closure
 -- name    : GlobalTheory.ChernCalc.smooth_coeff_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:58.069196+00:00
 -- url     : https://prove2.me/theorems/f69b66ba-3cdc-5a98-9c00-ac36bb2f1663

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_af.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Disc_tendsto_center
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Disc.tendsto_center
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:13:48.867977+00:00
 -- url     : https://prove2.me/theorems/4faf12e8-26bc-565b-b663-7f36d5e4d5ca

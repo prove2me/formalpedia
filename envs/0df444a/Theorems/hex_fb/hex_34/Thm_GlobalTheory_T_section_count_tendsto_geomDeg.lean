@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_34.Thm_GlobalTheory_T_section_count_tendsto_geomDeg
 -- name    : GlobalTheory.T.section_count_tendsto_geomDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:06:56.376455+00:00
 -- url     : https://prove2.me/theorems/fb34599c-1b6a-540a-92aa-188c31d7eea9

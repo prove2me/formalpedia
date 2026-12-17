@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_72.Thm_GlobalTheory_AbDatum_linFrob_isEquivariant
 -- name    : GlobalTheory.AbDatum.linFrob_isEquivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:14.887514+00:00
 -- url     : https://prove2.me/theorems/8f721728-9a27-56df-a3db-5f9b457ea45a

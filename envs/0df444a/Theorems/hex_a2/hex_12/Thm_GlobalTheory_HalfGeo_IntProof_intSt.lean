@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_12.Thm_GlobalTheory_HalfGeo_IntProof_intSt
 -- name    : GlobalTheory.HalfGeo.IntProof.intSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:09.031788+00:00
 -- url     : https://prove2.me/theorems/a21222a2-17bd-552d-bb42-d482e095de56

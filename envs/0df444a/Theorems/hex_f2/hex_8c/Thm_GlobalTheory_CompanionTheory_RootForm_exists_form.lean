@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8c.Thm_GlobalTheory_CompanionTheory_RootForm_exists_form
 -- name    : GlobalTheory.CompanionTheory.RootForm.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:21:41.643939+00:00
 -- url     : https://prove2.me/theorems/f28c4ed9-df51-5d55-8005-4732e0a6588b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_27.Thm_GlobalTheory_T_complex_point_galois_conjugate
 -- name    : GlobalTheory.T.complex_point_galois_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:41:47.218644+00:00
 -- url     : https://prove2.me/theorems/7b278ee1-2cc3-5439-9d3b-4c4adecdc6b6

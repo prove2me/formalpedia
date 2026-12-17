@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_95.Thm_GlobalTheory_T_mumfordBundle_iso_along_homs_descends_abelianPart
 -- name    : GlobalTheory.T.mumfordBundle_iso_along_homs_descends_abelianPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:13:54.100937+00:00
 -- url     : https://prove2.me/theorems/0e95b3e6-1b61-5b01-a986-4cb5163687aa

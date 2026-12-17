@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_36.Thm_GlobalTheory_QGeoAt_geo_of_frames
 -- name    : GlobalTheory.QGeoAt.geo_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:37.757554+00:00
 -- url     : https://prove2.me/theorems/df362770-dbb8-5fd5-acb2-e13685ee8b51

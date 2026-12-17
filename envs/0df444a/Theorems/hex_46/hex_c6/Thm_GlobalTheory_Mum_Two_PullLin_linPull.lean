@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c6.Thm_GlobalTheory_Mum_Two_PullLin_linPull
 -- name    : GlobalTheory.Mum.Two.PullLin.linPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:42:40.060887+00:00
 -- url     : https://prove2.me/theorems/46c6fe9f-22c3-5462-8d69-d38c0100a2f9

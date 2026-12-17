@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_90.Thm_GlobalTheory_AV_AbVar_tl_free_finrank
 -- name    : GlobalTheory.AV.AbVar.tl_free_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:32:10.20086+00:00
 -- url     : https://prove2.me/theorems/a290210e-2677-5651-9118-cf8a07372f9d

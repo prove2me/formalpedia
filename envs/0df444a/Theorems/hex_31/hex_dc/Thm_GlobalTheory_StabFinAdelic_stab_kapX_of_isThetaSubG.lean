@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_dc.Thm_GlobalTheory_StabFinAdelic_stab_kapX_of_isThetaSubG
 -- name    : GlobalTheory.StabFinAdelic.stab_kapX_of_isThetaSubG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:05:05.044523+00:00
 -- url     : https://prove2.me/theorems/31dcd6bc-1f54-5b02-b734-f0a577e29103

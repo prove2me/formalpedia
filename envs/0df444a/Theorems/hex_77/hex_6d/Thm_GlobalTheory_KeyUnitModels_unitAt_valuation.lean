@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_6d.Thm_GlobalTheory_KeyUnitModels_unitAt_valuation
 -- name    : GlobalTheory.KeyUnitModels.unitAt_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:36.236614+00:00
 -- url     : https://prove2.me/theorems/776dce2b-088e-5217-91f6-4ec8311ff92b

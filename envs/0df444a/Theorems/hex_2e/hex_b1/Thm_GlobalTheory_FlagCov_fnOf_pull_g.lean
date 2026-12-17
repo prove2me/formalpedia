@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b1.Thm_GlobalTheory_FlagCov_fnOf_pull_g
 -- name    : GlobalTheory.FlagCov.fnOf_pull_g
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:51.538129+00:00
 -- url     : https://prove2.me/theorems/2eb1c90d-b9df-5d91-bfc4-3e108fddbdfa

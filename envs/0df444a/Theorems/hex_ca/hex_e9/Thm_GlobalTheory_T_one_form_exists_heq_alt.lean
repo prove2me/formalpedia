@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_e9.Thm_GlobalTheory_T_one_form_exists_heq_alt
 -- name    : GlobalTheory.T.one_form_exists_heq_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:29.078479+00:00
 -- url     : https://prove2.me/theorems/cae92248-d6d8-52c2-8728-2de0e1d5d9cb

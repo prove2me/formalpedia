@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fa.Thm_GlobalTheory_FlagCell2_isOpen_setOf_mem_frames
 -- name    : GlobalTheory.FlagCell2.isOpen_setOf_mem_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:30.457949+00:00
 -- url     : https://prove2.me/theorems/8efaae4e-e116-5507-aefb-a83416fee6d1

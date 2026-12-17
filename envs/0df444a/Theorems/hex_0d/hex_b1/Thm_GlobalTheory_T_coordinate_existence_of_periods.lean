@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_b1.Thm_GlobalTheory_T_coordinate_existence_of_periods
 -- name    : GlobalTheory.T.coordinate_existence_of_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:42.504857+00:00
 -- url     : https://prove2.me/theorems/0db15a85-02ae-523c-9b9a-2ab57b43745d

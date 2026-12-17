@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ac.Thm_GlobalTheory_T_compatibleReductionSystem_gives_thickening_tower
 -- name    : GlobalTheory.T.compatibleReductionSystem_gives_thickening_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:55.300512+00:00
 -- url     : https://prove2.me/theorems/e6ac8feb-575c-57b3-badd-5017f9bdfd5a

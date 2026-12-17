@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_25.Thm_GlobalTheory_ChernNull_chernPart_over_closed
 -- name    : GlobalTheory.ChernNull.chernPart_over_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:28:35.371502+00:00
 -- url     : https://prove2.me/theorems/4025c025-9693-5ff3-b440-1d97390d9cc5

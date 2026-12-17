@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a1.Thm_GlobalTheory_TwoSeq_pushforwardUnit_app
 -- name    : GlobalTheory.TwoSeq.pushforwardUnit_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:19.493153+00:00
 -- url     : https://prove2.me/theorems/09a15423-9066-54b9-b070-14aaafa74568

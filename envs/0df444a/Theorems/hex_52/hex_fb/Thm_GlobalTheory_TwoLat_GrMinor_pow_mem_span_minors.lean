@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_fb.Thm_GlobalTheory_TwoLat_GrMinor_pow_mem_span_minors
 -- name    : GlobalTheory.TwoLat.GrMinor.pow_mem_span_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:46.938617+00:00
 -- url     : https://prove2.me/theorems/52fb0a5b-f318-5dcc-aa01-611e92434f4a

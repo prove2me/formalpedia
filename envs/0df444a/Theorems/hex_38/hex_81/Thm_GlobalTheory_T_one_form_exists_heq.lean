@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_81.Thm_GlobalTheory_T_one_form_exists_heq
 -- name    : GlobalTheory.T.one_form_exists_heq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:58.519092+00:00
 -- url     : https://prove2.me/theorems/38819669-75d3-5be2-9be7-93cbf38b3178

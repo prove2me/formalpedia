@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_72.Thm_ModelDimension_GSph_layer
 -- name    : ModelDimension.GSph.layer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:52.674856+00:00
 -- url     : https://prove2.me/theorems/56727d7f-e939-51f1-8ef0-ca8c580d940a

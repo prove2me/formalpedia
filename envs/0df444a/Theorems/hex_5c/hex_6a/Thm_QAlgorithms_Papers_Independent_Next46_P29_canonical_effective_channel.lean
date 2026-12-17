@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6a.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_effective_channel
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_effective_channel
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:14:09.454722+00:00
 -- url     : https://prove2.me/theorems/5c6ab7d9-b092-430d-9b2a-def9ee7d2ece

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_1e.Thm_GlobalTheory_CurvJet_tendsto_curv
 -- name    : GlobalTheory.CurvJet.tendsto_curv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:55.030935+00:00
 -- url     : https://prove2.me/theorems/531ec069-0138-5758-ac52-48af0c9de756

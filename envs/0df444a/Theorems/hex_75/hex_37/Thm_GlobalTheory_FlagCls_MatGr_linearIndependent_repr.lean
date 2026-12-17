@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_37.Thm_GlobalTheory_FlagCls_MatGr_linearIndependent_repr
 -- name    : GlobalTheory.FlagCls.MatGr.linearIndependent_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:12.719581+00:00
 -- url     : https://prove2.me/theorems/753763f6-2f38-5b72-be7d-0e514933473c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_60.Thm_GlobalTheory_T_integrally_closed_point_level_extends
 -- name    : GlobalTheory.T.integrally_closed_point_level_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:49:08.828487+00:00
 -- url     : https://prove2.me/theorems/d56038f6-a4f2-599f-b115-113e70c4f9b4

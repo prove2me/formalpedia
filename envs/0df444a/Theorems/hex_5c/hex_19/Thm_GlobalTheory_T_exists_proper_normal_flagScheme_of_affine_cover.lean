@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_19.Thm_GlobalTheory_T_exists_proper_normal_flagScheme_of_affine_cover
 -- name    : GlobalTheory.T.exists_proper_normal_flagScheme_of_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:32:40.442188+00:00
 -- url     : https://prove2.me/theorems/5c193ff0-07b2-5ccf-8076-d27cde5ea560

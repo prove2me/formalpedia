@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_23.Thm_GlobalTheory_FlagCell_CellOpen_spans_res
 -- name    : GlobalTheory.FlagCell.CellOpen.spans_res
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:43.067259+00:00
 -- url     : https://prove2.me/theorems/6b230329-3371-5af4-93d1-3a45a749eba1

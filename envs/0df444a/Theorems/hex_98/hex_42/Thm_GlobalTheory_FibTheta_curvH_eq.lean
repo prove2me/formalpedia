@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_42.Thm_GlobalTheory_FibTheta_curvH_eq
 -- name    : GlobalTheory.FibTheta.curvH_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:28.12992+00:00
 -- url     : https://prove2.me/theorems/9842e028-4ce6-59dd-bd9f-aacc74802c2a

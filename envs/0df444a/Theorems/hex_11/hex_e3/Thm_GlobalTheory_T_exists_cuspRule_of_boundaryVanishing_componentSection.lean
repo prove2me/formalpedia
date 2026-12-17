@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e3.Thm_GlobalTheory_T_exists_cuspRule_of_boundaryVanishing_componentSection
 -- name    : GlobalTheory.T.exists_cuspRule_of_boundaryVanishing_componentSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:55:01.031926+00:00
 -- url     : https://prove2.me/theorems/11e3c5ef-d130-5065-8c7f-600b8802aa51

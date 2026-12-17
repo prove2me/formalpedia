@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_59.Thm_GlobalTheory_FlagCell2_aemeasurable_fibDens
 -- name    : GlobalTheory.FlagCell2.aemeasurable_fibDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:42.652015+00:00
 -- url     : https://prove2.me/theorems/af59e77d-9ef8-54e1-ab49-a380953a3b8b

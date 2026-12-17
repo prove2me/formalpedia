@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_70.Thm_GlobalTheory_CosSqSmooth_contDiffAt_ratio
 -- name    : GlobalTheory.CosSqSmooth.contDiffAt_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:30.721802+00:00
 -- url     : https://prove2.me/theorems/0670bccc-9a1b-59df-90e7-625a27a0a5eb

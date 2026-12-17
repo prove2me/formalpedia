@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_90.Thm_GlobalTheory_BadPt_exists_rigExtMap_eq_toBase
 -- name    : GlobalTheory.BadPt.exists_rigExtMap_eq_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:42:08.853577+00:00
 -- url     : https://prove2.me/theorems/9390c474-73c7-57e1-8628-8f02830e851d

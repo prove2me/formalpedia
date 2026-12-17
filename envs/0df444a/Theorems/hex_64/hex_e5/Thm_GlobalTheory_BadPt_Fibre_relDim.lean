@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e5.Thm_GlobalTheory_BadPt_Fibre_relDim
 -- name    : GlobalTheory.BadPt.Fibre.relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:01.543776+00:00
 -- url     : https://prove2.me/theorems/64e55f79-5b0d-5a46-b40c-a88ffe60a7a0

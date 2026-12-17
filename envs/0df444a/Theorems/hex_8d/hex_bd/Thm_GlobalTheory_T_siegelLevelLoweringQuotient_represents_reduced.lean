@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bd.Thm_GlobalTheory_T_siegelLevelLoweringQuotient_represents_reduced
 -- name    : GlobalTheory.T.siegelLevelLoweringQuotient_represents_reduced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:21.4478+00:00
 -- url     : https://prove2.me/theorems/8dbd2155-890d-5893-92a0-d517ef1db678

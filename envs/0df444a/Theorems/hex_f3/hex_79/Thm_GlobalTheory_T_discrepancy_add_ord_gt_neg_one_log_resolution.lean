@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_79.Thm_GlobalTheory_T_discrepancy_add_ord_gt_neg_one_log_resolution
 -- name    : GlobalTheory.T.discrepancy_add_ord_gt_neg_one_log_resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:08.447833+00:00
 -- url     : https://prove2.me/theorems/f3790741-5752-5029-8298-78ba3aab3936

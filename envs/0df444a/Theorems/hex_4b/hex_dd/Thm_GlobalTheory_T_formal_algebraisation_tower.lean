@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dd.Thm_GlobalTheory_T_formal_algebraisation_tower
 -- name    : GlobalTheory.T.formal_algebraisation_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:36.276032+00:00
 -- url     : https://prove2.me/theorems/4bdd4a64-689d-5ae6-b9a8-da43b978c355

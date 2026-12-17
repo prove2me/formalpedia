@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_4e.Thm_GlobalTheory_BdFibPoint_exists_fibre_at_boundary
 -- name    : GlobalTheory.BdFibPoint.exists_fibre_at_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:31:00.058612+00:00
 -- url     : https://prove2.me/theorems/6a4ed13a-8589-58b7-b48d-38fe18c97796

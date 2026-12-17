@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_22.Thm_GlobalTheory_HSNef_regime_shiftA
 -- name    : GlobalTheory.HSNef.regime_shiftA
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:48.372485+00:00
 -- url     : https://prove2.me/theorems/16221884-daa8-55da-9cfb-b9a24aec3565

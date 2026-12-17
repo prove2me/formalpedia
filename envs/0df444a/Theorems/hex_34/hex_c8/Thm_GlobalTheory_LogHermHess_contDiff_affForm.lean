@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_c8.Thm_GlobalTheory_LogHermHess_contDiff_affForm
 -- name    : GlobalTheory.LogHermHess.contDiff_affForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:03.125478+00:00
 -- url     : https://prove2.me/theorems/34c87ddf-4d41-580d-8e2a-a243adfa50d6

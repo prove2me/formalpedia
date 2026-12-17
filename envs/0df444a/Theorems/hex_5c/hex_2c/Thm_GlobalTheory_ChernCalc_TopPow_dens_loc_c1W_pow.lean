@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_2c.Thm_GlobalTheory_ChernCalc_TopPow_dens_loc_c1W_pow
 -- name    : GlobalTheory.ChernCalc.TopPow.dens_loc_c1W_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:38.196706+00:00
 -- url     : https://prove2.me/theorems/5c2cbdf4-b15b-5859-96c3-7d4d95dea9b6

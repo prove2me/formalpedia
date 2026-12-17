@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for GlobalTheory.HermFrame.trace_submatrix_of_equiv
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:45:29.338486+00:00
+-- url     : https://prove2.me/submissions/87695eb5-038f-4843-8c6c-18c7dbdf7c1e
+
+import Mathlib
+import Definitions.hex_51.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernDensity
+import Definitions.hex_a4.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OpNormLeOpNormBlockDiagonal
+import Definitions.hex_7c.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GramChangeBlockDiagonalFrame
+import Theorems.hex_80.hex_2c.Thm_Formalism_FrobeniusOrbits_Cond_emb
+import Theorems.hex_cc.hex_19.Thm_GlobalTheory_LocalQuad_HermClass_Congr_submatrix
+import Theorems.hex_16.hex_cd.Thm_GlobalTheory_OneBasis_ShortSum_sum_comp
+import Theorems.hex_84.hex_07.Thm_GlobalTheory_OneBasis_UnifLoc_sum_comp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology MeasureTheory Matrix NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.Points GlobalTheory.CxPts GlobalTheory.VB GlobalTheory.HermFrame GlobalTheory.ArInt GlobalTheory.CovTest GlobalTheory.VdmRec GlobalTheory.ArchLim
+open GlobalTheory.MixDens (part IsDens chernMat emb)
+open GlobalTheory.FlagFibre (Low uni)
+open ReciprocityTheory.L2DbarEstimates (V cHess bas)
+open ReciprocityTheory.AnForm.M (LocPot FinHolAtlas IsPotential IsSection)
+open GlobalTheory.IndefiniteRowSideFullHecke.BoundaryPolynomialFunctions (IsProjective IsIrreducibleAnalytic IsIrreducibleComponent regularLocus regIntegral normSec absLogNorm boundary rFun poincarePot IsBoundarySetting)
+open Formalism.BasicNotions Formalism.L2.Pj GlobalTheory.Toroidal GlobalTheory.ShFam GlobalTheory.ShFam.Hor GlobalTheory.Mean4O
+open scoped ContDiff ComplexOrder ENNReal Classical
+open GlobalTheory GlobalTheory.HermFrame
+namespace GlobalTheory.HermFrame
+theorem _root_.solution {m n : Type*} [Fintype m] [Fintype n] (e : m ≃ n)
+    (M : Matrix n n ℂ) : (M.submatrix e e).trace = M.trace :=
+  e.sum_comp fun a => M a a
+end GlobalTheory.HermFrame

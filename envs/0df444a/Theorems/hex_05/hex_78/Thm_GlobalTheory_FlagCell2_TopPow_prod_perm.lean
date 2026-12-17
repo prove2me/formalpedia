@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_78.Thm_GlobalTheory_FlagCell2_TopPow_prod_perm
 -- name    : GlobalTheory.FlagCell2.TopPow.prod_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:05.010814+00:00
 -- url     : https://prove2.me/theorems/0578dbfb-acbc-59b8-a954-93b021215996

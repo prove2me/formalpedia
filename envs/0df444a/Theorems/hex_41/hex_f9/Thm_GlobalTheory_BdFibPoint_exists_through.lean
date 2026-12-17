@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f9.Thm_GlobalTheory_BdFibPoint_exists_through
 -- name    : GlobalTheory.BdFibPoint.exists_through
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:12.06907+00:00
 -- url     : https://prove2.me/theorems/41f96894-8d26-5f16-bc12-a6d271b48204

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_37.Thm_GlobalTheory_FlagCls_isFinite_of_isProper_of_fieldPoints
 -- name    : GlobalTheory.FlagCls.isFinite_of_isProper_of_fieldPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:27.390684+00:00
 -- url     : https://prove2.me/theorems/2037bd3e-d6d5-5f4f-be05-376f10ca3501

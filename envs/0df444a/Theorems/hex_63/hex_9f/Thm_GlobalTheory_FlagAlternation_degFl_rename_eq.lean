@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9f.Thm_GlobalTheory_FlagAlternation_degFl_rename_eq
 -- name    : GlobalTheory.FlagAlternation.degFl_rename_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:57.040383+00:00
 -- url     : https://prove2.me/theorems/639f18d9-6ca6-5391-92ac-be7af8f8d373

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_28.Thm_GlobalTheory_ZeroAtPlaces_zeroAt_finQ_iff
 -- name    : GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T21:46:23.228673+00:00
 -- url     : https://prove2.me/theorems/8828d521-5aae-5702-823c-029e252e6f0e

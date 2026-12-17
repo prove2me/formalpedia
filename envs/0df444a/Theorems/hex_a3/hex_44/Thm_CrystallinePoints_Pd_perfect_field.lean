@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_44.Thm_CrystallinePoints_Pd_perfect_field
 -- name    : CrystallinePoints.Pd.perfect_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:47:04.398483+00:00
 -- url     : https://prove2.me/theorems/a3442eab-23e6-52d7-986c-84c4516b4c95

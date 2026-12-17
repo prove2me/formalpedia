@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_84.Thm_GlobalTheory_CxForm_HolAtlas_del_dbar_linear
 -- name    : GlobalTheory.CxForm.HolAtlas.del_dbar_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:36.844901+00:00
 -- url     : https://prove2.me/theorems/72842f69-09ce-5188-bd1f-1ae9e9ebdb7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_14.Thm_GlobalTheory_BcUnique_extTrace_midRead_chart
 -- name    : GlobalTheory.BcUnique.extTrace_midRead_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:15.207202+00:00
 -- url     : https://prove2.me/theorems/df14bb99-efa2-598b-9463-d52013e8c479

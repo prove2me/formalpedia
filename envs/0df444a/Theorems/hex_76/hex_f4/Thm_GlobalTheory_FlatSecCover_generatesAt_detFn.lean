@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f4.Thm_GlobalTheory_FlatSecCover_generatesAt_detFn
 -- name    : GlobalTheory.FlatSecCover.generatesAt_detFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:28.058483+00:00
 -- url     : https://prove2.me/theorems/76f43f4a-d57b-59bb-a726-d381cb1d73ea

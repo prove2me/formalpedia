@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b1.Thm_GlobalTheory_CompanionTheory_MixZ_lintegral_logNorm_locDens_lt_top
 -- name    : GlobalTheory.CompanionTheory.MixZ.lintegral_logNorm_locDens_lt_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:32.436054+00:00
 -- url     : https://prove2.me/theorems/30b13e03-9fa8-5148-b1a5-9708e91bcc27

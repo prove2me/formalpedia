@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_17.Thm_GlobalTheory_FlagCell_exists_lu_differentiable
 -- name    : GlobalTheory.FlagCell.exists_lu_differentiable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:08.892039+00:00
 -- url     : https://prove2.me/theorems/f817da8b-860f-5b37-bba7-da746812956e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_09.Thm_GlobalTheory_AbDatum_isEquivariant_hodgeIncl
 -- name    : GlobalTheory.AbDatum.isEquivariant_hodgeIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:06.026077+00:00
 -- url     : https://prove2.me/theorems/22092c59-9324-5854-b62d-f4c26946fc53

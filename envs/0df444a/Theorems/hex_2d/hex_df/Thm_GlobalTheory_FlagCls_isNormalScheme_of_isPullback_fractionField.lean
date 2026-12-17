@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_df.Thm_GlobalTheory_FlagCls_isNormalScheme_of_isPullback_fractionField
 -- name    : GlobalTheory.FlagCls.isNormalScheme_of_isPullback_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:22:50.720488+00:00
 -- url     : https://prove2.me/theorems/2ddfc9fd-59d3-55a2-bcd0-8150365254a8

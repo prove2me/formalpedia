@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d5.Thm_GlobalTheory_T_chernTop_pointClass_hodge_metric_lie_nonneg
 -- name    : GlobalTheory.T.chernTop_pointClass_hodge_metric_lie_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:20.444778+00:00
 -- url     : https://prove2.me/theorems/44d51392-937f-5032-8968-1c23f4c1224b

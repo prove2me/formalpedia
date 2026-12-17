@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_34.Thm_GlobalTheory_ChernTopDens_aeval_chernPoly
 -- name    : GlobalTheory.ChernTopDens.aeval_chernPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:45.640696+00:00
 -- url     : https://prove2.me/theorems/ee3416f7-35ba-5e88-8f5b-c4662b808b4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_65.Thm_GlobalTheory_ClopenPush_pot_U_subset
 -- name    : GlobalTheory.ClopenPush.pot_U_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:52.483485+00:00
 -- url     : https://prove2.me/theorems/4965d255-68ce-584e-8205-8b3d7935942b

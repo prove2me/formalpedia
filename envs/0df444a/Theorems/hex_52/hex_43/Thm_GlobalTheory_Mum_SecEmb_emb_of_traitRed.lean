@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_43.Thm_GlobalTheory_Mum_SecEmb_emb_of_traitRed
 -- name    : GlobalTheory.Mum.SecEmb.emb_of_traitRed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:41.179851+00:00
 -- url     : https://prove2.me/theorems/5243cac3-21bb-501f-801c-3988fef45bb8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_db.Thm_GlobalTheory_T_unramified_descent_integral_forms_tower_cover
 -- name    : GlobalTheory.T.unramified_descent_integral_forms_tower_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:52.45362+00:00
 -- url     : https://prove2.me/theorems/5cdbcab5-42fb-5634-9da8-1b28d000eb96

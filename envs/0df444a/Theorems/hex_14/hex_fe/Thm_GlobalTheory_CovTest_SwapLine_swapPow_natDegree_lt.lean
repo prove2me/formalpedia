@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_fe.Thm_GlobalTheory_CovTest_SwapLine_swapPow_natDegree_lt
 -- name    : GlobalTheory.CovTest.SwapLine.swapPow_natDegree_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:20.441897+00:00
 -- url     : https://prove2.me/theorems/14febbc4-5236-5097-9729-22b62408d271

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_7c.Thm_GlobalTheory_AltLowDeg_alt_eq_zero_of_lt
 -- name    : GlobalTheory.AltLowDeg.alt_eq_zero_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:13:04.976207+00:00
 -- url     : https://prove2.me/theorems/f07c586c-2a55-5f3a-a464-e6fb360d487f

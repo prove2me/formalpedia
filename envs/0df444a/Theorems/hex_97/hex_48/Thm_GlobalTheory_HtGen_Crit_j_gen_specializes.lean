@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_48.Thm_GlobalTheory_HtGen_Crit_j_gen_specializes
 -- name    : GlobalTheory.HtGen.Crit.j_gen_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:29.498004+00:00
 -- url     : https://prove2.me/theorems/97480292-51c9-5101-b89e-f3f63a1b08e2

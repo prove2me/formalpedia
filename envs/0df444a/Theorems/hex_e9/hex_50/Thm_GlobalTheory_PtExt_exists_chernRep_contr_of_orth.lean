@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_50.Thm_GlobalTheory_PtExt_exists_chernRep_contr_of_orth
 -- name    : GlobalTheory.PtExt.exists_chernRep_contr_of_orth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:07.343957+00:00
 -- url     : https://prove2.me/theorems/e9506725-21a0-5b44-9157-c56861e37eed

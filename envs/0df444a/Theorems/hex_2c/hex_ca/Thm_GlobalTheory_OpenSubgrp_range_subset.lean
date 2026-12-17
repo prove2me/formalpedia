@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ca.Thm_GlobalTheory_OpenSubgrp_range_subset
 -- name    : GlobalTheory.OpenSubgrp.range_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:32:59.447744+00:00
 -- url     : https://prove2.me/theorems/2cca2c4a-8bb9-5e8a-b366-4f8221c7db56

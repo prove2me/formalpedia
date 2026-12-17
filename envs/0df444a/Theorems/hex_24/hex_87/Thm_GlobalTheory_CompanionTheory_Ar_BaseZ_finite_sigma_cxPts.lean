@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_87.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_finite_sigma_cxPts
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.finite_sigma_cxPts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:08.151726+00:00
 -- url     : https://prove2.me/theorems/248785ee-cf39-5126-a5f3-0681eb261e25

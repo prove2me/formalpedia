@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0f.Thm_GlobalTheory_DensLinear_isDens_neg
 -- name    : GlobalTheory.DensLinear.isDens_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:20.444762+00:00
 -- url     : https://prove2.me/theorems/e70fc155-6f22-5e75-b742-b292a4ada8e8

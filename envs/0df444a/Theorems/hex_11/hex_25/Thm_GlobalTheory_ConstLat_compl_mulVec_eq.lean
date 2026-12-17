@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_25.Thm_GlobalTheory_ConstLat_compl_mulVec_eq
 -- name    : GlobalTheory.ConstLat.compl_mulVec_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:46.105084+00:00
 -- url     : https://prove2.me/theorems/112512b0-0cd0-5f18-af4d-fd8fa25fee32

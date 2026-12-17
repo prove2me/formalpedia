@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_94.Thm_GlobalTheory_BadPt_Descent_pullTop_pull
 -- name    : GlobalTheory.BadPt.Descent.pullTop_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:46.270894+00:00
 -- url     : https://prove2.me/theorems/df944796-213d-54f5-b320-ce3d18707da8

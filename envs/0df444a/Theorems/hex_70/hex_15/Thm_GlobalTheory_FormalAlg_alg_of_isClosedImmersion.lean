@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_15.Thm_GlobalTheory_FormalAlg_alg_of_isClosedImmersion
 -- name    : GlobalTheory.FormalAlg.alg_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:08.164782+00:00
 -- url     : https://prove2.me/theorems/70158bbb-06e8-56a2-a54f-64815fc84d09

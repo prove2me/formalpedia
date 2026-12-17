@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_82.Thm_GlobalTheory_PenLev_isCompact_baseLevelSubgroup
 -- name    : GlobalTheory.PenLev.isCompact_baseLevelSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:30.622405+00:00
 -- url     : https://prove2.me/theorems/08825a62-c15d-518c-bc18-3bb4ef7c8a63

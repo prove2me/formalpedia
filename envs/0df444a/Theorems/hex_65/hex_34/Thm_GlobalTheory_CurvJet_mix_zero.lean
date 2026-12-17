@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_34.Thm_GlobalTheory_CurvJet_mix_zero
 -- name    : GlobalTheory.CurvJet.mix_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:21.15838+00:00
 -- url     : https://prove2.me/theorems/65346efe-40d8-5672-b643-0d2f7dd7fd61

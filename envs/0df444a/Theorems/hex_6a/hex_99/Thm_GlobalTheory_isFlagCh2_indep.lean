@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_99.Thm_GlobalTheory_isFlagCh2_indep
 -- name    : GlobalTheory.isFlagCh2_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:55.246537+00:00
 -- url     : https://prove2.me/theorems/6a994b23-3ec4-5492-b38e-d008a08e5884

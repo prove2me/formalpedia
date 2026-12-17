@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_25.Thm_GlobalTheory_T_thetaInnerProduct_eq_const_mul_LValue
 -- name    : GlobalTheory.T.thetaInnerProduct_eq_const_mul_LValue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:30.013001+00:00
 -- url     : https://prove2.me/theorems/8b25af37-3944-5456-8786-5033706134d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_7e.Thm_GlobalTheory_T_cech_nonvanishing_invMix_pair_kunneth_isogeny
 -- name    : GlobalTheory.T.cech_nonvanishing_invMix_pair_kunneth_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:28:58.841468+00:00
 -- url     : https://prove2.me/theorems/0e7e67f0-100f-556d-9546-fb90a92fe634

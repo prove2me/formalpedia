@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f7.Thm_GlobalTheory_CMModel_exists_model_of_lattice
 -- name    : GlobalTheory.CMModel.exists_model_of_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:21.909843+00:00
 -- url     : https://prove2.me/theorems/42f7bbb6-ee66-5f6d-bab8-b6ec352ade3b

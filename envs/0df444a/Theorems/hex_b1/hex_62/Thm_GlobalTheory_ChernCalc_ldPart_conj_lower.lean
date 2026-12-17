@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_62.Thm_GlobalTheory_ChernCalc_ldPart_conj_lower
 -- name    : GlobalTheory.ChernCalc.ldPart_conj_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:03.907781+00:00
 -- url     : https://prove2.me/theorems/b1621269-7d96-597d-a741-2d2ee38a5cb1

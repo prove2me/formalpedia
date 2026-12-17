@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_eb.Thm_GlobalTheory_CosetRow_givenFn_isLocVec
 -- name    : GlobalTheory.CosetRow.givenFn_isLocVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:56:56.330088+00:00
 -- url     : https://prove2.me/theorems/a5eb6f0b-6ea5-553f-9bf3-efff7a7dcf26

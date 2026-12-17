@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_72.Thm_GlobalTheory_T_traceFormTwistIso_of_matAct_of_latAct
 -- name    : GlobalTheory.T.traceFormTwistIso_of_matAct_of_latAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:39.568531+00:00
 -- url     : https://prove2.me/theorems/73729ce2-6378-591a-975b-4329b3ed9db7

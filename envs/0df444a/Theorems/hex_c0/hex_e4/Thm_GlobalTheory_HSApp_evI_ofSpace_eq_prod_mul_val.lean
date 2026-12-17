@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e4.Thm_GlobalTheory_HSApp_evI_ofSpace_eq_prod_mul_val
 -- name    : GlobalTheory.HSApp.evI_ofSpace_eq_prod_mul_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:22.445621+00:00
 -- url     : https://prove2.me/theorems/c0e4891d-4400-5ab6-9c1b-4a8f7967c1aa

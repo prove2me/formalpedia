@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_d0.Thm_GlobalTheory_T_germ_existence_of_chart
 -- name    : GlobalTheory.T.germ_existence_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:11.803685+00:00
 -- url     : https://prove2.me/theorems/38d098fb-5bab-5b0a-8b30-dc161191b31e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_71.Thm_GlobalTheory_FlagFibre_deriv_flag_eq
 -- name    : GlobalTheory.FlagFibre.deriv_flag_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:25.018091+00:00
 -- url     : https://prove2.me/theorems/78719e29-8c03-5496-bd88-cf15f47c853c

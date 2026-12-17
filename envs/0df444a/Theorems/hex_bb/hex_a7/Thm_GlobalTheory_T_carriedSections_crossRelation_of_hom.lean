@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_a7.Thm_GlobalTheory_T_carriedSections_crossRelation_of_hom
 -- name    : GlobalTheory.T.carriedSections_crossRelation_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:57.257092+00:00
 -- url     : https://prove2.me/theorems/bba74591-7405-562c-85ff-9aea26c4a0b5

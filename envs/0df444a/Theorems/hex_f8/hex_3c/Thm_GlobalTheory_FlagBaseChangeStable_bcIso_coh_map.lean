@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3c.Thm_GlobalTheory_FlagBaseChangeStable_bcIso_coh_map
 -- name    : GlobalTheory.FlagBaseChangeStable.bcIso_coh_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:18.516215+00:00
 -- url     : https://prove2.me/theorems/f83c2c82-3a88-5346-9f52-f66fa2c60008

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_df.Thm_GlobalTheory_LatJet_family_bc
 -- name    : GlobalTheory.LatJet.family_bc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:22.636912+00:00
 -- url     : https://prove2.me/theorems/9bdfbbc8-3c77-5baa-9206-a09bc35eb9bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_83.Thm_GlobalTheory_T_theta_pushforward_metric_weights
 -- name    : GlobalTheory.T.theta_pushforward_metric_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:06.143511+00:00
 -- url     : https://prove2.me/theorems/24839220-4ccc-57d0-b368-9fccf42c998e

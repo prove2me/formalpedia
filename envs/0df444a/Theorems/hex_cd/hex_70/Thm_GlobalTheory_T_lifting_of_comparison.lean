@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_70.Thm_GlobalTheory_T_lifting_of_comparison
 -- name    : GlobalTheory.T.lifting_of_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:37.331351+00:00
 -- url     : https://prove2.me/theorems/cd70610d-5626-5215-8e56-d0572780b429

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ab.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_mixed_preservation
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_mixed_preservation
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:15:06.566527+00:00
 -- url     : https://prove2.me/theorems/3bab89c1-453f-48bd-bdd0-1c62fa5b11dd

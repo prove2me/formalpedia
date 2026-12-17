@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_ed.Thm_BBMS2026_recursive_upper_bound
 -- name    : BBMS2026.recursive_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T18:20:38.037977+00:00
 -- url     : https://prove2.me/theorems/16edb75b-e234-58b5-ae83-0d4a8b121054

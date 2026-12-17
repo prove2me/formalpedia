@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_dc.Thm_GlobalTheory_CompanionTheory_Ar_BT_LiftHom_hom_ext_of_finite
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.LiftHom.hom_ext_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:54:15.61441+00:00
 -- url     : https://prove2.me/theorems/57dc18ba-5e67-5cc4-8ee3-cdbd16115897

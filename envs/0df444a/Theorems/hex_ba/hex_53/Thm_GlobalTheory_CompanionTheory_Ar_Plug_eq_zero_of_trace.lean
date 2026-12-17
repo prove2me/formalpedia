@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Plug_eq_zero_of_trace
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.eq_zero_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:24.082127+00:00
 -- url     : https://prove2.me/theorems/ba53e679-5f59-5d1e-ae8c-2c00f852081f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_f7.Thm_GlobalTheory_ArchLim_DRFrames_exists_frames_chart
 -- name    : GlobalTheory.ArchLim.DRFrames.exists_frames_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:44.76638+00:00
 -- url     : https://prove2.me/theorems/3af74c4b-d0fa-556d-948c-5f42174b2eec

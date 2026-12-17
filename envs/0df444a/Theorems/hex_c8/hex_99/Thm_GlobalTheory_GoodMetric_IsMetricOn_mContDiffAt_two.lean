@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_99.Thm_GlobalTheory_GoodMetric_IsMetricOn_mContDiffAt_two
 -- name    : GlobalTheory.GoodMetric.IsMetricOn.mContDiffAt_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:21.948501+00:00
 -- url     : https://prove2.me/theorems/c899e605-acd7-53d8-bed3-3e49d7863407

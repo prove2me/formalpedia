@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_90.Thm_GlobalTheory_T_mixedArithIntersection_nonneg_of_small_section_diff
 -- name    : GlobalTheory.T.mixedArithIntersection_nonneg_of_small_section_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:31.360479+00:00
 -- url     : https://prove2.me/theorems/bd90c5c0-d424-54ea-bbcb-5568d0d0a4c7

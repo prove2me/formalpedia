@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_ea.Thm_GlobalTheory_CompanionTheory_Ar_Plug_rW_le_log_disc
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.rW_le_log_disc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:32.049545+00:00
 -- url     : https://prove2.me/theorems/75eae254-a9b1-5ab6-876c-819db8e3458c

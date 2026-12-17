@@ -79710,7 +79710,7 @@
 {"parent": "PrivacyParadox.Alloc.corollary_1", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.corollary_2", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.lemma_2", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
-{"parent": "PrivacyParadox.Alloc.lemma_3", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
+{"parent": "PrivacyParadox.Alloc.lemma_3", "child": "PrivacyParadox_Alloc_Model", "via": ["solution", "statement"]}
 {"parent": "PrivacyParadox.Alloc.payment_identity", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.theorem_1_if", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.theorem_1_only_if", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}

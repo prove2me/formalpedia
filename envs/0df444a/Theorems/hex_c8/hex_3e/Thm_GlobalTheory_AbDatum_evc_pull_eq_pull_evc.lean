@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_3e.Thm_GlobalTheory_AbDatum_evc_pull_eq_pull_evc
 -- name    : GlobalTheory.AbDatum.evc_pull_eq_pull_evc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:33.818765+00:00
 -- url     : https://prove2.me/theorems/c83ed7fe-5e77-56cb-b221-be709b14056a

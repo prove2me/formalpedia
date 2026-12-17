@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_38.Thm_GlobalTheory_BcUnique_DensPull_rho_dz
 -- name    : GlobalTheory.BcUnique.DensPull.rho_dz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:35.620324+00:00
 -- url     : https://prove2.me/theorems/4f384099-c670-5fab-a4c4-8695cfe24c7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_9f.Thm_GlobalTheory_BadPt_cobOne_dual_eq_zero_iff
 -- name    : GlobalTheory.BadPt.cobOne_dual_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:43.184323+00:00
 -- url     : https://prove2.me/theorems/cf9fb053-bbca-5e23-a649-043b11f31dc8

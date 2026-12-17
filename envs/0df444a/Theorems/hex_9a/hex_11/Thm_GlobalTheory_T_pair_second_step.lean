@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_11.Thm_GlobalTheory_T_pair_second_step
 -- name    : GlobalTheory.T.pair_second_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:31.21696+00:00
 -- url     : https://prove2.me/theorems/9a11536b-fb52-517b-948d-27ea35640a77

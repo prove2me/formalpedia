@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_be.Thm_GlobalTheory_Poinc_FibLat_ringHom_eq_of_spMap
 -- name    : GlobalTheory.Poinc.FibLat.ringHom_eq_of_spMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:36.945994+00:00
 -- url     : https://prove2.me/theorems/34be8658-f0ea-5cb2-9199-f19bff671017

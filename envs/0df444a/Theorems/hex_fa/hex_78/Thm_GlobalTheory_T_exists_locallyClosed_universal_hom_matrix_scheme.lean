@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_78.Thm_GlobalTheory_T_exists_locallyClosed_universal_hom_matrix_scheme
 -- name    : GlobalTheory.T.exists_locallyClosed_universal_hom_matrix_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:00.130511+00:00
 -- url     : https://prove2.me/theorems/fa789461-1692-5814-a343-df791aa4e09c

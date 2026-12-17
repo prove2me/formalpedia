@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c5.Thm_GlobalTheory_Poinc_FibLat_LatAt_equiv
 -- name    : GlobalTheory.Poinc.FibLat.LatAt.equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:45.015389+00:00
 -- url     : https://prove2.me/theorems/33c5d5ae-a7d7-5f1f-a4c8-8b03ffaecb0a

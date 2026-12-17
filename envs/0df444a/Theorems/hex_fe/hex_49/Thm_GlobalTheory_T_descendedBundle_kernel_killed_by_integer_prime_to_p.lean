@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_49.Thm_GlobalTheory_T_descendedBundle_kernel_killed_by_integer_prime_to_p
 -- name    : GlobalTheory.T.descendedBundle_kernel_killed_by_integer_prime_to_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:41.103931+00:00
 -- url     : https://prove2.me/theorems/fe490f91-43ee-5b05-ba2c-aa1dee4af2c0

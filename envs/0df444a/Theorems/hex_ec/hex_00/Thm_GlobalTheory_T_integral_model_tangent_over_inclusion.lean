@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_00.Thm_GlobalTheory_T_integral_model_tangent_over_inclusion
 -- name    : GlobalTheory.T.integral_model_tangent_over_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:55:47.743401+00:00
 -- url     : https://prove2.me/theorems/ec00867f-3eaf-570f-81da-e5e691154be9

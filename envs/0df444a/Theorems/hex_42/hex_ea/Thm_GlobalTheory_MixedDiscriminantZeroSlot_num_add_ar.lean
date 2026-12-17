@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_ea.Thm_GlobalTheory_MixedDiscriminantZeroSlot_num_add_ar
 -- name    : GlobalTheory.MixedDiscriminantZeroSlot.num_add_ar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:34.000585+00:00
 -- url     : https://prove2.me/theorems/42eae21e-445c-542c-94f1-217876080127

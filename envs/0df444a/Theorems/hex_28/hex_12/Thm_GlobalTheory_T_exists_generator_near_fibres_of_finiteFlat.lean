@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_12.Thm_GlobalTheory_T_exists_generator_near_fibres_of_finiteFlat
 -- name    : GlobalTheory.T.exists_generator_near_fibres_of_finiteFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:31.697228+00:00
 -- url     : https://prove2.me/theorems/2812efa9-8b5a-50bd-88c4-58ff4469bdba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_68.Thm_GlobalTheory_FlagCovQF_spans_of_lifts
 -- name    : GlobalTheory.FlagCovQF.spans_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:58.829597+00:00
 -- url     : https://prove2.me/theorems/ee689a1e-2586-5bc2-b970-fbbbf2b6e288

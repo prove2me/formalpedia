@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_09.Thm_GlobalTheory_Mem_Col2_TC_kerEnt_latT
 -- name    : GlobalTheory.Mem.Col2.TC.kerEnt_latT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:57:32.175518+00:00
 -- url     : https://prove2.me/theorems/ee09a99a-7ce2-5b35-a823-dad83c33fde9

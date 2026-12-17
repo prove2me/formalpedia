@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1e.Thm_GlobalTheory_CompanionTheory_Ar_JoinPts_exists_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinPts.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:51:44.961489+00:00
 -- url     : https://prove2.me/theorems/bd1eb4ab-5754-59e9-b29a-c834044c6130

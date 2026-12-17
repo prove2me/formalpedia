@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_fb.Thm_GlobalTheory_T_dvd_of_dvd_in_completeDVRs_finite_residue
 -- name    : GlobalTheory.T.dvd_of_dvd_in_completeDVRs_finite_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:51:14.999144+00:00
 -- url     : https://prove2.me/theorems/fffb2f7c-187d-55c7-b1a7-bf770a26039c

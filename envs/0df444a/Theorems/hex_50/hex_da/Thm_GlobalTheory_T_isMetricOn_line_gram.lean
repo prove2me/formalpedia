@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_da.Thm_GlobalTheory_T_isMetricOn_line_gram
 -- name    : GlobalTheory.T.isMetricOn_line_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:44.633481+00:00
 -- url     : https://prove2.me/theorems/50da823e-b2ba-58ec-823f-6a726b21cb96

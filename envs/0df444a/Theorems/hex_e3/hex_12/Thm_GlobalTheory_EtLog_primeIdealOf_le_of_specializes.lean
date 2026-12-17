@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_12.Thm_GlobalTheory_EtLog_primeIdealOf_le_of_specializes
 -- name    : GlobalTheory.EtLog.primeIdealOf_le_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:33.052592+00:00
 -- url     : https://prove2.me/theorems/e3120cd4-ff17-594c-8617-2d80b3d4c725

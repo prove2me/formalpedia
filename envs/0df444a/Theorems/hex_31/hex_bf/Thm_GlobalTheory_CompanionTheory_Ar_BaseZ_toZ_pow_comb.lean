@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_bf.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_toZ_pow_comb
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.toZ_pow_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:37.105969+00:00
 -- url     : https://prove2.me/theorems/31bfec36-945e-5eb0-8e13-2ae40319601d

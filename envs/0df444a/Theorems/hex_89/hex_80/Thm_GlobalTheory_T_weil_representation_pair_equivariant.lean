@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_80.Thm_GlobalTheory_T_weil_representation_pair_equivariant
 -- name    : GlobalTheory.T.weil_representation_pair_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:25:05.015618+00:00
 -- url     : https://prove2.me/theorems/89804513-98a7-5c9b-973d-5be31cc8aae0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d8.Thm_GlobalTheory_Mum_ClosedPt_exists_gen_near_closed_point
 -- name    : GlobalTheory.Mum.ClosedPt.exists_gen_near_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:24:58.961039+00:00
 -- url     : https://prove2.me/theorems/73d81698-7ede-5248-900e-59d6e2bb856f

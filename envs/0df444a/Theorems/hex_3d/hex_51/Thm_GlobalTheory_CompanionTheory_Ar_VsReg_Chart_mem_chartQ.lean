@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_VsReg_Chart_mem_chartQ
 -- name    : GlobalTheory.CompanionTheory.Ar.VsReg.Chart.mem_chartQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:21:16.226485+00:00
 -- url     : https://prove2.me/theorems/3d51f263-41b9-55c7-a07b-d37f66086c8e

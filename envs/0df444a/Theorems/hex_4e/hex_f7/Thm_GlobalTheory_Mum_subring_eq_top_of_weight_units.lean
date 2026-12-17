@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_f7.Thm_GlobalTheory_Mum_subring_eq_top_of_weight_units
 -- name    : GlobalTheory.Mum.subring_eq_top_of_weight_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:20.496129+00:00
 -- url     : https://prove2.me/theorems/4ef7e8d8-267d-582f-8b4a-174179736df6

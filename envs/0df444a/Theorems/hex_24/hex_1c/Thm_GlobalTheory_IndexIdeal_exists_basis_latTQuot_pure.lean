@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1c.Thm_GlobalTheory_IndexIdeal_exists_basis_latTQuot_pure
 -- name    : GlobalTheory.IndexIdeal.exists_basis_latTQuot_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:18:51.818713+00:00
 -- url     : https://prove2.me/theorems/241cc31f-b861-5505-919b-1eb2299e06e6

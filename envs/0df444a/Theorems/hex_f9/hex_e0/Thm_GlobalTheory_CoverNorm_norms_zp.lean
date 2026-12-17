@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_GlobalTheory_CoverNorm_norms_zp
 -- name    : GlobalTheory.CoverNorm.norms_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:26:59.67595+00:00
 -- url     : https://prove2.me/theorems/f9e037b1-30af-5f97-a69a-f83f4fe2c4f2

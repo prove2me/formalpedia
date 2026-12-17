@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_54.Thm_GlobalTheory_Desc_UnionLocal_exists_point
 -- name    : GlobalTheory.Desc.UnionLocal.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:22.468373+00:00
 -- url     : https://prove2.me/theorems/b754ed9f-31a6-52f0-ac11-f65354fd0e33

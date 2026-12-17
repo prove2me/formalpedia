@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_69.Thm_GlobalTheory_T_tower_weight_of_zero
 -- name    : GlobalTheory.T.tower_weight_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:32:58.503805+00:00
 -- url     : https://prove2.me/theorems/58697309-d64b-5dc8-8a49-f95722ddc2e0

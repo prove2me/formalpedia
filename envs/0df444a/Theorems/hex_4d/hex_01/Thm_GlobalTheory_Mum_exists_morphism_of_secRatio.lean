@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_01.Thm_GlobalTheory_Mum_exists_morphism_of_secRatio
 -- name    : GlobalTheory.Mum.exists_morphism_of_secRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:19.893067+00:00
 -- url     : https://prove2.me/theorems/4d01b860-453c-589c-82e4-110905b9603c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d2.Thm_GlobalTheory_FlagCell_det_leading_mul_upper
 -- name    : GlobalTheory.FlagCell.det_leading_mul_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:26.015552+00:00
 -- url     : https://prove2.me/theorems/9bd2905c-36e3-597f-93e0-4a0161c02415

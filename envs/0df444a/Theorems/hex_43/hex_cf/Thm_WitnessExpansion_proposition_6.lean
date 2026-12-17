@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_cf.Thm_WitnessExpansion_proposition_6
 -- name    : WitnessExpansion.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:49:59.955922+00:00
 -- url     : https://prove2.me/theorems/43cf983d-9bf8-5047-b0a9-f42bc4662568

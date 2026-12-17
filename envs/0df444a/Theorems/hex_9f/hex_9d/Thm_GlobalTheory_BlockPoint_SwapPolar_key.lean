@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_9d.Thm_GlobalTheory_BlockPoint_SwapPolar_key
 -- name    : GlobalTheory.BlockPoint.SwapPolar.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:01:57.562934+00:00
 -- url     : https://prove2.me/theorems/9f9d71d1-93cc-5603-81df-f8872f39ce8a

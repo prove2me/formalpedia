@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_13.Thm_GlobalTheory_BadPt_Fibre_tv_baseChange
 -- name    : GlobalTheory.BadPt.Fibre.tv_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:04.209806+00:00
 -- url     : https://prove2.me/theorems/481333e0-7024-583c-ba77-baa5d6a6f444

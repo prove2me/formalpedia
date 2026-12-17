@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_75.Thm_GlobalTheory_Mum_NormBC_exists_norm_basicOpen
 -- name    : GlobalTheory.Mum.NormBC.exists_norm_basicOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:32.340328+00:00
 -- url     : https://prove2.me/theorems/5f75f2ea-4ff3-5690-857a-33d5e727945b

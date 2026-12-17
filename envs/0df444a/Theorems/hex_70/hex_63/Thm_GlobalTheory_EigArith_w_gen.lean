@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_63.Thm_GlobalTheory_EigArith_w_gen
 -- name    : GlobalTheory.EigArith.w_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:04.920108+00:00
 -- url     : https://prove2.me/theorems/70636ac3-6748-51cb-b4ce-9da3d6d72a9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_12.Thm_GlobalTheory_FlatMass_hessFlat_of_norms
 -- name    : GlobalTheory.FlatMass.hessFlat_of_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:42.260479+00:00
 -- url     : https://prove2.me/theorems/b312d49d-6928-56c2-a181-c11dc7ef0d82

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_58.Thm_GlobalTheory_IndLine_SplitB_indLineFin_beta_of_isMatched_of_nonempty_algHom
 -- name    : GlobalTheory.IndLine.SplitB.indLineFin_beta_of_isMatched_of_nonempty_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:02:26.81454+00:00
 -- url     : https://prove2.me/theorems/b058600c-8f3d-5538-aeb9-b9b53469bf36

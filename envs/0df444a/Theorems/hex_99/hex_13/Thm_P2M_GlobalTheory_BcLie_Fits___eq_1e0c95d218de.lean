@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_13.Thm_P2M_GlobalTheory_BcLie_Fits___eq_1e0c95d218de
 -- name    : P2M_GlobalTheory_BcLie_Fits___eq_1e0c95d218de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:38.069319+00:00
 -- url     : https://prove2.me/theorems/9913763a-e85c-502e-9bfd-4500b2ad85a0

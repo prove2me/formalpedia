@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_c2.Thm_GlobalTheory_DensLinear_part_smul
 -- name    : GlobalTheory.DensLinear.part_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:33.006563+00:00
 -- url     : https://prove2.me/theorems/fcc2f654-f221-599f-8c6d-f371e2f1acfa

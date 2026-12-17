@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_31.Thm_GlobalTheory_FlagCell2_SchurRow_conj_mul
 -- name    : GlobalTheory.FlagCell2.SchurRow.conj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:09.314647+00:00
 -- url     : https://prove2.me/theorems/bf31eb46-83d5-5c8e-b14d-82e3242599c1

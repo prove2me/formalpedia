@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d6.Thm_GlobalTheory_HSNef_encard_mul_le_at_level_twist
 -- name    : GlobalTheory.HSNef.encard_mul_le_at_level_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:30.214202+00:00
 -- url     : https://prove2.me/theorems/7cd6166a-300f-5b83-b6f9-f3324939968c

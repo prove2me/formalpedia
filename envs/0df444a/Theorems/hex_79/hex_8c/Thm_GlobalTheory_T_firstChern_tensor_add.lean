@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8c.Thm_GlobalTheory_T_firstChern_tensor_add
 -- name    : GlobalTheory.T.firstChern_tensor_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:56.370486+00:00
 -- url     : https://prove2.me/theorems/798c7c8d-2f25-54a3-adea-bbd12e898d9c

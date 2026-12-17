@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_9b.Thm_GlobalTheory_PolModel_polarised_descends
 -- name    : GlobalTheory.PolModel.polarised_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:22:39.677821+00:00
 -- url     : https://prove2.me/theorems/029b30ca-cec6-558e-82f8-485e89c072d8

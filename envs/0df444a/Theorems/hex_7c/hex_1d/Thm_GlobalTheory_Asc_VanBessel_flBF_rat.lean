@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_1d.Thm_GlobalTheory_Asc_VanBessel_flBF_rat
 -- name    : GlobalTheory.Asc.VanBessel.flBF_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:50.19058+00:00
 -- url     : https://prove2.me/theorems/7c1de223-2bca-5a00-9fba-826fec24a4f7

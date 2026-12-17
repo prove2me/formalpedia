@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bb.Thm_GlobalTheory_BadPt_cobOne_toConv_comp_d
 -- name    : GlobalTheory.BadPt.cobOne_toConv_comp_d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:46.130208+00:00
 -- url     : https://prove2.me/theorems/36bb3b3b-b3b0-5049-b7c8-c1d1b94e5c19

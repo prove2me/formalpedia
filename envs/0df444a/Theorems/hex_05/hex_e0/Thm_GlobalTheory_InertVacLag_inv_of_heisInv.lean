@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_e0.Thm_GlobalTheory_InertVacLag_inv_of_heisInv
 -- name    : GlobalTheory.InertVacLag.inv_of_heisInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:48.000786+00:00
 -- url     : https://prove2.me/theorems/05e04aab-f031-5d65-b478-ad8e3b50578f

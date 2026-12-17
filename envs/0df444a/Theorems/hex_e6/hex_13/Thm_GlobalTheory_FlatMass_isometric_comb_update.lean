@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_13.Thm_GlobalTheory_FlatMass_isometric_comb_update
 -- name    : GlobalTheory.FlatMass.isometric_comb_update
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:39.255816+00:00
 -- url     : https://prove2.me/theorems/e61384a4-d58b-5aa5-b7d4-312969e7a884

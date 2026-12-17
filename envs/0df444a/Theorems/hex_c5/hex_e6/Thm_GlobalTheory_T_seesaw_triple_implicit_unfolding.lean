@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e6.Thm_GlobalTheory_T_seesaw_triple_implicit_unfolding
 -- name    : GlobalTheory.T.seesaw_triple_implicit_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:38:27.003583+00:00
 -- url     : https://prove2.me/theorems/c5e635b0-16fb-5abd-9b74-3ff23a2e382c

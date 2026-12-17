@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c7.Thm_GlobalTheory_T_chartPoints_frames_congr_away_from_badPrimes
 -- name    : GlobalTheory.T.chartPoints_frames_congr_away_from_badPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:17.975756+00:00
 -- url     : https://prove2.me/theorems/c4c7a43d-714d-5e3a-b9ee-5328796b2d71

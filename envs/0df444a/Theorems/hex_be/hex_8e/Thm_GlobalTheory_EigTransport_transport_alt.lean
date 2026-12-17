@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_8e.Thm_GlobalTheory_EigTransport_transport_alt
 -- name    : GlobalTheory.EigTransport.transport_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:39:57.242632+00:00
 -- url     : https://prove2.me/theorems/be8e9e97-ecb6-53bf-b777-e7bd5ba29097

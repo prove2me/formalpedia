@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_c3.Thm_GlobalTheory_TorsionCommPairing_exists_pairing
 -- name    : GlobalTheory.TorsionCommPairing.exists_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:13.726726+00:00
 -- url     : https://prove2.me/theorems/d7c39147-98fe-5d12-8aed-e2412fb121f2

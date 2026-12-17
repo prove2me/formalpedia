@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_99.Thm_GlobalTheory_FlagCell2_quad_pos
 -- name    : GlobalTheory.FlagCell2.quad_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:38.06931+00:00
 -- url     : https://prove2.me/theorems/909981b4-2268-5eac-a6cc-2aeddf9852d1

@@ -11577,15 +11577,15 @@
 {"parent": "GlobalTheory.TopFlip.VacRouteBig.adjM_eq", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.VacRouteBig.adjM_eq", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TopFlip.VacRouteBig.adjM_eq", "child": "P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteWeilRepEqLatticeIntertwinerMulCharacter", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLsB", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.FourierDecayAlt.P.NFRadRedLocSec.pt", "via": ["statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteWeilRepEqLatticeIntertwinerMulCharacter", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLsB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ZeroAtPlaces.zeroAt_finQ_iff", "child": "Formalism.FourierDecayAlt.P.NFRadRedLocSec.pt", "via": ["solution", "statement"]}
 {"parent": "AllRLorentzKKTHamming.turan_ud_equality_identity", "child": "AllRLorentzKKTHamming_89GTTT", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SemicharacterSqEqOneOnHalfAStatement", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SplitPart", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SemicharacterSqEqOneOnHalfAStatement", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_ThetaSupportInDivLattice", "via": ["statement"]}

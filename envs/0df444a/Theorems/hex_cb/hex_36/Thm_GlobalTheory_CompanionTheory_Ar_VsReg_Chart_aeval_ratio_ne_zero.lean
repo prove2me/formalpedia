@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_VsReg_Chart_aeval_ratio_ne_zero
 -- name    : GlobalTheory.CompanionTheory.Ar.VsReg.Chart.aeval_ratio_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:17:51.714014+00:00
 -- url     : https://prove2.me/theorems/cb36c735-5978-589a-8f06-9751e15f2498

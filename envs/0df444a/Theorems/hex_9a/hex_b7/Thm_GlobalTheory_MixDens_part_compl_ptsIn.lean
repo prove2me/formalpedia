@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b7.Thm_GlobalTheory_MixDens_part_compl_ptsIn
 -- name    : GlobalTheory.MixDens.part_compl_ptsIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:28.680574+00:00
 -- url     : https://prove2.me/theorems/9ab71524-abf0-5524-86b5-f92662fc6265

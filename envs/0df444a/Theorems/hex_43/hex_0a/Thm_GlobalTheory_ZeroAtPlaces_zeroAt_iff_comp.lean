@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_0a.Thm_GlobalTheory_ZeroAtPlaces_zeroAt_iff_comp
 -- name    : GlobalTheory.ZeroAtPlaces.zeroAt_iff_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:25.829564+00:00
 -- url     : https://prove2.me/theorems/430a1f02-9033-55d0-88cf-2bc89ce1bdf0

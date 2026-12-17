@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_span_mono_subring
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.span_mono_subring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:04.557676+00:00
 -- url     : https://prove2.me/theorems/de29d88f-e914-58e8-98de-5efe7502fbba

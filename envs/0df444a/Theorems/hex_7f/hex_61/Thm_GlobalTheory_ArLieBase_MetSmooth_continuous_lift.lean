@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_61.Thm_GlobalTheory_ArLieBase_MetSmooth_continuous_lift
 -- name    : GlobalTheory.ArLieBase.MetSmooth.continuous_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:37:22.125785+00:00
 -- url     : https://prove2.me/theorems/7f61b0f7-7b68-57e3-be46-f3bd0643b612

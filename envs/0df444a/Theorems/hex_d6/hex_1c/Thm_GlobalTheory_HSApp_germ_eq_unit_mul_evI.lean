@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1c.Thm_GlobalTheory_HSApp_germ_eq_unit_mul_evI
 -- name    : GlobalTheory.HSApp.germ_eq_unit_mul_evI
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:00.277776+00:00
 -- url     : https://prove2.me/theorems/d61c9f04-6f59-5a87-b654-2b9ac549f718

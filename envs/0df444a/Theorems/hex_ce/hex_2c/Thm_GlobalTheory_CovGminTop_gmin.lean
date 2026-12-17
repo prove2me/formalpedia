@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2c.Thm_GlobalTheory_CovGminTop_gmin
 -- name    : GlobalTheory.CovGminTop.gmin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:09:47.173481+00:00
 -- url     : https://prove2.me/theorems/ce2c5e49-48ce-582e-8baa-470aa94fb878

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_b7.Thm_GlobalTheory_CxForm_GlobLin_target_mem_nhds
 -- name    : GlobalTheory.CxForm.GlobLin.target_mem_nhds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:24.106695+00:00
 -- url     : https://prove2.me/theorems/9db73120-3a43-5c5b-9286-cfc60ffce09e

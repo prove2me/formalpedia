@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_7b.Thm_GlobalTheory_ArchLim_ChTwoDens_chTwo_conj
 -- name    : GlobalTheory.ArchLim.ChTwoDens.chTwo_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:01.66332+00:00
 -- url     : https://prove2.me/theorems/307b83f6-929b-595b-94f4-4247e95b85d6

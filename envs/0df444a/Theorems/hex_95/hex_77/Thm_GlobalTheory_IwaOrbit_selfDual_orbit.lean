@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_77.Thm_GlobalTheory_IwaOrbit_selfDual_orbit
 -- name    : GlobalTheory.IwaOrbit.selfDual_orbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:58.286892+00:00
 -- url     : https://prove2.me/theorems/9577658a-9c24-5a43-b501-b7995c4c9c8b

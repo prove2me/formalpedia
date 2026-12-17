@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_77.Thm_GlobalTheory_FlatSecCover_generatesAt_rootFn
 -- name    : GlobalTheory.FlatSecCover.generatesAt_rootFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:44:56.47002+00:00
 -- url     : https://prove2.me/theorems/ff771411-7b09-5550-bd17-96b1355d2c31

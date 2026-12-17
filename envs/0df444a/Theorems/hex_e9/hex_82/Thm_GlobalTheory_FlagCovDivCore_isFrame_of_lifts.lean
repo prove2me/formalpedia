@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_82.Thm_GlobalTheory_FlagCovDivCore_isFrame_of_lifts
 -- name    : GlobalTheory.FlagCovDivCore.isFrame_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:48.944339+00:00
 -- url     : https://prove2.me/theorems/e982fd0d-9599-5f67-934c-e974f2f7a353

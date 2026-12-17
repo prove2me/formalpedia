@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_88.Thm_GlobalTheory_TwoSeq_exists_star_sec
 -- name    : GlobalTheory.TwoSeq.exists_star_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:29:31.817421+00:00
 -- url     : https://prove2.me/theorems/b888aecc-5607-5345-81a6-e9d23eeb6060

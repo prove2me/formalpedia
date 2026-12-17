@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_5e.Thm_GlobalTheory_CMTorsion_AlgMap_main
 -- name    : GlobalTheory.CMTorsion.AlgMap.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:08:23.425231+00:00
 -- url     : https://prove2.me/theorems/db5e324d-6af5-5274-ac09-9d89cfb9819b

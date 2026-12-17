@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d6.Thm_GlobalTheory_Heat_heat_acts_on_values
 -- name    : GlobalTheory.Heat.heat_acts_on_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:55.081645+00:00
 -- url     : https://prove2.me/theorems/5cd616d9-c277-5f69-9f96-464d3946a8b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bd.Thm_GlobalTheory_FibTheta_isSesq_lineCurv
 -- name    : GlobalTheory.FibTheta.isSesq_lineCurv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:33.295715+00:00
 -- url     : https://prove2.me/theorems/5dbd0cd1-98a1-5341-9e16-17d08ba9cace

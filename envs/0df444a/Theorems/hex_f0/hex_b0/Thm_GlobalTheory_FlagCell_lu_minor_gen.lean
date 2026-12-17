@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b0.Thm_GlobalTheory_FlagCell_lu_minor_gen
 -- name    : GlobalTheory.FlagCell.lu_minor_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:54.422885+00:00
 -- url     : https://prove2.me/theorems/f0b0bbb8-549f-51a8-9797-0970dce6b3d6

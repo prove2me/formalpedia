@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_91.Thm_Sublemma_OEIS_oeis_a176829
 -- name    : Sublemma.OEIS.oeis_a176829
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:58.279749+00:00
 -- url     : https://prove2.me/theorems/8d91c4d3-1a5b-5280-b63d-200987fccf09

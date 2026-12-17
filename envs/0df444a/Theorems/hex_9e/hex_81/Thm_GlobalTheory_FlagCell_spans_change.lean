@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_81.Thm_GlobalTheory_FlagCell_spans_change
 -- name    : GlobalTheory.FlagCell.spans_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:14.304483+00:00
 -- url     : https://prove2.me/theorems/9e810881-4760-5c93-867e-1bf17ee0693b

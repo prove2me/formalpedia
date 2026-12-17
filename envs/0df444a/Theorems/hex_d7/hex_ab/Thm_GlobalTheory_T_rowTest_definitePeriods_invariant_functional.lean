@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ab.Thm_GlobalTheory_T_rowTest_definitePeriods_invariant_functional
 -- name    : GlobalTheory.T.rowTest_definitePeriods_invariant_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:54.59216+00:00
 -- url     : https://prove2.me/theorems/d7ab243f-e4b7-5200-990f-2179bd11f485

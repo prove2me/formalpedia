@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_56.Thm_GlobalTheory_T_eighth_power_universal_object_at_model_stalk
 -- name    : GlobalTheory.T.eighth_power_universal_object_at_model_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:21.53988+00:00
 -- url     : https://prove2.me/theorems/1b56f08f-6c3c-5579-b655-c08adac9cfaa

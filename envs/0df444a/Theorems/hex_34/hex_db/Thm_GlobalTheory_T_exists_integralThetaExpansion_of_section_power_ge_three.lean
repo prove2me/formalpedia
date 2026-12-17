@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_db.Thm_GlobalTheory_T_exists_integralThetaExpansion_of_section_power_ge_three
 -- name    : GlobalTheory.T.exists_integralThetaExpansion_of_section_power_ge_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:10.001178+00:00
 -- url     : https://prove2.me/theorems/34db59fc-dbc0-5dbe-8245-49ec90d600c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_ef.Thm_GlobalTheory_GradedCompare_abs_lnRatio_met_le
 -- name    : GlobalTheory.GradedCompare.abs_lnRatio_met_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:45:35.163488+00:00
 -- url     : https://prove2.me/theorems/f4ef99b0-9f78-556e-a27c-451cc042e02c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_56.Thm_GlobalTheory_FlagCls_embB_bijective
 -- name    : GlobalTheory.FlagCls.embB_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:32.844674+00:00
 -- url     : https://prove2.me/theorems/11568cdf-1569-5f15-a36e-c8404a693e79

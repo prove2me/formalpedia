@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5a.Thm_GlobalTheory_T_symbol_entries_regular_affineOpen
 -- name    : GlobalTheory.T.symbol_entries_regular_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:56.465158+00:00
 -- url     : https://prove2.me/theorems/e55a0601-afea-55fe-85e2-08fc29932f0f

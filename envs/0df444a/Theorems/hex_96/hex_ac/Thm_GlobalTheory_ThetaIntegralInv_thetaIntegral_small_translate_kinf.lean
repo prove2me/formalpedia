@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ac.Thm_GlobalTheory_ThetaIntegralInv_thetaIntegral_small_translate_kinf
 -- name    : GlobalTheory.ThetaIntegralInv.thetaIntegral_small_translate_kinf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:37.388196+00:00
 -- url     : https://prove2.me/theorems/96ac5388-a8f6-58c6-a187-9b2935129a46

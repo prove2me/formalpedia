@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_fe.Thm_GlobalTheory_FlagCovQF_finite_points
 -- name    : GlobalTheory.FlagCovQF.finite_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:03.162258+00:00
 -- url     : https://prove2.me/theorems/69febd01-db40-5e3c-934d-8363bc5d8b78

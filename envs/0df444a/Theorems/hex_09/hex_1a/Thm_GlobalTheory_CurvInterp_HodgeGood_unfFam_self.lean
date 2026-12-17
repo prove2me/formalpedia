@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1a.Thm_GlobalTheory_CurvInterp_HodgeGood_unfFam_self
 -- name    : GlobalTheory.CurvInterp.HodgeGood.unfFam_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:10.108238+00:00
 -- url     : https://prove2.me/theorems/091aa57f-2873-531a-a5fd-d51f6084b1a1

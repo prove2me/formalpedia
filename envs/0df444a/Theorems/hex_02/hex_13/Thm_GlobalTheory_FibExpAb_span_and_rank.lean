@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_13.Thm_GlobalTheory_FibExpAb_span_and_rank
 -- name    : GlobalTheory.FibExpAb.span_and_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:48.013497+00:00
 -- url     : https://prove2.me/theorems/02130dea-031e-56d0-96a4-2a6d781080ea

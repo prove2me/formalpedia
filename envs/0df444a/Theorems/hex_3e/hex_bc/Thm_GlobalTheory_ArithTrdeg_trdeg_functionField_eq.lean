@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_bc.Thm_GlobalTheory_ArithTrdeg_trdeg_functionField_eq
 -- name    : GlobalTheory.ArithTrdeg.trdeg_functionField_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:26.8707+00:00
 -- url     : https://prove2.me/theorems/3ebc4a2e-b9e0-58ed-ab80-4e2cbcb34dd4

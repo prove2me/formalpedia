@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_c2.Thm_GlobalTheory_T_harrisTaylor_moduliMap_descends_galoisCover
 -- name    : GlobalTheory.T.harrisTaylor_moduliMap_descends_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:54.178508+00:00
 -- url     : https://prove2.me/theorems/47c2ee7a-94ec-5ef5-b1e0-185a987687b2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f1.Thm_GlobalTheory_CoverNorm_norms_comb
 -- name    : GlobalTheory.CoverNorm.norms_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:20:35.70969+00:00
 -- url     : https://prove2.me/theorems/e9f190bf-dc2e-5d66-9589-109c047cfc19

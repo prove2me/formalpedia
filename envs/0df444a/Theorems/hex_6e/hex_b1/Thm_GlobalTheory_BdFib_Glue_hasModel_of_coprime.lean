@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b1.Thm_GlobalTheory_BdFib_Glue_hasModel_of_coprime
 -- name    : GlobalTheory.BdFib.Glue.hasModel_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:58:58.02057+00:00
 -- url     : https://prove2.me/theorems/6eb133f2-0a95-5c40-9e20-4bee9c313648

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_22.Thm_GlobalTheory_QLevAt_qLev_of_reads
 -- name    : GlobalTheory.QLevAt.qLev_of_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:23.806054+00:00
 -- url     : https://prove2.me/theorems/ba22ecd8-f553-50fb-bf52-8aafab82a3f8

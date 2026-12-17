@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5b.Thm_GlobalTheory_CompanionTheory_Ar_BT_LiftHom_scheme_lift
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.LiftHom.scheme_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:47:12.444552+00:00
 -- url     : https://prove2.me/theorems/545b0bd3-1f8a-584f-a07f-ebe6b3815ed5

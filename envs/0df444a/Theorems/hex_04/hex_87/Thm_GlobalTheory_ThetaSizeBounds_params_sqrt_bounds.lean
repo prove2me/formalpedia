@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_87.Thm_GlobalTheory_ThetaSizeBounds_params_sqrt_bounds
 -- name    : GlobalTheory.ThetaSizeBounds.params_sqrt_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:50:40.989478+00:00
 -- url     : https://prove2.me/theorems/04870ee3-2bd7-5e4c-89ec-0c220fcbc789

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_cf.Thm_GlobalTheory_FlagCell2_TopPow_sum_pow_card
 -- name    : GlobalTheory.FlagCell2.TopPow.sum_pow_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:33.63208+00:00
 -- url     : https://prove2.me/theorems/d8cf876d-d753-5370-9377-5e13a9557a44

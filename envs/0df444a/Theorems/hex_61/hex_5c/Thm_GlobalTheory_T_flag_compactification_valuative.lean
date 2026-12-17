@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5c.Thm_GlobalTheory_T_flag_compactification_valuative
 -- name    : GlobalTheory.T.flag_compactification_valuative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:56.658371+00:00
 -- url     : https://prove2.me/theorems/615c5d09-11c2-5a3a-9a9f-b72a160f5636

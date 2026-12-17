@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_55.Thm_GlobalTheory_SiegLev_sFam_of_dvd
 -- name    : GlobalTheory.SiegLev.sFam_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:47.936481+00:00
 -- url     : https://prove2.me/theorems/1255a235-454f-5bcd-a8f4-4117c0edd6e7

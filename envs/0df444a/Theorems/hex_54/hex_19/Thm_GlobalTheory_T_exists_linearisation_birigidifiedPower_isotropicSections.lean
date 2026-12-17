@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_19.Thm_GlobalTheory_T_exists_linearisation_birigidifiedPower_isotropicSections
 -- name    : GlobalTheory.T.exists_linearisation_birigidifiedPower_isotropicSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:07.82447+00:00
 -- url     : https://prove2.me/theorems/54195781-2d11-55ef-a097-9a5df546c41b

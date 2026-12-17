@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_49.Thm_GlobalTheory_TorusSpread_exists_adjoin
 -- name    : GlobalTheory.TorusSpread.exists_adjoin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:46:52.2908+00:00
 -- url     : https://prove2.me/theorems/7f49f307-fcc8-5e0c-a800-9efbadb89b95

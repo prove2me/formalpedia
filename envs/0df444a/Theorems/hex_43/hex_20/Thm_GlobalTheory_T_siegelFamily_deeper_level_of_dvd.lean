@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_20.Thm_GlobalTheory_T_siegelFamily_deeper_level_of_dvd
 -- name    : GlobalTheory.T.siegelFamily_deeper_level_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:49.948773+00:00
 -- url     : https://prove2.me/theorems/43205726-4c91-551a-b353-95d50c630b2f

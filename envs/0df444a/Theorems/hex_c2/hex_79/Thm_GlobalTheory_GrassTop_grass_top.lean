@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_79.Thm_GlobalTheory_GrassTop_grass_top
 -- name    : GlobalTheory.GrassTop.grass_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:28.664334+00:00
 -- url     : https://prove2.me/theorems/c2791e83-2491-5145-963e-ae047d0f722f

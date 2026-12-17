@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ef.Thm_GlobalTheory_ChernCalc_det_frameRow
 -- name    : GlobalTheory.ChernCalc.det_frameRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:23:08.219727+00:00
 -- url     : https://prove2.me/theorems/7cef6609-f66c-5a1c-bf3b-a4b18bc6c240

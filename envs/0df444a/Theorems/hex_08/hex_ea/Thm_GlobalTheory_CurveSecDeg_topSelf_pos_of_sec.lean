@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_ea.Thm_GlobalTheory_CurveSecDeg_topSelf_pos_of_sec
 -- name    : GlobalTheory.CurveSecDeg.topSelf_pos_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:59.662593+00:00
 -- url     : https://prove2.me/theorems/08ea4e85-bfb8-5fc3-b040-a027fc1a35cd

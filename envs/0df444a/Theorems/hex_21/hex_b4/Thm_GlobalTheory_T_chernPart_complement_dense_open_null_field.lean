@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_b4.Thm_GlobalTheory_T_chernPart_complement_dense_open_null_field
 -- name    : GlobalTheory.T.chernPart_complement_dense_open_null_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:53.374497+00:00
 -- url     : https://prove2.me/theorems/21b4a676-d920-5a2d-b845-9635b040de84

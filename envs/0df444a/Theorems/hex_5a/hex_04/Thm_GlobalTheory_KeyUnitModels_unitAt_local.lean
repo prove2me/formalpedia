@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_04.Thm_GlobalTheory_KeyUnitModels_unitAt_local
 -- name    : GlobalTheory.KeyUnitModels.unitAt_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:09.826093+00:00
 -- url     : https://prove2.me/theorems/5a04e065-1ccf-5124-a933-bc20f8f1dc98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_94.Thm_GlobalTheory_TestChange_exists_lift
 -- name    : GlobalTheory.TestChange.exists_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:33.602124+00:00
 -- url     : https://prove2.me/theorems/6094fcf9-3ad8-5b87-993e-22a2a48ef62d

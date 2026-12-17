@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_98.Thm_GlobalTheory_T_compact_open_places_stable
 -- name    : GlobalTheory.T.compact_open_places_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:46.094642+00:00
 -- url     : https://prove2.me/theorems/cc983616-275f-59a5-8771-acf6ec4fa67d

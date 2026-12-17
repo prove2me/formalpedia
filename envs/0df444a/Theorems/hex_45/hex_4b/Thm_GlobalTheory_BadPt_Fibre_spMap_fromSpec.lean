@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_4b.Thm_GlobalTheory_BadPt_Fibre_spMap_fromSpec
 -- name    : GlobalTheory.BadPt.Fibre.spMap_fromSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:14.911171+00:00
 -- url     : https://prove2.me/theorems/454bb366-6ddc-5709-a19d-456ba88f7221

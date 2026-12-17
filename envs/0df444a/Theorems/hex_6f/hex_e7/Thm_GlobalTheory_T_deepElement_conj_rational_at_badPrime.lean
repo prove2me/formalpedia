@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_e7.Thm_GlobalTheory_T_deepElement_conj_rational_at_badPrime
 -- name    : GlobalTheory.T.deepElement_conj_rational_at_badPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:36.966327+00:00
 -- url     : https://prove2.me/theorems/6fe7c0bb-b4e4-5a57-a046-a4470c1a2c9d

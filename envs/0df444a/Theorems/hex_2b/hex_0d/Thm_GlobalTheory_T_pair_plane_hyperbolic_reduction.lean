@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_0d.Thm_GlobalTheory_T_pair_plane_hyperbolic_reduction
 -- name    : GlobalTheory.T.pair_plane_hyperbolic_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:14.809662+00:00
 -- url     : https://prove2.me/theorems/2b0d8daa-b07d-5f65-9556-77c2dce003df

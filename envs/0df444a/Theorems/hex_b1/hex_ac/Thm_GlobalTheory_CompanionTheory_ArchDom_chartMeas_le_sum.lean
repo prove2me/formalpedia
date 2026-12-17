@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ac.Thm_GlobalTheory_CompanionTheory_ArchDom_chartMeas_le_sum
 -- name    : GlobalTheory.CompanionTheory.ArchDom.chartMeas_le_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:04.409182+00:00
 -- url     : https://prove2.me/theorems/b1ac0df9-0740-5c75-96bf-9679d3334e14

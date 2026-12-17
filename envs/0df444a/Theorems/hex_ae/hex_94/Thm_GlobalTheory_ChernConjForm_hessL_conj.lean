@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_94.Thm_GlobalTheory_ChernConjForm_hessL_conj
 -- name    : GlobalTheory.ChernConjForm.hessL_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:49:18.238272+00:00
 -- url     : https://prove2.me/theorems/ae944b6d-52f1-56d5-ae97-fc08fed7d79b

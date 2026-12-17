@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2c.Thm_P2M_GlobalTheory_HtGen_CoverChart_gen_eq__b939e4a1a465
 -- name    : P2M_GlobalTheory_HtGen_CoverChart_gen_eq__b939e4a1a465
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:26.767786+00:00
 -- url     : https://prove2.me/theorems/ca2c020c-1bd9-5c0f-889e-0cba62c4aa77

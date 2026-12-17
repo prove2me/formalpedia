@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_44.Thm_GlobalTheory_T_primitive_hodge_to_pdivisible_omega_surjective
 -- name    : GlobalTheory.T.primitive_hodge_to_pdivisible_omega_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:05.796329+00:00
 -- url     : https://prove2.me/theorems/6644912b-dbdd-5ea4-8e64-d3fbd3c2953b

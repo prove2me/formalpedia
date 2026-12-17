@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3c.Thm_GlobalTheory_FlagCell_Spans_mem_span
 -- name    : GlobalTheory.FlagCell.Spans.mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:08.761057+00:00
 -- url     : https://prove2.me/theorems/0d3ca7c4-5fab-5f3a-b726-69f41d9160a3

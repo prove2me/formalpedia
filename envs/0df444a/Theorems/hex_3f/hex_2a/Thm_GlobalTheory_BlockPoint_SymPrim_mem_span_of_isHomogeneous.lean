@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_2a.Thm_GlobalTheory_BlockPoint_SymPrim_mem_span_of_isHomogeneous
 -- name    : GlobalTheory.BlockPoint.SymPrim.mem_span_of_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:42:02.049469+00:00
 -- url     : https://prove2.me/theorems/3f2a2f9d-7575-5fc6-96f3-f88867839d2e

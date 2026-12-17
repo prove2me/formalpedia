@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_06.Thm_GlobalTheory_BcRead_FinPl_symLog_eq
 -- name    : GlobalTheory.BcRead.FinPl.symLog_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:37:30.751577+00:00
 -- url     : https://prove2.me/theorems/fa0649c4-cadd-52ae-83f1-9f733250366e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ae.Thm_GlobalTheory_SecondChernDegreeSum_exists_isCh2Deg_of_isCInfNorm
 -- name    : GlobalTheory.SecondChernDegreeSum.exists_isCh2Deg_of_isCInfNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:44:16.368044+00:00
 -- url     : https://prove2.me/theorems/51aefd1e-24ba-5027-94f6-6513f9ff5e33

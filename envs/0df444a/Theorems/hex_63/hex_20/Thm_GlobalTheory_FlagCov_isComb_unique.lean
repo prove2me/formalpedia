@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_20.Thm_GlobalTheory_FlagCov_isComb_unique
 -- name    : GlobalTheory.FlagCov.isComb_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:17.678924+00:00
 -- url     : https://prove2.me/theorems/6320c947-61cd-5fab-b120-e5521ebb49bf

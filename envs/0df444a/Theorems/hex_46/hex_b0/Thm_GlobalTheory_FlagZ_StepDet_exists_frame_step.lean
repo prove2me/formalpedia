@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b0.Thm_GlobalTheory_FlagZ_StepDet_exists_frame_step
 -- name    : GlobalTheory.FlagZ.StepDet.exists_frame_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:40:20.227617+00:00
 -- url     : https://prove2.me/theorems/46b0e73c-999c-545b-95e0-1f93fb3fa860

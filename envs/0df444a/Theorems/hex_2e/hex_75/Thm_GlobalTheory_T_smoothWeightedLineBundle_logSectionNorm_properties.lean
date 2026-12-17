@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_75.Thm_GlobalTheory_T_smoothWeightedLineBundle_logSectionNorm_properties
 -- name    : GlobalTheory.T.smoothWeightedLineBundle_logSectionNorm_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:27.946559+00:00
 -- url     : https://prove2.me/theorems/2e755540-b193-5b19-8b30-c6723e76ee73

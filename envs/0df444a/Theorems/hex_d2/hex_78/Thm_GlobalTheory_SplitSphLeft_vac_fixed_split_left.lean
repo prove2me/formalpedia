@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_GlobalTheory_SplitSphLeft_vac_fixed_split_left
 -- name    : GlobalTheory.SplitSphLeft.vac_fixed_split_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:31:20.422558+00:00
 -- url     : https://prove2.me/theorems/d27835e5-d2f0-5294-9303-40e1de5bdbaf

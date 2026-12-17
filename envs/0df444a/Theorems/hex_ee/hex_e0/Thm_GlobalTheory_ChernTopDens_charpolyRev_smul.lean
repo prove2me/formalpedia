@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e0.Thm_GlobalTheory_ChernTopDens_charpolyRev_smul
 -- name    : GlobalTheory.ChernTopDens.charpolyRev_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:36.534489+00:00
 -- url     : https://prove2.me/theorems/eee049e8-86b5-5e7e-8b73-9230768639fe

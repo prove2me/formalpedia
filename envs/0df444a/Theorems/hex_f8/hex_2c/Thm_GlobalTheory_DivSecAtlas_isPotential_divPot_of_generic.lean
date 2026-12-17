@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_2c.Thm_GlobalTheory_DivSecAtlas_isPotential_divPot_of_generic
 -- name    : GlobalTheory.DivSecAtlas.isPotential_divPot_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:45.220555+00:00
 -- url     : https://prove2.me/theorems/f82cc8ad-d83c-56cc-866d-94f72049bc1e

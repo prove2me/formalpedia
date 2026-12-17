@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_66.Thm_GlobalTheory_FlagCls_CarryBC_tri_of_co
 -- name    : GlobalTheory.FlagCls.CarryBC.tri_of_co
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:46.75452+00:00
 -- url     : https://prove2.me/theorems/0b665c53-932f-5848-af8c-dee239bbe210

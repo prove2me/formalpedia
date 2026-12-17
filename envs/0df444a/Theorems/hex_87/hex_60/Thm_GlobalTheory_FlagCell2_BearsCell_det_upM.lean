@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_60.Thm_GlobalTheory_FlagCell2_BearsCell_det_upM
 -- name    : GlobalTheory.FlagCell2.BearsCell.det_upM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:34.532704+00:00
 -- url     : https://prove2.me/theorems/8760e972-2246-5e76-be23-1ce2c8b83687

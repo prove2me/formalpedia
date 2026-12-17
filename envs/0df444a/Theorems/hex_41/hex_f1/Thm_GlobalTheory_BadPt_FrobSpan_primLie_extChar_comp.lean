@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f1.Thm_GlobalTheory_BadPt_FrobSpan_primLie_extChar_comp
 -- name    : GlobalTheory.BadPt.FrobSpan.primLie_extChar_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:59.169537+00:00
 -- url     : https://prove2.me/theorems/41f1b5c8-b0e7-57e0-af95-4886b125c0b8

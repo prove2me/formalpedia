@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_a7.Thm_GlobalTheory_ArLieBase_MetSmooth_vInfAt_lift
 -- name    : GlobalTheory.ArLieBase.MetSmooth.vInfAt_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:54:47.239536+00:00
 -- url     : https://prove2.me/theorems/00a79892-bd44-5a3f-bdf6-f6e8080fc49b

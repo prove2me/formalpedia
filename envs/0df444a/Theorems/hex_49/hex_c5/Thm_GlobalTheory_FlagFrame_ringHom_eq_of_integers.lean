@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c5.Thm_GlobalTheory_FlagFrame_ringHom_eq_of_integers
 -- name    : GlobalTheory.FlagFrame.ringHom_eq_of_integers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:03.602235+00:00
 -- url     : https://prove2.me/theorems/49c5bd35-99c4-5e7d-918d-84aee9162dc7

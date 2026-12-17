@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a3.Thm_GlobalTheory_CxForm_PullDelClosed_delAt_add
 -- name    : GlobalTheory.CxForm.PullDelClosed.delAt_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:30.715418+00:00
 -- url     : https://prove2.me/theorems/a1a3eb04-53b9-5800-be40-f7f98f17fb81

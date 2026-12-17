@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_af.Thm_GlobalTheory_FlagCls_exists_adapted
 -- name    : GlobalTheory.FlagCls.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:28.689781+00:00
 -- url     : https://prove2.me/theorems/e0af53d3-bcf3-59f0-aa59-fdb233ba3450

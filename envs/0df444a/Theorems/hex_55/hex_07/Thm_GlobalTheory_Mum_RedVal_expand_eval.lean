@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_07.Thm_GlobalTheory_Mum_RedVal_expand_eval
 -- name    : GlobalTheory.Mum.RedVal.expand_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:40.581262+00:00
 -- url     : https://prove2.me/theorems/5507ac50-777d-5f9f-a4e2-8b1090401c45

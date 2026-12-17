@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_55.Thm_GlobalTheory_NormFam_norm_of_family
 -- name    : GlobalTheory.NormFam.norm_of_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:29:12.900707+00:00
 -- url     : https://prove2.me/theorems/c95568a8-095f-56e6-838d-9fa8bf364a71

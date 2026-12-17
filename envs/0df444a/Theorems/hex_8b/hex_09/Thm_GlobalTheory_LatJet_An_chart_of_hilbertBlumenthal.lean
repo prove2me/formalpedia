@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_09.Thm_GlobalTheory_LatJet_An_chart_of_hilbertBlumenthal
 -- name    : GlobalTheory.LatJet.An.chart_of_hilbertBlumenthal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:42.683758+00:00
 -- url     : https://prove2.me/theorems/8b09a801-958e-5e4d-8839-55fdebdbf2d7

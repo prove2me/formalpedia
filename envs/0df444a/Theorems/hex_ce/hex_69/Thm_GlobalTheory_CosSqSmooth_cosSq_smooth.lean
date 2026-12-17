@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_69.Thm_GlobalTheory_CosSqSmooth_cosSq_smooth
 -- name    : GlobalTheory.CosSqSmooth.cosSq_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:08:19.428484+00:00
 -- url     : https://prove2.me/theorems/ce69a63d-f09c-5209-bbb9-656a2d4447ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_df.Thm_GlobalTheory_Mum_MulInt_exists_sq
 -- name    : GlobalTheory.Mum.MulInt.exists_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:12:34.70975+00:00
 -- url     : https://prove2.me/theorems/85df7e69-49a9-5f7a-b5d0-61680717c377

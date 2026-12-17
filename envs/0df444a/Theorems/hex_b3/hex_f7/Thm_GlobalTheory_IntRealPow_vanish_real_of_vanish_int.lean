@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f7.Thm_GlobalTheory_IntRealPow_vanish_real_of_vanish_int
 -- name    : GlobalTheory.IntRealPow.vanish_real_of_vanish_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:06.034925+00:00
 -- url     : https://prove2.me/theorems/b3f74d9e-63c4-57e9-a35a-25c460e174ac

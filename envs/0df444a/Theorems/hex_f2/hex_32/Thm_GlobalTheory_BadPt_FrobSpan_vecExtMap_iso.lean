@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_32.Thm_GlobalTheory_BadPt_FrobSpan_vecExtMap_iso
 -- name    : GlobalTheory.BadPt.FrobSpan.vecExtMap_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:36.970134+00:00
 -- url     : https://prove2.me/theorems/f2328a15-7219-5233-8528-88be99df47c8

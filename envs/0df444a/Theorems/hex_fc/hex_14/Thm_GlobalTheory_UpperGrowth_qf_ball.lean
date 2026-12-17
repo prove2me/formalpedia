@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_14.Thm_GlobalTheory_UpperGrowth_qf_ball
 -- name    : GlobalTheory.UpperGrowth.qf_ball
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:13:19.281475+00:00
 -- url     : https://prove2.me/theorems/fc142aa9-e93a-5653-8678-a9b712872e69

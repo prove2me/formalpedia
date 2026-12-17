@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_39.Thm_GlobalTheory_LowJoin_exists_quadratic_extension_readsLow
 -- name    : GlobalTheory.LowJoin.exists_quadratic_extension_readsLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:31:18.165126+00:00
 -- url     : https://prove2.me/theorems/57392333-fda3-5577-af98-8ab54fcce8a7

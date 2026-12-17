@@ -1,0 +1,44 @@
+-- Prove2me | Theorems.hex_de.hex_c3.Thm_GlobalTheory_HSApp_log_ofAdd_neg
+-- name    : GlobalTheory.HSApp.log_ofAdd_neg
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T13:09:41.229239+00:00
+-- url     : https://prove2.me/theorems/dec3d5e4-17b9-5f2f-a7f8-2a9027471e5e
+-- title:
+--   HSApp: log of Add neg
+-- statement:
+--   The HSApp construction uses the log of Add neg property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CentredPointPhiPositiveWeights.lean#L26-L28
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CentredPointPhiPositiveWeights.lean#L26-L28
+
+import Mathlib
+import Definitions.hex_8b.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PhiAt
+import Definitions.hex_ae.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspValueLePhiComplementStatement
+import Definitions.hex_4b.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFrameStalkCompatibilityStatement
+import Definitions.hex_77.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CentredPointPhiPositiveWeights
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Limits NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.GeometryOfNumbersTheory Formalism.L2.Pj Formalism.BasicNotions
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory GlobalTheory.CechPic GlobalTheory.Vanishing GlobalTheory.HermTools GlobalTheory.Adelic GlobalTheory.CompHS GlobalTheory.CovTop GlobalTheory.BigTop
+open GlobalTheory.FlagMod (FlagCover)
+open GlobalTheory.FlagTan (dimFlag)
+open GlobalTheory.HSApp
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.HSApp
+
+theorem GlobalTheory.HSApp.log_ofAdd_neg (m : ℤ) :
+    WithZero.log ((Multiplicative.ofAdd (-m) : Multiplicative ℤ) : WithZero (Multiplicative ℤ)) = -m := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_77.Thm_GlobalTheory_EigTransport_isLab_std
 -- name    : GlobalTheory.EigTransport.isLab_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:05:53.29922+00:00
 -- url     : https://prove2.me/theorems/8e77668d-5e77-565b-8eb2-b4e899b52f06

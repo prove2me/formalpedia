@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4d.Thm_GlobalTheory_T_frameVector_isCombination_eigenbasis_flagSpace_point
 -- name    : GlobalTheory.T.frameVector_isCombination_eigenbasis_flagSpace_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:37.478554+00:00
 -- url     : https://prove2.me/theorems/be4d077f-7e12-5a4e-b0ec-733825309e53

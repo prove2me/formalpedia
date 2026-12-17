@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_10.Thm_Sublemma_OEIS_oeis_a126477
 -- name    : Sublemma.OEIS.oeis_a126477
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:37.655113+00:00
 -- url     : https://prove2.me/theorems/be10ea25-da81-58aa-b6a8-0a7b0da48594

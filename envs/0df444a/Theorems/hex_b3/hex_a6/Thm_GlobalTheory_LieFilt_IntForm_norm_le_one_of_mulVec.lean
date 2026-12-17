@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_b3.hex_a6.Thm_GlobalTheory_LieFilt_IntForm_norm_le_one_of_mulVec
+-- name    : GlobalTheory.LieFilt.IntForm.norm_le_one_of_mulVec
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:59:05.197261+00:00
+-- url     : https://prove2.me/theorems/b3a66f14-377a-565d-a768-b651aefa8fde
+-- title:
+--   Int Form: norm le one of mul Vec
+-- statement:
+--   The Int Form construction uses the norm le one of mul Vec property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MatrixRegularAdaptedLocal.lean#L41-L55
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MatrixRegularAdaptedLocal.lean#L41-L55
+
+import Mathlib
+import Definitions.hex_69.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockUniOne
+import Definitions.hex_e6.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MatrixRegularAdaptedLocal
+import Theorems.hex_fe.hex_fb.Thm_GlobalTheory_LocalQuad_HermClass_Congr_det
+import Theorems.hex_10.hex_a4.Thm_ReciprocityTheory_L2DbarEstimates_Y_hy
+import Theorems.hex_f4.hex_45.Thm_ReciprocityTheory_PGsh_IsIntegralMat_mulVec
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField CategoryTheory AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Formalism.BasicNotions Formalism.MainNotions Formalism.DegreeFormula Formalism.L2.Pj GlobalTheory GlobalTheory.ArInt GlobalTheory.VB GlobalTheory.CovTest GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Toroidal GlobalTheory.ArLieBase
+open GlobalTheory.TwoLat GlobalTheory.OrthFilt GlobalTheory.VdmRec GlobalTheory.TrueGeo
+open GlobalTheory.LieVB (omega)
+open GlobalTheory.LocM (tanEv)
+open Formalism.MainNotions.DIV.Cons (intO)
+open scoped Classical
+open GlobalTheory.LieFilt
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.LieFilt GlobalTheory.LieFilt.IntForm
+
+theorem GlobalTheory.LieFilt.IntForm.norm_le_one_of_mulVec {K : Type} [NormedField K] [IsUltrametricDist K] {n : Type} [Fintype n] [DecidableEq n]
+    (A : Matrix n n K) (h : ∀ i j, ‖A i j‖ ≤ 1) (hd : ‖A.det‖ = 1) (y : n → K) (hy : ∀ i, ‖A.mulVec y i‖ ≤ 1) (i : n) :
+    ‖y i‖ ≤ 1 := by sorry

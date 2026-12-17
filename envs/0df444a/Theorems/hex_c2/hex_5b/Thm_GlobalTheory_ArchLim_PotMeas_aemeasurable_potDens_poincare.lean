@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_5b.Thm_GlobalTheory_ArchLim_PotMeas_aemeasurable_potDens_poincare
 -- name    : GlobalTheory.ArchLim.PotMeas.aemeasurable_potDens_poincare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:46:52.499559+00:00
 -- url     : https://prove2.me/theorems/c25b49c0-86b6-52d7-a491-2b3db6e20150

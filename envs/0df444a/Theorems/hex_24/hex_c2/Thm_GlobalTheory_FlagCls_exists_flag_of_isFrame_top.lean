@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c2.Thm_GlobalTheory_FlagCls_exists_flag_of_isFrame_top
 -- name    : GlobalTheory.FlagCls.exists_flag_of_isFrame_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:04.371122+00:00
 -- url     : https://prove2.me/theorems/24c22ba6-9596-5862-8811-9c928ac12ce7

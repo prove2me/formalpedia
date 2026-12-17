@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_21.Thm_GlobalTheory_Mum_isGen_transIso
 -- name    : GlobalTheory.Mum.isGen_transIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:29:58.558829+00:00
 -- url     : https://prove2.me/theorems/f921451b-2bd0-59cb-82f9-a08633ca48f4

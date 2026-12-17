@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_7e.Thm_Sublemma_OEIS_oeis_a154138
 -- name    : Sublemma.OEIS.oeis_a154138
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:58.724435+00:00
 -- url     : https://prove2.me/theorems/0f7e6812-7ed4-5271-b52a-c90ce671b960

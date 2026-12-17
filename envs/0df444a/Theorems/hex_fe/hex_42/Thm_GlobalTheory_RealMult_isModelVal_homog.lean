@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_42.Thm_GlobalTheory_RealMult_isModelVal_homog
 -- name    : GlobalTheory.RealMult.isModelVal_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:54:09.197731+00:00
 -- url     : https://prove2.me/theorems/fe42da1f-4974-51cc-ad0e-f1f89a80fb25

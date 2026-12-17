@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_a1.Thm_GlobalTheory_TestChange_val_mul
 -- name    : GlobalTheory.TestChange.val_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:16.347093+00:00
 -- url     : https://prove2.me/theorems/a4a1809a-9c41-554d-a594-e0115bc36cc8

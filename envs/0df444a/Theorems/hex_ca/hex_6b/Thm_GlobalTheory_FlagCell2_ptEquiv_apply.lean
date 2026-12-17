@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_6b.Thm_GlobalTheory_FlagCell2_ptEquiv_apply
 -- name    : GlobalTheory.FlagCell2.ptEquiv_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:50.817223+00:00
 -- url     : https://prove2.me/theorems/ca6b182f-e69d-5f50-b128-b51b0fd497a5

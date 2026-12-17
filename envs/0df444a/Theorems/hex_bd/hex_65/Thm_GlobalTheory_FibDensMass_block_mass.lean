@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_65.Thm_GlobalTheory_FibDensMass_block_mass
 -- name    : GlobalTheory.FibDensMass.block_mass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:50.001959+00:00
 -- url     : https://prove2.me/theorems/bd65d946-4396-53e1-a904-2600fdcd5d0f

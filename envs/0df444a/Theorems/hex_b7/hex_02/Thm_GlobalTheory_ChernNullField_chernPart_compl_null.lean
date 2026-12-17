@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_02.Thm_GlobalTheory_ChernNullField_chernPart_compl_null
 -- name    : GlobalTheory.ChernNullField.chernPart_compl_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:42:47.740784+00:00
 -- url     : https://prove2.me/theorems/b702ff51-2300-5b40-9250-93dfd407d70a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_98.Thm_GlobalTheory_ChernReal_star_chernPoly
 -- name    : GlobalTheory.ChernReal.star_chernPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:08.739622+00:00
 -- url     : https://prove2.me/theorems/92984a82-c0fc-5cd7-8851-22ca79947a13

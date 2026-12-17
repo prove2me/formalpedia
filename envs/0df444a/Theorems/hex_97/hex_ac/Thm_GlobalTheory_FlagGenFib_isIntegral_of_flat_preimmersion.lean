@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ac.Thm_GlobalTheory_FlagGenFib_isIntegral_of_flat_preimmersion
 -- name    : GlobalTheory.FlagGenFib.isIntegral_of_flat_preimmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:02.342487+00:00
 -- url     : https://prove2.me/theorems/97ac006e-c2a7-5633-9374-cabe27765e31

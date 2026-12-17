@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_de.Thm_GlobalTheory_BadPt_FrobSpan_exists_smul_mem_of_mem_span
 -- name    : GlobalTheory.BadPt.FrobSpan.exists_smul_mem_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:38.376979+00:00
 -- url     : https://prove2.me/theorems/8fde2edc-355b-5ee7-ad9c-8e1f1bf49c7c

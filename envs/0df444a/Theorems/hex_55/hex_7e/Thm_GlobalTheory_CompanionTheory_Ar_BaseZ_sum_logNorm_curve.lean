@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_sum_logNorm_curve
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.sum_logNorm_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:46.192223+00:00
 -- url     : https://prove2.me/theorems/557efa8f-84d0-5050-8ba3-9f537708d8b1

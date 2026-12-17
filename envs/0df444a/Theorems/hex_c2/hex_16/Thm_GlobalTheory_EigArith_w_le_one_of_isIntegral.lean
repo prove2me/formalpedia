@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_16.Thm_GlobalTheory_EigArith_w_le_one_of_isIntegral
 -- name    : GlobalTheory.EigArith.w_le_one_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:30.756931+00:00
 -- url     : https://prove2.me/theorems/c2164060-b812-5c51-a6a0-5888b2024d26

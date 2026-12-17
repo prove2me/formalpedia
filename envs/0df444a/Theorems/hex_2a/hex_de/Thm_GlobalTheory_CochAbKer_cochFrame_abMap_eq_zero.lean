@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_de.Thm_GlobalTheory_CochAbKer_cochFrame_abMap_eq_zero
 -- name    : GlobalTheory.CochAbKer.cochFrame_abMap_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:43:21.940057+00:00
 -- url     : https://prove2.me/theorems/2adeea48-5dd1-517b-8ae4-1544030b5568

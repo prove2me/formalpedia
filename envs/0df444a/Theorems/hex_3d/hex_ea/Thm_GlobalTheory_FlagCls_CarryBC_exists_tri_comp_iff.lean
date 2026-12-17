@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ea.Thm_GlobalTheory_FlagCls_CarryBC_exists_tri_comp_iff
 -- name    : GlobalTheory.FlagCls.CarryBC.exists_tri_comp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:30.109607+00:00
 -- url     : https://prove2.me/theorems/3deab691-4a1b-516a-a5a5-e9fa4a2e5784

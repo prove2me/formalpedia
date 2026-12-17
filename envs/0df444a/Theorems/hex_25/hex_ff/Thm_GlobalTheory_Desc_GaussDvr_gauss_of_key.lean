@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_ff.Thm_GlobalTheory_Desc_GaussDvr_gauss_of_key
 -- name    : GlobalTheory.Desc.GaussDvr.gauss_of_key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:03.583832+00:00
 -- url     : https://prove2.me/theorems/25ff703e-c199-58e9-8db5-1d008c2031f6

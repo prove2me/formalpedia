@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_a0.Thm_GlobalTheory_T_triple_unipotent_period_integral_two
 -- name    : GlobalTheory.T.triple_unipotent_period_integral_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:25.724485+00:00
 -- url     : https://prove2.me/theorems/b2a0c94c-1b85-55c6-b233-418a0eff4dae

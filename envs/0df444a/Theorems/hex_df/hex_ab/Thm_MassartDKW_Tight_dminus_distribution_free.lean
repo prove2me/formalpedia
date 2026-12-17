@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_ab.Thm_MassartDKW_Tight_dminus_distribution_free
 -- name    : MassartDKW.Tight.dminus_distribution_free
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T12:57:22.234499+00:00
 -- url     : https://prove2.me/theorems/dfabb64b-27ce-495c-b72c-2190820ebb06

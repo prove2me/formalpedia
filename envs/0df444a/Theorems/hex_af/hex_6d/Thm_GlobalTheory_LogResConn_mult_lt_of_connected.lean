@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6d.Thm_GlobalTheory_LogResConn_mult_lt_of_connected
 -- name    : GlobalTheory.LogResConn.mult_lt_of_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:28.224026+00:00
 -- url     : https://prove2.me/theorems/af6d8e51-c835-5046-a137-7a290e0659c8

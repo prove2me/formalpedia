@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7a.Thm_GlobalTheory_BadPt_FrobSpan_absFrob_toBase
 -- name    : GlobalTheory.BadPt.FrobSpan.absFrob_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:28.974408+00:00
 -- url     : https://prove2.me/theorems/037a0ce7-b8d3-5d1d-86a1-5e9312217069

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7f.Thm_GlobalTheory_FibTheta_extTrace_along_fibre
 -- name    : GlobalTheory.FibTheta.extTrace_along_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:03.72949+00:00
 -- url     : https://prove2.me/theorems/d47f99ba-ab49-571c-aa16-dab0e1711ea4

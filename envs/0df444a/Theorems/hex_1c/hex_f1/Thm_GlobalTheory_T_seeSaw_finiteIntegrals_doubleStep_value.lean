@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_f1.Thm_GlobalTheory_T_seeSaw_finiteIntegrals_doubleStep_value
 -- name    : GlobalTheory.T.seeSaw_finiteIntegrals_doubleStep_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:20.025598+00:00
 -- url     : https://prove2.me/theorems/1cf13687-ad02-5ae1-b65d-75c7f7949ae0

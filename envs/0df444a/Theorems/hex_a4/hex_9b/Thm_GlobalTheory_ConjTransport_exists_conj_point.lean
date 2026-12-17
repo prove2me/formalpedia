@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_9b.Thm_GlobalTheory_ConjTransport_exists_conj_point
 -- name    : GlobalTheory.ConjTransport.exists_conj_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:35:23.826665+00:00
 -- url     : https://prove2.me/theorems/a49bbf03-05c2-52a1-ac40-4487c1373cff

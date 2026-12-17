@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_f3.Thm_GlobalTheory_T_combined_adelic_metric_identity
 -- name    : GlobalTheory.T.combined_adelic_metric_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:22.35798+00:00
 -- url     : https://prove2.me/theorems/40f30972-8862-56eb-a926-1199ccd3e695

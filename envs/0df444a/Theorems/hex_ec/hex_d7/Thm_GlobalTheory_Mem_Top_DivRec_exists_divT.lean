@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_d7.Thm_GlobalTheory_Mem_Top_DivRec_exists_divT
 -- name    : GlobalTheory.Mem.Top.DivRec.exists_divT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:43:14.349554+00:00
 -- url     : https://prove2.me/theorems/ecd78399-985a-53f8-9995-d4b17f00b7ae

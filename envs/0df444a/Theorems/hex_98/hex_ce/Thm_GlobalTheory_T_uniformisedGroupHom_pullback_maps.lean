@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ce.Thm_GlobalTheory_T_uniformisedGroupHom_pullback_maps
 -- name    : GlobalTheory.T.uniformisedGroupHom_pullback_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:09:31.233138+00:00
 -- url     : https://prove2.me/theorems/98ce8a65-1e49-54f1-a9e9-5dd481b86c6c

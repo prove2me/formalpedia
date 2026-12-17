@@ -3505,7 +3505,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P12.restriction_criterion", "child": "QAlgorithms_Papers_Independent_Next46_P12", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.convolutionDataProcessing", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.convolutionTranslation", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P13.fockRearrangementMean", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P13.fockRearrangementMean", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.gaussianAttenuatorAmplifierRates", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.gaussianOUDecay", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P13.heatCompatibility", "child": "QAlgorithms_Papers_Independent_Next46_P13", "via": ["statement"]}
@@ -3531,7 +3531,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_3_9", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P15.remark_I_5_4", "child": "QAlgorithms_Papers_Independent_Next46_P15", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_1", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_5", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma2_5", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_2", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_6", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P16.lemma3_9", "child": "QAlgorithms_Papers_Independent_Next46_P16", "via": ["solution", "statement"]}
@@ -3544,14 +3544,14 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.beamSplitter_heat_compatibility", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.entropy_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.entropy_power_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_convexity_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_convexity_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_data_processing", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_directional_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_nonnegative", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_product_additivity", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_reparametrization", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_stam_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_weighted_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P17.fisher_weighted_beamSplitter", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.gaussian_entropy_covariance_concativity", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.heat_entropy_asymptotics", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P17.heat_gaussification_relative_entropy", "child": "QAlgorithms_Papers_Independent_Next46_P17", "via": ["statement"]}
@@ -3768,14 +3768,14 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P27.thermalStationarityAndLocalMinimum", "child": "QAlgorithms_Papers_Independent_Next46_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P27.thermalThermodynamicExtremality", "child": "QAlgorithms_Papers_Independent_Next46_P27", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P27.vacuumLocalMinimum", "child": "QAlgorithms_Papers_Independent_Next46_P27", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_effective_channel", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_mixed_preservation", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_effective_channel", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_mixed_preservation", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_near_optimal_uniform", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_relational_encoding", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_relational_encoding", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_right_covariance", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_sector_weights", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_two_decoders", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_sector_weights", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P29.canonical_two_decoders", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.cartesian_heralded_perfect", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.cartesian_partial_depolarization", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P29.direction_effective_channel", "child": "QAlgorithms_Papers_Independent_Next46_P29", "via": ["statement"]}
@@ -3844,10 +3844,10 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P37.determinant_factorization", "child": "QAlgorithms_Papers_Independent_Next46_P37", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P37.fixedPoint_kernel_equivalence", "child": "QAlgorithms_Papers_Independent_Next46_P37", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P38.operatorBlockMatrixNormComparison", "child": "QAlgorithms_Papers_Independent_Next46_P38", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.all_irreps_contribute", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.all_irreps_contribute", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.ancilla_likelihood", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.coherent_distribution_comparison", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.equivalent_representations_necessary", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.equivalent_representations_necessary", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.external_entanglement_saturation", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.holevo_maximization", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.likelihood_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
@@ -3855,7 +3855,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.optimal_povm", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.orbit_projector", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.orbit_span_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Next46.P39.reference_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Next46.P39.reference_dimension", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.square_root_measurement", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P39.two_spin_likelihoods", "child": "QAlgorithms_Papers_Independent_Next46_P39", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Next46.P40.collective_phase_flip_capacity", "child": "QAlgorithms_Papers_Independent_Next46_P40", "via": ["statement"]}

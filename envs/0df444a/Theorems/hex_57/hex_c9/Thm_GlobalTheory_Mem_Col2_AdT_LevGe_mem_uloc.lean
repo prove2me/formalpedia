@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c9.Thm_GlobalTheory_Mem_Col2_AdT_LevGe_mem_uloc
 -- name    : GlobalTheory.Mem.Col2.AdT.LevGe.mem_uloc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:52:47.054597+00:00
 -- url     : https://prove2.me/theorems/57c924be-d588-5608-867a-6586b204a685

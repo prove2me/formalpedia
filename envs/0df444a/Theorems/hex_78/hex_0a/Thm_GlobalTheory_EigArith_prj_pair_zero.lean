@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0a.Thm_GlobalTheory_EigArith_prj_pair_zero
 -- name    : GlobalTheory.EigArith.prj_pair_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:10.406648+00:00
 -- url     : https://prove2.me/theorems/780aff53-2163-5cef-8ad5-e84ce5db7ec4

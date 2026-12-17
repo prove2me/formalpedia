@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_3b.Thm_GlobalTheory_CompanionTheory_EGlue_eFinalGlue
 -- name    : GlobalTheory.CompanionTheory.EGlue.eFinalGlue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:29:32.471495+00:00
 -- url     : https://prove2.me/theorems/6e3bb8cd-13fd-5315-9aef-d98578dfc618

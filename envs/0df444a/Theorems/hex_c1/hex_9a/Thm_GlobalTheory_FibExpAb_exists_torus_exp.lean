@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_9a.Thm_GlobalTheory_FibExpAb_exists_torus_exp
 -- name    : GlobalTheory.FibExpAb.exists_torus_exp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:41.862495+00:00
 -- url     : https://prove2.me/theorems/c19a2c2c-adda-52b5-ade5-b083103c2385

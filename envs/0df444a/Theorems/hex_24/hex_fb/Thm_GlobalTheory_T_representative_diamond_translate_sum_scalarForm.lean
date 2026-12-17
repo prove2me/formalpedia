@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fb.Thm_GlobalTheory_T_representative_diamond_translate_sum_scalarForm
 -- name    : GlobalTheory.T.representative_diamond_translate_sum_scalarForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:31.223055+00:00
 -- url     : https://prove2.me/theorems/24fb4d70-553e-5253-8c78-85b4fea6cf4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_3b.Thm_GlobalTheory_T_crystalline_thickening_pullback_bijective
 -- name    : GlobalTheory.T.crystalline_thickening_pullback_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:44.786234+00:00
 -- url     : https://prove2.me/theorems/033b7c3c-e656-5804-8dea-64ce4c5f09c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2a.Thm_GlobalTheory_AbCoh_wedgeO_noPrimO2
 -- name    : GlobalTheory.AbCoh.wedgeO_noPrimO2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:38:16.412609+00:00
 -- url     : https://prove2.me/theorems/5a2a7e2e-c221-560d-9530-bb9f41ab8e5d

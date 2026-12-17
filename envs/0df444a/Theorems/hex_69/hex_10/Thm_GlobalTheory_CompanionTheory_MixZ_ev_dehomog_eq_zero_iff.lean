@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_10.Thm_GlobalTheory_CompanionTheory_MixZ_ev_dehomog_eq_zero_iff
 -- name    : GlobalTheory.CompanionTheory.MixZ.ev_dehomog_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:17.676077+00:00
 -- url     : https://prove2.me/theorems/6910fdc7-0cd7-5772-8ad0-50fa7eabe279

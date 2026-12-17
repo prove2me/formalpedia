@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d8.Thm_GlobalTheory_CompanionTheory_Ar_Plug_le_countVol_of_nef
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.le_countVol_of_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:03.261483+00:00
 -- url     : https://prove2.me/theorems/e9d8ebab-7cbd-5d63-98bf-2b5bb70286d1

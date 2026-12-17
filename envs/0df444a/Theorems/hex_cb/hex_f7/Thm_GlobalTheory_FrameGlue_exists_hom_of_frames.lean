@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_f7.Thm_GlobalTheory_FrameGlue_exists_hom_of_frames
 -- name    : GlobalTheory.FrameGlue.exists_hom_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:34.43403+00:00
 -- url     : https://prove2.me/theorems/cbf77991-c49b-5130-8009-a2dc3c610de5

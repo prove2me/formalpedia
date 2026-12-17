@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_a0.Thm_GlobalTheory_NefUnit_isGenerated_pull
 -- name    : GlobalTheory.NefUnit.isGenerated_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:23.505947+00:00
 -- url     : https://prove2.me/theorems/98a09019-635c-5604-a482-0e647190f300

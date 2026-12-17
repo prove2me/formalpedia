@@ -1,0 +1,88 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.EGlue.eFinalGlue
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T12:37:22.443362+00:00
+-- url     : https://prove2.me/submissions/4723b70b-a742-498b-9a80-a2718d2ffdec
+
+import Mathlib
+import Definitions.hex_e0.hex_a4.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RankPosOfLeaves
+import Definitions.hex_eb.hex_36.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairSlicesStatement
+import Definitions.hex_9e.hex_c3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairRestrictionStatement
+import Definitions.hex_a9.hex_72.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairFiniteDimensionalStatement
+import Definitions.hex_56.hex_6e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SliceTypeStatement
+import Definitions.hex_ae.hex_af.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairFirstStepStatement
+import Definitions.hex_40.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairSecondStepStatement
+import Definitions.hex_06.hex_38.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PairEmbeddingStatement
+import Definitions.hex_5a.hex_49.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HullGenerationStatement
+import Definitions.hex_98.hex_c6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CapacityEquivalenceStatement
+import Definitions.hex_64.hex_83.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DiscreteInfimumStatement
+import Definitions.hex_d3.hex_a9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TopologicalInfimumStatement
+import Definitions.hex_20.hex_50.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_InfimumOfEqualityStatement
+import Definitions.hex_b3.hex_9c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LeafBoundStatement
+import Definitions.hex_8b.hex_65.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvergenceStripStatement
+import Definitions.hex_27.hex_30.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvergenceShiftStatement
+import Definitions.hex_76.hex_ad.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvergenceCompositionStatement
+import Definitions.hex_74.hex_b3.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConvergenceInfimumStatement
+import Definitions.hex_c2.hex_96.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorInductionStatement
+import Definitions.hex_92.hex_07.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SingleGluingStatement
+import Definitions.hex_ae.hex_aa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LimitListsStatement
+import Definitions.hex_3e.hex_be.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_LimitTreesStatement
+import Definitions.hex_14.hex_23.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ProdCloseStatement
+import Definitions.hex_cf.hex_a7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FactorLimitStatement
+import Definitions.hex_b9.hex_ab.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_E45FinalGluing
+import Theorems.hex_70.hex_13.Thm_GlobalTheory_CompanionTheory_EGlue_eFinalGlue_of
+import Theorems.hex_ea.hex_49.Thm_GlobalTheory_T_capacity_equivalence
+import Theorems.hex_34.hex_ed.Thm_GlobalTheory_T_closure_facts_alt
+import Theorems.hex_e4.hex_ea.Thm_GlobalTheory_T_convergence_composition
+import Theorems.hex_25.hex_b9.Thm_GlobalTheory_T_convergence_infimum
+import Theorems.hex_52.hex_70.Thm_GlobalTheory_T_convergence_shift
+import Theorems.hex_40.hex_7f.Thm_GlobalTheory_T_convergence_strip
+import Theorems.hex_3d.hex_dc.Thm_GlobalTheory_T_discrete_infimum
+import Theorems.hex_17.hex_16.Thm_GlobalTheory_T_factor_induction
+import Theorems.hex_7a.hex_c4.Thm_GlobalTheory_T_factor_limit
+import Theorems.hex_c5.hex_02.Thm_GlobalTheory_T_hull_generation
+import Theorems.hex_be.hex_9e.Thm_GlobalTheory_T_infimum_of_equality
+import Theorems.hex_a3.hex_5c.Thm_GlobalTheory_T_leaf_bound_alt
+import Theorems.hex_62.hex_90.Thm_GlobalTheory_T_limit_lists
+import Theorems.hex_94.hex_85.Thm_GlobalTheory_T_limit_trees
+import Theorems.hex_aa.hex_9f.Thm_GlobalTheory_T_pair_embedding
+import Theorems.hex_18.hex_b8.Thm_GlobalTheory_T_pair_finite_dimensional
+import Theorems.hex_b3.hex_e4.Thm_GlobalTheory_T_pair_first_step
+import Theorems.hex_c3.hex_e0.Thm_GlobalTheory_T_pair_restriction
+import Theorems.hex_9a.hex_11.Thm_GlobalTheory_T_pair_second_step
+import Theorems.hex_ae.hex_54.Thm_GlobalTheory_T_pair_slices
+import Theorems.hex_11.hex_ae.Thm_GlobalTheory_T_single_gluing
+import Theorems.hex_95.hex_93.Thm_GlobalTheory_T_slice_type
+import Theorems.hex_ed.hex_fd.Thm_GlobalTheory_T_topological_infimum
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain Matrix MeasureTheory Filter Topology
+open GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.SmGL GlobalTheory.DiscSpec GlobalTheory.CompanionTheory.CTFin PositivityTheory.Rg.Rs
+open PositivityTheory.Rg.BcB.E PositivityTheory.Rg.BcB.SpectralAccumulation
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.EGlue
+namespace GlobalTheory.CompanionTheory.EGlue
+theorem _root_.solution : PositivityTheory.Rg.BcB.SpectralAccumulation.InfinitesimalCharacterGlue :=
+  have hPS := GlobalTheory.T.pair_slices
+  have hP1 := GlobalTheory.T.pair_first_step hPS
+  have hP2 := GlobalTheory.T.pair_second_step hPS
+  have hCE := GlobalTheory.T.capacity_equivalence
+  have hDI := GlobalTheory.T.discrete_infimum
+  have hTI := GlobalTheory.T.topological_infimum
+  have hIE := GlobalTheory.T.infimum_of_equality
+  have hCS := GlobalTheory.T.convergence_strip
+  have hCC := GlobalTheory.T.convergence_composition
+  have hMC := GlobalTheory.T.closure_facts_alt
+  eFinalGlue_of hCS hCC GlobalTheory.T.factor_induction (GlobalTheory.T.limit_lists hCS GlobalTheory.T.convergence_shift hCC)
+    (GlobalTheory.T.single_gluing hPS GlobalTheory.T.pair_restriction GlobalTheory.T.pair_finite_dimensional GlobalTheory.T.slice_type hP1 hP2 GlobalTheory.T.hull_generation hCE)
+    (GlobalTheory.T.factor_limit hCC (GlobalTheory.T.limit_trees hCC) (GlobalTheory.T.leaf_bound_alt hDI hTI hIE) (GlobalTheory.T.convergence_infimum hDI hTI) hIE hCE hMC)
+    hMC (GlobalTheory.T.pair_embedding hPS hP1 hP2) hPS GlobalTheory.T.slice_type
+end GlobalTheory.CompanionTheory.EGlue

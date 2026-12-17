@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_f3.Thm_GlobalTheory_InterpChgSmooth_smooth_phR
 -- name    : GlobalTheory.InterpChgSmooth.smooth_phR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:06:32.631497+00:00
 -- url     : https://prove2.me/theorems/a3f3db22-4ded-59f2-9922-31ca5a7defa5

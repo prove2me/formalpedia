@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d5.Thm_GlobalTheory_FlagCov_exists_coord_form
 -- name    : GlobalTheory.FlagCov.exists_coord_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:58.575027+00:00
 -- url     : https://prove2.me/theorems/f1d591ce-635d-5cda-a6ea-1c4c94a3394e

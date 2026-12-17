@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6a.Thm_GlobalTheory_IrrAn_ptC_mem
 -- name    : GlobalTheory.IrrAn.ptC_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:16.682519+00:00
 -- url     : https://prove2.me/theorems/d66a54f5-f11f-50f7-b79b-d9f96cb77b44

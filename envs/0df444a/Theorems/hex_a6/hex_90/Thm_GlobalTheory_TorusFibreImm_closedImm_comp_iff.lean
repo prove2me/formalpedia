@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_90.Thm_GlobalTheory_TorusFibreImm_closedImm_comp_iff
 -- name    : GlobalTheory.TorusFibreImm.closedImm_comp_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:51:33.83429+00:00
 -- url     : https://prove2.me/theorems/a690a539-173a-5ebe-a115-ee65d4834df1

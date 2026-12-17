@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_83.Thm_GlobalTheory_T_chernPart_preimage_of_finite_liftedChartCovering
 -- name    : GlobalTheory.T.chernPart_preimage_of_finite_liftedChartCovering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:34.288967+00:00
 -- url     : https://prove2.me/theorems/e883c0b0-0a4e-54fc-b36e-bad57acf26ac

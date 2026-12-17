@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_44.Thm_GlobalTheory_T_exists_siegelLevel_after_finiteExtension_DVR
 -- name    : GlobalTheory.T.exists_siegelLevel_after_finiteExtension_DVR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:54.261742+00:00
 -- url     : https://prove2.me/theorems/fb44ec01-075b-5b54-8046-374e649d7e55

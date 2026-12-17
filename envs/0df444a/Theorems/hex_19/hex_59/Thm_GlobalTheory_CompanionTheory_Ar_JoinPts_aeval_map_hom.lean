@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_59.Thm_GlobalTheory_CompanionTheory_Ar_JoinPts_aeval_map_hom
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinPts.aeval_map_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:26.322606+00:00
 -- url     : https://prove2.me/theorems/19590c09-0402-57d1-ad9e-96b33b19f0f3

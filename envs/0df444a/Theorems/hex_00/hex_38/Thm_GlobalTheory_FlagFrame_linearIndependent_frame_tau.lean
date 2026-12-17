@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_38.Thm_GlobalTheory_FlagFrame_linearIndependent_frame_tau
 -- name    : GlobalTheory.FlagFrame.linearIndependent_frame_tau
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:10.82849+00:00
 -- url     : https://prove2.me/theorems/0038d863-1514-59ea-bf27-4faf08771a43

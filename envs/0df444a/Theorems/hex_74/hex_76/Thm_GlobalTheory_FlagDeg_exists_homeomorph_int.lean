@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_76.Thm_GlobalTheory_FlagDeg_exists_homeomorph_int
 -- name    : GlobalTheory.FlagDeg.exists_homeomorph_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:02.077494+00:00
 -- url     : https://prove2.me/theorems/7476eb0b-e459-5cef-bd40-c29f8247ca73

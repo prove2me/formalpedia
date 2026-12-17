@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5c.Thm_GlobalTheory_T_cechKodairaSpencer_pullback_semiAbelianMap
 -- name    : GlobalTheory.T.cechKodairaSpencer_pullback_semiAbelianMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:18:29.804616+00:00
 -- url     : https://prove2.me/theorems/445c5adb-f119-5510-81c5-a33d46685016

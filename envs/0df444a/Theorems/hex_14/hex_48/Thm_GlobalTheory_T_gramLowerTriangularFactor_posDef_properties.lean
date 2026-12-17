@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_48.Thm_GlobalTheory_T_gramLowerTriangularFactor_posDef_properties
 -- name    : GlobalTheory.T.gramLowerTriangularFactor_posDef_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:45.66397+00:00
 -- url     : https://prove2.me/theorems/1448dbdb-88f5-5762-aa93-c1ed1fe33d54

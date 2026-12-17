@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2d.Thm_GlobalTheory_ArDegIndep_psiOf_smooth
 -- name    : GlobalTheory.ArDegIndep.psiOf_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:05:15.981813+00:00
 -- url     : https://prove2.me/theorems/8b2de8d6-3496-5ea6-9eaa-dadabddc0066

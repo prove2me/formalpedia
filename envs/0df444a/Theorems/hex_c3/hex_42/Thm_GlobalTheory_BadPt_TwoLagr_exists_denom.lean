@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_42.Thm_GlobalTheory_BadPt_TwoLagr_exists_denom
 -- name    : GlobalTheory.BadPt.TwoLagr.exists_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:03.972666+00:00
 -- url     : https://prove2.me/theorems/c3420b77-6a8e-5711-b452-bdd997bff115

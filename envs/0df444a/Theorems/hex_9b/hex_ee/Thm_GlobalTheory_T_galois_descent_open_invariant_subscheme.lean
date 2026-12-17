@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ee.Thm_GlobalTheory_T_galois_descent_open_invariant_subscheme
 -- name    : GlobalTheory.T.galois_descent_open_invariant_subscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:50.219857+00:00
 -- url     : https://prove2.me/theorems/9bee43b2-eacb-58c5-9d48-a625a85ab849

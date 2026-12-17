@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_dd.Thm_GlobalTheory_FlagCell_spans_pullCol_of_carries
 -- name    : GlobalTheory.FlagCell.spans_pullCol_of_carries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:05:17.678912+00:00
 -- url     : https://prove2.me/theorems/d0dda3d2-ed82-517c-870b-f09694dcdef8

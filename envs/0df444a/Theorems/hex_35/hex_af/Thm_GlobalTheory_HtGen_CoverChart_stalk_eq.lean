@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_af.Thm_GlobalTheory_HtGen_CoverChart_stalk_eq
 -- name    : GlobalTheory.HtGen.CoverChart.stalk_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:34.117591+00:00
 -- url     : https://prove2.me/theorems/35af9d3b-4855-5ec3-9e9a-798f40beb685

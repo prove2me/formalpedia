@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d2.Thm_GlobalTheory_T_archimedeanSchwartzDatum_stable_heisenbergDerivative
 -- name    : GlobalTheory.T.archimedeanSchwartzDatum_stable_heisenbergDerivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:25:19.035823+00:00
 -- url     : https://prove2.me/theorems/84d25254-a690-53c0-955b-3344db5418dd

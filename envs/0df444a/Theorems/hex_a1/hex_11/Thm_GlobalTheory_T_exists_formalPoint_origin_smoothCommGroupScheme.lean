@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_11.Thm_GlobalTheory_T_exists_formalPoint_origin_smoothCommGroupScheme
 -- name    : GlobalTheory.T.exists_formalPoint_origin_smoothCommGroupScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:28.964675+00:00
 -- url     : https://prove2.me/theorems/a111d358-38a4-54e5-a07b-868db4024b17

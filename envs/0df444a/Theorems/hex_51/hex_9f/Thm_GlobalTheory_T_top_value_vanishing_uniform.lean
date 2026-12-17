@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_9f.Thm_GlobalTheory_T_top_value_vanishing_uniform
 -- name    : GlobalTheory.T.top_value_vanishing_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:22.174326+00:00
 -- url     : https://prove2.me/theorems/519fc4c8-a9d5-5345-887c-9cdff3b9f928

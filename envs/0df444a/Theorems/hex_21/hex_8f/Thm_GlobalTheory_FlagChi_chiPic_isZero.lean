@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_8f.Thm_GlobalTheory_FlagChi_chiPic_isZero
 -- name    : GlobalTheory.FlagChi.chiPic_isZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:47.104439+00:00
 -- url     : https://prove2.me/theorems/218f1e20-8f17-5051-a329-fcc17c90b558

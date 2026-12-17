@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_6e.Thm_GlobalTheory_T_abelianSchemeDeRham_free_hodgeSequence_baseChange
 -- name    : GlobalTheory.T.abelianSchemeDeRham_free_hodgeSequence_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:28.518522+00:00
 -- url     : https://prove2.me/theorems/326e06b6-5981-582d-ac78-b08c598055bd

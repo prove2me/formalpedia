@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_3f.Thm_GlobalTheory_T_theta_cusp_value_formula
 -- name    : GlobalTheory.T.theta_cusp_value_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:12.973329+00:00
 -- url     : https://prove2.me/theorems/883ffec0-3bb8-5211-9f6b-c7027d2188c3

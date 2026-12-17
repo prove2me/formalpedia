@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_8a.Thm_GlobalTheory_AscFinCond_cond_of_flatS_ne
 -- name    : GlobalTheory.AscFinCond.cond_of_flatS_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:35.120529+00:00
 -- url     : https://prove2.me/theorems/1c8a25b9-8450-5963-affc-d96ffd34d7a8

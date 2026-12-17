@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_25.Thm_GlobalTheory_T_seesaw_identity_config_a_first
 -- name    : GlobalTheory.T.seesaw_identity_config_a_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:17.74552+00:00
 -- url     : https://prove2.me/theorems/c125f6ef-2261-52a1-9e1e-0018d72028f5

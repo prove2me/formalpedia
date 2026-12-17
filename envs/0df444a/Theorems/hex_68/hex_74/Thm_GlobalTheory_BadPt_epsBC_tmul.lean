@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_74.Thm_GlobalTheory_BadPt_epsBC_tmul
 -- name    : GlobalTheory.BadPt.epsBC_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:19.307097+00:00
 -- url     : https://prove2.me/theorems/68745d17-329f-57c5-a802-cb535b2da05c

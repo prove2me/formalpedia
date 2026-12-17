@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_b8.Thm_GlobalTheory_T_exists_hermitian_line_bundle_induced
 -- name    : GlobalTheory.T.exists_hermitian_line_bundle_induced
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:38.506583+00:00
 -- url     : https://prove2.me/theorems/93b80f0e-aee3-5273-b6c7-862e19a64aff

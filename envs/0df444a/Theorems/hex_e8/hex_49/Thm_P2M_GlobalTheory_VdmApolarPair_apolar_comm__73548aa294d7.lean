@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_49.Thm_P2M_GlobalTheory_VdmApolarPair_apolar_comm__73548aa294d7
 -- name    : P2M_GlobalTheory_VdmApolarPair_apolar_comm__73548aa294d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:29.890882+00:00
 -- url     : https://prove2.me/theorems/e849d59c-de14-5703-a2ce-ee82c74ecb6f

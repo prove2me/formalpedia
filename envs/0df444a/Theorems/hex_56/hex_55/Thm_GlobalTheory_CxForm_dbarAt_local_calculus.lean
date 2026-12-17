@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_55.Thm_GlobalTheory_CxForm_dbarAt_local_calculus
 -- name    : GlobalTheory.CxForm.dbarAt_local_calculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:56.716302+00:00
 -- url     : https://prove2.me/theorems/56551758-4674-52f4-ba1d-a8f46b5b4761

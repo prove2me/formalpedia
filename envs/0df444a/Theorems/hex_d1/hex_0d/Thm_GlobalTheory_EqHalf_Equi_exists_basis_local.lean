@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0d.Thm_GlobalTheory_EqHalf_Equi_exists_basis_local
 -- name    : GlobalTheory.EqHalf.Equi.exists_basis_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:41.949377+00:00
 -- url     : https://prove2.me/theorems/d10d914d-e649-57a9-87b9-2da266611b9a

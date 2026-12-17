@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_8b.Thm_GlobalTheory_T_hermLineBundlePair_sectionBall_finite
 -- name    : GlobalTheory.T.hermLineBundlePair_sectionBall_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:31.236486+00:00
 -- url     : https://prove2.me/theorems/068b8381-f0d7-59b1-8dcf-186cc57a8a1a

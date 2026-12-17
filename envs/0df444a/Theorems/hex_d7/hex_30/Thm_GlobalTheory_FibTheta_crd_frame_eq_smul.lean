@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_30.Thm_GlobalTheory_FibTheta_crd_frame_eq_smul
 -- name    : GlobalTheory.FibTheta.crd_frame_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:04.551346+00:00
 -- url     : https://prove2.me/theorems/d730b0ac-a9e4-526f-b8fd-19591c06a343

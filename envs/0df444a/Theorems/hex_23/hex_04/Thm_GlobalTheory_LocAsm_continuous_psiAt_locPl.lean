@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_04.Thm_GlobalTheory_LocAsm_continuous_psiAt_locPl
 -- name    : GlobalTheory.LocAsm.continuous_psiAt_locPl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:16.588044+00:00
 -- url     : https://prove2.me/theorems/23043e60-2edc-5b49-a988-187e89ba62d1

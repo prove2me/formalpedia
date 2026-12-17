@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_e2.Thm_GlobalTheory_T_matrix_acts_on_torsion_labels_alt
 -- name    : GlobalTheory.T.matrix_acts_on_torsion_labels_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:27.626477+00:00
 -- url     : https://prove2.me/theorems/3de2f30c-0648-57a8-b3ab-7ce37a88aba8

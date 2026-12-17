@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_43.Thm_GlobalTheory_EigProjPoly_pow_mul_eig
 -- name    : GlobalTheory.EigProjPoly.pow_mul_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:15.740845+00:00
 -- url     : https://prove2.me/theorems/c643fa3b-f7e9-58fc-927b-76ddd3e40ea4

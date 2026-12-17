@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_35.Thm_GlobalTheory_T_sheet_isOpenEmbedding_range
 -- name    : GlobalTheory.T.sheet_isOpenEmbedding_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:26.452296+00:00
 -- url     : https://prove2.me/theorems/5f355661-71b6-557e-8221-e9a7adce4ae4

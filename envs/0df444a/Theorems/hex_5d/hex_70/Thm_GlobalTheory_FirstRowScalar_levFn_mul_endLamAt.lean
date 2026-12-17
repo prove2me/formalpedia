@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_70.Thm_GlobalTheory_FirstRowScalar_levFn_mul_endLamAt
 -- name    : GlobalTheory.FirstRowScalar.levFn_mul_endLamAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:12.991082+00:00
 -- url     : https://prove2.me/theorems/5d7045e6-2fab-5c86-a80c-c91fa5f7b431

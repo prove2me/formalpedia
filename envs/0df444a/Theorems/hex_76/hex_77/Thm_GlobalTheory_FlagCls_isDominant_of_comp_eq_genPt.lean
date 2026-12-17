@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_77.Thm_GlobalTheory_FlagCls_isDominant_of_comp_eq_genPt
 -- name    : GlobalTheory.FlagCls.isDominant_of_comp_eq_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:27.94459+00:00
 -- url     : https://prove2.me/theorems/7677b64b-46b8-5ca9-a607-4be9afaa6da5

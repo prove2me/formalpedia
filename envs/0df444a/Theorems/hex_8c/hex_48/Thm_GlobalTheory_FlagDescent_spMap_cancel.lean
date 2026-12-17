@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_48.Thm_GlobalTheory_FlagDescent_spMap_cancel
 -- name    : GlobalTheory.FlagDescent.spMap_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:39.437056+00:00
 -- url     : https://prove2.me/theorems/8c4887ce-9399-56c6-9343-58a75666d3d8

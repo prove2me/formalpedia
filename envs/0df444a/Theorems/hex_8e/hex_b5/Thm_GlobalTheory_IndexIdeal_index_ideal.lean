@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_b5.Thm_GlobalTheory_IndexIdeal_index_ideal
 -- name    : GlobalTheory.IndexIdeal.index_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:14:54.653642+00:00
 -- url     : https://prove2.me/theorems/8eb5c53d-ef16-5352-858d-fdbf380006d1

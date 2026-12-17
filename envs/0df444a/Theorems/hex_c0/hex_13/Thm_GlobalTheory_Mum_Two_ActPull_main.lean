@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_13.Thm_GlobalTheory_Mum_Two_ActPull_main
 -- name    : GlobalTheory.Mum.Two.ActPull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:14:55.17373+00:00
 -- url     : https://prove2.me/theorems/c013beda-f1cf-52c3-a2cb-126f53925c95

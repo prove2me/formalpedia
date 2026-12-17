@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d8.Thm_GlobalTheory_FlagCell2_upU_gram_entry_eq
 -- name    : GlobalTheory.FlagCell2.upU_gram_entry_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:07.173781+00:00
 -- url     : https://prove2.me/theorems/33d87d66-aeb2-5dc0-bdf8-9c7366885810

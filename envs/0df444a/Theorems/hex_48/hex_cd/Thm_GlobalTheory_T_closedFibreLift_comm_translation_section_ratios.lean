@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_cd.Thm_GlobalTheory_T_closedFibreLift_comm_translation_section_ratios
 -- name    : GlobalTheory.T.closedFibreLift_comm_translation_section_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:04.535666+00:00
 -- url     : https://prove2.me/theorems/48cdab35-862f-5695-a57e-30c49c902f32

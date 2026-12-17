@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_2e.Thm_GlobalTheory_DiffGenNorm_intValuation_natCast
 -- name    : GlobalTheory.DiffGenNorm.intValuation_natCast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:52.975808+00:00
 -- url     : https://prove2.me/theorems/322e179d-f09b-591b-8e9f-5f91c5a891fc

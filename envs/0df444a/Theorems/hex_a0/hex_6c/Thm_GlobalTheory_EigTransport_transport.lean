@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_6c.Thm_GlobalTheory_EigTransport_transport
 -- name    : GlobalTheory.EigTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:16.302144+00:00
 -- url     : https://prove2.me/theorems/a06c9234-025e-567e-b659-9ca0bec3c373

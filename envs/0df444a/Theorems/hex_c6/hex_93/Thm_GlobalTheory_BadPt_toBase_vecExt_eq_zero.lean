@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_93.Thm_GlobalTheory_BadPt_toBase_vecExt_eq_zero
 -- name    : GlobalTheory.BadPt.toBase_vecExt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:06.883723+00:00
 -- url     : https://prove2.me/theorems/c6937f1c-2cba-57a4-8be0-9f7cb166d7db

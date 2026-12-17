@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d3.Thm_GlobalTheory_BadPt_TwoLagr_exists_basis_adapted_lattice_subspace
 -- name    : GlobalTheory.BadPt.TwoLagr.exists_basis_adapted_lattice_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:52.440582+00:00
 -- url     : https://prove2.me/theorems/92d3808c-7243-5b9f-8c4b-1ecb84a9b222

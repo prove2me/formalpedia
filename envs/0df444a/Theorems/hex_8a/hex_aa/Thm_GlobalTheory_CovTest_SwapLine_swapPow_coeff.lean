@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_aa.Thm_GlobalTheory_CovTest_SwapLine_swapPow_coeff
 -- name    : GlobalTheory.CovTest.SwapLine.swapPow_coeff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:36:25.302642+00:00
 -- url     : https://prove2.me/theorems/8aaaa088-16ba-568e-9b5b-6914d839eccd

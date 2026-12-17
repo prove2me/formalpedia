@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_a3.Thm_GlobalTheory_ChernTopDens_topCoeff_aeval_C_mul_X
 -- name    : GlobalTheory.ChernTopDens.topCoeff_aeval_C_mul_X
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:25.818063+00:00
 -- url     : https://prove2.me/theorems/4ea325c0-46c1-54ad-880d-cf65c44c6e82

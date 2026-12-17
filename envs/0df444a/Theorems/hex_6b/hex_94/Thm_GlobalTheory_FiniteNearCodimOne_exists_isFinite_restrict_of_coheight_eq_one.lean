@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_94.Thm_GlobalTheory_FiniteNearCodimOne_exists_isFinite_restrict_of_coheight_eq_one
 -- name    : GlobalTheory.FiniteNearCodimOne.exists_isFinite_restrict_of_coheight_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:34.636055+00:00
 -- url     : https://prove2.me/theorems/6b942a95-79ff-5a39-b72c-ae2c0dc8f2fe

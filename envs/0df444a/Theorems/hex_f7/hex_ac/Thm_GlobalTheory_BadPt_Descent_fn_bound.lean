@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_ac.Thm_GlobalTheory_BadPt_Descent_fn_bound
 -- name    : GlobalTheory.BadPt.Descent.fn_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:13.214189+00:00
 -- url     : https://prove2.me/theorems/f7aceed3-e80f-5b0f-9019-741ec5c30ca2

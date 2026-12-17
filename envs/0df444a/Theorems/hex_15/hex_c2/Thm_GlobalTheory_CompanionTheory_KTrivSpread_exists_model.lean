@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c2.Thm_GlobalTheory_CompanionTheory_KTrivSpread_exists_model
 -- name    : GlobalTheory.CompanionTheory.KTrivSpread.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:22:58.404596+00:00
 -- url     : https://prove2.me/theorems/15c246c5-e384-5ba7-a02c-eee731e92bb8

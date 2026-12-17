@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_62.Thm_GlobalTheory_AV_AbVar_memKL_of_lam_geom_eq_zero
 -- name    : GlobalTheory.AV.AbVar.memKL_of_lam_geom_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:18.36641+00:00
 -- url     : https://prove2.me/theorems/b8625779-1833-5ead-a415-d3595f259167

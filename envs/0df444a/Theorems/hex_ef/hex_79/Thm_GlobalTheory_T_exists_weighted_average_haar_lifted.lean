@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_79.Thm_GlobalTheory_T_exists_weighted_average_haar_lifted
 -- name    : GlobalTheory.T.exists_weighted_average_haar_lifted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:17.53366+00:00
 -- url     : https://prove2.me/theorems/ef79c1ad-f530-5af6-bd31-a39eddebf3f2

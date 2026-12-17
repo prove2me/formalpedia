@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_97.Thm_GlobalTheory_AltPrim_alt_value
 -- name    : GlobalTheory.AltPrim.alt_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:14:30.465345+00:00
 -- url     : https://prove2.me/theorems/22975a72-ea97-5d88-9034-e1eb0f552f04

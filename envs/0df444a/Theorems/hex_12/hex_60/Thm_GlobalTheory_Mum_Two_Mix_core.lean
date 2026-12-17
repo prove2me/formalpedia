@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_60.Thm_GlobalTheory_Mum_Two_Mix_core
 -- name    : GlobalTheory.Mum.Two.Mix.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:55.989506+00:00
 -- url     : https://prove2.me/theorems/1260a8fc-dc97-5a9e-a1c1-7f4e316651bd

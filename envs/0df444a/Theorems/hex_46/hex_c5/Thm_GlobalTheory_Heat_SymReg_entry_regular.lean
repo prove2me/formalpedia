@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_c5.Thm_GlobalTheory_Heat_SymReg_entry_regular
 -- name    : GlobalTheory.Heat.SymReg.entry_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:13:03.980338+00:00
 -- url     : https://prove2.me/theorems/46c552a3-ed52-543b-99b7-799966f04965

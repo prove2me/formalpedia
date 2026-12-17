@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_31.Thm_GlobalTheory_T_compatibleReductionSystem_map_immersion
 -- name    : GlobalTheory.T.compatibleReductionSystem_map_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:52:42.460647+00:00
 -- url     : https://prove2.me/theorems/56318293-f1c2-5f2b-b1dd-e40c9f1097ee

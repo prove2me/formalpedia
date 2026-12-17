@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_03.Thm_GlobalTheory_T_cusp_intersection_height
 -- name    : GlobalTheory.T.cusp_intersection_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:44.023731+00:00
 -- url     : https://prove2.me/theorems/8603e97e-a2d1-5c79-ba85-551c23ebba50

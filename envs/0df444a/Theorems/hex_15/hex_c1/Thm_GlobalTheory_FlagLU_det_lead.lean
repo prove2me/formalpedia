@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c1.Thm_GlobalTheory_FlagLU_det_lead
 -- name    : GlobalTheory.FlagLU.det_lead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:40.679485+00:00
 -- url     : https://prove2.me/theorems/15c19f8a-2966-5395-a392-ec096b655f4b

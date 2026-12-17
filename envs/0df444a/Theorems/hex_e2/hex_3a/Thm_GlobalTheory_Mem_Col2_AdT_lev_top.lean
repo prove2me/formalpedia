@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_3a.Thm_GlobalTheory_Mem_Col2_AdT_lev_top
 -- name    : GlobalTheory.Mem.Col2.AdT.lev_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:14.446221+00:00
 -- url     : https://prove2.me/theorems/e23a05ed-e542-5530-8833-fa5f1fdb02ab

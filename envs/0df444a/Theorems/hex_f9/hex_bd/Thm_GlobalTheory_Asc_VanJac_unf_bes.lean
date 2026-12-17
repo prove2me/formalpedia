@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_bd.Thm_GlobalTheory_Asc_VanJac_unf_bes
 -- name    : GlobalTheory.Asc.VanJac.unf_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:48.018168+00:00
 -- url     : https://prove2.me/theorems/f9bd423c-5562-57de-858f-fc8307a62e5c

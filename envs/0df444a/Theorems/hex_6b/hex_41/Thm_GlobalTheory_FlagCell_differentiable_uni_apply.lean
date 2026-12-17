@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_41.Thm_GlobalTheory_FlagCell_differentiable_uni_apply
 -- name    : GlobalTheory.FlagCell.differentiable_uni_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:07.260477+00:00
 -- url     : https://prove2.me/theorems/6b417e70-b113-57bd-aa12-da2383db56d2

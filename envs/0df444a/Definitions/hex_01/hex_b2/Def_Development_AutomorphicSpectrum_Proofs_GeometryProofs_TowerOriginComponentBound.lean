@@ -1,0 +1,55 @@
+-- Prove2me | Definitions.hex_01.hex_b2.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_TowerOriginComponentBound
+-- name    : Development_AutomorphicSpectrum_Proofs_GeometryProofs_TowerOriginComponentBound
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T10:57:23.11399+00:00
+-- url     : https://prove2.me/theorems/01b257b2-7cd3-5db7-a157-1cbd4105acb6
+-- title:
+--   Tower Origin Component Bound
+-- statement:
+--   Definitions and structural lemmas for Tower Origin Component Bound, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicSpectrum/Proofs/GeometryProofs/TowerOriginComponentBound.lean
+
+import Mathlib
+import Definitions.hex_71.hex_bf.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_GeoRead
+import Definitions.hex_99.hex_b8.Def_P2M_Def_Development_AutomorphicSpectrum_PublishedTheorems_Geometry__NefRR_f3eaf21d18fd7df8
+import Definitions.hex_63.hex_41.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ModelSmall
+import Definitions.hex_34.hex_d0.Def_Development_AutomorphicSpectrum_Statements_TowerExistence_GoodTowerExistsX
+import Definitions.hex_cb.hex_cb.Def_Development_AutomorphicSpectrum_Definitions_MetricPeriods_VolumeInputs
+import Definitions.hex_4e.hex_0f.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_OverLaUnique
+import Definitions.hex_b4.hex_ee.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed
+import Definitions.hex_23.hex_f7.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt
+import Definitions.hex_75.hex_f8.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginGenericFrame
+import Definitions.hex_54.hex_eb.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FramePointBorelSectionScaling
+import Definitions.hex_66.hex_bd.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginComponentGenericPoint
+import Definitions.hex_01.hex_b1.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_GenericFlagTriangularRelayStatement
+import Definitions.hex_bc.hex_51.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_PolynomialFieldExtensionDegreeStatement
+import Definitions.hex_a6.hex_4c.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_FlagVariablesAlgIndepStatement
+import Definitions.hex_1d.hex_33.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginComponentIsoRelayStatement
+import Definitions.hex_af.hex_3c.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginGenericFrameConstantsStatement
+import Definitions.hex_ca.hex_e3.Def_Development_AutomorphicSpectrum_Proofs_GeometryProofs_RootOriginConstantAlgebraPointsStatement
+import Definitions.hex_1b.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_GenericRegularity_FrameNormsContinuousAlongEmbeddingFamilies
+import Definitions.hex_40.hex_68.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_FrMapComp
+import Definitions.hex_ab.hex_14.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_PullbackSections_ExpBCChart
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Filter Topology
+open Formalism.L2.Pj ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Geo ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD Formalism.BasicNotions Formalism.MainNotions
+open GlobalTheory.CompanionTheory.Ar GlobalTheory.CompanionTheory.Ar.Rec GlobalTheory.CompanionTheory.Ar.Plug
+attribute [-instance] GlobalTheory.CompHt.fintypePsi
+open AlgebraicGeometry CategoryTheory Limits
+open scoped Matrix
+noncomputable section
+namespace GlobalTheory.CompanionTheory.Ar.Plug.RdEx
+end GlobalTheory.CompanionTheory.Ar.Plug.RdEx
+namespace GlobalTheory.CompanionTheory.Ar.Plug
+end GlobalTheory.CompanionTheory.Ar.Plug
+
+

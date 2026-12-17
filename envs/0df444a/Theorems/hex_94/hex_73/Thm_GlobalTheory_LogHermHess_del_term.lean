@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_73.Thm_GlobalTheory_LogHermHess_del_term
 -- name    : GlobalTheory.LogHermHess.del_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:29:20.139855+00:00
 -- url     : https://prove2.me/theorems/9473da49-81ab-5f9e-a9f4-bdcda713be1e

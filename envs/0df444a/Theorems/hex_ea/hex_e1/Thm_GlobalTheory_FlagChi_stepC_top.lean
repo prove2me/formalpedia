@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e1.Thm_GlobalTheory_FlagChi_stepC_top
 -- name    : GlobalTheory.FlagChi.stepC_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:31.442187+00:00
 -- url     : https://prove2.me/theorems/eae119c2-7513-5e42-a122-054697cfc60c

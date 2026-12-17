@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_6e.Thm_GlobalTheory_T_torusExtensionPointAction_pullback_data
 -- name    : GlobalTheory.T.torusExtensionPointAction_pullback_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:39.258552+00:00
 -- url     : https://prove2.me/theorems/156ec919-13f6-51a9-9a69-1b9e5657f189

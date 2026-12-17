@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1c.Thm_GlobalTheory_PlacePureFin_placePure
 -- name    : GlobalTheory.PlacePureFin.placePure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:05.116802+00:00
 -- url     : https://prove2.me/theorems/651c52cd-63a7-58af-9845-9cd482eb6d39

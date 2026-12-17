@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_25.Thm_GlobalTheory_T_standardAuxiliaryFrames_fit_grid_ends
 -- name    : GlobalTheory.T.standardAuxiliaryFrames_fit_grid_ends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:08.201669+00:00
 -- url     : https://prove2.me/theorems/b825bfef-8b5e-5fe1-ab06-e992a01b6d9b

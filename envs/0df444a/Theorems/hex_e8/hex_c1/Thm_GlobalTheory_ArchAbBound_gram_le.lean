@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c1.Thm_GlobalTheory_ArchAbBound_gram_le
 -- name    : GlobalTheory.ArchAbBound.gram_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:04.198511+00:00
 -- url     : https://prove2.me/theorems/e8c1d3ad-761e-5830-bd9e-7b204084ad20

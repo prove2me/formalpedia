@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5f.Thm_GlobalTheory_FlagFibre_hasFDerivAt_uni_apply
 -- name    : GlobalTheory.FlagFibre.hasFDerivAt_uni_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:40.053701+00:00
 -- url     : https://prove2.me/theorems/965fbc2a-ded5-56bb-b129-40a48fa310fb

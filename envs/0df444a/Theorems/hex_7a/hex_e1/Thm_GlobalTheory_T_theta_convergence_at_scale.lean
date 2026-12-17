@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_e1.Thm_GlobalTheory_T_theta_convergence_at_scale
 -- name    : GlobalTheory.T.theta_convergence_at_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:56.817173+00:00
 -- url     : https://prove2.me/theorems/7ae18738-d793-5070-8c65-eee3b5608239

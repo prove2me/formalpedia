@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_42.Thm_GlobalTheory_FlagFamily_compIso_assoc
 -- name    : GlobalTheory.FlagFamily.compIso_assoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:31.914563+00:00
 -- url     : https://prove2.me/theorems/c242c951-1337-5a61-917b-331c4153f725

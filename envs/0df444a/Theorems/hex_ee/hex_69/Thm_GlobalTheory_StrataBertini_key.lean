@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_69.Thm_GlobalTheory_StrataBertini_key
 -- name    : GlobalTheory.StrataBertini.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:38.432484+00:00
 -- url     : https://prove2.me/theorems/ee6959b5-04b0-5468-8385-4a395041289d

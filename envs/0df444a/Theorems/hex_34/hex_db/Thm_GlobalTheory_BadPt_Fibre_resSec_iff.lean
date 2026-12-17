@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_db.Thm_GlobalTheory_BadPt_Fibre_resSec_iff
 -- name    : GlobalTheory.BadPt.Fibre.resSec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:14.421623+00:00
 -- url     : https://prove2.me/theorems/34db86b5-6fb8-5be5-b752-4dbea417b9e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3d.Thm_GlobalTheory_CochAbKer_isLieComb_zero_one
 -- name    : GlobalTheory.CochAbKer.isLieComb_zero_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:39:53.587265+00:00
 -- url     : https://prove2.me/theorems/cb3d6740-2f32-50bd-af95-f414a962742d

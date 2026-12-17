@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bb.Thm_GlobalTheory_ChernTop_hessL_zp
 -- name    : GlobalTheory.ChernTop.hessL_zp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:51:36.457827+00:00
 -- url     : https://prove2.me/theorems/7dbbc7b4-93c0-53c2-8d56-c6f9b96d2c9f

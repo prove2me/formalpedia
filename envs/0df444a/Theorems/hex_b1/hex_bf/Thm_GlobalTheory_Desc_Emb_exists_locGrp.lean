@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_bf.Thm_GlobalTheory_Desc_Emb_exists_locGrp
 -- name    : GlobalTheory.Desc.Emb.exists_locGrp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:14:20.342353+00:00
 -- url     : https://prove2.me/theorems/b1bf5322-8627-50dd-b44e-c0cf3aac32d9

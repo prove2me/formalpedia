@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_51.Thm_GlobalTheory_FlagCell2_cellMap_contDiffAt
 -- name    : GlobalTheory.FlagCell2.cellMap_contDiffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:40.097183+00:00
 -- url     : https://prove2.me/theorems/4451c653-9c7c-5b71-aad8-7a20e333d4ca

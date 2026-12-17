@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f7.Thm_GlobalTheory_T_exists_dvr_lift_of_geometric_point
 -- name    : GlobalTheory.T.exists_dvr_lift_of_geometric_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:54:08.457824+00:00
 -- url     : https://prove2.me/theorems/95f75666-8e6b-5d76-963c-9f869de25b24

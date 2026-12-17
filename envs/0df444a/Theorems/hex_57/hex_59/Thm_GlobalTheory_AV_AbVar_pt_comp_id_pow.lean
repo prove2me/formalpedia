@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_59.Thm_GlobalTheory_AV_AbVar_pt_comp_id_pow
 -- name    : GlobalTheory.AV.AbVar.pt_comp_id_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:03.442095+00:00
 -- url     : https://prove2.me/theorems/5759ec35-00fa-52d3-981f-e9798ab77560

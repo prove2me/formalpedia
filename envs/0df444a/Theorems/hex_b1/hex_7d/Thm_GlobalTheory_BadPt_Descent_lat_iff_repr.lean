@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_7d.Thm_GlobalTheory_BadPt_Descent_lat_iff_repr
 -- name    : GlobalTheory.BadPt.Descent.lat_iff_repr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:38.597092+00:00
 -- url     : https://prove2.me/theorems/b17dcc2d-4483-5efb-9529-641965036702

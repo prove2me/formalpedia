@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_16.Thm_GlobalTheory_Mum_ThetaImm_exists_immersion
 -- name    : GlobalTheory.Mum.ThetaImm.exists_immersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:48.158263+00:00
 -- url     : https://prove2.me/theorems/58166285-fbe2-5fda-9d06-b66a41297550

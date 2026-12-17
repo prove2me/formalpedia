@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_9f.Thm_GlobalTheory_BoundaryRSmooth_cInfAt_r_pull
 -- name    : GlobalTheory.BoundaryRSmooth.cInfAt_r_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:28.582062+00:00
 -- url     : https://prove2.me/theorems/2c9fdc44-6ce9-5935-8099-8a718548b050

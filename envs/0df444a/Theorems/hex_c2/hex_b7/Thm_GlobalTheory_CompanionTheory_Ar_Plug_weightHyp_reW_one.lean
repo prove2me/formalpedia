@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_b7.Thm_GlobalTheory_CompanionTheory_Ar_Plug_weightHyp_reW_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.weightHyp_reW_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:16:41.688578+00:00
 -- url     : https://prove2.me/theorems/c2b737e9-6707-59e1-b380-f149eacb233d

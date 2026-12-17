@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5a.Thm_GlobalTheory_T_exists_bimultiplicative_weilPairing_torsion_axes
 -- name    : GlobalTheory.T.exists_bimultiplicative_weilPairing_torsion_axes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:53.981482+00:00
 -- url     : https://prove2.me/theorems/3d5a1d4c-e4e1-5f6b-9671-90bfdd1f4bfa

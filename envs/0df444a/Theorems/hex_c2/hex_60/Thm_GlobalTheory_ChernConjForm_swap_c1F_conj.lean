@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_60.Thm_GlobalTheory_ChernConjForm_swap_c1F_conj
 -- name    : GlobalTheory.ChernConjForm.swap_c1F_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:56.141907+00:00
 -- url     : https://prove2.me/theorems/c2602d86-469e-59f8-9c0a-8e3711b821f3

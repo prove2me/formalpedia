@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_91.Thm_GlobalTheory_FormPartition_isForm_add
 -- name    : GlobalTheory.FormPartition.isForm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:33:39.606023+00:00
 -- url     : https://prove2.me/theorems/b69158c5-b657-5568-8bca-3c32dbce1778

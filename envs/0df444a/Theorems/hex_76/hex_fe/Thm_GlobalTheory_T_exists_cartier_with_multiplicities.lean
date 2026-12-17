@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_fe.Thm_GlobalTheory_T_exists_cartier_with_multiplicities
 -- name    : GlobalTheory.T.exists_cartier_with_multiplicities
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:10.242699+00:00
 -- url     : https://prove2.me/theorems/76fe76c8-7e55-5f98-bad8-b6ae8c66f4e2

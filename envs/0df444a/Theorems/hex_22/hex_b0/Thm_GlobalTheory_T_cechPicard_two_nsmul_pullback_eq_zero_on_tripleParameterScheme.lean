@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_b0.Thm_GlobalTheory_T_cechPicard_two_nsmul_pullback_eq_zero_on_tripleParameterScheme
 -- name    : GlobalTheory.T.cechPicard_two_nsmul_pullback_eq_zero_on_tripleParameterScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:34.714409+00:00
 -- url     : https://prove2.me/theorems/22b0ecd3-a590-5303-9772-ef3ac6345a37

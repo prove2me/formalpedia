@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_a7.Thm_GlobalTheory_T_size_bounds_for_family
 -- name    : GlobalTheory.T.size_bounds_for_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:10.700986+00:00
 -- url     : https://prove2.me/theorems/4ca72184-4821-5a1f-b7ca-54824791e473

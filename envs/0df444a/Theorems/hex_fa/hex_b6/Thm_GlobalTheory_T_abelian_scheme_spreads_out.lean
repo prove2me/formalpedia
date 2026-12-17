@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_b6.Thm_GlobalTheory_T_abelian_scheme_spreads_out
 -- name    : GlobalTheory.T.abelian_scheme_spreads_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:39.872401+00:00
 -- url     : https://prove2.me/theorems/fab6a9e8-335d-5eab-8c55-e379121fa6d7

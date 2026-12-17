@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8c.Thm_GlobalTheory_CurvInterp_opNorm_dualRev_le
 -- name    : GlobalTheory.CurvInterp.opNorm_dualRev_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:55:43.309531+00:00
 -- url     : https://prove2.me/theorems/448cf2f5-62e8-506a-a50a-82cd52e3cf1d

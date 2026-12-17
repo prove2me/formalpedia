@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c0.Thm_GlobalTheory_IwasawaLineInert_iwasawa_line_inert
 -- name    : GlobalTheory.IwasawaLineInert.iwasawa_line_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:13.714032+00:00
 -- url     : https://prove2.me/theorems/ffc0efd5-bb7f-54b0-8787-c67ac6d16ba1

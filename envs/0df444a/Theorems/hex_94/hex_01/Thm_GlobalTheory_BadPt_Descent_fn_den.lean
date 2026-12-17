@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_01.Thm_GlobalTheory_BadPt_Descent_fn_den
 -- name    : GlobalTheory.BadPt.Descent.fn_den
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:18.042481+00:00
 -- url     : https://prove2.me/theorems/9401d76b-378a-5031-b0b8-98af1b02745e

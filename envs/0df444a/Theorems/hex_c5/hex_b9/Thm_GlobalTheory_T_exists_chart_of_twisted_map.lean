@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b9.Thm_GlobalTheory_T_exists_chart_of_twisted_map
 -- name    : GlobalTheory.T.exists_chart_of_twisted_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:22.831212+00:00
 -- url     : https://prove2.me/theorems/c5b9c90b-b4c7-5a83-8533-1efebb4ab89f

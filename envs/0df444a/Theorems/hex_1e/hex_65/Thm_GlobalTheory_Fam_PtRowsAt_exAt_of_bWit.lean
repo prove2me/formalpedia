@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_65.Thm_GlobalTheory_Fam_PtRowsAt_exAt_of_bWit
 -- name    : GlobalTheory.Fam.PtRowsAt.exAt_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:47.330813+00:00
 -- url     : https://prove2.me/theorems/1e65646e-ed54-523e-9236-86fbd4e9c247

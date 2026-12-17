@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ab.Thm_GlobalTheory_FibTheta_c1F_det_metric_eq_chernOne
 -- name    : GlobalTheory.FibTheta.c1F_det_metric_eq_chernOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:55.176681+00:00
 -- url     : https://prove2.me/theorems/0babd6a7-436f-5795-a6ca-fa9b5baae334

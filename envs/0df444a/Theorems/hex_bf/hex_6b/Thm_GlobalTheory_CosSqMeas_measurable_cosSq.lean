@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_6b.Thm_GlobalTheory_CosSqMeas_measurable_cosSq
 -- name    : GlobalTheory.CosSqMeas.measurable_cosSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:57.99757+00:00
 -- url     : https://prove2.me/theorems/bf6b7890-7a2f-5691-aa79-5c35686399ba

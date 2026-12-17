@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_c2.Thm_GlobalTheory_RealMult_Obj_isRapoport_iff
 -- name    : GlobalTheory.RealMult.Obj.isRapoport_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:30:32.545562+00:00
 -- url     : https://prove2.me/theorems/17c2282d-59ca-5d26-beb1-f3f20376eb21

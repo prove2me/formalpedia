@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_eb.Thm_GlobalTheory_BotMove_moveTri_is
 -- name    : GlobalTheory.BotMove.moveTri_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:39:07.80931+00:00
 -- url     : https://prove2.me/theorems/f0eb020e-adb6-5dbd-901b-3117703409a1

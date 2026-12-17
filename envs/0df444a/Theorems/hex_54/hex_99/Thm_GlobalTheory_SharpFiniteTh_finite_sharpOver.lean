@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_99.Thm_GlobalTheory_SharpFiniteTh_finite_sharpOver
 -- name    : GlobalTheory.SharpFiniteTh.finite_sharpOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:32:40.482866+00:00
 -- url     : https://prove2.me/theorems/549911d1-ca9a-5fb3-ab6f-8d857d2bcf23

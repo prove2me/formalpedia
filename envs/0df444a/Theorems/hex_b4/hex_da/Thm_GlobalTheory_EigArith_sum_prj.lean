@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_da.Thm_GlobalTheory_EigArith_sum_prj
 -- name    : GlobalTheory.EigArith.sum_prj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:56.264576+00:00
 -- url     : https://prove2.me/theorems/b4da735a-a4c6-5d08-9c9b-841b54c706cd

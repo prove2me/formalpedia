@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_90.Thm_GlobalTheory_AbDatum_isSelfDual_baseChange
 -- name    : GlobalTheory.AbDatum.isSelfDual_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:05.451247+00:00
 -- url     : https://prove2.me/theorems/d290a12d-1b64-5ffc-a245-c0e83cbddc2a

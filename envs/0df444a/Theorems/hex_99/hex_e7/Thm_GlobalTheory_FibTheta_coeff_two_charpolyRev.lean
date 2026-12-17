@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_e7.Thm_GlobalTheory_FibTheta_coeff_two_charpolyRev
 -- name    : GlobalTheory.FibTheta.coeff_two_charpolyRev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:56.574811+00:00
 -- url     : https://prove2.me/theorems/99e7121b-e417-52cb-b534-6ba2034e87ef

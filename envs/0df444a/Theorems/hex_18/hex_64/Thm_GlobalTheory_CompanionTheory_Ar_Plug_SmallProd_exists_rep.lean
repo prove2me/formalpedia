@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_64.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SmallProd_exists_rep
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SmallProd.exists_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:14:55.843163+00:00
 -- url     : https://prove2.me/theorems/1864590c-4161-574b-8817-f421b0d81e6b

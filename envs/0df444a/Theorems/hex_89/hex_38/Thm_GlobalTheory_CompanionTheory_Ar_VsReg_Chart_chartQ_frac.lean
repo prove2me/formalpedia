@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_VsReg_Chart_chartQ_frac
 -- name    : GlobalTheory.CompanionTheory.Ar.VsReg.Chart.chartQ_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:23:33.387818+00:00
 -- url     : https://prove2.me/theorems/89387ef0-1ccf-5036-94d7-6989d7948493

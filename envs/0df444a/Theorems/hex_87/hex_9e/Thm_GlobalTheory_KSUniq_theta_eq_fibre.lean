@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9e.Thm_GlobalTheory_KSUniq_theta_eq_fibre
 -- name    : GlobalTheory.KSUniq.theta_eq_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:14:52.880135+00:00
 -- url     : https://prove2.me/theorems/879e172b-7ba4-5678-b633-0b22e897d630

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_b5.Thm_GlobalTheory_ThK_LiftAdm_exists_form
 -- name    : GlobalTheory.ThK.LiftAdm.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:53.770806+00:00
 -- url     : https://prove2.me/theorems/63b5eba3-ef30-516c-999f-72dabae44d0b

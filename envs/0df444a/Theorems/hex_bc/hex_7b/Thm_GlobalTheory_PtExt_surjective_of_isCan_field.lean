@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7b.Thm_GlobalTheory_PtExt_surjective_of_isCan_field
 -- name    : GlobalTheory.PtExt.surjective_of_isCan_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:59.941654+00:00
 -- url     : https://prove2.me/theorems/bc7b4ef1-525c-5d71-8aac-8082308cba81

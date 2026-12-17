@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b4.Thm_GlobalTheory_T_projectiveHomogeneousCoords_field_determine_descend
 -- name    : GlobalTheory.T.projectiveHomogeneousCoords_field_determine_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:11.262974+00:00
 -- url     : https://prove2.me/theorems/b9b4f183-6552-5da8-b272-caa4a61c3cba

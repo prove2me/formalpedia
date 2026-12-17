@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_2e.Thm_Sublemma_OEIS_oeis_a200887
 -- name    : Sublemma.OEIS.oeis_a200887
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:17:24.758133+00:00
 -- url     : https://prove2.me/theorems/ce2ee6fa-1c88-52b8-a39e-4fc63e32f0ea

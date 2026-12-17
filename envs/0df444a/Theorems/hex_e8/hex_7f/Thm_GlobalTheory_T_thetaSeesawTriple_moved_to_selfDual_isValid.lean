@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_7f.Thm_GlobalTheory_T_thetaSeesawTriple_moved_to_selfDual_isValid
 -- name    : GlobalTheory.T.thetaSeesawTriple_moved_to_selfDual_isValid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:32.22943+00:00
 -- url     : https://prove2.me/theorems/e87f5960-8cf1-55b8-8af4-e294907106ba

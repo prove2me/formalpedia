@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_27.Thm_GlobalTheory_T_module_action_of_field_fibres
 -- name    : GlobalTheory.T.module_action_of_field_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:25.212487+00:00
 -- url     : https://prove2.me/theorems/8d277569-c2b9-5f39-aafc-e1e435321fc1

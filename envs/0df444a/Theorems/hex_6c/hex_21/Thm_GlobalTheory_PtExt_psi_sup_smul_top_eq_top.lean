@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_21.Thm_GlobalTheory_PtExt_psi_sup_smul_top_eq_top
 -- name    : GlobalTheory.PtExt.psi_sup_smul_top_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:11:30.353098+00:00
 -- url     : https://prove2.me/theorems/6c2108c8-241f-57be-bc02-483a4063541b

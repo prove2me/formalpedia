@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_3e.Thm_GlobalTheory_Mum_GenExt_bundle
 -- name    : GlobalTheory.Mum.GenExt.bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:15.609056+00:00
 -- url     : https://prove2.me/theorems/433e55ba-e500-52f8-a02d-a9062df570d0

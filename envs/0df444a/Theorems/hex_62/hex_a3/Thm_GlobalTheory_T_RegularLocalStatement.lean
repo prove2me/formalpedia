@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a3.Thm_GlobalTheory_T_RegularLocalStatement
 -- name    : GlobalTheory.T.RegularLocalStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:06:36.623046+00:00
 -- url     : https://prove2.me/theorems/62a333b6-e1f4-58d4-8bf7-da5fcc60bb3e

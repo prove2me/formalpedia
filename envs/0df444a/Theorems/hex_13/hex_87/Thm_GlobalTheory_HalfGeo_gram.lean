@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_87.Thm_GlobalTheory_HalfGeo_gram
 -- name    : GlobalTheory.HalfGeo.gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:58:37.073559+00:00
 -- url     : https://prove2.me/theorems/13873443-e1aa-56e4-98b9-ede1bc4b6259

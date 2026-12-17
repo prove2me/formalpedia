@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_e5.Thm_GlobalTheory_T_tate_statement_holds
 -- name    : GlobalTheory.T.tate_statement_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:03.436666+00:00
 -- url     : https://prove2.me/theorems/bbe5c052-1869-5d6e-8765-6ccfac038c0b

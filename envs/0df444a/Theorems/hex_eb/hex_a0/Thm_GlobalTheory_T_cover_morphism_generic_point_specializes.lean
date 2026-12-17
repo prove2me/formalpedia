@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a0.Thm_GlobalTheory_T_cover_morphism_generic_point_specializes
 -- name    : GlobalTheory.T.cover_morphism_generic_point_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:22:37.899166+00:00
 -- url     : https://prove2.me/theorems/eba09b36-5b42-5c0c-815c-f07d09cec96d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ad.Thm_GlobalTheory_T_indLineFin_beta_half_a_of_isMatched_of_nonempty_algHom
 -- name    : GlobalTheory.T.indLineFin_beta_half_a_of_isMatched_of_nonempty_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:09:07.153354+00:00
 -- url     : https://prove2.me/theorems/6aad1d3b-79c3-5fb2-80f1-ba3997220abf

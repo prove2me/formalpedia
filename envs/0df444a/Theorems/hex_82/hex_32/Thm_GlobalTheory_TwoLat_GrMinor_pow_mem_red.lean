@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_32.Thm_GlobalTheory_TwoLat_GrMinor_pow_mem_red
 -- name    : GlobalTheory.TwoLat.GrMinor.pow_mem_red
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:11.355947+00:00
 -- url     : https://prove2.me/theorems/8232a829-b61a-5dd0-bc5e-2dba37f6e9ae

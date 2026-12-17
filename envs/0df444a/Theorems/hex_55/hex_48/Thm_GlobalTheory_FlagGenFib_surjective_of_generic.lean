@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_48.Thm_GlobalTheory_FlagGenFib_surjective_of_generic
 -- name    : GlobalTheory.FlagGenFib.surjective_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:00.792149+00:00
 -- url     : https://prove2.me/theorems/554812d0-d887-5777-b4f6-ac57c992232e

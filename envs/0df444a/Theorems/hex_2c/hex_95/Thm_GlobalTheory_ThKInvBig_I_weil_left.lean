@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_95.Thm_GlobalTheory_ThKInvBig_I_weil_left
 -- name    : GlobalTheory.ThKInvBig.I_weil_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:13.815572+00:00
 -- url     : https://prove2.me/theorems/2c95d53c-4a39-5c76-aa70-d7eae90257f4

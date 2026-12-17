@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_GlobalTheory_FirstRowDepth_datumDep
 -- name    : GlobalTheory.FirstRowDepth.datumDep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:47:59.750484+00:00
 -- url     : https://prove2.me/theorems/fc3d56de-ceb6-5a08-a2ba-2a79164cf2e9

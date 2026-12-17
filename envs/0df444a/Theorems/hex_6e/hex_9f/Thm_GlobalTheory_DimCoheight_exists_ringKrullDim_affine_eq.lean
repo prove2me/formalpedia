@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_9f.Thm_GlobalTheory_DimCoheight_exists_ringKrullDim_affine_eq
 -- name    : GlobalTheory.DimCoheight.exists_ringKrullDim_affine_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:09.660782+00:00
 -- url     : https://prove2.me/theorems/6e9ff88b-891c-573f-b7e2-8ce4fb0f4bae

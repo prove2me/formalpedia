@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_38.Thm_GlobalTheory_ChernCalc_CurvClosed_dbarAt_curvEv
 -- name    : GlobalTheory.ChernCalc.CurvClosed.dbarAt_curvEv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:15:06.815666+00:00
 -- url     : https://prove2.me/theorems/a9388e99-d052-5e3a-a7ab-26b141717fa8

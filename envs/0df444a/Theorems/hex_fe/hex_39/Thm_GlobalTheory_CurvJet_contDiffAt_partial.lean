@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_39.Thm_GlobalTheory_CurvJet_contDiffAt_partial
 -- name    : GlobalTheory.CurvJet.contDiffAt_partial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:51.489398+00:00
 -- url     : https://prove2.me/theorems/fe3912f9-34c8-5143-ae44-1ee12c0943db

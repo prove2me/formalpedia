@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_99.Thm_GlobalTheory_T_lie_correspondence_differentials
 -- name    : GlobalTheory.T.lie_correspondence_differentials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:34:43.115374+00:00
 -- url     : https://prove2.me/theorems/1f994271-78ad-547b-b66e-9ed35243dfe8

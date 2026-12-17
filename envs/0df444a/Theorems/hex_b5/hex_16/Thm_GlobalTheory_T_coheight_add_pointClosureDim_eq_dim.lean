@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_16.Thm_GlobalTheory_T_coheight_add_pointClosureDim_eq_dim
 -- name    : GlobalTheory.T.coheight_add_pointClosureDim_eq_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:09.980224+00:00
 -- url     : https://prove2.me/theorems/b5167030-7afe-5054-8978-1c11226f646d

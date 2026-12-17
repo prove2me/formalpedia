@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_84.Thm_GlobalTheory_FlagCls_flagMat_change_frame
 -- name    : GlobalTheory.FlagCls.flagMat_change_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:35.31564+00:00
 -- url     : https://prove2.me/theorems/7c847a42-5eb2-5a6e-b395-d9f592897e4b

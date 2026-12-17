@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d7.Thm_GlobalTheory_T_hodge_local_conj_of_not_good
 -- name    : GlobalTheory.T.hodge_local_conj_of_not_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:09.815781+00:00
 -- url     : https://prove2.me/theorems/18d75158-799b-53d3-bce0-1bff15c2278e

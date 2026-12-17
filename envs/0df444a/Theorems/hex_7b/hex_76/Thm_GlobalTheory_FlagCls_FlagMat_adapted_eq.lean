@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_76.Thm_GlobalTheory_FlagCls_FlagMat_adapted_eq
 -- name    : GlobalTheory.FlagCls.FlagMat.adapted_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:49.945325+00:00
 -- url     : https://prove2.me/theorems/7b7699cf-d353-5172-baba-57c3b60dc178

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_66.Thm_GlobalTheory_FibTriv_differentiable_prodPt
 -- name    : GlobalTheory.FibTriv.differentiable_prodPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:09:44.155617+00:00
 -- url     : https://prove2.me/theorems/ed666ce9-9531-5bc2-b79b-34c29b62721d

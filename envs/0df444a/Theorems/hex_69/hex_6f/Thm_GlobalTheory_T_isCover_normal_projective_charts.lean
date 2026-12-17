@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_6f.Thm_GlobalTheory_T_isCover_normal_projective_charts
 -- name    : GlobalTheory.T.isCover_normal_projective_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:26.432611+00:00
 -- url     : https://prove2.me/theorems/696f32ad-e680-5c51-ac3c-ed4ded3d4654

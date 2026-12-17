@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_67.Thm_GlobalTheory_AwayMat_ptAway_mat
 -- name    : GlobalTheory.AwayMat.ptAway_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:46:12.252372+00:00
 -- url     : https://prove2.me/theorems/5267366a-9344-5c74-b92b-5dbfbeaf41aa

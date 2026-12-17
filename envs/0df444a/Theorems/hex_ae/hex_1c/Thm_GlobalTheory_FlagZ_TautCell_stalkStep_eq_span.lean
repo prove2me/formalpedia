@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_1c.Thm_GlobalTheory_FlagZ_TautCell_stalkStep_eq_span
 -- name    : GlobalTheory.FlagZ.TautCell.stalkStep_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:43:13.583819+00:00
 -- url     : https://prove2.me/theorems/ae1cb586-a8f5-57f9-942b-5dfd420f8343

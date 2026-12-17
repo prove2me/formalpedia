@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_77.Thm_GlobalTheory_T_descent_transition_diagonal_inclusion_over_base
 -- name    : GlobalTheory.T.descent_transition_diagonal_inclusion_over_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:52:33.844724+00:00
 -- url     : https://prove2.me/theorems/36776dff-898c-579b-8dfc-528585f826d1

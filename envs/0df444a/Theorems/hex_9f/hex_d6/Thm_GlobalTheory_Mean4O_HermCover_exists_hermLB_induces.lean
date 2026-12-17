@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d6.Thm_GlobalTheory_Mean4O_HermCover_exists_hermLB_induces
 -- name    : GlobalTheory.Mean4O.HermCover.exists_hermLB_induces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:28:16.051589+00:00
 -- url     : https://prove2.me/theorems/9fd6128f-3cbc-5a0b-82ab-1dc85034f955

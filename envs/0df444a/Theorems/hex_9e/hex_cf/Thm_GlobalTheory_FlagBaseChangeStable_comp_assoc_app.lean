@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cf.Thm_GlobalTheory_FlagBaseChangeStable_comp_assoc_app
 -- name    : GlobalTheory.FlagBaseChangeStable.comp_assoc_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:54.856258+00:00
 -- url     : https://prove2.me/theorems/9ecfe2ce-448d-568d-9a8b-b368a181c61c

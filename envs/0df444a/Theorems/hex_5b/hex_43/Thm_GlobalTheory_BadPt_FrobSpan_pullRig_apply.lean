@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_43.Thm_GlobalTheory_BadPt_FrobSpan_pullRig_apply
 -- name    : GlobalTheory.BadPt.FrobSpan.pullRig_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:33.657745+00:00
 -- url     : https://prove2.me/theorems/5b439ecb-d23a-5bf1-8e2d-896138693f93

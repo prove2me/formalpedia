@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_4d.Thm_GlobalTheory_FibExpAb_cubWeil_of_weilIs
 -- name    : GlobalTheory.FibExpAb.cubWeil_of_weilIs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:21.940502+00:00
 -- url     : https://prove2.me/theorems/624dc090-e3f3-53a1-8697-72974141457a

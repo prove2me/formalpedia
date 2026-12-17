@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_6b.Thm_GlobalTheory_T_polarised_abelian_scheme_descends_finite_type
 -- name    : GlobalTheory.T.polarised_abelian_scheme_descends_finite_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:21.129562+00:00
 -- url     : https://prove2.me/theorems/206bae8f-fe24-5e84-aca4-0bd3c760b5eb

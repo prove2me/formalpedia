@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_fb.Thm_CatalyticLorenzRE_eq_20
 -- name    : CatalyticLorenzRE.eq_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:45.440956+00:00
 -- url     : https://prove2.me/theorems/ecfba990-98db-5b8f-9af6-cab5eabcc43f

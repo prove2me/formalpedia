@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a1.Thm_GlobalTheory_FlagFibre_det_lowConj
 -- name    : GlobalTheory.FlagFibre.det_lowConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:59.329767+00:00
 -- url     : https://prove2.me/theorems/b0a10663-6fc7-5fa0-85ba-b71f934a9f22

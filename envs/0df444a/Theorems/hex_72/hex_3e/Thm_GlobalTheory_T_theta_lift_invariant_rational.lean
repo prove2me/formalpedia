@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3e.Thm_GlobalTheory_T_theta_lift_invariant_rational
 -- name    : GlobalTheory.T.theta_lift_invariant_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:00.954384+00:00
 -- url     : https://prove2.me/theorems/723e446d-0b0b-5e11-b162-631501a2b49e

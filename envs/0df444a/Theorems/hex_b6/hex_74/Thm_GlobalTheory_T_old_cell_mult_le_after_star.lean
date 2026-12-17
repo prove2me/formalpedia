@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_74.Thm_GlobalTheory_T_old_cell_mult_le_after_star
 -- name    : GlobalTheory.T.old_cell_mult_le_after_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:58:35.975802+00:00
 -- url     : https://prove2.me/theorems/b674fc33-95d7-5d2b-a1ca-5bfa0a40bcae

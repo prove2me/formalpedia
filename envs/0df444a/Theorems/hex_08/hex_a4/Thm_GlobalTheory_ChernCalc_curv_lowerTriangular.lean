@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_a4.Thm_GlobalTheory_ChernCalc_curv_lowerTriangular
 -- name    : GlobalTheory.ChernCalc.curv_lowerTriangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:48.990034+00:00
 -- url     : https://prove2.me/theorems/08a47ab6-f03b-5593-989b-5c22dc8e759b

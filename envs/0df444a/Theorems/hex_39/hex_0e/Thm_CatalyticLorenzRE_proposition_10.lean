@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0e.Thm_CatalyticLorenzRE_proposition_10
 -- name    : CatalyticLorenzRE.proposition_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:22.700901+00:00
 -- url     : https://prove2.me/theorems/390e043f-9b23-5eb5-b11c-c035f0ebe725

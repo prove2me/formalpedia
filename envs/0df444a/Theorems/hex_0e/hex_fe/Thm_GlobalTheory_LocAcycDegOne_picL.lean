@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_fe.Thm_GlobalTheory_LocAcycDegOne_picL
 -- name    : GlobalTheory.LocAcycDegOne.picL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:05:54.411912+00:00
 -- url     : https://prove2.me/theorems/0efe7b9d-d54e-5218-bd93-eccf9f019df2

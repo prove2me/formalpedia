@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_33.Thm_GlobalTheory_StdExpand_hat_mul_mat
 -- name    : GlobalTheory.StdExpand.hat_mul_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:07.722222+00:00
 -- url     : https://prove2.me/theorems/2c33deab-7014-5d75-810c-94d590f1124d

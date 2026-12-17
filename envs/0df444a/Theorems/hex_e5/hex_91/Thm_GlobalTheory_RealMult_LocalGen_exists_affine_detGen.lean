@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_91.Thm_GlobalTheory_RealMult_LocalGen_exists_affine_detGen
 -- name    : GlobalTheory.RealMult.LocalGen.exists_affine_detGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:51:16.581525+00:00
 -- url     : https://prove2.me/theorems/e591aec3-0067-55dd-b364-ba18c9ee601e

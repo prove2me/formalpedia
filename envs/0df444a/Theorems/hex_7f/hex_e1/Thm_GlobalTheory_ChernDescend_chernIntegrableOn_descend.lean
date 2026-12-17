@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_GlobalTheory_ChernDescend_chernIntegrableOn_descend
 -- name    : GlobalTheory.ChernDescend.chernIntegrableOn_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:08:09.814733+00:00
 -- url     : https://prove2.me/theorems/7fe19e94-8b72-523b-a22c-e38eff08776a

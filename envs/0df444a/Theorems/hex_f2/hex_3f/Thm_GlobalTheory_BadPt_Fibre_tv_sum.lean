@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3f.Thm_GlobalTheory_BadPt_Fibre_tv_sum
 -- name    : GlobalTheory.BadPt.Fibre.tv_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:59.491487+00:00
 -- url     : https://prove2.me/theorems/f23f8eac-0102-539b-a676-7d622689fa2b

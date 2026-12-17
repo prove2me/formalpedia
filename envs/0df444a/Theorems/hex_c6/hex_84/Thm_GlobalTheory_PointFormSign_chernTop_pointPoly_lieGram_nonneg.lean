@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_84.Thm_GlobalTheory_PointFormSign_chernTop_pointPoly_lieGram_nonneg
 -- name    : GlobalTheory.PointFormSign.chernTop_pointPoly_lieGram_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:35.10865+00:00
 -- url     : https://prove2.me/theorems/c68442e2-76d6-560f-900a-2e15160b7240

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_95.Thm_GlobalTheory_CompanionTheory_Ar_VsReg_sing_prod_le_rW_pow
 -- name    : GlobalTheory.CompanionTheory.Ar.VsReg.sing_prod_le_rW_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:32.3514+00:00
 -- url     : https://prove2.me/theorems/8a9574c2-1a8a-509c-a634-07b5c371fc09

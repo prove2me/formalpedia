@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c1.Thm_GlobalTheory_FlagChi_vsec_step_le_quot
 -- name    : GlobalTheory.FlagChi.vsec_step_le_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:52.857648+00:00
 -- url     : https://prove2.me/theorems/08c1a30c-50f2-52fd-b1b5-5110abc89232

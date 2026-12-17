@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_d0.Thm_GlobalTheory_FlagCellDens_lminor_transpose
 -- name    : GlobalTheory.FlagCellDens.lminor_transpose
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:56.609668+00:00
 -- url     : https://prove2.me/theorems/6fd0cf28-07db-5dba-bc34-bb1baf9ea96b

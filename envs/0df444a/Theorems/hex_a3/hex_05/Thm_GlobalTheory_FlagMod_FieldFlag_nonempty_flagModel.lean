@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_05.Thm_GlobalTheory_FlagMod_FieldFlag_nonempty_flagModel
 -- name    : GlobalTheory.FlagMod.FieldFlag.nonempty_flagModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:56:18.255983+00:00
 -- url     : https://prove2.me/theorems/a305067c-c2e4-57b7-a90b-5de26dbd83e3

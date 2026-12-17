@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_57.Thm_GlobalTheory_T_logNorm_sheet_eq
 -- name    : GlobalTheory.T.logNorm_sheet_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:45.918991+00:00
 -- url     : https://prove2.me/theorems/7057a2bc-7eb6-588f-9a1b-cd17f71cc9a6

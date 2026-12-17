@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9c.Thm_GlobalTheory_T_reflection_sum_jet_number
 -- name    : GlobalTheory.T.reflection_sum_jet_number
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:42.870499+00:00
 -- url     : https://prove2.me/theorems/279c7ff8-1d7b-5697-81f1-0992716bc3eb

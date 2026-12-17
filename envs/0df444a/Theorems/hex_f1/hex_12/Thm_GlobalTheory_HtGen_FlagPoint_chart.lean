@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_12.Thm_GlobalTheory_HtGen_FlagPoint_chart
 -- name    : GlobalTheory.HtGen.FlagPoint.chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:07.427551+00:00
 -- url     : https://prove2.me/theorems/f1127b6f-6266-55f9-a469-feeda5d526fb

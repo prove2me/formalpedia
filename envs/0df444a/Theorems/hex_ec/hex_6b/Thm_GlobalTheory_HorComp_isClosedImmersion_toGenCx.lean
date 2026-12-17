@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6b.Thm_GlobalTheory_HorComp_isClosedImmersion_toGenCx
 -- name    : GlobalTheory.HorComp.isClosedImmersion_toGenCx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:38.760294+00:00
 -- url     : https://prove2.me/theorems/ec6be249-0eca-50cf-9641-7169454aee51

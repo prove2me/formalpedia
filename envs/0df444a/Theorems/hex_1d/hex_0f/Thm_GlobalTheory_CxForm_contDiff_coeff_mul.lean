@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_0f.Thm_GlobalTheory_CxForm_contDiff_coeff_mul
 -- name    : GlobalTheory.CxForm.contDiff_coeff_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:06:44.649311+00:00
 -- url     : https://prove2.me/theorems/1d0f7933-e32f-54af-91f2-060f3f251144

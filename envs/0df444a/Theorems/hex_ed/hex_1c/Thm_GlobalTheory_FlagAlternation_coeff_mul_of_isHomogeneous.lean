@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_1c.Thm_GlobalTheory_FlagAlternation_coeff_mul_of_isHomogeneous
 -- name    : GlobalTheory.FlagAlternation.coeff_mul_of_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:41.052419+00:00
 -- url     : https://prove2.me/theorems/ed1c0d6b-6039-56c4-ab75-df9d655b5f81

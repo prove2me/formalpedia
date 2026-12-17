@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_bf.Thm_GlobalTheory_ShFam_ParamTwo_arTop_lift2
 -- name    : GlobalTheory.ShFam.ParamTwo.arTop_lift2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:06.597241+00:00
 -- url     : https://prove2.me/theorems/cabf32ea-893a-5dd4-97a1-630d38d08022

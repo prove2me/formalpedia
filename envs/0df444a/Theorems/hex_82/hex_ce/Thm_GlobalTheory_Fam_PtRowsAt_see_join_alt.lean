@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ce.Thm_GlobalTheory_Fam_PtRowsAt_see_join_alt
 -- name    : GlobalTheory.Fam.PtRowsAt.see_join_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:19.157592+00:00
 -- url     : https://prove2.me/theorems/82ce5a56-8c2d-5ba3-8226-34b24a26f731

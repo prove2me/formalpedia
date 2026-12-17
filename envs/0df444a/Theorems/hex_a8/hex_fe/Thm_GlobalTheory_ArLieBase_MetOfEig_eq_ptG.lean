@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_fe.Thm_GlobalTheory_ArLieBase_MetOfEig_eq_ptG
 -- name    : GlobalTheory.ArLieBase.MetOfEig.eq_ptG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:53:29.093756+00:00
 -- url     : https://prove2.me/theorems/a8fe38bc-987b-5eaa-9b48-143ef97c251d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b6.Thm_GlobalTheory_Mum_chartVal_mem_of_dominates
 -- name    : GlobalTheory.Mum.chartVal_mem_of_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:52:48.604838+00:00
 -- url     : https://prove2.me/theorems/0cb60279-00e2-52b4-849e-f95fae2192aa

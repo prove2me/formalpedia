@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_7b.Thm_GlobalTheory_HeatTranslW_lift_commutes_translation
 -- name    : GlobalTheory.HeatTranslW.lift_commutes_translation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:34.17855+00:00
 -- url     : https://prove2.me/theorems/a97bfd79-cdc4-596e-81d3-c016f3840ee1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d6.Thm_GlobalTheory_Mum_secCarriedOver_of_lift
 -- name    : GlobalTheory.Mum.secCarriedOver_of_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:20:03.06231+00:00
 -- url     : https://prove2.me/theorems/86d6625e-3d2f-5e49-8a09-77ca21365586

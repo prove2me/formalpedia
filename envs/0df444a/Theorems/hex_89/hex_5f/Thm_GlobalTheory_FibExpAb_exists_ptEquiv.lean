@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5f.Thm_GlobalTheory_FibExpAb_exists_ptEquiv
 -- name    : GlobalTheory.FibExpAb.exists_ptEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:17.407005+00:00
 -- url     : https://prove2.me/theorems/895fe905-aa86-5830-bc36-438220c549c3

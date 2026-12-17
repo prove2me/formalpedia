@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_c4.hex_f0.Thm_GlobalTheory_HTQuot_exists_representing_family_of_level_structure
+-- name    : GlobalTheory.HTQuot.exists_representing_family_of_level_structure
+-- status  : Open
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:22:20.591581+00:00
+-- url     : https://prove2.me/theorems/c4f0f57d-5669-5cbc-b143-682bb28db661
+-- title:
+--   HTQuot: exists representing family of level structure
+-- statement:
+--   The HTQuot construction uses the exists representing family of level structure property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsRepresentingFamilyOfAuxiliaryRepresentatio.lean#L178-L187
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsRepresentingFamilyOfAuxiliaryRepresentatio.lean#L178-L187
+
+import Mathlib
+import Definitions.hex_97.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwoLeFinrankLa
+import Definitions.hex_bc.hex_1b.Def_Development_AbelianVarietyTheory_Definitions_ModuliSpaces_IsGaloisCover
+import Definitions.hex_b8.hex_27.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_GaloisCoverDescentAndCartesianSquares
+import Definitions.hex_b3.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGaloisCoverQuotientFreeFiniteAction
+import Definitions.hex_f6.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsQProjOverTargetGaloisCoverNoetherian
+import Definitions.hex_40.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsQProjOverOfRelAmpleOverQprojNoetherian
+import Definitions.hex_b2.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeDescendsGaloisCoverNoetherianBase
+import Definitions.hex_53.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullClsDiag
+import Definitions.hex_a8.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSquareBundleDescentGaloisCover
+import Definitions.hex_ce.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorObjectMapsComposeCancel
+import Definitions.hex_48.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorObjectPullbackComp
+import Definitions.hex_19.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHarrisTaylorObjectPullbackBis
+import Definitions.hex_b2.hex_70.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfLocalEqPullback
+import Definitions.hex_ec.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorPullbackAbelianMapUnique
+import Definitions.hex_59.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsOActNDescend
+import Definitions.hex_35.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelSectionsDescend
+import Definitions.hex_b3.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescendedBirigidifiedBundleTrivialOnAxesStatement
+import Definitions.hex_d5.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescendedBirigidifiedBundleSwapSymmetricStatement
+import Definitions.hex_99.hex_c5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RelAmpleDiagonalDescendsFiniteEtaleGaloisStatement
+import Definitions.hex_62.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DescendedPolarisationKernelKilledSameIntegerStatement
+import Definitions.hex_1a.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RosatiConditionDescendsGaloisCoverStatement
+import Definitions.hex_ea.hex_86.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieConditionDescendsFiniteEtaleGaloisCoverStatement
+import Definitions.hex_c8.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieMultiplicitiesGeometricPointsDescendStatement
+import Definitions.hex_93.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricTateLevelConditionDescendsGaloisCoverStatement
+import Definitions.hex_93.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorSymplecticLevelFamilyUniversalProper
+import Definitions.hex_50.hex_bb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSymplecticSimilitudeActionOnLevelFamilyStatement
+import Definitions.hex_0c.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorSimilitudeFixingPointEqOneStatement
+import Definitions.hex_21.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SymplecticLevelOverCyclotomicStatement
+import Definitions.hex_2a.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLocalSymplecticSimilitudeClassifyingMapsStatement
+import Definitions.hex_6d.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorModuliMapDescendsGaloisCoverStatement
+import Definitions.hex_a4.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRepresentingFamilyOfAuxiliaryRepresentatio
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.UPel.HT GlobalTheory.SiegelTor
+open GlobalTheory GlobalTheory.HTQuot
+
+theorem GlobalTheory.HTQuot.exists_representing_family_of_level_structure : ∀ (p : ℕ) [Fact p.Prime] (D : Datum p) (R : Type) [CommRing R] [IsNoetherianRing R] (b : Base D R) (N M e : ℕ), 3 ≤ N → N.Coprime p → 3 ≤ M → Odd M → M.Coprime p → e.Coprime p → M.Coprime e → (∀ f : D.La →ₗ[ℤ] ℤ, ∃ x, D.EF x = e • f) → HasLevelStructureOfLevel b N (Module.finrank ℤ D.La / 2) M → ∃ F : RepFam b N, IsQProjOver F.s := by sorry

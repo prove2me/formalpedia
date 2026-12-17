@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_3e.Thm_GlobalTheory_FlagEmb_LChart_gen_change
 -- name    : GlobalTheory.FlagEmb.LChart.gen_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:40:10.27653+00:00
 -- url     : https://prove2.me/theorems/143ee711-60b4-588d-bf0c-91c3b68f3658

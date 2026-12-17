@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_db.Thm_GlobalTheory_FibDensMass_lintegral_fin_prod
 -- name    : GlobalTheory.FibDensMass.lintegral_fin_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:14.014249+00:00
 -- url     : https://prove2.me/theorems/8edb6bae-61e5-510b-8ed4-b6a8a7fff8a8

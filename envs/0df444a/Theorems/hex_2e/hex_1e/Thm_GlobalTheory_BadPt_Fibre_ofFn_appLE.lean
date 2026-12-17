@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1e.Thm_GlobalTheory_BadPt_Fibre_ofFn_appLE
 -- name    : GlobalTheory.BadPt.Fibre.ofFn_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:07.623275+00:00
 -- url     : https://prove2.me/theorems/2e1e1ebf-f511-5890-93f0-f0ae8b03a9f2

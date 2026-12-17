@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_fd.Thm_GlobalTheory_ChernCalc_leadMinor_conj_lower
 -- name    : GlobalTheory.ChernCalc.leadMinor_conj_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:19:00.436484+00:00
 -- url     : https://prove2.me/theorems/32fdada9-bd54-554a-a2c6-c36d754ca0fc

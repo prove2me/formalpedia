@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_6d.Thm_GlobalTheory_FlagBaseChange_sqFlag_iff
 -- name    : GlobalTheory.FlagBaseChange.sqFlag_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:37.264963+00:00
 -- url     : https://prove2.me/theorems/596ddea3-5d4f-5d3b-ac2a-d332a1276426

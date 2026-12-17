@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_96.Thm_GlobalTheory_T_lattice_model_induces_root_metric
 -- name    : GlobalTheory.T.lattice_model_induces_root_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:02.725727+00:00
 -- url     : https://prove2.me/theorems/9a963222-f312-5d08-99c0-656c1b4e0552

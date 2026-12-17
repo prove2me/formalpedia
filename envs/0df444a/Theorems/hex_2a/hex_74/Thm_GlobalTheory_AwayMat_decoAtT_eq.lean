@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_74.Thm_GlobalTheory_AwayMat_decoAtT_eq
 -- name    : GlobalTheory.AwayMat.decoAtT_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:49:34.549212+00:00
 -- url     : https://prove2.me/theorems/2a74fb20-1c24-5286-87cb-d03b2d87f0ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_68.Thm_GlobalTheory_T_thetaImmersion_points_agree_near_of_equal_ratios
 -- name    : GlobalTheory.T.thetaImmersion_points_agree_near_of_equal_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:20.511142+00:00
 -- url     : https://prove2.me/theorems/cc68c595-8e80-5438-aa9b-e18311fbf801

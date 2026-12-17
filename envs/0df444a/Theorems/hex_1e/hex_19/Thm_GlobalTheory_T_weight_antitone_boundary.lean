@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_19.Thm_GlobalTheory_T_weight_antitone_boundary
 -- name    : GlobalTheory.T.weight_antitone_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:20.525263+00:00
 -- url     : https://prove2.me/theorems/1e19fe6a-2497-59ad-8f37-e4a7a8365044

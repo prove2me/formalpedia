@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_30.Thm_GlobalTheory_T_exists_supported_unitaries_moving_bottomTriples
 -- name    : GlobalTheory.T.exists_supported_unitaries_moving_bottomTriples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:07.267843+00:00
 -- url     : https://prove2.me/theorems/f930a173-ba48-5f7c-8ea6-353cfb7a1b62

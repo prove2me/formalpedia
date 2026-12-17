@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_17.Thm_GlobalTheory_TwoLat_GrMinor_mem_radical_fam
 -- name    : GlobalTheory.TwoLat.GrMinor.mem_radical_fam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:57.297489+00:00
 -- url     : https://prove2.me/theorems/63176e7f-8bb1-5a34-8972-ad2370b78a60

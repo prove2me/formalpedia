@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_76.Thm_GlobalTheory_DiagSqAxes_weilIs_diag_sq
 -- name    : GlobalTheory.DiagSqAxes.weilIs_diag_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:06.231747+00:00
 -- url     : https://prove2.me/theorems/2c76abc2-e241-5583-89dc-df8e8abbe6b1

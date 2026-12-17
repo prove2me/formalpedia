@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3d.Thm_GlobalTheory_Fam_PtRowsAt_prim_links_and_typesSep3_of_bWit
 -- name    : GlobalTheory.Fam.PtRowsAt.prim_links_and_typesSep3_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:12.590214+00:00
 -- url     : https://prove2.me/theorems/f13d7adb-07d1-56ca-9618-66088524d0f1

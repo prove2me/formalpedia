@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_62.Thm_GlobalTheory_FlagCellDens_telesc
 -- name    : GlobalTheory.FlagCellDens.telesc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:07.850355+00:00
 -- url     : https://prove2.me/theorems/d562cd48-0f96-57d3-91b8-495b44268259

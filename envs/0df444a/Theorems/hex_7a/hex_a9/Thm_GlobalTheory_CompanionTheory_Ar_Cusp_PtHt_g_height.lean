@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_Cusp_PtHt_g_height
 -- name    : GlobalTheory.CompanionTheory.Ar.Cusp.PtHt.g_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:29.898484+00:00
 -- url     : https://prove2.me/theorems/7aa97a8b-f720-57c8-8a65-3744951c400e

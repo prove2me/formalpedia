@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_3d.Thm_GlobalTheory_BigCell_IsCell_image_eq
 -- name    : GlobalTheory.BigCell.IsCell.image_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:31.833734+00:00
 -- url     : https://prove2.me/theorems/873db34a-c297-5b3b-a6e7-9b8611d288a3

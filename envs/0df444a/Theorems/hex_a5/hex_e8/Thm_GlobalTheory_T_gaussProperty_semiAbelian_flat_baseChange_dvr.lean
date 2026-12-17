@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_e8.Thm_GlobalTheory_T_gaussProperty_semiAbelian_flat_baseChange_dvr
 -- name    : GlobalTheory.T.gaussProperty_semiAbelian_flat_baseChange_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:10.678586+00:00
 -- url     : https://prove2.me/theorems/a5e8d472-1be6-562b-860b-9e9ecf027529

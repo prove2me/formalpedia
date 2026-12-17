@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_83.Thm_GlobalTheory_T_abelian_variety_wedge_no_primitive_h2
 -- name    : GlobalTheory.T.abelian_variety_wedge_no_primitive_h2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:24:13.500321+00:00
 -- url     : https://prove2.me/theorems/4a83023b-3a14-566d-b0d3-77c5ddcae967

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_64.Thm_GlobalTheory_T_exists_classicalThetaDescription_abelianPart
 -- name    : GlobalTheory.T.exists_classicalThetaDescription_abelianPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:01.131099+00:00
 -- url     : https://prove2.me/theorems/aa64dacf-83c0-5c4b-9b66-3faff1df34b6

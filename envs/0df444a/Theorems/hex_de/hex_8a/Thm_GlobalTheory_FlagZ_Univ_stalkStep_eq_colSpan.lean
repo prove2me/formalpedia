@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_8a.Thm_GlobalTheory_FlagZ_Univ_stalkStep_eq_colSpan
 -- name    : GlobalTheory.FlagZ.Univ.stalkStep_eq_colSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:05:48.567493+00:00
 -- url     : https://prove2.me/theorems/de8a0966-b381-5105-a687-fa29794ab7f6

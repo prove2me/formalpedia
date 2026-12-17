@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_aa.Thm_GlobalTheory_ChernCalc_FrameChange_conn_curv_frame
 -- name    : GlobalTheory.ChernCalc.FrameChange.conn_curv_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:15:45.905123+00:00
 -- url     : https://prove2.me/theorems/89aaba5d-411d-5501-9546-eb1dca948c8f

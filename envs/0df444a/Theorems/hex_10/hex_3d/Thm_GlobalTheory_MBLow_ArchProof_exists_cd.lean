@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3d.Thm_GlobalTheory_MBLow_ArchProof_exists_cd
 -- name    : GlobalTheory.MBLow.ArchProof.exists_cd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:02:21.214847+00:00
 -- url     : https://prove2.me/theorems/103d1c1c-7ad6-579a-8c18-b218d7abd37a

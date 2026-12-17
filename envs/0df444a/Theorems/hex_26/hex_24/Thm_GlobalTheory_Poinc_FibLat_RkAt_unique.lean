@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_24.Thm_GlobalTheory_Poinc_FibLat_RkAt_unique
 -- name    : GlobalTheory.Poinc.FibLat.RkAt.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:17.780024+00:00
 -- url     : https://prove2.me/theorems/26243fe0-8394-53c7-a669-b0ea4d1b1846

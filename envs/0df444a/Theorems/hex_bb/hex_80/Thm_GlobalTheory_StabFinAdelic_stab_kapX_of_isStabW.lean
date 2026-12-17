@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_80.Thm_GlobalTheory_StabFinAdelic_stab_kapX_of_isStabW
 -- name    : GlobalTheory.StabFinAdelic.stab_kapX_of_isStabW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:20:52.104529+00:00
 -- url     : https://prove2.me/theorems/bb80a94d-58da-5445-a56a-55c2d1b6441b

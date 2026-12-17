@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7e.Thm_GlobalTheory_T_commuting_heatOperators_act_on_values
 -- name    : GlobalTheory.T.commuting_heatOperators_act_on_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:23.270481+00:00
 -- url     : https://prove2.me/theorems/c97e6abf-5bc6-5974-a883-986ed58c9294

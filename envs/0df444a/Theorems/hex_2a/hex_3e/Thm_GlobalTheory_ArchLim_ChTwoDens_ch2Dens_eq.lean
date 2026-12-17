@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_3e.Thm_GlobalTheory_ArchLim_ChTwoDens_ch2Dens_eq
 -- name    : GlobalTheory.ArchLim.ChTwoDens.ch2Dens_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:22.20648+00:00
 -- url     : https://prove2.me/theorems/2a3e4372-db65-5aa6-9a69-e556f8ed76aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d0.Thm_GlobalTheory_CompanionTheory_Ar_OrArch_defect_eq_regWeight_add_bracket
 -- name    : GlobalTheory.CompanionTheory.Ar.OrArch.defect_eq_regWeight_add_bracket
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:51:25.197478+00:00
 -- url     : https://prove2.me/theorems/f6d03a27-78da-5d0f-aa76-18ef63900cdd

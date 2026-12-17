@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e1.Thm_GlobalTheory_FlatMass_chernDens_tens_flat
 -- name    : GlobalTheory.FlatMass.chernDens_tens_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:40.197826+00:00
 -- url     : https://prove2.me/theorems/b5e19007-795b-5c12-bbf2-032bbbbf5ea5

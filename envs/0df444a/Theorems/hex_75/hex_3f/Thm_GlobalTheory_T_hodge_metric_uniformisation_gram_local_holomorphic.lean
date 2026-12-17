@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3f.Thm_GlobalTheory_T_hodge_metric_uniformisation_gram_local_holomorphic
 -- name    : GlobalTheory.T.hodge_metric_uniformisation_gram_local_holomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:29.111767+00:00
 -- url     : https://prove2.me/theorems/753fcaef-88f8-59d1-83a5-75a411057bb0

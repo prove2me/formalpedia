@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_bf.Thm_GlobalTheory_ArLieBase_IntCritPf_intCrit
 -- name    : GlobalTheory.ArLieBase.IntCritPf.intCrit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:31:41.038335+00:00
 -- url     : https://prove2.me/theorems/02bfa635-7c3c-5968-a1e8-be2f5d5912ce

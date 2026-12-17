@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_00.Thm_GlobalTheory_BadPt_Reads_latSeq
 -- name    : GlobalTheory.BadPt.Reads.latSeq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:14.667206+00:00
 -- url     : https://prove2.me/theorems/52006acb-7b3d-5938-9dea-022985482f6e

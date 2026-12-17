@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_e9.Thm_GlobalTheory_BadPt_FinTower_one_y
 -- name    : GlobalTheory.BadPt.FinTower.one_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:27.647247+00:00
 -- url     : https://prove2.me/theorems/9fe9ede6-07b0-5300-ba0f-483c6cb72774

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c4.Thm_GlobalTheory_T_exists_definiteBottomTriple_transferred_frames
 -- name    : GlobalTheory.T.exists_definiteBottomTriple_transferred_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:48:13.542498+00:00
 -- url     : https://prove2.me/theorems/0cc478d5-c8d3-5fe4-a2d5-4cda97260efa

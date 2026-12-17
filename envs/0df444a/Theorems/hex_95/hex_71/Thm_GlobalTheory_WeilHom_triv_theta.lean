@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_71.Thm_GlobalTheory_WeilHom_triv_theta
 -- name    : GlobalTheory.WeilHom.triv_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:57.872757+00:00
 -- url     : https://prove2.me/theorems/95712704-4608-586a-9d82-04cc3fde6665

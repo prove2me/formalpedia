@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_85.Thm_GlobalTheory_HtGen_SplitCover_j_gen_specializes
 -- name    : GlobalTheory.HtGen.SplitCover.j_gen_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:40.842104+00:00
 -- url     : https://prove2.me/theorems/3085305c-280c-51d9-93e0-7740cfab1c62

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_34.Thm_GlobalTheory_BlockPoint_swapPol_polar
 -- name    : GlobalTheory.BlockPoint.swapPol_polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:15:44.226488+00:00
 -- url     : https://prove2.me/theorems/393407ae-6740-585e-a5be-ac655fe76875

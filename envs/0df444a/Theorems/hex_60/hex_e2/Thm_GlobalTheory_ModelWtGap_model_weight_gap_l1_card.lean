@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_e2.Thm_GlobalTheory_ModelWtGap_model_weight_gap_l1_card
 -- name    : GlobalTheory.ModelWtGap.model_weight_gap_l1_card
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:02:25.99426+00:00
 -- url     : https://prove2.me/theorems/60e2489a-2a14-549a-8412-af75badb8f34

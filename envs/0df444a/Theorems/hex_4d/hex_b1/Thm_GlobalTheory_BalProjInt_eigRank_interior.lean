@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_b1.Thm_GlobalTheory_BalProjInt_eigRank_interior
 -- name    : GlobalTheory.BalProjInt.eigRank_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:02.588321+00:00
 -- url     : https://prove2.me/theorems/4db1027f-0318-571b-9bcd-4014649c1027

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_11.Thm_GlobalTheory_LBIsoEnd_lbIso_trans_end
 -- name    : GlobalTheory.LBIsoEnd.lbIso_trans_end
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:56.856998+00:00
 -- url     : https://prove2.me/theorems/2b111de6-348e-58aa-ae99-3450a42fc5c8

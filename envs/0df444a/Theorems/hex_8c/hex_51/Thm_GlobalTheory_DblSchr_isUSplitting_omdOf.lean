@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_51.Thm_GlobalTheory_DblSchr_isUSplitting_omdOf
 -- name    : GlobalTheory.DblSchr.isUSplitting_omdOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:06:23.929994+00:00
 -- url     : https://prove2.me/theorems/8c51dcfd-0759-5896-8473-8b0ab7ae3e9c

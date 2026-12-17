@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_Plug_weightHyp_reW_of_wtGap
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.weightHyp_reW_of_wtGap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:12:45.053017+00:00
 -- url     : https://prove2.me/theorems/8d361a67-a38a-54d2-8137-c89ee9a034b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_57.Thm_GlobalTheory_CompanionTheory_Ar_Plug_LowHeightBounds_exists_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.LowHeightBounds.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:14:20.141735+00:00
 -- url     : https://prove2.me/theorems/3957c1c0-3ff3-5b12-ae75-f7c018354d56

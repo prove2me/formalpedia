@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_72.Thm_GlobalTheory_T_rank_le_finrank_of_injective_mod_prime_posDef_form
 -- name    : GlobalTheory.T.rank_le_finrank_of_injective_mod_prime_posDef_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:15:08.680146+00:00
 -- url     : https://prove2.me/theorems/0072544e-b677-5403-8a38-b8c7c812ef33

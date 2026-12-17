@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_e3.Thm_GlobalTheory_CurvInterp_HodgeGood_hodge_gram_eq_hodgeMet
 -- name    : GlobalTheory.CurvInterp.HodgeGood.hodge_gram_eq_hodgeMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:18.949716+00:00
 -- url     : https://prove2.me/theorems/5ee3b751-6f62-5f8e-a2f9-df5e67aee980

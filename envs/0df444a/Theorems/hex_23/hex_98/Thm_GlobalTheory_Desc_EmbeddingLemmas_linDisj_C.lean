@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_98.Thm_GlobalTheory_Desc_EmbeddingLemmas_linDisj_C
 -- name    : GlobalTheory.Desc.EmbeddingLemmas.linDisj_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:59:57.061681+00:00
 -- url     : https://prove2.me/theorems/2398717d-484a-5474-bb2d-bd7246d72d26

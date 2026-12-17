@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a0.Thm_GlobalTheory_EigProjPoly_aeval_mul_eig
 -- name    : GlobalTheory.EigProjPoly.aeval_mul_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:41:48.156319+00:00
 -- url     : https://prove2.me/theorems/99a0ff5b-1c23-5088-b066-4bea127c67f6

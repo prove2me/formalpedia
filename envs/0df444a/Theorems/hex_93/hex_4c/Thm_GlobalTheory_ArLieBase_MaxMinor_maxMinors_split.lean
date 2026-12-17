@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_4c.Thm_GlobalTheory_ArLieBase_MaxMinor_maxMinors_split
 -- name    : GlobalTheory.ArLieBase.MaxMinor.maxMinors_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:57:33.541479+00:00
 -- url     : https://prove2.me/theorems/934ce1e4-c59f-571f-88a9-a465d6b1747e

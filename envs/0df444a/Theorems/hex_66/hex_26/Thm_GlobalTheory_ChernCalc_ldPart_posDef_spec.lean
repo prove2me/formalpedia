@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_26.Thm_GlobalTheory_ChernCalc_ldPart_posDef_spec
 -- name    : GlobalTheory.ChernCalc.ldPart_posDef_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:19:10.885158+00:00
 -- url     : https://prove2.me/theorems/6626919d-ecae-522d-a7c9-046a12a7eddc

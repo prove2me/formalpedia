@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_27.Thm_GlobalTheory_BcLie_exists_fits
 -- name    : GlobalTheory.BcLie.exists_fits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:35.263883+00:00
 -- url     : https://prove2.me/theorems/fa27f886-2655-5b87-b88a-5f811ea248a5

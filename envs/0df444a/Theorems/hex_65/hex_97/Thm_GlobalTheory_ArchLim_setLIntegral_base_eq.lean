@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_97.Thm_GlobalTheory_ArchLim_setLIntegral_base_eq
 -- name    : GlobalTheory.ArchLim.setLIntegral_base_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:11.957684+00:00
 -- url     : https://prove2.me/theorems/6597a5e6-c1a2-5e8b-add7-9bc548809379

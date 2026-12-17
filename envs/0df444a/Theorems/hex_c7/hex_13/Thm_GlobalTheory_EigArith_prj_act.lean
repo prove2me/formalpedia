@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_13.Thm_GlobalTheory_EigArith_prj_act
 -- name    : GlobalTheory.EigArith.prj_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:07:22.544716+00:00
 -- url     : https://prove2.me/theorems/c713d531-0b6c-5f3a-bfd7-83cc93de5291

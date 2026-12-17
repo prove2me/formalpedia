@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_71.Thm_GlobalTheory_CompanionTheory_SmallFin_fin_small
 -- name    : GlobalTheory.CompanionTheory.SmallFin.fin_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:02.963212+00:00
 -- url     : https://prove2.me/theorems/40717dfa-9ff3-5bf7-9ef0-2e9fc509ca9f

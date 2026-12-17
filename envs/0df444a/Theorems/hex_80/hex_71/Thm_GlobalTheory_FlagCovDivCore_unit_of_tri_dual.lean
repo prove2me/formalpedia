@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_71.Thm_GlobalTheory_FlagCovDivCore_unit_of_tri_dual
 -- name    : GlobalTheory.FlagCovDivCore.unit_of_tri_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:23.83495+00:00
 -- url     : https://prove2.me/theorems/8071f10c-b997-57f9-b66f-70deca534e16

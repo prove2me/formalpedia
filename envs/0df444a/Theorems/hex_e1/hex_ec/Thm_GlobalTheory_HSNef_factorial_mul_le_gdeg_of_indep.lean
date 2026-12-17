@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ec.Thm_GlobalTheory_HSNef_factorial_mul_le_gdeg_of_indep
 -- name    : GlobalTheory.HSNef.factorial_mul_le_gdeg_of_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:20:48.514348+00:00
 -- url     : https://prove2.me/theorems/e1ecb179-168e-553b-8e98-0808967d3e97

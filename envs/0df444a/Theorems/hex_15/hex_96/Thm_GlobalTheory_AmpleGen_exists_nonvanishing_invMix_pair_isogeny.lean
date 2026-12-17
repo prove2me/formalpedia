@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_96.Thm_GlobalTheory_AmpleGen_exists_nonvanishing_invMix_pair_isogeny
 -- name    : GlobalTheory.AmpleGen.exists_nonvanishing_invMix_pair_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:41:41.8253+00:00
 -- url     : https://prove2.me/theorems/1596c195-8541-5066-8b5f-2e50b90d86e9

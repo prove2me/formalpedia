@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_2a.Thm_GlobalTheory_ChernCalc_FrameInv_curvPoly_conj
 -- name    : GlobalTheory.ChernCalc.FrameInv.curvPoly_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:45.297072+00:00
 -- url     : https://prove2.me/theorems/472a7a60-f6b1-5d2d-84db-7756c0a64f12

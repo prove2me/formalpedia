@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_70.Thm_GlobalTheory_FlagEmb_DR_exists_lineModel
 -- name    : GlobalTheory.FlagEmb.DR.exists_lineModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:58:48.326877+00:00
 -- url     : https://prove2.me/theorems/7c705e8a-304b-5346-b1d2-9562e0547bb6

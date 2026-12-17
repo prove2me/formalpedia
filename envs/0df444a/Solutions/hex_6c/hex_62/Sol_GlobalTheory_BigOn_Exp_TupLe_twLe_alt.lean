@@ -1,0 +1,155 @@
+-- Prove2me | solution 1 for GlobalTheory.BigOn.Exp.TupLe.twLe_alt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T10:12:02.383126+00:00
+-- url     : https://prove2.me/submissions/4f0e2a10-b3a0-485f-90cb-69735016e9bb
+
+import Definitions.hex_2c.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistUpperBound
+import Definitions.hex_68.hex_78.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered
+import Definitions.hex_4e.hex_76.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RowAtOfRatStep
+import Definitions.hex_4e.hex_17.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Realised
+import Definitions.hex_fb.hex_29.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_Links2OfRowsStatement
+import Definitions.hex_8e.hex_51.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RealTwLe
+import Definitions.hex_16.hex_45.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_PlacesStStatement
+import Definitions.hex_08.hex_c7.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_FlatStHoldsStatement
+import Definitions.hex_1f.hex_2b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_TraceStStatement
+import Definitions.hex_ad.hex_9b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CoefStStatement
+import Definitions.hex_a8.hex_e7.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_SmallStAltBisStatement
+import Definitions.hex_a2.hex_1c.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_TwLe
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_83.hex_9e.Thm_Formalism_FourierDecayAlt_P_WeakDominationMajorants_NInt_base
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_70.hex_69.Thm_Formalism_IndefR_FWT_IsChosenExtremalVector_norm
+import Theorems.hex_f5.hex_07.Thm_Formalism_L2_Pj_MuVal_norm
+import Theorems.hex_11.hex_35.Thm_Formalism_MainNotions_Closed_and
+import Theorems.hex_88.hex_09.Thm_Formalism_MainNotions_Closed_imp
+import Theorems.hex_22.hex_0f.Thm_Formalism_MainNotions_DIV_Ev_and
+import Theorems.hex_2b.hex_2d.Thm_Formalism_MainNotions_DIV_Ev_imp
+import Theorems.hex_3a.hex_6b.Thm_Formalism_MainNotions_FamU_and
+import Theorems.hex_84.hex_c6.Thm_Formalism_MainNotions_G_Ev_and
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_fa.hex_47.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hX
+import Theorems.hex_1c.hex_c8.Thm_Formalism_MainNotions_Pk_EvD_and
+import Theorems.hex_ea.hex_6e.Thm_Formalism_MainNotions_S_LargeEv_and
+import Theorems.hex_bb.hex_24.Thm_Formalism_MainNotions_S_OwnEv_and
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_98.hex_ca.Thm_Formalism_SLP_P_base
+import Theorems.hex_22.hex_a2.Thm_Formalism_TruncatedSeriesCounting_TruncatedSeriesCountingIdentities_DetPolyCore_base
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_49.hex_c3.Thm_GlobalTheory_AdTh_CcIs_norm
+import Theorems.hex_ef.hex_6f.Thm_GlobalTheory_AdTh_SerOf_norm
+import Theorems.hex_dc.hex_e6.Thm_GlobalTheory_AnValPh1_hX
+import Theorems.hex_a7.hex_5b.Thm_GlobalTheory_ArcPull_IsFibreIso_base
+import Theorems.hex_0e.hex_78.Thm_GlobalTheory_BigOn_Exp_AtTw_and
+import Theorems.hex_02.hex_8c.Thm_GlobalTheory_BigOn_Exp_AtTw_imp
+import Theorems.hex_c7.hex_c1.Thm_GlobalTheory_BigOn_Exp_Fit_adapted
+import Theorems.hex_e1.hex_5c.Thm_GlobalTheory_BigOn_Exp_Fit_level
+import Theorems.hex_6c.hex_e8.Thm_GlobalTheory_BigOn_Exp_Fit_norm
+import Theorems.hex_82.hex_c9.Thm_GlobalTheory_BigOn_Exp_Fit_pin
+import Theorems.hex_e6.hex_bd.Thm_GlobalTheory_BigOn_Exp_Fit_rat
+import Theorems.hex_67.hex_d2.Thm_GlobalTheory_BigOn_Exp_TupLe_baseOf_of_pin
+import Theorems.hex_d5.hex_f9.Thm_GlobalTheory_BigOn_Exp_TupLe_realTw_le_alt
+import Theorems.hex_c6.hex_6d.Thm_GlobalTheory_BigOn_Exp_TwistConditions_and
+import Theorems.hex_05.hex_52.Thm_GlobalTheory_BigOn_Exp_TwistConditions_imp
+import Theorems.hex_1a.hex_98.Thm_GlobalTheory_BigTop_EvPt_and
+import Theorems.hex_e4.hex_1d.Thm_GlobalTheory_BigTop_EventuallyAtPoints_and
+import Theorems.hex_05.hex_3d.Thm_GlobalTheory_BlockComplement_AE_and
+import Theorems.hex_d2.hex_79.Thm_GlobalTheory_CovTop_Deep_Good_rd
+import Theorems.hex_87.hex_fe.Thm_GlobalTheory_CovTop_EvTied_and
+import Theorems.hex_62.hex_57.Thm_GlobalTheory_DictPinCompare_FixesHalf_base
+import Theorems.hex_c8.hex_f4.Thm_GlobalTheory_EX_DC_HostExQW_imp
+import Theorems.hex_96.hex_b4.Thm_GlobalTheory_EX_DC_HostWW_imp
+import Theorems.hex_88.hex_aa.Thm_GlobalTheory_EX_DC_ObjC_imp
+import Theorems.hex_69.hex_e8.Thm_GlobalTheory_EX_HostExP_imp
+import Theorems.hex_89.hex_29.Thm_GlobalTheory_EX_HostExW_imp
+import Theorems.hex_f4.hex_52.Thm_GlobalTheory_EX_KitExW_imp
+import Theorems.hex_fa.hex_81.Thm_GlobalTheory_EX_KitEx_imp
+import Theorems.hex_36.hex_cd.Thm_GlobalTheory_EX_OB_ChGood_level
+import Theorems.hex_4e.hex_02.Thm_GlobalTheory_EX_OB_RecEx_imp
+import Theorems.hex_80.hex_bf.Thm_GlobalTheory_EX_SpaceAt_base
+import Theorems.hex_66.hex_09.Thm_GlobalTheory_EX_TieCore_base
+import Theorems.hex_e0.hex_ba.Thm_GlobalTheory_Ex_OneGen_UnivBasis_ex
+import Theorems.hex_ed.hex_d6.Thm_GlobalTheory_FiltrationEquivalenceRelation_IsPr_hw
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_c4.hex_97.Thm_GlobalTheory_FrameBiextId_hX
+import Theorems.hex_13.hex_42.Thm_GlobalTheory_GKExtLevel_lev
+import Theorems.hex_96.hex_e8.Thm_GlobalTheory_GLm_MirSum_base
+import Theorems.hex_ce.hex_ee.Thm_GlobalTheory_GLq_LabelModel_level
+import Theorems.hex_cc.hex_f9.Thm_GlobalTheory_IndefiniteRowSideFullHecke_IotaEmbeddingColumns_RowAt_norm
+import Theorems.hex_6f.hex_49.Thm_GlobalTheory_IndefiniteRowSideFullHecke_WeilTwistColumns_TwistFactorAt_norm
+import Theorems.hex_8f.hex_b9.Thm_GlobalTheory_KeyFam_PerLev_level
+import Theorems.hex_d8.hex_02.Thm_GlobalTheory_KeyKa_KoszulEx_Resolves_ex
+import Theorems.hex_88.hex_09.Thm_GlobalTheory_LevCover_ClopenCond_and
+import Theorems.hex_f0.hex_54.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_hm
+import Theorems.hex_15.hex_41.Thm_GlobalTheory_Mem_Col2_IsSubLev_rat
+import Theorems.hex_44.hex_a7.Thm_GlobalTheory_Mem_Col2_LevOk_level
+import Theorems.hex_5b.hex_5d.Thm_GlobalTheory_Mem_Top_Ctx_Good_level
+import Theorems.hex_1b.hex_7b.Thm_GlobalTheory_Mem_Top_EvG_imp
+import Theorems.hex_6e.hex_4e.Thm_GlobalTheory_Mem_Top_LgOn_imp
+import Theorems.hex_72.hex_ce.Thm_GlobalTheory_Mem_Top_RecAtG_imp
+import Theorems.hex_6e.hex_30.Thm_GlobalTheory_MulSupp_level
+import Theorems.hex_3c.hex_6b.Thm_GlobalTheory_ObjExCompare_Common_imp
+import Theorems.hex_15.hex_de.Thm_GlobalTheory_PtTie_PtTieF_base
+import Theorems.hex_56.hex_45.Thm_GlobalTheory_PtTie_SecTieF_base
+import Theorems.hex_cf.hex_ee.Thm_GlobalTheory_SeriesTie_ExportTie_rat
+import Theorems.hex_68.hex_62.Thm_GlobalTheory_SeriesTie_IsRatScalar_intro
+import Theorems.hex_ee.hex_23.Thm_GlobalTheory_T_links2_of_single_index_twisted
+import Theorems.hex_c0.hex_5a.Thm_GlobalTheory_T_seesaw_places_statement
+import Theorems.hex_69.hex_34.Thm_GlobalTheory_T_small_tuple_statement_alt
+import Theorems.hex_97.hex_2e.Thm_GlobalTheory_T_tupLe_traceSt
+import Theorems.hex_74.hex_94.Thm_GlobalTheory_T_tuple_coef_le
+import Theorems.hex_a7.hex_51.Thm_GlobalTheory_T_tuple_flat_estimate
+import Theorems.hex_d4.hex_19.Thm_GlobalTheory_ThetaBundleSym_HasFactor_level
+import Theorems.hex_5c.hex_c0.Thm_GlobalTheory_UT_MixedConv_level
+import Theorems.hex_14.hex_3a.Thm_GlobalTheory_UT_ProdConv_level
+import Theorems.hex_19.hex_d0.Thm_GlobalTheory_WeightTwo_level
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_1a.hex_f9.Thm_GlobalTheory_ZJ_TestNorm_IsLift_base
+import Theorems.hex_9b.hex_4a.Thm_P2M_GlobalTheory_Mem_Top_large__imp_d2106af18c96
+import Theorems.hex_e6.hex_97.Thm_ReciprocityTheory_ChartRestriction_DS_Xi_c1
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+import Theorems.hex_f8.hex_c2.Thm_ReciprocityTheory_L2DbarEstimates_norm
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.DIV.Cons Formalism.L2.Pj Formalism.L2.DIV Formalism.L2.Indef Formalism.L2.Indef.Tree Formalism.IndefR Formalism.IndefR.Links Formalism.IndefR.Cx
+open Formalism.IndefR.FWT GlobalTheory.BigTop GlobalTheory.OntoChain GlobalTheory.RealIndexBound GlobalTheory.OnTies GlobalTheory.SeriesTie GlobalTheory.ExportSeries
+open Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.IndefR.Mult Formalism.IndefR.Datum
+open GlobalTheory.ConjTwist (BaseOf UnitOff ser)
+open GlobalTheory.FlatVecSum (princ)
+open GlobalTheory.IndefiniteRowSideFullHecke.ToricLatticeDenominators (FmExt eExt incl)
+open Formalism.L2.Host (embLL0)
+open scoped TensorProduct
+set_option synthInstance.maxHeartbeats 400000
+set_option maxHeartbeats 1600000
+open GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+open GlobalTheory GlobalTheory.BigOn GlobalTheory.BigOn.Exp GlobalTheory.BigOn.Exp.TupLe
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+namespace GlobalTheory.BigOn.Exp.TupLe
+theorem _root_.solution : GlobalTheory.Published.CuspRapidDecay → GlobalTheory.Published.GlobalArtinReciprocity → GlobalTheory.Published.RayClassFieldSt → _root_.GlobalTheory.BigOn.Exp.TwAdmAlt → _root_.GlobalTheory.BigOn.Exp.TwistCharacter → _root_.GlobalTheory.BigOn.Exp.TwistUpperBound₂ := by
+  intro _ _ _ hA hX
+  refine _root_.GlobalTheory.BigOn.Exp.TwistConditions.imp (_root_.GlobalTheory.BigOn.Exp.TwistConditions.and hA hX) fun Fm x hx i p hr hm w hw j ⟨a, c⟩ ρ hρ ν rd hf hc => ?_
+  have hL := _root_.GlobalTheory.T.links2_of_single_index_twisted _ _ _ _ _ _ _ _ _ _ p hr hm.1
+  have h0 := baseOf_of_pin (cG := p.cG) p.charW.base.lev hρ hf.pin ((Fm.ex x hx i).nch.twI w) j ((Fm.ex x hx i).nch.sd w)
+  obtain ⟨c1, c2⟩ := c ρ hρ hf.adapted
+  obtain ⟨-, e, h1, h2⟩ := hf.adapted
+  exact _root_.GlobalTheory.BigOn.Exp.TupLe.realTw_le_alt _root_.GlobalTheory.T.seesaw_places_statement _root_.GlobalTheory.T.tuple_flat_estimate _root_.GlobalTheory.T.tupLe_traceSt _root_.GlobalTheory.T.tuple_coef_le _root_.GlobalTheory.T.small_tuple_statement_alt hr hm hL hw a.1 hρ hf.pin hf.level
+    { h0 with } e h1 h2 c1 c2 hf.norm hf.rat hc
+end GlobalTheory.BigOn.Exp.TupLe

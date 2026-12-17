@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_35.Thm_GlobalTheory_CechKS_isKSValue_of_isCechKS
 -- name    : GlobalTheory.CechKS.isKSValue_of_isCechKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:02:33.353391+00:00
 -- url     : https://prove2.me/theorems/6c35cf55-22d7-59f4-8dbd-85481b627070

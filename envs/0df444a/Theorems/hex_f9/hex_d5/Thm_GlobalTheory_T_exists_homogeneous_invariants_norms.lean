@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d5.Thm_GlobalTheory_T_exists_homogeneous_invariants_norms
 -- name    : GlobalTheory.T.exists_homogeneous_invariants_norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:54.142305+00:00
 -- url     : https://prove2.me/theorems/f9d559ba-07c0-5867-8390-4d0d9de9555f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_05.Thm_GlobalTheory_FibTheta_ofValues_one
 -- name    : GlobalTheory.FibTheta.ofValues_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:27.957279+00:00
 -- url     : https://prove2.me/theorems/9e05bd34-ed0b-5358-82a5-f39ec5d366dc

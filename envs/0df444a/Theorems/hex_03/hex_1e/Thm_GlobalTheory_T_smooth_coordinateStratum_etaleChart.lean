@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1e.Thm_GlobalTheory_T_smooth_coordinateStratum_etaleChart
 -- name    : GlobalTheory.T.smooth_coordinateStratum_etaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:45.050557+00:00
 -- url     : https://prove2.me/theorems/031e29f7-6ed1-5ec2-a780-d392d9ac5f3d

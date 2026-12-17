@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_2a.Thm_GlobalTheory_LowJoin_exists_readsLow
 -- name    : GlobalTheory.LowJoin.exists_readsLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:30:27.750933+00:00
 -- url     : https://prove2.me/theorems/042a8936-37ab-510b-844a-6cd0718a06a0

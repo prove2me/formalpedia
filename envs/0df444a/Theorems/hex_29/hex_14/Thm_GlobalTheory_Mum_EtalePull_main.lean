@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_14.Thm_GlobalTheory_Mum_EtalePull_main
 -- name    : GlobalTheory.Mum.EtalePull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:02.831139+00:00
 -- url     : https://prove2.me/theorems/2914736b-6329-5735-8bcd-b86551596f48

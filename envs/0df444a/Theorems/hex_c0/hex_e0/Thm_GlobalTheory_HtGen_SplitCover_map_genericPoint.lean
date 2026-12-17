@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_e0.Thm_GlobalTheory_HtGen_SplitCover_map_genericPoint
 -- name    : GlobalTheory.HtGen.SplitCover.map_genericPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:22.54787+00:00
 -- url     : https://prove2.me/theorems/c0e0fa8a-83d1-5f84-aaf2-2975e3c0b51a

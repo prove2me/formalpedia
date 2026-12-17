@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_83.Thm_GlobalTheory_CochSat_tanOf_lieAdd
 -- name    : GlobalTheory.CochSat.tanOf_lieAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:52.737514+00:00
 -- url     : https://prove2.me/theorems/48839d2e-d378-5143-ae9a-890e2d1bf05d

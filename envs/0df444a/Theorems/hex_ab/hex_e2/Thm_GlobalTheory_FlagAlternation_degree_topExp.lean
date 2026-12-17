@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_e2.Thm_GlobalTheory_FlagAlternation_degree_topExp
 -- name    : GlobalTheory.FlagAlternation.degree_topExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:34.83555+00:00
 -- url     : https://prove2.me/theorems/abe24f39-6228-50f6-85b6-49f9c03df4ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_f4.Thm_GlobalTheory_T_exists_regular_quotient_near_prime_finiteType_int
 -- name    : GlobalTheory.T.exists_regular_quotient_near_prime_finiteType_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:39:58.211884+00:00
 -- url     : https://prove2.me/theorems/46f45b0f-9a61-52e7-9720-d003ef9cea2c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1b.Thm_GlobalTheory_ConstLat_exists_prec_consts
 -- name    : GlobalTheory.ConstLat.exists_prec_consts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:38.90789+00:00
 -- url     : https://prove2.me/theorems/411bc020-912e-51f8-81a0-38594e789f04

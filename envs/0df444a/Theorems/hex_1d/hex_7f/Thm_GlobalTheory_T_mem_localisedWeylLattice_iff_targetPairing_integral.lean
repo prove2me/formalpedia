@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_7f.Thm_GlobalTheory_T_mem_localisedWeylLattice_iff_targetPairing_integral
 -- name    : GlobalTheory.T.mem_localisedWeylLattice_iff_targetPairing_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:50:03.72482+00:00
 -- url     : https://prove2.me/theorems/1d7fdfdd-2fb1-5143-8d75-4314605be12e

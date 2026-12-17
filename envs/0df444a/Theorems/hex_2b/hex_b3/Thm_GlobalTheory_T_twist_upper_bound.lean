@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_b3.Thm_GlobalTheory_T_twist_upper_bound
 -- name    : GlobalTheory.T.twist_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:34.860078+00:00
 -- url     : https://prove2.me/theorems/2bb30797-a21c-54bb-a132-697aa8aa3db0

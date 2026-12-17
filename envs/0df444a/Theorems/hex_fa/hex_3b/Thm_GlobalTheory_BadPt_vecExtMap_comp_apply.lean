@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3b.Thm_GlobalTheory_BadPt_vecExtMap_comp_apply
 -- name    : GlobalTheory.BadPt.vecExtMap_comp_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:26.038412+00:00
 -- url     : https://prove2.me/theorems/fa3bc693-e6bf-51f3-b234-1474ace74d2b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_cf.Thm_GlobalTheory_ArLieBase_MaxMinor_map_mul_rect
 -- name    : GlobalTheory.ArLieBase.MaxMinor.map_mul_rect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:09.912959+00:00
 -- url     : https://prove2.me/theorems/61cf41b0-d6d9-5601-9b8d-25a1ff4dbb7c

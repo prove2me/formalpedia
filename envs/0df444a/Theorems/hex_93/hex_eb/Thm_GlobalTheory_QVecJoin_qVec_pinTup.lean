@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_eb.Thm_GlobalTheory_QVecJoin_qVec_pinTup
 -- name    : GlobalTheory.QVecJoin.qVec_pinTup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:37:30.083081+00:00
 -- url     : https://prove2.me/theorems/93eb039d-b9bc-59f4-ada8-0ea2fde15135

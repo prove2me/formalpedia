@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_57.Thm_GlobalTheory_MixDensNull_part_over_closed
 -- name    : GlobalTheory.MixDensNull.part_over_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:01:54.365081+00:00
 -- url     : https://prove2.me/theorems/05572faf-20fb-5e86-8567-285926c33a00

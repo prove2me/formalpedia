@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_a3.Thm_GlobalTheory_LowRowAdel_adelC_of_siegelWeil_of_doubling
 -- name    : GlobalTheory.LowRowAdel.adelC_of_siegelWeil_of_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:04:03.430872+00:00
 -- url     : https://prove2.me/theorems/6ea3c548-4ac0-507f-a362-cc0ca0a5ddb1

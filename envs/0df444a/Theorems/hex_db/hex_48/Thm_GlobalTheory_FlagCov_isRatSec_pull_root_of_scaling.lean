@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_48.Thm_GlobalTheory_FlagCov_isRatSec_pull_root_of_scaling
 -- name    : GlobalTheory.FlagCov.isRatSec_pull_root_of_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:15:24.439534+00:00
 -- url     : https://prove2.me/theorems/db482f71-12e3-5a24-a4bf-eaaabf45aeb9

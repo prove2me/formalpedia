@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_f9.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_sector_weights
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_sector_weights
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:17:27.732329+00:00
 -- url     : https://prove2.me/theorems/dff9add0-e0da-459e-b2b4-62801e988d32

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_14.Thm_GlobalTheory_T_lastStep_localFactor_levelValues_typePrime
 -- name    : GlobalTheory.T.lastStep_localFactor_levelValues_typePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:12.935517+00:00
 -- url     : https://prove2.me/theorems/a4143d6e-6872-533c-a0f0-c9fbfe518c34

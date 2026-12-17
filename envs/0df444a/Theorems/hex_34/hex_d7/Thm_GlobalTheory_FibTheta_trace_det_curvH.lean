@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d7.Thm_GlobalTheory_FibTheta_trace_det_curvH
 -- name    : GlobalTheory.FibTheta.trace_det_curvH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:08.648486+00:00
 -- url     : https://prove2.me/theorems/34d74174-624b-53dd-af8a-9c2bf0d28ebb

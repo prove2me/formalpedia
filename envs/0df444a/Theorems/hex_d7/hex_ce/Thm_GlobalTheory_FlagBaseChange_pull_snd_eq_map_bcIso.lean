@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_ce.Thm_GlobalTheory_FlagBaseChange_pull_snd_eq_map_bcIso
 -- name    : GlobalTheory.FlagBaseChange.pull_snd_eq_map_bcIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:05.886331+00:00
 -- url     : https://prove2.me/theorems/d7ceefcf-e5d2-5e2e-ba16-b4e29ca6deec

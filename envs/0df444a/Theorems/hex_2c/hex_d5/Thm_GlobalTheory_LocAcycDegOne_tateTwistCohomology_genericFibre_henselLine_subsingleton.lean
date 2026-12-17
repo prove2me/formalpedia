@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_d5.Thm_GlobalTheory_LocAcycDegOne_tateTwistCohomology_genericFibre_henselLine_subsingleton
 -- name    : GlobalTheory.LocAcycDegOne.tateTwistCohomology_genericFibre_henselLine_subsingleton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:06:03.657581+00:00
 -- url     : https://prove2.me/theorems/2cd59882-ec2a-5c05-82a5-f7c2c5836d55

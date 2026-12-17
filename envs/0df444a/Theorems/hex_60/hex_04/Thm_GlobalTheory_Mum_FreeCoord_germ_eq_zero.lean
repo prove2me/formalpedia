@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_04.Thm_GlobalTheory_Mum_FreeCoord_germ_eq_zero
 -- name    : GlobalTheory.Mum.FreeCoord.germ_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:02:57.891885+00:00
 -- url     : https://prove2.me/theorems/60040533-4ac6-53aa-98ec-832a21a680e8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_5e.Thm_GlobalTheory_KeyUnitModels_exists_chart_unit
 -- name    : GlobalTheory.KeyUnitModels.exists_chart_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:22:15.567015+00:00
 -- url     : https://prove2.me/theorems/135eae5b-035f-519b-8a76-5c085597eb90

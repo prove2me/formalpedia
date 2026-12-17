@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ab.Thm_GlobalTheory_FlagCell_CellOpen_mem_basicOpen_of_isUnit_appLE
 -- name    : GlobalTheory.FlagCell.CellOpen.mem_basicOpen_of_isUnit_appLE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:25.34971+00:00
 -- url     : https://prove2.me/theorems/58abfa86-19fc-5247-ba40-7951d0154292

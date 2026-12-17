@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_bf.Thm_GlobalTheory_FlagAlternation_constantCoeff_chernRoots
 -- name    : GlobalTheory.FlagAlternation.constantCoeff_chernRoots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:01.301116+00:00
 -- url     : https://prove2.me/theorems/7cbf3442-5ae7-5ba3-95af-4b5008deecff

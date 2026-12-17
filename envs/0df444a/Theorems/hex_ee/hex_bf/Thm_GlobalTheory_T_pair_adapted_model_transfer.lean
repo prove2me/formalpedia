@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_bf.Thm_GlobalTheory_T_pair_adapted_model_transfer
 -- name    : GlobalTheory.T.pair_adapted_model_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:03:17.345624+00:00
 -- url     : https://prove2.me/theorems/eebf4077-3477-5b27-887b-841788224c9a

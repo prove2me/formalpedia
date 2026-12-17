@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_63.Thm_GlobalTheory_Mum_PrimCube_exists_cp_evenOn
 -- name    : GlobalTheory.Mum.PrimCube.exists_cp_evenOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:03.464985+00:00
 -- url     : https://prove2.me/theorems/93633dfe-9c30-5539-ac77-c3b67b8203b4

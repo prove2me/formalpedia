@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_94.Thm_GlobalTheory_VdmApolarPair_bb_eq
 -- name    : GlobalTheory.VdmApolarPair.bb_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:30.204144+00:00
 -- url     : https://prove2.me/theorems/f0943489-6421-54e4-8150-fe39f51ced3a

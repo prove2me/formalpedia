@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_77.Thm_GlobalTheory_Desc_GaussBC_gauss_baseChange
 -- name    : GlobalTheory.Desc.GaussBC.gauss_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:09:36.77658+00:00
 -- url     : https://prove2.me/theorems/8c773663-8ad6-598b-a395-4d88907985f8

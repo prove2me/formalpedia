@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_Approx_exists_model_abelian_lb
 -- name    : GlobalTheory.CompanionTheory.Ar.Approx.exists_model_abelian_lb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:14:11.154572+00:00
 -- url     : https://prove2.me/theorems/2d91d748-ab11-586a-9cea-90149975f413

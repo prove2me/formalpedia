@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_bc.Thm_GlobalTheory_HodgeLocGeo_Pointwise_pointwise
 -- name    : GlobalTheory.HodgeLocGeo.Pointwise.pointwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:19:18.529344+00:00
 -- url     : https://prove2.me/theorems/f3bc27ad-4afe-532f-a670-34786075e283

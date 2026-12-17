@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_5d.Thm_GlobalTheory_T_cone_arc_holds
 -- name    : GlobalTheory.T.cone_arc_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:46.921882+00:00
 -- url     : https://prove2.me/theorems/f55d9266-4c43-58eb-a76c-a8f677dae0c7

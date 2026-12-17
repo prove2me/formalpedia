@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_c4.Thm_GlobalTheory_DimDeg_exists_dim_quotient_ker
 -- name    : GlobalTheory.DimDeg.exists_dim_quotient_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:06:58.880265+00:00
 -- url     : https://prove2.me/theorems/9dc47a82-b628-5936-a52c-fa8e64e94c55

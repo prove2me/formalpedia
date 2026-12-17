@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_f0.Thm_GlobalTheory_ThKRightInv_setIntegral_mul_right
 -- name    : GlobalTheory.ThKRightInv.setIntegral_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:18:07.247215+00:00
 -- url     : https://prove2.me/theorems/c5f06ffe-2fc5-540b-a4be-5dfd3b2f750d

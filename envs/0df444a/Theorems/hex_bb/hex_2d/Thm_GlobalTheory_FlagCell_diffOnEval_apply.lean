@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_2d.Thm_GlobalTheory_FlagCell_diffOnEval_apply
 -- name    : GlobalTheory.FlagCell.diffOnEval_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:00.60359+00:00
 -- url     : https://prove2.me/theorems/bb2d5c68-48cd-5ffa-9224-41afde8e130e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_fa.Thm_GlobalTheory_BadPt_Descent_exists_sub_mem
 -- name    : GlobalTheory.BadPt.Descent.exists_sub_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:20.566488+00:00
 -- url     : https://prove2.me/theorems/eefa4a0c-523f-5a97-8683-148c6270a69a

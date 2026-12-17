@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_84.Thm_P2M_GlobalTheory_Poinc_FibLat_spMap_comp__253a7c51eabc
 -- name    : P2M_GlobalTheory_Poinc_FibLat_spMap_comp__253a7c51eabc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:26.475159+00:00
 -- url     : https://prove2.me/theorems/f7844e88-2740-586e-ad58-529ec3af815a

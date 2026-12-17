@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_09.Thm_GlobalTheory_Mum_Two_carried_cross_of_hom
 -- name    : GlobalTheory.Mum.Two.carried_cross_of_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:40:03.510891+00:00
 -- url     : https://prove2.me/theorems/ac09e0e4-c078-5139-9560-9d488d53fed9

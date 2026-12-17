@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_d5.Thm_GlobalTheory_FinPl_CoreIdele_exists_core
 -- name    : GlobalTheory.FinPl.CoreIdele.exists_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:28.376325+00:00
 -- url     : https://prove2.me/theorems/dbd516ff-d9db-584d-973b-8574628a9291

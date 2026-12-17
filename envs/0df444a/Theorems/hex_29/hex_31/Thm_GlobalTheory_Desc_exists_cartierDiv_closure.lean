@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_31.Thm_GlobalTheory_Desc_exists_cartierDiv_closure
 -- name    : GlobalTheory.Desc.exists_cartierDiv_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:59:32.002603+00:00
 -- url     : https://prove2.me/theorems/293146d4-947c-5069-8717-a3ae31182afe

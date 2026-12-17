@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_11.Thm_GlobalTheory_Mum_TermWeight_isWt_secRatio
 -- name    : GlobalTheory.Mum.TermWeight.isWt_secRatio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:09.738654+00:00
 -- url     : https://prove2.me/theorems/63117550-1d4e-554e-a9e7-a0bafbfefcd0

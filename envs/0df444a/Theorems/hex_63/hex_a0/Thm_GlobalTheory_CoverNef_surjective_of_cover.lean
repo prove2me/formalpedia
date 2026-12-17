@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_a0.Thm_GlobalTheory_CoverNef_surjective_of_cover
 -- name    : GlobalTheory.CoverNef.surjective_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:09.616506+00:00
 -- url     : https://prove2.me/theorems/63a08536-322c-5086-9c62-5a04d4e2c8b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_1e.Thm_GlobalTheory_HomFixUniv_exists_universal_matrix
 -- name    : GlobalTheory.HomFixUniv.exists_universal_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:37.20122+00:00
 -- url     : https://prove2.me/theorems/551ebbac-453c-5072-878f-48a16a75b2ff

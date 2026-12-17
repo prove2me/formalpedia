@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_c4.Thm_GlobalTheory_CrysFlatBC_bijective_liftSemi_pull1
 -- name    : GlobalTheory.CrysFlatBC.bijective_liftSemi_pull1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:31.608046+00:00
 -- url     : https://prove2.me/theorems/44c49bbd-c23c-570a-960c-14a387b6ebfc

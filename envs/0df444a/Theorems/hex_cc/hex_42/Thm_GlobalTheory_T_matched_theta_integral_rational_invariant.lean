@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_42.Thm_GlobalTheory_T_matched_theta_integral_rational_invariant
 -- name    : GlobalTheory.T.matched_theta_integral_rational_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:56.741608+00:00
 -- url     : https://prove2.me/theorems/cc42c2c6-2a5f-5fac-81b0-955647af2deb

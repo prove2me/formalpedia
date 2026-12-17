@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_99.Thm_GlobalTheory_CxForm_HolAtlas_loc_add
 -- name    : GlobalTheory.CxForm.HolAtlas.loc_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:17.328328+00:00
 -- url     : https://prove2.me/theorems/c29984a4-b82f-5f7c-b3ad-031c084e252d

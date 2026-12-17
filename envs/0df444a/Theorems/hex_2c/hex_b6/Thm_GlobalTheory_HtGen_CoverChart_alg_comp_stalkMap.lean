@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_b6.Thm_GlobalTheory_HtGen_CoverChart_alg_comp_stalkMap
 -- name    : GlobalTheory.HtGen.CoverChart.alg_comp_stalkMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:07.716371+00:00
 -- url     : https://prove2.me/theorems/2cb6923f-dd9c-504c-9db1-e71632cf4445

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_08.Thm_GlobalTheory_IndLineGLBridge_isGLIndMap_of_isIndMap
 -- name    : GlobalTheory.IndLineGLBridge.isGLIndMap_of_isIndMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:05.724655+00:00
 -- url     : https://prove2.me/theorems/2608cf56-0a17-5553-b419-a1015bc4500f

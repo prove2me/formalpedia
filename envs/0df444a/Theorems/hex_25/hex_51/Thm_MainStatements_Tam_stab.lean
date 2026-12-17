@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_51.Thm_MainStatements_Tam_stab
 -- name    : MainStatements.Tam.stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:14:39.929836+00:00
 -- url     : https://prove2.me/theorems/25513999-acff-57de-a5a8-8d2ca17bcd54

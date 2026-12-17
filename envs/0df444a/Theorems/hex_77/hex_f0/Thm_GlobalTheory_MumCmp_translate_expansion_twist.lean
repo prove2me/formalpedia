@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f0.Thm_GlobalTheory_MumCmp_translate_expansion_twist
 -- name    : GlobalTheory.MumCmp.translate_expansion_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:58:02.997601+00:00
 -- url     : https://prove2.me/theorems/77f0bd84-e876-53b3-9617-278681933ba8

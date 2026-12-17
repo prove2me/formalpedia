@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_22.Thm_GlobalTheory_BadPt_TwoLagr_det_gram
 -- name    : GlobalTheory.BadPt.TwoLagr.det_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:42:23.611662+00:00
 -- url     : https://prove2.me/theorems/c222e54a-5b1f-5c0c-a700-24e17e3d5ac5

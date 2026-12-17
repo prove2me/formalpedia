@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_79.Thm_GlobalTheory_Mem_IntDualT_mem_locW_iff_prTC_le_one
 -- name    : GlobalTheory.Mem.IntDualT.mem_locW_iff_prTC_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:00:52.24962+00:00
 -- url     : https://prove2.me/theorems/00797301-6faf-57f9-bbd4-09ca04f1d28e

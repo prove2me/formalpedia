@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_6d.Thm_GlobalTheory_BadPt_TwoLagr_two_mul_finrank
 -- name    : GlobalTheory.BadPt.TwoLagr.two_mul_finrank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:14.313241+00:00
 -- url     : https://prove2.me/theorems/2c6d3ea4-1381-5366-ab40-39fbe63c400f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_0d.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_adjoin_eq_top_of_ratios
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.adjoin_eq_top_of_ratios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:08.563047+00:00
 -- url     : https://prove2.me/theorems/3c0d56e9-ef97-5d04-957e-6e0dc66c7a2f

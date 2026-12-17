@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_da.Thm_GlobalTheory_HtGenCurve_nefOver_of_localGen
 -- name    : GlobalTheory.HtGenCurve.nefOver_of_localGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:12.925009+00:00
 -- url     : https://prove2.me/theorems/77da3130-de24-5d61-b817-e475a350fa36

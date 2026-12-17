@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_76.Thm_GlobalTheory_ArchLim_ChTwoDens_chTwo_sum_left
 -- name    : GlobalTheory.ArchLim.ChTwoDens.chTwo_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:23:02.444492+00:00
 -- url     : https://prove2.me/theorems/4a763a15-8df9-5297-9cfc-7fc596a004b2

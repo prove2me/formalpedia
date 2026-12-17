@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_5d.Thm_GlobalTheory_FormalAlg_lift_cech
 -- name    : GlobalTheory.FormalAlg.lift_cech
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:02.826481+00:00
 -- url     : https://prove2.me/theorems/945d785c-b50e-5beb-b6a8-9724139c3f6d

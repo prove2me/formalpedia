@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ba.Thm_GlobalTheory_T_exists_symmetric_data_at_type_places
 -- name    : GlobalTheory.T.exists_symmetric_data_at_type_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:30:08.12205+00:00
 -- url     : https://prove2.me/theorems/62ba710c-1be7-5b12-80d4-5ed0de6cd6f1

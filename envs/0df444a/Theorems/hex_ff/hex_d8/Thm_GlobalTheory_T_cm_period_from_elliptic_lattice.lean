@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d8.Thm_GlobalTheory_T_cm_period_from_elliptic_lattice
 -- name    : GlobalTheory.T.cm_period_from_elliptic_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:16.50122+00:00
 -- url     : https://prove2.me/theorems/ffd81ebf-4323-528b-9b5d-a2124316a511

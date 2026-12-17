@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2a.Thm_GlobalTheory_DimCoheight_coheight_add_eq
 -- name    : GlobalTheory.DimCoheight.coheight_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:28.072971+00:00
 -- url     : https://prove2.me/theorems/b22a04c2-70d7-5ebd-8857-379307968bba

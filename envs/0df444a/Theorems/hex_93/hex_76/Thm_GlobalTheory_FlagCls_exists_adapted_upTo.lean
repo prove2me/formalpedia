@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_76.Thm_GlobalTheory_FlagCls_exists_adapted_upTo
 -- name    : GlobalTheory.FlagCls.exists_adapted_upTo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:04.116537+00:00
 -- url     : https://prove2.me/theorems/937604e6-843d-5091-9686-80880947c0b3

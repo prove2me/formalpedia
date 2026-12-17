@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8c.Thm_GlobalTheory_BotFrames_frames_transfer
 -- name    : GlobalTheory.BotFrames.frames_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:16:11.162563+00:00
 -- url     : https://prove2.me/theorems/5d8c6499-ccb6-583b-aa58-f09063cda46f

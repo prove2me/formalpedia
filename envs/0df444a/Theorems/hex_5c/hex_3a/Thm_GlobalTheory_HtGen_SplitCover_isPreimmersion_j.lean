@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_3a.Thm_GlobalTheory_HtGen_SplitCover_isPreimmersion_j
 -- name    : GlobalTheory.HtGen.SplitCover.isPreimmersion_j
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:25.12549+00:00
 -- url     : https://prove2.me/theorems/5c3a141e-3e7c-5810-b65e-5c115145e915

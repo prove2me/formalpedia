@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_01.Thm_GlobalTheory_WholeFlag_GlueProof_regAt_minor
 -- name    : GlobalTheory.WholeFlag.GlueProof.regAt_minor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:59.71193+00:00
 -- url     : https://prove2.me/theorems/b301a48f-4369-5b62-9d45-a1ec92d2a6b1

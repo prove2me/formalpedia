@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_1f.Thm_GlobalTheory_FirstRowScalar_endLamAt_eq
 -- name    : GlobalTheory.FirstRowScalar.endLamAt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:34:28.722253+00:00
 -- url     : https://prove2.me/theorems/e61f28e9-594e-5ac4-b28c-3542005aafe5

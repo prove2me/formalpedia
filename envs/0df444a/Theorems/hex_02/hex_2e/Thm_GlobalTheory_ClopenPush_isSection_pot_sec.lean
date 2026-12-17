@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_2e.Thm_GlobalTheory_ClopenPush_isSection_pot_sec
 -- name    : GlobalTheory.ClopenPush.isSection_pot_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:38.1013+00:00
 -- url     : https://prove2.me/theorems/022eee9e-ac9e-5279-bd8f-95a9848224c4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_a2.Thm_GlobalTheory_FlagCls_stepIso_of_flagMat
 -- name    : GlobalTheory.FlagCls.stepIso_of_flagMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:16.078495+00:00
 -- url     : https://prove2.me/theorems/82a2b80e-b6de-543a-95e4-6f37f646eaf8

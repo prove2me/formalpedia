@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b3.Thm_GlobalTheory_FlagZ_Univ_Uniq_pullIncl_app
 -- name    : GlobalTheory.FlagZ.Univ.Uniq.pullIncl_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:30:48.148709+00:00
 -- url     : https://prove2.me/theorems/acb3ff15-0c02-5324-b4ac-366645461d32

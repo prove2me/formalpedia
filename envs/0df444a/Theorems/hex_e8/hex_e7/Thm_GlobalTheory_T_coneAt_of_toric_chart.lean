@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_e7.Thm_GlobalTheory_T_coneAt_of_toric_chart
 -- name    : GlobalTheory.T.coneAt_of_toric_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:34.945222+00:00
 -- url     : https://prove2.me/theorems/e8e7d888-a52c-5e0a-bf59-a46a5a3ed866

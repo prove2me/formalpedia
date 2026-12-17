@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_a7.Thm_GlobalTheory_T_smooth_coefficient_forms_closed_under_operations
 -- name    : GlobalTheory.T.smooth_coefficient_forms_closed_under_operations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:49.000652+00:00
 -- url     : https://prove2.me/theorems/11a79fd2-fe35-5932-a0ce-207437580f38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_5b.Thm_GlobalTheory_T_gridCoreNode_unitReading_integral_congruent
 -- name    : GlobalTheory.T.gridCoreNode_unitReading_integral_congruent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:57:36.701488+00:00
 -- url     : https://prove2.me/theorems/9d5bac88-b77b-595f-a084-2b7d001144de

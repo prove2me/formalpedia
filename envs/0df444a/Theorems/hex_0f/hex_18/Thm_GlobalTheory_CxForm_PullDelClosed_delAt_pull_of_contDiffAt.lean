@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_18.Thm_GlobalTheory_CxForm_PullDelClosed_delAt_pull_of_contDiffAt
 -- name    : GlobalTheory.CxForm.PullDelClosed.delAt_pull_of_contDiffAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:33.251492+00:00
 -- url     : https://prove2.me/theorems/0f184950-42b6-511d-9bf5-29a930bac6d3

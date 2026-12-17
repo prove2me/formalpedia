@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_5f.Thm_GlobalTheory_FlagCell_diffOnRing_isUnit
 -- name    : GlobalTheory.FlagCell.diffOnRing_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:15.436487+00:00
 -- url     : https://prove2.me/theorems/575f7c4f-ebed-528a-9bac-88f294121f56

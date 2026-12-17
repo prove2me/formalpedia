@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_80.Thm_GlobalTheory_CompanionTheory_Ar_JoinPts_coordsAt_smul
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinPts.coordsAt_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:55.088084+00:00
 -- url     : https://prove2.me/theorems/2a806c52-0553-548d-aa68-16284ae75552

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_00.Thm_GlobalTheory_Poinc_Eq8_FieldPt_main
 -- name    : GlobalTheory.Poinc.Eq8.FieldPt.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:03.118274+00:00
 -- url     : https://prove2.me/theorems/4d002e44-5800-5f50-9411-7531f40a7845

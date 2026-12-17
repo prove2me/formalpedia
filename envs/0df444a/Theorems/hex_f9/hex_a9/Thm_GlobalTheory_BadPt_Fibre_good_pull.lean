@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a9.Thm_GlobalTheory_BadPt_Fibre_good_pull
 -- name    : GlobalTheory.BadPt.Fibre.good_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:42.669147+00:00
 -- url     : https://prove2.me/theorems/f9a9e5ec-1a53-5b58-991e-9c0c5ff97e30

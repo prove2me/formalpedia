@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f7.Thm_GlobalTheory_ChernTop_hessL_pow
 -- name    : GlobalTheory.ChernTop.hessL_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:34.134325+00:00
 -- url     : https://prove2.me/theorems/05f7eaca-6b02-5d09-a643-f8c5ad6c5fd6

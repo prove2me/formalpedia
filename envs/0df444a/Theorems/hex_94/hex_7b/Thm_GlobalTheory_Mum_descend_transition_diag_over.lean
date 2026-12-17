@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_7b.Thm_GlobalTheory_Mum_descend_transition_diag_over
 -- name    : GlobalTheory.Mum.descend_transition_diag_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:33.943985+00:00
 -- url     : https://prove2.me/theorems/947b509b-b517-57f5-b659-0b8b8dca5df0

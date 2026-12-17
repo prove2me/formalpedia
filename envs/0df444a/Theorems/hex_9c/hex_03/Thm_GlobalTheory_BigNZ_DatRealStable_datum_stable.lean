@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_03.Thm_GlobalTheory_BigNZ_DatRealStable_datum_stable
 -- name    : GlobalTheory.BigNZ.DatRealStable.datum_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:57:24.670967+00:00
 -- url     : https://prove2.me/theorems/9c03301f-7961-525b-8e92-e2bd349d5e98

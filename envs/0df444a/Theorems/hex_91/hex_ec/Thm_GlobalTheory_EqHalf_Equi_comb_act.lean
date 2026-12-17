@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_ec.Thm_GlobalTheory_EqHalf_Equi_comb_act
 -- name    : GlobalTheory.EqHalf.Equi.comb_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:14.678329+00:00
 -- url     : https://prove2.me/theorems/91ec3572-dfff-5ebc-9c11-4a4108c6c92d

@@ -67904,25 +67904,25 @@
 {"parent": "GlobalTheory.CompanionTheory.FinDiscKfin.fin_cpt_apply", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_InfinitesimalCharacterLimits_InfinitesimalCharacterGlue", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.FinDiscKfin.fin_cpt_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SelfMemSpanK", "via": ["solution", "statement"]}
 {"parent": "BarbaEhlichWojtas.t29_barba_beats_hadamard_core_l1_n5_n7", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "GlobalTheory.DefLift.AllPlus.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeSelfDualAndIntegralIffStabilizes", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepLatticeStabilizerVacuumEqDetCharSmul", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteAdelicPointUnitaryGroupGramOne", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonSplitSupportedFinitePartIntegralInert", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicUnitaryCharacterTrivialAtNonsplitPlace", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPrimeIffNonSplitPlaceIdempotent", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_Hilbert90IntegralIdelesOfMovedPrimes", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaCosetIndicatorReadingSphericalOffModulus", "via": ["statement"]}
-{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.ELL.FormalGroupQuadraticJets.hv", "via": ["statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "GlobalTheory.DefLift.AllPlus.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeSelfDualAndIntegralIffStabilizes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.CapelliTwoByTwo.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "ReciprocityTheory.MultiplicativeHeights.Closed.rank", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilRepLatticeStabilizerVacuumEqDetCharSmul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFiniteAdelicPointUnitaryGroupGramOne", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.FourierDecayAlt.P.AnisotropicColumnSums.gram", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonSplitSupportedFinitePartIntegralInert", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdelicUnitaryCharacterTrivialAtNonsplitPlace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_InertPrimeIffNonSplitPlaceIdempotent", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_Hilbert90IntegralIdelesOfMovedPrimes", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaCosetIndicatorReadingSphericalOffModulus", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.InertLocalPoint.suppInert_finStd", "child": "Formalism.ELL.FormalGroupQuadraticJets.hv", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaleCompletionDvrInjectiveStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HasLinForms", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaleCompletionDvrInjectiveStatement", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_EtaleCompletionDvrInjective", "via": ["statement"]}
 {"parent": "BarbaEhlichWojtas.t28_o6_conference_hessian_spectrum_exact", "child": "BarbaEhlichWojtasOrthogonal_9T1S2J", "via": ["solution", "statement"]}
@@ -78581,16 +78581,16 @@
 {"parent": "MainStatements.Tam.comp", "child": "GlobalTheory.MoveCalc.Carry.comp", "via": ["statement"]}
 {"parent": "MainStatements.Tam.comp", "child": "GlobalTheory.Specialise.Specializes.comp", "via": ["statement"]}
 {"parent": "MainStatements.Tam.comp", "child": "GlobalTheory.LevQuot.SemiTwist.comp", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteWeilRepEqLatticeIntertwinerMulCharacter", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLsB", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdemStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.FourierDecayAlt.P.NFRadRedLocSec.pt", "via": ["statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdem", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormPeriodSq", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteWeilRepEqLatticeIntertwinerMulCharacter", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemLsB", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardLatticeDoubleCosetClassesStabilisers", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinitePartRationalTensorZeroAtPrimeIffPlaceIdemStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.finitePartRationalTensor_zeroAtPrime_iff_placeIdem", "child": "Formalism.FourierDecayAlt.P.NFRadRedLocSec.pt", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_TopFrameQ_abelian__of_basis_8ef46589d443", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LastStepDatumTwistPrimeInvariantCongruentFrames", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_TopFrameQ_abelian__of_basis_8ef46589d443", "child": "Formalism_LocalToGlobal_Columns_ChainTwAn", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_TopFrameQ_abelian__of_basis_8ef46589d443", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["solution", "statement"]}

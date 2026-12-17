@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_1d.Thm_GlobalTheory_FlagDeg_presents_foldr_pull
 -- name    : GlobalTheory.FlagDeg.presents_foldr_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:17.332744+00:00
 -- url     : https://prove2.me/theorems/a01dc259-360b-565a-85ff-78a2caa5268b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_16.Thm_GlobalTheory_BadPt_Descent_repr_map
 -- name    : GlobalTheory.BadPt.Descent.repr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:28.045608+00:00
 -- url     : https://prove2.me/theorems/ef16805e-d1b3-51c4-9880-c5ee6ee1a8ea

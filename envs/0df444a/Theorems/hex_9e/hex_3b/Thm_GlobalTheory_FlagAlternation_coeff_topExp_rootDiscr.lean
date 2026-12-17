@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_3b.Thm_GlobalTheory_FlagAlternation_coeff_topExp_rootDiscr
 -- name    : GlobalTheory.FlagAlternation.coeff_topExp_rootDiscr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:46.592869+00:00
 -- url     : https://prove2.me/theorems/9e3bc2ff-016a-5d7f-9288-a15db49cf46a

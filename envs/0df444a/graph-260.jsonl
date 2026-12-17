@@ -90677,19 +90677,19 @@
 {"parent": "GlobalTheory.QTw.xi_eq_xiOff_mul", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_XiEqXiOffMul", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QTw.xi_eq_xiOff_mul", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.QTw.xi_eq_xiOff_mul", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LatHatOpenAndContinuous", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNeZeroOfIsVacO", "via": ["statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_LatHatOpenAndContinuous", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsNeZeroOfIsVacO", "via": ["solution", "statement"]}
 {"parent": "MainStatements.Tam.stab", "child": "Formalism.LT.LTL.stab", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram", "via": ["statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_CompletedLatticeEqAdelicCompletionAndGram", "via": ["solution", "statement"]}
 {"parent": "MainStatements.Tam.stab", "child": "GlobalTheory.TwU.KapLawLt.stab", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_TubeSt", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialUnitaryRepresentativesThetaCompatible", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinCongMemLevEnv", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_LevelStabilisers_MemStabOfLev", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsPrincipalLevelSubgroupOpen", "via": ["statement"]}
-{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteUnitaryPartIsInvertibleUnitaryAdelic", "via": ["statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_TubeSt", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpecialUnitaryRepresentativesThetaCompatible", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_FinCongMemLevEnv", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_LevelStabilisers_MemStabOfLev", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsPrincipalLevelSubgroupOpen", "via": ["solution", "statement"]}
+{"parent": "MainStatements.Tam.stab", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteUnitaryPartIsInvertibleUnitaryAdelic", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1665", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "CuspFormAutomorphicBounds.automorphicFormsFiniteGL", "child": "Development_WeilBound_CoreStatements_TemperedRepresentationTheory_AffineGLForms_TopEig", "via": ["statement"]}
 {"parent": "CuspFormAutomorphicBounds.automorphicFormsFiniteGL", "child": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericFiniteByInductionStatement", "via": ["statement"]}

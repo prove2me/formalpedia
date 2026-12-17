@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_2c.Thm_GlobalTheory_AmpleGen_nv_mix_pair_of_nv
 -- name    : GlobalTheory.AmpleGen.nv_mix_pair_of_nv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:28.394665+00:00
 -- url     : https://prove2.me/theorems/6a2cacde-0617-598f-b0b9-46f4081ce8d5

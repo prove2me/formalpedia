@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f8.Thm_GlobalTheory_BadPt_FinTower_fibrePts_injective
 -- name    : GlobalTheory.BadPt.FinTower.fibrePts_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:38.738792+00:00
 -- url     : https://prove2.me/theorems/60f8f46d-7f84-52f3-88eb-43acfc98437b

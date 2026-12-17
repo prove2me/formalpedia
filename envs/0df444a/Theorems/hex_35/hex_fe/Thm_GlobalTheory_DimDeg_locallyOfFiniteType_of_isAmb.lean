@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_fe.Thm_GlobalTheory_DimDeg_locallyOfFiniteType_of_isAmb
 -- name    : GlobalTheory.DimDeg.locallyOfFiniteType_of_isAmb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:41.394888+00:00
 -- url     : https://prove2.me/theorems/35fec3fd-373e-5bbe-bde3-6b9cf517f9b8

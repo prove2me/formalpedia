@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_71.Thm_GlobalTheory_FlagBundle_FrameChange_par_of_top_of_zero
 -- name    : GlobalTheory.FlagBundle.FrameChange.par_of_top_of_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:44.595469+00:00
 -- url     : https://prove2.me/theorems/f6712405-83e3-57a4-b522-88efee37a5ab

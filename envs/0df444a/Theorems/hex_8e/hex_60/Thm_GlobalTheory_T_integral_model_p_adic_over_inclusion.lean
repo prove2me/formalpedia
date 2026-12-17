@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_60.Thm_GlobalTheory_T_integral_model_p_adic_over_inclusion
 -- name    : GlobalTheory.T.integral_model_p_adic_over_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:09.970947+00:00
 -- url     : https://prove2.me/theorems/8e608117-5129-5630-b426-286ef3b74a99

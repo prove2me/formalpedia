@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_24.Thm_GlobalTheory_CompanionTheory_Ar_JoinPts_join_points
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinPts.join_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:21.207934+00:00
 -- url     : https://prove2.me/theorems/36244481-4a99-5a0a-b6d1-3b5e8e39be01

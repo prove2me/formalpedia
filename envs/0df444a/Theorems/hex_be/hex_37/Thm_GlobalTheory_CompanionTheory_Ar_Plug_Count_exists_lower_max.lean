@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_37.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Count_exists_lower_max
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Count.exists_lower_max
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:18.250708+00:00
 -- url     : https://prove2.me/theorems/be37e368-d74e-5d58-9644-af1b70d4a7ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_prod_ix
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.prod_ix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:53.075613+00:00
 -- url     : https://prove2.me/theorems/b333a1e6-0f83-58a8-b5e7-fcc82de23a72

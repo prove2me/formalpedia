@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_e5.Thm_GlobalTheory_FlagCell_CellOpen_pullCol_injective
 -- name    : GlobalTheory.FlagCell.CellOpen.pullCol_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:42.680801+00:00
 -- url     : https://prove2.me/theorems/b0e591e5-f310-5c7b-89ba-f25b04d02672

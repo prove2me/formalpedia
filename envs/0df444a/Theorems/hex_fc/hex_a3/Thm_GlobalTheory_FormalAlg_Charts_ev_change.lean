@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_a3.Thm_GlobalTheory_FormalAlg_Charts_ev_change
 -- name    : GlobalTheory.FormalAlg.Charts.ev_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:42.458007+00:00
 -- url     : https://prove2.me/theorems/fca33669-d2ff-5354-8db4-5f8a30a7b3e3

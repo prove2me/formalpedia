@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_25.Thm_GlobalTheory_PtExt_cohom_sumMul_fv_of_abelian
 -- name    : GlobalTheory.PtExt.cohom_sumMul_fv_of_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:00.093412+00:00
 -- url     : https://prove2.me/theorems/de254b5a-70a0-514d-ac62-d709353354b5

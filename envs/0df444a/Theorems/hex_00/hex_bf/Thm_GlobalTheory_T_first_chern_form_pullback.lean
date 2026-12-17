@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bf.Thm_GlobalTheory_T_first_chern_form_pullback
 -- name    : GlobalTheory.T.first_chern_form_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:21.521915+00:00
 -- url     : https://prove2.me/theorems/00bf325f-33bd-5f5c-8b02-238c79d6adc1

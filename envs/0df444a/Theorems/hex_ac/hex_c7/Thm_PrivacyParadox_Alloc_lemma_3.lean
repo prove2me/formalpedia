@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c7.Thm_PrivacyParadox_Alloc_lemma_3
 -- name    : PrivacyParadox.Alloc.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T12:37:28.563111+00:00
 -- url     : https://prove2.me/theorems/acc792e7-53bc-4310-84dd-91c025906815

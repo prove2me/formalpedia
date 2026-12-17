@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fe.Thm_GlobalTheory_FirstRowScalar_stepType_lam
 -- name    : GlobalTheory.FirstRowScalar.stepType_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:44:21.491682+00:00
 -- url     : https://prove2.me/theorems/49fe8268-a9db-5ee1-aaa1-085ac0ca0820

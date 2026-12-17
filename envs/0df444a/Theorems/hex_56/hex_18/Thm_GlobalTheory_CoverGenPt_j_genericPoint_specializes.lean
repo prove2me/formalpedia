@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_18.Thm_GlobalTheory_CoverGenPt_j_genericPoint_specializes
 -- name    : GlobalTheory.CoverGenPt.j_genericPoint_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:08:12.707686+00:00
 -- url     : https://prove2.me/theorems/5618e3cd-83e8-5dd0-b2ad-1f651c4195af

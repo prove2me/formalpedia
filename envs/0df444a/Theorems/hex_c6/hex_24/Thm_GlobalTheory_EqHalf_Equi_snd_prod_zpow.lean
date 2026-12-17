@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_24.Thm_GlobalTheory_EqHalf_Equi_snd_prod_zpow
 -- name    : GlobalTheory.EqHalf.Equi.snd_prod_zpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:36.658589+00:00
 -- url     : https://prove2.me/theorems/c6241f4a-8617-5457-ae37-73dda6c56bfa

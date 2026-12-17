@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_29.Thm_GlobalTheory_BadPt_FinTower_inclApp_surjective
 -- name    : GlobalTheory.BadPt.FinTower.inclApp_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:32.993701+00:00
 -- url     : https://prove2.me/theorems/cd29d074-9b4d-5af2-bf8a-f4710198ec22

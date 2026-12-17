@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a9.Thm_GlobalTheory_Mum_ThetaSep_agree_near_of_minors
 -- name    : GlobalTheory.Mum.ThetaSep.agree_near_of_minors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:38:36.490646+00:00
 -- url     : https://prove2.me/theorems/1ba95d4d-7ae7-5f5f-b324-f89ede75b27e

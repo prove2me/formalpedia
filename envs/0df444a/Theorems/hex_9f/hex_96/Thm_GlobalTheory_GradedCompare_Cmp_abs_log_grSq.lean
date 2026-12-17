@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_96.Thm_GlobalTheory_GradedCompare_Cmp_abs_log_grSq
 -- name    : GlobalTheory.GradedCompare.Cmp.abs_log_grSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:40:41.988486+00:00
 -- url     : https://prove2.me/theorems/9f96cc3e-a933-52a0-8ae5-4e581ab04f3c

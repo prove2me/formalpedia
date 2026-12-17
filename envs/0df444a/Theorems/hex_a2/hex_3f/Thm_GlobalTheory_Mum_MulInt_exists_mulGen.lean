@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_3f.Thm_GlobalTheory_Mum_MulInt_exists_mulGen
 -- name    : GlobalTheory.Mum.MulInt.exists_mulGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:02.604052+00:00
 -- url     : https://prove2.me/theorems/a23f2ffe-32ed-52f8-aad9-466ddd323053

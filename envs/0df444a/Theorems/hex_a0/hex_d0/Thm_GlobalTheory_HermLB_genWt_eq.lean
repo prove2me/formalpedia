@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d0.Thm_GlobalTheory_HermLB_genWt_eq
 -- name    : GlobalTheory.HermLB.genWt_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:04.004638+00:00
 -- url     : https://prove2.me/theorems/a0d04328-cb05-5f0c-98e6-6a561d351d19

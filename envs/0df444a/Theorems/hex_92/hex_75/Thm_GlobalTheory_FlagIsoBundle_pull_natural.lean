@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_75.Thm_GlobalTheory_FlagIsoBundle_pull_natural
 -- name    : GlobalTheory.FlagIsoBundle.pull_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:16.403553+00:00
 -- url     : https://prove2.me/theorems/92755513-23e5-5c17-b12e-e016c2de1ac6

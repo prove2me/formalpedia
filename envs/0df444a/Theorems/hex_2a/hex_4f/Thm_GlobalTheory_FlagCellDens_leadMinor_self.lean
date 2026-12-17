@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_4f.Thm_GlobalTheory_FlagCellDens_leadMinor_self
 -- name    : GlobalTheory.FlagCellDens.leadMinor_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:12.623562+00:00
 -- url     : https://prove2.me/theorems/2a4f23aa-3192-5c59-949f-403a65054348

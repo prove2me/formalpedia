@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ed.Thm_GlobalTheory_ChernCalc_FrameChange_curv_mul_mul
 -- name    : GlobalTheory.ChernCalc.FrameChange.curv_mul_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:15:52.005515+00:00
 -- url     : https://prove2.me/theorems/7ded3a04-955a-5405-8184-db6b2bf1e704

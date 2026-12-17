@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_ae.Thm_GlobalTheory_T_uniformisationPullbackAlongId_lies_over_dataIso
 -- name    : GlobalTheory.T.uniformisationPullbackAlongId_lies_over_dataIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:18:42.1552+00:00
 -- url     : https://prove2.me/theorems/cdae20ca-634b-5386-8eeb-bbb5ad2c2e84

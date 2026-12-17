@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_d8.Thm_GlobalTheory_BadPt_exists_finTower_endo
 -- name    : GlobalTheory.BadPt.exists_finTower_endo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:24.259747+00:00
 -- url     : https://prove2.me/theorems/51d87fc8-7142-5c87-a1d0-3114036c243b

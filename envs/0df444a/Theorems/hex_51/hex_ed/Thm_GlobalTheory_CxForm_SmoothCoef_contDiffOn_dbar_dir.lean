@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_ed.Thm_GlobalTheory_CxForm_SmoothCoef_contDiffOn_dbar_dir
 -- name    : GlobalTheory.CxForm.SmoothCoef.contDiffOn_dbar_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:57.689925+00:00
 -- url     : https://prove2.me/theorems/51edf3d0-788a-5ddc-8cbd-02c6f16d34f9

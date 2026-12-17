@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_99.Thm_GlobalTheory_IrrAn_isClosed_of_isAnalyticSubset
 -- name    : GlobalTheory.IrrAn.isClosed_of_isAnalyticSubset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:22.295678+00:00
 -- url     : https://prove2.me/theorems/cb990912-4892-53c0-8b47-845e13aecac4

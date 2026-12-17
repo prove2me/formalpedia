@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_4d.Thm_GlobalTheory_T_exists_torsionTower_and_height_eq_two_dim
 -- name    : GlobalTheory.T.exists_torsionTower_and_height_eq_two_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:06.380134+00:00
 -- url     : https://prove2.me/theorems/cd4d0c31-b911-5493-845f-d9c94d1b64d8

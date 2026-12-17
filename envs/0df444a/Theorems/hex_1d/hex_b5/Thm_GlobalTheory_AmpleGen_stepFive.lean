@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b5.Thm_GlobalTheory_AmpleGen_stepFive
 -- name    : GlobalTheory.AmpleGen.stepFive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:35.044375+00:00
 -- url     : https://prove2.me/theorems/1db50f9c-9ac7-54d2-a664-f239f8211933

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8c.Thm_GlobalTheory_AmpleGen_stepTwo
 -- name    : GlobalTheory.AmpleGen.stepTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:49:32.725937+00:00
 -- url     : https://prove2.me/theorems/748c30ce-3076-5d47-92c4-5209ef2baefd

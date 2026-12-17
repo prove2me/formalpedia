@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_64.Thm_GlobalTheory_ArchLim_PotMeas_isOpen_compl_boundary
 -- name    : GlobalTheory.ArchLim.PotMeas.isOpen_compl_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:47.584954+00:00
 -- url     : https://prove2.me/theorems/33640c8d-fdf3-5381-9403-b7dceba5b36b

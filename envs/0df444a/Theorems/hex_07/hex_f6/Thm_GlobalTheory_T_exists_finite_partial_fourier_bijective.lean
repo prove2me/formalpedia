@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_f6.Thm_GlobalTheory_T_exists_finite_partial_fourier_bijective
 -- name    : GlobalTheory.T.exists_finite_partial_fourier_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:40.490147+00:00
 -- url     : https://prove2.me/theorems/07f6f6c1-d431-5f99-8d51-59db4acfd90c

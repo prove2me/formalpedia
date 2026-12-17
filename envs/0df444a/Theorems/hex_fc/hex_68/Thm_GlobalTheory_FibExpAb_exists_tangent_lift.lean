@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_68.Thm_GlobalTheory_FibExpAb_exists_tangent_lift
 -- name    : GlobalTheory.FibExpAb.exists_tangent_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:18.598487+00:00
 -- url     : https://prove2.me/theorems/fc686aba-cfc4-5a2b-a16d-4bf5bc6c99da

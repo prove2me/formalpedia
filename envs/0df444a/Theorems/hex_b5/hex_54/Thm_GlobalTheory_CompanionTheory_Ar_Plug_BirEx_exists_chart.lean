@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_exists_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:53.39226+00:00
 -- url     : https://prove2.me/theorems/b5542cc3-c3a9-55a9-a4a6-a82d3e1b703e

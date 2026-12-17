@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ed.Thm_GlobalTheory_LogHermHess_contDiff_conj_aff
 -- name    : GlobalTheory.LogHermHess.contDiff_conj_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:28.546434+00:00
 -- url     : https://prove2.me/theorems/7cedf5ec-9e14-5efb-be29-f368c317f52d

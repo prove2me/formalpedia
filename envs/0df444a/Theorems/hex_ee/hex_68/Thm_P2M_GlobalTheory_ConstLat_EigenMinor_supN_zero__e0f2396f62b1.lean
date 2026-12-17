@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_68.Thm_P2M_GlobalTheory_ConstLat_EigenMinor_supN_zero__e0f2396f62b1
 -- name    : P2M_GlobalTheory_ConstLat_EigenMinor_supN_zero__e0f2396f62b1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:38.36392+00:00
 -- url     : https://prove2.me/theorems/ee68a969-3ac5-595a-a569-2319e16fd3d7

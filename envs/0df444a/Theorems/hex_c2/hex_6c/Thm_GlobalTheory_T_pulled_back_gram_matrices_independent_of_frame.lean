@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_6c.Thm_GlobalTheory_T_pulled_back_gram_matrices_independent_of_frame
 -- name    : GlobalTheory.T.pulled_back_gram_matrices_independent_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:29:48.969185+00:00
 -- url     : https://prove2.me/theorems/c26c204f-6a92-528a-8f08-deaa1ee1e29b

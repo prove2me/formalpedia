@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a3.Thm_GlobalTheory_FlagChi_regAt_inv_entry
 -- name    : GlobalTheory.FlagChi.regAt_inv_entry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:58.270437+00:00
 -- url     : https://prove2.me/theorems/5ba31f14-2527-5147-a281-83abeb6a64d0

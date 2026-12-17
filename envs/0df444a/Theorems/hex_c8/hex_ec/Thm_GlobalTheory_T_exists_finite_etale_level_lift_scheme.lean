@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ec.Thm_GlobalTheory_T_exists_finite_etale_level_lift_scheme
 -- name    : GlobalTheory.T.exists_finite_etale_level_lift_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:41.541652+00:00
 -- url     : https://prove2.me/theorems/c8ec3ec2-55d3-5705-926b-abc3949274c5

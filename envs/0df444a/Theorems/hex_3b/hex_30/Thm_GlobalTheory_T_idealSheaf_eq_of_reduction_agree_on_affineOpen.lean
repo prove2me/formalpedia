@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_30.Thm_GlobalTheory_T_idealSheaf_eq_of_reduction_agree_on_affineOpen
 -- name    : GlobalTheory.T.idealSheaf_eq_of_reduction_agree_on_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:06.62723+00:00
 -- url     : https://prove2.me/theorems/3b301044-5411-55ee-8ba3-6d5931d08fca

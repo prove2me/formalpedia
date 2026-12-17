@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_6c.Thm_GlobalTheory_BadPt_isConnecting_rig
 -- name    : GlobalTheory.BadPt.isConnecting_rig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:38.07638+00:00
 -- url     : https://prove2.me/theorems/f06c8d85-a5f4-55fd-977f-d0d7effd27aa

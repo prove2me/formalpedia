@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_5d.Thm_GlobalTheory_T_eventual_rows_of_class_sums
 -- name    : GlobalTheory.T.eventual_rows_of_class_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:52.955756+00:00
 -- url     : https://prove2.me/theorems/345d5d6f-0b7d-530a-878f-e78844684b23

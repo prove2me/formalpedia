@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f5.Thm_GlobalTheory_FibTheta_isometric_line
 -- name    : GlobalTheory.FibTheta.isometric_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:39.722486+00:00
 -- url     : https://prove2.me/theorems/d7f54c41-c788-56a9-a091-6ecc31213452

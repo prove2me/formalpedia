@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_06.Thm_GlobalTheory_ChernLowDim_chernPart_pull_of_lt
 -- name    : GlobalTheory.ChernLowDim.chernPart_pull_of_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:40.926795+00:00
 -- url     : https://prove2.me/theorems/700639d7-ef6d-535c-ae7a-9425a313a12b

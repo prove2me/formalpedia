@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_67.Thm_GlobalTheory_CxForm_GlobLin_loc_one_eventuallyEq
 -- name    : GlobalTheory.CxForm.GlobLin.loc_one_eventuallyEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:40.514624+00:00
 -- url     : https://prove2.me/theorems/8c67dd6d-a56a-59d1-bfcd-d8138a03f581

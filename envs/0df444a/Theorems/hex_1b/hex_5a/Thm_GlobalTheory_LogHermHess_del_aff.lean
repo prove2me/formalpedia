@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_5a.Thm_GlobalTheory_LogHermHess_del_aff
 -- name    : GlobalTheory.LogHermHess.del_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:32.905497+00:00
 -- url     : https://prove2.me/theorems/1b5a56f4-077d-5705-9074-558e5d27a145

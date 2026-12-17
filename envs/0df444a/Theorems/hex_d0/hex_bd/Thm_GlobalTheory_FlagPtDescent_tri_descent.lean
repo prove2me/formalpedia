@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_bd.Thm_GlobalTheory_FlagPtDescent_tri_descent
 -- name    : GlobalTheory.FlagPtDescent.tri_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:37.919482+00:00
 -- url     : https://prove2.me/theorems/d0bdf469-3c17-5d8d-a824-023f31573125

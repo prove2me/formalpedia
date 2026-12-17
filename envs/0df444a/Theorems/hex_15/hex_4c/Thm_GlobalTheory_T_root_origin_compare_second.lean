@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_4c.Thm_GlobalTheory_T_root_origin_compare_second
 -- name    : GlobalTheory.T.root_origin_compare_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:14.306929+00:00
 -- url     : https://prove2.me/theorems/154cacf5-dc79-5b81-9658-37c2e71d10b2

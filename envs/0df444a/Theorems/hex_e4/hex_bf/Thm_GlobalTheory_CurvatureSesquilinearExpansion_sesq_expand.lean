@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_bf.Thm_GlobalTheory_CurvatureSesquilinearExpansion_sesq_expand
 -- name    : GlobalTheory.CurvatureSesquilinearExpansion.sesq_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:44.192634+00:00
 -- url     : https://prove2.me/theorems/e4bff55f-8785-5bd2-ac2f-8c84babc6c1b

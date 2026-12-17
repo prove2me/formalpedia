@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_58.Thm_GlobalTheory_T_split_frame_lattice_functional
 -- name    : GlobalTheory.T.split_frame_lattice_functional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:24.703487+00:00
 -- url     : https://prove2.me/theorems/7d58c8c7-4c03-5706-a305-4fbe13d99821

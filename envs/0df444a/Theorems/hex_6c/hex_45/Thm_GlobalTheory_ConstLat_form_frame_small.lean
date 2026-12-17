@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_45.Thm_GlobalTheory_ConstLat_form_frame_small
 -- name    : GlobalTheory.ConstLat.form_frame_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:03.625949+00:00
 -- url     : https://prove2.me/theorems/6c45707c-d0fd-5290-b61a-267e7438b8d0

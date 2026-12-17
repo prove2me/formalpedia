@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_74.Thm_GlobalTheory_Fam_PtRowsAt_dcPtG_of_bWit
 -- name    : GlobalTheory.Fam.PtRowsAt.dcPtG_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:21.974323+00:00
 -- url     : https://prove2.me/theorems/c8746649-9e37-5ac8-9117-3a530072c7cb

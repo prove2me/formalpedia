@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Ht_CloseGen_semilin_flag
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.CloseGen.semilin_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:36.943485+00:00
 -- url     : https://prove2.me/theorems/d2e46878-df92-51a5-925f-d00c33b739e3

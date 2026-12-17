@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_13.Thm_GlobalTheory_CurvBound_curv_entries_bound
 -- name    : GlobalTheory.CurvBound.curv_entries_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:52:09.093113+00:00
 -- url     : https://prove2.me/theorems/1c13d29b-6ea1-555f-85bd-e888a951b62e

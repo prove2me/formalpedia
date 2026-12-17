@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_90.Thm_P2M_GlobalTheory_Discrepancy_CanonIso_isAt_of_through__962db603a6d7
 -- name    : P2M_GlobalTheory_Discrepancy_CanonIso_isAt_of_through__962db603a6d7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:00:43.319577+00:00
 -- url     : https://prove2.me/theorems/6390b6be-e921-53be-966d-d8c2425af426

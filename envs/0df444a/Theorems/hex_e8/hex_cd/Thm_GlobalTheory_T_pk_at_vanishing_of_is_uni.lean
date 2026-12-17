@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cd.Thm_GlobalTheory_T_pk_at_vanishing_of_is_uni
 -- name    : GlobalTheory.T.pk_at_vanishing_of_is_uni
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:11.579342+00:00
 -- url     : https://prove2.me/theorems/e8cdecf2-442b-52f1-908d-15591933a20b

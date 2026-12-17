@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_73.Thm_GlobalTheory_FlagCls_exists_flag_flagMat
 -- name    : GlobalTheory.FlagCls.exists_flag_flagMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:16.448658+00:00
 -- url     : https://prove2.me/theorems/88730f6b-78ce-506d-bb70-e9532da4f91c

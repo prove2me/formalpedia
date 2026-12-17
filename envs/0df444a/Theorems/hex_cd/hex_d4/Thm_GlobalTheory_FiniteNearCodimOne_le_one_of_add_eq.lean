@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_d4.Thm_GlobalTheory_FiniteNearCodimOne_le_one_of_add_eq
 -- name    : GlobalTheory.FiniteNearCodimOne.le_one_of_add_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:15.632578+00:00
 -- url     : https://prove2.me/theorems/cdd42da7-4024-5e34-b367-4b0c68c93b32

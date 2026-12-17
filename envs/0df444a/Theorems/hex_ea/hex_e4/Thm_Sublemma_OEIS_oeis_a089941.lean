@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_e4.Thm_Sublemma_OEIS_oeis_a089941
 -- name    : Sublemma.OEIS.oeis_a089941
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:24.186763+00:00
 -- url     : https://prove2.me/theorems/eae467e1-bc8d-5a9b-8c90-2ad50ac4ce6d

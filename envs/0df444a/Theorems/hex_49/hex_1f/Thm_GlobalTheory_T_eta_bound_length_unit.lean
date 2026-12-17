@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1f.Thm_GlobalTheory_T_eta_bound_length_unit
 -- name    : GlobalTheory.T.eta_bound_length_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:04.125752+00:00
 -- url     : https://prove2.me/theorems/491ff0eb-faa1-53b3-8be3-a5488040b440

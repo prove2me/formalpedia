@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3b.Thm_GlobalTheory_DualHeight_isArithHeight_dual
 -- name    : GlobalTheory.DualHeight.isArithHeight_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:49:01.710179+00:00
 -- url     : https://prove2.me/theorems/963b5662-7dd9-5352-9969-7ea7af77b4d5

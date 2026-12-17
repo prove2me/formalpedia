@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_ea.Thm_GlobalTheory_ChernReal_isType_dz
 -- name    : GlobalTheory.ChernReal.isType_dz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:49:23.563095+00:00
 -- url     : https://prove2.me/theorems/28ea00f1-d78e-5b42-b761-39444159bf02

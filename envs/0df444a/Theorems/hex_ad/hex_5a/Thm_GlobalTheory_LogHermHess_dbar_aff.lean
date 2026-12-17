@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5a.Thm_GlobalTheory_LogHermHess_dbar_aff
 -- name    : GlobalTheory.LogHermHess.dbar_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:20.035396+00:00
 -- url     : https://prove2.me/theorems/ad5a08c4-f64f-5f45-aceb-897169cea3ca

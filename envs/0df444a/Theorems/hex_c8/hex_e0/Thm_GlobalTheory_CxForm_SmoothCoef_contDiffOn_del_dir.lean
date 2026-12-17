@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e0.Thm_GlobalTheory_CxForm_SmoothCoef_contDiffOn_del_dir
 -- name    : GlobalTheory.CxForm.SmoothCoef.contDiffOn_del_dir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:49.25576+00:00
 -- url     : https://prove2.me/theorems/c8e06797-891c-5e09-821e-edc3345363a3

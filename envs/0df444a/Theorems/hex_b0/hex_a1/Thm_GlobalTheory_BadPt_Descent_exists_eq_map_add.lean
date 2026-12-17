@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a1.Thm_GlobalTheory_BadPt_Descent_exists_eq_map_add
 -- name    : GlobalTheory.BadPt.Descent.exists_eq_map_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:19.522302+00:00
 -- url     : https://prove2.me/theorems/b0a14d66-a6e7-5c98-b30e-e97868e3731e

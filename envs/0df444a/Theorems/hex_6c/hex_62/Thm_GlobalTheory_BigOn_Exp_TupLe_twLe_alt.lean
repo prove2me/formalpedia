@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_62.Thm_GlobalTheory_BigOn_Exp_TupLe_twLe_alt
 -- name    : GlobalTheory.BigOn.Exp.TupLe.twLe_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:24.496146+00:00
 -- url     : https://prove2.me/theorems/6c621b8f-4705-5e85-8508-d9b8b0c20531

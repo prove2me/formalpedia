@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_66.Thm_GlobalTheory_FlatModel_kap_close
 -- name    : GlobalTheory.FlatModel.kap_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:48.515201+00:00
 -- url     : https://prove2.me/theorems/fd66fb85-2055-52e3-a830-38fa1fcfc4f2

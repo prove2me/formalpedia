@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c0.Thm_GlobalTheory_InertLocalPoint_suppInert_finStd
 -- name    : GlobalTheory.InertLocalPoint.suppInert_finStd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-11T06:33:06.532426+00:00
 -- url     : https://prove2.me/theorems/50c029a5-b193-5e44-940b-d6a664293eef

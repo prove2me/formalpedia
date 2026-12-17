@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d8.Thm_GlobalTheory_LogHermHess_contDiff_term
 -- name    : GlobalTheory.LogHermHess.contDiff_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:59.388997+00:00
 -- url     : https://prove2.me/theorems/7bd8b6d5-b556-59fd-b6ed-5d3ea04799c9

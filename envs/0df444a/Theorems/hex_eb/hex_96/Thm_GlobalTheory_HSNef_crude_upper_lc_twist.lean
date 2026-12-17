@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_96.Thm_GlobalTheory_HSNef_crude_upper_lc_twist
 -- name    : GlobalTheory.HSNef.crude_upper_lc_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:21:35.580435+00:00
 -- url     : https://prove2.me/theorems/eb9633bf-c7fa-5483-a00e-bd4b6d54a804

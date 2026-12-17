@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_02.Thm_GlobalTheory_ChernCalc_isMetricFr_smoothUnitAt
 -- name    : GlobalTheory.ChernCalc.isMetricFr_smoothUnitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:04.037137+00:00
 -- url     : https://prove2.me/theorems/0402f12a-afa3-5be9-99f7-da0374b7eee4

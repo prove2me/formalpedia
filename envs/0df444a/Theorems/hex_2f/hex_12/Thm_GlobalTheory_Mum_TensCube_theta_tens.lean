@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_12.Thm_GlobalTheory_Mum_TensCube_theta_tens
 -- name    : GlobalTheory.Mum.TensCube.theta_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:24:41.9226+00:00
 -- url     : https://prove2.me/theorems/2f1239d5-3ce5-5ab4-8af7-6f6e5626ce3e

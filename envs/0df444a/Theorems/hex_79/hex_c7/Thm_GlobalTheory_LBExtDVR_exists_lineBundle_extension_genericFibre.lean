@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c7.Thm_GlobalTheory_LBExtDVR_exists_lineBundle_extension_genericFibre
 -- name    : GlobalTheory.LBExtDVR.exists_lineBundle_extension_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:13.154577+00:00
 -- url     : https://prove2.me/theorems/79c76e76-76b9-5aab-a642-637754738e5f

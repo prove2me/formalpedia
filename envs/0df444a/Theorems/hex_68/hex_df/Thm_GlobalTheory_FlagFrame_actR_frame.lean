@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_df.Thm_GlobalTheory_FlagFrame_actR_frame
 -- name    : GlobalTheory.FlagFrame.actR_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:03.219762+00:00
 -- url     : https://prove2.me/theorems/68df1296-b2e4-5736-a86a-e521fd580744

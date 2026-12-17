@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6a.Thm_GlobalTheory_ConstLat_w_prime_pow_le_w_nat
 -- name    : GlobalTheory.ConstLat.w_prime_pow_le_w_nat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:49.422478+00:00
 -- url     : https://prove2.me/theorems/9f6af598-433f-56b8-9d55-f7bd6256da93

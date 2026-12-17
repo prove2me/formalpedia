@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_9f.Thm_GlobalTheory_Cover_ZeroAtFibre_zeroAt_of_w_lt_one
 -- name    : GlobalTheory.Cover.ZeroAtFibre.zeroAt_of_w_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:46.015435+00:00
 -- url     : https://prove2.me/theorems/849f8e6f-ccf0-587d-8885-784638d36c1b

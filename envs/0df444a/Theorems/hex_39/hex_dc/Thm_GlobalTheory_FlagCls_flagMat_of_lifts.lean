@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_dc.Thm_GlobalTheory_FlagCls_flagMat_of_lifts
 -- name    : GlobalTheory.FlagCls.flagMat_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:00.919811+00:00
 -- url     : https://prove2.me/theorems/39dca2c1-958d-5074-9d6f-b1767056569e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9d.Thm_GlobalTheory_ArLieBase_MetOfEig_lieGram_spec
 -- name    : GlobalTheory.ArLieBase.MetOfEig.lieGram_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:57:07.144518+00:00
 -- url     : https://prove2.me/theorems/469dc25b-06f8-582b-8afe-595e51d2fe77

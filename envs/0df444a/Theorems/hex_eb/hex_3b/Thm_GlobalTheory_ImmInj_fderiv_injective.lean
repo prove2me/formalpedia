@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_GlobalTheory_ImmInj_fderiv_injective
 -- name    : GlobalTheory.ImmInj.fderiv_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:28.66348+00:00
 -- url     : https://prove2.me/theorems/eb3b26a6-925f-56a7-9ad2-b3b5a207221b

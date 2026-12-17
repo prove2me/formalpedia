@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_68.Thm_GlobalTheory_T_exists_cechClass_of_quasiPeriodic_holomorphic_cover
 -- name    : GlobalTheory.T.exists_cechClass_of_quasiPeriodic_holomorphic_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:19.910486+00:00
 -- url     : https://prove2.me/theorems/e8682ded-39c6-59a5-a2ce-46178394a331

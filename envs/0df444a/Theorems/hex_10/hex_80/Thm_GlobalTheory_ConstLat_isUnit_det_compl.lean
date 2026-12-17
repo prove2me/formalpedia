@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_80.Thm_GlobalTheory_ConstLat_isUnit_det_compl
 -- name    : GlobalTheory.ConstLat.isUnit_det_compl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:45.254954+00:00
 -- url     : https://prove2.me/theorems/10807e2d-69a2-541f-88ee-486b5807904b

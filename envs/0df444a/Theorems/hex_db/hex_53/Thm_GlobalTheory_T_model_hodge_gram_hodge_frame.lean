@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_53.Thm_GlobalTheory_T_model_hodge_gram_hodge_frame
 -- name    : GlobalTheory.T.model_hodge_gram_hodge_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:28.782033+00:00
 -- url     : https://prove2.me/theorems/db53a017-0fe3-5c93-a013-a79364110c6a

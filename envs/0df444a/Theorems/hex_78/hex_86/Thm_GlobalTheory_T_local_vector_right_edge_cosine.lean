@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_86.Thm_GlobalTheory_T_local_vector_right_edge_cosine
 -- name    : GlobalTheory.T.local_vector_right_edge_cosine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:43:07.359254+00:00
 -- url     : https://prove2.me/theorems/788686f2-5a6f-57aa-b11a-a2080451e397

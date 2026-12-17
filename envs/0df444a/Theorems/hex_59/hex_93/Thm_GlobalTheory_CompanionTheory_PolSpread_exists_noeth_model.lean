@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_93.Thm_GlobalTheory_CompanionTheory_PolSpread_exists_noeth_model
 -- name    : GlobalTheory.CompanionTheory.PolSpread.exists_noeth_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:28.410483+00:00
 -- url     : https://prove2.me/theorems/59935c6d-c79d-5611-b6bc-25ed86a66ee1

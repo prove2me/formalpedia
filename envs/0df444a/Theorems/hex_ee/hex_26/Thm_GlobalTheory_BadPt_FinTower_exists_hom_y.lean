@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_GlobalTheory_BadPt_FinTower_exists_hom_y
 -- name    : GlobalTheory.BadPt.FinTower.exists_hom_y
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:15.008592+00:00
 -- url     : https://prove2.me/theorems/ee261cd9-9d4a-54f5-a299-1c8afc026eb5

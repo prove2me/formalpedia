@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_87.Thm_GlobalTheory_ConstLat_MinorQuot_colMinor_insert_le
 -- name    : GlobalTheory.ConstLat.MinorQuot.colMinor_insert_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:47.933945+00:00
 -- url     : https://prove2.me/theorems/388763fa-91fd-5988-8ef4-c38d0422b90c

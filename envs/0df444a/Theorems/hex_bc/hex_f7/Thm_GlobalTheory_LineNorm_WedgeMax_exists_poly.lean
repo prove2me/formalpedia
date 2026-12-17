@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_f7.Thm_GlobalTheory_LineNorm_WedgeMax_exists_poly
 -- name    : GlobalTheory.LineNorm.WedgeMax.exists_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:10:44.357487+00:00
 -- url     : https://prove2.me/theorems/bcf7ab86-b24b-5dbf-aa37-5f6173237cd1

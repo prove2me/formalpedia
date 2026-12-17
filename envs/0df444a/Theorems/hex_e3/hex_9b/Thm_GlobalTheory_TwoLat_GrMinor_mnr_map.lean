@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_9b.Thm_GlobalTheory_TwoLat_GrMinor_mnr_map
 -- name    : GlobalTheory.TwoLat.GrMinor.mnr_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:41.62671+00:00
 -- url     : https://prove2.me/theorems/e39b3dd1-42c9-520a-b7fa-8037ec420ed1

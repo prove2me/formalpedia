@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_39.Thm_GlobalTheory_BadPt_FrobSpan_vecExtMap_dualHom_bijective
 -- name    : GlobalTheory.BadPt.FrobSpan.vecExtMap_dualHom_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:55.628873+00:00
 -- url     : https://prove2.me/theorems/6c39edee-b2af-5a26-88c5-e123b2054d23

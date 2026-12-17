@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_55.Thm_GlobalTheory_RealMult_Rule_agreeOn_of_isRapoport
 -- name    : GlobalTheory.RealMult.Rule.agreeOn_of_isRapoport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:52:44.775164+00:00
 -- url     : https://prove2.me/theorems/e55530ef-1711-5bbd-ac9c-af6a11c33ec0

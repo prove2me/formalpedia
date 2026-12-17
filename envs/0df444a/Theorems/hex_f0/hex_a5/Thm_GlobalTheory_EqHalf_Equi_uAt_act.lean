@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a5.Thm_GlobalTheory_EqHalf_Equi_uAt_act
 -- name    : GlobalTheory.EqHalf.Equi.uAt_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:16.94142+00:00
 -- url     : https://prove2.me/theorems/f0a5dfe3-0fbb-571e-95ad-a63944f8c667

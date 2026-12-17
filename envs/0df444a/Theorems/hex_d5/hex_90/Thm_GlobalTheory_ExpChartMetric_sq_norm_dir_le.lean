@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_90.Thm_GlobalTheory_ExpChartMetric_sq_norm_dir_le
 -- name    : GlobalTheory.ExpChartMetric.sq_norm_dir_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:58.423861+00:00
 -- url     : https://prove2.me/theorems/d59025ac-9df3-5474-8b58-305ea7c6f816

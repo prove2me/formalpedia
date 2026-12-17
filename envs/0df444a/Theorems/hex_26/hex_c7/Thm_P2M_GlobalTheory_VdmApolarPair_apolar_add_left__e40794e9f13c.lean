@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_c7.Thm_P2M_GlobalTheory_VdmApolarPair_apolar_add_left__e40794e9f13c
 -- name    : P2M_GlobalTheory_VdmApolarPair_apolar_add_left__e40794e9f13c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:29.354484+00:00
 -- url     : https://prove2.me/theorems/26c7d38b-3a0b-57b8-b044-5fccab9f0ab0

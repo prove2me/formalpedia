@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2c.Thm_GlobalTheory_Mum_EvenDesc_evenOn_of_galAct
 -- name    : GlobalTheory.Mum.EvenDesc.evenOn_of_galAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:37:57.125519+00:00
 -- url     : https://prove2.me/theorems/292c7e16-4fe6-53a5-91a6-1e1daaceefb2

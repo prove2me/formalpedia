@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_94.Thm_GlobalTheory_FlagCls_universallyInjective_of_fieldPoints
 -- name    : GlobalTheory.FlagCls.universallyInjective_of_fieldPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:01.574138+00:00
 -- url     : https://prove2.me/theorems/e29491c9-eed6-528c-ba4b-00f9d2dc1d8a

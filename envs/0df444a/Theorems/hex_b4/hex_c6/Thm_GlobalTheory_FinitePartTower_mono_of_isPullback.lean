@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_c6.Thm_GlobalTheory_FinitePartTower_mono_of_isPullback
 -- name    : GlobalTheory.FinitePartTower.mono_of_isPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:08.969927+00:00
 -- url     : https://prove2.me/theorems/b4c6a7bb-58c9-57e7-8fae-e392a086ff9a

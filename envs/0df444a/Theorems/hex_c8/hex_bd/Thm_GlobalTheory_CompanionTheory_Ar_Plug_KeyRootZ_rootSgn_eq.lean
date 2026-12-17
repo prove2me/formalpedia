@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_rootSgn_eq
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.rootSgn_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:33.033531+00:00
 -- url     : https://prove2.me/theorems/c8bdbbac-ce70-5a87-bd9c-3cff2ef5c63d

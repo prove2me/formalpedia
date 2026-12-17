@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_71.Thm_GlobalTheory_CompHt_map_genericPrime_eq_coneIdeal
 -- name    : GlobalTheory.CompHt.map_genericPrime_eq_coneIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:46:49.331722+00:00
 -- url     : https://prove2.me/theorems/0071d85d-f612-5c0e-8980-60943eb9eb46

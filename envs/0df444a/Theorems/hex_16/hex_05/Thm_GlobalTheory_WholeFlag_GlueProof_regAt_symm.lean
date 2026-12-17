@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_05.Thm_GlobalTheory_WholeFlag_GlueProof_regAt_symm
 -- name    : GlobalTheory.WholeFlag.GlueProof.regAt_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:07.069481+00:00
 -- url     : https://prove2.me/theorems/1605373c-5d80-5f60-ae71-4089ddf114d3

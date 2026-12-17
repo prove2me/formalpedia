@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d0.Thm_GlobalTheory_FlagAlternation_coeff_rename_equiv
 -- name    : GlobalTheory.FlagAlternation.coeff_rename_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:41.505483+00:00
 -- url     : https://prove2.me/theorems/3cd0f045-7915-5c4d-95b7-3e9b247bb709

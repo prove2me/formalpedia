@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_b2.Thm_GlobalTheory_T_restricted_product_decay_vacuum
 -- name    : GlobalTheory.T.restricted_product_decay_vacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:45.051768+00:00
 -- url     : https://prove2.me/theorems/6fb2565c-e19d-59d9-b13a-22f69288174b

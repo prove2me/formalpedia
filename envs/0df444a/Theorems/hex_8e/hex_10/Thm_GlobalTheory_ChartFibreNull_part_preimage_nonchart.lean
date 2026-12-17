@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_10.Thm_GlobalTheory_ChartFibreNull_part_preimage_nonchart
 -- name    : GlobalTheory.ChartFibreNull.part_preimage_nonchart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:43.283908+00:00
 -- url     : https://prove2.me/theorems/8e107f3d-dcbb-5d1b-8530-79049bfdb496

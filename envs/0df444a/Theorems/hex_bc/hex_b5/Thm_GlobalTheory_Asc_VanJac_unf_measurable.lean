@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_b5.Thm_GlobalTheory_Asc_VanJac_unf_measurable
 -- name    : GlobalTheory.Asc.VanJac.unf_measurable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:57.844466+00:00
 -- url     : https://prove2.me/theorems/bcb5fb66-c7ac-5ae4-8760-799e7b1f5bdd

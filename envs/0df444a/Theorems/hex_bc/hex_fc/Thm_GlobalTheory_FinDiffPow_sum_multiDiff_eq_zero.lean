@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_fc.Thm_GlobalTheory_FinDiffPow_sum_multiDiff_eq_zero
 -- name    : GlobalTheory.FinDiffPow.sum_multiDiff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:45.315411+00:00
 -- url     : https://prove2.me/theorems/bcfcfb13-9f23-5bde-8ef5-ef683da838dc

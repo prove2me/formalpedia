@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_03.Thm_GlobalTheory_TwoSeq_star_comm
 -- name    : GlobalTheory.TwoSeq.star_comm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:06.285967+00:00
 -- url     : https://prove2.me/theorems/47031423-910d-5a01-b5fa-d59bc9320f86

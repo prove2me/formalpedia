@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_dd.Thm_GlobalTheory_Mum_LamBridge_exists_iso_tens
 -- name    : GlobalTheory.Mum.LamBridge.exists_iso_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:17:42.447549+00:00
 -- url     : https://prove2.me/theorems/c5ddf705-820a-5e0f-8bdb-c1a4a12475b2

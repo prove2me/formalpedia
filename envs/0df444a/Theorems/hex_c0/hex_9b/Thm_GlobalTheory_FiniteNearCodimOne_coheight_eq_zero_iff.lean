@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9b.Thm_GlobalTheory_FiniteNearCodimOne_coheight_eq_zero_iff
 -- name    : GlobalTheory.FiniteNearCodimOne.coheight_eq_zero_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:35.208689+00:00
 -- url     : https://prove2.me/theorems/c09b43ea-525e-51c1-acda-9a9a79a32713

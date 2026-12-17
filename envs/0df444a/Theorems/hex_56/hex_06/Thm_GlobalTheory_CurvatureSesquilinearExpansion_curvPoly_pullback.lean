@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_06.Thm_GlobalTheory_CurvatureSesquilinearExpansion_curvPoly_pullback
 -- name    : GlobalTheory.CurvatureSesquilinearExpansion.curvPoly_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:43:05.535321+00:00
 -- url     : https://prove2.me/theorems/56064eaa-4a67-5bd7-8249-8b7f6783cb20

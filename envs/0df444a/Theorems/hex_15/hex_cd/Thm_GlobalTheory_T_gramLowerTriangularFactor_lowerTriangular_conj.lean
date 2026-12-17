@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_cd.Thm_GlobalTheory_T_gramLowerTriangularFactor_lowerTriangular_conj
 -- name    : GlobalTheory.T.gramLowerTriangularFactor_lowerTriangular_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:27:04.331582+00:00
 -- url     : https://prove2.me/theorems/15cd9906-4c0a-567c-b3ed-32d8be5eed13

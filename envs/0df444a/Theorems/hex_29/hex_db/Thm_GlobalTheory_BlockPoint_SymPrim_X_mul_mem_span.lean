@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_db.Thm_GlobalTheory_BlockPoint_SymPrim_X_mul_mem_span
 -- name    : GlobalTheory.BlockPoint.SymPrim.X_mul_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:51.059997+00:00
 -- url     : https://prove2.me/theorems/29db631b-0c2d-52a7-a7c3-e5f59d81fbfa

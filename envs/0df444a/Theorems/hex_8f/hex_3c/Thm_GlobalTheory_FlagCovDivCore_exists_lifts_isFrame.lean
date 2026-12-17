@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3c.Thm_GlobalTheory_FlagCovDivCore_exists_lifts_isFrame
 -- name    : GlobalTheory.FlagCovDivCore.exists_lifts_isFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:33:49.051038+00:00
 -- url     : https://prove2.me/theorems/8f3cae81-d0e8-5373-af9f-e7c5662217c5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b4.Thm_GlobalTheory_CechPer_crystallineCechDeRhamComparison_bijective_complexAbelian
 -- name    : GlobalTheory.CechPer.crystallineCechDeRhamComparison_bijective_complexAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:28.378489+00:00
 -- url     : https://prove2.me/theorems/31b4e7a8-2761-53e1-ac5a-8e28fa94b6a5

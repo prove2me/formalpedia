@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f4.Thm_GlobalTheory_CompanionTheory_Ar_ZDens_chernDens_sheet
 -- name    : GlobalTheory.CompanionTheory.Ar.ZDens.chernDens_sheet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:58:39.468642+00:00
 -- url     : https://prove2.me/theorems/cff49eee-36f8-574d-af90-cc955dfba436

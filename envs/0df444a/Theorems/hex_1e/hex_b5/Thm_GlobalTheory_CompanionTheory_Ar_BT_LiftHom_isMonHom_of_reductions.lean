@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b5.Thm_GlobalTheory_CompanionTheory_Ar_BT_LiftHom_isMonHom_of_reductions
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.LiftHom.isMonHom_of_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:48:57.573174+00:00
 -- url     : https://prove2.me/theorems/1eb55d84-6b66-5863-87d4-6200299e4efd

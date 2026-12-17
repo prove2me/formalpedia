@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e4.Thm_GlobalTheory_LatJet_An_coordEx
 -- name    : GlobalTheory.LatJet.An.coordEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:06:07.344415+00:00
 -- url     : https://prove2.me/theorems/f4e444a0-ca88-5ef2-9b78-db3d1c504be5

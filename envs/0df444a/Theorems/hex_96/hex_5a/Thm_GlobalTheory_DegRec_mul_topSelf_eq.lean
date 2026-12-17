@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_5a.Thm_GlobalTheory_DegRec_mul_topSelf_eq
 -- name    : GlobalTheory.DegRec.mul_topSelf_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:34.601035+00:00
 -- url     : https://prove2.me/theorems/965adade-c0cd-5c67-b55f-4bd115bf9db6

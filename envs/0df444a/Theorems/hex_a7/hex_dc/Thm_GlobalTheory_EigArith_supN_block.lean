@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_dc.Thm_GlobalTheory_EigArith_supN_block
 -- name    : GlobalTheory.EigArith.supN_block
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:14.187025+00:00
 -- url     : https://prove2.me/theorems/a7dcfeb3-2c1c-5e92-a704-2797682d00ac

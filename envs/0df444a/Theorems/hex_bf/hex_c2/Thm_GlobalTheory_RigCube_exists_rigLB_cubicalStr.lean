@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c2.Thm_GlobalTheory_RigCube_exists_rigLB_cubicalStr
 -- name    : GlobalTheory.RigCube.exists_rigLB_cubicalStr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:59.934402+00:00
 -- url     : https://prove2.me/theorems/bfc241f0-f958-52e3-b999-35572e084448

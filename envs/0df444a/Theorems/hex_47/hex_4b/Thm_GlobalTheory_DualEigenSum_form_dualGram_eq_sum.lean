@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_4b.Thm_GlobalTheory_DualEigenSum_form_dualGram_eq_sum
 -- name    : GlobalTheory.DualEigenSum.form_dualGram_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:25.307621+00:00
 -- url     : https://prove2.me/theorems/474bf222-fae5-555d-bdca-6de2c15a8670

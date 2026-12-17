@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f6.Thm_GlobalTheory_FlagCls_sum_vecMul_lieMat
 -- name    : GlobalTheory.FlagCls.sum_vecMul_lieMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:37.339488+00:00
 -- url     : https://prove2.me/theorems/d3f64966-578a-5bb1-a689-6ba012231735

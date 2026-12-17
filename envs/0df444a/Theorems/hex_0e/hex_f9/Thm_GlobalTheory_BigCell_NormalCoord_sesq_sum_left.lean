@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_f9.Thm_GlobalTheory_BigCell_NormalCoord_sesq_sum_left
 -- name    : GlobalTheory.BigCell.NormalCoord.sesq_sum_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:21:00.291728+00:00
 -- url     : https://prove2.me/theorems/0ef9cfc7-008a-56cd-a823-a343f870f831

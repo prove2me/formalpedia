@@ -1,0 +1,39 @@
+-- Prove2me | Definitions.hex_ef.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionOfProperClosedImmersionModIdeal
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionOfProperClosedImmersionModIdeal
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:31:36.349875+00:00
+-- url     : https://prove2.me/theorems/ef21a8ea-708d-5c3f-ae23-16c780b28c72
+-- title:
+--   Is Closed Immersion Of Proper Closed Immersion Mod Ideal
+-- statement:
+--   Definitions and structural lemmas for Is Closed Immersion Of Proper Closed Immersion Mod Ideal, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IsClosedImmersionOfProperClosedImmersionModIdeal.lean
+
+import Mathlib
+import Definitions.hex_a7.hex_04.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BaseIdealIdeal
+import Definitions.hex_3d.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedEmptyOfUniversallyClosedOfLeJacobsonStatement
+import Definitions.hex_1d.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericallyFiniteFiniteNearCodimOnePoint
+import Definitions.hex_89.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreSubsingletonOfClosedImmersionModIdealStatement
+import Definitions.hex_8b.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteSurjModIdealExistsCongrOneMulMemRangeStatement
+import Definitions.hex_a6.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageAndFiniteAppOfIsFiniteRestriStatement
+import Definitions.hex_b7.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SurjectiveSectionsModBaseIdealOfClosedImmersionStatement
+import Definitions.hex_58.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemBasicOpenOfSubOneMemBaseIdealSheafStatement
+import Definitions.hex_d6.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionMorphismRestrictBasicOpenOfMulMStatement
+import Definitions.hex_30.hex_d3.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsCompletedStrictHens
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory CategoryTheory.Limits AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G.Out GlobalTheory.AbLaw GlobalTheory.FormalAlg
+set_option autoImplicit false
+namespace GlobalTheory.ClosedLev
+end GlobalTheory.ClosedLev
+
+

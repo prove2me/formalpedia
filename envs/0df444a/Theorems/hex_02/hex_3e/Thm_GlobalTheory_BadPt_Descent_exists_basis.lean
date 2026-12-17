@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_3e.Thm_GlobalTheory_BadPt_Descent_exists_basis
 -- name    : GlobalTheory.BadPt.Descent.exists_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:27.849627+00:00
 -- url     : https://prove2.me/theorems/023ea196-3142-5639-9a64-bb3093e7e3ab

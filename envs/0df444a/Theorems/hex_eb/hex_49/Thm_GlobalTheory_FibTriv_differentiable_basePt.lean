@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_49.Thm_GlobalTheory_FibTriv_differentiable_basePt
 -- name    : GlobalTheory.FibTriv.differentiable_basePt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:20:47.127165+00:00
 -- url     : https://prove2.me/theorems/eb49ec47-fd33-52ca-9fbe-c1705b2626bb

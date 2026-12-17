@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_a0.Thm_GlobalTheory_DimDeg_exists_hasDim
 -- name    : GlobalTheory.DimDeg.exists_hasDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:17.451521+00:00
 -- url     : https://prove2.me/theorems/8ba03b53-b0c2-53ce-81f5-9a05b5273a19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_56.Thm_UpperTheory_Cb_pow_polarization_iso_pullback_of_descent
 -- name    : UpperTheory.Cb.pow_polarization_iso_pullback_of_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:45.537535+00:00
 -- url     : https://prove2.me/theorems/37564fbb-b917-5f26-bebd-946f51a62f50

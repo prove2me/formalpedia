@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_03.Thm_GlobalTheory_ConstLat_MinorQuot_colMinor_pos
 -- name    : GlobalTheory.ConstLat.MinorQuot.colMinor_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:00:40.561493+00:00
 -- url     : https://prove2.me/theorems/3003233c-473a-52f7-af27-c75341827f94

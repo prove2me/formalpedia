@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ef.Thm_GlobalTheory_T_archimedean_existence_everywhere
 -- name    : GlobalTheory.T.archimedean_existence_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:20:20.237494+00:00
 -- url     : https://prove2.me/theorems/ccefae09-eef9-5015-9537-85a642e9b526

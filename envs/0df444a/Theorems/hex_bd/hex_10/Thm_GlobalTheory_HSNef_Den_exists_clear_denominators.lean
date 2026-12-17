@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_10.Thm_GlobalTheory_HSNef_Den_exists_clear_denominators
 -- name    : GlobalTheory.HSNef.Den.exists_clear_denominators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:35.583736+00:00
 -- url     : https://prove2.me/theorems/bd103e16-1e96-578e-8ff1-508df86f441f

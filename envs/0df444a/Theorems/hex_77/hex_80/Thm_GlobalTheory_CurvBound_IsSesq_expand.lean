@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_80.Thm_GlobalTheory_CurvBound_IsSesq_expand
 -- name    : GlobalTheory.CurvBound.IsSesq_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:25.017796+00:00
 -- url     : https://prove2.me/theorems/7780106a-a6d7-5cdd-a7fd-ccf125c1144e

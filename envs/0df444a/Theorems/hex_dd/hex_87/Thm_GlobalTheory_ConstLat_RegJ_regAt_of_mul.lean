@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_87.Thm_GlobalTheory_ConstLat_RegJ_regAt_of_mul
 -- name    : GlobalTheory.ConstLat.RegJ.regAt_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:40.382476+00:00
 -- url     : https://prove2.me/theorems/dd873e43-1428-59b6-8524-7154a8ed2467

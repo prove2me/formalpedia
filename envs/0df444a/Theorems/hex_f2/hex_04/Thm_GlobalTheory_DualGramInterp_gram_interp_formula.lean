@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_04.Thm_GlobalTheory_DualGramInterp_gram_interp_formula
 -- name    : GlobalTheory.DualGramInterp.gram_interp_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:03:17.983809+00:00
 -- url     : https://prove2.me/theorems/f2047ce3-7cc2-5c26-b939-5e796473e207

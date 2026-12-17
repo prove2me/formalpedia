@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b8.Thm_GlobalTheory_Heat_Gens_gens
 -- name    : GlobalTheory.Heat.Gens.gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:02:19.369937+00:00
 -- url     : https://prove2.me/theorems/9ab806d3-b676-5424-9de1-3ccddbe30a8d

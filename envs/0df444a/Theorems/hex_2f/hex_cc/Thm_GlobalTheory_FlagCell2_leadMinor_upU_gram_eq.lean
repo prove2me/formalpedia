@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cc.Thm_GlobalTheory_FlagCell2_leadMinor_upU_gram_eq
 -- name    : GlobalTheory.FlagCell2.leadMinor_upU_gram_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:53.271799+00:00
 -- url     : https://prove2.me/theorems/2fcc4c66-f3da-5647-9c2d-e1b80a310edc

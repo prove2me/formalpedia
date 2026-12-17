@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_70.Thm_GlobalTheory_FibTheta_ofValues_add
 -- name    : GlobalTheory.FibTheta.ofValues_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:41.476638+00:00
 -- url     : https://prove2.me/theorems/f7706963-1065-5bed-982b-d50168c0383d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_b7.Thm_GlobalTheory_T_generates_sections_of_thetaSymmetricFunctions_ne_zero
 -- name    : GlobalTheory.T.generates_sections_of_thetaSymmetricFunctions_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:21.855277+00:00
 -- url     : https://prove2.me/theorems/30b7e8aa-12b2-5ddf-8223-b6ed8d0b8009

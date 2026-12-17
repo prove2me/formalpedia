@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_19.Thm_GlobalTheory_FlagCell2_SchurRow_schur
 -- name    : GlobalTheory.FlagCell2.SchurRow.schur
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:14.907824+00:00
 -- url     : https://prove2.me/theorems/26191ae7-c207-52a8-9f96-32f0bb4e0870

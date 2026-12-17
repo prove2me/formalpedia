@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_8a.Thm_GlobalTheory_T_holomorphic_map_to_projective_space
 -- name    : GlobalTheory.T.holomorphic_map_to_projective_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:13:05.049249+00:00
 -- url     : https://prove2.me/theorems/af8a2bba-5f35-534e-ab94-5c77c080c983

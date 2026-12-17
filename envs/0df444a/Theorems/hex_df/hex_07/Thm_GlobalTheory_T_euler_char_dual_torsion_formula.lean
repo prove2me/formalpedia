@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_07.Thm_GlobalTheory_T_euler_char_dual_torsion_formula
 -- name    : GlobalTheory.T.euler_char_dual_torsion_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:39.501615+00:00
 -- url     : https://prove2.me/theorems/df07bfbc-7721-584c-8ed4-f5bc42b8e61e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_43.Thm_GlobalTheory_BadPt_Fibre_forms_eq_span
 -- name    : GlobalTheory.BadPt.Fibre.forms_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:09.659343+00:00
 -- url     : https://prove2.me/theorems/cf43b976-cbc3-5c16-b011-0b627e465cff

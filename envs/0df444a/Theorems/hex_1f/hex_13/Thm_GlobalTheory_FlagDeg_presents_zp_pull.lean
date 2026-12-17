@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_13.Thm_GlobalTheory_FlagDeg_presents_zp_pull
 -- name    : GlobalTheory.FlagDeg.presents_zp_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:15.349746+00:00
 -- url     : https://prove2.me/theorems/1f13cd92-c507-50a7-94b6-f77fcc01fd4c

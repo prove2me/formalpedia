@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_03.Thm_GlobalTheory_EigLetters_fullG_basis
 -- name    : GlobalTheory.EigLetters.fullG_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:24:29.380832+00:00
 -- url     : https://prove2.me/theorems/de03c4bd-48e5-52d9-90ae-837aa31f8ed3

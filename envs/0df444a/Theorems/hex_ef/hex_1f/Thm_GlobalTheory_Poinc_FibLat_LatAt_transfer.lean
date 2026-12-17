@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_1f.Thm_GlobalTheory_Poinc_FibLat_LatAt_transfer
 -- name    : GlobalTheory.Poinc.FibLat.LatAt.transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:49.478485+00:00
 -- url     : https://prove2.me/theorems/ef1fa7fa-d208-5ec5-aee4-d53eb27892f1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f6.Thm_GlobalTheory_CochAbKer_isTangent_one
 -- name    : GlobalTheory.CochAbKer.isTangent_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:21.507729+00:00
 -- url     : https://prove2.me/theorems/4af6aca6-aa3f-5c31-96db-61b8f3ed8676

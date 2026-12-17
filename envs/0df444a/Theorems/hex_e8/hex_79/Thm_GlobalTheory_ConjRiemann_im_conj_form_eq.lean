@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_79.Thm_GlobalTheory_ConjRiemann_im_conj_form_eq
 -- name    : GlobalTheory.ConjRiemann.im_conj_form_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:46:40.974078+00:00
 -- url     : https://prove2.me/theorems/e879dd1b-34cf-534c-954c-01e9efe89e40

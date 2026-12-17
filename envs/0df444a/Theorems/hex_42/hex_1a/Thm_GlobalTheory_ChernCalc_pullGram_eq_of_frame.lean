@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_1a.Thm_GlobalTheory_ChernCalc_pullGram_eq_of_frame
 -- name    : GlobalTheory.ChernCalc.pullGram_eq_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:21:18.874482+00:00
 -- url     : https://prove2.me/theorems/421ac6bf-9bf1-5cdd-bdce-d389dae79e07

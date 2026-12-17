@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_6d.Thm_GlobalTheory_CoverDegProj_exists_open_covering_charts
 -- name    : GlobalTheory.CoverDegProj.exists_open_covering_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:51.598606+00:00
 -- url     : https://prove2.me/theorems/e26d2e7e-b345-53ba-89a4-554f9511e4dd

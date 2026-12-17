@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_11.Thm_GlobalTheory_ChernPull_c1F_pull_eq_pullF_c1F
 -- name    : GlobalTheory.ChernPull.c1F_pull_eq_pullF_c1F
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:22:13.373381+00:00
 -- url     : https://prove2.me/theorems/5a117f18-a245-5ec8-bbf1-b028b1a42011

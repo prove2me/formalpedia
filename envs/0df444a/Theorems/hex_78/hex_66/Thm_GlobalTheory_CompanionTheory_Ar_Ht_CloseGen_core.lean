@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_66.Thm_GlobalTheory_CompanionTheory_Ar_Ht_CloseGen_core
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.CloseGen.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:31.137738+00:00
 -- url     : https://prove2.me/theorems/7866e03b-ecad-5825-8baf-bf247222f125

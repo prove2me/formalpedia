@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ab.Thm_GlobalTheory_CxForm_SmoothCoef_contDiffOn_coef
 -- name    : GlobalTheory.CxForm.SmoothCoef.contDiffOn_coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:49.46922+00:00
 -- url     : https://prove2.me/theorems/8dab8c3b-5ec7-5485-b9f3-a1f55ce2cb9e

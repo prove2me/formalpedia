@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_64.Thm_GlobalTheory_AbDatum_corr_pull
 -- name    : GlobalTheory.AbDatum.corr_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:25.258534+00:00
 -- url     : https://prove2.me/theorems/3c6467e2-3130-5e26-9741-cf474b21da87

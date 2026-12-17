@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_52.Thm_GlobalTheory_T_pre_model_chart_section
 -- name    : GlobalTheory.T.pre_model_chart_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:26.887926+00:00
 -- url     : https://prove2.me/theorems/5752ca4e-8348-5110-9fb0-1f3d5471dc0b

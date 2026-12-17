@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_14.Thm_GlobalTheory_HodgeChgSmooth_smoothOn_ph
 -- name    : GlobalTheory.HodgeChgSmooth.smoothOn_ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:43:54.912716+00:00
 -- url     : https://prove2.me/theorems/c1141372-7d4a-5aee-a813-17ad4aa8eb01

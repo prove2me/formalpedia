@@ -1,0 +1,54 @@
+-- Prove2me | Definitions.hex_77.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBoundaryStrataSubvariety
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBoundaryStrataSubvariety
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T13:00:06.95249+00:00
+-- url     : https://prove2.me/theorems/77507e3e-0366-527d-b3ec-06ce401b6d92
+-- title:
+--   Exists Boundary Strata Subvariety
+-- statement:
+--   Definitions and structural lemmas for Exists Boundary Strata Subvariety, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsBoundaryStrataSubvariety.lean
+
+import Mathlib
+import Definitions.hex_74.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpMapCompSpMap
+import Definitions.hex_6b.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedIrreducibleAnalyticStatement
+import Definitions.hex_18.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsChartOffClosedSubsetStatement
+import Definitions.hex_75.hex_5d.Def_ReciprocityTheory_AnalyticForms_PotentialTheory_IsCompatChartRestrOpen
+import Definitions.hex_df.hex_79.Def_ReciprocityTheory_AnalyticForms_PotentialTheory_Degree
+import Definitions.hex_35.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteIrreducibleComponentsComplexFibreStatement
+import Definitions.hex_73.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RangeUniformizationEqPointsOfSubvarietyStatement
+import Definitions.hex_27.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClosedImmersionGenericComplexFibreStatement
+import Definitions.hex_a9.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ComplexComponentAvoidsProperClosedStatement
+import Definitions.hex_5c.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlgebraicChartIrreducibleComponentLocalStatement
+import Definitions.hex_65.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AlgebraicChartLocalAnalyticParamStatement
+import Definitions.hex_3e.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MaximalIrreducibleAbelianLocusComponentStatement
+import Definitions.hex_bc.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrreducibleComponentsNoetherianFiniteStatement
+import Definitions.hex_91.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NoetherianSpaceGenericComplexFibreStatement
+import Definitions.hex_aa.hex_14.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocallyOfFiniteTypeGenericFibreStatement
+import Definitions.hex_ef.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IrreducibleAnalyticInFiniteUnionStatement
+import Theorems.hex_80.hex_2c.Thm_Formalism_FrobeniusOrbits_Cond_emb
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology MeasureTheory Matrix NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.Points GlobalTheory.CxPts GlobalTheory.VB GlobalTheory.HermFrame GlobalTheory.ArInt GlobalTheory.CovTest GlobalTheory.VdmRec GlobalTheory.ArchLim
+open GlobalTheory.MixDens (part IsDens chernMat emb)
+open GlobalTheory.FlagFibre (Low uni)
+open ReciprocityTheory.L2DbarEstimates (V cHess bas)
+open ReciprocityTheory.AnForm.M (LocPot FinHolAtlas IsPotential IsSection)
+open GlobalTheory.IndefiniteRowSideFullHecke.BoundaryPolynomialFunctions (IsProjective IsIrreducibleAnalytic IsIrreducibleComponent regularLocus regIntegral normSec absLogNorm boundary rFun poincarePot IsBoundarySetting)
+open Formalism.BasicNotions Formalism.L2.Pj GlobalTheory.Toroidal GlobalTheory.ShFam GlobalTheory.ShFam.Hor GlobalTheory.Mean4O
+open scoped ContDiff ComplexOrder ENNReal Classical
+open GlobalTheory.HorComp
+set_option autoImplicit false
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d3.Thm_GlobalTheory_Asc_VanJac_jacobiToBesselFlatMap_core_translate
 -- name    : GlobalTheory.Asc.VanJac.jacobiToBesselFlatMap_core_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:20.36356+00:00
 -- url     : https://prove2.me/theorems/39d332b8-1457-569d-bdcb-30f57ba99431

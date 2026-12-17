@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_89.Thm_GlobalTheory_BadPt_Descent_resSec_iff
 -- name    : GlobalTheory.BadPt.Descent.resSec_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:47.294181+00:00
 -- url     : https://prove2.me/theorems/5589d026-3fbc-577d-a760-7e8fdcbc69c5

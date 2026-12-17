@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_7c.Thm_GlobalTheory_T_exists_readsStd_of_readsLow_of_allTrue
 -- name    : GlobalTheory.T.exists_readsStd_of_readsLow_of_allTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:06.937869+00:00
 -- url     : https://prove2.me/theorems/b97c7c42-709e-5cc8-8155-0ed664f901cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bd.Thm_GlobalTheory_HtGen_FlagPoint_residueCharacteristic_eq
 -- name    : GlobalTheory.HtGen.FlagPoint.residueCharacteristic_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:40:36.244485+00:00
 -- url     : https://prove2.me/theorems/6dbde711-07c7-53ea-bc5c-aacb10029478

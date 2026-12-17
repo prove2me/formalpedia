@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_32.Thm_GlobalTheory_T_jacquetRallisUnitMatch_succ
 -- name    : GlobalTheory.T.jacquetRallisUnitMatch_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:23:25.04439+00:00
 -- url     : https://prove2.me/theorems/0d327c05-e8d8-555e-8e47-fed6cb8bf0dc

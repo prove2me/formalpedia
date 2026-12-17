@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c9.Thm_GlobalTheory_T_torusExtension_smooth_affine_surjective_fourierTerms
 -- name    : GlobalTheory.T.torusExtension_smooth_affine_surjective_fourierTerms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:49.384799+00:00
 -- url     : https://prove2.me/theorems/40c96594-86e5-5443-9457-c1cbd6efe8e9

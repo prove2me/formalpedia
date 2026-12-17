@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d6.Thm_GlobalTheory_T_contDiffOn_coefficients_complexForm_mul
 -- name    : GlobalTheory.T.contDiffOn_coefficients_complexForm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:19.321709+00:00
 -- url     : https://prove2.me/theorems/c1d6c1c5-d59a-574f-b88f-90a5186ad993

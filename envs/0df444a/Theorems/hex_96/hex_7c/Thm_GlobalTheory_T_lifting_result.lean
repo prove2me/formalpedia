@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7c.Thm_GlobalTheory_T_lifting_result
 -- name    : GlobalTheory.T.lifting_result
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:33.550682+00:00
 -- url     : https://prove2.me/theorems/967c0db7-5edc-5a22-ade1-8be39757f797

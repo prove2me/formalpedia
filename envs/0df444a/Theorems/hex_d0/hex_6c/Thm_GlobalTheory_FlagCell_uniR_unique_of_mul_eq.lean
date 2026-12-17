@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_6c.Thm_GlobalTheory_FlagCell_uniR_unique_of_mul_eq
 -- name    : GlobalTheory.FlagCell.uniR_unique_of_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:02:53.649334+00:00
 -- url     : https://prove2.me/theorems/d06c9cc3-bdcf-5159-bf9d-633b0a2f2eef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_2c.Thm_GlobalTheory_RRDev_psi_eq_genRank_mul_degCh2
 -- name    : GlobalTheory.RRDev.psi_eq_genRank_mul_degCh2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:47.016964+00:00
 -- url     : https://prove2.me/theorems/122ce0fe-486f-5272-a5bc-3549a7daa078

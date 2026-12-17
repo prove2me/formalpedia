@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6b.Thm_GlobalTheory_T_exists_quadratic_extension_reads_low_of_true
 -- name    : GlobalTheory.T.exists_quadratic_extension_reads_low_of_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:33.204383+00:00
 -- url     : https://prove2.me/theorems/9a6bd218-25db-5c23-974d-70b3355955d7

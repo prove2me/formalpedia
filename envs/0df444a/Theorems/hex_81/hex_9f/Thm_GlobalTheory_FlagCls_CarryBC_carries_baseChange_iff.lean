@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_9f.Thm_GlobalTheory_FlagCls_CarryBC_carries_baseChange_iff
 -- name    : GlobalTheory.FlagCls.CarryBC.carries_baseChange_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:50.5855+00:00
 -- url     : https://prove2.me/theorems/819f52ff-efea-54eb-add5-4717c65113cf

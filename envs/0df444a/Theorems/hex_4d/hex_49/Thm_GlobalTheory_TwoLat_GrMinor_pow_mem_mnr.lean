@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_49.Thm_GlobalTheory_TwoLat_GrMinor_pow_mem_mnr
 -- name    : GlobalTheory.TwoLat.GrMinor.pow_mem_mnr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:34.563776+00:00
 -- url     : https://prove2.me/theorems/4d49baef-b10b-5566-89d8-fe6f6ac7de01

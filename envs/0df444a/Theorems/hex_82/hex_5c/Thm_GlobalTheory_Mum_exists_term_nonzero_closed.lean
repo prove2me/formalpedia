@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_5c.Thm_GlobalTheory_Mum_exists_term_nonzero_closed
 -- name    : GlobalTheory.Mum.exists_term_nonzero_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:17:16.219879+00:00
 -- url     : https://prove2.me/theorems/825c48fa-6a5e-5395-bfec-3a4b3738278a

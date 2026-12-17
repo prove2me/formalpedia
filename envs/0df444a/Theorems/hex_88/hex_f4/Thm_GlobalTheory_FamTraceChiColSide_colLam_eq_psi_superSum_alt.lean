@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_f4.Thm_GlobalTheory_FamTraceChiColSide_colLam_eq_psi_superSum_alt
 -- name    : GlobalTheory.FamTraceChiColSide.colLam_eq_psi_superSum_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:12:08.649345+00:00
 -- url     : https://prove2.me/theorems/88f4be61-c6fe-5f58-80de-8a7a8f62527b

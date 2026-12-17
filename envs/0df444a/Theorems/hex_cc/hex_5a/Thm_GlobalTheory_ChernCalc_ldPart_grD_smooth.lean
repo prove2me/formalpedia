@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5a.Thm_GlobalTheory_ChernCalc_ldPart_grD_smooth
 -- name    : GlobalTheory.ChernCalc.ldPart_grD_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:07:05.098118+00:00
 -- url     : https://prove2.me/theorems/cc5a43a4-69da-5a1d-88d5-b1799f6f8437

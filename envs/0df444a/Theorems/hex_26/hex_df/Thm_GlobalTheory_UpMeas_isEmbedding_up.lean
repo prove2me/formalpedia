@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_df.Thm_GlobalTheory_UpMeas_isEmbedding_up
 -- name    : GlobalTheory.UpMeas.isEmbedding_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:47.346033+00:00
 -- url     : https://prove2.me/theorems/26dff09f-7e1e-5d61-b9ed-929c06d0fdec

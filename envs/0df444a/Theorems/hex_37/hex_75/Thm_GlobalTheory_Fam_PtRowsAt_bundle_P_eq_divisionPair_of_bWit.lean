@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_75.Thm_GlobalTheory_Fam_PtRowsAt_bundle_P_eq_divisionPair_of_bWit
 -- name    : GlobalTheory.Fam.PtRowsAt.bundle_P_eq_divisionPair_of_bWit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:06.181461+00:00
 -- url     : https://prove2.me/theorems/37757c0d-1d2e-5b50-afc2-068c13e29d90

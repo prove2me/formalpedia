@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_72.Thm_GlobalTheory_T_is_compact_base_level_subgroup
 -- name    : GlobalTheory.T.is_compact_base_level_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:22.870802+00:00
 -- url     : https://prove2.me/theorems/bd7285af-0996-50a1-a157-49ad6398d13b

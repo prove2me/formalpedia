@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_4f.Thm_GlobalTheory_HSApp_germ_eq_unit_mul_evaluation_ideal
 -- name    : GlobalTheory.HSApp.germ_eq_unit_mul_evaluation_ideal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:38:42.449458+00:00
 -- url     : https://prove2.me/theorems/0b4f8829-5b7c-5ae6-b50b-d7a2ca1f9799

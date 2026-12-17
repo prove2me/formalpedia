@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f9.Thm_GlobalTheory_Asc_VanJac_gen_is
 -- name    : GlobalTheory.Asc.VanJac.gen_is
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:26.864482+00:00
 -- url     : https://prove2.me/theorems/ddf985ba-59ed-55d5-9c78-bf9fe68efb99

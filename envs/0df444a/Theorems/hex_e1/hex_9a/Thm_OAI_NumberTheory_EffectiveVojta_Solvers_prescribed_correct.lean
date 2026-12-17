@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9a.Thm_OAI_NumberTheory_EffectiveVojta_Solvers_prescribed_correct
 -- name    : OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:12:38.440381+00:00
 -- url     : https://prove2.me/theorems/e19a85d3-6483-5675-b8c5-d301559c860a

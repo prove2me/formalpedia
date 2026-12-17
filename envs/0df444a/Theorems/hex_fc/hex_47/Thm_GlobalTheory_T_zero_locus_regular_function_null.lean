@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_47.Thm_GlobalTheory_T_zero_locus_regular_function_null
 -- name    : GlobalTheory.T.zero_locus_regular_function_null
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:48.576527+00:00
 -- url     : https://prove2.me/theorems/fc47a515-79d7-560b-805a-0a2e8c36a1ae

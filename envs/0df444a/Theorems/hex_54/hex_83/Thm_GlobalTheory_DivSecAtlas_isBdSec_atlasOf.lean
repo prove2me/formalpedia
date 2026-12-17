@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_83.Thm_GlobalTheory_DivSecAtlas_isBdSec_atlasOf
 -- name    : GlobalTheory.DivSecAtlas.isBdSec_atlasOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:44.911996+00:00
 -- url     : https://prove2.me/theorems/5483af19-dd87-59fa-a290-5f5aaef28a08

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0a.Thm_GlobalTheory_SS_exists_ampleCub_of_isAbelianScheme
 -- name    : GlobalTheory.SS.exists_ampleCub_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:28.803469+00:00
 -- url     : https://prove2.me/theorems/790a144f-fc13-5f9b-aa01-bd269884c2b8

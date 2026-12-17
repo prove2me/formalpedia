@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c4.Thm_GlobalTheory_CurvJet_mContDiffAt_mix
 -- name    : GlobalTheory.CurvJet.mContDiffAt_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:26.953633+00:00
 -- url     : https://prove2.me/theorems/ddc4970c-9d50-5f06-ab3d-552b21e6884a

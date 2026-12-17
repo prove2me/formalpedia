@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8f.Thm_GlobalTheory_FrobAdjoint_map_eq_verschiebung
 -- name    : GlobalTheory.FrobAdjoint.map_eq_verschiebung
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:08.461034+00:00
 -- url     : https://prove2.me/theorems/398faeff-d12c-546f-a503-78fb75b6e13f

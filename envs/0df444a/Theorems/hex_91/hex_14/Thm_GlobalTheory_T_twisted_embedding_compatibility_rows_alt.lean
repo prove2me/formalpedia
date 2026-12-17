@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_14.Thm_GlobalTheory_T_twisted_embedding_compatibility_rows_alt
 -- name    : GlobalTheory.T.twisted_embedding_compatibility_rows_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:32:38.319366+00:00
 -- url     : https://prove2.me/theorems/9114b940-84ad-563c-9078-4ec357ed439f

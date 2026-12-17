@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_56.Thm_GlobalTheory_ChDens_wedge_le
 -- name    : GlobalTheory.ChDens.wedge_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:00.490131+00:00
 -- url     : https://prove2.me/theorems/1f568ff0-cdfc-59b2-8eb7-467b44637a51

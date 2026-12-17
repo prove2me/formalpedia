@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_42.Thm_GlobalTheory_ChernCalc_FrameInv_conj_pow
 -- name    : GlobalTheory.ChernCalc.FrameInv.conj_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:18.495709+00:00
 -- url     : https://prove2.me/theorems/854269db-a49b-5fd6-b1fe-03e9cfc528b4

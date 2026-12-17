@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_13.Thm_GlobalTheory_FlagCell_pullbackComp_congr_app_pullbackSections
 -- name    : GlobalTheory.FlagCell.pullbackComp_congr_app_pullbackSections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:31.415745+00:00
 -- url     : https://prove2.me/theorems/a813c8ad-be24-5cb5-a1d0-9bc65549f3b9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_00.Thm_GlobalTheory_T_chernPart_over_properClosed_eq_zero
 -- name    : GlobalTheory.T.chernPart_over_properClosed_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:10:20.940641+00:00
 -- url     : https://prove2.me/theorems/3e008d62-0163-5857-99bc-6e3b87e90165

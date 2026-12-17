@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2f.Thm_GlobalTheory_CompanionTheory_ArchDom_ofReal_abs_norm_mul_le
 -- name    : GlobalTheory.CompanionTheory.ArchDom.ofReal_abs_norm_mul_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:11.327023+00:00
 -- url     : https://prove2.me/theorems/582f2993-683e-5461-9b56-d0e73ec7c163

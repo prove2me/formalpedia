@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ac.Thm_GlobalTheory_RayTan_exists_basis_isInv
 -- name    : GlobalTheory.RayTan.exists_basis_isInv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:29.333269+00:00
 -- url     : https://prove2.me/theorems/f5ac4d95-a907-54a0-864f-96f7cad51c6f

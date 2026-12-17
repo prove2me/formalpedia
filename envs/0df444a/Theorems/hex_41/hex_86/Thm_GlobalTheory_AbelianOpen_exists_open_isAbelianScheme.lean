@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_86.Thm_GlobalTheory_AbelianOpen_exists_open_isAbelianScheme
 -- name    : GlobalTheory.AbelianOpen.exists_open_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:53.941332+00:00
 -- url     : https://prove2.me/theorems/418695eb-affb-591b-b899-b42ae5cabaff

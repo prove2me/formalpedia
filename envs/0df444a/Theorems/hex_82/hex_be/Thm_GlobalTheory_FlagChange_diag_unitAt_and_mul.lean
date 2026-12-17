@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_be.Thm_GlobalTheory_FlagChange_diag_unitAt_and_mul
 -- name    : GlobalTheory.FlagChange.diag_unitAt_and_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:56.116858+00:00
 -- url     : https://prove2.me/theorems/82be5524-0583-5d20-af84-9a69fa01bfe5

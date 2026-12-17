@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_e4.Thm_GlobalTheory_HodgeWeil_fst_epsPoint
 -- name    : GlobalTheory.HodgeWeil.fst_epsPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:26.069939+00:00
 -- url     : https://prove2.me/theorems/ede477b8-57bd-5e4d-aef8-1ef7c203e0ee

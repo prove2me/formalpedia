@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5f.Thm_GlobalTheory_CurvJet_mContDiffAt_mdbar
 -- name    : GlobalTheory.CurvJet.mContDiffAt_mdbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:39.407581+00:00
 -- url     : https://prove2.me/theorems/af5fdce5-d253-5dcf-bc68-211ee6e93163

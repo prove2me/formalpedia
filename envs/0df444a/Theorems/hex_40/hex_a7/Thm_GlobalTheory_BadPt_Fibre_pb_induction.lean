@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a7.Thm_GlobalTheory_BadPt_Fibre_pb_induction
 -- name    : GlobalTheory.BadPt.Fibre.pb_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:30.548476+00:00
 -- url     : https://prove2.me/theorems/40a75de0-387c-52ca-9e32-8b0227473c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_9c.Thm_GlobalTheory_ChernCalc_isMetricFr_pullGram
 -- name    : GlobalTheory.ChernCalc.isMetricFr_pullGram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:33.624834+00:00
 -- url     : https://prove2.me/theorems/d39ce941-1450-5ee8-a016-289092beea8a

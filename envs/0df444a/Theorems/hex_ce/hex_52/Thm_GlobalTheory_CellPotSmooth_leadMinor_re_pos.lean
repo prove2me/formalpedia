@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_52.Thm_GlobalTheory_CellPotSmooth_leadMinor_re_pos
 -- name    : GlobalTheory.CellPotSmooth.leadMinor_re_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:19.618485+00:00
 -- url     : https://prove2.me/theorems/ce52d6f5-6958-5fca-a018-5a355f2ec5ea

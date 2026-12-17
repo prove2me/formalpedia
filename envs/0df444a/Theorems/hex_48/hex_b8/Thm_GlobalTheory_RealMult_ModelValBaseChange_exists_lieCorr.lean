@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_b8.Thm_GlobalTheory_RealMult_ModelValBaseChange_exists_lieCorr
 -- name    : GlobalTheory.RealMult.ModelValBaseChange.exists_lieCorr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:02.16213+00:00
 -- url     : https://prove2.me/theorems/48b8a52d-e8e5-54b9-81c1-c0997b97072c

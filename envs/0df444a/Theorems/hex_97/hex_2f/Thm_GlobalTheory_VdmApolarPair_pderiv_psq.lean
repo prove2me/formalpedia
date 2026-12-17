@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2f.Thm_GlobalTheory_VdmApolarPair_pderiv_psq
 -- name    : GlobalTheory.VdmApolarPair.pderiv_psq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:28.124734+00:00
 -- url     : https://prove2.me/theorems/972f2a6c-c3a6-5344-99de-98aeb638d948

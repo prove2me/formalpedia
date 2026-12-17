@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_5f.Thm_GlobalTheory_EigArith_prj_mul
 -- name    : GlobalTheory.EigArith.prj_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:09.557369+00:00
 -- url     : https://prove2.me/theorems/895ff9ae-24ce-516a-8475-363892267f02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_db.Thm_GlobalTheory_HSNef_TwistSmall_le_dual_pow_shift
 -- name    : GlobalTheory.HSNef.TwistSmall.le_dual_pow_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:33.199513+00:00
 -- url     : https://prove2.me/theorems/b9dbc8c0-2aa8-5e57-b7e5-877067a57eb3

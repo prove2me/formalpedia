@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_e2.Thm_GlobalTheory_T_isUnitarySplitting_transportedDoubledWeilDatum
 -- name    : GlobalTheory.T.isUnitarySplitting_transportedDoubledWeilDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:21:08.356406+00:00
 -- url     : https://prove2.me/theorems/00e2144f-4a95-5cb9-8d0c-7fb6e1edb7b8

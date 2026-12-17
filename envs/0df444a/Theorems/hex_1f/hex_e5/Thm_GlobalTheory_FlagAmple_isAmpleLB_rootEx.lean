@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e5.Thm_GlobalTheory_FlagAmple_isAmpleLB_rootEx
 -- name    : GlobalTheory.FlagAmple.isAmpleLB_rootEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:27.425127+00:00
 -- url     : https://prove2.me/theorems/1fe56fc5-16ae-58c2-a0a7-cdd48f5b29fe

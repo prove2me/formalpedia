@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_2e.Thm_GlobalTheory_KerExt_kernel_killed
 -- name    : GlobalTheory.KerExt.kernel_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:03:51.698488+00:00
 -- url     : https://prove2.me/theorems/3b2e9e75-8ad8-5e67-88ca-05959699f1c5

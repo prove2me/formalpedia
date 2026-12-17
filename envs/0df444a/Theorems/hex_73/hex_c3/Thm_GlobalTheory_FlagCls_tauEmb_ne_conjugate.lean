@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_c3.Thm_GlobalTheory_FlagCls_tauEmb_ne_conjugate
 -- name    : GlobalTheory.FlagCls.tauEmb_ne_conjugate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:53.625301+00:00
 -- url     : https://prove2.me/theorems/73c3a69e-417d-53c5-9556-6419bf4af87c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_74.Thm_GlobalTheory_BadPt_Descent_exists_frame
 -- name    : GlobalTheory.BadPt.Descent.exists_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:17.749982+00:00
 -- url     : https://prove2.me/theorems/63745fbc-16e5-56f9-be68-2d8b94c46257

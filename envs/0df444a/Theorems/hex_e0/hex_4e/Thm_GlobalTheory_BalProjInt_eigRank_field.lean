@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_4e.Thm_GlobalTheory_BalProjInt_eigRank_field
 -- name    : GlobalTheory.BalProjInt.eigRank_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:06:27.826474+00:00
 -- url     : https://prove2.me/theorems/e04e9e56-4d05-55a5-bd85-55a80331e96c

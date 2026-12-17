@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_3d.Thm_GlobalTheory_T_varietyComplexPointsMap_isHolomorphic
 -- name    : GlobalTheory.T.varietyComplexPointsMap_isHolomorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:09.710247+00:00
 -- url     : https://prove2.me/theorems/af3d20d2-0efc-54e9-9cd6-7d20f140c0b9

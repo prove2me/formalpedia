@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_57.Thm_GlobalTheory_SubsetVecs_subset_vectors
 -- name    : GlobalTheory.SubsetVecs.subset_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:21:39.800717+00:00
 -- url     : https://prove2.me/theorems/cc57c2e6-7ae0-5aa2-bcb7-3e0d9a0b1534

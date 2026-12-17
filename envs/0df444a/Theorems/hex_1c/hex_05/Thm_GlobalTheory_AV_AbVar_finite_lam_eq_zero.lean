@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_05.Thm_GlobalTheory_AV_AbVar_finite_lam_eq_zero
 -- name    : GlobalTheory.AV.AbVar.finite_lam_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:53.267755+00:00
 -- url     : https://prove2.me/theorems/1c05fb5a-b4df-5ed4-afd9-7f1370ac970b

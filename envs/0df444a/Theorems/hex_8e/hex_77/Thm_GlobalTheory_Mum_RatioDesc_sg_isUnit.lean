@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_77.Thm_GlobalTheory_Mum_RatioDesc_sg_isUnit
 -- name    : GlobalTheory.Mum.RatioDesc.sg_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:19:11.26341+00:00
 -- url     : https://prove2.me/theorems/8e7757ed-270b-51fd-9f28-6860e522ae86

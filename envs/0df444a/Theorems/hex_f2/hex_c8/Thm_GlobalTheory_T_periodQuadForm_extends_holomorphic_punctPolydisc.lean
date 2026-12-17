@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c8.Thm_GlobalTheory_T_periodQuadForm_extends_holomorphic_punctPolydisc
 -- name    : GlobalTheory.T.periodQuadForm_extends_holomorphic_punctPolydisc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:32.873623+00:00
 -- url     : https://prove2.me/theorems/f2c82502-a7d7-5986-9c72-f9d05afdaa24

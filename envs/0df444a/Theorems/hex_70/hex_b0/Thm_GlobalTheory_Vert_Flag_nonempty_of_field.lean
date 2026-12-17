@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b0.Thm_GlobalTheory_Vert_Flag_nonempty_of_field
 -- name    : GlobalTheory.Vert.Flag.nonempty_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:30.611652+00:00
 -- url     : https://prove2.me/theorems/70b0203e-515d-5f20-ae1a-6eb1d96b7535

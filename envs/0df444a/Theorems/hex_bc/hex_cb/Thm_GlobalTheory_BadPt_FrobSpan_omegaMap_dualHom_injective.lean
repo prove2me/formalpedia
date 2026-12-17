@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cb.Thm_GlobalTheory_BadPt_FrobSpan_omegaMap_dualHom_injective
 -- name    : GlobalTheory.BadPt.FrobSpan.omegaMap_dualHom_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:45.559975+00:00
 -- url     : https://prove2.me/theorems/bccba035-5e61-57e5-bd7c-42e1d3e81475

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5d.Thm_GlobalTheory_FlagFibre_abs_det_fderiv_flag
 -- name    : GlobalTheory.FlagFibre.abs_det_fderiv_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:23.359647+00:00
 -- url     : https://prove2.me/theorems/1d5d8c9f-5038-5e09-b5e7-eca907e416a1

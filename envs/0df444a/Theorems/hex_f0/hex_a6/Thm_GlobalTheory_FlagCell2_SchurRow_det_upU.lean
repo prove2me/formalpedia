@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a6.Thm_GlobalTheory_FlagCell2_SchurRow_det_upU
 -- name    : GlobalTheory.FlagCell2.SchurRow.det_upU
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:25:06.0525+00:00
 -- url     : https://prove2.me/theorems/f0a6d3c4-bec6-56f6-a325-956cc1479761

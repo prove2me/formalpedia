@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_f8.Thm_GlobalTheory_ThetaRightTranslate_thetaIntegral_translate
 -- name    : GlobalTheory.ThetaRightTranslate.thetaIntegral_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:28:32.791543+00:00
 -- url     : https://prove2.me/theorems/94f889be-2dc8-5024-bbc4-6b7fd9e8c085

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_d6.Thm_GlobalTheory_T_true_geometry_commutation_identity_alt
 -- name    : GlobalTheory.T.true_geometry_commutation_identity_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:09.515233+00:00
 -- url     : https://prove2.me/theorems/7fd6c70f-bd94-5016-8595-6a4855c3260b

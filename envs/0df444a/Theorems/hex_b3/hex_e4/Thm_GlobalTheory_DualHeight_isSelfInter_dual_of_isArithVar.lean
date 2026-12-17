@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e4.Thm_GlobalTheory_DualHeight_isSelfInter_dual_of_isArithVar
 -- name    : GlobalTheory.DualHeight.isSelfInter_dual_of_isArithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:06.588642+00:00
 -- url     : https://prove2.me/theorems/b3e4f24a-10c8-5b92-b3e1-3144fd92761a

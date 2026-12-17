@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_21.Thm_GlobalTheory_BcUnique_mContDiffAt_midRead
 -- name    : GlobalTheory.BcUnique.mContDiffAt_midRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:58:08.226769+00:00
 -- url     : https://prove2.me/theorems/7821c9b8-eece-520e-bd01-3dc6f67adec4

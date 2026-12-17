@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_ee.Thm_GlobalTheory_FlatModelOpen_unit_loc
 -- name    : GlobalTheory.FlatModelOpen.unit_loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:31:04.489279+00:00
 -- url     : https://prove2.me/theorems/3bee9908-efa8-564c-8352-a8c9fad1ced3

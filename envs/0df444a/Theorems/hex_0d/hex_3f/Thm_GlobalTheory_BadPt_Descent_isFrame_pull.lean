@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3f.Thm_GlobalTheory_BadPt_Descent_isFrame_pull
 -- name    : GlobalTheory.BadPt.Descent.isFrame_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:14.379488+00:00
 -- url     : https://prove2.me/theorems/0d3f9a1f-5f2f-5e65-93c5-00edcbff0463

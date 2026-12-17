@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_ed.Thm_GlobalTheory_SeeSaw_placeLaws_finiteIntegrals
 -- name    : GlobalTheory.SeeSaw.placeLaws_finiteIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:37:34.926344+00:00
 -- url     : https://prove2.me/theorems/a5edc2f4-48d9-5559-b1c3-1f29694204d6

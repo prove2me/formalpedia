@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4a.Thm_GlobalTheory_MixedDiscriminantZeroSlot_num_cons_eq_zero
 -- name    : GlobalTheory.MixedDiscriminantZeroSlot.num_cons_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:54:12.846461+00:00
 -- url     : https://prove2.me/theorems/bc4a17b0-f702-5333-9c1d-506725b2e41b

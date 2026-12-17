@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_e3.Thm_GlobalTheory_RSCell_wtS_eq_sum
 -- name    : GlobalTheory.RSCell.wtS_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:32.396565+00:00
 -- url     : https://prove2.me/theorems/69e3e87d-9607-5902-b415-e92da9a475e6

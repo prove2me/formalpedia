@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_50.Thm_GlobalTheory_FlagCell2_part_subset_chart
 -- name    : GlobalTheory.FlagCell2.part_subset_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:16.293267+00:00
 -- url     : https://prove2.me/theorems/c150e279-3d35-5440-843a-9b99105cf105

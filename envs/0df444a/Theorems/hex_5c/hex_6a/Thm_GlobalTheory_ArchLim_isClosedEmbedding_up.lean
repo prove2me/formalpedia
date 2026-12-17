@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_6a.Thm_GlobalTheory_ArchLim_isClosedEmbedding_up
 -- name    : GlobalTheory.ArchLim.isClosedEmbedding_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:13:16.911324+00:00
 -- url     : https://prove2.me/theorems/5c6ae722-635d-52d3-90d3-a3acc68d7878

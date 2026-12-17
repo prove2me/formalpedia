@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_8d.Thm_GlobalTheory_ChernReal_chernAt_isType_isReal
 -- name    : GlobalTheory.ChernReal.chernAt_isType_isReal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:43.771123+00:00
 -- url     : https://prove2.me/theorems/398d6571-c2c5-571b-8413-ee0d56b70c03

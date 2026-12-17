@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_0c.Thm_GlobalTheory_ArLieBase_exists_isTrans
 -- name    : GlobalTheory.ArLieBase.exists_isTrans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:33:05.053455+00:00
 -- url     : https://prove2.me/theorems/6a0c55b5-d61c-5dfd-8994-723db2cd1280

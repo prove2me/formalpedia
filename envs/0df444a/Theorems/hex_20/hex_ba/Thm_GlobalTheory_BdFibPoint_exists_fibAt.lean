@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_ba.Thm_GlobalTheory_BdFibPoint_exists_fibAt
 -- name    : GlobalTheory.BdFibPoint.exists_fibAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:28.977653+00:00
 -- url     : https://prove2.me/theorems/20ba2885-3a19-51b7-8c97-6e96ed3f49f9

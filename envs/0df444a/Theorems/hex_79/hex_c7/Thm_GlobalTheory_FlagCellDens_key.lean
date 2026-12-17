@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c7.Thm_GlobalTheory_FlagCellDens_key
 -- name    : GlobalTheory.FlagCellDens.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:23.200821+00:00
 -- url     : https://prove2.me/theorems/79c739d7-cc1f-5cb9-8a26-3629f37c30ac

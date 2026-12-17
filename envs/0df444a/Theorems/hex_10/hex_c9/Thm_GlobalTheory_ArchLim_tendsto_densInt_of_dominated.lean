@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_c9.Thm_GlobalTheory_ArchLim_tendsto_densInt_of_dominated
 -- name    : GlobalTheory.ArchLim.tendsto_densInt_of_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:34:53.773789+00:00
 -- url     : https://prove2.me/theorems/10c9fcf2-ad14-5c1e-8aeb-1a1e1334d2c0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_05.Thm_GlobalTheory_ConstLat_MinorQuot_injective_of_colMinor_pos
 -- name    : GlobalTheory.ConstLat.MinorQuot.injective_of_colMinor_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:41.826562+00:00
 -- url     : https://prove2.me/theorems/2c05888b-b024-5d64-8200-8d1aff40191c

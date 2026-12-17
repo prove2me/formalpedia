@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_dd.Thm_GlobalTheory_FlagCell2_TopPow_eq_zero_of_eq_neg_self
 -- name    : GlobalTheory.FlagCell2.TopPow.eq_zero_of_eq_neg_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:13.446578+00:00
 -- url     : https://prove2.me/theorems/cbdd78d5-6ded-5e74-b894-54166dc71154

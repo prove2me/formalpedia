@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_c2.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_zpow_unit_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.zpow_unit_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:11.267458+00:00
 -- url     : https://prove2.me/theorems/00c2f653-f320-507b-9bb5-6feb82f75b8b

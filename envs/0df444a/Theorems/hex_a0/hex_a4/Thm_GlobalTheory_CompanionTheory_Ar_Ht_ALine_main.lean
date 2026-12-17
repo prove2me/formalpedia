@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a4.Thm_GlobalTheory_CompanionTheory_Ar_Ht_ALine_main
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.ALine.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:26.922527+00:00
 -- url     : https://prove2.me/theorems/a0a471a3-616f-523b-a553-c36a48bb66f6

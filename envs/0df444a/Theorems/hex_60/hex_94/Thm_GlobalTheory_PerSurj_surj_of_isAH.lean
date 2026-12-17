@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_94.Thm_GlobalTheory_PerSurj_surj_of_isAH
 -- name    : GlobalTheory.PerSurj.surj_of_isAH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:40:33.316956+00:00
 -- url     : https://prove2.me/theorems/60948104-465a-574e-8146-b721be5288e2

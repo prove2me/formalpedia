@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0e.Thm_P2M_GlobalTheory_GradedWeight_exp_neg_grLB___99f1972829d8
 -- name    : P2M_GlobalTheory_GradedWeight_exp_neg_grLB___99f1972829d8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:36:54.244333+00:00
 -- url     : https://prove2.me/theorems/410e396c-21f3-568a-8232-f0ae58ca1b59

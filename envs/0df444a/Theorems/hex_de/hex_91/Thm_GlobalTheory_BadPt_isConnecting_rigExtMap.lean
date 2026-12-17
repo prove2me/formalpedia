@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_91.Thm_GlobalTheory_BadPt_isConnecting_rigExtMap
 -- name    : GlobalTheory.BadPt.isConnecting_rigExtMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:58.944489+00:00
 -- url     : https://prove2.me/theorems/de91b1dd-af6a-5dae-9d98-212ff8ada0b9

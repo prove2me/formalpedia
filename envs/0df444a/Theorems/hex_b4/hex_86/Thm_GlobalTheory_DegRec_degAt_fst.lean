@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_86.Thm_GlobalTheory_DegRec_degAt_fst
 -- name    : GlobalTheory.DegRec.degAt_fst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:56.402481+00:00
 -- url     : https://prove2.me/theorems/b4864d30-eaa3-5e40-a632-cbf5b5709fb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_88.Thm_GlobalTheory_AV_AbVar_pt_divisible
 -- name    : GlobalTheory.AV.AbVar.pt_divisible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:21.298273+00:00
 -- url     : https://prove2.me/theorems/a5880041-4c0a-564e-a58c-847adacd866c

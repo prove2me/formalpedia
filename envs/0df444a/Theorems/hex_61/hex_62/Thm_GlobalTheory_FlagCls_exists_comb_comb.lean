@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_62.Thm_GlobalTheory_FlagCls_exists_comb_comb
 -- name    : GlobalTheory.FlagCls.exists_comb_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:35.842985+00:00
 -- url     : https://prove2.me/theorems/6162388b-ba46-5350-9e0b-b9bd43976f0e

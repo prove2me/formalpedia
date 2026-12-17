@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_39.Thm_GlobalTheory_T_exists_weight_preserving_lift_of_base_derivation
 -- name    : GlobalTheory.T.exists_weight_preserving_lift_of_base_derivation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:02.4985+00:00
 -- url     : https://prove2.me/theorems/4a39efee-b2ca-5786-bdaf-200f7015d88d

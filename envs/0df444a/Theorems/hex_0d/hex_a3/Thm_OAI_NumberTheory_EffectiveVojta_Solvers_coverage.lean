@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_a3.Thm_OAI_NumberTheory_EffectiveVojta_Solvers_coverage
 -- name    : OAI.NumberTheory.EffectiveVojta.Solvers.coverage
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T22:12:56.220805+00:00
 -- url     : https://prove2.me/theorems/0da3212a-53f5-5c25-8b5f-91b09140ad8e

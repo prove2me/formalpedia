@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5e.Thm_GlobalTheory_WeilGeomPt_exists_weilIs_geomPt
 -- name    : GlobalTheory.WeilGeomPt.exists_weilIs_geomPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:18.593954+00:00
 -- url     : https://prove2.me/theorems/015e8550-87e6-5806-891a-39f263504a6d

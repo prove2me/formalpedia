@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_0b.Thm_GlobalTheory_cellToSpec
 -- name    : GlobalTheory.cellToSpec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:16:39.851477+00:00
 -- url     : https://prove2.me/theorems/190b383c-1ea5-5037-94d2-0fb1a4178183

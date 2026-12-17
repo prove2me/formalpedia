@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_29.Thm_GlobalTheory_T_spectral_result
 -- name    : GlobalTheory.T.spectral_result
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:58.651765+00:00
 -- url     : https://prove2.me/theorems/4c2936b7-67a3-58f7-a509-bc35e8a0b441

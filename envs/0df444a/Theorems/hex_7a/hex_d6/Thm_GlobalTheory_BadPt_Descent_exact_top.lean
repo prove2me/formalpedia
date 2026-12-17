@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_d6.Thm_GlobalTheory_BadPt_Descent_exact_top
 -- name    : GlobalTheory.BadPt.Descent.exact_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:24.461774+00:00
 -- url     : https://prove2.me/theorems/7ad6effe-736c-5cb5-8853-a66d9e1de88e

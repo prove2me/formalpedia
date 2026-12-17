@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d7.Thm_GlobalTheory_FlagCell_CellOpen_mem_finset_inf
 -- name    : GlobalTheory.FlagCell.CellOpen.mem_finset_inf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:41.652555+00:00
 -- url     : https://prove2.me/theorems/84d7bf43-0b57-588e-8e18-3c6746f2ac1a

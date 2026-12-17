@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ba.Thm_GlobalTheory_T_formalClosedSubschemesAlgebraise_closedImmersion
 -- name    : GlobalTheory.T.formalClosedSubschemesAlgebraise_closedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:54.083105+00:00
 -- url     : https://prove2.me/theorems/97ba4637-cff1-530d-a393-24db715b3c90

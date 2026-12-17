@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_30.Thm_GlobalTheory_Heat_WtSub_isWt_field_of_le
 -- name    : GlobalTheory.Heat.WtSub.isWt_field_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:36:07.638327+00:00
 -- url     : https://prove2.me/theorems/bc30d25b-ef41-54c0-95a0-c2f4782c9519

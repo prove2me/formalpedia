@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_22.Thm_GlobalTheory_FlagBaseChange_baseIso_coherence
 -- name    : GlobalTheory.FlagBaseChange.baseIso_coherence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:18.923028+00:00
 -- url     : https://prove2.me/theorems/7d22ee5b-6aae-578e-b58f-8b5a363cfdcf

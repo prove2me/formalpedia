@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_5e.Thm_GlobalTheory_FlagCell2_pull_aeval_even
 -- name    : GlobalTheory.FlagCell2.pull_aeval_even
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:41.344372+00:00
 -- url     : https://prove2.me/theorems/385e9746-b4b1-579d-8d17-248208ea8d4f

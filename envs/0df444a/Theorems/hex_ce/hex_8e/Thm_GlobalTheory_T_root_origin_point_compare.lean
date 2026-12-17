@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_8e.Thm_GlobalTheory_T_root_origin_point_compare
 -- name    : GlobalTheory.T.root_origin_point_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:25.588179+00:00
 -- url     : https://prove2.me/theorems/ce8e60be-f8f0-57e2-b1b7-468a7b909861

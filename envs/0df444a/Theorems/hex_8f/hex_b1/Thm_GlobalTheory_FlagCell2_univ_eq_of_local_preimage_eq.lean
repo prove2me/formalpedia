@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b1.Thm_GlobalTheory_FlagCell2_univ_eq_of_local_preimage_eq
 -- name    : GlobalTheory.FlagCell2.univ_eq_of_local_preimage_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:05.318488+00:00
 -- url     : https://prove2.me/theorems/8fb13696-4fce-5ad0-83d6-4ca5959973f3

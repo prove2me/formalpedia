@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_3e.Thm_GlobalTheory_ArLieBase_ringBasis_of_split
 -- name    : GlobalTheory.ArLieBase.ringBasis_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:16.792285+00:00
 -- url     : https://prove2.me/theorems/a33ed25e-d5ef-578d-b9aa-5a738f384d65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_57.Thm_GlobalTheory_SiegFactor_firstFactor
 -- name    : GlobalTheory.SiegFactor.firstFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:38:49.899636+00:00
 -- url     : https://prove2.me/theorems/a15799b8-6f4a-5751-925c-a412fa538d38

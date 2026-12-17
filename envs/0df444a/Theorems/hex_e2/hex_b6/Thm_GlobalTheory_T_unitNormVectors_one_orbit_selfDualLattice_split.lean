@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_b6.Thm_GlobalTheory_T_unitNormVectors_one_orbit_selfDualLattice_split
 -- name    : GlobalTheory.T.unitNormVectors_one_orbit_selfDualLattice_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:38:46.64648+00:00
 -- url     : https://prove2.me/theorems/e2b69756-680a-58d1-9020-36f0205d4a99

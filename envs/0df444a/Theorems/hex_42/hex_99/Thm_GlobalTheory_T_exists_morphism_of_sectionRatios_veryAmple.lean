@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_99.Thm_GlobalTheory_T_exists_morphism_of_sectionRatios_veryAmple
 -- name    : GlobalTheory.T.exists_morphism_of_sectionRatios_veryAmple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:19.797478+00:00
 -- url     : https://prove2.me/theorems/4299a3cf-5262-537a-919c-d80608f4adfe

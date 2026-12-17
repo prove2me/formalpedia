@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_e0.Thm_GlobalTheory_T_stepNearLifts_component_mem_localChartGroup
 -- name    : GlobalTheory.T.stepNearLifts_component_mem_localChartGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:05.211479+00:00
 -- url     : https://prove2.me/theorems/26e0c1ae-2497-5cf3-abd5-e49279f1c693

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_14.Thm_GlobalTheory_ThetaKernelDeriv_hasDerivAt_theta_sum
 -- name    : GlobalTheory.ThetaKernelDeriv.hasDerivAt_theta_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:26:41.857716+00:00
 -- url     : https://prove2.me/theorems/25148746-20d5-51e4-a8a0-152ab845aa0a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_c8.Thm_GlobalTheory_FlagCell_CellOpen_isUnit_minor_of_upper
 -- name    : GlobalTheory.FlagCell.CellOpen.isUnit_minor_of_upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:22:26.60992+00:00
 -- url     : https://prove2.me/theorems/b3c8986b-4608-5c36-8db1-07ff10d5bf34

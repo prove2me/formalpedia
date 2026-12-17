@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_fc.Thm_GlobalTheory_FlagCell2Null_part_compl_ptsIn
 -- name    : GlobalTheory.FlagCell2Null.part_compl_ptsIn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:46.279881+00:00
 -- url     : https://prove2.me/theorems/59fc77fc-84fc-5e83-910b-418d2fb93aa9

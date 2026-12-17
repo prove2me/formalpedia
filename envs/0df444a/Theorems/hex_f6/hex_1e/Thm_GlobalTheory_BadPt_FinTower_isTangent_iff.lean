@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_1e.Thm_GlobalTheory_BadPt_FinTower_isTangent_iff
 -- name    : GlobalTheory.BadPt.FinTower.isTangent_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:48.854922+00:00
 -- url     : https://prove2.me/theorems/f61ea137-f661-5346-9d3a-49f160849c3a

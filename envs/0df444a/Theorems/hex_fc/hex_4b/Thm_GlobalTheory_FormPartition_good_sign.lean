@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4b.Thm_GlobalTheory_FormPartition_good_sign
 -- name    : GlobalTheory.FormPartition.good_sign
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:25:41.878584+00:00
 -- url     : https://prove2.me/theorems/fc4b6465-cf5c-57c2-9f39-8e01aaf98332

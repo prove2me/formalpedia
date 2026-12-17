@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_e1.Thm_GlobalTheory_BadPt_isCommMonObj_of_isGrpPullback
 -- name    : GlobalTheory.BadPt.isCommMonObj_of_isGrpPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:41.676575+00:00
 -- url     : https://prove2.me/theorems/a2e199bd-4704-593e-9e3e-9a27f3b00ca9

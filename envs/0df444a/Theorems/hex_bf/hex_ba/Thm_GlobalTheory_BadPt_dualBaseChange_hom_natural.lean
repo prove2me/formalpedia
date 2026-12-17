@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_ba.Thm_GlobalTheory_BadPt_dualBaseChange_hom_natural
 -- name    : GlobalTheory.BadPt.dualBaseChange_hom_natural
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:54.783878+00:00
 -- url     : https://prove2.me/theorems/bfba1e01-64a3-5360-b35a-8c8af37f74c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_1a.Thm_GlobalTheory_SecFlatBC_sections_linDisj_flatBaseChange
 -- name    : GlobalTheory.SecFlatBC.sections_linDisj_flatBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:28:00.233549+00:00
 -- url     : https://prove2.me/theorems/9a1a3650-696a-5c75-97ff-448678285014

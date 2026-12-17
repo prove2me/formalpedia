@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_07.Thm_GlobalTheory_EqHalf_Equi_uAt_tan
 -- name    : GlobalTheory.EqHalf.Equi.uAt_tan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:46.101488+00:00
 -- url     : https://prove2.me/theorems/6607c997-5d11-5054-b8d5-a50e693aa62a

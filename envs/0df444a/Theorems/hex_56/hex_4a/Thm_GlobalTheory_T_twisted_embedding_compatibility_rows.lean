@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4a.Thm_GlobalTheory_T_twisted_embedding_compatibility_rows
 -- name    : GlobalTheory.T.twisted_embedding_compatibility_rows
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:52.947649+00:00
 -- url     : https://prove2.me/theorems/564ad2c2-3549-5de7-bb67-ce8cecf18fc9

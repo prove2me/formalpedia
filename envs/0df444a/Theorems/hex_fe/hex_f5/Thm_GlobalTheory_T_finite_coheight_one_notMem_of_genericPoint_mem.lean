@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f5.Thm_GlobalTheory_T_finite_coheight_one_notMem_of_genericPoint_mem
 -- name    : GlobalTheory.T.finite_coheight_one_notMem_of_genericPoint_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:54.424486+00:00
 -- url     : https://prove2.me/theorems/fef51354-3beb-5ff8-beba-d93530de45dc

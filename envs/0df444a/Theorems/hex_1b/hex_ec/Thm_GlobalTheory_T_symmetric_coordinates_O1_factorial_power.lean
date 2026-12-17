@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_ec.Thm_GlobalTheory_T_symmetric_coordinates_O1_factorial_power
 -- name    : GlobalTheory.T.symmetric_coordinates_O1_factorial_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:41:53.579479+00:00
 -- url     : https://prove2.me/theorems/1becd3cc-b450-5c61-b295-d3d43575ac48

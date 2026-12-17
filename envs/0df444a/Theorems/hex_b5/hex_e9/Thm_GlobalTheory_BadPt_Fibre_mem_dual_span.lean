@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e9.Thm_GlobalTheory_BadPt_Fibre_mem_dual_span
 -- name    : GlobalTheory.BadPt.Fibre.mem_dual_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:15.60359+00:00
 -- url     : https://prove2.me/theorems/b5e9cb23-09de-581d-a687-4173101fee68

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_6b.Thm_GlobalTheory_FlagLocal_same_of_cover
 -- name    : GlobalTheory.FlagLocal.same_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:16:55.06106+00:00
 -- url     : https://prove2.me/theorems/a26bb10c-f387-5f9c-933e-5320cc3e6840

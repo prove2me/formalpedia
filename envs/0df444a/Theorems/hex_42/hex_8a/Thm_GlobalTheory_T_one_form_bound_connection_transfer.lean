@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8a.Thm_GlobalTheory_T_one_form_bound_connection_transfer
 -- name    : GlobalTheory.T.one_form_bound_connection_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:50:00.391666+00:00
 -- url     : https://prove2.me/theorems/428a6345-1feb-59c0-9d62-6694e2cef922

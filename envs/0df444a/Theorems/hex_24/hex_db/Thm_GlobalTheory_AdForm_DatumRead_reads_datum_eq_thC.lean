@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_db.Thm_GlobalTheory_AdForm_DatumRead_reads_datum_eq_thC
 -- name    : GlobalTheory.AdForm.DatumRead.reads_datum_eq_thC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:39.305676+00:00
 -- url     : https://prove2.me/theorems/24dbaee2-1793-5cf6-87e1-2fabc9dc5ad8

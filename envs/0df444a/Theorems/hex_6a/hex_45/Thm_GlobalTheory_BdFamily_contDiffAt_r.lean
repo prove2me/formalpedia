@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_45.Thm_GlobalTheory_BdFamily_contDiffAt_r
 -- name    : GlobalTheory.BdFamily.contDiffAt_r
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:39:01.246476+00:00
 -- url     : https://prove2.me/theorems/6a4512ee-4936-5563-8e71-b4b58eb1e83f

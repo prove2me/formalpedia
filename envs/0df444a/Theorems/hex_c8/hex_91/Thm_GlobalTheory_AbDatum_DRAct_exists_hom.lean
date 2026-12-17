@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_91.Thm_GlobalTheory_AbDatum_DRAct_exists_hom
 -- name    : GlobalTheory.AbDatum.DRAct.exists_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:01.187964+00:00
 -- url     : https://prove2.me/theorems/c8918a78-2de5-5bd6-9204-a3c79606fcad

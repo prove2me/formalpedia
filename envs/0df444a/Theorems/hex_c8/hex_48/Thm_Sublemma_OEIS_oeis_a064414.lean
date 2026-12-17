@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_48.Thm_Sublemma_OEIS_oeis_a064414
 -- name    : Sublemma.OEIS.oeis_a064414
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:09.378486+00:00
 -- url     : https://prove2.me/theorems/c848dcdd-9c57-5c94-a947-99de4c68f3ba

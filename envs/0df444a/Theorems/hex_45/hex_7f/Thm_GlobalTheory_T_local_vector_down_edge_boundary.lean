@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_7f.Thm_GlobalTheory_T_local_vector_down_edge_boundary
 -- name    : GlobalTheory.T.local_vector_down_edge_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:35.011487+00:00
 -- url     : https://prove2.me/theorems/457f9234-55a2-513a-9e8c-3dc26dd9602f

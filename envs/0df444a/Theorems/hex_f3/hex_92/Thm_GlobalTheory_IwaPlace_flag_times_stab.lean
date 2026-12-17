@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_92.Thm_GlobalTheory_IwaPlace_flag_times_stab
 -- name    : GlobalTheory.IwaPlace.flag_times_stab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:00:38.201255+00:00
 -- url     : https://prove2.me/theorems/f39261a7-041b-5abd-b539-c2e4a7059685

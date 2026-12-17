@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_3a.Thm_GlobalTheory_EigTransport_tSet_iff
 -- name    : GlobalTheory.EigTransport.tSet_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:08:19.66185+00:00
 -- url     : https://prove2.me/theorems/963a9e61-747a-580c-8036-28b0036eb7f8

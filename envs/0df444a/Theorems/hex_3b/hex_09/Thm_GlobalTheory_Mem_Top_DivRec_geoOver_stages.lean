@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_09.Thm_GlobalTheory_Mem_Top_DivRec_geoOver_stages
 -- name    : GlobalTheory.Mem.Top.DivRec.geoOver_stages
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:47:15.461156+00:00
 -- url     : https://prove2.me/theorems/3b09357c-906b-5324-90e2-eb2bc4f1b760

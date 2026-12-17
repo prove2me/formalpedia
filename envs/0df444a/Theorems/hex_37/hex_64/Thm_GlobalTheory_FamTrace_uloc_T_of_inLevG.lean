@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_64.Thm_GlobalTheory_FamTrace_uloc_T_of_inLevG
 -- name    : GlobalTheory.FamTrace.uloc_T_of_inLevG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:32:06.874218+00:00
 -- url     : https://prove2.me/theorems/37646cf6-6598-5468-8cdd-336e33962c03

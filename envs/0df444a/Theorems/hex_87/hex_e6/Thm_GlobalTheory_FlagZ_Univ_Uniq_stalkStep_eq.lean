@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_e6.Thm_GlobalTheory_FlagZ_Univ_Uniq_stalkStep_eq
 -- name    : GlobalTheory.FlagZ.Univ.Uniq.stalkStep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:38:27.363483+00:00
 -- url     : https://prove2.me/theorems/87e6e8a8-2136-54ae-a798-c189537d69f2

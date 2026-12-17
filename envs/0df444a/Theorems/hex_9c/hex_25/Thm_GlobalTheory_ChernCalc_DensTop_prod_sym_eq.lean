@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_25.Thm_GlobalTheory_ChernCalc_DensTop_prod_sym_eq
 -- name    : GlobalTheory.ChernCalc.DensTop.prod_sym_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:21:21.434841+00:00
 -- url     : https://prove2.me/theorems/9c259878-158a-5818-8621-084081207752

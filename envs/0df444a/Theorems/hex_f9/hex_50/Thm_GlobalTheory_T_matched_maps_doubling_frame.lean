@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_50.Thm_GlobalTheory_T_matched_maps_doubling_frame
 -- name    : GlobalTheory.T.matched_maps_doubling_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:04.194134+00:00
 -- url     : https://prove2.me/theorems/f9501aaf-d7ec-5e02-8ac9-e2c27bd211a3

@@ -276,7 +276,7 @@
 {"parent": "UltrametricFit.Supplement.theorem_3", "child": "UltrametricFit_IsFeasible", "via": ["statement"]}
 {"parent": "UltrametricFit.Supplement.theorem_3", "child": "UltrametricFit_IsInstance", "via": ["statement"]}
 {"parent": "UltrametricFit.Supplement.theorem_3", "child": "UltrametricFit_IsRun", "via": ["statement"]}
-{"parent": "UltrametricFit.claim_10", "child": "UltrametricFit_IsMergeNode", "via": ["statement"]}
+{"parent": "UltrametricFit.claim_10", "child": "UltrametricFit_IsMergeNode", "via": ["solution", "statement"]}
 {"parent": "UltrametricFit.claim_8", "child": "UltrametricFit_IsMergeNode", "via": ["solution", "statement"]}
 {"parent": "UltrametricFit.gamma_le", "child": "UltrametricFit_errLayer", "via": ["solution", "statement"]}
 {"parent": "UltrametricFit.integer_point", "child": "UltrametricFit_IsFeasible", "via": ["statement"]}

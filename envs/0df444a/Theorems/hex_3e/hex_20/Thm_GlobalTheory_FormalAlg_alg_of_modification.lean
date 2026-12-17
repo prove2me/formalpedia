@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_20.Thm_GlobalTheory_FormalAlg_alg_of_modification
 -- name    : GlobalTheory.FormalAlg.alg_of_modification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:10.106318+00:00
 -- url     : https://prove2.me/theorems/3e20cd0c-0e6d-5005-8829-c4b52384f6e7

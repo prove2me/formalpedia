@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_01.Thm_GlobalTheory_CovTest_SwapLine_height_comb_horizontal
 -- name    : GlobalTheory.CovTest.SwapLine.height_comb_horizontal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:58.880117+00:00
 -- url     : https://prove2.me/theorems/e3010485-87e6-5eb5-afd5-6e2fc990497b

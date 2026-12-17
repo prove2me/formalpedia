@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4a.Thm_GlobalTheory_FlagCls_isFrame_sum_smul_of_isUnit_det
 -- name    : GlobalTheory.FlagCls.isFrame_sum_smul_of_isUnit_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:09.749602+00:00
 -- url     : https://prove2.me/theorems/b34ad6ad-2faa-5b41-8433-0bf569219df1

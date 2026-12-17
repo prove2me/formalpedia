@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_81.Thm_GlobalTheory_T_isTranscendenceBasis_functionField_arithmeticVariety
 -- name    : GlobalTheory.T.isTranscendenceBasis_functionField_arithmeticVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:09.258499+00:00
 -- url     : https://prove2.me/theorems/a481234f-1d91-5f4b-a935-ae5eda894caf

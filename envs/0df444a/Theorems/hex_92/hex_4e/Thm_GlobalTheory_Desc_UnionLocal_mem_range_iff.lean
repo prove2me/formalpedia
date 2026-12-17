@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4e.Thm_GlobalTheory_Desc_UnionLocal_mem_range_iff
 -- name    : GlobalTheory.Desc.UnionLocal.mem_range_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:15:14.307066+00:00
 -- url     : https://prove2.me/theorems/924e70d2-dc7f-5962-a6bb-ac60eb1fff56

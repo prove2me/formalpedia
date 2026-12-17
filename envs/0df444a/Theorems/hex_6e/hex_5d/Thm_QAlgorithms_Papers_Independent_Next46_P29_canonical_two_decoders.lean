@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_5d.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_two_decoders
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_two_decoders
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:18:54.08337+00:00
 -- url     : https://prove2.me/theorems/6e5d1342-9bc6-45b7-b237-27f6da4a8d03

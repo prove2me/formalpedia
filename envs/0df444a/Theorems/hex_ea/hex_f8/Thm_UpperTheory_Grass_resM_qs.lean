@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f8.Thm_UpperTheory_Grass_resM_qs
 -- name    : UpperTheory.Grass.resM_qs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:41.336624+00:00
 -- url     : https://prove2.me/theorems/eaf8bb38-5c99-5644-8e01-6fcc35c470ee

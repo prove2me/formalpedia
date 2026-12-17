@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_22.Thm_GlobalTheory_ChernReal_isConj_sym
 -- name    : GlobalTheory.ChernReal.isConj_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:43:21.63552+00:00
 -- url     : https://prove2.me/theorems/f7220894-91ba-5eb3-8d8d-1b003c7ab90c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_69.Thm_GlobalTheory_Mum_exists_affine_chart
 -- name    : GlobalTheory.Mum.exists_affine_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:04:31.803066+00:00
 -- url     : https://prove2.me/theorems/bc69a6e9-36dc-5096-ac9b-6aa277950ae8

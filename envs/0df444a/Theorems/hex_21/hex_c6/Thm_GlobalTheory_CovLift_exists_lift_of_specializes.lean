@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_c6.Thm_GlobalTheory_CovLift_exists_lift_of_specializes
 -- name    : GlobalTheory.CovLift.exists_lift_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:15.13848+00:00
 -- url     : https://prove2.me/theorems/21c62eb3-fe39-5d7e-8ea6-41275c0e888a

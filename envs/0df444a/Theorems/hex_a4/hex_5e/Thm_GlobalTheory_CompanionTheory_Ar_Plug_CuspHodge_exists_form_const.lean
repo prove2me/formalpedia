@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_Plug_CuspHodge_exists_form_const
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.CuspHodge.exists_form_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:12.804482+00:00
 -- url     : https://prove2.me/theorems/a45e261b-fcb2-5dbd-9e90-4570573f96cd

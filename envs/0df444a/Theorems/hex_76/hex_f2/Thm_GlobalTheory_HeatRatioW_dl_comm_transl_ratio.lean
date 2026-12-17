@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f2.Thm_GlobalTheory_HeatRatioW_dl_comm_transl_ratio
 -- name    : GlobalTheory.HeatRatioW.dl_comm_transl_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:34.444476+00:00
 -- url     : https://prove2.me/theorems/76f2ce50-5078-5b30-9c3e-d768be5bddb4

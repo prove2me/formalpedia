@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_08.Thm_Sublemma_OEIS_oeis_a209934
 -- name    : Sublemma.OEIS.oeis_a209934
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:17:39.682564+00:00
 -- url     : https://prove2.me/theorems/68084bae-6af6-5ca0-a7fb-66eea2119f8e

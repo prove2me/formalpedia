@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e4.Thm_GlobalTheory_BadPt_FrobSpan_exists_eq_pullRig
 -- name    : GlobalTheory.BadPt.FrobSpan.exists_eq_pullRig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:24.659793+00:00
 -- url     : https://prove2.me/theorems/93e47ea8-3811-5dc5-acaa-5900200407d4

@@ -1,0 +1,20 @@
+-- Prove2me | Theorems.hex_1d.hex_08.Thm_ChachaPolyCt_Inst_heapStatic_image
+-- name    : ChachaPolyCt.Inst.heapStatic_image
+-- status  : Proved
+-- author  : @dbenbenn
+-- created : 2026-12-17T10:50:06.186783+00:00
+-- url     : https://prove2.me/theorems/1d08cbbe-fe1a-5599-8325-e60c421f5b14
+-- title:
+--   The bytes of the allocator's static data lie in the executable's image
+-- statement:
+--   For every address `a`, if `HeapStatic a` then `InImage a` (the image is `[0x1000000, 0x1012000)`).
+--
+--   Part of the instance layer of the constant-time ChaCha20-Poly1305 mission (namespace `ChachaPolyCt.Inst`): facts about its executable, kernel and environment shared by proofs of its contracts.
+-- source:
+--   the constant-time ChaCha20-Poly1305 mission's contracts over its executable (bundles Def_ChachaPolyCt_Calls and the other ChachaPolyCt bundles, on bundle Def_Arm64v080Ct_Contract), Google DeepMind code-verification arm64-semantics v0.80.0, commit 72cffaef (https://github.com/google-deepmind/code-verification/tree/72cffaefbd014bdc9dea1765251eb851cf02914a/arm64-semantics), a fact about the executable's image, its static data and its environment; ours
+
+import Definitions.hex_b8.hex_ab.Def_ChachaPolyCt_Heap
+
+open Arm64 ChachaPolyCt
+
+theorem ChachaPolyCt.Inst.heapStatic_image {a : BitVec 64} (h : HeapStatic a) : InImage a := by sorry

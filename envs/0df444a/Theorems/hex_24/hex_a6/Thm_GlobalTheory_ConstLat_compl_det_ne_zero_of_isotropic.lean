@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_a6.Thm_GlobalTheory_ConstLat_compl_det_ne_zero_of_isotropic
 -- name    : GlobalTheory.ConstLat.compl_det_ne_zero_of_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:43:07.012049+00:00
 -- url     : https://prove2.me/theorems/24a69334-a055-5ad5-b8e3-b3bc13297bd1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_9c.Thm_GlobalTheory_FlagGenFib_isIntegral_Gf
 -- name    : GlobalTheory.FlagGenFib.isIntegral_Gf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:08:05.196699+00:00
 -- url     : https://prove2.me/theorems/ab9c9e13-e672-53e0-bf90-fc217eed5e86

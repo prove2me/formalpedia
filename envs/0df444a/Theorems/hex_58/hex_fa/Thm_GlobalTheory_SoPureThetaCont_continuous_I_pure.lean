@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_fa.Thm_GlobalTheory_SoPureThetaCont_continuous_I_pure
 -- name    : GlobalTheory.SoPureThetaCont.continuous_I_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:50:24.146611+00:00
 -- url     : https://prove2.me/theorems/58fa826a-4ba7-53b1-8b46-433d8b2cf766

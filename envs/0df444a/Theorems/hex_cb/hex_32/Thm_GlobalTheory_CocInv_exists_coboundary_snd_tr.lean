@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_32.Thm_GlobalTheory_CocInv_exists_coboundary_snd_tr
 -- name    : GlobalTheory.CocInv.exists_coboundary_snd_tr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:40:18.381657+00:00
 -- url     : https://prove2.me/theorems/cb32e32a-5b2a-5028-a694-d7e99d903443

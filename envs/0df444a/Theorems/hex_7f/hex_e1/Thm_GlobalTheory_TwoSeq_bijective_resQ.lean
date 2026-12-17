@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e1.Thm_GlobalTheory_TwoSeq_bijective_resQ
 -- name    : GlobalTheory.TwoSeq.bijective_resQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:29:49.616944+00:00
 -- url     : https://prove2.me/theorems/7fe10b68-16b0-58ac-9dcb-992011608800

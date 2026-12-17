@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_fc.Thm_GlobalTheory_CoverGenPt_p_j_asIdeal_eq_bot
 -- name    : GlobalTheory.CoverGenPt.p_j_asIdeal_eq_bot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:27:14.903837+00:00
 -- url     : https://prove2.me/theorems/3efcb13a-d284-598b-923b-bdec62be963c

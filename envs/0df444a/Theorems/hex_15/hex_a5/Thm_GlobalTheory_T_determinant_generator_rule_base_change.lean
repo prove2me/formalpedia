@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_a5.Thm_GlobalTheory_T_determinant_generator_rule_base_change
 -- name    : GlobalTheory.T.determinant_generator_rule_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:47.172548+00:00
 -- url     : https://prove2.me/theorems/15a53287-bf45-5bd1-aab9-0b5004f23077

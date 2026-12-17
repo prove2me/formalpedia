@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ba.Thm_GlobalTheory_T_semiAbelian_fieldPoint_eq_eighthPower_universal_pullback
 -- name    : GlobalTheory.T.semiAbelian_fieldPoint_eq_eighthPower_universal_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:42.662487+00:00
 -- url     : https://prove2.me/theorems/c5baa145-5492-53b8-a443-770983400ba0

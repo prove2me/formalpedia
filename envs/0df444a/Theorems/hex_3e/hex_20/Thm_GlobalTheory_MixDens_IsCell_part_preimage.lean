@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_20.Thm_GlobalTheory_MixDens_IsCell_part_preimage
 -- name    : GlobalTheory.MixDens.IsCell.part_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:34:53.403673+00:00
 -- url     : https://prove2.me/theorems/3e205d49-adb6-5fe4-bc8b-137a0329be07

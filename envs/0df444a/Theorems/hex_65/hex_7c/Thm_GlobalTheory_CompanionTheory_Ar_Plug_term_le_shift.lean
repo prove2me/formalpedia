@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_Plug_term_le_shift
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.term_le_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:43.254111+00:00
 -- url     : https://prove2.me/theorems/657c963d-fec1-5812-bdc5-6285c41160cc

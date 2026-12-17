@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ce.Thm_GlobalTheory_T_extension_vector_theta_compatible
 -- name    : GlobalTheory.T.extension_vector_theta_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:17.033493+00:00
 -- url     : https://prove2.me/theorems/78ce50c6-7159-5626-b27d-80d0213d0a55

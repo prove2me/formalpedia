@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_5b.Thm_GlobalTheory_PartialFourierFin_exists_partialFourier_diag
 -- name    : GlobalTheory.PartialFourierFin.exists_partialFourier_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:31:47.570607+00:00
 -- url     : https://prove2.me/theorems/a25b19d9-4d02-5a45-87c8-cdf6efe8901c

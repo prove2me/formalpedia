@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_fa.Thm_GlobalTheory_FibDensMass_measurePreserving_curry
 -- name    : GlobalTheory.FibDensMass.measurePreserving_curry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:46.626529+00:00
 -- url     : https://prove2.me/theorems/55fad14a-840c-53a7-9e61-4469625fcda4

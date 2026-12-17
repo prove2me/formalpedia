@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_28.Thm_Sublemma_OEIS_oeis_a120062
 -- name    : Sublemma.OEIS.oeis_a120062
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:16:34.658534+00:00
 -- url     : https://prove2.me/theorems/bc28d1f8-6226-54d2-b101-0df69af9ec43

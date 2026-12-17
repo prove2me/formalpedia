@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_a7.Thm_GlobalTheory_ExtLogGrowth_extension_of_log_growth
 -- name    : GlobalTheory.ExtLogGrowth.extension_of_log_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:16.980996+00:00
 -- url     : https://prove2.me/theorems/c2a7b5df-2820-51a1-bb52-495480a7ee60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9f.Thm_GlobalTheory_BadPt_fst_epsBC
 -- name    : GlobalTheory.BadPt.fst_epsBC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:42.096484+00:00
 -- url     : https://prove2.me/theorems/9d9f6bc1-3e64-5b30-873c-bcb91b8474c3

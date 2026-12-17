@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_83.Thm_GlobalTheory_FibreDim_not_charZero_residueField
 -- name    : GlobalTheory.FibreDim.not_charZero_residueField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:36.670295+00:00
 -- url     : https://prove2.me/theorems/168375ca-58aa-5e55-94b6-8b2ae6236202

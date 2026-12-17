@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_93.Thm_GlobalTheory_T_normalized_blowup_polarization
 -- name    : GlobalTheory.T.normalized_blowup_polarization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:04.714471+00:00
 -- url     : https://prove2.me/theorems/f19375b8-5baa-558a-85b2-1580ef91dd8d

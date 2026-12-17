@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_77.Thm_GlobalTheory_DiffGenNorm_norm_diffGens
 -- name    : GlobalTheory.DiffGenNorm.norm_diffGens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:15.739917+00:00
 -- url     : https://prove2.me/theorems/d977b47f-b91c-53e1-9ee2-0020d3357bc0

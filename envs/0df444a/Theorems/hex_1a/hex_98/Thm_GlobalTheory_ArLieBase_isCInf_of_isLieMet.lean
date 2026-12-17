@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_98.Thm_GlobalTheory_ArLieBase_isCInf_of_isLieMet
 -- name    : GlobalTheory.ArLieBase.isCInf_of_isLieMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:55:59.75251+00:00
 -- url     : https://prove2.me/theorems/1a98ca61-fdef-52cc-876d-ce557aa05f8d

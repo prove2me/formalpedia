@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_69.Thm_Sublemma_OEIS_oeis_a212837
 -- name    : Sublemma.OEIS.oeis_a212837
--- status  : Open
+-- status  : Proved
 -- author  : @1-13rm0d
 -- created : 2026-12-17T03:17:23.881834+00:00
 -- url     : https://prove2.me/theorems/f76925aa-6092-5b2c-aa97-ca1ffc3444b6

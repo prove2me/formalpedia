@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_15.Thm_GlobalTheory_WholeFlag_GlueProof_minor_valAt
 -- name    : GlobalTheory.WholeFlag.GlueProof.minor_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:53.646756+00:00
 -- url     : https://prove2.me/theorems/cf151cab-cd22-59c2-92be-480ebffdad82

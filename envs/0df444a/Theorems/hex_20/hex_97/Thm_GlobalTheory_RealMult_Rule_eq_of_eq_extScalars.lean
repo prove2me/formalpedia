@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_97.Thm_GlobalTheory_RealMult_Rule_eq_of_eq_extScalars
 -- name    : GlobalTheory.RealMult.Rule.eq_of_eq_extScalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:55:32.201706+00:00
 -- url     : https://prove2.me/theorems/20978881-d1f2-5921-81a7-05f30e15b2d0

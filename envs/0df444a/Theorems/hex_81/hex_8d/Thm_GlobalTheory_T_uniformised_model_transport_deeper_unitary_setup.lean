@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8d.Thm_GlobalTheory_T_uniformised_model_transport_deeper_unitary_setup
 -- name    : GlobalTheory.T.uniformised_model_transport_deeper_unitary_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:32.68941+00:00
 -- url     : https://prove2.me/theorems/818dde67-5fce-5e6e-be6b-88a0210606c9

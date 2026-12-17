@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_b2.Thm_GlobalTheory_T_local_component_at_split_place
 -- name    : GlobalTheory.T.local_component_at_split_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:28:13.055038+00:00
 -- url     : https://prove2.me/theorems/73b2584e-0123-5805-a5ee-28678950fdab

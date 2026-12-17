@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8e.Thm_GlobalTheory_SquareAgree_polMatch_kapX
 -- name    : GlobalTheory.SquareAgree.polMatch_kapX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:01:35.23778+00:00
 -- url     : https://prove2.me/theorems/8f8ee3bf-17ec-5391-b7d4-c5647e60a4ff

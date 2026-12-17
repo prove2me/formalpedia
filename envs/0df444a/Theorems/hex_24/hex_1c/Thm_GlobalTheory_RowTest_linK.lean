@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_1c.Thm_GlobalTheory_RowTest_linK
 -- name    : GlobalTheory.RowTest.linK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:21:01.912689+00:00
 -- url     : https://prove2.me/theorems/241c1c4d-a62f-55fc-919b-9fd27eda4c35

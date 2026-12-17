@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_87.Thm_GlobalTheory_Fc_R1_row_hRB_univ_alt
 -- name    : GlobalTheory.Fc.R1.row_hRB_univ_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:31:35.864197+00:00
 -- url     : https://prove2.me/theorems/64870869-205b-5585-b361-10c89c934be9

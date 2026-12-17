@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_e0.Thm_GlobalTheory_Mum_SecEmb_Fib_fib
 -- name    : GlobalTheory.Mum.SecEmb.Fib.fib
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:27:53.660807+00:00
 -- url     : https://prove2.me/theorems/0be03227-ce39-550d-bcbf-36ad9c58ded4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_43.Thm_GlobalTheory_RowReal_invLine_big
 -- name    : GlobalTheory.RowReal.invLine_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:06:30.899654+00:00
 -- url     : https://prove2.me/theorems/98439241-b8ce-5169-b8b0-9972567e711d

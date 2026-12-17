@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6e.Thm_GlobalTheory_FlagCls_isUnit_det_trCo
 -- name    : GlobalTheory.FlagCls.isUnit_det_trCo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:50.764705+00:00
 -- url     : https://prove2.me/theorems/216e8741-c2af-5279-aa62-c565ce282b6a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_c1.Thm_GlobalTheory_TotalPos_pair_inj
 -- name    : GlobalTheory.TotalPos.pair_inj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:04.496098+00:00
 -- url     : https://prove2.me/theorems/58c1bc64-feb0-50b2-a222-277a6480bf5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_06.Thm_GlobalTheory_FlagAlternation_antisymm_isHomogeneous
 -- name    : GlobalTheory.FlagAlternation.antisymm_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:00.487664+00:00
 -- url     : https://prove2.me/theorems/f406e438-f6f1-5af7-a676-19383e33a83d

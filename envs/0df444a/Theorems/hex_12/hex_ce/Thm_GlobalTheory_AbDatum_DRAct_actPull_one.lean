@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_ce.Thm_GlobalTheory_AbDatum_DRAct_actPull_one
 -- name    : GlobalTheory.AbDatum.DRAct.actPull_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:24.044656+00:00
 -- url     : https://prove2.me/theorems/12ce8599-0f55-51f0-9b5f-7e7c5381282f

@@ -55664,11 +55664,11 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2568", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp19_k2542", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp16_s66", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_MemHalfCosetSelf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDefiniteBottomTripleTransferredFrames", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDefiniteBottomTripleTransferredFramesStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_MemHalfCosetSelf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDefiniteBottomTripleTransferredFrames", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.exists_definiteBottomTriple_transferred_frames", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDefiniteBottomTripleTransferredFramesStatement", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2835", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3529", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k3855", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -97332,10 +97332,10 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RankinSelbergThetaIntegralUnfoldMirabolic", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEqColGenMulBlkU", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RankinSelbergThetaIntegralUnfoldMirabolic", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsPsiLocNeOne", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp15_k2771", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToGAdMat", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralKInvariantStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["statement"]}
-{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralKInvariant", "via": ["statement"]}
+{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToGAdMat", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralKInvariantStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Formalism.FrobeniusOrbits.Cond.emb", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.theta_integral_K_invariant", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaIntegralKInvariant", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleNearPointOfEtaleOnFibreSmooth", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleLocalisationOfEtaleAffineFibreStatement", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleNearPointOfEtaleOnFibreSmooth", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__MumfordConstruction_21e99bcdbc2b8b99", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EtaleNearPointOfEtaleOnFibreSmooth", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_AdmissibleBaseOfCompleteDvr", "via": ["statement"]}

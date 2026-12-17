@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_20.Thm_GlobalTheory_VMetric_FlagModel_mul_deg_eq
 -- name    : GlobalTheory.VMetric.FlagModel.mul_deg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:42.660487+00:00
 -- url     : https://prove2.me/theorems/c7201b01-ef48-5300-9bc1-7c2901996445

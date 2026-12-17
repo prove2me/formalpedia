@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_27.Thm_GlobalTheory_CurvJet_mContDiffAt_mdel
 -- name    : GlobalTheory.CurvJet.mContDiffAt_mdel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:32.396337+00:00
 -- url     : https://prove2.me/theorems/6d27b46b-ef69-5138-8fe6-0d64eb7a4a6e

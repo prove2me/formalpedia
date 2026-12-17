@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_dc.Thm_GlobalTheory_Mum_actsAs_padd
 -- name    : GlobalTheory.Mum.actsAs_padd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:52:10.568005+00:00
 -- url     : https://prove2.me/theorems/dddccf4d-64c6-58a7-b2a5-5f03585fbfe4

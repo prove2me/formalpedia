@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_b2.Thm_GlobalTheory_CompanionTheory_Ar_Ht_CloseGen_coeff_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.Ht.CloseGen.coeff_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:55.551481+00:00
 -- url     : https://prove2.me/theorems/e3b2cd38-098a-5cc7-a6c6-e29892ae1911

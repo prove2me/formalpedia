@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_0f.Thm_GlobalTheory_FlagCovDivCore_tri_of_mul
 -- name    : GlobalTheory.FlagCovDivCore.tri_of_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:59.178118+00:00
 -- url     : https://prove2.me/theorems/b50f774b-2319-5325-aabe-52906fcd1ed3

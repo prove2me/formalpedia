@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_62.Thm_GlobalTheory_T_projective_module_rank_generic_spread
 -- name    : GlobalTheory.T.projective_module_rank_generic_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:12:37.579051+00:00
 -- url     : https://prove2.me/theorems/266223bb-d6a9-533f-84e9-3a52596ecf4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_c8.Thm_GlobalTheory_Mum_RatBase_ratBase
 -- name    : GlobalTheory.Mum.RatBase.ratBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:11:38.683425+00:00
 -- url     : https://prove2.me/theorems/0fc8a34d-a7c7-589c-8223-4bbeb0e85137

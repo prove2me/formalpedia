@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_4e.Thm_GlobalTheory_EtLog_unitAt_iff_frac
 -- name    : GlobalTheory.EtLog.unitAt_iff_frac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:28.556142+00:00
 -- url     : https://prove2.me/theorems/894e327a-782e-55bf-b3ef-96264c025f75

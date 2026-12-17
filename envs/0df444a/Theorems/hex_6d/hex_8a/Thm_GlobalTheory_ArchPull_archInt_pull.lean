@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_GlobalTheory_ArchPull_archInt_pull
 -- name    : GlobalTheory.ArchPull.archInt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:02.78575+00:00
 -- url     : https://prove2.me/theorems/6d8ae653-a8a4-559d-af86-25e3f331ed1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_71.Thm_GlobalTheory_T_idempotent_image_base_point_rational_fractionField
 -- name    : GlobalTheory.T.idempotent_image_base_point_rational_fractionField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:26.315058+00:00
 -- url     : https://prove2.me/theorems/697125bb-83c3-5477-8c95-bfd4aabaffb5

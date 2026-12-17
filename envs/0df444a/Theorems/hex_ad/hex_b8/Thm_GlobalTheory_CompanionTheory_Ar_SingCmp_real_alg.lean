@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_SingCmp_real_alg
 -- name    : GlobalTheory.CompanionTheory.Ar.SingCmp.real_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:48.123562+00:00
 -- url     : https://prove2.me/theorems/adb8b295-2dd0-5368-aee7-29376acecfe9

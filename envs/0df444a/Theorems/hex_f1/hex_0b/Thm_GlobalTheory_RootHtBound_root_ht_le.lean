@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_0b.Thm_GlobalTheory_RootHtBound_root_ht_le
 -- name    : GlobalTheory.RootHtBound.root_ht_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:57:18.858431+00:00
 -- url     : https://prove2.me/theorems/f10b3b5c-f3bb-56c6-a426-9e305ca286d5

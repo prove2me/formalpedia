@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_22.Thm_GlobalTheory_FlagCell2_TopPow_pow_card_sum_of_sq
 -- name    : GlobalTheory.FlagCell2.TopPow.pow_card_sum_of_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:27.323546+00:00
 -- url     : https://prove2.me/theorems/da22ad93-4a99-58a8-856a-3c80c0bd95a0

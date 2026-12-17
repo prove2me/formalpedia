@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ed.Thm_GlobalTheory_BdDim_finrank_pos_of_nontrivial
 -- name    : GlobalTheory.BdDim.finrank_pos_of_nontrivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:13:29.019602+00:00
 -- url     : https://prove2.me/theorems/97ed1513-fbb2-572e-94f6-8b6bdc2b2fcc

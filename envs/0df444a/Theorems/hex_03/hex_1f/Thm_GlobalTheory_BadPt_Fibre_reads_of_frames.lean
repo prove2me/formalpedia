@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1f.Thm_GlobalTheory_BadPt_Fibre_reads_of_frames
 -- name    : GlobalTheory.BadPt.Fibre.reads_of_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:36:23.708319+00:00
 -- url     : https://prove2.me/theorems/031f9cb3-9574-53aa-822b-3d007de67769

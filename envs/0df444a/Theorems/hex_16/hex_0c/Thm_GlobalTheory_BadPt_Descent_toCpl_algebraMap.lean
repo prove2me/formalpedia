@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_0c.Thm_GlobalTheory_BadPt_Descent_toCpl_algebraMap
 -- name    : GlobalTheory.BadPt.Descent.toCpl_algebraMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:39:48.801471+00:00
 -- url     : https://prove2.me/theorems/160cdb23-50fd-5b36-801d-fb057290c9f1

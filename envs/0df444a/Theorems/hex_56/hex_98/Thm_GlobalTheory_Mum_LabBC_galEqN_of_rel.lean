@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_98.Thm_GlobalTheory_Mum_LabBC_galEqN_of_rel
 -- name    : GlobalTheory.Mum.LabBC.galEqN_of_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:15:01.359684+00:00
 -- url     : https://prove2.me/theorems/56984daf-0ff5-554b-9ea7-4cd66ea9acc8

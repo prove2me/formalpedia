@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_33.Thm_GlobalTheory_CosSqSmooth_vInfAt_of_isCosSq
 -- name    : GlobalTheory.CosSqSmooth.vInfAt_of_isCosSq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:26.878399+00:00
 -- url     : https://prove2.me/theorems/e5333046-24fa-5ee7-984d-45e10216e75f

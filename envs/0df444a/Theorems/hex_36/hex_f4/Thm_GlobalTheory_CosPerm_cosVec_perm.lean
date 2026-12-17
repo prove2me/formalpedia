@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f4.Thm_GlobalTheory_CosPerm_cosVec_perm
 -- name    : GlobalTheory.CosPerm.cosVec_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:41.893139+00:00
 -- url     : https://prove2.me/theorems/36f4514c-2d66-576e-81a9-43be6d7a93aa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e1.Thm_GlobalTheory_InvJet_eq_zero_of_invDer_vanish
 -- name    : GlobalTheory.InvJet.eq_zero_of_invDer_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:09:42.839681+00:00
 -- url     : https://prove2.me/theorems/8ee1b842-50dd-59a6-9029-81c04333849c

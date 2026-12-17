@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_88.Thm_GlobalTheory_frame_semilinear_sq_le
 -- name    : GlobalTheory.frame_semilinear_sq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:19:34.73191+00:00
 -- url     : https://prove2.me/theorems/11883d18-0c56-5bc0-9e6d-750243422efc

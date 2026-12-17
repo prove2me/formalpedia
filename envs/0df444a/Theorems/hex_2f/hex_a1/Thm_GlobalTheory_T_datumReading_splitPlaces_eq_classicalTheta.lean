@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_a1.Thm_GlobalTheory_T_datumReading_splitPlaces_eq_classicalTheta
 -- name    : GlobalTheory.T.datumReading_splitPlaces_eq_classicalTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:31.547918+00:00
 -- url     : https://prove2.me/theorems/2fa182f0-8057-50f4-877d-b746b71a459c

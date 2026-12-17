@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_d3.Thm_GlobalTheory_T_rankinSelbergThetaIntegral_unfold_mirabolic
 -- name    : GlobalTheory.T.rankinSelbergThetaIntegral_unfold_mirabolic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:48.326356+00:00
 -- url     : https://prove2.me/theorems/c8d31749-7347-5cf9-b65f-2a935a9dc2df

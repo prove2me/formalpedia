@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_03.Thm_GlobalTheory_FlagZ_Loc_Adapted_restr
 -- name    : GlobalTheory.FlagZ.Loc.Adapted.restr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:04:54.519507+00:00
 -- url     : https://prove2.me/theorems/c9037108-8a8b-535d-95eb-02feda581ea6

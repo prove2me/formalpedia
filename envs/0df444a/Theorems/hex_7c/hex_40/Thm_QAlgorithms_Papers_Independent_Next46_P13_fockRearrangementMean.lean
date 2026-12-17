@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_40.Thm_QAlgorithms_Papers_Independent_Next46_P13_fockRearrangementMean
 -- name    : QAlgorithms.Papers.Independent.Next46.P13.fockRearrangementMean
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:09:55.004359+00:00
 -- url     : https://prove2.me/theorems/7c400ec8-5e82-4631-a955-d4b8a945ea4f

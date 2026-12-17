@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_62.Thm_GlobalTheory_DimDeg_exists_dim_inter
 -- name    : GlobalTheory.DimDeg.exists_dim_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:02:42.761821+00:00
 -- url     : https://prove2.me/theorems/2362baf0-494f-51de-a49e-669d040f05af

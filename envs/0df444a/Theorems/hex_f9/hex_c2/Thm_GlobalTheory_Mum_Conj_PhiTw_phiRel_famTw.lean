@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c2.Thm_GlobalTheory_Mum_Conj_PhiTw_phiRel_famTw
 -- name    : GlobalTheory.Mum.Conj.PhiTw.phiRel_famTw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:25:42.766896+00:00
 -- url     : https://prove2.me/theorems/f9c28183-af67-52e1-ab7e-18f5a6b91bd6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e8.Thm_GlobalTheory_LogCanon_dimFlag_eq_zero
 -- name    : GlobalTheory.LogCanon.dimFlag_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:05.861167+00:00
 -- url     : https://prove2.me/theorems/9ae8e938-ab6d-5a56-ba7c-9c04e07148ae

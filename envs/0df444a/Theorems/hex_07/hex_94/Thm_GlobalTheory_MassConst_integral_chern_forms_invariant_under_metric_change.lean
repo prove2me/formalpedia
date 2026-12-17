@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_94.Thm_GlobalTheory_MassConst_integral_chern_forms_invariant_under_metric_change
 -- name    : GlobalTheory.MassConst.integral_chern_forms_invariant_under_metric_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:58:36.067223+00:00
 -- url     : https://prove2.me/theorems/079415a1-2b1c-5805-8753-d1d8a8d66f98

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_08.Thm_GlobalTheory_ChernReal_homog
 -- name    : GlobalTheory.ChernReal.homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:05:34.892343+00:00
 -- url     : https://prove2.me/theorems/b7089cbf-b08a-5a85-bd9a-7bb0bef00919

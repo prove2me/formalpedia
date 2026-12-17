@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_0b.Thm_GlobalTheory_T_true_family_vacuum_data
 -- name    : GlobalTheory.T.true_family_vacuum_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:04.023656+00:00
 -- url     : https://prove2.me/theorems/950b70f8-acd6-554d-92f7-48a9550a1078

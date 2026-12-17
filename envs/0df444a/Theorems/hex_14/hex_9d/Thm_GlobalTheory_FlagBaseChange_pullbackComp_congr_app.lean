@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9d.Thm_GlobalTheory_FlagBaseChange_pullbackComp_congr_app
 -- name    : GlobalTheory.FlagBaseChange.pullbackComp_congr_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:58.728145+00:00
 -- url     : https://prove2.me/theorems/149df2db-dc00-5eea-b5fe-88a2379a0285

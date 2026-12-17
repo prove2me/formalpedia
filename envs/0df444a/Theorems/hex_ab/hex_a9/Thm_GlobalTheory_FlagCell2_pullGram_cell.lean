@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a9.Thm_GlobalTheory_FlagCell2_pullGram_cell
 -- name    : GlobalTheory.FlagCell2.pullGram_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:15.160854+00:00
 -- url     : https://prove2.me/theorems/aba97933-388a-5d59-a878-19e7f843937b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_c1.Thm_GlobalTheory_IwaPlace_iwasawa_at_place
 -- name    : GlobalTheory.IwaPlace.iwasawa_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T05:13:47.744593+00:00
 -- url     : https://prove2.me/theorems/a6c13a4f-b2cf-59d2-90eb-bc3a777dc66d

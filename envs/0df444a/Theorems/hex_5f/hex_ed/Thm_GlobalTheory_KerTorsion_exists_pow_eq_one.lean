@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ed.Thm_GlobalTheory_KerTorsion_exists_pow_eq_one
 -- name    : GlobalTheory.KerTorsion.exists_pow_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:13:14.169489+00:00
 -- url     : https://prove2.me/theorems/5fed86be-d4df-5d39-a5a2-1c765d2cd6b4

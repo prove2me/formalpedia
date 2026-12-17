@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1c.Thm_GlobalTheory_FlagFibre_det_eq_prod_diag_of_strict
 -- name    : GlobalTheory.FlagFibre.det_eq_prod_diag_of_strict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:14.494491+00:00
 -- url     : https://prove2.me/theorems/141c47b8-69f3-51a9-b33f-19a2ca1ef116

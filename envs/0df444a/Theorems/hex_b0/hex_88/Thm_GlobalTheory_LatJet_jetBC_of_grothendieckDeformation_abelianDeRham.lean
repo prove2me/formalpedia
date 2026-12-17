@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_88.Thm_GlobalTheory_LatJet_jetBC_of_grothendieckDeformation_abelianDeRham
 -- name    : GlobalTheory.LatJet.jetBC_of_grothendieckDeformation_abelianDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:43:39.1326+00:00
 -- url     : https://prove2.me/theorems/b088c2d2-83e2-5259-822c-2ee749ebe613

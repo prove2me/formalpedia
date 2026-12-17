@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_7f.Thm_GlobalTheory_Mix_IsomCalc_isom_of_chart
 -- name    : GlobalTheory.Mix.IsomCalc.isom_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:25.509016+00:00
 -- url     : https://prove2.me/theorems/677faa2f-6def-52e8-94f9-dec470c89a8b

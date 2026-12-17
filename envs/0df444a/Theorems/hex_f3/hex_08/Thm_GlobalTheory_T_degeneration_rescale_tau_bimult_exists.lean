@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_08.Thm_GlobalTheory_T_degeneration_rescale_tau_bimult_exists
 -- name    : GlobalTheory.T.degeneration_rescale_tau_bimult_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:15.157652+00:00
 -- url     : https://prove2.me/theorems/f3088954-88a2-5cd2-b9ea-3c86d6d9e16a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_3f.Thm_GlobalTheory_T_eigen_frame_composition
 -- name    : GlobalTheory.T.eigen_frame_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:29.738461+00:00
 -- url     : https://prove2.me/theorems/123f3c70-e579-5d9a-ae3e-b2d42dc5aa05

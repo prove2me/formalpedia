@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_73.Thm_GlobalTheory_ConstLat_regAt_secondLat
 -- name    : GlobalTheory.ConstLat.regAt_secondLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:38.090669+00:00
 -- url     : https://prove2.me/theorems/a8739b42-9599-59e7-b75a-6648f72153a4

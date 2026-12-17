@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_2c.Thm_GlobalTheory_MBLow_AbCl_exists_ab_keyOK
 -- name    : GlobalTheory.MBLow.AbCl.exists_ab_keyOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:22:09.469036+00:00
 -- url     : https://prove2.me/theorems/842c4a22-24c7-53cb-b076-90604be4a429

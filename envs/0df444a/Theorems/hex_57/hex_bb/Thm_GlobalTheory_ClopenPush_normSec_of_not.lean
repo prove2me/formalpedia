@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_bb.Thm_GlobalTheory_ClopenPush_normSec_of_not
 -- name    : GlobalTheory.ClopenPush.normSec_of_not
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:50:14.704487+00:00
 -- url     : https://prove2.me/theorems/57bba880-e0eb-513e-af2a-a50c20f397c1

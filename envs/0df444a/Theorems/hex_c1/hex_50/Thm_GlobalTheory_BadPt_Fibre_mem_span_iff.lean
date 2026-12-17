@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_50.Thm_GlobalTheory_BadPt_Fibre_mem_span_iff
 -- name    : GlobalTheory.BadPt.Fibre.mem_span_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:32.881993+00:00
 -- url     : https://prove2.me/theorems/c1509367-6c8f-5d17-8c0c-75503e14f8d8

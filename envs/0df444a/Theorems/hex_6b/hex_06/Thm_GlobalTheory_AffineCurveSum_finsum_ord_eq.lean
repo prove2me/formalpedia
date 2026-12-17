@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_06.Thm_GlobalTheory_AffineCurveSum_finsum_ord_eq
 -- name    : GlobalTheory.AffineCurveSum.finsum_ord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:52:41.19135+00:00
 -- url     : https://prove2.me/theorems/6b06f89d-4e0c-5186-b1b8-97b40b675140

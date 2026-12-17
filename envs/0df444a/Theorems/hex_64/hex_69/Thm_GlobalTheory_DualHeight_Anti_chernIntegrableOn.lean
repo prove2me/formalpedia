@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_69.Thm_GlobalTheory_DualHeight_Anti_chernIntegrableOn
 -- name    : GlobalTheory.DualHeight.Anti.chernIntegrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:15.287732+00:00
 -- url     : https://prove2.me/theorems/6469934d-5d6c-59c1-914c-ecb4ce660930

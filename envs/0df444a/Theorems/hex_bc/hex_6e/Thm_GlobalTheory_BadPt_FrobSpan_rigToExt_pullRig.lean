@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6e.Thm_GlobalTheory_BadPt_FrobSpan_rigToExt_pullRig
 -- name    : GlobalTheory.BadPt.FrobSpan.rigToExt_pullRig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:07.715503+00:00
 -- url     : https://prove2.me/theorems/bc6ee048-6cc6-54ea-9d94-9701402e9b11

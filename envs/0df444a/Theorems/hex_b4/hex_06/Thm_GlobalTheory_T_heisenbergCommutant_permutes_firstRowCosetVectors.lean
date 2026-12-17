@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_06.Thm_GlobalTheory_T_heisenbergCommutant_permutes_firstRowCosetVectors
 -- name    : GlobalTheory.T.heisenbergCommutant_permutes_firstRowCosetVectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:07:03.304762+00:00
 -- url     : https://prove2.me/theorems/b4060a7f-672e-56dc-b389-fb49bbd479a7

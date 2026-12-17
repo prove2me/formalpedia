@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7d.Thm_GlobalTheory_ChernCalc_submatrix_ld_eq_updateRow
 -- name    : GlobalTheory.ChernCalc.submatrix_ld_eq_updateRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:21:33.681267+00:00
 -- url     : https://prove2.me/theorems/1f7d03be-3177-50b6-9a3f-d5a7449fb2eb

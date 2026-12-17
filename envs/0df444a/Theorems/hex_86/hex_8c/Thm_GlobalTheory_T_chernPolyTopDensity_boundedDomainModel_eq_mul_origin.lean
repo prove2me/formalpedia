@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8c.Thm_GlobalTheory_T_chernPolyTopDensity_boundedDomainModel_eq_mul_origin
 -- name    : GlobalTheory.T.chernPolyTopDensity_boundedDomainModel_eq_mul_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:43.055558+00:00
 -- url     : https://prove2.me/theorems/868cfccc-dbd6-531f-b0f8-3a722d6b1791

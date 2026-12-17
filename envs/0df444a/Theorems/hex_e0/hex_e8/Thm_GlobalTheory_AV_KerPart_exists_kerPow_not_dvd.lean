@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e8.Thm_GlobalTheory_AV_KerPart_exists_kerPow_not_dvd
 -- name    : GlobalTheory.AV.KerPart.exists_kerPow_not_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:07.367661+00:00
 -- url     : https://prove2.me/theorems/e0e8e00f-84e1-59a5-a2be-43d2a493b3a2

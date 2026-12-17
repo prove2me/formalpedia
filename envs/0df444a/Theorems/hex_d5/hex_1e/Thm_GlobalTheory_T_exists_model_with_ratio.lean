@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1e.Thm_GlobalTheory_T_exists_model_with_ratio
 -- name    : GlobalTheory.T.exists_model_with_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:35.577252+00:00
 -- url     : https://prove2.me/theorems/d51e3f25-70f6-527d-988d-da9ee3c56936

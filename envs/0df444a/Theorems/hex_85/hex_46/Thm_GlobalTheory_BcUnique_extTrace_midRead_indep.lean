@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_46.Thm_GlobalTheory_BcUnique_extTrace_midRead_indep
 -- name    : GlobalTheory.BcUnique.extTrace_midRead_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:06:19.551544+00:00
 -- url     : https://prove2.me/theorems/85464c31-2b37-5b81-82bd-f2de61fa87e7

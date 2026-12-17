@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e4.Thm_GlobalTheory_RSCell_locFac_eq_wtS_sphZ
 -- name    : GlobalTheory.RSCell.locFac_eq_wtS_sphZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:45.371163+00:00
 -- url     : https://prove2.me/theorems/1ce4b44f-6e81-5d81-b16f-370bbc103df0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_12.Thm_GlobalTheory_FibTheta_thetaF_eq_lineCurv
 -- name    : GlobalTheory.FibTheta.thetaF_eq_lineCurv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:53.817345+00:00
 -- url     : https://prove2.me/theorems/af12515c-a85f-5e62-a94f-9cd6972f87d7

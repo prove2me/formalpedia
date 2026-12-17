@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_49.Thm_GlobalTheory_CovGminTop_covering_min_genus_bound
 -- name    : GlobalTheory.CovGminTop.covering_min_genus_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:17:03.580704+00:00
 -- url     : https://prove2.me/theorems/ec49199d-4fd1-5cd8-b383-33d05ff1b6bb

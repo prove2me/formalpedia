@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_65.Thm_GlobalTheory_AbDatum_exists_isDRAct
 -- name    : GlobalTheory.AbDatum.exists_isDRAct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:15:42.922694+00:00
 -- url     : https://prove2.me/theorems/fe651276-005e-5972-8903-ab9de01278dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_59.Thm_GlobalTheory_FlagChi_isZero_stepMod_zero
 -- name    : GlobalTheory.FlagChi.isZero_stepMod_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:27.535336+00:00
 -- url     : https://prove2.me/theorems/8159c70e-a9b8-5446-9cee-825e6329f12e

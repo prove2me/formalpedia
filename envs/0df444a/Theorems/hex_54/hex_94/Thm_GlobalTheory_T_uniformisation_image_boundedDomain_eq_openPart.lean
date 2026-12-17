@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_94.Thm_GlobalTheory_T_uniformisation_image_boundedDomain_eq_openPart
 -- name    : GlobalTheory.T.uniformisation_image_boundedDomain_eq_openPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:18.634092+00:00
 -- url     : https://prove2.me/theorems/5494a658-a3bc-5932-b2af-eb7435f12111

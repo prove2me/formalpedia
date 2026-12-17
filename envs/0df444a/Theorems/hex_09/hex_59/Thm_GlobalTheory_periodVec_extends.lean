@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_59.Thm_GlobalTheory_periodVec_extends
 -- name    : GlobalTheory.periodVec_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:13.805486+00:00
 -- url     : https://prove2.me/theorems/095967db-2fe3-565d-8da6-413207b17b15

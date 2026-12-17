@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b3.Thm_GlobalTheory_T_nonempty_integralFlagModel_of_smooth_coefficientField
 -- name    : GlobalTheory.T.nonempty_integralFlagModel_of_smooth_coefficientField
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:23:43.549486+00:00
 -- url     : https://prove2.me/theorems/95b3f837-43e6-5c85-a1f4-2ffd337931f6

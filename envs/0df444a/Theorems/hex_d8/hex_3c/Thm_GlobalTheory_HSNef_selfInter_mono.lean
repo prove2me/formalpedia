@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_3c.Thm_GlobalTheory_HSNef_selfInter_mono
 -- name    : GlobalTheory.HSNef.selfInter_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:28.490921+00:00
 -- url     : https://prove2.me/theorems/d83c8900-8a68-56c1-ba3d-fa9be463d2e9

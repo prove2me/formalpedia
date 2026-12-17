@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_46.Thm_GlobalTheory_ShFam_Pad_AdmTest_exists_placeW_nonunit
 -- name    : GlobalTheory.ShFam.Pad.AdmTest.exists_placeW_nonunit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:28:13.21648+00:00
 -- url     : https://prove2.me/theorems/d3461e28-ce38-51b9-acf6-15b2a1c708e1

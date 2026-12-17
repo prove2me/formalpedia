@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_66.Thm_GlobalTheory_T_primitive_axes_descend_field
 -- name    : GlobalTheory.T.primitive_axes_descend_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:20.147913+00:00
 -- url     : https://prove2.me/theorems/876676c7-5dca-5bd1-84c2-7d386e961bde

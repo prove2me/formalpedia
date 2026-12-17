@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_74.Thm_GlobalTheory_InducesIsom_induces_of_isometric
 -- name    : GlobalTheory.InducesIsom.induces_of_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:36:49.521956+00:00
 -- url     : https://prove2.me/theorems/ab742376-8f6e-5168-9885-67431c6ae376

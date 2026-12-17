@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_24.Thm_GlobalTheory_CovLift_exists_lift_of_isAlgClosed
 -- name    : GlobalTheory.CovLift.exists_lift_of_isAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:51.922007+00:00
 -- url     : https://prove2.me/theorems/4a24882e-b8c9-5a18-a8f1-9a7eed2b3a17

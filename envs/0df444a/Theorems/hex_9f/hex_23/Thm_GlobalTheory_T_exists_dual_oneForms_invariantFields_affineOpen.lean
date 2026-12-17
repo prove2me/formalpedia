@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_23.Thm_GlobalTheory_T_exists_dual_oneForms_invariantFields_affineOpen
 -- name    : GlobalTheory.T.exists_dual_oneForms_invariantFields_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:32:16.307904+00:00
 -- url     : https://prove2.me/theorems/9f23a6ca-134d-5765-b71b-f24da2080f37

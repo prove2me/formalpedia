@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_1e.Thm_GlobalTheory_T_torusCoordinate_uniformisation_translate_eq
 -- name    : GlobalTheory.T.torusCoordinate_uniformisation_translate_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:36.250154+00:00
 -- url     : https://prove2.me/theorems/331e729d-3625-5160-ab13-3b4ca4f1cae6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_7d.Thm_GlobalTheory_FlagCell_exists_lu
 -- name    : GlobalTheory.FlagCell.exists_lu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:05:18.83601+00:00
 -- url     : https://prove2.me/theorems/787ddb56-b0ae-5e5e-a2ae-b355d1c25d78

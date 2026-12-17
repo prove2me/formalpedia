@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_44.Thm_GlobalTheory_FrameGlue_res_locMap
 -- name    : GlobalTheory.FrameGlue.res_locMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:36.852236+00:00
 -- url     : https://prove2.me/theorems/1844bb01-0d23-5443-947d-49dd462d408f

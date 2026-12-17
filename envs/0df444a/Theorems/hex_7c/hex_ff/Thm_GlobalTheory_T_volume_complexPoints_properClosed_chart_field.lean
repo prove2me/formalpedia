@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ff.Thm_GlobalTheory_T_volume_complexPoints_properClosed_chart_field
 -- name    : GlobalTheory.T.volume_complexPoints_properClosed_chart_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:51:00.500185+00:00
 -- url     : https://prove2.me/theorems/7cffdcab-a7cf-537f-a47f-df9366639a98

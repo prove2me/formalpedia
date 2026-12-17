@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_05.Thm_GlobalTheory_DualEigFrame_conjTranspose_mul_inv_mul
 -- name    : GlobalTheory.DualEigFrame.conjTranspose_mul_inv_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:45.3575+00:00
 -- url     : https://prove2.me/theorems/6005ec1d-6e98-5142-bc49-a1976f58fa15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ef.Thm_GlobalTheory_FinPl_SelfDualConj_conj_at_place
 -- name    : GlobalTheory.FinPl.SelfDualConj.conj_at_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:28:55.972172+00:00
 -- url     : https://prove2.me/theorems/c5efae13-1847-5123-b264-0fa2c43fe874

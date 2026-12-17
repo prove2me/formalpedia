@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2e.Thm_GlobalTheory_T_true_geometry_commutation_value
 -- name    : GlobalTheory.T.true_geometry_commutation_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:27.926123+00:00
 -- url     : https://prove2.me/theorems/732eba32-7fb4-54c5-aa26-5c1fcf03c596

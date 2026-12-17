@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_8e.Thm_GlobalTheory_CompanionTheory_Ar_VsReg_le_exp_mul_pow_of_log_le
 -- name    : GlobalTheory.CompanionTheory.Ar.VsReg.le_exp_mul_pow_of_log_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:56.817498+00:00
 -- url     : https://prove2.me/theorems/2f8e3549-cb23-5d63-b155-323179460d49

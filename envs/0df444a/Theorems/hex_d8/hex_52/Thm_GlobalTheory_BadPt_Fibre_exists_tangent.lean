@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_52.Thm_GlobalTheory_BadPt_Fibre_exists_tangent
 -- name    : GlobalTheory.BadPt.Fibre.exists_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:19.916486+00:00
 -- url     : https://prove2.me/theorems/d8528827-c4aa-52a6-8928-8a789e8145bb

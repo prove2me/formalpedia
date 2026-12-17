@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d2.Thm_GlobalTheory_AscFin_EndsPf_top_gen
 -- name    : GlobalTheory.AscFin.EndsPf.top_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:48:42.354345+00:00
 -- url     : https://prove2.me/theorems/84d298ac-418f-5de3-b410-c7f230fd8ced

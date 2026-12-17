@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_f6.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_surjective_of_finrank_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.surjective_of_finrank_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:44:53.678081+00:00
 -- url     : https://prove2.me/theorems/8af66d20-357f-5eca-8552-ac97d50245e5

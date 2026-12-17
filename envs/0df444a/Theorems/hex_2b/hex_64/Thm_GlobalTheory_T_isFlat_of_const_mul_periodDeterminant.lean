@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_64.Thm_GlobalTheory_T_isFlat_of_const_mul_periodDeterminant
 -- name    : GlobalTheory.T.isFlat_of_const_mul_periodDeterminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:02:28.878887+00:00
 -- url     : https://prove2.me/theorems/2b645bfd-e22f-5513-88b3-12aef8d593fe

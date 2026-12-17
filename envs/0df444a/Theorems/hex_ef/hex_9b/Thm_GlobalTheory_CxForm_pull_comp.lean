@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_9b.Thm_GlobalTheory_CxForm_pull_comp
 -- name    : GlobalTheory.CxForm.pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:50.794511+00:00
 -- url     : https://prove2.me/theorems/ef9b71c5-b06c-5db7-9df9-547525317ccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_79.Thm_GlobalTheory_ArLieBase_exists_isLieMet
 -- name    : GlobalTheory.ArLieBase.exists_isLieMet
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:27.773484+00:00
 -- url     : https://prove2.me/theorems/3e79cddf-8952-5b1a-9587-cca95bec148f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_6f.Thm_GlobalTheory_T_exists_kernelPart_order_prime_to_p
 -- name    : GlobalTheory.T.exists_kernelPart_order_prime_to_p
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:58.645394+00:00
 -- url     : https://prove2.me/theorems/aa6fa25c-1778-5c59-86c6-04d80174c4fd

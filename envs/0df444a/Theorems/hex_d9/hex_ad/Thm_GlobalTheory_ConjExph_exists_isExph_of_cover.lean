@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ad.Thm_GlobalTheory_ConjExph_exists_isExph_of_cover
 -- name    : GlobalTheory.ConjExph.exists_isExph_of_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:58:35.621688+00:00
 -- url     : https://prove2.me/theorems/d9ad631f-eda3-5d47-9350-904e1731571c

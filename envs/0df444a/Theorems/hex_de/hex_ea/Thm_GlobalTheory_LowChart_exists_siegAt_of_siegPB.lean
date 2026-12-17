@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ea.Thm_GlobalTheory_LowChart_exists_siegAt_of_siegPB
 -- name    : GlobalTheory.LowChart.exists_siegAt_of_siegPB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:03:44.461481+00:00
 -- url     : https://prove2.me/theorems/deea20ed-3e2f-5891-ab11-00058a5506fc

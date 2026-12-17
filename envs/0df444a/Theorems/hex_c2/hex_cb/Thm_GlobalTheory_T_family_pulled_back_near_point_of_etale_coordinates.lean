@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_cb.Thm_GlobalTheory_T_family_pulled_back_near_point_of_etale_coordinates
 -- name    : GlobalTheory.T.family_pulled_back_near_point_of_etale_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:52:21.85785+00:00
 -- url     : https://prove2.me/theorems/c2cb449e-d4b1-55ce-b3f2-570ee8ca6a2f

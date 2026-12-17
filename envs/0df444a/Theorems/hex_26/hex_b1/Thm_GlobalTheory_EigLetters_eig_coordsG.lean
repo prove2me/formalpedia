@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_b1.Thm_GlobalTheory_EigLetters_eig_coordsG
 -- name    : GlobalTheory.EigLetters.eig_coordsG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:12:36.14759+00:00
 -- url     : https://prove2.me/theorems/26b181b2-8427-5e24-89f5-0cbc9747525f

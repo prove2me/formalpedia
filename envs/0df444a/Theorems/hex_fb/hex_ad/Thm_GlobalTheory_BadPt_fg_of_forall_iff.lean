@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_ad.Thm_GlobalTheory_BadPt_fg_of_forall_iff
 -- name    : GlobalTheory.BadPt.fg_of_forall_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:53.791289+00:00
 -- url     : https://prove2.me/theorems/fbad941c-7747-5c0d-a7e0-fb41b840fb16

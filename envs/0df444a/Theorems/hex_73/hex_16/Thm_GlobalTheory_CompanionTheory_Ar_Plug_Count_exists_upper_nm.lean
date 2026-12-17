@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_16.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Count_exists_upper_nm
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Count.exists_upper_nm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:53.645577+00:00
 -- url     : https://prove2.me/theorems/7316f046-55c5-5367-971e-a768d6546a25

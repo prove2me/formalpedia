@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8c.Thm_GlobalTheory_T_operator_relation_pullback_galois_automorphism
 -- name    : GlobalTheory.T.operator_relation_pullback_galois_automorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:03:28.289063+00:00
 -- url     : https://prove2.me/theorems/f98c7068-b4b8-56d0-8173-8738dc580045

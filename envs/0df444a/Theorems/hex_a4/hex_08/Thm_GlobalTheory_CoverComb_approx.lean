@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_08.Thm_GlobalTheory_CoverComb_approx
 -- name    : GlobalTheory.CoverComb.approx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:27.255241+00:00
 -- url     : https://prove2.me/theorems/a408e6a4-b69b-5708-a037-aa3b0ec905bb

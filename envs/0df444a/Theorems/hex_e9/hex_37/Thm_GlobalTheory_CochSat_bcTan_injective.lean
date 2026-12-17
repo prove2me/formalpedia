@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_37.Thm_GlobalTheory_CochSat_bcTan_injective
 -- name    : GlobalTheory.CochSat.bcTan_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:02.790048+00:00
 -- url     : https://prove2.me/theorems/e937631d-a2a9-56e9-87d4-5d7a3967f719

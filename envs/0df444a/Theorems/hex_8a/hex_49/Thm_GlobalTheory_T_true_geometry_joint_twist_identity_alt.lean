@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_49.Thm_GlobalTheory_T_true_geometry_joint_twist_identity_alt
 -- name    : GlobalTheory.T.true_geometry_joint_twist_identity_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:56:27.544218+00:00
 -- url     : https://prove2.me/theorems/8a49bf05-0de7-5a0a-951c-452ad8046bec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_ae.Thm_GlobalTheory_CompanionTheory_Relay_sphere_mean_normalized_groups
 -- name    : GlobalTheory.CompanionTheory.Relay.sphere_mean_normalized_groups
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:40.207386+00:00
 -- url     : https://prove2.me/theorems/e7aeb4e8-8b40-5c1b-80f1-2c9f4121ddf0

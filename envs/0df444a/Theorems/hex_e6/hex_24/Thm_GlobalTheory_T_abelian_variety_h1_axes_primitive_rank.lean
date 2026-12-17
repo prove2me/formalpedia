@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_24.Thm_GlobalTheory_T_abelian_variety_h1_axes_primitive_rank
 -- name    : GlobalTheory.T.abelian_variety_h1_axes_primitive_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:35:29.043452+00:00
 -- url     : https://prove2.me/theorems/e624e625-bcc0-5608-90ed-13d6a9181d52

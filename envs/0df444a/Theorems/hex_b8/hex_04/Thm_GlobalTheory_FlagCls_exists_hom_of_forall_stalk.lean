@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_04.Thm_GlobalTheory_FlagCls_exists_hom_of_forall_stalk
 -- name    : GlobalTheory.FlagCls.exists_hom_of_forall_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:18:27.389788+00:00
 -- url     : https://prove2.me/theorems/b8044eee-1395-57b6-b9a6-1b1d4eec29c6

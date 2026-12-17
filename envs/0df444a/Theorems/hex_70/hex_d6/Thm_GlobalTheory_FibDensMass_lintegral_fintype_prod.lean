@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d6.Thm_GlobalTheory_FibDensMass_lintegral_fintype_prod
 -- name    : GlobalTheory.FibDensMass.lintegral_fintype_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:45.842268+00:00
 -- url     : https://prove2.me/theorems/70d6e55b-367f-5427-8f1c-7e122ed0e294

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_54.Thm_GlobalTheory_ArchLim_differentiableOn_ev_up
 -- name    : GlobalTheory.ArchLim.differentiableOn_ev_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:47:23.247194+00:00
 -- url     : https://prove2.me/theorems/ea54c206-f675-5bbc-90e9-53f1d3bc06df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5e.Thm_GlobalTheory_FlagCls_matIso_range_eq
 -- name    : GlobalTheory.FlagCls.matIso_range_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:12.928492+00:00
 -- url     : https://prove2.me/theorems/a55eb0a1-3d79-50de-834e-9404efea3de9

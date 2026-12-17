@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_13.Thm_GlobalTheory_ChernCalc_dbarAt_conn
 -- name    : GlobalTheory.ChernCalc.dbarAt_conn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:14:00.454614+00:00
 -- url     : https://prove2.me/theorems/10131484-f87f-599c-86cc-3b9e2b08f436

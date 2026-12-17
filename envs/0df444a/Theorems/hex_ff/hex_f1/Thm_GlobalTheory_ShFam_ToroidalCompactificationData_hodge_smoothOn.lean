@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_f1.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_hodge_smoothOn
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.hodge_smoothOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:45:47.013607+00:00
 -- url     : https://prove2.me/theorems/fff1df72-3881-5f03-a081-90fcf53e3623

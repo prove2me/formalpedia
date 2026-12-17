@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_cb.Thm_GlobalTheory_BotUnitMove_move_elts
 -- name    : GlobalTheory.BotUnitMove.move_elts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:05:12.709106+00:00
 -- url     : https://prove2.me/theorems/f9cb7186-ea44-55ae-b6e7-220c543d27fb

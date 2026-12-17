@@ -15380,7 +15380,7 @@
 {"parent": "CongruencyTU.M03.TardosBounds.tardos_guest_bitSize_le", "child": "CongruencyTU_M03RowMath", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.M03.TardosBounds.tardos_guest_bitSize_le", "child": "CongruencyTU_M03ValueSpec", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.ERH.extended_riemann_hypothesis", "child": "ExtendedRiemannHypothesis", "via": ["solution", "statement"]}
-{"parent": "OAI.NumberTheory.EffectiveVojta.Solvers.coverage", "child": "VojtaEffective", "via": ["statement"]}
+{"parent": "OAI.NumberTheory.EffectiveVojta.Solvers.coverage", "child": "VojtaEffective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1690", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k2303", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "KleeWalkup67.FiveStep.adj_iff_common_tight", "child": "KleeWalkup67_FiveStep_Polyhedra", "via": ["solution", "statement"]}
@@ -15784,7 +15784,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1593", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1725", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k2074", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct", "child": "VojtaEffective", "via": ["statement"]}
+{"parent": "OAI.NumberTheory.EffectiveVojta.Solvers.solve_correct", "child": "VojtaEffective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1581", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k2096", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3312", "child": "GoldbachSieve", "via": ["solution", "statement"]}
@@ -16102,7 +16102,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1854", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k2234", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1535", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct", "child": "VojtaEffective", "via": ["statement"]}
+{"parent": "OAI.NumberTheory.EffectiveVojta.Solvers.prescribed_correct", "child": "VojtaEffective", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp23_k1484", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "SimpleOmega94.local_conc_step6", "child": "SimpleOmega94_Networks", "via": ["solution", "statement"]}
 {"parent": "SimpleOmega94.local_conc_step6", "child": "SimpleOmega94_CauchyPairing", "via": ["solution", "statement"]}
@@ -22720,8 +22720,6 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3575", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "TCS500.Atlas.blocked_refutation_checker_polytime", "child": "AtlasCNFRefutationChecker", "via": ["statement"]}
 {"parent": "NCTBatch064C", "child": "NCTBatch064A", "via": ["statement"]}
-{"parent": "ChachaPolyCt.ml2_allocSlotOk_v2", "child": "ChachaPolyCt_ML2", "via": ["statement"]}
-{"parent": "ChachaPolyCt.ml2_allocSlotOk_v2", "child": "ChachaPolyCt_MInv_v4", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp25_k3671", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "NCSharing01", "child": "NCGap01", "via": ["statement"]}
 {"parent": "NCSharing01", "child": "NCQit01", "via": ["statement"]}
@@ -25494,7 +25492,6 @@
 {"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "Arm64Ct.fetch_of_codeAt", "via": ["solution"]}
 {"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "Arm64Ct.treach_step", "via": ["solution"]}
 {"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "ChachaPolyCt_MInvZ_v2", "via": ["solution"]}
-{"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "ChachaPolyCt.ml2_allocSlotOk_v2", "via": ["solution"]}
 {"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "Arm64Ct.ctTraceEquiv_append", "via": ["solution"]}
 {"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "Arm64v080Ct_Lib", "via": ["solution"]}
 {"parent": "ChachaPolyCt.minv_mallocImplZOk_nested_v4", "child": "ChachaPolyCt_MInv_v3", "via": ["solution"]}
@@ -33894,7 +33891,7 @@
 {"parent": "Young.Hybrid.sum_sum_filter_dvd_le", "child": "Young_Hybrid_Norm", "via": ["solution", "statement"]}
 {"parent": "TraceNormCompare.frobNorm_le_traceNorm", "child": "QAlgorithms_Defs_Basic", "via": ["solution", "statement"]}
 {"parent": "TraceNormCompare.frobNorm_le_traceNorm", "child": "QAlgorithms_Defs_MatrixDistances", "via": ["solution", "statement"]}
-{"parent": "BBMS2026.recursive_upper_bound", "child": "BBMS2026_Defs", "via": ["statement"]}
+{"parent": "BBMS2026.recursive_upper_bound", "child": "BBMS2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Young.Hybrid.le_prod_facts", "child": "Young_Hybrid_MonoN", "via": ["solution", "statement"]}
 {"parent": "Young.Hybrid.le_prod_facts", "child": "Young_Hybrid_MonoQ", "via": ["solution", "statement"]}
 {"parent": "Young.Hybrid.le_prod_facts", "child": "Young_Hybrid_PrimeBlock", "via": ["solution", "statement"]}
@@ -34990,7 +34987,7 @@
 {"parent": "CJLT2026.Phi_bounds", "child": "CJLT2026_Defs", "via": ["solution", "statement"]}
 {"parent": "BrownOzawa41.recover", "child": "BrownOzawa_BrownOzawa41", "via": ["solution", "statement"]}
 {"parent": "Kloosterman.totient_mul_norm_pow_four_le", "child": "KL_Moments", "via": ["solution", "statement"]}
-{"parent": "BBMS2026.P_six_four", "child": "BBMS2026_Defs", "via": ["statement"]}
+{"parent": "BBMS2026.P_six_four", "child": "BBMS2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Young.Hybrid.theorem11_of_props", "child": "Young_Hybrid_MonoN", "via": ["solution", "statement"]}
 {"parent": "Young.Hybrid.theorem11_of_props", "child": "Young_Hybrid_MonoQ", "via": ["solution", "statement"]}
 {"parent": "Young.Hybrid.theorem11_of_props", "child": "Young_Hybrid_PrimeBlock", "via": ["solution", "statement"]}
@@ -71540,7 +71537,7 @@
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_k0067", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp01_s25", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "OAI.NumberTheory.Transcendence.Arith.Scl.Rules.Scale.one_q842", "child": "OAIQ842AE001", "via": ["solution", "statement"]}
-{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp24", "child": "GoldbachSieve", "via": ["statement"]}
+{"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp24", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_3_grp25_s57", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.KerBy.pow_eq_one_at_geom", "child": "GlobalTheory.ModFam.IsLev.pull", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UPel.HT.KerBy.pow_eq_one_at_geom", "child": "P2M_GlobalTheory_exists_etale_lift_of_etale__a24e3223580a", "via": ["solution", "statement"]}

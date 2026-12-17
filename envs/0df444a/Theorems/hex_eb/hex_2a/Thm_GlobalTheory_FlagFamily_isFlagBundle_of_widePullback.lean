@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_2a.Thm_GlobalTheory_FlagFamily_isFlagBundle_of_widePullback
 -- name    : GlobalTheory.FlagFamily.isFlagBundle_of_widePullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:15.75214+00:00
 -- url     : https://prove2.me/theorems/eb2a22ed-882e-5266-a08c-f77aafb4387b

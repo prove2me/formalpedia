@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_6c.Thm_GlobalTheory_T_flaggedBundleMetric_smoothUnit_etaleChart
 -- name    : GlobalTheory.T.flaggedBundleMetric_smoothUnit_etaleChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:36.477837+00:00
 -- url     : https://prove2.me/theorems/8b6cc502-87d1-5f9d-b97d-dc9bb0ab52c8

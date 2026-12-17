@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3f.Thm_GlobalTheory_ArLieBase_isTrans_cocycle
 -- name    : GlobalTheory.ArLieBase.isTrans_cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:35:36.602031+00:00
 -- url     : https://prove2.me/theorems/273fda36-f7ac-514f-bf43-a6e1ed0ed4fb

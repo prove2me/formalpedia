@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_1d.Thm_GlobalTheory_IndexIdeal_exists_indexIdeal
 -- name    : GlobalTheory.IndexIdeal.exists_indexIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:17:40.760377+00:00
 -- url     : https://prove2.me/theorems/701d7d04-8c11-587d-870f-deec5d8b4c1f

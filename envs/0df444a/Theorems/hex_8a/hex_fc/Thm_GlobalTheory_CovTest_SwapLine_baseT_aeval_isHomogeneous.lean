@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fc.Thm_GlobalTheory_CovTest_SwapLine_baseT_aeval_isHomogeneous
 -- name    : GlobalTheory.CovTest.SwapLine.baseT_aeval_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:03.370954+00:00
 -- url     : https://prove2.me/theorems/8afcd69c-5bb5-55e7-a8ff-8c4818f96e92

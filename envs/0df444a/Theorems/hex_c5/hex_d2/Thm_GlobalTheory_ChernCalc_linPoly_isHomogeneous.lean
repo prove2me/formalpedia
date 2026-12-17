@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d2.Thm_GlobalTheory_ChernCalc_linPoly_isHomogeneous
 -- name    : GlobalTheory.ChernCalc.linPoly_isHomogeneous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:51.737542+00:00
 -- url     : https://prove2.me/theorems/c5d23e9d-da96-5b24-ab48-9df1c0313aaf

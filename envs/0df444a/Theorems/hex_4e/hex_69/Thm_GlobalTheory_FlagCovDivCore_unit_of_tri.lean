@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_69.Thm_GlobalTheory_FlagCovDivCore_unit_of_tri
 -- name    : GlobalTheory.FlagCovDivCore.unit_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:09.682897+00:00
 -- url     : https://prove2.me/theorems/4e69dfd7-ea81-59f4-839e-b81b151c8f20

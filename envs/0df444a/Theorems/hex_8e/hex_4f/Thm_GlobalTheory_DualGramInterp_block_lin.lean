@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4f.Thm_GlobalTheory_DualGramInterp_block_lin
 -- name    : GlobalTheory.DualGramInterp.block_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:54:25.500142+00:00
 -- url     : https://prove2.me/theorems/8e4f2ed7-1f0c-5e78-b4b2-58e2f163f6f8

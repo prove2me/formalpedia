@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_6e.Thm_GlobalTheory_FlagChi_eq_zero_of_genVec
 -- name    : GlobalTheory.FlagChi.eq_zero_of_genVec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:47.041478+00:00
 -- url     : https://prove2.me/theorems/6e6eff8a-bf67-54ee-b9f9-148c664bd445

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_4c.Thm_GlobalTheory_T_commutant_depth_lattice_permutes_coset_vectors
 -- name    : GlobalTheory.T.commutant_depth_lattice_permutes_coset_vectors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:35:31.574721+00:00
 -- url     : https://prove2.me/theorems/9c4cd757-0d2a-53e7-a39c-4eade2218aae

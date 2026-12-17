@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_71.Thm_GlobalTheory_ChernCalc_prod_lt_succ
 -- name    : GlobalTheory.ChernCalc.prod_lt_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:10:01.916492+00:00
 -- url     : https://prove2.me/theorems/4671f91b-4a14-5b15-b77b-f9ea23e22e2a

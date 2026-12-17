@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_02.Thm_GlobalTheory_T_hodgeMetric_lie_frames_smooth_hermitian_off_boundary
 -- name    : GlobalTheory.T.hodgeMetric_lie_frames_smooth_hermitian_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:31.329432+00:00
 -- url     : https://prove2.me/theorems/6a02bb7c-2532-526a-99f1-332e8d26c82b

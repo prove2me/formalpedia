@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2c.Thm_GlobalTheory_XCharComb_core
 -- name    : GlobalTheory.XCharComb.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:49.920347+00:00
 -- url     : https://prove2.me/theorems/9d2c6d57-b5fb-53bf-b3b3-476bc1e7fcc7

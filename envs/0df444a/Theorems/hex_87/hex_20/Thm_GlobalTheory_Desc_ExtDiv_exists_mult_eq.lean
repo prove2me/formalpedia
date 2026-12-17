@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_20.Thm_GlobalTheory_Desc_ExtDiv_exists_mult_eq
 -- name    : GlobalTheory.Desc.ExtDiv.exists_mult_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:43:53.384216+00:00
 -- url     : https://prove2.me/theorems/8720875f-9306-5c59-9bcc-fdf74618872c

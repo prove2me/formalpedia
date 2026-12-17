@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_GlobalTheory_DensLinear_smul_nonneg
 -- name    : GlobalTheory.DensLinear.smul_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:49.956574+00:00
 -- url     : https://prove2.me/theorems/68f0935d-98dd-55c6-8e30-936d20106b1c

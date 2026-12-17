@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_0a.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleAffinePolynomialCoords
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleAffinePolynomialCoords
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T11:59:48.23852+00:00
+-- url     : https://prove2.me/theorems/0aade495-ac7c-501d-92ae-beb1a6135c3b
+-- title:
+--   Flag Bundle Affine Polynomial Coords
+-- statement:
+--   Definitions and structural lemmas for Flag Bundle Affine Polynomial Coords, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/FlagBundleAffinePolynomialCoords.lean
+
+import Mathlib
+import Definitions.hex_eb.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TotalEqCurve
+import Definitions.hex_4c.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdjacentPullPull
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_45.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniREqUni
+import Definitions.hex_00.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFlagBundleIff
+import Definitions.hex_12.hex_24.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPullbackFrameSpanningFlagStatement
+import Definitions.hex_22.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackUnipotentFrameIsFrameStatement
+import Definitions.hex_7c.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFlagSpannedFrameStatement
+import Definitions.hex_0d.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleCarriesBaseChangeStatement
+import Definitions.hex_e5.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CarriedFlagTriangularFrameStatement
+import Definitions.hex_b4.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackUnipotentFrameUniqueStatement
+import Definitions.hex_ec.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPolynomialChartOfFlagBundleStatement
+import Definitions.hex_bc.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagsSameFrameIsoStatement
+import Definitions.hex_55.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolynomialPointFactorsThroughChartStatement
+import Theorems.hex_2e.hex_d4.Thm_ReciprocityTheory_L2DbarEstimates_F_dens
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology MeasureTheory Matrix
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.Points GlobalTheory.CxPts GlobalTheory.VB GlobalTheory.HermFrame GlobalTheory.ArInt GlobalTheory.MixDens GlobalTheory.CovTest
+open GlobalTheory.FlagFibre (Low uni dens)
+open ReciprocityTheory.L2DbarEstimates (V cHess)
+open scoped ContDiff ComplexOrder Classical
+open GlobalTheory.FlagCell GlobalTheory.FlagConnect
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.CellScheme
+end GlobalTheory.CellScheme
+end
+
+

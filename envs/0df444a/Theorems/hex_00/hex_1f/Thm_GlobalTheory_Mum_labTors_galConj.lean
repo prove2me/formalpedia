@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1f.Thm_GlobalTheory_Mum_labTors_galConj
 -- name    : GlobalTheory.Mum.labTors_galConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:18:37.114321+00:00
 -- url     : https://prove2.me/theorems/001f2f3c-58be-5cdc-a6a8-0fedc1b65e78

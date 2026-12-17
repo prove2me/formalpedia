@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a3.Thm_GlobalTheory_T_arithmetic_model_flag_height_fifth
 -- name    : GlobalTheory.T.arithmetic_model_flag_height_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:02:28.823489+00:00
 -- url     : https://prove2.me/theorems/d7a3e5f1-ea82-5049-804d-d16fd7003b48

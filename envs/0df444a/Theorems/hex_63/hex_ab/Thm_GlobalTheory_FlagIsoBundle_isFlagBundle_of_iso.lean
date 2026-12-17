@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_ab.Thm_GlobalTheory_FlagIsoBundle_isFlagBundle_of_iso
 -- name    : GlobalTheory.FlagIsoBundle.isFlagBundle_of_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:07.108489+00:00
 -- url     : https://prove2.me/theorems/63ab3591-c614-51a4-b4d8-d419f91fd592

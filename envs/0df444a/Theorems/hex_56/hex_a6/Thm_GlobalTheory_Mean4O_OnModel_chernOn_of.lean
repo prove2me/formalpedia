@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_a6.Thm_GlobalTheory_Mean4O_OnModel_chernOn_of
 -- name    : GlobalTheory.Mean4O.OnModel.chernOn_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:59:10.147806+00:00
 -- url     : https://prove2.me/theorems/56a69490-cce5-53c2-9354-70fe57e31873

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_29.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_emb_injective
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.emb_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:49.708159+00:00
 -- url     : https://prove2.me/theorems/70295780-aef2-5790-82df-ec9d8b7a6f07

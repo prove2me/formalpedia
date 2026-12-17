@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_91.Thm_GlobalTheory_CompanionTheory_Ar_JoinPts_aeval_eq_zero_of_mem
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinPts.aeval_eq_zero_of_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:10.559705+00:00
 -- url     : https://prove2.me/theorems/a2915c38-92e9-5f2b-b979-bdb3d7038dac

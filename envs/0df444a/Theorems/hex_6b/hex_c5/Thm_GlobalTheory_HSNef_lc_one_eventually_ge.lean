@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_c5.Thm_GlobalTheory_HSNef_lc_one_eventually_ge
 -- name    : GlobalTheory.HSNef.lc_one_eventually_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:08:44.683676+00:00
 -- url     : https://prove2.me/theorems/6bc55327-c997-5bda-94f4-7e7bd718d3e4

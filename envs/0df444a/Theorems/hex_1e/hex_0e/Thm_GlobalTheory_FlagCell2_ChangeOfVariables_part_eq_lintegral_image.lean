@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_0e.Thm_GlobalTheory_FlagCell2_ChangeOfVariables_part_eq_lintegral_image
 -- name    : GlobalTheory.FlagCell2.ChangeOfVariables.part_eq_lintegral_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:43.654578+00:00
 -- url     : https://prove2.me/theorems/1e0ebd6b-3193-58aa-b825-8c1d3c15229a

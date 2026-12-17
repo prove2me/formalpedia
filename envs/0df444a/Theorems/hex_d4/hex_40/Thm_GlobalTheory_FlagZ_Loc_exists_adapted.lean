@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_40.Thm_GlobalTheory_FlagZ_Loc_exists_adapted
 -- name    : GlobalTheory.FlagZ.Loc.exists_adapted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:01:17.114818+00:00
 -- url     : https://prove2.me/theorems/d44030af-20d9-542a-ac00-76233c1870fa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_ce.Thm_GlobalTheory_ThetaIntegralInv_thetaIntegral_small_translate
 -- name    : GlobalTheory.ThetaIntegralInv.thetaIntegral_small_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:02.158785+00:00
 -- url     : https://prove2.me/theorems/0ace52b8-36d6-5721-965a-1c40d8ac1ee8

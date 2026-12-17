@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6a.Thm_GlobalTheory_FlagCls_FlagMat_coeff_ne_zero
 -- name    : GlobalTheory.FlagCls.FlagMat.coeff_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:29:01.246582+00:00
 -- url     : https://prove2.me/theorems/2f6a1331-ab41-5718-80e0-1aa6d1fcd548

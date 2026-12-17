@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_c4.Thm_GlobalTheory_CoverDegProj_etale_pullback_coords_of_etale
 -- name    : GlobalTheory.CoverDegProj.etale_pullback_coords_of_etale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:22.034339+00:00
 -- url     : https://prove2.me/theorems/56c46e6c-c24f-54c9-97c6-f03723246c81

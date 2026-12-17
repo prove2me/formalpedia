@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_3b.Thm_GlobalTheory_T_selfDualLattices_single_orbit_tamePlace
 -- name    : GlobalTheory.T.selfDualLattices_single_orbit_tamePlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:45:37.484396+00:00
 -- url     : https://prove2.me/theorems/eb3b10d8-54d7-5dc3-b444-3f143ffa7b79

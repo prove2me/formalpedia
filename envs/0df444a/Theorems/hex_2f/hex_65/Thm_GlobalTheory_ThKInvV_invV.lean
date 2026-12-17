@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_65.Thm_GlobalTheory_ThKInvV_invV
 -- name    : GlobalTheory.ThKInvV.invV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:16:46.055822+00:00
 -- url     : https://prove2.me/theorems/2f65124e-10df-5f72-b1f9-2392694d2a52

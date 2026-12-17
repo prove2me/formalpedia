@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_09.Thm_GlobalTheory_T_swap_polynomial_identity
 -- name    : GlobalTheory.T.swap_polynomial_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:50:42.39656+00:00
 -- url     : https://prove2.me/theorems/d4097769-96c2-520e-a593-b96302dacd30

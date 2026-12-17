@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1a.Thm_GlobalTheory_T_exists_weighted_average_haar
 -- name    : GlobalTheory.T.exists_weighted_average_haar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:50.389176+00:00
 -- url     : https://prove2.me/theorems/771a3a60-c8e9-52c6-9bc2-b61f1513d9ee

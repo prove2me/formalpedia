@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_df.Thm_GlobalTheory_AltPrim_alt_eq_of_pderiv_sub
 -- name    : GlobalTheory.AltPrim.alt_eq_of_pderiv_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:15:09.913359+00:00
 -- url     : https://prove2.me/theorems/a5df45e1-f44e-5ad7-ac88-79c7b5ea61e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a6.Thm_GlobalTheory_T_periods_of_good_reduction_model
 -- name    : GlobalTheory.T.periods_of_good_reduction_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:13.924671+00:00
 -- url     : https://prove2.me/theorems/6aa6cd57-eae9-58ab-b245-1f08ec2dd1aa

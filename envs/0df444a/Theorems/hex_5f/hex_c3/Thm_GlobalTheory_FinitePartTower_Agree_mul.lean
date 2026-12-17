@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_c3.Thm_GlobalTheory_FinitePartTower_Agree_mul
 -- name    : GlobalTheory.FinitePartTower.Agree.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:15.035671+00:00
 -- url     : https://prove2.me/theorems/5fc3c228-4e17-513c-a808-f237f78260fc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e9.Thm_WitnessExpansion_observation_1
 -- name    : WitnessExpansion.observation_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:49:57.899613+00:00
 -- url     : https://prove2.me/theorems/22e99291-5e9b-5f0c-9120-53b9f669ca09

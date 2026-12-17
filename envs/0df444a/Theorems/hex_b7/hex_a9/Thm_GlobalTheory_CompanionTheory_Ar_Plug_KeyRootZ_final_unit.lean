@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a9.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_final_unit
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.final_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:37.243606+00:00
 -- url     : https://prove2.me/theorems/b7a90aa5-9c09-596f-b5d0-41727d74b51e

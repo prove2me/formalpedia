@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_e5.Thm_GlobalTheory_Mum_exists_cubicalStr_of_descended_bundle
 -- name    : GlobalTheory.Mum.exists_cubicalStr_of_descended_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:05.80431+00:00
 -- url     : https://prove2.me/theorems/efe5439c-4aeb-5b79-b34c-7f8e3af7e6f8

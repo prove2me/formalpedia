@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_c1.Thm_GlobalTheory_BadPt_eq_zero_of_forall_toBase
 -- name    : GlobalTheory.BadPt.eq_zero_of_forall_toBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:22.380168+00:00
 -- url     : https://prove2.me/theorems/28c171f9-dc4c-558f-a204-acc0c5611b2b

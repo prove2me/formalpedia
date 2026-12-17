@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_50.Thm_GlobalTheory_T_exists_smooth_det_generated_cover
 -- name    : GlobalTheory.T.exists_smooth_det_generated_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:34:45.239115+00:00
 -- url     : https://prove2.me/theorems/7e50f000-7d8d-5d79-bc15-d2a0f93b41be

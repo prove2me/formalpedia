@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_b9.Thm_GlobalTheory_CompanionTheory_Ar_OrArch_log_sub_of_sameOrbit
 -- name    : GlobalTheory.CompanionTheory.Ar.OrArch.log_sub_of_sameOrbit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:33.738559+00:00
 -- url     : https://prove2.me/theorems/34b9be40-b3f1-5449-8016-f824cb9f5b23

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_2f.Thm_DifferentiableLines_FlagIso_exists_iso
 -- name    : DifferentiableLines.FlagIso.exists_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:50:47.475253+00:00
 -- url     : https://prove2.me/theorems/962fef30-d83c-593b-9f4d-43d04c969548

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f0.Thm_GlobalTheory_CompanionTheory_Ar_JoinPts_exists_form
 -- name    : GlobalTheory.CompanionTheory.Ar.JoinPts.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:14.790839+00:00
 -- url     : https://prove2.me/theorems/1ff08ae4-2961-52c4-b783-57b288d6deb3

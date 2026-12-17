@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_8e.Thm_GlobalTheory_HalfGeo_PointClauses_val_comb
 -- name    : GlobalTheory.HalfGeo.PointClauses.val_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:10:20.683781+00:00
 -- url     : https://prove2.me/theorems/a68ecdb2-cddd-5e62-8344-4b3f6026a56e

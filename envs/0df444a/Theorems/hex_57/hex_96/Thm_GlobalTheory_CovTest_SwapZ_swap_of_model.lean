@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_96.Thm_GlobalTheory_CovTest_SwapZ_swap_of_model
 -- name    : GlobalTheory.CovTest.SwapZ.swap_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:46.119234+00:00
 -- url     : https://prove2.me/theorems/57961b57-7916-5ba2-b72a-8216b090e098

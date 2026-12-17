@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_20.Thm_GlobalTheory_T_isHolomorphicUnitMatrixAt_rational_matrix_values
 -- name    : GlobalTheory.T.isHolomorphicUnitMatrixAt_rational_matrix_values
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:09.601653+00:00
 -- url     : https://prove2.me/theorems/ac208792-f7c9-56c4-bc75-643970dba9af

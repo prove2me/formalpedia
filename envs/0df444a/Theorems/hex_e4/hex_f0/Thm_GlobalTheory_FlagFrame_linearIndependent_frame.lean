@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_f0.Thm_GlobalTheory_FlagFrame_linearIndependent_frame
 -- name    : GlobalTheory.FlagFrame.linearIndependent_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:28:58.696359+00:00
 -- url     : https://prove2.me/theorems/e4f052b2-98ac-572d-a5c4-2da9ab8362ba

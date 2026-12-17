@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_82.Thm_GlobalTheory_DivSec_isSection_compSec
 -- name    : GlobalTheory.DivSec.isSection_compSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:07:41.281538+00:00
 -- url     : https://prove2.me/theorems/b182187f-1c41-51c9-80c2-7bd0afcf9bd1

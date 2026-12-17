@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_75.Thm_GlobalTheory_T_exists_weilCommutatorPairing_torsion_geometricPoint
 -- name    : GlobalTheory.T.exists_weilCommutatorPairing_torsion_geometricPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:54.837201+00:00
 -- url     : https://prove2.me/theorems/1d755b36-e40b-5104-be13-17b280234693

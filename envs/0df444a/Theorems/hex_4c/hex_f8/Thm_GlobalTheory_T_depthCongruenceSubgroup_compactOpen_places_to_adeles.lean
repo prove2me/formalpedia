@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_f8.Thm_GlobalTheory_T_depthCongruenceSubgroup_compactOpen_places_to_adeles
 -- name    : GlobalTheory.T.depthCongruenceSubgroup_compactOpen_places_to_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:47:45.265506+00:00
 -- url     : https://prove2.me/theorems/4cf85f25-fa9b-5c52-8e87-eb642e66b668

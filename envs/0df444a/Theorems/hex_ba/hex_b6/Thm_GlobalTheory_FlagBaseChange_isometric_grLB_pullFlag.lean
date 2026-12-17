@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b6.Thm_GlobalTheory_FlagBaseChange_isometric_grLB_pullFlag
 -- name    : GlobalTheory.FlagBaseChange.isometric_grLB_pullFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:24.646354+00:00
 -- url     : https://prove2.me/theorems/bab626c0-120f-5439-8135-54b68893c731

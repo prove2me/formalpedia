@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_72.Thm_GlobalTheory_LevelChangePairing_weilIs_levelChange
 -- name    : GlobalTheory.LevelChangePairing.weilIs_levelChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:55:11.200181+00:00
 -- url     : https://prove2.me/theorems/ae72f41f-ed7b-587f-b657-8c57d6381d13

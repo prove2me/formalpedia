@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_87.Thm_GlobalTheory_FlagCell2_Dim_dim_eq_of_refines
 -- name    : GlobalTheory.FlagCell2.Dim.dim_eq_of_refines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:48.75649+00:00
 -- url     : https://prove2.me/theorems/588737c1-4ed8-54cc-bea5-fbfd3227846c

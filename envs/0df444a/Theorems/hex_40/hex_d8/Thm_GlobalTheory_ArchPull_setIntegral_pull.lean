@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_d8.Thm_GlobalTheory_ArchPull_setIntegral_pull
 -- name    : GlobalTheory.ArchPull.setIntegral_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:31.833518+00:00
 -- url     : https://prove2.me/theorems/40d80461-5521-5847-bbea-4dc5213af106

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5a.Thm_GlobalTheory_ThK_LiftPair_exists_pairing
 -- name    : GlobalTheory.ThK.LiftPair.exists_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:31:56.505188+00:00
 -- url     : https://prove2.me/theorems/285acaa8-3701-51aa-b9af-d063ac5c3e4c

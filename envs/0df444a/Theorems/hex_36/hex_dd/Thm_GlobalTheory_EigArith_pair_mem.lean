@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_dd.Thm_GlobalTheory_EigArith_pair_mem
 -- name    : GlobalTheory.EigArith.pair_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:59:58.870213+00:00
 -- url     : https://prove2.me/theorems/36dd8400-4c9a-5192-802f-f07d7da51e52

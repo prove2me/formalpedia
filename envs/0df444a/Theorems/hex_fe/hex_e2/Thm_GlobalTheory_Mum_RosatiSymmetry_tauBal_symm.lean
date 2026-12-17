@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e2.Thm_GlobalTheory_Mum_RosatiSymmetry_tauBal_symm
 -- name    : GlobalTheory.Mum.RosatiSymmetry.tauBal_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:22:31.735498+00:00
 -- url     : https://prove2.me/theorems/fee21c43-d491-583a-9366-0f118ce94b0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_47.Thm_GlobalTheory_T_tateModule_free_finrank_two_mul_dim
 -- name    : GlobalTheory.T.tateModule_free_finrank_two_mul_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:01:23.878687+00:00
 -- url     : https://prove2.me/theorems/a447293f-e39d-5f03-9176-56e7dd0d50d2

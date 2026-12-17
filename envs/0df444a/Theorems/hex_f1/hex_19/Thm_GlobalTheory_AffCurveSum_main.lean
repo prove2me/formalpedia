@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_19.Thm_GlobalTheory_AffCurveSum_main
 -- name    : GlobalTheory.AffCurveSum.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:09.306508+00:00
 -- url     : https://prove2.me/theorems/f1194cd7-7760-5be6-bfc5-8b6c01139d8d

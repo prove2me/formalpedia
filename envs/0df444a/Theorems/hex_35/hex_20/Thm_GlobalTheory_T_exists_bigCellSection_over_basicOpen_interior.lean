@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_20.Thm_GlobalTheory_T_exists_bigCellSection_over_basicOpen_interior
 -- name    : GlobalTheory.T.exists_bigCellSection_over_basicOpen_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:22.418924+00:00
 -- url     : https://prove2.me/theorems/3520274f-f2db-5ca2-a74d-9a7a8c2201f4

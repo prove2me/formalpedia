@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_e0.Thm_GlobalTheory_FlagDeg_presents_triv_pull
 -- name    : GlobalTheory.FlagDeg.presents_triv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:29:29.952189+00:00
 -- url     : https://prove2.me/theorems/83e0dd9b-3fcd-5feb-a5b0-a84c6cbe1b8b

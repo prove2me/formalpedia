@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_41.Thm_GlobalTheory_ChernCalc_FrameInv_curvEv_conj
 -- name    : GlobalTheory.ChernCalc.FrameInv.curvEv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:09.197423+00:00
 -- url     : https://prove2.me/theorems/b1414245-0923-52a1-a6d3-f8b2abd8461f

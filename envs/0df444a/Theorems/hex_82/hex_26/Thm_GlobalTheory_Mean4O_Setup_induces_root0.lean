@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_26.Thm_GlobalTheory_Mean4O_Setup_induces_root0
 -- name    : GlobalTheory.Mean4O.Setup.induces_root0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:51:42.814873+00:00
 -- url     : https://prove2.me/theorems/82266cec-799e-557d-a5e5-b075287efee9

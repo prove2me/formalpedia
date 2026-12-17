@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_ef.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricDegreePosOfAmpleSemiPositive
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricDegreePosOfAmpleSemiPositive
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T12:03:49.900103+00:00
+-- url     : https://prove2.me/theorems/efd4260c-86d7-5dde-8dcf-3a5e859001d0
+-- title:
+--   Geometric Degree Pos Of Ample Semi Positive
+-- statement:
+--   Definitions and structural lemmas for Geometric Degree Pos Of Ample Semi Positive, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/GeometricDegreePosOfAmpleSemiPositive.lean
+
+import Mathlib
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_f3.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsClearDenominatorsAmpleHermLineBundleStatement
+import Definitions.hex_6e.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermLineBundleGeometricDegreePowStatement
+import Definitions.hex_ae.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FactorialMulCardLeDegreeAmpleSemiPositiveStatement
+import Definitions.hex_78.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTranscendenceBasisFunctionFieldArithmeticVarieStatement
+import Definitions.hex_2c.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RepresentsBaseBundlesAndTrivial
+import Definitions.hex_65.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RepresentsHermitianLineBundlePow
+import Definitions.hex_b5.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SemipositiveNonnegCombination
+import Definitions.hex_d2.hex_db.Def_Development_AbelianVarietyTheory_Definitions_ThetaMetrics_IsAmpleLBOfRelAmpleOfIsAffine
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSNef
+namespace GlobalTheory.HSNef
+end GlobalTheory.HSNef
+
+

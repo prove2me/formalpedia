@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_d9.Thm_GlobalTheory_CoverNef_norms_shift
 -- name    : GlobalTheory.CoverNef.norms_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:35.978476+00:00
 -- url     : https://prove2.me/theorems/e1d9cb00-79b9-5061-a48c-612699a86ada

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bd.Thm_GlobalTheory_RealMult_ModelValBaseChange_detCorr_comp
 -- name    : GlobalTheory.RealMult.ModelValBaseChange.detCorr_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:50:25.712393+00:00
 -- url     : https://prove2.me/theorems/5dbd963c-d76e-51a5-b4d4-d5d21e2f8f92

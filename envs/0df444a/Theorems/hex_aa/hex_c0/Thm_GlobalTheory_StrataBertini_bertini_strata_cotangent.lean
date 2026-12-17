@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_c0.Thm_GlobalTheory_StrataBertini_bertini_strata_cotangent
 -- name    : GlobalTheory.StrataBertini.bertini_strata_cotangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:25.63239+00:00
 -- url     : https://prove2.me/theorems/aac0d8d4-b71c-5946-bc8f-5f45f59fa51f

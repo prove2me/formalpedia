@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4b.Thm_GlobalTheory_EigProjPoly_core
 -- name    : GlobalTheory.EigProjPoly.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:24:49.994251+00:00
 -- url     : https://prove2.me/theorems/f94bf3f0-9fec-5b04-b14e-7406c4cae124

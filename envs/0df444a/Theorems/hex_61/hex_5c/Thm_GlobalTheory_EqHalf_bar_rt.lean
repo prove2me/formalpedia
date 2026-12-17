@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_5c.Thm_GlobalTheory_EqHalf_bar_rt
 -- name    : GlobalTheory.EqHalf.bar_rt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:05:15.011552+00:00
 -- url     : https://prove2.me/theorems/615c928d-4f7a-5554-9525-73f73ab90ab3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_bd.Thm_GlobalTheory_BadPt_omegaMap_dualHom_dualHom_surjective
 -- name    : GlobalTheory.BadPt.omegaMap_dualHom_dualHom_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:10.834481+00:00
 -- url     : https://prove2.me/theorems/8dbd8443-0977-5d16-9045-06402677ebef

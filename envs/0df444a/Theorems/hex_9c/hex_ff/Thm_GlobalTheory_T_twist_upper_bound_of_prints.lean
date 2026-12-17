@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_ff.Thm_GlobalTheory_T_twist_upper_bound_of_prints
 -- name    : GlobalTheory.T.twist_upper_bound_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:57.81065+00:00
 -- url     : https://prove2.me/theorems/9cff1812-f2b3-57dd-9b84-2b0d327c4e5d

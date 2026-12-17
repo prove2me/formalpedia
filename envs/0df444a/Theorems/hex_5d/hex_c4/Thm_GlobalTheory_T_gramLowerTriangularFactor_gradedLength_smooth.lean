@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c4.Thm_GlobalTheory_T_gramLowerTriangularFactor_gradedLength_smooth
 -- name    : GlobalTheory.T.gramLowerTriangularFactor_gradedLength_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:32:19.426719+00:00
 -- url     : https://prove2.me/theorems/5dc42493-46a2-51d2-ab45-09817d95e69c

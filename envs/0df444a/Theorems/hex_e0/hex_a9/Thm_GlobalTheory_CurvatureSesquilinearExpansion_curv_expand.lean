@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a9.Thm_GlobalTheory_CurvatureSesquilinearExpansion_curv_expand
 -- name    : GlobalTheory.CurvatureSesquilinearExpansion.curv_expand
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:00:30.192543+00:00
 -- url     : https://prove2.me/theorems/e0a90818-f9ca-5f3b-8de1-57fb894d98bc

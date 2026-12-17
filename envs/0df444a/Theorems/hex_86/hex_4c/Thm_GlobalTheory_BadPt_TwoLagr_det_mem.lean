@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_4c.Thm_GlobalTheory_BadPt_TwoLagr_det_mem
 -- name    : GlobalTheory.BadPt.TwoLagr.det_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:20.648178+00:00
 -- url     : https://prove2.me/theorems/864c06bf-1e20-57e7-825c-dcd9f7de8a37

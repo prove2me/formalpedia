@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_c4.Thm_GlobalTheory_T_starSubdivision_no_new_cell_of_maximal_multiplicity_fan
 -- name    : GlobalTheory.T.starSubdivision_no_new_cell_of_maximal_multiplicity_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:36.021519+00:00
 -- url     : https://prove2.me/theorems/88c48337-9096-5d37-8572-204d727a879e

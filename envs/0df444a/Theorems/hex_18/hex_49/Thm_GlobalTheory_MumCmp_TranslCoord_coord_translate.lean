@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_49.Thm_GlobalTheory_MumCmp_TranslCoord_coord_translate
 -- name    : GlobalTheory.MumCmp.TranslCoord.coord_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:48:19.795295+00:00
 -- url     : https://prove2.me/theorems/1849c6bf-44f4-5391-b6b3-2c021e2345ba

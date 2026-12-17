@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d9.Thm_GlobalTheory_T_cover_map_generic_point_specializes
 -- name    : GlobalTheory.T.cover_map_generic_point_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:36:22.391254+00:00
 -- url     : https://prove2.me/theorems/5fd930d3-588f-5853-b44c-3f251301fbd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_59.Thm_GlobalTheory_ConjExph_exists_exph_conjComm
 -- name    : GlobalTheory.ConjExph.exists_exph_conjComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:08.897618+00:00
 -- url     : https://prove2.me/theorems/c359b413-00ac-5344-b55e-b10983b03534

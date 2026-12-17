@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_61.Thm_GlobalTheory_T_delOperatorAt_dbarOperatorAt_linear_local
 -- name    : GlobalTheory.T.delOperatorAt_dbarOperatorAt_linear_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:10.395827+00:00
 -- url     : https://prove2.me/theorems/056162bd-b5d8-5241-9c9f-a81a7adce46b

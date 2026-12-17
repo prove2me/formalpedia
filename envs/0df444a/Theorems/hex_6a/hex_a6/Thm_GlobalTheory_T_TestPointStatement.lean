@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_a6.Thm_GlobalTheory_T_TestPointStatement
 -- name    : GlobalTheory.T.TestPointStatement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:08:01.624314+00:00
 -- url     : https://prove2.me/theorems/6aa67817-b0f1-5bf1-90cc-6caefcccb503

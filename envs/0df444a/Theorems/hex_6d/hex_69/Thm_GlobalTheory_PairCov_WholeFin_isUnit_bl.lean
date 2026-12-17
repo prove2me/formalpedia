@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_69.Thm_GlobalTheory_PairCov_WholeFin_isUnit_bl
 -- name    : GlobalTheory.PairCov.WholeFin.isUnit_bl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:10:19.906458+00:00
 -- url     : https://prove2.me/theorems/6d69338c-2fc7-547b-b48e-a3112649d424

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_94.Thm_GlobalTheory_BlockPoint_SymPrim_gen_mem_good
 -- name    : GlobalTheory.BlockPoint.SymPrim.gen_mem_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:36:51.158964+00:00
 -- url     : https://prove2.me/theorems/e09452cf-84af-5580-805d-f69d6c3faadc

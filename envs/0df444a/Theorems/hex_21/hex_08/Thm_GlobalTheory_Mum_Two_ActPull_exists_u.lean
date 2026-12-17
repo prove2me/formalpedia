@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_08.Thm_GlobalTheory_Mum_Two_ActPull_exists_u
 -- name    : GlobalTheory.Mum.Two.ActPull.exists_u
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:20.658684+00:00
 -- url     : https://prove2.me/theorems/2108bc1c-289c-5ea8-91f8-71ce255f6603

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_e3.Thm_GlobalTheory_T_card_torsion_geometricPoints_eq_pow_two_dim
 -- name    : GlobalTheory.T.card_torsion_geometricPoints_eq_pow_two_dim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:23:28.079873+00:00
 -- url     : https://prove2.me/theorems/0de374ad-07a8-52dc-a734-2133ab6518f2

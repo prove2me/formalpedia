@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_9c.Thm_GlobalTheory_T_hodge_metrics_smooth
 -- name    : GlobalTheory.T.hodge_metrics_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:58.255167+00:00
 -- url     : https://prove2.me/theorems/949c2ef7-dbeb-5bf1-9a6a-aef4e98c7b74

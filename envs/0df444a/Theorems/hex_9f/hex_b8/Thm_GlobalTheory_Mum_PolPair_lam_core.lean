@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b8.Thm_GlobalTheory_Mum_PolPair_lam_core
 -- name    : GlobalTheory.Mum.PolPair.lam_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:45:31.306837+00:00
 -- url     : https://prove2.me/theorems/9fb899bd-9f4d-50ff-bfa8-c6b5272932cb

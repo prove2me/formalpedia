@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_05.Thm_GlobalTheory_T_translated_finite_datum_eq_standardPairSecondMember
 -- name    : GlobalTheory.T.translated_finite_datum_eq_standardPairSecondMember
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:58.91407+00:00
 -- url     : https://prove2.me/theorems/87057066-e47e-5312-b393-810f8b6e8db0

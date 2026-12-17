@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7a.Thm_QAlgorithms_Papers_Independent_Next46_P29_canonical_heralded_perfect
 -- name    : QAlgorithms.Papers.Independent.Next46.P29.canonical_heralded_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-20T14:19:28.947522+00:00
 -- url     : https://prove2.me/theorems/517abf68-a318-4364-92aa-059772ced8db

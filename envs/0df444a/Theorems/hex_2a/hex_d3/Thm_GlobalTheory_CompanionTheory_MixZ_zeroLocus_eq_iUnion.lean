@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_d3.Thm_GlobalTheory_CompanionTheory_MixZ_zeroLocus_eq_iUnion
 -- name    : GlobalTheory.CompanionTheory.MixZ.zeroLocus_eq_iUnion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:33.402676+00:00
 -- url     : https://prove2.me/theorems/2ad34767-8885-55cd-98ed-eb0719d56f0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_bd.Thm_GlobalTheory_T_finiteFlat_kernel_symmetric_birigidified_bundle
 -- name    : GlobalTheory.T.finiteFlat_kernel_symmetric_birigidified_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:33:48.913789+00:00
 -- url     : https://prove2.me/theorems/5ebd392e-bfd9-554f-86a5-975b5b3ea729

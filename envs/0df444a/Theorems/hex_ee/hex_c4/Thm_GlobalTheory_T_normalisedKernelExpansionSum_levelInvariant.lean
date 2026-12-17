@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_c4.Thm_GlobalTheory_T_normalisedKernelExpansionSum_levelInvariant
 -- name    : GlobalTheory.T.normalisedKernelExpansionSum_levelInvariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:25:43.18298+00:00
 -- url     : https://prove2.me/theorems/eec4fdef-075d-56f7-8c32-73d12bddf651

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_01.Thm_GlobalTheory_FormalAlg_exists_homogeneous_correction_succ
 -- name    : GlobalTheory.FormalAlg.exists_homogeneous_correction_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:16.721567+00:00
 -- url     : https://prove2.me/theorems/3e012a54-38ec-5b7f-8dbe-752c77d6aa56

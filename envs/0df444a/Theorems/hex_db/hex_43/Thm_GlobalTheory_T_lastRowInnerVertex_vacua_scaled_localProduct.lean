@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_43.Thm_GlobalTheory_T_lastRowInnerVertex_vacua_scaled_localProduct
 -- name    : GlobalTheory.T.lastRowInnerVertex_vacua_scaled_localProduct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:29:50.549555+00:00
 -- url     : https://prove2.me/theorems/db435c2c-430a-5b6c-8bf6-d90caaa2f039

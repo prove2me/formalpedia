@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_a7.Thm_GlobalTheory_DetMet_det_metric
 -- name    : GlobalTheory.DetMet.det_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:22:10.847936+00:00
 -- url     : https://prove2.me/theorems/d7a7a995-09c7-557a-b43b-3d16951d1cce

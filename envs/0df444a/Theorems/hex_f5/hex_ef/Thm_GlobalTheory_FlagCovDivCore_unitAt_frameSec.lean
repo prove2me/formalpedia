@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ef.Thm_GlobalTheory_FlagCovDivCore_unitAt_frameSec
 -- name    : GlobalTheory.FlagCovDivCore.unitAt_frameSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:44:14.770164+00:00
 -- url     : https://prove2.me/theorems/f5ef8325-e20f-5def-bece-b0c95f800c91

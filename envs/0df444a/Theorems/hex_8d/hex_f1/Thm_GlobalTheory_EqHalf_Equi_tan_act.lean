@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f1.Thm_GlobalTheory_EqHalf_Equi_tan_act
 -- name    : GlobalTheory.EqHalf.Equi.tan_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:49.019337+00:00
 -- url     : https://prove2.me/theorems/8df1c275-ac1d-562a-9edc-040c5e56c050

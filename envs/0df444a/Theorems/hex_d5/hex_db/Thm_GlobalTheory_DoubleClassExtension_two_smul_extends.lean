@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_db.Thm_GlobalTheory_DoubleClassExtension_two_smul_extends
 -- name    : GlobalTheory.DoubleClassExtension.two_smul_extends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:30:02.368851+00:00
 -- url     : https://prove2.me/theorems/d5db9af8-ba6a-546a-8fe2-a18d73224fd4

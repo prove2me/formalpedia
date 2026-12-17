@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_5e.Thm_GlobalTheory_T_flagCellFrameChangeTriangular_of_cells
 -- name    : GlobalTheory.T.flagCellFrameChangeTriangular_of_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:38:08.151589+00:00
 -- url     : https://prove2.me/theorems/325ece7e-7987-5955-ab2d-ae4203295712

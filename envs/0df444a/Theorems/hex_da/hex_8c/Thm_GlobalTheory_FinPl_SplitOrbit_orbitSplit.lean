@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_8c.Thm_GlobalTheory_FinPl_SplitOrbit_orbitSplit
 -- name    : GlobalTheory.FinPl.SplitOrbit.orbitSplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:22:54.519183+00:00
 -- url     : https://prove2.me/theorems/da8cc3bf-33c9-5446-abba-112d1b6f7bd6

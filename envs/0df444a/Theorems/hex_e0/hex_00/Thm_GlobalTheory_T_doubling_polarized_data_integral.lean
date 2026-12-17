@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_00.Thm_GlobalTheory_T_doubling_polarized_data_integral
 -- name    : GlobalTheory.T.doubling_polarized_data_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:23.820191+00:00
 -- url     : https://prove2.me/theorems/e0003683-9ebe-5f64-8c95-f5a70493e64e

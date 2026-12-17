@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_c3.Thm_GlobalTheory_FlagBaseChangeStable_congr_refl_app
 -- name    : GlobalTheory.FlagBaseChangeStable.congr_refl_app
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:23:51.790038+00:00
 -- url     : https://prove2.me/theorems/5dc3ab79-dbb0-5c41-b1e5-930a081aecde

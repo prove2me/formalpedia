@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_69.Thm_GlobalTheory_FlagFibre_mul_low_mul_apply
 -- name    : GlobalTheory.FlagFibre.mul_low_mul_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:30:11.804497+00:00
 -- url     : https://prove2.me/theorems/5369cd98-dc93-55ff-bfdb-7442f373bfd5

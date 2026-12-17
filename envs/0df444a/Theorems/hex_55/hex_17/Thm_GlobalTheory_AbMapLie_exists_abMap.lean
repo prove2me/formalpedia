@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_17.Thm_GlobalTheory_AbMapLie_exists_abMap
 -- name    : GlobalTheory.AbMapLie.exists_abMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:55:06.516421+00:00
 -- url     : https://prove2.me/theorems/55176538-d6e7-537e-9e28-6761792224ea

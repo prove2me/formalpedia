@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_8e.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_Sheet_isOpenEmbedding_and_range
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.Sheet.isOpenEmbedding_and_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:51:46.113558+00:00
 -- url     : https://prove2.me/theorems/6a8e7421-01d7-5b6c-8e25-19928cc6351c

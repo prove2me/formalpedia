@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a5.Thm_GlobalTheory_TensPair_pair_pull
 -- name    : GlobalTheory.TensPair.pair_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:51.634244+00:00
 -- url     : https://prove2.me/theorems/dfa54d1c-4d02-5e45-b59e-1922b95ddbe7

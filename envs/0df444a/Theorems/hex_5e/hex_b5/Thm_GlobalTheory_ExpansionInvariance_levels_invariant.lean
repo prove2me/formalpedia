@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_b5.Thm_GlobalTheory_ExpansionInvariance_levels_invariant
 -- name    : GlobalTheory.ExpansionInvariance.levels_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:26.836237+00:00
 -- url     : https://prove2.me/theorems/5eb5f003-5d73-5dad-8fa0-4f1707a28b91

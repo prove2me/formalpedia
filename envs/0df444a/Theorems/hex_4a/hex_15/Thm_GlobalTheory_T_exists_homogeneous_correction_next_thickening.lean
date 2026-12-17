@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_15.Thm_GlobalTheory_T_exists_homogeneous_correction_next_thickening
 -- name    : GlobalTheory.T.exists_homogeneous_correction_next_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:05.72158+00:00
 -- url     : https://prove2.me/theorems/4a15f03b-b927-521a-9cfa-ad86ec58b1da

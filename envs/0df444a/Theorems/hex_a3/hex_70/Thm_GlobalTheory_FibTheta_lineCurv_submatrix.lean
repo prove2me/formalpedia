@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_70.Thm_GlobalTheory_FibTheta_lineCurv_submatrix
 -- name    : GlobalTheory.FibTheta.lineCurv_submatrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:20:39.424486+00:00
 -- url     : https://prove2.me/theorems/a370b25c-7c92-5c89-998d-b87f97cc7430

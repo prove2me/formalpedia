@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_71.Thm_GlobalTheory_FlagCell_det_leading_uniR_mul
 -- name    : GlobalTheory.FlagCell.det_leading_uniR_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:04:21.14448+00:00
 -- url     : https://prove2.me/theorems/887100cc-18c7-5540-8bbd-df1f879a028e

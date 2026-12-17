@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_c2.Thm_GlobalTheory_GcDual_exists_dual_forms
 -- name    : GlobalTheory.GcDual.exists_dual_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:58:52.363681+00:00
 -- url     : https://prove2.me/theorems/4fc2e43a-dd86-5f83-b690-aba4c8267886

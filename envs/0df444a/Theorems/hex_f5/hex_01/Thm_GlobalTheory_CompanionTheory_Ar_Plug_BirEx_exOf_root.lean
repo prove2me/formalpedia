@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_01.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_exOf_root
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.exOf_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:01.219485+00:00
 -- url     : https://prove2.me/theorems/f501638f-8068-5b54-b84b-6d85c6659772

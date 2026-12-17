@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_40.Thm_GlobalTheory_HTIndex_isIndexRel_of_hasSigFrames
 -- name    : GlobalTheory.HTIndex.isIndexRel_of_hasSigFrames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:47:03.158305+00:00
 -- url     : https://prove2.me/theorems/b140c73c-cf5d-5b40-a937-9319bf93ab20

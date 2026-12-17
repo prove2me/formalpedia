@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_8c.Thm_GlobalTheory_ClopenPush_contDiffAt_chart_of_lifts
 -- name    : GlobalTheory.ClopenPush.contDiffAt_chart_of_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:59.673595+00:00
 -- url     : https://prove2.me/theorems/f28c35f2-8e65-5466-ad26-58f419b31f25

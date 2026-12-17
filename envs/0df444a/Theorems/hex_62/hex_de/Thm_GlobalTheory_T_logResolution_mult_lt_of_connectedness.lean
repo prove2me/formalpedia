@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_de.Thm_GlobalTheory_T_logResolution_mult_lt_of_connectedness
 -- name    : GlobalTheory.T.logResolution_mult_lt_of_connectedness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:31.774771+00:00
 -- url     : https://prove2.me/theorems/62dec418-fa3b-5867-982f-cdc784e75e80

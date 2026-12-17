@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_4a.Thm_GlobalTheory_T_picard_generic_fibre_injective
 -- name    : GlobalTheory.T.picard_generic_fibre_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:50.471555+00:00
 -- url     : https://prove2.me/theorems/8e4af6a2-d6b4-546e-acc2-92080429ee01

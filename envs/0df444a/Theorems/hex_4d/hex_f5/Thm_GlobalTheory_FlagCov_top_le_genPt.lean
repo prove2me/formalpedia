@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f5.Thm_GlobalTheory_FlagCov_top_le_genPt
 -- name    : GlobalTheory.FlagCov.top_le_genPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:24:34.511+00:00
 -- url     : https://prove2.me/theorems/4df52756-8bf0-5152-a576-f4bb14bd22c7

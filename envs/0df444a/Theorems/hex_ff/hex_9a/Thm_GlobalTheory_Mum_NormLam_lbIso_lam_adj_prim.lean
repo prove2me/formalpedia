@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9a.Thm_GlobalTheory_Mum_NormLam_lbIso_lam_adj_prim
 -- name    : GlobalTheory.Mum.NormLam.lbIso_lam_adj_prim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:14:19.150048+00:00
 -- url     : https://prove2.me/theorems/ff9a80cb-ac86-5aef-946d-759c519e4cdc
