@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_01.Thm_FillingPositions_theorem_2
 -- name    : FillingPositions.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:28:31.57112+00:00
 -- url     : https://prove2.me/theorems/74013aa2-2700-5076-a665-6abbad0e6c5a

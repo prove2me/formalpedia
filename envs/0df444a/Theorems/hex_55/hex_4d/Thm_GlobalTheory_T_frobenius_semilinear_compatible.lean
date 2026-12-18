@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_4d.Thm_GlobalTheory_T_frobenius_semilinear_compatible
 -- name    : GlobalTheory.T.frobenius_semilinear_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:45.507013+00:00
 -- url     : https://prove2.me/theorems/554de229-1dc7-5bb9-8326-5d1464af5c25

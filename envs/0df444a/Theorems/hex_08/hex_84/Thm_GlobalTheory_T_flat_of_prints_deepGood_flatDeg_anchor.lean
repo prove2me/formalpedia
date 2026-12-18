@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_84.Thm_GlobalTheory_T_flat_of_prints_deepGood_flatDeg_anchor
 -- name    : GlobalTheory.T.flat_of_prints_deepGood_flatDeg_anchor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:53:55.160324+00:00
 -- url     : https://prove2.me/theorems/08841e4e-4911-5403-8e0d-ef9df1c7bb17

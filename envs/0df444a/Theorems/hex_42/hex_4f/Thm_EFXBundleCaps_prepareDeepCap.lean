@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_42.hex_4f.Thm_EFXBundleCaps_prepareDeepCap
 -- name    : EFXBundleCaps.prepareDeepCap
 -- status  : Proved
--- author  : @MahmoudFakhry
+-- author  : @Mahmoud Fakhry
 -- created : 2026-12-17T00:22:12.936052+00:00
 -- url     : https://prove2.me/theorems/424f8788-effb-5227-8af8-74f26cb0a07d
 -- title:

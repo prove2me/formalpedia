@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8d.Thm_Formalism_MainNotions_Pk_admissible_size_family
 -- name    : Formalism.MainNotions.Pk.admissible_size_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:06:13.643548+00:00
 -- url     : https://prove2.me/theorems/378d8450-3505-5aad-9d38-488fd008b069

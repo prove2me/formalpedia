@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_8b.Thm_AnalyticReference_gap_polynomial_positive
 -- name    : AnalyticReference.gap_polynomial_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:51:50.003826+00:00
 -- url     : https://prove2.me/theorems/278b72a3-a0e8-5a26-bef2-f8c182319264

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_75.Thm_GlobalTheory_CompanionTheory_MixZ_Vert_vertEq
 -- name    : GlobalTheory.CompanionTheory.MixZ.Vert.vertEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:35.622017+00:00
 -- url     : https://prove2.me/theorems/2275989b-f665-5877-ba60-cae606c90c9c

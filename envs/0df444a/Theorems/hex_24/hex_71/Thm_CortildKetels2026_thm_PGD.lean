@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_71.Thm_CortildKetels2026_thm_PGD
 -- name    : CortildKetels2026.thm_PGD
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T08:15:53.333576+00:00
 -- url     : https://prove2.me/theorems/24713dff-5df6-5794-a86d-1f0b4c71d13e

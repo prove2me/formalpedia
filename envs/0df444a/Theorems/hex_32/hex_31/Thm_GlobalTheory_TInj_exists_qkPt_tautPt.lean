@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_31.Thm_GlobalTheory_TInj_exists_qkPt_tautPt
 -- name    : GlobalTheory.TInj.exists_qkPt_tautPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:21:25.024879+00:00
 -- url     : https://prove2.me/theorems/3231f07b-24d8-5222-9972-c9af46817816

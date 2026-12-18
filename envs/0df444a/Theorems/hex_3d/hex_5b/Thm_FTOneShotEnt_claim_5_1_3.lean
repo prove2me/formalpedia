@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_5b.Thm_FTOneShotEnt_claim_5_1_3
 -- name    : FTOneShotEnt.claim_5_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:41.681583+00:00
 -- url     : https://prove2.me/theorems/3d5b2dd2-6c34-511f-a033-760476aea14b

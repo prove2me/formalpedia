@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f0.Thm_GlobalTheory_T_height_genericPoint_nonneg_ample_semiPositive
 -- name    : GlobalTheory.T.height_genericPoint_nonneg_ample_semiPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:24:56.97062+00:00
 -- url     : https://prove2.me/theorems/2ff0bf90-9368-5abd-9b11-38218617ba88

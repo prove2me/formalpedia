@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d8.Thm_GlobalTheory_FlatValZero_flat_val_zero_at_integral_point_stalk
 -- name    : GlobalTheory.FlatValZero.flat_val_zero_at_integral_point_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:38.95713+00:00
 -- url     : https://prove2.me/theorems/21d87d83-44d0-57dd-b9c6-cd286056e792

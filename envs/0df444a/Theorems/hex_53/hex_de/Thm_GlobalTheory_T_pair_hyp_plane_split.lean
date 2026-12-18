@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_de.Thm_GlobalTheory_T_pair_hyp_plane_split
 -- name    : GlobalTheory.T.pair_hyp_plane_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:33:37.264789+00:00
 -- url     : https://prove2.me/theorems/53de935e-2649-5dcb-8ab8-3fd164d4806a

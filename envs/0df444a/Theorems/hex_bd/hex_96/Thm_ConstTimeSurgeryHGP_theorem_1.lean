@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_96.Thm_ConstTimeSurgeryHGP_theorem_1
 -- name    : ConstTimeSurgeryHGP.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:20.554566+00:00
 -- url     : https://prove2.me/theorems/bd96663b-8b45-5193-ac85-bd80af7dc5ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_03.Thm_GlobalTheory_CycPair_side_le
 -- name    : GlobalTheory.CycPair.side_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:03.530626+00:00
 -- url     : https://prove2.me/theorems/ca0343ae-51f3-523f-9134-f505d673beed

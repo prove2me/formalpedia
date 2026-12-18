@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_a4.Thm_FourierRankQLB_lemma_4_3
 -- name    : FourierRankQLB.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T00:47:34.030176+00:00
 -- url     : https://prove2.me/theorems/8ea4b597-d8a4-4aa2-909f-3671d6a048c0

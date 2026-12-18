@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_60.Thm_GlobalTheory_T_flag_bundle_chern_integral_pull_fifth
 -- name    : GlobalTheory.T.flag_bundle_chern_integral_pull_fifth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:20:31.704821+00:00
 -- url     : https://prove2.me/theorems/60600a03-b171-5804-92dc-af96193cc4b3

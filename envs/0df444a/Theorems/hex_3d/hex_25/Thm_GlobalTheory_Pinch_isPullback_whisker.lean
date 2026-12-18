@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_25.Thm_GlobalTheory_Pinch_isPullback_whisker
 -- name    : GlobalTheory.Pinch.isPullback_whisker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:40.083283+00:00
 -- url     : https://prove2.me/theorems/3d25f41c-6259-58b5-a984-53819381901a

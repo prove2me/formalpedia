@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4b.Thm_GlobalTheory_CxFormStokesBoth_stokes
 -- name    : GlobalTheory.CxFormStokesBoth.stokes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:07.927612+00:00
 -- url     : https://prove2.me/theorems/9f4bdc75-93b0-50ec-a900-9359b50dc53c

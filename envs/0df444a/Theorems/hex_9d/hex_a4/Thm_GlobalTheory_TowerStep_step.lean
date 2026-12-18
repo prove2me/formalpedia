@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a4.Thm_GlobalTheory_TowerStep_step
 -- name    : GlobalTheory.TowerStep.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:21:44.038577+00:00
 -- url     : https://prove2.me/theorems/9da488d8-be59-545a-911e-7e03d9ea9d10

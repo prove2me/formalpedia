@@ -1,0 +1,75 @@
+-- Prove2me | solution 1 for PositivityTheory.AdelicQuotientData.QORT.la_ratGL_inj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T11:18:39.049704+00:00
+-- url     : https://prove2.me/submissions/83033f59-6e24-4c35-a791-f93104116dfb
+
+import Definitions.hex_d7.hex_2f.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_ColumnConjugationMeasure
+import Definitions.hex_3b.hex_08.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_SameSatakeOfProjection
+import Definitions.hex_12.hex_48.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsFiniteMeasureQuotMeasure
+import Definitions.hex_20.hex_3d.Def_Development_WeilBound_CoreStatements_PublishedTheorems_JacquetShalikaRigidity_CuspOrthogonalityOf
+import Theorems.hex_23.hex_07.Thm_Formalism_FourierDecayAlt_P_Mx7_IsPoly_ext
+import Theorems.hex_2e.hex_d1.Thm_Formalism_FourierDecayAlt_P_OperatorRepresentations_Rep_ext
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_f9.hex_6c.Thm_Formalism_L2_NT_IsTeich_injective
+import Theorems.hex_1c.hex_d6.Thm_Formalism_L2_SG_Pf_OrthogonalProjections_FP_injective
+import Theorems.hex_94.hex_24.Thm_Formalism_MainNotions_LevelRaisingOperators_IsMul_ext
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_a2.hex_a7.Thm_GlobalTheory_EllipticCM_IsAnalyticIso_ext
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_8f.hex_e2.Thm_GlobalTheory_FlagTan_KSIso_injective
+import Theorems.hex_89.hex_37.Thm_GlobalTheory_FlatLine_ConstSec_ext
+import Theorems.hex_11.hex_64.Thm_GlobalTheory_Frames_Model_FrameRing_injective
+import Theorems.hex_61.hex_76.Thm_GlobalTheory_FullPoint_IsFibre_ext
+import Theorems.hex_26.hex_b0.Thm_GlobalTheory_HeckeTate_IsUnimod_ext
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_65.hex_45.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TameGeneratorWindow_TameDistinct_injective
+import Theorems.hex_d5.hex_bd.Thm_GlobalTheory_IsCoaction_injective
+import Theorems.hex_9c.hex_31.Thm_GlobalTheory_LevCover_RepTors_ext
+import Theorems.hex_eb.hex_1e.Thm_GlobalTheory_LeviIso_IsFrame_ext
+import Theorems.hex_b1.hex_23.Thm_GlobalTheory_LocM_At_GIso_ext
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_13.hex_16.Thm_GlobalTheory_Mem_Th_RecFun_RowIsom_injective
+import Theorems.hex_a3.hex_0d.Thm_GlobalTheory_MulSplit_Descends_injective
+import Theorems.hex_03.hex_23.Thm_GlobalTheory_PolFan_IsCone_injective
+import Theorems.hex_63.hex_32.Thm_GlobalTheory_SchurProjCompare_IsCyclic_ext
+import Theorems.hex_1f.hex_71.Thm_GlobalTheory_SeriesTie_Faithful_injective
+import Theorems.hex_94.hex_0d.Thm_GlobalTheory_SqZero_IsAway_ext
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_fe.hex_f5.Thm_GlobalTheory_UnifCompare_injective
+import Theorems.hex_98.hex_65.Thm_GlobalTheory_VB_IsSplitBy_injective
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_88.hex_4b.Thm_PI_LocMassTypW_SD_ext
+import Theorems.hex_94.hex_d6.Thm_PI_UnitaryGroupMassFormula_LocJacTyp_SD_ext
+import Theorems.hex_d6.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_C_ext
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+import Theorems.hex_ff.hex_1c.Thm_ReciprocityTheory_L2DbarEstimates_ext
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField IsDedekindDomain MeasureTheory Matrix Topology Filter
+open GlobalTheory.CuspGeneric GlobalTheory.CuspRep GlobalTheory.UnitaryBC GlobalTheory.DiscSpec PositivityTheory.jumpWindows PositivityTheory.RgJS
+open GroundTheory.Automorphic GroundTheory.Automorphic.FourierWhittaker GroundTheory.Automorphic.Reduction GroundTheory.Automorphic.Spherical
+open scoped ENNReal ComplexConjugate InnerProductSpace
+open GlobalTheory.AutomorphicL2Unitary GlobalTheory.CuspRep.CuspidalL2GL
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open PositivityTheory PositivityTheory.AdelicQuotientData
+open PositivityTheory.AdelicQuotientData.QORT
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E] {k : ℕ}
+omit [IsTotallyComplex E]
+namespace PositivityTheory.AdelicQuotientData.QORT
+theorem _root_.solution : Function.Injective (ratGL E k) := by
+  intro a b e
+  ext i j
+  have h1 := congrArg (fun g : GA E k => (g : Matrix (Fin k) (Fin k) (Ad E)) i j) e
+  exact (algebraMap E (Ad E)).injective h1
+end PositivityTheory.AdelicQuotientData.QORT

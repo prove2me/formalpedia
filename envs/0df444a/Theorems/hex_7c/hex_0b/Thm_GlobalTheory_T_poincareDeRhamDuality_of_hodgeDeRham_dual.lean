@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0b.Thm_GlobalTheory_T_poincareDeRhamDuality_of_hodgeDeRham_dual
 -- name    : GlobalTheory.T.poincareDeRhamDuality_of_hodgeDeRham_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:29:10.81397+00:00
 -- url     : https://prove2.me/theorems/7c0be8d3-0889-57ca-9443-344904d71a8f

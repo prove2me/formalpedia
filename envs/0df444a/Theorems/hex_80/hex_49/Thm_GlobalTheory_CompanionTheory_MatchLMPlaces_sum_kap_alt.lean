@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_49.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_sum_kap_alt
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.sum_kap_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:13.330942+00:00
 -- url     : https://prove2.me/theorems/8049a20f-1f33-5394-9a0d-7024a93447c2

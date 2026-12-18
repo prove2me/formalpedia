@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_96.Thm_P2M_GlobalTheory_HSApp_gaps_u__u__of_wtBig_acf14af7f483
 -- name    : P2M_GlobalTheory_HSApp_gaps_u__u__of_wtBig_acf14af7f483
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:25:38.744648+00:00
 -- url     : https://prove2.me/theorems/fc96f218-d1fc-518f-b4b6-7b0233d90b28

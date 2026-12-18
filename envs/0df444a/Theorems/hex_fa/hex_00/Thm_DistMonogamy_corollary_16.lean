@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_00.Thm_DistMonogamy_corollary_16
 -- name    : DistMonogamy.corollary_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:44:19.124062+00:00
 -- url     : https://prove2.me/theorems/fa00af5e-72c8-5e72-aebe-97f9096d7c67

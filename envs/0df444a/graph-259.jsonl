@@ -71406,12 +71406,12 @@
 {"parent": "GlobalTheory.TwV.AwayLat.latCo_le_locP", "child": "Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ToLEInvApply", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwV.AwayLat.latCo_le_locP", "child": "Formalism_SatakeDualWeyl_AdelicIwasawaHecke_CsApprox", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1237", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf", "via": ["statement"]}
-{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_DivisorMultipleNonnegEventually", "via": ["statement"]}
-{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_DivisorMultipleNonnegEventually", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.LargeAll.exists_smul_nonneg_of_large", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.regulatorPathDiscountClip", "child": "Noba2021.Bridges.policyRegulatorStieltjes", "via": ["solution", "statement"]}
 {"parent": "Mata2024.Bridges.regulatorPathDiscountClip", "child": "Noba2021_DoubleBarrier_Model", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MassLinkConj.sEquiv_cast", "child": "GlobalTheory.DiffVanish.comap", "via": ["solution", "statement"]}
@@ -80710,12 +80710,12 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DetOmIsLBOfAmple", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DetOmIsLBOfAmple", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationBaseChangeModels", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k0843", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegralStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_DivisorMultipleNonnegEventually", "via": ["statement"]}
-{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
+{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegralStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsScalarCuspFormIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_DivisorMultipleNonnegEventually", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.divisor_multiple_nonneg_eventually", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1110", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_flatSectionValue_eq_mul_det_inv", "child": "Formalism_LocalToGlobal_ProjectiveLattices_LiftLaSpec", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.exists_flatSectionValue_eq_mul_det_inv", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}

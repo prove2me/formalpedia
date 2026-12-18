@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_63.Thm_RandomStreamCI_CodeIntersection_classical_lower_bound
 -- name    : RandomStreamCI.CodeIntersection.classical_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:32:03.39902+00:00
 -- url     : https://prove2.me/theorems/8d63791b-8f55-4785-825a-e042e6957fa4

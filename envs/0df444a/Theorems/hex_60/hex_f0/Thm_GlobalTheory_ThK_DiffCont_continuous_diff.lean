@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_f0.Thm_GlobalTheory_ThK_DiffCont_continuous_diff
 -- name    : GlobalTheory.ThK.DiffCont.continuous_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:48.667476+00:00
 -- url     : https://prove2.me/theorems/60f092d6-9682-58c2-95d5-1f0427b6d0fa

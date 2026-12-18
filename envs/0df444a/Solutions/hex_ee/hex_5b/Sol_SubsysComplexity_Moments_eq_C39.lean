@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SubsysComplexity.Moments.eq_C39
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @wurtle
 -- created : 2026-12-17T19:42:52.598312+00:00
 -- url     : https://prove2.me/submissions/394683ef-ad57-4b2b-9a43-eb95b8e0c2db
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_98.hex_ef.Def_QAdvFew_PoQOracle_Supplement_haarU

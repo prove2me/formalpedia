@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_a0.Thm_KDistinctLB_lemma_5_3
 -- name    : KDistinctLB.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:43.252364+00:00
 -- url     : https://prove2.me/theorems/23a0836d-8fca-5c8e-9565-5310f659030e

@@ -70613,7 +70613,7 @@
 {"parent": "BHTOpinion.Approx.Supplement.theorem3_stable_iff", "child": "BHTOpinion_Discrete_Model", "via": ["statement"]}
 {"parent": "BHTOpinion.Approx.embedding_is_solution", "child": "BHTOpinion_Approx_Continuum", "via": ["statement"]}
 {"parent": "BHTOpinion.Approx.embedding_is_solution", "child": "BHTOpinion_Approx_Discrete", "via": ["statement"]}
-{"parent": "BHTOpinion.Approx.lemma1_lipschitz", "child": "BHTOpinion_Approx_Continuum", "via": ["statement"]}
+{"parent": "BHTOpinion.Approx.lemma1_lipschitz", "child": "BHTOpinion_Approx_Continuum", "via": ["solution", "statement"]}
 {"parent": "BHTOpinion.Approx.proposition4_continuous_dependence", "child": "BHTOpinion_Approx_Continuum", "via": ["statement"]}
 {"parent": "BHTOpinion.Approx.theorem4_lower_slope_bound", "child": "BHTOpinion_Approx_Continuum", "via": ["statement"]}
 {"parent": "BHTOpinion.Approx.theorem7_finite_horizon_approximation", "child": "BHTOpinion_Approx_Continuum", "via": ["solution", "statement"]}

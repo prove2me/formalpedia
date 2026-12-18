@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_76.Thm_GlobalTheory_T_matched_rep_local_factor_first
 -- name    : GlobalTheory.T.matched_rep_local_factor_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:55.939743+00:00
 -- url     : https://prove2.me/theorems/67761972-8609-5d1c-887e-8af0a98faac5

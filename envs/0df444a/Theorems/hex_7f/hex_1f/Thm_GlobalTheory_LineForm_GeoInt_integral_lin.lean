@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_1f.Thm_GlobalTheory_LineForm_GeoInt_integral_lin
 -- name    : GlobalTheory.LineForm.GeoInt.integral_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:24.475049+00:00
 -- url     : https://prove2.me/theorems/7f1f212c-9f6b-57f6-ae22-f0da983811e1

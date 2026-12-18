@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_16.Thm_GlobalTheory_HTSympCover_exists_galoisCover_of_geom
 -- name    : GlobalTheory.HTSympCover.exists_galoisCover_of_geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:42:58.4485+00:00
 -- url     : https://prove2.me/theorems/9a16c01c-ff0e-5f51-863f-1e0d565288da

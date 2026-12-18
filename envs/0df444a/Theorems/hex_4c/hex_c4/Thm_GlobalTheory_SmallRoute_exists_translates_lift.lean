@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c4.Thm_GlobalTheory_SmallRoute_exists_translates_lift
 -- name    : GlobalTheory.SmallRoute.exists_translates_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:24.040811+00:00
 -- url     : https://prove2.me/theorems/4cc43fb9-ebaa-5f70-b374-4e74d19d0433

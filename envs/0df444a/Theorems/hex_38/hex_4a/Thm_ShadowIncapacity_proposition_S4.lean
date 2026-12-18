@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4a.Thm_ShadowIncapacity_proposition_S4
 -- name    : ShadowIncapacity.proposition_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:09.033387+00:00
 -- url     : https://prove2.me/theorems/384a043a-d980-5d9f-8c96-574eed62c00c

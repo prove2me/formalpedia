@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_01.Thm_GlobalTheory_PullArForm_pullFld_isArForm
 -- name    : GlobalTheory.PullArForm.pullFld_isArForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:24.836488+00:00
 -- url     : https://prove2.me/theorems/ac01eba7-9182-50d7-ad0e-754bf8221e39

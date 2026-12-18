@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_66.hex_f8.Thm_GlobalTheory_Mem_LiteralAutomorphy_localLanglandsGL_and_prN_of_lit
+-- name    : GlobalTheory.Mem.LiteralAutomorphy.localLanglandsGL_and_prN_of_lit
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-18T10:17:36.597207+00:00
+-- url     : https://prove2.me/theorems/66f8441b-1778-52b2-951e-ffd0f35b0a7e
+-- title:
+--   Literal Automorphy: local Langlands GL and pr N of lit
+-- statement:
+--   The Literal Automorphy construction uses the local Langlands GL and pr N of lit property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalLanglandsOfLiterature.lean#L21-L44
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/LocalLanglandsOfLiterature.lean#L21-L44
+
+import Mathlib
+import Definitions.hex_91.hex_84.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_Brauer
+import Definitions.hex_cb.hex_aa.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HypothesesX
+import Definitions.hex_16.hex_e1.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SeriesRatSOf
+import Definitions.hex_25.hex_ab.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenUsedOfCenReal
+import Definitions.hex_8d.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__ExistsIdealsPrimeToEqSpan_24d5071d8cd4efff
+import Definitions.hex_94.hex_18.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_RhoMemOfMkEq
+import Definitions.hex_9c.hex_da.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChebotarevDegreeOne
+import Definitions.hex_49.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_SumRangeEqRoots
+import Definitions.hex_2b.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ExistsEquivOfIsSubquotient
+import Definitions.hex_b4.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PublishedInputsCombinedStatement
+import Definitions.hex_de.hex_80.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DepthZeroInertiaOfLanglandsStatement
+import Definitions.hex_ad.hex_25.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LocalLanglandsOfPublishedStatement
+import Definitions.hex_75.hex_65.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DiscreteSpectrumOfResidualStatement
+import Definitions.hex_a9.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GenericUnitaryDualGlStatement
+import Definitions.hex_ad.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalLanglandsOfLiterature
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.L2 Formalism.L2.Host GlobalTheory.Mem GlobalTheory.Mem.Top GlobalTheory.Mem.Top.Bl GlobalTheory.HeightCounting GlobalTheory.HeightCounting.Up GlobalTheory.Mem.LiteralAutomorphy
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.LiteralAutomorphy
+
+theorem GlobalTheory.Mem.LiteralAutomorphy.localLanglandsGL_and_prN_of_lit : LitLoc → LitAut → GlobalTheory.Published.LocalLanglandsGL ∧ PrN := by sorry

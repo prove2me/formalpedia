@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_63.Thm_GlobalTheory_FinPl_CoreMat_coreMat
 -- name    : GlobalTheory.FinPl.CoreMat.coreMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:26:37.733125+00:00
 -- url     : https://prove2.me/theorems/d8630b44-c246-53a8-954f-d7aa97baf48f

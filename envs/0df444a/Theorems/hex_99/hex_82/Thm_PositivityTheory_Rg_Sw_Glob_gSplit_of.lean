@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_82.Thm_PositivityTheory_Rg_Sw_Glob_gSplit_of
 -- name    : PositivityTheory.Rg.Sw.Glob.gSplit_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:27.189344+00:00
 -- url     : https://prove2.me/theorems/99826b9e-45fa-5d1c-8c10-21026171b3b1

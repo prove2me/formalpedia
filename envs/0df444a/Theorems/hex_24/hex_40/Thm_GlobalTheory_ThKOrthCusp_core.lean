@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_40.Thm_GlobalTheory_ThKOrthCusp_core
 -- name    : GlobalTheory.ThKOrthCusp.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:56:32.94657+00:00
 -- url     : https://prove2.me/theorems/2440b39d-0f54-5c24-b201-35dd05e2e8ea

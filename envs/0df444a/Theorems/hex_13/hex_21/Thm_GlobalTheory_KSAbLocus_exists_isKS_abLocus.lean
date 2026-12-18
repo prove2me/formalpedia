@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_21.Thm_GlobalTheory_KSAbLocus_exists_isKS_abLocus
 -- name    : GlobalTheory.KSAbLocus.exists_isKS_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:07.685826+00:00
 -- url     : https://prove2.me/theorems/13215504-cf8a-5341-b477-615d62c6a6ae

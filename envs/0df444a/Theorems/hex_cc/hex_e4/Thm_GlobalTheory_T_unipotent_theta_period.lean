@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_e4.Thm_GlobalTheory_T_unipotent_theta_period
 -- name    : GlobalTheory.T.unipotent_theta_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:16:12.696649+00:00
 -- url     : https://prove2.me/theorems/cce4d668-f0a1-598b-b8f8-e7c596dd7444

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_a2.Thm_GlobalTheory_DualConFT_hasRep_quot
 -- name    : GlobalTheory.DualConFT.hasRep_quot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:50:00.362163+00:00
 -- url     : https://prove2.me/theorems/eba2d3b1-64fd-59a2-b0cb-08e8e105ecab

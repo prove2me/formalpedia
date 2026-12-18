@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_c7.Thm_GlobalTheory_LatChain_Lc_comp_lc
 -- name    : GlobalTheory.LatChain.Lc.comp_lc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:52.727013+00:00
 -- url     : https://prove2.me/theorems/50c7332f-bdea-5c81-9c77-c64cf5dadcfc

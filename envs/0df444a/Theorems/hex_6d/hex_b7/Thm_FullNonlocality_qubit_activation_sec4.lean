@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_b7.Thm_FullNonlocality_qubit_activation_sec4
 -- name    : FullNonlocality.qubit_activation_sec4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:14.256273+00:00
 -- url     : https://prove2.me/theorems/6db7e4a5-9958-5176-b410-6763ccce044b

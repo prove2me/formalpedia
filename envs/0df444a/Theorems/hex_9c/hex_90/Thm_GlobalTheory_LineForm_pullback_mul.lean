@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_90.Thm_GlobalTheory_LineForm_pullback_mul
 -- name    : GlobalTheory.LineForm.pullback_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:25:43.798358+00:00
 -- url     : https://prove2.me/theorems/9c90c467-4150-5de4-abed-4b507f130e12

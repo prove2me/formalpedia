@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_0a.Thm_RoulletRioul2026_thm_refutation
 -- name    : RoulletRioul2026.thm_refutation
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T03:52:26.735822+00:00
 -- url     : https://prove2.me/theorems/940acbcc-d436-54a1-aea5-162f28f19c74

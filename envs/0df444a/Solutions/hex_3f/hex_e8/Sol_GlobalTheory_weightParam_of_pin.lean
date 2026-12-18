@@ -1,0 +1,52 @@
+-- Prove2me | solution 1 for GlobalTheory.weightParam_of_pin
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T09:48:26.623643+00:00
+-- url     : https://prove2.me/submissions/1ea551cd-f022-4b4c-b688-b64d56ba32bc
+
+import Mathlib
+import Definitions.hex_a4.hex_6c.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ResidualIrreducibilityFormsEquivalent
+import Definitions.hex_0f.hex_dd.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_HeckeCharEqOfLAdicRealisation
+import Definitions.hex_25.hex_ab.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_CenUsedOfCenReal
+import Definitions.hex_d1.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HtCard_dc8d0288cd3c1f6b
+import Definitions.hex_4a.hex_8c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroWild_bcd00ddcccd6dbbf
+import Definitions.hex_37.hex_38.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__DepthZeroSupport_dfb73a3cc2ec71f1
+import Definitions.hex_e3.hex_55.Def_ReciprocityTheory_Hypotheses_GalCoh
+import Definitions.hex_e1.hex_d2.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_InfinityTypeEtaTildeAtCmTypeEmbeddingsEqHalfStatement
+import Definitions.hex_cd.hex_57.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_InfinitesimalWeightOfDualStatement
+import Definitions.hex_8c.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WeightInfinitesimalCharacterParamOfLevelCompatibStatement
+import Definitions.hex_0a.hex_9e.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_WeightParameter
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_36.hex_cd.Thm_GlobalTheory_EX_OB_ChGood_level
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_ce.hex_ee.Thm_GlobalTheory_GLq_LabelModel_level
+import Theorems.hex_8f.hex_b9.Thm_GlobalTheory_KeyFam_PerLev_level
+import Theorems.hex_44.hex_a7.Thm_GlobalTheory_Mem_Col2_LevOk_level
+import Theorems.hex_5b.hex_5d.Thm_GlobalTheory_Mem_Top_Ctx_Good_level
+import Theorems.hex_6e.hex_30.Thm_GlobalTheory_MulSupp_level
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_80.hex_43.Thm_GlobalTheory_T_infinitesimal_weight_of_dual
+import Theorems.hex_06.hex_1d.Thm_GlobalTheory_T_infinityType_etaTilde_at_cmTypeEmbeddings_eq_half
+import Theorems.hex_97.hex_72.Thm_GlobalTheory_T_weightInfinitesimalCharacterParam_of_levelCompatible
+import Theorems.hex_d4.hex_19.Thm_GlobalTheory_ThetaBundleSym_HasFactor_level
+import Theorems.hex_5c.hex_c0.Thm_GlobalTheory_UT_MixedConv_level
+import Theorems.hex_14.hex_3a.Thm_GlobalTheory_UT_ProdConv_level
+import Theorems.hex_19.hex_d0.Thm_GlobalTheory_WeightTwo_level
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.L2 Formalism.L2.Host NumberField IsDedekindDomain ReciprocityTheory.Gal GlobalTheory.HeightCounting GlobalTheory.HeightCounting.Up GlobalTheory.NPin GlobalTheory.NFacts
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : ∀ (hL : GlobalTheory.Published.LocalLanglandsGL) (D : D7) (P : Pin hL D), GlobalTheory.IndefiniteRowSideFullHecke.JumpDictionary.WeightParam D := by
+  intro hL D P
+  exact GlobalTheory.T.weightInfinitesimalCharacterParam_of_levelCompatible D P.M P.tp.tup P.H.level (GlobalTheory.T.infinityType_etaTilde_at_cmTypeEmbeddings_eq_half D P.cf P.C P.tp P.chr) (GlobalTheory.T.infinitesimal_weight_of_dual D P.M P.tp.tup P.H)
+end GlobalTheory

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_fa.Thm_GlobalTheory_Mix_tendsto_logReg
 -- name    : GlobalTheory.Mix.tendsto_logReg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:33:24.80571+00:00
 -- url     : https://prove2.me/theorems/e6fa6fff-57d9-5333-ab86-533bf708dd4b

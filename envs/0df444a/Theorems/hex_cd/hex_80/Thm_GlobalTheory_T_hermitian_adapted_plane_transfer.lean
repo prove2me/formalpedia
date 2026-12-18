@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_80.Thm_GlobalTheory_T_hermitian_adapted_plane_transfer
 -- name    : GlobalTheory.T.hermitian_adapted_plane_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:05:45.578269+00:00
 -- url     : https://prove2.me/theorems/cd80fcc1-624b-552e-a958-5c754f54d9e6

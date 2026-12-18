@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8f.Thm_ConstructiveMOE_proposition_B_3
 -- name    : ConstructiveMOE.proposition_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:36:45.415565+00:00
 -- url     : https://prove2.me/theorems/c98ff1e9-1b87-53b7-8148-02e7c35d1e81

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f5.Thm_GlobalTheory_FunObj_squareTriple_of_standing
 -- name    : GlobalTheory.FunObj.squareTriple_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:40:37.857764+00:00
 -- url     : https://prove2.me/theorems/99f5adde-7a4a-53f3-bcf5-84df0bd17494

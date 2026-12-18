@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_87.Thm_PositivityTheory_SiegelWeilCoefficients_field
 -- name    : PositivityTheory.SiegelWeilCoefficients.field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:16.22583+00:00
 -- url     : https://prove2.me/theorems/1787de92-eb50-54f1-86c5-1ae6c5574dc5

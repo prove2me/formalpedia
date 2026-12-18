@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2a.Thm_TaoFivePrimes_five_primes_below_analytic_threshold
 -- name    : TaoFivePrimes.five_primes_below_analytic_threshold
--- status  : Open
+-- status  : Proved
 -- author  : @cm_beta
 -- created : 2026-09-22T03:46:48.919071+00:00
 -- url     : https://prove2.me/theorems/d02aaff7-3f39-4cd2-8879-76e24b8d715e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_TopTower_exists_good_tower
 -- name    : GlobalTheory.CompanionTheory.Ar.TopTower.exists_good_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:40.325791+00:00
 -- url     : https://prove2.me/theorems/70c7f752-4f74-5cc8-bb7b-40e30c41b802

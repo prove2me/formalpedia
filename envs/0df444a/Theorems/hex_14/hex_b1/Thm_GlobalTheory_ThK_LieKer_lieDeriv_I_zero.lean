@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_b1.Thm_GlobalTheory_ThK_LieKer_lieDeriv_I_zero
 -- name    : GlobalTheory.ThK.LieKer.lieDeriv_I_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:24.287856+00:00
 -- url     : https://prove2.me/theorems/14b132aa-a39b-5aa1-96bd-9486bf6398b1

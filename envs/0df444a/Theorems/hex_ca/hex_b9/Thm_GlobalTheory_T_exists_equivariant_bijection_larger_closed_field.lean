@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_b9.Thm_GlobalTheory_T_exists_equivariant_bijection_larger_closed_field
 -- name    : GlobalTheory.T.exists_equivariant_bijection_larger_closed_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:29.903464+00:00
 -- url     : https://prove2.me/theorems/cab92297-5410-5469-bbea-7a570379f81e

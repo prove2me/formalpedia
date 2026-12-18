@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_22.Thm_SparseWinLose_theorem_3
 -- name    : SparseWinLose.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:15.092339+00:00
 -- url     : https://prove2.me/theorems/ad22b212-a917-55d1-8ca3-786da8ede06d

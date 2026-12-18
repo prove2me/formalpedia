@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_65.Thm_GlobalTheory_T_theta_span_conjugate_invariant
 -- name    : GlobalTheory.T.theta_span_conjugate_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:23.74701+00:00
 -- url     : https://prove2.me/theorems/89659175-952b-565e-9875-cf8052fe2f2c

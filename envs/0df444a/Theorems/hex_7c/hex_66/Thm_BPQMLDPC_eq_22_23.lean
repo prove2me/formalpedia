@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_66.Thm_BPQMLDPC_eq_22_23
 -- name    : BPQMLDPC.eq_22_23
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:41.035362+00:00
 -- url     : https://prove2.me/theorems/7c6689ca-e16f-52c8-a64f-d565ff041fd9

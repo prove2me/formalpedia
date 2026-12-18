@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_20.Thm_QMACollapse_sec_3_1_honest_pass
 -- name    : QMACollapse.sec_3_1_honest_pass
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:43.398574+00:00
 -- url     : https://prove2.me/theorems/2f2046cc-c09e-522e-93ca-97c099971042

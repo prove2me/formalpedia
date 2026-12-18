@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for Formalism.MainNotions.G.KAat.ChFam.tied_Ch
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T21:23:21.556958+00:00
+-- url     : https://prove2.me/submissions/4a6d440c-59f2-4e29-b7a3-5d9e894aa023
+
+import Definitions.hex_75.hex_d8.Def_Formalism_SharpRestriction_GrowthBounds_ChartedClasses_ClsChartedLabAt
+import Definitions.hex_56.hex_fd.Def_Formalism_SharpRestriction_GrowthBounds_ChartedClasses_TiedCls
+import Theorems.hex_25.hex_ba.Thm_Formalism_L2_G_Model_BC_mem
+import Theorems.hex_0c.hex_5b.Thm_Formalism_MainNotions_G_KAat_IsCG_mem
+import Theorems.hex_f6.hex_58.Thm_Formalism_MainNotions_G_KapIDef_mem
+import Theorems.hex_c8.hex_d2.Thm_Formalism_ThetaLiftIndependence_ChainScalarLemmas_mem
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism Formalism.MainNotions Formalism.MainNotions.G Formalism.MainNotions.G.KAat
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.G Formalism.L2.G Formalism.L2.G.Cmp Formalism.L2.Forms Formalism.MainNotions.G.CmpJ
+variable {D : D7} {c : LatCmp D} {Tw : TwForms D} {u : D.what₂.Word} {μ : D.what₂.Tup} {w : D.what₂.places.Pl}
+  {h : GIdx D.host (D.mem u).A.T (D.what₂.places.resChar w)} {Fl : Fills (D.gat u w h)} {Lv : Levels Fl}
+  {I : CmpJIn Tw u μ w h Lv}
+variable {L : SizeData₂ D} {hT : GatTies D} {Gi : G.Inst D L} {Gl : G.LatInst D} {K : G.Consts} {Dx : DivX D} {cX : ExtraC}
+namespace Formalism.MainNotions.G.KAat
+namespace ChFam
+theorem _root_.solution {E : Extra D L hT Gi Gl K Dx cX} (F : ChFam E) (e0) (μ : D.what₂.Tup) (u : D.what₂.Word) (w : D.what₂.places.Pl)
+    (hg : GIdx D.host (D.mem u).A.T (D.what₂.places.resChar w)) :
+    ((Pk.reW Gl (F.tied e0).LC).Yt μ).Ch u w hg = F.ch μ u w hg := rfl
+end ChFam
+end Formalism.MainNotions.G.KAat

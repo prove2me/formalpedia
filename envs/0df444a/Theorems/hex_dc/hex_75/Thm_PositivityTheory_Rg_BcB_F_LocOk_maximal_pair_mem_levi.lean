@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_75.Thm_PositivityTheory_Rg_BcB_F_LocOk_maximal_pair_mem_levi
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.maximal_pair_mem_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:00.511469+00:00
 -- url     : https://prove2.me/theorems/dc75ffae-4326-5889-aca9-9e2a03740650

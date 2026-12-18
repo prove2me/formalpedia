@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_f3.Thm_GlobalTheory_AbCohRing_oStr_noetherian
 -- name    : GlobalTheory.AbCohRing.oStr_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:20.923094+00:00
 -- url     : https://prove2.me/theorems/2ff34e53-1713-5efe-aee2-6bbf73a319e8

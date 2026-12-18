@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_70.Thm_GlobalTheory_T_cusp_volume_sum
 -- name    : GlobalTheory.T.cusp_volume_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:02.001525+00:00
 -- url     : https://prove2.me/theorems/4670171b-a189-5f4d-96cf-16101d12abe5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_5c.Thm_GlobalTheory_T_matched_diffs_hermitian_twist
 -- name    : GlobalTheory.T.matched_diffs_hermitian_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:44:18.331976+00:00
 -- url     : https://prove2.me/theorems/d95c354a-1970-595b-86bd-8baaee2d0f48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_55.Thm_InterdepComplexity_corollary_2_5
 -- name    : InterdepComplexity.corollary_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:16:11.956308+00:00
 -- url     : https://prove2.me/theorems/be5572e8-91a9-5b80-950e-8e125d597456

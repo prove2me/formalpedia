@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_71.Thm_GlobalTheory_MixedPtDecay_eq_smul_of_laws
 -- name    : GlobalTheory.MixedPtDecay.eq_smul_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:19.243882+00:00
 -- url     : https://prove2.me/theorems/5a71804b-2449-542d-8249-fb28a5fe94aa

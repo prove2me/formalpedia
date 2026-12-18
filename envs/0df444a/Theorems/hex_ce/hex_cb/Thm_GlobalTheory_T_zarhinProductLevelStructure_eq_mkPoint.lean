@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_cb.Thm_GlobalTheory_T_zarhinProductLevelStructure_eq_mkPoint
 -- name    : GlobalTheory.T.zarhinProductLevelStructure_eq_mkPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:36:17.180753+00:00
 -- url     : https://prove2.me/theorems/cecbd613-69eb-53ed-aeb1-0124e9ac617e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_64.Thm_UnequalHuffman_NPC_lemma_A_1
 -- name    : UnequalHuffman.NPC.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T05:45:21.986851+00:00
 -- url     : https://prove2.me/theorems/7b646fdd-d8ea-49a5-9023-981d9afb341f

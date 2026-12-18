@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_96.Thm_GlobalTheory_T_flatExistsAt_last_index_of_fnAlgClosed
 -- name    : GlobalTheory.T.flatExistsAt_last_index_of_fnAlgClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:23.881149+00:00
 -- url     : https://prove2.me/theorems/6b962c91-6543-532b-9eed-471cd15b8aea

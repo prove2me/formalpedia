@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5d.Thm_QMA2ClassicalSep_Main_lemma_5_2
 -- name    : QMA2ClassicalSep.Main.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:02:59.929793+00:00
 -- url     : https://prove2.me/theorems/9e5d48f0-42ad-45a1-b0df-c226f71127b4

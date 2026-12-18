@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_6e.Thm_GlobalTheory_T_exists_effective_weight_section
 -- name    : GlobalTheory.T.exists_effective_weight_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:54.820515+00:00
 -- url     : https://prove2.me/theorems/306e4f39-6f01-547c-bea2-e53242d12577

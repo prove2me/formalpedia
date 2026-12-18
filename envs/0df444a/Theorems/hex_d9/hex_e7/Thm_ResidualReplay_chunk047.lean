@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e7.Thm_ResidualReplay_chunk047
 -- name    : ResidualReplay.chunk047
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T15:31:06.278938+00:00
 -- url     : https://prove2.me/theorems/d9e74703-a28f-59f7-9065-05cfa5e8ce8b

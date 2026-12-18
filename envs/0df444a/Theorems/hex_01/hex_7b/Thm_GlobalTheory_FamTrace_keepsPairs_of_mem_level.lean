@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_7b.Thm_GlobalTheory_FamTrace_keepsPairs_of_mem_level
 -- name    : GlobalTheory.FamTrace.keepsPairs_of_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:43.879459+00:00
 -- url     : https://prove2.me/theorems/017b9339-862e-55de-adcd-9cc0f04b32c3

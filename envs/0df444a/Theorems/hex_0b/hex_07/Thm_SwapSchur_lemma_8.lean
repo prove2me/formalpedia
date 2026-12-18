@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_07.Thm_SwapSchur_lemma_8
 -- name    : SwapSchur.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:48.565337+00:00
 -- url     : https://prove2.me/theorems/0b072711-4563-5ab9-9da8-81d33deff921

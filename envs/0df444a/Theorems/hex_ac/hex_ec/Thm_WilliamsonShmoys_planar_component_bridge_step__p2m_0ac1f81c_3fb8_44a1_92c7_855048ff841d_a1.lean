@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_ec.Thm_WilliamsonShmoys_planar_component_bridge_step__p2m_0ac1f81c_3fb8_44a1_92c7_855048ff841d_a1
 -- name    : WilliamsonShmoys.planar_component_bridge_step__p2m_0ac1f81c_3fb8_44a1_92c7_855048ff841d_a1
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:24:09.939918+00:00
 -- url     : https://prove2.me/theorems/acec796e-6702-4a6d-b606-681b7456e1fa

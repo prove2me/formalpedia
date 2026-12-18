@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_bb.Thm_GlobalTheory_T_norm_ratio_realization_same
 -- name    : GlobalTheory.T.norm_ratio_realization_same
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:09:03.718315+00:00
 -- url     : https://prove2.me/theorems/c9bb765d-1f06-54cc-8645-0626966b9dcf

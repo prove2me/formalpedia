@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2a.Thm_GlobalTheory_ThK_ConeEulerPure_cone_pure_eq_smul
 -- name    : GlobalTheory.ThK.ConeEulerPure.cone_pure_eq_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:48:32.184825+00:00
 -- url     : https://prove2.me/theorems/012abe02-fbe1-5e00-8fbc-de6807b382a5

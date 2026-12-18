@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ed.Thm_GlobalTheory_CovTop_DefCore_twice_defBound_le_muCore
 -- name    : GlobalTheory.CovTop.DefCore.twice_defBound_le_muCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:32:28.579235+00:00
 -- url     : https://prove2.me/theorems/78ed514c-6d6d-57b3-b2da-851b04a07658

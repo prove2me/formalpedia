@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e7.Thm_AtomicOrbitalSim_lemma_15
 -- name    : AtomicOrbitalSim.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:00.552484+00:00
 -- url     : https://prove2.me/theorems/fde774e6-32a9-52be-96e4-d6c8ab50368f

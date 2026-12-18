@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bf.Thm_GlobalTheory_FlagCovCore_exists_finite_map
 -- name    : GlobalTheory.FlagCovCore.exists_finite_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:29:43.278091+00:00
 -- url     : https://prove2.me/theorems/01bf920b-504a-53eb-b6c4-61f6a09816b6

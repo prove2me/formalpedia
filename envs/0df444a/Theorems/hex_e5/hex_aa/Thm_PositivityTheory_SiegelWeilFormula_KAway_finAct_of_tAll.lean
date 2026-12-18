@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_aa.Thm_PositivityTheory_SiegelWeilFormula_KAway_finAct_of_tAll
 -- name    : PositivityTheory.SiegelWeilFormula.KAway.finAct_of_tAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:27.575335+00:00
 -- url     : https://prove2.me/theorems/e5aa9b66-9ed2-58c8-82e8-da15c5c369fd

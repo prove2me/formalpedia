@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_65.Thm_GlobalTheory_FinDecomp_theta_eq_sum_latVac
 -- name    : GlobalTheory.FinDecomp.theta_eq_sum_latVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:16:51.033947+00:00
 -- url     : https://prove2.me/theorems/4165a4f8-9842-53eb-9312-c9e69321ebb5

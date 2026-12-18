@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_15.Thm_GlobalTheory_Core_Mi_LatMatch_stab_match
 -- name    : GlobalTheory.Core.Mi.LatMatch.stab_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:59:16.439669+00:00
 -- url     : https://prove2.me/theorems/3a158250-ea2e-5b32-b0fd-333e7948ae61

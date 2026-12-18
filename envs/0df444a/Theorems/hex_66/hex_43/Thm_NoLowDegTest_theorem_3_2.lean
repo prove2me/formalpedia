@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_43.Thm_NoLowDegTest_theorem_3_2
 -- name    : NoLowDegTest.theorem_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:12.829824+00:00
 -- url     : https://prove2.me/theorems/6643d77f-be40-51b9-9950-33cd418ac472

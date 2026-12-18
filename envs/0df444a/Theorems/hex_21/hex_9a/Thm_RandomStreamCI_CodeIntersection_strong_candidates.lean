@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9a.Thm_RandomStreamCI_CodeIntersection_strong_candidates
 -- name    : RandomStreamCI.CodeIntersection.strong_candidates
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:29:06.191197+00:00
 -- url     : https://prove2.me/theorems/219af1ea-e097-4ee3-a595-89e0f39754b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b8.Thm_PlanckThermal_eq_D5
 -- name    : PlanckThermal.eq_D5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:18.424357+00:00
 -- url     : https://prove2.me/theorems/19b8402d-0163-5bba-ae72-9f89369e5048

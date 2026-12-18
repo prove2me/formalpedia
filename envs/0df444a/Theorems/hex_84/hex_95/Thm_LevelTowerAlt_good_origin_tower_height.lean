@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_95.Thm_LevelTowerAlt_good_origin_tower_height
 -- name    : LevelTowerAlt.good_origin_tower_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:53:28.965373+00:00
 -- url     : https://prove2.me/theorems/849578a2-bffd-5942-8dc8-fa905f7efd84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b4.Thm_UntelegraphableEnc_lemma_14
 -- name    : UntelegraphableEnc.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:59.683304+00:00
 -- url     : https://prove2.me/theorems/4eb44d0a-24b9-5c5f-98aa-7312cd65d402

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_73.Thm_GlobalTheory_T_weil_convergence_of_kernel
 -- name    : GlobalTheory.T.weil_convergence_of_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:58:45.198481+00:00
 -- url     : https://prove2.me/theorems/ae7370c1-c1dc-5216-823d-0b2791f4e42b

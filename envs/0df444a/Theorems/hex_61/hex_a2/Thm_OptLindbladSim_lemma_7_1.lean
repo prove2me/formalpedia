@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_a2.Thm_OptLindbladSim_lemma_7_1
 -- name    : OptLindbladSim.lemma_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:44:05.755593+00:00
 -- url     : https://prove2.me/theorems/61a2b4ac-2a36-5046-84fc-3a6c66c3fd5e

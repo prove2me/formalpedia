@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_bc.Thm_GlobalTheory_CompanionTheory_IwahoriContraction_contr_id
 -- name    : GlobalTheory.CompanionTheory.IwahoriContraction.contr_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:05:12.500178+00:00
 -- url     : https://prove2.me/theorems/93bc81ab-1894-5939-88c9-9444bffa9cc5

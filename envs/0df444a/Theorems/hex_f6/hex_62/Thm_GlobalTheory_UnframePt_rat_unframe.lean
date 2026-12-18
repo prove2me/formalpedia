@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_62.Thm_GlobalTheory_UnframePt_rat_unframe
 -- name    : GlobalTheory.UnframePt.rat_unframe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:34.979161+00:00
 -- url     : https://prove2.me/theorems/f6622da4-b9b9-56d7-8c85-8ba7895135a6

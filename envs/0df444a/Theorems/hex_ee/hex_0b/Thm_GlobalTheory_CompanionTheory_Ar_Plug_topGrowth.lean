@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_0b.Thm_GlobalTheory_CompanionTheory_Ar_Plug_topGrowth
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.topGrowth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:48.006707+00:00
 -- url     : https://prove2.me/theorems/ee0b7d22-0140-5600-8c99-4176d5c7c25e

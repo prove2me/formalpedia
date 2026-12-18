@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_74.Thm_LocalDecodersFT_corollary_3_12
 -- name    : LocalDecodersFT.corollary_3_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:36.408233+00:00
 -- url     : https://prove2.me/theorems/3e7481a1-d725-5c29-8506-f1da5f15ef99

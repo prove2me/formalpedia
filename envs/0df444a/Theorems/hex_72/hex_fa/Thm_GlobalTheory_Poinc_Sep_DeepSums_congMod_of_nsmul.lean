@@ -1,0 +1,62 @@
+-- Prove2me | Theorems.hex_72.hex_fa.Thm_GlobalTheory_Poinc_Sep_DeepSums_congMod_of_nsmul
+-- name    : GlobalTheory.Poinc.Sep.DeepSums.congMod_of_nsmul
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-18T03:56:46.621752+00:00
+-- url     : https://prove2.me/theorems/72fa7b42-84d8-5b1b-857f-733111315023
+-- title:
+--   Deep Sums: cong Mod of nsmul
+-- statement:
+--   The Deep Sums construction uses the cong Mod of nsmul property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UniformisedMembersClassSumsDeeperLevels.lean#L35-L44
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UniformisedMembersClassSumsDeeperLevels.lean#L35-L44
+
+import Mathlib
+import Definitions.hex_61.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsActIffIsDiagEnd
+import Definitions.hex_7b.hex_04.Def_ReciprocityTheory_AnalyticForms_RegularLocalRings_FinalTheorems
+import Definitions.hex_2d.hex_fd.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LamRange
+import Definitions.hex_02.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaSetupStalkNoetherianNormalFractionRing
+import Definitions.hex_4c.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsThetaSetupTowerLargeRatioStatement
+import Definitions.hex_6a.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCentredPureFiniteExtensionDeeperModelStatement
+import Definitions.hex_3f.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsThetaSetupTowerBaseChangeMemberStatement
+import Definitions.hex_b4.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DividingLabelAndShiftsPersistDeeperModelStatement
+import Definitions.hex_e8.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpMapStalkHomFromSpecStalk
+import Definitions.hex_4a.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsPrimitiveRootMap
+import Definitions.hex_2d.hex_09.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLatticeEquivTwoMembersSamePointStatement
+import Definitions.hex_2e.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmulEighthPowerDiag
+import Definitions.hex_d3.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DividingThetaConstantsGenerateIntegralTorsionLabStatement
+import Definitions.hex_3a.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMemberTermsIntegralUnitShiftStatement
+import Definitions.hex_f3.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SurjectiveLabelHomLatticeModLevelThetaMember
+import Definitions.hex_f1.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteGaloisFractionRingOfIsFractionRingStatement
+import Definitions.hex_df.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeAutomorphismCongrOneModDetEqOneStatement
+import Definitions.hex_c3.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsClassSumOfAdicSumUnitSmulTermsStatement
+import Definitions.hex_80.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdicSumMaximalIdealUniqueNoetherianLocalStatement
+import Definitions.hex_f5.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDeeperPointIntegralClosureGaloisStalkStatement
+import Definitions.hex_77.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ThetaConstantBoundedByShortestVector
+import Definitions.hex_65.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_ExistsWeightZeroSectionUnitIntegralTorsionPoint
+import Definitions.hex_ae.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UniformisedMembersClassSumsDeeperLevels
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.TorRef GlobalTheory.PolDeg
+open scoped CategoryTheory.Obj
+open ReciprocityTheory.AnForm.R GlobalTheory.ZH GlobalTheory.Poinc GlobalTheory.Poinc.Sep
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory.UT ReciprocityTheory.ChartRestriction.G.DVR
+noncomputable section
+open GlobalTheory GlobalTheory.Poinc GlobalTheory.Poinc.Sep GlobalTheory.Poinc.Sep.DeepSums
+
+theorem GlobalTheory.Poinc.Sep.DeepSums.congMod_of_nsmul {X : Type} [AddCommGroup X] [Module.Free ℤ X] {L d : ℕ} (hd : 0 < d) {x y : X}
+    (h : CongMod (L * d) (d • x) (d • y)) : CongMod L x y := by sorry

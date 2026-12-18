@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_c2.Thm_WitnessExpansion_corollary_4
 -- name    : WitnessExpansion.corollary_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:07.23126+00:00
 -- url     : https://prove2.me/theorems/0cc2bbae-1fe2-5839-b9a9-8b64320bd3b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f8.Thm_PositivityTheory_Rg_BcB_F_idemAlg
 -- name    : PositivityTheory.Rg.BcB.F.idemAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:06.659091+00:00
 -- url     : https://prove2.me/theorems/01f82f3b-7d82-5478-8111-d1837d16d317

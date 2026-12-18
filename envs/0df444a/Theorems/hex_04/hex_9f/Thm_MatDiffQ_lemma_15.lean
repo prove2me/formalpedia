@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_9f.Thm_MatDiffQ_lemma_15
 -- name    : MatDiffQ.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:26.75168+00:00
 -- url     : https://prove2.me/theorems/049f33e8-972f-525d-8496-f35455a4a655

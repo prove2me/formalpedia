@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2a.Thm_QAlgorithms_Papers_Independent_Information100_P63_approximateMajorization
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.approximateMajorization
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:33:41.267469+00:00
 -- url     : https://prove2.me/theorems/082aec1d-a47e-467a-b418-3bc55361872b

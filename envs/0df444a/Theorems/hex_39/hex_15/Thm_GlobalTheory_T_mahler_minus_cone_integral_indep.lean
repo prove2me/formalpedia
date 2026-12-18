@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_15.Thm_GlobalTheory_T_mahler_minus_cone_integral_indep
 -- name    : GlobalTheory.T.mahler_minus_cone_integral_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:47.059473+00:00
 -- url     : https://prove2.me/theorems/3915bad3-23f1-584a-9d74-cada599bc97e

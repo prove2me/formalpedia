@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0c.Thm_InterdepComplexity_lemma_4_15
 -- name    : InterdepComplexity.lemma_4_15
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:21:08.038899+00:00
 -- url     : https://prove2.me/theorems/070cba86-89aa-5c1d-b4b2-ee09bb898458

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_1a.Thm_PositivityTheory_Rg_BcB_F_FA_MatrixConvolutionPowers_iter_pw
 -- name    : PositivityTheory.Rg.BcB.F.FA.MatrixConvolutionPowers.iter_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:12.312484+00:00
 -- url     : https://prove2.me/theorems/611aea50-c990-542b-9160-382aee632afe

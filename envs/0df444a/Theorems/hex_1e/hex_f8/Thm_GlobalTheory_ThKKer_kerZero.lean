@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_f8.Thm_GlobalTheory_ThKKer_kerZero
 -- name    : GlobalTheory.ThKKer.kerZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:55.924545+00:00
 -- url     : https://prove2.me/theorems/1ef8c670-f20d-5c8d-b719-0d0108658aba

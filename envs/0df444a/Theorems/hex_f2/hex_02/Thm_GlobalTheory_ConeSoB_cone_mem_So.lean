@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_02.Thm_GlobalTheory_ConeSoB_cone_mem_So
 -- name    : GlobalTheory.ConeSoB.cone_mem_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:41.181306+00:00
 -- url     : https://prove2.me/theorems/f202d563-9b00-5491-9143-409d3aa0c88f

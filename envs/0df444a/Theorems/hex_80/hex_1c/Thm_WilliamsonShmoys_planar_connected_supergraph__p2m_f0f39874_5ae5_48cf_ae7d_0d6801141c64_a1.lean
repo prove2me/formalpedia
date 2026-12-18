@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_1c.Thm_WilliamsonShmoys_planar_connected_supergraph__p2m_f0f39874_5ae5_48cf_ae7d_0d6801141c64_a1
 -- name    : WilliamsonShmoys.planar_connected_supergraph__p2m_f0f39874_5ae5_48cf_ae7d_0d6801141c64_a1
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-11-01T12:44:57.071708+00:00
 -- url     : https://prove2.me/theorems/801cf2e4-6b6e-4272-a43f-109c3b8f7482

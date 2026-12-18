@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_86.Thm_GlobalTheory_CompanionTheory_MPDict_ClsRep_lbIso_of_hasFrame
 -- name    : GlobalTheory.CompanionTheory.MPDict.ClsRep.lbIso_of_hasFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:09.979737+00:00
 -- url     : https://prove2.me/theorems/44866cc7-99e9-5aae-952d-85c7e550fad0

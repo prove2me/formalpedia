@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b6.Thm_GlobalTheory_TorRef_refineSt
 -- name    : GlobalTheory.TorRef.refineSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:47:10.881505+00:00
 -- url     : https://prove2.me/theorems/6cb658c4-12fa-59af-96b2-f2335daf10e4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_05.Thm_GlobalTheory_FlatModel_BdryGeo_secVal_isUnit
 -- name    : GlobalTheory.FlatModel.BdryGeo.secVal_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:54:10.769491+00:00
 -- url     : https://prove2.me/theorems/5f057c98-4f2c-570f-a5ab-3cd2009f8091

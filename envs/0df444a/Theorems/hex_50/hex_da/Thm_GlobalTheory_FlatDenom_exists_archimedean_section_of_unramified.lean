@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_da.Thm_GlobalTheory_FlatDenom_exists_archimedean_section_of_unramified
 -- name    : GlobalTheory.FlatDenom.exists_archimedean_section_of_unramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:28.081576+00:00
 -- url     : https://prove2.me/theorems/50da5d8f-6f53-593c-a5b8-ab5429fa13e0

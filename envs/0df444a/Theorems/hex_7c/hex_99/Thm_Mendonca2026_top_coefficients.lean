@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_99.Thm_Mendonca2026_top_coefficients
 -- name    : Mendonca2026.top_coefficients
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:47:40.997476+00:00
 -- url     : https://prove2.me/theorems/7c99b060-b45e-5aa3-a5d3-6e3034b6f5c5

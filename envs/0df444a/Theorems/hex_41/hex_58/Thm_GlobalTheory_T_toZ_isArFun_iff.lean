@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_58.Thm_GlobalTheory_T_toZ_isArFun_iff
 -- name    : GlobalTheory.T.toZ_isArFun_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:32.014015+00:00
 -- url     : https://prove2.me/theorems/41583a81-9521-54e0-8608-4432a5921a53

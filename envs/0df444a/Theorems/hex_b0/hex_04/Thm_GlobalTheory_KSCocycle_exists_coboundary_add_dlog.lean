@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_04.Thm_GlobalTheory_KSCocycle_exists_coboundary_add_dlog
 -- name    : GlobalTheory.KSCocycle.exists_coboundary_add_dlog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:39.479468+00:00
 -- url     : https://prove2.me/theorems/b0041686-0f65-5dc7-8a7f-ecfc0a46240f

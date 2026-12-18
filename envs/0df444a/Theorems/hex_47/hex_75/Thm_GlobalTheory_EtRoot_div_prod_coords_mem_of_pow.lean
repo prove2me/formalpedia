@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_75.Thm_GlobalTheory_EtRoot_div_prod_coords_mem_of_pow
 -- name    : GlobalTheory.EtRoot.div_prod_coords_mem_of_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:29:04.474092+00:00
 -- url     : https://prove2.me/theorems/47752768-2d73-5286-90fd-7fdd33237702

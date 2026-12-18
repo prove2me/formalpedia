@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_80.Thm_UpperTheory_Gal_W2_Seed_RealGen_holds
 -- name    : UpperTheory.Gal.W2.Seed.RealGen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:47.271031+00:00
 -- url     : https://prove2.me/theorems/0980bdf0-baa9-5a0c-ab31-f5e9dfa4749d

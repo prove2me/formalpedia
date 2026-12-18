@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_32.Thm_GlobalTheory_Mean4O_ReadsEx_exists_reads
 -- name    : GlobalTheory.Mean4O.ReadsEx.exists_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:23:45.817536+00:00
 -- url     : https://prove2.me/theorems/60321fd5-d2a0-5a2c-a9dd-c32a48f3f7f2

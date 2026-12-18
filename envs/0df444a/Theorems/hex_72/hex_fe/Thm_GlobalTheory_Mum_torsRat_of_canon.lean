@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fe.Thm_GlobalTheory_Mum_torsRat_of_canon
 -- name    : GlobalTheory.Mum.torsRat_of_canon
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:35.753387+00:00
 -- url     : https://prove2.me/theorems/72fef479-da34-5186-9944-576f2221f1a6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6d.Thm_GlobalTheory_T_firstChern_form_properties
 -- name    : GlobalTheory.T.firstChern_form_properties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:50:30.605614+00:00
 -- url     : https://prove2.me/theorems/c46dc1d6-5bba-5efe-945d-bd9487536795

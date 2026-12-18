@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bb.Thm_GlobalTheory_ThKReV_nonzero_of_reG
 -- name    : GlobalTheory.ThKReV.nonzero_of_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:26.819038+00:00
 -- url     : https://prove2.me/theorems/7dbb16ca-538f-5848-adda-b16cec7bccc4

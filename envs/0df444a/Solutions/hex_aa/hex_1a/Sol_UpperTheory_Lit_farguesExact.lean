@@ -1,0 +1,36 @@
+-- Prove2me | solution 1 for UpperTheory.Lit.farguesExact
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-18T11:42:48.987197+00:00
+-- url     : https://prove2.me/submissions/b9bddef4-9238-41bb-90a5-c219e1f5b9e3
+
+import Mathlib
+import Definitions.hex_06.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasDatumBiconnOf
+import Definitions.hex_4a.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBFrame
+import Definitions.hex_e3.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqSumEpsPairingSmul
+import Definitions.hex_e5.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasPeriodIntegral
+import Definitions.hex_94.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WindowLiftToFontaineAinfMatricesStatement
+import Definitions.hex_76.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivisibleGroupDatumOfConnectedDualConnectedStatement
+import Definitions.hex_07.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrismaticDieudonneHodgeOfHodgeTateDatumStatement
+import Definitions.hex_83.hex_ec.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_FarguesExactness_FarguesExactOfPrismatic
+import Definitions.hex_46.hex_80.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_PrismaticDieudonne_PrismaticDieudonneHodge
+import Theorems.hex_02.hex_43.Thm_UpperTheory_Lit_prismaticDieudonneHodge
+import Theorems.hex_86.hex_f1.Thm_PositivityTheory_Tls2_Jfarg_farguesExact_of_hodge
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.PDivGroup GlobalTheory.Sandwich GlobalTheory.IndefiniteRowSideFullHecke.EpsilonPairingZeta GlobalTheory.PDivLat
+open UpperTheory UpperTheory.Lit
+namespace UpperTheory.Lit
+theorem _root_.solution : GlobalTheory.CompanionTheory.Ar.HT.FarguesExact :=
+  PositivityTheory.Tls2.Jfarg.farguesExact_of_hodge prismaticDieudonneHodge
+end UpperTheory.Lit

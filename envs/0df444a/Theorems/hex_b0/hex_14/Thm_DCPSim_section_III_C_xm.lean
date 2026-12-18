@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_14.Thm_DCPSim_section_III_C_xm
 -- name    : DCPSim.section_III_C_xm
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:51.515487+00:00
 -- url     : https://prove2.me/theorems/b014bd74-2ad5-5833-b4c7-0dcf2d21f08d

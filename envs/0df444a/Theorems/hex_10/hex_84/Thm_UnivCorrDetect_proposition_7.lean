@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_84.Thm_UnivCorrDetect_proposition_7
 -- name    : UnivCorrDetect.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:33.581725+00:00
 -- url     : https://prove2.me/theorems/1084800d-4d08-5d8d-b4e7-40596e913f60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_fc.Thm_GlobalTheory_T_intIsometry_fixing_rowSpace_symplectic_shift
 -- name    : GlobalTheory.T.intIsometry_fixing_rowSpace_symplectic_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:41.887897+00:00
 -- url     : https://prove2.me/theorems/67fcfcd2-f2a3-5fc1-bc53-0b32abba1eee

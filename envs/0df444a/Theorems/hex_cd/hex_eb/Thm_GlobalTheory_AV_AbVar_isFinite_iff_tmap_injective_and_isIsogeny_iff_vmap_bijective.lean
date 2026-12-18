@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_eb.Thm_GlobalTheory_AV_AbVar_isFinite_iff_tmap_injective_and_isIsogeny_iff_vmap_bijective
 -- name    : GlobalTheory.AV.AbVar.isFinite_iff_tmap_injective_and_isIsogeny_iff_vmap_bijective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:40.186909+00:00
 -- url     : https://prove2.me/theorems/cdeb8ffc-9729-56a3-9225-9402e54c95b8

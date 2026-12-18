@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d6.Thm_IncompatRoI_theorem_3
 -- name    : IncompatRoI.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:15.27808+00:00
 -- url     : https://prove2.me/theorems/ccd620c8-ce17-565b-8c21-937da69dcc1c

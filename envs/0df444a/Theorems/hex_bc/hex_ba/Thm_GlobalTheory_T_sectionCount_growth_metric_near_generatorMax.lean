@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ba.Thm_GlobalTheory_T_sectionCount_growth_metric_near_generatorMax
 -- name    : GlobalTheory.T.sectionCount_growth_metric_near_generatorMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:19:03.655289+00:00
 -- url     : https://prove2.me/theorems/bcba91d4-daf3-5e57-b8f6-2aa6bf453afd

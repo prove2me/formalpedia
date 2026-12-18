@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6d.Thm_FoxmanQFT_lemma_4_19
 -- name    : FoxmanQFT.lemma_4_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:17.6924+00:00
 -- url     : https://prove2.me/theorems/b56dce01-94f5-5f17-9ad1-8316d638ccfd

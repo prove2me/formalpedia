@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_5d.Thm_GlobalTheory_HSAmp_NoethGens_exists_cover
 -- name    : GlobalTheory.HSAmp.NoethGens.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:45.85946+00:00
 -- url     : https://prove2.me/theorems/b25d4d4a-8815-5b64-aa5a-e9e57979326c

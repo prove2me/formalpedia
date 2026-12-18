@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a2.Thm_GlobalTheory_ArLieBase_exists_chart
 -- name    : GlobalTheory.ArLieBase.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:33.474813+00:00
 -- url     : https://prove2.me/theorems/25a2f8bf-cf42-5e10-b1fa-3814cb4b90ee

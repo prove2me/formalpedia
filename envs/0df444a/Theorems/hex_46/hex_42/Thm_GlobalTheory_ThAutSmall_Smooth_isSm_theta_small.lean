@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_42.Thm_GlobalTheory_ThAutSmall_Smooth_isSm_theta_small
 -- name    : GlobalTheory.ThAutSmall.Smooth.isSm_theta_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:35:34.246683+00:00
 -- url     : https://prove2.me/theorems/4642b540-a277-5ca7-9d12-d7419b3ec7cf

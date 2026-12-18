@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f8.Thm_GlobalTheory_ColFockRed_lift_finSum_smooth
 -- name    : GlobalTheory.ColFockRed.lift_finSum_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:11:14.662987+00:00
 -- url     : https://prove2.me/theorems/99f890e2-48b5-5c93-a0b4-ea0807fa6edb

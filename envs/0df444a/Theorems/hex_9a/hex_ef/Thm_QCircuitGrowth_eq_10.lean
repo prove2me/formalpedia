@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ef.Thm_QCircuitGrowth_eq_10
 -- name    : QCircuitGrowth.eq_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:43.221041+00:00
 -- url     : https://prove2.me/theorems/9aefdf53-d2cf-5dd2-bbe1-de4fcb205e40

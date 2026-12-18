@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_64.Thm_GlobalTheory_BcUnique_integral_bc_seq
 -- name    : GlobalTheory.BcUnique.integral_bc_seq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:55.858222+00:00
 -- url     : https://prove2.me/theorems/f4640c5e-9a2c-5cc1-8c6d-663a05df793c

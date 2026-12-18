@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1f.Thm_GlobalTheory_FamPlaced_placedP_of_allTrue
 -- name    : GlobalTheory.FamPlaced.placedP_of_allTrue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:47.389526+00:00
 -- url     : https://prove2.me/theorems/1c1f2be4-27a5-5564-ab71-befb455ef097

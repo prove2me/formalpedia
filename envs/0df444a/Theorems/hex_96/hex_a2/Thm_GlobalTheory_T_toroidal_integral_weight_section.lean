@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a2.Thm_GlobalTheory_T_toroidal_integral_weight_section
 -- name    : GlobalTheory.T.toroidal_integral_weight_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:06.137077+00:00
 -- url     : https://prove2.me/theorems/96a29cc7-c222-5a63-bea2-bb967f527f36

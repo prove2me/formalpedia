@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_30.Thm_GlobalTheory_CovTop_DefCore_defect_bound_of_connected_alt
 -- name    : GlobalTheory.CovTop.DefCore.defect_bound_of_connected_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:43.171186+00:00
 -- url     : https://prove2.me/theorems/ea3058ba-09ef-584f-ba4d-441a463f4067

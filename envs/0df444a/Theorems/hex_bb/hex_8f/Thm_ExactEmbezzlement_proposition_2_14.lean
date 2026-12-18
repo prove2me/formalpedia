@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8f.Thm_ExactEmbezzlement_proposition_2_14
 -- name    : ExactEmbezzlement.proposition_2_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:48.242437+00:00
 -- url     : https://prove2.me/theorems/bb8fa690-b6ce-56fc-8bce-133e2bae4daf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a0.Thm_NoLowDegTest_corollary_4_4
 -- name    : NoLowDegTest.corollary_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:06.343826+00:00
 -- url     : https://prove2.me/theorems/32a0fbc1-ee9f-57c9-afc3-e90255edad62

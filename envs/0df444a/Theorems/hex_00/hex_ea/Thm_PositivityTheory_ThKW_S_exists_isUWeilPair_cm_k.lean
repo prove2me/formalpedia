@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ea.Thm_PositivityTheory_ThKW_S_exists_isUWeilPair_cm_k
 -- name    : PositivityTheory.ThKW.S.exists_isUWeilPair_cm_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:13.314406+00:00
 -- url     : https://prove2.me/theorems/00ea02ae-1065-529a-879d-94bf17f15900

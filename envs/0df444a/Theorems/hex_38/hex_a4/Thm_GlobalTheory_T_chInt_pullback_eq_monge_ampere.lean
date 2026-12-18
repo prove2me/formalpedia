@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a4.Thm_GlobalTheory_T_chInt_pullback_eq_monge_ampere
 -- name    : GlobalTheory.T.chInt_pullback_eq_monge_ampere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:09.99148+00:00
 -- url     : https://prove2.me/theorems/38a4e599-b0f3-5725-bc38-c8d429addab2

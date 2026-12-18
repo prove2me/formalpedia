@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_fb.Thm_HlawkaSchatten_Threshold_uniform_scalar_budget_to_048
 -- name    : HlawkaSchatten.Threshold.uniform_scalar_budget_to_048
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-17T19:01:27.010902+00:00
 -- url     : https://prove2.me/theorems/37fb3696-5a85-51e2-a76f-81e717d5c88c

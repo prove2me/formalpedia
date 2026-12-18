@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_56.Thm_GlobalTheory_T_linear_relation_mixed_densities_integrals
 -- name    : GlobalTheory.T.linear_relation_mixed_densities_integrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:10.987786+00:00
 -- url     : https://prove2.me/theorems/d456d552-62a5-537d-92fd-acea7deda4ce

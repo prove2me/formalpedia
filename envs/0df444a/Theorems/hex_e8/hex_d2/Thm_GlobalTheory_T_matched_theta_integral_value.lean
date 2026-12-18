@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d2.Thm_GlobalTheory_T_matched_theta_integral_value
 -- name    : GlobalTheory.T.matched_theta_integral_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:19.049528+00:00
 -- url     : https://prove2.me/theorems/e8d28952-a48c-5ec3-acc9-55682fff8da1

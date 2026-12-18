@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_47.Thm_GlobalTheory_CompanionTheory_Relay_good_tower_intersection_extra
 -- name    : GlobalTheory.CompanionTheory.Relay.good_tower_intersection_extra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:40:19.748719+00:00
 -- url     : https://prove2.me/theorems/df472c13-2f8c-507f-ba4d-1e4220f36aee

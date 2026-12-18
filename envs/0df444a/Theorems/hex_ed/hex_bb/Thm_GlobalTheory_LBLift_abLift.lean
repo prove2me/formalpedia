@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_bb.Thm_GlobalTheory_LBLift_abLift
 -- name    : GlobalTheory.LBLift.abLift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:14.44034+00:00
 -- url     : https://prove2.me/theorems/edbb17d0-dd79-5b28-abf5-f92c13a443ff

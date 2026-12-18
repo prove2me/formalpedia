@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_a1.Thm_GlobalTheory_CovTop_LowNonzero_exists_cusp_ne_zero
 -- name    : GlobalTheory.CovTop.LowNonzero.exists_cusp_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:07:28.904847+00:00
 -- url     : https://prove2.me/theorems/84a1141b-0f70-547e-abeb-36a77babc8db

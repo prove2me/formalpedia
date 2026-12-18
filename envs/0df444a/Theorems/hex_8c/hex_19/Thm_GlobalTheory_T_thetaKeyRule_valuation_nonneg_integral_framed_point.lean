@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_GlobalTheory_T_thetaKeyRule_valuation_nonneg_integral_framed_point
 -- name    : GlobalTheory.T.thetaKeyRule_valuation_nonneg_integral_framed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:45:56.667532+00:00
 -- url     : https://prove2.me/theorems/8c19f6bf-6582-52ab-94bf-50d5784950c2

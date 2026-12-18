@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ff.Thm_UpperTheory_Gal_W2_Seed_IdemEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.IdemEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:14:41.651144+00:00
 -- url     : https://prove2.me/theorems/b1ffe12c-369f-56a6-98e7-183f7c2f3e06

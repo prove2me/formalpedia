@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_75.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_form_overlap
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.form_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:24:03.536034+00:00
 -- url     : https://prove2.me/theorems/8275baea-ba03-5a15-8f77-eddf70d51ee1

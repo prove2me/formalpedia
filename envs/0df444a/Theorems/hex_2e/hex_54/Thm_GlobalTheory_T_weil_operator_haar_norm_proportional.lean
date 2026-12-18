@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_54.Thm_GlobalTheory_T_weil_operator_haar_norm_proportional
 -- name    : GlobalTheory.T.weil_operator_haar_norm_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:11:40.430813+00:00
 -- url     : https://prove2.me/theorems/2e543b70-5ebe-529f-be24-4edad4200f7d

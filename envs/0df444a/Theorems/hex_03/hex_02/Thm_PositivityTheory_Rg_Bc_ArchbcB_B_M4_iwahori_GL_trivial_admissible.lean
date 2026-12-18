@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_02.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_iwahori_GL_trivial_admissible
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.iwahori_GL_trivial_admissible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:41:30.216227+00:00
 -- url     : https://prove2.me/theorems/0302d99e-3325-54b7-bb62-723fdd7ef03d

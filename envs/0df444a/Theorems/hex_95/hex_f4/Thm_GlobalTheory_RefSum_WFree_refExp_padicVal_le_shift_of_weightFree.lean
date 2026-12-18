@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_f4.Thm_GlobalTheory_RefSum_WFree_refExp_padicVal_le_shift_of_weightFree
 -- name    : GlobalTheory.RefSum.WFree.refExp_padicVal_le_shift_of_weightFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:34:01.394812+00:00
 -- url     : https://prove2.me/theorems/95f4eb8d-1ecc-56c6-81d3-56bdf990b5ce

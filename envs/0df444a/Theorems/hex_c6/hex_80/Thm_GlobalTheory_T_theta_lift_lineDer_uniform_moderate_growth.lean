@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_80.Thm_GlobalTheory_T_theta_lift_lineDer_uniform_moderate_growth
 -- name    : GlobalTheory.T.theta_lift_lineDer_uniform_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:28.124098+00:00
 -- url     : https://prove2.me/theorems/c6804581-346e-5b83-abba-5534db25d535

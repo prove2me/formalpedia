@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e9.Thm_GlobalTheory_T_thetaGrid_pairingBound_mem_completion_of_mapBound
 -- name    : GlobalTheory.T.thetaGrid_pairingBound_mem_completion_of_mapBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:40:39.448866+00:00
 -- url     : https://prove2.me/theorems/13e97329-0e04-5093-b4e5-d5c085b2e34b

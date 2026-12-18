@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_65.Thm_GlobalTheory_T_invariant_fields_cech_h1_relation
 -- name    : GlobalTheory.T.invariant_fields_cech_h1_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:22.205643+00:00
 -- url     : https://prove2.me/theorems/b76572da-1feb-5bff-ad85-0120b36b5400

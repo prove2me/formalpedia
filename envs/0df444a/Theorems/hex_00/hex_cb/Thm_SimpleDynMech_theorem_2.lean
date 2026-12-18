@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_cb.Thm_SimpleDynMech_theorem_2
 -- name    : SimpleDynMech.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:58:19.311547+00:00
 -- url     : https://prove2.me/theorems/00cbae56-8c6e-58d2-9f19-7db2e9849188

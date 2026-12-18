@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_00.Thm_PositivityTheory_UnitarySelfGeneration_pair_iso
 -- name    : PositivityTheory.UnitarySelfGeneration.pair_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:36.355867+00:00
 -- url     : https://prove2.me/theorems/66000545-1148-55c0-898c-0c54c067d152

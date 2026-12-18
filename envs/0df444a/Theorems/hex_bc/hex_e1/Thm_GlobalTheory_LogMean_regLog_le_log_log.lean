@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_e1.Thm_GlobalTheory_LogMean_regLog_le_log_log
 -- name    : GlobalTheory.LogMean.regLog_le_log_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:54.746367+00:00
 -- url     : https://prove2.me/theorems/bce1aeec-aea4-5891-a815-2a13da9b8890

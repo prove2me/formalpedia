@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_60.Thm_GlobalTheory_TopPowDiff_abs_top_sub_le
 -- name    : GlobalTheory.TopPowDiff.abs_top_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:08.232746+00:00
 -- url     : https://prove2.me/theorems/16605aea-3bb6-5f28-9a03-03bc4d34e647

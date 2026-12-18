@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_70.Thm_GlobalTheory_SgZero_idlAlong_eq_span_monomial
 -- name    : GlobalTheory.SgZero.idlAlong_eq_span_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:08.187141+00:00
 -- url     : https://prove2.me/theorems/9e704011-55a0-58b2-8059-63866fdfddd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a9.Thm_GlobalTheory_ConeConv_intOK_pure
 -- name    : GlobalTheory.ConeConv.intOK_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:33:30.096894+00:00
 -- url     : https://prove2.me/theorems/1ba9c801-03d5-5d25-a3fd-97a4f219607b

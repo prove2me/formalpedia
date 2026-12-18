@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_bb.Thm_GlobalTheory_T_toroidal_flag_family_height
 -- name    : GlobalTheory.T.toroidal_flag_family_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:01:19.522855+00:00
 -- url     : https://prove2.me/theorems/5dbb99d5-2ceb-507a-9996-41a232778393

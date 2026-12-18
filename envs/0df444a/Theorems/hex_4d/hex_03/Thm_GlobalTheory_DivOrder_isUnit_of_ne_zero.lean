@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_03.Thm_GlobalTheory_DivOrder_isUnit_of_ne_zero
 -- name    : GlobalTheory.DivOrder.isUnit_of_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:21:33.323385+00:00
 -- url     : https://prove2.me/theorems/4d036393-bb2f-586b-99af-508a89313c3e

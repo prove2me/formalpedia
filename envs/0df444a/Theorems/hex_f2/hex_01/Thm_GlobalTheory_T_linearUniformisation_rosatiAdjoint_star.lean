@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_01.Thm_GlobalTheory_T_linearUniformisation_rosatiAdjoint_star
 -- name    : GlobalTheory.T.linearUniformisation_rosatiAdjoint_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:24:48.970057+00:00
 -- url     : https://prove2.me/theorems/f201f155-47c1-517a-8ac3-c9b5b06a2393

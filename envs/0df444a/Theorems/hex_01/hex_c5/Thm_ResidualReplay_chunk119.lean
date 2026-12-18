@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_c5.Thm_ResidualReplay_chunk119
 -- name    : ResidualReplay.chunk119
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T16:02:15.812047+00:00
 -- url     : https://prove2.me/theorems/01c5af6f-6049-5729-842e-824affb478a4

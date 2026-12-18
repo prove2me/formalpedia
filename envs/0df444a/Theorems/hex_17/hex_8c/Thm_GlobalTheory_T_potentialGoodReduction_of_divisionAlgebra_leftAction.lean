@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8c.Thm_GlobalTheory_T_potentialGoodReduction_of_divisionAlgebra_leftAction
 -- name    : GlobalTheory.T.potentialGoodReduction_of_divisionAlgebra_leftAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:12.806008+00:00
 -- url     : https://prove2.me/theorems/178c6b46-fac3-55a4-98af-431dd8fc51e5

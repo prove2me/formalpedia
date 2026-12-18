@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_56.Thm_GlobalTheory_T_thetaLift_level_datum_sum_of_translates
 -- name    : GlobalTheory.T.thetaLift_level_datum_sum_of_translates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:40.179811+00:00
 -- url     : https://prove2.me/theorems/19566710-27c4-5d00-9a95-2e6dd798b492

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_13.Thm_QFTLocalOps_main_heralded_implementation
 -- name    : QFTLocalOps.main_heralded_implementation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:44.932239+00:00
 -- url     : https://prove2.me/theorems/691369d9-7109-5208-95e9-4070897b596e

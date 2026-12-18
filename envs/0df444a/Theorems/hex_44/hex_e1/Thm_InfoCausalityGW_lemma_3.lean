@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e1.Thm_InfoCausalityGW_lemma_3
 -- name    : InfoCausalityGW.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:35.211627+00:00
 -- url     : https://prove2.me/theorems/44e1d697-3feb-501c-83bd-2ca7dacbc77c

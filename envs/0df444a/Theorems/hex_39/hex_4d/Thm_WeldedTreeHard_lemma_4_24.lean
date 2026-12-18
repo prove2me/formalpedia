@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_4d.Thm_WeldedTreeHard_lemma_4_24
 -- name    : WeldedTreeHard.lemma_4_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:21:10.01932+00:00
 -- url     : https://prove2.me/theorems/394d7aa4-9deb-54a1-a16f-4d1ef009c3a3

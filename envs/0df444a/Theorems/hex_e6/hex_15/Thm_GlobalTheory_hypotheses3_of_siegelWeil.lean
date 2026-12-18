@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_15.Thm_GlobalTheory_hypotheses3_of_siegelWeil
 -- name    : GlobalTheory.hypotheses3_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:50:57.089327+00:00
 -- url     : https://prove2.me/theorems/e61522e9-4bea-5ed0-846f-92be8833cfb5

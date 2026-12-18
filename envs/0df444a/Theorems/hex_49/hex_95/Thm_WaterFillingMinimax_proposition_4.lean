@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_95.Thm_WaterFillingMinimax_proposition_4
 -- name    : WaterFillingMinimax.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:27:27.627249+00:00
 -- url     : https://prove2.me/theorems/49954db4-7128-5358-9520-c2e8b048b4cf

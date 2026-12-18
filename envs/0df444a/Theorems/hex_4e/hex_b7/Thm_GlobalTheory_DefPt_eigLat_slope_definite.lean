@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_b7.Thm_GlobalTheory_DefPt_eigLat_slope_definite
 -- name    : GlobalTheory.DefPt.eigLat_slope_definite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:11:59.125507+00:00
 -- url     : https://prove2.me/theorems/4eb78239-bea7-5d35-bcdf-ae0e5f70b8f1

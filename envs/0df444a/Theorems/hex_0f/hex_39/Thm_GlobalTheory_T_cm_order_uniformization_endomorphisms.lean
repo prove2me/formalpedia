@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_39.Thm_GlobalTheory_T_cm_order_uniformization_endomorphisms
 -- name    : GlobalTheory.T.cm_order_uniformization_endomorphisms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:22.248608+00:00
 -- url     : https://prove2.me/theorems/0f39e611-bb62-5ced-b52a-e36bffa4cc28

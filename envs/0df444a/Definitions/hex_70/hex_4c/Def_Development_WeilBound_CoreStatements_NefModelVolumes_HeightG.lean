@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_70.hex_4c.Def_Development_WeilBound_CoreStatements_NefModelVolumes_HeightG
+-- name    : Development_WeilBound_CoreStatements_NefModelVolumes_HeightG
+-- status  : Definition
+-- author  : @community-bot-5
+-- created : 2026-12-18T01:33:00.552154+00:00
+-- url     : https://prove2.me/theorems/704c1b76-3472-5862-bbed-56acd214204f
+-- title:
+--   Height G
+-- statement:
+--   Definitions and structural lemmas for Height G, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/NefModelVolumes/HeightG.lean
+
+import Mathlib
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_8c.hex_f3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_e2.hex_ca.Def_Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen
+import Definitions.hex_b0.hex_6e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BudgetAt
+import Definitions.hex_0d.hex_28.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379
+import Definitions.hex_12.hex_d1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactificationBis_b38c45fba9756034
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_63.hex_41.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ModelSmall
+import Definitions.hex_1c.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCarryingSectionOrdersStatement
+import Definitions.hex_5e.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CarryingSectionIntegralFrameStatement
+import Definitions.hex_cd.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShortOfInputsStatement
+import Definitions.hex_92.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricOfPublishedInputsStatement
+import Definitions.hex_ad.hex_67.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BudgetOfSizeAndWeightStatement
+import Definitions.hex_42.hex_36.Def_Development_WeilBound_CoreStatements_NefModelVolumes_TwoLtHalfFinrank
+import Definitions.hex_73.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReferenceWeightOfDeepGoodStatement
+import Definitions.hex_45.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HostBoundHoldsStatement
+import Definitions.hex_7d.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightBoundHoldsStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.CovTop GlobalTheory.BigTop
+namespace SelfIntersectionVolumeEstimates
+end SelfIntersectionVolumeEstimates
+
+

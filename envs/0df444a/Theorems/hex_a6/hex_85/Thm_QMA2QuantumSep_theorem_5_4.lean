@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_85.Thm_QMA2QuantumSep_theorem_5_4
 -- name    : QMA2QuantumSep.theorem_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:26.414831+00:00
 -- url     : https://prove2.me/theorems/a6857802-031c-5442-92d5-95cd8cf605fe

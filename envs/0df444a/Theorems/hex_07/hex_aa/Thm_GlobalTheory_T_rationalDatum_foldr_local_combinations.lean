@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_aa.Thm_GlobalTheory_T_rationalDatum_foldr_local_combinations
 -- name    : GlobalTheory.T.rationalDatum_foldr_local_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:30.809498+00:00
 -- url     : https://prove2.me/theorems/07aa920a-70ac-5845-ac01-e202ee1a2624

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_fc.Thm_PositivityTheory_SiegelWeilFormula_Fin_siegelWeilStd_of_ct_k
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd_of_ct_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:07.582481+00:00
 -- url     : https://prove2.me/theorems/60fc0cec-6373-59be-83a6-44fe36307e9d

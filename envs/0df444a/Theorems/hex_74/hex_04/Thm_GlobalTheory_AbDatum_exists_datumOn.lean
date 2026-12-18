@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_04.Thm_GlobalTheory_AbDatum_exists_datumOn
 -- name    : GlobalTheory.AbDatum.exists_datumOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:07:21.353835+00:00
 -- url     : https://prove2.me/theorems/74049d27-91a5-5a5c-afac-eeb813d25ea1

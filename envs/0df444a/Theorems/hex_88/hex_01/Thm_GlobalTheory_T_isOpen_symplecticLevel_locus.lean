@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_01.Thm_GlobalTheory_T_isOpen_symplecticLevel_locus
 -- name    : GlobalTheory.T.isOpen_symplecticLevel_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:58:34.341492+00:00
 -- url     : https://prove2.me/theorems/88012af9-b9f7-5aae-aecc-24b642607904

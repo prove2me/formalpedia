@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_57.Thm_GlobalTheory_T_cuspidal_lifts_smooth_everywhere
 -- name    : GlobalTheory.T.cuspidal_lifts_smooth_everywhere
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:15.977265+00:00
 -- url     : https://prove2.me/theorems/6757eff7-2543-58cf-8170-9e029a3d7cd1

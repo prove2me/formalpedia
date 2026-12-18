@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_46.Thm_GlobalTheory_NormExact_norm_mul_eq
 -- name    : GlobalTheory.NormExact.norm_mul_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:21.778017+00:00
 -- url     : https://prove2.me/theorems/f846283e-9bcd-5d77-9f50-658cfe7fe5af

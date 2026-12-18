@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_01.Thm_GlobalTheory_CompHS_cusp_extends_comp
 -- name    : GlobalTheory.CompHS.cusp_extends_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:50:47.048016+00:00
 -- url     : https://prove2.me/theorems/36013f13-9230-592c-ab8b-e6f5f9cabe3a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_37.Thm_GlobalTheory_ThetaGlobalHalf_conv_so
 -- name    : GlobalTheory.ThetaGlobalHalf.conv_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:50.616728+00:00
 -- url     : https://prove2.me/theorems/2837ed45-f63e-5f52-8af2-0939b2101b13

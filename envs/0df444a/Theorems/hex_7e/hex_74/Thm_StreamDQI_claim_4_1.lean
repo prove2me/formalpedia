@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_74.Thm_StreamDQI_claim_4_1
 -- name    : StreamDQI.claim_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:08.368968+00:00
 -- url     : https://prove2.me/theorems/7e74bc66-8c75-53d4-8304-a6faaf883c13

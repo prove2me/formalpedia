@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8c.Thm_GlobalTheory_Vert_Model_FlagPair_cls_div_add_rank_two
 -- name    : GlobalTheory.Vert.Model.FlagPair.cls_div_add_rank_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:05.818062+00:00
 -- url     : https://prove2.me/theorems/cb8cbe27-0cdf-51bb-bd02-5b7d004734bb

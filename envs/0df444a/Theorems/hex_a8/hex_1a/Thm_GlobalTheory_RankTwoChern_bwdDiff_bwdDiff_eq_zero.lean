@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_1a.Thm_GlobalTheory_RankTwoChern_bwdDiff_bwdDiff_eq_zero
 -- name    : GlobalTheory.RankTwoChern.bwdDiff_bwdDiff_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:39:52.025182+00:00
 -- url     : https://prove2.me/theorems/a81a2ccc-f56e-512a-afe1-f47f2e50d02b

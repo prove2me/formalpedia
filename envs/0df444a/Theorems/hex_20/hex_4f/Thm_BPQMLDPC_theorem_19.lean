@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_4f.Thm_BPQMLDPC_theorem_19
 -- name    : BPQMLDPC.theorem_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:24.153379+00:00
 -- url     : https://prove2.me/theorems/204f1dd5-a5e3-514b-a574-6b2485a0e490

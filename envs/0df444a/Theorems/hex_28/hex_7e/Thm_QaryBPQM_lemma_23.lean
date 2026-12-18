@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_7e.Thm_QaryBPQM_lemma_23
 -- name    : QaryBPQM.lemma_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:46.527476+00:00
 -- url     : https://prove2.me/theorems/287e0524-97d6-5312-9eef-4276a2bcd02f

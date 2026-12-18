@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_49.Thm_GlobalTheory_T_weil_eigen_bijective_paired_models
 -- name    : GlobalTheory.T.weil_eigen_bijective_paired_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:36:42.861866+00:00
 -- url     : https://prove2.me/theorems/e749ca0a-e52b-5c5a-9fd5-211d45fb0898

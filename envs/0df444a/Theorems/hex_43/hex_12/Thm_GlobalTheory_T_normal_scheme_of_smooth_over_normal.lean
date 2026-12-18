@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_12.Thm_GlobalTheory_T_normal_scheme_of_smooth_over_normal
 -- name    : GlobalTheory.T.normal_scheme_of_smooth_over_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:00.839554+00:00
 -- url     : https://prove2.me/theorems/4312edc2-2332-5c0f-85e2-b15b7935c872

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_88.Thm_GlobalTheory_LineForm_ChernFibre_fibre_integral_eq
 -- name    : GlobalTheory.LineForm.ChernFibre.fibre_integral_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:19.069884+00:00
 -- url     : https://prove2.me/theorems/87883e54-47d5-5f79-9a78-e28dfe970475

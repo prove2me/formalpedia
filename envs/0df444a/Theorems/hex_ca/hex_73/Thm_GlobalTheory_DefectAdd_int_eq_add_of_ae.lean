@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_73.Thm_GlobalTheory_DefectAdd_int_eq_add_of_ae
 -- name    : GlobalTheory.DefectAdd.int_eq_add_of_ae
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:45.218145+00:00
 -- url     : https://prove2.me/theorems/ca733525-2cdb-537a-80a0-1e2a82f8f613

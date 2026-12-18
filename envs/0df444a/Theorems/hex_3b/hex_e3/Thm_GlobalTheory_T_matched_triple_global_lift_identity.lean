@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e3.Thm_GlobalTheory_T_matched_triple_global_lift_identity
 -- name    : GlobalTheory.T.matched_triple_global_lift_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:09:41.836184+00:00
 -- url     : https://prove2.me/theorems/3be3ce7c-9933-5f63-93dd-34929d581ec1

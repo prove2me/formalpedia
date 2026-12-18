@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_df.Thm_DuelingMultiPieces_proposition_7
 -- name    : DuelingMultiPieces.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:28.379361+00:00
 -- url     : https://prove2.me/theorems/55dfcda0-b9dc-5f4e-a507-c8e323f2af2d

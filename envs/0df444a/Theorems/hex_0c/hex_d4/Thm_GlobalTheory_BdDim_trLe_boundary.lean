@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d4.Thm_GlobalTheory_BdDim_trLe_boundary
 -- name    : GlobalTheory.BdDim.trLe_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:14:08.523337+00:00
 -- url     : https://prove2.me/theorems/0cd4cee9-faa5-57b0-acfe-60402012722e

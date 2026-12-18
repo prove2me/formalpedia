@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_13.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_isArFun_toZ_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.isArFun_toZ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:03.72727+00:00
 -- url     : https://prove2.me/theorems/9713800f-03d2-5e1f-bb21-48ee066b1389

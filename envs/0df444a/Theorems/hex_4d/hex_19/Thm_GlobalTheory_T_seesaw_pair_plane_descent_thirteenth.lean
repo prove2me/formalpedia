@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_19.Thm_GlobalTheory_T_seesaw_pair_plane_descent_thirteenth
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_thirteenth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:25.438597+00:00
 -- url     : https://prove2.me/theorems/4d19909d-2f3e-5728-8148-ee1fce6c1c78

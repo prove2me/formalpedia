@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_c1.Thm_UpperTheory_Lit_Cusp_exists_cusp_form_theta_period_ne_zero
 -- name    : UpperTheory.Lit.Cusp.exists_cusp_form_theta_period_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:37:30.363388+00:00
 -- url     : https://prove2.me/theorems/45c1c175-d761-5524-a74d-a72986c55c5a

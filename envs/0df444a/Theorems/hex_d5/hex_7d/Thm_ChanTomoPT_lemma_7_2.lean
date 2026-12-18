@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_7d.Thm_ChanTomoPT_lemma_7_2
 -- name    : ChanTomoPT.lemma_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:38:54.556481+00:00
 -- url     : https://prove2.me/theorems/d57d641e-c00b-5a33-9f9e-3c1d4ae49161

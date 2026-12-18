@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c3.Thm_GlobalTheory_T_pol_data_exists_block_splitting
 -- name    : GlobalTheory.T.pol_data_exists_block_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:22.563885+00:00
 -- url     : https://prove2.me/theorems/12c3c4e2-caa8-5421-ba26-add13c703a9f

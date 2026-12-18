@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_0b.Thm_GlobalTheory_FibTriv_exists_trivChart
 -- name    : GlobalTheory.FibTriv.exists_trivChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:09.416856+00:00
 -- url     : https://prove2.me/theorems/a10bac96-f128-54d9-8ef4-66ea695edae8

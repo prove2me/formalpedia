@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_24.Thm_SellSuppInfo_proposition_1
 -- name    : SellSuppInfo.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:36.353567+00:00
 -- url     : https://prove2.me/theorems/872481e7-b824-5871-9aad-05e6386d40af

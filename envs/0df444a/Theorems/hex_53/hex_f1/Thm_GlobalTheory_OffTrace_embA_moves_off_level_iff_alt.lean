@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_f1.Thm_GlobalTheory_OffTrace_embA_moves_off_level_iff_alt
 -- name    : GlobalTheory.OffTrace.embA_moves_off_level_iff_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:28:09.854288+00:00
 -- url     : https://prove2.me/theorems/53f11ad9-355c-5115-a84f-c0325d5a3918

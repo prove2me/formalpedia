@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_6a.Thm_GlobalTheory_CharXFB_OffPl_idV_modulBar_eq_one
 -- name    : GlobalTheory.CharXFB.OffPl.idV_modulBar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:02.374347+00:00
 -- url     : https://prove2.me/theorems/616a7377-5329-5873-96f3-3d9c90fdba94

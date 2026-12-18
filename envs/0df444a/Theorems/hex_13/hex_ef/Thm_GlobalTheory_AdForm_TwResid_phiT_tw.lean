@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ef.Thm_GlobalTheory_AdForm_TwResid_phiT_tw
 -- name    : GlobalTheory.AdForm.TwResid.phiT_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:04:03.662953+00:00
 -- url     : https://prove2.me/theorems/13ef2d96-0019-5e16-afb5-d792f1eba41a

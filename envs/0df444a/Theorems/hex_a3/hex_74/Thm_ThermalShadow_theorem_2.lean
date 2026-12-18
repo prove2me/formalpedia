@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_74.Thm_ThermalShadow_theorem_2
 -- name    : ThermalShadow.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:54.177593+00:00
 -- url     : https://prove2.me/theorems/a374f2c6-4d17-586e-a848-45dda99d7709

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_3e.Thm_GlobalTheory_T_reciprocityDefect_add_bundleSection
 -- name    : GlobalTheory.T.reciprocityDefect_add_bundleSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:16.385894+00:00
 -- url     : https://prove2.me/theorems/7e3ef42e-6eb0-507b-9909-4fa9eb8a6d66

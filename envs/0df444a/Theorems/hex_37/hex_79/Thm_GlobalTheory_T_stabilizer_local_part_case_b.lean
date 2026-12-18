@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_79.Thm_GlobalTheory_T_stabilizer_local_part_case_b
 -- name    : GlobalTheory.T.stabilizer_local_part_case_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:58.883465+00:00
 -- url     : https://prove2.me/theorems/37790746-a0ae-54de-beb7-df4def799f31

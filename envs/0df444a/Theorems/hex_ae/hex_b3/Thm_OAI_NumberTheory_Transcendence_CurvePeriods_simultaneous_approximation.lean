@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_b3.Thm_OAI_NumberTheory_Transcendence_CurvePeriods_simultaneous_approximation
 -- name    : OAI.NumberTheory.Transcendence.CurvePeriods.simultaneous_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T20:22:15.04569+00:00
 -- url     : https://prove2.me/theorems/aeb3e2dd-50f3-5360-a78e-ed30cae0eb69

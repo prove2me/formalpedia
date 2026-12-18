@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_9f.Thm_GlobalTheory_SquareIdent_square_ident
 -- name    : GlobalTheory.SquareIdent.square_ident
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:52.249483+00:00
 -- url     : https://prove2.me/theorems/d79fe0da-161f-52a6-8199-9b85ad71af35

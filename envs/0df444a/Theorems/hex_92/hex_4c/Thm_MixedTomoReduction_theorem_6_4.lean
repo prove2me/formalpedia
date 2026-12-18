@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_4c.Thm_MixedTomoReduction_theorem_6_4
 -- name    : MixedTomoReduction.theorem_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:23.049637+00:00
 -- url     : https://prove2.me/theorems/924cdf87-91a1-5efb-9a32-84403a5bfe37

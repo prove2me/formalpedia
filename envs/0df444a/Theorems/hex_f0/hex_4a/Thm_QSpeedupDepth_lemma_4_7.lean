@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4a.Thm_QSpeedupDepth_lemma_4_7
 -- name    : QSpeedupDepth.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:47.405781+00:00
 -- url     : https://prove2.me/theorems/f04a0106-ef73-5ba4-bf41-d7bdcfb5914e

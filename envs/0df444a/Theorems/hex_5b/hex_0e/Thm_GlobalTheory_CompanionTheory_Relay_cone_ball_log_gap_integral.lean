@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0e.Thm_GlobalTheory_CompanionTheory_Relay_cone_ball_log_gap_integral
 -- name    : GlobalTheory.CompanionTheory.Relay.cone_ball_log_gap_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:38.718679+00:00
 -- url     : https://prove2.me/theorems/5b0e30b2-5a73-5bc8-b3a2-13873932f97a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_e0.Thm_XORFullTilt_Hardness_Supplement_co_optimal_relations
 -- name    : XORFullTilt.Hardness.Supplement.co_optimal_relations
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:29:13.406574+00:00
 -- url     : https://prove2.me/theorems/4fe0ad99-2440-4322-83d0-f3e97f09121f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a3.Thm_P2M_LevelTowerAlt_Comparison__tie_of_4d360738dc04
 -- name    : P2M_LevelTowerAlt_Comparison__tie_of_4d360738dc04
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:17.866481+00:00
 -- url     : https://prove2.me/theorems/33a3c4cc-f9f1-5ccf-9f9b-97bdad7ee99e

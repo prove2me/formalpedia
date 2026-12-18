@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_1c.Thm_GlobalTheory_DetHT_pointSt_of
 -- name    : GlobalTheory.DetHT.pointSt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:45.062401+00:00
 -- url     : https://prove2.me/theorems/a71ceba7-cacc-54d5-ab3c-f5cad2dcc871

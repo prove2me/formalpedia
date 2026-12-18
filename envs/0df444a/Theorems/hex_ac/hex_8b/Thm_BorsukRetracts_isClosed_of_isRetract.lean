@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8b.Thm_BorsukRetracts_isClosed_of_isRetract
 -- name    : BorsukRetracts.isClosed_of_isRetract
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:55:50.072478+00:00
 -- url     : https://prove2.me/theorems/ac8b8a16-2b44-5773-8bb6-0aba3d2e7ddd

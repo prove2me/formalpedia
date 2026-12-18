@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_c6.Thm_KDistinctLB_theorem_6_10
 -- name    : KDistinctLB.theorem_6_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:17.355419+00:00
 -- url     : https://prove2.me/theorems/cec67d3b-54a5-586f-9adc-9c951dcd47a7

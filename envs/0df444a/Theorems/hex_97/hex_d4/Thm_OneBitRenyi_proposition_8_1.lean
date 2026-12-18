@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d4.Thm_OneBitRenyi_proposition_8_1
 -- name    : OneBitRenyi.proposition_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:51.795542+00:00
 -- url     : https://prove2.me/theorems/97d42e11-9858-5a6b-8368-bdc43b3cd7e5

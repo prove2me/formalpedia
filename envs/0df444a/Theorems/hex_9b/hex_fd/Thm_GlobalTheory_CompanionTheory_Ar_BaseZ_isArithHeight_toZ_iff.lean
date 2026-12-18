@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_fd.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_isArithHeight_toZ_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.isArithHeight_toZ_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:21.464491+00:00
 -- url     : https://prove2.me/theorems/9bfdcdd6-90e9-5c69-921f-04bc9ffe70ef

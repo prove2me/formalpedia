@@ -1,0 +1,106 @@
+-- Prove2me | solution 1 for GlobalTheory.QuadCharUnr.quadChar_unrAt_of_isUnramifiedAt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T11:51:35.215381+00:00
+-- url     : https://prove2.me/submissions/44472469-7520-4a6c-88c3-c4aff7b18d0d
+
+import Mathlib
+import Definitions.hex_c2.hex_f5.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_IsWeight
+import Definitions.hex_40.hex_6e.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_Imports
+import Definitions.hex_a3.hex_4c.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsSpanFormsNeBot_6dc011777b75f87a
+import Definitions.hex_55.hex_d5.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__IsComplementaryProductOfIsCuspidal_082c08aa1e1eebec
+import Definitions.hex_ca.hex_df.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__StrongMultiplicityOne_59bf7b91776426f4
+import Definitions.hex_d8.hex_d9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__GelfandKazhdanDual_95b1c2ca7179b087
+import Definitions.hex_93.hex_16.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__HeckeLAdicCharacterAboveIff_a748025deecfa075
+import Definitions.hex_fd.hex_be.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisGeometry__AlgebraicCharacterWD_071add0eb4a887ba
+import Definitions.hex_92.hex_46.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DeRhamPotSemistable_a8a97212175ac1d0
+import Definitions.hex_39.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsPolarizedTwistAbsPow
+import Definitions.hex_66.hex_24.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_IsAlgebraicHeckeCharOfRegularAlgebraicPolarizedP
+import Definitions.hex_a4.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ExistsAlgebraicHeckeCharSplitStatement
+import Definitions.hex_f9.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SatakeParametersOfTwist
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_1c.hex_e9.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_AutomorphicForms_QuadraticTwists_CsdTwist
+import Definitions.hex_11.hex_a7.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_HeckeCharParallelWeight
+import Definitions.hex_2d.hex_cf.Def_Development_AutomorphicArithmetic_AutomorphicVarieties_BuildingsResidueChars_HeckeCharAlgebraicOfSign
+import Definitions.hex_c1.hex_35.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_RamificationIdxEqOneOfIsSquare
+import Definitions.hex_d9.hex_18.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_QuadraticHeckeCharUnramifiedOfIsUnramifiedAt
+import Theorems.hex_4a.hex_27.Thm_CMDeg_finrank_eq_two
+import Theorems.hex_f3.hex_76.Thm_Formalism_FG_FormalGroupCoefficients_hs
+import Theorems.hex_0c.hex_55.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_map
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_52.hex_8d.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_B1
+import Theorems.hex_25.hex_f1.Thm_Formalism_HermitianLattices_Ext_L3_BallB_IsStep_change
+import Theorems.hex_e3.hex_f0.Thm_Formalism_HermitianLattices_Ext_L3_MeanB_finrank_eq_two
+import Theorems.hex_45.hex_d9.Thm_Formalism_HermitianLattices_Ext_L3_QuadraticExtensionConjugation_finrank_eq_two
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_7b.hex_e8.Thm_Formalism_L2_Geo_Def_G1_IsFrame_map
+import Theorems.hex_d1.hex_bd.Thm_Formalism_L2_Th1_A_IsDer_map_one
+import Theorems.hex_75.hex_55.Thm_Formalism_L2_Th1_B_Ph_hs
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_06.hex_be.Thm_GlobalTheory_ArcConst_AlgZ_map
+import Theorems.hex_f6.hex_ff.Thm_GlobalTheory_DiffVanish_map
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_4d.hex_cc.Thm_GlobalTheory_Fc_Row_map
+import Theorems.hex_df.hex_42.Thm_GlobalTheory_FlagBundle_Mat_map_one
+import Theorems.hex_5c.hex_ce.Thm_GlobalTheory_FormalIsogeny_FiniteReduction_map
+import Theorems.hex_a8.hex_b2.Thm_GlobalTheory_HkB_LocSplit_map
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_46.hex_48.Thm_GlobalTheory_IsBicharacter_map
+import Theorems.hex_8b.hex_67.Thm_GlobalTheory_KeyRoot_IsValAt_map
+import Theorems.hex_c2.hex_f3.Thm_GlobalTheory_KeyRoot_IsVal_map
+import Theorems.hex_e0.hex_2e.Thm_GlobalTheory_LFun_IsSatVecU_map
+import Theorems.hex_84.hex_84.Thm_GlobalTheory_LFun_eq_of_not_isSplit
+import Theorems.hex_a5.hex_02.Thm_GlobalTheory_LFun_isUnram_iff
+import Theorems.hex_01.hex_76.Thm_GlobalTheory_LFun_isUnram_of_isSplit
+import Theorems.hex_69.hex_38.Thm_GlobalTheory_LFun_mem_normGroup_of_isUnram
+import Theorems.hex_f2.hex_38.Thm_GlobalTheory_LFun_normSign_localIdele
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_16.hex_d1.Thm_GlobalTheory_QNorm_IsQuad_finrank_eq_two
+import Theorems.hex_f2.hex_0f.Thm_GlobalTheory_QuadSymbol_eta_eq_one_iff
+import Theorems.hex_fc.hex_7d.Thm_GlobalTheory_RestrMeas_IsHaarProd_map
+import Theorems.hex_37.hex_64.Thm_GlobalTheory_SegreCoord_RankOne_map
+import Theorems.hex_5d.hex_b4.Thm_GlobalTheory_Specialise_Specializes_change
+import Theorems.hex_60.hex_32.Thm_GlobalTheory_Specialise_Specializes_map
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_SqZero_UnitInChart_map
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_25.hex_bb.Thm_GlobalTheory_TateTop_IsCoc_map
+import Theorems.hex_3a.hex_de.Thm_GlobalTheory_ThetaCone_isPrime
+import Theorems.hex_21.hex_62.Thm_GlobalTheory_VMetric_IsCInf_map
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+import Theorems.hex_4a.hex_3d.Thm_ReciprocityTheory_PGsh_IsPtDer_map_one
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Neutral.B1 Formalism.L2.Host Formalism.ConjugateSelfDual ReciprocityTheory.Gal Formalism.BasicNotions Formalism.BasicNotions.Loc Formalism.MainNotions.N
+open GlobalTheory.CuspRep GlobalTheory.WeilDeligne GlobalTheory.Pst GlobalTheory.LocLanglands GlobalTheory.HeckeGal GlobalTheory.LocGL GlobalTheory.GalOfCusp
+attribute [local instance] GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField
+open GlobalTheory.GalCut GlobalTheory.Published
+open GlobalTheory GlobalTheory.QuadCharUnr
+namespace GlobalTheory.QuadCharUnr
+theorem _root_.solution (E : Type) [Field E] [NumberField E] [IsCMField E]
+    (w : HeightOneSpectrum (𝓞 E)) (hw : Algebra.IsUnramifiedAt (𝓞 (maximalRealSubfield E)) w.asIdeal) :
+    (quadChar E).UnrAt (w.under (𝓞 (maximalRealSubfield E))) := by
+  have h2 : Module.finrank (maximalRealSubfield E) E = 2 := Algebra.IsQuadraticExtension.finrank_eq_two _ _
+  have hu : Formalism.MainNotions.SchurIrreducible.IsUnram (E := E) (w.under (𝓞 (maximalRealSubfield E))) := by
+    by_cases hs : Formalism.MainNotions.SchurIrreducible.IsSplit (E := E) (w.under (𝓞 (maximalRealSubfield E)))
+    · exact GlobalTheory.LFun.isUnram_of_isSplit h2 hs
+    · refine GlobalTheory.LFun.isUnram_iff.2 fun u hu => ?_
+      obtain rfl := GlobalTheory.LFun.eq_of_not_isSplit hs hu rfl
+      haveI := u.isPrime
+      exact Algebra.isUnramifiedAt_iff_of_isDedekindDomain.1 hw
+  intro x hx
+  have hn := GlobalTheory.LFun.mem_normGroup_of_isUnram h2 hu hx
+  change Units.map _ (GlobalTheory.IdeleNormChar.normSign E (localIdele _ _ x)) = 1
+  rw [GlobalTheory.LFun.normSign_localIdele, GlobalTheory.QuadSymbol.eta_eq_one_iff.2 hn, map_one]
+end GlobalTheory.QuadCharUnr

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_12.Thm_GlobalTheory_Mix_part_apply
 -- name    : GlobalTheory.Mix.part_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:06.79352+00:00
 -- url     : https://prove2.me/theorems/8b12c374-fe11-56d9-bc3b-4b9fc0959c02

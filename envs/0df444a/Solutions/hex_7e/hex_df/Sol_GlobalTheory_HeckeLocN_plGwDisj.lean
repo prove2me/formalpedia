@@ -1,0 +1,143 @@
+-- Prove2me | solution 1 for GlobalTheory.HeckeLocN.plGwDisj
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-18T09:57:33.817353+00:00
+-- url     : https://prove2.me/submissions/c82f6b71-4223-4333-be57-714cd8f92f2e
+
+import Mathlib
+import Definitions.hex_fe.hex_34.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RingSpecNormalisedCharacterEq
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_68.hex_ff.Def_Formalism_LocalToGlobal_NormalizedHeckeFactors_CoverStd
+import Definitions.hex_8e.hex_d4.Def_Formalism_LocalToGlobal_NumberFieldFamilies_IsLocalizedOfSpan
+import Definitions.hex_20.hex_23.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_NonemptySpec
+import Definitions.hex_77.hex_18.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeGeneratorPlacesOutsideLevelOfStableStatement
+import Definitions.hex_aa.hex_54.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsConjugateSplitPlaceAndUniformizerStatement
+import Definitions.hex_7f.hex_da.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsCoefficientLinearLiftDoubleCosetOperatorsStatement
+import Definitions.hex_d7.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LiftedHeckeOperatorsAtGeneratorsCommuteStatement
+import Definitions.hex_66.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPadicFiniteExtContainingAllHeckeEigenvalueStatement
+import Definitions.hex_a8.hex_88.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsPadicFiniteExtContainingCoeffFieldAndNumbeStatement
+import Definitions.hex_6b.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalBridgesAtPlacesOverResidueCharOfLargeCoeffStatement
+import Definitions.hex_bd.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsTwistRingMapLargeCoefficientRingsStatement
+import Definitions.hex_de.hex_69.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeStandardFactsOnLocalisationBaseStatement
+import Definitions.hex_23.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FiniteDimensionalLocalisationSpaceAllStatement
+import Definitions.hex_cd.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistCharacterValuesIntegralUnitsAtPlaceStatement
+import Definitions.hex_0b.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistConductorsOverRealPlacesAndConjStableStatement
+import Definitions.hex_a0.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TypePrimePlacesIsSplitPlaceStatement
+import Definitions.hex_24.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalisationHeckeRingIsLocalRingStatement
+import Definitions.hex_89.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeOperatorIntegralOnLatticeAtTwistedPlacesStatement
+import Definitions.hex_5e.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SplitPlaceDoubleCosetOperatorSemisimpleTypeSpaceStatement
+import Definitions.hex_69.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeOperatorsOnLocalisationSpaceSemisimpleStatement
+import Definitions.hex_74.hex_3c.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeRingActsFaithfullyOnLocalisedLatticeStatement
+import Definitions.hex_d1.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeRingActsOnLatticeAsOperatorsStatement
+import Definitions.hex_cb.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HeckeEigenspaceNeBotEveryLocalisationPointStatement
+import Definitions.hex_f7.hex_65.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LatticeBaseChangeFreeOverLocalisationCoeffRingStatement
+import Definitions.hex_9e.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwistCharacterRamifiedAtConductorTrivialAboveLStatement
+import Definitions.hex_90.hex_10.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LocalisationGaloisCharacterContinuousStatement
+import Definitions.hex_b1.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SideRationalEigenData
+import Theorems.hex_d9.hex_f1.Thm_CrisExtensionUnit_Bridge_CrisLoc_CrisExtensionUnitLemmas_key
+import Theorems.hex_ec.hex_14.Thm_Formalism_DivisionValues_LocalCovolumeBasis_key
+import Theorems.hex_da.hex_91.Thm_Formalism_ELL_FormalGroupPointsTorsion_key
+import Theorems.hex_ed.hex_1e.Thm_Formalism_FG_FormalGroupCoefficients_key
+import Theorems.hex_bd.hex_8d.Thm_Formalism_FourierDecayAlt_P_A6x7_Ind_key
+import Theorems.hex_17.hex_74.Thm_Formalism_FourierDecayAlt_P_B2x9_key
+import Theorems.hex_21.hex_75.Thm_Formalism_FourierDecayAlt_P_FourTermExpansion_key
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_b7.hex_49.Thm_Formalism_FourierDecayAlt_P_LeftDerivativeCurves_Comm_symm
+import Theorems.hex_b9.hex_77.Thm_Formalism_FourierDecayAlt_P_LongWeylElement_key
+import Theorems.hex_92.hex_47.Thm_Formalism_FourierDecayAlt_P_NFRadRedLocSec_key
+import Theorems.hex_08.hex_46.Thm_Formalism_FourierDecayAlt_P_Qx2_PolyFam_at
+import Theorems.hex_1d.hex_a0.Thm_Formalism_FourierDecayAlt_P_RankOneEmbeddings_In_key
+import Theorems.hex_e3.hex_1d.Thm_Formalism_FourierDecayAlt_P_S3x8_key
+import Theorems.hex_76.hex_bd.Thm_Formalism_FourierDecayAlt_P_StandardCharacterExists_key
+import Theorems.hex_f2.hex_ab.Thm_Formalism_FourierDecayAlt_P_TwoByOneBlock_key
+import Theorems.hex_6a.hex_e2.Thm_Formalism_FourierDecayAlt_P_WeakDominationMajorants_Orb_key
+import Theorems.hex_3b.hex_c3.Thm_Formalism_FourierDecayAlt_P_WordNormLpLemmas_key
+import Theorems.hex_47.hex_47.Thm_Formalism_FrobeniusOrbits_Group_key
+import Theorems.hex_1d.hex_2a.Thm_Formalism_FrobeniusOrbits_ThickOrbit_key
+import Theorems.hex_61.hex_57.Thm_Formalism_G0_AllButLESmithP_key
+import Theorems.hex_89.hex_2b.Thm_Formalism_G0_TopsConditionalProbabilityWindows_key
+import Theorems.hex_aa.hex_72.Thm_Formalism_HermitianLattices_FiltrationBoundaryCriterion_PfN_key
+import Theorems.hex_42.hex_7f.Thm_Formalism_IndefR_Cx_CxData_HeckeRowsC_key
+import Theorems.hex_30.hex_58.Thm_Formalism_IndefR_Cx_CxData_HeckeWC_key
+import Theorems.hex_07.hex_a4.Thm_Formalism_InvariantFactorPaths_BranchingDimensions_TTyp_key
+import Theorems.hex_43.hex_9d.Thm_Formalism_L2_Col_HiRel_symm
+import Theorems.hex_ac.hex_e8.Thm_Formalism_L2_Col_SameAt_symm
+import Theorems.hex_3b.hex_41.Thm_Formalism_L2_Ker_Cong1_symm
+import Theorems.hex_fa.hex_ee.Thm_Formalism_L2_NG_AlgWt_Iso_symm
+import Theorems.hex_cb.hex_2a.Thm_Formalism_L2_NG_IsoRep_symm
+import Theorems.hex_94.hex_ac.Thm_Formalism_L2_Th1_B_Jets_key
+import Theorems.hex_48.hex_e5.Thm_Formalism_L2_Th1_F_LegendreModelEllipticTorsion_key
+import Theorems.hex_dc.hex_65.Thm_Formalism_L2_Th1_H_IsQuadFn0_symm
+import Theorems.hex_07.hex_ef.Thm_Formalism_L2_Th1_H_IsQuadFn_symm
+import Theorems.hex_86.hex_18.Thm_Formalism_LT_InvIntP_key
+import Theorems.hex_78.hex_86.Thm_Formalism_MainNotions_BridgeLemma_GeoDec_symm
+import Theorems.hex_7a.hex_a6.Thm_Formalism_MainNotions_ExistsIdealDenominator_ConjPl_symm
+import Theorems.hex_e2.hex_ed.Thm_Formalism_MainNotions_product_first_zeroth_parts_FreeT_key
+import Theorems.hex_8e.hex_57.Thm_Formalism_NG_IdemLiftAlt_mul_mem_left
+import Theorems.hex_ac.hex_09.Thm_Formalism_NormUnitaryCountingLemmas_CoefficientBoundLemmas_key
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_4d.hex_72.Thm_Formalism_ResultantValuation_AdjugateJacobi_key
+import Theorems.hex_55.hex_01.Thm_Formalism_landauIteratedDerivatives_key
+import Theorems.hex_b4.hex_77.Thm_GlobalTheory_AddLaw_Proportional_symm
+import Theorems.hex_eb.hex_87.Thm_GlobalTheory_Fc_Built_intro
+import Theorems.hex_bb.hex_6d.Thm_GlobalTheory_Fc_Link_host
+import Theorems.hex_af.hex_16.Thm_GlobalTheory_FrameCmp_Cmp_symm
+import Theorems.hex_2e.hex_5f.Thm_GlobalTheory_FrameCmp_TraitCmp_symm
+import Theorems.hex_ff.hex_45.Thm_GlobalTheory_GLp_ParLabel_key
+import Theorems.hex_04.hex_1f.Thm_GlobalTheory_GeoGraft_Keeps_symm
+import Theorems.hex_b4.hex_9d.Thm_GlobalTheory_HeckeParts_CentralRel_key
+import Theorems.hex_41.hex_e0.Thm_GlobalTheory_HeckeParts_CentralRel_symm
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_0a.hex_aa.Thm_GlobalTheory_PadicFourierLattice_g_ne
+import Theorems.hex_6d.hex_be.Thm_GlobalTheory_PsiScalIn_key
+import Theorems.hex_48.hex_68.Thm_GlobalTheory_QuadSymbol_NormIndex_Nm_symm
+import Theorems.hex_13.hex_6f.Thm_GlobalTheory_RepUniq_Same_symm
+import Theorems.hex_8c.hex_d8.Thm_GlobalTheory_RigidGeneric_Agr_symm
+import Theorems.hex_ab.hex_8b.Thm_GlobalTheory_SS_ArcInf_Rel_symm
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_27.hex_5c.Thm_GlobalTheory_SmGL_Segment_Linked_symm
+import Theorems.hex_10.hex_d7.Thm_GlobalTheory_Svd_StdTie_intro
+import Theorems.hex_73.hex_34.Thm_GlobalTheory_TUniq_GeoGood_symm
+import Theorems.hex_3a.hex_de.Thm_GlobalTheory_ThetaCone_isPrime
+import Theorems.hex_ff.hex_60.Thm_GlobalTheory_TorusConst_Glue_symm
+import Theorems.hex_f7.hex_7d.Thm_GlobalTheory_VeryAmplePow_key
+import Theorems.hex_a8.hex_6e.Thm_GlobalTheory_WeightFamily_Reading_Isometric_cast
+import Theorems.hex_73.hex_94.Thm_PI_ET_HornW_key
+import Theorems.hex_ad.hex_e3.Thm_PI_StabSplit_UnipW_key
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_80.hex_bb.Thm_ReciprocityTheory_ChartRestriction_G_I2_DimC_key
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.N Formalism.ConjugateSelfDual ReciprocityTheory.Gal ReciprocityTheory.Aut Formalism.AUTREP Formalism.L2 Formalism.L2.Host Formalism.L2.NT Formalism.IndefR.NX GlobalTheory.HeightCounting NumberField IsDedekindDomain Polynomial
+open Formalism.L2.Fam.NPC Formalism.L2.Fam.NPC.BaseC GlobalTheory.HeckeLocN
+noncomputable section
+open GlobalTheory GlobalTheory.HeckeLocN
+set_option synthInstance.maxHeartbeats 400000
+namespace GlobalTheory.HeckeLocN
+theorem _root_.solution (D : D7) : PlGwDisj D := by
+  have key : ∀ v v', D.naut.plGw 0 v ≠ D.naut.plGw 1 v' := fun v v' e => by
+    have h0 : ((D.host.g 0 : ℕ) : 𝓞 D.host.E) ∈ (D.naut.plGw 0 v).asIdeal := D.naut.plGw_over 0 v
+    have h1 : ((D.host.g 1 : ℕ) : 𝓞 D.host.E) ∈ (D.naut.plGw 1 v').asIdeal := D.naut.plGw_over 1 v'
+    rw [← e] at h1
+    obtain ⟨a, b, hab⟩ : IsCoprime ((D.host.g 0 : ℕ) : 𝓞 D.host.E) ((D.host.g 1 : ℕ) : 𝓞 D.host.E) :=
+      ((Nat.coprime_primes (D.host.g_prime 0) (D.host.g_prime 1)).2 D.host.g_ne).cast
+    exact (D.naut.plGw 0 v).isPrime.ne_top ((Ideal.eq_top_iff_one _).2
+      (hab ▸ add_mem (Ideal.mul_mem_left _ _ h0) (Ideal.mul_mem_left _ _ h1)))
+  intro k k' v v' e
+  fin_cases k <;> fin_cases k'
+  · rfl
+  · exact absurd e (key v v')
+  · exact absurd e.symm (key v' v)
+  · rfl
+end GlobalTheory.HeckeLocN

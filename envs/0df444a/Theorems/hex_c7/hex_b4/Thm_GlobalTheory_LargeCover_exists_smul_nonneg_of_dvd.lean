@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b4.Thm_GlobalTheory_LargeCover_exists_smul_nonneg_of_dvd
 -- name    : GlobalTheory.LargeCover.exists_smul_nonneg_of_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T10:53:19.476483+00:00
 -- url     : https://prove2.me/theorems/c7b40b0c-ddd9-5916-bda9-f22a5e9d0087

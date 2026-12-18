@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_36.Thm_GlobalTheory_CtLocFac_fac
 -- name    : GlobalTheory.CtLocFac.fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:18.11179+00:00
 -- url     : https://prove2.me/theorems/ac367b3c-2986-5fbc-be00-58891e569dfc

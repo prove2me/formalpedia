@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_82.Thm_RealQT_theorem_1
 -- name    : RealQT.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:51.446128+00:00
 -- url     : https://prove2.me/theorems/7182c412-713d-5fa8-993b-416d36254fe4

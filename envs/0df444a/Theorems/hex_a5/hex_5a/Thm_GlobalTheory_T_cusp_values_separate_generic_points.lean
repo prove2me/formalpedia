@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_5a.Thm_GlobalTheory_T_cusp_values_separate_generic_points
 -- name    : GlobalTheory.T.cusp_values_separate_generic_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:28:17.427395+00:00
 -- url     : https://prove2.me/theorems/a55ac332-7df6-53a7-8116-5877a2fb2f00

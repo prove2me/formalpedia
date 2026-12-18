@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_0c.Thm_GlobalTheory_EtRoot_dvd_of_dvd_pow_prod_coords
 -- name    : GlobalTheory.EtRoot.dvd_of_dvd_pow_prod_coords
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T22:21:24.31842+00:00
 -- url     : https://prove2.me/theorems/ea0ca6a4-9445-547d-993e-6e97b8cb6594

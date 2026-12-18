@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_63.Thm_GlobalTheory_CovTop_DefCore_connected_case
 -- name    : GlobalTheory.CovTop.DefCore.connected_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:54:54.401491+00:00
 -- url     : https://prove2.me/theorems/b463b3d7-e8f6-5b44-8bd8-73bb15f0343e

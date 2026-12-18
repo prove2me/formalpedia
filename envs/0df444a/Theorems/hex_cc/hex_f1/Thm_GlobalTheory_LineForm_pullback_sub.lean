@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_f1.Thm_GlobalTheory_LineForm_pullback_sub
 -- name    : GlobalTheory.LineForm.pullback_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:18.270191+00:00
 -- url     : https://prove2.me/theorems/ccf19a0d-7eb7-53ca-ae9b-c829168810e2

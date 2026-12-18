@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_da.Thm_WitnessExpansion_theorem_10
 -- name    : WitnessExpansion.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:51:07.877245+00:00
 -- url     : https://prove2.me/theorems/9bda5307-1988-5bc2-a5d2-3670337ae5ee

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_23.Thm_GlobalTheory_HSAmp_selfInter_canWeight_le
 -- name    : GlobalTheory.HSAmp.selfInter_canWeight_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:53.212702+00:00
 -- url     : https://prove2.me/theorems/d823fb7f-f043-5b3c-a263-5c66a6d00f47

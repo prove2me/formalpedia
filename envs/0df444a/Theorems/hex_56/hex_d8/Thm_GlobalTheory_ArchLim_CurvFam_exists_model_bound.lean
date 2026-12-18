@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_d8.Thm_GlobalTheory_ArchLim_CurvFam_exists_model_bound
 -- name    : GlobalTheory.ArchLim.CurvFam.exists_model_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:57:33.010561+00:00
 -- url     : https://prove2.me/theorems/56d810c7-c3ae-525a-a4ac-16aef6f495bc

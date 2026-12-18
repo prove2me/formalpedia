@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_ba.Thm_GlobalTheory_CovTop_ShareRowsNef_lower
 -- name    : GlobalTheory.CovTop.ShareRowsNef.lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:28:40.323225+00:00
 -- url     : https://prove2.me/theorems/62ba75ef-891d-512c-b045-3e32268f7387

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ff.Thm_QaryBPQM_lemma_21
 -- name    : QaryBPQM.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:35.522748+00:00
 -- url     : https://prove2.me/theorems/44ff0931-1a28-570b-8f57-86e074d88577

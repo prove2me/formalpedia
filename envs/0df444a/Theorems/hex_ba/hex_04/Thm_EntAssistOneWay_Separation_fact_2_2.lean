@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_04.Thm_EntAssistOneWay_Separation_fact_2_2
 -- name    : EntAssistOneWay.Separation.fact_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:44:11.239351+00:00
 -- url     : https://prove2.me/theorems/ba046fc5-e70a-43a1-9fc0-601e84a8af73

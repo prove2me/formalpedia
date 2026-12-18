@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e2.Thm_GlobalTheory_FinPl_suppSecond_holds
 -- name    : GlobalTheory.FinPl.suppSecond_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:59:53.347087+00:00
 -- url     : https://prove2.me/theorems/1be2c696-8273-591b-b202-ab4cd538f656

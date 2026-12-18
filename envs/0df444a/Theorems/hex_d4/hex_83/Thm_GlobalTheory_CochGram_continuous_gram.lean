@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_83.Thm_GlobalTheory_CochGram_continuous_gram
 -- name    : GlobalTheory.CochGram.continuous_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:35:03.433222+00:00
 -- url     : https://prove2.me/theorems/d483d345-07c9-5b68-ba19-d144668fc3ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_94.Thm_GlobalTheory_T_qexpansion_on_all_components
 -- name    : GlobalTheory.T.qexpansion_on_all_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:37:25.103562+00:00
 -- url     : https://prove2.me/theorems/c3947bf0-4442-5e1e-a15d-db6716571537

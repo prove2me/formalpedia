@@ -1,0 +1,35 @@
+-- Prove2me | Definitions.hex_4b.hex_9c.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_MainUnr
+-- name    : Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_MainUnr
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-18T12:19:47.125633+00:00
+-- url     : https://prove2.me/theorems/4b9c482c-277e-58fe-9ea3-6c485f282563
+-- title:
+--   Main Unr
+-- statement:
+--   Definitions and structural lemmas for Main Unr, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/GaloisRepresentations/InertiaQuadraticRamification/MainUnr.lean
+
+import Mathlib
+import Definitions.hex_ba.hex_ac.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_InfinitelyManyRealQuadraticSteps
+import Definitions.hex_6e.hex_ad.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_AsmUnr
+import Definitions.hex_a6.hex_67.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_MoveRoot
+import Definitions.hex_55.hex_81.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_NormVal
+import Definitions.hex_bb.hex_d3.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_KumMove
+import Definitions.hex_f3.hex_69.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_OrdPrime
+import Definitions.hex_04.hex_c2.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_CharOrd
+import Definitions.hex_6b.hex_0b.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_UnrCharPP
+import Definitions.hex_25.hex_1d.Def_Development_AutomorphicArithmetic_Foundations_GaloisRepresentations_InertiaQuadraticRamification_FreshSplit
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace UpperTheory.Gal.UnramifiedFromSplittingCriterion
+end UpperTheory.Gal.UnramifiedFromSplittingCriterion
+
+

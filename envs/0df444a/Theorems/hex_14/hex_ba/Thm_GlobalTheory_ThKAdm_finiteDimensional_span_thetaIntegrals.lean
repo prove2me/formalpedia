@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_ba.Thm_GlobalTheory_ThKAdm_finiteDimensional_span_thetaIntegrals
 -- name    : GlobalTheory.ThKAdm.finiteDimensional_span_thetaIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:01.752478+00:00
 -- url     : https://prove2.me/theorems/14ba98a5-292f-5333-b088-ec181841ce61

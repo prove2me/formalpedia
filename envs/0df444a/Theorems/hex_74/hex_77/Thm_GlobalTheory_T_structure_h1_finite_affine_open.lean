@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_77.Thm_GlobalTheory_T_structure_h1_finite_affine_open
 -- name    : GlobalTheory.T.structure_h1_finite_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:08.341244+00:00
 -- url     : https://prove2.me/theorems/7477ed86-425c-5265-b08c-32a23e9890ae

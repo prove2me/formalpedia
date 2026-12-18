@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_2c.Thm_GongMSD_theorem_3_9
 -- name    : GongMSD.theorem_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:13.719791+00:00
 -- url     : https://prove2.me/theorems/732c9f1f-b983-5d0a-9be1-c85f8624acac

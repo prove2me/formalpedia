@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f1.Thm_GlobalTheory_T_isTransport_identity_of_mem_componentGroup
 -- name    : GlobalTheory.T.isTransport_identity_of_mem_componentGroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:07.977685+00:00
 -- url     : https://prove2.me/theorems/67f15f68-0b19-536d-bbfd-1ee401f569ca

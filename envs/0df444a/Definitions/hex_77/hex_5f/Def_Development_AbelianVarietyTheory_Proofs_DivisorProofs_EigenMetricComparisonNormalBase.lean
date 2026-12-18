@@ -1,0 +1,64 @@
+-- Prove2me | Definitions.hex_77.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenMetricComparisonNormalBase
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenMetricComparisonNormalBase
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-18T06:46:50.050108+00:00
+-- url     : https://prove2.me/theorems/775fbde7-6127-5046-9a86-02f82aff2526
+-- title:
+--   Eigen Metric Comparison Normal Base
+-- statement:
+--   Definitions and structural lemmas for Eigen Metric Comparison Normal Base, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EigenMetricComparisonNormalBase.lean
+
+import Mathlib
+import Definitions.hex_46.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsGradedRankOne
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_83.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VanishingOnRegularFlagged
+import Definitions.hex_69.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BlockUniOne
+import Definitions.hex_f2.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IoOfLeOneIff
+import Definitions.hex_85.hex_44.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelBaseChangeNormal
+import Definitions.hex_20.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MetricPullbackDualFramesStatement
+import Definitions.hex_01.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelHeightComparisonStatement
+import Definitions.hex_df.hex_57.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelHodgeHeightStatement
+import Definitions.hex_7b.hex_65.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelHeightLowerStatement
+import Definitions.hex_9f.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralAdaptedOfGradedStatement
+import Definitions.hex_0e.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalNonarchimedeanPointStatement
+import Definitions.hex_49.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalChartFrameValueStatement
+import Definitions.hex_57.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameMatrixRestrictionStatement
+import Definitions.hex_c7.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelHeightUpperStatement
+import Definitions.hex_b8.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelHeightIntegralStatement
+import Definitions.hex_a2.hex_47.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GradedOfLocalAdaptedStatement
+import Definitions.hex_f0.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualEigenHodgeMetricStatement
+import Definitions.hex_fb.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ToroidalModelHeightSumStatement
+import Definitions.hex_28.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedSubsetAnalyticStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.LieFilt
+section
+open NumberField CategoryTheory AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Formalism.BasicNotions Formalism.MainNotions Formalism.DegreeFormula Formalism.L2.Pj GlobalTheory GlobalTheory.ArInt GlobalTheory.VB GlobalTheory.CovTest GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Toroidal GlobalTheory.ArLieBase
+open GlobalTheory.TwoLat GlobalTheory.OrthFilt GlobalTheory.VdmRec GlobalTheory.TrueGeo
+open GlobalTheory.LieVB (omega)
+open GlobalTheory.LocM (tanEv)
+open Formalism.MainNotions.DIV.Cons (intO)
+open scoped Classical
+end
+open NumberField MvPolynomial CategoryTheory AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Formalism.BasicNotions Formalism.MainNotions Formalism.DegreeFormula Formalism.L2.Pj GlobalTheory GlobalTheory.ArInt GlobalTheory.VB GlobalTheory.CovTest GlobalTheory.FlagPoly GlobalTheory.Mean4O GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Toroidal GlobalTheory.ArLieBase
+open GlobalTheory.TwoLat GlobalTheory.OrthFilt GlobalTheory.VdmRec GlobalTheory.MixDens GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Published
+open scoped Classical
+end GlobalTheory.LieFilt
+end
+
+

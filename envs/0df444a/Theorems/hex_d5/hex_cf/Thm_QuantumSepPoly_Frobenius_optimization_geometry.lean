@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_cf.Thm_QuantumSepPoly_Frobenius_optimization_geometry
 -- name    : QuantumSepPoly.Frobenius.optimization_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:11:59.277122+00:00
 -- url     : https://prove2.me/theorems/d5cfce46-eeaa-4264-aeb9-f49697d0b51a

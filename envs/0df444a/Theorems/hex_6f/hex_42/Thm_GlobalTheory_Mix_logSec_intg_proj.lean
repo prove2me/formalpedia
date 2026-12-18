@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_42.Thm_GlobalTheory_Mix_logSec_intg_proj
 -- name    : GlobalTheory.Mix.logSec_intg_proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:28:24.666412+00:00
 -- url     : https://prove2.me/theorems/6f421c44-775b-5034-8005-ded466f141fd

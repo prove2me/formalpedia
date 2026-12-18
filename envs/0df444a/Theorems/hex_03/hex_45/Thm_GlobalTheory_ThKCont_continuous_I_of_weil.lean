@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_45.Thm_GlobalTheory_ThKCont_continuous_I_of_weil
 -- name    : GlobalTheory.ThKCont.continuous_I_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:16.646803+00:00
 -- url     : https://prove2.me/theorems/03455815-79cb-5dd5-bb55-ec5d963cfb1b

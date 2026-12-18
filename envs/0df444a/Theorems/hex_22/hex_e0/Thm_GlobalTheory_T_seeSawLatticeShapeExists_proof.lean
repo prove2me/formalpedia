@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e0.Thm_GlobalTheory_T_seeSawLatticeShapeExists_proof
 -- name    : GlobalTheory.T.seeSawLatticeShapeExists_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:54:40.714428+00:00
 -- url     : https://prove2.me/theorems/22e0f1fe-fb4e-5cfc-80ff-c7ecbf9b7e35

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_55.Thm_GlobalTheory_T_hodgeCpt_base_change_compatible
 -- name    : GlobalTheory.T.hodgeCpt_base_change_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:52.172067+00:00
 -- url     : https://prove2.me/theorems/fd5535a9-f945-5a7d-b980-7ebdd16bd555

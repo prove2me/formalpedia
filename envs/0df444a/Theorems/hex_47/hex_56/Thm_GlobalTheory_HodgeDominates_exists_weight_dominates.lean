@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_56.Thm_GlobalTheory_HodgeDominates_exists_weight_dominates
 -- name    : GlobalTheory.HodgeDominates.exists_weight_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:30:21.111488+00:00
 -- url     : https://prove2.me/theorems/4756dccc-7d7a-5cc5-aff2-cc7332ebb650

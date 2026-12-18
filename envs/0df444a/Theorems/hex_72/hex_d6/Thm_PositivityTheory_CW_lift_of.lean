@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_d6.Thm_PositivityTheory_CW_lift_of
 -- name    : PositivityTheory.CW.lift_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:19.159207+00:00
 -- url     : https://prove2.me/theorems/72d6b866-db7c-58ac-8c3b-9a9337d16fd7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f1.Thm_SFHeisGap_theorem_2
 -- name    : SFHeisGap.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:40.829753+00:00
 -- url     : https://prove2.me/theorems/80f154f4-90fa-5786-8119-8e723145962e

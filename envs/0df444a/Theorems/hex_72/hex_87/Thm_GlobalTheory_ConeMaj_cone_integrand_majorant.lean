@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_87.Thm_GlobalTheory_ConeMaj_cone_integrand_majorant
 -- name    : GlobalTheory.ConeMaj.cone_integrand_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:06:07.35859+00:00
 -- url     : https://prove2.me/theorems/72879460-e212-5ed3-af1d-6f9b9b2f75e0

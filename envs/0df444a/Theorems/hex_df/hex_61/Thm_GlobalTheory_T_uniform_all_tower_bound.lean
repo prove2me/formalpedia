@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_61.Thm_GlobalTheory_T_uniform_all_tower_bound
 -- name    : GlobalTheory.T.uniform_all_tower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:25.562149+00:00
 -- url     : https://prove2.me/theorems/df61eb6a-eb81-5a61-bec3-1260beea1c97

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_3a.Thm_StationaryBipMatching_claim_2_1
 -- name    : StationaryBipMatching.claim_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:20:14.43072+00:00
 -- url     : https://prove2.me/theorems/be3a8421-4b69-5f3d-8d39-33651656483b

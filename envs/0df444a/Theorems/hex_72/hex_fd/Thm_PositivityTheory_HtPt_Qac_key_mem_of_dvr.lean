@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fd.Thm_PositivityTheory_HtPt_Qac_key_mem_of_dvr
 -- name    : PositivityTheory.HtPt.Qac.key_mem_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:00:07.40211+00:00
 -- url     : https://prove2.me/theorems/72fd31e1-1726-5450-8fe6-59629d44957b

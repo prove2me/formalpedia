@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ce.Thm_GlobalTheory_T_proportionality_principle_compactification
 -- name    : GlobalTheory.T.proportionality_principle_compactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:54.716914+00:00
 -- url     : https://prove2.me/theorems/5fce1ab3-ceda-5fcf-92d5-6a71330d0e23

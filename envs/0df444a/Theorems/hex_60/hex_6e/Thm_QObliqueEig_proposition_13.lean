@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_6e.Thm_QObliqueEig_proposition_13
 -- name    : QObliqueEig.proposition_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:26.588508+00:00
 -- url     : https://prove2.me/theorems/606e853e-10b4-5d9f-8217-a453bc1b508a

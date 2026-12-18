@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c8.Thm_XORFullTilt_Hardness_relaxation_comparison
 -- name    : XORFullTilt.Hardness.relaxation_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:52:36.180566+00:00
 -- url     : https://prove2.me/theorems/c9c81766-0dca-4248-a177-65a2dc7952ee

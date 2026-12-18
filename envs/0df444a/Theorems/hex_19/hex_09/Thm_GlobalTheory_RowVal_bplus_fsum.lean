@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_09.Thm_GlobalTheory_RowVal_bplus_fsum
 -- name    : GlobalTheory.RowVal.bplus_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:50:26.647578+00:00
 -- url     : https://prove2.me/theorems/19097cb2-cdc2-5f2e-a277-2923753516e9

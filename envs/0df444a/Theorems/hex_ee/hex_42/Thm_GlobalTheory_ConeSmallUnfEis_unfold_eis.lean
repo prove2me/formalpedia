@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_42.Thm_GlobalTheory_ConeSmallUnfEis_unfold_eis
 -- name    : GlobalTheory.ConeSmallUnfEis.unfold_eis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:20.575986+00:00
 -- url     : https://prove2.me/theorems/ee420a98-9b66-5500-8351-752eafd5bae4

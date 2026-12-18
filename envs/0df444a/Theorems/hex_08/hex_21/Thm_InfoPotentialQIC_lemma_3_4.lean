@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_21.Thm_InfoPotentialQIC_lemma_3_4
 -- name    : InfoPotentialQIC.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:25.350488+00:00
 -- url     : https://prove2.me/theorems/0821f819-4d49-56d5-a48f-0ed6767cb0e7

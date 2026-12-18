@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_67.Thm_GlobalTheory_FlatDenom_unit_pow_clears_denominator_flat_model
 -- name    : GlobalTheory.FlatDenom.unit_pow_clears_denominator_flat_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:28.920394+00:00
 -- url     : https://prove2.me/theorems/cc67a21c-e26e-5bdf-a463-51816e642c06

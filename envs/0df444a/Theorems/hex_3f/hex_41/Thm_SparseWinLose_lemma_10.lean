@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_41.Thm_SparseWinLose_lemma_10
 -- name    : SparseWinLose.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:47.345602+00:00
 -- url     : https://prove2.me/theorems/3f41c508-9de3-57e8-8569-671fe12ed1d6

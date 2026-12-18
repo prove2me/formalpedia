@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_7f.Thm_GlobalTheory_T_model_function_field_trdeg_eq_relDim
 -- name    : GlobalTheory.T.model_function_field_trdeg_eq_relDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:28.89034+00:00
 -- url     : https://prove2.me/theorems/5f7f0cb8-4d76-5eb6-a910-9c05ee57c758

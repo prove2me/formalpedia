@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_69.Thm_UpperTheory_Lit_Branch_periodNe_of_eigen
 -- name    : UpperTheory.Lit.Branch.periodNe_of_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:08.054727+00:00
 -- url     : https://prove2.me/theorems/886935aa-188c-50f2-9a77-b104c63cac33

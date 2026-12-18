@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_ed.Thm_PositivityTheory_DualRT_abelianDeRham
 -- name    : PositivityTheory.DualRT.abelianDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:53:28.592571+00:00
 -- url     : https://prove2.me/theorems/0ceda6e5-4523-5f1b-860a-f1063d954571

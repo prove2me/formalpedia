@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_4c.Thm_GlobalTheory_FinPl_RebaseProof_rebaseAll
 -- name    : GlobalTheory.FinPl.RebaseProof.rebaseAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:23:21.00852+00:00
 -- url     : https://prove2.me/theorems/7f4c07ea-1395-5b94-8f00-d0ac83962cfc

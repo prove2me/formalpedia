@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_5d.Thm_DisjointSubsys_proposition_1
 -- name    : DisjointSubsys.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:06:15.662072+00:00
 -- url     : https://prove2.me/theorems/d55d2794-03b7-5d30-bff3-cf5b0cd226f7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b1.Thm_TrapClifford_lemma_2_15
 -- name    : TrapClifford.lemma_2_15
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:46.371826+00:00
 -- url     : https://prove2.me/theorems/acb10dae-8103-5ab7-885c-d44273ac158f

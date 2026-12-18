@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_db.Thm_GlobalTheory_ArDegIndep_CloseOther_psiOf_close_hodge
 -- name    : GlobalTheory.ArDegIndep.CloseOther.psiOf_close_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:09.801837+00:00
 -- url     : https://prove2.me/theorems/96db9898-bb1f-564c-993d-1daf570f913c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_e6.Thm_SubsysComplexity_Moments_eq_C38
 -- name    : SubsysComplexity.Moments.eq_C38
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:31.468668+00:00
 -- url     : https://prove2.me/theorems/6ee624ad-cc08-5ff6-af64-7a9d36df5cca

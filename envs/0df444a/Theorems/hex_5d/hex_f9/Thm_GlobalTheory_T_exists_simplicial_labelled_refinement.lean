@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f9.Thm_GlobalTheory_T_exists_simplicial_labelled_refinement
 -- name    : GlobalTheory.T.exists_simplicial_labelled_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:54:04.107116+00:00
 -- url     : https://prove2.me/theorems/5df99881-a4ec-57cf-a462-0eb275145ebc

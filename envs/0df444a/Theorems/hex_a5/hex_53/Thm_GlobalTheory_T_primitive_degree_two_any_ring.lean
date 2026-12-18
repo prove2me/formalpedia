@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_53.Thm_GlobalTheory_T_primitive_degree_two_any_ring
 -- name    : GlobalTheory.T.primitive_degree_two_any_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:47:14.518682+00:00
 -- url     : https://prove2.me/theorems/a553344d-a72d-55d3-bd06-58be225e344f

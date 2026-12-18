@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_a4.Thm_GlobalTheory_BigOn_Exp_expConj
 -- name    : GlobalTheory.BigOn.Exp.expConj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:15:22.838683+00:00
 -- url     : https://prove2.me/theorems/5ca44963-c02a-5687-98cf-ab4e1a470d3d

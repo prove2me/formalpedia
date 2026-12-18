@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_aa.Thm_GlobalTheory_ThKLinT_thetaIntegral_linear_of_triple
 -- name    : GlobalTheory.ThKLinT.thetaIntegral_linear_of_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:50:33.684745+00:00
 -- url     : https://prove2.me/theorems/5caaf4b9-e74d-5473-8027-cce9c9e4c8d3

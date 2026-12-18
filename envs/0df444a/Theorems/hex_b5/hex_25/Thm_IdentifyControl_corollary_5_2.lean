@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_25.Thm_IdentifyControl_corollary_5_2
 -- name    : IdentifyControl.corollary_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:59:39.976322+00:00
 -- url     : https://prove2.me/theorems/b525c92f-cb3e-595c-9dbe-b815b3c06afb

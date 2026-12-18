@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_2f.Thm_GlobalTheory_T_section_value_unit_at_boundary_height_one_prime
 -- name    : GlobalTheory.T.section_value_unit_at_boundary_height_one_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:32.071863+00:00
 -- url     : https://prove2.me/theorems/e72f7f87-e524-5cd7-a891-29650e901d3f

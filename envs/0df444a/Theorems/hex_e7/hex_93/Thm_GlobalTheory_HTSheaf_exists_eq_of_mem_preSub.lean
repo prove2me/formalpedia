@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_93.Thm_GlobalTheory_HTSheaf_exists_eq_of_mem_preSub
 -- name    : GlobalTheory.HTSheaf.exists_eq_of_mem_preSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:25:37.677865+00:00
 -- url     : https://prove2.me/theorems/e7930537-f6cf-5223-a378-1f3e589624d3

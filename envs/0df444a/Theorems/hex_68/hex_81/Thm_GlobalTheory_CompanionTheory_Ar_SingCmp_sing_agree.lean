@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_81.Thm_GlobalTheory_CompanionTheory_Ar_SingCmp_sing_agree
 -- name    : GlobalTheory.CompanionTheory.Ar.SingCmp.sing_agree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:56:34.317497+00:00
 -- url     : https://prove2.me/theorems/68811ffa-8274-5061-be39-316dd9e801fc

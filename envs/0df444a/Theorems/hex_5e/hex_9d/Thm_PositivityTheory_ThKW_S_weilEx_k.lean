@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9d.Thm_PositivityTheory_ThKW_S_weilEx_k
 -- name    : PositivityTheory.ThKW.S.weilEx_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:12.887524+00:00
 -- url     : https://prove2.me/theorems/5e9da3f6-11d1-5f8a-a3ae-0c40d4bb3c6d

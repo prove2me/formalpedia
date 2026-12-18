@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_83.Thm_GlobalTheory_T_exists_cusp_form_peak_at_injective_chart_frame
 -- name    : GlobalTheory.T.exists_cusp_form_peak_at_injective_chart_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:38:39.826734+00:00
 -- url     : https://prove2.me/theorems/d6833e27-d975-5a46-9851-88a3e6581e93

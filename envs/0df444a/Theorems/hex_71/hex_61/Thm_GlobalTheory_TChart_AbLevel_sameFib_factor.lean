@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_61.Thm_GlobalTheory_TChart_AbLevel_sameFib_factor
 -- name    : GlobalTheory.TChart.AbLevel.sameFib_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:36.223312+00:00
 -- url     : https://prove2.me/theorems/7161018c-1954-5210-9293-e98982406dae

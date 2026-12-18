@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_83.Thm_GlobalTheory_FinPl_LocAgree_latV_eq_of_local
 -- name    : GlobalTheory.FinPl.LocAgree.latV_eq_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T22:28:39.118888+00:00
 -- url     : https://prove2.me/theorems/c483dc06-ce7e-5d27-924a-0876434cdaa7

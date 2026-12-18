@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_8c.Thm_GlobalTheory_T_thetaKeyValues_detOmega_delta_local_units
 -- name    : GlobalTheory.T.thetaKeyValues_detOmega_delta_local_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:57.084502+00:00
 -- url     : https://prove2.me/theorems/3d8c98c7-354e-5df2-be32-3a29ed4e25a7

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for beal_conjecture
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-17T12:21:22.764485+00:00
 -- url     : https://prove2.me/submissions/0cd15e73-5f17-457b-8aa8-8dd1bdbddbd6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_2b.hex_c4.Thm_Beal_Conjecture__2bc4a6
 

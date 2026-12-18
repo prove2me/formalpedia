@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_8d.Thm_GlobalTheory_ShFam_GalCarry_AnyFrame_lnStep_change
 -- name    : GlobalTheory.ShFam.GalCarry.AnyFrame.lnStep_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:49:36.082806+00:00
 -- url     : https://prove2.me/theorems/158d8cd4-1830-5372-95b2-20908dd54bba

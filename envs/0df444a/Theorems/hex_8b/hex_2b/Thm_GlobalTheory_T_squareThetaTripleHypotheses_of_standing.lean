@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2b.Thm_GlobalTheory_T_squareThetaTripleHypotheses_of_standing
 -- name    : GlobalTheory.T.squareThetaTripleHypotheses_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:09:50.846293+00:00
 -- url     : https://prove2.me/theorems/8b2b794b-9e9b-5dbb-8b3f-09b45be04129

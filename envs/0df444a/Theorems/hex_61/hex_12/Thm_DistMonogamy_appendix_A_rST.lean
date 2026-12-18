@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_12.Thm_DistMonogamy_appendix_A_rST
 -- name    : DistMonogamy.appendix_A_rST
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:25.155486+00:00
 -- url     : https://prove2.me/theorems/61126ac0-0c9d-5c73-b24a-cc5ffe0566c3

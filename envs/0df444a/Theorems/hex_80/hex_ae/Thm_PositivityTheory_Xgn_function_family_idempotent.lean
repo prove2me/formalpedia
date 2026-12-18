@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_ae.Thm_PositivityTheory_Xgn_function_family_idempotent
 -- name    : PositivityTheory.Xgn.function_family_idempotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:00.10011+00:00
 -- url     : https://prove2.me/theorems/80aee60a-9242-5bcc-a7b2-6ff8b66cf34a

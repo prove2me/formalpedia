@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_08.Thm_GlobalTheory_ChernWeilLine_chernTopPart_sub_eq_mInt
 -- name    : GlobalTheory.ChernWeilLine.chernTopPart_sub_eq_mInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:16.361676+00:00
 -- url     : https://prove2.me/theorems/65088337-2ff2-5be6-b152-04185d9454ca

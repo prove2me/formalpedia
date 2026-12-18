@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_cb.Thm_GlobalTheory_DblDatum_datum
 -- name    : GlobalTheory.DblDatum.datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:59:32.652938+00:00
 -- url     : https://prove2.me/theorems/d7cb394a-c73a-5e45-915a-8bacabda71ef

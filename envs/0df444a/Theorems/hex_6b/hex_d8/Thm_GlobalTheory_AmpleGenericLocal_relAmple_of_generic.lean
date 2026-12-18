@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d8.Thm_GlobalTheory_AmpleGenericLocal_relAmple_of_generic
 -- name    : GlobalTheory.AmpleGenericLocal.relAmple_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:00.601242+00:00
 -- url     : https://prove2.me/theorems/6bd83056-9e24-5de8-9945-6e3c381ebeed

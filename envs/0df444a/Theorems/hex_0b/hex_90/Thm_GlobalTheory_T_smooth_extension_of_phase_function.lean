@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_90.Thm_GlobalTheory_T_smooth_extension_of_phase_function
 -- name    : GlobalTheory.T.smooth_extension_of_phase_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:10.96427+00:00
 -- url     : https://prove2.me/theorems/0b902fa4-2057-5850-b328-66424ba6c690

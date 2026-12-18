@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_31.Thm_IdentifyControl_lemma_3_4
 -- name    : IdentifyControl.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:12.326218+00:00
 -- url     : https://prove2.me/theorems/2531f0a5-83fc-573c-9288-26cb88f8b3d1

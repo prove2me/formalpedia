@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_8b.Thm_FebitNonlocal_proposition_B_1
 -- name    : FebitNonlocal.proposition_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:11:14.326489+00:00
 -- url     : https://prove2.me/theorems/2e8b855f-1632-5e1e-affa-a30c606cbfa6

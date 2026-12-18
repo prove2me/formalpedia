@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_56.Thm_GlobalTheory_Mum_linEnd_adjoint_lbIso
 -- name    : GlobalTheory.Mum.linEnd_adjoint_lbIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:47:02.387086+00:00
 -- url     : https://prove2.me/theorems/b256f39e-aecb-58f7-8d74-56ed7269d37e

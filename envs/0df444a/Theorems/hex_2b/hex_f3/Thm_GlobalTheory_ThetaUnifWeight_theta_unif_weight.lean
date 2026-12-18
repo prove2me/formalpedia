@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f3.Thm_GlobalTheory_ThetaUnifWeight_theta_unif_weight
 -- name    : GlobalTheory.ThetaUnifWeight.theta_unif_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:09.193109+00:00
 -- url     : https://prove2.me/theorems/2bf3e595-e5cb-53d0-89e7-afbf5708d4ce

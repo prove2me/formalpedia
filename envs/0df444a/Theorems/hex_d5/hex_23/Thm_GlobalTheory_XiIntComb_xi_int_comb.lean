@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_23.Thm_GlobalTheory_XiIntComb_xi_int_comb
 -- name    : GlobalTheory.XiIntComb.xi_int_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:50:07.170522+00:00
 -- url     : https://prove2.me/theorems/d5238d02-c9ac-554c-98f0-930a476328a6

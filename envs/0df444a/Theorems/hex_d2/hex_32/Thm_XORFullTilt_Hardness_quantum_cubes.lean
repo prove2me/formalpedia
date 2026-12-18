@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_32.Thm_XORFullTilt_Hardness_quantum_cubes
 -- name    : XORFullTilt.Hardness.quantum_cubes
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:52:29.836112+00:00
 -- url     : https://prove2.me/theorems/d2321978-2f59-44bb-95d2-2a589ed608fc

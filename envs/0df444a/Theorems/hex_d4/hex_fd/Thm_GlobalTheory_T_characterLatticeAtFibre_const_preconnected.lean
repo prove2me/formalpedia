@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_fd.Thm_GlobalTheory_T_characterLatticeAtFibre_const_preconnected
 -- name    : GlobalTheory.T.characterLatticeAtFibre_const_preconnected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:11.839546+00:00
 -- url     : https://prove2.me/theorems/d4fd3f27-e7b1-5a94-b41b-39ab0babdbd9

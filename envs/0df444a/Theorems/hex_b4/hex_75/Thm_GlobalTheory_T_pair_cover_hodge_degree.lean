@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_75.Thm_GlobalTheory_T_pair_cover_hodge_degree
 -- name    : GlobalTheory.T.pair_cover_hodge_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:42:56.620485+00:00
 -- url     : https://prove2.me/theorems/b4756f5b-c5a1-5f58-8530-eae92d33071f

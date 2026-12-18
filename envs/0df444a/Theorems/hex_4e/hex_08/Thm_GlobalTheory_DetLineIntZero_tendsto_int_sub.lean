@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_08.Thm_GlobalTheory_DetLineIntZero_tendsto_int_sub
 -- name    : GlobalTheory.DetLineIntZero.tendsto_int_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:25.917886+00:00
 -- url     : https://prove2.me/theorems/4e0840db-f852-574b-bb1c-8ffa05e59f70

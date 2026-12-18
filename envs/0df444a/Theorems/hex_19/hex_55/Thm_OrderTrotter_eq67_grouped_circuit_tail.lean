@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_55.Thm_OrderTrotter_eq67_grouped_circuit_tail
 -- name    : OrderTrotter.eq67_grouped_circuit_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:55.137833+00:00
 -- url     : https://prove2.me/theorems/1955e21c-a1a4-54ad-bd85-48b9bf4b4ccd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_98.Thm_GlobalTheory_T_nonzero_theta_pure_tensor
 -- name    : GlobalTheory.T.nonzero_theta_pure_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:47.96563+00:00
 -- url     : https://prove2.me/theorems/7a98ce0c-655b-57c5-b7c7-65c8e2a81ccf

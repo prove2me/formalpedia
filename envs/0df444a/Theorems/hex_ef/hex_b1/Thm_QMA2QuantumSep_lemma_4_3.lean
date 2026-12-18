@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b1.Thm_QMA2QuantumSep_lemma_4_3
 -- name    : QMA2QuantumSep.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:38.140618+00:00
 -- url     : https://prove2.me/theorems/efb108d0-39da-5909-bc35-1e4f69120040

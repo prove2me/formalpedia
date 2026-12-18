@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_ed.Thm_PositivityTheory_Xj7N_injectivity_weight_sections
 -- name    : PositivityTheory.Xj7N.injectivity_weight_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:06:01.437899+00:00
 -- url     : https://prove2.me/theorems/f5ed3cd7-bd47-5ef7-8d06-92598ff9c60d

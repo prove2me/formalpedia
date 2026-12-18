@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_30.Thm_NLTMGauged_claim_2_theorem_19
 -- name    : NLTMGauged.claim_2_theorem_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:34.839228+00:00
 -- url     : https://prove2.me/theorems/87303656-cb23-5ca3-8106-2d8d59629ce0

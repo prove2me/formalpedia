@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_b8.Thm_PositivityTheory_Rg_BcB_F_FX_dlt_pw
 -- name    : PositivityTheory.Rg.BcB.F.FX.dlt_pw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:07.496748+00:00
 -- url     : https://prove2.me/theorems/bab867ce-1f37-5289-8f7b-af7a6ab4aa86

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_9a.Thm_GlobalTheory_RingChain_RingMap_tr_alDual
 -- name    : GlobalTheory.RingChain.RingMap.tr_alDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:03:23.62126+00:00
 -- url     : https://prove2.me/theorems/879a7948-0417-54b0-ab71-27fd7ec5a79f

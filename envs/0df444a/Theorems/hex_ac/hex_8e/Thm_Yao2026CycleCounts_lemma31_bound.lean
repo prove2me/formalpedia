@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_8e.Thm_Yao2026CycleCounts_lemma31_bound
 -- name    : Yao2026CycleCounts.lemma31_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-13T15:05:03.229399+00:00
 -- url     : https://prove2.me/theorems/ac8e0573-6c54-5224-8e6b-97846a6ca0b1

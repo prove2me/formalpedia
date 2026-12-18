@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_07.Thm_GlobalTheory_FlagChi_sum_chiPic_flag
 -- name    : GlobalTheory.FlagChi.sum_chiPic_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:38.013874+00:00
 -- url     : https://prove2.me/theorems/58072caa-e5c5-524f-a78c-d4b5a9a1cfb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_89.Thm_GlobalTheory_HSApp_goodAt_of_gapGe
 -- name    : GlobalTheory.HSApp.goodAt_of_gapGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:02:56.306272+00:00
 -- url     : https://prove2.me/theorems/01893e3d-f847-5d7d-a3a7-b427af4460a8

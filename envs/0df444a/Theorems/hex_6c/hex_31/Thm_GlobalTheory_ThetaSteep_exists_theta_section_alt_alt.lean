@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_31.Thm_GlobalTheory_ThetaSteep_exists_theta_section_alt_alt
 -- name    : GlobalTheory.ThetaSteep.exists_theta_section_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:53:33.089485+00:00
 -- url     : https://prove2.me/theorems/6c311789-a84f-5954-8a6c-b0f80750ff8c

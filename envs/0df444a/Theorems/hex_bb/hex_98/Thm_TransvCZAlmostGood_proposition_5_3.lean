@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_98.Thm_TransvCZAlmostGood_proposition_5_3
 -- name    : TransvCZAlmostGood.proposition_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:50.916454+00:00
 -- url     : https://prove2.me/theorems/bb98c3e5-058a-5eed-8bcf-43aa5263c220

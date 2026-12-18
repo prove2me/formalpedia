@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d5.Thm_GlobalTheory_LogNormCmp_abs_log_nsq_le
 -- name    : GlobalTheory.LogNormCmp.abs_log_nsq_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:57.577076+00:00
 -- url     : https://prove2.me/theorems/52d53ddb-2905-5837-b6b4-e4ba04045d8d

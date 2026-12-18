@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7a.Thm_RightEntanglement_theorem_3
 -- name    : RightEntanglement.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:36:57.523466+00:00
 -- url     : https://prove2.me/theorems/d97a7233-de36-5c46-9355-0e241f181624

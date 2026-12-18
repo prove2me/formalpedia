@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_4f.Thm_GlobalTheory_HSApp_exists_subspace_vanishing_order_le_phi
 -- name    : GlobalTheory.HSApp.exists_subspace_vanishing_order_le_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:02.508703+00:00
 -- url     : https://prove2.me/theorems/534f5ce5-6a68-5fb4-828a-6321a2a0e28f

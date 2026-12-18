@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_bc.Thm_GlobalTheory_CompanionTheory_MatchPow_mconv_entT
 -- name    : GlobalTheory.CompanionTheory.MatchPow.mconv_entT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:28.21149+00:00
 -- url     : https://prove2.me/theorems/83bcb36b-4d3d-58bf-9602-92832f9a4cc7

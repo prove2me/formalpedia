@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_07.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_s2raw
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.s2raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:22.452924+00:00
 -- url     : https://prove2.me/theorems/fa0775f8-ba48-5a6f-8b07-43acb985ca35

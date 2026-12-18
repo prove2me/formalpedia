@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_c5.Thm_GlobalTheory_T_eisenstein_rule_of_q_expansion
 -- name    : GlobalTheory.T.eisenstein_rule_of_q_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:07.890988+00:00
 -- url     : https://prove2.me/theorems/6ec5f41e-292d-50d5-9ab2-e9eb4bf96af7

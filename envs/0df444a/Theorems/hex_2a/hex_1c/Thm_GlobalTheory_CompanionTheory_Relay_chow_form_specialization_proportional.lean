@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_1c.Thm_GlobalTheory_CompanionTheory_Relay_chow_form_specialization_proportional
 -- name    : GlobalTheory.CompanionTheory.Relay.chow_form_specialization_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:45.168304+00:00
 -- url     : https://prove2.me/theorems/2a1cecd4-d52e-5cba-8f71-3080c8efddee

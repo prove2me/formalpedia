@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_18.Thm_GlobalTheory_ThKDecayAny_decay
 -- name    : GlobalTheory.ThKDecayAny.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:02:59.762243+00:00
 -- url     : https://prove2.me/theorems/9e188991-f323-5cfb-bfe8-e156cc5ef9b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_90.Thm_GlobalTheory_T_thickening_tower_cech_h1_uniform
 -- name    : GlobalTheory.T.thickening_tower_cech_h1_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:57:30.441149+00:00
 -- url     : https://prove2.me/theorems/e8909441-23ab-51fd-9302-78e2bdc1f9c3

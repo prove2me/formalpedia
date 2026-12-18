@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ea.Thm_GlobalTheory_CompanionTheory_MatchPow_lconv_comb
 -- name    : GlobalTheory.CompanionTheory.MatchPow.lconv_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:03.047174+00:00
 -- url     : https://prove2.me/theorems/0dea9b79-6be8-5dd3-94d1-e9efd91d8604

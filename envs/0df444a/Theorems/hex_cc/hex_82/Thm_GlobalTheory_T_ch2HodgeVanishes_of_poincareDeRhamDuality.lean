@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_82.Thm_GlobalTheory_T_ch2HodgeVanishes_of_poincareDeRhamDuality
 -- name    : GlobalTheory.T.ch2HodgeVanishes_of_poincareDeRhamDuality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:53:57.95714+00:00
 -- url     : https://prove2.me/theorems/cc82c09f-6439-57d0-aaa5-8abef867f496

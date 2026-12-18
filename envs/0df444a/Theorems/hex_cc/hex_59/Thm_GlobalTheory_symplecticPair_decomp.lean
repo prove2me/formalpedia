@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_59.Thm_GlobalTheory_symplecticPair_decomp
 -- name    : GlobalTheory.symplecticPair_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:44:22.69948+00:00
 -- url     : https://prove2.me/theorems/cc599e8e-4081-5b5a-95b6-ad038a41c99d

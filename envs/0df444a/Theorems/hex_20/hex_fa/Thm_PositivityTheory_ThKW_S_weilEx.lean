@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fa.Thm_PositivityTheory_ThKW_S_weilEx
 -- name    : PositivityTheory.ThKW.S.weilEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:32.167877+00:00
 -- url     : https://prove2.me/theorems/20fa4060-fa48-5117-b162-d4e9efd726c6

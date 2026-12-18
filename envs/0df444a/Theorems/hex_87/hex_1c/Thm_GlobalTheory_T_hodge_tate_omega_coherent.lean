@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_1c.Thm_GlobalTheory_T_hodge_tate_omega_coherent
 -- name    : GlobalTheory.T.hodge_tate_omega_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:53.924193+00:00
 -- url     : https://prove2.me/theorems/871ca5c4-d620-595e-b607-fa95d73afcfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a8.Thm_GlobalTheory_RingChain_RingMap_fontaineTheta_tiltHom
 -- name    : GlobalTheory.RingChain.RingMap.fontaineTheta_tiltHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:02:42.873501+00:00
 -- url     : https://prove2.me/theorems/1ba88e71-e0cd-567b-b8c0-324e601b3d81

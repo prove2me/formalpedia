@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_5a.Thm_TargetingNoTransfers_lemma_2
 -- name    : TargetingNoTransfers.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:01:48.578284+00:00
 -- url     : https://prove2.me/theorems/745adb53-cc88-5d95-bbe3-b504e88dc683

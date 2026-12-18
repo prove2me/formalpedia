@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_db.Thm_OracleDistill_corollary_1a_1
 -- name    : OracleDistill.corollary_1a_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:49:49.029557+00:00
 -- url     : https://prove2.me/theorems/b7dbae8f-6acb-51ba-b880-c0719cd824aa

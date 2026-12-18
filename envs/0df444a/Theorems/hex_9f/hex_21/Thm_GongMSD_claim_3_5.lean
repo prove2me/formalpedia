@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_21.Thm_GongMSD_claim_3_5
 -- name    : GongMSD.claim_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:36.884686+00:00
 -- url     : https://prove2.me/theorems/9f218184-c54e-5150-bad4-29614a894943

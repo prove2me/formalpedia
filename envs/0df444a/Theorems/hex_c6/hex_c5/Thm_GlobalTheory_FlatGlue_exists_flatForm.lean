@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_c5.Thm_GlobalTheory_FlatGlue_exists_flatForm
 -- name    : GlobalTheory.FlatGlue.exists_flatForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:08:22.829325+00:00
 -- url     : https://prove2.me/theorems/c6c5074f-bc7a-527d-876a-335e34d73373

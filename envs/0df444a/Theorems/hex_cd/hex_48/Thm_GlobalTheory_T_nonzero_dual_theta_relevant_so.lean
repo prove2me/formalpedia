@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_48.Thm_GlobalTheory_T_nonzero_dual_theta_relevant_so
 -- name    : GlobalTheory.T.nonzero_dual_theta_relevant_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:02:59.182278+00:00
 -- url     : https://prove2.me/theorems/cd484043-2235-5d3a-acee-225af568d690

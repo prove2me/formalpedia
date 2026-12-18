@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_8d.Thm_GlobalTheory_HeckeSupReal_hkSupAt_realSide
 -- name    : GlobalTheory.HeckeSupReal.hkSupAt_realSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:28:34.11365+00:00
 -- url     : https://prove2.me/theorems/358d3522-77d9-569a-a2fd-302118b8415b

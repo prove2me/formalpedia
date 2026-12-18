@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f3.Thm_GlobalTheory_FlatDenom_exists_archSec_of_unf
 -- name    : GlobalTheory.FlatDenom.exists_archSec_of_unf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:25.547552+00:00
 -- url     : https://prove2.me/theorems/30f3b884-b583-519a-8647-36bb2b293740

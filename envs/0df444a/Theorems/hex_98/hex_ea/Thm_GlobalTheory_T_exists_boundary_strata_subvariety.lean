@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ea.Thm_GlobalTheory_T_exists_boundary_strata_subvariety
 -- name    : GlobalTheory.T.exists_boundary_strata_subvariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:06.53341+00:00
 -- url     : https://prove2.me/theorems/98eace35-ad78-5c8a-8d1f-c4c7ee12f1a4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_fb.Thm_PrivacyParadox_Alloc_claim_3
 -- name    : PrivacyParadox.Alloc.claim_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-22T12:37:26.121385+00:00
 -- url     : https://prove2.me/theorems/07fbf408-d6fa-4886-a1fa-3e4109a4a582

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_46.Thm_AdiabaticQPE_lemma_2
 -- name    : AdiabaticQPE.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:58.798626+00:00
 -- url     : https://prove2.me/theorems/3d4653b3-be3b-5dec-9fce-2b82cc86d34b

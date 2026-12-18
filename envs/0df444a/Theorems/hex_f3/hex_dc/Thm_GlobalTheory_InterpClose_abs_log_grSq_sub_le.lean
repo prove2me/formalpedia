@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_dc.Thm_GlobalTheory_InterpClose_abs_log_grSq_sub_le
 -- name    : GlobalTheory.InterpClose.abs_log_grSq_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:46:43.998661+00:00
 -- url     : https://prove2.me/theorems/f3dc8ee2-ba6c-5d9c-9760-d0b6a5c1212d

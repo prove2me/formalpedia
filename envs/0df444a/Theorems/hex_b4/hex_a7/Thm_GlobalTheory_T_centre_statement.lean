@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_a7.Thm_GlobalTheory_T_centre_statement
 -- name    : GlobalTheory.T.centre_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:08:03.645523+00:00
 -- url     : https://prove2.me/theorems/b4a73bf8-8b34-5eae-87c0-dfbb7ca43ee6

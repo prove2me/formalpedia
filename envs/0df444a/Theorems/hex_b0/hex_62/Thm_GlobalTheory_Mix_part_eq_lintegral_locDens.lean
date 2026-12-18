@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_62.Thm_GlobalTheory_Mix_part_eq_lintegral_locDens
 -- name    : GlobalTheory.Mix.part_eq_lintegral_locDens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:29.479497+00:00
 -- url     : https://prove2.me/theorems/b062cb73-2f95-543e-a4db-00cfc34ed12f

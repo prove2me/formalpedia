@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_99.Thm_GlobalTheory_T_exists_hodgeMetric_periodChart_at_boundaryPoint
 -- name    : GlobalTheory.T.exists_hodgeMetric_periodChart_at_boundaryPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:45.439494+00:00
 -- url     : https://prove2.me/theorems/3f99bc52-3e36-54ae-875c-1668ed8b5c74

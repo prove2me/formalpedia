@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_51.Thm_GlobalTheory_T_chain_frame_triple_haar_identity_two
 -- name    : GlobalTheory.T.chain_frame_triple_haar_identity_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:15.61788+00:00
 -- url     : https://prove2.me/theorems/cb512860-c98a-504b-bb67-c7a73201bc36

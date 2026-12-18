@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_1a.Thm_PositivityTheory_Rg_BcB_F_F0_archimedean_existence_of_compatibility
 -- name    : PositivityTheory.Rg.BcB.F.F0.archimedean_existence_of_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:34:55.45511+00:00
 -- url     : https://prove2.me/theorems/ca1a5445-07ed-5722-a250-9916a6755466

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_40.Thm_GlobalTheory_T_exists_restricted_tensor_representative
 -- name    : GlobalTheory.T.exists_restricted_tensor_representative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:25:55.595683+00:00
 -- url     : https://prove2.me/theorems/c14000a7-0c0c-53a8-84d9-4bb810bba0a0

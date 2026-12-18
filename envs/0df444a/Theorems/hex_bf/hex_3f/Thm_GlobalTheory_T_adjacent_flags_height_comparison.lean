@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_3f.Thm_GlobalTheory_T_adjacent_flags_height_comparison
 -- name    : GlobalTheory.T.adjacent_flags_height_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:08.767119+00:00
 -- url     : https://prove2.me/theorems/bf3f4929-717b-583e-9b56-7576cdc10f85

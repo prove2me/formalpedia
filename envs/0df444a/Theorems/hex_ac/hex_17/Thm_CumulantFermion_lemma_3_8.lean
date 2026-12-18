@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_17.Thm_CumulantFermion_lemma_3_8
 -- name    : CumulantFermion.lemma_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:41.176118+00:00
 -- url     : https://prove2.me/theorems/ac17823c-7790-5d86-ad73-2766b4062147

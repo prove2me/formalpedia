@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_db.Thm_UncloneableBit_lemma_9
 -- name    : UncloneableBit.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:10.458478+00:00
 -- url     : https://prove2.me/theorems/e3dbb9c3-72e2-52b0-9f34-91957a9a3557

@@ -1,0 +1,119 @@
+-- Prove2me | Definitions.hex_f3.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspFormSmoothSpanNormLeShortRationalVector
+-- name    : Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_CuspFormSmoothSpanNormLeShortRationalVector
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T21:02:57.66661+00:00
+-- url     : https://prove2.me/theorems/f3b25eb8-49af-535e-b490-9a11b3d84067
+-- title:
+--   Cusp Form Smooth Span Norm Le Short Rational Vector
+-- statement:
+--   Definitions and structural lemmas for Cusp Form Smooth Span Norm Le Short Rational Vector, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/InertiaEigenvalues/CuspFormSmoothSpanNormLeShortRationalVector.lean
+
+import Mathlib
+import Definitions.hex_e3.hex_83.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IdeleModuleDetDiagUnitsPosIdele
+import Definitions.hex_d8.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSiegelSetDiagNormOne
+import Definitions.hex_45.hex_df.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspRapidDecaySiegelGLOfFinite
+import Definitions.hex_83.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AutomorphicFormsFiniteGL
+import Definitions.hex_e9.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqZeroOfMemWeakIn
+import Definitions.hex_4d.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RealLieSmoothingMemSmoothAdelicFunctions
+import Definitions.hex_d5.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieDerivativeRealLieSmoothingEqDensity
+import Definitions.hex_19.hex_80.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MemL2OfSmoothVector
+import Definitions.hex_f6.hex_35.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsAddHaarMeasureVolumeLie
+import Definitions.hex_ba.hex_80.Def_GroundTheory_AutomorphicForms_ReductionFinite
+import Definitions.hex_ba.hex_bf.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MemMspan
+import Definitions.hex_0a.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DecaysOfMemSmoothSpan
+import Definitions.hex_fd.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_WordAppendSingle
+import Definitions.hex_2d.hex_56.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_KSpan
+import Definitions.hex_08.hex_35.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_GoodSmoothDecayModerateGrowthRightTranslateStatement
+import Definitions.hex_1f.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_LeSmoothOfChartDifferentiableLieDerivStableStatement
+import Definitions.hex_7f.hex_ab.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_DecaysAtShortRationalVectorsRapidKernelOperatorStatement
+import Definitions.hex_24.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModerateGrowthRapidKernelOperatorStatement
+import Definitions.hex_4c.hex_36.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HasFDerivAtRealChartRapidKernelOperatorStatement
+import Definitions.hex_fd.hex_57.Def_Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_RapidKernelIntegralConjLieDerivativeMemSpanStatement
+import Theorems.hex_24.hex_60.Thm_Formalism_L2_Col_IntAt_add
+import Theorems.hex_ac.hex_fa.Thm_Formalism_PairingDivisionLocalBalance_GeV_add
+import Theorems.hex_72.hex_44.Thm_GlobalTheory_AdelicU_IsModerate_add
+import Theorems.hex_ff.hex_1a.Thm_GlobalTheory_AdelicU_IsModerate_smul
+import Theorems.hex_5a.hex_08.Thm_GlobalTheory_AdelicU_IsRestrictedProd_smul
+import Theorems.hex_29.hex_10.Thm_GlobalTheory_AdelicU_ModerateGrowth_add
+import Theorems.hex_a1.hex_59.Thm_GlobalTheory_Cont_CoeffAt_add
+import Theorems.hex_cf.hex_16.Thm_GlobalTheory_Cont_HolValueAt_add
+import Theorems.hex_ea.hex_74.Thm_GlobalTheory_Cont_IsExtAt_add
+import Theorems.hex_e2.hex_1d.Thm_GlobalTheory_Cont_ValueAt_add
+import Theorems.hex_8a.hex_70.Thm_GlobalTheory_Eis_CosetConv_add
+import Theorems.hex_2e.hex_18.Thm_GlobalTheory_Eis_CosetConv_smul
+import Theorems.hex_c4.hex_0e.Thm_GlobalTheory_Eis_EisCoeffAt_add
+import Theorems.hex_67.hex_ee.Thm_GlobalTheory_Eis_EisValueAt_add
+import Theorems.hex_b0.hex_79.Thm_GlobalTheory_Eis_IsEisFamily_add
+import Theorems.hex_a4.hex_48.Thm_GlobalTheory_Grow_IsQuotIntL1_add
+import Theorems.hex_ea.hex_2c.Thm_GlobalTheory_Grow_IsQuotIntL1_smul
+import Theorems.hex_61.hex_dd.Thm_GlobalTheory_Grow_ModGrowthExp_add
+import Theorems.hex_e3.hex_a4.Thm_GlobalTheory_Grow_ModGrowth_add
+import Theorems.hex_0c.hex_49.Thm_GlobalTheory_Grow_RapidDec_add
+import Theorems.hex_af.hex_f2.Thm_GlobalTheory_Grow_RapidDec_smul
+import Theorems.hex_a6.hex_a5.Thm_GlobalTheory_HCParam_Transposable_add
+import Theorems.hex_45.hex_5b.Thm_GlobalTheory_HCParam_Transposable_smul
+import Theorems.hex_07.hex_ad.Thm_GlobalTheory_HasQExpansion_add
+import Theorems.hex_a8.hex_5e.Thm_GlobalTheory_LFun_Bounded_add
+import Theorems.hex_a6.hex_80.Thm_GlobalTheory_LeviHC_IsLineOf_smul
+import Theorems.hex_95.hex_76.Thm_GlobalTheory_MSpanDecay_Good_add
+import Theorems.hex_e3.hex_b6.Thm_GlobalTheory_MSpanDecay_Good_smul
+import Theorems.hex_e3.hex_6e.Thm_GlobalTheory_MSpanDecay_Growth_add
+import Theorems.hex_f5.hex_c5.Thm_GlobalTheory_MSpanDecay_Growth_smul
+import Theorems.hex_1c.hex_b6.Thm_GlobalTheory_MSpanDecay_good_zero
+import Theorems.hex_62.hex_12.Thm_GlobalTheory_NbVec_IntE_add
+import Theorems.hex_c2.hex_e7.Thm_GlobalTheory_OneRep_Repr_add
+import Theorems.hex_c4.hex_fc.Thm_GlobalTheory_OneRep_Repr_smul
+import Theorems.hex_60.hex_67.Thm_GlobalTheory_OpTrace_IsHilbertSchmidt_smul
+import Theorems.hex_3b.hex_50.Thm_GlobalTheory_OpTrace_IsTraceClass_add
+import Theorems.hex_8b.hex_4f.Thm_GlobalTheory_OpTrace_IsTraceClass_smul
+import Theorems.hex_e7.hex_e9.Thm_GlobalTheory_Orb_HasOrbInt_add
+import Theorems.hex_68.hex_12.Thm_GlobalTheory_Orb_HasOrbInt_smul
+import Theorems.hex_0a.hex_b7.Thm_GlobalTheory_Per_IsFact_smul
+import Theorems.hex_7a.hex_50.Thm_GlobalTheory_RestrMeas_IsCylProd_smul
+import Theorems.hex_6b.hex_8a.Thm_GlobalTheory_RestrMeas_IsHaarProd_smul
+import Theorems.hex_f3.hex_35.Thm_GlobalTheory_ShortVecDecay_Decays_add
+import Theorems.hex_6c.hex_16.Thm_GlobalTheory_ShortVecDecay_Decays_smul
+import Theorems.hex_08.hex_2c.Thm_GlobalTheory_Size_RapidDecSm_add
+import Theorems.hex_fa.hex_91.Thm_GlobalTheory_Size_RapidDecSm_smul
+import Theorems.hex_ed.hex_4f.Thm_GlobalTheory_SplitHecke_IntM_add
+import Theorems.hex_7a.hex_7e.Thm_GlobalTheory_StepData_IntM_add
+import Theorems.hex_a2.hex_e0.Thm_GlobalTheory_StepData_MaxM_add
+import Theorems.hex_6c.hex_27.Thm_GlobalTheory_UAut_IsCentral_add
+import Theorems.hex_54.hex_ed.Thm_GlobalTheory_UAut_IsCentral_smul
+import Theorems.hex_56.hex_c1.Thm_GroundTheory_Automorphic_IsHilbertSchmidt_add
+import Theorems.hex_2a.hex_17.Thm_GroundTheory_Automorphic_IsHilbertSchmidt_smul
+import Theorems.hex_94.hex_6c.Thm_GroundTheory_Automorphic_Reduction_HasFiniteContent_smul
+import Theorems.hex_f4.hex_00.Thm_ReciprocityTheory_L2DbarEstimates_CkR_add
+import Theorems.hex_b2.hex_8b.Thm_ReciprocityTheory_L2DbarEstimates_Ck_add
+import Theorems.hex_ce.hex_c1.Thm_ReciprocityTheory_L2DbarEstimates_Holo_add
+import Theorems.hex_39.hex_ee.Thm_ReciprocityTheory_L2DbarEstimates_SmoothR_add
+import Theorems.hex_a1.hex_05.Thm_ReciprocityTheory_L2DbarEstimates_Smooth_add
+import Theorems.hex_61.hex_9b.Thm_UpperTheory_MU_add
+import Theorems.hex_1c.hex_61.Thm_UpperTheory_MU_smul
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField Matrix MeasureTheory GlobalTheory.CuspRep GlobalTheory.CuspRep.CuspidalL2GL GlobalTheory.UnitaryBC GroundTheory.Global GroundTheory.Global.IdeleGroup
+open scoped Pointwise
+namespace GlobalTheory.MSpanDecay
+variable {E : Type} [Field E] [NumberField E] [IsTotallyComplex E] {a : ℕ}
+variable (E a) in
+
+def goodSub : Submodule ℂ (GA E a → ℂ) where
+  carrier := {F | Good F}
+  add_mem' := Good.add
+  zero_mem' := good_zero
+  smul_mem' c _ h := h.smul c
+end GlobalTheory.MSpanDecay
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_d4.Thm_GlobalTheory_T_chartLevelPair_action_finiteDatum_law
 -- name    : GlobalTheory.T.chartLevelPair_action_finiteDatum_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:20.889506+00:00
 -- url     : https://prove2.me/theorems/34d42345-f92d-5da6-89b2-f9d93bf25726

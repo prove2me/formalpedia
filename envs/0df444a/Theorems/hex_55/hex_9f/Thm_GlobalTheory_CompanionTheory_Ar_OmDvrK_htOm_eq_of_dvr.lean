@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_OmDvrK_htOm_eq_of_dvr
 -- name    : GlobalTheory.CompanionTheory.Ar.OmDvrK.htOm_eq_of_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:50:33.650848+00:00
 -- url     : https://prove2.me/theorems/559fd5cc-accf-566d-827e-f74e9cdd6ce1

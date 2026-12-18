@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_22.Thm_GlobalTheory_LineForm_ddc_omF_sub_pull
 -- name    : GlobalTheory.LineForm.ddc_omF_sub_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:39.079036+00:00
 -- url     : https://prove2.me/theorems/d6224ba6-2dad-5b41-893a-1f0fbc96da41

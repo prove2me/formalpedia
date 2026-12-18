@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_bc.Thm_GlobalTheory_ThetaLieInt_thetaIntegral_lie_eq_zero
 -- name    : GlobalTheory.ThetaLieInt.thetaIntegral_lie_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:03.335102+00:00
 -- url     : https://prove2.me/theorems/2abc3276-1945-57c4-ad37-b213968f01bd

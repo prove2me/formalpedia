@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_c1.Thm_GlobalTheory_DefiniteSmallIrred_vanish_all
 -- name    : GlobalTheory.DefiniteSmallIrred.vanish_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:16:36.247544+00:00
 -- url     : https://prove2.me/theorems/c8c16d03-da0b-5fb8-b412-858b99441783

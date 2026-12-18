@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_b4.Thm_ObfArbQC_lemma_3_15
 -- name    : ObfArbQC.lemma_3_15
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:24.533773+00:00
 -- url     : https://prove2.me/theorems/40b413bf-2b23-594e-8acf-d68c61a9f444

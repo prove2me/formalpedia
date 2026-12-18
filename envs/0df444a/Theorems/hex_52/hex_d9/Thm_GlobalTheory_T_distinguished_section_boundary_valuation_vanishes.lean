@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_d9.Thm_GlobalTheory_T_distinguished_section_boundary_valuation_vanishes
 -- name    : GlobalTheory.T.distinguished_section_boundary_valuation_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:30:46.902804+00:00
 -- url     : https://prove2.me/theorems/52d9a53c-df87-55a3-a86b-281d2d8c5f83

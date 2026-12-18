@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_15.Thm_ShadowIncapacity_corollary_S1
 -- name    : ShadowIncapacity.corollary_S1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:08.738422+00:00
 -- url     : https://prove2.me/theorems/9c156664-542b-53f3-8daa-7d24f0a9b11d

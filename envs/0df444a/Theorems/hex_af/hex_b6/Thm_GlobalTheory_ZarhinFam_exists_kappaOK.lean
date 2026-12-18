@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b6.Thm_GlobalTheory_ZarhinFam_exists_kappaOK
 -- name    : GlobalTheory.ZarhinFam.exists_kappaOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:34.138489+00:00
 -- url     : https://prove2.me/theorems/afb6c67e-8b4a-5da3-9567-f6c21d7a9341

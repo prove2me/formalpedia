@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_50.Thm_GlobalTheory_T_principalDivisor_degree_zero_finiteField_curve
 -- name    : GlobalTheory.T.principalDivisor_degree_zero_finiteField_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:25:27.341096+00:00
 -- url     : https://prove2.me/theorems/595030a8-2d0f-5b40-8bd5-28c81663f9ea

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d5.Thm_OracleDistill_theorem_3
 -- name    : OracleDistill.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:57:07.165688+00:00
 -- url     : https://prove2.me/theorems/fdd597a5-f042-5d9b-a7a9-d4c4036b5fb1

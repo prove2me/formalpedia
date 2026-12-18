@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_26.Thm_GlobalTheory_T_isProper_of_irreducible_properSpecialFibre_completeDvr
 -- name    : GlobalTheory.T.isProper_of_irreducible_properSpecialFibre_completeDvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:21.755163+00:00
 -- url     : https://prove2.me/theorems/27260cc6-fc80-5da6-b359-f68f2c002813

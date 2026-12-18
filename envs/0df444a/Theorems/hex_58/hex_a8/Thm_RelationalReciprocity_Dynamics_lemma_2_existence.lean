@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_a8.Thm_RelationalReciprocity_Dynamics_lemma_2_existence
 -- name    : RelationalReciprocity.Dynamics.lemma_2_existence
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:17:25.173499+00:00
 -- url     : https://prove2.me/theorems/58a82e9a-65e7-4e26-92c8-49dd91a1e141

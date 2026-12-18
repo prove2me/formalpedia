@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_95.Thm_GlobalTheory_ThK_UnipXStep_ev_step
 -- name    : GlobalTheory.ThK.UnipXStep.ev_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:48:59.562235+00:00
 -- url     : https://prove2.me/theorems/8b95bac3-9bd5-572d-b5a9-982a87f22469

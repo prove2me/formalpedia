@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f0.Thm_GlobalTheory_AscFin_FrameBarBF_star_eq
 -- name    : GlobalTheory.AscFin.FrameBarBF.star_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:02.235854+00:00
 -- url     : https://prove2.me/theorems/daf0a464-df1c-5548-8d38-5e0285e5121a

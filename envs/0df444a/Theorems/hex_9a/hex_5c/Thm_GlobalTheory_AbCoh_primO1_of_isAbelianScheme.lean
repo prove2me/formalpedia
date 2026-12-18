@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_5c.Thm_GlobalTheory_AbCoh_primO1_of_isAbelianScheme
 -- name    : GlobalTheory.AbCoh.primO1_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:24.244643+00:00
 -- url     : https://prove2.me/theorems/9a5c3208-56c7-5bf8-b5fb-5ceda75fb4fa

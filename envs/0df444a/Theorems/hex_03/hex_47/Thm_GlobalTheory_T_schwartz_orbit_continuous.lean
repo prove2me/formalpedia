@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_47.Thm_GlobalTheory_T_schwartz_orbit_continuous
 -- name    : GlobalTheory.T.schwartz_orbit_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:13.716629+00:00
 -- url     : https://prove2.me/theorems/03477d83-5bd4-5f9c-bc37-71435b40a005

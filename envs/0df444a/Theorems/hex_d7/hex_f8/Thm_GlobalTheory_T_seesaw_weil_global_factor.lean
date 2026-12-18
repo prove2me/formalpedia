@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_f8.Thm_GlobalTheory_T_seesaw_weil_global_factor
 -- name    : GlobalTheory.T.seesaw_weil_global_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:35:43.002022+00:00
 -- url     : https://prove2.me/theorems/d7f8256e-581f-5e58-92b2-09949c86ccbe

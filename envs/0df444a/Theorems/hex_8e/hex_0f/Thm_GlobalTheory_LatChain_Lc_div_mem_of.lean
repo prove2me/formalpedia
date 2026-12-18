@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_0f.Thm_GlobalTheory_LatChain_Lc_div_mem_of
 -- name    : GlobalTheory.LatChain.Lc.div_mem_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:05:16.618584+00:00
 -- url     : https://prove2.me/theorems/8e0f99c5-b001-5b4e-91c4-c5ba4e4447e4

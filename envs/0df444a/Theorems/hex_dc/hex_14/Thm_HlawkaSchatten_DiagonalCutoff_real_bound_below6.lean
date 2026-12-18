@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_14.Thm_HlawkaSchatten_DiagonalCutoff_real_bound_below6
 -- name    : HlawkaSchatten.DiagonalCutoff.real_bound_below6
--- status  : Open
+-- status  : Proved
 -- author  : @Nihal
 -- created : 2026-10-28T01:18:24.065232+00:00
 -- url     : https://prove2.me/theorems/dc148539-b500-4121-af35-e15ebc8c5c22

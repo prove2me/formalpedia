@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_08.Thm_GlobalTheory_RowOneCos_cell_eq
 -- name    : GlobalTheory.RowOneCos.cell_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:01.699316+00:00
 -- url     : https://prove2.me/theorems/0608f080-24fa-50b0-85fe-34ff9bd8e046

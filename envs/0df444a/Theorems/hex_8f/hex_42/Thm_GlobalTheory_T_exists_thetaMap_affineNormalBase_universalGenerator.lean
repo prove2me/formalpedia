@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_42.Thm_GlobalTheory_T_exists_thetaMap_affineNormalBase_universalGenerator
 -- name    : GlobalTheory.T.exists_thetaMap_affineNormalBase_universalGenerator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:10.443887+00:00
 -- url     : https://prove2.me/theorems/8f426b4e-17c3-50ca-a963-dfc3d6c71512

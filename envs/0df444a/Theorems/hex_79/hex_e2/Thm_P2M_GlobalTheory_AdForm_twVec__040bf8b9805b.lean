@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_e2.Thm_P2M_GlobalTheory_AdForm_twVec__040bf8b9805b
 -- name    : P2M_GlobalTheory_AdForm_twVec__040bf8b9805b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:56:23.008014+00:00
 -- url     : https://prove2.me/theorems/79e2f6e6-308f-55ae-8982-eeb635af1493

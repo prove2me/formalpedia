@@ -22936,7 +22936,7 @@
 {"parent": "AgreementTop736_Exact_Supplement_Transfer", "child": "AgreementTop736_Exact_Supplement_Layers", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.aon_reduction", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.lemma_1", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
-{"parent": "AgriChain.LandAlloc.lemma_2", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
+{"parent": "AgriChain.LandAlloc.lemma_2", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.overplanting", "child": "AgriChain_LandAlloc_Model", "via": ["statement"]}
 {"parent": "AgriChain.LandAlloc.sym_chain_prices", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
 {"parent": "AgriChain.LandAlloc.theorem_2", "child": "AgriChain_LandAlloc_Model", "via": ["solution", "statement"]}
@@ -67839,8 +67839,8 @@
 {"parent": "Apportionmentlib_PlausibleInstances", "child": "Apportionmentlib.Election.n_pos", "via": ["statement"]}
 {"parent": "Apportionmentlib_PlausibleInstances", "child": "Apportionmentlib_Basic", "via": ["statement"]}
 {"parent": "Apportionmentlib_PlausibleInstances", "child": "sum_pos_iff_exists_pos", "via": ["statement"]}
-{"parent": "ApproachRegret.Calibration.algorithm3_oracle", "child": "ApproachRegret_Calibration_Algorithms", "via": ["statement"]}
-{"parent": "ApproachRegret.Calibration.algorithm3_oracle", "child": "ApproachRegret_Calibration_Game", "via": ["statement"]}
+{"parent": "ApproachRegret.Calibration.algorithm3_oracle", "child": "ApproachRegret_Calibration_Algorithms", "via": ["solution", "statement"]}
+{"parent": "ApproachRegret.Calibration.algorithm3_oracle", "child": "ApproachRegret_Calibration_Game", "via": ["solution", "statement"]}
 {"parent": "ApproachRegret.Calibration.claim1_l1_dist", "child": "ApproachRegret_Calibration_Game", "via": ["solution", "statement"]}
 {"parent": "ApproachRegret.Calibration.display12_dist_le_regret", "child": "ApproachRegret_Calibration_Game", "via": ["solution", "statement"]}
 {"parent": "ApproachRegret.Calibration.display13_l1_duality", "child": "ApproachRegret_Calibration_Game", "via": ["solution", "statement"]}
@@ -80583,8 +80583,8 @@
 {"parent": "AuditEvasion_Costs", "child": "AuditEvasion_Model", "via": ["statement"]}
 {"parent": "AuditEvasion_CyclicPolicy", "child": "AuditEvasion_Model", "via": ["statement"]}
 {"parent": "AuditEvasion_Gamma", "child": "AuditEvasion_Model", "via": ["statement"]}
-{"parent": "AuditWhistle.Intensity.V_strictMono", "child": "AuditWhistle_Intensity_Reaction", "via": ["statement"]}
-{"parent": "AuditWhistle.Intensity.V_strictMono", "child": "AuditWhistle_Intensity_Setting", "via": ["statement"]}
+{"parent": "AuditWhistle.Intensity.V_strictMono", "child": "AuditWhistle_Intensity_Reaction", "via": ["solution", "statement"]}
+{"parent": "AuditWhistle.Intensity.V_strictMono", "child": "AuditWhistle_Intensity_Setting", "via": ["solution", "statement"]}
 {"parent": "AuditWhistle.Intensity.a1_threshold", "child": "AuditWhistle_Intensity_Reaction", "via": ["statement"]}
 {"parent": "AuditWhistle.Intensity.a1_threshold", "child": "AuditWhistle_Intensity_Setting", "via": ["statement"]}
 {"parent": "AuditWhistle.Intensity.astar_strictMono_d", "child": "AuditWhistle_Intensity_Setting", "via": ["statement"]}

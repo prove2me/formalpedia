@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_2e.Thm_GlobalTheory_T_unramified_vacuum_fixed_by_stabilizer
 -- name    : GlobalTheory.T.unramified_vacuum_fixed_by_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:11.191205+00:00
 -- url     : https://prove2.me/theorems/d22ef96b-8f9c-5448-a8f0-2858b0eb0b0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_cb.Thm_GlobalTheory_T_exists_fourier_degree_bound
 -- name    : GlobalTheory.T.exists_fourier_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:12:27.194138+00:00
 -- url     : https://prove2.me/theorems/8fcba1bf-60f0-5107-93de-65f02e54faa2

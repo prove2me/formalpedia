@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_41.Thm_CoupledLayerCodes_xyz_coupled_layer
 -- name    : CoupledLayerCodes.xyz_coupled_layer
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:23.105484+00:00
 -- url     : https://prove2.me/theorems/ce415534-b5a1-5f3f-a641-2d20825578e6

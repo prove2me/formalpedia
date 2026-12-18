@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d1.Thm_GlobalTheory_FirstRowVertex_paired_points_first_level_law
 -- name    : GlobalTheory.FirstRowVertex.paired_points_first_level_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:31:43.638587+00:00
 -- url     : https://prove2.me/theorems/93d107ed-a7fe-5d33-b6df-a133ff74b8de

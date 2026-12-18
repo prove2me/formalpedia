@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_25.Thm_CumulantFermion_lemma_3_6
 -- name    : CumulantFermion.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:05.785046+00:00
 -- url     : https://prove2.me/theorems/bf254ba6-faeb-5694-9d17-92b17e6ad401

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f1.Thm_GlobalTheory_RankTwoChern_chiLenPic_homMod_flag
 -- name    : GlobalTheory.RankTwoChern.chiLenPic_homMod_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:45:11.444792+00:00
 -- url     : https://prove2.me/theorems/8cf1d9d9-1cbc-5a9e-af2a-e94215c7d79f

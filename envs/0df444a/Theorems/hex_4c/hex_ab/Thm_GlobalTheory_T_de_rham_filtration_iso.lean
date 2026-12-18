@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_ab.Thm_GlobalTheory_T_de_rham_filtration_iso
 -- name    : GlobalTheory.T.de_rham_filtration_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:34:12.369632+00:00
 -- url     : https://prove2.me/theorems/4cab34c3-4410-5267-8ef9-f16ca0a82b32

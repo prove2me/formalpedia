@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_3f.Thm_GlobalTheory_T_flat_section_div_det_unit
 -- name    : GlobalTheory.T.flat_section_div_det_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:33.192496+00:00
 -- url     : https://prove2.me/theorems/043fd752-6f1a-5f89-912d-a749b1d2aa33

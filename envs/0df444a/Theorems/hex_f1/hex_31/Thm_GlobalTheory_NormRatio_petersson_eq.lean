@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_31.Thm_GlobalTheory_NormRatio_petersson_eq
 -- name    : GlobalTheory.NormRatio.petersson_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:56.312468+00:00
 -- url     : https://prove2.me/theorems/f131ae81-318a-5cce-842c-f93990b25995

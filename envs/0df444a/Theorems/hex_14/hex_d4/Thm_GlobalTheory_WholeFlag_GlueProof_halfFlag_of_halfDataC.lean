@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d4.Thm_GlobalTheory_WholeFlag_GlueProof_halfFlag_of_halfDataC
 -- name    : GlobalTheory.WholeFlag.GlueProof.halfFlag_of_halfDataC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:10:26.5579+00:00
 -- url     : https://prove2.me/theorems/14d4ed6c-824e-5547-814f-f6d95268a379

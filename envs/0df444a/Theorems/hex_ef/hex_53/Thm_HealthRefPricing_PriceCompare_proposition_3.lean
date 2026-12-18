@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_53.Thm_HealthRefPricing_PriceCompare_proposition_3
 -- name    : HealthRefPricing.PriceCompare.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:23:43.505055+00:00
 -- url     : https://prove2.me/theorems/ef53ec40-c2b1-4b92-92bf-107fee92608e

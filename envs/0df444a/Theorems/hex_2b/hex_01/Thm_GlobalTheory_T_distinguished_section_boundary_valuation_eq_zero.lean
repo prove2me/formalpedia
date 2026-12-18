@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_01.Thm_GlobalTheory_T_distinguished_section_boundary_valuation_eq_zero
 -- name    : GlobalTheory.T.distinguished_section_boundary_valuation_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:53.747709+00:00
 -- url     : https://prove2.me/theorems/2b01d7de-5081-5db9-8635-9065b6fcfae8

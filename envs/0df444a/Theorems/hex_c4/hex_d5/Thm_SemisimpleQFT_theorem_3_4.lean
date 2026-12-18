@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d5.Thm_SemisimpleQFT_theorem_3_4
 -- name    : SemisimpleQFT.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:11:14.4661+00:00
 -- url     : https://prove2.me/theorems/c4d5b16e-db71-4c45-97d3-13b8d1a60f93

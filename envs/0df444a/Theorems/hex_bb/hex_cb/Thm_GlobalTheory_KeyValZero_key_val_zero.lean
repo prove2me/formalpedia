@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_cb.Thm_GlobalTheory_KeyValZero_key_val_zero
 -- name    : GlobalTheory.KeyValZero.key_val_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:34.668086+00:00
 -- url     : https://prove2.me/theorems/bbcbb141-7f29-5609-8f16-fef00c5c2c57

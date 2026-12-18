@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ab.Thm_CoupledLayerCodes_cone_kernel_inclusion
 -- name    : CoupledLayerCodes.cone_kernel_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:01.322622+00:00
 -- url     : https://prove2.me/theorems/feab3213-eb99-5f22-a32d-1f1ac434f3e2

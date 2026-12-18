@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_3a.Thm_GlobalTheory_MixPolar_pol_int
 -- name    : GlobalTheory.MixPolar.pol_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:27:42.490187+00:00
 -- url     : https://prove2.me/theorems/d73acecb-3f92-53d6-8500-96ec444e21ec

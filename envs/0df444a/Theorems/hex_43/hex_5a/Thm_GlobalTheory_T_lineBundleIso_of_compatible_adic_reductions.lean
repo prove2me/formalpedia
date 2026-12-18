@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_5a.Thm_GlobalTheory_T_lineBundleIso_of_compatible_adic_reductions
 -- name    : GlobalTheory.T.lineBundleIso_of_compatible_adic_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:48.133955+00:00
 -- url     : https://prove2.me/theorems/435aa333-3347-52ed-a63d-8c8c58032a80

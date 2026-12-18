@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_1f.Thm_GlobalTheory_T_root_origin_frame_degree_bound
 -- name    : GlobalTheory.T.root_origin_frame_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:48.781225+00:00
 -- url     : https://prove2.me/theorems/501f0dd7-682c-5488-b917-7c93a2e691a0

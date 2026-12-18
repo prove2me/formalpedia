@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_0a.Thm_GlobalTheory_T_chart_potential_representation
 -- name    : GlobalTheory.T.chart_potential_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:16.802321+00:00
 -- url     : https://prove2.me/theorems/5d0a883a-b85b-5e89-a899-798302f9b651

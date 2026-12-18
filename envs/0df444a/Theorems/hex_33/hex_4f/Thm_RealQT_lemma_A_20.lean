@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_4f.Thm_RealQT_lemma_A_20
 -- name    : RealQT.lemma_A_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:41.637659+00:00
 -- url     : https://prove2.me/theorems/334f7ba8-c012-5c1b-a30f-018a2cef50e3

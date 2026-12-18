@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_db.Thm_GlobalTheory_FlagInd_flagInduces_transport
 -- name    : GlobalTheory.FlagInd.flagInduces_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:56.686593+00:00
 -- url     : https://prove2.me/theorems/76dbee51-57fe-53b7-9788-03eb26ad7b65

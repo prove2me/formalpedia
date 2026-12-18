@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1f.Thm_GlobalTheory_PoincDiag_fibreIso_eq_pow
 -- name    : GlobalTheory.PoincDiag.fibreIso_eq_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:03:55.630008+00:00
 -- url     : https://prove2.me/theorems/fa1fc8a2-ba36-53aa-8b5c-8f1149d87290

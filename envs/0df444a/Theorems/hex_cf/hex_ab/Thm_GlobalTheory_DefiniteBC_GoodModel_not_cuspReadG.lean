@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ab.Thm_GlobalTheory_DefiniteBC_GoodModel_not_cuspReadG
 -- name    : GlobalTheory.DefiniteBC.GoodModel.not_cuspReadG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:37.321749+00:00
 -- url     : https://prove2.me/theorems/cfab6f34-c267-53a4-bc43-ca38818dff8f

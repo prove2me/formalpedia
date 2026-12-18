@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_55.Thm_GlobalTheory_T_flat_constant_abs_le_nine_deep
 -- name    : GlobalTheory.T.flat_constant_abs_le_nine_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:45.31752+00:00
 -- url     : https://prove2.me/theorems/ca55c382-c0d8-511d-981a-edfdfeb1b6d9

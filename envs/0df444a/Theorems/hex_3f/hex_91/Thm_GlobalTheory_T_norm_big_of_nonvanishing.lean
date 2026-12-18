@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_91.Thm_GlobalTheory_T_norm_big_of_nonvanishing
 -- name    : GlobalTheory.T.norm_big_of_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:14.452723+00:00
 -- url     : https://prove2.me/theorems/3f91f610-4cb9-5a7c-b0c9-ef1282b0bd2f

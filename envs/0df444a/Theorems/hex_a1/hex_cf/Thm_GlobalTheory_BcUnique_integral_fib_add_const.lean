@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_cf.Thm_GlobalTheory_BcUnique_integral_fib_add_const
 -- name    : GlobalTheory.BcUnique.integral_fib_add_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:04.977425+00:00
 -- url     : https://prove2.me/theorems/a1cfbad6-425d-544c-99f5-954a65171e72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_7f.Thm_GlobalTheory_Fam_MemberFrame_tFrameAt_at_linked
 -- name    : GlobalTheory.Fam.MemberFrame.tFrameAt_at_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:24:52.693064+00:00
 -- url     : https://prove2.me/theorems/0c7f448b-53a4-5ecb-8e60-7c03b5ec1b2d

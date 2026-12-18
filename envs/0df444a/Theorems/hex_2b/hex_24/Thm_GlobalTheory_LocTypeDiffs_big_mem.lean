@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_24.Thm_GlobalTheory_LocTypeDiffs_big_mem
 -- name    : GlobalTheory.LocTypeDiffs.big_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:45.074408+00:00
 -- url     : https://prove2.me/theorems/2b244983-108c-5bc7-af04-575eb9fc97ac

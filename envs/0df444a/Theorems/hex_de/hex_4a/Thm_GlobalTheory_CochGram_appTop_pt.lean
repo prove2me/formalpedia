@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_4a.Thm_GlobalTheory_CochGram_appTop_pt
 -- name    : GlobalTheory.CochGram.appTop_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:39:45.964474+00:00
 -- url     : https://prove2.me/theorems/de4aba96-fdbf-5031-a6f7-0317693f605b

@@ -1,0 +1,38 @@
+-- Prove2me | solution 1 for P2M_ChowFormHeightComparison__chowFormHeight_of_hypotheses_462b6166c9ed
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T05:14:18.646484+00:00
+-- url     : https://prove2.me/submissions/33cbd520-5646-40c5-9af1-20e33a361d6e
+
+import Mathlib
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_ac.hex_f2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsModelOf
+import Definitions.hex_6f.hex_25.Def_Development_WeilBound_CoreStatements_MinimalPrimeDimensions_ChowFormHeightOfArch
+import Definitions.hex_e6.hex_41.Def_Development_WeilBound_CoreStatements_MinimalPrimeDimensions_IntegralOfLintegral
+import Definitions.hex_69.hex_dd.Def_Development_WeilBound_CoreStatements_HomogeneousNonvanishing_HeightBoundOfHyp
+import Definitions.hex_71.hex_44.Def_Development_AutomorphicSpectrum_Proofs_AlgebraProofs_MahlerSectionStatementHoldsStatement
+import Definitions.hex_8c.hex_d8.Def_Development_WeilBound_CoreStatements_MinimalPrimeDimensions_HermitianSectionsHeightBound
+import Theorems.hex_8b.hex_96.Thm_GlobalTheory_Published_ArCalc_arExists
+import Theorems.hex_f4.hex_9d.Thm_GlobalTheory_Published_CycleHeights_arExists
+import Theorems.hex_20.hex_ae.Thm_GlobalTheory_T_mahler_section_statement_holds
+import Theorems.hex_a3.hex_29.Thm_P2M_ChowFormHeightComparison__CF_chowFormHeight_of_arch_89dc216069fa
+import Theorems.hex_75.hex_b8.Thm_P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5
+import Theorems.hex_fb.hex_1d.Thm_P2M_ChowFormHeightComparison__CF_stCharts_3c10f88cff18
+import Theorems.hex_9b.hex_42.Thm_P2M_ChowFormHeightComparison__CF_stPts_eeb1a7f45e6f
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.BasicNotions.TH Formalism.L2.Theta ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Mean4 GlobalTheory.Mean4O
+open scoped ENNReal Classical
+namespace ChowFormHeightComparison₂
+theorem _root_.solution (h : Hypotheses2) : PositivityTheory.UnitarySelfGeneration.ChowFormHeight :=
+  ChowFormHeightComparison₂.CF.chowFormHeight_of_arch (ChowFormHeightComparison₂.CF.stArch ChowFormHeightComparison₂.CF.stPts (ChowFormHeightComparison₂.CF.stCharts ChowFormHeightComparison₂.CF.stPts)) GlobalTheory.T.mahler_section_statement_holds h.p4.arExists
+end ChowFormHeightComparison₂

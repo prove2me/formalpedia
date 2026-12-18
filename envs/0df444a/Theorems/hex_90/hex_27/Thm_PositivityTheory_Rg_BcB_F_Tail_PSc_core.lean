@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_27.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_core
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:53.2627+00:00
 -- url     : https://prove2.me/theorems/90279801-d6a5-57dd-bb6d-54f0d04f2fbc

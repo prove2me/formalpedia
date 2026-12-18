@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_24.Thm_GlobalTheory_T_arith_self_intersection_base_change
 -- name    : GlobalTheory.T.arith_self_intersection_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:50.884488+00:00
 -- url     : https://prove2.me/theorems/c124c39c-423e-5b85-81fd-223548fc69fb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_19.Thm_GlobalTheory_FlatUnitInt_flat_unit_inverse_integral
 -- name    : GlobalTheory.FlatUnitInt.flat_unit_inverse_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:15.461232+00:00
 -- url     : https://prove2.me/theorems/f1192a08-61d2-5ee1-9ac3-6cc08599e354

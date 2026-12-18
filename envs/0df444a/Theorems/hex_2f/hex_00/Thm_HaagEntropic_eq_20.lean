@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_00.Thm_HaagEntropic_eq_20
 -- name    : HaagEntropic.eq_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:34:00.503556+00:00
 -- url     : https://prove2.me/theorems/2f007ed4-f95d-5d50-86e0-f84a674f9c3f

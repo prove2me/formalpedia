@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_33.Thm_GlobalTheory_AscFin_AnnOpen_latRow_ann_open
 -- name    : GlobalTheory.AscFin.AnnOpen.latRow_ann_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:27:58.157488+00:00
 -- url     : https://prove2.me/theorems/4c33727b-a09c-5832-a702-f0d6211d38b0

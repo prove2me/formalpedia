@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_27.Thm_GlobalTheory_QVal_Inv_pint_invariant
 -- name    : GlobalTheory.QVal.Inv.pint_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:51.905576+00:00
 -- url     : https://prove2.me/theorems/e5278704-3fcf-5b72-a0b6-887c4fbb5a3c

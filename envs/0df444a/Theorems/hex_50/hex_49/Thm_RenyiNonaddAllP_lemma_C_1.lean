@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_49.Thm_RenyiNonaddAllP_lemma_C_1
 -- name    : RenyiNonaddAllP.lemma_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:15.440682+00:00
 -- url     : https://prove2.me/theorems/50493712-c4e5-5522-ae79-2f8fa787a253

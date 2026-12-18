@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ca.Thm_GlobalTheory_Mum_exists_labels_finExt_emb
 -- name    : GlobalTheory.Mum.exists_labels_finExt_emb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:23.404428+00:00
 -- url     : https://prove2.me/theorems/61ca17fc-9f34-5e11-aec3-87d4a86e31d5

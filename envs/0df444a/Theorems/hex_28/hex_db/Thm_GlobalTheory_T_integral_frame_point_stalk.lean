@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_db.Thm_GlobalTheory_T_integral_frame_point_stalk
 -- name    : GlobalTheory.T.integral_frame_point_stalk
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:48:48.681119+00:00
 -- url     : https://prove2.me/theorems/28dbdc62-f9cd-596a-b592-b3450daf1217

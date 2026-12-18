@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_22.Thm_ConstTimeSurgeryHGP_proposition_7
 -- name    : ConstTimeSurgeryHGP.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:23.331015+00:00
 -- url     : https://prove2.me/theorems/0322b5b5-c2e6-5465-87cb-68e2617bfacc

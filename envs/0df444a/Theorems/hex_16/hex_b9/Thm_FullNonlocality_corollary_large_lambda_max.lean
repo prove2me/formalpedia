@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b9.Thm_FullNonlocality_corollary_large_lambda_max
 -- name    : FullNonlocality.corollary_large_lambda_max
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:46:01.816746+00:00
 -- url     : https://prove2.me/theorems/16b92a96-e733-5a5a-b496-455b7fc9cfb3

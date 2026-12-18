@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_97.Thm_DisjointSubsys_lemma_3
 -- name    : DisjointSubsys.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:03.379486+00:00
 -- url     : https://prove2.me/theorems/86974adc-0fc3-52b8-93b2-d260a635f3df

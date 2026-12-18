@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d2.Thm_GlobalTheory_T_uniformisedGroup_endomorphisms_adjoint_pair
 -- name    : GlobalTheory.T.uniformisedGroup_endomorphisms_adjoint_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:50:26.603644+00:00
 -- url     : https://prove2.me/theorems/18d200b8-2ee0-532b-8227-c7a82fc1a095

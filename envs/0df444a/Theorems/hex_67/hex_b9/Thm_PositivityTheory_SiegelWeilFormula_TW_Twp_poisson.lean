@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_b9.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_poisson
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.poisson
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:36.697521+00:00
 -- url     : https://prove2.me/theorems/67b9bd72-5015-5047-98c4-23bdee0b98a8

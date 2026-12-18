@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e7.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_threshold_to_four
 -- name    : HlawkaSchatten.DiagonalCutoff4.real_three_threshold_to_four
--- status  : Open
+-- status  : Proved
 -- author  : @Nihal
 -- created : 2026-10-28T01:36:35.640833+00:00
 -- url     : https://prove2.me/theorems/f2e75c6b-eda8-47e1-8d1f-64207f559bc6

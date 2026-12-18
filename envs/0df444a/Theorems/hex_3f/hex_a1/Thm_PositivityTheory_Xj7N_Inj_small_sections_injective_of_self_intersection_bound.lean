@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_a1.Thm_PositivityTheory_Xj7N_Inj_small_sections_injective_of_self_intersection_bound
 -- name    : PositivityTheory.Xj7N.Inj.small_sections_injective_of_self_intersection_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:47.371489+00:00
 -- url     : https://prove2.me/theorems/3fa12f6a-0cf6-57bd-a8e9-85fecbe1392b

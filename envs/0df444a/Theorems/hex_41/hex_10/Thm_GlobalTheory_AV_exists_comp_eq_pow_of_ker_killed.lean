@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_10.Thm_GlobalTheory_AV_exists_comp_eq_pow_of_ker_killed
 -- name    : GlobalTheory.AV.exists_comp_eq_pow_of_ker_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:20.649286+00:00
 -- url     : https://prove2.me/theorems/411045d3-0286-5d1f-b704-1cf76d8d7158

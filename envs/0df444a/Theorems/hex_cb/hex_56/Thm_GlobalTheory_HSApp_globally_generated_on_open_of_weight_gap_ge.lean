@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_56.Thm_GlobalTheory_HSApp_globally_generated_on_open_of_weight_gap_ge
 -- name    : GlobalTheory.HSApp.globally_generated_on_open_of_weight_gap_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:29.013164+00:00
 -- url     : https://prove2.me/theorems/cb561c3e-2229-5f3d-960d-f1bb48702df8

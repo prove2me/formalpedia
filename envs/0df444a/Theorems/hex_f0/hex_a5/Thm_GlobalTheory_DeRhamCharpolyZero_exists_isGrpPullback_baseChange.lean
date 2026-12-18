@@ -1,0 +1,91 @@
+-- Prove2me | Theorems.hex_f0.hex_a5.Thm_GlobalTheory_DeRhamCharpolyZero_exists_isGrpPullback_baseChange
+-- name    : GlobalTheory.DeRhamCharpolyZero.exists_isGrpPullback_baseChange
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-17T23:34:02.856786+00:00
+-- url     : https://prove2.me/theorems/f0a521c0-9a17-548d-8d50-0ba121a2d13b
+-- title:
+--   De Rham Charpoly Zero: exists is Grp Pullback base Change
+-- statement:
+--   The De Rham Charpoly Zero construction uses the exists is Grp Pullback base Change property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CharpolyDeRhamHomologyAbelianVarietyCharZero.lean#L81-L85
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CharpolyDeRhamHomologyAbelianVarietyCharZero.lean#L81-L85
+
+import Mathlib
+import Definitions.hex_1e.hex_43.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsKSValueOneOfRetraction
+import Definitions.hex_87.hex_6b.Def_Development_AbelianVarietyTheory_BlockTheory_AbelianSchemeLaw_SemiAbelianSchemes
+import Definitions.hex_10.hex_56.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsDimEqOne
+import Definitions.hex_44.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsCharpolyBcMapIff
+import Definitions.hex_7b.hex_8d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharpolyEqOfIsogenyIntertwines
+import Definitions.hex_05.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeFirstDeRhamStructure
+import Definitions.hex_39.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PeriodComparisonHolds
+import Definitions.hex_ca.hex_79.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomomorphismDescendsToAlgebraic
+import Definitions.hex_3f.hex_05.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeDescendsToFinitelyGeneratedSubring
+import Definitions.hex_3a.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianVarietyHomDescendsAlgClosedCharZero
+import Definitions.hex_72.hex_99.Def_Development_AbelianVarietyTheory_Proofs_CubicalLineBundles_ExistsLinearOfIsMonHom
+import Definitions.hex_b9.hex_86.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_EqZeroOfFderivEqZero
+import Definitions.hex_a4.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PowerSumsVanishAtPlaces
+import Definitions.hex_1a.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeparatesOnSmoothOfPair
+import Definitions.hex_9d.hex_0d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ExtensionDescent_LinCombTrivG
+import Definitions.hex_c2.hex_73.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_BCTools
+import Definitions.hex_da.hex_44.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_IsGrpPullbackFactor
+import Definitions.hex_68.hex_6f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharpolyDeRhamHomologyAbelianVarietyCharZero
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_73.hex_58.Thm_GlobalTheory_AbDual_IsDual_baseChange
+import Theorems.hex_f0.hex_de.Thm_GlobalTheory_AbDual_IsPerfect_baseChange
+import Theorems.hex_2c.hex_31.Thm_GlobalTheory_DeRham_IsKSValue_baseChange
+import Theorems.hex_f9.hex_96.Thm_GlobalTheory_DeRham_IsLieImage_baseChange
+import Theorems.hex_d7.hex_be.Thm_GlobalTheory_DualCon_HasRep_baseChange
+import Theorems.hex_e3.hex_62.Thm_GlobalTheory_DualCon_Rep_baseChange
+import Theorems.hex_e9.hex_39.Thm_GlobalTheory_FamSiegel_baseChange
+import Theorems.hex_4d.hex_b7.Thm_GlobalTheory_FlagTan_IsDef_baseChange
+import Theorems.hex_55.hex_08.Thm_GlobalTheory_FlagTan_IsJacOrd_baseChange
+import Theorems.hex_bd.hex_4b.Thm_GlobalTheory_FlagTan_IsJacVal_baseChange
+import Theorems.hex_88.hex_09.Thm_GlobalTheory_FlagTan_IsKS_baseChange
+import Theorems.hex_6a.hex_0f.Thm_GlobalTheory_FlagTan_IsShift_baseChange
+import Theorems.hex_56.hex_dd.Thm_GlobalTheory_FlagTan_IsTanFrame_baseChange
+import Theorems.hex_28.hex_13.Thm_GlobalTheory_FlagTan_IsVert_baseChange
+import Theorems.hex_83.hex_73.Thm_GlobalTheory_FlagTan_IsWedgeOrd_baseChange
+import Theorems.hex_18.hex_95.Thm_GlobalTheory_FlagTan_IsWedgeVal_baseChange
+import Theorems.hex_c6.hex_bb.Thm_GlobalTheory_GtBaseChange_HasWeight_baseChange
+import Theorems.hex_c8.hex_04.Thm_GlobalTheory_HilbertSamuel_Data_IntegralBound_baseChange
+import Theorems.hex_7f.hex_bd.Thm_GlobalTheory_HilbertSamuel_Geo_Positivity_baseChange
+import Theorems.hex_ba.hex_1d.Thm_GlobalTheory_IsBicharacter_baseChange
+import Theorems.hex_f4.hex_9c.Thm_GlobalTheory_IsPerfectBicharacter_baseChange
+import Theorems.hex_d6.hex_99.Thm_GlobalTheory_IsQuasiRegularSeq_baseChange
+import Theorems.hex_57.hex_89.Thm_GlobalTheory_IsSymplecticBasis_baseChange
+import Theorems.hex_18.hex_bc.Thm_GlobalTheory_KerPow_LocGen_baseChange
+import Theorems.hex_96.hex_02.Thm_GlobalTheory_KeyFam_GeomInt_baseChange
+import Theorems.hex_4d.hex_64.Thm_GlobalTheory_KnownTwist_IsTranslate_baseChange
+import Theorems.hex_fd.hex_91.Thm_GlobalTheory_PolSpread_GrpModel_baseChange
+import Theorems.hex_e5.hex_9c.Thm_GlobalTheory_ProperLimit_GoodAt_baseChange
+import Theorems.hex_61.hex_8a.Thm_GlobalTheory_PureType_IsHomFamily_baseChange
+import Theorems.hex_9f.hex_9c.Thm_GlobalTheory_Raynaud_IsExtension_baseChange
+import Theorems.hex_99.hex_68.Thm_GlobalTheory_Raynaud_IsFormalIso_baseChange
+import Theorems.hex_2c.hex_d9.Thm_GlobalTheory_Reg_Reframe_baseChange
+import Theorems.hex_a3.hex_ac.Thm_GlobalTheory_SegreCoord_Loc_baseChange
+import Theorems.hex_6f.hex_ce.Thm_GlobalTheory_ZM_Coord_baseChange
+import Theorems.hex_16.hex_91.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_ArcWit_baseChange
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.Cris GlobalTheory.DeRham
+open scoped TensorProduct CategoryTheory.Obj
+set_option autoImplicit false
+open GlobalTheory GlobalTheory.DeRhamCharpolyZero
+open GlobalTheory.AV
+
+theorem GlobalTheory.DeRhamCharpolyZero.exists_isGrpPullback_baseChange {K : Type} (L : Type) [Field K] [Field L] [Algebra K L] {B₀ : AbVar K}
+    (f₀ : B₀ ⟶ B₀) : ∃ q : (AbVar.baseChange L B₀).X.left ⟶ B₀.X.left,
+      IsGrpPullback (AbVar.baseChange L B₀).X B₀.X (spMap (algebraMap K L)) q ∧
+      q ≫ f₀.hom.left = (AbVar.bcMap L f₀).hom.left ≫ q := by sorry

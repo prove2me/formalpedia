@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_57.Thm_FinDisclosure_Threshold_proposition_7
 -- name    : FinDisclosure.Threshold.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:20:35.490759+00:00
 -- url     : https://prove2.me/theorems/c7574c94-076d-44f9-b7d0-f4dc72355aaf

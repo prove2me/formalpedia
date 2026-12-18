@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_c8.Thm_GlobalTheory_T_polydisc_uniform_hermitian_bound
 -- name    : GlobalTheory.T.polydisc_uniform_hermitian_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:22.090634+00:00
 -- url     : https://prove2.me/theorems/03c8c704-bc58-56db-b366-9815028a063f

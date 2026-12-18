@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_3a.Thm_LeftoverQKD_remark_constant_collision
 -- name    : LeftoverQKD.remark_constant_collision
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:52.359673+00:00
 -- url     : https://prove2.me/theorems/bc3a5671-d8cc-5401-874f-5a1c4988abc4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_73.Thm_GlobalTheory_T_nonzero_theta_lift_relevant_space
 -- name    : GlobalTheory.T.nonzero_theta_lift_relevant_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:00:27.755748+00:00
 -- url     : https://prove2.me/theorems/987354e5-c9f4-51ca-b4f1-1f9d73bc851f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_4e.Thm_GlobalTheory_T_weight_lattice_span_eq_top
 -- name    : GlobalTheory.T.weight_lattice_span_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:37.153665+00:00
 -- url     : https://prove2.me/theorems/174eb470-0bd3-51f7-9150-3be310861cd2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_bf.Thm_DecCosetMoE_remark_1
 -- name    : DecCosetMoE.remark_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:51:36.519776+00:00
 -- url     : https://prove2.me/theorems/3fbfa891-9b48-54ec-ab48-46391b821f9c

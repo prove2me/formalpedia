@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_60.Thm_GlobalTheory_JetRank_globalSections_dim_le_of_intersection_bound
 -- name    : GlobalTheory.JetRank.globalSections_dim_le_of_intersection_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:40.096872+00:00
 -- url     : https://prove2.me/theorems/c860bb8d-4391-5a8f-b911-c96a7f212941

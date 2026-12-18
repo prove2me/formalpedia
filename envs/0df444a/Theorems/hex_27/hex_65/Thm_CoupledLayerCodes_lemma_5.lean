@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_65.Thm_CoupledLayerCodes_lemma_5
 -- name    : CoupledLayerCodes.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:51.341762+00:00
 -- url     : https://prove2.me/theorems/2765940e-6a69-5c58-bb28-236ce840d72e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_f5.Thm_CoherentQLDPC_theorem_14
 -- name    : CoherentQLDPC.theorem_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:07.394489+00:00
 -- url     : https://prove2.me/theorems/e9f517bb-0a68-52f1-a5c7-5edd741920dc

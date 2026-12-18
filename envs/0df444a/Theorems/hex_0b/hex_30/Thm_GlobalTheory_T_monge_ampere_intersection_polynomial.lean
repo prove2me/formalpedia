@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_30.Thm_GlobalTheory_T_monge_ampere_intersection_polynomial
 -- name    : GlobalTheory.T.monge_ampere_intersection_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:51.851076+00:00
 -- url     : https://prove2.me/theorems/0b3070a2-3ef0-5d4c-afdb-44778252fe43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9a.Thm_Prove2MeLurothDiameterThreshold_full_positive_hull
 -- name    : Prove2MeLurothDiameterThreshold.full_positive_hull
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:48.12724+00:00
 -- url     : https://prove2.me/theorems/ad9a4f61-c0ff-5d3f-8d4d-81986d1e87af

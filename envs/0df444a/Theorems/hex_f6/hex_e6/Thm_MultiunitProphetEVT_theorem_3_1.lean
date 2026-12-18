@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_e6.Thm_MultiunitProphetEVT_theorem_3_1
 -- name    : MultiunitProphetEVT.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:56:40.47348+00:00
 -- url     : https://prove2.me/theorems/f6e6ed4c-cd4d-5b0e-9906-1df607031280

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_93.Thm_GlobalTheory_CharXFB_OffPl_conjFI_stAbar
 -- name    : GlobalTheory.CharXFB.OffPl.conjFI_stAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:11.559331+00:00
 -- url     : https://prove2.me/theorems/bf930999-1a5d-59e2-85de-16bda6d407d8

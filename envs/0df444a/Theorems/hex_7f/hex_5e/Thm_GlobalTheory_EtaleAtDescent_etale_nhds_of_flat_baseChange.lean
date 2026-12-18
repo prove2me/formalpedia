@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_5e.Thm_GlobalTheory_EtaleAtDescent_etale_nhds_of_flat_baseChange
 -- name    : GlobalTheory.EtaleAtDescent.etale_nhds_of_flat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:29.501311+00:00
 -- url     : https://prove2.me/theorems/7f5e71da-60c4-541e-9f6b-2977e094b89d

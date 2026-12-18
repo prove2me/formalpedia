@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_95.Thm_GlobalTheory_DefFlat_flatExistsAt_core_alt
 -- name    : GlobalTheory.DefFlat.flatExistsAt_core_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:17:48.726511+00:00
 -- url     : https://prove2.me/theorems/1c95b7a7-40ac-596f-8dfe-170d5609e4b9

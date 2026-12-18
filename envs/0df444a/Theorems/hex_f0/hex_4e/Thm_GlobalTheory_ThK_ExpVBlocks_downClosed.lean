@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_4e.Thm_GlobalTheory_ThK_ExpVBlocks_downClosed
 -- name    : GlobalTheory.ThK.ExpVBlocks.downClosed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:19.205765+00:00
 -- url     : https://prove2.me/theorems/f04e81d1-acc8-5abc-9c98-1a60d9e391f1

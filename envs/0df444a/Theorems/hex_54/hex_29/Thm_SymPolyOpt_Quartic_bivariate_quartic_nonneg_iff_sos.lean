@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_29.Thm_SymPolyOpt_Quartic_bivariate_quartic_nonneg_iff_sos
 -- name    : SymPolyOpt.Quartic.bivariate_quartic_nonneg_iff_sos
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T07:20:36.569975+00:00
 -- url     : https://prove2.me/theorems/5429fe06-36a6-4430-9fd9-f5c02e2c19a9

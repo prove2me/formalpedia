@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_bd.Thm_GlobalTheory_T_key_degree_of_bad_reduction
 -- name    : GlobalTheory.T.key_degree_of_bad_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:48.850971+00:00
 -- url     : https://prove2.me/theorems/7dbd4ecf-a0ea-5031-872e-33951198ff57

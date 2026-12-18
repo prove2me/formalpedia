@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f3.Thm_GlobalTheory_T_config_b_constant_term_theta_lift
 -- name    : GlobalTheory.T.config_b_constant_term_theta_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:45.255497+00:00
 -- url     : https://prove2.me/theorems/e2f39840-f272-54cf-a583-13ee66118f11

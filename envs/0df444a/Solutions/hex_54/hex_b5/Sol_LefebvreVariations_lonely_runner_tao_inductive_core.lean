@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LefebvreVariations.lonely_runner_tao_inductive_core
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Gonçalo Perdigão
 -- created : 2026-11-28T22:53:45.692134+00:00
 -- url     : https://prove2.me/submissions/b73a4426-e878-4230-8f4c-3a295539f602
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_95.hex_4b.Thm_LonelyRunnerConjecture_mss_finite_checking
 

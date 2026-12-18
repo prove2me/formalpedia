@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_2f.Thm_GlobalTheory_T_flag_pair_composition_exists
 -- name    : GlobalTheory.T.flag_pair_composition_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:48:09.877487+00:00
 -- url     : https://prove2.me/theorems/a22f7f37-bcd8-52f5-95c9-4974fafac38a

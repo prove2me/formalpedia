@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_e4.Thm_GlobalTheory_ThKAutBoth_isAut_both
 -- name    : GlobalTheory.ThKAutBoth.isAut_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:04:21.747611+00:00
 -- url     : https://prove2.me/theorems/c8e41bd6-c984-5bb6-9481-b6b52312bc4b

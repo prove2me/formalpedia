@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_ed.Thm_GlobalTheory_T_exists_linearEquiv_extension_fieldBaseChange
 -- name    : GlobalTheory.T.exists_linearEquiv_extension_fieldBaseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:04.792239+00:00
 -- url     : https://prove2.me/theorems/8bed7ec9-1da0-5c17-b52d-b444d04e638b

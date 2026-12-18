@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_25.Thm_SellSuppInfo_corollary_2
 -- name    : SellSuppInfo.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:31:29.097902+00:00
 -- url     : https://prove2.me/theorems/aa252d39-d395-52fe-9eb8-13607811bf75

@@ -24040,13 +24040,13 @@
 {"parent": "SmoothedPlanted.FFK.lemma_44", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["solution", "statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_44", "child": "SmoothedPlanted_FFK_Dual", "via": ["solution", "statement"]}
 {"parent": "SmoothedPlanted.FFK.lemma_48", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["solution", "statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_51", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_51", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Theta", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.theorem_15", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["statement"]}
-{"parent": "SmoothedPlanted.FFK.theorem_15", "child": "SmoothedPlanted_FFK_SuccessEvent", "via": ["statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_51", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_51", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Reweighted", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.lemma_52", "child": "SmoothedPlanted_FFK_Theta", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.theorem_15", "child": "SmoothedPlanted_FFK_Certifiable", "via": ["solution", "statement"]}
+{"parent": "SmoothedPlanted.FFK.theorem_15", "child": "SmoothedPlanted_FFK_SuccessEvent", "via": ["solution", "statement"]}
 {"parent": "SmoothedPlanted_FFK_Consistent", "child": "SmoothedPlanted_FFK_CSP", "via": ["statement"]}
 {"parent": "SmoothedPlanted_FFK_Dual", "child": "SmoothedPlanted_FFK_ThetaPrime", "via": ["statement"]}
 {"parent": "SmoothedPlanted_FFK_Encoding", "child": "SmoothedPlanted_FFK_CSP", "via": ["statement"]}
@@ -49478,8 +49478,8 @@
 {"parent": "StationarityTest.Supplement.theorem_6_3", "child": "StationarityTest_Geometry", "via": ["statement"]}
 {"parent": "StationarityTest.Supplement.theorem_6_3", "child": "StationarityTest_Learner", "via": ["statement"]}
 {"parent": "StationarityTest.Supplement.theorem_6_3", "child": "StationarityTest_Supplement_Metastable", "via": ["statement"]}
-{"parent": "StationarityTest.corollary_A_5", "child": "StationarityTest_Geometry", "via": ["statement"]}
-{"parent": "StationarityTest.corollary_A_5", "child": "StationarityTest_Lindbladian", "via": ["statement"]}
+{"parent": "StationarityTest.corollary_A_5", "child": "StationarityTest_Geometry", "via": ["solution", "statement"]}
+{"parent": "StationarityTest.corollary_A_5", "child": "StationarityTest_Lindbladian", "via": ["solution", "statement"]}
 {"parent": "StationarityTest.corollary_A_6", "child": "StationarityTest_Geometry", "via": ["statement"]}
 {"parent": "StationarityTest.corollary_A_6", "child": "StationarityTest_Lindbladian", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_2_23", "child": "StationarityTest_Learner", "via": ["statement"]}
@@ -49489,7 +49489,7 @@
 {"parent": "StationarityTest.lemma_3_4", "child": "StationarityTest_Geometry", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_3_6", "child": "StationarityTest_Fisher", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_3_6", "child": "StationarityTest_Geometry", "via": ["statement"]}
-{"parent": "StationarityTest.lemma_5_3", "child": "StationarityTest_Geometry", "via": ["statement"]}
+{"parent": "StationarityTest.lemma_5_3", "child": "StationarityTest_Geometry", "via": ["solution", "statement"]}
 {"parent": "StationarityTest.lemma_5_4", "child": "StationarityTest_Algorithm", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_5_5", "child": "StationarityTest_Algorithm", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_5_5", "child": "StationarityTest_Learner", "via": ["statement"]}
@@ -49498,7 +49498,7 @@
 {"parent": "StationarityTest.lemma_A_4", "child": "StationarityTest_Lindbladian", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_A_7", "child": "StationarityTest_Geometry", "via": ["statement"]}
 {"parent": "StationarityTest.lemma_A_7", "child": "StationarityTest_Lindbladian", "via": ["statement"]}
-{"parent": "StationarityTest.remark_1_2", "child": "StationarityTest_Lindbladian", "via": ["statement"]}
+{"parent": "StationarityTest.remark_1_2", "child": "StationarityTest_Lindbladian", "via": ["solution", "statement"]}
 {"parent": "StationarityTest.remark_1_3", "child": "StationarityTest_Fisher", "via": ["statement"]}
 {"parent": "StationarityTest.theorem_2_22", "child": "StationarityTest_Learner", "via": ["statement"]}
 {"parent": "StationarityTest.theorem_5_1", "child": "StationarityTest_Geometry", "via": ["statement"]}
@@ -72647,23 +72647,23 @@
 {"parent": "TDApprox.Sampling.mean_recursion_instance", "child": "TDApprox_Sampling_Model", "via": ["statement"]}
 {"parent": "TDApprox.Sampling.theorem_3", "child": "TDApprox_Sampling_Model", "via": ["statement"]}
 {"parent": "TDApprox_Sampling_Model", "child": "TDApprox_Conv_Model", "via": ["statement"]}
-{"parent": "TDHamSim.QueryOptimal.Supplement.lemma_14", "child": "TDHamSim_QueryOptimal_Supplement_Reparam", "via": ["statement"]}
+{"parent": "TDHamSim.QueryOptimal.Supplement.lemma_14", "child": "TDHamSim_QueryOptimal_Supplement_Reparam", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.Supplement.theorem_15", "child": "TDHamSim_QueryOptimal_Supplement_Reparam", "via": ["statement"]}
 {"parent": "TDHamSim.QueryOptimal.eq_13", "child": "TDHamSim_QueryOptimal_Cayley", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.eq_15", "child": "TDHamSim_QueryOptimal_Cayley", "via": ["statement"]}
 {"parent": "TDHamSim.QueryOptimal.eq_45", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
-{"parent": "TDHamSim.QueryOptimal.eq_60", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
+{"parent": "TDHamSim.QueryOptimal.eq_60", "child": "TDHamSim_QueryOptimal_LCU", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.eq_81", "child": "TDHamSim_QueryOptimal_Model", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.lemma_12", "child": "TDHamSim_QueryOptimal_Model", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.lemma_3", "child": "TDHamSim_QueryOptimal_Cayley", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.lemma_5", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
 {"parent": "TDHamSim.QueryOptimal.lemma_6", "child": "TDHamSim_QueryOptimal_LCU", "via": ["solution", "statement"]}
-{"parent": "TDHamSim.QueryOptimal.lemma_9", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
+{"parent": "TDHamSim.QueryOptimal.lemma_9", "child": "TDHamSim_QueryOptimal_LCU", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.propagator_spec", "child": "TDHamSim_QueryOptimal_Model", "via": ["statement"]}
 {"parent": "TDHamSim.QueryOptimal.proposition_10", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
 {"parent": "TDHamSim.QueryOptimal.proposition_11", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
-{"parent": "TDHamSim.QueryOptimal.proposition_4", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
-{"parent": "TDHamSim.QueryOptimal.proposition_7", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
+{"parent": "TDHamSim.QueryOptimal.proposition_4", "child": "TDHamSim_QueryOptimal_LCU", "via": ["solution", "statement"]}
+{"parent": "TDHamSim.QueryOptimal.proposition_7", "child": "TDHamSim_QueryOptimal_LCU", "via": ["solution", "statement"]}
 {"parent": "TDHamSim.QueryOptimal.proposition_8", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
 {"parent": "TDHamSim.QueryOptimal.theorem_13", "child": "TDHamSim_QueryOptimal_LCU", "via": ["statement"]}
 {"parent": "TDHamSim_QueryOptimal_Cayley", "child": "TDHamSim_QueryOptimal_Model", "via": ["statement"]}
@@ -72978,8 +72978,8 @@
 {"parent": "TFIMPhaseDiagram_Classical_sampling", "child": "TFIMPhaseDiagram_Classical_ram", "via": ["statement"]}
 {"parent": "TFIMPhaseDiagram_Classical_traceSetup", "child": "TFIMPhaseDiagram_Classical_cycles", "via": ["statement"]}
 {"parent": "TFIMPhaseDiagram_Classical_trotterTarget", "child": "TFIMPhaseDiagram_Classical_ram", "via": ["statement"]}
-{"parent": "TFNPRom.fact_2", "child": "TFNPRom_IsListRecoverable", "via": ["statement"]}
-{"parent": "TFNPRom.fact_2", "child": "TFNPRom_foldedRS", "via": ["statement"]}
+{"parent": "TFNPRom.fact_2", "child": "TFNPRom_IsListRecoverable", "via": ["solution", "statement"]}
+{"parent": "TFNPRom.fact_2", "child": "TFNPRom_foldedRS", "via": ["solution", "statement"]}
 {"parent": "TFNPRom_Supplement_LonelyReduction", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
 {"parent": "TFNPRom_Supplement_LonelyReduction", "child": "TFNPRom_Supplement_lonelySol", "via": ["statement"]}
 {"parent": "TFNPRom_Supplement_SinkDagReduction", "child": "QAlgorithms_Defs_Classical", "via": ["statement"]}
@@ -87819,8 +87819,8 @@
 {"parent": "TensorNP.SymEigen.max_cubicForm_eq", "child": "TensorNP.SymEigen.theorem_9_2", "via": ["solution"]}
 {"parent": "TensorNP.SymEigen.max_cubicForm_eq", "child": "TensorNP_SymEigen_Defs", "via": ["solution", "statement"]}
 {"parent": "TensorNP.SymEigen.max_cubicForm_eq", "child": "TensorNP_SymEigen_StabTensor", "via": ["solution", "statement"]}
-{"parent": "TensorNP.SymEigen.max_cubicForm_isEigenvalue", "child": "TensorNP_SymEigen_Defs", "via": ["statement"]}
-{"parent": "TensorNP.SymEigen.max_cubicForm_isEigenvalue", "child": "TensorNP_SymEigen_StabTensor", "via": ["statement"]}
+{"parent": "TensorNP.SymEigen.max_cubicForm_isEigenvalue", "child": "TensorNP_SymEigen_Defs", "via": ["solution", "statement"]}
+{"parent": "TensorNP.SymEigen.max_cubicForm_isEigenvalue", "child": "TensorNP_SymEigen_StabTensor", "via": ["solution", "statement"]}
 {"parent": "TensorNP.SymEigen.stabTensor_symmetric_cubicForm", "child": "TensorNP_SymEigen_Defs", "via": ["solution", "statement"]}
 {"parent": "TensorNP.SymEigen.stabTensor_symmetric_cubicForm", "child": "TensorNP_SymEigen_StabTensor", "via": ["solution", "statement"]}
 {"parent": "TensorNP.SymEigen.theorem_6_9", "child": "TensorNP_SymEigen_Defs", "via": ["statement"]}

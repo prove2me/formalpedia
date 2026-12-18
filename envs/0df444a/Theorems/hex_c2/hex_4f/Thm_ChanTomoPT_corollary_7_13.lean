@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_ChanTomoPT_corollary_7_13
 -- name    : ChanTomoPT.corollary_7_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:07.643619+00:00
 -- url     : https://prove2.me/theorems/c24f47ae-0bf7-5bcb-b043-d7b0e81bdc7a

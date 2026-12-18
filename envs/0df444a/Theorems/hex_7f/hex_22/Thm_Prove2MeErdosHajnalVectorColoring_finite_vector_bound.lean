@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_22.Thm_Prove2MeErdosHajnalVectorColoring_finite_vector_bound
 -- name    : Prove2MeErdosHajnalVectorColoring.finite_vector_bound
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:33:49.804678+00:00
 -- url     : https://prove2.me/theorems/7f2291c2-42c8-5199-ac97-aae3e249c14a

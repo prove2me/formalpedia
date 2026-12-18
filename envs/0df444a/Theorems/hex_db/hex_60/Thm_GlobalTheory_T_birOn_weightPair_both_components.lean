@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_60.Thm_GlobalTheory_T_birOn_weightPair_both_components
 -- name    : GlobalTheory.T.birOn_weightPair_both_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:04.992512+00:00
 -- url     : https://prove2.me/theorems/db603937-3a6e-5bd4-9dc5-16319ac46373

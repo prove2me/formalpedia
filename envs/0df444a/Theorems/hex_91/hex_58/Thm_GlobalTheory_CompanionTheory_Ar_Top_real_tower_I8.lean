@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_58.Thm_GlobalTheory_CompanionTheory_Ar_Top_real_tower_I8
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T04:43:17.522599+00:00
 -- url     : https://prove2.me/theorems/91588cf3-31c2-5e54-b05b-78a7afa9b091

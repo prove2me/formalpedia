@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_OrArch_arch_between
 -- name    : GlobalTheory.CompanionTheory.Ar.OrArch.arch_between
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:10.06398+00:00
 -- url     : https://prove2.me/theorems/9d9b09b9-cbad-5e40-ad56-ef66f42746e1

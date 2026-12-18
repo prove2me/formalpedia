@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2d.Thm_GlobalTheory_Published_toroidalCharts_of_siegel_of_forFan
 -- name    : GlobalTheory.Published.toroidalCharts_of_siegel_of_forFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:30:42.36663+00:00
 -- url     : https://prove2.me/theorems/fe2d5996-6147-5329-9ed2-b4cf478116ba

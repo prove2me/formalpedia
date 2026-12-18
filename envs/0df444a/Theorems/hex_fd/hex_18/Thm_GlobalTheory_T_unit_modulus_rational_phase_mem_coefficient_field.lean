@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_18.Thm_GlobalTheory_T_unit_modulus_rational_phase_mem_coefficient_field
 -- name    : GlobalTheory.T.unit_modulus_rational_phase_mem_coefficient_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:38.431303+00:00
 -- url     : https://prove2.me/theorems/fd183d45-e955-5d5f-8b42-69c2b349b970

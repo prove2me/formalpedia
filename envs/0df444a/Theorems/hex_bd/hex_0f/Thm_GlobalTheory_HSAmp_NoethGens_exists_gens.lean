@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_0f.Thm_GlobalTheory_HSAmp_NoethGens_exists_gens
 -- name    : GlobalTheory.HSAmp.NoethGens.exists_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:40.687049+00:00
 -- url     : https://prove2.me/theorems/bd0fc722-732f-5090-b831-73f2c8eef46c

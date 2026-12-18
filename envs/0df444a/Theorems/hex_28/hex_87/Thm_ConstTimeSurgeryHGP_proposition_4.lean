@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_87.Thm_ConstTimeSurgeryHGP_proposition_4
 -- name    : ConstTimeSurgeryHGP.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:15.884727+00:00
 -- url     : https://prove2.me/theorems/2887e4b1-22c1-5a39-9e3e-58b1d2632009

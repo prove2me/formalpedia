@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3d.Thm_GlobalTheory_HodgeWeightPos_pshOff_th_ph
 -- name    : GlobalTheory.HodgeWeightPos.pshOff_th_ph
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:55.87105+00:00
 -- url     : https://prove2.me/theorems/b03d612f-a80d-544c-b8d6-04d9da4b6f00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_87.Thm_WilliamsonShmoys_planar_drawing_single_edge_extension__p2m_54a1693d_5f6f_41b0_b799_793fe1e71489_a2
 -- name    : WilliamsonShmoys.planar_drawing_single_edge_extension__p2m_54a1693d_5f6f_41b0_b799_793fe1e71489_a2
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:20:10.495695+00:00
 -- url     : https://prove2.me/theorems/6c8792df-3052-4680-9206-6fff099f2f1e

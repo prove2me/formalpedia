@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_4a.Thm_GlobalTheory_T_true_geometry_twist_chain_identity
 -- name    : GlobalTheory.T.true_geometry_twist_chain_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:46.26193+00:00
 -- url     : https://prove2.me/theorems/c84a897c-7f2c-5ad5-9941-c59b9e9049ea

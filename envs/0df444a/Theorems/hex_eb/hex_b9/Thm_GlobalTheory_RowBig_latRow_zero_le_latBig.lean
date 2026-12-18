@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_b9.Thm_GlobalTheory_RowBig_latRow_zero_le_latBig
 -- name    : GlobalTheory.RowBig.latRow_zero_le_latBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:38:18.04128+00:00
 -- url     : https://prove2.me/theorems/ebb96d77-f3bb-54bb-8781-902dc738b9bc

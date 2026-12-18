@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_44.Thm_P2M_GlobalTheory_QVal_Inv_right__14825759ede3
 -- name    : P2M_GlobalTheory_QVal_Inv_right__14825759ede3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:17.596587+00:00
 -- url     : https://prove2.me/theorems/93441344-a3a0-583a-9e75-52725f5904e3

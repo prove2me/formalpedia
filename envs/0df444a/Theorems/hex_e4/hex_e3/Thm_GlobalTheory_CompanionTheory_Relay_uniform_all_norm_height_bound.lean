@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e3.Thm_GlobalTheory_CompanionTheory_Relay_uniform_all_norm_height_bound
 -- name    : GlobalTheory.CompanionTheory.Relay.uniform_all_norm_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:32.079344+00:00
 -- url     : https://prove2.me/theorems/e4e36cf0-c92b-5943-b28d-3b6f282740f4

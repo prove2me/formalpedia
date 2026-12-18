@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0c.Thm_IntersubjGPT_proposition_S_4
 -- name    : IntersubjGPT.proposition_S_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:04.669887+00:00
 -- url     : https://prove2.me/theorems/9c0c7f3b-5d2d-57fd-ae33-27ae6be719bd

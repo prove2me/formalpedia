@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_dd.Thm_GlobalTheory_ThK_ZFinDom_dom
 -- name    : GlobalTheory.ThK.ZFinDom.dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:40:28.823095+00:00
 -- url     : https://prove2.me/theorems/c9dd611a-4060-58e9-b207-7b821999854c

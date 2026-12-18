@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_79.Thm_GlobalTheory_T_fockConjugates_span_depth_data
 -- name    : GlobalTheory.T.fockConjugates_span_depth_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:13.869767+00:00
 -- url     : https://prove2.me/theorems/6c791b5b-3e04-5be8-a9ad-0cb3b6264f04

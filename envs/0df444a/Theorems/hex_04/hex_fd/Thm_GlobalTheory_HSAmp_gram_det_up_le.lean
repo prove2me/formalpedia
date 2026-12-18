@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fd.Thm_GlobalTheory_HSAmp_gram_det_up_le
 -- name    : GlobalTheory.HSAmp.gram_det_up_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:56.334143+00:00
 -- url     : https://prove2.me/theorems/04fd99a6-034d-5b96-a9a3-38978df9ed8b

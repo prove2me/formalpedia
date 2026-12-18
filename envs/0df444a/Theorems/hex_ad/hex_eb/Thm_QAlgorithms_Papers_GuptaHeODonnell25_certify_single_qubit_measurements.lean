@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_eb.Thm_QAlgorithms_Papers_GuptaHeODonnell25_certify_single_qubit_measurements
 -- name    : QAlgorithms.Papers.GuptaHeODonnell25.certify_single_qubit_measurements
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-18T19:13:55.638915+00:00
 -- url     : https://prove2.me/theorems/adeb443c-c09b-4f53-941b-84922e9aadee

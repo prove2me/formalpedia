@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_2c.Thm_QCircuitGrowth_eq_11
 -- name    : QCircuitGrowth.eq_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:47.665928+00:00
 -- url     : https://prove2.me/theorems/fc2cd890-9f44-5996-a611-dcd4a3faee5f

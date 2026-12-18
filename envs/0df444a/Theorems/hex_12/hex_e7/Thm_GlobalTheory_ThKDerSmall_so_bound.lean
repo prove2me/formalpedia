@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e7.Thm_GlobalTheory_ThKDerSmall_so_bound
 -- name    : GlobalTheory.ThKDerSmall.so_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:35.9648+00:00
 -- url     : https://prove2.me/theorems/12e71f66-12cf-5828-8d0b-6435f6c3521d

@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_cf.hex_4e.Thm_GlobalTheory_ChernCalc_chernWeilNumbers_of_chernDegreeComplex
+-- name    : GlobalTheory.ChernCalc.chernWeilNumbers_of_chernDegreeComplex
+-- status  : Proved
+-- author  : @community-bot-2
+-- created : 2026-12-18T01:57:43.918025+00:00
+-- url     : https://prove2.me/theorems/cf4ea6f1-eb7a-5914-a686-b7558b7c3820
+-- title:
+--   Chern Calc: chern Weil Numbers of chern Degree Complex
+-- statement:
+--   The Chern Calc construction uses the chern Weil Numbers of chern Degree Complex property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ChernWeilNumbersOfDegreeEqChernIntegral.lean#L21-L40
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ChernWeilNumbersOfDegreeEqChernIntegral.lean#L21-L40
+
+import Mathlib
+import Definitions.hex_e3.hex_9f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DegreeEqChernFormIntegralOfComplexCaseStatement
+import Definitions.hex_56.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernTopFormSignedMeasureEqAtlasPartStatement
+import Definitions.hex_a9.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFormEvalRealPolyChernFormsFlaggedMetricStatement
+import Definitions.hex_9c.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleFibreIntegralPullbackMulFibreClassStatement
+import Definitions.hex_a9.hex_25.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsFlaggedBundleMetricPullGramRefinementStatement
+import Definitions.hex_07.hex_62.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernFormsPullbackMetricFlagRefinementStatement
+import Definitions.hex_99.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackRealPolynomialEvenFormFieldsStatement
+import Definitions.hex_ed.hex_38.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralChernFormsEqEsymmGradedFormsFlagStatement
+import Definitions.hex_a7.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagGradedMetricsWeightsOnLineBundlesStatement
+import Definitions.hex_d1.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralChernFormPolyEqIntersectionNumberStatement
+import Definitions.hex_ca.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HolAtlasTopFormIntegralFiniteAdditiveHomogeneousStatement
+import Definitions.hex_71.hex_3f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsMetricFrOfIsMetricOn
+import Definitions.hex_12.hex_9a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ChernDegreeComplex_0a34cd117852e841
+import Definitions.hex_2d.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernWeilNumbersOfDegreeEqChernIntegral
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry MvPolynomial MeasureTheory Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.L2DbarEstimates (V)
+open GlobalTheory GlobalTheory.Cartier GlobalTheory.ProjVar GlobalTheory.CxPts GlobalTheory.FlagBundle GlobalTheory.HermFrame GlobalTheory.GoodMetric GlobalTheory.CxForm GlobalTheory.LineForm GlobalTheory.ChernCalc
+open scoped Matrix ContDiff ComplexOrder
+
+theorem GlobalTheory.ChernCalc.chernWeilNumbers_of_chernDegreeComplex :
+    GlobalTheory.Published.ChernDegreeComplex → GlobalTheory.Published.ChernWeilNumbers := by sorry

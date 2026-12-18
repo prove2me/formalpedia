@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_86.Thm_GlobalTheory_T_exists_representingFamily_of_auxiliaryRepresentation
 -- name    : GlobalTheory.T.exists_representingFamily_of_auxiliaryRepresentation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:00.677404+00:00
 -- url     : https://prove2.me/theorems/89863e77-72fc-5c9e-ae6f-80d9284d1c02

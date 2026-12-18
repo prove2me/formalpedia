@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5d.Thm_GlobalTheory_T_symmetricPrincipalPolarisation_extends_semiAbelian
 -- name    : GlobalTheory.T.symmetricPrincipalPolarisation_extends_semiAbelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:57.359357+00:00
 -- url     : https://prove2.me/theorems/cc5d640d-1911-55f8-9a90-4e963506b80e

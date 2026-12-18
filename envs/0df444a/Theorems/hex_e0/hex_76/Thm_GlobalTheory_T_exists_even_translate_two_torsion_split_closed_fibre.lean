@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_76.Thm_GlobalTheory_T_exists_even_translate_two_torsion_split_closed_fibre
 -- name    : GlobalTheory.T.exists_even_translate_two_torsion_split_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:07.582482+00:00
 -- url     : https://prove2.me/theorems/e0767531-f4f2-5852-ba57-5ab3ca090cf5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d2.Thm_GlobalTheory_T_chern_class_flag_pair_independent
 -- name    : GlobalTheory.T.chern_class_flag_pair_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:15.464613+00:00
 -- url     : https://prove2.me/theorems/acd28196-1481-57ca-8d39-5756703c1503

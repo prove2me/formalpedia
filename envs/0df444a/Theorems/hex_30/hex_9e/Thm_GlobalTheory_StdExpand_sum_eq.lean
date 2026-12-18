@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_9e.Thm_GlobalTheory_StdExpand_sum_eq
 -- name    : GlobalTheory.StdExpand.sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:35.168601+00:00
 -- url     : https://prove2.me/theorems/309ebefc-ca20-505f-97bb-44b0d794d38f

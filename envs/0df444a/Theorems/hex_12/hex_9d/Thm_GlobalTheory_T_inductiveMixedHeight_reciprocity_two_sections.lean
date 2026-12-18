@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_9d.Thm_GlobalTheory_T_inductiveMixedHeight_reciprocity_two_sections
 -- name    : GlobalTheory.T.inductiveMixedHeight_reciprocity_two_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:07.905493+00:00
 -- url     : https://prove2.me/theorems/129d7f50-047a-50db-a60e-f9da17c10c03

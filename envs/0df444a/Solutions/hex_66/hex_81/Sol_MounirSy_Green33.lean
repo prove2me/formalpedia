@@ -1,0 +1,2629 @@
+-- Prove2me | solution 1 for MounirSy.Green33
+-- status  : ACCEPTED   (prove)
+-- author  : @NeedMoCompute
+-- created : 2026-12-17T20:43:14.423662+00:00
+-- url     : https://prove2.me/submissions/106dd5b1-ff5a-4de3-b57e-ae34de7c126b
+
+/-
+Thin additive bases in cyclic groups
+Mounir Sy, 17 December 2026
+Mounir Sy directed this work with OpenAI Codex.
+Lean 4.33.0 with Mathlib v4.33.0. Apache-2.0.
+
+The main theorem Green33.green_33 matches Problem 33 of Ben Green's
+100 Open Problems. The prime-order question is separate.
+DirectedCycle.diameter_two_limit gives the sharp degree asymptotic.
+
+The routing and matrix lemmas are included from result 010, Pikhurko.lean.
+See the paper for the sparse difference and representation constructions
+of C. Davis and for earlier work on additive bases.
+-/
+import Mathlib.Algebra.Field.ZMod
+import Mathlib.Algebra.Group.Pointwise.Finset.Basic
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Analysis.SpecificLimits.Basic
+import Mathlib.Combinatorics.SimpleGraph.Basic
+import Mathlib.Data.Finset.Powerset
+import Mathlib.Data.Fintype.Pi
+import Mathlib.Data.Int.ModEq
+import Mathlib.Data.Nat.Prime.Infinite
+import Mathlib.Data.PNat.Basic
+import Mathlib.Data.Sym.Sym2.Order
+import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
+import Mathlib.LinearAlgebra.Matrix.ToLinearEquiv
+import Mathlib.RingTheory.IntegralDomain
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.LinearCombination
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Topology.Algebra.Order.Field
+
+open Finset Filter
+open scoped BigOperators Topology
+noncomputable section
+
+/-! ## 1. Modular coordinates and bounds on matrix inputs -/
+
+namespace Pikhurko
+
+/-! Modular arithmetic and a simultaneous lift for pairs of integer matrices. -/
+
+theorem modSum {α : Type*} {p : ℤ} (s : Finset α) (f g : α → ℤ)
+    (h : ∀ i ∈ s, f i ≡ g i [ZMOD p]) :
+    ∑ i ∈ s, f i ≡ ∑ i ∈ s, g i [ZMOD p] := by
+  rw [Int.modEq_iff_dvd, ← sum_sub_distrib]
+  exact dvd_sum fun i hi => Int.modEq_iff_dvd.mp (h i hi)
+
+theorem invMod {x m : ℤ} (h : IsCoprime x m) : ∃ z, x * z ≡ 1 [ZMOD m] := by
+  obtain ⟨u,v,h⟩ := h
+  exact ⟨u, Int.modEq_iff_dvd.mpr ⟨v, by linear_combination -h⟩⟩
+
+theorem cancelMod {a b x m : ℤ} (h : IsCoprime x m)
+    (h' : x * a ≡ x * b [ZMOD m]) : a ≡ b [ZMOD m] :=
+  Int.modEq_iff_dvd.mpr (h.symm.dvd_of_dvd_mul_left
+    (by rw [mul_sub]; exact Int.modEq_iff_dvd.mp h'))
+
+theorem prodOneMod {α : Type*} {m : ℤ} (s : Finset α) (f : α → ℤ)
+    (h : ∀ i, f i ≡ 1 [ZMOD m]) : ∏ i ∈ s, f i ≡ 1 [ZMOD m] := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | @insert a s ha ih => simpa [prod_insert ha] using (h a).mul ih
+
+theorem coprimeOfOne {x m : ℤ} (h : x ≡ 1 [ZMOD m]) : IsCoprime x m := by
+  obtain ⟨z,hz⟩ := Int.modEq_iff_dvd.mp h
+  exact ⟨1,z,by linear_combination -hz⟩
+
+namespace Lift
+variable {J : Type} [Fintype J] [DecidableEq J]
+
+def period (m : J → ℤ) := ∏ j, m j
+def weight (m : J → ℤ) (i : J) := ∏ j ∈ univ.erase i, m j
+
+theorem weight_mul (m : J → ℤ) (i : J) : weight m i * m i = period m :=
+  prod_erase_mul univ m (mem_univ i)
+
+theorem weight_dvd (m : J → ℤ) (i : J) : weight m i ∣ period m :=
+  ⟨m i, (weight_mul m i).symm⟩
+
+theorem off_dvd {i j : J} (m : J → ℤ) (h : j ≠ i) : m j ∣ weight m i :=
+  dvd_prod_of_mem m (mem_erase.mpr ⟨h, mem_univ _⟩)
+
+theorem selectors {m : J → ℤ} (cop : Pairwise fun i j => IsCoprime (m i) (m j)) :
+    ∃ e : J → ℤ, (∀ i, weight m i ∣ e i) ∧ ∑ i, e i ≡ 1 [ZMOD period m] := by
+  have hc (i : J) : IsCoprime (weight m i) (m i) :=
+    IsCoprime.prod_left fun _ h => cop (mem_erase.mp h).1
+  choose u hu using fun i => invMod (hc i)
+  let e := fun i => weight m i * u i
+  refine ⟨e, fun i => dvd_mul_right _ _, Int.modEq_iff_dvd.mpr ?_⟩
+  apply Finset.prod_dvd_of_coprime (fun _ _ _ _ h => cop h)
+  intro j _
+  rw [← Int.modEq_iff_dvd]
+  have aux : ∑ i, e i ≡ ∑ i : J, (if i = j then 1 else 0) [ZMOD m j] := by
+    apply modSum
+    intro i _
+    split
+    · subst i; exact hu j
+    · rename_i h
+      exact Int.modEq_zero_iff_dvd.mpr (dvd_mul_of_dvd_left (off_dvd m (Ne.symm h)) _)
+  simpa using aux
+
+omit [DecidableEq J] in
+theorem mv_congr (W : Matrix J J ℤ) {v u : J → ℤ} {p : ℤ}
+    (h : ∀ i, v i ≡ u i [ZMOD p]) (i : J) :
+    W.mulVec v i ≡ W.mulVec u i [ZMOD p] :=
+  modSum univ _ _ (fun j _ => (h j).mul_left (W i j))
+
+theorem solve_mod (W : Matrix J J ℤ) {p : ℤ} (h : IsCoprime W.det p) (v : J → ℤ) :
+    ∃ y : J → ℤ, ∀ i, W.mulVec y i ≡ v i [ZMOD p] := by
+  obtain ⟨u, hu⟩ := invMod h
+  refine ⟨W.adjugate.mulVec (u • v), fun i => ?_⟩
+  rw [Matrix.mulVec_mulVec, Matrix.mul_adjugate, Matrix.smul_mulVec, Matrix.one_mulVec]
+  simpa [Pi.smul_apply, smul_eq_mul, mul_assoc] using hu.mul_right (v i)
+
+/-- A row common to the two ends reads the left input. Summing all rows
+recovers the sum of the two distinguished inputs. -/
+structure Reads (W : Matrix J J ℤ) (l r a : J) : Prop where
+  ne : l ≠ r
+  left : ∀ v, W.mulVec v a = v l
+  total : ∀ v, ∑ i, W.mulVec v i = v l + v r
+
+theorem unweight {W : Matrix J J ℤ} {m : J → ℤ}
+    (hm : ∀ i, m i ≡ 1 [ZMOD W.det]) {y : J → ℤ}
+    (hy : ∀ i, weight m i ∣ W.mulVec y i) :
+    ∃ x : J → ℤ, ∀ i, weight m i * W.mulVec x i = W.mulVec y i := by
+  choose v hv using hy
+  have hv' (i) : W.det ∣ v i - W.mulVec y i := by
+    rw [← Int.modEq_iff_dvd, hv i]
+    simpa [weight] using (prodOneMod (univ.erase i) m hm).mul_right (v i)
+  choose a ha using hv'
+  refine ⟨y + W.adjugate.mulVec a, fun i => ?_⟩
+  rw [Matrix.mulVec_add, Matrix.mulVec_mulVec, Matrix.mul_adjugate,
+      Matrix.smul_mulVec, Matrix.one_mulVec, Pi.add_apply, Pi.smul_apply, smul_eq_mul, ← ha]
+  simpa using (hv i).symm
+
+def size (W : Matrix J J ℤ) : ℤ := ∑ i, ∑ j, |W i j|
+
+omit [DecidableEq J] in
+theorem size_nonneg (W : Matrix J J ℤ) : 0 ≤ size W :=
+  sum_nonneg fun _ _ => sum_nonneg fun _ _ => abs_nonneg _
+
+omit [DecidableEq J] in
+theorem mv_bound (W : Matrix J J ℤ) {v : J → ℤ} {b : ℤ} (hb : 0 ≤ b)
+    (hv : ∀ i, |v i| ≤ b) (i : J) : |W.mulVec v i| ≤ size W * b := by
+  calc
+    _ ≤ ∑ j, |W i j * v j| := Finset.abs_sum_le_sum_abs _ _
+    _ ≤ ∑ j, |W i j| * b := sum_le_sum fun j _ => by
+      rw [abs_mul]
+      exact mul_le_mul_of_nonneg_left (hv j) (abs_nonneg _)
+    _ ≤ size W * b := by
+      rw [← sum_mul]
+      exact mul_le_mul_of_nonneg_right
+        (single_le_sum (f := fun k => ∑ j, |W k j|)
+          (fun k _ => sum_nonneg fun _ _ => abs_nonneg _) (mem_univ i)) hb
+
+theorem coord_bound {W : Matrix J J ℤ} (hw : W.det ≠ 0) {m : J → ℤ}
+    {q A : ℤ} (ha : 0 ≤ A) (hm : ∀ i, |m i - q| ≤ A) (hp : 0 < period m)
+    {x y : J → ℤ} (hxy : ∀ i, weight m i * W.mulVec x i = W.mulVec y i)
+    (hy : ∀ i, |y i| ≤ 2 * period m) (i : J) :
+    |period m * x i - q * y i| ≤ (2 * size W.adjugate * A * size W) * period m := by
+  let v := period m • x - q • y
+  have hv (j) : |W.mulVec v j| ≤ A * (size W * (2 * period m)) := by
+    have eq : W.mulVec v j = (m j - q) * W.mulVec y j := by
+      dsimp [v]
+      rw [Matrix.mulVec_sub, Matrix.mulVec_smul, Matrix.mulVec_smul, Pi.sub_apply,
+        Pi.smul_apply, Pi.smul_apply, smul_eq_mul, smul_eq_mul,
+        ← weight_mul m j, sub_mul, ← hxy j]
+      ring
+    rw [eq, abs_mul]
+    exact mul_le_mul (hm _) (mv_bound W (by omega) hy j) (abs_nonneg _) ha
+  have z := mv_bound W.adjugate (mul_nonneg ha (mul_nonneg (size_nonneg W) (by omega))) hv i
+  rw [Matrix.mulVec_mulVec, Matrix.adjugate_mul, Matrix.smul_mulVec, Matrix.one_mulVec,
+    Pi.smul_apply, smul_eq_mul, abs_mul] at z
+  calc
+    _ = |v i| := rfl
+    _ ≤ |W.det| * |v i| :=
+      le_mul_of_one_le_left (abs_nonneg _) (by have := abs_pos.mpr hw; omega)
+    _ ≤ _ := z.trans_eq (by ring)
+
+end Lift
+end Pikhurko
+
+/-! ## 2. Simultaneous integer matrices for the selected pairs -/
+
+namespace Pikhurko
+
+namespace Lift
+abbrev Row (R : Type) := Bool × Option R
+abbrev Frame (V R : Type) := V → Row R → Option R → ℤ
+variable {V R : Type} [Fintype R] [DecidableEq R]
+
+def combine (U : Frame V R) (v w : V) : Matrix (Row R) (Row R) ℤ :=
+  Matrix.of fun i j => U (if j.1 then w else v) i j.2
+
+def alpha (x : Row R → ℤ) (b : Bool) := fun i => x (b,i)
+
+def readRow (U : Frame V R) (v : V) (i : Row R) (x : Option R → ℤ) : ℤ :=
+  ∑ j, U v i j * x j
+
+omit [DecidableEq R] in
+theorem combine_apply (U : Frame V R) (v w : V) (x : Row R → ℤ) (i : Row R) :
+    (combine U v w).mulVec x i =
+    readRow U v i (alpha x false) + readRow U w i (alpha x true) := by
+  simp [Matrix.mulVec, dotProduct, Fintype.sum_prod_type, combine,
+    readRow, alpha, add_comm]
+
+structure Fits (tag : V → R → Option Bool) (U : Frame V R) : Prop where
+  total : ∀ v k, ∑ i, U v i k = if k = none then 1 else 0
+  forced : ∀ v a b, tag v a = some b → ∀ k, U v (false,some a) k =
+    if b = false ∧ k = none then 1 else 0
+
+structure Linked (tag : V → R → Option Bool) (v w : V) (a : R) : Prop where
+  left : tag v a = some false
+  right : tag w a = some true
+  sep : ∀ r, r ≠ a → tag v r = none ∨ tag w r = none
+
+theorem Fits.reads {U : Frame V R} {tag : V → R → Option Bool} (h : Fits tag U)
+    {v w a} (ha : Linked tag v w a) :
+    Reads (combine U v w) (false,none) (true,none) (false,some a) := by
+  refine ⟨by simp, fun x => ?_, fun x => ?_⟩
+  · rw [combine_apply]
+    simp [readRow, h.forced _ _ _ ha.left, h.forced _ _ _ ha.right, alpha]
+  · have tot (u : V) (z : Option R → ℤ) : ∑ i, readRow U u i z = z none := by
+      unfold readRow
+      rw [sum_comm]
+      simp_rw [← sum_mul, h.total]
+      simp
+    simp_rw [combine_apply, sum_add_distrib, tot]
+    rfl
+
+def force (tag : V → R → Option Bool) (U : Frame V R) : Frame V R
+  | v, (false,some a), k =>
+    match tag v a with
+    | none => U v (false,some a) k
+    | some b => if b = false ∧ k = none then 1 else 0
+  | v, (true,a), k => U v (true,a) k
+  | _, (false,none), _ => 0
+
+def complete (tag : V → R → Option Bool) (U : Frame V R) : Frame V R :=
+  fun v i k => force tag U v i k +
+    if i = (false,none) then (if k = none then 1 else 0) - ∑ j, force tag U v j k else 0
+
+theorem fits_complete (tag : V → R → Option Bool) (U : Frame V R) :
+    Fits tag (complete tag U) := by
+  constructor
+  · intro v k
+    simp [complete, sum_add_distrib]
+  · intro v a b hb k
+    simp [complete, force, hb]
+
+theorem onPrivate {tag : V → R → Option Bool} {U : Frame V R} {v : V} {a : R}
+    (x : Option R → ℤ) (hx : x none = 0) :
+    readRow (complete tag U) v (false,some a) x =
+      if tag v a = none then readRow U v (false,some a) x else 0 := by
+  cases h : tag v a with
+  | none => simp [readRow, complete, force, h]
+  | some b => cases b <;> simp [readRow,complete,force,h,hx]
+
+theorem onFree (tag : V → R → Option Bool) (U : Frame V R) (v : V) (a : Option R)
+    (x : Option R → ℤ) :
+    readRow (complete tag U) v (true,a) x = readRow U v (true,a) x := by
+  simp [readRow, complete, force]
+
+def wire (side : V → Bool) (f : Row R → Row R) : Frame V R :=
+  fun v i k => if (side v,k) = f i then 1 else 0
+
+theorem wire_read (side : V → Bool) (f : Row R → Row R)
+    (u : V) (i : Row R) (x : Option R → ℤ) :
+    readRow (wire side f) u i x = if side u = (f i).1 then x (f i).2 else 0 := by
+  obtain ⟨b,j,h⟩ : ∃ b j, f i = (b,j) := ⟨_,_, rfl⟩
+  by_cases e : side u = b <;> simp [readRow,wire,h,e]
+
+theorem wire_free (tag : V → R → Option Bool) {v w : V} {side : V → Bool}
+    (hv : side v = false) (hw : side w = true) (f : Row R → Row R)
+    (j : Option R) (x : Row R → ℤ) :
+    (combine (complete tag (wire side f)) v w).mulVec x (true,j) = x (f (true,j)) := by
+  rw [combine_apply,onFree,onFree,wire_read,wire_read,hv,hw]
+  cases h : f (true,j) with
+  | mk b k => cases b <;> simp [alpha]
+
+theorem wire_private {tag : V → R → Option Bool} {v w : V} {side : V → Bool}
+    (hv : side v = false) (hw : side w = true) (f : Row R → Row R)
+    (j : R) (x : Row R → ℤ) (hl : x (false,none) = 0) (hr : x (true,none) = 0)
+    (ok : tag (if (f (false,some j)).1 then w else v) j = none) :
+    (combine (complete tag (wire side f)) v w).mulVec x (false,some j) =
+      x (f (false,some j)) := by
+  rw [combine_apply, onPrivate _ hl, onPrivate _ hr, wire_read, wire_read, hv, hw]
+  cases h : f (false,some j) with
+  | mk b k =>
+    rw [h] at ok
+    cases b <;> simp at ok <;> simp [ok,alpha]
+
+theorem single_frame {tag : V → R → Option Bool} {v w : V} {a : R}
+    (ha : Linked tag v w a) :
+    ∃ U, Fits tag U ∧ (combine U v w).det ≠ 0 := by
+  classical
+  have vw : v ≠ w := by
+    intro h
+    have := ha.left
+    rw [h,ha.right] at this
+    contradiction
+  let side := fun u => decide (u = w)
+  have hv : side v = false := by simp [side,vw]
+  have hw : side w = true := by simp [side]
+  let b := fun j => decide (tag v j ≠ none)
+  let f : Row R → Row R
+    | (false,some j) => (b j,some j)
+    | (true,some j) => (!(b j),some j)
+    | (true,none) => (b a,some a)
+    | (false,none) => (false,none)
+  let U := complete tag (wire side f)
+  have hu : Fits tag U := fits_complete ..
+  refine ⟨U,hu,fun hd => ?_⟩
+  obtain ⟨x,hx,hz⟩ := Matrix.exists_mulVec_eq_zero_iff.mpr hd
+  have h := hu.reads ha
+  have hl : x (false,none) = 0 := by rw [← h.left x,hz]; rfl
+  have hr : x (true,none) = 0 := by simpa [hz,hl] using (h.total x).symm
+  have free (j) : x (f (true,j)) = 0 := (wire_free tag hv hw f j x).symm.trans (congrFun hz _)
+  have priv (j) : x (b j,some j) = 0 := by
+    by_cases ja : j = a
+    · subst j; exact free none
+    have ok : tag (if b j then w else v) j = none := by
+      by_cases q : tag v j = none
+      · simp [b,q]
+      · simpa [b,q] using (ha.sep j ja).resolve_left q
+    exact (wire_private hv hw f j x hl hr ok).symm.trans (congrFun hz _)
+  apply hx
+  funext p
+  obtain ⟨d,_|j⟩ := p
+  · cases d
+    · exact hl
+    · exact hr
+  · have first := priv j
+    have other : x (!(b j),some j) = 0 := free (some j)
+    cases he : b j <;> rw [he] at first other <;> cases d <;> first | exact first | exact other
+
+theorem modProd {I : Type} {p : ℤ} (s : Finset I) (f g : I → ℤ)
+    (h : ∀ i, f i ≡ g i [ZMOD p]) :
+    ∏ i ∈ s, f i ≡ ∏ i ∈ s, g i [ZMOD p] := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp
+  | @insert a s ha ih => rw [prod_insert ha, prod_insert ha]; exact (h a).mul ih
+
+theorem det_congr {A B : Frame V R} {p : ℤ} (h : ∀ v i k, A v i k ≡ B v i k [ZMOD p])
+    (v w : V) : (combine A v w).det ≡ (combine B v w).det [ZMOD p] := by
+  rw [Matrix.det_apply', Matrix.det_apply']
+  apply modSum
+  intro σ _
+  exact (modProd _ _ _ (fun i => h _ _ _)).mul_left _
+
+def blend (A B : Frame V R) (n : ℤ) : Frame V R :=
+  fun v i k => A v i k + n * (B v i k - A v i k)
+
+omit [DecidableEq R] in
+theorem fits_blend {tag : V → R → Option Bool} {A B : Frame V R} (h : Fits tag A)
+    (k : Fits tag B) (n : ℤ) : Fits tag (blend A B n) := by
+  constructor
+  · intro v i
+    simp [blend, sum_add_distrib, ← mul_sum, sum_sub_distrib, h.total, k.total]
+  · intro v a b hv i
+    simp [blend,h.forced v a b hv,k.forced v a b hv]
+
+theorem keep {x y m : ℤ} (hx : x ≠ 0) (h : x ≡ y [ZMOD m]) (hm : |x| < m) : y ≠ 0 := by
+  rintro rfl
+  exact (not_le.mpr hm) (Int.le_of_dvd (abs_pos.mpr hx)
+    (by rcases abs_choice x with hx | hx <;> rw [hx] <;> simpa using (Int.modEq_zero_iff_dvd.mp h)))
+
+/-- Integral specialization by two congruences. This avoids an appeal to
+genericity over an infinite field. -/
+theorem joint_frame (tag : V → R → Option Bool) (s : Finset (V × V)) :
+    ∃ U, Fits tag U ∧ ∀ z ∈ s, ∀ a, Linked tag z.1 z.2 a → (combine U z.1 z.2).det ≠ 0 := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => exact ⟨_,fits_complete tag (fun _ _ _ => 0),by simp⟩
+  | @insert z s hz ih =>
+    obtain ⟨A,ha,hs⟩ := ih
+    by_cases e : ∃ a, Linked tag z.1 z.2 a
+    · obtain ⟨a,link⟩ := e
+      obtain ⟨B,hb,good⟩ := single_frame link
+      let cost := fun y : V × V => |(combine A y.1 y.2).det|
+      let m := |(combine B z.1 z.2).det| + ∑ y ∈ s, cost y + 2
+      have ca (v i k) : A v i k ≡ blend A B m v i k [ZMOD m] :=
+        Int.modEq_iff_dvd.mpr ⟨B v i k - A v i k, by unfold blend; ring⟩
+      have cb (v i k) : B v i k ≡ blend A B m v i k [ZMOD m-1] :=
+        Int.modEq_iff_dvd.mpr ⟨B v i k - A v i k, by unfold blend; ring⟩
+      have nn (y) (_ : y ∈ s) : 0 ≤ cost y := abs_nonneg _
+      refine ⟨_, fits_blend ha hb m, ?_⟩
+      intro y hy b hyb
+      rcases mem_insert.mp hy with rfl | h
+      · apply keep good (det_congr cb _ _)
+        dsimp [m]
+        linarith only [sum_nonneg nn]
+      · apply keep (hs _ h _ hyb) (det_congr ca _ _)
+        change cost y < m
+        dsimp only [m]
+        linarith only [single_le_sum nn h, abs_nonneg (combine B z.1 z.2).det]
+    · refine ⟨A,ha,?_⟩
+      intro y hy a h
+      rcases mem_insert.mp hy with rfl | hy
+      · exact (e ⟨a,h⟩).elim
+      exact hs y hy a h
+
+def globalRow (R : Type) : Row R := (false,none)
+end Lift
+end Pikhurko
+
+/-! ## 3. Residue classes and parameters -/
+
+namespace Pikhurko
+
+/-- One copy of each ordered type pair (i < j) for each usable residue.
+Each vertex is an original type equipped with a residue. -/
+structure Routing (n Q : ℕ) where
+  verts : Finset (Fin n × ℤ)
+  bad : Finset ℤ
+  tag : (Fin n × ℤ) → Fin Q → Option Bool
+  bounds : ∀ v ∈ verts, 0 ≤ v.2 ∧ v.2 < (Q:ℤ)
+  routes : ∀ a : Fin Q, ((a.val:ℕ):ℤ) ∉ bad → ∀ i j : Fin n, i < j →
+    ∃ x y : ℤ, (i,x) ∈ verts ∧ (j,y) ∈ verts ∧ x ≠ y ∧
+      x+y ≡ (a.val:ℤ) [ZMOD (Q:ℤ)] ∧ Lift.Linked tag (i,x) (j,y) a
+
+namespace Lift
+variable {n Q : ℕ}
+abbrev Ind (Q : ℕ) := Row (Fin Q)
+abbrev Shape (n Q : ℕ) := Frame (Fin n × ℤ) (Fin Q)
+
+def allowance {J : Type} [Fintype J] [DecidableEq J] (W : Matrix J J ℤ) (A : ℤ) :=
+  2 * size W.adjugate * A * size W + 2
+
+theorem offset_coprime {q D i j : ℤ} (h : q ≡ 1 [ZMOD D]) (hd : j-i ∣ D) :
+    IsCoprime (q+D*i) (q+D*j) := by
+  have s : q+D*i ≡ 1 [ZMOD D] := by
+    simpa using h.add (Int.modEq_zero_iff_dvd.mpr (dvd_mul_right D i))
+  have t := coprimeOfOne s
+  have r := t.mul_right (t.of_isCoprime_of_dvd_right hd)
+  rw [show q+D*j = D*(j-i)+(q+D*i)*1 by ring]
+  exact r.add_mul_left_right 1
+
+def rankOf (i : Ind Q) : ℕ :=
+  if i = globalRow (Fin Q) then 0 else (Fintype.equivFin (Ind Q) i).val + 1
+
+theorem rank_inj : Function.Injective (@rankOf Q) := by
+  intro i j
+  by_cases h : i = globalRow (Fin Q) <;> by_cases k : j = globalRow (Fin Q) <;>
+    simp [rankOf,h,k,Fin.val_inj]
+
+theorem rank_bd (i : Ind Q) : rankOf i ≤ Fintype.card (Ind Q) := by
+  unfold rankOf
+  split
+  · exact Nat.zero_le _
+  · exact (Fintype.equivFin (Ind Q) i).isLt
+
+theorem rank_dvd {i j : Ind Q} (ne : i ≠ j) {N : ℕ}
+    (hN : Fintype.card (Ind Q) ≤ N) :
+    (rankOf j : ℤ) - rankOf i ∣ (N.factorial:ℤ) := by
+  have n : rankOf i ≠ rankOf j := fun h => ne (rank_inj h)
+  have := (rank_bd i).trans hN
+  have := (rank_bd j).trans hN
+  rw [← Int.natAbs_dvd_natAbs, Int.natAbs_natCast]
+  exact Nat.dvd_factorial (by omega) (by omega)
+
+theorem boundFinite {I : Type} (s : Finset I) (f : I → ℤ) :
+    ∃ B : ℕ, ∀ i ∈ s, |f i| ≤ (B:ℤ) :=
+  ⟨s.sup (fun i => (f i).natAbs), fun i hi => by
+    rw [← Int.natCast_natAbs]
+    exact_mod_cast (le_sup (f := fun i => (f i).natAbs) hi)⟩
+
+end Lift
+end Pikhurko
+
+/-! ## 4. A primitive-root graph with both axes repaired -/
+
+namespace Pikhurko
+
+namespace Sparse
+abbrev Plane := ℤ × ℤ
+
+structure Core (p H : ℤ) (U : Finset Plane) : Prop where
+  complete : ∀ a b : ℤ, ∃ u ∈ U, ∃ v ∈ U,
+    u.1-v.1 ≡ a [ZMOD (p-1)] ∧ u.2-v.2 ≡ b [ZMOD p]
+  fst : ∀ x : ℤ, -H ≤ x → x ≤ p+H → ∃ u ∈ U, u.1 = x
+  snd : ∀ y : ℤ, -H ≤ y → y ≤ p+H → ∃ u ∈ U, u.2 = y
+
+variable {p : ℕ} [Fact p.Prime]
+
+def point (g : (ZMod p)ˣ) (i : ℤ) : Plane := (i, ((g ^ i : (ZMod p)ˣ).val.val:ℤ))
+def graph (g : (ZMod p)ˣ) := (Ico (0:ℤ) (orderOf g : ℤ)).image (point g)
+
+theorem point_entry (g : (ZMod p)ˣ) (x : ℤ) :
+    ∃ u ∈ graph g, u.1 = x % (orderOf g:ℤ) ∧ u.2 = ((g^x : (ZMod p)ˣ).val.val:ℤ) := by
+  have h : 0 < (orderOf g:ℤ) := by exact_mod_cast orderOf_pos g
+  refine ⟨_,mem_image_of_mem _ (mem_Ico.mpr
+    ⟨Int.emod_nonneg x h.ne', Int.emod_lt_of_pos x h⟩),rfl,?_⟩
+  simp only [point,zpow_mod_orderOf]
+
+theorem graph_diff (g : (ZMod p)ˣ) (gen : ∀ x, x ∈ Subgroup.zpowers g)
+    {a b : ℤ} (ha : ¬(orderOf g : ℤ) ∣ a) (hb : ¬(p:ℤ) ∣ b) :
+    ∃ u ∈ graph g, ∃ v ∈ graph g,
+      u.1-v.1 ≡ a [ZMOD (orderOf g:ℤ)] ∧ u.2-v.2 ≡ b [ZMOD (p:ℤ)] := by
+  have hn : (g^a).val - (1 : ZMod p) ≠ 0 := by
+    intro h
+    exact ha (orderOf_dvd_iff_zpow_eq_one.mpr (Units.ext (sub_eq_zero.mp h)))
+  have bn : (b:ZMod p) ≠ 0 := by
+    intro h
+    exact hb (Int.modEq_zero_iff_dvd.mp ((ZMod.intCast_eq_intCast_iff b 0 p).mp (by simpa)))
+  let y := (b:ZMod p) / ((g^a).val - 1)
+  obtain ⟨j,hj⟩ := Subgroup.mem_zpowers_iff.mp (gen (Units.mk0 y (div_ne_zero bn hn)))
+  obtain ⟨u,hu,u₁,u₂⟩ := point_entry g (j+a)
+  obtain ⟨v,hv,v₁,v₂⟩ := point_entry g j
+  refine ⟨u,hu,v,hv,?_,?_⟩
+  · rw [u₁,v₁]
+    simpa using (Int.mod_modEq (j+a) (orderOf g:ℤ)).sub (Int.mod_modEq j _)
+  · rw [u₂,v₂,← ZMod.intCast_eq_intCast_iff]
+    rw [Int.cast_sub, Int.cast_natCast, Int.cast_natCast]
+    rw [ZMod.natCast_zmod_val, ZMod.natCast_zmod_val, zpow_add, Units.val_mul, hj]
+    change y * (g ^ a).val - y = (b:ZMod p)
+    simpa only [mul_sub,mul_one] using div_mul_cancel₀ (b:ZMod p) hn
+
+theorem graph_proj (g : (ZMod p)ˣ) (gen : ∀ x, x ∈ Subgroup.zpowers g)
+    (x : ℤ) (h₀ : 0 < x) (h₁ : x < (p:ℤ)) :
+    ∃ u ∈ graph g, u.2 = x := by
+  have nz : (x:ZMod p) ≠ 0 := by
+    intro h
+    have hh := ZMod.val_intCast (n := p) x
+    rw [h,Int.emod_eq_of_lt h₀.le h₁] at hh
+    simp at hh
+    omega
+  obtain ⟨j,hj⟩ := Subgroup.mem_zpowers_iff.mp (gen (Units.mk0 _ nz))
+  obtain ⟨u,hu,_,he⟩ := point_entry g j
+  refine ⟨u,hu,?_⟩
+  rw [he,hj]
+  exact (ZMod.val_intCast x).trans (Int.emod_eq_of_lt h₀.le h₁)
+
+def rulers (p T : ℕ) : Finset ℤ :=
+  Icc (-(T:ℤ)) 0 ∪ (Icc 0 (p/T:ℕ)).image (fun i : ℕ => (T:ℤ)*i)
+
+theorem rulers_card (p T : ℕ) : (rulers p T).card ≤ T + 1 + (p/T+1) := by
+  apply (card_union_le ..).trans
+  apply Nat.add_le_add _ (card_image_le.trans _)
+  · rw [Int.card_Icc]; omega
+  · simp
+
+theorem rulers_diff (p T : ℕ) (ht : 0 < T) (m : ℤ) (hm : 0 < m) (hb : m ≤ p)
+    (a : ℤ) : ∃ x ∈ rulers p T, ∃ y ∈ rulers p T, x-y ≡ a [ZMOD m] := by
+  let b := (a%m).toNat
+  have b₀ := Int.emod_nonneg a hm.ne'
+  have b₁ := Int.emod_lt_of_pos a hm
+  have bp : b ≤ p := by dsimp [b]; omega
+  have rn := Nat.mod_lt b ht
+  refine ⟨_,mem_union_right _ (mem_image_of_mem (fun i : ℕ => (T:ℤ)*i)
+    (mem_Icc.mpr ⟨Nat.zero_le _,Nat.div_le_div_right bp⟩)),
+    -((b%T:ℕ):ℤ),mem_union_left _ (mem_Icc.mpr ⟨by omega,by omega⟩),?_⟩
+  have eq : (T:ℤ)*((b/T:ℕ):ℤ) - -((b%T:ℕ):ℤ) = a%m := by
+    rw [sub_neg_eq_add,add_comm,← Int.natCast_mul,← Int.natCast_add,Nat.mod_add_div]
+    exact Int.toNat_of_nonneg b₀
+  rw [eq]
+  exact Int.mod_modEq _ _
+
+theorem core_exists (p T H : ℕ) [Fact p.Prime] (ht : 0 < T) :
+    ∃ U, Core p H U ∧ U.card ≤ p + 2*(T+p/T+H+5) := by
+  obtain ⟨g,gen⟩ := IsCyclic.exists_generator (α := (ZMod p)ˣ)
+  have op : orderOf g = p-1 := by
+    rw [orderOf_eq_card_of_forall_mem_zpowers gen,Nat.card_eq_fintype_card,
+        Fintype.card_units,ZMod.card]
+  have two := (Fact.out : p.Prime).two_le
+  have op' : (orderOf g:ℤ) = (p:ℤ)-1 := by omega
+  let pad := Icc (-(H:ℤ)) 0 ∪ Icc ((p:ℤ)-1) ((p:ℤ)+H)
+  let U := graph g ∪ (rulers p T).image (fun x => (x,0)) ∪
+    (rulers p T).image (fun y => (0,y)) ∪ pad.image (fun x => (x,x))
+  have sub : graph g ⊆ U :=
+    fun _ h => mem_union_left _ (mem_union_left _ (mem_union_left _ h))
+  have axis₁ (x) (h : x ∈ rulers p T) : (x,0) ∈ U :=
+    mem_union_left _ (mem_union_left _ (mem_union_right _ (mem_image_of_mem _ h)))
+  have axis₂ (y) (h : y ∈ rulers p T) : (0,y) ∈ U :=
+    mem_union_left _ (mem_union_right _ (mem_image_of_mem _ h))
+  have endpt (x : ℤ) (h₀ : -(H:ℤ) ≤ x) (h₁ : x ≤ (p:ℤ)+H)
+      (h : ¬(0 < x ∧ x < (p:ℤ)-1)) : (x,x) ∈ U := by
+    have hx : x ∈ pad := by simp only [pad,mem_union,mem_Icc]; omega
+    exact mem_union_right _ (mem_image_of_mem (fun i => (i,i)) hx)
+  refine ⟨U,⟨?_,?_,?_⟩,?_⟩
+  · intro a b
+    by_cases ha : (p:ℤ)-1 ∣ a
+    · obtain ⟨x,hx,y,hy,h⟩ := rulers_diff p T ht p (by omega) le_rfl b
+      exact ⟨_,axis₂ x hx,_,axis₂ y hy,by simpa using (Int.modEq_zero_iff_dvd.mpr ha).symm,h⟩
+    by_cases hb : (p:ℤ) ∣ b
+    · obtain ⟨x,hx,y,hy,h⟩ := rulers_diff p T ht ((p:ℤ)-1) (by omega) (by omega) a
+      exact ⟨_,axis₁ x hx,_,axis₁ y hy,h,by simpa using (Int.modEq_zero_iff_dvd.mpr hb).symm⟩
+    obtain ⟨u,hu,v,hv,h₁,h₂⟩ := graph_diff g gen (a := a) (by rwa [op']) hb
+    exact ⟨u,sub hu,v,sub hv,op' ▸ h₁,h₂⟩
+  · intro x h₀ h₁
+    by_cases h : 0 < x ∧ x < (p:ℤ)-1
+    · obtain ⟨u,hu,hx,_⟩ := point_entry g x
+      exact ⟨u,sub hu,hx.trans (Int.emod_eq_of_lt h.1.le (by omega))⟩
+    exact ⟨_,endpt x h₀ h₁ h,rfl⟩
+  · intro y h₀ h₁
+    by_cases h : 0 < y ∧ y < (p:ℤ)-1
+    · obtain ⟨u,hu,hx⟩ := graph_proj g gen y h.1 (by omega)
+      exact ⟨u,sub hu,hx⟩
+    exact ⟨_,endpt y h₀ h₁ h,rfl⟩
+  · have gp : (graph g).card ≤ p := by
+      apply card_image_le.trans
+      rw [Int.card_Ico]; omega
+    have pd : pad.card ≤ 2*H+3 := by
+      apply (card_union_le ..).trans
+      rw [Int.card_Icc,Int.card_Icc]; omega
+    have r := rulers_card p T
+    unfold U
+    apply (card_union_le ..).trans
+    apply (Nat.add_le_add (card_union_le ..) (card_image_le.trans pd)).trans
+    apply (Nat.add_le_add (Nat.add_le_add (card_union_le ..) (card_image_le.trans r)) le_rfl).trans
+    apply (Nat.add_le_add (Nat.add_le_add (Nat.add_le_add gp (card_image_le.trans r)) le_rfl) le_rfl).trans
+    omega
+end Sparse
+end Pikhurko
+
+/-! ## 5. Integer progressions with bounded carry corrections -/
+
+namespace Pikhurko
+
+namespace Sparse
+variable {I : Type}
+
+theorem slopesOn (s : Finset I) :
+    ∃ b : I → ℤ, (∀ i ∈ s, 0 < b i) ∧
+      ∀ i ∈ s, ∀ j ∈ s, i ≠ j → b i ≠ b j ∧ (b i - b j) ∣ b j := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => exact ⟨fun _ => 1,by simp,by simp⟩
+  | @insert a s ha ih =>
+    obtain ⟨b,pos,sep⟩ := ih
+    let t := ∏ i ∈ s, b i
+    have ht : 0 < t := prod_pos pos
+    let f := fun i => if i = a then t else b i + t
+    have old (i) (hi : i ∈ s) : f i = b i + t :=
+      if_neg (fun e : i = a => ha (e ▸ hi))
+    have new : f a = t := if_pos rfl
+    refine ⟨f,?_,?_⟩
+    · intro i hi
+      rcases mem_insert.mp hi with h|h
+      · rwa [h,new]
+      rw [old i h]
+      exact add_pos (pos i h) ht
+    · intro i hi j hj ne
+      rcases mem_insert.mp hi with hi|hi <;> rcases mem_insert.mp hj with hj|hj
+      · exact (ne (hi.trans hj.symm)).elim
+      · rw [hi,new,old j hj]
+        have := pos _ hj
+        rw [show t-(b j+t) = -b j by ring,neg_dvd]
+        exact ⟨by omega,dvd_add (dvd_refl _) (dvd_prod_of_mem b hj)⟩
+      · rw [hj,new,old i hi,add_sub_cancel_right]
+        have := pos _ hi
+        exact ⟨by omega,dvd_prod_of_mem b hi⟩
+      · rw [old i hi,old j hj,add_sub_add_right_eq_sub]
+        obtain ⟨h,d⟩ := sep _ hi _ hj ne
+        exact ⟨by omega,dvd_add d (d.trans (dvd_prod_of_mem b hj))⟩
+
+structure Palette (I : Type) where
+  F : ℤ
+  pos : 0 < F
+  b : Option I → ℤ
+  zero : b none = 0
+  step : ∀ i j, i ≠ j → ∃ d e : ℤ, |d| ≤ F ∧ |e| ≤ F ∧
+    (b i-b j)*d = F ∧ (b i-b j)*e = b j
+
+theorem factor_bound {x y z F : ℤ} (hx : x ≠ 0) (h : x*y=z) (hz : |z| ≤ F) : |y| ≤ F := by
+  rw [← h,abs_mul] at hz
+  have h₁ : 1 ≤ |x| := abs_pos.mpr hx
+  exact (le_mul_of_one_le_left (abs_nonneg y) h₁).trans hz
+
+theorem palette (I : Type) [Fintype I] : Nonempty (Palette I) := by
+  obtain ⟨b,hp,hs⟩ := slopesOn (univ : Finset I)
+  let F := ∏ i, b i
+  have pos : 0 < F := prod_pos hp
+  have bd (i : I) : b i ∣ F := dvd_prod_of_mem b (mem_univ _)
+  let a : Option I → ℤ := fun i => i.elim 0 b
+  have le (j) : |a j| ≤ F := by
+    cases j with
+    | none => simpa [a] using pos.le
+    | some j => simpa [a,abs_of_pos (hp j (mem_univ _))] using Int.le_of_dvd pos (bd j)
+  have dif (i j) (ne : i ≠ j) : a i - a j ≠ 0 ∧ (a i - a j) ∣ F ∧ (a i - a j) ∣ a j := by
+    cases i with
+    | none =>
+      cases j with
+      | none => contradiction
+      | some j => simp [a,(hp j (mem_univ _)).ne',bd j]
+    | some i =>
+      cases j with
+      | none => simp [a,(hp i (mem_univ _)).ne',bd i]
+      | some j =>
+        obtain ⟨n,h⟩ := hs _ (mem_univ i) _ (mem_univ j) (fun e => ne (congrArg some e))
+        exact ⟨sub_ne_zero.mpr n,h.trans (bd _),h⟩
+  refine ⟨⟨F,pos,a,rfl,?_⟩⟩
+  intro i j ne
+  obtain ⟨n,⟨d,hd⟩,⟨e,he⟩⟩ := dif i j ne
+  exact ⟨d,e,factor_bound n hd.symm (abs_of_pos pos).le,factor_bound n he.symm (le j),
+    hd.symm,he.symm⟩
+
+def pad (P : Palette I) := P.F + P.F*P.F
+
+theorem pad_pos (P : Palette I) : 0 < pad P := add_pos P.pos (mul_pos P.pos P.pos)
+
+structure Channel (P : Palette I) where
+  R : ℤ
+  T : ℤ
+  inv : ℤ
+  pos : 0 < T
+  le : T ≤ R
+  close : R-T ≤ P.F
+  good : P.F * inv ≡ 1 [ZMOD T]
+
+namespace Channel
+variable {P : Palette I} (c : Channel P)
+
+def slope (i : Option I) := P.b i * c.inv
+def values := Icc (-pad P) (c.R + pad P)
+def line (i : Option I) (x : ℤ) := x + c.R*(c.slope i * x)
+
+theorem rp : 0 < c.R := c.pos.trans_le c.le
+
+theorem line_none (x) : c.line none x = x := by simp [line,slope,P.zero]
+
+theorem solve_step (i j : Option I) (h : i ≠ j) :
+    ∃ d k : ℤ, |k| ≤ pad P ∧ (c.slope i - c.slope j)*d ≡ 1 [ZMOD c.T] ∧
+      (c.slope i - c.slope j)*k ≡ 1 + c.R * c.slope j [ZMOD c.T] := by
+  obtain ⟨d,e,hd,he,h₁,h₂⟩ := P.step i j h
+  have h₀ : (c.slope i - c.slope j)*d ≡ 1 [ZMOD c.T] := by
+    rw [slope,slope,← sub_mul, mul_right_comm, h₁]
+    exact c.good
+  have h₃ : (c.slope i - c.slope j)*e = c.slope j := by
+    rw [slope,slope,← sub_mul,mul_right_comm,h₂]
+  refine ⟨d,d+(c.R-c.T)*e,?_,h₀,?_⟩
+  · apply (abs_add_le ..).trans
+    rw [abs_mul,abs_of_nonneg (sub_nonneg.mpr c.le)]
+    exact add_le_add hd (mul_le_mul c.close he (abs_nonneg _) P.pos.le)
+  · have hm : c.R-c.T ≡ c.R [ZMOD c.T] := Int.modEq_iff_dvd.mpr ⟨1,by ring⟩
+    rw [mul_add, mul_left_comm _ (c.R-c.T), h₃]
+    exact h₀.add (hm.mul_right _)
+
+theorem line_pair (i j : Option I) (ij : i ≠ j) (z : ℤ) :
+    ∃ x ∈ c.values, ∃ y ∈ c.values, c.line i x + c.line j y ≡ z [ZMOD c.R*c.T] := by
+  let s := z%c.R
+  have s₀ : 0 ≤ s := Int.emod_nonneg _ c.rp.ne'
+  have s₁ : s < c.R := Int.emod_lt_of_pos _ c.rp
+  obtain ⟨t,ht⟩ : c.R ∣ z-s := Int.modEq_iff_dvd.mp (Int.mod_modEq ..)
+  obtain ⟨d,k,hk,inv,cor⟩ := c.solve_step i j ij
+  let x₀ := (d*(t-c.slope j*s)) % c.T
+  have x₁ : 0 ≤ x₀ := Int.emod_nonneg _ c.pos.ne'
+  have x₂ : x₀ < c.R := (Int.emod_lt_of_pos _ c.pos).trans_le c.le
+  have eq : (c.slope i - c.slope j)*x₀ ≡ t-c.slope j*s [ZMOD c.T] := by
+    refine ((Int.mod_modEq _ _).mul_left _).trans ?_
+    rw [← mul_assoc]
+    simpa using inv.mul_right (t-c.slope j*s)
+  let b : ℤ := if x₀ ≤ s then 0 else 1
+  let x := x₀ - k*b
+  let y := s+c.R*b-x
+  have hxy : x ∈ c.values ∧ y ∈ c.values := by
+    obtain ⟨h₀,h₁⟩ := abs_le.mp hk
+    have := pad_pos P
+    simp only [values,mem_Icc,x,y,b]
+    split <;> simp only [mul_zero,mul_one] <;> omega
+  have hi : c.slope i*x + c.slope j*y + b ≡ t [ZMOD c.T] := by
+    have e := (eq.sub (cor.mul_right b)).add_right (c.slope j*(s+c.R*b)+b)
+    convert e using 1 <;> (try unfold y x) <;> ring
+  obtain ⟨a,ha⟩ := Int.modEq_iff_dvd.mp hi
+  refine ⟨x,hxy.1,y,hxy.2,Int.modEq_iff_dvd.mpr ⟨a,?_⟩⟩
+  have lo : x+y = s+c.R*b := by unfold y; ring
+  unfold line
+  linear_combination ht + c.R*ha - lo
+
+theorem line_mod (i : Option I) (x : ℤ) : c.line i x ≡ x [ZMOD c.R] :=
+  Int.modEq_iff_dvd.mpr ⟨-(c.slope i*x),by unfold line; ring⟩
+
+theorem high_digit {s z : ℤ} (h : s ≡ z [ZMOD c.R]) :
+    ∃ k ∈ Ico (0:ℤ) c.T, s+c.R*k ≡ z [ZMOD c.R*c.T] := by
+  obtain ⟨a,ha⟩ := Int.modEq_iff_dvd.mp h
+  refine ⟨a%c.T,mem_Ico.mpr ⟨Int.emod_nonneg _ c.pos.ne', Int.emod_lt_of_pos _ c.pos⟩,?_⟩
+  have eq : z = s+c.R*a := by omega
+  rw [eq]
+  exact (Int.mod_modEq a c.T).mul_left'.add_left s
+
+theorem mixed (i : I) (u z : ℤ) :
+    ∃ x ∈ c.values, ∃ k ∈ Ico (0:ℤ) c.T,
+      u+c.R*k+c.line (some i) x ≡ z [ZMOD c.R*c.T] := by
+  let x := (z-u)%c.R
+  have hx : x ∈ c.values := by
+    have := pad_pos P
+    have l : 0 ≤ x := Int.emod_nonneg _ c.rp.ne'
+    have r : x < c.R := Int.emod_lt_of_pos _ c.rp
+    exact mem_Icc.mpr ⟨by omega,by omega⟩
+  have e : u + c.line (some i) x ≡ z [ZMOD c.R] := by
+    simpa using ((c.line_mod (some i) x).trans (Int.mod_modEq _ _)).add_left u
+  obtain ⟨k,hk,e'⟩ := c.high_digit e
+  exact ⟨x,hx,k,hk,by rwa [add_right_comm]⟩
+
+end Channel
+end Sparse
+end Pikhurko
+
+/-! ## 6. A single sparse-difference block -/
+
+namespace Pikhurko
+
+namespace Sparse
+def diff (A B : Finset ℤ) := (A ×ˢ B).image (fun z => z.1-z.2)
+
+theorem diff_card (A B : Finset ℤ) : (diff A B).card ≤ A.card * B.card :=
+  card_image_le.trans_eq (card_product ..)
+
+theorem diff_mem {A B : Finset ℤ} {x y} (hx : x ∈ A) (hy : y ∈ B) :
+    x-y ∈ diff A B := mem_image.mpr ⟨(x,y),mem_product.mpr ⟨hx,hy⟩,rfl⟩
+
+def covers (D : ℤ) (A B : Finset ℤ) : Prop :=
+  ∀ z : ℤ, ∃ x ∈ A, ∃ y ∈ B, x+y ≡ z [ZMOD D]
+
+theorem covers.flip {D : ℤ} {A B} (h : covers D A B) : covers D B A := by
+  intro z
+  obtain ⟨x,hx,y,hy,he⟩ := h z
+  exact ⟨y,hy,x,hx,by rwa [add_comm]⟩
+
+def symSums {α : Type} (f : α → ℤ) (s : Finset α) :=
+  (s ×ˢ s).image (fun z => f z.1 + f z.2)
+
+theorem sym_card {α : Type} (f : α → ℤ) (s : Finset α) :
+    2*(symSums f s).card ≤ s.card*(s.card+1) := by
+  classical
+  induction s using Finset.induction_on with
+  | empty => simp [symSums]
+  | @insert a s ha ih =>
+    have sub : symSums f (insert a s) ⊆
+        symSums f s ∪ (insert a s).image (fun b => f a + f b) := by
+      intro z hz
+      obtain ⟨⟨x,y⟩,hxy,rfl⟩ := mem_image.mp hz
+      obtain ⟨hx,hy⟩ := mem_product.mp hxy
+      dsimp only at hx hy ⊢
+      rcases mem_insert.mp hx with e|h
+      · subst x; exact mem_union_right _ (mem_image_of_mem _ hy)
+      rcases mem_insert.mp hy with e|k
+      · subst y; exact mem_union_right _ (mem_image.mpr ⟨x,hx,add_comm ..⟩)
+      exact mem_union_left _ (mem_image.mpr ⟨(x,y),mem_product.mpr ⟨h,k⟩,rfl⟩)
+    have le := (card_le_card sub).trans ((card_union_le ..).trans (Nat.add_le_add_left card_image_le _))
+    rw [card_insert_of_notMem ha] at le ⊢
+    nlinarith only [ih,le]
+
+variable {I : Type} {P : Palette I}
+
+structure Gadget (P : Palette I) where
+  c : Channel P
+  d : Channel P
+  rel : c.R = d.R - 1
+  U : Finset Plane
+  core : Core d.R (pad P) U
+  A : ℤ
+  B : ℤ
+  left : c.R*c.T ∣ B
+  right : d.R*d.T ∣ A
+  sum : A + B = 1
+  cop : IsCoprime (c.R*c.T) (d.R*d.T)
+
+namespace Gadget
+variable (G : Gadget P)
+
+def modn := G.c.R * G.c.T * (G.d.R * G.d.T)
+def pack (x y : ℤ) := G.A*x + G.B*y
+def base (u : Plane) := G.pack u.1 u.2
+
+def L := (G.U ×ˢ Ico (0:ℤ) G.c.T).image
+  (fun z => G.pack (z.1.1+G.c.R*z.2) z.1.2)
+def R := (G.U ×ˢ Ico (0:ℤ) G.d.T).image
+  (fun z => G.pack (G.d.R-z.1.1) (G.d.R-z.1.2+G.d.R*z.2))
+def O (i : I) := (G.c.values ×ˢ G.d.values).image
+  (fun z => G.pack (G.c.line (some i) z.1) (G.d.line (some i) z.2))
+
+theorem memL {u : Plane} (hu : u ∈ G.U) {k : ℤ} (hk : k ∈ Ico (0:ℤ) G.c.T) :
+    G.pack (u.1+G.c.R*k) u.2 ∈ G.L :=
+  mem_image.mpr ⟨(u,k),mem_product.mpr ⟨hu,hk⟩,rfl⟩
+
+theorem memR {u : Plane} (hu : u ∈ G.U) {k : ℤ} (hk : k ∈ Ico (0:ℤ) G.d.T) :
+    G.pack (G.d.R-u.1) (G.d.R-u.2+G.d.R*k) ∈ G.R :=
+  mem_image.mpr ⟨(u,k),mem_product.mpr ⟨hu,hk⟩,rfl⟩
+
+theorem memO (i : I) {x y : ℤ} (hx : x ∈ G.c.values) (hy : y ∈ G.d.values) :
+    G.pack (G.c.line (some i) x) (G.d.line (some i) y) ∈ G.O i :=
+  mem_image.mpr ⟨(x,y),mem_product.mpr ⟨hx,hy⟩,rfl⟩
+
+theorem packed {x y x' y' z : ℤ}
+    (h₁ : x+x' ≡ z [ZMOD G.c.R*G.c.T]) (h₂ : y+y' ≡ z [ZMOD G.d.R*G.d.T]) :
+    G.pack x y + G.pack x' y' ≡ z [ZMOD G.modn] := by
+  rw [Int.modEq_iff_dvd]
+  have eq : z-(G.pack x y+G.pack x' y') = G.A*(z-(x+x')) + G.B*(z-(y+y')) := by
+    unfold pack
+    linear_combination -z * G.sum
+  rw [eq]
+  exact G.cop.mul_dvd
+    (dvd_add (dvd_mul_of_dvd_right (Int.modEq_iff_dvd.mp h₁) _) (dvd_mul_of_dvd_left G.left _))
+    (dvd_add (dvd_mul_of_dvd_left G.right _) (dvd_mul_of_dvd_right (Int.modEq_iff_dvd.mp h₂) _))
+
+theorem LR : covers G.modn G.L G.R := by
+  intro z
+  obtain ⟨u,hu,v,hv,huv,hvu⟩ := G.core.complete (z-G.d.R) (z-G.d.R)
+  rw [← G.rel] at huv
+  obtain ⟨k,hk,ek⟩ := G.c.high_digit (huv.add_right G.d.R)
+  obtain ⟨l,hl,el⟩ := G.d.high_digit (hvu.add_right G.d.R)
+  refine ⟨_,G.memL hu hk,_,G.memR hv hl,G.packed ?_ ?_⟩
+  · convert ek using 1 <;> ring
+  · convert el using 1 <;> ring
+
+theorem LO (i : I) : covers G.modn G.L (G.O i) := by
+  intro z
+  obtain ⟨a,ha,y,hy,eq⟩ := G.d.line_pair none (some i) (by simp) z
+  rw [G.d.line_none] at eq
+  obtain ⟨u,hu,e⟩ := G.core.snd a (mem_Icc.mp ha).1 (mem_Icc.mp ha).2
+  obtain ⟨x,hx,k,hk,h⟩ := G.c.mixed i u.1 z
+  exact ⟨_,G.memL hu hk,_,G.memO i hx hy,G.packed h (by rwa [e])⟩
+
+theorem RO (i : I) : covers G.modn G.R (G.O i) := by
+  intro z
+  obtain ⟨a,ha,x,hx,eq⟩ := G.c.line_pair none (some i) (by simp) z
+  rw [G.c.line_none] at eq
+  obtain ⟨lo,hi⟩ := mem_Icc.mp ha
+  have := G.rel
+  obtain ⟨u,hu,e⟩ := G.core.fst (G.d.R-a) (by omega) (by omega)
+  obtain ⟨y,hy,k,hk,h⟩ := G.d.mixed i (G.d.R-u.2) z
+  exact ⟨_,G.memR hu hk,_,G.memO i hx hy,G.packed (by rwa [e,sub_sub_cancel]) h⟩
+
+theorem OO (i j : I) (h : i ≠ j) : covers G.modn (G.O i) (G.O j) := by
+  intro z
+  have ne : some i ≠ some j := mt Option.some.inj h
+  obtain ⟨x,hx,x',hx',hx₀⟩ := G.c.line_pair _ _ ne z
+  obtain ⟨y,hy,y',hy',hy₀⟩ := G.d.line_pair _ _ ne z
+  exact ⟨_,G.memO i hx hy,_,G.memO j hx' hy',G.packed hx₀ hy₀⟩
+
+variable [DecidableEq I]
+
+def labels (a b i : I) := if i = a then G.L else if i = b then G.R else G.O i
+
+theorem cross (a b i j : I) (h : i ≠ j) :
+    covers G.modn (G.labels a b i) (G.labels a b j) := by
+  unfold labels
+
+  by_cases ia : i = a
+  · have ja : j ≠ a := fun e => h (ia.trans e.symm)
+    rw [if_pos ia, if_neg ja]
+    split
+    · exact G.LR
+    · exact G.LO _
+  rw [if_neg ia]
+  by_cases ib : i = b
+  · have jb : j ≠ b := fun e => h (ib.trans e.symm)
+    rw [if_pos ib,if_neg jb]
+    split
+    · exact G.LR.flip
+    · exact G.RO _
+  rw [if_neg ib]
+  split
+  · exact (G.LO _).flip
+  split
+  · exact (G.RO _).flip
+  exact G.OO _ _ h
+
+omit [DecidableEq I] in
+theorem minusLR : (diff G.L G.R).card ≤
+    (symSums G.base G.U).card * (G.c.T.toNat * G.d.T.toNat) := by
+  let T := Ico (0:ℤ) G.c.T ×ˢ Ico (0:ℤ) G.d.T
+  let f := fun w : ℤ × (ℤ × ℤ) => w.1 + G.A * (G.c.R*w.2.1-G.d.R) -
+    G.B*(G.d.R+G.d.R*w.2.2)
+  have sub : diff G.L G.R ⊆ (symSums G.base G.U ×ˢ T).image f := by
+    intro z hz
+    obtain ⟨⟨b,d⟩,hbd,rfl⟩ := mem_image.mp hz
+    obtain ⟨hb,hd⟩ := mem_product.mp hbd
+    dsimp only at hb hd ⊢
+    obtain ⟨⟨u,k⟩,h₁,rfl⟩ := mem_image.mp hb
+    obtain ⟨⟨v,l⟩,h₂,rfl⟩ := mem_image.mp hd
+    obtain ⟨hu,hk⟩ := mem_product.mp h₁
+    obtain ⟨hv,hl⟩ := mem_product.mp h₂
+    have hm : G.base u + G.base v ∈ symSums G.base G.U :=
+      mem_image.mpr ⟨(u,v),mem_product.mpr ⟨hu,hv⟩,rfl⟩
+    refine mem_image.mpr ⟨(G.base u + G.base v,k,l),mem_product.mpr
+      ⟨hm,mem_product.mpr ⟨hk,hl⟩⟩,?_⟩
+    dsimp only [f,base,pack]
+    ring
+  exact (card_le_card sub).trans (card_image_le.trans (by simp [T,card_product,Int.card_Ico]))
+
+omit [DecidableEq I] in
+theorem minusLL : (diff G.L G.L).card ≤
+    (G.U.card * G.U.card) * (2*G.c.T.toNat+1) := by
+  let T := Icc (-G.c.T) G.c.T
+  let f := fun w : (Plane × Plane) × ℤ => G.base w.1.1 - G.base w.1.2 + G.A * G.c.R * w.2
+  have sub : diff G.L G.L ⊆ ((G.U ×ˢ G.U) ×ˢ T).image f := by
+    intro z hz
+    obtain ⟨⟨b,d⟩,hbd,rfl⟩ := mem_image.mp hz
+    obtain ⟨hb,hd⟩ := mem_product.mp hbd
+    dsimp only at hb hd ⊢
+    obtain ⟨⟨u,k⟩,h₁,rfl⟩ := mem_image.mp hb
+    obtain ⟨⟨v,l⟩,h₂,rfl⟩ := mem_image.mp hd
+    obtain ⟨hu,hk⟩ := mem_product.mp h₁
+    obtain ⟨hv,hl⟩ := mem_product.mp h₂
+    have hm : k-l ∈ T := by
+      have kl : 0 ≤ k ∧ k < G.c.T := mem_Ico.mp hk
+      have ll : 0 ≤ l ∧ l < G.c.T := mem_Ico.mp hl
+      exact mem_Icc.mpr ⟨by omega,by omega⟩
+    refine mem_image.mpr ⟨((u,v),k-l),mem_product.mpr
+      ⟨mem_product.mpr ⟨hu,hv⟩,hm⟩,?_⟩
+    dsimp only [f,base,pack]
+    ring
+  apply (card_le_card sub).trans
+  apply card_image_le.trans
+  rw [card_product,card_product]
+  apply Nat.mul_le_mul_left
+  unfold T; rw [Int.card_Icc]; omega
+
+structure Budget (M : ℕ) : Prop where
+  large : 4 ≤ M
+  u : G.U.card ≤ M
+  t : G.c.T.toNat ≤ M
+  s : G.d.T.toNat ≤ M
+  v : G.c.values.card ≤ M
+  w : G.d.values.card ≤ M
+
+theorem card_labels {M : ℕ} (h : G.Budget M) (a b i : I) :
+    (G.labels a b i).card ≤ M*M := by
+  unfold labels
+  split
+  · apply card_image_le.trans
+    rw [card_product,Int.card_Ico,sub_zero]
+    exact Nat.mul_le_mul h.u h.t
+  split
+  · apply card_image_le.trans
+    rw [card_product,Int.card_Ico,sub_zero]
+    exact Nat.mul_le_mul h.u h.s
+  apply card_image_le.trans
+  rw [card_product]
+  exact Nat.mul_le_mul h.v h.w
+
+theorem special {M : ℕ} (h : G.Budget M) (a b : I) :
+    4 * (diff (G.labels a b a) (G.labels a b b)).card ≤ 3 * ((M*M)*(M*M)) := by
+  have hm := h.large
+  by_cases ab : b = a
+  · subst b
+    simp only [labels, if_true]
+    have bd := G.minusLL.trans (Nat.mul_le_mul (Nat.mul_le_mul h.u h.u)
+      (show 2*G.c.T.toNat+1 ≤ 2*M+1 by have := h.t; omega))
+    have le : 4*(2*M+1) ≤ 3*(M*M) := by nlinarith
+    apply (Nat.mul_le_mul_left 4 bd).trans
+    nlinarith only [Nat.mul_le_mul_left (M*M) le]
+  simp only [labels, if_true, if_neg ab]
+  have bd := G.minusLR.trans (Nat.mul_le_mul_left _ (Nat.mul_le_mul h.t h.s))
+  have u := h.u
+  have le : 4*(symSums G.base G.U).card ≤ 3*(M*M) := by
+    nlinarith [sym_card G.base G.U,Nat.mul_le_mul u (Nat.add_le_add_right u 1)]
+  apply (Nat.mul_le_mul_left 4 bd).trans
+  nlinarith only [Nat.mul_le_mul_right (M*M) le]
+end Gadget
+end Sparse
+end Pikhurko
+
+/-! ## 7. Products and the simultaneous sparse family -/
+
+namespace Pikhurko
+
+namespace Sparse
+variable {I : Type} (P : Palette I)
+
+theorem coprime_prime {p : ℕ} (hp : p.Prime) {x : ℤ} (h : 0 < x) (hx : x < p) :
+    IsCoprime x (p:ℤ) := by
+  have hc := Nat.coprime_of_lt_prime (show x.toNat ≠ 0 by omega)
+    (show x.toNat < p by omega) hp
+  simpa [Int.toNat_of_nonneg h.le] using Nat.isCoprime_iff_coprime.mpr hc.symm
+
+theorem build_gadget {p T : ℕ} (hp : p.Prime) (h : P.F+2 < (p:ℤ)) (ht : 0 < T) :
+    ∃ G : Gadget P, G.Budget (p + 2*(T+p/T+(pad P).toNat+5)) ∧
+      ((p:ℤ)-P.F-2)^4 ≤ G.modn := by
+  let _ : Fact p.Prime := ⟨hp⟩
+  let s := (p:ℤ)-1 - ((p:ℤ)-2)%P.F
+  have fp := P.pos
+  have lo := Int.emod_nonneg ((p:ℤ)-2) fp.ne'
+  have hi := Int.emod_lt_of_pos ((p:ℤ)-2) fp
+  have hb : (p:ℤ)-P.F-2 ≤ s ∧ s ≤ (p:ℤ)-1 ∧ (p:ℤ)-1-s ≤ P.F := by
+    dsimp [s]; omega
+  have sp : 0 < s := by omega
+  have sc : IsCoprime P.F s := by
+    apply IsCoprime.symm
+    apply coprimeOfOne
+    rw [Int.modEq_iff_dvd]
+    have d := Int.modEq_iff_dvd.mp (Int.mod_modEq ((p:ℤ)-2) P.F)
+    rw [show 1-s = -(((p:ℤ)-2) - ((p:ℤ)-2)%P.F) by unfold s; ring]
+    exact dvd_neg.mpr d
+  obtain ⟨k,hk⟩ := invMod sc
+  obtain ⟨l,hl⟩ := invMod (coprime_prime hp fp (by omega))
+  let c : Channel P := ⟨(p:ℤ)-1,s,k,sp,hb.2.1,hb.2.2,hk⟩
+  let d : Channel P := ⟨p,p,l,by omega,le_rfl,by omega,hl⟩
+  have cp : IsCoprime ((p:ℤ)-1) (p:ℤ) := coprime_prime hp (by omega) (by omega)
+  have sq := coprime_prime hp sp (by omega)
+  have cop : IsCoprime (c.R*c.T) (d.R*d.T) := (cp.mul_left sq).mul_right (cp.mul_left sq)
+  obtain ⟨a,b,ab⟩ := cop
+  obtain ⟨U,hu,hcard⟩ := core_exists p T (pad P).toNat ht
+  have np := pad_pos P
+  have div_nonneg : (0:ℤ) ≤ (p:ℤ) / T := Int.ediv_nonneg (by positivity) (by positivity)
+  rw [Int.toNat_of_nonneg np.le] at hu
+  let G : Gadget P := ⟨c,d,rfl,U,hu,b*(d.R*d.T),a*(c.R*c.T),
+    dvd_mul_left _ _,dvd_mul_left _ _,by rwa [add_comm],(cp.mul_left sq).mul_right (cp.mul_left sq)⟩
+  refine ⟨G,⟨by omega, hcard, ?_, ?_, ?_, ?_⟩,?_⟩
+  · change s.toNat ≤ _; omega
+  · change (p:ℤ).toNat ≤ _; omega
+  · change (Icc (-pad P) ((p:ℤ)-1+pad P)).card ≤ _
+    rw [Int.card_Icc]; omega
+  · change (Icc (-pad P) ((p:ℤ)+pad P)).card ≤ _
+    rw [Int.card_Icc]; omega
+  · change ((p:ℤ)-P.F-2)^4 ≤ ((p:ℤ)-1)*s*((p:ℤ)*p)
+    let v := (p:ℤ)-P.F-2
+    have hv : 0 ≤ v := by unfold v; omega
+    have vl : v ≤ (p:ℤ)-1 := by unfold v; omega
+    have vp : v ≤ (p:ℤ) := by omega
+    rw [show ((p:ℤ)-P.F-2)^4 = v*v*(v*v) by unfold v; ring]
+    exact mul_le_mul (mul_le_mul vl hb.1 hv (by omega))
+      (mul_le_mul vp vp hv (by omega)) (mul_nonneg hv hv) (mul_nonneg (by omega) sp.le)
+
+/-- Every ordered pair, including a diagonal pair, can be singled out
+for a difference discount, while every two different labels add onto
+the entire cyclic group. The modulus and bounds work for all choices. -/
+theorem big_block (I : Type) [Fintype I] (K N : ℕ) :
+    ∃ M L D : ℕ, 0 < M ∧ 0 < L ∧ N ≤ L ∧ L^4 ≤ D ∧ K*M ≤ (K+1)*L ∧
+      ∀ a b : I, ∃ A : I → Finset ℤ, (∀ i, (A i).card ≤ M*M) ∧
+        (∀ i j, i ≠ j → covers D (A i) (A j)) ∧
+        4 * (diff (A a) (A b)).card ≤ 3 * ((M*M)*(M*M)) := by
+  classical
+  obtain ⟨P⟩ := palette I
+  let T := 4*(K+1)
+  let B := P.F.toNat + 2
+  let C := T + (pad P).toNat + 5
+  obtain ⟨p,large,hp⟩ := Nat.exists_infinite_primes (N+B+1+4*K*C+2*(K+1)*B)
+  have fp := P.pos
+  have bound : P.F+2 < (p:ℤ) := by unfold B at large; omega
+  obtain ⟨G,hM,hD⟩ := build_gadget P hp bound (show 0 < T by dsimp [T]; omega)
+  let M := p + 2*(T+p/T+(pad P).toNat+5)
+  let L := p-B
+  have ll : 0 < L := by unfold L; omega
+  have ll' : (L:ℤ) = (p:ℤ)-P.F-2 := by unfold L; unfold B at *; omega
+  refine ⟨M,L,G.modn.toNat,by unfold M; omega,ll,by unfold L; omega,?_,?_,?_⟩
+  · rw [← ll'] at hD
+    have hn : 0 ≤ G.modn := (by positivity : (0:ℤ) ≤ (L:ℤ)^4).trans hD
+    rw [← Int.toNat_of_nonneg hn] at hD
+    exact_mod_cast hD
+  · have t : T * (p/T) ≤ p := Nat.mul_div_le _ _
+    have pd : 4*K*(p/T) ≤ p := (Nat.mul_le_mul_right _ (by dsimp [T]; omega : 4*K ≤ T)).trans t
+    have pe : L+B=p := Nat.sub_add_cancel (by omega)
+    have me : M = p + 2*(C + p/T) := by dsimp [M,C]; omega
+    rw [me]
+    nlinarith only [pd, large, Nat.zero_le N, pe, congrArg (fun x => K*x) pe]
+  · intro a b
+    have hn : 0 ≤ G.modn := (by positivity : (0:ℤ) ≤ ((p:ℤ)-P.F-2)^4).trans hD
+    exact ⟨G.labels a b,G.card_labels hM a b,by rw [Int.toNat_of_nonneg hn]; exact G.cross a b,
+      G.special hM a b⟩
+
+def mix (D : ℕ) (A B : Finset ℤ) :=
+  (A ×ˢ B).image fun z => z.1 + (D:ℤ)*z.2
+
+theorem mem_mix {D : ℕ} {A B : Finset ℤ} {x y : ℤ} (hx : x ∈ A) (hy : y ∈ B) :
+    x+(D:ℤ)*y ∈ mix D A B :=
+  mem_image.mpr ⟨(x,y),mem_product.mpr ⟨hx,hy⟩,rfl⟩
+
+theorem mix_card (D : ℕ) (A B : Finset ℤ) : (mix D A B).card ≤ A.card * B.card :=
+  card_image_le.trans_eq (card_product ..)
+
+theorem mix_cover {D E : ℕ} {A B A' B' : Finset ℤ}
+    (h : covers D A A') (k : covers E B B') :
+    covers ((D*E : ℕ):ℤ) (mix D A B) (mix D A' B') := by
+  intro z
+  obtain ⟨x,hx,x',hx',e⟩ := h z
+  obtain ⟨t,ht⟩ := Int.modEq_iff_dvd.mp e
+  obtain ⟨y,hy,y',hy',f⟩ := k t
+  obtain ⟨b,hb⟩ := Int.modEq_iff_dvd.mp f
+  refine ⟨_,mem_mix hx hy,_,mem_mix hx' hy',Int.modEq_iff_dvd.mpr ⟨b,?_⟩⟩
+  push_cast
+  linear_combination ht + (D:ℤ) * hb
+
+theorem mix_diff (D : ℕ) (A B A' B' : Finset ℤ) :
+    (diff (mix D A B) (mix D A' B')).card ≤ (diff A A').card * (diff B B').card := by
+  apply le_trans _ (mix_card D (diff A A') (diff B B'))
+  apply card_le_card
+  intro z hz
+  obtain ⟨⟨s,t⟩,hst,rfl⟩ := mem_image.mp hz
+  obtain ⟨hs,ht⟩ := mem_product.mp hst
+  dsimp only at hs ht ⊢
+  obtain ⟨⟨x,y⟩,hx,rfl⟩ := mem_image.mp hs
+  obtain ⟨⟨u,v⟩,hu,rfl⟩ := mem_image.mp ht
+  obtain ⟨hx,hy⟩ := mem_product.mp hx
+  obtain ⟨hu,hv⟩ := mem_product.mp hu
+  dsimp only at hx hy hu hv ⊢
+  rw [show x+D*y-(u+D*v) = x-u+(D:ℤ)*(y-v) by ring]
+  exact mem_mix (diff_mem hx hu) (diff_mem hy hv)
+
+def BlockBound (I : Type) (D M : ℕ) (s : Finset (I × I)) : Prop :=
+  ∃ A : I → Finset ℤ, (∀ i, (A i).card ≤ M) ∧
+    (∀ i j, i ≠ j → covers D (A i) (A j)) ∧
+    ∀ z ∈ s, 4 * (diff (A z.1) (A z.2)).card ≤ 3 * (M*M)
+
+theorem stock_one {D M : ℕ}
+    (h : ∀ a b : I, ∃ A : I → Finset ℤ, (∀ i, (A i).card ≤ M) ∧
+      (∀ i j, i ≠ j → covers D (A i) (A j)) ∧
+        4 * (diff (A a) (A b)).card ≤ 3 * (M*M)) (s : Finset (I × I)) :
+    BlockBound I (D^s.card) (M^s.card) s := by
+  classical
+  induction s using Finset.induction_on with
+  | empty =>
+    simp only [card_empty,pow_zero]
+    refine ⟨fun _ => {0},by simp,?_,by simp⟩
+    intro i j _ z
+    exact ⟨0,by simp,0,by simp,by simp [Int.ModEq]⟩
+  | @insert z s hz ih =>
+    obtain ⟨A,hA,cA,dA⟩ := h z.1 z.2
+    obtain ⟨B,hB,cB,dB⟩ := ih
+    rw [card_insert_of_notMem hz,pow_succ',pow_succ']
+    refine ⟨fun i => mix D (A i) (B i), fun i =>
+      (mix_card ..).trans (Nat.mul_le_mul (hA _) (hB _)),
+      fun i j he => mix_cover (D := D) (E := D^s.card) (cA _ _ he) (cB _ _ he), ?_⟩
+    intro w hw
+    apply (Nat.mul_le_mul_left 4 (mix_diff D (A w.1) (B w.1) (A w.2) (B w.2))).trans
+    rcases mem_insert.mp hw with eq | hs
+    · subst w
+      have db := (diff_card (B z.1) (B z.2)).trans (Nat.mul_le_mul (hB _) (hB _))
+      nlinarith only [Nat.mul_le_mul dA db]
+    · have da := (diff_card (A w.1) (A w.2)).trans (Nat.mul_le_mul (hA _) (hA _))
+      nlinarith only [Nat.mul_le_mul da (dB w hs)]
+
+theorem repeat_stock [Fintype I] {D M : ℕ}
+    (h : BlockBound I D M univ) (k : ℕ) :
+    ∃ A : I → Finset ℤ, (∀ i, (A i).card ≤ M^k) ∧
+      (∀ i j, i ≠ j → covers ((D^k:ℕ):ℤ) (A i) (A j)) ∧
+      ∀ i j, 4^k * (diff (A i) (A j)).card ≤ 3^k * (M^k*M^k) := by
+  induction k with
+  | zero =>
+    simp only [pow_zero]
+    refine ⟨fun _ => {0},by simp,?_,?_⟩
+    · intro i j _ z
+      exact ⟨0,by simp,0,by simp,by simp [Int.ModEq]⟩
+    · simp [diff]
+  | succ k ih =>
+    obtain ⟨A,hA,cA,dA⟩ := h
+    obtain ⟨B,hB,cB,dB⟩ := ih
+    simp only [pow_succ']
+    refine ⟨fun i => mix D (A i) (B i), fun i =>
+      (mix_card ..).trans (Nat.mul_le_mul (hA _) (hB _)),
+      fun i j he => mix_cover (D := D) (E := D^k) (cA _ _ he) (cB _ _ he), ?_⟩
+    intro i j
+    apply (Nat.mul_le_mul_left _ (mix_diff D (A i) (B i) (A j) (B j))).trans
+    nlinarith only [Nat.mul_le_mul (dA (i,j) (mem_univ _)) (dB i j)]
+
+theorem growth {M L H : ℕ} (bound : H*M ≤ (H+1)*L)
+    (e : ℕ) (he : e ≤ H) :
+    (H-e)*M^e ≤ H*L^e := by
+  induction e with
+  | zero => simp
+  | succ e ih =>
+    have ih' := ih (by omega)
+    have h : (H-(e+1))*M ≤ (H-e)*L := by
+      have t : L*(H-(e+1)) ≤ L*H := Nat.mul_le_mul_left _ (by omega)
+      have r : (H-(e+1))+1 = H-e := by omega
+      have h₁ := Nat.mul_le_mul_left (H-(e+1)) bound
+      apply le_of_mul_le_mul_left _ (show 0 < H by omega)
+      nlinarith only [h₁,t,congrArg (fun x => H*x*L) r]
+    rw [pow_succ,pow_succ]
+    nlinarith only [Nat.mul_le_mul_right (M^e) h, Nat.mul_le_mul_right L ih']
+
+theorem growth_ratio {M L K e : ℕ} (ep : 0 < e)
+    (bound : ((K+1)*e)*M ≤ ((K+1)*e+1)*L) :
+    K*M^e ≤ (K+1)*L^e := by
+  have z := growth bound e (by nlinarith)
+  rw [show (K+1)*e-e = K*e by rw [add_mul,one_mul,Nat.add_sub_cancel]] at z
+  apply le_of_mul_le_mul_left _ ep
+  nlinarith only [z]
+
+theorem discount (k : ℕ) : (k+3)*3^k ≤ 3*4^k := by
+  induction k with
+  | zero => norm_num
+  | succ k ih =>
+    rw [pow_succ,pow_succ]
+    nlinarith only [ih,Nat.zero_le (k*3^k)]
+
+theorem save {k K M L x : ℕ} (h : 4^k * x ≤ 3^k * (M*M))
+    (hm : M ≤ 2*L) (hk : 12*K ≤ k) : K*x ≤ L^2 := by
+  have d : (4*K)*3^k ≤ 4^k := by
+    have b : 12*K*3^k ≤ (k+3)*3^k := Nat.mul_le_mul_right _ (by omega)
+    linarith [discount k]
+  have b := h.trans (Nat.mul_le_mul_left _ (Nat.mul_le_mul hm hm))
+  apply le_of_mul_le_mul_left _ (show 0 < 4^k by positivity)
+  nlinarith only [Nat.mul_le_mul_left K b, Nat.mul_le_mul_right (L^2) d]
+
+theorem family (I : Type) [Fintype I] [Nonempty I] (K N : ℕ) (hk : 0 < K) :
+    ∃ L : ℕ, 0 < L ∧ N ≤ L ∧ ∃ A : I → Finset ℤ,
+      (∀ i, K*(A i).card ≤ (K+1)*L) ∧
+      (∀ i j, i ≠ j → covers ((L^2:ℕ):ℤ) (A i) (A j)) ∧
+      ∀ i j, K*(diff (A i) (A j)).card ≤ L^2 := by
+  let s := (univ : Finset (I×I)).card
+  have sp : 0 < s := card_pos.mpr univ_nonempty
+  let k := 6*K
+  have kp : 0 < k := by unfold k; omega
+  let e := 4*(s*k)
+  have ep : 0 < e := by unfold e; positivity
+  obtain ⟨M,L,D,mp,lp,bL,ld,km,h⟩ := big_block I ((K+1)*e) N
+  have one : BlockBound I (D^s) ((M*M)^s) univ := stock_one h _
+  obtain ⟨A,hA,cover,diff₀⟩ := repeat_stock one (k*2)
+  let Z := D^(s*k)
+  have dp : 0 < D := (show 0 < L^4 by positivity).trans_le ld
+  have zp : 0 < Z := by unfold Z; positivity
+  have le : L^e ≤ Z := by
+    unfold e Z
+    rw [pow_mul]
+    exact Nat.pow_le_pow_left ld _
+  have nle : N ≤ Z :=
+    bL.trans ((le_self_pow₀ (by omega : 1 ≤ L) ep.ne').trans le)
+  have me : ((M*M)^s)^(k*2) = M^e := by
+    rw [← pow_two,← pow_mul,← pow_mul]
+    congr 1
+    unfold e
+    ring
+  have de : (D^s)^(k*2) = Z^2 := by
+    unfold Z
+    rw [← pow_mul,← pow_mul,← mul_assoc s k 2]
+  have ratio := (growth_ratio ep km).trans (Nat.mul_le_mul_left (K+1) le)
+  have cheap : M^e ≤ 2*Z := by
+    apply le_of_mul_le_mul_left _ hk
+    nlinarith only [ratio,Nat.mul_le_mul_right Z (show K+1 ≤ 2*K by omega)]
+  refine ⟨Z,zp,nle,A,fun i => ?_,?_,?_⟩
+  · apply le_trans (Nat.mul_le_mul_left _ (hA i))
+    rwa [me]
+  · rw [de] at cover
+    exact cover
+  · intro i j
+    have d := diff₀ i j
+    rw [me] at d
+    exact save d cheap (by unfold k; omega)
+end Sparse
+end Pikhurko
+
+/-! ## 8. Translations and compatible representatives -/
+
+namespace Pikhurko
+
+namespace Routes
+open Sparse
+
+theorem balance {B G : Type} [AddCommGroup B] [Fintype B] [AddCommGroup G]
+    [Fintype G] [DecidableEq G] (f : B → G) (S : Finset G)
+    (shift : ∀ t, ∃ d, ∀ b, f (b+d) = f b + t) :
+    Fintype.card G * (∑ b, if f b ∈ S then 1 else 0 : ℕ) = Fintype.card B * S.card := by
+  let count := fun a : G => if a ∈ S then (1:ℕ) else 0
+  have const (t : G) : ∑ b, count (f b+t) = ∑ b, count (f b) := by
+    obtain ⟨d,hd⟩ := shift t
+    simpa only [Equiv.coe_addRight,hd] using Equiv.sum_comp (Equiv.addRight d) (fun b => count (f b))
+  have each (b : B) : ∑ t : G, count (f b + t) = S.card := by
+    have eq : ∑ t, count t = S.card := by simp [count]
+    exact (Equiv.sum_comp (Equiv.addLeft (f b)) count).trans eq
+  calc
+    _ = ∑ _ : G, ∑ b, count (f b) := by simp [count]
+    _ = ∑ t : G, ∑ b, count (f b+t) := sum_congr rfl fun t _ => (const t).symm
+    _ = _ := by rw [sum_comm]; simp [each]
+
+variable {I : Type} [DecidableEq I] {Q : ℕ} [NeZero Q]
+abbrev Quad (I : Type) := (I × I) × (I × I)
+def clash (p : Quad I) : Prop := p.1.1 ≠ p.1.2 ∧ p.2.1 ≠ p.1.2 ∧
+  p.2.2 ≠ p.1.1 ∧ p.2 ≠ p.1
+
+def phase (p : Quad I) (z : ℤ × ℤ) (b : I → ZMod Q) :=
+  (z.1 : ZMod Q) + b p.1.1 - (z.2 + b p.1.2) - (b p.2.1 - b p.2.2)
+
+omit [NeZero Q] in
+theorem shift_phase {p : Quad I} (h : clash p) (z : ℤ × ℤ) (t : ZMod Q) :
+    ∃ d : I → ZMod Q, ∀ b, phase p z (b+d) = phase p z b + t := by
+  obtain ⟨ij,kj,li,ne⟩ := h
+  by_cases ki : p.2.1 = p.1.1
+  · have lj : p.2.2 ≠ p.1.2 := fun e => ne (Prod.ext ki e)
+    refine ⟨Pi.single p.1.2 (-t),fun b => ?_⟩
+    simp only [phase,Pi.add_apply,Pi.single_apply,if_neg ij,if_neg lj,if_neg kj,if_true]
+    ring
+  refine ⟨Pi.single p.1.1 t,fun b => ?_⟩
+  simp only [phase,Pi.add_apply,Pi.single_apply,if_neg ij.symm,if_neg li,if_neg ki,if_true]
+  ring
+
+variable [Fintype I]
+def casesOf (I : Type) [Fintype I] : Finset (Quad I) := by
+  classical
+  exact univ.filter clash
+
+def targets (Q : ℕ) (A : I → Finset ℤ) (p : Quad I) :=
+  (diff (A p.2.1) (A p.2.2)).image (fun z : ℤ => (z:ZMod Q))
+
+def hit (A : I → Finset ℤ) (p : Quad I) (b : I → ZMod Q) :=
+  (A p.1.1 ×ˢ A p.1.2).filter fun z => phase p z b ∈ targets Q A p
+
+def residue (p : Quad I) (b : I → ZMod Q) (z : ℤ × ℤ) :=
+  (((z.1:ZMod Q) + b p.1.1 + ((z.2:ZMod Q)+b p.1.2)).val:ℤ)
+
+def rejected (A : I → Finset ℤ) (b : I → ZMod Q) :=
+  (casesOf I).biUnion fun p => (hit A p b).image (residue p b)
+
+omit [DecidableEq I] [NeZero Q] in
+theorem reject_card (A : I → Finset ℤ) (b : I → ZMod Q) :
+    (rejected A b).card ≤ ∑ p ∈ casesOf I, (hit A p b).card :=
+  card_biUnion_le.trans (sum_le_sum fun _ _ => card_image_le)
+
+theorem hit_count (A : I → Finset ℤ) {p : Quad I} (h : clash p) :
+    Q * ∑ b : I → ZMod Q, (hit A p b).card =
+      ((A p.1.1).card*(A p.1.2).card) *
+        (Fintype.card (I → ZMod Q) * (targets Q A p).card) := by
+  simp only [hit,card_filter]
+  rw [sum_comm, mul_sum]
+  have eq (z : ℤ × ℤ) := balance (phase p z) (targets Q A p) (shift_phase h z)
+  simp only [ZMod.card] at eq
+  simp only [eq,sum_const,smul_eq_mul,card_product]
+
+theorem average (A : I → Finset ℤ) (K H : ℕ) (qpos : 0 < Q) (kpos : 0 < K)
+    (hk : 4 * H * (casesOf I).card ≤ K)
+    (hc : ∀ i j, (A i).card*(A j).card ≤ 4*Q)
+    (hd : ∀ i j, K * (diff (A i) (A j)).card ≤ Q) :
+    ∃ b : I → ZMod Q, H * (rejected A b).card ≤ Q := by
+  let N := Fintype.card (I → ZMod Q)
+  have per (p : Quad I) (hp : p ∈ casesOf I) :
+      K * (∑ b : I → ZMod Q, (hit A p b).card) ≤ 4*N*Q := by
+    have cp : clash p := by simpa [casesOf] using hp
+    have bd : K*(targets Q A p).card ≤ Q :=
+      (Nat.mul_le_mul_left K card_image_le).trans (hd _ _)
+    apply le_of_mul_le_mul_left _ qpos
+    rw [mul_left_comm, hit_count A cp]
+    have b := Nat.mul_le_mul (hc p.1.1 p.1.2) bd
+    dsimp only [N]
+    nlinarith only [Nat.mul_le_mul_left (Fintype.card (I → ZMod Q)) b]
+  have total : K * (∑ b : I → ZMod Q, (rejected A b).card) ≤ (casesOf I).card*(4*N*Q) := by
+    apply (Nat.mul_le_mul_left _ (sum_le_sum fun b _ => reject_card A b)).trans
+    rw [sum_comm,mul_sum]
+    simpa only [sum_const,smul_eq_mul] using sum_le_sum per
+  have goal : ∑ b : I → ZMod Q, H * (rejected A b).card ≤ ∑ _ : I → ZMod Q, Q := by
+    rw [← mul_sum,sum_const,card_univ,smul_eq_mul]
+    apply le_of_mul_le_mul_left _ kpos
+    change _ ≤ K*(N*Q)
+    nlinarith only [Nat.mul_le_mul_left H total,Nat.mul_le_mul_right (N*Q) hk]
+  obtain ⟨b,_,hb⟩ := exists_le_of_sum_le univ_nonempty goal
+  exact ⟨b,hb⟩
+
+def shift (b : I → ZMod Q) (i : I) (x : ℤ) := (((x:ZMod Q) + b i).val:ℤ)
+def moved (A : I → Finset ℤ) (b : I → ZMod Q) (i : I) := (A i).image (shift b i)
+
+omit [Fintype I] [DecidableEq I] in
+theorem shift_cast (b : I → ZMod Q) (i : I) (x : ℤ) :
+    (shift b i x : ZMod Q) = (x:ZMod Q)+b i := by simp [shift]
+
+omit [Fintype I] [DecidableEq I] in
+theorem moved_bounds {A : I → Finset ℤ} {b : I → ZMod Q} {i x}
+    (h : x ∈ moved A b i) : 0 ≤ x ∧ x < (Q:ℤ) := by
+  obtain ⟨y,_,rfl⟩ := mem_image.mp h
+  exact ⟨Int.natCast_nonneg _,by unfold shift; exact_mod_cast ZMod.val_lt _⟩
+
+omit [Fintype I] [DecidableEq I] in
+theorem moved_covers {A : I → Finset ℤ} {i j : I} (b : I → ZMod Q)
+    (h : covers Q (A i) (A j)) : covers Q (moved A b i) (moved A b j) := by
+  intro z
+  obtain ⟨x,hx,y,hy,he⟩ := h (z - ((b i).val:ℤ) - (b j).val)
+  rw [← ZMod.intCast_eq_intCast_iff,Int.cast_add,Int.cast_sub,Int.cast_sub,
+    Int.cast_natCast,Int.cast_natCast,ZMod.natCast_zmod_val,ZMod.natCast_zmod_val] at he
+  refine ⟨_,mem_image_of_mem (shift b i) hx,_,mem_image_of_mem (shift b j) hy,?_⟩
+  rw [← ZMod.intCast_eq_intCast_iff,Int.cast_add,shift_cast,shift_cast]
+  linear_combination he
+
+omit [DecidableEq I] in
+theorem forbid {A : I → Finset ℤ} {b : I → ZMod Q} {i j k l : I} {x y u v : ℤ}
+    (h : clash ((i,j),(k,l))) (hx : x ∈ moved A b i) (hy : y ∈ moved A b j)
+    (hu : u ∈ moved A b k) (hv : v ∈ moved A b l)
+    (eq : x-y ≡ u-v [ZMOD (Q:ℤ)]) :
+    (x+y)%(Q:ℤ) ∈ rejected A b := by
+  obtain ⟨x',hx',rfl⟩ := mem_image.mp hx
+  obtain ⟨y',hy',rfl⟩ := mem_image.mp hy
+  obtain ⟨u',hu',rfl⟩ := mem_image.mp hu
+  obtain ⟨v',hv',rfl⟩ := mem_image.mp hv
+  let p : Quad I := ((i,j),(k,l))
+  have hp : p ∈ casesOf I := by simpa [casesOf,p] using h
+  have e : phase p (x',y') b = ((u'-v':ℤ):ZMod Q) := by
+    rw [← ZMod.intCast_eq_intCast_iff, Int.cast_sub, Int.cast_sub,
+      shift_cast,shift_cast,shift_cast,shift_cast] at eq
+    dsimp only [phase,p]
+    rw [Int.cast_sub]
+    linear_combination eq
+  have hh : (x',y') ∈ hit A p b :=
+    mem_filter.mpr ⟨mem_product.mpr ⟨hx',hy'⟩,by
+      rw [e]
+      exact mem_image_of_mem (fun x : ℤ => (x:ZMod Q)) (diff_mem hu' hv')⟩
+  refine mem_biUnion.mpr ⟨p,hp,mem_image.mpr ⟨(x',y'),hh,?_⟩⟩
+  rw [← ZMod.val_intCast,Int.cast_add,shift_cast,shift_cast]
+  rfl
+
+structure Safe (n Q : ℕ) where
+  S : Fin n → Finset ℤ
+  bad : Finset ℤ
+  bounds : ∀ i, ∀ x ∈ S i, 0 ≤ x ∧ x < (Q:ℤ)
+  sums : ∀ i j, i ≠ j → covers Q (S i) (S j)
+  unique : ∀ i j k l, i ≠ j → k ≠ j → l ≠ i →
+    ∀ x ∈ S i, ∀ y ∈ S j, ∀ u ∈ S k, ∀ v ∈ S l,
+    (x+y)%(Q:ℤ) ∉ bad → x-y ≡ u-v [ZMOD (Q:ℤ)] → (k,l) = (i,j)
+
+theorem safe {n : ℕ} (hn : 0 < n) (H : ℕ) :
+    ∃ L : ℕ, 0 < L ∧ ∃ d : Safe n (L^2),
+      H*d.bad.card ≤ L^2 ∧ ∑ i, (d.S i).card ≤ (n+1)*L := by
+  let _ : Nonempty (Fin n) := ⟨⟨0,hn⟩⟩
+  let K := 4*H*(casesOf (Fin n)).card+n
+  have k : 0 < K := by unfold K; omega
+  obtain ⟨L,hl,_,A,size,cover,diff₀⟩ := family (Fin n) K 1 k
+  have hp : 0 < L^2 := pow_pos hl _
+  let _ : NeZero (L^2) := ⟨hp.ne'⟩
+  have bound (i) : (A i).card ≤ 2*L := by
+    apply le_of_mul_le_mul_left _ k
+    nlinarith only [size i,Nat.mul_le_mul_right L (show K+1 ≤ 2*K by omega)]
+  have hc (i j) : (A i).card * (A j).card ≤ 4*L^2 :=
+    (Nat.mul_le_mul (bound i) (bound j)).trans_eq (by ring)
+  obtain ⟨b,hb⟩ := average A K H hp k (by unfold K; omega) hc diff₀
+  refine ⟨L,hl,⟨moved A b,rejected A b,fun _ _ h => moved_bounds h,
+    fun i j ne => moved_covers b (cover i j ne),?_⟩,hb,?_⟩
+  · intro i j k l ij kj li x hx y hy u hu v hv good e
+    by_contra ne
+    exact good (forbid (i := i) (j := j) (k := k) (l := l) ⟨ij,kj,li,ne⟩ hx hy hu hv e)
+  · change ∑ i, (moved A b i).card ≤ (n+1)*L
+    apply le_of_mul_le_mul_left _ k
+    rw [mul_sum]
+    have le (i : Fin n) (_ : i ∈ univ) : K*(moved A b i).card ≤ (K+1)*L :=
+      (Nat.mul_le_mul_left _ card_image_le).trans (size i)
+    apply (sum_le_sum le).trans
+    rw [sum_const,card_univ,Fintype.card_fin,smul_eq_mul]
+    nlinarith only [Nat.mul_le_mul_right L (show n ≤ K by unfold K; omega)]
+
+namespace Safe
+variable {n M : ℕ} (d : Safe n M)
+
+theorem different (hn : 3 ≤ n) {i j : Fin n} (ij : i < j) {x y : ℤ}
+    (hx : x ∈ d.S i) (hy : y ∈ d.S j) (good : (x+y)%(M:ℤ) ∉ d.bad) : x ≠ y := by
+  have h : ({i,j} : Finset (Fin n)).card < (univ : Finset (Fin n)).card := by
+    apply lt_of_le_of_lt (card_insert_le _ _)
+    simp; omega
+  obtain ⟨k,_,hk⟩ := exists_mem_notMem_of_card_lt_card h
+  simp only [mem_insert,mem_singleton,not_or] at hk
+  obtain ⟨u,hu,_⟩ := d.sums k i hk.1 0
+  intro he
+  have eq := d.unique i j k k ij.ne hk.2 hk.1 x hx y hy u hu u hu good
+    (by simp [he])
+  exact hk.1 (congrArg Prod.fst eq)
+
+def verts := univ.biUnion (fun i => (d.S i).image (fun x => (i,x)))
+
+theorem mem_verts (v : Fin n × ℤ) : v ∈ d.verts ↔ v.2 ∈ d.S v.1 := by
+  rcases v with ⟨i,x⟩
+  simp [verts]
+
+theorem card_verts : d.verts.card ≤ ∑ i, (d.S i).card :=
+  card_biUnion_le.trans (sum_le_sum fun _ _ => card_image_le)
+
+theorem picks :
+    ∃ f : Fin M → Fin n → Fin n → Plane,
+      ∀ a i j, i < j → (f a i j).1 ∈ d.S i ∧ (f a i j).2 ∈ d.S j ∧
+        (f a i j).1 + (f a i j).2 ≡ (a.val:ℤ) [ZMOD (M:ℤ)] := by
+  have pick (a : Fin M) (i j : Fin n) : ∃ p : Plane,
+      i < j → p.1 ∈ d.S i ∧ p.2 ∈ d.S j ∧ p.1+p.2 ≡ (a.val:ℤ) [ZMOD (M:ℤ)] := by
+    by_cases h : i < j
+    · obtain ⟨x,hx,y,hy,e⟩ := d.sums i j h.ne a.val
+      exact ⟨(x,y),fun _ => ⟨hx,hy,e⟩⟩
+    exact ⟨(0,0),fun e => (h e).elim⟩
+  choose f hf using pick
+  exact ⟨f,hf⟩
+
+abbrev Vtx (n : ℕ) := Fin n × ℤ
+abbrev Edges (n M : ℕ) := Fin M → Vtx n → Vtx n → Prop
+
+def tag (E : Edges n M) (v : Vtx n) (a : Fin M) : Option Bool := by
+  classical
+  exact if ∃ w, E a v w then some false else if ∃ w, E a w v then some true else none
+
+structure Selection (E : Edges n M) : Prop where
+  total : ∀ a i j, i < j → ∃ x y, E a (i,x) (j,y)
+  correct : ∀ a v w, E a v w → v.1 < w.1 ∧ v.2 ∈ d.S v.1 ∧ w.2 ∈ d.S w.1 ∧
+    (v.2+w.2)%(M:ℤ) = (a.val:ℤ)
+  unique : ∀ a v w s t, E a v w → E a s t → v.1 = s.1 → w.1 = t.1 → v = s ∧ w = t
+
+theorem selection : ∃ E, d.Selection E := by
+  obtain ⟨f,hf⟩ := d.picks
+  let E : Edges n M := fun a v w =>
+    v.1 < w.1 ∧ (v.2,w.2) = f a v.1 w.1
+  refine ⟨E,⟨?_,?_,?_⟩⟩
+  · intro a i j ij
+    exact ⟨(f a i j).1,(f a i j).2,ij,rfl⟩
+  · intro a v w h
+    obtain ⟨ij,eq⟩ := h
+    obtain ⟨l,r,h⟩ := hf a v.1 w.1 ij
+    rw [← eq] at l r h
+    change (v.2+w.2)%(M:ℤ) = (a.val:ℤ)%(M:ℤ) at h
+    exact ⟨ij,l,r,h.trans (Int.emod_eq_of_lt (by omega) (by omega))⟩
+  · intro a v w s t h k e₁ e₂
+    have eq : (v.2,w.2) = (s.2,t.2) := h.2.trans (by rw [e₁,e₂]; exact k.2.symm)
+    have e3 := congrArg Prod.fst eq
+    have e4 := congrArg Prod.snd eq
+    exact ⟨Prod.ext e₁ e3, Prod.ext e₂ e4⟩
+
+variable {d} {E : Edges n M}
+
+theorem neighbor (sel : d.Selection E) {b : Fin M} {v : Vtx n} (hv : tag E v b ≠ none) :
+    ∃ u : Vtx n, (E b v u ∨ E b u v) ∧ u.1 ≠ v.1 ∧ u.2 ∈ d.S u.1 ∧
+        (v.2+u.2)%(M:ℤ) = (b.val:ℤ) := by
+  classical
+  by_cases h : ∃ u, E b v u
+  · obtain ⟨u,hu⟩ := h
+    obtain ⟨lt,_,su,eq⟩ := sel.correct _ _ _ hu
+    exact ⟨u,Or.inl hu,lt.ne',su,eq⟩
+  by_cases k : ∃ u, E b u v
+  · obtain ⟨u,hu⟩ := k
+    obtain ⟨lt,su,_,eq⟩ := sel.correct _ _ _ hu
+    exact ⟨u,Or.inr hu,lt.ne,su,by rwa [add_comm]⟩
+  simp [tag,h,k] at hv
+
+theorem linked (sel : d.Selection E) {a : Fin M} {v w : Vtx n}
+    (av : (a.val:ℤ) ∉ d.bad) (vw : E a v w) : Lift.Linked (tag E) v w a := by
+  classical
+  obtain ⟨ij,x,y,sm⟩ := sel.correct a v w vw
+  have good : (v.2+w.2)%(M:ℤ) ∉ d.bad := sm ▸ av
+  have notLeft : ¬∃ u, E a w u := by
+    rintro ⟨u,h⟩
+    obtain ⟨jk,_,z,sm'⟩ := sel.correct a w u h
+    have eq : v.2+w.2 ≡ w.2+u.2 [ZMOD (M:ℤ)] := sm.trans sm'.symm
+    rw [add_comm w.2 u.2] at eq
+    have e := d.unique _ _ _ _ ij.ne jk.ne' ij.ne' _ x _ y _ z _ y good
+      ((Int.ModEq.add_right_cancel (Int.ModEq.refl w.2) eq).sub_right w.2)
+    have ki : u.1 = v.1 := (Prod.mk.inj e).1
+    exact (ij.trans jk).ne ki.symm
+  refine ⟨by simp [tag,show ∃ w, E a v w from ⟨w,vw⟩],
+    by simp [tag,notLeft,show ∃ v, E a v w from ⟨v,vw⟩],?_⟩
+  intro b ba
+  by_contra! both
+  obtain ⟨s,sv,li,hs,es⟩ := neighbor sel both.1
+  obtain ⟨t,tw,kj,ht,et⟩ := neighbor sel both.2
+  have eq : v.2+s.2 ≡ w.2+t.2 [ZMOD (M:ℤ)] := es.trans et.symm
+  have diff : v.2-w.2 ≡ t.2-s.2 [ZMOD (M:ℤ)] := by
+    rw [Int.modEq_iff_dvd] at eq ⊢
+    rwa [show t.2-s.2-(v.2-w.2) = w.2+t.2-(v.2+s.2) by ring]
+  have ej := d.unique _ _ _ _ ij.ne kj li _ x _ y _ ht _ hs good diff
+  have e₁ : t.1 = v.1 := (Prod.mk.inj ej).1
+  have e₂ : s.1 = w.1 := (Prod.mk.inj ej).2
+  have u : E b v s := sv.resolve_right fun h =>
+    (sel.correct _ _ _ h).1.not_ge (by rw [e₂]; exact ij.le)
+  have k : E b t w := tw.resolve_left fun h =>
+    (sel.correct _ _ _ h).1.not_ge (by rw [e₁]; exact ij.le)
+  have e := (sel.unique _ _ _ _ _ u k e₁.symm e₂).2
+  rw [e,sm] at es
+  exact ba (Fin.ext (by omega))
+
+theorem to_routing (d : Safe n M) (hn : 3 ≤ n) :
+    ∃ rt : Routing n M, rt.verts = d.verts ∧ rt.bad = d.bad := by
+  obtain ⟨E,sel⟩ := d.selection
+  refine ⟨⟨d.verts,d.bad,tag E,fun v hv => d.bounds _ _ ((d.mem_verts v).mp hv),?_⟩,rfl,rfl⟩
+  intro a good i j ij
+  obtain ⟨x,y,h⟩ := sel.total a i j ij
+  obtain ⟨_,hx,hy,sm⟩ := sel.correct _ _ _ h
+  refine ⟨x,y,(d.mem_verts _).mpr hx,(d.mem_verts _).mpr hy,
+    d.different hn ij hx hy (by rw [sm]; exact good),?_,linked sel good h⟩
+  change (x+y)%(M:ℤ) = (a.val:ℤ)%(M:ℤ)
+  rw [Int.emod_eq_of_lt (show 0 ≤ (a.val:ℤ) by omega) (show (a.val:ℤ) < M by omega)]
+  exact sm
+end Safe
+
+theorem routing {n : ℕ} (hn : 3 ≤ n) (H : ℕ) :
+    ∃ L : ℕ, 0 < L ∧ ∃ rt : Routing n (L^2),
+      H*rt.bad.card ≤ L^2 ∧ rt.verts.card ≤ (n+1)*L := by
+  obtain ⟨L,hl,d,bd,sz⟩ := safe (n := n) (by omega) H
+  obtain ⟨rt,hv,hb⟩ := d.to_routing hn
+  exact ⟨L,hl,rt,by rwa [hb],by rw [hv]; exact d.card_verts.trans sz⟩
+end Routes
+end Pikhurko
+
+open Pikhurko Pikhurko.Lift
+open scoped Pointwise
+
+namespace Thin
+variable {n Q : ℕ}
+
+/-! The hidden row enforces that the two auxiliary variables add to zero. -/
+
+abbrev root (Q : ℕ) : Ind Q := (false, none)
+abbrev right (Q : ℕ) : Ind Q := (true, none)
+abbrev key (a : Fin Q) : Ind Q := (false, some a)
+
+def square (U : Shape n Q) (v w : Fin n × ℤ) : Matrix (Ind Q) (Ind Q) ℤ :=
+  Matrix.of fun i j => if i = root Q then (if j.2 = none then 1 else 0)
+    else combine U v w i j
+
+variable {U : Shape n Q} {v w : Fin n × ℤ} {a : Fin Q} {rt : Routing n Q}
+
+theorem ordinary (U : Shape n Q) (v w : Fin n × ℤ) (x : Ind Q → ℤ)
+    {i : Ind Q} (h : i ≠ root Q) :
+    (square U v w).mulVec x i = (combine U v w).mulVec x i := by
+  simp [Matrix.mulVec, dotProduct, square, h]
+
+theorem hidden (U : Shape n Q) (v w : Fin n × ℤ) (x : Ind Q → ℤ) :
+    (square U v w).mulVec x (root Q) = x (root Q) + x (right Q) := by
+  simp [Matrix.mulVec, dotProduct, square, Fintype.sum_prod_type,
+    root, right, add_comm]
+
+theorem regular (hf : Fits rt.tag U) (h : Linked rt.tag v w a)
+    (hd : (combine U v w).det ≠ 0) : (square U v w).det ≠ 0 := by
+  intro e
+  obtain ⟨x, hx, ex⟩ := Matrix.exists_mulVec_eq_zero_iff.mpr e
+  have tot := (hf.reads h).total x
+  have e0 := hidden U v w x
+  rw [ex] at e0
+  have rest (i : Ind Q) (hi : i ≠ root Q) : (combine U v w).mulVec x i = 0 :=
+    (ordinary U v w x hi).symm.trans (congrFun ex i)
+  apply hd
+  apply Matrix.exists_mulVec_eq_zero_iff.mp
+  refine ⟨x, hx, ?_⟩
+  funext i
+  by_cases hi : i = root Q
+  · subst i
+    rw [sum_eq_single (root Q) (fun j _ hj => rest j hj) (by simp)] at tot
+    exact tot.trans e0.symm
+  · exact rest i hi
+
+theorem short_box {J : Type} [Fintype J] [DecidableEq J] {W : Matrix J J ℤ}
+    (hd : W.det ≠ 0) {m : J → ℤ} {q A : ℤ} (ha : 0 ≤ A) (hq : 0 ≤ q)
+    (hm : ∀ i, |m i - q| ≤ A) (hm1 : ∀ i, m i ≡ 1 [ZMOD W.det])
+    (hp : 0 < period m) (z : J → ℤ) :
+    ∃ x : J → ℤ, (∀ i, -allowance W A ≤ x i ∧ x i ≤ q + allowance W A) ∧
+      (∀ i, W.mulVec x i ≡ z i [ZMOD m i]) ∧
+      ∀ i, z i = 0 → (∀ u : J → ℤ, (∀ j, 0 ≤ u j ∧ u j < period m) →
+        (∀ j, z j = 0 → W.mulVec u j ≡ 0 [ZMOD period m]) → W.mulVec u i = 0) → W.mulVec x i = 0 := by
+  have hc : IsCoprime W.det (period m) :=
+    (coprimeOfOne (prodOneMod univ m hm1)).symm
+  obtain ⟨v, hv⟩ := solve_mod W hc (fun i => weight m i * z i)
+  let y := fun i => v i % period m
+  have hy (i) : 0 ≤ y i ∧ y i < period m :=
+    ⟨Int.emod_nonneg _ hp.ne', Int.emod_lt_of_pos _ hp⟩
+  have eq (i) : W.mulVec y i ≡ weight m i * z i [ZMOD period m] :=
+    (mv_congr W (v := y) (fun j => Int.mod_modEq (v j) _) i).trans (hv i)
+  have dv (i) : weight m i ∣ W.mulVec y i :=
+    (Int.modEq_zero_iff_dvd.mp (((eq i).of_dvd (weight_dvd m i)).trans
+      (Int.modEq_zero_iff_dvd.mpr (dvd_mul_right _ _))))
+  obtain ⟨x, he⟩ := unweight hm1 dv
+  have hw (i) : weight m i ≠ 0 := left_ne_zero_of_mul (by rw [weight_mul]; exact hp.ne')
+  refine ⟨x, ?_, ?_, ?_⟩
+  · intro i
+    obtain ⟨lo,hi⟩ := abs_le.mp (coord_bound hd ha hm hp he
+      (fun j => by rw [abs_of_nonneg (hy j).1]; linarith [(hy j).2]) i)
+    unfold allowance
+    constructor
+    · apply le_of_mul_le_mul_left _ hp
+      nlinarith only [lo, hp, mul_nonneg hq (hy i).1]
+    · apply le_of_mul_le_mul_left _ hp
+      nlinarith only [hi, hp, mul_le_mul_of_nonneg_left (hy i).2.le hq]
+  · intro i
+    have e := Int.modEq_iff_dvd.mp (eq i)
+    rw [← he, ← mul_sub, ← weight_mul m i] at e
+    exact Int.modEq_iff_dvd.mpr ((mul_dvd_mul_iff_left (hw i)).mp e)
+  · intro i _ hi
+    apply mul_left_cancel₀ (hw i)
+    rw [he, mul_zero]
+    exact hi y hy (fun j hj => by simpa [hj] using eq j)
+
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+structure Ready (rt : Routing n Q) (U : Shape n Q) (m : Ind Q → ℤ) (q C A : ℤ) : Prop where
+  pos : 0 < (Q:ℤ)
+  fit : Fits rt.tag U
+  two : 2 ≤ q
+  nn : 0 ≤ A
+  cq : C ≤ q
+  range : ∀ i, q ≤ m i ∧ m i ≤ q + A
+  base : m (globalRow (Fin Q)) = q
+  mc : ∀ i, m i ≡ 1 [ZMOD (Q:ℤ)]
+  cop : Pairwise fun i j => IsCoprime (m i) (m j)
+  mat : ∀ v ∈ rt.verts, ∀ w ∈ rt.verts, ∀ a, Linked rt.tag v w a →
+    (square U v w).det ≠ 0 ∧ allowance (square U v w) A ≤ C ∧
+      ∀ i, m i ≡ 1 [ZMOD (square U v w).det]
+
+variable {rt : Routing n Q} {U : Shape n Q} {m : Ind Q → ℤ} {q C A : ℤ}
+
+theorem Ready.pp (p : Ready rt U m q C A) : 0 < period m :=
+  prod_pos fun i _ => lt_of_lt_of_le (by linarith [p.two]) (p.range i).1
+theorem prepare (rt : Routing n Q) (hQ : 0 < Q) :
+    ∃ D B : ℕ, 0 < D ∧ ∀ q : ℕ, B ≤ q → (q:ℤ) ≡ 1 [ZMOD (D:ℤ)] →
+      ∃ U m C A, Ready rt U m q C A ∧ 0 ≤ C ∧ 2*C+1 ≤ B ∧ A ≤ B := by
+  obtain ⟨U,fit,det⟩ := joint_frame rt.tag (rt.verts ×ˢ rt.verts)
+  obtain ⟨N,hN⟩ := boundFinite (rt.verts ×ˢ rt.verts)
+    (fun z => (square U z.1 z.2).det)
+  let E := Fintype.card (Ind Q)
+  let D := (N+E+Q).factorial
+  have dpos : 0 < D := Nat.factorial_pos _
+  let A : ℤ := (D:ℤ)*E
+  have ha : 0 ≤ A := by unfold A; positivity
+  obtain ⟨C,hC⟩ := boundFinite (rt.verts ×ˢ rt.verts)
+    (fun z => allowance (square U z.1 z.2) A)
+  refine ⟨D,2*C+2+A.toNat,dpos,?_⟩
+  intro q hq qd
+  let m := fun i : Ind Q => (q:ℤ) + D * rankOf i
+  have hmd (i) : m i ≡ 1 [ZMOD (D:ℤ)] := by
+    simpa [m] using qd.add (Int.modEq_zero_iff_dvd.mpr (dvd_mul_right (D:ℤ) (rankOf i:ℤ)))
+  refine ⟨U,m,C,A,?_,by omega,by omega,by omega⟩
+  refine ⟨by omega,fit,by omega,ha,by omega,?_,?_,?_,?_,?_⟩
+  · intro i
+    refine ⟨le_add_of_nonneg_right (by positivity), add_le_add_right ?_ _⟩
+    exact mul_le_mul_of_nonneg_left (by exact_mod_cast rank_bd i) (by positivity)
+  · simp [m,rankOf]
+  · intro i
+    exact (hmd i).of_dvd (by exact_mod_cast Nat.dvd_factorial hQ (show Q ≤ N+E+Q by omega))
+  · intro i j ne
+    exact offset_coprime qd (rank_dvd ne (by dsimp [E]; omega))
+  · intro v hv w hw a link
+    have hne : (square U v w).det ≠ 0 :=
+        regular fit link (det (v,w) (mem_product.mpr ⟨hv,hw⟩) a link)
+    have le : |(square U v w).det| ≤ (N:ℤ) := hN (v,w) (mem_product.mpr ⟨hv,hw⟩)
+    refine ⟨hne,(le_abs_self _).trans (hC (v,w) (mem_product.mpr ⟨hv,hw⟩)),fun i => ?_⟩
+    apply (hmd i).of_dvd
+    rw [← Int.natAbs_dvd_natAbs, Int.natAbs_natCast]
+    rw [← Int.natCast_natAbs] at le
+    exact Nat.dvd_factorial (Int.natAbs_pos.mpr hne) (by omega)
+
+def spanM (m : Ind Q → ℤ) := weight m (root Q)
+
+theorem Ready.volume (p : Ready rt U m q C A) :
+    q ^ (2*Q+1) ≤ spanM m ∧ spanM m ≤ (q+A) ^ (2*Q+1) := by
+  have non : 0 ≤ q := by linarith [p.two]
+  have eq (x : ℤ) : (∏ _ ∈ (univ : Finset (Ind Q)).erase (root Q), x) = x ^ (2*Q+1) := by
+    rw [prod_const, card_erase_of_mem (mem_univ _), card_univ]
+    congr 1
+    simp [Ind, Row, Fintype.card_prod, Fintype.card_option]
+    omega
+  rw [← eq, ← eq]
+  exact ⟨Finset.prod_le_prod (fun _ _ => non) (fun i _ => (p.range i).1),
+    Finset.prod_le_prod (fun i _ => non.trans (p.range i).1) (fun i _ => (p.range i).2)⟩
+
+theorem Ready.mp (p : Ready rt U m q C A) (i) : 0 < m i :=
+  (lt_of_lt_of_le (show 0 < q by linarith [p.two]) (p.range i).1)
+
+def pad0 (x : Fin Q → ℤ) : Option (Fin Q) → ℤ := fun i => i.elim 0 x
+
+theorem Ready.supply (p : Ready rt U m q C A)
+    {v w : Fin n × ℤ} (hv : v ∈ rt.verts) (hw : w ∈ rt.verts) {a : Fin Q}
+    (ha : Linked rt.tag v w a) (z : Ind Q → ℤ) (hz : z (key a) ≡ 0 [ZMOD m (key a)]) :
+    ∃ x y : Fin Q → ℤ, (∀ i, -C ≤ x i ∧ x i ≤ q+C) ∧ (∀ i, -C ≤ y i ∧ y i ≤ q+C) ∧
+      ∀ i, i ≠ root Q →
+        readRow U v i (pad0 x) + readRow U w i (pad0 y) ≡ z i [ZMOD m i] := by
+  let f := fun i => if i = key a ∨ i = root Q then 0 else z i
+  have kn : key a ≠ root Q := by simp [key,root]
+  have fk : f (key a) = 0 := by simp [f]
+  have fr : f (root Q) = 0 := by simp [f]
+  have sk (u : Ind Q → ℤ) : (square U v w).mulVec u (key a) = u (root Q) :=
+    (ordinary U v w u kn).trans ((p.fit.reads ha).left u)
+  obtain ⟨hd, hc, hdv⟩ := p.mat v hv w hw a ha
+  have near (i) : |m i - q| ≤ A := by
+    rw [abs_of_nonneg (sub_nonneg.mpr (p.range i).1)]
+    linarith [(p.range i).2]
+  obtain ⟨u, hu, he, zero⟩ :=
+    short_box hd p.nn (by linarith [p.two]) near hdv p.pp f
+  have small {b : ℤ} (hb : 0 ≤ b ∧ b < period m) (e : b ≡ 0 [ZMOD period m]) : b = 0 := by
+    change b % period m = 0 % period m at e
+    simpa [Int.emod_eq_of_lt hb.1 hb.2] using e
+  have l : u (root Q) = 0 := by
+    rw [← sk u]
+    apply zero _ fk
+    intro t ht h
+    rw [sk]
+    exact small (ht _) (by rw [← sk t]; exact h _ fk)
+  have r : u (right Q) = 0 := by
+    have e := zero _ fr (by
+      intro t ht h
+      have tl := small (ht (root Q)) (by rw [← sk t]; exact h _ fk)
+      rw [hidden,tl,zero_add]
+      exact small (ht _) (by simpa [hidden,tl] using h _ fr))
+    simpa [hidden,l] using e
+  have b (i) : -C ≤ u i ∧ u i ≤ q+C := by have := hu i; omega
+  let part := fun j (i : Fin Q) => u (j,some i)
+  have split (j) : pad0 (part j) = alpha u j := by
+    funext i
+    cases i with
+    | none => cases j <;> first | exact l.symm | exact r.symm
+    | some i => rfl
+  refine ⟨part false,part true,fun i => b _,fun i => b _,?_⟩
+  intro i h
+  rw [split,split,← combine_apply,← ordinary U v w u h]
+  apply (he i).trans
+  by_cases ik : i = key a
+  · subst i
+    rw [fk]
+    exact hz.symm
+  · simp [f,ik,h]
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+def tri (n : ℕ) := n * (n-1) / 2
+
+theorem twice (n : ℕ) : 2*tri n = n*(n-1) := by
+  unfold tri
+  rcases Nat.even_or_odd n with ⟨a,h⟩ | ⟨a,h⟩
+  · rw [show n*(n-1) = 2*(a*(n-1)) by rw [h]; ring]; omega
+  · rw [show n*(n-1) = 2*(n*a) by rw [show n-1 = 2*a by omega]; ring]; omega
+
+theorem tri_succ (n : ℕ) : tri (n+1) = tri n + n := by
+  have h := twice (n+1)
+  rw [Nat.add_sub_cancel] at h
+  have t : n*(n-1) + n = n*n := by
+    cases n with
+    | zero => rfl
+    | succ k => rw [Nat.succ_sub_one]; ring
+  nlinarith only [t, h, twice n]
+
+theorem index {k : ℕ} (h : k < tri n) :
+    ∃ i j : Fin n, i < j ∧ k = i.val + tri j.val := by
+  induction n with
+  | zero => simp [tri] at h
+  | succ n ih =>
+    rw [tri_succ] at h
+    by_cases hk : k < tri n
+    · obtain ⟨i,j,hij,e⟩ := ih hk
+      exact ⟨i.castSucc,j.castSucc,by simpa using hij,e⟩
+    · exact ⟨⟨k-tri n, by omega⟩,Fin.last n, by change k-tri n < n; omega,
+        by change k = k-tri n + tri n; omega⟩
+
+def leftCode (s i r : ℕ) := i*s^2 + r
+def rightCode (s j t : ℕ) := tri j*s^2 + s*t
+
+theorem split_slot {s k : ℕ} (hs : 0 < s) (hk : k < tri n*s^2) :
+    ∃ i j : Fin n, i < j ∧ ∃ r t : ℕ, r < s ∧ t < s ∧
+      k = leftCode s i.val r + rightCode s j.val t := by
+  obtain ⟨i,j,hij,e⟩ := index ((Nat.div_lt_iff_lt_mul (by positivity : 0 < s^2)).mpr hk)
+  let u := k % s^2
+  have b : u < s^2 := Nat.mod_lt _ (by positivity)
+  refine ⟨i,j,hij,u%s,u/s,Nat.mod_lt _ hs,(Nat.div_lt_iff_lt_mul hs).mpr ?_,?_⟩
+  · simpa [pow_two] using b
+  · have h : u + s^2 * (i.val + tri j.val) = k := by rw [← e]; exact Nat.mod_add_div _ _
+    unfold leftCode rightCode
+    linear_combination (norm := ring) -h - Nat.mod_add_div u s
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+variable {rt : Routing n Q} {U : Shape n Q} {m : Ind Q → ℤ} {q C A : ℤ}
+    {s : ℕ} {e : Ind Q → ℤ}
+
+def project (e f : Ind Q → ℤ) : ℤ := ∑ i, e i * f i
+
+theorem project_sum (he : ∀ i, weight m i ∣ e i) (hs : ∑ i, e i ≡ 1 [ZMOD period m])
+    {f g : Ind Q → ℤ} {z : ℤ}
+    (h : ∀ i, i ≠ root Q → f i + g i ≡ z [ZMOD m i]) :
+    project e f + project e g ≡ z [ZMOD spanM m] := by
+  have a : spanM m ∣ period m := weight_dvd _ _
+  have aux (i) : e i * f i + e i * g i ≡ e i * z [ZMOD spanM m] := by
+    rw [← mul_add]
+    by_cases hi : i = root Q
+    · subst i
+      rw [Int.modEq_iff_dvd, ← mul_sub]
+      exact dvd_mul_of_dvd_left (he _) _
+    · have hd : spanM m ∣ e i * m i :=
+        a.trans (by rw [← weight_mul m i]; exact mul_dvd_mul_right (he i) _)
+      exact (Int.ModEq.mul_left' (c := e i) (h i hi)).of_dvd hd
+  unfold project
+  rw [← sum_add_distrib]
+  apply (modSum univ _ _ (fun i _ => aux i)).trans
+  rw [← sum_mul]
+  simpa using (hs.of_dvd a).mul_right z
+
+def shift (rt : Routing n Q) (s : ℕ) (v : Fin n × ℤ) (r : ℕ) : Ind Q → ℤ
+  | (false,some a) =>
+    match rt.tag v a with
+    | some false => leftCode s v.1.val r
+    | some true => rightCode s v.1.val r
+    | none => 0
+  | _ => 0
+
+def word (rt : Routing n Q) (U : Shape n Q) (s : ℕ)
+    (v : Fin n × ℤ) (r : ℕ) (x : Fin Q → ℤ) (i : Ind Q) :=
+  readRow U v i (pad0 x) + shift rt s v r i
+
+def mainSet (rt : Routing n Q) (U : Shape n Q) (s : ℕ) (e : Ind Q → ℤ) (q C : ℤ) :=
+  ((rt.verts ×ˢ range s) ×ˢ
+    (Fintype.piFinset fun _ : Fin Q => Icc (-C) (q+C))).image fun t =>
+      (t.1.1.2,project e (word rt U s t.1.1 t.1.2 t.2))
+
+theorem main_price (rt : Routing n Q) (U : Shape n Q) (s : ℕ) (e : Ind Q → ℤ) (q C : ℤ) :
+    (mainSet rt U s e q C).card ≤ rt.verts.card * s * (q+2*C+1).toNat^Q := by
+  apply card_image_le.trans
+  simp [card_product, Fintype.card_piFinset, Int.card_Icc, show q+C+1- -C = q+2*C+1 by ring]
+
+theorem point_in {v : Fin n × ℤ} (hv : v ∈ rt.verts) {r : ℕ} (hr : r < s)
+    {x : Fin Q → ℤ} (hx : ∀ i, -C ≤ x i ∧ x i ≤ q+C) (U : Shape n Q) (e : Ind Q → ℤ) :
+    (v.2,project e (word rt U s v r x)) ∈ mainSet rt U s e q C :=
+  mem_image.mpr ⟨((v,r),x),mem_product.mpr ⟨mem_product.mpr ⟨hv,mem_range.mpr hr⟩,
+    Fintype.mem_piFinset.mpr fun i => mem_Icc.mpr (hx i)⟩,rfl⟩
+
+def Covered (T : Finset (ℤ × ℤ)) (Q P a z : ℤ) :=
+  ∃ u ∈ T, ∃ v ∈ T, u.1 + v.1 ≡ a [ZMOD Q] ∧ u.2 + v.2 ≡ z [ZMOD P]
+
+theorem Ready.good (p : Ready rt U m q C A)
+    (he : ∀ i, weight m i ∣ e i) (es : ∑ i, e i ≡ 1 [ZMOD period m])
+    (hs : 0 < s) (hsz : q+A ≤ (↑(tri n * s^2) : ℤ))
+    (a : Fin Q) (ha : (a.val:ℤ) ∉ rt.bad) (z : ℤ) :
+    Covered (mainSet rt U s e q C) Q (spanM m) a.val z := by
+  let b := z % m (key a)
+  have hb : 0 ≤ b := Int.emod_nonneg _ (p.mp _).ne'
+  have hlt : b < ↑(tri n*s^2) := (Int.emod_lt_of_pos _ (p.mp _)).trans_le
+    ((p.range _).2.trans hsz)
+  obtain ⟨i,j,ij,r,t,hr,ht,eb⟩ := split_slot hs (show b.toNat < tri n*s^2 by omega)
+  obtain ⟨x,y,hx,hy,_,sum,h⟩ := rt.routes a ha i j ij
+  let v := (i,x)
+  let w := (j,y)
+  let f := shift rt s v r
+  let g := shift rt s w t
+  have fg : f (key a) + g (key a) = b := by
+    have hcast := congrArg (fun k : ℕ => (k:ℤ)) eb
+    simpa [f,g,v,w,key,shift,h.left,h.right,Int.toNat_of_nonneg hb] using hcast.symm
+  let data := fun k => z - (f k + g k)
+  have hz : data (key a) ≡ 0 [ZMOD m (key a)] := by
+    change z - (f (key a) + g (key a)) ≡ 0 [ZMOD m (key a)]
+    rw [fg]
+    simpa [b] using (Int.ModEq.refl z (n := m (key a))).sub (Int.mod_modEq z (m (key a)))
+  obtain ⟨u,l,hu,hl,eq⟩ := p.supply hx hy h data hz
+  refine ⟨_,point_in hx hr hu U e,_,point_in hy ht hl U e,sum,project_sum he es ?_⟩
+  intro k hk
+  have eh := (eq k hk).add_right (f k + g k)
+  dsimp only [data] at eh
+  rw [sub_add_cancel] at eh
+  rw [word,word,add_add_add_comm]
+  exact eh
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+theorem repair (B : ℕ) (hB : 0 < B) (E : Finset ℤ) :
+    ∃ T : Finset (ℤ × ℤ), (T.card:ℝ) ≤ 2*Real.sqrt (E.card*B)+E.card+1 ∧
+      ∀ a ∈ E, ∀ z : ℤ, Covered T Q B a z := by
+  let L := Nat.sqrt (E.card*B) + 1
+  let D := B/L+1
+  let U := (range L).image (fun u : ℕ => ((0:ℤ),(u:ℤ)))
+  let V := (E ×ˢ range D).image (fun p => (p.1,((L*p.2:ℕ):ℤ)))
+  have lp : 0 < L := Nat.succ_pos _
+  refine ⟨U ∪ V,?_,?_⟩
+  · have su : U.card ≤ L := card_image_le.trans_eq (card_range _)
+    have sv : V.card ≤ E.card*D := by
+      apply card_image_le.trans
+      rw [card_product,card_range]
+    have h : E.card*(B/L) ≤ L-1 := by
+      have x : E.card*B < L*L := by
+        simpa only [L,pow_two] using Nat.lt_succ_sqrt (E.card*B)
+      have hh := Nat.mul_le_mul_left E.card (Nat.div_mul_le_self B L)
+      rw [← mul_assoc] at hh
+      have h' := Nat.lt_of_mul_lt_mul_right (hh.trans_lt x)
+      omega
+    have ca : (U ∪ V).card ≤ 2*Nat.sqrt (E.card*B)+E.card+1 := by
+      have := card_union_le U V
+      rw [show D=B/L+1 by rfl, mul_add, mul_one] at sv
+      unfold L at *
+      omega
+    have ss : (Nat.sqrt (E.card*B):ℝ) ≤ Real.sqrt ((E.card:ℝ)*B) := by
+      apply Real.le_sqrt_of_sq_le
+      exact_mod_cast Nat.sqrt_le' (E.card*B)
+    have cb : ((U ∪ V).card:ℝ) ≤ 2*(Nat.sqrt (E.card*B):ℝ)+E.card+1 := by exact_mod_cast ca
+    linarith
+  intro a ha z
+  let u := (z % (B:ℤ)).toNat
+  have nn := Int.emod_nonneg z (by omega : (B:ℤ) ≠ 0)
+  have sm := Int.emod_lt_of_pos z (by omega : (0:ℤ) < B)
+  have ub : u ≤ B := by unfold u; omega
+  have hu : (0,((u%L:ℕ):ℤ)) ∈ U := mem_image.mpr
+    ⟨u%L,mem_range.mpr (Nat.mod_lt _ lp),rfl⟩
+  have hd : u/L < D := Nat.lt_succ_of_le (Nat.div_le_div_right ub)
+  have hv : (a,((L*(u/L):ℕ):ℤ)) ∈ V := mem_image.mpr
+    ⟨(a,u/L),mem_product.mpr ⟨ha,mem_range.mpr hd⟩,rfl⟩
+  refine ⟨_,mem_union_left _ hu,_,mem_union_right _ hv,by simp,?_⟩
+  change ((u%L:ℕ):ℤ) + ((L*(u/L):ℕ):ℤ) ≡ z [ZMOD (B:ℤ)]
+  rw [← Nat.cast_add, Nat.mod_add_div, show (u:ℤ) = z % B by unfold u; omega]
+  exact Int.mod_modEq _ _
+
+theorem combine_cover {T : Finset (ℤ × ℤ)} {B : ℕ} [NeZero (Q*B)] (hQ : 0 < Q)
+    (mc : (B:ℤ) ≡ 1 [ZMOD (Q:ℤ)])
+    (cov : ∀ a : Fin Q, ∀ z : ℤ, Covered T Q B a.val z) :
+    ∃ S : Finset (ZMod (Q*B)), S + S = univ ∧ S.card ≤ T.card := by
+  let f := fun p : ℤ × ℤ => (B:ℤ)*p.1+(Q:ℤ)*p.2
+  let g := fun p => (↑(f p) : ZMod (Q*B))
+  refine ⟨T.image g,eq_univ_of_forall ?_,card_image_le⟩
+  intro x
+  let z := (x.val:ℤ)
+  let a : Fin Q := ⟨x.val % Q, Nat.mod_lt _ hQ⟩
+  have az : (a.val:ℤ) ≡ z [ZMOD (Q:ℤ)] := by
+    dsimp only [a,z]
+    simp only [Int.natCast_emod]
+    exact Int.mod_modEq _ _
+  have dz : (B:ℤ)*z ≡ z [ZMOD (Q:ℤ)] := by simpa using mc.mul_right z
+  obtain ⟨y,hy⟩ := Int.modEq_iff_dvd.mp dz
+  obtain ⟨u,hu,v,hv,e1,e2⟩ := cov a y
+  refine mem_add.mpr ⟨_,mem_image_of_mem g hu,_,mem_image_of_mem g hv,?_⟩
+  have eq : f u + f v ≡ z [ZMOD ((↑(Q*B:ℕ)):ℤ)] := by
+    rw [Nat.cast_mul]
+    have h1 := Int.ModEq.mul_left' (c := (B:ℤ)) (e1.trans az)
+    rw [mul_comm (B:ℤ) (Q:ℤ)] at h1
+    have h := h1.add (Int.ModEq.mul_left' (c := (Q:ℤ)) e2)
+    rw [show (B:ℤ)*z+Q*y = z by linarith only [hy]] at h
+    unfold f
+    rw [add_add_add_comm, ← mul_add, ← mul_add]
+    exact h
+  simpa [g,z] using (ZMod.intCast_eq_intCast_iff _ _ (Q*B)).mpr eq
+
+theorem count {q : ℕ} [NeZero q] (S : Finset (ZMod q)) (h : S+S=univ) :
+    2*q ≤ S.card*(S.card+1) := by
+  have b (A : Finset (ZMod q)) : 2*(A+A).card ≤ A.card*(A.card+1) := by
+    induction A using Finset.induction_on with
+    | empty => simp
+    | @insert a A ha ih =>
+      have sub : insert a A + insert a A ⊆
+          (A + A) ∪ (insert a A).image (fun b => a + b) := by
+        intro z hz
+        obtain ⟨x,hx,y,hy,rfl⟩ := mem_add.mp hz
+        rcases mem_insert.mp hx with e|h'
+        · subst x; exact mem_union_right _ (mem_image_of_mem _ hy)
+        rcases mem_insert.mp hy with e|k
+        · subst y; exact mem_union_right _ (mem_image.mpr ⟨x,hx,add_comm ..⟩)
+        exact mem_union_left _ (mem_add.mpr ⟨x,h',y,k,rfl⟩)
+      have le := (card_le_card sub).trans
+        ((card_union_le ..).trans (Nat.add_le_add_left card_image_le _))
+      rw [card_insert_of_notMem ha] at le ⊢
+      nlinarith only [ih,le]
+  simpa [h,ZMod.card] using b S
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+def Family (rt : Routing n Q) (E u B : ℕ) : Prop :=
+  let x := tri n*u^2
+  x^(2*Q+1) ≤ B ∧ B ≤ (x+E)^(2*Q+1) ∧
+  ∃ S : Finset (ZMod (Q*B)), (∀ y, y ∈ S+S) ∧
+    (S.card:ℝ) ≤ (rt.verts.card:ℝ) * (u+1) * (x+(E:ℝ))^Q +
+      (2*Real.sqrt (rt.bad.card*B) + rt.bad.card+1)
+
+theorem tri_pos (hn : 3 ≤ n) : 0 < tri n := by
+  have h := twice n
+  have p : 0 < n * (n-1) := Nat.mul_pos (by omega) (by omega)
+  omega
+
+theorem family (rt : Routing n Q) (hn : 3 ≤ n) (hQ : 0 < Q) :
+    ∃ D E : ℕ, 0 < D ∧ ∀ u : ℕ, E ≤ u → 0 < u → D ∣ u → ∃ B : ℕ, Family rt E u B := by
+  obtain ⟨D,K,hd,get⟩ := prepare rt hQ
+  refine ⟨D,K+1,hd,?_⟩
+  intro u hu up du
+  let x := tri n*u^2
+  have hg := tri_pos hn
+  have ux : u ≤ x := by
+    have h : u^2 ≤ x := Nat.le_mul_of_pos_left _ hg
+    exact le_trans (by nlinarith : u ≤ u^2) h
+  have dx : D ∣ x := dvd_mul_of_dvd_right (dvd_pow du (by decide : 2 ≠ 0)) _
+  have cong : (↑(x+1:ℕ):ℤ) ≡ 1 [ZMOD (D:ℤ)] := by
+    have h : (x:ℤ) ≡ 0 [ZMOD (D:ℤ)] := Int.modEq_zero_iff_dvd.mpr (by exact_mod_cast dx)
+    simpa using h.add_right 1
+  obtain ⟨U,m,C,A,p,_,hc,ha⟩ := get (x+1) (by omega) cong
+  obtain ⟨e,he,es⟩ := selectors p.cop
+  have cap : ↑(x+1:ℕ) + A ≤ (↑(tri n*(u+1)^2:ℕ):ℤ) := by
+    have t : x + 1 + K ≤ tri n*(u+1)^2 := by
+      have h := Nat.mul_le_mul_right u hg
+      unfold x
+      nlinarith
+    omega
+  let B := (spanM m).toNat
+  have sp : 0 < spanM m := by unfold spanM weight; exact prod_pos (fun i _ => p.mp i)
+  have bp : 0 < B := by unfold B; omega
+  have bz : (B:ℤ) = spanM m := Int.toNat_of_nonneg sp.le
+  have b1 : x^(2*Q+1) ≤ B := by
+    have h := (pow_le_pow_left₀ (by positivity : (0:ℤ) ≤ x)
+      (show (x:ℤ) ≤ ↑(x+1:ℕ) by omega) (2*Q+1)).trans p.volume.1
+    rw [← bz] at h
+    exact_mod_cast h
+  have b2 : B ≤ (x+(K+1))^(2*Q+1) := by
+    have h := p.volume.2.trans (pow_le_pow_left₀
+      (by have := p.nn; positivity) (show (↑(x+1:ℕ):ℤ)+A ≤ ↑(x+(K+1):ℕ) by omega) _)
+    rw [← bz] at h
+    exact_mod_cast h
+  let T := mainSet rt U (u+1) e (x+1:ℕ) C
+  obtain ⟨V,hV,fills⟩ := repair (Q := Q) B bp rt.bad
+  have both : ∀ a : Fin Q, ∀ z : ℤ, Covered (T ∪ V) Q B a.val z := by
+    intro a z
+    by_cases h : (a.val:ℤ) ∈ rt.bad
+    · obtain ⟨r,hr,t,ht,eq⟩ := fills _ h z
+      exact ⟨r,mem_union_right _ hr,t,mem_union_right _ ht,eq⟩
+    · rw [bz]
+      obtain ⟨r,hr,t,ht,eq⟩ := p.good he es (Nat.succ_pos u) cap a h z
+      exact ⟨r,mem_union_left _ hr,t,mem_union_left _ ht,eq⟩
+  have mc : (B:ℤ) ≡ 1 [ZMOD (Q:ℤ)] := by rw [bz]; unfold spanM weight; exact prodOneMod _ _ p.mc
+  have : NeZero (Q*B) := ⟨(Nat.mul_pos hQ bp).ne'⟩
+  obtain ⟨S,hS,sz⟩ := combine_cover hQ mc both
+  refine ⟨B,b1,b2,S,fun y => by rw [hS]; exact mem_univ _,?_⟩
+  have cost : T.card ≤ rt.verts.card * (u+1) * (x+(K+1))^Q :=
+    (main_price ..).trans (Nat.mul_le_mul_left _ (Nat.pow_le_pow_left (by omega) _))
+  have h : (S.card:ℝ) ≤ (rt.verts.card:ℝ) * (u+1) * ((x:ℝ)+↑(K+1:ℕ))^Q + V.card := by
+    exact_mod_cast sz.trans ((card_union_le ..).trans (Nat.add_le_add cost le_rfl))
+  exact h.trans (add_le_add le_rfl hV)
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+/-! Replacing the varying odd-dimensional volume by its leading term. -/
+
+theorem expand_bound (Q : ℕ) {x E u g B : ℝ}
+    (up : 1 ≤ u) (hg : 1 ≤ g) (e0 : 0 ≤ E) (eu : E ≤ u)
+    (hx : x = g*u^2) (bb : B ≤ (x+E)^(2*Q+1)) :
+    Real.sqrt B ≤ Real.sqrt g * (u+1) * (x+E)^Q := by
+  have hu : 0 ≤ u := by linarith
+  have gp : 0 ≤ g := by linarith
+  have xp : 0 ≤ x := hx.symm ▸ (by positivity)
+  have step : x+E ≤ g*(u+1)^2 := by
+    rw [hx]
+    nlinarith [mul_le_mul_of_nonneg_right hg hu]
+  apply (Real.sqrt_le_iff).mpr
+  refine ⟨by positivity,bb.trans ?_⟩
+  rw [mul_pow,mul_pow,Real.sq_sqrt gp,pow_add,pow_one,mul_comm ((x+E)^(2*Q)),
+    mul_comm 2 Q,pow_mul]
+  exact mul_le_mul_of_nonneg_right step (sq_nonneg _)
+
+theorem budget_eventually (Q : ℕ) (g : ℕ) (hg : 1 ≤ g) (E : ℕ)
+    {F H c : ℝ} (hf : 0 ≤ F) (hh : 0 ≤ H) (hc : F < c) :
+    ∀ᶠ u : ℕ in atTop,
+      F*((u:ℝ)+1)*((g:ℝ)*u^2+E)^Q + H < c*u*((g:ℝ)*u^2)^Q := by
+  have lim (a : ℝ) : Tendsto (fun u : ℕ => a/(u:ℝ)) atTop (𝓝 0) :=
+    tendsto_natCast_atTop_atTop.const_div_atTop _
+  have l := (((tendsto_const_nhds (x := F)).mul
+    ((tendsto_const_nhds (x := (1:ℝ))).add (lim 1))).mul
+      (((tendsto_const_nhds (x := (1:ℝ))).add (lim E)).pow Q)).add (lim H)
+  have b := l.eventually_lt_const (show F*(1+0)*(1+0)^Q+0 < c by simpa)
+  filter_upwards [b,eventually_ge_atTop 1] with u hu hp
+  have up : 0 < (u:ℝ) := by exact_mod_cast hp
+  let x := (g:ℝ)*u^2
+  have ux : (u:ℝ) ≤ x := by
+    have h1 : (1:ℝ) ≤ u := by exact_mod_cast hp
+    have h2 : (1:ℝ) ≤ g := by exact_mod_cast hg
+    unfold x
+    nlinarith [mul_le_mul_of_nonneg_right h2 (sq_nonneg (u:ℝ))]
+  have xp : 0 < x := up.trans_le ux
+  have fac : x+(E:ℝ) ≤ (1+(E:ℝ)/u)*x := by
+    rw [add_mul, one_mul]
+    exact add_le_add le_rfl ((div_mul_cancel₀ (E:ℝ) up.ne').symm.le.trans
+      (mul_le_mul_of_nonneg_left ux (by positivity)))
+  have hpow : 1 ≤ x^Q := one_le_pow₀ ((show (1:ℝ) ≤ u by exact_mod_cast hp).trans ux)
+  calc
+    _ ≤ F*((u:ℝ)+1)*((1+(E:ℝ)/u)*x)^Q + H*x^Q :=
+      add_le_add (mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (by positivity) fac Q)
+        (by positivity)) (le_mul_of_one_le_right hh hpow)
+    _ = (F*(1+1/(u:ℝ))*(1+(E:ℝ)/u)^Q + H/u)*u*x^Q := by
+      rw [mul_pow]; field_simp
+    _ < c*u*x^Q := mul_lt_mul_of_pos_right (mul_lt_mul_of_pos_right hu up) (by positivity)
+
+def price (rt : Routing n Q) :=
+  (rt.verts.card:ℝ) + 2*Real.sqrt rt.bad.card * Real.sqrt (tri n)
+
+theorem routing_price {c : ℝ} (hc : Real.sqrt 2 < c) :
+    ∃ n L : ℕ, 3 ≤ n ∧ 0 < L ∧ ∃ rt : Routing n (L^2),
+      price rt < c * L * Real.sqrt (tri n) := by
+  have sr := Real.sqrt_nonneg 2
+  obtain ⟨k,hk⟩ := exists_nat_gt (max 2 ((2*Real.sqrt 2+2)/(c-Real.sqrt 2)))
+  obtain ⟨hk1,hk2⟩ := max_lt_iff.mp hk
+  have kp : 0 < (k:ℝ) := by linarith
+  have hn : 3 ≤ k+1 := by
+    have : 2 < k := by exact_mod_cast hk1
+    omega
+  obtain ⟨L,hL,rt,bad,v⟩ := Routes.routing hn (k^2)
+  refine ⟨k+1,L,hn,hL,rt,?_⟩
+  have lp : 0 < (L:ℝ) := by exact_mod_cast hL
+  let g := Real.sqrt (tri (k+1))
+  have gp : 0 < g := Real.sqrt_pos.2 (by exact_mod_cast tri_pos hn)
+  have b : (k:ℝ) * Real.sqrt rt.bad.card ≤ L := by
+    apply le_of_sq_le_sq _ lp.le
+    rw [mul_pow,Real.sq_sqrt (by positivity)]
+    exact_mod_cast bad
+  have t : (k:ℝ) ≤ Real.sqrt 2 * g := by
+    apply le_of_sq_le_sq _ (by positivity)
+    unfold g
+    rw [mul_pow,Real.sq_sqrt (by norm_num),Real.sq_sqrt (by positivity)]
+    have e := twice (k+1)
+    rw [Nat.add_sub_cancel] at e
+    exact_mod_cast (show k^2 ≤ 2*tri (k+1) by nlinarith)
+  have a : (rt.verts.card:ℝ) ≤ (k+1+1:ℝ)*L := by exact_mod_cast v
+  have h := (div_lt_iff₀ (sub_pos.mpr hc)).mp hk2
+  apply lt_of_mul_lt_mul_left _ kp.le
+  change (k:ℝ) * (rt.verts.card + 2 * Real.sqrt rt.bad.card * g) < k*(c*L*g)
+  calc
+    _ ≤ (k+1+1:ℝ)*L*(Real.sqrt 2*g) + 2*L*g := by
+      have h1 := mul_le_mul a t kp.le (by positivity)
+      have h2 := mul_le_mul_of_nonneg_right b gp.le
+      linarith only [h1,h2]
+    _ < _ := by
+      have h1 := mul_lt_mul_of_pos_right h (mul_pos lp gp)
+      linarith only [h1]
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+def Witness (c y : ℝ) :=
+  ∃ q : ℕ+, ∃ S : Finset (ZMod q), S+S = Finset.univ ∧
+    y ≤ Real.sqrt q ∧ (S.card:ℝ) < c*y
+
+theorem scale {c : ℝ} (hc : Real.sqrt 2 < c) :
+    ∃ a : ℝ, ∃ k : ℕ, 0 < a ∧ 0 < k ∧
+      ∀ᶠ t : ℕ in atTop, Witness c (a*(t:ℝ)^k) := by
+  obtain ⟨n,L,hn,hl,rt,low⟩ := routing_price hc
+  let Q := L^2
+  have hQ : 0 < L^2 := pow_pos hl _
+  obtain ⟨D,E,hd,stage⟩ := family rt hn hQ
+  let g := tri n
+  have hg : 1 ≤ g := tri_pos hn
+  have hgp : (1:ℝ) ≤ g := by exact_mod_cast hg
+  have hgp' : (0:ℝ) < g := by linarith
+  let a := (L:ℝ) * Real.sqrt g * D * ((g:ℝ)*D^2)^Q
+  have fin := budget_eventually Q g hg E (F := price rt) (H := (rt.bad.card:ℝ)+1)
+    (by unfold price; positivity) (by positivity) low
+  obtain ⟨N,hN⟩ := eventually_atTop.mp fin
+  refine ⟨a,2*Q+1,by unfold a; positivity,Nat.succ_pos _,?_⟩
+  filter_upwards [eventually_ge_atTop N, eventually_ge_atTop E, eventually_gt_atTop 0]
+    with t ht he tp
+  let u := D*t
+  have tu : t ≤ u := Nat.le_mul_of_pos_left _ hd
+  have eu : E ≤ u := he.trans tu
+  have up : 0 < u := tp.trans_le tu
+  obtain ⟨B,bl,bu,S,cov,cost⟩ := stage u eu up (dvd_mul_right _ _)
+  let x := g*u^2
+  have xp : 0 < x := Nat.mul_pos hg (pow_pos up _)
+  have bp : 0 < B := (pow_pos xp _).trans_le bl
+  let q : ℕ+ := ⟨Q*B,Nat.mul_pos hQ bp⟩
+  have iden : a * (t:ℝ)^(2*Q+1) = L * Real.sqrt g * (u:ℝ) * (x:ℝ)^Q := by
+    dsimp only [a,x,u]
+    push_cast
+    rw [pow_add, pow_mul, pow_one, mul_pow (D:ℝ), mul_pow, mul_pow, mul_pow]
+    ring
+  rw [iden]
+  refine ⟨q,S,eq_univ_of_forall cov,?_,?_⟩
+  · apply Real.le_sqrt_of_sq_le
+    change ((L:ℝ) * Real.sqrt g * (u:ℝ) * (x:ℝ)^Q)^2 ≤ ((↑(L^2*B:ℕ)):ℝ)
+    have ex : (x:ℝ) = g*(u:ℝ)^2 := by simp [x]
+    have lowB : (x:ℝ)^(2*Q+1) ≤ B := by exact_mod_cast bl
+    rw [mul_pow,mul_pow,mul_pow,Real.sq_sqrt hgp'.le]
+    push_cast
+    calc
+      _ = (L:ℝ)^2 * (x:ℝ)^(2*Q+1) := by
+        rw [pow_add, pow_one, mul_comm 2 Q, pow_mul, ex]
+        ring
+      _ ≤ _ := mul_le_mul_of_nonneg_left lowB (sq_nonneg _)
+  · have ub : (B:ℝ) ≤ ((x:ℝ)+E)^(2*Q+1) := by exact_mod_cast bu
+    have sr := expand_bound Q (by exact_mod_cast up : (1:ℝ) ≤ u) hgp
+      (Nat.cast_nonneg E) (by exact_mod_cast eu) (by simp [x] : (x:ℝ) = g*(u:ℝ)^2) ub
+    have bud := hN u (ht.trans tu)
+    change price rt * ((u:ℝ)+1)*((g:ℝ)*u^2+E)^Q + (rt.bad.card+1:ℝ) <
+      c*L*Real.sqrt g*u*((g:ℝ)*u^2)^Q at bud
+    rw [← show (x:ℝ) = g*(u:ℝ)^2 by simp [x]] at bud
+    apply lt_of_le_of_lt cost
+    rw [Real.sqrt_mul (by positivity : (0:ℝ) ≤ rt.bad.card)]
+    have err := mul_le_mul_of_nonneg_left sr (Real.sqrt_nonneg rt.bad.card)
+    unfold price at bud
+    change (rt.verts.card:ℝ)*((u:ℝ)+1)*((x:ℝ)+E)^Q +
+      (2*(Real.sqrt rt.bad.card * Real.sqrt B)+rt.bad.card+1) <
+        c*(L * Real.sqrt g * (u:ℝ) * (x:ℝ)^Q)
+    change ((rt.verts.card:ℝ) + 2*Real.sqrt rt.bad.card * Real.sqrt g) *
+      ((u:ℝ)+1)*((x:ℝ)+E)^Q + (rt.bad.card+1:ℝ) <
+      c*L*Real.sqrt g*u*(x:ℝ)^Q at bud
+    linarith only [bud,err]
+
+end Thin
+
+namespace Thin
+variable {n Q : ℕ}
+
+theorem growing {a : ℝ} {k : ℕ} (ha : 0 < a) (hk : 0 < k) :
+    Tendsto (fun t : ℕ => a * (t:ℝ)^k) atTop atTop :=
+  by
+    refine tendsto_atTop.2 (fun b => ?_)
+    filter_upwards [tendsto_natCast_atTop_atTop.eventually (eventually_ge_atTop (b/a)),
+      eventually_ge_atTop 1] with t ht tp
+    have p1 : (1:ℝ) ≤ t := by exact_mod_cast tp
+    have pw : (t:ℝ) ≤ (t:ℝ)^k := (pow_one _).symm.le.trans (pow_le_pow_right₀ p1 hk)
+    rw [mul_comm]
+    exact (div_le_iff₀ ha).mp (le_trans ht pw)
+
+theorem sharp_lower (q : ℕ+) (S : Finset (ZMod q)) (hs : S+S = univ) :
+    Real.sqrt 2 * Real.sqrt q ≤ (S.card:ℝ)+1 := by
+  apply le_of_sq_le_sq _ (by positivity)
+  have nn : (0:ℝ) ≤ (q:ℕ) := by positivity
+  rw [mul_pow, Real.sq_sqrt (by norm_num), Real.sq_sqrt nn]
+  have h : 2*((q:ℕ):ℝ) ≤ (S.card:ℝ)*(S.card+1) := by exact_mod_cast count S hs
+  nlinarith [Nat.cast_nonneg (α := ℝ) S.card]
+
+end Thin
+
+namespace Green33
+open Thin
+
+/-- Ben Green, 100 Open Problems, Problem 33. -/
+theorem green_33 :
+    ∀ ε : ℝ, 0 < ε →
+      ∃ᶠ q : ℕ+ in atTop,
+        ∃ A : Finset (ZMod q),
+          A + A = Finset.univ ∧
+          |((A.card : ℝ) / Real.sqrt q - Real.sqrt 2)| < ε := by
+  intro ε he
+  obtain ⟨a,k,ha,hk,h⟩ := scale (lt_add_of_pos_right (Real.sqrt 2) he)
+  rw [frequently_atTop]
+  intro b
+  obtain ⟨t,⟨q,S,hs,lo,hi⟩,big⟩ := (h.and
+    ((growing ha hk).eventually (eventually_gt_atTop (max (Real.sqrt b) (1/ε))))).exists
+  obtain ⟨qb,qe⟩ := max_lt_iff.mp (big.trans_le lo)
+  have gt : ((b:ℕ):ℝ) < ((q:ℕ):ℝ) := lt_of_not_ge
+    (fun h' => qb.not_ge (Real.sqrt_le_sqrt h'))
+  have nb : (b:ℕ) ≤ (q:ℕ) := by exact_mod_cast gt.le
+  have qp : 0 < Real.sqrt q := Real.sqrt_pos.2 (by exact_mod_cast q.property)
+  have cpos := add_pos_of_nonneg_of_pos (Real.sqrt_nonneg 2) he
+  refine ⟨q,nb,S,hs,abs_lt.mpr ⟨?_,?_⟩⟩
+  · have hh : 1 < Real.sqrt q*ε := (div_lt_iff₀ he).mp qe
+    have aux : Real.sqrt 2 - ε < (S.card:ℝ) / Real.sqrt q := by
+      apply (lt_div_iff₀ qp).mpr
+      linarith only [hh,sharp_lower q S hs]
+    linarith
+  · have hh := (div_lt_iff₀ qp).mpr (hi.trans_le (mul_le_mul_of_nonneg_left lo cpos.le))
+    linarith
+
+end Green33
+
+namespace DirectedCycle
+
+/-! With moves D, the outgoing neighbours of x are x + s for s in D. -/
+
+def DiameterTwo {q : ℕ+} (D : Finset (ZMod q)) : Prop :=
+  0 ∉ D ∧
+  (∀ x y : ZMod q, x = y ∨ (∃ s ∈ D, x+s=y) ∨
+      ∃ s ∈ D, ∃ t ∈ D, x+s+t=y) ∧
+  (∃ x y : ZMod q, x ≠ y ∧ ∀ s ∈ D, x+s ≠ y)
+
+def Orders (d : ℕ) : Set ℕ :=
+  {n | ∃ q : ℕ+, (q:ℕ) = n ∧ ∃ D : Finset (ZMod q), D.card=d ∧ DiameterTwo D}
+
+def DCC (d : ℕ) := sSup (Orders d)
+
+theorem order_bound {d n : ℕ} (h : n ∈ Orders d) : n ≤ (d+1)*(d+2)/2 := by
+  obtain ⟨q,rfl,D,hd,h0,reach,_⟩ := h
+  let S := insert 0 D
+  have zero : (0 : ZMod q) ∈ S := mem_insert_self ..
+  have sub : D ⊆ S := subset_insert ..
+  have cover : S+S = univ := by
+    apply eq_univ_of_forall
+    intro y
+    rcases reach 0 y with fy|⟨s,hs,rfl⟩|⟨s,hs,t,ht,rfl⟩
+    · exact mem_add.mpr ⟨0,zero,0,zero,by simpa⟩
+    · exact mem_add.mpr ⟨0,zero,s,sub hs,rfl⟩
+    · exact mem_add.mpr ⟨s,sub hs,t,sub ht,by simp⟩
+  have u := Thin.count S cover
+  rw [show S.card=d+1 by simp [S,h0,hd]] at u
+  apply (Nat.le_div_iff_mul_le (by decide : 0 < 2)).mpr
+  rwa [mul_comm (q:ℕ) 2]
+
+theorem bounded (d : ℕ) : BddAbove (Orders d) :=
+  ⟨(d+1)*(d+2)/2,fun _ h => order_bound h⟩
+
+theorem upper (d : ℕ) : 2*DCC d ≤ (d+1)*(d+2) := by
+  have h : DCC d ≤ (d+1)*(d+2)/2 := csSup_le' (fun _ hn => order_bound hn)
+  omega
+
+theorem pad_moves {q : ℕ+} {d : ℕ} {S : Finset (ZMod q)}
+    (hs : S+S=univ) (hd : S.card ≤ d) (hq : d+1 < (q:ℕ)) : (q:ℕ) ∈ Orders d := by
+  let V := (univ : Finset (ZMod q)).erase 0
+  have fv : V.card = (q:ℕ)-1 := by simp [V,card_erase_of_mem,ZMod.card]
+  have sub : S.erase 0 ⊆ V := fun x hx =>
+    mem_erase.mpr ⟨(mem_erase.mp hx).1,mem_univ x⟩
+  obtain ⟨D,ss,ds,dc⟩ := exists_subsuperset_card_eq sub
+    (card_erase_le.trans hd) (show d ≤ V.card by omega)
+  have nz : (0 : ZMod q) ∉ D := fun h => notMem_erase _ _ (ds h)
+  refine ⟨q,rfl,D,dc,nz,?_,?_⟩
+  · intro x y
+    have hz : y-x ∈ S+S := by rw [hs]; exact mem_univ _
+    obtain ⟨s,h1,t,h2,e⟩ := mem_add.mp hz
+    have eq : x+s+t = y := by rw [add_assoc,e,add_sub_cancel]
+    by_cases s0 : s = 0
+    · subst s
+      by_cases t0 : t = 0
+      · subst t; exact Or.inl (by simpa using eq)
+      · exact Or.inr (Or.inl ⟨t,ss (mem_erase.mpr ⟨t0,h2⟩),by simpa using eq⟩)
+    · have sd := ss (mem_erase.mpr ⟨s0,h1⟩)
+      by_cases t0 : t = 0
+      · subst t; exact Or.inr (Or.inl ⟨s,sd,by simpa using eq⟩)
+      · exact Or.inr (Or.inr ⟨s,sd,t,ss (mem_erase.mpr ⟨t0,h2⟩),eq⟩)
+  · have hc : (insert 0 D).card < (univ : Finset (ZMod q)).card := by
+      simpa [nz,dc,ZMod.card] using hq
+    obtain ⟨y,_,hy⟩ := exists_mem_notMem_of_card_lt_card hc
+    refine ⟨0,y,fun e => hy (mem_insert.mpr (Or.inl e.symm)),?_⟩
+    intro s h e
+    rw [zero_add] at e
+    exact hy (mem_insert_of_mem (e ▸ h))
+
+end DirectedCycle
+
+namespace DirectedCycle
+
+theorem thresholds {b : ℝ} (hb : b < 1/2) :
+    ∃ r c : ℝ, Real.sqrt 2 < c ∧ c < r ∧ b*r^2 < 1 := by
+  have h : b * (Real.sqrt 2)^2 < 1 := by rw [Real.sq_sqrt (by norm_num)]; linarith
+  have lim : Tendsto (fun r : ℝ => b*r^2) (𝓝 (Real.sqrt 2)) (𝓝 (b*(Real.sqrt 2)^2)) :=
+    (tendsto_const_nhds (x := b)).mul (tendsto_id.pow 2)
+  obtain ⟨r,hr,he⟩ := (lim.eventually_lt_const h).exists_gt
+  obtain ⟨c,hc,hcr⟩ := exists_between hr
+  exact ⟨r,c,hc,hcr,he⟩
+
+theorem consecutive {r c a : ℝ} (hcr : c < r) (ha : 0 < a) (k : ℕ) :
+    ∀ᶠ t : ℕ in atTop, c*a*((t:ℝ)+1)^k < r*(a*(t:ℝ)^k) := by
+  have l : Tendsto (fun t : ℕ => (1:ℝ)/t) atTop (𝓝 0) :=
+    tendsto_natCast_atTop_atTop.const_div_atTop _
+  have p := (tendsto_const_nhds (x := c)).mul (((tendsto_const_nhds (x := (1:ℝ))).add l).pow k)
+  filter_upwards [p.eventually_lt_const (show c*(1+0)^k < r by simpa),eventually_gt_atTop 0]
+    with t ht tp
+  have pt : (0:ℝ) < t := by exact_mod_cast tp
+  have e : (t:ℝ)+1 = (1+1/(t:ℝ))*t := by rw [add_mul,one_mul,div_mul_cancel₀ _ pt.ne']
+  rw [e,mul_pow]
+  calc
+    _ = (c*(1+1/(t:ℝ))^k)*(a*(t:ℝ)^k) := by ring
+    _ < _ := mul_lt_mul_of_pos_right ht (by positivity)
+
+theorem choose_degree {b : ℝ} (hb : b < 1/2) (bp : 0 < b) :
+    ∀ᶠ d : ℕ in atTop, ∃ q : ℕ+, ∃ S : Finset (ZMod q),
+      S+S=univ ∧ S.card ≤ d ∧ b*(d:ℝ)^2 < (q:ℕ) := by
+  classical
+  obtain ⟨r,c,hc,hcr,br⟩ := thresholds hb
+  obtain ⟨a,k,ha,hk,avail⟩ := Thin.scale hc
+  obtain ⟨N,hN⟩ := eventually_atTop.mp (avail.and (consecutive hcr ha k))
+  have cp : 0 < c := (Real.sqrt_nonneg _).trans_lt hc
+  have hca := mul_pos cp ha
+  filter_upwards [tendsto_natCast_atTop_atTop.eventually
+    (eventually_ge_atTop (c*a*(N:ℝ)^k))] with d hd
+  have ex : ∃ t : ℕ, (d:ℝ) < c*a*(t:ℝ)^k :=
+    ((Thin.growing hca hk).eventually (eventually_gt_atTop (d:ℝ))).exists
+  have far : N < Nat.find ex := by
+    apply (Nat.lt_find_iff ex N).mpr
+    intro i hi
+    apply not_lt.mpr
+    exact (mul_le_mul_of_nonneg_left (pow_le_pow_left₀ (Nat.cast_nonneg _)
+        (Nat.cast_le.mpr hi) k) hca.le).trans hd
+  let t := Nat.find ex - 1
+  have et : Nat.find ex = t+1 := by unfold t; omega
+  have tn : N ≤ t := by omega
+  obtain ⟨⟨q,S,hs,low,high⟩,inc⟩ := hN t tn
+  have target := Nat.find_spec ex
+  rw [et,Nat.cast_add,Nat.cast_one] at target
+  have cap : c*a*(t:ℝ)^k ≤ d := le_of_not_gt (Nat.find_min ex (by omega : t < Nat.find ex))
+  have card : (S.card:ℝ) < d := high.trans_le (by rwa [← mul_assoc])
+  have sd := target.trans inc
+  have d0 := Nat.cast_nonneg (α := ℝ) d
+  have rp : 0 < r := cp.trans hcr
+  have y : 0 < a*(t:ℝ)^k := pos_of_mul_pos_right (d0.trans_lt sd) rp.le
+  refine ⟨q,S,hs,by exact_mod_cast card.le,?_⟩
+  calc
+    _ ≤ b*(r*(a*(t:ℝ)^k))^2 :=
+      mul_le_mul_of_nonneg_left (pow_le_pow_left₀ d0 sd.le 2) bp.le
+    _ = (b*r^2)*(a*(t:ℝ)^k)^2 := by ring
+    _ < 1*(a*(t:ℝ)^k)^2 := mul_lt_mul_of_pos_right br (by positivity)
+    _ ≤ ((q:ℕ):ℝ) := by
+      rw [one_mul]
+      exact (pow_le_pow_left₀ y.le low 2).trans_eq (Real.sq_sqrt (by positivity))
+
+theorem capacity {b : ℝ} (hb : b < 1/2) :
+    ∀ᶠ d : ℕ in atTop, b*(d:ℝ)^2 < DCC d := by
+  let z := max b (1/4)
+  have z0 : 0 < z := lt_of_lt_of_le (by norm_num : (0:ℝ) < 1/4) (le_max_right ..)
+  have z1 : z < 1/2 := max_lt hb (by norm_num)
+  filter_upwards [choose_degree z1 z0,eventually_ge_atTop 6] with d ex hd
+  obtain ⟨q,S,hs,sz,hq⟩ := ex
+  have big : d+1 < (q:ℕ) := by
+    have dd : (6:ℝ) ≤ d := by exact_mod_cast hd
+    have e : (d:ℝ)+1 < (q:ℕ) :=
+      lt_of_le_of_lt (by
+        have m := mul_le_mul_of_nonneg_right (show (1:ℝ)/4 ≤ z from le_max_right ..)
+          (sq_nonneg (d:ℝ))
+        nlinarith only [dd,m]) hq
+    exact_mod_cast e
+  have bound : (q:ℕ) ≤ DCC d := le_csSup (bounded d) (pad_moves hs sz big)
+  exact lt_of_le_of_lt (mul_le_mul_of_nonneg_right (le_max_left _ _) (sq_nonneg _))
+    (hq.trans_le (by exact_mod_cast bound))
+
+theorem diameter_two_limit :
+    Tendsto (fun d : ℕ => (DCC d:ℝ)/(d:ℝ)^2) atTop (𝓝 (1/2)) := by
+  apply tendsto_order.mpr
+  constructor
+  · intro b hb
+    filter_upwards [capacity hb,eventually_gt_atTop 0] with d lo pos
+    exact (lt_div_iff₀ (by positivity : (0:ℝ) < (d:ℝ)^2)).mpr lo
+  · intro b hb
+    have z (a : ℝ) : Tendsto (fun i : ℕ => a/(i:ℝ)) atTop (𝓝 0) :=
+      tendsto_natCast_atTop_atTop.const_div_atTop _
+    have m := (((tendsto_const_nhds (x := (1:ℝ))).add (z 1)).mul
+      ((tendsto_const_nhds (x := (1:ℝ))).add (z 2))).div_const 2
+    filter_upwards [m.eventually_lt_const (show (1+0)*(1+0)/2 < b by simpa using hb),
+      eventually_gt_atTop 0] with d hi pos
+    have p : (0:ℝ) < d := by exact_mod_cast pos
+    have ub : 2*(DCC d:ℝ) ≤ ((d:ℝ)+1)*(d+2) := by exact_mod_cast upper d
+    refine lt_of_le_of_lt ?_ hi
+    change (DCC d:ℝ)/(d:ℝ)^2 ≤ (1+1/(d:ℝ))*(1+2/(d:ℝ))/2
+    field_simp
+    linarith only [ub]
+
+end DirectedCycle
+
+theorem solution :
+    ∀ ε : ℝ, 0 < ε →
+      ∃ᶠ q : ℕ+ in atTop,
+        ∃ A : Finset (ZMod q),
+          A + A = Finset.univ ∧
+          |((A.card : ℝ) / Real.sqrt q - Real.sqrt 2)| < ε := Green33.green_33

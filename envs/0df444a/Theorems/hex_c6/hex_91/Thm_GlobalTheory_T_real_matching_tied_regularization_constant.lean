@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_91.Thm_GlobalTheory_T_real_matching_tied_regularization_constant
 -- name    : GlobalTheory.T.real_matching_tied_regularization_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:41:39.906478+00:00
 -- url     : https://prove2.me/theorems/c6918c35-aeef-54a9-a2ef-30ba80eb43ce

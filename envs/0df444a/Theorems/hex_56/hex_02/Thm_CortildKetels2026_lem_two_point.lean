@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_02.Thm_CortildKetels2026_lem_two_point
 -- name    : CortildKetels2026.lem_two_point
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T08:16:46.530495+00:00
 -- url     : https://prove2.me/theorems/5602159d-9bed-541e-8e49-c52790c38b42

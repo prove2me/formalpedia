@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_97.Thm_GlobalTheory_T_psiE_at_S0_column_pair
 -- name    : GlobalTheory.T.psiE_at_S0_column_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:36.857281+00:00
 -- url     : https://prove2.me/theorems/dd970a59-9d49-55f3-8bfa-785fc6fbb83e

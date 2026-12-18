@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_ce.Thm_GlobalTheory_LBLift_hasRep_of_sqZero
 -- name    : GlobalTheory.LBLift.hasRep_of_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:55.475771+00:00
 -- url     : https://prove2.me/theorems/09ce5bc6-d71c-568c-b218-499adf49b530

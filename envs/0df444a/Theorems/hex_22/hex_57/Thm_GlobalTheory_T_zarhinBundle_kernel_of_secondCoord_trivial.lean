@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_57.Thm_GlobalTheory_T_zarhinBundle_kernel_of_secondCoord_trivial
 -- name    : GlobalTheory.T.zarhinBundle_kernel_of_secondCoord_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:11.344094+00:00
 -- url     : https://prove2.me/theorems/22573223-6a07-5563-a9d1-04a5520142f8

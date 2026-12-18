@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_d7.Thm_SymQStab_Half_regime3
 -- name    : SymQStab.Half.regime3
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:55.08509+00:00
 -- url     : https://prove2.me/theorems/43d71288-c0b9-5242-8ec6-f07bc855bce6

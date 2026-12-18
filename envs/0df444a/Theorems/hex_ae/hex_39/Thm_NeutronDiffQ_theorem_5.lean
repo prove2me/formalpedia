@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_39.Thm_NeutronDiffQ_theorem_5
 -- name    : NeutronDiffQ.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:50.628811+00:00
 -- url     : https://prove2.me/theorems/ae398c15-d6cf-57be-94c2-a30d12092870

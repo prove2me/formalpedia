@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_fa.Thm_GlobalTheory_JetRank_jet_bundle_rank_le
 -- name    : GlobalTheory.JetRank.jet_bundle_rank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:18.640872+00:00
 -- url     : https://prove2.me/theorems/f6fa81f2-5b16-593b-ab4d-dfb9faa5badd

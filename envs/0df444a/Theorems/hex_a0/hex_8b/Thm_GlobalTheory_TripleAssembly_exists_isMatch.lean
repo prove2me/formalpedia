@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_8b.Thm_GlobalTheory_TripleAssembly_exists_isMatch
 -- name    : GlobalTheory.TripleAssembly.exists_isMatch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:30.000484+00:00
 -- url     : https://prove2.me/theorems/a08bf61b-15c9-566d-90b6-7b7badef35ff

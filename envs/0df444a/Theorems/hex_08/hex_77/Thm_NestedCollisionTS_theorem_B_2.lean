@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_77.Thm_NestedCollisionTS_theorem_B_2
 -- name    : NestedCollisionTS.theorem_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:03:38.277634+00:00
 -- url     : https://prove2.me/theorems/0877ced1-7af1-514e-8e54-91358f03e625

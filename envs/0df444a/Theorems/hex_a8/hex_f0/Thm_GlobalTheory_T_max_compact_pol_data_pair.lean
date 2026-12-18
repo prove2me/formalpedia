@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_f0.Thm_GlobalTheory_T_max_compact_pol_data_pair
 -- name    : GlobalTheory.T.max_compact_pol_data_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:23:35.42633+00:00
 -- url     : https://prove2.me/theorems/a8f053c5-f784-5072-aa83-ddb44f698640

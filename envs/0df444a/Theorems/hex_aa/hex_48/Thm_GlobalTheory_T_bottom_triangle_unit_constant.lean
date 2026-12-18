@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_48.Thm_GlobalTheory_T_bottom_triangle_unit_constant
 -- name    : GlobalTheory.T.bottom_triangle_unit_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:49:40.845165+00:00
 -- url     : https://prove2.me/theorems/aa485e56-8114-532a-8a42-9b1bd6c1d142

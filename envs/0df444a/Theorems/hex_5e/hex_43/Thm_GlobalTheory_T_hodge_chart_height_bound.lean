@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_43.Thm_GlobalTheory_T_hodge_chart_height_bound
 -- name    : GlobalTheory.T.hodge_chart_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:20.270981+00:00
 -- url     : https://prove2.me/theorems/5e4306d9-1968-5a0e-8717-ba216444a750

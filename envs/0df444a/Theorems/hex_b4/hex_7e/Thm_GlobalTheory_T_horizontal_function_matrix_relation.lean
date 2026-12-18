@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_7e.Thm_GlobalTheory_T_horizontal_function_matrix_relation
 -- name    : GlobalTheory.T.horizontal_function_matrix_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:57.274577+00:00
 -- url     : https://prove2.me/theorems/b47ec77f-716a-5596-8f43-bfc8d50b7339

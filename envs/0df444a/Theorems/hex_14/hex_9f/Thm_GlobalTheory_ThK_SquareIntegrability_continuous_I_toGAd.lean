@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_9f.Thm_GlobalTheory_ThK_SquareIntegrability_continuous_I_toGAd
 -- name    : GlobalTheory.ThK.SquareIntegrability.continuous_I_toGAd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:36.770659+00:00
 -- url     : https://prove2.me/theorems/149fc956-1525-5178-8b32-abf8dce43acb

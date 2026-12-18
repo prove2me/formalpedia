@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b5.Thm_GlobalTheory_T_exists_archimedean_character_theta
 -- name    : GlobalTheory.T.exists_archimedean_character_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:13.596493+00:00
 -- url     : https://prove2.me/theorems/65b50b4b-e31f-5870-b506-cbf67a4ce34c

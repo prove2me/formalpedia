@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_7e.Thm_GlobalTheory_CompanionTheory_Ar_Short_mahlerDefect_eq_sum
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.mahlerDefect_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:32:16.100811+00:00
 -- url     : https://prove2.me/theorems/367ec7e1-56d1-5b16-9d3e-543ce00cc629

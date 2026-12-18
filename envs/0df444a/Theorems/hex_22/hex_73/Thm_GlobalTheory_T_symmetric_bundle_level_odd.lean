@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_73.Thm_GlobalTheory_T_symmetric_bundle_level_odd
 -- name    : GlobalTheory.T.symmetric_bundle_level_odd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:09:05.02656+00:00
 -- url     : https://prove2.me/theorems/22735a5a-90e9-575d-a633-7cc654d85749

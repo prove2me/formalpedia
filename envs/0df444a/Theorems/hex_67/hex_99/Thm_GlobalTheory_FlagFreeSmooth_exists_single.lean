@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_99.Thm_GlobalTheory_FlagFreeSmooth_exists_single
 -- name    : GlobalTheory.FlagFreeSmooth.exists_single
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:31.238785+00:00
 -- url     : https://prove2.me/theorems/67991bc1-209b-5cef-9dd4-c817100b34ee

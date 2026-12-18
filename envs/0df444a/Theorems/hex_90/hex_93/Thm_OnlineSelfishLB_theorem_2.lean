@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_93.Thm_OnlineSelfishLB_theorem_2
 -- name    : OnlineSelfishLB.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:56.365561+00:00
 -- url     : https://prove2.me/theorems/90936178-83c2-5730-a7a3-4e6fc6846de5

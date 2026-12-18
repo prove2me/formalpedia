@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_19.Thm_MainStatements_Tam_Plug_comp
 -- name    : MainStatements.Tam.Plug.comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:32.963164+00:00
 -- url     : https://prove2.me/theorems/6419a030-675c-52bf-9d23-ea2961d9345a

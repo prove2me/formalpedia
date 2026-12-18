@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0f.Thm_GlobalTheory_AbDatum_hodge_shortExact
 -- name    : GlobalTheory.AbDatum.hodge_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:05:56.204077+00:00
 -- url     : https://prove2.me/theorems/0c0f0469-7ca3-5a47-a78f-b9f7f3f91c9a

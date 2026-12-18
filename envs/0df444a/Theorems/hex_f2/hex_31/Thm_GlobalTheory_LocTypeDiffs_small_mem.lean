@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_31.Thm_GlobalTheory_LocTypeDiffs_small_mem
 -- name    : GlobalTheory.LocTypeDiffs.small_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:47:58.242471+00:00
 -- url     : https://prove2.me/theorems/f2316186-e9ab-5096-84eb-a892c19adbec

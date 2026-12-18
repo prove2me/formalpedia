@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_34.Thm_GlobalTheory_T_exists_form_cusp_value_bound
 -- name    : GlobalTheory.T.exists_form_cusp_value_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:12:35.81447+00:00
 -- url     : https://prove2.me/theorems/8b34bb9a-9805-5fa0-bef0-b731c830f269

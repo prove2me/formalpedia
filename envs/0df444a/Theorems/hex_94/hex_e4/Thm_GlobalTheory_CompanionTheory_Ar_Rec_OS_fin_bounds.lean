@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e4.Thm_GlobalTheory_CompanionTheory_Ar_Rec_OS_fin_bounds
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.OS.fin_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:15.104871+00:00
 -- url     : https://prove2.me/theorems/94e4229a-d696-5f56-822f-18b92776e072

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_7a.Thm_GlobalTheory_T_torsion_group_etale_of_unit
 -- name    : GlobalTheory.T.torsion_group_etale_of_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:24.013313+00:00
 -- url     : https://prove2.me/theorems/837ae28e-5ff7-52a8-a8fe-2d2245e8b2e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2c.Thm_GlobalTheory_T_harrisTaylor_lie_tate_loci_closed_siegelPullback
 -- name    : GlobalTheory.T.harrisTaylor_lie_tate_loci_closed_siegelPullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:06:04.458487+00:00
 -- url     : https://prove2.me/theorems/672c8ffe-9e02-55e0-ab78-3a34d05f84cd

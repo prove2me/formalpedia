@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_47.Thm_AdvFTQC_Gadgets_lemma_3_17
 -- name    : AdvFTQC.Gadgets.lemma_3_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T06:38:54.798668+00:00
 -- url     : https://prove2.me/theorems/0447ae7f-00aa-5c6e-9fa3-e7b38974e2f6

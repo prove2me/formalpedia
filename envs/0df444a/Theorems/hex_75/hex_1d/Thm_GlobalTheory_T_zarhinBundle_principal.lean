@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1d.Thm_GlobalTheory_T_zarhinBundle_principal
 -- name    : GlobalTheory.T.zarhinBundle_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:34:29.73649+00:00
 -- url     : https://prove2.me/theorems/751d575c-5558-59c9-95a4-ecb7143df2fb

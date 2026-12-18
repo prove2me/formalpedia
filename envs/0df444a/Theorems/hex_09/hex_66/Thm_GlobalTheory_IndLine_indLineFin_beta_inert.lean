@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_66.Thm_GlobalTheory_IndLine_indLineFin_beta_inert
 -- name    : GlobalTheory.IndLine.indLineFin_beta_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:28.865525+00:00
 -- url     : https://prove2.me/theorems/096664b3-c670-5b0e-baeb-6cae73aab401

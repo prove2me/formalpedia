@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_db.Thm_GlobalTheory_MBLow_BddPS_main
 -- name    : GlobalTheory.MBLow.BddPS.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-09T19:21:06.697143+00:00
 -- url     : https://prove2.me/theorems/d2db80df-ef59-5934-897c-a5a5781ff414

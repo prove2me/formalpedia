@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_a8.Thm_GlobalTheory_CompanionTheory_MixZ_Vert_key
 -- name    : GlobalTheory.CompanionTheory.MixZ.Vert.key
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:04:38.506332+00:00
 -- url     : https://prove2.me/theorems/34a8f952-e997-519b-8a0e-fb5833e7590c

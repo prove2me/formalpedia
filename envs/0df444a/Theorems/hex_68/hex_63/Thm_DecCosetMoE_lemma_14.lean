@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_63.Thm_DecCosetMoE_lemma_14
 -- name    : DecCosetMoE.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:59:11.203029+00:00
 -- url     : https://prove2.me/theorems/68638343-4ad1-5054-bd9b-706654e91169

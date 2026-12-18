@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6f.Thm_GlobalTheory_ThKCont_thCont
 -- name    : GlobalTheory.ThKCont.thCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:53:23.883621+00:00
 -- url     : https://prove2.me/theorems/286fa799-92dc-596c-8d3a-44e9895a5211

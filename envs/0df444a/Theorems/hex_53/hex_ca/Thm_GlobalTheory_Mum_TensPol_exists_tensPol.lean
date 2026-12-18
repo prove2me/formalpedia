@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ca.Thm_GlobalTheory_Mum_TensPol_exists_tensPol
 -- name    : GlobalTheory.Mum.TensPol.exists_tensPol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:36.526742+00:00
 -- url     : https://prove2.me/theorems/53ca5e5e-b8c4-5cc3-aba8-cbae0da06c10

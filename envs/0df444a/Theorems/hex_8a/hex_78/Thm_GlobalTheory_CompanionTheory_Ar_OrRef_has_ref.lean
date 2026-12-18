@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_78.Thm_GlobalTheory_CompanionTheory_Ar_OrRef_has_ref
 -- name    : GlobalTheory.CompanionTheory.Ar.OrRef.has_ref
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:29:34.199335+00:00
 -- url     : https://prove2.me/theorems/8a78d30f-801a-5eed-a699-c11f4c8b3e1b

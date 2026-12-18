@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_34.Thm_RootFieldNumerics_Ref_vertClose_some
 -- name    : RootFieldNumerics.Ref.vertClose_some
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:58.761132+00:00
 -- url     : https://prove2.me/theorems/1f34a7a4-d3e7-5a2d-af59-708a416cecd1

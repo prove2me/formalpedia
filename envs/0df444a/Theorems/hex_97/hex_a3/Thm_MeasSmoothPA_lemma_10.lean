@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a3.Thm_MeasSmoothPA_lemma_10
 -- name    : MeasSmoothPA.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:01.066056+00:00
 -- url     : https://prove2.me/theorems/97a30311-5048-5860-84dc-8342305ae251

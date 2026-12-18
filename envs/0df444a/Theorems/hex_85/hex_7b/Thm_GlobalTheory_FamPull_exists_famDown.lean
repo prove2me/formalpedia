@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_7b.Thm_GlobalTheory_FamPull_exists_famDown
 -- name    : GlobalTheory.FamPull.exists_famDown
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:53.416456+00:00
 -- url     : https://prove2.me/theorems/857b3fc9-de32-559a-93ea-151f299d54c9

@@ -1,0 +1,129 @@
+-- Prove2me | solution 1 for GlobalTheory.CovHt.Link.four_le_bndB
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-18T08:06:26.529783+00:00
+-- url     : https://prove2.me/submissions/7859380f-e25e-49c2-a9e2-fd614a81e58e
+
+import Mathlib
+import Definitions.hex_76.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeVolSlopeOfTendsto
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_5f.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSetupCore
+import Definitions.hex_37.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BudgetOfSizeAndWeight
+import Definitions.hex_70.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagDegreeFormula
+import Definitions.hex_7c.hex_24.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LatticeBoundOfHeightPrintsStatement
+import Definitions.hex_d7.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DiagonalHeightBoundOfLatticeBoundStatement
+import Definitions.hex_ff.hex_82.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TwoMulCardPsi
+import Definitions.hex_79.hex_2d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagNonempty
+import Definitions.hex_bb.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_NonemptyRingHomComplexOfLeContinuum
+import Definitions.hex_66.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_RingsOfIntegers_HostFieldGaloisDegreeDiscrConjMovesPrimes
+import Definitions.hex_c5.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagComponentsBijectModuliComponentsStatement
+import Definitions.hex_01.hex_df.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspSectionExtendsComponentStatement
+import Definitions.hex_55.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspFormRankLeSectionsStatement
+import Definitions.hex_be.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HomNormSqEqInfiniteSqStatement
+import Definitions.hex_a5.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CuspSectionValuationBoundPrimeStatement
+import Definitions.hex_c0.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightValuationLeRecursiveStatement
+import Definitions.hex_fb.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticVolumeLeCountStatement
+import Definitions.hex_09.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MbarSectionsCuspidalStatement
+import Definitions.hex_d3.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InfiniteNormSqExponentialBoundStatement
+import Definitions.hex_06.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteNormBoundedMbarStatement
+import Definitions.hex_5a.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MbarSemipositiveNefSmallRStatement
+import Definitions.hex_1d.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefOfSemipositiveFibrewiseStatement
+import Definitions.hex_01.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MbarDegreeTendstoIntersectionStatement
+import Definitions.hex_df.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefSectionGrowthLeIntersectionStatement
+import Definitions.hex_85.hex_82.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightLogSumAndPrimeBoundStatement
+import Definitions.hex_58.hex_9a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SourceStatementOfSlope
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_8c.hex_ef.Thm_Formalism_FourierDecayAlt_P_TwoByOneBlock_trans
+import Theorems.hex_93.hex_00.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_Equi_trans
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_45.hex_95.Thm_Formalism_L2_Geo_IsoSp_rank_eq
+import Theorems.hex_f6.hex_1c.Thm_Formalism_L2_GlobalTheoryTheory_HLatOps_Iso_rank_eq
+import Theorems.hex_94.hex_b9.Thm_Formalism_L2_NG_AlgWt_Iso_trans
+import Theorems.hex_a1.hex_50.Thm_Formalism_L2_NG_IsoRep_trans
+import Theorems.hex_e1.hex_30.Thm_Formalism_L2_Pj_IsCoreIso_trans
+import Theorems.hex_28.hex_bf.Thm_Formalism_MainNotions_BridgeLemma_rank_eq
+import Theorems.hex_79.hex_b9.Thm_Formalism_MainNotions_DIV_Ev_ge
+import Theorems.hex_d7.hex_35.Thm_Formalism_MainNotions_DIV_Ev_le
+import Theorems.hex_51.hex_7a.Thm_Formalism_MainNotions_G_EpDef_le
+import Theorems.hex_c3.hex_34.Thm_Formalism_MainNotions_G_KapIDef_le
+import Theorems.hex_0b.hex_cd.Thm_Formalism_MainNotions_GlobalTheoryTheory_ThLink_le
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_5d.hex_a0.Thm_GlobalTheory_AmpleLocal_IsLoc_le
+import Theorems.hex_22.hex_b5.Thm_GlobalTheory_ArcQ_ThMul_trans
+import Theorems.hex_67.hex_cb.Thm_GlobalTheory_CompRatModel_cmHost_rootComplex_eq_pm_sqrt
+import Theorems.hex_54.hex_12.Thm_GlobalTheory_CurveEndo_cmHost_rootComplex_eq_pm_sqrt
+import Theorems.hex_cb.hex_df.Thm_GlobalTheory_CurveRootGeometry_DegRel_trans
+import Theorems.hex_03.hex_2c.Thm_GlobalTheory_FibreFrame_Rep_trans
+import Theorems.hex_87.hex_dd.Thm_GlobalTheory_FlagFibre_IsBlockSL2Embedding_card
+import Theorems.hex_53.hex_d2.Thm_GlobalTheory_FlagLocal_Same_trans
+import Theorems.hex_a7.hex_33.Thm_GlobalTheory_FrameGen_Rel_trans
+import Theorems.hex_ab.hex_c7.Thm_GlobalTheory_FramedBaseChange_trans
+import Theorems.hex_10.hex_54.Thm_GlobalTheory_GenericFreeness_HasBasisAway_trans
+import Theorems.hex_78.hex_9e.Thm_GlobalTheory_GeoGraft_Keeps_trans
+import Theorems.hex_7b.hex_34.Thm_GlobalTheory_GradedPieces_Diag_trans
+import Theorems.hex_a6.hex_8d.Thm_GlobalTheory_IsoDesc_IsQuot_trans
+import Theorems.hex_44.hex_31.Thm_GlobalTheory_KeyLine_IsLinePt_trans
+import Theorems.hex_fa.hex_4b.Thm_GlobalTheory_KeyUnitModels_IsMul_trans
+import Theorems.hex_8c.hex_e6.Thm_GlobalTheory_LocM_NatCorr_trans
+import Theorems.hex_83.hex_0a.Thm_GlobalTheory_LocM_SameFlag_trans
+import Theorems.hex_60.hex_54.Thm_GlobalTheory_LocalQuad_HermClass_Congr_trans
+import Theorems.hex_94.hex_54.Thm_GlobalTheory_ModelSum_rank_eq
+import Theorems.hex_32.hex_91.Thm_GlobalTheory_MultiplierNorm_cmHost_rootComplex_eq_pm_sqrt
+import Theorems.hex_b7.hex_a5.Thm_GlobalTheory_PolFan_Subordinate_trans
+import Theorems.hex_70.hex_2c.Thm_GlobalTheory_QuadSymbol_NormBaseChange_NormsEscape_trans
+import Theorems.hex_31.hex_a5.Thm_GlobalTheory_Reg_Reframe_trans
+import Theorems.hex_2e.hex_33.Thm_GlobalTheory_RingIface_X_le
+import Theorems.hex_86.hex_fb.Thm_GlobalTheory_SS_ArcInf_Rel_trans
+import Theorems.hex_35.hex_8f.Thm_GlobalTheory_SS_Smoothening_Cov_trans
+import Theorems.hex_93.hex_15.Thm_GlobalTheory_SW_Decay_card_pos
+import Theorems.hex_fe.hex_15.Thm_GlobalTheory_SW_TracePair_card_pos
+import Theorems.hex_2d.hex_e1.Thm_GlobalTheory_ShFam_CmDim_cm_dim
+import Theorems.hex_89.hex_6c.Thm_GlobalTheory_ShFam_FinalTheorems_trans
+import Theorems.hex_f7.hex_8d.Thm_GlobalTheory_ShFam_Hor_Mark_Marks_trans
+import Theorems.hex_ec.hex_d2.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_trans
+import Theorems.hex_6f.hex_43.Thm_GlobalTheory_ShortMove_rank_eq
+import Theorems.hex_d3.hex_6d.Thm_GlobalTheory_ThetaTrace_IsRepsModTors_card
+import Theorems.hex_03.hex_c9.Thm_GlobalTheory_TrueGeo_NefModel_card_pos
+import Theorems.hex_ec.hex_60.Thm_GlobalTheory_UT_CoefVal_HV_le
+import Theorems.hex_6a.hex_cf.Thm_GlobalTheory_UU_TorusCompat_trans
+import Theorems.hex_9f.hex_23.Thm_GlobalTheory_Up_FreeBall_le
+import Theorems.hex_d3.hex_07.Thm_ReciprocityTheory_AnForm_R_WData_trans
+import Theorems.hex_1b.hex_8a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_trans
+import Theorems.hex_ca.hex_71.Thm_ReciprocityTheory_ChartRestriction_G_Sh_PTAgree_trans
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+import Theorems.hex_18.hex_1d.Thm_ReciprocityTheory_PGsh_L2_h3
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Filter Topology
+open Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.CovHt.Link GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.TrueGeo GlobalTheory.ProjVar GlobalTheory.Cartier GlobalTheory.Mean4 GlobalTheory.Mean4O
+open scoped ENNReal
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CovHt GlobalTheory.CovHt.Link
+variable {D : D7} (O : Setup D)
+variable {O}
+namespace GlobalTheory.CovHt.Link
+theorem _root_.solution (u : AllWt.Weight O.S.Dw) {g : ℝ} (hg : 0 < g) : 4 ≤ bndB u g := by
+  have h1 : (1 : ℝ) ≤ Fintype.card (Psi O.A.H) := by
+    have := (GlobalTheory.ShFam.CmDim.cm_dim D O.A).2.1
+    have : Nonempty (Psi O.A.H) := ⟨⟨D.host.φ₀, by rw [O.A.rt_eq, O.A.cmHost_rootComplex_eq_pm_sqrt]⟩⟩
+    exact_mod_cast Fintype.card_pos
+  have h2 : (1 : ℝ) ≤ ((O.S.Dw.p + O.S.Dw.q : ℕ) : ℝ) ^ 2 :=
+    one_le_pow₀ (by exact_mod_cast (one_le_two.trans O.S.two_le).trans O.S.rank_eq.ge)
+  have h3 : (1 : ℝ) ≤ 1 + (⨆ k : Psi O.A.H × Fin (O.S.Dw.p + O.S.Dw.q), |(u k.1 k.2 : ℝ)|) / g :=
+    le_add_of_nonneg_right (div_nonneg (Real.iSup_nonneg fun _ => abs_nonneg _) hg.le)
+  rw [bndB, mul_assoc, mul_assoc]
+  exact le_mul_of_one_le_right (by norm_num) (one_le_mul_of_one_le_of_one_le h1 (one_le_mul_of_one_le_of_one_le h2 h3))
+end GlobalTheory.CovHt.Link

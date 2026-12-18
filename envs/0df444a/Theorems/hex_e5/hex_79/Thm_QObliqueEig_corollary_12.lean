@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_79.Thm_QObliqueEig_corollary_12
 -- name    : QObliqueEig.corollary_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:28.844395+00:00
 -- url     : https://prove2.me/theorems/e579b7cc-2c7f-5610-87af-fe696d69b2a7

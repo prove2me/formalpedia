@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_5a.Thm_GlobalTheory_LevPrimeAll_lawLevelPrime_all
 -- name    : GlobalTheory.LevPrimeAll.lawLevelPrime_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:12:38.4412+00:00
 -- url     : https://prove2.me/theorems/455a080d-3a79-5c33-904c-08836e2bcced

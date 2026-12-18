@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_09.Thm_GlobalTheory_CompanionTheory_Ar_Plug_exists_section_of_trace
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.exists_section_of_trace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:49:03.932324+00:00
 -- url     : https://prove2.me/theorems/38096f94-d1dc-5597-8a27-795dace7cf4e

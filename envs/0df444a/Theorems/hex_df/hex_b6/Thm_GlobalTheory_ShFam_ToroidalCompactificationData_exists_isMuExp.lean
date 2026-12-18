@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_b6.Thm_GlobalTheory_ShFam_ToroidalCompactificationData_exists_isMuExp
 -- name    : GlobalTheory.ShFam.ToroidalCompactificationData.exists_isMuExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:40.431163+00:00
 -- url     : https://prove2.me/theorems/dfb69f0c-55f7-53e6-bce6-1e2479d89a90

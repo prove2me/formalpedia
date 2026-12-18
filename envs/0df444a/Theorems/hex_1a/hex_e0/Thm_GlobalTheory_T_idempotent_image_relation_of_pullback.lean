@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_e0.Thm_GlobalTheory_T_idempotent_image_relation_of_pullback
 -- name    : GlobalTheory.T.idempotent_image_relation_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:45:50.756262+00:00
 -- url     : https://prove2.me/theorems/1ae0c332-9a2c-54e1-bd05-a7f73d875cb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2c.Thm_ExpAssortNest_proposition_6
 -- name    : ExpAssortNest.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:26:14.836264+00:00
 -- url     : https://prove2.me/theorems/ca2c85d1-4c24-5fa6-a414-53011d33ec66

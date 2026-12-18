@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d6.Thm_QTimeLock_claim_4_2
 -- name    : QTimeLock.claim_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:58.27084+00:00
 -- url     : https://prove2.me/theorems/44d67ca0-e4d4-5d69-be0d-62494dd00427

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_c5.Thm_GlobalTheory_NormRatio_coef_sum
 -- name    : GlobalTheory.NormRatio.coef_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:29.32781+00:00
 -- url     : https://prove2.me/theorems/69c57dc2-f397-5195-bd11-1972ca4ac881

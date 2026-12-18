@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_b1.Thm_GlobalTheory_HoweFockReal_howeCond_actT_coinv
 -- name    : GlobalTheory.HoweFockReal.howeCond_actT_coinv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:41:41.710287+00:00
 -- url     : https://prove2.me/theorems/bfb1af9f-75ee-56c3-8d02-7d288a66ca57

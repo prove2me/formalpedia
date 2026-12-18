@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b7.Thm_IncompatRoI_example_1
 -- name    : IncompatRoI.example_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:41.125502+00:00
 -- url     : https://prove2.me/theorems/b2b72e49-4eee-542e-95f2-a20a64cb7ebb

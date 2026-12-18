@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_ae.Thm_GlobalTheory_T_eq_of_orbit_mark_in_cell_cone
 -- name    : GlobalTheory.T.eq_of_orbit_mark_in_cell_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:01:24.780488+00:00
 -- url     : https://prove2.me/theorems/c6ae85a1-0179-5cf4-a831-fb4ee84ca542

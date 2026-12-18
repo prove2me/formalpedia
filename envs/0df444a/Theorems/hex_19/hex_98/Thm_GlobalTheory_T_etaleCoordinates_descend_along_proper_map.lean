@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_98.Thm_GlobalTheory_T_etaleCoordinates_descend_along_proper_map
 -- name    : GlobalTheory.T.etaleCoordinates_descend_along_proper_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:40.696693+00:00
 -- url     : https://prove2.me/theorems/1998e4b0-6705-5678-aed3-92cc0b60211f

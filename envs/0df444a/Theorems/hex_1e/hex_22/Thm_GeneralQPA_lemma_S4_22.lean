@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_22.Thm_GeneralQPA_lemma_S4_22
 -- name    : GeneralQPA.lemma_S4_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:39.94573+00:00
 -- url     : https://prove2.me/theorems/1e227293-c396-50a2-8106-534d92eefb34

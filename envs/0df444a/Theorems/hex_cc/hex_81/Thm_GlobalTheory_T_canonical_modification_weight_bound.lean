@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_81.Thm_GlobalTheory_T_canonical_modification_weight_bound
 -- name    : GlobalTheory.T.canonical_modification_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:42.165022+00:00
 -- url     : https://prove2.me/theorems/cc81fc3b-a5a1-50db-ae9b-054529939398

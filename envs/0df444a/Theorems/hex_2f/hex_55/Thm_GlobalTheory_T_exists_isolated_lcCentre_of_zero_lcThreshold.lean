@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_55.Thm_GlobalTheory_T_exists_isolated_lcCentre_of_zero_lcThreshold
 -- name    : GlobalTheory.T.exists_isolated_lcCentre_of_zero_lcThreshold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:12:59.999786+00:00
 -- url     : https://prove2.me/theorems/2f551247-c5d4-54f3-9baa-68976870d6a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_06.Thm_GlobalTheory_T_RingChainMap
 -- name    : GlobalTheory.T.RingChainMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:34:50.797195+00:00
 -- url     : https://prove2.me/theorems/bc06a871-e494-53c3-bb17-fd9c4ec2b104

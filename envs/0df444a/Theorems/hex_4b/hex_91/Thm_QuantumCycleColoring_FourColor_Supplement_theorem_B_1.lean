@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_91.Thm_QuantumCycleColoring_FourColor_Supplement_theorem_B_1
 -- name    : QuantumCycleColoring.FourColor.Supplement.theorem_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:33:16.232744+00:00
 -- url     : https://prove2.me/theorems/4b912d45-1218-4189-bce9-a0bb1b5cb500

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_aa.Thm_GlobalTheory_T_siegel_pullback_with_action_cancellation
 -- name    : GlobalTheory.T.siegel_pullback_with_action_cancellation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:42:58.841814+00:00
 -- url     : https://prove2.me/theorems/75aa2050-2ebf-5c84-8233-feafbe9c230b

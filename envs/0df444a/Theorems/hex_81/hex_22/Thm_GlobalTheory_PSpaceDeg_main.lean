@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_22.Thm_GlobalTheory_PSpaceDeg_main
 -- name    : GlobalTheory.PSpaceDeg.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:51.958133+00:00
 -- url     : https://prove2.me/theorems/8122d4dc-31f8-50ef-853a-a0154275faa7

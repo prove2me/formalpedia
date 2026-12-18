@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_a1.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_eps_surjective
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.eps_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:40.605339+00:00
 -- url     : https://prove2.me/theorems/6ba1b4dd-6b37-5839-b9f4-037362b184e5

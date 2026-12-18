@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_49.Thm_GlobalTheory_ZarhinFam_SpanFam_sum_famM
 -- name    : GlobalTheory.ZarhinFam.SpanFam.sum_famM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:18:58.297013+00:00
 -- url     : https://prove2.me/theorems/c2495bc6-dccd-584f-968d-32cc95f35b72

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_9c.Thm_GlobalTheory_ExtDatTheta_extDat_sb
 -- name    : GlobalTheory.ExtDatTheta.extDat_sb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:21.986101+00:00
 -- url     : https://prove2.me/theorems/959cb703-c456-5ecb-95c1-ecab78375320

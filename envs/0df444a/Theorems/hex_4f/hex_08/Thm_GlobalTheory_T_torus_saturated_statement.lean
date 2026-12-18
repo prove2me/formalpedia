@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_08.Thm_GlobalTheory_T_torus_saturated_statement
 -- name    : GlobalTheory.T.torus_saturated_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:08.74156+00:00
 -- url     : https://prove2.me/theorems/4f08ec5d-26cc-59d8-9464-0ee29a3d4b8e

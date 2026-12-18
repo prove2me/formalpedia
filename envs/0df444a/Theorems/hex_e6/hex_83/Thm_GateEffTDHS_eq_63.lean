@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_83.Thm_GateEffTDHS_eq_63
 -- name    : GateEffTDHS.eq_63
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:00:29.08776+00:00
 -- url     : https://prove2.me/theorems/e683bc50-e462-5a7f-828e-b76b60117b14

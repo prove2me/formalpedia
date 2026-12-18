@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8f.Thm_QTimeLock_lemma_5_4
 -- name    : QTimeLock.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:58.779836+00:00
 -- url     : https://prove2.me/theorems/0e8ff652-6907-524c-8445-b11f364e1dcf

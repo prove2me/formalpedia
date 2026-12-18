@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_db.Thm_GlobalTheory_WeilSeminorm_lintegral_thetaSum_le
 -- name    : GlobalTheory.WeilSeminorm.lintegral_thetaSum_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:32.14832+00:00
 -- url     : https://prove2.me/theorems/1cdb4f82-36b9-5751-ac60-f13d24fe419a

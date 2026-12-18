@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_52.Thm_P2M_ChowFormHeightComparison__chowFormHeight_of_hypotheses_462b6166c9ed
 -- name    : P2M_ChowFormHeightComparison__chowFormHeight_of_hypotheses_462b6166c9ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:40:53.97059+00:00
 -- url     : https://prove2.me/theorems/ea526a0c-2bdc-548c-98ed-c3b00b5d4247

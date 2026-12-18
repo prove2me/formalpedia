@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_dc.Thm_GlobalTheory_ThickBerg_exp_neg_B_le_bergOn_of_mem_framesOn
 -- name    : GlobalTheory.ThickBerg.exp_neg_B_le_bergOn_of_mem_framesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:14.86548+00:00
 -- url     : https://prove2.me/theorems/77dc4bb6-99c0-587c-afa3-28bac90e8631

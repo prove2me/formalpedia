@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_0d.Thm_CoherentZThreshold_eq_68
 -- name    : CoherentZThreshold.eq_68
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:52.506236+00:00
 -- url     : https://prove2.me/theorems/170d6ea7-80aa-5428-91d9-cbdcd70191f6

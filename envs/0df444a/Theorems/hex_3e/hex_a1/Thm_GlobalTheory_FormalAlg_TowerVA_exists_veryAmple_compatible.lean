@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_a1.Thm_GlobalTheory_FormalAlg_TowerVA_exists_veryAmple_compatible
 -- name    : GlobalTheory.FormalAlg.TowerVA.exists_veryAmple_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:53.117631+00:00
 -- url     : https://prove2.me/theorems/3ea105ef-c576-5605-805c-f3934e7c2ade

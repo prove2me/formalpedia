@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_1f.Thm_GlobalTheory_T_projectiveSpace_order_arithVariety_fubiniStudyDegree
 -- name    : GlobalTheory.T.projectiveSpace_order_arithVariety_fubiniStudyDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:04.590014+00:00
 -- url     : https://prove2.me/theorems/a61f11fd-f604-5d1e-9204-d294c55b1a7b

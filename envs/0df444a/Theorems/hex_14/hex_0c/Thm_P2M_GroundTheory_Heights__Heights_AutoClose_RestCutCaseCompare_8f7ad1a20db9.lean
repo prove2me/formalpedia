@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0c.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutCaseCompare_8f7ad1a20db9
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutCaseCompare_8f7ad1a20db9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:12:32.775369+00:00
 -- url     : https://prove2.me/theorems/140cf045-cd09-5b18-b187-8eae7038d441

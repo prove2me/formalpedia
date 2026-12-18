@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0e.Thm_GlobalTheory_RealMult_ChartIndep_eq_of_model
 -- name    : GlobalTheory.RealMult.ChartIndep.eq_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:00.452487+00:00
 -- url     : https://prove2.me/theorems/eb0ed5c1-0626-51a1-b7b6-9fcc63543175

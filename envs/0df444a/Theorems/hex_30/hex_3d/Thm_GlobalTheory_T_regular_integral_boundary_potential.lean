@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3d.Thm_GlobalTheory_T_regular_integral_boundary_potential
 -- name    : GlobalTheory.T.regular_integral_boundary_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:22.551179+00:00
 -- url     : https://prove2.me/theorems/303d8220-5cc1-51e3-b605-3692bb507025

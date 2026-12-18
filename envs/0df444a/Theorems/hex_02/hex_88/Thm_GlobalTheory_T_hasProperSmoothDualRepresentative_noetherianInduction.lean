@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_88.Thm_GlobalTheory_T_hasProperSmoothDualRepresentative_noetherianInduction
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentative_noetherianInduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:48.733561+00:00
 -- url     : https://prove2.me/theorems/0288d8e7-43da-5a00-8d54-0134c04d105c

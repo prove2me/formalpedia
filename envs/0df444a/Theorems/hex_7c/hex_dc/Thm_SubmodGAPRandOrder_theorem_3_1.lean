@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_dc.Thm_SubmodGAPRandOrder_theorem_3_1
 -- name    : SubmodGAPRandOrder.theorem_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:57:15.226547+00:00
 -- url     : https://prove2.me/theorems/7cdcb513-c79a-5add-a377-97467bc72401

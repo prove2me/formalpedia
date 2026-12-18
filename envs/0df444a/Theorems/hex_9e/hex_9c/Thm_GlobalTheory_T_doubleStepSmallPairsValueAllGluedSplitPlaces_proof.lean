@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_9c.Thm_GlobalTheory_T_doubleStepSmallPairsValueAllGluedSplitPlaces_proof
 -- name    : GlobalTheory.T.doubleStepSmallPairsValueAllGluedSplitPlaces_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:18.302046+00:00
 -- url     : https://prove2.me/theorems/9e9c633e-fc15-5369-8ac1-6e480ed7fa17

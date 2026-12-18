@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_03.Thm_GlobalTheory_FlagCell2_CellDens_dens_blocks
 -- name    : GlobalTheory.FlagCell2.CellDens.dens_blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:09.870302+00:00
 -- url     : https://prove2.me/theorems/0d03c88f-ae7f-53f3-9420-a60c81da4c31

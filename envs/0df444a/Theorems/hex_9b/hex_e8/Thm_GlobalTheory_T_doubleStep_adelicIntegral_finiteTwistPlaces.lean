@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e8.Thm_GlobalTheory_T_doubleStep_adelicIntegral_finiteTwistPlaces
 -- name    : GlobalTheory.T.doubleStep_adelicIntegral_finiteTwistPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:27.452548+00:00
 -- url     : https://prove2.me/theorems/9be86637-9357-5ddb-a75e-926fcc6327be

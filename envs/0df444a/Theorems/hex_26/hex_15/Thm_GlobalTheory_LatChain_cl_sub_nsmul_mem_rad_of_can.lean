@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_15.Thm_GlobalTheory_LatChain_cl_sub_nsmul_mem_rad_of_can
 -- name    : GlobalTheory.LatChain.cl_sub_nsmul_mem_rad_of_can
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:43.385624+00:00
 -- url     : https://prove2.me/theorems/2615370a-f5d1-58f6-8b86-d0945220993d

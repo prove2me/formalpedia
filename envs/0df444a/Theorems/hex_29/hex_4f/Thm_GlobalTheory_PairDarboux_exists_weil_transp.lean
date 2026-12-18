@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_4f.Thm_GlobalTheory_PairDarboux_exists_weil_transp
 -- name    : GlobalTheory.PairDarboux.exists_weil_transp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:40:59.255547+00:00
 -- url     : https://prove2.me/theorems/294f503c-2bf3-563a-9571-e23e0301927c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LefebvreVariations.beal_bases_le_1000_exponents_le_40
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-17T12:21:23.290935+00:00
 -- url     : https://prove2.me/submissions/3854d2bc-686d-47e3-9fbb-13650ae6dfe4
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_77.hex_76.Thm_beal_conjecture
 

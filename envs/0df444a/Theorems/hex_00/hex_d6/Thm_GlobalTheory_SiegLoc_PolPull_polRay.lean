@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d6.Thm_GlobalTheory_SiegLoc_PolPull_polRay
 -- name    : GlobalTheory.SiegLoc.PolPull.polRay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:14:30.048582+00:00
 -- url     : https://prove2.me/theorems/00d64c07-90b4-55e3-ba95-9a85d9ed9740

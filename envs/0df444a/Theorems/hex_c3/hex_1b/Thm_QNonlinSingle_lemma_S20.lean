@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_1b.Thm_QNonlinSingle_lemma_S20
 -- name    : QNonlinSingle.lemma_S20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:10.457767+00:00
 -- url     : https://prove2.me/theorems/c31b176b-1fb1-57f6-82fa-017a9d024c50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ac.Thm_UpperTheory_Lit_HoweDuality_locV
 -- name    : UpperTheory.Lit.HoweDuality.locV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:33.147948+00:00
 -- url     : https://prove2.me/theorems/beacacd4-d862-5516-ba56-12a438e5565c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_af.Thm_GlobalTheory_T_universal_flag_bundle_exists
 -- name    : GlobalTheory.T.universal_flag_bundle_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:24:11.936485+00:00
 -- url     : https://prove2.me/theorems/6cafa6c9-8c77-5cf8-b4e4-ed1ed2fed0f7

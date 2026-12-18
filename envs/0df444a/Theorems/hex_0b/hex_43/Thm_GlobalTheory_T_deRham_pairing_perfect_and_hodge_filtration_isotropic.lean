@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_43.Thm_GlobalTheory_T_deRham_pairing_perfect_and_hodge_filtration_isotropic
 -- name    : GlobalTheory.T.deRham_pairing_perfect_and_hodge_filtration_isotropic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:20.680043+00:00
 -- url     : https://prove2.me/theorems/0b4312a1-0231-5e81-8385-590eb48a9d39

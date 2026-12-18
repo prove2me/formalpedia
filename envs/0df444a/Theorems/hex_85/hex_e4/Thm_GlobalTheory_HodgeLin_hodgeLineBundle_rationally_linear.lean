@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_e4.Thm_GlobalTheory_HodgeLin_hodgeLineBundle_rationally_linear
 -- name    : GlobalTheory.HodgeLin.hodgeLineBundle_rationally_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:13.921118+00:00
 -- url     : https://prove2.me/theorems/85e497ca-73a2-5062-bad5-92efd5ed187a

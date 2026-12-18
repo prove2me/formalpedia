@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_c2.Thm_GlobalTheory_T_interior_equivariant_action_invariant
 -- name    : GlobalTheory.T.interior_equivariant_action_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:12:38.38942+00:00
 -- url     : https://prove2.me/theorems/a5c219eb-b406-5036-87e6-8f638a942a35

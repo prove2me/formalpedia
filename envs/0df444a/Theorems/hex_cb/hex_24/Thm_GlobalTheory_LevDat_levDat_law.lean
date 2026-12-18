@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_24.Thm_GlobalTheory_LevDat_levDat_law
 -- name    : GlobalTheory.LevDat.levDat_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:46:50.346772+00:00
 -- url     : https://prove2.me/theorems/cb2402fc-feb8-511b-8593-c4797fd2ff89

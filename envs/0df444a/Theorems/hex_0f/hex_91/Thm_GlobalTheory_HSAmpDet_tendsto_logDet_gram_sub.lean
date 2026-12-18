@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_91.Thm_GlobalTheory_HSAmpDet_tendsto_logDet_gram_sub
 -- name    : GlobalTheory.HSAmpDet.tendsto_logDet_gram_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:10.758997+00:00
 -- url     : https://prove2.me/theorems/0f9102dd-8978-5995-88c5-b8b23a2ff7e6

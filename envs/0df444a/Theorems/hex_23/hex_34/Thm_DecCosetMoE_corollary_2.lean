@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_34.Thm_DecCosetMoE_corollary_2
 -- name    : DecCosetMoE.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:38.257685+00:00
 -- url     : https://prove2.me/theorems/2334e9ac-2a92-58fb-9488-c114a4eb5c90

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e1.Thm_AdvFTQC_HomProduct_theorem_A_1
 -- name    : AdvFTQC.HomProduct.theorem_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:26:38.646712+00:00
 -- url     : https://prove2.me/theorems/70e1811f-52ec-52fa-bc4e-247ed4f85e96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0d.Thm_WilliamsonShmoys_planar_drawing_add_edge_between_components_for_0908aad3_bf12_4bee_a2ea_0c309ea94f6f
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_between_components_for_0908aad3_bf12_4bee_a2ea_0c309ea94f6f
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-28T09:01:42.708864+00:00
 -- url     : https://prove2.me/theorems/e20d7376-b2e1-43ca-b455-24e228a2aa20

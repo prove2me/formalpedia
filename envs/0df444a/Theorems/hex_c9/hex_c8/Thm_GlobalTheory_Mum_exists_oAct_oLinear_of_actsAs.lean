@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_c8.Thm_GlobalTheory_Mum_exists_oAct_oLinear_of_actsAs
 -- name    : GlobalTheory.Mum.exists_oAct_oLinear_of_actsAs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:36.64372+00:00
 -- url     : https://prove2.me/theorems/c9c8033e-4d8b-5735-8892-e43bd5a9ce3c

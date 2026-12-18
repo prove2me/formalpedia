@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_dc.Thm_GlobalTheory_T_exists_orderTwo_point_refinements_compare_unif
 -- name    : GlobalTheory.T.exists_orderTwo_point_refinements_compare_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:56.776479+00:00
 -- url     : https://prove2.me/theorems/1cdc4b57-d35c-5755-a9c1-1d33ada3aa5b

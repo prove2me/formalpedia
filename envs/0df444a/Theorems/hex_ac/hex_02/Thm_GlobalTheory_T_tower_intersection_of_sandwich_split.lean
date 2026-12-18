@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_02.Thm_GlobalTheory_T_tower_intersection_of_sandwich_split
 -- name    : GlobalTheory.T.tower_intersection_of_sandwich_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:50:20.446938+00:00
 -- url     : https://prove2.me/theorems/ac02d5c6-7572-513a-a1ee-01c8508f4188

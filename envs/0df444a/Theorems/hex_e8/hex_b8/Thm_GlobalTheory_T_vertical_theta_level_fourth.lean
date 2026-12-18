@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b8.Thm_GlobalTheory_T_vertical_theta_level_fourth
 -- name    : GlobalTheory.T.vertical_theta_level_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:54.083489+00:00
 -- url     : https://prove2.me/theorems/e8b831df-b219-54eb-a483-bbbef28d9053

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cc.Thm_Gratzer2026_lemma41_eq_iff
 -- name    : Gratzer2026.lemma41_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:24:04.274901+00:00
 -- url     : https://prove2.me/theorems/08cc0abf-1479-555b-bbed-5ffab2f2dfc9

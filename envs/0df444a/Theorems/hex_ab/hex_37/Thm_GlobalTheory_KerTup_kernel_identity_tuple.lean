@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_37.Thm_GlobalTheory_KerTup_kernel_identity_tuple
 -- name    : GlobalTheory.KerTup.kernel_identity_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:39:29.101095+00:00
 -- url     : https://prove2.me/theorems/ab377c3b-d3ca-531b-9f73-6a771893bb90

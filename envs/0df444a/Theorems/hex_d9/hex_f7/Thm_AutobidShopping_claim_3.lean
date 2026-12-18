@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_f7.Thm_AutobidShopping_claim_3
 -- name    : AutobidShopping.claim_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:18:10.094304+00:00
 -- url     : https://prove2.me/theorems/d9f784fb-52e6-52a4-b41a-e2a1fd5b9373

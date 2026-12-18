@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_73.Thm_GlobalTheory_T_chernTopFormSignedMeasure_eq_atlas_part
 -- name    : GlobalTheory.T.chernTopFormSignedMeasure_eq_atlas_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:27.712485+00:00
 -- url     : https://prove2.me/theorems/0f73d79b-3d96-51ef-a267-1f71df25d5ed

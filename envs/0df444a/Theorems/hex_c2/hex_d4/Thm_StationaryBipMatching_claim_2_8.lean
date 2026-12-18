@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_d4.Thm_StationaryBipMatching_claim_2_8
 -- name    : StationaryBipMatching.claim_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:29:41.557123+00:00
 -- url     : https://prove2.me/theorems/c2d45858-855c-5d22-a40e-7ff7da1a8134

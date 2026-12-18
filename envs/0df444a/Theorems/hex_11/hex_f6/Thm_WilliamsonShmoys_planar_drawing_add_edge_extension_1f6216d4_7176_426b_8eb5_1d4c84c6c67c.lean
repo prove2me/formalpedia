@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f6.Thm_WilliamsonShmoys_planar_drawing_add_edge_extension_1f6216d4_7176_426b_8eb5_1d4c84c6c67c
 -- name    : WilliamsonShmoys.planar_drawing_add_edge_extension_1f6216d4_7176_426b_8eb5_1d4c84c6c67c
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-28T03:13:24.831502+00:00
 -- url     : https://prove2.me/theorems/11f67c28-921f-4477-bb91-70b761f9814a

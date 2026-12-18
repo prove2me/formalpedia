@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0d.Thm_GlobalTheory_AV_AbVar_card_kerLPart_eq
 -- name    : GlobalTheory.AV.AbVar.card_kerLPart_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:35:27.640262+00:00
 -- url     : https://prove2.me/theorems/d80d360e-3a88-59ca-819c-3131f458cf0b

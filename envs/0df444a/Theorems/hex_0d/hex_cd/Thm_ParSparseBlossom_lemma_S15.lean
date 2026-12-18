@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_cd.Thm_ParSparseBlossom_lemma_S15
 -- name    : ParSparseBlossom.lemma_S15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:21:32.255287+00:00
 -- url     : https://prove2.me/theorems/0dcd262c-d150-5f0e-9986-5cb0c3ebf9ea

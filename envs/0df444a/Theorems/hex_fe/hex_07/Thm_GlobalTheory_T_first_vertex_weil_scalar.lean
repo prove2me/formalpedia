@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_07.Thm_GlobalTheory_T_first_vertex_weil_scalar
 -- name    : GlobalTheory.T.first_vertex_weil_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:35.465268+00:00
 -- url     : https://prove2.me/theorems/fe079dd4-0079-5a19-869c-2a30c60725f2

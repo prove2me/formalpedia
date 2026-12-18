@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_4a.Thm_GlobalTheory_CompanionTheory_Relay_good_tower_real_agreement
 -- name    : GlobalTheory.CompanionTheory.Relay.good_tower_real_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:38:15.320715+00:00
 -- url     : https://prove2.me/theorems/1c4ac0b0-9675-588a-a92f-c50f21adbdbc

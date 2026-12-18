@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_d9.Thm_GlobalTheory_T_doubleThetaStep_splitPlace_value_periodGroup_invariant
 -- name    : GlobalTheory.T.doubleThetaStep_splitPlace_value_periodGroup_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:40.441952+00:00
 -- url     : https://prove2.me/theorems/95d991eb-b45f-51be-ace6-ddef38c9b750

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_cd.Thm_DepthOptQC_Synth_corollary_1
 -- name    : DepthOptQC.Synth.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-11T04:18:20.859193+00:00
 -- url     : https://prove2.me/theorems/09cd3323-34cb-4cb2-ae34-81529e0b9215

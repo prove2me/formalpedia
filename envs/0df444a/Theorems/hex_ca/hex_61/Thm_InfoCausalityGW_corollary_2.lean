@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_61.Thm_InfoCausalityGW_corollary_2
 -- name    : InfoCausalityGW.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:40.602404+00:00
 -- url     : https://prove2.me/theorems/ca610b87-5684-581f-83c5-3092e9b28d07

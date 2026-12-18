@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_00.Thm_GlobalTheory_T_ontoAll_of_theta_doubling
 -- name    : GlobalTheory.T.ontoAll_of_theta_doubling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:15:33.632264+00:00
 -- url     : https://prove2.me/theorems/9d00f504-f307-5206-82a8-94020e0d7e5b

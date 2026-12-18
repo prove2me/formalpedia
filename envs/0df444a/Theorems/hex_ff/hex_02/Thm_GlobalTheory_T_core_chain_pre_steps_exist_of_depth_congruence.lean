@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_02.Thm_GlobalTheory_T_core_chain_pre_steps_exist_of_depth_congruence
 -- name    : GlobalTheory.T.core_chain_pre_steps_exist_of_depth_congruence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:30:17.480211+00:00
 -- url     : https://prove2.me/theorems/ff02c09c-5fb9-58d5-81cc-fc93aa837fda

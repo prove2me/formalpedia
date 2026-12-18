@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_fb.Thm_NLTMGauged_proposition_14
 -- name    : NLTMGauged.proposition_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:42.767292+00:00
 -- url     : https://prove2.me/theorems/68fb6a94-3671-513d-bf3f-39e6f0b1053c

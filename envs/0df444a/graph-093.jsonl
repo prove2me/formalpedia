@@ -29177,7 +29177,7 @@
 {"parent": "HodgeComputer.Formal.CechDeRham.kunnethAlgebra_field", "child": "HodgeComputerFormal_CechDeRham_KunnethAlgebraField", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.john_nirenberg", "child": "DeGiorgi_Oscillation_BMO", "via": ["solution", "statement"]}
 {"parent": "DeGiorgi.john_nirenberg", "child": "DeGiorgi_Common", "via": ["solution", "statement"]}
-{"parent": "Prove2MeAndrasfai.weighted_bipartification", "child": "Prove2MeAndrasfai", "via": ["statement"]}
+{"parent": "Prove2MeAndrasfai.weighted_bipartification", "child": "Prove2MeAndrasfai", "via": ["solution", "statement"]}
 {"parent": "Kyprianou.Ch06.Bridges.priorRestrictMeasurableV2", "child": "Kyprianou_Ch06_CanonicalExcursionMarksAndConfigurationV2", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave45_chunk200", "child": "syracuseSevenMod32New32Step18Wave45Chunk200Classes", "via": ["solution", "statement"]}
 {"parent": "syracuse_descent_seven_mod32_mod268435456_wave45_chunk200", "child": "syracuseStep", "via": ["solution", "statement"]}

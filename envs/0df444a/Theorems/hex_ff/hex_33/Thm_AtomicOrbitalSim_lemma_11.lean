@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_33.Thm_AtomicOrbitalSim_lemma_11
 -- name    : AtomicOrbitalSim.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:07:13.590934+00:00
 -- url     : https://prove2.me/theorems/ff335a21-1de2-57d0-acc1-367fb71293e4

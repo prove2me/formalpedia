@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_43.Thm_GlobalTheory_HeatShift_shift_term
 -- name    : GlobalTheory.HeatShift.shift_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:06.110714+00:00
 -- url     : https://prove2.me/theorems/4643d9f8-10a8-5779-98fa-23e60a9afac5

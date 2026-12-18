@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_2b.Thm_PositivityTheory_Rg_Base1_densEq
 -- name    : PositivityTheory.Rg.Base1.densEq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:23:15.850495+00:00
 -- url     : https://prove2.me/theorems/a12b59fa-7ecc-5c62-96a4-0fcd1de1873a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0d.Thm_ShortPathDequant_lemma_5_1
 -- name    : ShortPathDequant.lemma_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:16.986563+00:00
 -- url     : https://prove2.me/theorems/d20d2d91-4e22-562d-be5d-d9a27600a845

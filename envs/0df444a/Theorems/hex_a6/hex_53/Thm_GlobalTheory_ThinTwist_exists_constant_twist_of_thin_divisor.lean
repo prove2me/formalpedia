@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_53.Thm_GlobalTheory_ThinTwist_exists_constant_twist_of_thin_divisor
 -- name    : GlobalTheory.ThinTwist.exists_constant_twist_of_thin_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:56.155243+00:00
 -- url     : https://prove2.me/theorems/a6530ba8-5fda-522c-bc73-edd95e6f6dc1

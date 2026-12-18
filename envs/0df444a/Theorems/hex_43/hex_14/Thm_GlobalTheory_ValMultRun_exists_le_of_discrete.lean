@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_14.Thm_GlobalTheory_ValMultRun_exists_le_of_discrete
 -- name    : GlobalTheory.ValMultRun.exists_le_of_discrete
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:11:40.080754+00:00
 -- url     : https://prove2.me/theorems/4314d5b7-bd2b-5f35-b224-21819a11a834

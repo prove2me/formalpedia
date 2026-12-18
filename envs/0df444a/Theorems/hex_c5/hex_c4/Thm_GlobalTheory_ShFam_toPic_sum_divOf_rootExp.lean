@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c4.Thm_GlobalTheory_ShFam_toPic_sum_divOf_rootExp
 -- name    : GlobalTheory.ShFam.toPic_sum_divOf_rootExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:06.211079+00:00
 -- url     : https://prove2.me/theorems/c5c4ed30-c8f5-550e-add5-7c8e3d8146ca

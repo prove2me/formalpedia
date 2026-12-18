@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_ee.Thm_StabPolytopeMagic_eq_A2
 -- name    : StabPolytopeMagic.eq_A2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:34:44.701069+00:00
 -- url     : https://prove2.me/theorems/90ee7a73-b098-5172-9bc0-ef6684fcb34c

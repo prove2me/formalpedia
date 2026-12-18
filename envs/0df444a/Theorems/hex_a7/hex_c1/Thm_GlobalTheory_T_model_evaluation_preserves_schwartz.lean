@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_c1.Thm_GlobalTheory_T_model_evaluation_preserves_schwartz
 -- name    : GlobalTheory.T.model_evaluation_preserves_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:36:52.405941+00:00
 -- url     : https://prove2.me/theorems/a7c1012d-bcb3-5159-a41f-78cbd63aab2c

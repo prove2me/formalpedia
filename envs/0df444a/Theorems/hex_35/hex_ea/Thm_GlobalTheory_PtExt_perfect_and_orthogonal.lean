@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_ea.Thm_GlobalTheory_PtExt_perfect_and_orthogonal
 -- name    : GlobalTheory.PtExt.perfect_and_orthogonal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:33.493847+00:00
 -- url     : https://prove2.me/theorems/35ea5ed3-2d23-5472-b4f8-3cff36822c4b

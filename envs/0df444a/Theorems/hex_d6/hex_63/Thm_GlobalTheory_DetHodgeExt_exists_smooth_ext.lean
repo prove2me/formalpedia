@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_63.Thm_GlobalTheory_DetHodgeExt_exists_smooth_ext
 -- name    : GlobalTheory.DetHodgeExt.exists_smooth_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:08.107614+00:00
 -- url     : https://prove2.me/theorems/d66383ac-b94f-580a-a410-dbcde83a2be3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0d.Thm_GlobalTheory_T_exists_finite_theta_sections_thickening_cover
 -- name    : GlobalTheory.T.exists_finite_theta_sections_thickening_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:54.989484+00:00
 -- url     : https://prove2.me/theorems/0c0d9b9e-ec97-57e7-9c1f-f6617e134556

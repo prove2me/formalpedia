@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_1d.Thm_GlobalTheory_EtaleCompletionLift_exists_etaleCompletion_over
 -- name    : GlobalTheory.EtaleCompletionLift.exists_etaleCompletion_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:00.225826+00:00
 -- url     : https://prove2.me/theorems/921deb24-25d1-50c6-a622-e47b09ce620f

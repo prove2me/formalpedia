@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_4a.Thm_GlobalTheory_EisModular_eisMod
 -- name    : GlobalTheory.EisModular.eisMod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:52.305809+00:00
 -- url     : https://prove2.me/theorems/b34adf2b-c187-5412-9776-f90375d2d081

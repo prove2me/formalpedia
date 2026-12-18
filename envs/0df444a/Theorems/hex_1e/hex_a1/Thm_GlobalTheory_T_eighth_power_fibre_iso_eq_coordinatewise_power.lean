@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_a1.Thm_GlobalTheory_T_eighth_power_fibre_iso_eq_coordinatewise_power
 -- name    : GlobalTheory.T.eighth_power_fibre_iso_eq_coordinatewise_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:59:02.753478+00:00
 -- url     : https://prove2.me/theorems/1ea1edf5-10ee-58d1-9d1e-761b99b1770c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_93.Thm_KhuranaMittal2026_main_exists
 -- name    : KhuranaMittal2026.main_exists
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T23:29:22.040712+00:00
 -- url     : https://prove2.me/theorems/d89352cf-60be-5a4e-93fa-981fb01231f1

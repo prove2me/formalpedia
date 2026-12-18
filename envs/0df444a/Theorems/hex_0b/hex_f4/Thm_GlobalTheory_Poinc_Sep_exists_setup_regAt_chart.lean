@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f4.Thm_GlobalTheory_Poinc_Sep_exists_setup_regAt_chart
 -- name    : GlobalTheory.Poinc.Sep.exists_setup_regAt_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:26.914548+00:00
 -- url     : https://prove2.me/theorems/0bf4d612-bb2c-5f19-accd-be2d6cbe1946

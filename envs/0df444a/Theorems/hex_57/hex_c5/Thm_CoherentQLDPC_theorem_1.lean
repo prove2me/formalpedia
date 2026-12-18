@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_c5.Thm_CoherentQLDPC_theorem_1
 -- name    : CoherentQLDPC.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:18.586413+00:00
 -- url     : https://prove2.me/theorems/57c53bf8-a131-5643-9e80-dabd3330d4dd

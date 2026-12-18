@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_97.Thm_GlobalTheory_CompanionTheory_HCCusp_GenEig_quad_symm
 -- name    : GlobalTheory.CompanionTheory.HCCusp.GenEig.quad_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:34.468943+00:00
 -- url     : https://prove2.me/theorems/68975db4-a05d-5dc1-98ff-cf07b51cb014

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d7.Thm_GlobalTheory_T_reference_weight_of_theta
 -- name    : GlobalTheory.T.reference_weight_of_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:03.059564+00:00
 -- url     : https://prove2.me/theorems/20d7e2a9-a531-522f-bb45-7c5d87431adf

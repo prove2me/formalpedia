@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_fd.Thm_GlobalTheory_TwoPlaneUniq_unique
 -- name    : GlobalTheory.TwoPlaneUniq.unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:43:20.310061+00:00
 -- url     : https://prove2.me/theorems/24fd9a6c-3324-532c-988a-280675d81e8d

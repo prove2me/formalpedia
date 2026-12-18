@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_04.Thm_ConstructiveMOE_corollary_1_2
 -- name    : ConstructiveMOE.corollary_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:36:08.700651+00:00
 -- url     : https://prove2.me/theorems/b204d50d-4369-5b4f-b63f-040dbbe8e10a

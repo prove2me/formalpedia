@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_47.Thm_PositivityTheory_UnitarySelfGeneration_weil_height_inequality
 -- name    : PositivityTheory.UnitarySelfGeneration.weil_height_inequality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:41.870574+00:00
 -- url     : https://prove2.me/theorems/8347cdc9-6c46-5d5c-b71c-39004d4ab782

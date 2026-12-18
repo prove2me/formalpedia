@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f8.Thm_GlobalTheory_FundWeightExt_exists_quasiPsh_ext
 -- name    : GlobalTheory.FundWeightExt.exists_quasiPsh_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:26.072213+00:00
 -- url     : https://prove2.me/theorems/f1f8ce1f-ea3f-5646-8cd0-4a5748e8c970

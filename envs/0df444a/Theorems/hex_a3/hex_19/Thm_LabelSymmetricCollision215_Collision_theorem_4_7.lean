@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_19.Thm_LabelSymmetricCollision215_Collision_theorem_4_7
 -- name    : LabelSymmetricCollision215.Collision.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:58:57.346824+00:00
 -- url     : https://prove2.me/theorems/a319f06d-1a55-4a5d-bd3e-57e344aee99b

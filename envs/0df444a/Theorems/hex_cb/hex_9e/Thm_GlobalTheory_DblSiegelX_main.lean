@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9e.Thm_GlobalTheory_DblSiegelX_main
 -- name    : GlobalTheory.DblSiegelX.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:20:09.204473+00:00
 -- url     : https://prove2.me/theorems/cb9e046e-d321-5a57-b73c-1b16b15909ec

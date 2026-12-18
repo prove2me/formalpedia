@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_96.Thm_GlobalTheory_T_zarhinTrick_level_symplectic_geometricPoints
 -- name    : GlobalTheory.T.zarhinTrick_level_symplectic_geometricPoints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:46.340758+00:00
 -- url     : https://prove2.me/theorems/65966050-7786-5e14-92c4-4a4f20187b42

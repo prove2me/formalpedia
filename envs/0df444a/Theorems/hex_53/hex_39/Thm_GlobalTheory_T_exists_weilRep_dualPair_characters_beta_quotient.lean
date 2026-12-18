@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_39.Thm_GlobalTheory_T_exists_weilRep_dualPair_characters_beta_quotient
 -- name    : GlobalTheory.T.exists_weilRep_dualPair_characters_beta_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:36:41.690236+00:00
 -- url     : https://prove2.me/theorems/5339da14-552d-5281-9430-1d3a8ddf01ce

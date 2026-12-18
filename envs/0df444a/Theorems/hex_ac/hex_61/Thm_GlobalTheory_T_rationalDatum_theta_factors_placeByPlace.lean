@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_61.Thm_GlobalTheory_T_rationalDatum_theta_factors_placeByPlace
 -- name    : GlobalTheory.T.rationalDatum_theta_factors_placeByPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:17:13.650359+00:00
 -- url     : https://prove2.me/theorems/ac61787d-42e1-5673-864a-b91c8f1592d2

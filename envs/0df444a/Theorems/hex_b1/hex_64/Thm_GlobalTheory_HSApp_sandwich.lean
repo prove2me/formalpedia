@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_64.Thm_GlobalTheory_HSApp_sandwich
 -- name    : GlobalTheory.HSApp.sandwich
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:38.840996+00:00
 -- url     : https://prove2.me/theorems/b164f897-b922-5333-9b11-b98f71dd4109

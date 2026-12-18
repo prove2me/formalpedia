@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_90.Thm_GlobalTheory_SerRefPt_serRef
 -- name    : GlobalTheory.SerRefPt.serRef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:52.875476+00:00
 -- url     : https://prove2.me/theorems/5d90f58a-b0e9-549c-a485-ad4f224678c8

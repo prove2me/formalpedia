@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_e9.Thm_GlobalTheory_ThKOrthDecay_decay
 -- name    : GlobalTheory.ThKOrthDecay.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:16.420353+00:00
 -- url     : https://prove2.me/theorems/e4e96381-16f4-5c59-b389-aa8c66b38afc

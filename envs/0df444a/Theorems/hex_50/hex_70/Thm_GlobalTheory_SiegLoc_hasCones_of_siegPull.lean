@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_70.Thm_GlobalTheory_SiegLoc_hasCones_of_siegPull
 -- name    : GlobalTheory.SiegLoc.hasCones_of_siegPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:44:42.676+00:00
 -- url     : https://prove2.me/theorems/5070cd4c-681e-5da6-97f8-948a7029bb15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_87.Thm_GlobalTheory_KeyValsPf_abLocus_affine
 -- name    : GlobalTheory.KeyValsPf.abLocus_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:18.674063+00:00
 -- url     : https://prove2.me/theorems/7f87f980-12c5-596e-b3e5-6fdbb8f8e7e3

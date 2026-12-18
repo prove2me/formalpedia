@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_da.Thm_GlobalTheory_T_tupleColumn_scalarAdelicForm_continuous
 -- name    : GlobalTheory.T.tupleColumn_scalarAdelicForm_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:57.817486+00:00
 -- url     : https://prove2.me/theorems/bcdad3dd-2151-57c6-ba81-4010cd658071

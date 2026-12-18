@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_76.Thm_GlobalTheory_T_torsion_fibre_injects_levelModule
 -- name    : GlobalTheory.T.torsion_fibre_injects_levelModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:07:48.694099+00:00
 -- url     : https://prove2.me/theorems/96766094-1308-539e-9fef-472b7226348f

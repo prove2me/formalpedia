@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7a.Thm_GlobalTheory_CompanionTheory_ThetaContraction_step
 -- name    : GlobalTheory.CompanionTheory.ThetaContraction.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:00.40657+00:00
 -- url     : https://prove2.me/theorems/657afc25-bf98-5970-a007-ac7a404a45b7

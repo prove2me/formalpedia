@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_7c.Thm_PDPCPolar_lemma_2
 -- name    : PDPCPolar.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:17:52.261226+00:00
 -- url     : https://prove2.me/theorems/087c0aff-1fcd-5901-8184-c157827e8c2b

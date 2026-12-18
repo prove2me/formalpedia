@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_63.Thm_PositivityTheory_Rg_BcB_F_MB_mb_hint_coset
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_hint_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:14.256381+00:00
 -- url     : https://prove2.me/theorems/6163e15c-1e3d-5953-afb1-389b4bd00dc7

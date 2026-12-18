@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_53.Thm_GlobalTheory_Mix_int_eq_mInt
 -- name    : GlobalTheory.Mix.int_eq_mInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:18.040102+00:00
 -- url     : https://prove2.me/theorems/cf53d88d-1471-5a73-8207-6a8435e8ed0d

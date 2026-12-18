@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_7f.Thm_GlobalTheory_T_mixedChernForm_finite_integrable_pointClosure
 -- name    : GlobalTheory.T.mixedChernForm_finite_integrable_pointClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:16.713999+00:00
 -- url     : https://prove2.me/theorems/277fef6e-d383-570a-8df3-3283a69e09c1

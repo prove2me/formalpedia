@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d1.Thm_TriangleMagic_eq_C1_C3
 -- name    : TriangleMagic.eq_C1_C3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:47.24681+00:00
 -- url     : https://prove2.me/theorems/5ad1fd2b-4fb1-588d-9e77-aff9a61c21c0

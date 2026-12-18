@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_27.Thm_GlobalTheory_FlagSmooth_smooth_of_isFlagBundle
 -- name    : GlobalTheory.FlagSmooth.smooth_of_isFlagBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:17:38.360801+00:00
 -- url     : https://prove2.me/theorems/a527be18-1987-5bf2-a07f-e0a66fc00306

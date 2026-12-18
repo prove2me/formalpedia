@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ca.Thm_PositivityTheory_Rg_BcB_F_F0_archEx_of_compat
 -- name    : PositivityTheory.Rg.BcB.F.F0.archEx_of_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T05:43:44.433351+00:00
 -- url     : https://prove2.me/theorems/e4caab87-fc4f-5df7-81de-a58905292184

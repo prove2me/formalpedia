@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_75.Thm_GlobalTheory_T_pullback_vertical_divisor_iso
 -- name    : GlobalTheory.T.pullback_vertical_divisor_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:27.466914+00:00
 -- url     : https://prove2.me/theorems/3f758640-e2e9-5e73-adbe-816e1d6719bf

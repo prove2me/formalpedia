@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_GeoModel_exists_geo
 -- name    : GlobalTheory.CompanionTheory.Ar.GeoModel.exists_geo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:19.396595+00:00
 -- url     : https://prove2.me/theorems/d5b809a8-881e-505f-8fa9-1479fd60623e

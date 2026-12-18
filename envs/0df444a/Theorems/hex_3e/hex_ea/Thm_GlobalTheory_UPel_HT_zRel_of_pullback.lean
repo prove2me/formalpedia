@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_ea.Thm_GlobalTheory_UPel_HT_zRel_of_pullback
 -- name    : GlobalTheory.UPel.HT.zRel_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:07:13.005577+00:00
 -- url     : https://prove2.me/theorems/3eea78f3-cc9c-50f0-9206-2a88c0e14517

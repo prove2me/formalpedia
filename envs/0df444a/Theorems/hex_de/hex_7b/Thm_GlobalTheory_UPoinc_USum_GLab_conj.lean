@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_7b.Thm_GlobalTheory_UPoinc_USum_GLab_conj
 -- name    : GlobalTheory.UPoinc.USum.GLab.conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:09:35.334493+00:00
 -- url     : https://prove2.me/theorems/de7ba9b2-fb6f-5b9f-9cab-637a0172ea12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_29.Thm_PositivityTheory_Rg_Sw_Glob_glueLevi
 -- name    : PositivityTheory.Rg.Sw.Glob.glueLevi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:49:12.396568+00:00
 -- url     : https://prove2.me/theorems/fc291928-72a0-512f-9373-ef013847f22a

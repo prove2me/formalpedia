@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9b.Thm_GlobalTheory_DefFibre_fibreAt_defCase
 -- name    : GlobalTheory.DefFibre.fibreAt_defCase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:46.037631+00:00
 -- url     : https://prove2.me/theorems/279bdc0f-4025-5e4f-8476-825001225e38

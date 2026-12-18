@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_9a.Thm_QAlgorithms_Papers_Independent_Intake100_P61_haarReal_correlation_complement_tails
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.haarReal_correlation_complement_tails
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:06:26.257328+00:00
 -- url     : https://prove2.me/theorems/e19aa91c-fe86-4982-822c-79438512f92f

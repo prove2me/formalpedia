@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_cb.Thm_GlobalTheory_T_polynomial_theta_kernel_finite_type
 -- name    : GlobalTheory.T.polynomial_theta_kernel_finite_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:07.985641+00:00
 -- url     : https://prove2.me/theorems/1acb370b-38ad-57f6-9099-6fab6a2b4dbf

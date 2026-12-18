@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bc.Thm_GlobalTheory_T_exists_parallel_weight_invertible_section
 -- name    : GlobalTheory.T.exists_parallel_weight_invertible_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:52.034632+00:00
 -- url     : https://prove2.me/theorems/01bcaf95-a259-5b38-8146-0e1a7e613f29

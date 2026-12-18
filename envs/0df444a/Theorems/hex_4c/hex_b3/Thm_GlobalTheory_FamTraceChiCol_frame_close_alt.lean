@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b3.Thm_GlobalTheory_FamTraceChiCol_frame_close_alt
 -- name    : GlobalTheory.FamTraceChiCol.frame_close_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:32.413817+00:00
 -- url     : https://prove2.me/theorems/4cb3d303-4e36-5833-adfe-887d8960bc90

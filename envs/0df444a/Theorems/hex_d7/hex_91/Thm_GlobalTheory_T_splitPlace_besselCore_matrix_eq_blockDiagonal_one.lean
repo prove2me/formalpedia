@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_91.Thm_GlobalTheory_T_splitPlace_besselCore_matrix_eq_blockDiagonal_one
 -- name    : GlobalTheory.T.splitPlace_besselCore_matrix_eq_blockDiagonal_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:26:15.294866+00:00
 -- url     : https://prove2.me/theorems/d791623b-f19c-5221-bcee-641f15e33458

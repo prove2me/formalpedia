@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_8e.Thm_GlobalTheory_ThK_ConeLocInt_coneFinInt_integrable
 -- name    : GlobalTheory.ThK.ConeLocInt.coneFinInt_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:11.208802+00:00
 -- url     : https://prove2.me/theorems/bd8edd22-1ea6-5821-b5f1-e4b74a24f9f5

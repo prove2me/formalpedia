@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_35.Thm_AntiSymCheap_lemma_11
 -- name    : AntiSymCheap.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:36.805025+00:00
 -- url     : https://prove2.me/theorems/3235544c-8a40-5bf9-b34f-06e880ea98dc

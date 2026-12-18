@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_00.Thm_GlobalTheory_T_equivariant_action_eq_of_agree_on_generators
 -- name    : GlobalTheory.T.equivariant_action_eq_of_agree_on_generators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:58.588333+00:00
 -- url     : https://prove2.me/theorems/33002974-d37c-5e64-8c91-1c127ef91d27

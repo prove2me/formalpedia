@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_60.Thm_GlobalTheory_HTTransport_lieHer_geomAt_iff
 -- name    : GlobalTheory.HTTransport.lieHer_geomAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:57.647745+00:00
 -- url     : https://prove2.me/theorems/a560ae72-8318-51b6-b9ae-4caf7c467bda

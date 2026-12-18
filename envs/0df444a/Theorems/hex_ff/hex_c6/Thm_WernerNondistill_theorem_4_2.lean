@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c6.Thm_WernerNondistill_theorem_4_2
 -- name    : WernerNondistill.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:40:21.355011+00:00
 -- url     : https://prove2.me/theorems/ffc6b6eb-b372-5000-b40b-482df4ec2f92

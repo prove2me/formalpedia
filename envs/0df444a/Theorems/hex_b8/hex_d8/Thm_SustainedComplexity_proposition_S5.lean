@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_d8.Thm_SustainedComplexity_proposition_S5
 -- name    : SustainedComplexity.proposition_S5
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:43.870296+00:00
 -- url     : https://prove2.me/theorems/b8d898de-5e3f-55a6-9376-098d0579d52e

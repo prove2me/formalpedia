@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_84.Thm_GlobalTheory_CompanionTheory_IwFacts_iw_facts
 -- name    : GlobalTheory.CompanionTheory.IwFacts.iw_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:00:02.623998+00:00
 -- url     : https://prove2.me/theorems/6084d5cd-2913-53ed-b8b1-c68304b47284

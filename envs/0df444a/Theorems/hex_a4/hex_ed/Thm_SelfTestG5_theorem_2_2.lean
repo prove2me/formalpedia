@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_ed.Thm_SelfTestG5_theorem_2_2
 -- name    : SelfTestG5.theorem_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T03:37:13.965426+00:00
 -- url     : https://prove2.me/theorems/a4ed4df3-db32-5539-a51c-9ddeb6b57da8

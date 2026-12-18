@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_43.Thm_SquareStatements_good_tower_antisymmetry
 -- name    : SquareStatements.good_tower_antisymmetry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:44.518531+00:00
 -- url     : https://prove2.me/theorems/2a4369e4-d253-5bc4-84d5-4838e1797f4c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_18.Thm_QaryBPQM_lemma_13
 -- name    : QaryBPQM.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:29.919267+00:00
 -- url     : https://prove2.me/theorems/bf183860-471e-50ec-a394-a1611cc84f21

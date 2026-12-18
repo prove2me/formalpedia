@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_63.Thm_GlobalTheory_ThK_CuspidalComponentGap_cuspComp_eq_zero
 -- name    : GlobalTheory.ThK.CuspidalComponentGap.cuspComp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:01:54.494466+00:00
 -- url     : https://prove2.me/theorems/986326c3-9704-55cd-bd9a-94ebd26ad5c7

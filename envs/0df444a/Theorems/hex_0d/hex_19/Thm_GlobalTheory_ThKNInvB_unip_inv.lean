@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_19.Thm_GlobalTheory_ThKNInvB_unip_inv
 -- name    : GlobalTheory.ThKNInvB.unip_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:08.392542+00:00
 -- url     : https://prove2.me/theorems/0d19def3-ad5a-5cd2-8507-3bbde0897ef1

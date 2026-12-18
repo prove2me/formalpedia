@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_9b.Thm_FillingPositions_proposition_4
 -- name    : FillingPositions.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:25:38.458667+00:00
 -- url     : https://prove2.me/theorems/eb9b5e05-48c9-5e0e-9160-241a68c160d7

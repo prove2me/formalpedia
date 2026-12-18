@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_4d.Thm_P2M_ChowFormHeightComparison__regulator_lower_bound_548d4ce5ae97
 -- name    : P2M_ChowFormHeightComparison__regulator_lower_bound_548d4ce5ae97
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:38:24.80027+00:00
 -- url     : https://prove2.me/theorems/f74de9ee-3c01-51d5-a244-f0ceb537de00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_40.Thm_PositivityTheory_DualRT_duality
 -- name    : PositivityTheory.DualRT.duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:39.943074+00:00
 -- url     : https://prove2.me/theorems/5340c1f0-bb88-5536-a151-efd6a0334998

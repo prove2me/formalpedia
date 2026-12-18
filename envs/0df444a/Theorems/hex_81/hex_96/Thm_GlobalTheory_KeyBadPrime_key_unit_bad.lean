@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_96.Thm_GlobalTheory_KeyBadPrime_key_unit_bad
 -- name    : GlobalTheory.KeyBadPrime.key_unit_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:36.922141+00:00
 -- url     : https://prove2.me/theorems/8196e053-882d-531d-b755-7c607a9456d5

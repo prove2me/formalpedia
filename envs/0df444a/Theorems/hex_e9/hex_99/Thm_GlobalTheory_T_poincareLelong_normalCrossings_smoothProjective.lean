@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_99.Thm_GlobalTheory_T_poincareLelong_normalCrossings_smoothProjective
 -- name    : GlobalTheory.T.poincareLelong_normalCrossings_smoothProjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:30:25.728502+00:00
 -- url     : https://prove2.me/theorems/e999f9f8-52a5-506f-a164-43f974b32eef

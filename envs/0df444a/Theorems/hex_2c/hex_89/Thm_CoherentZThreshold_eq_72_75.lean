@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_89.Thm_CoherentZThreshold_eq_72_75
 -- name    : CoherentZThreshold.eq_72_75
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:45.612474+00:00
 -- url     : https://prove2.me/theorems/2c8930d4-eed7-504e-b84a-6062458b607c

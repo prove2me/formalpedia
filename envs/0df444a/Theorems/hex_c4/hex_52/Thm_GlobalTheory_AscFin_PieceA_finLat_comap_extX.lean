@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_52.Thm_GlobalTheory_AscFin_PieceA_finLat_comap_extX
 -- name    : GlobalTheory.AscFin.PieceA.finLat_comap_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:54:05.838653+00:00
 -- url     : https://prove2.me/theorems/c4522c0d-df03-5ac1-a921-6959c9a62e43

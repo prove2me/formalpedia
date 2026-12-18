@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_88.Thm_Moise_cantor_space_homeomorph
 -- name    : Moise.cantor_space_homeomorph
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:54:47.936408+00:00
 -- url     : https://prove2.me/theorems/3e886d93-27d5-5683-ad52-afb9d7d36330

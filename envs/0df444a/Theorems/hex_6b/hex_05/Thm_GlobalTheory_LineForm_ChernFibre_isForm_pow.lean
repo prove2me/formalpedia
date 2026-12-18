@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_05.Thm_GlobalTheory_LineForm_ChernFibre_isForm_pow
 -- name    : GlobalTheory.LineForm.ChernFibre.isForm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:53:49.741008+00:00
 -- url     : https://prove2.me/theorems/6b05f92b-e7c7-51bf-99d0-26282880e8ba

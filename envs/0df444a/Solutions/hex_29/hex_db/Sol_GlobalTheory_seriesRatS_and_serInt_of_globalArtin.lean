@@ -1,0 +1,39 @@
+-- Prove2me | solution 1 for GlobalTheory.seriesRatS_and_serInt_of_globalArtin
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-18T04:28:10.483558+00:00
+-- url     : https://prove2.me/submissions/6e0c4611-853d-42c2-b531-5de4e6cd5952
+
+import Mathlib
+import Definitions.hex_16.hex_e1.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SeriesRatSOf
+import Definitions.hex_17.hex_4f.Def_Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_TwistSeries
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_21.hex_63.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemConnectedComponentOfOneOfPos
+import Definitions.hex_49.hex_98.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UntwistedThetaRationalOnGoodCoversStatement
+import Definitions.hex_1a.hex_e8.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaSeriesRationalOnGoodCoversOfUntwistedStatement
+import Definitions.hex_b1.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ThetaSeriesIntegralUniformPrimePowerStatement
+import Definitions.hex_3e.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SeriesRationalIntegral
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_8f.hex_b5.Thm_GlobalTheory_Published_GlobalArtinReciprocity_rayClassFieldSt
+import Theorems.hex_ec.hex_3e.Thm_GlobalTheory_T_thetaSeriesRationalOnGoodCovers_of_untwisted
+import Theorems.hex_cd.hex_c2.Thm_GlobalTheory_T_thetaSeries_integral_uniform_prime_power
+import Theorems.hex_c3.hex_d8.Thm_GlobalTheory_T_untwisted_theta_rational_on_good_covers
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution :
+    GlobalTheory.Published.GlobalArtinReciprocity → GlobalTheory.SerStd.SeriesRatS ∧ GlobalTheory.IndefiniteRowSideFullHecke.TwistSeries.SerInt :=
+  fun hA => ⟨GlobalTheory.T.thetaSeriesRationalOnGoodCovers_of_untwisted (GlobalTheory.Published.GlobalArtinReciprocity.rayClassFieldSt hA) GlobalTheory.T.untwisted_theta_rational_on_good_covers,
+    GlobalTheory.T.thetaSeries_integral_uniform_prime_power⟩
+end GlobalTheory

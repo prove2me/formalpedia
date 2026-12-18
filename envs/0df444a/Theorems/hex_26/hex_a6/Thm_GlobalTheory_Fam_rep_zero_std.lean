@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_a6.Thm_GlobalTheory_Fam_rep_zero_std
 -- name    : GlobalTheory.Fam.rep_zero_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:08:16.030486+00:00
 -- url     : https://prove2.me/theorems/26a6f932-e8ee-5cad-970e-29aef03cf136

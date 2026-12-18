@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_fa.Thm_GlobalTheory_T_toZ_isArithHeight_iff
 -- name    : GlobalTheory.T.toZ_isArithHeight_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:33:55.535762+00:00
 -- url     : https://prove2.me/theorems/7bfa4827-0802-5019-b15f-9f70bea3adf6

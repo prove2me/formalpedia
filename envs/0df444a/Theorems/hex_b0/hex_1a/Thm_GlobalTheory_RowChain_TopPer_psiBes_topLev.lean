@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_1a.Thm_GlobalTheory_RowChain_TopPer_psiBes_topLev
 -- name    : GlobalTheory.RowChain.TopPer.psiBes_topLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:58:01.663129+00:00
 -- url     : https://prove2.me/theorems/b01a1750-471f-56a5-a9d9-0d86c65a2daf

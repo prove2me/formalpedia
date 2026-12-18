@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_70.Thm_GlobalTheory_CovTop_ShortSpanUnitCover_short_span_uc
 -- name    : GlobalTheory.CovTop.ShortSpanUnitCover.short_span_uc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:10.950591+00:00
 -- url     : https://prove2.me/theorems/1b705839-bd9e-5089-a45e-209d4a61e6c6

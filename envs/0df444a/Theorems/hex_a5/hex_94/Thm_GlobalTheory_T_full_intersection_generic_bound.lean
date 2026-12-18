@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_94.Thm_GlobalTheory_T_full_intersection_generic_bound
 -- name    : GlobalTheory.T.full_intersection_generic_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:24.442859+00:00
 -- url     : https://prove2.me/theorems/a5944254-15f5-55ae-8414-1540ca6ab5ee

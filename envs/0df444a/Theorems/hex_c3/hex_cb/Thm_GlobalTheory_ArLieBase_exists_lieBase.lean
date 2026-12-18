@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cb.Thm_GlobalTheory_ArLieBase_exists_lieBase
 -- name    : GlobalTheory.ArLieBase.exists_lieBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:49.682484+00:00
 -- url     : https://prove2.me/theorems/c3cb2267-7e10-577a-968b-461b7dd77ae3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_99.Thm_GlobalTheory_ThKOrthCusp_cusp
 -- name    : GlobalTheory.ThKOrthCusp.cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:55.043611+00:00
 -- url     : https://prove2.me/theorems/03990471-aec4-520f-8ed5-1b5c15ff71a2

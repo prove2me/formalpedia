@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c4.Thm_FullNonlocality_result_4
 -- name    : FullNonlocality.result_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:15:17.068522+00:00
 -- url     : https://prove2.me/theorems/7ac4e494-54f7-5160-8763-bd11a69dcfeb

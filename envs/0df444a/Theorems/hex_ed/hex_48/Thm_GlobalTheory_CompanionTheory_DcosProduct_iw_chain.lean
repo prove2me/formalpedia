@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_48.Thm_GlobalTheory_CompanionTheory_DcosProduct_iw_chain
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.iw_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:10:15.847014+00:00
 -- url     : https://prove2.me/theorems/ed48db73-ceb6-561e-adab-258af3ea74b4

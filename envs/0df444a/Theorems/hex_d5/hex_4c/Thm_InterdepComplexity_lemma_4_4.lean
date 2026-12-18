@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_4c.Thm_InterdepComplexity_lemma_4_4
 -- name    : InterdepComplexity.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:20:51.802595+00:00
 -- url     : https://prove2.me/theorems/d54c6865-3960-5694-af94-4d9d7e8e75ec

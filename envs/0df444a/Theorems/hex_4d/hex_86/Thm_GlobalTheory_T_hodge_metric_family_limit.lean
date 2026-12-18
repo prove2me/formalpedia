@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_86.Thm_GlobalTheory_T_hodge_metric_family_limit
 -- name    : GlobalTheory.T.hodge_metric_family_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:40:44.977524+00:00
 -- url     : https://prove2.me/theorems/4d865785-bb29-5590-958c-107ca012bce7

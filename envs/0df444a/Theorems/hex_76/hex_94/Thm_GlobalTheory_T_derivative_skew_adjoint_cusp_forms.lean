@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_94.Thm_GlobalTheory_T_derivative_skew_adjoint_cusp_forms
 -- name    : GlobalTheory.T.derivative_skew_adjoint_cusp_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:54:47.735977+00:00
 -- url     : https://prove2.me/theorems/76947968-a87c-5980-bf6b-7b65ca85cdbf

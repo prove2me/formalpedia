@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_f6.Thm_AdvFTQC_LargeAlphabet_claim_6_14
 -- name    : AdvFTQC.LargeAlphabet.claim_6_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T09:03:38.173291+00:00
 -- url     : https://prove2.me/theorems/77f668a9-7b68-5826-9e4b-7c3b591aca44

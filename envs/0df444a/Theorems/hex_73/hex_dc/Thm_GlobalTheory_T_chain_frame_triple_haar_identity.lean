@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_dc.Thm_GlobalTheory_T_chain_frame_triple_haar_identity
 -- name    : GlobalTheory.T.chain_frame_triple_haar_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:09.4998+00:00
 -- url     : https://prove2.me/theorems/73dc2289-1d31-5cc2-a41e-a6a702b84dff

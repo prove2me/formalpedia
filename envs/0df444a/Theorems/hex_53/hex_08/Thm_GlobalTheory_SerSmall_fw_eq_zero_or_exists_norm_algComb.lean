@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_08.Thm_GlobalTheory_SerSmall_fw_eq_zero_or_exists_norm_algComb
 -- name    : GlobalTheory.SerSmall.fw_eq_zero_or_exists_norm_algComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:05:33.531254+00:00
 -- url     : https://prove2.me/theorems/530818e3-7b66-586e-83cb-bd739d7dd669

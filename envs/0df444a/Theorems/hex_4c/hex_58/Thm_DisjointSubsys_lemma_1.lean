@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_58.Thm_DisjointSubsys_lemma_1
 -- name    : DisjointSubsys.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:06:14.801137+00:00
 -- url     : https://prove2.me/theorems/4c58107a-b73c-544e-921d-bd3f86b64f27

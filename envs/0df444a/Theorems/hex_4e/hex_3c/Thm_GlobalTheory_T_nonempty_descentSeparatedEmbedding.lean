@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3c.Thm_GlobalTheory_T_nonempty_descentSeparatedEmbedding
 -- name    : GlobalTheory.T.nonempty_descentSeparatedEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:57:58.876877+00:00
 -- url     : https://prove2.me/theorems/4e3cdeef-5322-5cde-93cf-bd2bfc28247a

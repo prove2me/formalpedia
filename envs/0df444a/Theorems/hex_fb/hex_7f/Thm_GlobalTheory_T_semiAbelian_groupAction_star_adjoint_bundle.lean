@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_7f.Thm_GlobalTheory_T_semiAbelian_groupAction_star_adjoint_bundle
 -- name    : GlobalTheory.T.semiAbelian_groupAction_star_adjoint_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:58.511221+00:00
 -- url     : https://prove2.me/theorems/fb7f6310-cd0e-5016-b13f-9dc01d151b4c

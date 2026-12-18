@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_61.Thm_GlobalTheory_SympLevLocus_exists_open_sympLev
 -- name    : GlobalTheory.SympLevLocus.exists_open_sympLev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:35:04.326191+00:00
 -- url     : https://prove2.me/theorems/73611f5a-90df-5f98-ab5e-534eff9b958f

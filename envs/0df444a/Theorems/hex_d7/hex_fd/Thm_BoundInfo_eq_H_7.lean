@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_fd.Thm_BoundInfo_eq_H_7
 -- name    : BoundInfo.eq_H_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:19:40.057023+00:00
 -- url     : https://prove2.me/theorems/d7fd65e5-7162-54f1-8a3e-a98b30d3971d

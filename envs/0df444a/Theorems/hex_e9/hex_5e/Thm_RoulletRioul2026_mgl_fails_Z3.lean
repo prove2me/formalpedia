@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5e.Thm_RoulletRioul2026_mgl_fails_Z3
 -- name    : RoulletRioul2026.mgl_fails_Z3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T04:13:58.162746+00:00
 -- url     : https://prove2.me/theorems/e95e6c49-cd09-5dce-9d63-a60d9e737b00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2a.Thm_GlobalTheory_T_seesaw_pair_plane_descent_sixth
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_sixth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:36.072242+00:00
 -- url     : https://prove2.me/theorems/c52a2cdc-5df3-5347-8d3c-6fc3dd6dcfaf

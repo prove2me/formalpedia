@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_56.Thm_PlanckThermal_eq_8
 -- name    : PlanckThermal.eq_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:17.265594+00:00
 -- url     : https://prove2.me/theorems/b756926f-cf5b-59b7-a8e6-704272f3487e

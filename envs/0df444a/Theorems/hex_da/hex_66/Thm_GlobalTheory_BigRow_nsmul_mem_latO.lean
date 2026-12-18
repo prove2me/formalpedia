@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_66.Thm_GlobalTheory_BigRow_nsmul_mem_latO
 -- name    : GlobalTheory.BigRow.nsmul_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:22:16.281889+00:00
 -- url     : https://prove2.me/theorems/da66da00-bbf7-512d-9d46-9b3eeef067cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_70.Thm_IntersubjGPT_proposition_S_9
 -- name    : IntersubjGPT.proposition_S_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:11.795498+00:00
 -- url     : https://prove2.me/theorems/d97030f8-f520-5795-8eaf-6c2a5371284b

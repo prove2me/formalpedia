@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_b2.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_bad_inert
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.bad_inert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:34:12.376885+00:00
 -- url     : https://prove2.me/theorems/abb2d7e8-e256-5773-957c-e385c63fa09a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_d7.Thm_GlobalTheory_T_jet_number_weight_set
 -- name    : GlobalTheory.T.jet_number_weight_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:24.78348+00:00
 -- url     : https://prove2.me/theorems/9dd74fa8-671b-5a89-b64e-1912ec9fd100

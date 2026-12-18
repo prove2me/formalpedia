@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_a1.Thm_BorsukRetracts_hasFixedPointProperty_of_rDominates
 -- name    : BorsukRetracts.hasFixedPointProperty_of_rDominates
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:57:44.612826+00:00
 -- url     : https://prove2.me/theorems/2ea1c1b0-85c9-5a1f-a22e-f7a54c114a3d

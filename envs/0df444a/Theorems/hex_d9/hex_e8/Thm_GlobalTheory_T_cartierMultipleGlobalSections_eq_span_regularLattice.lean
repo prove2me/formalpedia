@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_e8.Thm_GlobalTheory_T_cartierMultipleGlobalSections_eq_span_regularLattice
 -- name    : GlobalTheory.T.cartierMultipleGlobalSections_eq_span_regularLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:01.445815+00:00
 -- url     : https://prove2.me/theorems/d9e8dd0a-013f-5ee6-a0cd-88e788313786

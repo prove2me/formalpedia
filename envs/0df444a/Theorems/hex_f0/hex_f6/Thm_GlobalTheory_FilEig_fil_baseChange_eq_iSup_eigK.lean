@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_f6.Thm_GlobalTheory_FilEig_fil_baseChange_eq_iSup_eigK
 -- name    : GlobalTheory.FilEig.fil_baseChange_eq_iSup_eigK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:49.928125+00:00
 -- url     : https://prove2.me/theorems/f0f6b539-f172-560d-957f-f5a44a950c9b

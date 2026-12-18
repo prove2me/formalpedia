@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c5.Thm_GlobalTheory_HSApp_geoHyp_of_parts
 -- name    : GlobalTheory.HSApp.geoHyp_of_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:14:18.89833+00:00
 -- url     : https://prove2.me/theorems/91c55804-7c45-51a9-b239-c069ea8231f2

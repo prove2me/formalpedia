@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_f4.Thm_GlobalTheory_T_bottom_triangle_archimedean_constant
 -- name    : GlobalTheory.T.bottom_triangle_archimedean_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:41.157638+00:00
 -- url     : https://prove2.me/theorems/24f4a7fb-d0c9-5b17-9c63-ab0a4660a26e

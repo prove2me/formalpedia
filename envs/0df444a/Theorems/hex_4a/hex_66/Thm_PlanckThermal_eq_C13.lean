@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_66.Thm_PlanckThermal_eq_C13
 -- name    : PlanckThermal.eq_C13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:18.915364+00:00
 -- url     : https://prove2.me/theorems/4a662f14-d84f-5491-a6cf-f2c128a41769

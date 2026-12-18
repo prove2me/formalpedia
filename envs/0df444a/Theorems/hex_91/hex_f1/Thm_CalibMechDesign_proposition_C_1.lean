@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f1.Thm_CalibMechDesign_proposition_C_1
 -- name    : CalibMechDesign.proposition_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:55:10.651517+00:00
 -- url     : https://prove2.me/theorems/91f1752e-132d-507d-bbab-95b472aa5e05

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_bc.Thm_GlobalTheory_T_finsum_mult_pullback_rationalSection_pushforward
 -- name    : GlobalTheory.T.finsum_mult_pullback_rationalSection_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:40.997841+00:00
 -- url     : https://prove2.me/theorems/66bcec49-10a0-5ca7-bc42-5f6b7c0c9235

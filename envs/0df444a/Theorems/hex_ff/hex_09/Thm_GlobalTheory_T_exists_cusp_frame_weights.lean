@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_09.Thm_GlobalTheory_T_exists_cusp_frame_weights
 -- name    : GlobalTheory.T.exists_cusp_frame_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:18.850511+00:00
 -- url     : https://prove2.me/theorems/ff096cb7-d668-5b9d-95dc-1f834c251341

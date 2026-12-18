@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_6d.Thm_GlobalTheory_FundExtPsh_extends_psh
 -- name    : GlobalTheory.FundExtPsh.extends_psh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:39:05.050114+00:00
 -- url     : https://prove2.me/theorems/536ddee4-9571-5354-bbf4-f37ceeec5809

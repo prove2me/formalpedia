@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_GlobalTheory_FlagDetDeg_interPoly_sum_pow_fibrePoint
 -- name    : GlobalTheory.FlagDetDeg.interPoly_sum_pow_fibrePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:18.189411+00:00
 -- url     : https://prove2.me/theorems/0d56ba44-f707-52fc-8475-2a00e273ea4a

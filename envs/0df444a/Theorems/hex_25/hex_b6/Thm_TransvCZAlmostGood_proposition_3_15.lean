@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_b6.Thm_TransvCZAlmostGood_proposition_3_15
 -- name    : TransvCZAlmostGood.proposition_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:35.166977+00:00
 -- url     : https://prove2.me/theorems/25b697f2-9d09-57ff-9c63-6c0c4f20e990

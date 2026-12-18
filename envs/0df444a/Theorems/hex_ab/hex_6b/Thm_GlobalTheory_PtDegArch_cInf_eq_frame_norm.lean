@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_6b.Thm_GlobalTheory_PtDegArch_cInf_eq_frame_norm
 -- name    : GlobalTheory.PtDegArch.cInf_eq_frame_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T12:53:56.080513+00:00
 -- url     : https://prove2.me/theorems/ab6ba0dd-241c-5836-b3f7-e6f7f636550a

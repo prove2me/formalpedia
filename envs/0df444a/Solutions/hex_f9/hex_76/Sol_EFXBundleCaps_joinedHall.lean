@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for EFXBundleCaps.joinedHall
 -- status  : ACCEPTED   (prove)
--- author  : @MahmoudFakhry
+-- author  : @Mahmoud Fakhry
 -- created : 2026-12-17T00:55:48.851508+00:00
 -- url     : https://prove2.me/submissions/68e8c0f9-e121-4310-9772-7308acef5073
 

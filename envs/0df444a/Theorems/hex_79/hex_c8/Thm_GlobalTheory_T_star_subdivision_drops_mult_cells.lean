@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_c8.Thm_GlobalTheory_T_star_subdivision_drops_mult_cells
 -- name    : GlobalTheory.T.star_subdivision_drops_mult_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:59.185186+00:00
 -- url     : https://prove2.me/theorems/79c804ba-fcfc-51c9-a5a4-46a9946ad2a9

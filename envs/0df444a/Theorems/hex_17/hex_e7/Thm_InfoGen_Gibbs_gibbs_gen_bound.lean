@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_e7.Thm_InfoGen_Gibbs_gibbs_gen_bound
 -- name    : InfoGen.Gibbs.gibbs_gen_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:27:18.240961+00:00
 -- url     : https://prove2.me/theorems/17e7e4af-20a1-4a35-b47a-35e4709d1f16

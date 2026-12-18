@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_7d.Thm_GlobalTheory_WeilSchrodinger_exists_isWeil
 -- name    : GlobalTheory.WeilSchrodinger.exists_isWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:35:59.822199+00:00
 -- url     : https://prove2.me/theorems/517d8a8b-d689-57b1-a950-6c0c2d22dd04

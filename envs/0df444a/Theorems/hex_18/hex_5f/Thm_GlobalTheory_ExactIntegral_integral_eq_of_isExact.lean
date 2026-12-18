@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_5f.Thm_GlobalTheory_ExactIntegral_integral_eq_of_isExact
 -- name    : GlobalTheory.ExactIntegral.integral_eq_of_isExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:41.70269+00:00
 -- url     : https://prove2.me/theorems/185f0f95-3165-5a8d-93a8-965f58fb0a1a

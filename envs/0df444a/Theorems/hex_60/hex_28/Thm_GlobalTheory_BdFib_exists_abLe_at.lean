@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_28.Thm_GlobalTheory_BdFib_exists_abLe_at
 -- name    : GlobalTheory.BdFib.exists_abLe_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:33.641848+00:00
 -- url     : https://prove2.me/theorems/6028ff29-a720-5e4a-898a-84e4cf142dec

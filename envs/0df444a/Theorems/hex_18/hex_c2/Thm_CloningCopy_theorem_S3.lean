@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_c2.Thm_CloningCopy_theorem_S3
 -- name    : CloningCopy.theorem_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:26:01.023992+00:00
 -- url     : https://prove2.me/theorems/18c24abb-e8bd-59a6-8edc-6e52acea064d

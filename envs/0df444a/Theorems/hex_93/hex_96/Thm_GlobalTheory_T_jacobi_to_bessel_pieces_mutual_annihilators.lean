@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_96.Thm_GlobalTheory_T_jacobi_to_bessel_pieces_mutual_annihilators
 -- name    : GlobalTheory.T.jacobi_to_bessel_pieces_mutual_annihilators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:47.413524+00:00
 -- url     : https://prove2.me/theorems/9396c5f3-258b-516a-a8f4-750b2d7ea007

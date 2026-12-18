@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_56.Thm_GlobalTheory_T_coordinate_divisor_multiplicity_sum
 -- name    : GlobalTheory.T.coordinate_divisor_multiplicity_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:47:05.005358+00:00
 -- url     : https://prove2.me/theorems/53560ba6-e08f-51fd-9d26-20a54890ffd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2c.Thm_GlobalTheory_T_flatLine_thetaRoot_twist_twistingSection
 -- name    : GlobalTheory.T.flatLine_thetaRoot_twist_twistingSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:05:41.004747+00:00
 -- url     : https://prove2.me/theorems/dc2cf14a-319c-53bc-b575-4be2b246f53e

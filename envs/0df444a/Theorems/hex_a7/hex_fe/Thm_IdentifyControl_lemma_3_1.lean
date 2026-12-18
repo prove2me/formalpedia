@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_fe.Thm_IdentifyControl_lemma_3_1
 -- name    : IdentifyControl.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:05.330658+00:00
 -- url     : https://prove2.me/theorems/a7feace9-704d-5630-b8d8-d583b9cfbd3c

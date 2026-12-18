@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_01.Thm_GlobalTheory_T_theta_integrals_continuous_automorphic
 -- name    : GlobalTheory.T.theta_integrals_continuous_automorphic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:06:44.721484+00:00
 -- url     : https://prove2.me/theorems/a101b085-3bd6-5dbc-92a5-901421b203e0

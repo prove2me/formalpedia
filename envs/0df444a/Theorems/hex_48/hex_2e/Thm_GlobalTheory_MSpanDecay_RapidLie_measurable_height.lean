@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_2e.Thm_GlobalTheory_MSpanDecay_RapidLie_measurable_height
 -- name    : GlobalTheory.MSpanDecay.RapidLie.measurable_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:52.734035+00:00
 -- url     : https://prove2.me/theorems/482ec9b9-f600-5b98-87b9-a3143ac93810

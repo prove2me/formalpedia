@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1d.Thm_GlobalTheory_T_labelledUnitaryTraits_lattices_equiv_connectedFibre
 -- name    : GlobalTheory.T.labelledUnitaryTraits_lattices_equiv_connectedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:15.174486+00:00
 -- url     : https://prove2.me/theorems/8a1dcb0c-094f-5912-b9f2-79b6ae3a7d55

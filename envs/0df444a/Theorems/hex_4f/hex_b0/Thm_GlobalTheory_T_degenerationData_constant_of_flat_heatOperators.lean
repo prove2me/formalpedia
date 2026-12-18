@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b0.Thm_GlobalTheory_T_degenerationData_constant_of_flat_heatOperators
 -- name    : GlobalTheory.T.degenerationData_constant_of_flat_heatOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:32:05.716276+00:00
 -- url     : https://prove2.me/theorems/4fb03595-4909-57cf-9690-ff94daeaed18

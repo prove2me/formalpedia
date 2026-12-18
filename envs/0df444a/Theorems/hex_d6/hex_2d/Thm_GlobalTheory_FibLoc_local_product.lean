@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_2d.Thm_GlobalTheory_FibLoc_local_product
 -- name    : GlobalTheory.FibLoc.local_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:24.069187+00:00
 -- url     : https://prove2.me/theorems/d62d4791-3d6a-5eaf-93ac-39e8d84086b9

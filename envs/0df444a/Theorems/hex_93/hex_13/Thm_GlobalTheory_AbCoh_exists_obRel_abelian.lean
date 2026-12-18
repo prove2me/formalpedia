@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_13.Thm_GlobalTheory_AbCoh_exists_obRel_abelian
 -- name    : GlobalTheory.AbCoh.exists_obRel_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:22:23.509488+00:00
 -- url     : https://prove2.me/theorems/931317b8-840d-5b91-b75c-dbfe10d35b19

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_42.Thm_GlobalTheory_CenFockGen_cenFock_fin
 -- name    : GlobalTheory.CenFockGen.cenFock_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:37:08.080659+00:00
 -- url     : https://prove2.me/theorems/4642db08-b6c4-5c77-80a4-6e4374a133c7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c3.Thm_GlobalTheory_HeckeSupReal_readsCusp_realSide
 -- name    : GlobalTheory.HeckeSupReal.readsCusp_realSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:22.909324+00:00
 -- url     : https://prove2.me/theorems/fec3b70c-3976-5391-a607-28bbf5661dd1

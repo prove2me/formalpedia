@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_08.Thm_QMA2QuantumSep_proposition_5_3
 -- name    : QMA2QuantumSep.proposition_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:17.707139+00:00
 -- url     : https://prove2.me/theorems/9308801b-4a6a-58c1-85ca-900585ed6bad

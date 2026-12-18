@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c0.Thm_GlobalTheory_VacRealPf_sd_top
 -- name    : GlobalTheory.VacRealPf.sd_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:07.366686+00:00
 -- url     : https://prove2.me/theorems/abc0e7c5-2ae6-59c4-86e3-742649bf1cbc

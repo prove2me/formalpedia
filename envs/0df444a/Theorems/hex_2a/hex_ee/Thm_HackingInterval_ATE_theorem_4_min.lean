@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_ee.Thm_HackingInterval_ATE_theorem_4_min
 -- name    : HackingInterval.ATE.theorem_4_min
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:37:19.955056+00:00
 -- url     : https://prove2.me/theorems/2aee44ef-9724-421d-ab36-ea87b033e196

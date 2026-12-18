@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_57.Thm_GlobalTheory_T_exists_periodChart_holomorphicLatticeFamily
 -- name    : GlobalTheory.T.exists_periodChart_holomorphicLatticeFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:21.457454+00:00
 -- url     : https://prove2.me/theorems/72578fa9-5258-57a0-a2da-321327e82384

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_db.Thm_GlobalTheory_T_weil_triple_matching_exists
 -- name    : GlobalTheory.T.weil_triple_matching_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:30.660484+00:00
 -- url     : https://prove2.me/theorems/76dbf93a-7eb1-5729-8e02-798af16d7265

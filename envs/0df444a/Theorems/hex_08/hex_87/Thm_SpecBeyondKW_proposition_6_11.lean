@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_87.Thm_SpecBeyondKW_proposition_6_11
 -- name    : SpecBeyondKW.proposition_6_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:34:00.957171+00:00
 -- url     : https://prove2.me/theorems/0887b193-d7cc-51e1-8b08-3123cc1d3bf2

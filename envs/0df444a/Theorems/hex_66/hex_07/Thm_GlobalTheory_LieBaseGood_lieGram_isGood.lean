@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_07.Thm_GlobalTheory_LieBaseGood_lieGram_isGood
 -- name    : GlobalTheory.LieBaseGood.lieGram_isGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:27.543612+00:00
 -- url     : https://prove2.me/theorems/66076074-74eb-53ab-a3cb-b3e927a224d5

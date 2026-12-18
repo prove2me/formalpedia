@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_82.Thm_ExplicitSuperadd_circuit_implementation
 -- name    : ExplicitSuperadd.circuit_implementation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:03:02.150263+00:00
 -- url     : https://prove2.me/theorems/508243b9-d6c0-50f4-b83f-f2d459eb8f4f

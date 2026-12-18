@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_bd.Thm_GlobalTheory_ReBase_ratio_reG
 -- name    : GlobalTheory.ReBase.ratio_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:41:00.44847+00:00
 -- url     : https://prove2.me/theorems/b2bd3708-96af-59eb-959d-f942d1247dc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_2b.Thm_GlobalTheory_CompanionTheory_Ar_Cmp_PairTop_cmpPair
 -- name    : GlobalTheory.CompanionTheory.Ar.Cmp.PairTop.cmpPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:44:19.158014+00:00
 -- url     : https://prove2.me/theorems/3a2b3449-a829-5a91-b401-89d6b7ae6edb

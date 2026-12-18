@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_93.Thm_GlobalTheory_CompanionTheory_Ar_HtPull_main__609320
 -- name    : GlobalTheory.CompanionTheory.Ar.HtPull.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:26:43.48466+00:00
 -- url     : https://prove2.me/theorems/609320f5-3fb7-5322-9ad4-38b697d8cfaf

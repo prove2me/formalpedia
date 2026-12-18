@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0a.Thm_UpperTheory_Gal_W2_Seed_SetupEx_holds
 -- name    : UpperTheory.Gal.W2.Seed.SetupEx_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:54.469231+00:00
 -- url     : https://prove2.me/theorems/390a027f-b9a4-59e2-958f-29500f5ffa98

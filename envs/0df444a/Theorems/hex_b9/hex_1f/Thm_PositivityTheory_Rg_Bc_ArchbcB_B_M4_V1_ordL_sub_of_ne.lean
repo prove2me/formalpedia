@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_1f.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_V1_ordL_sub_of_ne
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.V1.ordL_sub_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:50:17.388083+00:00
 -- url     : https://prove2.me/theorems/b91fc27b-a998-51ce-b13e-1c1131e8043b

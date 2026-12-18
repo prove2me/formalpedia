@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_02.Thm_GlobalTheory_T_component_point_last_index
 -- name    : GlobalTheory.T.component_point_last_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:41.353778+00:00
 -- url     : https://prove2.me/theorems/8f02afbb-be9b-5e0c-b810-9f5f083ef1a3

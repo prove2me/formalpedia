@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_a2.Thm_XORFullTilt_Hardness_Supplement_classical_reduction
 -- name    : XORFullTilt.Hardness.Supplement.classical_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:26:07.349195+00:00
 -- url     : https://prove2.me/theorems/dfa2814c-5724-4a3d-8925-363e560f5284

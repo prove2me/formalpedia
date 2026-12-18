@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_4c.Thm_PositivityTheory_Rg_BcB_F_FG_conjFix_holds
 -- name    : PositivityTheory.Rg.BcB.F.FG.conjFix_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:00.884797+00:00
 -- url     : https://prove2.me/theorems/6b4c1cbf-101f-5d0d-924e-8b9c85d13ce5

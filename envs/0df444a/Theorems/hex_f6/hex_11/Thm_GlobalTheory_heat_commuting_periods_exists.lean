@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_11.Thm_GlobalTheory_heat_commuting_periods_exists
 -- name    : GlobalTheory.heat_commuting_periods_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:06.980486+00:00
 -- url     : https://prove2.me/theorems/f611070c-869c-508c-997a-204d34298743

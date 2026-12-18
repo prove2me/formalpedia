@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_dc.Thm_GlobalTheory_ToricRankZero_isAbelianScheme_of_finrank_eq_zero
 -- name    : GlobalTheory.ToricRankZero.isAbelianScheme_of_finrank_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:40:38.684576+00:00
 -- url     : https://prove2.me/theorems/10dc8ab8-d2ac-5769-a862-bce70d517956

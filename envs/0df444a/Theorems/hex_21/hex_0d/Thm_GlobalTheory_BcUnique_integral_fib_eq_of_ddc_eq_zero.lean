@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0d.Thm_GlobalTheory_BcUnique_integral_fib_eq_of_ddc_eq_zero
 -- name    : GlobalTheory.BcUnique.integral_fib_eq_of_ddc_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:48:48.887367+00:00
 -- url     : https://prove2.me/theorems/210d4ddd-f1a2-5593-b83b-e7eeea1e3bd3

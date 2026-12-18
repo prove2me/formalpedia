@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e5.Thm_Han2026Stern_thm_intro
 -- name    : Han2026Stern.thm_intro
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:14:51.398612+00:00
 -- url     : https://prove2.me/theorems/93e5362b-766d-5633-81f3-66284316b3ff

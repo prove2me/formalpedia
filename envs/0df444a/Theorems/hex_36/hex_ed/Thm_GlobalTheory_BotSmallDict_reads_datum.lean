@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_ed.Thm_GlobalTheory_BotSmallDict_reads_datum
 -- name    : GlobalTheory.BotSmallDict.reads_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:33:43.198199+00:00
 -- url     : https://prove2.me/theorems/36edae88-c293-5d48-b5f9-86a895c549f7

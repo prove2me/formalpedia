@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_eb.Thm_GlobalTheory_CovHt_KeySection_key_section
 -- name    : GlobalTheory.CovHt.KeySection.key_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:36:31.035479+00:00
 -- url     : https://prove2.me/theorems/3aeb240a-060c-5024-8868-97ac87067629

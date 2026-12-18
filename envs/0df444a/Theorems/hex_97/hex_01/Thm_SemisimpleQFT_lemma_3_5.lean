@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_01.Thm_SemisimpleQFT_lemma_3_5
 -- name    : SemisimpleQFT.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:10:47.420554+00:00
 -- url     : https://prove2.me/theorems/970111ef-233d-411a-aac9-b62123a26541

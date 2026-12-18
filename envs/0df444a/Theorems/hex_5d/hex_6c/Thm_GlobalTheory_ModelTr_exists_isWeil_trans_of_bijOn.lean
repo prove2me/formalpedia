@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_6c.Thm_GlobalTheory_ModelTr_exists_isWeil_trans_of_bijOn
 -- name    : GlobalTheory.ModelTr.exists_isWeil_trans_of_bijOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:21:25.820882+00:00
 -- url     : https://prove2.me/theorems/5d6c19eb-4b49-506b-879f-c11cd45d43ed

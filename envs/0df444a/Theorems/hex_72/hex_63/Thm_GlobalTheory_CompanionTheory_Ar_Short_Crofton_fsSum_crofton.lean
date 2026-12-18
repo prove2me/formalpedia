@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_63.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_fsSum_crofton
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.fsSum_crofton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:11:37.458885+00:00
 -- url     : https://prove2.me/theorems/7263e722-52fc-5894-ad85-93825b04aec3

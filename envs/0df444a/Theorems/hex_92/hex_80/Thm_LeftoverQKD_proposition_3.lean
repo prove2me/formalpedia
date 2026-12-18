@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_80.Thm_LeftoverQKD_proposition_3
 -- name    : LeftoverQKD.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:59.646884+00:00
 -- url     : https://prove2.me/theorems/928072e6-6349-5c72-b238-0bb3c76cca02

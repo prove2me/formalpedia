@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_35.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutCaseSharp_c0d5a7cc5eec
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutCaseSharp_c0d5a7cc5eec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:32:47.939921+00:00
 -- url     : https://prove2.me/theorems/1f35dc2d-9c3c-5ee9-a8af-04b1e5a71028

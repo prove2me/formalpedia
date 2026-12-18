@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_78.Thm_SheetDecomposition_volEq_of_isFullIntersectionSystem
 -- name    : SheetDecomposition.volEq_of_isFullIntersectionSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:28.10061+00:00
 -- url     : https://prove2.me/theorems/d278216c-4950-50f2-84d2-d3a0206fc67c

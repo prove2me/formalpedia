@@ -1,0 +1,167 @@
+-- Prove2me | solution 1 for GlobalTheory.FlagPairExists.family
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-17T21:51:19.216924+00:00
+-- url     : https://prove2.me/submissions/1d66c719-f602-4e2f-a83a-d33904992fc3
+
+import Mathlib
+import Definitions.hex_cd.hex_fa.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GlobalHeightBoundIffAtGoodPrimes
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_8a.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AppInjectiveOfFrames
+import Definitions.hex_dc.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GenericIsomorphismSubbundleLiftStatement
+import Definitions.hex_cb.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPairPullbackCompositionStatement
+import Definitions.hex_24.hex_b9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPairExtendsByOneStatement
+import Definitions.hex_df.hex_a6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NormalModelTrivializingBlowup
+import Theorems.hex_ca.hex_40.Thm_GlobalTheory_FlagPairExists_relDim_comp
+import Theorems.hex_fa.hex_4e.Thm_GlobalTheory_FlagPairExists_single
+import Theorems.hex_9f.hex_9b.Thm_Formalism_DivisionValues_FinitelyNonzeroLinear_Fnl_zero
+import Theorems.hex_ec.hex_bf.Thm_Formalism_L2_Pj_IsEval_zero
+import Theorems.hex_57.hex_e8.Thm_GlobalTheory_AbLaw_CubeGen_TrivAt_comp
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_d0.hex_a1.Thm_GlobalTheory_AbelianExp_HolOn_comp
+import Theorems.hex_85.hex_7f.Thm_GlobalTheory_Adelic_LinSys_comp_str
+import Theorems.hex_ca.hex_1e.Thm_GlobalTheory_AffineThickening_Lifts_zero
+import Theorems.hex_50.hex_8a.Thm_GlobalTheory_AmpleLocal_Sc_zero
+import Theorems.hex_ef.hex_e9.Thm_GlobalTheory_AmpleSpan_EmbedsBy_pull
+import Theorems.hex_79.hex_f6.Thm_GlobalTheory_ArcPull_IsFibreIso_zero
+import Theorems.hex_77.hex_1d.Thm_GlobalTheory_ComplexPointsGroup_IsContFamily_comp
+import Theorems.hex_30.hex_d1.Thm_GlobalTheory_DeRham_IsPolForm_pull
+import Theorems.hex_50.hex_22.Thm_GlobalTheory_DedekindExt_Agree_comp
+import Theorems.hex_b3.hex_d5.Thm_GlobalTheory_Degen_FormalEmb_Rel_comp
+import Theorems.hex_3a.hex_b0.Thm_GlobalTheory_Ex_RealAt_comp
+import Theorems.hex_28.hex_c8.Thm_GlobalTheory_FamRep_IsTM_comp
+import Theorems.hex_a7.hex_fa.Thm_GlobalTheory_FinEt_IsSplitOfRank_succ
+import Theorems.hex_a7.hex_09.Thm_GlobalTheory_FormalPoint_HasCoords_comp
+import Theorems.hex_a3.hex_58.Thm_GlobalTheory_FormalPoint_HasCoords_succ
+import Theorems.hex_74.hex_a4.Thm_GlobalTheory_FormalPoint_IsPointOf_pull
+import Theorems.hex_cf.hex_b9.Thm_GlobalTheory_FormalValue_HasCoords_comp
+import Theorems.hex_01.hex_78.Thm_GlobalTheory_FrameFinite_Det_comp
+import Theorems.hex_e9.hex_d2.Thm_GlobalTheory_GenSystem_Rel_comp
+import Theorems.hex_10.hex_94.Thm_GlobalTheory_HTLat_OmegaRank_Corr_comp
+import Theorems.hex_84.hex_95.Thm_GlobalTheory_HolHom_HolAt_comp
+import Theorems.hex_25.hex_f7.Thm_GlobalTheory_HolHom_IsDerivAt_comp
+import Theorems.hex_e0.hex_2d.Thm_GlobalTheory_IntegralExpansion_SecIsMul_comp
+import Theorems.hex_25.hex_3e.Thm_GlobalTheory_IsAdicFamily_comp
+import Theorems.hex_d4.hex_fc.Thm_GlobalTheory_IsAlgebraicIn_comp
+import Theorems.hex_68.hex_4a.Thm_GlobalTheory_IsGradedMap_comp
+import Theorems.hex_5b.hex_cf.Thm_GlobalTheory_IsGradedMap_id
+import Theorems.hex_e0.hex_0a.Thm_GlobalTheory_IsPolynomialFunction_comp
+import Theorems.hex_e0.hex_3d.Thm_GlobalTheory_IsRigFrame_comp
+import Theorems.hex_0e.hex_ad.Thm_GlobalTheory_IsSmoothBlowupSeq_single
+import Theorems.hex_22.hex_14.Thm_GlobalTheory_KS_InvHom_pull
+import Theorems.hex_e1.hex_6e.Thm_GlobalTheory_KTrivSpread_TrivAlong_comp
+import Theorems.hex_e2.hex_15.Thm_GlobalTheory_LevQuot_SemiTwist_comp
+import Theorems.hex_25.hex_17.Thm_GlobalTheory_LevelTheta_Above_comp
+import Theorems.hex_f2.hex_97.Thm_GlobalTheory_LocLift_IsExp_comp
+import Theorems.hex_f3.hex_a9.Thm_GlobalTheory_MapToProj_Propor_comp
+import Theorems.hex_35.hex_34.Thm_GlobalTheory_MemKL_comp
+import Theorems.hex_c7.hex_b9.Thm_GlobalTheory_ModFam_IsLev_pull
+import Theorems.hex_6d.hex_47.Thm_GlobalTheory_MoveCalc_Carry_comp
+import Theorems.hex_a6.hex_92.Thm_GlobalTheory_MulPull_HasGen_pull
+import Theorems.hex_59.hex_20.Thm_GlobalTheory_MulSplit_IsG_pull
+import Theorems.hex_ed.hex_b0.Thm_GlobalTheory_PerfectPairing_Val_comp
+import Theorems.hex_b7.hex_e8.Thm_GlobalTheory_PolFan_IsCone_comp
+import Theorems.hex_93.hex_6e.Thm_GlobalTheory_PolFan_IsFine_comp
+import Theorems.hex_53.hex_87.Thm_GlobalTheory_PowUnif_IsHolFamily_comp
+import Theorems.hex_f3.hex_ce.Thm_GlobalTheory_ProjBlowup_Proportional_comp
+import Theorems.hex_76.hex_12.Thm_GlobalTheory_ProjVar_CxExt_induction
+import Theorems.hex_4f.hex_7f.Thm_GlobalTheory_PureType_IsHomFamily_comp
+import Theorems.hex_55.hex_91.Thm_GlobalTheory_RelExp_HolAt_comp
+import Theorems.hex_cf.hex_35.Thm_GlobalTheory_RepUniq_Frame_comp
+import Theorems.hex_6d.hex_ab.Thm_GlobalTheory_RepUniq_Same_comp
+import Theorems.hex_97.hex_0c.Thm_GlobalTheory_RigidGeneric_Agr_zero
+import Theorems.hex_1f.hex_25.Thm_GlobalTheory_RigidGeneric_Pulls_comp
+import Theorems.hex_a8.hex_d7.Thm_GlobalTheory_SS_FrobLB_Fix_comp
+import Theorems.hex_48.hex_2f.Thm_GlobalTheory_SS_FrobLB_Fix_id
+import Theorems.hex_ae.hex_dc.Thm_GlobalTheory_SS_FrobSub_Raises_comp
+import Theorems.hex_bd.hex_1d.Thm_GlobalTheory_SS_FrobSub_Raises_pull
+import Theorems.hex_ea.hex_39.Thm_GlobalTheory_SS_Smoothening_Cov_single
+import Theorems.hex_97.hex_b5.Thm_GlobalTheory_SS_Translates_Ext_comp
+import Theorems.hex_87.hex_75.Thm_GlobalTheory_SecRingIso_Corresp_comp
+import Theorems.hex_e3.hex_90.Thm_GlobalTheory_SecRingIso_IsQuot_pull
+import Theorems.hex_92.hex_f3.Thm_GlobalTheory_SepPoints_SameGerms_comp
+import Theorems.hex_0b.hex_a9.Thm_GlobalTheory_Serre_IsLinearPullback_id
+import Theorems.hex_e9.hex_95.Thm_GlobalTheory_ShFam_Descent_BM_comp
+import Theorems.hex_8f.hex_29.Thm_GlobalTheory_ShFam_Pad_Pull_Tri_comp
+import Theorems.hex_c5.hex_cf.Thm_GlobalTheory_SpecialTorsion_Killed_comp
+import Theorems.hex_18.hex_14.Thm_GlobalTheory_Specialise_Specializes_comp
+import Theorems.hex_85.hex_b3.Thm_GlobalTheory_TUniq_Compat_comp
+import Theorems.hex_40.hex_24.Thm_GlobalTheory_T_flag_pair_pullback_composition
+import Theorems.hex_6f.hex_f9.Thm_GlobalTheory_ThetaAffineGlue_IsMap_comp
+import Theorems.hex_4c.hex_4a.Thm_GlobalTheory_ThetaAffineGlue_IsMap_id
+import Theorems.hex_7b.hex_0a.Thm_GlobalTheory_ThetaCocycle_PullsBack_comp
+import Theorems.hex_d2.hex_11.Thm_GlobalTheory_ThetaSpecialise_IsPull_comp
+import Theorems.hex_45.hex_d7.Thm_GlobalTheory_ThickIso_Rel_succ
+import Theorems.hex_90.hex_26.Thm_GlobalTheory_TorsionLift_Im_pull
+import Theorems.hex_e0.hex_ee.Thm_GlobalTheory_TorsionLift_Tp_pull
+import Theorems.hex_ba.hex_ef.Thm_GlobalTheory_TorusCoord_IsPointOf_pull
+import Theorems.hex_96.hex_c1.Thm_GlobalTheory_TrivSubscheme_LocTrivOver_comp
+import Theorems.hex_b3.hex_33.Thm_GlobalTheory_TrivSubscheme_TrivOver_comp
+import Theorems.hex_04.hex_a9.Thm_GlobalTheory_TwistTop_Refines_pull
+import Theorems.hex_9c.hex_3d.Thm_GlobalTheory_UU_CubWeil_comp
+import Theorems.hex_e9.hex_35.Thm_GlobalTheory_UU_InK_comp
+import Theorems.hex_5e.hex_67.Thm_GlobalTheory_UU_IsCPMap_comp
+import Theorems.hex_a2.hex_06.Thm_GlobalTheory_UU_IsWt_pull
+import Theorems.hex_0d.hex_0b.Thm_GlobalTheory_UU_RedOnto_Coords_comp
+import Theorems.hex_d8.hex_58.Thm_GlobalTheory_UU_RedOnto_Coords_succ
+import Theorems.hex_21.hex_61.Thm_GlobalTheory_Unif_PolyStep_Rel_comp
+import Theorems.hex_66.hex_3a.Thm_GlobalTheory_VB_IsCohSub_comp
+import Theorems.hex_69.hex_c1.Thm_GlobalTheory_VB_IsVB_pullback
+import Theorems.hex_a8.hex_6e.Thm_GlobalTheory_WeightFamily_Reading_Isometric_cast
+import Theorems.hex_5e.hex_47.Thm_GlobalTheory_Weight_IsConj_pull
+import Theorems.hex_bc.hex_b1.Thm_GlobalTheory_WeilCube_IsRatio_comp
+import Theorems.hex_bf.hex_f7.Thm_GlobalTheory_ZH_RatModel_IsHom_comp
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_d6.hex_62.Thm_GlobalTheory_ZJ_KerSubgroup_Rel_comp
+import Theorems.hex_75.hex_4e.Thm_GlobalTheory_ZM_Amp_comp_str
+import Theorems.hex_4f.hex_ed.Thm_GlobalTheory_ZM_NearBuild_FibData_comp
+import Theorems.hex_0c.hex_17.Thm_GlobalTheory_ZM_TMap_comp
+import Theorems.hex_06.hex_95.Thm_GlobalTheory_ZM_UnivProp_TBy_comp
+import Theorems.hex_00.hex_3e.Thm_GlobalTheory_ZV_ActsBy_comp
+import Theorems.hex_e9.hex_7c.Thm_ReciprocityTheory_ChartRestriction_G_DVR_HasGen_pull
+import Theorems.hex_0b.hex_6d.Thm_ReciprocityTheory_ChartRestriction_G_DVR_HasGen_zero
+import Theorems.hex_0f.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsGrpPullback_comp
+import Theorems.hex_55.hex_af.Thm_ReciprocityTheory_L2DbarEstimates_CkR_comp
+import Theorems.hex_fd.hex_89.Thm_ReciprocityTheory_L2DbarEstimates_SmoothR_comp
+import Theorems.hex_f1.hex_03.Thm_ReciprocityTheory_L2DbarEstimates_Y_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry IsLocalRing MvPolynomial
+open ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.DV Formalism.DegreeFormula Formalism.MainNotions.LatticeTransfer Formalism.MainNotions.WeightThresholdDefs
+open GlobalTheory GlobalTheory.QCoh GlobalTheory.CechPic GlobalTheory.Vert GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Mean4O GlobalTheory.MixedLocalChains
+open GlobalTheory.VB (IsVB IsSubbundle)
+open GlobalTheory GlobalTheory.FlagPairExists
+open GlobalTheory.Vert GlobalTheory.Vert.Model
+variable {O : Type} [CommRing O] [IsDomain O] [IsDiscreteValuationRing O]
+namespace GlobalTheory.FlagPairExists
+theorem _root_.solution (p : ℕ) [Fact p.Prime] [CharZero O] [CharP (ResidueField O) p] :
+    ∀ (n : ℕ) (B : Model O), IsNormalScheme B.X → ∀ (r : Fin n → ℕ) (E E' : Fin n → B.X.Modules)
+    (φ : ∀ i, B.GenIso (E i) (E' i)), (∀ i, IsVB (E i) (r i) ∧ IsVB (E' i) (r i)) →
+    ∃ (B' : Model O) (f : Hom B' B), IsNormalScheme B'.X ∧ f.relDim = 0 ∧
+      ∀ i, Nonempty (FlagPair ((φ i).pull f.comp_str) (r i)) := by
+  intro n
+  induction n with
+  | zero => intro B hB r E E' φ _; exact ⟨B, Hom.id B, hB, Nat.sub_self _, fun i => i.elim0⟩
+  | succ n ih =>
+    intro B hB r E E' φ hv
+    obtain ⟨B₁, f₁, hB₁, hf₁, H₁⟩ := ih B hB (fun i => r i.castSucc) (fun i => E i.castSucc)
+      (fun i => E' i.castSucc) (fun i => φ i.castSucc) (fun i => hv i.castSucc)
+    obtain ⟨B₂, f₂, hB₂, hf₂, ⟨P⟩⟩ := single p (r (Fin.last n)) B₁ hB₁ _ _
+      ((φ (Fin.last n)).pull f₁.comp_str) ((hv _).1.pullback _) ((hv _).2.pullback _)
+    refine ⟨B₂, f₂.comp f₁, hB₂, relDim_comp f₁ f₂ hf₁ hf₂, fun i => ?_⟩
+    induction i using Fin.lastCases with
+    | last => exact GlobalTheory.T.flag_pair_pullback_composition O B B₁ B₂ f₁ f₂ _ _ _ _ P
+    | cast j =>
+      obtain ⟨Q⟩ := H₁ j
+      exact GlobalTheory.T.flag_pair_pullback_composition O B B₁ B₂ f₁ f₂ _ _ _ _ (pairPull f₂.comp_str Q)
+end GlobalTheory.FlagPairExists

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_dc.Thm_QLSSimOpt_lemma_6_3
 -- name    : QLSSimOpt.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:19.514963+00:00
 -- url     : https://prove2.me/theorems/50dc1a57-6aa0-50c0-a356-89b20efef980

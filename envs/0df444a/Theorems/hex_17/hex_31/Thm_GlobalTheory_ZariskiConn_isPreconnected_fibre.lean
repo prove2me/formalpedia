@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_31.Thm_GlobalTheory_ZariskiConn_isPreconnected_fibre
 -- name    : GlobalTheory.ZariskiConn.isPreconnected_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:24:54.274649+00:00
 -- url     : https://prove2.me/theorems/17316a74-46c2-5f93-a4c2-bc59e8607a6a

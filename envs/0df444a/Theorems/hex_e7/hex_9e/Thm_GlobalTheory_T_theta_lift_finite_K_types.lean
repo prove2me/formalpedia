@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_9e.Thm_GlobalTheory_T_theta_lift_finite_K_types
 -- name    : GlobalTheory.T.theta_lift_finite_K_types
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:50:27.529153+00:00
 -- url     : https://prove2.me/theorems/e79e82ff-5ce1-5c6f-bb58-f559bd6d628a

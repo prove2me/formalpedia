@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_71.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_fv_law
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.fv_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:29.598483+00:00
 -- url     : https://prove2.me/theorems/95719529-9e5d-5a3f-bdce-826318fbe99c

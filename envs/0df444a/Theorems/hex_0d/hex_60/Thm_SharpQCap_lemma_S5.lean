@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_60.Thm_SharpQCap_lemma_S5
 -- name    : SharpQCap.lemma_S5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:13:02.526652+00:00
 -- url     : https://prove2.me/theorems/0d606489-de80-5c10-8897-4f9081078b87

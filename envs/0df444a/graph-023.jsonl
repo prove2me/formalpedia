@@ -15844,276 +15844,276 @@
 {"parent": "MarkovProcess_V3H_Trajectory_WeakContinuity_59a9cfa0", "child": "MarkovProcess_V3H_Path_Basic_736b8012", "via": ["statement"]}
 {"parent": "MarkovProcess_V3H_Trajectory_WeakContinuity_59a9cfa0", "child": "MarkovProcess_V3H_Trajectory_Basic_34bd0835", "via": ["statement"]}
 {"parent": "MarkovProcess_V3H_Trajectory_WeakContinuity_59a9cfa0", "child": "MarkovProcess_V3H_Trajectory_CylinderAlgebra_cdb093fb", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.corollary_A_2", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_T1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_1", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_2", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_T31", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_T32", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_T33", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_3", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_T3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_4", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_T4", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_5", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_6", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_7", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.lemma_A_8", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.proposition_A_1", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.proposition_A_1", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.proposition_A_1", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.proposition_A_1", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_2_1", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption21", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption22", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption24", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Bconst", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Fbar", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsMarkovWrt", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsNormFun", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsSAInstance", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsSmoothNorm", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Kidx", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_c1", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_c2", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_moreauM", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_phi1", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_polyStep", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_saIter", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_sigmaF", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_stepMix", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_winSum", "via": ["statement"]}
-{"parent": "MarkovSA.theorem_A_1", "child": "mm_mixing", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_Aconst", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_Admissible", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_Assumption23", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_IsSmoothingData", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_phi2", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_phi3", "via": ["statement"]}
-{"parent": "MarkovSA.thresholds_exist", "child": "mm_mixing", "via": ["statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.corollary_A_2", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_T1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_1", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_2", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_T31", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_T32", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_T33", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_3", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_T3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_4", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_T4", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_5", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_6", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_7", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.lemma_A_8", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.proposition_A_1", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.proposition_A_1", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.proposition_A_1", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.proposition_A_1", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_2_1", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption21", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption22", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Assumption24", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Bconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_ConditionA1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Fbar", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsMarkovWrt", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsNormFun", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsSAInstance", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsSmoothNorm", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_Kidx", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_c1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_c2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_moreauM", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_phi1", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_polyStep", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_saIter", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_sigmaF", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_stepMix", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "MarkovSA_winSum", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.theorem_A_1", "child": "mm_mixing", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_Aconst", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_Admissible", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_Assumption23", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_IsSmoothingData", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_phi2", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "MarkovSA_phi3", "via": ["solution", "statement"]}
+{"parent": "MarkovSA.thresholds_exist", "child": "mm_mixing", "via": ["solution", "statement"]}
 {"parent": "MarkovSA_Admissible", "child": "MarkovSA_ConditionA1", "via": ["statement"]}
 {"parent": "MarkovSA_Admissible", "child": "MarkovSA_polyStep", "via": ["statement"]}
 {"parent": "MarkovSA_Admissible", "child": "MarkovSA_stepMix", "via": ["statement"]}
@@ -20021,10 +20021,10 @@
 {"parent": "MatchVec3.corollary_5_3", "child": "MatchVec3_sumDist", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.degree_le_fiberMax", "child": "MatchVec3_fiberMax", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.degree_le_fiberMax", "child": "MatchVec3_maxDegree", "via": ["solution", "statement"]}
-{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
-{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_fiberMax", "via": ["statement"]}
+{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.fiber_recurrence", "child": "MatchVec3_fiberMax", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.hypergraph_count", "child": "MatchVec3_matchingNumber", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.hypergraph_count", "child": "MatchVec3_maxDegree", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_1", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
@@ -20035,8 +20035,8 @@
 {"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_2_3", "child": "MatchVec3_reduceList", "via": ["solution", "statement"]}
-{"parent": "MatchVec3.lemma_4_1", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.lemma_4_1", "child": "MatchVec3_tensorVec", "via": ["statement"]}
+{"parent": "MatchVec3.lemma_4_1", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.lemma_4_1", "child": "MatchVec3_tensorVec", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_5_1", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
@@ -20044,17 +20044,17 @@
 {"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.lemma_5_1_key", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
-{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
-{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_fiber", "via": ["statement"]}
-{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_matchingNumber", "via": ["statement"]}
+{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_fiber", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.matching_number_bound", "child": "MatchVec3_matchingNumber", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.support_bound", "child": "MatchVec3_minEntropy", "via": ["solution", "statement"]}
 {"parent": "MatchVec3.theorem_1_2", "child": "MatchVec3_MV", "via": ["solution", "statement"]}
-{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
-{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_OffDiagIn", "via": ["statement"]}
-{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_ResidueStructure", "via": ["statement"]}
-{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_fiberMax", "via": ["statement"]}
+{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_IsMVFamily", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_OffDiagIn", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_ResidueStructure", "via": ["solution", "statement"]}
+{"parent": "MatchVec3.theorem_5_2", "child": "MatchVec3_fiberMax", "via": ["solution", "statement"]}
 {"parent": "MatchVec3_MV", "child": "MatchVec3_IsMVFamily", "via": ["statement"]}
 {"parent": "MatchVec3_MV", "child": "MatchVec3_IsRestricted", "via": ["statement"]}
 {"parent": "MatchVec3_fiberMax", "child": "MatchVec3_fiber", "via": ["statement"]}
@@ -55801,7 +55801,7 @@
 {"parent": "MinEarnings.Static.static_implies_stable", "child": "MinEarnings_Static_Setting", "via": ["solution", "statement"]}
 {"parent": "MinEarnings.Static.static_of_util_increase", "child": "MinEarnings_Static_Setting", "via": ["solution", "statement"]}
 {"parent": "MinEarnings.Static.static_of_wage_ge", "child": "MinEarnings_Static_Setting", "via": ["solution", "statement"]}
-{"parent": "MinEarnings.Threshold.lemma_1", "child": "MinEarnings_Threshold_Setting", "via": ["statement"]}
+{"parent": "MinEarnings.Threshold.lemma_1", "child": "MinEarnings_Threshold_Setting", "via": ["solution", "statement"]}
 {"parent": "MinEarnings.Threshold.lemma_2", "child": "MinEarnings_Threshold_Setting", "via": ["statement"]}
 {"parent": "MinEarnings.Threshold.lemma_3", "child": "MinEarnings_Threshold_Setting", "via": ["statement"]}
 {"parent": "MinEarnings.Threshold.lemma_4", "child": "MinEarnings_Threshold_Setting", "via": ["solution", "statement"]}
@@ -56846,14 +56846,14 @@
 {"parent": "MinimaxInterventions1429_Separable_Supplement_Interfaces", "child": "MinimaxInterventions1429_Separable_ObservationLaws", "via": ["statement"]}
 {"parent": "MinimaxInterventions1429_Separable_Supplement_Numerical", "child": "MinimaxInterventions1429_Separable_Supplement_Groups", "via": ["statement"]}
 {"parent": "MinimaxInterventions1429_Separable_Supplement_Privacy", "child": "MinimaxInterventions1429_Separable_Supplement_Interfaces", "via": ["statement"]}
-{"parent": "MinimaxRegretRL.Bernstein.bernstein_random_count", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["statement"]}
-{"parent": "MinimaxRegretRL.Bernstein.count_deviation", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["statement"]}
-{"parent": "MinimaxRegretRL.Bernstein.l1_deviation", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["statement"]}
+{"parent": "MinimaxRegretRL.Bernstein.bernstein_random_count", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["solution", "statement"]}
+{"parent": "MinimaxRegretRL.Bernstein.count_deviation", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["solution", "statement"]}
+{"parent": "MinimaxRegretRL.Bernstein.l1_deviation", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["solution", "statement"]}
 {"parent": "MinimaxRegretRL.Bernstein.total_variance_episode", "child": "MinimaxRegretRL_Bernstein_Path", "via": ["solution", "statement"]}
 {"parent": "MinimaxRegretRL.Bernstein.ucbvi_bf_regret_bound", "child": "MinimaxRegretRL_Bernstein_Process", "via": ["solution", "statement"]}
 {"parent": "MinimaxRegretRL.Bernstein.variance_le_two_sum", "child": "MinimaxRegretRL_Bernstein_FiniteVariance", "via": ["solution", "statement"]}
-{"parent": "MinimaxRegretRL.Hoeffding.count_deviation", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["statement"]}
-{"parent": "MinimaxRegretRL.Hoeffding.eq9_bernstein", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["statement"]}
+{"parent": "MinimaxRegretRL.Hoeffding.count_deviation", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["solution", "statement"]}
+{"parent": "MinimaxRegretRL.Hoeffding.eq9_bernstein", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["solution", "statement"]}
 {"parent": "MinimaxRegretRL.Hoeffding.lemma18_optimism", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["solution", "statement"]}
 {"parent": "MinimaxRegretRL.Hoeffding.lemma3_weighted", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["statement"]}
 {"parent": "MinimaxRegretRL.Hoeffding.ucbvi_ch_regret_bound", "child": "MinimaxRegretRL_Hoeffding_Analysis", "via": ["solution", "statement"]}

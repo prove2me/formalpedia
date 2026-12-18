@@ -1,0 +1,43 @@
+-- Prove2me | Definitions.hex_c9.hex_7b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SystemCoverOfChains
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SystemCoverOfChains
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-18T11:06:27.930991+00:00
+-- url     : https://prove2.me/theorems/c97bd7ed-efcf-555a-be29-9d277ae0bcdc
+-- title:
+--   System Cover Of Chains
+-- statement:
+--   Definitions and structural lemmas for System Cover Of Chains, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SystemCoverOfChains.lean
+
+import Mathlib
+import Definitions.hex_14.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyNoetherianBase
+import Definitions.hex_f2.hex_5c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonemptyRChainOfIsUnit
+import Definitions.hex_79.hex_bc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OmegaMapPolBCBijective
+import Definitions.hex_27.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BarSmulDualVec
+import Definitions.hex_b9.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DvdIffOfCompletion
+import Definitions.hex_21.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OmegaMapHodgeTate
+import Definitions.hex_b9.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearExtendPi
+import Definitions.hex_b9.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDualFamily
+import Definitions.hex_fd.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCombInt
+import Definitions.hex_f7.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGlobalRoots
+import Definitions.hex_61.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftBaseChangeDualBijective
+import Definitions.hex_3e.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapOmegaMapTanForm
+import Definitions.hex_e4.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PullbackCompHomApp
+import Definitions.hex_dc.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValFCrdResM
+import Definitions.hex_80.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SpMapEpsMulOne
+import Definitions.hex_57.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDualBasis
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+namespace GlobalTheory.ChainPts.SysB
+end GlobalTheory.ChainPts.SysB
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_c1.Thm_GlobalTheory_MixHt_StepVal_recVal_indep_section
 -- name    : GlobalTheory.MixHt.StepVal.recVal_indep_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:49:57.782784+00:00
 -- url     : https://prove2.me/theorems/90c1b9e5-c408-5013-849a-033056ec6b9e

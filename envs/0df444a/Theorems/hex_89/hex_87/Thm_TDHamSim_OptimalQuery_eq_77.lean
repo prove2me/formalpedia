@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_87.Thm_TDHamSim_OptimalQuery_eq_77
 -- name    : TDHamSim.OptimalQuery.eq_77
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:08:39.255247+00:00
 -- url     : https://prove2.me/theorems/898798f0-7596-5041-992d-5f00d7002bf3

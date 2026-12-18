@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_90.Thm_AdessoEoF_theorem_S2_ext
 -- name    : AdessoEoF.theorem_S2_ext
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:34.491633+00:00
 -- url     : https://prove2.me/theorems/37904927-d13c-535f-88f5-e3a1ab3fb962

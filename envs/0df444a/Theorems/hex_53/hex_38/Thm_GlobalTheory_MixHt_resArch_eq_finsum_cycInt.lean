@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_38.Thm_GlobalTheory_MixHt_resArch_eq_finsum_cycInt
 -- name    : GlobalTheory.MixHt.resArch_eq_finsum_cycInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:58.838136+00:00
 -- url     : https://prove2.me/theorems/53382e75-6dbc-50af-9704-b30b3e78e9eb

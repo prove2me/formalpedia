@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d7.Thm_GlobalTheory_T_intersection_pullback_isogeny_eq_degree_mul
 -- name    : GlobalTheory.T.intersection_pullback_isogeny_eq_degree_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:28.508625+00:00
 -- url     : https://prove2.me/theorems/83d78c54-c373-5a86-9d02-e1205c68a8fa

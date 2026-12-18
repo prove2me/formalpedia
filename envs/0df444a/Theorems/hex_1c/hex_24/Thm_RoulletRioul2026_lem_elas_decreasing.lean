@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_24.Thm_RoulletRioul2026_lem_elas_decreasing
 -- name    : RoulletRioul2026.lem_elas_decreasing
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T17:23:56.273559+00:00
 -- url     : https://prove2.me/theorems/1c2470ac-fec8-5d86-a9f5-d85742722759

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_fc.Thm_FranklWang2026_daykin_four
 -- name    : FranklWang2026.daykin_four
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:50:48.746854+00:00
 -- url     : https://prove2.me/theorems/86fc810f-3a44-5e50-86ae-815fec5adc3d

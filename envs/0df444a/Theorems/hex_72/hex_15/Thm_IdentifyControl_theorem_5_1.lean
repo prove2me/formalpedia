@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_15.Thm_IdentifyControl_theorem_5_1
 -- name    : IdentifyControl.theorem_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:56.201577+00:00
 -- url     : https://prove2.me/theorems/72150f42-443e-59f0-a5be-58e7bb46daec

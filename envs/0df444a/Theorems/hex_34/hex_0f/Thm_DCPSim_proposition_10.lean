@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_0f.Thm_DCPSim_proposition_10
 -- name    : DCPSim.proposition_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:06.879557+00:00
 -- url     : https://prove2.me/theorems/340fbd8a-cc53-54af-9d6a-1b90f4875bb7

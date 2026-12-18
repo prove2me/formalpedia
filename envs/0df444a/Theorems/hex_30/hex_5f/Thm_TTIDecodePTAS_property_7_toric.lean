@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5f.Thm_TTIDecodePTAS_property_7_toric
 -- name    : TTIDecodePTAS.property_7_toric
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:32.125566+00:00
 -- url     : https://prove2.me/theorems/305f3366-24ca-59aa-87a6-228289d72b19

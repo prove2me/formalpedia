@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_52.Thm_IntersubjGPT_lemma_6
 -- name    : IntersubjGPT.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:24.828572+00:00
 -- url     : https://prove2.me/theorems/3252c1f1-2b72-53ea-8827-bcc6087ee4c7

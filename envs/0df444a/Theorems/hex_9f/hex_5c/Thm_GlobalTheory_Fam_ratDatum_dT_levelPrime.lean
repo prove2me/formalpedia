@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_5c.Thm_GlobalTheory_Fam_ratDatum_dT_levelPrime
 -- name    : GlobalTheory.Fam.ratDatum_dT_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:56:28.136798+00:00
 -- url     : https://prove2.me/theorems/9f5c2d6f-0616-54fe-b405-8af6d2b9b39d

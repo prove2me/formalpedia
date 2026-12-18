@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e9.Thm_GlobalTheory_T_formOrder_wedge_eq_of_etaleTower_heightOnePrime
 -- name    : GlobalTheory.T.formOrder_wedge_eq_of_etaleTower_heightOnePrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:43.427844+00:00
 -- url     : https://prove2.me/theorems/92e99e85-2a68-53f8-9cf2-34c8300977ff

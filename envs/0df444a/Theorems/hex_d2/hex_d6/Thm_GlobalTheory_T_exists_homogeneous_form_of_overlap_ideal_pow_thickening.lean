@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_d6.Thm_GlobalTheory_T_exists_homogeneous_form_of_overlap_ideal_pow_thickening
 -- name    : GlobalTheory.T.exists_homogeneous_form_of_overlap_ideal_pow_thickening
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:22.561009+00:00
 -- url     : https://prove2.me/theorems/d2d6c984-fcb9-5d83-bf66-8e9bbc46f71e

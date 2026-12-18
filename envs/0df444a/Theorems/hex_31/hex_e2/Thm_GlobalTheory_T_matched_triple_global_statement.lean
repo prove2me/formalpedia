@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_e2.Thm_GlobalTheory_T_matched_triple_global_statement
 -- name    : GlobalTheory.T.matched_triple_global_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:47.140629+00:00
 -- url     : https://prove2.me/theorems/31e22456-d5f2-50e2-b2c4-415a6ff51c9d

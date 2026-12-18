@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_50.Thm_GlobalTheory_LogSinElim_logSin_elim
 -- name    : GlobalTheory.LogSinElim.logSin_elim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:36.782063+00:00
 -- url     : https://prove2.me/theorems/4d507220-b03d-5324-9608-ebe64d412393

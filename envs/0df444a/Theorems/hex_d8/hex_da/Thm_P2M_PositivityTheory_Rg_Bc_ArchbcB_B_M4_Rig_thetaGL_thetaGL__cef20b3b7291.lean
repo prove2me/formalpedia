@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_da.Thm_P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Rig_thetaGL_thetaGL__cef20b3b7291
 -- name    : P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Rig_thetaGL_thetaGL__cef20b3b7291
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:19:04.550123+00:00
 -- url     : https://prove2.me/theorems/d8daf8fd-5e87-5375-b2a7-199fdda2ec29

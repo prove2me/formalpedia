@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_dc.Thm_GlobalTheory_ThK_EvTwoNe_infRel_surjective
 -- name    : GlobalTheory.ThK.EvTwoNe.infRel_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:01:13.344669+00:00
 -- url     : https://prove2.me/theorems/dadc0ae4-9397-5a79-9c96-275e23894569

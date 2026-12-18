@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ee.Thm_GlobalTheory_CompProport_proport_of_charts
 -- name    : GlobalTheory.CompProport.proport_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:45:18.497225+00:00
 -- url     : https://prove2.me/theorems/b2ee70ed-6e06-5617-97ca-67e256c39d42

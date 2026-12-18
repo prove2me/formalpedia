@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_7d.Thm_GlobalTheory_DefPt_ThetaDeg_loc_clause
 -- name    : GlobalTheory.DefPt.ThetaDeg.loc_clause
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:01.424458+00:00
 -- url     : https://prove2.me/theorems/657dcf5b-47fd-5e13-b43c-7bd06aaae631

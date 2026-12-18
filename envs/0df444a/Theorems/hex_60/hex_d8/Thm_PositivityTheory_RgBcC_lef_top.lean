@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_d8.Thm_PositivityTheory_RgBcC_lef_top
 -- name    : PositivityTheory.RgBcC.lef_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-05T19:14:51.592665+00:00
 -- url     : https://prove2.me/theorems/60d82d1a-3e63-5024-a70d-3b1ce42ce10e

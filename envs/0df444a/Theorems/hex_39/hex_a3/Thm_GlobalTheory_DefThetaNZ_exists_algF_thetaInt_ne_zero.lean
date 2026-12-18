@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_a3.Thm_GlobalTheory_DefThetaNZ_exists_algF_thetaInt_ne_zero
 -- name    : GlobalTheory.DefThetaNZ.exists_algF_thetaInt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:46.066547+00:00
 -- url     : https://prove2.me/theorems/39a3baa6-73e4-52f4-806c-7ed742a19999

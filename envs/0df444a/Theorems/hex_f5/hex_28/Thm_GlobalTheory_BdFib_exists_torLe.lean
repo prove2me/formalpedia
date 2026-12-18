@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_28.Thm_GlobalTheory_BdFib_exists_torLe
 -- name    : GlobalTheory.BdFib.exists_torLe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:44.957035+00:00
 -- url     : https://prove2.me/theorems/f5286308-408b-5801-a852-61e165be1453

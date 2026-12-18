@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_92.Thm_GlobalTheory_ThKIntCont_continuous_I_so
 -- name    : GlobalTheory.ThKIntCont.continuous_I_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:18:48.254588+00:00
 -- url     : https://prove2.me/theorems/6a92c3e1-e5b9-5d42-bc7b-88e7beef7c6d

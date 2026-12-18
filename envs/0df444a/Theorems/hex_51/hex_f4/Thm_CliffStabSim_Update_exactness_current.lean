@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_f4.Thm_CliffStabSim_Update_exactness_current
 -- name    : CliffStabSim.Update.exactness_current
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:37.688568+00:00
 -- url     : https://prove2.me/theorems/51f4ba37-572f-5a64-9515-d0317fc92bb9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1d.Thm_PositivityTheory_HtPt_Kftwo_kp
 -- name    : PositivityTheory.HtPt.Kftwo.kp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:44.495251+00:00
 -- url     : https://prove2.me/theorems/b11dc2df-b456-5998-a18e-65071781e0fb

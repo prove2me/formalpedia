@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_c5.Thm_GlobalTheory_T_potentialGoodReduction_of_divisionAlgebra_order_action
 -- name    : GlobalTheory.T.potentialGoodReduction_of_divisionAlgebra_order_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:30:35.573042+00:00
 -- url     : https://prove2.me/theorems/e7c5332a-4c89-5700-bff9-95af19a92c26

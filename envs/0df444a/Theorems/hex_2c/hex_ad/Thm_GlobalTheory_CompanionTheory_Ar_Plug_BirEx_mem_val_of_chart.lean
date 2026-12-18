@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ad.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_mem_val_of_chart
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.mem_val_of_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:46:00.392998+00:00
 -- url     : https://prove2.me/theorems/2cad999b-522e-53d8-b0e8-4ecf3c2d0e26

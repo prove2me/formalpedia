@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_6b.Thm_GlobalTheory_ConstNZ_constK
 -- name    : GlobalTheory.ConstNZ.constK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:36:54.278484+00:00
 -- url     : https://prove2.me/theorems/d86b16ce-3ada-5e3f-b1e1-5173984d5c9a

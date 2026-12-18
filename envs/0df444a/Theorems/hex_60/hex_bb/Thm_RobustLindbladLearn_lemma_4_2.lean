@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_bb.Thm_RobustLindbladLearn_lemma_4_2
 -- name    : RobustLindbladLearn.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:35:58.878364+00:00
 -- url     : https://prove2.me/theorems/60bbe50d-0591-5ff4-9d4e-617cbe47c572

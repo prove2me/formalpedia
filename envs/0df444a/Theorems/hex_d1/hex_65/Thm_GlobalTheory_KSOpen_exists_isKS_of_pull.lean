@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_65.Thm_GlobalTheory_KSOpen_exists_isKS_of_pull
 -- name    : GlobalTheory.KSOpen.exists_isKS_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:13.930013+00:00
 -- url     : https://prove2.me/theorems/d165df02-9c88-57d9-bb7c-a5997fd77350

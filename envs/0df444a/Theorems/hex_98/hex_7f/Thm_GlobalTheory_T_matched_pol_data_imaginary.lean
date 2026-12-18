@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7f.Thm_GlobalTheory_T_matched_pol_data_imaginary
 -- name    : GlobalTheory.T.matched_pol_data_imaginary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:36.912517+00:00
 -- url     : https://prove2.me/theorems/987f29c6-b632-50e8-8fab-be620f1130be

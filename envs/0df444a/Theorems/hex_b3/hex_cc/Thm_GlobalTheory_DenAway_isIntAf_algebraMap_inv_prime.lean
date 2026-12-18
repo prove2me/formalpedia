@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cc.Thm_GlobalTheory_DenAway_isIntAf_algebraMap_inv_prime
 -- name    : GlobalTheory.DenAway.isIntAf_algebraMap_inv_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:08.933072+00:00
 -- url     : https://prove2.me/theorems/b3ccbb73-2ea7-5a87-bef6-b4e908c7cf58

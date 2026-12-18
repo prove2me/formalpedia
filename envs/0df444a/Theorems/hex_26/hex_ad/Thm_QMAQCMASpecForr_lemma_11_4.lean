@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_ad.Thm_QMAQCMASpecForr_lemma_11_4
 -- name    : QMAQCMASpecForr.lemma_11_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:47:10.283219+00:00
 -- url     : https://prove2.me/theorems/26ada7e4-9dd1-5468-862a-b9950d2a8e45

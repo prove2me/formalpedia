@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_73.Thm_GlobalTheory_FormalAlg_lbIso_pw_cross
 -- name    : GlobalTheory.FormalAlg.lbIso_pw_cross
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:01:03.941291+00:00
 -- url     : https://prove2.me/theorems/1f738a4c-dac6-5c94-b932-de9d337bc4e9

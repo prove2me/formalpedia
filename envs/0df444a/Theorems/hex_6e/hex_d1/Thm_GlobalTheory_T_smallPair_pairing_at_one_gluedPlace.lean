@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_d1.Thm_GlobalTheory_T_smallPair_pairing_at_one_gluedPlace
 -- name    : GlobalTheory.T.smallPair_pairing_at_one_gluedPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T15:40:13.091011+00:00
 -- url     : https://prove2.me/theorems/6ed1f6d2-0dc6-5171-82d2-106386cddd89

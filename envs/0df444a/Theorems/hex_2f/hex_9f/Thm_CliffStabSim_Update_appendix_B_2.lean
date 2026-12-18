@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_9f.Thm_CliffStabSim_Update_appendix_B_2
 -- name    : CliffStabSim.Update.appendix_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:30.837677+00:00
 -- url     : https://prove2.me/theorems/2f9f2f14-a76b-5375-b133-8ddc1e6ec867

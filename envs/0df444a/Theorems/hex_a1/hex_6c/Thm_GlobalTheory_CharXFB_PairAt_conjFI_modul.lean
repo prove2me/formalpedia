@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_6c.Thm_GlobalTheory_CharXFB_PairAt_conjFI_modul
 -- name    : GlobalTheory.CharXFB.PairAt.conjFI_modul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:11:15.746494+00:00
 -- url     : https://prove2.me/theorems/a16c3bb9-8a8b-5281-9229-fcdb746dfc60

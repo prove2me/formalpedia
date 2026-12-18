@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e4.Thm_GlobalTheory_RelGlue_relFlag_glue
 -- name    : GlobalTheory.RelGlue.relFlag_glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:09:47.580334+00:00
 -- url     : https://prove2.me/theorems/ebe438bb-3af6-5e07-b6b7-dea183420cd7

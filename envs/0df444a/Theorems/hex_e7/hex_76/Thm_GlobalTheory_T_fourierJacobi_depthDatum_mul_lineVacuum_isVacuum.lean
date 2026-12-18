@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_76.Thm_GlobalTheory_T_fourierJacobi_depthDatum_mul_lineVacuum_isVacuum
 -- name    : GlobalTheory.T.fourierJacobi_depthDatum_mul_lineVacuum_isVacuum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:27.626728+00:00
 -- url     : https://prove2.me/theorems/e7762cae-3b35-53d9-804b-01bbfddcd010

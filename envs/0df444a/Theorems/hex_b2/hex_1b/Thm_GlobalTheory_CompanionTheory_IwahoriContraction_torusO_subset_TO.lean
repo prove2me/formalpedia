@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_1b.Thm_GlobalTheory_CompanionTheory_IwahoriContraction_torusO_subset_TO
 -- name    : GlobalTheory.CompanionTheory.IwahoriContraction.torusO_subset_TO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:03:32.324178+00:00
 -- url     : https://prove2.me/theorems/b21becce-195b-537e-8425-8dacf4480a3c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_e2.Thm_GlobalTheory_FlatGlue_IsFlatAt_compat
 -- name    : GlobalTheory.FlatGlue.IsFlatAt.compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:00.621486+00:00
 -- url     : https://prove2.me/theorems/44e21907-de10-576a-b07d-0df0e84cb0f1

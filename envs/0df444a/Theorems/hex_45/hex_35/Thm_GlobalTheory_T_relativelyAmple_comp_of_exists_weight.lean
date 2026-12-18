@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_35.Thm_GlobalTheory_T_relativelyAmple_comp_of_exists_weight
 -- name    : GlobalTheory.T.relativelyAmple_comp_of_exists_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:04.92571+00:00
 -- url     : https://prove2.me/theorems/4535aede-e537-5fd9-8601-3021c147f2d9

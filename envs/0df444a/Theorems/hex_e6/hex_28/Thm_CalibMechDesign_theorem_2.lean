@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_28.Thm_CalibMechDesign_theorem_2
 -- name    : CalibMechDesign.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:19.872471+00:00
 -- url     : https://prove2.me/theorems/e628d838-47c2-5717-b375-8883ff561431

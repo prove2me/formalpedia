@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_bd.Thm_GlobalTheory_FlatSplit_flat
 -- name    : GlobalTheory.FlatSplit.flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:42:46.426566+00:00
 -- url     : https://prove2.me/theorems/05bdd9bf-aa28-5886-a2dc-e1122e7805b4

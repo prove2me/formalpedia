@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_8f.Thm_GlobalTheory_AscFin_FrameBarBF_aa_int
 -- name    : GlobalTheory.AscFin.FrameBarBF.aa_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:20.399802+00:00
 -- url     : https://prove2.me/theorems/348f1de7-9be1-5819-a0ea-9836893170fd

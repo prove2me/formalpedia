@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_25.Thm_OnlineListLabeling_remark17_boundedGaps
 -- name    : OnlineListLabeling.remark17_boundedGaps
--- status  : Open
+-- status  : Proved
 -- author  : @ajhconway
 -- created : 2026-12-03T19:38:34.167559+00:00
 -- url     : https://prove2.me/theorems/4b25057d-e0db-53be-b2b7-e05da6faa2f0

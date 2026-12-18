@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_9a.hex_29.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TrueColumnExistsChainChartsKernelDataForms
+-- name    : Development_AbelianVarietyTheory_Proofs_SatakeParameters_TrueColumnExistsChainChartsKernelDataForms
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-17T23:18:03.262495+00:00
+-- url     : https://prove2.me/theorems/9a2972e8-fd89-56f3-ab65-25fe8156363f
+-- title:
+--   True Column Exists Chain Charts Kernel Data Forms
+-- statement:
+--   Definitions and structural lemmas for True Column Exists Chain Charts Kernel Data Forms, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/SatakeParameters/TrueColumnExistsChainChartsKernelDataForms.lean
+
+import Mathlib
+import Definitions.hex_0f.hex_40.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_ReadsMove
+import Definitions.hex_a6.hex_ce.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_JetsInIffStepField
+import Definitions.hex_de.hex_d2.Def_Formalism_LocalToGlobal_GroupLattices_Joint0
+import Definitions.hex_83.hex_e5.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_JointCmpEmbeddingYAlt
+import Definitions.hex_86.hex_a3.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TrueColumnChoiceGoodChartsEveryStageStatement
+import Definitions.hex_1d.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TrueColumnOrthonormalCoordsEqGivenStatement
+import Definitions.hex_b1.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_CompanionLatticeTrueColumnBaseLatticeEqStandardStatement
+import Definitions.hex_f9.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HServTwoSidesJoint0
+import Definitions.hex_29.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_TrueColumnTupleKernelsRationalStatement
+import Definitions.hex_cd.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_KernelCoefficientFieldLeCoefficientFieldStatement
+import Definitions.hex_a4.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_PlaceUnderTwistPrimeOverTupleRamifiedPrimeStatement
+import Definitions.hex_d0.hex_f7.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TrueColumnKernelDataCompatibleStepChartsStatement
+import Definitions.hex_d4.hex_db.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_HermitianChartComplexRationalIntegralForms
+import Definitions.hex_ec.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PointDeterminantEqNormOneClassOfLevel
+import Definitions.hex_82.hex_04.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemberLevelPrimeNotMemUnderLevelPrimes
+import Definitions.hex_2e.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_LevOkTwists
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Col Formalism.L2.DIV Formalism.L2.Ker Formalism.UG Formalism.L2.Forms GlobalTheory.Mem GlobalTheory.Mem.Chr GlobalTheory.Mem.Col2 GlobalTheory.Mem.Col2.TC Matrix GlobalTheory.TwU GlobalTheory.TwU.AtTrue
+attribute [local instance] GlobalTheory.Mem.Col2.starE Formalism.BasicNotions.Host.cmStar
+
+

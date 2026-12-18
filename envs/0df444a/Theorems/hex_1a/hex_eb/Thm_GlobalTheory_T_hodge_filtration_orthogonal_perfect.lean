@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_eb.Thm_GlobalTheory_T_hodge_filtration_orthogonal_perfect
 -- name    : GlobalTheory.T.hodge_filtration_orthogonal_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:55.072483+00:00
 -- url     : https://prove2.me/theorems/1aeb7055-8e95-5f31-9fe1-e3dca39a2c24

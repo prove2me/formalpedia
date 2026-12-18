@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_13.Thm_GlobalTheory_FlagMoment_fibre_integral
 -- name    : GlobalTheory.FlagMoment.fibre_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:21.003103+00:00
 -- url     : https://prove2.me/theorems/1d13ebfe-7eb2-5db3-8727-da3db68faca7

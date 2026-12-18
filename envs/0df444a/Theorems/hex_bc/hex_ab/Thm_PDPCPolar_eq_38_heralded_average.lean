@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_ab.Thm_PDPCPolar_eq_38_heralded_average
 -- name    : PDPCPolar.eq_38_heralded_average
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:46.319966+00:00
 -- url     : https://prove2.me/theorems/bcab8dba-281d-5f1c-a828-2c8e7658dc62

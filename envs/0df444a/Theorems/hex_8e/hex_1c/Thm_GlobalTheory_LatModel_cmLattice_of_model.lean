@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_1c.Thm_GlobalTheory_LatModel_cmLattice_of_model
 -- name    : GlobalTheory.LatModel.cmLattice_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:00:56.323155+00:00
 -- url     : https://prove2.me/theorems/8e1c2312-74e5-5ba0-af93-844bb9bce77b

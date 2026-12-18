@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_3b.Thm_GlobalTheory_Fam_MemberFrame_tFrameAt_at_linked_of_recT
 -- name    : GlobalTheory.Fam.MemberFrame.tFrameAt_at_linked_of_recT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:09:23.344055+00:00
 -- url     : https://prove2.me/theorems/613bef80-b58c-5040-aa30-ea286b219642

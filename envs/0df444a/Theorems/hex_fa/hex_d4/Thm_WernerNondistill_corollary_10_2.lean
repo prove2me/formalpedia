@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_d4.Thm_WernerNondistill_corollary_10_2
 -- name    : WernerNondistill.corollary_10_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:28.924377+00:00
 -- url     : https://prove2.me/theorems/fad4aef6-aaf3-59f6-bc39-f96d369bd3bf

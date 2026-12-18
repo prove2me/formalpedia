@@ -1,0 +1,40 @@
+-- Prove2me | solution 1 for SquareStatements.antisymmetry_of_singular_statement
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-18T10:39:08.508978+00:00
+-- url     : https://prove2.me/submissions/348c2937-390c-49d0-a731-625718baed44
+
+import Definitions.hex_bc.hex_da.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_GoodTowerAntisymmetryOf
+import Definitions.hex_5e.hex_91.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_SmoothComb
+import Definitions.hex_7c.hex_f2.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_IsMultiHomogRenameBaseInc
+import Definitions.hex_1f.hex_69.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_EmbImmersion
+import Definitions.hex_e1.hex_b0.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_StFormB
+import Definitions.hex_43.hex_bd.Def_Development_WeilBound_CoreStatements_JacobiBlockDeterminants_HtCancel
+import Definitions.hex_39.hex_f0.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_ExistsBase
+import Definitions.hex_a3.hex_89.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_PolySmulOfSameSing
+import Definitions.hex_5f.hex_9d.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_AntisymmetryTranspositionFactor
+import Definitions.hex_ba.hex_38.Def_Development_WeilBound_CoreStatements_MultihomogeneousSquares_AntisymmetryOfSingularStatement
+import Theorems.hex_01.hex_08.Thm_HeightCancellation_stHt
+import Theorems.hex_f7.hex_2b.Thm_SquareStatements_alg_of
+import Theorems.hex_82.hex_e9.Thm_SquareStatements_antisymmetry_transposition_factor
+import Theorems.hex_a3.hex_96.Thm_SquareStatements_good_tower_antisymmetry_of
+import Theorems.hex_8a.hex_ac.Thm_SquareStatements_stBase
+import Theorems.hex_b7.hex_fe.Thm_SquareStatements_stCmp
+import Theorems.hex_d7.hex_ff.Thm_SquareStatements_stEmb
+import Theorems.hex_8e.hex_3f.Thm_SquareStatements_stFormB
+import Theorems.hex_76.hex_89.Thm_SquareStatements_stXB
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open SquareStatements
+namespace SquareStatements
+theorem _root_.solution (hSing : StSing) : GoodTowerAntisymmetry :=
+  good_tower_antisymmetry_of stXB (alg_of stEmb stFormB) HeightCancellation.stHt hSing stBase stCmp antisymmetry_transposition_factor
+end SquareStatements

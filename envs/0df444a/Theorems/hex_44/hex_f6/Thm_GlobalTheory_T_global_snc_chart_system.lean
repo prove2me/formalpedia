@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_f6.Thm_GlobalTheory_T_global_snc_chart_system
 -- name    : GlobalTheory.T.global_snc_chart_system
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:55:25.424056+00:00
 -- url     : https://prove2.me/theorems/44f68366-95d0-5e98-b35c-a5577827b38f

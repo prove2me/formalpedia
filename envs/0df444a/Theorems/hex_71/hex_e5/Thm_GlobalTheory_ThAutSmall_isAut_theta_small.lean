@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e5.Thm_GlobalTheory_ThAutSmall_isAut_theta_small
 -- name    : GlobalTheory.ThAutSmall.isAut_theta_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:22.934644+00:00
 -- url     : https://prove2.me/theorems/71e505ba-3cb7-5527-8f4d-ec6dfd20b30b

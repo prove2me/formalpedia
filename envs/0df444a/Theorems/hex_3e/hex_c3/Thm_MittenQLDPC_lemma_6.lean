@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_c3.Thm_MittenQLDPC_lemma_6
 -- name    : MittenQLDPC.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:47:55.800784+00:00
 -- url     : https://prove2.me/theorems/3ec36f6a-66a7-54cb-bfb4-9b182ff66a16

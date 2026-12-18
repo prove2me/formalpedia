@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b1.Thm_GlobalTheory_AdForm_TwResid_xiAt_transport_tw
 -- name    : GlobalTheory.AdForm.TwResid.xiAt_transport_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:00:39.243084+00:00
 -- url     : https://prove2.me/theorems/02b1dcb4-f37b-511c-aa26-e907efa8df88

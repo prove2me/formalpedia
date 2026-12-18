@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2e.Thm_PositivityTheory_UnitarySelfGeneration_hodge_compact_pullback
 -- name    : PositivityTheory.UnitarySelfGeneration.hodge_compact_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:00.229409+00:00
 -- url     : https://prove2.me/theorems/9f2ec3a8-da47-564b-ac62-669de6270533

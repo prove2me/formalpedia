@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_f6.Thm_GlobalTheory_RowBig_isSelfDualC_idLat_shiftId
 -- name    : GlobalTheory.RowBig.isSelfDualC_idLat_shiftId
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:33:59.592287+00:00
 -- url     : https://prove2.me/theorems/06f6b8ce-4cd8-5bcb-ab8b-f08b025d321e

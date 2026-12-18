@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_18.Thm_GlobalTheory_CovTop_LowNonzero_exists_cusp_uM
 -- name    : GlobalTheory.CovTop.LowNonzero.exists_cusp_uM
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:59:08.753474+00:00
 -- url     : https://prove2.me/theorems/b218e06a-ce40-5c56-bb78-6ca857868dba

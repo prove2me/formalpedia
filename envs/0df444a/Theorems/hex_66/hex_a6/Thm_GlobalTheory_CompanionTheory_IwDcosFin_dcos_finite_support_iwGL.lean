@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_a6.Thm_GlobalTheory_CompanionTheory_IwDcosFin_dcos_finite_support_iwGL
 -- name    : GlobalTheory.CompanionTheory.IwDcosFin.dcos_finite_support_iwGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:12:28.657637+00:00
 -- url     : https://prove2.me/theorems/66a623a8-495b-5670-a14c-e2e8dc59cc50

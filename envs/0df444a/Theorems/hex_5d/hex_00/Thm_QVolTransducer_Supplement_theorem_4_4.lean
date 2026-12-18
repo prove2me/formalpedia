@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_00.Thm_QVolTransducer_Supplement_theorem_4_4
 -- name    : QVolTransducer.Supplement.theorem_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-16T02:40:53.424599+00:00
 -- url     : https://prove2.me/theorems/5d008998-f0c4-4d97-a21a-164448976e52

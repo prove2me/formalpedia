@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_9f.Thm_GlobalTheory_T_isProper_of_properSpecialFibre_universallyOpen_dvr
 -- name    : GlobalTheory.T.isProper_of_properSpecialFibre_universallyOpen_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:12:55.878679+00:00
 -- url     : https://prove2.me/theorems/2e9f28aa-d78a-503a-92ba-d3d77e19d3b9

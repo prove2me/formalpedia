@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_0b.Thm_GlobalTheory_CompanionTheory_Ar_Sl_slopeBound_and_lemmaS_of_siegel
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.slopeBound_and_lemmaS_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:21:04.902488+00:00
 -- url     : https://prove2.me/theorems/790bea0b-911d-51e9-adcb-710060144b9c

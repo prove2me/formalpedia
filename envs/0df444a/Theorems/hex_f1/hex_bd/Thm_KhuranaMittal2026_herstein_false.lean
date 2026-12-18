@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bd.Thm_KhuranaMittal2026_herstein_false
 -- name    : KhuranaMittal2026.herstein_false
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T23:30:29.865247+00:00
 -- url     : https://prove2.me/theorems/f1bdd47e-af99-540f-9c0e-afbb82a3bd99

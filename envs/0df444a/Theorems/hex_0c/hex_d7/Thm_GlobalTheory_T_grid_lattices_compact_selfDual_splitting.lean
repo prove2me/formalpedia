@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_d7.Thm_GlobalTheory_T_grid_lattices_compact_selfDual_splitting
 -- name    : GlobalTheory.T.grid_lattices_compact_selfDual_splitting
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:54.373779+00:00
 -- url     : https://prove2.me/theorems/0cd77919-26d7-524f-bba9-7aafc5c2610e

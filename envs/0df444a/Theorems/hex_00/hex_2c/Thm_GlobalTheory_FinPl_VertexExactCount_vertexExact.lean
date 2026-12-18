@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_2c.Thm_GlobalTheory_FinPl_VertexExactCount_vertexExact
 -- name    : GlobalTheory.FinPl.VertexExactCount.vertexExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T15:29:03.078277+00:00
 -- url     : https://prove2.me/theorems/002c741c-fe7c-5843-a56f-7af7d2252d3a

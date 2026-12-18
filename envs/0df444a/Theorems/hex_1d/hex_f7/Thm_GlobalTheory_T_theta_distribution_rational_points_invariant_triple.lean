@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f7.Thm_GlobalTheory_T_theta_distribution_rational_points_invariant_triple
 -- name    : GlobalTheory.T.theta_distribution_rational_points_invariant_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:02.457478+00:00
 -- url     : https://prove2.me/theorems/1df704cf-cf7a-53c5-94d9-f30365913781

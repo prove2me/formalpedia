@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_34.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_noLog_holds
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.noLog_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:34:58.045997+00:00
 -- url     : https://prove2.me/theorems/7834ff24-2617-52e8-9df8-1d2d58fd1b31

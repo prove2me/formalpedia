@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0b.Thm_GlobalTheory_FlagCls_BaseChange_agreeAt_tri
 -- name    : GlobalTheory.FlagCls.BaseChange.agreeAt_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:34.751885+00:00
 -- url     : https://prove2.me/theorems/370b2afe-57ca-5192-92b5-a02afe8bc21f

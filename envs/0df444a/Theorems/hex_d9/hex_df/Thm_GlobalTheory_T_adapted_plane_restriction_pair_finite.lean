@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_df.Thm_GlobalTheory_T_adapted_plane_restriction_pair_finite
 -- name    : GlobalTheory.T.adapted_plane_restriction_pair_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:08.037196+00:00
 -- url     : https://prove2.me/theorems/d9df4b0e-8794-5d49-a479-16d13206909e

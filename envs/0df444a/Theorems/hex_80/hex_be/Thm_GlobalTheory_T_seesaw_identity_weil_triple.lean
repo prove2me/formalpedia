@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_be.Thm_GlobalTheory_T_seesaw_identity_weil_triple
 -- name    : GlobalTheory.T.seesaw_identity_weil_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:00.769583+00:00
 -- url     : https://prove2.me/theorems/80be8859-0bc9-5a22-9ac8-aac2145d3296

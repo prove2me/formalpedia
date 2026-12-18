@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_db.Thm_GlobalTheory_HSAmp_FLower_count_rank_lower
 -- name    : GlobalTheory.HSAmp.FLower.count_rank_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:35.428888+00:00
 -- url     : https://prove2.me/theorems/7ddbbf20-95d7-5998-a810-db42cd596850

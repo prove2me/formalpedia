@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c6.Thm_P2M_ChowFormHeightComparison__CF_M_step_6de705b32763
 -- name    : P2M_ChowFormHeightComparison__CF_M_step_6de705b32763
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:36:57.876346+00:00
 -- url     : https://prove2.me/theorems/b6c68f71-9e38-5951-958c-20b104f0e65e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_94.Thm_GlobalTheory_SmallKernel_kerSmall_eq_theta
 -- name    : GlobalTheory.SmallKernel.kerSmall_eq_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:02:41.618901+00:00
 -- url     : https://prove2.me/theorems/ef948b9e-6748-58cb-beff-4a5e1bbf3d6f

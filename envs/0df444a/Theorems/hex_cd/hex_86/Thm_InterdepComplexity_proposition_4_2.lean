@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_86.Thm_InterdepComplexity_proposition_4_2
 -- name    : InterdepComplexity.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:08:40.465459+00:00
 -- url     : https://prove2.me/theorems/cd863c99-b7e8-515f-ae1a-157f9e2b0ce1

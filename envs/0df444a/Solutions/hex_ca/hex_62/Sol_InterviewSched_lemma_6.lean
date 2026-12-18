@@ -1,0 +1,2784 @@
+-- Prove2me | solution 1 for InterviewSched.lemma_6
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-18T04:07:19.950494+00:00
+-- url     : https://prove2.me/submissions/4a5711c1-9417-4bcb-adc8-62509c13b507
+
+import Mathlib
+import Definitions.hex_1b.hex_cc.Def_InterviewSched_Algorithm2
+import Definitions.hex_cd.hex_9f.Def_InterviewSched_AdaptivePolicy
+section IS_Basic
+set_option autoImplicit false
+open Classical MeasureTheory
+open scoped ENNReal
+namespace InterviewSched
+variable {n m : ℕ}
+instance : Countable Act := by
+  have : Function.Injective (fun a : Act => match a with
+    | Act.interview => (0 : ℕ) | Act.rejectNoInterview => 1
+    | Act.proposalRejected => 2 | Act.proposalAccepted => 3) := by
+    intro a b h; cases a <;> cases b <;> simp_all
+  exact this.countable
+instance : Countable (StepInfo n m) := by
+  have : Function.Injective (fun e : StepInfo n m => (e.app, e.pos, e.act)) := by
+    rintro ⟨a, b, c⟩ ⟨a', b', c'⟩ h; simp_all
+  exact this.countable
+instance : Countable (State n m) := by
+  have : Function.Injective (fun s : State n m => (s.μ, s.Z, s.rej)) := by
+    rintro ⟨a, b, c⟩ ⟨a', b', c'⟩ h; simp_all
+  exact this.countable
+instance : Countable (Entry n m) := by
+  have : Function.Injective (fun e : Entry n m => (e.info, e.before, e.after, e.phase, e.iter)) := by
+    rintro ⟨a, b, c, d, e⟩ ⟨a', b', c', d', e'⟩ h; simp_all
+  exact this.countable
+instance : Countable (Phase1Iter n m) := by
+  have : Function.Injective (fun e : Phase1Iter n m => (e.start, e.pending, e.M)) := by
+    rintro ⟨a, b, c⟩ ⟨a', b', c'⟩ h; simp_all
+  exact this.countable
+instance : Countable (Phase1Result n m) := by
+  have : Function.Injective (fun e : Phase1Result n m => (e.log, e.iters, e.final, e.fellBack)) := by
+    rintro ⟨a, b, c, d⟩ ⟨a', b', c', d'⟩ h; simp_all
+  exact this.countable
+instance : Countable (Alg2Run n m) := by
+  have : Function.Injective (fun e : Alg2Run n m =>
+      (e.log, e.phase1, e.final, e.phase1Rounds, e.phase2Rounds, e.phase3Rounds)) := by
+    rintro ⟨a, b, c, d, e, f⟩ ⟨a', b', c', d', e', f'⟩ h; simp_all
+  exact this.countable
+instance : MeasurableSpace (State n m) := ⊤
+instance : DiscreteMeasurableSpace (State n m) := ⟨fun _ => trivial⟩
+instance : MeasurableSpace (Alg2Run n m) := ⊤
+instance : DiscreteMeasurableSpace (Alg2Run n m) := ⟨fun _ => trivial⟩
+def NoTie (I : Instance n m) (ω : ValueTable n m) : Prop :=
+  ∀ i j, ω.1 i j ≠ I.V i j ∧ ω.2 j i ≠ I.U j i
+def HasLike (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m) (i : Fin n) : Prop :=
+  ∃ j, LikesApp I ω Z i j
+structure Inv (I : Instance n m) (ω : ValueTable n m) (s : State n m) : Prop where
+  matching : IsMatching s.μ
+  matchedZ : ∀ i j, s.μ i = some j → (i, j) ∈ s.Z
+  matchedNotRej : ∀ i j, s.μ i = some j → (i, j) ∉ s.rej
+  rejValid : ∀ i j, (i, j) ∈ s.rej → ((uZ I ω s.Z j i : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z s.μ j
+  top : ∀ i j, s.μ i = some j → ∀ j', (i, j') ∉ s.rej → vZ I ω s.Z i j' ≤ vZ I ω s.Z i j
+def ListsOK (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m) (L : PrefLists n m) :
+    Prop :=
+  (∀ p ∈ L, p ∈ Z) ∧ ∀ i j j', (i, j) ∈ L → (i, j') ∉ L → vZ I ω Z i j' ≤ vZ I ω Z i j
+def pot (s : State n m) : ℕ := s.Z.card + s.rej.card + (m - unmatchedPositions s.μ)
+noncomputable def unhappyPositions (I : Instance n m) (ω : ValueTable n m) (s : State n m) : ℕ :=
+  (Finset.univ.filter fun j : Fin m =>
+    ¬ ∃ i, partner s.μ j = some i ∧ LikesPos I ω s.Z j i).card
+noncomputable def likedCells (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m) :
+    Finset (Fin n × Fin m) :=
+  Z.filter fun p => I.V p.1 p.2 < ω.1 p.1 p.2
+noncomputable def ldCells (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m) :
+    Finset (Fin n × Fin m) :=
+  Z.filter fun p => I.V p.1 p.2 < ω.1 p.1 p.2 ∧ ¬ I.U p.2 p.1 < ω.2 p.2 p.1
+def AppHappyAt (I : Instance n m) (ω : ValueTable n m) (tr : ℕ → State n m) (k : ℕ) (i : Fin n) :
+    Prop :=
+  ∀ t, appCount (tr t).Z i = k → ∃ j, LikesApp I ω (tr t).Z i j
+def AppMutualHappyAt (I : Instance n m) (ω : ValueTable n m) (tr : ℕ → State n m) (k : ℕ)
+    (i : Fin n) : Prop :=
+  ∀ t, appCount (tr t).Z i = k → ∃ j, LikeEachOther I ω (tr t).Z i j
+def PosMutualHappyAt (I : Instance n m) (ω : ValueTable n m) (tr : ℕ → State n m) (k : ℕ)
+    (j : Fin m) : Prop :=
+  ∀ t, posCount (tr t).Z j = k → ∃ i, LikeEachOther I ω (tr t).Z i j
+structure P2Start (I : Instance n m) (ω : ValueTable n m) (s0 : State n m) (k : ℕ) : Prop where
+  inv : Inv I ω s0
+  rej_empty : s0.rej = ∅
+  like_iff : ∀ i j, (i, j) ∈ s0.Z → (I.V i j < ω.1 i j ↔ s0.μ i = some j)
+  unmatched_fresh : ∀ i, s0.μ i = none → ∀ j, (i, j) ∉ s0.Z
+  unmatched_pos : unmatchedPositions s0.μ + 1 ≤ k
+  app_le : ∀ i, appCount s0.Z i ≤ k
+  pos_le : ∀ j, posCount s0.Z j ≤ k
+namespace Basic
+theorem find_finRange {N : ℕ} (p : Fin N → Bool) (i : Fin N) :
+    (List.finRange N).find? p = some i ↔ p i = true ∧ ∀ i' < i, p i' = false := by
+  rw [List.find?_eq_some_iff_getElem]
+  constructor
+  · rintro ⟨hp, k, hk, hki, hall⟩
+    simp only [List.getElem_finRange] at hki
+    subst hki
+    refine ⟨hp, fun i' hi' => ?_⟩
+    have hk2 : i'.val < k := by simpa [Fin.lt_def] using hi'
+    have := hall i'.val hk2
+    simpa [List.getElem_finRange] using this
+  · rintro ⟨hp, hall⟩
+    refine ⟨hp, i.val, by simp, by simp [List.getElem_finRange], fun k hk => ?_⟩
+    have := hall ⟨k, by omega⟩ (by simp [Fin.lt_def]; omega)
+    simpa [List.getElem_finRange] using this
+end Basic
+theorem partner_eq_some_iff {μ : Matching n m} (hμ : IsMatching μ) (i : Fin n) (j : Fin m) :
+    partner μ j = some i ↔ μ i = some j := by
+  constructor
+  · intro h; unfold partner at h; simpa using List.find?_some h
+  · intro h
+    cases hp : partner μ j with
+    | none =>
+      unfold partner at hp
+      have := List.find?_eq_none.1 hp i (List.mem_finRange i)
+      simp [h] at this
+    | some i' =>
+      unfold partner at hp
+      have := List.find?_some hp
+      simp only [decide_eq_true_eq] at this
+      rw [hμ i' i j this h]
+theorem partner_eq_none_iff (μ : Matching n m) (j : Fin m) :
+    partner μ j = none ↔ ∀ i, μ i ≠ some j := by
+  unfold partner; rw [List.find?_eq_none]; simp
+theorem selectApplicant_eq_some_iff (s : State n m) (i : Fin n) :
+    selectApplicant s = some i ↔ IsActive s i ∧ ∀ i' : Fin n, i' < i → ¬ IsActive s i' := by
+  unfold selectApplicant; rw [Basic.find_finRange]; simp
+theorem selectApplicant_eq_none_iff (s : State n m) :
+    selectApplicant s = none ↔ ∀ i, ¬ IsActive s i := by
+  unfold selectApplicant; rw [List.find?_eq_none]; simp
+namespace Basic
+noncomputable def pickF (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (best : Option (Fin m)) (j : Fin m) : Option (Fin m) :=
+  if (i, j) ∈ s.rej then best
+  else
+    match best with
+    | none => some j
+    | some b =>
+      if vZ I ω s.Z i b < vZ I ω s.Z i j ∨
+          (vZ I ω s.Z i j = vZ I ω s.Z i b ∧
+            posVal I ω s.Z s.μ j < posVal I ω s.Z s.μ b)
+      then some j else some b
+theorem pickPosition_eq_fold (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n) :
+    pickPosition I ω s i = (List.finRange m).foldl (pickF I ω s i) none := rfl
+def PInv (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (r : Option (Fin m)) (l : List (Fin m)) : Prop :=
+  (r = none ↔ ∀ j ∈ l, (i, j) ∈ s.rej) ∧
+  ∀ b, r = some b → b ∈ l ∧ (i, b) ∉ s.rej ∧ ∀ j' ∈ l, (i, j') ∉ s.rej →
+    vZ I ω s.Z i j' ≤ vZ I ω s.Z i b ∧
+    (vZ I ω s.Z i j' = vZ I ω s.Z i b → posVal I ω s.Z s.μ b ≤ posVal I ω s.Z s.μ j') ∧
+    (j' < b → vZ I ω s.Z i j' = vZ I ω s.Z i b → posVal I ω s.Z s.μ b < posVal I ω s.Z s.μ j')
+theorem pickF_step (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (l : List (Fin m)) (a : Fin m) (hla : ∀ x ∈ l, x < a) (best : Option (Fin m))
+    (h : PInv I ω s i best l) : PInv I ω s i (pickF I ω s i best a) (l ++ [a]) := by
+  obtain ⟨hn, hs⟩ := h
+  unfold pickF
+  by_cases ha : (i, a) ∈ s.rej
+  · rw [if_pos ha]
+    refine ⟨?_, ?_⟩
+    · rw [hn]; constructor
+      · intro h j hj; rcases List.mem_append.1 hj with hj | hj
+        · exact h j hj
+        · simp at hj; subst hj; exact ha
+      · intro h j hj; exact h j (List.mem_append_left _ hj)
+    · intro b hb
+      obtain ⟨h1, h2, h3⟩ := hs b hb
+      refine ⟨List.mem_append_left _ h1, h2, fun j' hj' hr => ?_⟩
+      rcases List.mem_append.1 hj' with hj' | hj'
+      · exact h3 j' hj' hr
+      · simp at hj'; subst hj'; exact absurd ha hr
+  · rw [if_neg ha]
+    cases best with
+    | none =>
+      have hall := hn.1 rfl
+      refine ⟨?_, ?_⟩
+      · simp only [reduceCtorEq, false_iff, not_forall]
+        exact ⟨a, by simp, ha⟩
+      · intro b hb
+        simp only [Option.some.injEq] at hb; subst hb
+        refine ⟨by simp, ha, fun j' hj' hr => ?_⟩
+        rcases List.mem_append.1 hj' with hj' | hj'
+        · exact absurd (hall j' hj') hr
+        · simp at hj'; subst hj'
+          exact ⟨le_rfl, fun _ => le_rfl, fun h => absurd h (lt_irrefl _)⟩
+    | some b =>
+      obtain ⟨hbl, hbr, hb3⟩ := hs b rfl
+      have hba : b < a := hla b hbl
+      dsimp only
+      split_ifs with hc
+      · refine ⟨by simp [ha], ?_⟩
+        intro b' hb'; simp only [Option.some.injEq] at hb'; subst hb'
+        refine ⟨by simp, ha, fun j' hj' hr => ?_⟩
+        rcases List.mem_append.1 hj' with hj' | hj'
+        · obtain ⟨c1, c2, c3⟩ := hb3 j' hj' hr
+          rcases hc with hc | ⟨hc1, hc2⟩
+          · refine ⟨c1.trans hc.le, fun he => absurd (he ▸ c1) (not_le.2 hc),
+              fun _ he => absurd (he ▸ c1) (not_le.2 hc)⟩
+          · refine ⟨c1.trans hc1.ge, fun he => (hc2.trans_le (c2 (he.trans hc1))).le,
+              fun _ he => hc2.trans_le (c2 (he.trans hc1))⟩
+        · simp at hj'; subst hj'
+          exact ⟨le_rfl, fun _ => le_rfl, fun h => absurd h (lt_irrefl _)⟩
+      · refine ⟨by simp [ha], ?_⟩
+        intro b' hb'; simp only [Option.some.injEq] at hb'; subst hb'
+        refine ⟨List.mem_append_left _ hbl, hbr, fun j' hj' hr => ?_⟩
+        rcases List.mem_append.1 hj' with hj' | hj'
+        · exact hb3 j' hj' hr
+        · simp at hj'; subst hj'
+          rw [not_or, not_lt, not_and] at hc
+          refine ⟨hc.1, fun he => not_lt.1 (hc.2 he), fun h => absurd h (not_lt.2 hba.le)⟩
+theorem pick_all (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (l : List (Fin m)) (hp : l.Pairwise (· < ·)) :
+    PInv I ω s i (l.foldl (pickF I ω s i) none) l := by
+  induction l using List.reverseRecOn with
+  | nil => refine ⟨by simp, fun b hb => ?_⟩; simp at hb
+  | append_singleton l a ih =>
+    rw [List.pairwise_append] at hp
+    rw [List.foldl_append]
+    simp only [List.foldl_cons, List.foldl_nil]
+    exact pickF_step I ω s i l a (fun x hx => hp.2.2 x hx a (by simp)) _ (ih hp.1)
+theorem pick_inv (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n) :
+    PInv I ω s i (pickPosition I ω s i) (List.finRange m) := by
+  rw [pickPosition_eq_fold]; exact pick_all I ω s i _ (List.pairwise_lt_finRange m)
+end Basic
+theorem pickPosition_spec (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (j : Fin m) (h : pickPosition I ω s i = some j) :
+    (i, j) ∉ s.rej ∧
+    (∀ j', (i, j') ∉ s.rej → vZ I ω s.Z i j' ≤ vZ I ω s.Z i j) ∧
+    (∀ j', (i, j') ∉ s.rej → vZ I ω s.Z i j' = vZ I ω s.Z i j →
+      posVal I ω s.Z s.μ j ≤ posVal I ω s.Z s.μ j') ∧
+    (∀ j', j' < j → (i, j') ∉ s.rej → vZ I ω s.Z i j' = vZ I ω s.Z i j →
+      posVal I ω s.Z s.μ j < posVal I ω s.Z s.μ j') := by
+  obtain ⟨_, h1, h2⟩ := (Basic.pick_inv I ω s i).2 j h
+  exact ⟨h1, fun j' hr => (h2 j' (List.mem_finRange _) hr).1,
+    fun j' hr => (h2 j' (List.mem_finRange _) hr).2.1,
+    fun j' hlt hr => (h2 j' (List.mem_finRange _) hr).2.2 hlt⟩
+theorem pickPosition_eq_none_iff (I : Instance n m) (ω : ValueTable n m) (s : State n m)
+    (i : Fin n) : pickPosition I ω s i = none ↔ ∀ j, (i, j) ∈ s.rej := by
+  rw [(Basic.pick_inv I ω s i).1]; simp
+namespace Basic
+theorem partner_spec {μ : Matching n m} {j : Fin m} {i : Fin n} (h : partner μ j = some i) :
+    μ i = some j := by
+  unfold partner at h; simpa using List.find?_some h
+theorem posVal_eq_of {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {μ : Matching n m} (hμ : IsMatching μ) {i : Fin n} {j : Fin m} (h : μ i = some j) :
+    posVal I ω Z μ j = ((uZ I ω Z j i : ℝ) : WithBot ℝ) := by
+  unfold posVal; rw [(partner_eq_some_iff hμ i j).2 h]
+theorem partner_congr {μ μ' : Matching n m} {j j' : Fin m}
+    (h : ∀ i, μ i = some j ↔ μ' i = some j') : partner μ j = partner μ' j' := by
+  unfold partner; congr 1; funext i; simp [h i]
+theorem acceptInto_eq_some_iff {μ : Matching n m} {i : Fin n} {j : Fin m} (hi : μ i = none)
+    (i' : Fin n) (j' : Fin m) :
+    acceptInto μ i j i' = some j' ↔ (i' = i ∧ j' = j) ∨ (i' ≠ i ∧ j' ≠ j ∧ μ i' = some j') := by
+  unfold acceptInto
+  by_cases h1 : i' = i
+  · subst h1; simp [eq_comm]
+  · by_cases h2 : μ i' = some j
+    · simp [h1, h2]; exact fun h e => h e.symm
+    · simp only [h1, h2, if_false, false_and, false_or, ne_eq, not_false_eq_true, true_and]
+      constructor
+      · intro h; exact ⟨fun e => h2 (e ▸ h), h⟩
+      · intro h; exact h.2
+theorem isMatching_acceptInto {μ : Matching n m} (hμ : IsMatching μ) {i : Fin n} {j : Fin m}
+    (hi : μ i = none) : IsMatching (acceptInto μ i j) := by
+  intro a b j0 ha hb
+  rw [acceptInto_eq_some_iff hi] at ha hb
+  rcases ha with ⟨rfl, rfl⟩ | ⟨ha1, ha2, ha3⟩ <;> rcases hb with ⟨rfl, hb⟩ | ⟨hb1, hb2, hb3⟩
+  · rfl
+  · exact absurd rfl hb2
+  · exact absurd hb ha2
+  · exact hμ a b j0 ha3 hb3
+theorem partner_acceptInto_ne {μ : Matching n m} {i : Fin n} {j j'' : Fin m} (hi : μ i = none)
+    (h : j'' ≠ j) : partner (acceptInto μ i j) j'' = partner μ j'' := by
+  apply partner_congr
+  intro i'
+  rw [acceptInto_eq_some_iff hi]
+  constructor
+  · rintro (⟨_, e⟩ | ⟨_, _, e⟩)
+    · exact absurd e h
+    · exact e
+  · intro e
+    right
+    refine ⟨fun e' => ?_, h, e⟩
+    subst e'; rw [hi] at e; exact absurd e (by simp)
+theorem partner_acceptInto_self {μ : Matching n m} (hμ : IsMatching μ) {i : Fin n} {j : Fin m}
+    (hi : μ i = none) : partner (acceptInto μ i j) j = some i :=
+  (partner_eq_some_iff (isMatching_acceptInto hμ hi) i j).2 (by simp [acceptInto])
+theorem posVal_accept_ne {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {μ : Matching n m} {i : Fin n} {j j'' : Fin m} (hi : μ i = none) (h : j'' ≠ j) :
+    posVal I ω Z (acceptInto μ i j) j'' = posVal I ω Z μ j'' := by
+  unfold posVal; rw [partner_acceptInto_ne hi h]
+theorem posVal_accept_self {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {μ : Matching n m} (hμ : IsMatching μ) {i : Fin n} {j : Fin m} (hi : μ i = none) :
+    posVal I ω Z (acceptInto μ i j) j = ((uZ I ω Z j i : ℝ) : WithBot ℝ) := by
+  unfold posVal; rw [partner_acceptInto_self hμ hi]
+theorem posVal_accept_ge {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {μ : Matching n m} (hμ : IsMatching μ) {i : Fin n} {j : Fin m} (hi : μ i = none)
+    (hlt : posVal I ω Z μ j < ((uZ I ω Z j i : ℝ) : WithBot ℝ)) (j'' : Fin m) :
+    posVal I ω Z μ j'' ≤ posVal I ω Z (acceptInto μ i j) j'' := by
+  by_cases h : j'' = j
+  · subst h; rw [posVal_accept_self hμ hi]; exact hlt.le
+  · rw [posVal_accept_ne hi h]
+theorem inv_accept_core {I : Instance n m} {ω : ValueTable n m} {s : State n m} (hs : Inv I ω s)
+    {i : Fin n} {j : Fin m} (hi : s.μ i = none) (hZ : (i, j) ∈ s.Z) (hr : (i, j) ∉ s.rej)
+    (hlt : posVal I ω s.Z s.μ j < ((uZ I ω s.Z j i : ℝ) : WithBot ℝ))
+    (htop : ∀ j', (i, j') ∉ s.rej → vZ I ω s.Z i j' ≤ vZ I ω s.Z i j)
+    (R : Finset (Fin n × Fin m)) (hR1 : s.rej ⊆ R)
+    (hR2 : ∀ p ∈ R, p ∈ s.rej ∨ (s.μ p.1 = some j ∧ p.2 = j)) :
+    Inv I ω ⟨acceptInto s.μ i j, s.Z, R⟩ := by
+  refine ⟨isMatching_acceptInto hs.matching hi, ?_, ?_, ?_, ?_⟩
+  · intro i' j' h
+    rcases (acceptInto_eq_some_iff hi i' j').1 h with ⟨rfl, rfl⟩ | ⟨_, _, h3⟩
+    · exact hZ
+    · exact hs.matchedZ i' j' h3
+  · intro i' j' h hR
+    rcases (acceptInto_eq_some_iff hi i' j').1 h with ⟨rfl, rfl⟩ | ⟨h1, h2, h3⟩
+    · rcases hR2 _ hR with h | ⟨h, _⟩
+      · exact hr h
+      · simp only at h; rw [hi] at h; exact absurd h (by simp)
+    · rcases hR2 _ hR with h | ⟨_, h⟩
+      · exact hs.matchedNotRej i' j' h3 h
+      · exact h2 h
+  · intro i' j' hR
+    show ((uZ I ω s.Z j' i' : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z (acceptInto s.μ i j) j'
+    refine le_trans ?_ (posVal_accept_ge hs.matching hi hlt j')
+    rcases hR2 _ hR with h | ⟨h1, h2⟩
+    · exact hs.rejValid i' j' h
+    · simp only at h1 h2; subst h2
+      rw [posVal_eq_of hs.matching h1]
+  · intro i' j' h j'' hR
+    show vZ I ω s.Z i' j'' ≤ vZ I ω s.Z i' j'
+    rcases (acceptInto_eq_some_iff hi i' j').1 h with ⟨rfl, rfl⟩ | ⟨_, _, h3⟩
+    · exact htop j'' (fun h' => hR (hR1 h'))
+    · exact hs.top i' j' h3 j'' (fun h' => hR (hR1 h'))
+theorem inv_accept {I : Instance n m} {ω : ValueTable n m} {s : State n m} (hs : Inv I ω s)
+    {i : Fin n} {j : Fin m} (hi : s.μ i = none) (hZ : (i, j) ∈ s.Z) (hr : (i, j) ∉ s.rej)
+    (hlt : posVal I ω s.Z s.μ j < ((uZ I ω s.Z j i : ℝ) : WithBot ℝ))
+    (htop : ∀ j', (i, j') ∉ s.rej → vZ I ω s.Z i j' ≤ vZ I ω s.Z i j) :
+    Inv I ω { s with
+      μ := acceptInto s.μ i j
+      rej := match partner s.μ j with
+        | none => s.rej
+        | some i' => insert (i', j) s.rej } := by
+  cases hp : partner s.μ j with
+  | none =>
+    exact inv_accept_core hs hi hZ hr hlt htop s.rej subset_rfl (fun p hp => Or.inl hp)
+  | some i0 =>
+    have h0 := partner_spec hp
+    refine inv_accept_core hs hi hZ hr hlt htop (insert (i0, j) s.rej)
+      (Finset.subset_insert _ _) (fun p hp' => ?_)
+    rcases Finset.mem_insert.1 hp' with rfl | h
+    · exact Or.inr ⟨h0, rfl⟩
+    · exact Or.inl h
+theorem inv_reject {I : Instance n m} {ω : ValueTable n m} {s : State n m} (hs : Inv I ω s)
+    {i : Fin n} {j : Fin m} (hi : s.μ i = none)
+    (hle : ((uZ I ω s.Z j i : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z s.μ j) :
+    Inv I ω { s with rej := insert (i, j) s.rej } := by
+  refine ⟨hs.matching, hs.matchedZ, ?_, ?_, ?_⟩
+  · intro i' j' h hR
+    rcases Finset.mem_insert.1 hR with e | e
+    · simp only [Prod.mk.injEq] at e; obtain ⟨rfl, rfl⟩ := e; rw [hi] at h
+      exact absurd h (by simp)
+    · exact hs.matchedNotRej i' j' h e
+  · intro i' j' hR
+    rcases Finset.mem_insert.1 hR with e | e
+    · simp only [Prod.mk.injEq] at e; obtain ⟨rfl, rfl⟩ := e; exact hle
+    · exact hs.rejValid i' j' e
+  · intro i' j' h j'' hR
+    exact hs.top i' j' h j'' (fun h' => hR (Finset.mem_insert_of_mem h'))
+theorem uZ_insert_of_ne {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {p : Fin n × Fin m} {i : Fin n} {j : Fin m} (h : (i, j) ≠ p) :
+    uZ I ω (insert p Z) j i = uZ I ω Z j i := by
+  unfold uZ; simp [Finset.mem_insert, h]
+theorem vZ_insert_of_ne {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {p : Fin n × Fin m} {i : Fin n} {j : Fin m} (h : (i, j) ≠ p) :
+    vZ I ω (insert p Z) i j = vZ I ω Z i j := by
+  unfold vZ; simp [Finset.mem_insert, h]
+theorem posVal_insert {I : Instance n m} {ω : ValueTable n m} {Z : InterviewSet n m}
+    {μ : Matching n m} (hZ : ∀ i j, μ i = some j → (i, j) ∈ Z) (p : Fin n × Fin m) (j : Fin m) :
+    posVal I ω (insert p Z) μ j = posVal I ω Z μ j := by
+  unfold posVal
+  cases hp : partner μ j with
+  | none => rfl
+  | some i =>
+    have := hZ i j (partner_spec hp)
+    simp [uZ, this]
+theorem inv_insert' (I : Instance n m) (ω : ValueTable n m) {s : State n m} (hs : Inv I ω s)
+    (i : Fin n) (j : Fin m) (hi : s.μ i = none) (hr : (i, j) ∉ s.rej) :
+    Inv I ω { s with Z := insert (i, j) s.Z } := by
+  refine ⟨hs.matching, fun i' j' h => Finset.mem_insert_of_mem (hs.matchedZ i' j' h),
+    hs.matchedNotRej, ?_, ?_⟩
+  · intro i' j' hR
+    show ((uZ I ω (insert (i, j) s.Z) j' i' : ℝ) : WithBot ℝ) ≤
+      posVal I ω (insert (i, j) s.Z) s.μ j'
+    have hne : (i', j') ≠ (i, j) := fun e => hr (e ▸ hR)
+    rw [uZ_insert_of_ne hne, posVal_insert hs.matchedZ]
+    exact hs.rejValid i' j' hR
+  · intro i' j' h j'' hR
+    show vZ I ω (insert (i, j) s.Z) i' j'' ≤ vZ I ω (insert (i, j) s.Z) i' j'
+    have hii : i' ≠ i := by rintro rfl; rw [hi] at h; exact absurd h (by simp)
+    rw [vZ_insert_of_ne (by simp [hii]), vZ_insert_of_ne (by simp [hii])]
+    exact hs.top i' j' h j'' hR
+theorem unmatched_le (μ : Matching n m) : unmatchedPositions μ ≤ m := by
+  unfold unmatchedPositions
+  exact (Finset.card_filter_le _ _).trans (by simp)
+def potR (s : State n m) : ℕ := s.rej.card + (m - unmatchedPositions s.μ)
+theorem unmatched_accept {μ : Matching n m} (hμ : IsMatching μ) {i : Fin n} {j : Fin m}
+    (hi : μ i = none) :
+    (Finset.univ.filter fun j'' : Fin m => partner (acceptInto μ i j) j'' = none) =
+      (Finset.univ.filter fun j'' : Fin m => partner μ j'' = none).erase j := by
+  ext j''
+  simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_erase]
+  by_cases h : j'' = j
+  · subst h; simp [partner_acceptInto_self hμ hi]
+  · simp [h, partner_acceptInto_ne hi h]
+theorem potR_accept {I : Instance n m} {ω : ValueTable n m} {s : State n m} (hs : Inv I ω s)
+    {i : Fin n} {j : Fin m} (hi : s.μ i = none) :
+    potR ({ s with
+      μ := acceptInto s.μ i j
+      rej := match partner s.μ j with
+        | none => s.rej
+        | some i' => insert (i', j) s.rej } : State n m) = potR s + 1 := by
+  unfold potR
+  have hle := unmatched_le s.μ
+  have hU : unmatchedPositions (acceptInto s.μ i j) =
+      ((Finset.univ.filter fun j'' : Fin m => partner s.μ j'' = none).erase j).card := by
+    unfold unmatchedPositions; rw [unmatched_accept hs.matching hi]
+  cases hp : partner s.μ j with
+  | none =>
+    simp only
+    have hm : j ∈ (Finset.univ.filter fun j'' : Fin m => partner s.μ j'' = none) := by simp [hp]
+    rw [hU, Finset.card_erase_of_mem hm]
+    have h1 : 1 ≤ unmatchedPositions s.μ := Finset.card_pos.2 ⟨j, hm⟩
+    unfold unmatchedPositions at h1 hle ⊢
+    omega
+  | some i0 =>
+    simp only
+    have hm : j ∉ (Finset.univ.filter fun j'' : Fin m => partner s.μ j'' = none) := by simp [hp]
+    rw [hU, Finset.erase_eq_of_notMem hm,
+      Finset.card_insert_of_notMem (hs.matchedNotRej i0 j (partner_spec hp))]
+    unfold unmatchedPositions
+    omega
+theorem potR_reject {s : State n m} {i : Fin n} {j : Fin m} (hr : (i, j) ∉ s.rej) :
+    potR ({ s with rej := insert (i, j) s.rej } : State n m) = potR s + 1 := by
+  unfold potR; simp only; rw [Finset.card_insert_of_notMem hr]; omega
+theorem stateAt_succ_none {I : Instance n m} {ω : ValueTable n m} {s₀ : State n m} {t : ℕ}
+    (h : step I ω (stateAt I ω s₀ t) = none) : stateAt I ω s₀ (t + 1) = stateAt I ω s₀ t := by
+  simp only [stateAt, h]
+theorem stateAt_succ_some {I : Instance n m} {ω : ValueTable n m} {s₀ : State n m} {t : ℕ}
+    {e : StepInfo n m} {s' : State n m} (h : step I ω (stateAt I ω s₀ t) = some (e, s')) :
+    stateAt I ω s₀ (t + 1) = s' := by
+  simp only [stateAt, h]
+end Basic
+theorem step_cases (I : Instance n m) (ω : ValueTable n m) (s : State n m) (e : StepInfo n m)
+    (s' : State n m) (h : step I ω s = some (e, s')) :
+    selectApplicant s = some e.app ∧ pickPosition I ω s e.app = some e.pos ∧
+    ((e.act = Act.interview ∧ (e.app, e.pos) ∉ s.Z ∧
+        posVal I ω s.Z s.μ e.pos < ((uZ I ω s.Z e.pos e.app : ℝ) : WithBot ℝ) ∧
+        s' = { s with Z := insert (e.app, e.pos) s.Z }) ∨
+     ((e.act = Act.rejectNoInterview ∨ e.act = Act.proposalRejected) ∧
+        ((uZ I ω s.Z e.pos e.app : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z s.μ e.pos ∧
+        (e.act = Act.proposalRejected ↔ (e.app, e.pos) ∈ s.Z) ∧
+        s' = { s with rej := insert (e.app, e.pos) s.rej }) ∨
+     (e.act = Act.proposalAccepted ∧ (e.app, e.pos) ∈ s.Z ∧
+        posVal I ω s.Z s.μ e.pos < ((uZ I ω s.Z e.pos e.app : ℝ) : WithBot ℝ) ∧
+        s' = { s with
+          μ := acceptInto s.μ e.app e.pos
+          rej := match partner s.μ e.pos with
+            | none => s.rej
+            | some i' => insert (i', e.pos) s.rej })) := by
+  unfold step at h
+  split at h
+  · exact absurd h (by simp)
+  · next i hsel =>
+    split at h
+    · exact absurd h (by simp)
+    · next j hpick =>
+      by_cases h1 : (i, j) ∉ s.Z ∧ posVal I ω s.Z s.μ j < ((uZ I ω s.Z j i : ℝ) : WithBot ℝ)
+      · rw [if_pos h1] at h
+        simp only [Option.some.injEq, Prod.mk.injEq] at h
+        obtain ⟨rfl, rfl⟩ := h
+        exact ⟨hsel, hpick, Or.inl ⟨rfl, h1.1, h1.2, rfl⟩⟩
+      · rw [if_neg h1] at h
+        by_cases h2 : ((uZ I ω s.Z j i : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z s.μ j
+        · rw [if_pos h2] at h
+          simp only [Option.some.injEq, Prod.mk.injEq] at h
+          obtain ⟨rfl, rfl⟩ := h
+          refine ⟨hsel, hpick, Or.inr (Or.inl ⟨?_, h2, ?_, rfl⟩)⟩
+          · by_cases hz : (i, j) ∈ s.Z <;> simp [hz]
+          · by_cases hz : (i, j) ∈ s.Z <;> simp [hz]
+        · rw [if_neg h2] at h
+          simp only [Option.some.injEq, Prod.mk.injEq] at h
+          obtain ⟨rfl, rfl⟩ := h
+          have hlt := lt_of_not_ge h2
+          refine ⟨hsel, hpick, Or.inr (Or.inr ⟨rfl, ?_, hlt, rfl⟩)⟩
+          by_contra hz; exact h1 ⟨hz, hlt⟩
+theorem step_eq_none_iff (I : Instance n m) (ω : ValueTable n m) (s : State n m) :
+    step I ω s = none ↔ ∀ i, ¬ IsActive s i := by
+  constructor
+  · intro h
+    cases hsel : selectApplicant s with
+    | none => exact (selectApplicant_eq_none_iff s).1 hsel
+    | some i' =>
+      exfalso
+      have ha := ((selectApplicant_eq_some_iff s i').1 hsel).1
+      cases hpick : pickPosition I ω s i' with
+      | none =>
+        obtain ⟨j, hj⟩ := ha.2
+        exact hj ((pickPosition_eq_none_iff I ω s i').1 hpick j)
+      | some j =>
+        unfold step at h; simp only [hsel, hpick] at h
+        split_ifs at h
+  · intro h; unfold step; rw [(selectApplicant_eq_none_iff s).2 h]
+theorem inv_empty (I : Instance n m) (ω : ValueTable n m) : Inv I ω (State.empty : State n m) := by
+  refine ⟨?_, ?_, ?_, ?_, ?_⟩ <;> simp [State.empty, Matching.empty, IsMatching]
+theorem step_inv (I : Instance n m) (ω : ValueTable n m) {s s' : State n m} {e : StepInfo n m}
+    (hs : Inv I ω s) (h : step I ω s = some (e, s')) : Inv I ω s' := by
+  obtain ⟨hsel, hpick, hc⟩ := step_cases I ω s e s' h
+  have hi := ((selectApplicant_eq_some_iff s e.app).1 hsel).1.1
+  have hp := pickPosition_spec I ω s e.app e.pos hpick
+  rcases hc with ⟨_, _, _, rfl⟩ | ⟨_, hle, _, rfl⟩ | ⟨_, hZ, hlt, rfl⟩
+  · exact Basic.inv_insert' I ω hs _ _ hi hp.1
+  · exact Basic.inv_reject hs hi hle
+  · exact Basic.inv_accept hs hi hZ hp.1 hlt hp.2.1
+theorem step_pot (I : Instance n m) (ω : ValueTable n m) {s s' : State n m} {e : StepInfo n m}
+    (hs : Inv I ω s) (h : step I ω s = some (e, s')) : pot s' = pot s + 1 := by
+  obtain ⟨hsel, hpick, hc⟩ := step_cases I ω s e s' h
+  have hi := ((selectApplicant_eq_some_iff s e.app).1 hsel).1.1
+  have hp := pickPosition_spec I ω s e.app e.pos hpick
+  have hpot : ∀ s : State n m, pot s = s.Z.card + Basic.potR s := fun s => by
+    unfold pot Basic.potR; omega
+  rcases hc with ⟨_, hz, _, rfl⟩ | ⟨_, hle, _, rfl⟩ | ⟨_, hZ, hlt, rfl⟩
+  · rw [hpot, hpot]; unfold Basic.potR; simp only
+    rw [Finset.card_insert_of_notMem hz]; omega
+  · rw [hpot, hpot, Basic.potR_reject hp.1]; simp only; omega
+  · rw [hpot, hpot, Basic.potR_accept hs hi]; simp only; omega
+theorem pot_le (s : State n m) : pot s ≤ 2 * n * m + m := by
+  unfold pot
+  have h1 : s.Z.card ≤ n * m := (Finset.card_le_univ _).trans (by simp)
+  have h2 : s.rej.card ≤ n * m := (Finset.card_le_univ _).trans (by simp)
+  have h3 : m - unmatchedPositions s.μ ≤ m := Nat.sub_le _ _
+  have : 2 * n * m = n * m + n * m := by ring
+  rw [this]; omega
+theorem step_posVal_mono (I : Instance n m) (ω : ValueTable n m) {s s' : State n m}
+    {e : StepInfo n m} (hs : Inv I ω s) (h : step I ω s = some (e, s')) (j : Fin m) :
+    posVal I ω s.Z s.μ j ≤ posVal I ω s'.Z s'.μ j := by
+  obtain ⟨hsel, hpick, hc⟩ := step_cases I ω s e s' h
+  have hi := ((selectApplicant_eq_some_iff s e.app).1 hsel).1.1
+  rcases hc with ⟨_, _, _, rfl⟩ | ⟨_, _, _, rfl⟩ | ⟨_, _, hlt, rfl⟩
+  · exact (Basic.posVal_insert hs.matchedZ _ j).ge
+  · exact le_rfl
+  · exact Basic.posVal_accept_ge hs.matching hi hlt j
+theorem step_Z_sub (I : Instance n m) (ω : ValueTable n m) {s s' : State n m} {e : StepInfo n m}
+    (h : step I ω s = some (e, s')) : s.Z ⊆ s'.Z ∧ s.rej ⊆ s'.rej := by
+  obtain ⟨_, _, hc⟩ := step_cases I ω s e s' h
+  rcases hc with ⟨_, _, _, rfl⟩ | ⟨_, _, _, rfl⟩ | ⟨_, _, _, rfl⟩
+  · exact ⟨Finset.subset_insert _ _, subset_rfl⟩
+  · exact ⟨subset_rfl, Finset.subset_insert _ _⟩
+  · refine ⟨subset_rfl, ?_⟩
+    show s.rej ⊆ (match partner s.μ e.pos with
+      | none => s.rej
+      | some i' => insert (i', e.pos) s.rej)
+    cases partner s.μ e.pos with
+    | none => exact subset_rfl
+    | some i' => exact Finset.subset_insert _ _
+theorem stateAt_add (I : Instance n m) (ω : ValueTable n m) (s₀ : State n m) (a b : ℕ) :
+    stateAt I ω s₀ (a + b) = stateAt I ω (stateAt I ω s₀ a) b := by
+  induction b with
+  | zero => rfl
+  | succ b ih =>
+    rw [← Nat.add_assoc]
+    simp only [stateAt, ih]
+theorem stateAt_inv (I : Instance n m) (ω : ValueTable n m) {s₀ : State n m} (h : Inv I ω s₀)
+    (t : ℕ) : Inv I ω (stateAt I ω s₀ t) := by
+  induction t with
+  | zero => exact h
+  | succ t ih =>
+    rcases hs : step I ω (stateAt I ω s₀ t) with _ | ⟨e, s'⟩
+    · rw [Basic.stateAt_succ_none hs]; exact ih
+    · rw [Basic.stateAt_succ_some hs]; exact step_inv I ω ih hs
+theorem stateAt_stop (I : Instance n m) (ω : ValueTable n m) (s₀ : State n m) (t : ℕ)
+    (h : step I ω (stateAt I ω s₀ t) = none) (t' : ℕ) (ht : t ≤ t') :
+    stateAt I ω s₀ t' = stateAt I ω s₀ t := by
+  induction t', ht using Nat.le_induction with
+  | base => rfl
+  | succ t' _ ih =>
+    rw [Basic.stateAt_succ_none (by rw [ih]; exact h), ih]
+theorem terminates_of_inv (I : Instance n m) (ω : ValueTable n m) {s₀ : State n m}
+    (h : Inv I ω s₀) : Terminates I ω s₀ := by
+  unfold Terminates
+  by_contra hne
+  have hall : ∀ t ≤ fuel1 n m, step I ω (stateAt I ω s₀ t) ≠ none := by
+    intro t ht hnone
+    exact hne (by rw [stateAt_stop I ω s₀ t hnone _ ht]; exact hnone)
+  have hp : ∀ t ≤ fuel1 n m + 1, pot (stateAt I ω s₀ t) = pot s₀ + t := by
+    intro t
+    induction t with
+    | zero => intro; rfl
+    | succ t ih =>
+      intro ht
+      obtain ⟨⟨e, s'⟩, hs⟩ := Option.ne_none_iff_exists'.1 (hall t (by omega))
+      rw [Basic.stateAt_succ_some hs, step_pot I ω (stateAt_inv I ω h t) hs, ih (by omega)]
+      ring
+  have this : pot (stateAt I ω s₀ (fuel1 n m + 1)) ≤ fuel1 n m := pot_le _
+  rw [hp _ le_rfl] at this; omega
+theorem numIters_spec (I : Instance n m) (ω : ValueTable n m) {s₀ : State n m} (h : Inv I ω s₀) :
+    numIters I ω s₀ ≤ fuel1 n m ∧ step I ω (stateAt I ω s₀ (numIters I ω s₀)) = none ∧
+      ∀ t < numIters I ω s₀, step I ω (stateAt I ω s₀ t) ≠ none := by
+  have hT := terminates_of_inv I ω h
+  unfold Terminates at hT
+  unfold numIters
+  cases hf : (List.range (fuel1 n m + 1)).find?
+      (fun t => (step I ω (stateAt I ω s₀ t)).isNone) with
+  | none =>
+    rw [List.find?_eq_none] at hf
+    exact absurd (by simp [hT]) (hf (fuel1 n m) (by simp))
+  | some t0 =>
+    rw [List.find?_range_eq_some] at hf
+    obtain ⟨h1, h2, h3⟩ := hf
+    simp only [Option.getD_some]
+    refine ⟨by simpa [Nat.lt_succ_iff] using h2, by simpa using h1, fun t ht => ?_⟩
+    have := h3 t ht
+    intro hn; rw [hn] at this; simp at this
+theorem stateAt_eq_final (I : Instance n m) (ω : ValueTable n m) {s₀ : State n m}
+    (h : Inv I ω s₀) (t : ℕ) (ht : numIters I ω s₀ ≤ t) :
+    stateAt I ω s₀ t = finalState I ω s₀ := by
+  obtain ⟨h1, h2, _⟩ := numIters_spec I ω h
+  unfold finalState
+  rw [stateAt_stop I ω s₀ _ h2 t ht, stateAt_stop I ω s₀ _ h2 _ h1]
+namespace Basic
+theorem stable_of_stuck {I : Instance n m} {ω : ValueTable n m} {s : State n m} (hs : Inv I ω s)
+    (h : ∀ i, s.μ i = none → ∀ j, (i, j) ∈ s.rej) : IsInterimStable I ω s.Z s.μ := by
+  refine ⟨hs.matching, hs.matchedZ, fun i j ⟨_, happ, hpos⟩ => ?_⟩
+  by_cases hr : (i, j) ∈ s.rej
+  · exact absurd (hs.rejValid i j hr) (not_le.2 hpos)
+  · cases hμ : s.μ i with
+    | none => exact hr (h i hμ j)
+    | some j0 =>
+      have ht := hs.top i j0 hμ j hr
+      unfold appVal at happ; rw [hμ] at happ
+      exact absurd (WithBot.coe_lt_coe.1 happ) (not_lt.2 ht)
+end Basic
+theorem stable_of_step_none (I : Instance n m) (ω : ValueTable n m) {s : State n m}
+    (hs : Inv I ω s) (h : step I ω s = none) : IsInterimStable I ω s.Z s.μ := by
+  rw [step_eq_none_iff] at h
+  refine Basic.stable_of_stuck hs (fun i hi j => ?_)
+  by_contra hr; exact h i ⟨hi, j, hr⟩
+theorem final_stable (I : Instance n m) (ω : ValueTable n m) {s₀ : State n m} (h : Inv I ω s₀) :
+    Terminates I ω s₀ ∧ IsInterimStable I ω (finalState I ω s₀).Z (finalState I ω s₀).μ := by
+  have hT := terminates_of_inv I ω h
+  exact ⟨hT, stable_of_step_none I ω (stateAt_inv I ω h _) hT⟩
+theorem lemma3 (I : Instance n m) (ω : ValueTable n m) :
+    Terminates I ω State.empty ∧ alg1T I ω ≤ fuel1 n m ∧
+      IsInterimStable I ω (alg1 I ω).Z (alg1 I ω).μ := by
+  have h := final_stable I ω (inv_empty I ω)
+  exact ⟨h.1, (numIters_spec I ω (inv_empty I ω)).1, h.2⟩
+namespace Basic
+noncomputable def daF (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m)
+    (s : State n m) (i : Fin n) (best : Option (Fin m)) (j : Fin m) : Option (Fin m) :=
+  if (i, j) ∈ L ∧ (i, j) ∉ s.rej then
+    match best with
+    | none => some j
+    | some b => if vZ I ω s.Z i b < vZ I ω s.Z i j then some j else some b
+  else best
+theorem daTop_eq_fold (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m)
+    (s : State n m) (i : Fin n) :
+    daTop I ω L s i = (List.finRange m).foldl (daF I ω L s i) none := rfl
+def DInv (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) (s : State n m) (i : Fin n)
+    (r : Option (Fin m)) (l : List (Fin m)) : Prop :=
+  (r = none ↔ ∀ j ∈ l, ¬ ((i, j) ∈ L ∧ (i, j) ∉ s.rej)) ∧
+  ∀ b, r = some b → (i, b) ∈ L ∧ (i, b) ∉ s.rej ∧ ∀ j' ∈ l, (i, j') ∈ L → (i, j') ∉ s.rej →
+    vZ I ω s.Z i j' ≤ vZ I ω s.Z i b
+theorem da_all (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) (s : State n m)
+    (i : Fin n) (l : List (Fin m)) : DInv I ω L s i (l.foldl (daF I ω L s i) none) l := by
+  induction l using List.reverseRecOn with
+  | nil => refine ⟨by simp, fun b hb => ?_⟩; simp at hb
+  | append_singleton l a ih =>
+    rw [List.foldl_append]
+    simp only [List.foldl_cons, List.foldl_nil]
+    obtain ⟨hn, hs⟩ := ih
+    generalize l.foldl (daF I ω L s i) none = best at hn hs
+    unfold daF
+    by_cases ha : (i, a) ∈ L ∧ (i, a) ∉ s.rej
+    · rw [if_pos ha]
+      cases best with
+      | none =>
+        have hall := hn.1 rfl
+        refine ⟨by simp [ha], fun b hb => ?_⟩
+        simp only [Option.some.injEq] at hb; subst hb
+        refine ⟨ha.1, ha.2, fun j' hj' hL hr => ?_⟩
+        rcases List.mem_append.1 hj' with hj' | hj'
+        · exact absurd ⟨hL, hr⟩ (hall j' hj')
+        · simp at hj'; subst hj'; exact le_rfl
+      | some b =>
+        obtain ⟨hbL, hbr, hb3⟩ := hs b rfl
+        dsimp only
+        split_ifs with hc
+        · refine ⟨by simp [ha], fun b' hb' => ?_⟩
+          simp only [Option.some.injEq] at hb'; subst hb'
+          refine ⟨ha.1, ha.2, fun j' hj' hL hr => ?_⟩
+          rcases List.mem_append.1 hj' with hj' | hj'
+          · exact (hb3 j' hj' hL hr).trans hc.le
+          · simp at hj'; subst hj'; exact le_rfl
+        · refine ⟨by simp [ha], fun b' hb' => ?_⟩
+          simp only [Option.some.injEq] at hb'; subst hb'
+          refine ⟨hbL, hbr, fun j' hj' hL hr => ?_⟩
+          rcases List.mem_append.1 hj' with hj' | hj'
+          · exact hb3 j' hj' hL hr
+          · simp at hj'; subst hj'; exact not_lt.1 hc
+    · rw [if_neg ha]
+      refine ⟨?_, fun b hb => ?_⟩
+      · rw [hn]; constructor
+        · intro h j hj; rcases List.mem_append.1 hj with hj | hj
+          · exact h j hj
+          · simp at hj; subst hj; exact ha
+        · intro h j hj; exact h j (List.mem_append_left _ hj)
+      · obtain ⟨h1, h2, h3⟩ := hs b hb
+        refine ⟨h1, h2, fun j' hj' hL hr => ?_⟩
+        rcases List.mem_append.1 hj' with hj' | hj'
+        · exact h3 j' hj' hL hr
+        · simp at hj'; subst hj'; exact absurd ⟨hL, hr⟩ ha
+theorem daTop_inv (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) (s : State n m)
+    (i : Fin n) : DInv I ω L s i (daTop I ω L s i) (List.finRange m) := by
+  rw [daTop_eq_fold]; exact da_all I ω L s i _
+end Basic
+theorem daStep_cases (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) (s : State n m)
+    (e : StepInfo n m) (s' : State n m) (h : daStep I ω L s = some (e, s')) :
+    s.μ e.app = none ∧ (e.app, e.pos) ∈ L ∧ (e.app, e.pos) ∉ s.rej ∧
+    (∀ j', (e.app, j') ∈ L → (e.app, j') ∉ s.rej → vZ I ω s.Z e.app j' ≤ vZ I ω s.Z e.app e.pos) ∧
+    ((e.act = Act.proposalAccepted ∧
+        posVal I ω s.Z s.μ e.pos < ((uZ I ω s.Z e.pos e.app : ℝ) : WithBot ℝ) ∧
+        s' = { s with
+          μ := acceptInto s.μ e.app e.pos
+          rej := match partner s.μ e.pos with
+            | none => s.rej
+            | some i' => insert (i', e.pos) s.rej }) ∨
+     (e.act = Act.proposalRejected ∧
+        ((uZ I ω s.Z e.pos e.app : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z s.μ e.pos ∧
+        s' = { s with rej := insert (e.app, e.pos) s.rej })) := by
+  unfold daStep at h
+  split at h
+  · exact absurd h (by simp)
+  · next i hf =>
+    split at h
+    · exact absurd h (by simp)
+    · next j hj =>
+      have hi : s.μ i = none := by
+        have := List.find?_some hf; simp only [decide_eq_true_eq] at this; exact this.1
+      obtain ⟨hjL, hjr, hmax⟩ := (Basic.daTop_inv I ω L s i).2 j hj
+      have hmax' : ∀ j', (i, j') ∈ L → (i, j') ∉ s.rej → vZ I ω s.Z i j' ≤ vZ I ω s.Z i j :=
+        fun j' => hmax j' (List.mem_finRange _)
+      by_cases h1 : posVal I ω s.Z s.μ j < ((uZ I ω s.Z j i : ℝ) : WithBot ℝ)
+      · rw [if_pos h1] at h
+        simp only [Option.some.injEq, Prod.mk.injEq] at h
+        obtain ⟨rfl, rfl⟩ := h
+        exact ⟨hi, hjL, hjr, hmax', Or.inl ⟨rfl, h1, rfl⟩⟩
+      · rw [if_neg h1] at h
+        simp only [Option.some.injEq, Prod.mk.injEq] at h
+        obtain ⟨rfl, rfl⟩ := h
+        exact ⟨hi, hjL, hjr, hmax', Or.inr ⟨rfl, not_lt.1 h1, rfl⟩⟩
+theorem daStep_eq_none_iff (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m)
+    (s : State n m) :
+    daStep I ω L s = none ↔ ∀ i, s.μ i = none → ∀ j, (i, j) ∈ L → (i, j) ∈ s.rej := by
+  constructor
+  · intro h
+    unfold daStep at h
+    split at h
+    · next hf =>
+      intro i hi j hL
+      have := List.find?_eq_none.1 hf i (List.mem_finRange i)
+      by_contra hr
+      exact this (by simp only [decide_eq_true_eq]; exact ⟨hi, j, hL, hr⟩)
+    · next i hf =>
+      exfalso
+      have := List.find?_some hf
+      simp only [decide_eq_true_eq] at this
+      obtain ⟨_, j, hL, hr⟩ := this
+      split at h
+      · next hn =>
+        exact ((Basic.daTop_inv I ω L s i).1.1 hn) j (List.mem_finRange _) ⟨hL, hr⟩
+      · split_ifs at h
+  · intro h
+    unfold daStep
+    have : (List.finRange n).find?
+        (fun i => decide (s.μ i = none ∧ ∃ j, (i, j) ∈ L ∧ (i, j) ∉ s.rej)) = none := by
+      rw [List.find?_eq_none]
+      intro i _
+      simp only [decide_eq_true_eq, not_and, not_exists]
+      intro hi j hL hr; exact hr (h i hi j hL)
+    rw [this]
+theorem daStep_inv (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m)
+    {s s' : State n m} {e : StepInfo n m} (hs : Inv I ω s) (hL : ListsOK I ω s.Z L)
+    (h : daStep I ω L s = some (e, s')) : Inv I ω s' ∧ s'.Z = s.Z := by
+  obtain ⟨hi, hjL, hjr, hmax, hc⟩ := daStep_cases I ω L s e s' h
+  rcases hc with ⟨_, hlt, rfl⟩ | ⟨_, hle, rfl⟩
+  · refine ⟨Basic.inv_accept hs hi (hL.1 _ hjL) hjr hlt (fun j' hr => ?_), rfl⟩
+    by_cases hj' : (e.app, j') ∈ L
+    · exact hmax j' hj' hr
+    · exact hL.2 _ _ _ hjL hj'
+  · exact ⟨Basic.inv_reject hs hi hle, rfl⟩
+namespace Basic
+theorem daStep_potR (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m)
+    {s s' : State n m} {e : StepInfo n m} (hs : Inv I ω s)
+    (h : daStep I ω L s = some (e, s')) : potR s' = potR s + 1 := by
+  obtain ⟨hi, _, hjr, _, hc⟩ := daStep_cases I ω L s e s' h
+  rcases hc with ⟨_, _, rfl⟩ | ⟨_, _, rfl⟩
+  · exact potR_accept hs hi
+  · exact potR_reject hjr
+theorem potR_le (s : State n m) : potR s ≤ fuelDA n m := by
+  unfold potR fuelDA
+  have h2 : s.rej.card ≤ n * m := (Finset.card_le_univ _).trans (by simp)
+  have h3 : m - unmatchedPositions s.μ ≤ m := Nat.sub_le _ _
+  omega
+theorem daLog_spec (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) (f : ℕ) :
+    ∀ s : State n m, Inv I ω s → ListsOK I ω s.Z L →
+      Inv I ω (daLog I ω L f s).2 ∧ (daLog I ω L f s).2.Z = s.Z ∧
+        (daStep I ω L (daLog I ω L f s).2 = none ∨ potR s + f ≤ potR (daLog I ω L f s).2) := by
+  induction f with
+  | zero => intro s hs _; exact ⟨hs, rfl, Or.inr le_rfl⟩
+  | succ f ih =>
+    intro s hs hL
+    cases hd : daStep I ω L s with
+    | none =>
+      have : daLog I ω L (f + 1) s = ([], s) := by simp only [daLog, hd]
+      rw [this]; exact ⟨hs, rfl, Or.inl hd⟩
+    | some p =>
+      obtain ⟨e, s'⟩ := p
+      have : (daLog I ω L (f + 1) s).2 = (daLog I ω L f s').2 := by simp only [daLog, hd]
+      rw [this]
+      obtain ⟨hs', hZ⟩ := daStep_inv I ω L hs hL hd
+      obtain ⟨h1, h2, h3⟩ := ih s' hs' (hZ ▸ hL)
+      refine ⟨h1, h2.trans hZ, ?_⟩
+      rcases h3 with h3 | h3
+      · exact Or.inl h3
+      · right; rw [daStep_potR I ω L hs hd] at h3; omega
+end Basic
+theorem daRun_spec (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) {s : State n m}
+    (hs : Inv I ω s) (hL : ListsOK I ω s.Z L) :
+    Inv I ω (daRun I ω L s) ∧ (daRun I ω L s).Z = s.Z ∧ daStep I ω L (daRun I ω L s) = none := by
+  obtain ⟨h1, h2, h3⟩ := Basic.daLog_spec I ω L (fuelDA n m) s hs hL
+  refine ⟨h1, h2, ?_⟩
+  rcases h3 with h3 | h3
+  · exact h3
+  · unfold daRun
+    cases hd : daStep I ω L (daLog I ω L (fuelDA n m) s).2 with
+    | none => rfl
+    | some p =>
+      exfalso
+      obtain ⟨e, s'⟩ := p
+      have := Basic.daStep_potR I ω L h1 hd
+      have := Basic.potR_le s'
+      omega
+theorem truncated_ok (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m) :
+    ListsOK I ω Z (truncatedLists I ω Z) := by
+  refine ⟨fun p hp => (Finset.mem_filter.1 hp).1, fun i j j' hj hj' => ?_⟩
+  simp only [truncatedLists, Finset.mem_filter] at hj hj'
+  obtain ⟨_, hjr⟩ := hj
+  by_cases hz : (i, j') ∈ Z
+  · have hn : ¬ ∀ j'', (i, j'') ∉ Z → RanksAbove I ω Z i j' j'' := fun h => hj' ⟨hz, h⟩
+    rw [not_forall] at hn
+    obtain ⟨j'', hn⟩ := hn
+    rw [Classical.not_imp] at hn
+    obtain ⟨hj''Z, hnr⟩ := hn
+    have h1 := hjr j'' hj''Z
+    unfold RanksAbove at h1 hnr
+    rw [not_or, not_lt] at hnr
+    rcases h1 with h1 | ⟨h1, _⟩
+    · exact hnr.1.trans h1.le
+    · exact hnr.1.trans h1.ge
+  · rcases hjr j' hz with h | ⟨h, _⟩
+    · exact h.le
+    · exact h.ge
+theorem full_ok (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m)
+    (hZ : ∀ p, p ∈ Z) : ListsOK I ω Z fullLists :=
+  ⟨fun p _ => hZ p, fun i j j' _ hj' => absurd (Finset.mem_univ _) hj'⟩
+theorem stable_of_daStep_none_full (I : Instance n m) (ω : ValueTable n m) {s : State n m}
+    (hs : Inv I ω s) (h : daStep I ω fullLists s = none) : IsInterimStable I ω s.Z s.μ := by
+  rw [daStep_eq_none_iff] at h
+  exact Basic.stable_of_stuck hs (fun i hi j => h i hi j (Finset.mem_univ _))
+theorem inv_insert (I : Instance n m) (ω : ValueTable n m) {s : State n m} (hs : Inv I ω s)
+    (i : Fin n) (j : Fin m) (hi : s.μ i = none) (hr : (i, j) ∉ s.rej) :
+    Inv I ω { s with Z := insert (i, j) s.Z } := Basic.inv_insert' I ω hs i j hi hr
+theorem ld_le_unhappy (I : Instance n m) (ω : ValueTable n m) {s : State n m} (hs : Inv I ω s)
+    (hl : ∀ i j, (i, j) ∈ s.Z → I.V i j < ω.1 i j → s.μ i = some j) :
+    (ldCells I ω s.Z).card ≤ unhappyPositions I ω s := by
+  unfold ldCells unhappyPositions
+  refine Finset.card_le_card_of_injOn Prod.snd ?_ ?_
+  · intro p hp
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq] at hp
+    obtain ⟨hpZ, hv, hu⟩ := hp
+    have hμ := hl p.1 p.2 hpZ hv
+    simp only [Finset.coe_filter, Finset.mem_univ, true_and, Set.mem_ofPred_eq]
+    rintro ⟨i', hi', hlike⟩
+    have := (partner_eq_some_iff hs.matching i' p.2).1 hi'
+    have he : i' = p.1 := hs.matching i' p.1 p.2 this hμ
+    subst he
+    exact hu hlike.2
+  · intro p hp q hq he
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq] at hp hq
+    have h1 := hl p.1 p.2 hp.1 hp.2.1
+    have h2 := hl q.1 q.2 hq.1 hq.2.1
+    rw [← he] at h2
+    exact Prod.ext (hs.matching _ _ _ h1 h2) he
+theorem liked_card (I : Instance n m) (ω : ValueTable n m) {s : State n m} (hs : Inv I ω s)
+    (hl : ∀ i j, (i, j) ∈ s.Z → (I.V i j < ω.1 i j ↔ s.μ i = some j)) :
+    (likedCells I ω s.Z).card + unmatchedPositions s.μ = m := by
+  have hsplit := Finset.card_filter_add_card_filter_not (s := (Finset.univ : Finset (Fin m)))
+    (fun j => partner s.μ j = none)
+  rw [Finset.card_univ, Fintype.card_fin] at hsplit
+  unfold unmatchedPositions
+  suffices hc : (likedCells I ω s.Z).card =
+      (Finset.univ.filter fun j : Fin m => ¬ partner s.μ j = none).card by omega
+  unfold likedCells
+  refine Finset.card_nbij Prod.snd ?_ ?_ ?_
+  · intro p hp
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq] at hp
+    have hμ := (hl p.1 p.2 hp.1).1 hp.2
+    simp only [Finset.coe_filter, Finset.mem_univ, true_and, Set.mem_ofPred_eq]
+    rw [(partner_eq_some_iff hs.matching p.1 p.2).2 hμ]; simp
+  · intro p hp q hq he
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq] at hp hq
+    have h1 := (hl p.1 p.2 hp.1).1 hp.2
+    have h2 := (hl q.1 q.2 hq.1).1 hq.2
+    rw [← he] at h2
+    exact Prod.ext (hs.matching _ _ _ h1 h2) he
+  · intro j hj
+    simp only [Finset.coe_filter, Finset.mem_univ, true_and, Set.mem_ofPred_eq] at hj
+    obtain ⟨i, hi⟩ := Option.ne_none_iff_exists'.1 hj
+    have hμ := Basic.partner_spec hi
+    have hZ := hs.matchedZ i j hμ
+    refine ⟨(i, j), ?_, rfl⟩
+    simp only [Finset.coe_filter, Set.mem_ofPred_eq]
+    exact ⟨hZ, (hl i j hZ).2 hμ⟩
+end InterviewSched
+
+end IS_Basic
+
+section IS_Meas
+set_option autoImplicit false
+open Classical MeasureTheory
+open scoped ENNReal
+namespace InterviewSched
+variable {n m : ℕ}
+def DMeas {Ω α : Type*} [MeasurableSpace Ω] (f : Ω → α) : Prop :=
+  ∀ a, MeasurableSet {ω | f ω = a}
+theorem DMeas.const {Ω α : Type*} [MeasurableSpace Ω] (a : α) : DMeas (fun _ : Ω => a) := by
+  intro b; exact MeasurableSet.const _
+theorem DMeas.bind {Ω α β : Type*} [MeasurableSpace Ω] [Countable α] {f : Ω → α}
+    {g : α → Ω → β} (hf : DMeas f) (hg : ∀ a, DMeas (g a)) : DMeas (fun ω => g (f ω) ω) := by
+  intro b
+  have : {ω | g (f ω) ω = b} = ⋃ a, {ω | f ω = a} ∩ {ω | g a ω = b} := by
+    ext ω; simp
+  rw [this]; exact MeasurableSet.iUnion fun a => (hf a).inter (hg a b)
+theorem DMeas.comp {Ω α β : Type*} [MeasurableSpace Ω] [Countable α] {f : Ω → α} (hf : DMeas f)
+    (h : α → β) : DMeas (fun ω => h (f ω)) :=
+  DMeas.bind (g := fun a _ => h a) hf (fun a => DMeas.const (h a))
+theorem DMeas.ite {Ω α : Type*} [MeasurableSpace Ω] {p : Ω → Prop} (hp : MeasurableSet {ω | p ω})
+    {f g : Ω → α} (hf : DMeas f) (hg : DMeas g) : DMeas (fun ω => if p ω then f ω else g ω) := by
+  intro a
+  have : {ω | (if p ω then f ω else g ω) = a} =
+      ({ω | p ω} ∩ {ω | f ω = a}) ∪ ({ω | p ω}ᶜ ∩ {ω | g ω = a}) := by
+    ext ω; by_cases h : p ω <;> simp [h]
+  rw [this]; exact (hp.inter (hf a)).union (hp.compl.inter (hg a))
+theorem DMeas.decide {Ω : Type*} [MeasurableSpace Ω] {p : Ω → Prop}
+    (hp : MeasurableSet {ω | p ω}) : DMeas (fun ω => decide (p ω)) := by
+  intro b
+  cases b
+  · have : {ω | Decidable.decide (p ω) = false} = {ω | p ω}ᶜ := by ext ω; simp
+    rw [this]; exact hp.compl
+  · have : {ω | Decidable.decide (p ω) = true} = {ω | p ω} := by ext ω; simp
+    rw [this]; exact hp
+theorem DMeas.measurable {Ω α : Type*} [MeasurableSpace Ω] [MeasurableSpace α]
+    [DiscreteMeasurableSpace α] [Countable α] {f : Ω → α} (hf : DMeas f) : Measurable f := by
+  intro s _
+  have : f ⁻¹' s = ⋃ a ∈ s, {ω | f ω = a} := by ext ω; simp
+  rw [this]; exact MeasurableSet.biUnion (Set.to_countable s) fun a _ => hf a
+theorem DMeas.of_measurable {Ω α : Type*} [MeasurableSpace Ω] [MeasurableSpace α]
+    [MeasurableSingletonClass α] {f : Ω → α} (hf : Measurable f) : DMeas f :=
+  fun a => hf (measurableSet_singleton a)
+theorem DMeas.prodMk {Ω α β : Type*} [MeasurableSpace Ω] [Countable α] [Countable β]
+    {f : Ω → α} {g : Ω → β} (hf : DMeas f) (hg : DMeas g) : DMeas (fun ω => (f ω, g ω)) := by
+  rintro ⟨a, b⟩
+  have : {ω | (f ω, g ω) = (a, b)} = {ω | f ω = a} ∩ {ω | g ω = b} := by
+    ext ω; simp [Prod.ext_iff]
+  rw [this]; exact (hf a).inter (hg b)
+theorem measurable_vZ (I : Instance n m) (Z : InterviewSet n m) (i : Fin n) (j : Fin m) :
+    Measurable (fun ω : ValueTable n m => vZ I ω Z i j) := by
+  by_cases h : (i, j) ∈ Z
+  · simp only [vZ, h, if_true]
+    exact (measurable_pi_apply j).comp ((measurable_pi_apply i).comp measurable_fst)
+  · simp only [vZ, h, if_false]; exact measurable_const
+theorem measurable_uZ (I : Instance n m) (Z : InterviewSet n m) (j : Fin m) (i : Fin n) :
+    Measurable (fun ω : ValueTable n m => uZ I ω Z j i) := by
+  by_cases h : (i, j) ∈ Z
+  · simp only [uZ, h, if_true]
+    exact (measurable_pi_apply i).comp ((measurable_pi_apply j).comp measurable_snd)
+  · simp only [uZ, h, if_false]; exact measurable_const
+theorem measurableSet_likesApp (I : Instance n m) (Z : InterviewSet n m) (i : Fin n) (j : Fin m) :
+    MeasurableSet {ω : ValueTable n m | LikesApp I ω Z i j} := by
+  by_cases h : (i, j) ∈ Z
+  · simp only [LikesApp, h, true_and]
+    exact measurableSet_lt measurable_const
+      ((measurable_pi_apply j).comp ((measurable_pi_apply i).comp measurable_fst))
+  · simp only [LikesApp, h, false_and, Set.ofPred_false]; exact MeasurableSet.empty
+theorem measurableSet_likesPos (I : Instance n m) (Z : InterviewSet n m) (j : Fin m) (i : Fin n) :
+    MeasurableSet {ω : ValueTable n m | LikesPos I ω Z j i} := by
+  by_cases h : (i, j) ∈ Z
+  · simp only [LikesPos, h, true_and]
+    exact measurableSet_lt measurable_const
+      ((measurable_pi_apply i).comp ((measurable_pi_apply j).comp measurable_snd))
+  · simp only [LikesPos, h, false_and, Set.ofPred_false]; exact MeasurableSet.empty
+theorem measurableSet_noTie (I : Instance n m) : MeasurableSet {ω : ValueTable n m | NoTie I ω} := by
+  simp only [NoTie, Set.ofPred_forall, Set.ofPred_and]
+  refine MeasurableSet.iInter fun i => MeasurableSet.iInter fun j => ?_
+  refine MeasurableSet.inter ?_ ?_
+  · exact (measurableSet_eq_fun
+      ((measurable_pi_apply j).comp ((measurable_pi_apply i).comp measurable_fst))
+      measurable_const).compl
+  · exact (measurableSet_eq_fun
+      ((measurable_pi_apply i).comp ((measurable_pi_apply j).comp measurable_snd))
+      measurable_const).compl
+theorem measurableSet_hasLike (I : Instance n m) (Z : InterviewSet n m) (i : Fin n) :
+    MeasurableSet {ω : ValueTable n m | HasLike I ω Z i} := by
+  simp only [HasLike, Set.ofPred_exists]
+  exact MeasurableSet.iUnion fun j => measurableSet_likesApp I Z i j
+namespace Meas
+theorem foldl {Ω α β : Type*} [MeasurableSpace Ω] [Countable α] (F : Ω → α → β → α)
+    (l : List β) (init : Ω → α) (hinit : DMeas init) (hF : ∀ a b, DMeas (fun ω => F ω a b)) :
+    DMeas (fun ω => l.foldl (F ω) (init ω)) := by
+  induction l generalizing init with
+  | nil => exact hinit
+  | cons b l ih =>
+    exact ih (fun ω => F ω (init ω) b) (DMeas.bind (g := fun a ω => F ω a b) hinit fun a => hF a b)
+theorem ite {Ω α : Type*} [MeasurableSpace Ω] {p : Ω → Prop} {inst : ∀ ω, Decidable (p ω)}
+    (hp : MeasurableSet {ω | p ω}) {f g : Ω → α} (hf : DMeas f) (hg : DMeas g) :
+    DMeas (fun ω => @_root_.ite _ (p ω) (inst ω) (f ω) (g ω)) := by
+  intro a
+  have : {ω | @_root_.ite _ (p ω) (inst ω) (f ω) (g ω) = a} =
+      ({ω | p ω} ∩ {ω | f ω = a}) ∪ ({ω | p ω}ᶜ ∩ {ω | g ω = a}) := by
+    ext ω; by_cases h : p ω <;> simp [h]
+  rw [this]; exact (hp.inter (hf a)).union (hp.compl.inter (hg a))
+variable {n m : ℕ}
+theorem vlt (I : Instance n m) (Z : InterviewSet n m) (i : Fin n) (a b : Fin m) :
+    MeasurableSet {ω : ValueTable n m | vZ I ω Z i a < vZ I ω Z i b} :=
+  measurableSet_lt (measurable_vZ I Z i a) (measurable_vZ I Z i b)
+theorem veq (I : Instance n m) (Z : InterviewSet n m) (i : Fin n) (a b : Fin m) :
+    MeasurableSet {ω : ValueTable n m | vZ I ω Z i a = vZ I ω Z i b} :=
+  measurableSet_eq_fun (measurable_vZ I Z i a) (measurable_vZ I Z i b)
+theorem pp_lt (I : Instance n m) (Z : InterviewSet n m) (μ : Matching n m) (a b : Fin m) :
+    MeasurableSet {ω : ValueTable n m | posVal I ω Z μ a < posVal I ω Z μ b} := by
+  unfold posVal
+  cases ha : partner μ a <;> cases hb : partner μ b <;> simp only
+  · simp
+  · simp
+  · simp
+  · simp only [WithBot.coe_lt_coe]; exact measurableSet_lt (measurable_uZ I Z _ _) (measurable_uZ I Z _ _)
+theorem pu_lt (I : Instance n m) (Z : InterviewSet n m) (μ : Matching n m) (j : Fin m) (i : Fin n) :
+    MeasurableSet {ω : ValueTable n m | posVal I ω Z μ j < ((uZ I ω Z j i : ℝ) : WithBot ℝ)} := by
+  unfold posVal
+  cases ha : partner μ j <;> simp only
+  · simp
+  · simp only [WithBot.coe_lt_coe]; exact measurableSet_lt (measurable_uZ I Z _ _) (measurable_uZ I Z _ _)
+theorem up_le (I : Instance n m) (Z : InterviewSet n m) (μ : Matching n m) (j : Fin m) (i : Fin n) :
+    MeasurableSet {ω : ValueTable n m | ((uZ I ω Z j i : ℝ) : WithBot ℝ) ≤ posVal I ω Z μ j} := by
+  have : {ω : ValueTable n m | ((uZ I ω Z j i : ℝ) : WithBot ℝ) ≤ posVal I ω Z μ j} =
+      {ω : ValueTable n m | posVal I ω Z μ j < ((uZ I ω Z j i : ℝ) : WithBot ℝ)}ᶜ := by
+    ext ω; simp
+  rw [this]; exact (pu_lt I Z μ j i).compl
+theorem pick (I : Instance n m) (s : State n m) (i : Fin n) :
+    DMeas (fun ω : ValueTable n m => pickPosition I ω s i) := by
+  unfold pickPosition
+  refine foldl _ _ _ (DMeas.const none) ?_
+  intro best j
+  by_cases hr : (i, j) ∈ s.rej
+  · simp only [hr, if_true]; exact DMeas.const _
+  · simp only [hr, if_false]
+    cases best with
+    | none => exact DMeas.const _
+    | some b =>
+      exact ite ((vlt I s.Z i b j).union ((veq I s.Z i j b).inter (pp_lt I s.Z s.μ j b)))
+        (DMeas.const _) (DMeas.const _)
+noncomputable def stepBody (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (j : Fin m) : Option (StepInfo n m × State n m) :=
+  if (i, j) ∉ s.Z ∧ posVal I ω s.Z s.μ j < ((uZ I ω s.Z j i : ℝ) : WithBot ℝ) then
+    some (⟨i, j, Act.interview⟩, { s with Z := insert (i, j) s.Z })
+  else if ((uZ I ω s.Z j i : ℝ) : WithBot ℝ) ≤ posVal I ω s.Z s.μ j then
+    some (⟨i, j, if (i, j) ∈ s.Z then Act.proposalRejected else Act.rejectNoInterview⟩,
+      { s with rej := insert (i, j) s.rej })
+  else
+    some (⟨i, j, Act.proposalAccepted⟩,
+      { s with
+        μ := acceptInto s.μ i j
+        rej := match partner s.μ j with
+          | none => s.rej
+          | some i' => insert (i', j) s.rej })
+theorem step_eq (I : Instance n m) (ω : ValueTable n m) (s : State n m) :
+    step I ω s = match selectApplicant s with
+      | none => none
+      | some i => (pickPosition I ω s i).bind (stepBody I ω s i) := by
+  unfold step
+  rcases h : selectApplicant s with _ | i
+  · rfl
+  · rcases h2 : pickPosition I ω s i with _ | j
+    · simp only [h2, Option.bind_none]
+    · simp only [h2, Option.bind_some]; rfl
+theorem stepBody_dmeas (I : Instance n m) (s : State n m) (i : Fin n) (j : Fin m) :
+    DMeas (fun ω : ValueTable n m => stepBody I ω s i j) := by
+  unfold stepBody
+  by_cases hz : (i, j) ∈ s.Z
+  · simp only [hz, not_true_eq_false, false_and, if_false]
+    exact ite (up_le I s.Z s.μ j i) (DMeas.const _) (DMeas.const _)
+  · simp only [hz, not_false_eq_true, true_and]
+    exact ite (pu_lt I s.Z s.μ j i) (DMeas.const _)
+      (ite (up_le I s.Z s.μ j i) (DMeas.const _) (DMeas.const _))
+theorem daTop_dmeas (I : Instance n m) (L : PrefLists n m) (s : State n m) (i : Fin n) :
+    DMeas (fun ω : ValueTable n m => daTop I ω L s i) := by
+  unfold daTop
+  refine foldl _ _ _ (DMeas.const none) ?_
+  intro best j
+  by_cases hr : (i, j) ∈ L ∧ (i, j) ∉ s.rej
+  · simp only [hr]
+    cases best with
+    | none => exact DMeas.const _
+    | some b => exact ite (vlt I s.Z i b j) (DMeas.const _) (DMeas.const _)
+  · simp only [hr, if_false]; exact DMeas.const _
+noncomputable def daBody (I : Instance n m) (ω : ValueTable n m) (s : State n m) (i : Fin n)
+    (j : Fin m) : Option (StepInfo n m × State n m) :=
+  if posVal I ω s.Z s.μ j < ((uZ I ω s.Z j i : ℝ) : WithBot ℝ) then
+    some (⟨i, j, Act.proposalAccepted⟩,
+      { s with
+        μ := acceptInto s.μ i j
+        rej := match partner s.μ j with
+          | none => s.rej
+          | some i' => insert (i', j) s.rej })
+  else
+    some (⟨i, j, Act.proposalRejected⟩, { s with rej := insert (i, j) s.rej })
+theorem daStep_eq (I : Instance n m) (ω : ValueTable n m) (L : PrefLists n m) (s : State n m) :
+    daStep I ω L s = match (List.finRange n).find?
+        (fun i => decide (s.μ i = none ∧ ∃ j, (i, j) ∈ L ∧ (i, j) ∉ s.rej)) with
+      | none => none
+      | some i => (daTop I ω L s i).bind (daBody I ω s i) := by
+  unfold daStep
+  rcases h : (List.finRange n).find?
+      (fun i => decide (s.μ i = none ∧ ∃ j, (i, j) ∈ L ∧ (i, j) ∉ s.rej)) with _ | i
+  · rfl
+  · rcases h2 : daTop I ω L s i with _ | j
+    · simp only [h2, Option.bind_none]
+    · simp only [h2, Option.bind_some]; rfl
+theorem step_Z_mono (I : Instance n m) (ω : ValueTable n m) {s s' : State n m}
+    {e : StepInfo n m} (h : step I ω s = some (e, s')) : s.Z ⊆ s'.Z := by
+  rw [step_eq] at h
+  rcases hs : selectApplicant s with _ | i
+  · simp [hs] at h
+  · simp only [hs] at h
+    rcases hp : pickPosition I ω s i with _ | j
+    · simp [hp] at h
+    · simp only [hp, Option.bind_some, stepBody] at h
+      split_ifs at h <;> (simp only [Option.some.injEq, Prod.mk.injEq] at h; obtain ⟨-, rfl⟩ := h)
+      all_goals first | exact Finset.subset_insert _ _ | exact subset_rfl
+end Meas
+theorem dmeas_step (I : Instance n m) (s : State n m) :
+    DMeas (fun ω : ValueTable n m => step I ω s) := by
+  simp only [Meas.step_eq]
+  cases selectApplicant s with
+  | none => exact DMeas.const _
+  | some i =>
+    exact DMeas.bind (g := fun o ω => Option.bind o (Meas.stepBody I ω s i)) (Meas.pick I s i)
+      fun o => by
+        cases o with
+        | none => exact DMeas.const _
+        | some j => exact Meas.stepBody_dmeas I s i j
+theorem dmeas_daStep (I : Instance n m) (L : PrefLists n m) (s : State n m) :
+    DMeas (fun ω : ValueTable n m => daStep I ω L s) := by
+  simp only [Meas.daStep_eq]
+  cases (List.finRange n).find? (fun i => decide (s.μ i = none ∧ ∃ j, (i, j) ∈ L ∧ (i, j) ∉ s.rej)) with
+  | none => exact DMeas.const _
+  | some i =>
+    exact DMeas.bind (g := fun o ω => Option.bind o (Meas.daBody I ω s i)) (Meas.daTop_dmeas I L s i)
+      fun o => by
+        cases o with
+        | none => exact DMeas.const _
+        | some j =>
+          exact Meas.ite (Meas.pu_lt I s.Z s.μ j i) (DMeas.const _) (DMeas.const _)
+theorem dmeas_truncatedLists (I : Instance n m) (Z : InterviewSet n m) :
+    DMeas (fun ω : ValueTable n m => truncatedLists I ω Z) := by
+  let P : ValueTable n m → Fin n × Fin m → Prop := fun ω p =>
+    ∀ j', (p.1, j') ∉ Z → RanksAbove I ω Z p.1 p.2 j'
+  have hP : ∀ p, MeasurableSet {ω | P ω p} := by
+    intro p
+    have : {ω | P ω p} = ⋂ j', {ω | (p.1, j') ∉ Z → RanksAbove I ω Z p.1 p.2 j'} := by
+      ext ω; simp [P]
+    rw [this]
+    refine MeasurableSet.iInter fun j' => ?_
+    by_cases hj : (p.1, j') ∈ Z
+    · convert MeasurableSet.univ using 1
+      ext ω; simp [hj]
+    · convert (Meas.vlt I Z p.1 j' p.2).union
+        ((Meas.veq I Z p.1 p.2 j').inter (MeasurableSet.const (p.2 < j'))) using 1
+      ext ω; simp [hj, RanksAbove]
+  have hD : DMeas (fun ω => fun p => decide (P ω p)) := by
+    intro v
+    have : {ω | (fun p => decide (P ω p)) = v} = ⋂ p, {ω | decide (P ω p) = v p} := by
+      ext ω; simp [funext_iff]
+    rw [this]
+    refine MeasurableSet.iInter fun p => ?_
+    cases v p
+    · convert (hP p).compl using 1; ext ω; simp
+    · convert (hP p) using 1; ext ω; simp
+  have heq : (fun ω : ValueTable n m => truncatedLists I ω Z) =
+      fun ω => (fun v : Fin n × Fin m → Bool => Z.filter fun p => v p = true)
+        (fun p => decide (P ω p)) := by
+    funext ω; ext p; simp [truncatedLists, P]
+  rw [heq]; exact DMeas.comp hD (fun v : Fin n × Fin m → Bool => Z.filter fun p => v p = true)
+theorem measurable_stateAt (I : Instance n m) (s₀ : State n m) (t : ℕ) :
+    Measurable (fun ω : ValueTable n m => stateAt I ω s₀ t) := by
+  refine DMeas.measurable ?_
+  induction t with
+  | zero => exact DMeas.const _
+  | succ t ih =>
+    have heq : (fun ω : ValueTable n m => stateAt I ω s₀ (t + 1)) = fun ω =>
+        (fun (a : State n m) ω => match step I ω a with
+          | none => a
+          | some (_, s') => s') (stateAt I ω s₀ t) ω := by
+      funext ω; rfl
+    rw [heq]
+    refine DMeas.bind (g := fun (a : State n m) ω => match step I ω a with
+          | none => a
+          | some (_, s') => s') ih fun a => ?_
+    exact DMeas.bind (g := fun o _ => match o with
+      | none => a
+      | some (_, s') => s') (dmeas_step I a) fun o => DMeas.const _
+theorem measurable_finalState (I : Instance n m) (s₀ : State n m) :
+    Measurable (fun ω : ValueTable n m => finalState I ω s₀) :=
+  measurable_stateAt I s₀ (fuel1 n m)
+theorem agree_vZ {I : Instance n m} {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : vZ I ω Z = vZ I ω' Z := by
+  funext i j
+  by_cases hm : (i, j) ∈ Z
+  · simp [vZ, hm, (h _ hm).1]
+  · simp [vZ, hm]
+theorem agree_uZ {I : Instance n m} {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : uZ I ω Z = uZ I ω' Z := by
+  funext j i
+  by_cases hm : (i, j) ∈ Z
+  · simp [uZ, hm, (h _ hm).2]
+  · simp [uZ, hm]
+theorem agree_posVal {I : Instance n m} {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : posVal I ω Z = posVal I ω' Z := by
+  funext μ j
+  simp only [posVal, agree_uZ (I := I) h]
+theorem agree_appVal {I : Instance n m} {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : appVal I ω Z = appVal I ω' Z := by
+  funext μ i
+  simp only [appVal, agree_vZ (I := I) h]
+theorem agree_likesApp {I : Instance n m} {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') (i : Fin n) (j : Fin m) : LikesApp I ω Z i j ↔ LikesApp I ω' Z i j := by
+  unfold LikesApp
+  constructor
+  · rintro ⟨hm, hl⟩; exact ⟨hm, (h _ hm).1 ▸ hl⟩
+  · rintro ⟨hm, hl⟩; exact ⟨hm, (h _ hm).1 ▸ hl⟩
+theorem agree_likesPos {I : Instance n m} {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') (j : Fin m) (i : Fin n) : LikesPos I ω Z j i ↔ LikesPos I ω' Z j i := by
+  unfold LikesPos
+  constructor
+  · rintro ⟨hm, hl⟩; exact ⟨hm, (h _ hm).2 ▸ hl⟩
+  · rintro ⟨hm, hl⟩; exact ⟨hm, (h _ hm).2 ▸ hl⟩
+theorem agree_mono {Z Z' : InterviewSet n m} {ω ω' : ValueTable n m} (h : AgreeOn Z' ω ω')
+    (hZ : Z ⊆ Z') : AgreeOn Z ω ω' := fun p hp => h p (hZ hp)
+theorem agree_symm {Z : InterviewSet n m} {ω ω' : ValueTable n m} (h : AgreeOn Z ω ω') :
+    AgreeOn Z ω' ω := fun p hp => ⟨(h p hp).1.symm, (h p hp).2.symm⟩
+theorem step_agree (I : Instance n m) (s : State n m) {ω ω' : ValueTable n m}
+    (h : AgreeOn s.Z ω ω') : step I ω s = step I ω' s := by
+  have e1 := agree_vZ (I := I) h
+  have e2 := agree_uZ (I := I) h
+  have e3 := agree_posVal (I := I) h
+  simp only [step, pickPosition, e1, e2, e3]
+theorem daStep_agree (I : Instance n m) (L : PrefLists n m) (s : State n m)
+    {ω ω' : ValueTable n m} (h : AgreeOn s.Z ω ω') : daStep I ω L s = daStep I ω' L s := by
+  have e1 := agree_vZ (I := I) h
+  have e2 := agree_uZ (I := I) h
+  have e3 := agree_posVal (I := I) h
+  simp only [daStep, daTop, e1, e2, e3]
+theorem truncatedLists_agree (I : Instance n m) (Z : InterviewSet n m) {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : truncatedLists I ω Z = truncatedLists I ω' Z := by
+  have e1 := agree_vZ (I := I) h
+  unfold truncatedLists RanksAbove; rw [e1]
+theorem stateAt_pred (I : Instance n m) (s₀ : State n m) (t : ℕ) {ω ω' : ValueTable n m}
+    (h : AgreeOn (stateAt I ω s₀ t).Z ω ω') :
+    stateAt I ω' s₀ t = stateAt I ω s₀ t ∧ stateAt I ω' s₀ (t + 1) = stateAt I ω s₀ (t + 1) := by
+  have mono : ∀ t, (stateAt I ω s₀ t).Z ⊆ (stateAt I ω s₀ (t + 1)).Z := by
+    intro t
+    show (stateAt I ω s₀ t).Z ⊆ (match step I ω (stateAt I ω s₀ t) with
+      | none => stateAt I ω s₀ t
+      | some (_, s') => s').Z
+    rcases hs : step I ω (stateAt I ω s₀ t) with _ | ⟨e, s'⟩
+    · exact subset_rfl
+    · exact Meas.step_Z_mono I ω hs
+  have key : ∀ t, AgreeOn (stateAt I ω s₀ t).Z ω ω' → stateAt I ω' s₀ t = stateAt I ω s₀ t := by
+    intro t
+    induction t with
+    | zero => intro _; rfl
+    | succ t ih =>
+      intro h
+      have h' := agree_mono h (mono t)
+      have e := ih h'
+      show (match step I ω' (stateAt I ω' s₀ t) with
+        | none => stateAt I ω' s₀ t
+        | some (_, s') => s') = (match step I ω (stateAt I ω s₀ t) with
+        | none => stateAt I ω s₀ t
+        | some (_, s') => s')
+      rw [e, step_agree I _ h']
+  refine ⟨key t h, ?_⟩
+  have e := key t h
+  show (match step I ω' (stateAt I ω' s₀ t) with
+    | none => stateAt I ω' s₀ t
+    | some (_, s') => s') = (match step I ω (stateAt I ω s₀ t) with
+    | none => stateAt I ω s₀ t
+    | some (_, s') => s')
+  rw [e, step_agree I _ h]
+end InterviewSched
+
+end IS_Meas
+
+section IS_Prob
+set_option autoImplicit false
+open Classical MeasureTheory
+open scoped ENNReal
+namespace InterviewSched
+variable {n m : ℕ}
+namespace Prob
+theorem lmarg_idem {δ : Type*} [DecidableEq δ] {X : δ → Type*} [∀ i, MeasurableSpace (X i)]
+    (μ : ∀ i, Measure (X i)) [∀ i, IsProbabilityMeasure (μ i)] (i : δ)
+    (f : (∀ i, X i) → ℝ≥0∞) :
+    lmarginal μ {i} (lmarginal μ {i} f) = lmarginal μ {i} f := by
+  ext x
+  rw [lmarginal_singleton (μ := μ) (lmarginal μ {i} f) i]
+  simp only
+  simp_rw [lmarginal_update_of_mem (μ := μ) (Finset.mem_singleton_self i)]
+  simp [lintegral_const, measure_univ]
+theorem pi_resample {δ : Type*} [Fintype δ] [DecidableEq δ] {X : δ → Type*}
+    [∀ i, MeasurableSpace (X i)]
+    (μ : ∀ i, Measure (X i)) [∀ i, IsProbabilityMeasure (μ i)] (i : δ)
+    (f : (∀ i, X i) → ℝ≥0∞) (hf : Measurable f) :
+    ∫⁻ x, f x ∂Measure.pi μ = ∫⁻ x, ∫⁻ y, f (Function.update x i y) ∂μ i ∂Measure.pi μ := by
+  have h := lintegral_eq_of_lmarginal_eq (μ := μ) {i} hf (hf.lmarginal μ) (lmarg_idem μ i f).symm
+  rw [h]
+  congr 1
+  ext x
+  rw [lmarginal_singleton]
+theorem pi2_resample {α β : Type*} [Fintype α] [DecidableEq α] [Fintype β] [DecidableEq β]
+    (ν : α → β → Measure ℝ) [∀ a b, IsProbabilityMeasure (ν a b)] (a : α) (b : β)
+    (f : (α → β → ℝ) → ℝ≥0∞) (hf : Measurable f) :
+    ∫⁻ x, f x ∂Measure.pi (fun a => Measure.pi (ν a)) =
+      ∫⁻ x, ∫⁻ y, f (Function.update x a (Function.update (x a) b y)) ∂ν a b
+        ∂Measure.pi (fun a => Measure.pi (ν a)) := by
+  have hm : Measurable (fun q : (α → β → ℝ) × ℝ =>
+      f (Function.update q.1 a (Function.update (q.1 a) b q.2))) := by
+    fun_prop
+  let ψ : (α → β → ℝ) → ℝ≥0∞ := fun g =>
+    ∫⁻ y, f (Function.update g a (Function.update (g a) b y)) ∂ν a b
+  have hψ : Measurable ψ := hm.lintegral_prod_right'
+  rw [pi_resample (fun a => Measure.pi (ν a)) a f hf,
+    pi_resample (fun a => Measure.pi (ν a)) a ψ hψ]
+  refine lintegral_congr (fun x => ?_)
+  have h1 : Measurable (fun z : β → ℝ => f (Function.update x a z)) :=
+    hf.comp (measurable_update x)
+  rw [pi_resample (ν a) b _ h1]
+  refine lintegral_congr (fun z => ?_)
+  simp only [ψ, Function.update_idem, Function.update_self]
+theorem lawA_resample {α β : Type*} [Fintype α] [DecidableEq α] [Fintype β] [DecidableEq β]
+    {γ : Type*} [MeasurableSpace γ]
+    (ν : α → β → Measure ℝ) [∀ a b, IsProbabilityMeasure (ν a b)] (ρ : Measure γ)
+    [IsProbabilityMeasure ρ] (a : α) (b : β)
+    (g : (α → β → ℝ) × γ → ℝ≥0∞) (hg : Measurable g) :
+    ∫⁻ z, g z ∂(Measure.pi (fun a => Measure.pi (ν a))).prod ρ =
+      ∫⁻ z, ∫⁻ y, g (Function.update z.1 a (Function.update (z.1 a) b y), z.2) ∂ν a b
+        ∂(Measure.pi (fun a => Measure.pi (ν a))).prod ρ := by
+  have hm : Measurable (fun z : (α → β → ℝ) × γ =>
+      ∫⁻ y, g (Function.update z.1 a (Function.update (z.1 a) b y), z.2) ∂ν a b) :=
+    Measurable.lintegral_prod_right' (f := fun q : ((α → β → ℝ) × γ) × ℝ =>
+      g (Function.update q.1.1 a (Function.update (q.1.1 a) b q.2), q.1.2)) (by fun_prop)
+  rw [lintegral_prod_symm _ hg.aemeasurable, lintegral_prod_symm _ hm.aemeasurable]
+  refine lintegral_congr (fun c => ?_)
+  exact pi2_resample ν a b (fun x => g (x, c)) (by fun_prop)
+theorem lawB_resample {α β : Type*} [Fintype α] [DecidableEq α] [Fintype β] [DecidableEq β]
+    {γ : Type*} [MeasurableSpace γ]
+    (ν : α → β → Measure ℝ) [∀ a b, IsProbabilityMeasure (ν a b)] (ρ : Measure γ)
+    [IsProbabilityMeasure ρ] (a : α) (b : β)
+    (g : γ × (α → β → ℝ) → ℝ≥0∞) (hg : Measurable g) :
+    ∫⁻ z, g z ∂ρ.prod (Measure.pi (fun a => Measure.pi (ν a))) =
+      ∫⁻ z, ∫⁻ y, g (z.1, Function.update z.2 a (Function.update (z.2 a) b y)) ∂ν a b
+        ∂ρ.prod (Measure.pi (fun a => Measure.pi (ν a))) := by
+  have hm : Measurable (fun z : γ × (α → β → ℝ) =>
+      ∫⁻ y, g (z.1, Function.update z.2 a (Function.update (z.2 a) b y)) ∂ν a b) :=
+    Measurable.lintegral_prod_right' (f := fun q : (γ × (α → β → ℝ)) × ℝ =>
+      g (q.1.1, Function.update q.1.2 a (Function.update (q.1.2 a) b q.2))) (by fun_prop)
+  rw [lintegral_prod _ hg.aemeasurable, lintegral_prod _ hm.aemeasurable]
+  refine lintegral_congr (fun c => ?_)
+  exact pi2_resample ν a b (fun x => g (c, x)) (by fun_prop)
+end Prob
+noncomputable def cellLaw (I : Instance n m) (p : Fin n × Fin m) : Measure (ℝ × ℝ) :=
+  (I.F p.1 p.2 : Measure ℝ).prod (I.G p.2 p.1 : Measure ℝ)
+def setCell (ω : ValueTable n m) (p : Fin n × Fin m) (x : ℝ × ℝ) : ValueTable n m :=
+  (Function.update ω.1 p.1 (Function.update (ω.1 p.1) p.2 x.1),
+   Function.update ω.2 p.2 (Function.update (ω.2 p.2) p.1 x.2))
+def cellVal (ω : ValueTable n m) (p : Fin n × Fin m) : ℝ × ℝ := (ω.1 p.1 p.2, ω.2 p.2 p.1)
+instance (I : Instance n m) (p : Fin n × Fin m) : IsProbabilityMeasure (cellLaw I p) := by
+  unfold cellLaw; infer_instance
+theorem cellVal_setCell (ω : ValueTable n m) (p : Fin n × Fin m) (x : ℝ × ℝ) :
+    cellVal (setCell ω p x) p = x := by
+  simp [cellVal, setCell]
+theorem cellVal_setCell_ne (ω : ValueTable n m) (p q : Fin n × Fin m) (x : ℝ × ℝ) (h : q ≠ p) :
+    cellVal (setCell ω p x) q = cellVal ω q := by
+  obtain ⟨a, b⟩ := q; obtain ⟨c, d⟩ := p
+  simp only [cellVal, setCell, Function.update_apply]
+  by_cases h1 : a = c <;> by_cases h2 : b = d <;> simp_all
+theorem agree_setCell (ω : ValueTable n m) {Z : InterviewSet n m} {p : Fin n × Fin m}
+    (hp : p ∉ Z) (x : ℝ × ℝ) : AgreeOn Z ω (setCell ω p x) := by
+  intro q hq
+  have hne : q ≠ p := fun h => hp (h ▸ hq)
+  have := cellVal_setCell_ne ω p q x hne
+  simp only [cellVal, Prod.ext_iff] at this
+  exact ⟨this.1.symm, this.2.symm⟩
+theorem measurable_setCell (p : Fin n × Fin m) :
+    Measurable (fun q : ValueTable n m × (ℝ × ℝ) => setCell q.1 p q.2) := by
+  unfold setCell
+  fun_prop
+theorem resample (I : Instance n m) (p : Fin n × Fin m) (g : ValueTable n m → ℝ≥0∞)
+    (hg : Measurable g) :
+    ∫⁻ ω, g ω ∂I.law = ∫⁻ ω, ∫⁻ x, g (setCell ω p x) ∂(cellLaw I p) ∂I.law := by
+  have hA := Prob.lawA_resample (fun i j => (I.F i j : Measure ℝ))
+    (Measure.pi fun j => Measure.pi fun i => (I.G j i : Measure ℝ)) p.1 p.2 g hg
+  let h : ValueTable n m → ℝ≥0∞ := fun z =>
+    ∫⁻ y, g (Function.update z.1 p.1 (Function.update (z.1 p.1) p.2 y), z.2) ∂(I.F p.1 p.2 : Measure ℝ)
+  have hh : Measurable h :=
+    Measurable.lintegral_prod_right' (f := fun q : ValueTable n m × ℝ =>
+      g (Function.update q.1.1 p.1 (Function.update (q.1.1 p.1) p.2 q.2), q.1.2)) (by fun_prop)
+  have hB := Prob.lawB_resample (fun j i => (I.G j i : Measure ℝ))
+    (Measure.pi fun i => Measure.pi fun j => (I.F i j : Measure ℝ)) p.2 p.1 h hh
+  unfold Instance.law
+  rw [hA]
+  change ∫⁻ z, h z ∂_ = _
+  rw [hB]
+  refine lintegral_congr (fun ω => ?_)
+  simp only [h, cellLaw]
+  rw [lintegral_prod _ (by unfold setCell; fun_prop), lintegral_lintegral_swap (by fun_prop)]
+  rfl
+instance (I : Instance n m) : IsProbabilityMeasure I.law := by
+  unfold Instance.law; infer_instance
+theorem Prob.F_half (I : Instance n m) (i : Fin n) (j : Fin m) :
+    (I.F i j : Measure ℝ) {a | I.V i j < a} = 1 / 2 := I.F_median i j
+theorem Prob.G_half (I : Instance n m) (j : Fin m) (i : Fin n) :
+    (I.G j i : Measure ℝ) {a | I.U j i < a} = 1 / 2 := I.G_median j i
+theorem Prob.G_half_compl (I : Instance n m) (j : Fin m) (i : Fin n) :
+    (I.G j i : Measure ℝ) {a | I.U j i < a}ᶜ = 1 / 2 := by
+  have hm : MeasurableSet {a | I.U j i < a} := measurableSet_Ioi
+  rw [prob_compl_eq_one_sub hm, Prob.G_half]
+  simp [ENNReal.one_sub_inv_two]
+theorem Prob.F_half_compl (I : Instance n m) (i : Fin n) (j : Fin m) :
+    (I.F i j : Measure ℝ) {a | I.V i j < a}ᶜ = 1 / 2 := by
+  have hm : MeasurableSet {a | I.V i j < a} := measurableSet_Ioi
+  rw [prob_compl_eq_one_sub hm, Prob.F_half]
+  simp [ENNReal.one_sub_inv_two]
+theorem Prob.half_mul_half : (1 / 2 : ℝ≥0∞) * (1 / 2) = 1 / 4 := by
+  rw [one_div, one_div, ← ENNReal.mul_inv (by norm_num) (by norm_num)]; norm_num
+theorem cell_like_app (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.V p.1 p.2 < x.1} = 1 / 2 := by
+  have : {x : ℝ × ℝ | I.V p.1 p.2 < x.1} = {a | I.V p.1 p.2 < a} ×ˢ Set.univ := by
+    ext x; simp
+  rw [this, cellLaw, Measure.prod_prod, Prob.F_half]; simp
+theorem cell_like_pos (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.U p.2 p.1 < x.2} = 1 / 2 := by
+  have : {x : ℝ × ℝ | I.U p.2 p.1 < x.2} = Set.univ ×ˢ {a | I.U p.2 p.1 < a} := by
+    ext x; simp
+  rw [this, cellLaw, Measure.prod_prod, Prob.G_half]; simp
+theorem cell_like_both (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2} = 1 / 4 := by
+  have : {x : ℝ × ℝ | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2} =
+      {a | I.V p.1 p.2 < a} ×ˢ {a | I.U p.2 p.1 < a} := by
+    ext x; simp
+  rw [this, cellLaw, Measure.prod_prod, Prob.F_half, Prob.G_half, Prob.half_mul_half]
+theorem cell_like_app_not_pos (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.V p.1 p.2 < x.1 ∧ ¬ I.U p.2 p.1 < x.2} = 1 / 4 := by
+  have : {x : ℝ × ℝ | I.V p.1 p.2 < x.1 ∧ ¬ I.U p.2 p.1 < x.2} =
+      {a | I.V p.1 p.2 < a} ×ˢ {a | I.U p.2 p.1 < a}ᶜ := by
+    ext x; simp
+  rw [this, cellLaw, Measure.prod_prod, Prob.F_half, Prob.G_half_compl, Prob.half_mul_half]
+theorem Prob.law_fst_null (I : Instance n m) (i : Fin n) (j : Fin m) (c : ℝ) :
+    I.law {ω | ω.1 i j = c} = 0 := by
+  have h1 : {ω : ValueTable n m | ω.1 i j = c} = {f : Fin n → Fin m → ℝ | f i j = c} ×ˢ Set.univ := by
+    ext; simp
+  rw [h1, Instance.law, Measure.prod_prod]
+  have h2 : {f : Fin n → Fin m → ℝ | f i j = c} =
+      (Function.eval i) ⁻¹' ((Function.eval j) ⁻¹' {c}) := by ext; simp
+  rw [h2, (measurePreserving_eval _ i).measure_preimage (by
+      exact (measurableSet_singleton c |>.preimage (measurable_pi_apply j)).nullMeasurableSet),
+    (measurePreserving_eval _ j).measure_preimage (measurableSet_singleton c).nullMeasurableSet,
+    I.F_noAtoms]
+  simp
+theorem Prob.law_snd_null (I : Instance n m) (j : Fin m) (i : Fin n) (c : ℝ) :
+    I.law {ω | ω.2 j i = c} = 0 := by
+  have h1 : {ω : ValueTable n m | ω.2 j i = c} = Set.univ ×ˢ {f : Fin m → Fin n → ℝ | f j i = c} := by
+    ext; simp
+  rw [h1, Instance.law, Measure.prod_prod]
+  have h2 : {f : Fin m → Fin n → ℝ | f j i = c} =
+      (Function.eval j) ⁻¹' ((Function.eval i) ⁻¹' {c}) := by ext; simp
+  rw [h2, (measurePreserving_eval _ j).measure_preimage (by
+      exact (measurableSet_singleton c |>.preimage (measurable_pi_apply i)).nullMeasurableSet),
+    (measurePreserving_eval _ i).measure_preimage (measurableSet_singleton c).nullMeasurableSet,
+    I.G_noAtoms]
+  simp
+theorem noTie_ae (I : Instance n m) : I.law {ω | ¬ NoTie I ω} = 0 := by
+  have : {ω | ¬ NoTie I ω} ⊆ ⋃ i, ⋃ j,
+      ({ω : ValueTable n m | ω.1 i j = I.V i j} ∪ {ω | ω.2 j i = I.U j i}) := by
+    intro ω hω
+    simp only [NoTie, not_forall, not_and_or, not_not, Set.mem_ofPred_eq] at hω
+    obtain ⟨i, j, h⟩ := hω
+    simp only [Set.mem_iUnion, Set.mem_union, Set.mem_ofPred_eq]
+    exact ⟨i, j, h⟩
+  refine measure_mono_null this ?_
+  refine measure_iUnion_null (fun i => measure_iUnion_null (fun j => ?_))
+  exact measure_union_null (Prob.law_fst_null I i j _) (Prob.law_snd_null I j i _)
+structure Proc (tr : ℕ → ValueTable n m → State n m) : Prop where
+  init : ∀ ω ω', tr 0 ω = tr 0 ω'
+  pred : ∀ t ω ω', AgreeOn (tr t ω).Z ω ω' → tr (t + 1) ω' = tr (t + 1) ω
+  grow : ∀ t ω, (tr (t + 1) ω).Z = (tr t ω).Z ∨
+    ∃ p, p ∉ (tr t ω).Z ∧ (tr (t + 1) ω).Z = insert p (tr t ω).Z
+  meas : ∀ t, Measurable (tr t)
+namespace Prob
+theorem meas_fun_of {S : Type*} [MeasurableSpace S] [Countable S] [MeasurableSingletonClass S]
+    {β : Type*} [MeasurableSpace β] {g : ValueTable n m → S} (hg : Measurable g)
+    (F : S → ValueTable n m → β) (hF : ∀ s, Measurable (F s)) :
+    Measurable (fun ω => F (g ω) ω) :=
+  (measurable_from_prod_countable_right (f := fun q : S × ValueTable n m => F q.1 q.2) hF).comp
+    (hg.prodMk measurable_id)
+theorem meas_set_of {S : Type*} [MeasurableSpace S] [Countable S] [MeasurableSingletonClass S]
+    {g : ValueTable n m → S} (hg : Measurable g)
+    (P : S → ValueTable n m → Prop) (hP : ∀ s, MeasurableSet {ω | P s ω}) :
+    MeasurableSet {ω | P (g ω) ω} :=
+  measurableSet_setOfPred.2 (meas_fun_of hg (fun s ω => P s ω) (fun s => measurableSet_setOfPred.1 (hP s)))
+theorem agree_mono' {Z Z' : InterviewSet n m} {ω ω' : ValueTable n m} (h : AgreeOn Z ω ω')
+    (hZ : Z' ⊆ Z) : AgreeOn Z' ω ω' := fun p hp => h p (hZ hp)
+theorem setCell_setCell_self (ω : ValueTable n m) (p : Fin n × Fin m) (x : ℝ × ℝ) :
+    setCell (setCell ω p x) p (cellVal ω p) = ω := by
+  obtain ⟨a, b⟩ := ω
+  simp [setCell, cellVal]
+end Prob
+theorem Proc.mono_succ {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) (t : ℕ)
+    (ω : ValueTable n m) : (tr t ω).Z ⊆ (tr (t + 1) ω).Z := by
+  rcases hP.grow t ω with h | ⟨p, -, h⟩
+  · rw [h]
+  · rw [h]; exact Finset.subset_insert _ _
+theorem Proc.adapted {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) (t : ℕ)
+    {ω ω' : ValueTable n m} (h : AgreeOn (tr t ω).Z ω ω') : tr t ω' = tr t ω := by
+  cases t with
+  | zero => exact hP.init ω' ω
+  | succ t => exact hP.pred t ω ω' (Prob.agree_mono' h (hP.mono_succ t ω))
+theorem Proc.mono {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) {t t' : ℕ} (h : t ≤ t')
+    (ω : ValueTable n m) : (tr t ω).Z ⊆ (tr t' ω).Z := by
+  induction h with
+  | refl => exact subset_rfl
+  | step _ ih => exact ih.trans (hP.mono_succ _ ω)
+theorem Proc.frozen {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) {t : ℕ}
+    {ω : ValueTable n m} {p : Fin n × Fin m} (hp : p ∉ (tr t ω).Z) (x : ℝ × ℝ) {s : ℕ}
+    (hs : s ≤ t + 1) : tr s (setCell ω p x) = tr s ω := by
+  have hag : AgreeOn (tr t ω).Z ω (setCell ω p x) := agree_setCell ω hp x
+  rcases Nat.lt_or_ge s (t + 1) with h | h
+  · exact hP.adapted s (Prob.agree_mono' hag (hP.mono (by omega) ω))
+  · have : s = t + 1 := by omega
+    subst this
+    exact hP.pred t ω _ hag
+theorem Proc.measurableSet_at {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (P : State n m → ValueTable n m → Prop) (hPm : ∀ s, MeasurableSet {ω | P s ω}) (t : ℕ) :
+    MeasurableSet {ω | P (tr t ω) ω} :=
+  Prob.meas_set_of (hP.meas t) P hPm
+theorem Proc.measurableSet_exists {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (P : State n m → ValueTable n m → Prop) (hPm : ∀ s, MeasurableSet {ω | P s ω}) (T : ℕ) :
+    MeasurableSet {ω | ∃ t ≤ T, P (tr t ω) ω} := by
+  have : {ω | ∃ t ≤ T, P (tr t ω) ω} = ⋃ t, {ω | t ≤ T ∧ P (tr t ω) ω} := by
+    ext; simp
+  rw [this]
+  exact MeasurableSet.iUnion fun t => (MeasurableSet.const _).inter (hP.measurableSet_at P hPm t)
+namespace Prob
+theorem meas_pair {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) (t : ℕ)
+    (Q : State n m × State n m → Prop) :
+    MeasurableSet {ω | Q (tr t ω, tr (t + 1) ω)} :=
+  (Set.to_countable {q : State n m × State n m | Q q}).measurableSet.preimage
+    ((hP.meas t).prodMk (hP.meas (t + 1)))
+theorem diff_cases {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) (t : ℕ)
+    (ω : ValueTable n m) :
+    ((tr (t + 1) ω).Z \ (tr t ω).Z = ∅ ∧ (tr (t + 1) ω).Z = (tr t ω).Z) ∨
+    ∃ p, p ∉ (tr t ω).Z ∧ (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧
+      (tr (t + 1) ω).Z \ (tr t ω).Z = {p} := by
+  rcases hP.grow t ω with h | ⟨p, hp, h⟩
+  · left; rw [h]; simp
+  · right; refine ⟨p, hp, h, ?_⟩
+    rw [h, Finset.insert_sdiff_of_notMem _ hp, Finset.sdiff_self, insert_empty_eq]
+theorem decomp {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr) (t : ℕ)
+    (f : ValueTable n m → ℝ≥0∞) (ω : ValueTable n m) :
+    f ω = {ω | (tr (t + 1) ω).Z \ (tr t ω).Z = ∅}.indicator f ω +
+      ∑ p, {ω | p ∈ (tr (t + 1) ω).Z \ (tr t ω).Z}.indicator f ω := by
+  simp only [Set.indicator, Set.mem_ofPred_eq]
+  rcases diff_cases hP t ω with ⟨h, -⟩ | ⟨p, -, -, h⟩
+  · simp [h]
+  · simp [h]
+end Prob
+theorem supermart (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (Φ : ℕ → ValueTable n m → ℝ≥0∞) (hΦ : ∀ t, Measurable (Φ t))
+    (h_none : ∀ t ω, (tr (t + 1) ω).Z = (tr t ω).Z → Φ (t + 1) ω ≤ Φ t ω)
+    (h_some : ∀ t ω p, p ∉ (tr t ω).Z → (tr (t + 1) ω).Z = insert p (tr t ω).Z →
+      ∫⁻ x, Φ (t + 1) (setCell ω p x) ∂(cellLaw I p) ≤ Φ t ω)
+    (T : ℕ) : ∫⁻ ω, Φ T ω ∂I.law ≤ ∫⁻ ω, Φ 0 ω ∂I.law := by
+  induction T with
+  | zero => exact le_rfl
+  | succ t ih =>
+    refine le_trans ?_ ih
+    set E0 := {ω | (tr (t + 1) ω).Z \ (tr t ω).Z = ∅} with hE0
+    set E : Fin n × Fin m → Set (ValueTable n m) :=
+      fun p => {ω | p ∈ (tr (t + 1) ω).Z \ (tr t ω).Z} with hE
+    have hE0m : MeasurableSet E0 := Prob.meas_pair hP t (fun q => q.2.Z \ q.1.Z = ∅)
+    have hEm : ∀ p, MeasurableSet (E p) := fun p => Prob.meas_pair hP t (fun q => p ∈ q.2.Z \ q.1.Z)
+    have key : ∀ f : ValueTable n m → ℝ≥0∞, Measurable f →
+        ∫⁻ ω, f ω ∂I.law = ∫⁻ ω, E0.indicator f ω ∂I.law + ∑ p, ∫⁻ ω, (E p).indicator f ω ∂I.law := by
+      intro f hf
+      rw [← lintegral_finsetSum _ (fun p _ => hf.indicator (hEm p)),
+        ← lintegral_add_left (hf.indicator hE0m)]
+      exact lintegral_congr (fun ω => Prob.decomp hP t f ω)
+    rw [key _ (hΦ (t + 1)), key _ (hΦ t)]
+    apply add_le_add
+    · apply lintegral_mono; intro ω
+      by_cases hω : ω ∈ E0
+      · rw [Set.indicator_of_mem hω, Set.indicator_of_mem hω]
+        rcases Prob.diff_cases hP t ω with ⟨-, h⟩ | ⟨q, -, -, h⟩
+        · exact h_none t ω h
+        · simp only [hE0, Set.mem_ofPred_eq, h] at hω; simp at hω
+      · rw [Set.indicator_of_notMem hω]; exact bot_le
+    · apply Finset.sum_le_sum; intro p _
+      rw [resample I p _ ((hΦ (t + 1)).indicator (hEm p))]
+      apply lintegral_mono; intro ω
+      by_cases hω : ω ∈ E p
+      · rw [Set.indicator_of_mem hω]
+        have hd := hω
+        simp only [hE, Set.mem_ofPred_eq] at hd
+        rcases Prob.diff_cases hP t ω with ⟨h, -⟩ | ⟨q, hq, hins, h⟩
+        · rw [h] at hd; simp at hd
+        · rw [h, Finset.mem_singleton] at hd
+          rw [← hd] at hq hins
+          have hmem : ∀ x, setCell ω p x ∈ E p := by
+            intro x
+            simp only [hE, Set.mem_ofPred_eq]
+            rw [hP.frozen hq x le_rfl, hP.frozen hq x (Nat.le_succ t)]
+            exact hω
+          calc ∫⁻ x, (E p).indicator (Φ (t + 1)) (setCell ω p x) ∂cellLaw I p
+              = ∫⁻ x, Φ (t + 1) (setCell ω p x) ∂cellLaw I p :=
+                lintegral_congr (fun x => Set.indicator_of_mem (hmem x) _)
+            _ ≤ Φ t ω := h_some t ω p hq hins
+      · rw [Set.indicator_of_notMem hω]
+        have hz : ∀ x, setCell ω p x ∉ E p := by
+          intro x hx
+          apply hω
+          have hd := hx
+          simp only [hE, Set.mem_ofPred_eq, Finset.mem_sdiff] at hd
+          have h1 := hP.frozen (ω := setCell ω p x) hd.2 (cellVal ω p) (Nat.le_succ t)
+          have h2 := hP.frozen (ω := setCell ω p x) hd.2 (cellVal ω p) le_rfl
+          rw [Prob.setCell_setCell_self] at h1 h2
+          simp only [hE, Set.mem_ofPred_eq]
+          rw [h1, h2]; exact hx
+        simp [Set.indicator_of_notMem (hz _)]
+namespace Prob
+theorem flag_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (F : State n m → ValueTable n m → ℝ≥0∞) (Ev : State n m → ValueTable n m → Prop)
+    (hF : ∀ s, Measurable (F s)) (hEv : ∀ s, MeasurableSet {ω | Ev s ω})
+    (hEvA : ∀ s ω ω', AgreeOn s.Z ω ω' → (Ev s ω ↔ Ev s ω'))
+    (c B : ℝ≥0∞) (hc : ∀ s ω, Ev s ω → c ≤ F s ω)
+    (h_none : ∀ t ω, ¬ Ev (tr t ω) ω → (tr (t + 1) ω).Z = (tr t ω).Z →
+      F (tr (t + 1) ω) ω ≤ F (tr t ω) ω)
+    (h_some : ∀ t ω p, ¬ Ev (tr t ω) ω → p ∉ (tr t ω).Z →
+      (tr (t + 1) ω).Z = insert p (tr t ω).Z →
+      ∫⁻ x, F (tr (t + 1) ω) (setCell ω p x) ∂(cellLaw I p) ≤ F (tr t ω) ω)
+    (h0 : ∀ ω, F (tr 0 ω) ω ≤ B) (h0' : ∀ ω, Ev (tr 0 ω) ω → c ≤ B) (T : ℕ) :
+    c * I.law {ω | ∃ t ≤ T, Ev (tr t ω) ω} ≤ B := by
+  let S : ℕ → ValueTable n m → Prop := fun t ω => ∃ s ≤ t, Ev (tr s ω) ω
+  let Φ : ℕ → ValueTable n m → ℝ≥0∞ := fun t ω => if S t ω then c else F (tr t ω) ω
+  have hSm : ∀ t, MeasurableSet {ω | S t ω} := fun t => hP.measurableSet_exists Ev hEv t
+  have hΦ : ∀ t, Measurable (Φ t) := fun t =>
+    Measurable.ite (hSm t) measurable_const (meas_fun_of (hP.meas t) F hF)
+  have hSinv : ∀ t ω p x, p ∉ (tr t ω).Z → (S t (setCell ω p x) ↔ S t ω) := by
+    intro t ω p x hp
+    have hag : AgreeOn (tr t ω).Z ω (setCell ω p x) := agree_setCell ω hp x
+    constructor
+    · rintro ⟨s, hs, h⟩
+      refine ⟨s, hs, ?_⟩
+      rw [hP.frozen hp x (by omega)] at h
+      exact (hEvA _ _ _ (agree_mono' hag (hP.mono hs ω))).2 h
+    · rintro ⟨s, hs, h⟩
+      refine ⟨s, hs, ?_⟩
+      rw [hP.frozen hp x (by omega)]
+      exact (hEvA _ _ _ (agree_mono' hag (hP.mono hs ω))).1 h
+  have hstep : ∀ t ω, ¬ S t ω → Φ (t + 1) ω ≤ F (tr (t + 1) ω) ω := by
+    intro t ω hS
+    simp only [Φ]
+    split_ifs with h
+    · obtain ⟨s, hs, hE⟩ := h
+      rcases Nat.lt_or_ge s (t + 1) with h1 | h1
+      · exact absurd ⟨s, by omega, hE⟩ hS
+      · have : s = t + 1 := by omega
+        subst this; exact hc _ _ hE
+    · exact le_rfl
+  have hsup := supermart I hP Φ hΦ ?_ ?_ T
+  · have hB : ∫⁻ ω, Φ 0 ω ∂I.law ≤ B := by
+      calc ∫⁻ ω, Φ 0 ω ∂I.law ≤ ∫⁻ _ω, B ∂I.law := by
+            apply lintegral_mono; intro ω
+            simp only [Φ]
+            split_ifs with h
+            · obtain ⟨s, hs, hE⟩ := h
+              have : s = 0 := by omega
+              subst this; exact h0' ω hE
+            · exact h0 ω
+        _ = B := by simp
+    have hlow : c * I.law {ω | ∃ t ≤ T, Ev (tr t ω) ω} ≤ ∫⁻ ω, Φ T ω ∂I.law := by
+      rw [← lintegral_indicator_const (hSm T)]
+      apply lintegral_mono; intro ω
+      by_cases h : S T ω
+      · rw [Set.indicator_of_mem (show ω ∈ {ω | S T ω} from h)]
+        simp [Φ, h]
+      · rw [Set.indicator_of_notMem (show ω ∉ {ω | S T ω} from h)]; exact bot_le
+    exact hlow.trans (hsup.trans hB)
+  · intro t ω hZ
+    by_cases hS : S t ω
+    · have hS' : S (t + 1) ω := by obtain ⟨s, hs, h⟩ := hS; exact ⟨s, by omega, h⟩
+      simp [Φ, hS, hS']
+    · have hEt : ¬ Ev (tr t ω) ω := fun h => hS ⟨t, le_rfl, h⟩
+      calc Φ (t + 1) ω ≤ F (tr (t + 1) ω) ω := hstep t ω hS
+        _ ≤ F (tr t ω) ω := h_none t ω hEt hZ
+        _ = Φ t ω := by simp [Φ, hS]
+  · intro t ω p hp hins
+    by_cases hS : S t ω
+    · have hS' : ∀ x, S (t + 1) (setCell ω p x) := by
+        intro x
+        obtain ⟨s, hs, h⟩ := (hSinv t ω p x hp).2 hS
+        exact ⟨s, by omega, h⟩
+      simp only [Φ, hS', if_true, hS]
+      simp
+    · have hEt : ¬ Ev (tr t ω) ω := fun h => hS ⟨t, le_rfl, h⟩
+      calc ∫⁻ x, Φ (t + 1) (setCell ω p x) ∂cellLaw I p
+          ≤ ∫⁻ x, F (tr (t + 1) ω) (setCell ω p x) ∂cellLaw I p := by
+            apply lintegral_mono; intro x
+            have h1 := hstep t (setCell ω p x) (fun h => hS ((hSinv t ω p x hp).1 h))
+            rwa [hP.frozen hp x le_rfl] at h1
+        _ ≤ F (tr t ω) ω := h_some t ω p hEt hp hins
+        _ = Φ t ω := by simp [Φ, hS]
+theorem measurableSet_cellVal (p : Fin n × Fin m) {A : Set (ℝ × ℝ)} (hA : MeasurableSet A) :
+    MeasurableSet {ω : ValueTable n m | cellVal ω p ∈ A} :=
+  hA.preimage (by unfold cellVal; fun_prop)
+theorem measurableSet_allbad (Z : InterviewSet n m) (own : Fin n × Fin m → Prop)
+    (G : Fin n × Fin m → Set (ℝ × ℝ)) (hG : ∀ p, MeasurableSet (G p)) :
+    MeasurableSet {ω : ValueTable n m | ∀ p ∈ Z, own p → cellVal ω p ∉ G p} := by
+  have : {ω : ValueTable n m | ∀ p ∈ Z, own p → cellVal ω p ∉ G p} =
+      ⋂ p ∈ Z.filter own, {ω | cellVal ω p ∈ (G p)ᶜ} := by
+    ext ω; simp
+  rw [this]
+  exact Finset.measurableSet_biInter _ (fun p _ => measurableSet_cellVal p (hG p).compl)
+theorem allbad_insert (ω : ValueTable n m) {Z : InterviewSet n m} {p : Fin n × Fin m}
+    (hp : p ∉ Z) (x : ℝ × ℝ) (own : Fin n × Fin m → Prop) (G : Fin n × Fin m → Set (ℝ × ℝ)) :
+    (∀ q ∈ insert p Z, own q → cellVal (setCell ω p x) q ∉ G q) ↔
+      ((∀ q ∈ Z, own q → cellVal ω q ∉ G q) ∧ (own p → x ∉ G p)) := by
+  constructor
+  · intro h
+    refine ⟨fun q hq ho => ?_, fun ho => ?_⟩
+    · have hne : q ≠ p := fun e => hp (e ▸ hq)
+      have := h q (Finset.mem_insert_of_mem hq) ho
+      rwa [cellVal_setCell_ne ω p q x hne] at this
+    · have := h p (Finset.mem_insert_self p Z) ho
+      rwa [cellVal_setCell] at this
+  · rintro ⟨h1, h2⟩ q hq ho
+    rcases Finset.mem_insert.1 hq with e | hq
+    · subst e; rw [cellVal_setCell]; exact h2 ho
+    · have hne : q ≠ p := fun e => hp (e ▸ hq)
+      rw [cellVal_setCell_ne ω p q x hne]; exact h1 q hq ho
+theorem allbad_agree {Z : InterviewSet n m} {ω ω' : ValueTable n m} (h : AgreeOn Z ω ω')
+    (own : Fin n × Fin m → Prop) (G : Fin n × Fin m → Set (ℝ × ℝ)) :
+    (∀ q ∈ Z, own q → cellVal ω q ∉ G q) ↔ (∀ q ∈ Z, own q → cellVal ω' q ∉ G q) := by
+  have e : ∀ q ∈ Z, cellVal ω q = cellVal ω' q := fun q hq => by
+    simp only [cellVal, (h q hq).1, (h q hq).2]
+  constructor
+  · intro h1 q hq ho; rw [← e q hq]; exact h1 q hq ho
+  · intro h1 q hq ho; rw [e q hq]; exact h1 q hq ho
+theorem card_filter_insert {Z : InterviewSet n m} {p : Fin n × Fin m} (hp : p ∉ Z)
+    (own : Fin n × Fin m → Prop) :
+    ((insert p Z).filter own).card = (Z.filter own).card + (if own p then 1 else 0) := by
+  rw [Finset.filter_insert]
+  split_ifs with h
+  · rw [Finset.card_insert_of_notMem (by simp [hp])]
+  · simp
+end Prob
+theorem streak_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (own : Fin n × Fin m → Prop) (G : Fin n × Fin m → Set (ℝ × ℝ))
+    (hG : ∀ p, MeasurableSet (G p)) (q : ℝ≥0∞) (hq0 : 0 < q) (hq1 : q ≤ 1)
+    (hq : ∀ p, own p → cellLaw I p (G p)ᶜ ≤ q) (k T : ℕ) :
+    I.law {ω | ∃ t ≤ T, ((tr t ω).Z.filter own).card = k ∧
+      ∀ p ∈ (tr t ω).Z, own p → cellVal ω p ∉ G p} ≤ q ^ k := by
+  have hq0' : q ≠ 0 := hq0.ne'
+  have hqt : q ≠ ⊤ := ne_top_of_le_ne_top ENNReal.one_ne_top hq1
+  let AB : InterviewSet n m → ValueTable n m → Prop := fun Z ω =>
+    ∀ p ∈ Z, own p → cellVal ω p ∉ G p
+  let Fz : InterviewSet n m → ValueTable n m → ℝ≥0∞ := fun Z ω =>
+    if (Z.filter own).card ≤ k ∧ AB Z ω then q⁻¹ ^ (Z.filter own).card else 0
+  have hABm : ∀ Z, MeasurableSet {ω | AB Z ω} := fun Z => Prob.measurableSet_allbad Z own G hG
+  have key := Prob.flag_bound I hP (fun s ω => Fz s.Z ω)
+    (fun s ω => (s.Z.filter own).card = k ∧ AB s.Z ω)
+    (fun s => Measurable.ite ((MeasurableSet.const _).inter (hABm s.Z)) measurable_const
+      measurable_const)
+    (fun s => (MeasurableSet.const _).inter (hABm s.Z))
+    (fun s ω ω' h => by simp only [AB]; rw [Prob.allbad_agree h own G])
+    (q⁻¹ ^ k) 1
+    (fun s ω ⟨h1, h2⟩ => by simp [Fz, h1, h2])
+    (fun t ω _ hZ => by simp only [Fz]; rw [hZ])
+    ?_
+    (fun ω => by simp [Fz, h0, AB])
+    (fun ω ⟨h1, _⟩ => by rw [h0] at h1; simp at h1; subst h1; simp)
+    T
+  · have hle : I.law {ω | ∃ t ≤ T, ((tr t ω).Z.filter own).card = k ∧ AB (tr t ω).Z ω} ≤
+        (q⁻¹ ^ k)⁻¹ := by
+      rw [ENNReal.le_inv_iff_mul_le, mul_comm]; exact key
+    rwa [ENNReal.inv_pow, inv_inv] at hle
+  · intro t ω p hEv hp hins
+    simp only [hins]
+    have hc := Prob.card_filter_insert hp own
+    by_cases hA : (((tr t ω).Z.filter own).card ≤ k ∧ AB (tr t ω).Z ω)
+    · have hlt : ((tr t ω).Z.filter own).card < k :=
+        lt_of_le_of_ne hA.1 (fun e => hEv ⟨e, hA.2⟩)
+      have hFt : Fz (tr t ω).Z ω = q⁻¹ ^ ((tr t ω).Z.filter own).card := by simp [Fz, hA]
+      rw [hFt]
+      by_cases ho : own p
+      · rw [if_pos ho] at hc
+        have hpt : ∀ x, Fz (insert p (tr t ω).Z) (setCell ω p x) =
+            (G p)ᶜ.indicator (fun _ => q⁻¹ ^ (((tr t ω).Z.filter own).card + 1)) x := by
+          intro x
+          simp only [Fz, AB, hc, Prob.allbad_insert ω hp x own G]
+          by_cases hx : x ∈ G p
+          · rw [Set.indicator_of_notMem (by simpa using hx)]; simp [hx, ho]
+          · rw [Set.indicator_of_mem (by simpa using hx)]
+            rw [if_pos ⟨by omega, hA.2, fun _ => hx⟩]
+        simp_rw [hpt]
+        rw [lintegral_indicator_const (hG p).compl]
+        calc q⁻¹ ^ (((tr t ω).Z.filter own).card + 1) * cellLaw I p (G p)ᶜ
+            ≤ q⁻¹ ^ (((tr t ω).Z.filter own).card + 1) * q := by gcongr; exact hq p ho
+          _ = q⁻¹ ^ ((tr t ω).Z.filter own).card := by
+            rw [pow_succ, mul_assoc, ENNReal.inv_mul_cancel hq0' hqt, mul_one]
+      · rw [if_neg ho, add_zero] at hc
+        have hpt : ∀ x, Fz (insert p (tr t ω).Z) (setCell ω p x) =
+            q⁻¹ ^ ((tr t ω).Z.filter own).card := by
+          intro x
+          simp only [Fz, AB, hc, Prob.allbad_insert ω hp x own G]
+          rw [if_pos ⟨hA.1, hA.2, fun h => absurd h ho⟩]
+        simp_rw [hpt]; simp
+    · have hFt : Fz (tr t ω).Z ω = 0 := by simp only [Fz]; rw [if_neg hA]
+      rw [hFt]
+      have hpt : ∀ x, Fz (insert p (tr t ω).Z) (setCell ω p x) = 0 := by
+        intro x
+        simp only [Fz, AB, hc, Prob.allbad_insert ω hp x own G]
+        rw [if_neg]
+        rintro ⟨h1, h2, _⟩
+        apply hA
+        refine ⟨?_, h2⟩
+        split_ifs at h1 <;> omega
+      simp_rw [hpt]; simp
+namespace Prob
+theorem compl_app (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.V p.1 p.2 < x.1}ᶜ = 1 / 2 := by
+  have hm : MeasurableSet {x : ℝ × ℝ | I.V p.1 p.2 < x.1} :=
+    measurableSet_Ioi.preimage measurable_fst
+  rw [prob_compl_eq_one_sub hm, cell_like_app]; simp [ENNReal.one_sub_inv_two]
+theorem compl_pos (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.U p.2 p.1 < x.2}ᶜ = 1 / 2 := by
+  have hm : MeasurableSet {x : ℝ × ℝ | I.U p.2 p.1 < x.2} :=
+    measurableSet_Ioi.preimage measurable_snd
+  rw [prob_compl_eq_one_sub hm, cell_like_pos]; simp [ENNReal.one_sub_inv_two]
+theorem one_sub_quarter : (1 : ℝ≥0∞) - 1 / 4 = 3 / 4 := by
+  have h : (3/4 : ℝ≥0∞) + 1/4 = 1 := by
+    calc _ = ((3/4 + 1/4 : NNReal) : ℝ≥0∞) := by push_cast; rfl
+      _ = 1 := by rw [ENNReal.coe_eq_one]; apply NNReal.eq; push_cast; norm_num
+  exact (ENNReal.eq_sub_of_add_eq (by simp) h).symm
+theorem measurableSet_both (I : Instance n m) (p : Fin n × Fin m) :
+    MeasurableSet {x : ℝ × ℝ | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2} :=
+  (measurableSet_Ioi.preimage measurable_fst).inter (measurableSet_Ioi.preimage measurable_snd)
+theorem compl_both (I : Instance n m) (p : Fin n × Fin m) :
+    cellLaw I p {x | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2}ᶜ = 3 / 4 := by
+  rw [prob_compl_eq_one_sub (measurableSet_both I p), cell_like_both, one_sub_quarter]
+theorem streak_event (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (T : ℕ) (hT : ∀ ω t, T ≤ t → tr t ω = tr T ω)
+    (own : Fin n × Fin m → Prop) (G : Fin n × Fin m → Set (ℝ × ℝ))
+    (hG : ∀ p, MeasurableSet (G p)) (q : ℝ≥0∞) (hq0 : 0 < q) (hq1 : q ≤ 1)
+    (hq : ∀ p, own p → cellLaw I p (G p)ᶜ ≤ q) (k : ℕ) (E : ValueTable n m → Prop)
+    (hE : ∀ ω, E ω ↔ ∃ t, ((tr t ω).Z.filter own).card = k ∧
+      ∀ p ∈ (tr t ω).Z, own p → cellVal ω p ∉ G p) :
+    MeasurableSet {ω | E ω} ∧ I.law {ω | E ω} ≤ q ^ k := by
+  have hset : {ω | E ω} = {ω | ∃ t ≤ T, ((tr t ω).Z.filter own).card = k ∧
+      ∀ p ∈ (tr t ω).Z, own p → cellVal ω p ∉ G p} := by
+    ext ω
+    simp only [Set.mem_ofPred_eq, hE]
+    constructor
+    · rintro ⟨t, h⟩
+      refine ⟨min t T, min_le_right _ _, ?_⟩
+      rcases le_total t T with h1 | h1
+      · rwa [min_eq_left h1]
+      · rw [min_eq_right h1, ← hT ω t h1]; exact h
+    · rintro ⟨t, -, h⟩; exact ⟨t, h⟩
+  rw [hset]
+  refine ⟨hP.measurableSet_exists
+    (fun s ω => (s.Z.filter own).card = k ∧ ∀ p ∈ s.Z, own p → cellVal ω p ∉ G p)
+    (fun s => (MeasurableSet.const _).inter (measurableSet_allbad s.Z own G hG)) T, ?_⟩
+  exact streak_bound I hP h0 own G hG q hq0 hq1 hq k T
+end Prob
+theorem app_happy_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (k T : ℕ) (hT : ∀ ω t, T ≤ t → tr t ω = tr T ω) (i : Fin n) :
+    MeasurableSet {ω | ¬ AppHappyAt I ω (fun t => tr t ω) k i} ∧
+    I.law {ω | ¬ AppHappyAt I ω (fun t => tr t ω) k i} ≤ (1 / 2 : ℝ≥0∞) ^ k := by
+  refine Prob.streak_event I hP h0 T hT (fun p => p.1 = i) (fun p => {x | I.V p.1 p.2 < x.1})
+    (fun p => measurableSet_Ioi.preimage measurable_fst) (1 / 2) (by norm_num) (by norm_num)
+    (fun p _ => (Prob.compl_app I p).le) k _ (fun ω => ?_)
+  simp only [AppHappyAt, appCount, LikesApp, not_forall, not_exists, not_and]
+  constructor
+  · rintro ⟨t, h1, h2⟩
+    refine ⟨t, by convert h1, fun p hp hpi hx => ?_⟩
+    obtain ⟨a, b⟩ := p
+    simp only at hpi; subst hpi
+    exact h2 b hp hx
+  · rintro ⟨t, h1, h2⟩
+    exact ⟨t, by convert h1, fun j hj hx => h2 (i, j) hj rfl hx⟩
+theorem app_mutual_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (k T : ℕ) (hT : ∀ ω t, T ≤ t → tr t ω = tr T ω) (i : Fin n) :
+    MeasurableSet {ω | ¬ AppMutualHappyAt I ω (fun t => tr t ω) k i} ∧
+    I.law {ω | ¬ AppMutualHappyAt I ω (fun t => tr t ω) k i} ≤ (3 / 4 : ℝ≥0∞) ^ k := by
+  refine Prob.streak_event I hP h0 T hT (fun p => p.1 = i)
+    (fun p => {x | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2})
+    (fun p => Prob.measurableSet_both I p) (3 / 4) (by norm_num)
+    (by rw [ENNReal.div_le_iff (by norm_num) (by norm_num)]; norm_num)
+    (fun p _ => (Prob.compl_both I p).le) k _ (fun ω => ?_)
+  simp only [AppMutualHappyAt, appCount, LikeEachOther, LikesApp, LikesPos, not_forall,
+    not_exists, not_and]
+  constructor
+  · rintro ⟨t, h1, h2⟩
+    refine ⟨t, by convert h1, fun p hp hpi hx => ?_⟩
+    obtain ⟨a, b⟩ := p
+    simp only at hpi; subst hpi
+    exact h2 b ⟨hp, hx.1⟩ hp hx.2
+  · rintro ⟨t, h1, h2⟩
+    exact ⟨t, by convert h1, fun j hj _ hy => h2 (i, j) hj.1 rfl ⟨hj.2, hy⟩⟩
+theorem pos_mutual_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (k T : ℕ) (hT : ∀ ω t, T ≤ t → tr t ω = tr T ω) (j : Fin m) :
+    MeasurableSet {ω | ¬ PosMutualHappyAt I ω (fun t => tr t ω) k j} ∧
+    I.law {ω | ¬ PosMutualHappyAt I ω (fun t => tr t ω) k j} ≤ (3 / 4 : ℝ≥0∞) ^ k := by
+  refine Prob.streak_event I hP h0 T hT (fun p => p.2 = j)
+    (fun p => {x | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2})
+    (fun p => Prob.measurableSet_both I p) (3 / 4) (by norm_num)
+    (by rw [ENNReal.div_le_iff (by norm_num) (by norm_num)]; norm_num)
+    (fun p _ => (Prob.compl_both I p).le) k _ (fun ω => ?_)
+  simp only [PosMutualHappyAt, posCount, LikeEachOther, LikesApp, LikesPos, not_forall,
+    not_exists, not_and]
+  constructor
+  · rintro ⟨t, h1, h2⟩
+    refine ⟨t, by convert h1, fun p hp hpj hx => ?_⟩
+    obtain ⟨a, b⟩ := p
+    simp only at hpj; subst hpj
+    exact h2 a ⟨hp, hx.1⟩ hp hx.2
+  · rintro ⟨t, h1, h2⟩
+    exact ⟨t, by convert h1, fun i hi _ hy => h2 (i, j) hi.1 rfl ⟨hi.2, hy⟩⟩
+theorem app_streak_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (r T : ℕ) (hT : ∀ ω t, T ≤ t → tr t ω = tr T ω) (i : Fin n) :
+    MeasurableSet {ω | ∃ t, appCount (tr t ω).Z i = r ∧ ¬ HasLike I ω (tr t ω).Z i} ∧
+    I.law {ω | ∃ t, appCount (tr t ω).Z i = r ∧ ¬ HasLike I ω (tr t ω).Z i} ≤
+      (1 / 2 : ℝ≥0∞) ^ r := by
+  have h := app_happy_bound I hP h0 r T hT i
+  have e : {ω | ∃ t, appCount (tr t ω).Z i = r ∧ ¬ HasLike I ω (tr t ω).Z i} =
+      {ω | ¬ AppHappyAt I ω (fun t => tr t ω) r i} := by
+    ext ω; simp [AppHappyAt, HasLike]
+  rw [e]; exact h
+noncomputable def unhappyReveals (I : Instance n m) (tr : ℕ → ValueTable n m → State n m) (T : ℕ)
+    (ω : ValueTable n m) : ℕ :=
+  ((Finset.range T).filter fun t => ∃ p, p ∉ (tr t ω).Z ∧
+    (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧ ¬ HasLike I ω (tr t ω).Z p.1).card
+noncomputable def happyReveals (I : Instance n m) (tr : ℕ → ValueTable n m → State n m) (T : ℕ)
+    (ω : ValueTable n m) : ℕ :=
+  ((Finset.range T).filter fun t => ∃ p, p ∉ (tr t ω).Z ∧
+    (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧ HasLike I ω (tr t ω).Z p.1).card
+namespace Prob
+def Rev (tr : ℕ → ValueTable n m → State n m) (t : ℕ) (ω : ValueTable n m) : Prop :=
+  ∃ p, p ∉ (tr t ω).Z ∧ (tr (t + 1) ω).Z = insert p (tr t ω).Z
+theorem insert_inj' {Z : InterviewSet n m} {p p' : Fin n × Fin m} (hp : p ∉ Z)
+    (h : insert p Z = insert p' Z) : p = p' := by
+  have : p ∈ insert p' Z := h ▸ Finset.mem_insert_self p Z
+  rcases Finset.mem_insert.1 this with e | e
+  · exact e
+  · exact absurd e hp
+theorem reveal_count {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (ω : ValueTable n m) (a T : ℕ) (h : a ≤ T) :
+    (tr T ω).Z.card = (tr a ω).Z.card + ((Finset.Ico a T).filter (fun t => Rev tr t ω)).card := by
+  induction T, h using Nat.le_induction with
+  | base => simp
+  | succ T hle ih =>
+    rw [Nat.Ico_succ_right_eq_insert_Ico hle, Finset.filter_insert]
+    rcases hP.grow T ω with h | ⟨p, hp, h⟩
+    · have hn : ¬ Rev tr T ω := by
+        rintro ⟨p, hp, h'⟩
+        rw [h] at h'
+        exact hp (by rw [h']; exact Finset.mem_insert_self _ _)
+      rw [if_neg hn, h, ih]
+    · rw [if_pos ⟨p, hp, h⟩, Finset.card_insert_of_notMem (by simp), h,
+        Finset.card_insert_of_notMem hp, ih]
+      ring
+end Prob
+theorem card_eq_reveals (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (T : ℕ) (ω : ValueTable n m) :
+    (tr T ω).Z.card = (tr 0 ω).Z.card + unhappyReveals I tr T ω + happyReveals I tr T ω := by
+  rw [Prob.reveal_count hP ω 0 T (Nat.zero_le T), ← Finset.range_eq_Ico, add_assoc]
+  congr 1
+  unfold unhappyReveals happyReveals
+  rw [← Finset.card_union_of_disjoint]
+  · apply congrArg Finset.card
+    ext t
+    simp only [Finset.mem_filter, Finset.mem_union]
+    simp only [Prob.Rev]
+    constructor
+    · rintro ⟨ht, p, hp, h⟩
+      by_cases hl : HasLike I ω (tr t ω).Z p.1
+      · exact Or.inr ⟨ht, p, hp, h, hl⟩
+      · exact Or.inl ⟨ht, p, hp, h, hl⟩
+    · rintro (⟨ht, p, hp, h, -⟩ | ⟨ht, p, hp, h, -⟩) <;> exact ⟨ht, p, hp, h⟩
+  · rw [Finset.disjoint_filter]
+    rintro t - ⟨p, hp, h, hl⟩ ⟨p', hp', h', hl'⟩
+    have : p = p' := Prob.insert_inj' hp (h.symm.trans h')
+    subst this; exact hl hl'
+theorem happyReveals_le (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (a T : ℕ) (ω : ValueTable n m) (hT : a ≤ T)
+    (h : ∀ t < a, ∀ p, p ∉ (tr t ω).Z → (tr (t + 1) ω).Z = insert p (tr t ω).Z →
+      ¬ HasLike I ω (tr t ω).Z p.1) :
+    happyReveals I tr T ω ≤ (tr T ω).Z.card - (tr a ω).Z.card := by
+  have hc := Prob.reveal_count hP ω a T hT
+  have hsub : ((Finset.range T).filter fun t => ∃ p, p ∉ (tr t ω).Z ∧
+      (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧ HasLike I ω (tr t ω).Z p.1) ⊆
+      (Finset.Ico a T).filter (fun t => Prob.Rev tr t ω) := by
+    intro t ht
+    simp only [Finset.mem_filter, Finset.mem_range, Finset.mem_Ico] at ht ⊢
+    obtain ⟨htT, p, hp, hins, hl⟩ := ht
+    refine ⟨⟨?_, htT⟩, p, hp, hins⟩
+    by_contra hlt
+    exact h t (by omega) p hp hins hl
+  have := Finset.card_le_card hsub
+  unfold happyReveals
+  omega
+namespace Prob
+theorem measurableSet_hasLike' (I : Instance n m) (Z : InterviewSet n m) (i : Fin n) :
+    MeasurableSet {ω : ValueTable n m | HasLike I ω Z i} := by
+  have : {ω : ValueTable n m | HasLike I ω Z i} =
+      ⋃ j, {ω | (i, j) ∈ Z} ∩ {ω : ValueTable n m | I.V i j < ω.1 i j} := by
+    ext ω; simp [HasLike, LikesApp]
+  rw [this]
+  exact MeasurableSet.iUnion fun j => (MeasurableSet.const _).inter
+    (measurableSet_lt measurable_const (by fun_prop))
+theorem hasLike_agree (I : Instance n m) {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') (i : Fin n) : HasLike I ω Z i ↔ HasLike I ω' Z i := by
+  unfold HasLike LikesApp
+  constructor
+  · rintro ⟨j, hj, hv⟩; exact ⟨j, hj, (h (i, j) hj).1 ▸ hv⟩
+  · rintro ⟨j, hj, hv⟩; exact ⟨j, hj, (h (i, j) hj).1 ▸ hv⟩
+theorem setCell_fst_self (ω : ValueTable n m) (p : Fin n × Fin m) (x : ℝ × ℝ) :
+    (setCell ω p x).1 p.1 p.2 = x.1 := by
+  have := cellVal_setCell ω p x; simp only [cellVal, Prod.ext_iff] at this; exact this.1
+theorem setCell_fst_ne (ω : ValueTable n m) (p q : Fin n × Fin m) (x : ℝ × ℝ) (h : q ≠ p) :
+    (setCell ω p x).1 q.1 q.2 = ω.1 q.1 q.2 := by
+  have := cellVal_setCell_ne ω p q x h; simp only [cellVal, Prod.ext_iff] at this; exact this.1
+theorem setCell_snd_self (ω : ValueTable n m) (p : Fin n × Fin m) (x : ℝ × ℝ) :
+    (setCell ω p x).2 p.2 p.1 = x.2 := by
+  have := cellVal_setCell ω p x; simp only [cellVal, Prod.ext_iff] at this; exact this.2
+theorem setCell_snd_ne (ω : ValueTable n m) (p q : Fin n × Fin m) (x : ℝ × ℝ) (h : q ≠ p) :
+    (setCell ω p x).2 q.2 q.1 = ω.2 q.2 q.1 := by
+  have := cellVal_setCell_ne ω p q x h; simp only [cellVal, Prod.ext_iff] at this; exact this.2
+theorem hasLike_insert (I : Instance n m) (ω : ValueTable n m) {Z : InterviewSet n m}
+    {p : Fin n × Fin m} (hp : p ∉ Z) (x : ℝ × ℝ) (i : Fin n) :
+    HasLike I (setCell ω p x) (insert p Z) i ↔
+      HasLike I ω Z i ∨ (p.1 = i ∧ I.V p.1 p.2 < x.1) := by
+  unfold HasLike LikesApp
+  constructor
+  · rintro ⟨j, hj, hv⟩
+    rcases Finset.mem_insert.1 hj with e | e
+    · right; subst e; exact ⟨rfl, by rwa [setCell_fst_self] at hv⟩
+    · left
+      have hne : (i, j) ≠ p := fun h => hp (h ▸ e)
+      exact ⟨j, e, by rwa [setCell_fst_ne ω p (i, j) x hne] at hv⟩
+  · rintro (⟨j, hj, hv⟩ | ⟨e, hv⟩)
+    · have hne : (i, j) ≠ p := fun h => hp (h ▸ hj)
+      exact ⟨j, Finset.mem_insert_of_mem hj, by rwa [setCell_fst_ne ω p (i, j) x hne]⟩
+    · refine ⟨p.2, ?_, ?_⟩
+      · rw [← e]; exact Finset.mem_insert_self _ _
+      · have := setCell_fst_self ω p x
+        rw [← e]; rw [this]; exact hv
+theorem measurableSet_unh (I : Instance n m) {tr : ℕ → ValueTable n m → State n m}
+    (hP : Proc tr) (t : ℕ) :
+    MeasurableSet {ω | ∃ p, p ∉ (tr t ω).Z ∧ (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧
+      ¬ HasLike I ω (tr t ω).Z p.1} := by
+  refine meas_set_of (g := fun ω => (tr t ω, tr (t + 1) ω)) ((hP.meas t).prodMk (hP.meas (t + 1)))
+    (fun q ω => ∃ p, p ∉ q.1.Z ∧ q.2.Z = insert p q.1.Z ∧ ¬ HasLike I ω q.1.Z p.1) (fun q => ?_)
+  have : {ω | ∃ p, p ∉ q.1.Z ∧ q.2.Z = insert p q.1.Z ∧ ¬ HasLike I ω q.1.Z p.1} =
+      ⋃ p, {ω : ValueTable n m | p ∉ q.1.Z ∧ q.2.Z = insert p q.1.Z} ∩
+        {ω | HasLike I ω q.1.Z p.1}ᶜ := by
+    ext ω
+    simp only [Set.mem_iUnion, Set.mem_inter_iff, Set.mem_ofPred_eq, Set.mem_compl_iff, and_assoc]
+  rw [this]
+  exact MeasurableSet.iUnion fun p => (MeasurableSet.const _).inter
+    (measurableSet_hasLike' I _ _).compl
+end Prob
+theorem measurable_unhappyReveals (I : Instance n m) {tr : ℕ → ValueTable n m → State n m}
+    (hP : Proc tr) (T : ℕ) : Measurable (fun ω => unhappyReveals I tr T ω) := by
+  have e : (fun ω => unhappyReveals I tr T ω) = fun ω => ∑ t ∈ Finset.range T,
+      (if ∃ p, p ∉ (tr t ω).Z ∧ (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧
+        ¬ HasLike I ω (tr t ω).Z p.1 then 1 else 0) := by
+    ext ω; unfold unhappyReveals; rw [Finset.card_filter]
+  rw [e]
+  exact Finset.measurable_sum _ (fun t _ =>
+    Measurable.ite (Prob.measurableSet_unh I hP t) measurable_const measurable_const)
+theorem unhappy_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (T : ℕ) :
+    ∫⁻ ω, (unhappyReveals I tr T ω : ℝ≥0∞) ∂I.law ≤ 2 * (n : ℝ≥0∞) := by
+  let Q : ℕ → ValueTable n m → Prop := fun t ω => ∃ p, p ∉ (tr t ω).Z ∧
+    (tr (t + 1) ω).Z = insert p (tr t ω).Z ∧ ¬ HasLike I ω (tr t ω).Z p.1
+  let Un : ℕ → ValueTable n m → ℝ≥0∞ := fun t ω =>
+    ∑ i, if HasLike I ω (tr t ω).Z i then 0 else 1
+  let Φ : ℕ → ValueTable n m → ℝ≥0∞ := fun t ω =>
+    (unhappyReveals I tr t ω : ℝ≥0∞) + 2 * Un t ω
+  have hR : ∀ t ω, unhappyReveals I tr (t + 1) ω =
+      unhappyReveals I tr t ω + if Q t ω then 1 else 0 := by
+    intro t ω
+    unfold unhappyReveals
+    rw [Finset.range_add_one, Finset.filter_insert]
+    by_cases h : Q t ω
+    · rw [if_pos h, if_pos h, Finset.card_insert_of_notMem (by simp)]
+    · rw [if_neg h, if_neg h, add_zero]
+  have hRfr : ∀ t ω p x, p ∉ (tr t ω).Z →
+      unhappyReveals I tr t (setCell ω p x) = unhappyReveals I tr t ω := by
+    intro t ω p x hp
+    unfold unhappyReveals
+    apply congrArg Finset.card
+    apply Finset.filter_congr
+    intro s hs
+    rw [Finset.mem_range] at hs
+    rw [hP.frozen hp x (by omega : s ≤ t + 1), hP.frozen hp x (by omega : s + 1 ≤ t + 1)]
+    have hag : AgreeOn (tr s ω).Z ω (setCell ω p x) :=
+      Prob.agree_mono' (agree_setCell ω hp x) (hP.mono (by omega) ω)
+    simp_rw [← Prob.hasLike_agree I hag]
+  have hΦm : ∀ t, Measurable (Φ t) := fun t => by
+    have h1 : Measurable (fun ω => (unhappyReveals I tr t ω : ℝ≥0∞)) :=
+      (measurable_of_countable (fun k : ℕ => (k : ℝ≥0∞))).comp (measurable_unhappyReveals I hP t)
+    have h2 : Measurable (Un t) := by
+      exact Finset.measurable_sum _ (fun i _ => Prob.meas_fun_of (hP.meas t)
+        (fun s ω => if HasLike I ω s.Z i then (0 : ℝ≥0∞) else 1)
+        (fun s => Measurable.ite (Prob.measurableSet_hasLike' I s.Z i) measurable_const
+          measurable_const))
+    show Measurable (fun ω => (unhappyReveals I tr t ω : ℝ≥0∞) + 2 * Un t ω)
+    fun_prop
+  have hsup := supermart I hP Φ hΦm ?_ ?_ T
+  · have h0Φ : ∀ ω, Φ 0 ω = 2 * n := by
+      intro ω
+      have hnl : ∀ i, ¬ HasLike I ω (tr 0 ω).Z i := by
+        intro i ⟨j, hj, _⟩; rw [h0] at hj; simp at hj
+      simp [Φ, Un, unhappyReveals, hnl]
+    calc ∫⁻ ω, (unhappyReveals I tr T ω : ℝ≥0∞) ∂I.law ≤ ∫⁻ ω, Φ T ω ∂I.law :=
+          lintegral_mono (fun ω => le_self_add)
+      _ ≤ ∫⁻ ω, Φ 0 ω ∂I.law := hsup
+      _ = 2 * n := by simp [h0Φ]
+  · intro t ω hZ
+    have hQ : ¬ Q t ω := by
+      rintro ⟨p, hp, h, -⟩
+      rw [hZ] at h
+      exact hp (by rw [h]; exact Finset.mem_insert_self _ _)
+    simp only [Φ, Un, hR, if_neg hQ, add_zero, hZ, le_refl]
+  · intro t ω p hp hins
+    have hfr1 : ∀ x, tr (t + 1) (setCell ω p x) = tr (t + 1) ω := fun x => hP.frozen hp x le_rfl
+    have hfr0 : ∀ x, tr t (setCell ω p x) = tr t ω := fun x => hP.frozen hp x (Nat.le_succ t)
+    have hagZ : ∀ x, AgreeOn (tr t ω).Z ω (setCell ω p x) := fun x => agree_setCell ω hp x
+    have hQ' : ∀ x, (Q t (setCell ω p x) ↔ ¬ HasLike I ω (tr t ω).Z p.1) := by
+      intro x
+      simp only [Q, hfr0, hfr1, hins]
+      constructor
+      · rintro ⟨p', hp', he, hl⟩
+        have := Prob.insert_inj' hp he
+        subst this
+        rwa [Prob.hasLike_agree I (hagZ x)]
+      · intro hl
+        exact ⟨p, hp, rfl, by rwa [← Prob.hasLike_agree I (hagZ x)]⟩
+    have hUn' : ∀ x, Un (t + 1) (setCell ω p x) = ∑ i,
+        if (HasLike I ω (tr t ω).Z i ∨ (p.1 = i ∧ I.V p.1 p.2 < x.1)) then 0 else 1 := by
+      intro x
+      simp only [Un, hfr1, hins]
+      simp_rw [Prob.hasLike_insert I ω hp x]
+    by_cases H : HasLike I ω (tr t ω).Z p.1
+    · have hpt : ∀ x, Φ (t + 1) (setCell ω p x) = Φ t ω := by
+        intro x
+        simp only [Φ]
+        rw [hR, hRfr t ω p x hp, if_neg (by rw [hQ' x]; exact not_not.2 H), hUn' x, add_zero]
+        congr 2
+        apply Finset.sum_congr rfl
+        intro i _
+        by_cases hi : p.1 = i
+        · subst hi; simp [H]
+        · simp [hi]
+      rw [lintegral_congr hpt]; simp
+    · let A : ℝ≥0∞ := ∑ i ∈ Finset.univ.erase p.1,
+        (if HasLike I ω (tr t ω).Z i then (0 : ℝ≥0∞) else 1)
+      have hUnt : Un t ω = 1 + A := by
+        simp only [Un]
+        rw [← Finset.add_sum_erase _ _ (Finset.mem_univ p.1)]
+        simp [H, A]
+      have hpt : ∀ x, Φ (t + 1) (setCell ω p x) =
+          ((unhappyReveals I tr t ω : ℝ≥0∞) + 1 + 2 * A) +
+            2 * ({x : ℝ × ℝ | I.V p.1 p.2 < x.1}ᶜ.indicator (fun _ => (1 : ℝ≥0∞)) x) := by
+        intro x
+        simp only [Φ]
+        rw [hR, hRfr t ω p x hp, if_pos ((hQ' x).2 H), hUn' x,
+          ← Finset.add_sum_erase _ _ (Finset.mem_univ p.1)]
+        have hA : ∑ i ∈ Finset.univ.erase p.1,
+            (if (HasLike I ω (tr t ω).Z i ∨ (p.1 = i ∧ I.V p.1 p.2 < x.1)) then (0 : ℝ≥0∞)
+              else 1) = A := by
+          apply Finset.sum_congr rfl
+          intro i hi
+          have : p.1 ≠ i := (Finset.ne_of_mem_erase hi).symm
+          simp [this]
+        rw [hA]
+        by_cases hx : I.V p.1 p.2 < x.1
+        · simp [H, hx]
+        · simp [H, hx]; ring_nf
+      have hm : MeasurableSet {x : ℝ × ℝ | I.V p.1 p.2 < x.1}ᶜ :=
+        (measurableSet_Ioi.preimage measurable_fst).compl
+      rw [lintegral_congr hpt, lintegral_add_left measurable_const, lintegral_const_mul _
+        ((measurable_const).indicator hm), lintegral_indicator_const hm, Prob.compl_app,
+        lintegral_const, measure_univ, mul_one]
+      have h2 : (2 : ℝ≥0∞) * (1 * (1 / 2)) = 1 := by
+        rw [one_mul, one_div, ENNReal.mul_inv_cancel (by norm_num) (by norm_num)]
+      rw [h2]
+      apply le_of_eq
+      simp only [Φ, hUnt]
+      ring
+namespace Prob
+theorem measurable_card_filter (Z : InterviewSet n m) (P : Fin n × Fin m → ValueTable n m → Prop)
+    [∀ ω, DecidablePred (fun p => P p ω)]
+    (hP : ∀ p, MeasurableSet {ω | P p ω}) :
+    Measurable (fun ω => (Z.filter fun p => P p ω).card) := by
+  have e : (fun ω => (Z.filter fun p => P p ω).card) =
+      fun ω => ∑ p ∈ Z, (if P p ω then 1 else 0) := by
+    ext ω; rw [Finset.card_filter]
+  rw [e]
+  exact Finset.measurable_sum _ (fun p _ => Measurable.ite (hP p) measurable_const measurable_const)
+theorem measurable_liked (I : Instance n m) (Z : InterviewSet n m) :
+    Measurable (fun ω => (likedCells I ω Z).card) :=
+  measurable_card_filter Z (fun p ω => I.V p.1 p.2 < ω.1 p.1 p.2)
+    (fun p => measurableSet_lt measurable_const (by fun_prop))
+theorem measurable_ld (I : Instance n m) (Z : InterviewSet n m) :
+    Measurable (fun ω => (ldCells I ω Z).card) :=
+  measurable_card_filter Z (fun p ω => I.V p.1 p.2 < ω.1 p.1 p.2 ∧ ¬ I.U p.2 p.1 < ω.2 p.2 p.1)
+    (fun p => by
+      have h1 : MeasurableSet {ω : ValueTable n m | I.V p.1 p.2 < ω.1 p.1 p.2} :=
+        measurableSet_lt measurable_const (by fun_prop)
+      have h2 : MeasurableSet {ω : ValueTable n m | I.U p.2 p.1 < ω.2 p.2 p.1} :=
+        measurableSet_lt measurable_const (by fun_prop)
+      exact h1.inter h2.compl)
+theorem liked_agree (I : Instance n m) {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : likedCells I ω Z = likedCells I ω' Z := by
+  unfold likedCells
+  apply Finset.filter_congr
+  intro p hp; rw [(h p hp).1]
+theorem ld_agree (I : Instance n m) {Z : InterviewSet n m} {ω ω' : ValueTable n m}
+    (h : AgreeOn Z ω ω') : ldCells I ω Z = ldCells I ω' Z := by
+  unfold ldCells
+  apply Finset.filter_congr
+  intro p hp; rw [(h p hp).1, (h p hp).2]
+theorem liked_card_insert (I : Instance n m) (ω : ValueTable n m) {Z : InterviewSet n m}
+    {p : Fin n × Fin m} (hp : p ∉ Z) (x : ℝ × ℝ) :
+    (likedCells I (setCell ω p x) (insert p Z)).card =
+      (likedCells I ω Z).card + if I.V p.1 p.2 < x.1 then 1 else 0 := by
+  rw [liked_agree I (agree_setCell ω hp x) |>.symm.trans rfl |>.symm] at *
+  have e : likedCells I (setCell ω p x) Z = likedCells I ω Z :=
+    (liked_agree I (agree_setCell ω hp x)).symm
+  unfold likedCells at e ⊢
+  rw [Finset.filter_insert, setCell_fst_self, e]
+  split_ifs with h
+  · rw [Finset.card_insert_of_notMem (by simp [hp])]
+  · simp
+theorem ld_card_insert (I : Instance n m) (ω : ValueTable n m) {Z : InterviewSet n m}
+    {p : Fin n × Fin m} (hp : p ∉ Z) (x : ℝ × ℝ) :
+    (ldCells I (setCell ω p x) (insert p Z)).card =
+      (ldCells I ω Z).card + if (I.V p.1 p.2 < x.1 ∧ ¬ I.U p.2 p.1 < x.2) then 1 else 0 := by
+  have e : ldCells I (setCell ω p x) Z = ldCells I ω Z :=
+    (ld_agree I (agree_setCell ω hp x)).symm
+  unfold ldCells at e ⊢
+  rw [Finset.filter_insert, setCell_fst_self, setCell_snd_self, e]
+  split_ifs with h
+  · rw [Finset.card_insert_of_notMem (by simp [hp])]
+  · simp
+theorem ld_numeric : (4 / 3 : ℝ≥0∞) * (1 / 4) + 4 / 3 * (1 / 2) * (1 / 4) + 1 * (1 / 2) = 1 := by
+  calc _ = ((4 / 3 * (1 / 4) + 4 / 3 * (1 / 2) * (1 / 4) + 1 * (1 / 2) : NNReal) : ℝ≥0∞) := by
+        push_cast; rfl
+    _ = 1 := by rw [ENNReal.coe_eq_one]; apply NNReal.eq; push_cast; norm_num
+theorem ld_integral (I : Instance n m) (p : Fin n × Fin m) :
+    ∫⁻ x, (if I.V p.1 p.2 < x.1 then (if I.U p.2 p.1 < x.2 then (4 / 3 : ℝ≥0∞)
+      else 4 / 3 * (1 / 2)) else 1) ∂cellLaw I p = 1 := by
+  set A1 := {x : ℝ × ℝ | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2}
+  set A2 := {x : ℝ × ℝ | I.V p.1 p.2 < x.1 ∧ ¬ I.U p.2 p.1 < x.2}
+  set A0 := {x : ℝ × ℝ | I.V p.1 p.2 < x.1}ᶜ
+  have h1 : MeasurableSet A1 := measurableSet_both I p
+  have h2 : MeasurableSet A2 := (measurableSet_Ioi.preimage measurable_fst).inter
+    (measurableSet_Ioi.preimage measurable_snd).compl
+  have h0 : MeasurableSet A0 := (measurableSet_Ioi.preimage measurable_fst).compl
+  have e : ∀ x : ℝ × ℝ, (if I.V p.1 p.2 < x.1 then (if I.U p.2 p.1 < x.2 then (4 / 3 : ℝ≥0∞)
+      else 4 / 3 * (1 / 2)) else 1) =
+      A1.indicator (fun _ => 4 / 3) x + A2.indicator (fun _ => 4 / 3 * (1 / 2)) x +
+        A0.indicator (fun _ => 1) x := by
+    intro x
+    by_cases ha : I.V p.1 p.2 < x.1 <;> by_cases hb : I.U p.2 p.1 < x.2
+    · have h3 : ¬ x.2 ≤ I.U p.2 p.1 := not_le.2 hb
+      simp [A1, A2, A0, ha, hb, h3]
+    · simp [A1, A2, A0, ha, hb, not_lt.1 hb]
+    · simp [A1, A2, A0, ha, hb]
+    · simp [A1, A2, A0, ha, hb]
+  rw [lintegral_congr e, lintegral_add_left (show Measurable (fun x =>
+      A1.indicator (fun _ => (4 / 3 : ℝ≥0∞)) x + A2.indicator (fun _ => 4 / 3 * (1 / 2)) x) from
+      (measurable_const.indicator h1).add (measurable_const.indicator h2)),
+    lintegral_add_left (measurable_const.indicator h1),
+    lintegral_indicator_const h1, lintegral_indicator_const h2, lintegral_indicator_const h0,
+    cell_like_both, cell_like_app_not_pos, compl_app]
+  exact ld_numeric
+end Prob
+theorem ld_bound (I : Instance n m) {tr : ℕ → ValueTable n m → State n m} (hP : Proc tr)
+    (h0 : ∀ ω, (tr 0 ω).Z = ∅) (L d T : ℕ) :
+    I.law {ω | ∃ t ≤ T, (likedCells I ω (tr t ω).Z).card = L ∧
+      (ldCells I ω (tr t ω).Z).card < d} ≤ 2 ^ d * (3 / 4 : ℝ≥0∞) ^ L := by
+  let a : ℝ≥0∞ := 1 / 2
+  let b : ℝ≥0∞ := 4 / 3
+  have ha1 : a ≤ 1 := by norm_num [a]
+  let g : ℕ × ℕ → ℝ≥0∞ := fun q => if q.1 ≤ L then b ^ q.1 * a ^ q.2 else 0
+  let F : State n m → ValueTable n m → ℝ≥0∞ := fun s ω =>
+    g ((likedCells I ω s.Z).card, (ldCells I ω s.Z).card)
+  have key := Prob.flag_bound I hP F
+    (fun s ω => (likedCells I ω s.Z).card = L ∧ (ldCells I ω s.Z).card < d)
+    (fun s => (measurable_of_countable g).comp
+      ((Prob.measurable_liked I s.Z).prodMk (Prob.measurable_ld I s.Z)))
+    (fun s => (Set.to_countable {q : ℕ × ℕ | q.1 = L ∧ q.2 < d}).measurableSet.preimage
+      ((Prob.measurable_liked I s.Z).prodMk (Prob.measurable_ld I s.Z)))
+    (fun s ω ω' h => by rw [Prob.liked_agree I h, Prob.ld_agree I h])
+    (b ^ L * a ^ d) 1
+    (fun s ω ⟨h1, h2⟩ => by
+      simp only [F, g, h1, le_refl, if_true]
+      exact mul_le_mul_of_nonneg_left (pow_le_pow_right_of_le_one' ha1 h2.le) bot_le)
+    (fun t ω _ hZ => by simp only [F]; rw [hZ])
+    ?_
+    (fun ω => by simp [F, g, h0, likedCells, ldCells])
+    (fun ω ⟨h1, _⟩ => by
+      rw [h0] at h1; simp [likedCells] at h1; subst h1
+      simp only [pow_zero, one_mul]; exact pow_le_one₀ (by positivity) ha1)
+    T
+  · have hle : I.law {ω | ∃ t ≤ T, (likedCells I ω (tr t ω).Z).card = L ∧
+        (ldCells I ω (tr t ω).Z).card < d} ≤ (b ^ L * a ^ d)⁻¹ := by
+      rw [ENNReal.le_inv_iff_mul_le, mul_comm]; exact key
+    refine hle.trans (le_of_eq ?_)
+    simp only [a, b]
+    rw [ENNReal.mul_inv (by simp) (by simp), ENNReal.inv_pow, ENNReal.inv_pow,
+      ENNReal.inv_div (by simp) (by simp), one_div, inv_inv, mul_comm]
+  · intro t ω p _ hp hins
+    simp only [F, hins, Prob.liked_card_insert I ω hp, Prob.ld_card_insert I ω hp]
+    set l := (likedCells I ω (tr t ω).Z).card
+    set e := (ldCells I ω (tr t ω).Z).card
+    by_cases hL : l ≤ L
+    · have hFt : g (l, e) = b ^ l * a ^ e := by simp [g, hL]
+      rw [hFt]
+      calc ∫⁻ x : ℝ × ℝ, g (l + (if I.V p.1 p.2 < x.1 then 1 else 0),
+            e + (if (I.V p.1 p.2 < x.1 ∧ ¬ I.U p.2 p.1 < x.2) then 1 else 0)) ∂cellLaw I p
+          ≤ ∫⁻ x : ℝ × ℝ, b ^ l * a ^ e * (if I.V p.1 p.2 < x.1 then (if I.U p.2 p.1 < x.2 then
+              (4 / 3 : ℝ≥0∞) else 4 / 3 * (1 / 2)) else 1) ∂cellLaw I p := by
+            apply lintegral_mono; intro x
+            simp only [g]
+            split_ifs with h1 h2 h3 h4 h5 h6 <;> simp_all [pow_succ, b, a, mul_assoc, mul_comm,
+              mul_left_comm]
+        _ = b ^ l * a ^ e := by
+            rw [lintegral_const_mul _ (by
+              apply Measurable.ite (measurableSet_Ioi.preimage measurable_fst) _ measurable_const
+              exact Measurable.ite (measurableSet_Ioi.preimage measurable_snd) measurable_const
+                measurable_const), Prob.ld_integral, mul_one]
+    · have hFt : g (l, e) = 0 := by simp [g, hL]
+      rw [hFt]
+      have : ∀ x : ℝ × ℝ, g (l + (if I.V p.1 p.2 < x.1 then 1 else 0),
+          e + (if (I.V p.1 p.2 < x.1 ∧ ¬ I.U p.2 p.1 < x.2) then 1 else 0)) = 0 := by
+        intro x; simp only [g]; rw [if_neg]; split_ifs <;> omega
+      rw [lintegral_congr this]; simp
+end InterviewSched
+
+end IS_Prob
+
+section IS_T4
+set_option autoImplicit false
+open Classical MeasureTheory
+open scoped ENNReal
+namespace InterviewSched
+variable {n m : ℕ}
+namespace T4
+theorem trace_succ (I : Instance n m) (ω : ValueTable n m) (t : ℕ) :
+    alg1Trace I ω (t + 1) = match step I ω (alg1Trace I ω t) with
+      | none => alg1Trace I ω t
+      | some (_, s') => s' := rfl
+theorem info_succ (I : Instance n m) (ω : ValueTable n m) (t : ℕ) :
+    alg1Info I ω (t + 1) = (step I ω (alg1Trace I ω t)).map Prod.fst := by
+  simp [alg1Info, iterInfo, alg1Trace]
+theorem interviewAt_zero (I : Instance n m) (ω : ValueTable n m) (i : Fin n) (j : Fin m) :
+    ¬ Alg1InterviewAt I ω 0 i j := by
+  simp [Alg1InterviewAt, alg1Info, iterInfo]
+theorem interviewAt_succ (I : Instance n m) (ω : ValueTable n m) (t : ℕ) (i : Fin n)
+    (j : Fin m) :
+    Alg1InterviewAt I ω (t + 1) i j ↔
+      ∃ s', step I ω (alg1Trace I ω t) = some (⟨i, j, Act.interview⟩, s') := by
+  rw [Alg1InterviewAt, info_succ]
+  constructor
+  · intro h
+    cases hs : step I ω (alg1Trace I ω t) with
+    | none => rw [hs] at h; simp at h
+    | some r =>
+      obtain ⟨e, s'⟩ := r
+      rw [hs] at h
+      simp only [Option.map_some, Option.some.injEq] at h
+      exact ⟨s', by rw [h]⟩
+  · rintro ⟨s', h⟩
+    rw [h]; rfl
+theorem step_Z (I : Instance n m) (ω : ValueTable n m) {s s' : State n m} {e : StepInfo n m}
+    (h : step I ω s = some (e, s')) :
+    s'.Z = s.Z ∨ (e.act = Act.interview ∧ (e.app, e.pos) ∉ s.Z ∧
+      s'.Z = insert (e.app, e.pos) s.Z) := by
+  obtain ⟨-, -, hc⟩ := step_cases I ω s e s' h
+  rcases hc with ⟨ha, hn, -, rfl⟩ | ⟨-, -, -, rfl⟩ | ⟨-, -, -, rfl⟩
+  · exact Or.inr ⟨ha, hn, rfl⟩
+  · exact Or.inl rfl
+  · exact Or.inl rfl
+theorem add_cell (I : Instance n m) (ω : ValueTable n m) (t : ℕ) (q : Fin n × Fin m)
+    (h0 : q ∉ (alg1Trace I ω t).Z) (h1 : q ∈ (alg1Trace I ω (t + 1)).Z) :
+    Alg1InterviewAt I ω (t + 1) q.1 q.2 ∧
+      (alg1Trace I ω (t + 1)).Z = insert q (alg1Trace I ω t).Z := by
+  rw [trace_succ] at h1 ⊢
+  cases hs : step I ω (alg1Trace I ω t) with
+  | none => rw [hs] at h1; exact absurd h1 h0
+  | some r =>
+    obtain ⟨e, s'⟩ := r
+    rw [hs] at h1
+    simp only at h1 ⊢
+    rcases step_Z I ω hs with hz | ⟨ha, -, hz⟩
+    · rw [hz] at h1; exact absurd h1 h0
+    · rw [hz] at h1
+      have hq : q = (e.app, e.pos) := by
+        rcases Finset.mem_insert.1 h1 with h | h
+        · exact h
+        · exact absurd h h0
+      refine ⟨(interviewAt_succ I ω t q.1 q.2).2 ⟨s', ?_⟩, by rw [hz, hq]⟩
+      rw [hs]
+      obtain ⟨a, b, c⟩ := e
+      simp only at ha hq
+      subst ha; subst hq; rfl
+theorem trace_inv (I : Instance n m) (ω : ValueTable n m) (r : ℕ) :
+    Inv I ω (alg1Trace I ω r) := stateAt_inv I ω (inv_empty I ω) r
+theorem trace_posVal_mono (I : Instance n m) (ω : ValueTable n m) (j : Fin m) (r : ℕ) :
+    posVal I ω (alg1Trace I ω r).Z (alg1Trace I ω r).μ j ≤
+      posVal I ω (alg1Trace I ω (r + 1)).Z (alg1Trace I ω (r + 1)).μ j := by
+  rw [trace_succ]
+  cases hs : step I ω (alg1Trace I ω r) with
+  | none => exact le_rfl
+  | some p =>
+    obtain ⟨e, s'⟩ := p
+    exact step_posVal_mono I ω (trace_inv I ω r) hs j
+theorem trace_posVal_mono' (I : Instance n m) (ω : ValueTable n m) (j : Fin m) (a r : ℕ)
+    (h : a ≤ r) :
+    posVal I ω (alg1Trace I ω a).Z (alg1Trace I ω a).μ j ≤
+      posVal I ω (alg1Trace I ω r).Z (alg1Trace I ω r).μ j := by
+  induction r, h using Nat.le_induction with
+  | base => exact le_rfl
+  | succ r _ ih => exact ih.trans (trace_posVal_mono I ω j r)
+end T4
+theorem lemma5 (I : Instance n m) (hI : I.PositionsExAnteEquiv) (ω : ValueTable n m)
+    (t : ℕ) (i : Fin n) (j : Fin m) (ht : Alg1InterviewAt I ω t i j)
+    (hlike : LikeEachOther I ω (alg1Trace I ω t).Z i j) :
+    alg1Info I ω (t + 1) = some ⟨i, j, Act.proposalAccepted⟩ ∧
+      ∀ t', t + 1 < t' → ∀ i' : Fin n, ¬ Alg1InterviewAt I ω t' i' j := by
+  obtain ⟨U0, hU0⟩ := hI
+  cases t with
+  | zero => exact absurd ht (T4.interviewAt_zero I ω i j)
+  | succ s =>
+  obtain ⟨s1, hs1⟩ := (T4.interviewAt_succ I ω s i j).1 ht
+  have hinvS := T4.trace_inv I ω s
+  obtain ⟨hsel, hpick, hcase⟩ := step_cases I ω _ _ _ hs1
+  simp only at hsel hpick hcase
+  have htr1 : alg1Trace I ω (s + 1) = s1 := by rw [T4.trace_succ, hs1]
+  rw [htr1] at hlike
+  rcases hcase with ⟨-, hnotZ, hlt, rfl⟩ | ⟨hact, -⟩ | ⟨hact, -⟩
+  rotate_left
+  · simp at hact
+  · simp at hact
+  set S := alg1Trace I ω s with hS
+  have hactS : IsActive S i := ((selectApplicant_eq_some_iff S i).1 hsel).1
+  have hsel1 : selectApplicant { S with Z := insert (i, j) S.Z } = some i :=
+    (selectApplicant_eq_some_iff _ i).2 ((selectApplicant_eq_some_iff S i).1 hsel)
+  obtain ⟨hjrej, hjmax, -, -⟩ := pickPosition_spec I ω S i j hpick
+  have hvj1 : vZ I ω (insert (i, j) S.Z) i j = ω.1 i j := by simp [vZ]
+  have hvj0 : vZ I ω S.Z i j = I.V i j := by simp [vZ, hnotZ]
+  have hpick1 : pickPosition I ω { S with Z := insert (i, j) S.Z } i = some j := by
+    cases hp : pickPosition I ω { S with Z := insert (i, j) S.Z } i with
+    | none => exact absurd ((pickPosition_eq_none_iff I ω _ i).1 hp j) hjrej
+    | some j' =>
+      obtain ⟨hj'rej, hj'max, -, -⟩ := pickPosition_spec I ω _ i j' hp
+      by_contra hne
+      have hne' : j' ≠ j := fun h => hne (by rw [h])
+      have h1 := hj'max j hjrej
+      have h2 := hjmax j' hj'rej
+      have hv' : vZ I ω (insert (i, j) S.Z) i j' = vZ I ω S.Z i j' := by
+        simp [vZ, hne']
+      simp only at h1
+      rw [hvj1, hv'] at h1
+      rw [hvj0] at h2
+      have := hlike.1.2
+      linarith
+  have hμi : S.μ i = none := hactS.1
+  have hpos_eq : posVal I ω (insert (i, j) S.Z) S.μ j = posVal I ω S.Z S.μ j := by
+    unfold posVal
+    cases hp : partner S.μ j with
+    | none => rfl
+    | some i' =>
+      have hi' : S.μ i' = some j := (partner_eq_some_iff hinvS.matching i' j).1 hp
+      have hne : i' ≠ i := by rintro rfl; rw [hi'] at hμi; exact absurd hμi (by simp)
+      simp [uZ, hne]
+  have hu1 : uZ I ω (insert (i, j) S.Z) j i = ω.2 j i := by simp [uZ]
+  have hu0 : uZ I ω S.Z j i = U0 := by simp [uZ, hnotZ, hU0]
+  have hlikeP : U0 < ω.2 j i := by have := hlike.2.2; rw [hU0] at this; exact this
+  have hlt1 : posVal I ω (insert (i, j) S.Z) S.μ j < ((ω.2 j i : ℝ) : WithBot ℝ) := by
+    rw [hpos_eq]
+    rw [hu0] at hlt
+    exact hlt.trans (WithBot.coe_lt_coe.2 hlikeP)
+  have hstep_ne : step I ω { S with Z := insert (i, j) S.Z } ≠ none := fun h =>
+    (step_eq_none_iff I ω _).1 h i hactS
+  obtain ⟨⟨e2, s2⟩, hs2⟩ := Option.ne_none_iff_exists'.1 hstep_ne
+  obtain ⟨hsel2, hpick2, hcase2⟩ := step_cases I ω _ _ _ hs2
+  have happ : e2.app = i := Option.some.inj (hsel2.symm.trans hsel1)
+  rw [happ] at hpick2
+  have hpos2 : e2.pos = j := Option.some.inj (hpick2.symm.trans hpick1)
+  rw [happ, hpos2] at hcase2
+  rcases hcase2 with ⟨-, hn, -, -⟩ | ⟨-, hle, -, -⟩ | ⟨hacc, -, -, hs2eq⟩
+  · exact absurd (Finset.mem_insert_self _ _) hn
+  · simp only at hle
+    rw [hu1] at hle
+    exact absurd hlt1 (not_lt.2 hle)
+  have htr2 : alg1Trace I ω (s + 1 + 1) = s2 := by
+    rw [T4.trace_succ, htr1, hs2]
+  constructor
+  · rw [T4.info_succ, htr1, hs2]
+    obtain ⟨a, b, c⟩ := e2
+    simp only at happ hpos2 hacc
+    subst happ hpos2 hacc
+    rfl
+  have hinv2 := T4.trace_inv I ω (s + 1 + 1)
+  rw [htr2] at hinv2
+  have hμ2 : s2.μ i = some j := by rw [hs2eq]; simp [acceptInto]
+  have hZ2 : s2.Z = insert (i, j) S.Z := by rw [hs2eq]
+  have hpv2 : ((U0 : ℝ) : WithBot ℝ) < posVal I ω s2.Z s2.μ j := by
+    unfold posVal
+    rw [(partner_eq_some_iff hinv2.matching i j).2 hμ2]
+    simp only
+    rw [hZ2, hu1]
+    exact WithBot.coe_lt_coe.2 hlikeP
+  intro t' ht' i' hint
+  obtain ⟨r, rfl⟩ : ∃ r, t' = r + 1 := ⟨t' - 1, by omega⟩
+  obtain ⟨s3, hs3⟩ := (T4.interviewAt_succ I ω r i' j).1 hint
+  obtain ⟨-, -, hc3⟩ := step_cases I ω _ _ _ hs3
+  simp only at hc3
+  rcases hc3 with ⟨-, hn3, hlt3, -⟩ | ⟨hact, -⟩ | ⟨hact, -⟩
+  rotate_left
+  · simp at hact
+  · simp at hact
+  have hmono := T4.trace_posVal_mono' I ω j (s + 1 + 1) r (by omega)
+  rw [htr2] at hmono
+  have hu3 : uZ I ω (alg1Trace I ω r).Z j i' = U0 := by simp [uZ, hn3, hU0]
+  rw [hu3] at hlt3
+  exact absurd (hpv2.trans_le hmono) (not_lt.2 hlt3.le)
+namespace T4
+noncomputable def noMut (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m) :
+    Finset (Fin m) :=
+  Finset.univ.filter fun j => ¬ ∃ i, LikeEachOther I ω Z i j
+theorem noMut_insert (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m)
+    (p : Fin n × Fin m) (hp : p ∉ Z) (h : ¬ ∃ i, LikeEachOther I ω Z i p.2) (x : ℝ × ℝ) :
+    noMut I (setCell ω p x) (insert p Z) =
+      if I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2 then (noMut I ω Z).erase p.2
+      else noMut I ω Z := by
+  have key : ∀ i j, (i, j) ≠ p →
+      (LikeEachOther I (setCell ω p x) (insert p Z) i j ↔ LikeEachOther I ω Z i j) := by
+    intro i j hne
+    have hc := cellVal_setCell_ne ω p (i, j) x hne
+    have h1 : (setCell ω p x).1 i j = ω.1 i j := congrArg Prod.fst hc
+    have h2 : (setCell ω p x).2 j i = ω.2 j i := congrArg Prod.snd hc
+    have hm : (i, j) ∈ insert p Z ↔ (i, j) ∈ Z := by simp [Finset.mem_insert, hne]
+    simp only [LikeEachOther, LikesApp, LikesPos, h1, h2, hm]
+  have keyp : LikeEachOther I (setCell ω p x) (insert p Z) p.1 p.2 ↔
+      (I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2) := by
+    have hc := cellVal_setCell ω p x
+    have h1 : (setCell ω p x).1 p.1 p.2 = x.1 := congrArg Prod.fst hc
+    have h2 : (setCell ω p x).2 p.2 p.1 = x.2 := congrArg Prod.snd hc
+    simp only [LikeEachOther, LikesApp, LikesPos, h1, h2, Prod.mk.eta, Finset.mem_insert_self,
+      true_and]
+  ext j
+  by_cases hj : j = p.2
+  · subst hj
+    split_ifs with hb
+    · simp only [noMut, Finset.mem_erase, ne_eq, not_true, false_and, iff_false,
+        Finset.mem_filter, Finset.mem_univ, true_and, not_not]
+      exact ⟨p.1, keyp.2 hb⟩
+    · simp only [noMut, Finset.mem_filter, Finset.mem_univ, true_and]
+      constructor
+      · intro _; exact h
+      · rintro - ⟨i, hi⟩
+        by_cases hip : i = p.1
+        · subst hip; exact hb (keyp.1 hi)
+        · exact h ⟨i, (key i p.2 (fun e => hip (congrArg Prod.fst e))).1 hi⟩
+  · have hex : (∃ i, LikeEachOther I (setCell ω p x) (insert p Z) i j) ↔
+        ∃ i, LikeEachOther I ω Z i j :=
+      exists_congr fun i => key i j (fun e => hj (congrArg Prod.snd e))
+    have hiff : j ∈ noMut I (setCell ω p x) (insert p Z) ↔ j ∈ noMut I ω Z := by
+      simp only [noMut, Finset.mem_filter, Finset.mem_univ, true_and]; exact not_congr hex
+    split_ifs
+    · rw [Finset.mem_erase, hiff]; exact ⟨fun h => ⟨hj, h⟩, fun h => h.2⟩
+    · exact hiff
+theorem noMut_card (I : Instance n m) (ω : ValueTable n m) (Z : InterviewSet n m)
+    (p : Fin n × Fin m) (hp : p ∉ Z) (h : ¬ ∃ i, LikeEachOther I ω Z i p.2) (x : ℝ × ℝ) :
+    ((noMut I (setCell ω p x) (insert p Z)).card : ℝ≥0∞) +
+      (if I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2 then 1 else 0) = (noMut I ω Z).card := by
+  have hmem : p.2 ∈ noMut I ω Z := by
+    simp only [noMut, Finset.mem_filter, Finset.mem_univ, true_and]; exact h
+  rw [noMut_insert I ω Z p hp h x]
+  split_ifs with hb
+  · rw [Finset.card_erase_of_mem hmem]
+    have := Finset.card_pos.2 ⟨_, hmem⟩
+    norm_cast
+    omega
+  · simp
+theorem proc (I : Instance n m) : Proc (fun t ω => alg1Trace I ω t) where
+  init := fun _ _ => rfl
+  pred := fun t _ _ h => (stateAt_pred I State.empty t h).2
+  grow := by
+    intro t ω
+    show (alg1Trace I ω (t + 1)).Z = (alg1Trace I ω t).Z ∨
+      ∃ p, p ∉ (alg1Trace I ω t).Z ∧ (alg1Trace I ω (t + 1)).Z = insert p (alg1Trace I ω t).Z
+    rw [trace_succ]
+    cases hs : step I ω (alg1Trace I ω t) with
+    | none => exact Or.inl rfl
+    | some r =>
+      obtain ⟨e, s'⟩ := r
+      rcases step_Z I ω hs with hz | ⟨-, hn, hz⟩
+      · exact Or.inl hz
+      · exact Or.inr ⟨_, hn, hz⟩
+  meas := fun t => measurable_stateAt I State.empty t
+theorem no_mut_at_interview (I : Instance n m) (hI : I.PositionsExAnteEquiv)
+    (ω : ValueTable n m) (t : ℕ) (p : Fin n × Fin m) (hp : p ∉ (alg1Trace I ω t).Z)
+    (hins : (alg1Trace I ω (t + 1)).Z = insert p (alg1Trace I ω t).Z) :
+    ¬ ∃ i, LikeEachOther I ω (alg1Trace I ω t).Z i p.2 := by
+  have hint := (add_cell I ω t p hp (by rw [hins]; exact Finset.mem_insert_self _ _)).1
+  rintro ⟨i'', hl⟩
+  have hq : (i'', p.2) ∈ (alg1Trace I ω t).Z := hl.1.1
+  have hex : ∃ r, (i'', p.2) ∈ (alg1Trace I ω r).Z := ⟨t, hq⟩
+  have hle : Nat.find hex ≤ t := Nat.find_min' hex hq
+  have hspec := Nat.find_spec hex
+  obtain ⟨r1, hr1⟩ : ∃ r1, Nat.find hex = r1 + 1 := by
+    rcases h : Nat.find hex with _ | r1
+    · rw [h] at hspec
+      exact absurd hspec (by simp [alg1Trace, stateAt, State.empty])
+    · exact ⟨r1, rfl⟩
+  rw [hr1] at hspec hle
+  have hnot : (i'', p.2) ∉ (alg1Trace I ω r1).Z := Nat.find_min hex (by omega)
+  have hint'' := (add_cell I ω r1 (i'', p.2) hnot hspec).1
+  have hlike : LikeEachOther I ω (alg1Trace I ω (r1 + 1)).Z i'' p.2 :=
+    ⟨⟨hspec, hl.1.2⟩, ⟨hspec, hl.2.2⟩⟩
+  obtain ⟨h5a, h5b⟩ := lemma5 I hI ω (r1 + 1) i'' p.2 hint'' hlike
+  rcases Nat.lt_or_ge (r1 + 1 + 1) (t + 1) with hlt | hge
+  · exact h5b (t + 1) hlt p.1 hint
+  · have heq : t + 1 = r1 + 1 + 1 := by omega
+    rw [heq] at hint
+    unfold Alg1InterviewAt at hint
+    rw [h5a] at hint
+    simp at hint
+noncomputable def Φs (I : Instance n m) (Z : InterviewSet n m) (ω : ValueTable n m) : ℝ≥0∞ :=
+  (Z.card : ℝ≥0∞) + 4 * ((noMut I ω Z).card : ℝ≥0∞)
+noncomputable def Φ (I : Instance n m) (t : ℕ) (ω : ValueTable n m) : ℝ≥0∞ :=
+  Φs I (alg1Trace I ω t).Z ω
+theorem measurable_Φs (I : Instance n m) (Z : InterviewSet n m) :
+    Measurable (Φs I Z) := by
+  have hN : Measurable fun ω : ValueTable n m => ((noMut I ω Z).card : ℝ≥0∞) := by
+    simp only [noMut, Finset.card_filter, Nat.cast_sum, Nat.cast_ite, Nat.cast_one,
+      Nat.cast_zero]
+    refine Finset.measurable_sum _ fun j _ => Measurable.ite ?_ measurable_const measurable_const
+    have hs : MeasurableSet {ω : ValueTable n m | ∃ i, LikeEachOther I ω Z i j} := by
+      simp only [LikeEachOther, Set.ofPred_exists, Set.ofPred_and]
+      exact MeasurableSet.iUnion fun i =>
+        (measurableSet_likesApp I Z i j).inter (measurableSet_likesPos I Z j i)
+    exact hs.compl
+  unfold Φs
+  exact measurable_const.add (hN.const_mul 4)
+theorem measurable_Φ (I : Instance n m) (t : ℕ) : Measurable (Φ I t) := by
+  have hg : Measurable (fun q : State n m × ValueTable n m => Φs I q.1.Z q.2) :=
+    measurable_from_prod_countable_right (fun s => measurable_Φs I s.Z)
+  have hc : Measurable (fun ω : ValueTable n m => (stateAt I ω State.empty t, ω)) :=
+    (measurable_stateAt I State.empty t).prodMk measurable_id
+  have h := hg.comp hc
+  have he : Φ I t = (fun q : State n m × ValueTable n m => Φs I q.1.Z q.2) ∘
+      (fun ω : ValueTable n m => (stateAt I ω State.empty t, ω)) := by
+    funext ω; rfl
+  rw [he]; exact h
+end T4
+theorem lemma6 (I : Instance n m) (hI : I.PositionsExAnteEquiv) :
+    Measurable (fun ω => (alg1 I ω).Z.card) ∧
+      ∫⁻ ω, ((alg1 I ω).Z.card : ℝ≥0∞) ∂I.law ≤ 4 * (m : ℝ≥0∞) := by
+  refine ⟨(Measurable.of_discrete (f := fun s : State n m => s.Z.card)).comp
+    (measurable_finalState I State.empty), ?_⟩
+  have hP := T4.proc I
+  have hbound := supermart I hP (T4.Φ I) (T4.measurable_Φ I)
+    (by
+      intro t ω h
+      simp only [T4.Φ, h]
+      exact le_rfl)
+    (by
+      intro t ω p hp hins
+      have hnm := T4.no_mut_at_interview I hI ω t p hp hins
+      have htr : ∀ x, alg1Trace I (setCell ω p x) (t + 1) = alg1Trace I ω (t + 1) :=
+        fun x => hP.pred t ω _ (agree_setCell ω hp x)
+      have hset : MeasurableSet {x : ℝ × ℝ | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2} :=
+        (measurableSet_lt measurable_const measurable_fst).inter
+          (measurableSet_lt measurable_const measurable_snd)
+      have hgm : Measurable (fun x : ℝ × ℝ =>
+          (4 : ℝ≥0∞) * (if I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2 then 1 else 0)) :=
+        Measurable.const_mul (Measurable.ite hset measurable_const measurable_const) 4
+      have hind : ∫⁻ x, (4 : ℝ≥0∞) * (if I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2 then 1 else 0)
+          ∂(cellLaw I p) = 1 := by
+        rw [lintegral_const_mul _ (Measurable.ite hset measurable_const measurable_const)]
+        have : (fun x : ℝ × ℝ =>
+            (if I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2 then (1 : ℝ≥0∞) else 0)) =
+            Set.indicator {x | I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2} 1 := by
+          ext x; simp [Set.indicator]
+        rw [this, lintegral_indicator_one hset, cell_like_both, one_div,
+          ENNReal.mul_inv_cancel] <;> norm_num
+      have hpt : ∀ x, T4.Φ I (t + 1) (setCell ω p x) +
+          4 * (if I.V p.1 p.2 < x.1 ∧ I.U p.2 p.1 < x.2 then 1 else 0) = T4.Φ I t ω + 1 := by
+        intro x
+        have hc := T4.noMut_card I ω _ p hp hnm x
+        simp only [T4.Φ, T4.Φs, htr x, hins, Finset.card_insert_of_notMem hp]
+        rw [← hc]
+        push_cast
+        ring
+      have h2 : ∫⁻ x, T4.Φ I (t + 1) (setCell ω p x) ∂(cellLaw I p) + 1 = T4.Φ I t ω + 1 := by
+        rw [← hind, ← lintegral_add_right _ hgm]
+        simp_rw [hpt]
+        rw [lintegral_const, measure_univ, mul_one, hind]
+      exact le_of_eq ((ENNReal.add_left_inj ENNReal.one_ne_top).1 h2))
+    (fuel1 n m)
+  have h0 : ∀ ω, T4.Φ I 0 ω = 4 * (m : ℝ≥0∞) := by
+    intro ω
+    have hz : (alg1Trace I ω 0).Z = ∅ := rfl
+    have hn : T4.noMut I ω ∅ = Finset.univ := by
+      ext j
+      simp [T4.noMut, LikeEachOther, LikesApp]
+    simp [T4.Φ, T4.Φs, hz, hn]
+  calc ∫⁻ ω, ((alg1 I ω).Z.card : ℝ≥0∞) ∂I.law
+      ≤ ∫⁻ ω, T4.Φ I (fuel1 n m) ω ∂I.law := by
+        refine lintegral_mono fun ω => ?_
+        exact le_self_add (a := ((alg1Trace I ω (fuel1 n m)).Z.card : ℝ≥0∞))
+    _ ≤ ∫⁻ ω, T4.Φ I 0 ω ∂I.law := hbound
+    _ = 4 * (m : ℝ≥0∞) := by
+        simp_rw [h0]
+        rw [lintegral_const, measure_univ, mul_one]
+end InterviewSched
+
+end IS_T4
+open Classical MeasureTheory
+open scoped ENNReal
+open InterviewSched in
+theorem solution {n m : ℕ} (I : Instance n m) (hI : I.PositionsExAnteEquiv) :
+    Measurable (fun ω => (alg1 I ω).Z.card) ∧
+      ∫⁻ ω, ((alg1 I ω).Z.card : ℝ≥0∞) ∂I.law ≤ 4 * (m : ℝ≥0∞) :=
+  InterviewSched.lemma6 I hI

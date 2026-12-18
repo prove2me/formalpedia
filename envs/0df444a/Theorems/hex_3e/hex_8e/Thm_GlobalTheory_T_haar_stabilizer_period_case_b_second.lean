@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_8e.Thm_GlobalTheory_T_haar_stabilizer_period_case_b_second
 -- name    : GlobalTheory.T.haar_stabilizer_period_case_b_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:58.573659+00:00
 -- url     : https://prove2.me/theorems/3e8ef764-2cf4-506a-b3fb-0a586ec3bd75

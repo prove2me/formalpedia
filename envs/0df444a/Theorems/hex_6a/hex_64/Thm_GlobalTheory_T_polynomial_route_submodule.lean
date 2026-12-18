@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_64.Thm_GlobalTheory_T_polynomial_route_submodule
 -- name    : GlobalTheory.T.polynomial_route_submodule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:53.749725+00:00
 -- url     : https://prove2.me/theorems/6a6449b4-8284-5cd6-a834-92a162cfdcb7

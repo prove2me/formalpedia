@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_01.Thm_GlobalTheory_WholeFlag_GlueProof_chartM_regAt_unitAt
 -- name    : GlobalTheory.WholeFlag.GlueProof.chartM_regAt_unitAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:47.51159+00:00
 -- url     : https://prove2.me/theorems/e8017030-b97e-5b05-8b5b-0668b07c75ed

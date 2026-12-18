@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_05.Thm_GlobalTheory_HSApp_ampleAt_regular
 -- name    : GlobalTheory.HSApp.ampleAt_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:26.831805+00:00
 -- url     : https://prove2.me/theorems/4e0504f5-1a63-55a1-86b2-777203b57163

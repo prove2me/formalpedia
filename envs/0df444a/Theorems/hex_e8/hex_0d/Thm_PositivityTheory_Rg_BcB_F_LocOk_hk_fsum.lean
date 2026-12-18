@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_0d.Thm_PositivityTheory_Rg_BcB_F_LocOk_hk_fsum
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.hk_fsum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:29.306405+00:00
 -- url     : https://prove2.me/theorems/e80df5de-f53a-5813-bbe2-519d26b7e856

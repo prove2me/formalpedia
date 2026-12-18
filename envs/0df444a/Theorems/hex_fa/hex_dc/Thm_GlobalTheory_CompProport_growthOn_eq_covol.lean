@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_dc.Thm_GlobalTheory_CompProport_growthOn_eq_covol
 -- name    : GlobalTheory.CompProport.growthOn_eq_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:39:07.434969+00:00
 -- url     : https://prove2.me/theorems/fadc6675-bc95-5e2f-8f27-eee25c6fd7a9

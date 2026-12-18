@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_cf.Thm_GlobalTheory_ThetaRR_isCh2Omega_of_flag
 -- name    : GlobalTheory.ThetaRR.isCh2Omega_of_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:25.034968+00:00
 -- url     : https://prove2.me/theorems/7acf4796-b467-5bfe-9b70-c6c124b6776c

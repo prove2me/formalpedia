@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_ad.Thm_GlobalTheory_GenShift_span_weight_lattice_of_weights
 -- name    : GlobalTheory.GenShift.span_weight_lattice_of_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:28:51.296336+00:00
 -- url     : https://prove2.me/theorems/f2ad6311-cc4b-50a3-97fd-ccab5511d78e

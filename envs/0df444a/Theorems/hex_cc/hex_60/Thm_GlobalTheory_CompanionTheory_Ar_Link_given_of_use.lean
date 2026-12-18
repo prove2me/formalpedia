@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_60.Thm_GlobalTheory_CompanionTheory_Ar_Link_given_of_use
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.given_of_use
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:51:35.091631+00:00
 -- url     : https://prove2.me/theorems/cc60215d-6c6a-5192-b723-01c1bdecb0c0

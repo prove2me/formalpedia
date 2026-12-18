@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_f7.Thm_DepolGaussianAux_lemma_II_2_eta_zero
 -- name    : DepolGaussianAux.lemma_II_2_eta_zero
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-16T19:17:40.985553+00:00
 -- url     : https://prove2.me/theorems/b3f7ff3f-9fd8-567f-8acb-469a9d654adc

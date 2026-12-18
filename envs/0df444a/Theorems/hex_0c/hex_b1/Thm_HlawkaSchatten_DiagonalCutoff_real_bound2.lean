@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b1.Thm_HlawkaSchatten_DiagonalCutoff_real_bound2
 -- name    : HlawkaSchatten.DiagonalCutoff.real_bound2
--- status  : Open
+-- status  : Proved
 -- author  : @savarin
 -- created : 2026-10-26T05:37:10.957457+00:00
 -- url     : https://prove2.me/theorems/0cb17394-d8a1-4638-a97d-1b073f5cb6fa

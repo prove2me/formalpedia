@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_93.Thm_HlawkaSchatten_DiagonalCutoff4_failure_has_collision_or_large_total
 -- name    : HlawkaSchatten.DiagonalCutoff4.failure_has_collision_or_large_total
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-17T19:41:04.638848+00:00
 -- url     : https://prove2.me/theorems/cd933484-0b7b-5cc3-8af0-0df0010cc3b3

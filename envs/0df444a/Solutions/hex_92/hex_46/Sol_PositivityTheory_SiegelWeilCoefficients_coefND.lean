@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilCoefficients.coefND
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-17T23:26:57.470371+00:00
+-- url     : https://prove2.me/submissions/ead376a1-7772-4c5c-b225-91ad3bad2afb
+
+import Definitions.hex_ae.hex_f7.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_SiegelWeilSchrodingerOfDilation
+import Definitions.hex_a8.hex_1b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_UnitarySchrodingerModel_UnitarySchrodingerLemmas_SchrodingerMatching_MatchMono
+import Definitions.hex_95.hex_a2.Def_Development_WeilBound_CoreStatements_PublishedTheorems_SiegelWeilSchrodinger_Bridge
+import Definitions.hex_4f.hex_b8.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_WlocTop
+import Definitions.hex_29.hex_46.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_IntegralUnitCoefficients_GenAHf
+import Definitions.hex_e0.hex_6e.Def_Development_WeilBound_RepresentationTheoryGL_EisensteinSeries_SiegelEisensteinHalfPlane_IntegralUnitCoefficients_CoefND
+import Theorems.hex_35.hex_b1.Thm_GlobalTheory_CompanionTheory_MM_matchMono
+import Theorems.hex_8c.hex_b2.Thm_GlobalTheory_T_anisotropy_of_range
+import Theorems.hex_f3.hex_19.Thm_GlobalTheory_T_dictionary_maximal_compact_parts
+import Theorems.hex_5c.hex_46.Thm_GlobalTheory_T_fock_splitting_maximal_compact
+import Theorems.hex_f2.hex_ba.Thm_GlobalTheory_T_nondegenerate_of_whittaker
+import Theorems.hex_f2.hex_d0.Thm_GlobalTheory_T_theta_coefficient_of_convergence
+import Theorems.hex_97.hex_c6.Thm_GlobalTheory_T_unfolding_holds
+import Theorems.hex_1c.hex_a7.Thm_GlobalTheory_T_whittaker_additivity
+import Theorems.hex_9a.hex_e2.Thm_GlobalTheory_T_whittaker_maximal_compact_general
+import Theorems.hex_7b.hex_b6.Thm_GlobalTheory_T_whittaker_nondegenerate_of_iwasawa
+import Theorems.hex_b9.hex_b1.Thm_PositivityTheory_PfSWUS_HandIAdd_ifrBAdd_of_weilThetaConvergence
+import Theorems.hex_81.hex_a5.Thm_PositivityTheory_PfSWUS_SwMatch_matchMono
+import Theorems.hex_74.hex_fd.Thm_PositivityTheory_PfSWUS_whitGenLt
+import Theorems.hex_5d.hex_30.Thm_PositivityTheory_Rg_Sw_Glob_wtc
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open PositivityTheory PositivityTheory.SiegelWeilCoefficients
+open PositivityTheory.Rg.Sw.Glob PositivityTheory.PfSWUS
+namespace PositivityTheory.SiegelWeilCoefficients
+theorem _root_.solution : CoefND :=
+  GlobalTheory.T.nondegenerate_of_whittaker GlobalTheory.T.unfolding_holds (GlobalTheory.T.theta_coefficient_of_convergence wtc)
+    (GlobalTheory.T.whittaker_nondegenerate_of_iwasawa (GlobalTheory.T.whittaker_maximal_compact_general whitGenLt (GlobalTheory.T.dictionary_maximal_compact_parts GlobalTheory.T.fock_splitting_maximal_compact GlobalTheory.T.whittaker_additivity
+      (PositivityTheory.PfSWUS.HandIAdd.ifrBAdd_of_weilThetaConvergence wtc) PositivityTheory.PfSWUS.SwMatch.matchMono)
+      GlobalTheory.T.anisotropy_of_range))
+end PositivityTheory.SiegelWeilCoefficients

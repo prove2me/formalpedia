@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_f2.Thm_GlobalTheory_T_exists_mumford_formal_section_coefficient_family
 -- name    : GlobalTheory.T.exists_mumford_formal_section_coefficient_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:44:32.520118+00:00
 -- url     : https://prove2.me/theorems/50f2f3c4-efa8-565e-878a-1db01e82a075

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_fe.Thm_GlobalTheory_T_rapidKernel_integral_conjLieDerivative_mem_span
 -- name    : GlobalTheory.T.rapidKernel_integral_conjLieDerivative_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:36.035144+00:00
 -- url     : https://prove2.me/theorems/06fe21fb-dd4d-56ad-a703-75873dcac87d

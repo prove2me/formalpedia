@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_47.Thm_GlobalTheory_DualCon_Step_local_rep
 -- name    : GlobalTheory.DualCon.Step.local_rep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:09.743682+00:00
 -- url     : https://prove2.me/theorems/9e47a6dc-2123-53c9-9482-0f1e7e1038b6

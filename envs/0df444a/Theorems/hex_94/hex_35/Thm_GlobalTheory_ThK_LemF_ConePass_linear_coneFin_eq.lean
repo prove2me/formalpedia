@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_35.Thm_GlobalTheory_ThK_LemF_ConePass_linear_coneFin_eq
 -- name    : GlobalTheory.ThK.LemF.ConePass.linear_coneFin_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:27:38.940816+00:00
 -- url     : https://prove2.me/theorems/94353f0d-6a18-5560-bd6d-6e05e1b83335

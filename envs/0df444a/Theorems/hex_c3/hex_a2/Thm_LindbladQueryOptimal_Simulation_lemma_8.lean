@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a2.Thm_LindbladQueryOptimal_Simulation_lemma_8
 -- name    : LindbladQueryOptimal.Simulation.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:02:57.509371+00:00
 -- url     : https://prove2.me/theorems/c3a257e7-4705-44fa-a548-d5a5b86ca156

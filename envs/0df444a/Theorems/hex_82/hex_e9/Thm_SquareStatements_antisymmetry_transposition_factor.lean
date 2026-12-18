@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_e9.Thm_SquareStatements_antisymmetry_transposition_factor
 -- name    : SquareStatements.antisymmetry_transposition_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T04:50:33.785868+00:00
 -- url     : https://prove2.me/theorems/82e97bbe-6405-54ed-b714-324cce85f13f

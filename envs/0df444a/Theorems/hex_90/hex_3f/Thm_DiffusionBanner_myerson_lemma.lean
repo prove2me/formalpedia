@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_3f.Thm_DiffusionBanner_myerson_lemma
 -- name    : DiffusionBanner.myerson_lemma
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:18.7426+00:00
 -- url     : https://prove2.me/theorems/903f7cbf-bb3e-57b1-ad47-d3d1ee548282

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_72.Thm_GlobalTheory_BdGram_hodgeLocal_all
 -- name    : GlobalTheory.BdGram.hodgeLocal_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:59.992037+00:00
 -- url     : https://prove2.me/theorems/ac722bb4-0f47-5066-bc35-dc5a59315296

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7c.Thm_GlobalTheory_RowChain_TopPer_psiBes_diag
 -- name    : GlobalTheory.RowChain.TopPer.psiBes_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:07.33096+00:00
 -- url     : https://prove2.me/theorems/1a7cbb66-b6bc-5fc8-bc98-defb1c6e7b13

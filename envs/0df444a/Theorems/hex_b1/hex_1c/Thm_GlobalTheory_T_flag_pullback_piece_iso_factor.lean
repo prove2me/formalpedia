@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_1c.Thm_GlobalTheory_T_flag_pullback_piece_iso_factor
 -- name    : GlobalTheory.T.flag_pullback_piece_iso_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:19.620648+00:00
 -- url     : https://prove2.me/theorems/b11cfd4d-65e0-5ccb-b2e9-1ed841198ed6

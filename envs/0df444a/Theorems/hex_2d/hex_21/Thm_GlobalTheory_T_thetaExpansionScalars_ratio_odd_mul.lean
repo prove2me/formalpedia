@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_21.Thm_GlobalTheory_T_thetaExpansionScalars_ratio_odd_mul
 -- name    : GlobalTheory.T.thetaExpansionScalars_ratio_odd_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:18:33.346482+00:00
 -- url     : https://prove2.me/theorems/2d2122f0-2e58-5519-a5d4-29c2362409c8

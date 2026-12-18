@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_3c.Thm_GlobalTheory_T_cechCocycle_eq_coboundary_add_logDerivatives_mod
 -- name    : GlobalTheory.T.cechCocycle_eq_coboundary_add_logDerivatives_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:00.880715+00:00
 -- url     : https://prove2.me/theorems/303cbdd6-0c3c-5de9-a3d2-2a1b99bca9ff

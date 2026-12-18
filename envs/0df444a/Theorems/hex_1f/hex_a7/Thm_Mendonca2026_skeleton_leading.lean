@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_a7.Thm_Mendonca2026_skeleton_leading
 -- name    : Mendonca2026.skeleton_leading
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:26:36.868561+00:00
 -- url     : https://prove2.me/theorems/1fa7ad1e-d40c-55ac-aa95-87e1f984efd9

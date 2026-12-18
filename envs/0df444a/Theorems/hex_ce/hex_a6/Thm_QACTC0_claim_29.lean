@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_a6.Thm_QACTC0_claim_29
 -- name    : QACTC0.claim_29
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:25:40.872184+00:00
 -- url     : https://prove2.me/theorems/cea6b36d-9b32-5de0-8b5b-0911b61bf61f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_d6.Thm_GlobalTheory_T_det_generator_pullback_rule
 -- name    : GlobalTheory.T.det_generator_pullback_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:48:38.318764+00:00
 -- url     : https://prove2.me/theorems/45d608e2-7511-5a18-a899-60a1dbef3541

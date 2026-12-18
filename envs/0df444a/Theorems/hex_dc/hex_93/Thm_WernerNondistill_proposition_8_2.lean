@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_93.Thm_WernerNondistill_proposition_8_2
 -- name    : WernerNondistill.proposition_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:43:14.371085+00:00
 -- url     : https://prove2.me/theorems/dc933788-af88-5514-a70a-1f64de15aad0

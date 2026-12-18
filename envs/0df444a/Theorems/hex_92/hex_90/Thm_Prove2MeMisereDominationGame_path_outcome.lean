@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_90.Thm_Prove2MeMisereDominationGame_path_outcome
 -- name    : Prove2MeMisereDominationGame.path_outcome
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:51.168211+00:00
 -- url     : https://prove2.me/theorems/9290d90d-2aaf-56cc-ae2c-bb80a44c503e

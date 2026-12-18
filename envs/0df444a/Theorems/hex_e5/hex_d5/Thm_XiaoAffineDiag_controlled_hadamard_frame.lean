@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_d5.Thm_XiaoAffineDiag_controlled_hadamard_frame
 -- name    : XiaoAffineDiag.controlled_hadamard_frame
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:44.437775+00:00
 -- url     : https://prove2.me/theorems/e5d5f485-0de4-5caa-a7ce-dbe03f0bdcb8

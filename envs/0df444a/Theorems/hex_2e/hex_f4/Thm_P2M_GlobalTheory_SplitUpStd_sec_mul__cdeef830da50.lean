@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f4.Thm_P2M_GlobalTheory_SplitUpStd_sec_mul__cdeef830da50
 -- name    : P2M_GlobalTheory_SplitUpStd_sec_mul__cdeef830da50
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:06.125291+00:00
 -- url     : https://prove2.me/theorems/2ef48356-1e44-56cb-a2bb-dfc422701b40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b8.Thm_SubsysComplexity_Moments_proposition_1
 -- name    : SubsysComplexity.Moments.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:14.480624+00:00
 -- url     : https://prove2.me/theorems/c0b87430-4111-59df-814f-ab6c505ce43c

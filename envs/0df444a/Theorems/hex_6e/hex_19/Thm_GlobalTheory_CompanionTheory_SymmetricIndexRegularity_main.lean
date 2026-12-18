@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_19.Thm_GlobalTheory_CompanionTheory_SymmetricIndexRegularity_main
 -- name    : GlobalTheory.CompanionTheory.SymmetricIndexRegularity.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:59:48.409657+00:00
 -- url     : https://prove2.me/theorems/6e193dda-e9eb-5b6f-b564-324c4727c00e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_07.Thm_Formalism_L2_G_ServT_closed_servF_of_servT_of_dGamSize
 -- name    : Formalism.L2.G.ServT.closed_servF_of_servT_of_dGamSize
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:19:46.645179+00:00
 -- url     : https://prove2.me/theorems/c907edd6-161e-5e52-ab03-71c8bf8c117b

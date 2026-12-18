@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_32.Thm_FullNonlocality_two_copy_remark
 -- name    : FullNonlocality.two_copy_remark
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:46:33.298778+00:00
 -- url     : https://prove2.me/theorems/f132c2c6-2bdf-5212-b4f5-8ae9c1ae2001

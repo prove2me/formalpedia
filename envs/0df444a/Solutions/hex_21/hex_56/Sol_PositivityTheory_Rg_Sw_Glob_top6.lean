@@ -1,0 +1,80 @@
+-- Prove2me | solution 1 for PositivityTheory.Rg.Sw.Glob.top6
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-18T01:39:25.767513+00:00
+-- url     : https://prove2.me/submissions/a2d362a2-421b-4b9a-9c26-48b785a91c82
+
+import Definitions.hex_63.hex_e2.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_Top4
+import Definitions.hex_42.hex_be.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_ActsAwayNbar
+import Definitions.hex_e5.hex_15.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_DecompAway
+import Definitions.hex_22.hex_06.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_Decomp
+import Definitions.hex_8a.hex_81.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_WopTop
+import Definitions.hex_30.hex_c2.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_AwayFactPf
+import Definitions.hex_35.hex_ef.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LieCPf
+import Definitions.hex_6c.hex_5d.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_LocFactPf
+import Definitions.hex_5b.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_SiegelWeilProof_HolomorphicContinuation_GlobalGaussLaws_Top6
+import Theorems.hex_d9.hex_8e.Thm_Formalism_CyclotomicNorms_Sqf_decomp
+import Theorems.hex_c6.hex_44.Thm_Formalism_FG_InvIntVAux_decomp
+import Theorems.hex_bc.hex_c6.Thm_Formalism_FourierDecayAlt_P_DeterminantVectorSums_decomp
+import Theorems.hex_0e.hex_6d.Thm_Formalism_FourierDecayAlt_P_Dx2_DF_decomp
+import Theorems.hex_4a.hex_40.Thm_Formalism_FourierDecayAlt_P_HermitianFormRankFour_decomp
+import Theorems.hex_b2.hex_4a.Thm_Formalism_FourierDecayAlt_P_HermitianProjections_decomp
+import Theorems.hex_ab.hex_56.Thm_Formalism_FourierDecayAlt_P_NFRadRedA_decomp
+import Theorems.hex_15.hex_71.Thm_Formalism_FourierDecayAlt_P_NFx2_decomp
+import Theorems.hex_1e.hex_ce.Thm_Formalism_FourierDecayAlt_P_NFx4_NO_decomp
+import Theorems.hex_71.hex_2b.Thm_Formalism_FourierDecayAlt_P_S3x8_decomp
+import Theorems.hex_5b.hex_12.Thm_Formalism_LT_InvIntP_decomp
+import Theorems.hex_59.hex_95.Thm_Formalism_MainNotions_LocalModelPeriodLattices_decomp
+import Theorems.hex_39.hex_39.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FrTanAlg_decomp
+import Theorems.hex_85.hex_a5.Thm_GlobalTheory_CompanionTheory_KFin_Flag_decomp
+import Theorems.hex_4d.hex_5f.Thm_GlobalTheory_EtaProduct_decomp
+import Theorems.hex_98.hex_6b.Thm_GlobalTheory_IdemModTwo_SplitAt_decomp
+import Theorems.hex_17.hex_69.Thm_GlobalTheory_InfChartConcat_decomp
+import Theorems.hex_1c.hex_12.Thm_GlobalTheory_KS_EpsBundle_decomp
+import Theorems.hex_f2.hex_fe.Thm_GlobalTheory_LGrp_LeviDatum_decomp
+import Theorems.hex_fe.hex_03.Thm_GlobalTheory_MemLoc_TateTwist_decomp
+import Theorems.hex_ec.hex_71.Thm_GlobalTheory_Proof_latticeSandwich_of_latticeNormalForm_decomp
+import Theorems.hex_b3.hex_e9.Thm_GlobalTheory_Proof_lattice_normal_form_coordinates_decomp
+import Theorems.hex_73.hex_c0.Thm_GlobalTheory_SchwartzBruhatTensor_decomp
+import Theorems.hex_d5.hex_6c.Thm_GlobalTheory_TriangleColumns_decomp
+import Theorems.hex_74.hex_6e.Thm_GlobalTheory_TriangleRows_decomp
+import Theorems.hex_24.hex_8d.Thm_GlobalTheory_Unf_MatCoef_decomp
+import Theorems.hex_13.hex_ad.Thm_GlobalTheory_UnitarySwap_SelfDual_decomp
+import Theorems.hex_f1.hex_9a.Thm_P2M_PositivityTheory_Rg_Sw_Glob_opCLM_of__a9e1483af7ed
+import Theorems.hex_1f.hex_cd.Thm_PI_KoszulExact_decomp
+import Theorems.hex_52.hex_12.Thm_PI_StabSplit_Alg_decomp
+import Theorems.hex_80.hex_be.Thm_PI_TwistedEisensteinNonvanishing_W_NTA_decomp
+import Theorems.hex_22.hex_09.Thm_PositivityTheory_Rg_Sw_FFTSteps_CycF_decomp
+import Theorems.hex_f1.hex_a2.Thm_PositivityTheory_Rg_Sw_Glob_LocLawH_decomp
+import Theorems.hex_37.hex_f5.Thm_PositivityTheory_Rg_Sw_Glob_awayAct_of
+import Theorems.hex_89.hex_a3.Thm_PositivityTheory_Rg_Sw_Glob_awayFact_of
+import Theorems.hex_c2.hex_be.Thm_PositivityTheory_Rg_Sw_Glob_awayIn
+import Theorems.hex_88.hex_03.Thm_PositivityTheory_Rg_Sw_Glob_decomp
+import Theorems.hex_7a.hex_c8.Thm_PositivityTheory_Rg_Sw_Glob_decompAway
+import Theorems.hex_53.hex_5c.Thm_PositivityTheory_Rg_Sw_Glob_lNe
+import Theorems.hex_ce.hex_4e.Thm_PositivityTheory_Rg_Sw_Glob_lieComm_of
+import Theorems.hex_5e.hex_38.Thm_PositivityTheory_Rg_Sw_Glob_locFact_of
+import Theorems.hex_a2.hex_87.Thm_PositivityTheory_Rg_Sw_Glob_opGen_of
+import Theorems.hex_5a.hex_c8.Thm_PositivityTheory_Rg_Sw_Glob_schFP
+import Theorems.hex_4a.hex_e1.Thm_PositivityTheory_Rg_Sw_Glob_top5
+import Theorems.hex_c0.hex_6f.Thm_PositivityTheory_Rg_Sw_LC_PolynomialDifferentialOperators_decomp
+import Theorems.hex_b0.hex_88.Thm_PositivityTheory_Rg_Sw_LVs_II_decomp
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.Sw PositivityTheory.Rg.Sw.Glob
+namespace PositivityTheory.Rg.Sw.Glob
+theorem _root_.solution (hF : FTfact) (hG : GenA) (hSD : SchDeriv) (hDO : DerivOne) (hId : GIdil) (hC : PositivityTheory.PfSWUS.CoefND) :
+    ∀ D n V ψ χ θ μ ω H l s ν Φ, PositivityTheory.PfSWUS.Std D n V ψ χ θ μ ω H l s ν Φ → PositivityTheory.PfSWUS.InRange V n → 1 ≤ n →
+      ∀ g, GlobalTheory.Cont.HolValueAt (PositivityTheory.PfSWUS.eis ω H Φ g) (GlobalTheory.StdUnn.s0 V n) (GlobalTheory.StdUnn.thetaInt ω ν Φ g) :=
+  have hAA : AwayAct := awayAct_of hG hF decompAway
+  top5 (locFact_of decomp (opGen_of hF)) hAA
+    (lieComm_of awayIn lNe schFP (opCLM_of' hF) (awayFact_of hAA decompAway) hSD) hDO hId hC
+end PositivityTheory.Rg.Sw.Glob

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_fb.Thm_GlobalTheory_T_principally_polarized_abelian_short_exact
 -- name    : GlobalTheory.T.principally_polarized_abelian_short_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:27.270566+00:00
 -- url     : https://prove2.me/theorems/09fb4359-8957-5a17-bb0d-35017f636abe

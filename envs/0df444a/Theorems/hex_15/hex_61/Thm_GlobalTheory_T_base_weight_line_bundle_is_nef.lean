@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_61.Thm_GlobalTheory_T_base_weight_line_bundle_is_nef
 -- name    : GlobalTheory.T.base_weight_line_bundle_is_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:13:19.361733+00:00
 -- url     : https://prove2.me/theorems/1561f04d-9e77-51b1-bb7c-0dd72e4eb6e1

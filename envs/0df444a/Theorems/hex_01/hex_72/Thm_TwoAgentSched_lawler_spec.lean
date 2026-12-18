@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_72.Thm_TwoAgentSched_lawler_spec
 -- name    : TwoAgentSched.lawler_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-30T03:50:33.612987+00:00
 -- url     : https://prove2.me/theorems/0172b0c2-a06a-4a2e-be75-02acc840c094

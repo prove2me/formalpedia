@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_07.Thm_AnonPricingLarge_theorem_1
 -- name    : AnonPricingLarge.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:16:42.371688+00:00
 -- url     : https://prove2.me/theorems/be078e4e-178f-52d0-b769-7f30b6e3f6e4

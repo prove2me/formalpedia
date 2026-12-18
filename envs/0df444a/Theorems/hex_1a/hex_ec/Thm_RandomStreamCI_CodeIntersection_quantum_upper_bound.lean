@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_ec.Thm_RandomStreamCI_CodeIntersection_quantum_upper_bound
 -- name    : RandomStreamCI.CodeIntersection.quantum_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:32:11.507107+00:00
 -- url     : https://prove2.me/theorems/1aec8e7b-f5ad-403b-9d8c-52fc3a6f11ce

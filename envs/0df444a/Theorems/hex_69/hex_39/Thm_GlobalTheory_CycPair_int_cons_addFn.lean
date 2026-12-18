@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_39.Thm_GlobalTheory_CycPair_int_cons_addFn
 -- name    : GlobalTheory.CycPair.int_cons_addFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:24.172864+00:00
 -- url     : https://prove2.me/theorems/6939b8c7-b411-5ab8-8606-399e363bc231

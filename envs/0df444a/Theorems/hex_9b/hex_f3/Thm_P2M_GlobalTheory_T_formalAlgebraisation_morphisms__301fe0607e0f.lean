@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_f3.Thm_P2M_GlobalTheory_T_formalAlgebraisation_morphisms__301fe0607e0f
 -- name    : P2M_GlobalTheory_T_formalAlgebraisation_morphisms__301fe0607e0f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:39.994344+00:00
 -- url     : https://prove2.me/theorems/9bf3febf-9f42-5169-805a-00953d455811

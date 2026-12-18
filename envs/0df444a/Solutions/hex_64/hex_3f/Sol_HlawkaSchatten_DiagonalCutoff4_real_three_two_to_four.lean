@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff4.real_three_two_to_four
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Nihal
 -- created : 2026-10-28T01:37:03.671098+00:00
 -- url     : https://prove2.me/submissions/5baa99a4-f95b-472e-9ede-d8fb6cd89643
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_3e.hex_b2.Thm_HlawkaSchatten_LpThreshold_cyclicConstant_le_one_below
 import Theorems.hex_9e.hex_0c.Thm_HlawkaSchatten_LpThreshold_hlawka_holds_below

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_AgainstProb_theorem_9
 -- name    : AgainstProb.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:45.942843+00:00
 -- url     : https://prove2.me/theorems/cd282ddc-9f18-55a8-9fab-83f26111ae44

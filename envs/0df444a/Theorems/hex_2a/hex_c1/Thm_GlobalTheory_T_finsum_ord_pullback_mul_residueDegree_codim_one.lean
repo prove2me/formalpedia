@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_c1.Thm_GlobalTheory_T_finsum_ord_pullback_mul_residueDegree_codim_one
 -- name    : GlobalTheory.T.finsum_ord_pullback_mul_residueDegree_codim_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:37.839855+00:00
 -- url     : https://prove2.me/theorems/2ac1dd1d-c620-5690-8771-34828e3196f4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_59.Thm_DuelingMultiPieces_theorem_4
 -- name    : DuelingMultiPieces.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:45:03.695907+00:00
 -- url     : https://prove2.me/theorems/0359cb13-8507-5085-9c4a-e390d87a7148

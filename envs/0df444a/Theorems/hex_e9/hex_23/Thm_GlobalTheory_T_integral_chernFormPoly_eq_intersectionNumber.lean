@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_23.Thm_GlobalTheory_T_integral_chernFormPoly_eq_intersectionNumber
 -- name    : GlobalTheory.T.integral_chernFormPoly_eq_intersectionNumber
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:03.835625+00:00
 -- url     : https://prove2.me/theorems/e923ec5c-5f0b-5cda-b132-94f1afa1d7c9

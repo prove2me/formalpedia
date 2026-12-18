@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_7b.hex_c4.Thm_P2M_GlobalTheory_UnfoldLoss_lossLe_mul__152772bb5e88
+-- name    : P2M_GlobalTheory_UnfoldLoss_lossLe_mul__152772bb5e88
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-18T00:10:26.392412+00:00
+-- url     : https://prove2.me/theorems/7bc4d103-1fc3-54c0-b6b5-2994cf636d21
+-- title:
+--   P2 M Global Theory Unfold Loss loss Le mul  152772bb5e88: P2 M Global Theory Unfold Loss loss Le mul  152772bb5e88
+-- statement:
+--   The P2 M Global Theory Unfold Loss loss Le mul  152772bb5e88 construction uses the P2 M Global Theory Unfold Loss loss Le mul  152772bb5e88 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedTensorUnfoldingIntegralValuationLossBound.lean#L43-L58
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/MovedTensorUnfoldingIntegralValuationLossBound.lean#L43-L58
+
+import Mathlib
+import Definitions.hex_07.hex_2d.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_InfClassAt
+import Definitions.hex_f1.hex_51.Def_Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_DictAt
+import Definitions.hex_cf.hex_00.Def_Development_AbelianVarietyTheory_Definitions_Divisors_DiscreteSeriesHermitianUnique
+import Definitions.hex_bc.hex_e7.Def_Development_AbelianVarietyTheory_Definitions_Foundations_NormSumPairRankZeroOfCurveCoordNorm
+import Definitions.hex_e6.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumOKEx
+import Definitions.hex_92.hex_8a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HasCompactSupportFlatIntegrand
+import Definitions.hex_af.hex_d9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneCosetOfIsTensor
+import Definitions.hex_70.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ValuationLeOneOfMem
+import Definitions.hex_f9.hex_d6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteCoefficientBound
+import Definitions.hex_e7.hex_17.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlatIntegrandFlippedTensorLocallyConstantCompact
+import Definitions.hex_f6.hex_43.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_IntegralUnfoldingVariablesMemFieldRange
+import Definitions.hex_9a.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MemVarLat
+import Definitions.hex_73.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralEqVolumeSumCharacterTwistedCosetsStatement
+import Definitions.hex_00.hex_17.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VariablesUniformizerPowerLatticeBasisOpenVolumeStatement
+import Definitions.hex_b6.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StepVariablesCountGridLocalFlipGridLeStatement
+import Definitions.hex_d8.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffValuationLossFinsetSumAndInvPowStatement
+import Definitions.hex_13.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffPlaceValuationResidueFieldCardEqZeroOfNotMeStatement
+import Definitions.hex_2a.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedStaircaseTensorPeriodicUniformizerPowStatement
+import Definitions.hex_69.hex_97.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AddCharNegUnfoldingPhaseMulUniformizerPowLatticeStatement
+import Definitions.hex_b5.hex_66.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedTensorChosenPlaceCoeffValuationLossLeStatement
+import Definitions.hex_20.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedTensorFactorCoeffValuationLossLeAwayPrimeStatement
+import Definitions.hex_88.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffValuationLossLeAddCharNegUnfoldingPhaseStatement
+import Definitions.hex_56.hex_0e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MovedTensorUnfoldingIntegralValuationLossBound
+import Theorems.hex_eb.hex_10.Thm_GlobalTheory_LocalData_isLocalField
+import Theorems.hex_fa.hex_0f.Thm_P2M_Formalism_BasicNotions_Examples__LocF_isLocalField_abf02d17db6b
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links Formalism.L2.DIV
+open IsDedekindDomain NumberField GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.SplitFlip GlobalTheory.SplitWeil GlobalTheory.RowTest GlobalTheory.SumSize GlobalTheory.RowClaim
+open Formalism.DivisionValues (vw lw)
+open MeasureTheory ValuativeRel GlobalTheory.UnfoldLoss
+attribute [local instance] Formalism.BasicNotions.Host.cmStar GlobalTheory.LocalData.complRel GlobalTheory.LocalData.isLocalField GlobalTheory.FunObj.borelKw
+  GlobalTheory.FunObj.borelSpaceKw
+noncomputable section
+open GlobalTheory GlobalTheory.UnfoldLoss
+
+theorem P2M_GlobalTheory_UnfoldLoss_lossLe_mul__152772bb5e88 {D : D7} {w : PlL D} {z z' : ℂ} {a a' : ℝ} (h : LossLe w z a) (h' : LossLe w z' a') :
+    LossLe w (z * z') (a + a') := by sorry
+
+alias «GlobalTheory».«UnfoldLoss».«lossLe_mul'» := P2M_GlobalTheory_UnfoldLoss_lossLe_mul__152772bb5e88

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_1b.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutCompare_650d636892da
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutCompare_650d636892da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:56:24.625456+00:00
 -- url     : https://prove2.me/theorems/731b1a9b-d877-5b41-8b04-bfaa10785013

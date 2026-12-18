@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_2e.Thm_GlobalTheory_ExtDatTheta_isThetaAt_extDat
 -- name    : GlobalTheory.ExtDatTheta.isThetaAt_extDat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:36.864934+00:00
 -- url     : https://prove2.me/theorems/952e7f3b-9707-57a2-9fe5-921dee9a01ce

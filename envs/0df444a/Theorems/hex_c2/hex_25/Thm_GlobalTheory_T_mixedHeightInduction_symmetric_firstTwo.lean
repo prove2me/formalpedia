@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_25.Thm_GlobalTheory_T_mixedHeightInduction_symmetric_firstTwo
 -- name    : GlobalTheory.T.mixedHeightInduction_symmetric_firstTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:37.314658+00:00
 -- url     : https://prove2.me/theorems/c2250076-9a96-57d4-b3d3-5bcdd42c7ffe

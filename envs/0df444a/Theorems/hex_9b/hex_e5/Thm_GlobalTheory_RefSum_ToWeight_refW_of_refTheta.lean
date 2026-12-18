@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e5.Thm_GlobalTheory_RefSum_ToWeight_refW_of_refTheta
 -- name    : GlobalTheory.RefSum.ToWeight.refW_of_refTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:30:03.71382+00:00
 -- url     : https://prove2.me/theorems/9be58581-c94f-5cbd-ab53-53ba291f8ed4

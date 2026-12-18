@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_45.Thm_GlobalTheory_RLatMove_move_main_alt
 -- name    : GlobalTheory.RLatMove.move_main_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:21.711972+00:00
 -- url     : https://prove2.me/theorems/d845ff22-cebf-528a-a3bd-94eb1c0592d6

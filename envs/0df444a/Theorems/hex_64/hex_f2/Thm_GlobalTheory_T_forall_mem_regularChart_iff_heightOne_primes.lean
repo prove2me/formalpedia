@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_f2.Thm_GlobalTheory_T_forall_mem_regularChart_iff_heightOne_primes
 -- name    : GlobalTheory.T.forall_mem_regularChart_iff_heightOne_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:52:23.098024+00:00
 -- url     : https://prove2.me/theorems/64f2d689-ce03-5a59-9f73-92bced6ee3ec

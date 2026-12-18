@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_dd.Thm_GlobalTheory_CochGram_exists_bound
 -- name    : GlobalTheory.CochGram.exists_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:33:25.410474+00:00
 -- url     : https://prove2.me/theorems/59dde246-f822-55c9-880e-6e78bc948e7d

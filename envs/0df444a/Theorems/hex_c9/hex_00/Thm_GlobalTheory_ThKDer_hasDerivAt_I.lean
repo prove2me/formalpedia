@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_00.Thm_GlobalTheory_ThKDer_hasDerivAt_I
 -- name    : GlobalTheory.ThKDer.hasDerivAt_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:14.925979+00:00
 -- url     : https://prove2.me/theorems/c900a4d9-019a-56d9-98c8-f93094ce8840

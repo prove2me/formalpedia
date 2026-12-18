@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_62.Thm_GlobalTheory_ReadMatch_bottom_reading
 -- name    : GlobalTheory.ReadMatch.bottom_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:03.695018+00:00
 -- url     : https://prove2.me/theorems/9e62a602-a91d-5479-b36e-7ebb778434a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_c8.Thm_GlobalTheory_RingChain_RingMap_tr_mem_K
 -- name    : GlobalTheory.RingChain.RingMap.tr_mem_K
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:01:03.021319+00:00
 -- url     : https://prove2.me/theorems/9ac8c4d0-1c3a-5082-946f-2f285cebfa7f

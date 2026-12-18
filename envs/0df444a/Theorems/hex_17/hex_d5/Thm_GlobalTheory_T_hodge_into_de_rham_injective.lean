@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_d5.Thm_GlobalTheory_T_hodge_into_de_rham_injective
 -- name    : GlobalTheory.T.hodge_into_de_rham_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-11T05:37:27.480375+00:00
 -- url     : https://prove2.me/theorems/17d5c367-87d5-51f0-a7fe-02c51d067e65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3f.Thm_QNonlinSingle_lemma_S1
 -- name    : QNonlinSingle.lemma_S1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:05.754761+00:00
 -- url     : https://prove2.me/theorems/513f9426-1dc0-5077-825c-dc658b893c59

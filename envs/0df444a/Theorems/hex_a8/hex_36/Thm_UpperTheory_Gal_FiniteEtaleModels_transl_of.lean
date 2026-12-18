@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_36.Thm_UpperTheory_Gal_FiniteEtaleModels_transl_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.transl_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:59.687013+00:00
 -- url     : https://prove2.me/theorems/a8367dc0-e28b-56af-bb83-f669a0d95e12

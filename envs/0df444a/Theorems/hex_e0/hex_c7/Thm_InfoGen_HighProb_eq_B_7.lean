@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c7.Thm_InfoGen_HighProb_eq_B_7
 -- name    : InfoGen.HighProb.eq_B_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:28:50.686173+00:00
 -- url     : https://prove2.me/theorems/e0c7bd17-7cba-4618-b00e-af3d92661bd9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_59.Thm_GlobalTheory_ThetaUnifSiegel_theta_torus_unif
 -- name    : GlobalTheory.ThetaUnifSiegel.theta_torus_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:26:43.572309+00:00
 -- url     : https://prove2.me/theorems/8059e000-40bc-5cf8-8df1-90e3dc3d3a45

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_23.Thm_GlobalTheory_BdryUnit_boundary_unit_at_equalCharacteristic_points
 -- name    : GlobalTheory.BdryUnit.boundary_unit_at_equalCharacteristic_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:33:50.129632+00:00
 -- url     : https://prove2.me/theorems/fd236999-32ad-5b56-8a23-f3431a07c954

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_18.Thm_GlobalTheory_T_keyFormulaUnitOverNormalBase_of_familyUnit_of_traits
 -- name    : GlobalTheory.T.keyFormulaUnitOverNormalBase_of_familyUnit_of_traits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:22:50.895709+00:00
 -- url     : https://prove2.me/theorems/6618f113-0192-57cc-9abc-4272fd236330

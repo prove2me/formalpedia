@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_06.Thm_GlobalTheory_AbCoh_fp_HH1
 -- name    : GlobalTheory.AbCoh.fp_HH1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:58:33.303484+00:00
 -- url     : https://prove2.me/theorems/4c06c36c-08d0-54d1-9383-ef3ed9ec7427

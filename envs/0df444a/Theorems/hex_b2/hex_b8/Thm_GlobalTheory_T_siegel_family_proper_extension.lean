@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b8.Thm_GlobalTheory_T_siegel_family_proper_extension
 -- name    : GlobalTheory.T.siegel_family_proper_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:35.086813+00:00
 -- url     : https://prove2.me/theorems/b2b80554-30fe-56ce-ab2f-fc0978794fa7

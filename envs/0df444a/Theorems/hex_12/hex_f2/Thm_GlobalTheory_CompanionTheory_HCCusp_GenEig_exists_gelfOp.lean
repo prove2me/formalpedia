@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f2.Thm_GlobalTheory_CompanionTheory_HCCusp_GenEig_exists_gelfOp
 -- name    : GlobalTheory.CompanionTheory.HCCusp.GenEig.exists_gelfOp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:44.68848+00:00
 -- url     : https://prove2.me/theorems/12f23503-eb6d-5054-ada5-34806ae8e325

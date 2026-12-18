@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_77.Thm_GlobalTheory_NormExact_classFun_B
 -- name    : GlobalTheory.NormExact.classFun_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:49.345369+00:00
 -- url     : https://prove2.me/theorems/7377a6cf-8393-5af2-86b5-fa6f3387bf92

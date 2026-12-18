@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_db.Thm_GlobalTheory_T_config_b_evaluation_theta_equivariant
 -- name    : GlobalTheory.T.config_b_evaluation_theta_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:46:46.485456+00:00
 -- url     : https://prove2.me/theorems/0cdb86b9-bd34-5354-8580-415f998dd922

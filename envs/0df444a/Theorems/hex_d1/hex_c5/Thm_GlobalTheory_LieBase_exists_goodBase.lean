@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_c5.Thm_GlobalTheory_LieBase_exists_goodBase
 -- name    : GlobalTheory.LieBase.exists_goodBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:20.918814+00:00
 -- url     : https://prove2.me/theorems/d1c5726e-cce4-5500-917a-573be5980b2a

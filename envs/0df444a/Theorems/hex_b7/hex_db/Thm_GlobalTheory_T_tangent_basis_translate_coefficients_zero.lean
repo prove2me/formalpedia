@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_db.Thm_GlobalTheory_T_tangent_basis_translate_coefficients_zero
 -- name    : GlobalTheory.T.tangent_basis_translate_coefficients_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:05.841932+00:00
 -- url     : https://prove2.me/theorems/b7db0a6f-dad1-57e9-a2ef-3afe616a05a9

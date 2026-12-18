@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_51.Thm_DCPSim_theorem_A_3
 -- name    : DCPSim.theorem_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:07.086695+00:00
 -- url     : https://prove2.me/theorems/2151ffe7-ce8a-5c70-8526-02e746479656

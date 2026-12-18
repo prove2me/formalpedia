@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ce.Thm_GlobalTheory_T_nonempty_twisted_section_component
 -- name    : GlobalTheory.T.nonempty_twisted_section_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:56.024935+00:00
 -- url     : https://prove2.me/theorems/fdce9c8c-74e7-5c00-a823-955ff5ab2c2f

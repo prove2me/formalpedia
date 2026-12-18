@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_55.Thm_P2M_GlobalTheory_ZarhinFam_SpanFam_sum_single_diag__3875cc57331c
 -- name    : P2M_GlobalTheory_ZarhinFam_SpanFam_sum_single_diag__3875cc57331c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:10:45.357927+00:00
 -- url     : https://prove2.me/theorems/e3558c5f-9f2a-54a1-b9cd-1ef009378b39

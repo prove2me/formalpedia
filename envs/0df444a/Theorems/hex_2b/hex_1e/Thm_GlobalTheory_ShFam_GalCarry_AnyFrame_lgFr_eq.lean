@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_1e.Thm_GlobalTheory_ShFam_GalCarry_AnyFrame_lgFr_eq
 -- name    : GlobalTheory.ShFam.GalCarry.AnyFrame.lgFr_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:48:30.820557+00:00
 -- url     : https://prove2.me/theorems/2b1e3657-f92d-54e3-8386-b28331878c33

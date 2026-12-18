@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_7e.Thm_CollectivityEntanglement_lemma_4
 -- name    : CollectivityEntanglement.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:21:43.518483+00:00
 -- url     : https://prove2.me/theorems/437eb6ed-bfb5-525e-827b-d4b6a87cd226

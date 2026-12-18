@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_0c.Thm_GlobalTheory_TInj_tautPt_zero_iota
 -- name    : GlobalTheory.TInj.tautPt_zero_iota
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:40:02.922311+00:00
 -- url     : https://prove2.me/theorems/cd0c1b82-dde7-566a-9076-02dd17fcadb2

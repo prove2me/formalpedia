@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_22.Thm_GlobalTheory_ThKGrowthSmallBd_growth_bd
 -- name    : GlobalTheory.ThKGrowthSmallBd.growth_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:11:57.416201+00:00
 -- url     : https://prove2.me/theorems/6822434b-58db-51d5-a243-c8bf5d1b2025

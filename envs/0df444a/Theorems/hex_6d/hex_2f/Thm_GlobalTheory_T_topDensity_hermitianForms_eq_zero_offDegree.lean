@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_2f.Thm_GlobalTheory_T_topDensity_hermitianForms_eq_zero_offDegree
 -- name    : GlobalTheory.T.topDensity_hermitianForms_eq_zero_offDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:07.548104+00:00
 -- url     : https://prove2.me/theorems/6d2f52df-c7f7-5a63-a48d-5593724833e1

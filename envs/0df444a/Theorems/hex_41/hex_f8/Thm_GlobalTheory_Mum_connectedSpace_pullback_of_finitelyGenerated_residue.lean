@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_f8.Thm_GlobalTheory_Mum_connectedSpace_pullback_of_finitelyGenerated_residue
 -- name    : GlobalTheory.Mum.connectedSpace_pullback_of_finitelyGenerated_residue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:24:26.428267+00:00
 -- url     : https://prove2.me/theorems/41f8581c-74ef-5d9b-a1ab-e731fcb20811

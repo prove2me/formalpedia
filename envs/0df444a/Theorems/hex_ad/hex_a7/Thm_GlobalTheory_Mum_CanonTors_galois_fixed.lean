@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_a7.Thm_GlobalTheory_Mum_CanonTors_galois_fixed
 -- name    : GlobalTheory.Mum.CanonTors.galois_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:06:23.924433+00:00
 -- url     : https://prove2.me/theorems/ada7d8f9-15a4-5027-ba93-b555f8c7764b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_cf.Thm_GlobalTheory_FibreUnram_stalk_map_comap_eq_maximalIdeal
 -- name    : GlobalTheory.FibreUnram.stalk_map_comap_eq_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:24:47.314073+00:00
 -- url     : https://prove2.me/theorems/9dcf59fd-976b-5ede-860e-4dab7bb08b64

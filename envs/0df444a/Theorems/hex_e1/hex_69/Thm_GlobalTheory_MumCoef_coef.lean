@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_69.Thm_GlobalTheory_MumCoef_coef
 -- name    : GlobalTheory.MumCoef.coef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:51:55.699723+00:00
 -- url     : https://prove2.me/theorems/e169fd22-dd17-5df2-9692-19ac745a5086

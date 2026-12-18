@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_15.Thm_GlobalTheory_RecSec_finsum_update_tens
 -- name    : GlobalTheory.RecSec.finsum_update_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:43.574696+00:00
 -- url     : https://prove2.me/theorems/241547b4-d29d-50e5-9016-665514c8f360

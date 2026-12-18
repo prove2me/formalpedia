@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_5f.Thm_GlobalTheory_T_log_norm_section_integrable_mixedChern_projective
 -- name    : GlobalTheory.T.log_norm_section_integrable_mixedChern_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:51.084478+00:00
 -- url     : https://prove2.me/theorems/905fbf51-805f-5860-b8a4-7cb2a8bbc647

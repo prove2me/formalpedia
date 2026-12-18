@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_35.Thm_Gratzer2026_main_le
 -- name    : Gratzer2026.main_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:23:26.202576+00:00
 -- url     : https://prove2.me/theorems/0b35c8b4-0f2b-523c-b8ce-f28d356266f0

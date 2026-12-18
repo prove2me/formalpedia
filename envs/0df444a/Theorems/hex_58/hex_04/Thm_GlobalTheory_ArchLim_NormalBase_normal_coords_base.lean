@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_04.Thm_GlobalTheory_ArchLim_NormalBase_normal_coords_base
 -- name    : GlobalTheory.ArchLim.NormalBase.normal_coords_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:54:01.073481+00:00
 -- url     : https://prove2.me/theorems/580488d2-30a5-5a39-9123-f3787ecb2f7b

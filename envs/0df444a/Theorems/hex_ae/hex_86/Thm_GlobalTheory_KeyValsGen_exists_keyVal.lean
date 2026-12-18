@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_86.Thm_GlobalTheory_KeyValsGen_exists_keyVal
 -- name    : GlobalTheory.KeyValsGen.exists_keyVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:53.130009+00:00
 -- url     : https://prove2.me/theorems/ae8621b9-68e2-595f-a326-39f5765170d8

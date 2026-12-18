@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_a5.Thm_QAdvOpNorm_theorem_3_5
 -- name    : QAdvOpNorm.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:37.947396+00:00
 -- url     : https://prove2.me/theorems/69a52ae7-9bf3-5ff5-9ae5-82aab9fb2d5d

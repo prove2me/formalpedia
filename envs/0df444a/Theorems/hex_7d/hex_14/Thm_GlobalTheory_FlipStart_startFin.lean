@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_14.Thm_GlobalTheory_FlipStart_startFin
 -- name    : GlobalTheory.FlipStart.startFin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:49:11.079863+00:00
 -- url     : https://prove2.me/theorems/7d14341b-195b-515c-8278-fc1abaf0913b

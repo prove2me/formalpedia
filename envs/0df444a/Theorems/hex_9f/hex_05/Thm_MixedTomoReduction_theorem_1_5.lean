@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_05.Thm_MixedTomoReduction_theorem_1_5
 -- name    : MixedTomoReduction.theorem_1_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:37.079563+00:00
 -- url     : https://prove2.me/theorems/9f059294-643a-5605-b6a5-911f234e70b6

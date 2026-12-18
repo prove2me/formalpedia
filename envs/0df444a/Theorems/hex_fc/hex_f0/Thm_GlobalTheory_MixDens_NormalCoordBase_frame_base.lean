@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_f0.Thm_GlobalTheory_MixDens_NormalCoordBase_frame_base
 -- name    : GlobalTheory.MixDens.NormalCoordBase.frame_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:46.84554+00:00
 -- url     : https://prove2.me/theorems/fcf0c2e6-e25b-5808-851d-d05fb4f0a261

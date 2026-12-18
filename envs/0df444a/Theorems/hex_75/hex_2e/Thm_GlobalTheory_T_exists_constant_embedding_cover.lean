@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_2e.Thm_GlobalTheory_T_exists_constant_embedding_cover
 -- name    : GlobalTheory.T.exists_constant_embedding_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:58.837614+00:00
 -- url     : https://prove2.me/theorems/752e0550-0aff-5297-871b-c58c53d5840c

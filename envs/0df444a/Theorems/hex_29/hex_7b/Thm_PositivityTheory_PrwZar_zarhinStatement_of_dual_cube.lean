@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7b.Thm_PositivityTheory_PrwZar_zarhinStatement_of_dual_cube
 -- name    : PositivityTheory.PrwZar.zarhinStatement_of_dual_cube
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:54:21.907663+00:00
 -- url     : https://prove2.me/theorems/297ba29f-36b5-5a49-9dbf-99f90a4bcb5c

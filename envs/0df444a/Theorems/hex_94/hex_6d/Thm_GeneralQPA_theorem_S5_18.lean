@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_6d.Thm_GeneralQPA_theorem_S5_18
 -- name    : GeneralQPA.theorem_S5_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:41.999425+00:00
 -- url     : https://prove2.me/theorems/946d107d-c792-5071-9d88-b7c60013e4cf

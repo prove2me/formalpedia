@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_b2.Thm_GlobalTheory_ThK_EvFactor_evA_eq_smul_comp
 -- name    : GlobalTheory.ThK.EvFactor.evA_eq_smul_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:24.890763+00:00
 -- url     : https://prove2.me/theorems/6eb2dfe8-b99a-53fa-8a6f-196116bc1079

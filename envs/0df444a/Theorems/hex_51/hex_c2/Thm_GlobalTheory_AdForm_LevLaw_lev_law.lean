@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_c2.Thm_GlobalTheory_AdForm_LevLaw_lev_law
 -- name    : GlobalTheory.AdForm.LevLaw.lev_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:54:00.304504+00:00
 -- url     : https://prove2.me/theorems/51c29d7e-f284-5889-b57c-108bfd90c5d5

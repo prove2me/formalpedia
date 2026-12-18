@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_26.Thm_GlobalTheory_FilCx_fil_eq_iSup_eigenspace_bar
 -- name    : GlobalTheory.FilCx.fil_eq_iSup_eigenspace_bar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:48:19.850297+00:00
 -- url     : https://prove2.me/theorems/1826e3dc-15f3-552e-8af0-000552400035

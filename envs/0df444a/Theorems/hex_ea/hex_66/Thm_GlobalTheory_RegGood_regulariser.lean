@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_66.Thm_GlobalTheory_RegGood_regulariser
 -- name    : GlobalTheory.RegGood.regulariser
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:43:48.46822+00:00
 -- url     : https://prove2.me/theorems/ea66a57c-be94-5ba3-ba14-8d85c30078f4

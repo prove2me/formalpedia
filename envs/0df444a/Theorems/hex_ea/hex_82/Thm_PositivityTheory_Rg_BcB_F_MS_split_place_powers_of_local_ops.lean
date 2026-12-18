@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_82.Thm_PositivityTheory_Rg_BcB_F_MS_split_place_powers_of_local_ops
 -- name    : PositivityTheory.Rg.BcB.F.MS.split_place_powers_of_local_ops
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:42:09.695255+00:00
 -- url     : https://prove2.me/theorems/ea8267de-0b70-5232-a27d-1bd5de1734f5

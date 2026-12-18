@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_9d.Thm_QSpeedupDepth_corollary_6_4
 -- name    : QSpeedupDepth.corollary_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:44.311791+00:00
 -- url     : https://prove2.me/theorems/159d321c-be1b-52db-b411-1454e5d00699

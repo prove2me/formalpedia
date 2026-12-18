@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_d1.Thm_GlobalTheory_PairCov_WholeFin_lnStep_core
 -- name    : GlobalTheory.PairCov.WholeFin.lnStep_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:14.752483+00:00
 -- url     : https://prove2.me/theorems/c6d13ffd-bb58-563e-b5ab-5572d309e479

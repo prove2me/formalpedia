@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_61.Thm_GlobalTheory_GridFrameExistence_exists_tied
 -- name    : GlobalTheory.GridFrameExistence.exists_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:42.811667+00:00
 -- url     : https://prove2.me/theorems/29616729-6f65-5b56-8798-20b6095c8b50

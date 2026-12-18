@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c8.Thm_GlobalTheory_T_mixedIntegral_ddc_pairing_symm_projective
 -- name    : GlobalTheory.T.mixedIntegral_ddc_pairing_symm_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:27:27.137321+00:00
 -- url     : https://prove2.me/theorems/bdc89536-2fbe-578e-8df6-ea6ec94dd71f

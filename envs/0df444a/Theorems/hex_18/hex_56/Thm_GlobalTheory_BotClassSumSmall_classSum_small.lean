@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_56.Thm_GlobalTheory_BotClassSumSmall_classSum_small
 -- name    : GlobalTheory.BotClassSumSmall.classSum_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:23:27.756585+00:00
 -- url     : https://prove2.me/theorems/1856b35b-7a25-590a-98da-5264411c76db

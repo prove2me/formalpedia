@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_85.Thm_GlobalTheory_CovTop_DefCore_twice_defect_bound_le_mu
 -- name    : GlobalTheory.CovTop.DefCore.twice_defect_bound_le_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:55:47.888247+00:00
 -- url     : https://prove2.me/theorems/7e8595fa-f977-5452-8364-f077271670d3

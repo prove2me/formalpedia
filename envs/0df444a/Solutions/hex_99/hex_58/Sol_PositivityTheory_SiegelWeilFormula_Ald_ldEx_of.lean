@@ -1,0 +1,37 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Ald.ldEx_of
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T21:22:44.354124+00:00
+-- url     : https://prove2.me/submissions/de5b06d2-ab70-44d2-979c-82117b9ea6d8
+
+import Definitions.hex_40.hex_21.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_FrameOf
+import Definitions.hex_83.hex_4f.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_JEx
+import Definitions.hex_e8.hex_0f.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_FinOneOneMem
+import Definitions.hex_e2.hex_96.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_HgtPull
+import Definitions.hex_4b.hex_9d.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_ModelEx
+import Definitions.hex_e0.hex_a6.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_LdExOf
+import Theorems.hex_8f.hex_45.Thm_PositivityTheory_SiegelWeilFormula_Ald_hgtPull
+import Theorems.hex_e1.hex_01.Thm_PositivityTheory_SiegelWeilFormula_Ald_jEx
+import Theorems.hex_a3.hex_37.Thm_PositivityTheory_SiegelWeilFormula_Ald_kStd
+import Theorems.hex_cd.hex_df.Thm_PositivityTheory_SiegelWeilFormula_Ald_ldEx_of_leaves
+import Theorems.hex_80.hex_27.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelEx
+import Theorems.hex_19.hex_1c.Thm_PositivityTheory_SiegelWeilFormula_Ald_yFrame
+import Theorems.hex_2c.hex_36.Thm_PositivityTheory_SiegelWeilFormula_Ldexb_hgtPull
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open scoped TensorProduct NNReal Matrix Classical
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK.Dbl GlobalTheory.Cont PositivityTheory.Rg.Sw
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Ald
+namespace PositivityTheory.SiegelWeilFormula.Ald
+theorem _root_.solution : TAll → AuxiliaryPrimeFunction → LDEx := ldEx_of_leaves yFrame jEx kStd hgtPull modelEx
+end PositivityTheory.SiegelWeilFormula.Ald

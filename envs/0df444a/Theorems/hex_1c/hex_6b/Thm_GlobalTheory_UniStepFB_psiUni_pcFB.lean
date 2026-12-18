@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6b.Thm_GlobalTheory_UniStepFB_psiUni_pcFB
 -- name    : GlobalTheory.UniStepFB.psiUni_pcFB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:26:12.753916+00:00
 -- url     : https://prove2.me/theorems/1c6b6a9c-c92b-55ae-93f2-c99d87e24198

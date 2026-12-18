@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9a.Thm_MittenQLDPC_lemma_4
 -- name    : MittenQLDPC.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:49.691839+00:00
 -- url     : https://prove2.me/theorems/e59aee48-f002-5979-8711-4f64d91af3c1

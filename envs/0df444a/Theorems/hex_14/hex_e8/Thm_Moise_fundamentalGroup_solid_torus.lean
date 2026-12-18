@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e8.Thm_Moise_fundamentalGroup_solid_torus
 -- name    : Moise.fundamentalGroup_solid_torus
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T23:33:16.340711+00:00
 -- url     : https://prove2.me/theorems/14e8c227-d548-5428-9962-519a6335ccca

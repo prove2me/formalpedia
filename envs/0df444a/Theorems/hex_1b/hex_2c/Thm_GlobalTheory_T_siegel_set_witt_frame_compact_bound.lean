@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_2c.Thm_GlobalTheory_T_siegel_set_witt_frame_compact_bound
 -- name    : GlobalTheory.T.siegel_set_witt_frame_compact_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:37.727208+00:00
 -- url     : https://prove2.me/theorems/1b2c3564-8e49-5fed-925f-224d37c144d1

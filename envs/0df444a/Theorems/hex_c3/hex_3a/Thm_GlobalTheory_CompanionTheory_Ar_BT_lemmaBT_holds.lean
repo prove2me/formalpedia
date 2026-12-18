@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_3a.Thm_GlobalTheory_CompanionTheory_Ar_BT_lemmaBT_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.BT.lemmaBT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:53:36.899663+00:00
 -- url     : https://prove2.me/theorems/c33ab7d1-cd20-5ef0-9053-f32195ba5dce

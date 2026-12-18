@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_ca.Thm_InterdepComplexity_proposition_4_14
 -- name    : InterdepComplexity.proposition_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:20:56.92234+00:00
 -- url     : https://prove2.me/theorems/cfca7cb6-2cff-506a-9080-01cad248fe05

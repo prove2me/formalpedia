@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_41.Thm_GlobalTheory_DualFlagBc_sum_bcDens_dualFlag
 -- name    : GlobalTheory.DualFlagBc.sum_bcDens_dualFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:27:29.857703+00:00
 -- url     : https://prove2.me/theorems/df41333f-b174-5de0-93ed-e2f3d2be1dbc

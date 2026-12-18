@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_89.Thm_GlobalTheory_AbDual_isPerfPair_of_abelianHodgeDeRham
 -- name    : GlobalTheory.AbDual.isPerfPair_of_abelianHodgeDeRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:04:00.524418+00:00
 -- url     : https://prove2.me/theorems/97894eed-f43b-5b18-8278-03b671468730

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3d.Thm_GlobalTheory_T_constLengthFlatSection_eq_frameNorm_complexEmbedding
 -- name    : GlobalTheory.T.constLengthFlatSection_eq_frameNorm_complexEmbedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:58:28.442489+00:00
 -- url     : https://prove2.me/theorems/293d6a8d-0ae6-585e-8848-40ef566824f8

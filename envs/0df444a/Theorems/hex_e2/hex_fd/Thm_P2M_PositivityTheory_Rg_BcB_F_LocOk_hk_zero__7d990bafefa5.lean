@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_fd.Thm_P2M_PositivityTheory_Rg_BcB_F_LocOk_hk_zero__7d990bafefa5
 -- name    : P2M_PositivityTheory_Rg_BcB_F_LocOk_hk_zero__7d990bafefa5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:26:01.610327+00:00
 -- url     : https://prove2.me/theorems/e2fd59c9-1700-5077-b9d7-b4076f864d34

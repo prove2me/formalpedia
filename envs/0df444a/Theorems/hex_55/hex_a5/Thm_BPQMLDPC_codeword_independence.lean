@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_a5.Thm_BPQMLDPC_codeword_independence
 -- name    : BPQMLDPC.codeword_independence
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:25:39.471714+00:00
 -- url     : https://prove2.me/theorems/55a51056-72c6-5b67-b5e7-2c724b9349e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_43.Thm_IntersubjGPT_proposition_S_5
 -- name    : IntersubjGPT.proposition_S_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:16.670822+00:00
 -- url     : https://prove2.me/theorems/2743d30e-02e9-5fb8-9698-7cc8de4fcd56

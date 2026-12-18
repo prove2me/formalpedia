@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b8.Thm_GlobalTheory_AbCoh_rank_prim_HH1
 -- name    : GlobalTheory.AbCoh.rank_prim_HH1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:57:34.620417+00:00
 -- url     : https://prove2.me/theorems/9ab86abe-e09b-5940-bedb-6e5d7648c7ba

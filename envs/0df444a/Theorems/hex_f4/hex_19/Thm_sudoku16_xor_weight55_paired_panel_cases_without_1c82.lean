@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_19.Thm_sudoku16_xor_weight55_paired_panel_cases_without_1c82
 -- name    : sudoku16_xor_weight55_paired_panel_cases_without_1c82
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T22:37:31.66841+00:00
 -- url     : https://prove2.me/theorems/f41977e3-22ee-5af1-b43e-ea693f753a4c

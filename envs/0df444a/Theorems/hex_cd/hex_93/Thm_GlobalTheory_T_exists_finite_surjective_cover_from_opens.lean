@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_93.Thm_GlobalTheory_T_exists_finite_surjective_cover_from_opens
 -- name    : GlobalTheory.T.exists_finite_surjective_cover_from_opens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:43.227151+00:00
 -- url     : https://prove2.me/theorems/cd93a206-f464-543d-8a4e-cc570902458d

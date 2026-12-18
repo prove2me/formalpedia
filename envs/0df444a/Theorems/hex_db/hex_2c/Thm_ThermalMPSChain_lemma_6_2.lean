@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_2c.Thm_ThermalMPSChain_lemma_6_2
 -- name    : ThermalMPSChain.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:48:13.779483+00:00
 -- url     : https://prove2.me/theorems/db2cb543-ecb2-5433-aa64-8c37d87ef91f

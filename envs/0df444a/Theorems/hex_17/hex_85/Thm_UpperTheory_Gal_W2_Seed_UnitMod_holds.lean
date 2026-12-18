@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_85.Thm_UpperTheory_Gal_W2_Seed_UnitMod_holds
 -- name    : UpperTheory.Gal.W2.Seed.UnitMod_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:09:03.497486+00:00
 -- url     : https://prove2.me/theorems/178515de-67ec-5cc1-bd79-6741f4bc5edf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_db.Thm_GlobalTheory_T_square_commutation_integral_identity
 -- name    : GlobalTheory.T.square_commutation_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:52.353965+00:00
 -- url     : https://prove2.me/theorems/aadb3c64-1136-5d27-a79b-9a39b1aafb27

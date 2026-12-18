@@ -1,0 +1,780 @@
+-- Prove2me | solution 1 for QNonlinSingle.lemma_S1
+-- status  : ACCEPTED   (prove)
+-- author  : @wurtle
+-- created : 2026-12-18T09:34:18.001985+00:00
+-- url     : https://prove2.me/submissions/a8b8acc7-841c-425a-b33b-807510e48751
+
+import Mathlib
+import Definitions.hex_e8.hex_5d.Def_RandomGateDesign_MasterBound_Moments
+import Definitions.hex_54.hex_8d.Def_QNonlinSingle_Basic
+import Definitions.hex_e1.hex_a2.Def_QNonlinSingle_Experiment
+import Definitions.hex_4e.hex_f8.Def_QNonlinSingle_CBNE
+import Theorems.hex_6e.hex_e6.Thm_SubsysComplexity_Moments_eq_C38
+open MeasureTheory Matrix
+open scoped ComplexOrder
+
+attribute [-instance] QAdvFew.PoQOracle.Supplement.instMeasurableUnitaryGroup
+
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSectionVars false
+set_option linter.style.longLine false
+set_option linter.style.haveILetI false
+
+open QNonlinSingle
+open RandomGateDesign.MasterBound
+
+namespace S3Aux
+
+variable {ι : Type} [Fintype ι] [DecidableEq ι]
+
+/-- `Σ_i ∏_l A_{π l}(i_{π l}, i_l)`. -/
+def pt {m : ℕ} (A : Fin m → Matrix ι ι ℂ) (π : Equiv.Perm (Fin m)) : ℂ :=
+  ∑ i : Fin m → ι, ∏ l, A (π l) (i (π l)) (i l)
+
+lemma permTrace_eq_pt {m : ℕ} (A : Fin m → Matrix ι ι ℂ) (π : Equiv.Perm (Fin m)) :
+    permTrace A π = pt A π := by
+  unfold permTrace pt
+  simp only [Matrix.trace, Matrix.diag, Matrix.mul_apply, tensorProd, permOp]
+  refine Finset.sum_congr rfl (fun i _ => ?_)
+  rw [Finset.sum_eq_single (i ∘ π.symm)]
+  · rw [if_pos rfl, mul_one]
+    rw [← Equiv.prod_comp π]
+    simp
+  · intro j _ hj; rw [if_neg hj, mul_zero]
+  · simp
+
+lemma pt_zero {m : ℕ} (A : Fin (m + 1) → Matrix ι ι ℂ) (σ : Equiv.Perm (Fin m)) :
+    pt A (Equiv.Perm.decomposeFin.symm (0, σ)) = (A 0).trace * pt (fun j => A j.succ) σ := by
+  unfold pt
+  rw [← Equiv.sum_comp (Fin.consEquiv (fun _ : Fin (m + 1) => ι)), Fintype.sum_prod_type]
+  simp only [Fin.consEquiv, Equiv.coe_fn_mk, Fin.prod_univ_succ,
+    Equiv.Perm.decomposeFin_symm_apply_zero, Equiv.Perm.decomposeFin_symm_apply_succ,
+    Equiv.swap_self, Equiv.refl_apply, Fin.cons_zero, Fin.cons_succ]
+  rw [Matrix.trace, Finset.sum_mul]
+  refine Finset.sum_congr rfl (fun i0 _ => ?_)
+  rw [Finset.mul_sum]
+  rfl
+
+lemma pt_succ {m : ℕ} (A : Fin (m + 1) → Matrix ι ι ℂ) (q : Fin m) (σ : Equiv.Perm (Fin m)) :
+    pt A (Equiv.Perm.decomposeFin.symm (q.succ, σ)) =
+      pt (Function.update (fun j => A j.succ) q (A q.succ * A 0)) σ := by
+  unfold pt
+  rw [← Equiv.sum_comp (Fin.consEquiv (fun _ : Fin (m + 1) => ι)), Fintype.sum_prod_type,
+    Finset.sum_comm]
+  refine Finset.sum_congr rfl (fun i' _ => ?_)
+  simp only [Fin.consEquiv, Equiv.coe_fn_mk, Fin.prod_univ_succ,
+    Equiv.Perm.decomposeFin_symm_apply_zero, Equiv.Perm.decomposeFin_symm_apply_succ,
+    Fin.cons_zero, Fin.cons_succ]
+  set j0 := σ.symm q with hj0
+  have hσj0 : σ j0 = q := by rw [hj0, Equiv.apply_symm_apply]
+  have hne : ∀ j, j ≠ j0 → σ j ≠ q := by
+    intro j hj h; apply hj; rw [hj0, ← h, Equiv.symm_apply_apply]
+  have hsw : ∀ j, j ≠ j0 → Equiv.swap 0 q.succ (σ j).succ = (σ j).succ := by
+    intro j hj
+    apply Equiv.swap_apply_of_ne_of_ne (Fin.succ_ne_zero _)
+    intro h; exact hne j hj (Fin.succ_injective _ h)
+  have hsw0 : Equiv.swap 0 q.succ (σ j0).succ = 0 := by rw [hσj0, Equiv.swap_apply_right]
+  have hL : ∀ i0 : ι, ∏ j, A (Equiv.swap 0 q.succ (σ j).succ)
+      ((Fin.cons i0 i' : Fin (m + 1) → ι) (Equiv.swap 0 q.succ (σ j).succ)) (i' j) =
+      A 0 i0 (i' j0) * ∏ j ∈ Finset.univ.erase j0,
+        Function.update (fun j => A j.succ) q (A q.succ * A 0) (σ j) (i' (σ j)) (i' j) := by
+    intro i0
+    rw [← Finset.mul_prod_erase Finset.univ _ (Finset.mem_univ j0), hsw0, Fin.cons_zero]
+    congr 1
+    refine Finset.prod_congr rfl (fun j hj => ?_)
+    have hj' : j ≠ j0 := Finset.ne_of_mem_erase hj
+    rw [hsw j hj', Fin.cons_succ, Function.update_of_ne (hne j hj')]
+  simp only [hL]
+  rw [← Finset.mul_prod_erase Finset.univ _ (Finset.mem_univ j0), hσj0, Function.update_self,
+    Matrix.mul_apply, Finset.sum_mul]
+  refine Finset.sum_congr rfl (fun i0 _ => ?_)
+  ring
+
+lemma pt_fin_zero (A : Fin 0 → Matrix ι ι ℂ) (π : Equiv.Perm (Fin 0)) : pt A π = 1 := by
+  unfold pt
+  simp
+
+
+lemma pt_one {m : ℕ} (A : Fin m → Matrix ι ι ℂ) : pt A 1 = ∏ l, (A l).trace := by
+  unfold pt
+  simp only [Equiv.Perm.coe_one, id_eq, Matrix.trace, Matrix.diag]
+  rw [Finset.prod_univ_sum]
+  simp [Fintype.piFinset_univ]
+
+lemma pt_const_conj {m : ℕ} (ρ : Matrix ι ι ℂ) (g π : Equiv.Perm (Fin m)) :
+    pt (fun _ => ρ) (g * π * g⁻¹) = pt (fun _ => ρ) π := by
+  unfold pt
+  have h1 : ∀ i : Fin m → ι, ∏ l, ρ (i ((g * π * g⁻¹) l)) (i l) =
+      ∏ l, ρ ((i ∘ g) (π l)) ((i ∘ g) l) := by
+    intro i
+    rw [← Equiv.prod_comp g]
+    refine Finset.prod_congr rfl (fun l _ => ?_)
+    simp [Equiv.Perm.mul_apply]
+  simp only [h1]
+  let e : (Fin m → ι) ≃ (Fin m → ι) :=
+    { toFun := fun i => i ∘ g
+      invFun := fun i => i ∘ g.symm
+      left_inv := fun i => by funext x; simp
+      right_inv := fun i => by funext x; simp }
+  exact Equiv.sum_comp e (fun i' => ∏ l, ρ (i' (π l)) (i' l))
+
+lemma cycleRange_succ_eq {k : ℕ} (i : Fin (k + 1)) :
+    (Fin.cycleRange i.succ : Equiv.Perm (Fin (k + 2))) =
+      Equiv.Perm.decomposeFin.symm ((0 : Fin (k + 1)).succ, Fin.cycleRange i) := by
+  ext j : 1
+  refine Fin.cases ?_ (fun j => ?_) j
+  · rw [Equiv.Perm.decomposeFin_symm_apply_zero, Fin.cycleRange_of_lt (Fin.succ_pos i)]
+    simp
+  · rw [Equiv.Perm.decomposeFin_symm_apply_succ]
+    rcases lt_trichotomy j i with h | h | h
+    · have hjl : j < Fin.last k := lt_of_lt_of_le h (Fin.le_last i)
+      have hv1 : ((j + 1 : Fin (k + 1)) : ℕ) = j + 1 := Fin.val_add_one_of_lt hjl
+      have hjl' : j.succ < Fin.last (k + 1) := by
+        rw [Fin.lt_def]; simp; omega
+      have hv2 : ((j.succ + 1 : Fin (k + 2)) : ℕ) = j + 2 := by
+        rw [Fin.val_add_one_of_lt hjl']; simp
+      rw [Fin.cycleRange_of_lt (Fin.succ_lt_succ_iff.2 h), Fin.cycleRange_of_lt h]
+      have h1 : (j + 1).succ ≠ 0 := Fin.succ_ne_zero _
+      have h2 : (j + 1).succ ≠ (0 : Fin (k + 1)).succ := by
+        intro h'
+        have hv := congrArg Fin.val h'
+        simp only [Fin.val_succ, Fin.val_zero] at hv
+        omega
+      rw [Equiv.swap_apply_of_ne_of_ne h1 h2]
+      ext
+      rw [hv2, Fin.val_succ, hv1]
+    · subst h
+      rw [Fin.cycleRange_self, Fin.cycleRange_self, Equiv.swap_apply_right]
+    · rw [Fin.cycleRange_of_gt (Fin.succ_lt_succ_iff.2 h), Fin.cycleRange_of_gt h]
+      have h1 : j.succ ≠ 0 := Fin.succ_ne_zero _
+      have h2 : j.succ ≠ (0 : Fin (k + 1)).succ := by
+        intro h'
+        have := Fin.succ_injective _ h'
+        rw [this] at h
+        exact absurd h (Fin.not_lt_zero i)
+      rw [Equiv.swap_apply_of_ne_of_ne h1 h2]
+
+section cyc
+
+variable (ρ : Matrix ι ι ℂ) (hρ1 : ρ.trace = 1)
+include hρ1
+
+lemma pt_cycleRange : ∀ (k : ℕ) (i : Fin (k + 1)) (a : ℕ),
+    pt (fun l : Fin (k + 1) => if l = 0 then ρ ^ a else ρ) (Fin.cycleRange i) =
+      (ρ ^ (a + i)).trace := by
+  intro k
+  induction k with
+  | zero =>
+    intro i a
+    have hi : i = 0 := by ext; have := i.isLt; simp only [Fin.val_zero]; omega
+    subst hi
+    rw [Fin.cycleRange_zero, pt_one]
+    simp
+  | succ k ih =>
+    intro i a
+    refine Fin.cases ?_ (fun i' => ?_) i
+    · rw [Fin.cycleRange_zero, pt_one, Fin.prod_univ_succ]
+      simp [Fin.succ_ne_zero, hρ1]
+    · rw [cycleRange_succ_eq, pt_succ]
+      have hfun : Function.update (fun j : Fin (k + 1) =>
+          (fun l : Fin (k + 2) => if l = 0 then ρ ^ a else ρ) j.succ) 0
+          ((fun l : Fin (k + 2) => if l = 0 then ρ ^ a else ρ) (0 : Fin (k + 1)).succ *
+            (fun l : Fin (k + 2) => if l = 0 then ρ ^ a else ρ) 0) =
+          fun l : Fin (k + 1) => if l = 0 then ρ ^ (a + 1) else ρ := by
+        funext j
+        by_cases hj : j = 0
+        · subst hj
+          rw [Function.update_self]
+          simp [Fin.succ_ne_zero, pow_succ']
+        · rw [Function.update_of_ne hj]
+          simp [Fin.succ_ne_zero, hj]
+      rw [hfun, ih i' (a + 1)]
+      congr 2
+      simp only [Fin.val_succ]
+      ring
+
+lemma pt_cycle {m : ℕ} (σ : Equiv.Perm (Fin m)) (hσ : σ.IsCycle) :
+    pt (fun _ => ρ) σ = (ρ ^ σ.support.card).trace := by
+  cases m with
+  | zero => exact absurd hσ (by intro h; obtain ⟨x, _⟩ := h; exact Fin.elim0 x)
+  | succ k =>
+    have h2 := hσ.two_le_card_support
+    have hle : σ.support.card ≤ k + 1 := by
+      have := Finset.card_le_univ σ.support
+      simpa using this
+    set i : Fin (k + 1) := ⟨σ.support.card - 1, by omega⟩ with hi
+    have hi0 : i ≠ 0 := by
+      intro h; have := congrArg Fin.val h; simp [hi] at this; omega
+    have hct : (Fin.cycleRange i).cycleType = σ.cycleType := by
+      rw [Fin.cycleType_cycleRange hi0, hσ.cycleType]
+      congr 1
+      simp [hi]; omega
+    obtain ⟨g, hg⟩ := isConj_iff.1 (Equiv.Perm.isConj_iff_cycleType_eq.2 hct.symm)
+    rw [← pt_const_conj ρ g σ, hg]
+    have hfun : (fun _ : Fin (k + 1) => ρ) = fun l : Fin (k + 1) => if l = 0 then ρ ^ 1 else ρ := by
+      funext l; split_ifs <;> simp
+    rw [hfun, pt_cycleRange ρ hρ1 k i 1]
+    congr 2
+    simp [hi]; omega
+
+lemma pt_split {m : ℕ} (A : Fin m → Matrix ι ι ℂ) (π : Equiv.Perm (Fin m)) (p : Fin m → Prop)
+    [DecidablePred p] (hp : ∀ l, p (π l) ↔ p l) :
+    pt A π = (∑ x : {l // p l} → ι, ∏ l : {l // p l},
+        A (π l) (x ⟨π l, (hp l).2 l.2⟩) (x l)) *
+      (∑ y : {l // ¬ p l} → ι, ∏ l : {l // ¬ p l},
+        A (π l) (y ⟨π l, fun h => l.2 ((hp l).1 h)⟩) (y l)) := by
+  unfold pt
+  rw [← Equiv.sum_comp (Equiv.piEquivPiSubtypeProd p (fun _ => ι)).symm, Fintype.sum_prod_type,
+    Finset.sum_mul_sum]
+  refine Finset.sum_congr rfl (fun x _ => Finset.sum_congr rfl (fun y _ => ?_))
+  rw [← Fintype.prod_subtype_mul_prod_subtype p]
+  congr 1
+  · refine Finset.prod_congr rfl (fun l _ => ?_)
+    simp only [Equiv.piEquivPiSubtypeProd_symm_apply, dif_pos ((hp l).2 l.2), dif_pos l.2]
+  · refine Finset.prod_congr rfl (fun l _ => ?_)
+    simp only [Equiv.piEquivPiSubtypeProd_symm_apply, dif_neg (fun h => l.2 ((hp l).1 h)),
+      dif_neg l.2]
+
+lemma sum_prod_diag {S : Type} [Fintype S] [DecidableEq S] :
+    ∑ y : S → ι, ∏ l : S, ρ (y l) (y l) = 1 := by
+  rw [← Fintype.prod_sum (fun (_ : S) (a : ι) => ρ a a)]
+  rw [Finset.prod_const, show ∑ a, ρ a a = 1 from hρ1, one_pow]
+
+lemma pt_disjoint {m : ℕ} (σ τ : Equiv.Perm (Fin m)) (h : σ.Disjoint τ) :
+    pt (fun _ => ρ) (σ * τ) = pt (fun _ => ρ) σ * pt (fun _ => ρ) τ := by
+  classical
+  let p : Fin m → Prop := fun l => σ l ≠ l
+  have hσp : ∀ l, p (σ l) ↔ p l := by
+    intro l; simp only [p, ne_eq, EmbeddingLike.apply_eq_iff_eq]
+  have hτfix : ∀ l, p l → τ l = l := fun l hl => (h l).resolve_left hl
+  have hστ' : ∀ l, ¬ p l → σ (τ l) = τ l := by
+    intro l hl
+    simp only [p, ne_eq, not_not] at hl
+    rcases h (τ l) with h1 | h1
+    · exact h1
+    · have : τ l = l := τ.injective h1
+      rw [this, hl]
+  have hτp : ∀ l, p (τ l) ↔ p l := by
+    intro l
+    by_cases hl : p l
+    · rw [hτfix l hl]
+    · have := hστ' l hl
+      simp only [p, ne_eq, not_not] at hl ⊢
+      constructor
+      · intro h'; exact absurd this h'
+      · intro h'; exact absurd hl h'
+  have hστp : ∀ l, p ((σ * τ) l) ↔ p l := by
+    intro l
+    rw [Equiv.Perm.mul_apply]
+    by_cases hl : p l
+    · rw [hτfix l hl]; exact hσp l
+    · rw [hστ' l hl]; exact hτp l
+  rw [pt_split ρ hρ1 (fun _ => ρ) (σ * τ) p hστp, pt_split ρ hρ1 (fun _ => ρ) σ p hσp,
+    pt_split ρ hρ1 (fun _ => ρ) τ p hτp]
+  have e1 : (∑ x : {l // p l} → ι, ∏ l : {l // p l},
+      (fun _ => ρ) ((σ * τ) l) (x ⟨(σ * τ) l, (hστp l).2 l.2⟩) (x l)) =
+      ∑ x : {l // p l} → ι, ∏ l : {l // p l}, (fun _ => ρ) (σ l) (x ⟨σ l, (hσp l).2 l.2⟩) (x l) := by
+    refine Finset.sum_congr rfl (fun x _ => Finset.prod_congr rfl (fun l _ => ?_))
+    have : (⟨(σ * τ) l, (hστp l).2 l.2⟩ : {l // p l}) = ⟨σ l, (hσp l).2 l.2⟩ := by
+      apply Subtype.ext; simp only [Equiv.Perm.mul_apply, hτfix l l.2]
+    rw [this]
+  have e2 : (∑ y : {l // ¬ p l} → ι, ∏ l : {l // ¬ p l},
+      (fun _ => ρ) ((σ * τ) l) (y ⟨(σ * τ) l, fun h => l.2 ((hστp l).1 h)⟩) (y l)) =
+      ∑ y : {l // ¬ p l} → ι, ∏ l : {l // ¬ p l},
+        (fun _ => ρ) (τ l) (y ⟨τ l, fun h => l.2 ((hτp l).1 h)⟩) (y l) := by
+    refine Finset.sum_congr rfl (fun y _ => Finset.prod_congr rfl (fun l _ => ?_))
+    have : (⟨(σ * τ) l, fun h => l.2 ((hστp l).1 h)⟩ : {l // ¬ p l}) =
+        ⟨τ l, fun h => l.2 ((hτp l).1 h)⟩ := by
+      apply Subtype.ext; simp only [Equiv.Perm.mul_apply, hστ' l l.2]
+    rw [this]
+  have e3 : (∑ y : {l // ¬ p l} → ι, ∏ l : {l // ¬ p l},
+      (fun _ => ρ) (σ l) (y ⟨σ l, fun h => l.2 ((hσp l).1 h)⟩) (y l)) = 1 := by
+    rw [← sum_prod_diag ρ hρ1 (S := {l // ¬ p l})]
+    refine Finset.sum_congr rfl (fun y _ => Finset.prod_congr rfl (fun l _ => ?_))
+    have : (⟨σ l, fun h => l.2 ((hσp l).1 h)⟩ : {l // ¬ p l}) = l := by
+      apply Subtype.ext
+      have := l.2
+      simp only [p, ne_eq, not_not] at this
+      exact this
+    rw [this]
+  have e4 : (∑ x : {l // p l} → ι, ∏ l : {l // p l},
+      (fun _ => ρ) (τ l) (x ⟨τ l, (hτp l).2 l.2⟩) (x l)) = 1 := by
+    rw [← sum_prod_diag ρ hρ1 (S := {l // p l})]
+    refine Finset.sum_congr rfl (fun x _ => Finset.prod_congr rfl (fun l _ => ?_))
+    have : (⟨τ l, (hτp l).2 l.2⟩ : {l // p l}) = l := Subtype.ext (hτfix l l.2)
+    rw [this]
+  rw [e1, e2, e3, e4, mul_one, one_mul]
+
+theorem pt_eq_cycleType {m : ℕ} (π : Equiv.Perm (Fin m)) :
+    pt (fun _ => ρ) π = (π.cycleType.map (fun j => (ρ ^ j).trace)).prod := by
+  induction π using Equiv.Perm.cycle_induction_on with
+  | base_one => rw [pt_one, Equiv.Perm.cycleType_one]; simp [hρ1]
+  | base_cycles σ hσ => rw [pt_cycle ρ hρ1 σ hσ, hσ.cycleType]; simp
+  | induction_disjoint σ τ hd _ hσ hτ =>
+    rw [pt_disjoint ρ hρ1 σ τ hd, hσ, hτ, hd.cycleType_mul, Multiset.map_add, Multiset.prod_add]
+
+end cyc
+
+lemma trace_pow_real (ρ : Matrix ι ι ℂ) (hH : ρ.IsHermitian) (j : ℕ) :
+    (ρ ^ j).trace = (((ρ ^ j).trace.re : ℝ) : ℂ) := by
+  have h := hH.pow j
+  have h2 : star (ρ ^ j).trace = (ρ ^ j).trace := by rw [← Matrix.trace_conjTranspose, h.eq]
+  apply Complex.ext
+  · simp
+  · have := congrArg Complex.im h2
+    simp only [Complex.star_def, Complex.conj_im] at this
+    simp only [Complex.ofReal_im]
+    linarith
+
+lemma zeta_eq (ρ : Matrix ι ι ℂ) (hρ : IsDensity ρ) (k : ℕ) :
+    zeta ρ k = ((k.factorial : ℝ))⁻¹ * ∑ π : Equiv.Perm (Fin k), cycWeight (moment ρ) π := by
+  unfold zeta
+  have hm1 : moment ρ 1 = 1 := by unfold moment; rw [pow_one, hρ.2]; simp
+  have hterm : ∀ π : Equiv.Perm (Fin k), permTrace (fun _ => ρ) π = ((cycWeight (moment ρ) π : ℝ) : ℂ) := by
+    intro π
+    rw [permTrace_eq_pt, pt_eq_cycleType ρ hρ.2]
+    unfold cycWeight
+    rw [hm1, one_pow, mul_one]
+    rw [show (((Multiset.map (moment ρ) π.cycleType).prod : ℝ) : ℂ) =
+        Complex.ofRealHom (Multiset.map (moment ρ) π.cycleType).prod from rfl, map_multiset_prod,
+      Multiset.map_map]
+    congr 1
+    apply Multiset.map_congr rfl
+    intro j _
+    simp only [Function.comp_apply, Complex.ofRealHom_eq_coe]
+    exact trace_pow_real ρ hρ.1.1 j
+  simp only [hterm]
+  rw [← Complex.ofReal_natCast, ← Complex.ofReal_inv, ← Complex.ofReal_sum, ← Complex.ofReal_mul,
+    Complex.ofReal_re]
+
+
+end S3Aux
+
+namespace S1Aux
+
+/-- Two left-invariant probability measures on compact groups, related by an
+anti-homomorphism-like map, give the same integrals (Fubini argument). -/
+theorem integral_comp_eq_of_leftInv {G H : Type*} [Group G] [Group H]
+    [TopologicalSpace G] [TopologicalSpace H]
+    [mG : MeasurableSpace G] [mH : MeasurableSpace H] [BorelSpace G] [BorelSpace H]
+    [CompactSpace G] [CompactSpace H] [SecondCountableTopology G] [SecondCountableTopology H]
+    [ContinuousMul G] [ContinuousMul H]
+    (μ : Measure G) [IsProbabilityMeasure μ] [μ.IsMulLeftInvariant]
+    (lam : Measure H) [IsProbabilityMeasure lam] [lam.IsMulLeftInvariant]
+    (Φ : G → H) (hΦ : Continuous Φ) (Ψ : H → G) (hΦΨ : ∀ (g : G) (h : H), Φ g * h = Φ (Ψ h * g))
+    (F : H → ℝ) (hF : Continuous F) :
+    ∫ g, F (Φ g) ∂μ = ∫ h, F h ∂lam := by
+  have hc : Continuous (Function.uncurry fun (g : G) (h : H) => F (Φ g * h)) :=
+    hF.comp ((hΦ.comp continuous_fst).mul continuous_snd)
+  have hint : Integrable (Function.uncurry fun (g : G) (h : H) => F (Φ g * h)) (μ.prod lam) :=
+    hc.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  have h1 : ∫ h, F h ∂lam = ∫ g, ∫ h, F (Φ g * h) ∂lam ∂μ := by
+    simp_rw [integral_mul_left_eq_self (μ := lam) F]
+    simp
+  have h2 : ∫ g, F (Φ g) ∂μ = ∫ h, ∫ g, F (Φ g * h) ∂μ ∂lam := by
+    simp_rw [hΦΨ]
+    simp_rw [integral_mul_left_eq_self (μ := μ) (fun g => F (Φ g))]
+    simp
+  rw [h1, h2, integral_integral_swap hint]
+
+instance secondCountable_unitary (ι : Type) [Fintype ι] [DecidableEq ι] :
+    SecondCountableTopology (Matrix.unitaryGroup ι ℂ) := by
+  haveI : SecondCountableTopology (Matrix ι ι ℂ) :=
+    inferInstanceAs (SecondCountableTopology (ι → ι → ℂ))
+  exact TopologicalSpace.Subtype.secondCountableTopology _
+
+/-- `Fin d ≃ Fin d × Unit`. -/
+def eU (d : ℕ) : Fin d ≃ Fin d × Unit := (Equiv.prodPUnit (Fin d)).symm
+
+lemma reindex_star_mem {m n : Type} [Fintype m] [Fintype n] [DecidableEq m] [DecidableEq n]
+    (e : m ≃ n) (V : Matrix m m ℂ) (hV : V ∈ Matrix.unitaryGroup m ℂ) :
+    Matrix.reindex e e (star V) ∈ Matrix.unitaryGroup n ℂ := by
+  rw [Matrix.mem_unitaryGroup_iff]
+  have hV' : star V * V = 1 := Matrix.mem_unitaryGroup_iff'.mp hV
+  rw [Matrix.reindex_apply, Matrix.star_eq_conjTranspose (Matrix.submatrix _ _ _),
+    Matrix.conjTranspose_submatrix, ← Matrix.star_eq_conjTranspose, star_star,
+    Matrix.submatrix_mul_equiv, hV', Matrix.submatrix_one_equiv]
+
+/-- `Φ(V) = reindex(V†)`. -/
+def Phi (d : ℕ) (V : U d) : Matrix.unitaryGroup (Fin d × Unit) ℂ :=
+  ⟨Matrix.reindex (eU d) (eU d) (star (V : Matrix (Fin d) (Fin d) ℂ)),
+    reindex_star_mem _ _ V.2⟩
+
+/-- `Ψ(W) = reindex⁻¹(W†)`. -/
+def Psi (d : ℕ) (W : Matrix.unitaryGroup (Fin d × Unit) ℂ) : U d :=
+  ⟨Matrix.reindex (eU d).symm (eU d).symm (star (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ)),
+    reindex_star_mem _ _ W.2⟩
+
+lemma continuous_Phi (d : ℕ) : Continuous (Phi d) := by
+  unfold Phi
+  refine Continuous.subtype_mk ?_ _
+  exact (continuous_subtype_val.star).matrix_reindex _ _
+
+lemma Phi_mul (d : ℕ) (V : U d) (W : Matrix.unitaryGroup (Fin d × Unit) ℂ) :
+    Phi d V * W = Phi d (Psi d W * V) := by
+  apply Subtype.ext
+  show Matrix.reindex (eU d) (eU d) (star (V : Matrix (Fin d) (Fin d) ℂ)) *
+      (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ) =
+    Matrix.reindex (eU d) (eU d) (star (Matrix.reindex (eU d).symm (eU d).symm
+      (star (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ)) * (V : Matrix (Fin d) (Fin d) ℂ)))
+  rw [star_mul]
+  simp only [Matrix.reindex_apply, Equiv.symm_symm, Matrix.star_eq_conjTranspose,
+    Matrix.conjTranspose_submatrix, Matrix.conjTranspose_conjTranspose]
+  rw [← Matrix.submatrix_mul_equiv (e₂ := (eU d).symm)]
+  simp [Matrix.submatrix_submatrix]
+
+open QAdvFew.PoQOracle.Supplement in
+lemma overlap_Phi (d : ℕ) (ρ : Matrix (Fin d) (Fin d) ℂ) (V : U d) (x : Fin d) :
+    SubsysComplexity.Moments.overlap
+      (SubsysComplexity.Moments.reducedState
+        ((Phi d V : Matrix.unitaryGroup (Fin d × Unit) ℂ) : Matrix (Fin d × Unit) (Fin d × Unit) ℂ)
+        (EuclideanSpace.single (x, ()) (1 : ℂ))) ρ = bornProb ρ V x := by
+  have hR : SubsysComplexity.Moments.reducedState
+        ((Phi d V : Matrix.unitaryGroup (Fin d × Unit) ℂ) : Matrix (Fin d × Unit) (Fin d × Unit) ℂ)
+        (EuclideanSpace.single (x, ()) (1 : ℂ)) =
+      Matrix.of fun a a' => star ((V : Matrix (Fin d) (Fin d) ℂ) x a) * (V : Matrix (Fin d) (Fin d) ℂ) x a' := by
+    ext a a'
+    simp [SubsysComplexity.Moments.reducedState, SubsysComplexity.Moments.ptraceB,
+      SubsysComplexity.Moments.pureProj, Matrix.mul_apply, PiLp.single_apply, Phi, eU,
+      Matrix.reindex_apply, Matrix.conjTranspose_apply, Matrix.star_apply]
+  rw [hR]
+  unfold SubsysComplexity.Moments.overlap bornProb
+  congr 1
+  simp only [Matrix.trace, Matrix.diag, Matrix.mul_apply, Matrix.of_apply, Matrix.star_apply,
+    Finset.sum_mul]
+  refine Finset.sum_congr rfl (fun a _ => Finset.sum_congr rfl (fun b _ => by ring))
+
+lemma continuous_overlap_pow (d k : ℕ) (ρ : Matrix (Fin d) (Fin d) ℂ)
+    (ψ : EuclideanSpace ℂ (Fin d × Unit)) :
+    Continuous (fun W : Matrix.unitaryGroup (Fin d × Unit) ℂ =>
+      SubsysComplexity.Moments.overlap
+        (SubsysComplexity.Moments.reducedState (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ) ψ) ρ ^ k) := by
+  unfold SubsysComplexity.Moments.overlap SubsysComplexity.Moments.reducedState
+  have hW : Continuous (fun W : Matrix.unitaryGroup (Fin d × Unit) ℂ =>
+      (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ)) := continuous_subtype_val
+  have hM : Continuous (fun W : Matrix.unitaryGroup (Fin d × Unit) ℂ =>
+      (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ) * SubsysComplexity.Moments.pureProj ψ *
+        (W : Matrix (Fin d × Unit) (Fin d × Unit) ℂ)ᴴ) :=
+    (hW.matrix_mul continuous_const).matrix_mul hW.matrix_conjTranspose
+  have hP : Continuous (fun X : Matrix (Fin d × Unit) (Fin d × Unit) ℂ =>
+      SubsysComplexity.Moments.ptraceB X) := by
+    unfold SubsysComplexity.Moments.ptraceB
+    refine continuous_pi fun a => continuous_pi fun a' => ?_
+    exact continuous_finsetSum _ fun b _ =>
+      (continuous_apply (a', b)).comp (continuous_apply (a, b))
+  exact ((Complex.continuous_re.comp (((hP.comp hM).matrix_mul continuous_const).matrix_trace)).pow k)
+
+open QAdvFew.PoQOracle.Supplement in
+lemma haar_born_pow_C38 (d k : ℕ) (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ)
+    (μH : Measure (U d)) (hH : IsHaarProb μH) (x : Fin d) :
+    ∫ V, bornProb ρ V x ^ k ∂μH =
+      (∑ π : Equiv.Perm (Fin k), ((Fintype.card Unit : ℝ) ^ SubsysComplexity.Moments.numCycles π *
+          ((SubsysComplexity.Moments.cycleParts π).map (fun m => (ρ ^ m).trace.re)).prod)) /
+        ∏ i ∈ Finset.Icc 1 k, ((Fintype.card (Fin d) * Fintype.card Unit : ℕ) + k - i : ℝ) := by
+  obtain ⟨hP, hL, hR⟩ := hH
+  haveI hHL : @Measure.IsMulLeftInvariant _ (instMeasurableUnitaryGroup (Fin d × Unit)) _
+      (haarU (Fin d × Unit)) := by
+    unfold haarU
+    exact @Measure.isMulLeftInvariant_haarMeasure _ _ _ _ (instMeasurableUnitaryGroup (Fin d × Unit))
+      (instBorelUnitaryGroup _) _
+  have hψ : ‖(EuclideanSpace.single ((x, ()) : Fin d × Unit) (1 : ℂ))‖ = 1 := by simp
+  have key := integral_comp_eq_of_leftInv (mH := instMeasurableUnitaryGroup (Fin d × Unit))
+    μH (haarU (Fin d × Unit)) (Phi d) (continuous_Phi d) (Psi d) (Phi_mul d) _
+    (continuous_overlap_pow d k ρ (EuclideanSpace.single (x, ()) 1))
+  simp only [overlap_Phi] at key
+  rw [key]
+  exact SubsysComplexity.Moments.eq_C38 k _ hψ ρ ⟨hρ.1, hρ.2⟩
+
+lemma moment_one {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ) : moment ρ 1 = 1 := by
+  unfold moment; rw [pow_one, hρ.2]; simp
+
+lemma sum_parts {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ) (k : ℕ) :
+    (∑ π : Equiv.Perm (Fin k), ((Fintype.card Unit : ℝ) ^ SubsysComplexity.Moments.numCycles π *
+          ((SubsysComplexity.Moments.cycleParts π).map (fun m => (ρ ^ m).trace.re)).prod)) =
+      (k.factorial : ℝ) * zeta ρ k := by
+  rw [S3Aux.zeta_eq ρ hρ k, ← mul_assoc, mul_inv_cancel₀ (by positivity), one_mul]
+  refine Finset.sum_congr rfl (fun π _ => ?_)
+  simp only [Fintype.card_unit, Nat.cast_one, one_pow, one_mul]
+  unfold SubsysComplexity.Moments.cycleParts cycWeight
+  rw [Equiv.Perm.parts_partition, Multiset.map_add, Multiset.prod_add]
+  have hm1 : (ρ ^ 1).trace.re = 1 := moment_one ρ hρ
+  have hm1' : moment ρ 1 = 1 := moment_one ρ hρ
+  rw [hm1']
+  simp only [Multiset.map_replicate, Multiset.prod_replicate, hm1, one_pow, mul_one]
+  rfl
+
+lemma prod_Icc_eq (d k : ℕ) :
+    ∏ i ∈ Finset.Icc 1 k, ((Fintype.card (Fin d) * Fintype.card Unit : ℕ) + k - i : ℝ) =
+      (k.factorial : ℝ) * kappa d k := by
+  simp only [Fintype.card_fin, Fintype.card_unit, mul_one]
+  have h1 : ∏ i ∈ Finset.Icc 1 k, ((d : ℝ) + k - i) = ∏ j ∈ Finset.range k, ((d : ℝ) + j) := by
+    refine Finset.prod_nbij' (fun i => k - i) (fun j => k - j) ?_ ?_ ?_ ?_ ?_
+    · intro i hi; simp only [Finset.mem_Icc] at hi; simp only [Finset.mem_range]; omega
+    · intro j hj; simp only [Finset.mem_range] at hj; simp only [Finset.mem_Icc]; omega
+    · intro i hi; simp only [Finset.mem_Icc] at hi; omega
+    · intro j hj; simp only [Finset.mem_range] at hj; omega
+    · intro i hi
+      simp only [Finset.mem_Icc] at hi
+      rw [Nat.cast_sub hi.2]; ring
+  rw [h1]
+  have h2 : ((d.ascFactorial k : ℕ) : ℝ) = ∏ j ∈ Finset.range k, ((d : ℝ) + j) := by
+    rw [Nat.ascFactorial_eq_prod_range]; push_cast; rfl
+  rw [← h2, Nat.ascFactorial_eq_factorial_mul_choose', kappa, Nat.add_comm d k]
+  push_cast; ring
+
+lemma kappa_pos (d k : ℕ) (hd : 0 < d) : 0 < kappa d k := by
+  unfold kappa
+  have : 0 < (k + d - 1).choose k := Nat.choose_pos (by omega)
+  exact_mod_cast this
+
+lemma haar_born (d k : ℕ) (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ)
+    (μH : Measure (U d)) (hH : IsHaarProb μH) (x : Fin d) :
+    ∫ V, bornProb ρ V x ^ k ∂μH = zeta ρ k / kappa d k := by
+  have hd : 0 < d := Fin.pos x
+  rw [haar_born_pow_C38 d k ρ hρ μH hH x, sum_parts ρ hρ k, prod_Icc_eq d k]
+  have h1 : (0 : ℝ) < k.factorial := by positivity
+  have h2 := kappa_pos d k hd
+  field_simp
+
+/-- `(VρV†)_{xx}` is real for Hermitian `ρ`. -/
+lemma born_ofReal {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : ρ.IsHermitian) (V : U d)
+    (x : Fin d) :
+    ((bornProb ρ V x : ℝ) : ℂ) =
+      ((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)) x x := by
+  have hH : ((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)).IsHermitian := by
+    unfold Matrix.IsHermitian
+    rw [Matrix.star_eq_conjTranspose]
+    simp [Matrix.conjTranspose_mul, hρ.eq, Matrix.mul_assoc]
+  unfold bornProb
+  have := hH.apply x x
+  apply Complex.ext
+  · simp
+  · simp only [Complex.ofReal_im]
+    have h2 := congrArg Complex.im this
+    simp only [Complex.star_def, Complex.conj_im] at h2
+    linarith
+
+lemma born_pow_eq {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : ρ.IsHermitian) (V : U d)
+    (x : Fin d) (k : ℕ) :
+    bornProb ρ V x ^ k = (∑ a : Fin k → Fin d, ∑ b : Fin k → Fin d,
+      (∏ j, ρ (a j) (b j)) *
+        tensorMoment k (V : Matrix (Fin d) (Fin d) ℂ) (fun _ => x, fun _ => x) (a, b)).re := by
+  have h0 : ((bornProb ρ V x ^ k : ℝ) : ℂ) =
+      (((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)) x x) ^ k := by
+    rw [Complex.ofReal_pow, born_ofReal ρ hρ V x]
+  have h1 : (((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)) x x) ^ k =
+      ∑ a : Fin k → Fin d, ∑ b : Fin k → Fin d,
+        (∏ j, ρ (a j) (b j)) *
+          tensorMoment k (V : Matrix (Fin d) (Fin d) ℂ) (fun _ => x, fun _ => x) (a, b) := by
+    have hz : ((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)) x x =
+        ∑ l, ∑ m, (V : Matrix (Fin d) (Fin d) ℂ) x l * ρ l m *
+          star ((V : Matrix (Fin d) (Fin d) ℂ) x m) := by
+      simp only [Matrix.mul_apply, Matrix.star_apply, Finset.sum_mul]
+      rw [Finset.sum_comm]
+    rw [hz, ← Fin.prod_const, Fintype.prod_sum]
+    refine Finset.sum_congr rfl (fun a _ => ?_)
+    rw [Fintype.prod_sum]
+    refine Finset.sum_congr rfl (fun b _ => ?_)
+    unfold tensorMoment
+    simp only
+    rw [Finset.prod_mul_distrib, Finset.prod_mul_distrib]
+    ring
+  calc bornProb ρ V x ^ k = (((bornProb ρ V x ^ k : ℝ) : ℂ)).re := (Complex.ofReal_re _).symm
+    _ = _ := by rw [h0, h1]
+
+open scoped Matrix.Norms.L2Operator in
+lemma integral_tensorMoment_entry {d : ℕ} (ν : Measure (U d)) [IsFiniteMeasure ν] (t : ℕ)
+    (p q : MIdx d t) :
+    ∫ V, tensorMoment t (V : Matrix (Fin d) (Fin d) ℂ) p q ∂ν = momentOp ν t p q := by
+  have hcont : Continuous (fun V : U d => tensorMoment t (V : Matrix (Fin d) (Fin d) ℂ)) := by
+    unfold tensorMoment
+    refine continuous_matrix fun p q => ?_
+    refine Continuous.mul (continuous_finset_prod _ fun a _ => ?_)
+      (continuous_finset_prod _ fun b _ => ?_)
+    · exact continuous_subtype_val.matrix_elem _ _
+    · exact (continuous_subtype_val.matrix_elem _ _).star
+  have hint : Integrable (fun V : U d => tensorMoment t (V : Matrix (Fin d) (Fin d) ℂ)) ν :=
+    hcont.integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  let L : Matrix (MIdx d t) (MIdx d t) ℂ →L[ℂ] ℂ :=
+    LinearMap.toContinuousLinearMap (Matrix.entryLinearMap ℂ ℂ p q)
+  have := ContinuousLinearMap.integral_comp_comm L hint
+  simpa [L, momentOp] using this
+
+lemma integral_born_pow {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : ρ.IsHermitian)
+    (ν : Measure (U d)) [IsFiniteMeasure ν] (x : Fin d) (k : ℕ) :
+    ∫ V, bornProb ρ V x ^ k ∂ν = (∑ a : Fin k → Fin d, ∑ b : Fin k → Fin d,
+      (∏ j, ρ (a j) (b j)) * momentOp ν k (fun _ => x, fun _ => x) (a, b)).re := by
+  simp_rw [born_pow_eq ρ hρ _ x k]
+  have hcont : ∀ a b : Fin k → Fin d, Continuous (fun V : U d =>
+      (∏ j, ρ (a j) (b j)) *
+        tensorMoment k (V : Matrix (Fin d) (Fin d) ℂ) (fun _ => x, fun _ => x) (a, b)) := by
+    intro a b
+    refine continuous_const.mul ?_
+    unfold tensorMoment
+    refine Continuous.mul (continuous_finset_prod _ fun a _ => ?_)
+      (continuous_finset_prod _ fun b _ => ?_)
+    · exact continuous_subtype_val.matrix_elem _ _
+    · exact (continuous_subtype_val.matrix_elem _ _).star
+  have hint : ∀ a b : Fin k → Fin d, Integrable (fun V : U d =>
+      (∏ j, ρ (a j) (b j)) *
+        tensorMoment k (V : Matrix (Fin d) (Fin d) ℂ) (fun _ => x, fun _ => x) (a, b)) ν :=
+    fun a b => (hcont a b).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  refine (integral_re (integrable_finset_sum _ fun a _ =>
+    integrable_finset_sum _ fun b _ => hint a b)).trans ?_
+  show Complex.re _ = Complex.re _
+  congr 1
+  rw [integral_finset_sum _ fun a _ => integrable_finset_sum _ fun b _ => hint a b]
+  refine Finset.sum_congr rfl (fun a _ => ?_)
+  rw [integral_finset_sum _ fun b _ => hint a b]
+  refine Finset.sum_congr rfl (fun b _ => ?_)
+  rw [integral_const_mul, integral_tensorMoment_entry]
+
+lemma design_born_pow {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : ρ.IsHermitian)
+    (μH ν : Measure (U d)) (k : ℕ) (hH : IsHaarProb μH) (hν : IsExactDesign μH ν k) (x : Fin d) :
+    ∫ V, bornProb ρ V x ^ k ∂ν = ∫ V, bornProb ρ V x ^ k ∂μH := by
+  haveI := hν.1; haveI := hH.1
+  rw [integral_born_pow ρ hρ ν x k, integral_born_pow ρ hρ μH x k, hν.2]
+
+lemma bornProb_nonneg {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ) (V : U d)
+    (x : Fin d) : 0 ≤ bornProb ρ V x := by
+  unfold bornProb
+  have hpsd : ((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)).PosSemidef := by
+    rw [Matrix.star_eq_conjTranspose]; exact hρ.1.mul_mul_conjTranspose_same _
+  have := hpsd.diag_nonneg (i := x)
+  exact (Complex.le_def.mp this).1
+
+lemma sum_bornProb {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ) (V : U d) :
+    ∑ x, bornProb ρ V x = 1 := by
+  unfold bornProb
+  rw [← Complex.re_sum]
+  have hVV : star (V : Matrix (Fin d) (Fin d) ℂ) * (V : Matrix (Fin d) (Fin d) ℂ) = 1 :=
+    Matrix.mem_unitaryGroup_iff'.mp V.2
+  have : ∑ x, ((V : Matrix (Fin d) (Fin d) ℂ) * ρ * star (V : Matrix (Fin d) (Fin d) ℂ)) x x =
+      ρ.trace := by
+    change Matrix.trace _ = _
+    rw [Matrix.trace_mul_comm, ← Matrix.mul_assoc, hVV, Matrix.one_mul]
+  rw [this, hρ.2]; simp
+
+lemma continuous_bornProb {d : ℕ} (ρ : Matrix (Fin d) (Fin d) ℂ) (x : Fin d) :
+    Continuous (fun V : U d => bornProb ρ V x) := by
+  unfold bornProb
+  exact Complex.continuous_re.comp
+    (((continuous_subtype_val.matrix_mul continuous_const).matrix_mul
+      continuous_subtype_val.star).matrix_elem _ _)
+
+lemma expect_setting_snd {d NM : ℕ} (ν : Measure (U d)) [IsFiniteMeasure ν]
+    (ρ : Matrix (Fin d) (Fin d) ℂ) (hρ : IsDensity ρ) (f : (Fin NM → Fin d) → ℝ) :
+    expect (cbneSetting ν ρ NM) (fun x => f x.2) =
+      ∫ V, ∑ b : Fin NM → Fin d, (∏ i, bornProb ρ V (b i)) * f b ∂ν := by
+  have hcontP : ∀ b : Fin NM → Fin d, Continuous (fun V : U d => ∏ i, bornProb ρ V (b i)) :=
+    fun b => continuous_finset_prod _ fun i _ => continuous_bornProb ρ (b i)
+  have hintP : ∀ b : Fin NM → Fin d, Integrable (fun V : U d => ∏ i, bornProb ρ V (b i)) ν :=
+    fun b => (hcontP b).integrable_of_hasCompactSupport (HasCompactSupport.of_compactSpace _)
+  have hnn : ∀ (b : Fin NM → Fin d) (V : U d), 0 ≤ ∏ i, bornProb ρ V (b i) :=
+    fun b V => Finset.prod_nonneg fun i _ => bornProb_nonneg ρ hρ V (b i)
+  haveI : ∀ b : Fin NM → Fin d,
+      IsFiniteMeasure (ν.withDensity fun V => ENNReal.ofReal (∏ i, bornProb ρ V (b i))) :=
+    fun b => isFiniteMeasure_withDensity_ofReal (hintP b).2
+  have hmeas : Measurable (fun x : U d × (Fin NM → Fin d) => f x.2) :=
+    (measurable_of_finite f).comp measurable_snd
+  unfold expect cbneSetting settingLaw
+  rw [integral_finsetSum_measure]
+  · rw [integral_finset_sum _ (fun b _ => (hintP b).mul_const _)]
+    refine Finset.sum_congr rfl (fun b _ => ?_)
+    rw [integral_map (show Measurable (fun V : U d => (V, b)) from
+      measurable_id.prodMk measurable_const).aemeasurable hmeas.aestronglyMeasurable]
+    dsimp only
+    rw [integral_const, integral_mul_const, smul_eq_mul]
+    congr 1
+    rw [Measure.real, withDensity_apply _ MeasurableSet.univ, Measure.restrict_univ,
+      ← ofReal_integral_eq_lintegral_ofReal (hintP b) (Filter.Eventually.of_forall (hnn b)),
+      ENNReal.toReal_ofReal (integral_nonneg (hnn b))]
+  · intro b _
+    refine Integrable.of_bound hmeas.aestronglyMeasurable (∑ c, |f c|)
+      (Filter.Eventually.of_forall fun x => ?_)
+    rw [Real.norm_eq_abs]
+    exact Finset.single_le_sum (f := fun c => |f c|) (fun c _ => abs_nonneg _) (Finset.mem_univ x.2)
+
+lemma indicator_allEqual {d NM : ℕ} (S : Finset (Fin NM)) (hS : S.Nonempty)
+    (b : Fin NM → Fin d) :
+    (if AllEqualOn b S then (1:ℝ) else 0) = ∑ x : Fin d, ∏ i ∈ S, (if b i = x then (1:ℝ) else 0) := by
+  simp_rw [Finset.prod_boole]
+  by_cases h : AllEqualOn b S
+  · obtain ⟨i0, hi0⟩ := hS
+    have hx : ∀ x, (∀ i ∈ S, b i = x) ↔ x = b i0 :=
+      fun x => ⟨fun hx => (hx i0 hi0).symm, fun hx i hi => hx ▸ h i hi i0 hi0⟩
+    simp_rw [hx]
+    simp [h]
+  · have hx : ∀ x, ¬ (∀ i ∈ S, b i = x) :=
+      fun x hx => h (fun i hi j hj => (hx i hi).trans (hx j hj).symm)
+    simp [hx, h]
+
+lemma sum_prod_allEqual {d NM : ℕ} (P : Fin d → ℝ) (hP : ∑ y, P y = 1) (S : Finset (Fin NM))
+    (hS : S.Nonempty) :
+    ∑ b : Fin NM → Fin d, (∏ i, P (b i)) * (if AllEqualOn b S then (1:ℝ) else 0) =
+      ∑ x, P x ^ S.card := by
+  simp_rw [indicator_allEqual S hS, Finset.mul_sum]
+  rw [Finset.sum_comm]
+  refine Finset.sum_congr rfl (fun x _ => ?_)
+  have h1 : ∀ b : Fin NM → Fin d, (∏ i, P (b i)) * ∏ i ∈ S, (if b i = x then (1:ℝ) else 0) =
+      ∏ i, (P (b i) * (if i ∈ S then (if b i = x then (1:ℝ) else 0) else 1)) := by
+    intro b
+    rw [Finset.prod_mul_distrib]
+    congr 1
+    rw [Finset.prod_ite_mem, Finset.univ_inter]
+  simp_rw [h1]
+  rw [← Fintype.prod_sum (fun i y => P y * (if i ∈ S then (if y = x then (1:ℝ) else 0) else 1))]
+  have h2 : ∀ i, ∑ y, P y * (if i ∈ S then (if y = x then (1:ℝ) else 0) else 1) =
+      if i ∈ S then P x else 1 := by
+    intro i
+    split_ifs with hi
+    · simp
+    · simp [hP]
+  simp_rw [h2]
+  rw [Finset.prod_ite_mem, Finset.univ_inter, Finset.prod_const]
+
+end S1Aux
+
+theorem solution (n k NM : ℕ) (hk : 1 ≤ k) (hkNM : k ≤ NM) (ρ : Matrix (Fin (2 ^ n)) (Fin (2 ^ n)) ℂ)
+    (hρ : IsDensity ρ) (μH ν : Measure (U (2 ^ n))) (hH : IsHaarProb μH)
+    (hν : IsExactDesign μH ν k) :
+    expect (cbneSetting ν ρ NM) (fun x => Mhat k x.2) = zeta ρ k := by
+  haveI := hν.1
+  have hd : (0 : ℝ) < ((2 ^ n : ℕ) : ℝ) := by positivity
+  have hC : (0 : ℝ) < (NM.choose k : ℝ) := by exact_mod_cast Nat.choose_pos hkNM
+  have hκ := S1Aux.kappa_pos (2 ^ n) k (by positivity)
+  rw [S1Aux.expect_setting_snd ν ρ hρ (fun b => Mhat (d := 2 ^ n) k b)]
+  have hpt : ∀ V : U (2 ^ n), ∑ b : Fin NM → Fin (2 ^ n),
+      (∏ i, bornProb ρ V (b i)) * Mhat (d := 2 ^ n) k b =
+      kappa (2 ^ n) k / ((2 ^ n : ℕ) : ℝ) * ∑ x, bornProb ρ V x ^ k := by
+    intro V
+    have hS : ∀ S ∈ kSubsets NM k, ∑ b : Fin NM → Fin (2 ^ n),
+        (∏ i, bornProb ρ V (b i)) * (if AllEqualOn b S then (1:ℝ) else 0) =
+          ∑ x, bornProb ρ V x ^ k := by
+      intro S hS
+      have hcard : S.card = k := (Finset.mem_powersetCard.mp hS).2
+      have hne : S.Nonempty := Finset.card_pos.mp (by omega)
+      rw [S1Aux.sum_prod_allEqual _ (S1Aux.sum_bornProb ρ hρ V) S hne, hcard]
+    unfold Mhat
+    simp only [Finset.natCast_card_filter]
+    have h1 : ∀ b : Fin NM → Fin (2 ^ n), (∏ i, bornProb ρ V (b i)) *
+        (kappa (2 ^ n) k / (((2 ^ n : ℕ) : ℝ) * (NM.choose k : ℝ)) *
+          ∑ S ∈ kSubsets NM k, (if AllEqualOn b S then (1:ℝ) else 0)) =
+        kappa (2 ^ n) k / (((2 ^ n : ℕ) : ℝ) * (NM.choose k : ℝ)) *
+          ∑ S ∈ kSubsets NM k, (∏ i, bornProb ρ V (b i)) * (if AllEqualOn b S then (1:ℝ) else 0) := by
+      intro b
+      rw [Finset.mul_sum, Finset.mul_sum, Finset.mul_sum]
+      refine Finset.sum_congr rfl (fun S _ => by ring)
+    simp_rw [h1]
+    rw [← Finset.mul_sum, Finset.sum_comm, Finset.sum_congr rfl hS, Finset.sum_const, kSubsets,
+      Finset.card_powersetCard, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+    field_simp
+  simp_rw [hpt]
+  rw [integral_const_mul, integral_finset_sum _ (fun x _ =>
+    (show Continuous (fun V : U (2 ^ n) => bornProb ρ V x ^ k) from
+      (S1Aux.continuous_bornProb ρ x).pow k).integrable_of_hasCompactSupport
+      (HasCompactSupport.of_compactSpace _))]
+  simp_rw [S1Aux.design_born_pow ρ hρ.1.1 μH ν k hH hν, S1Aux.haar_born (2 ^ n) k ρ hρ μH hH]
+  rw [Finset.sum_const, Finset.card_univ, Fintype.card_fin, nsmul_eq_mul]
+  field_simp

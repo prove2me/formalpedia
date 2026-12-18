@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for sudoku16_xor_weight55_optimal_pair_support_for_exterior_models
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T01:10:34.623177+00:00
 -- url     : https://prove2.me/submissions/90946199-53f5-4f89-8abf-b3ce55945f6b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_33.hex_f9.Thm_sudoku16_xor_weight55_exterior_cell_exclusions_characterize_catalogue
 import Theorems.hex_d4.hex_b9.Thm_sudoku16_xor_weight55_exterior_cell_exclusions_residual_obligation

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_66.Thm_GlobalTheory_Poinc_Sep_TowerLarge_exists_tower_ge
 -- name    : GlobalTheory.Poinc.Sep.TowerLarge.exists_tower_ge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:54:42.679029+00:00
 -- url     : https://prove2.me/theorems/c066142a-295d-544a-8aa2-cde99d589325

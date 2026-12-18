@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8f.Thm_GlobalTheory_CovTop_MeasRd_covering_measure_reduction_alt
 -- name    : GlobalTheory.CovTop.MeasRd.covering_measure_reduction_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:38.334813+00:00
 -- url     : https://prove2.me/theorems/638f7ff9-869f-5b26-b8c9-be56f6904c4e

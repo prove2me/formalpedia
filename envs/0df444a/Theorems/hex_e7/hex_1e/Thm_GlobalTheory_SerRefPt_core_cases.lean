@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_1e.Thm_GlobalTheory_SerRefPt_core_cases
 -- name    : GlobalTheory.SerRefPt.core_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:56.80674+00:00
 -- url     : https://prove2.me/theorems/e71e02ed-e6b5-53a5-8c9c-0fa692e212f3

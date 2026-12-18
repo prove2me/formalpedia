@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_d6.Thm_ExplicitSuperadd_nonadditivity_criterion
 -- name    : ExplicitSuperadd.nonadditivity_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:32.946938+00:00
 -- url     : https://prove2.me/theorems/f7d6ed28-2bac-5b5b-9405-6cca58f66cb2

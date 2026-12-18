@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_48.Thm_GlobalTheory_FieldProj_diffVanish_chiPic_pullback_sub
 -- name    : GlobalTheory.FieldProj.diffVanish_chiPic_pullback_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:59:31.238014+00:00
 -- url     : https://prove2.me/theorems/c348c272-2b62-521f-ae48-b92cf94e4631

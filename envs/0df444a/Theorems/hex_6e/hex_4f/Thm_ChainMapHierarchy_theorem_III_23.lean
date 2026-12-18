@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4f.Thm_ChainMapHierarchy_theorem_III_23
 -- name    : ChainMapHierarchy.theorem_III_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:42:24.003005+00:00
 -- url     : https://prove2.me/theorems/6e4f362f-2ffb-55c5-b4c8-21d75e1b0c0a

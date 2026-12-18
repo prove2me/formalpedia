@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_9b.Thm_OptCorrEqEFG_proposition_7
 -- name    : OptCorrEqEFG.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:55.688475+00:00
 -- url     : https://prove2.me/theorems/779bb7e9-bcf9-561c-b246-c9c7ef64b060

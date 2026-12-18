@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7f.Thm_GlobalTheory_T_jacobiToBessel_second_step_flat_support_ramified
 -- name    : GlobalTheory.T.jacobiToBessel_second_step_flat_support_ramified
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:24:02.027759+00:00
 -- url     : https://prove2.me/theorems/037fb161-3162-5b02-b46f-e9a2e158329b

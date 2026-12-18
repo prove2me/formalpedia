@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8d.Thm_GlobalTheory_T_exists_connection_matrix_invariant_basis
 -- name    : GlobalTheory.T.exists_connection_matrix_invariant_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:14.211783+00:00
 -- url     : https://prove2.me/theorems/9e8dede8-28fc-5ee5-b079-500ee4bdcd2b

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.Half.qHalfToOneBounded
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-12-11T13:54:56.002115+00:00
 -- url     : https://prove2.me/submissions/b19b62cb-64d4-4d28-bafb-0df9dbbd4124
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec

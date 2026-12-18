@@ -1,0 +1,71 @@
+-- Prove2me | solution 1 for GlobalTheory.CompanionTheory.MixZ.Vert.vertEq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-17T23:36:36.766776+00:00
+-- url     : https://prove2.me/submissions/943133ac-b027-447b-b3b3-c2b9aa183827
+
+import Mathlib
+import Definitions.hex_fa.hex_0c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_IsSmoothHermCombLine
+import Definitions.hex_ff.hex_80.Def_Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_CoheightEqOneOfDimClosure
+import Definitions.hex_db.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsLineBundleSectionsGenerateIdealSheaf
+import Definitions.hex_39.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedSubschemeModLProjective
+import Definitions.hex_45.hex_19.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_DimOfIsArithVar
+import Definitions.hex_d2.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DimClosureOfCoheightField
+import Definitions.hex_20.hex_bc.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PointIdealMultiprojectivePrime
+import Definitions.hex_25.hex_80.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_HermRepClassDecompositionStatement
+import Definitions.hex_9a.hex_36.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_O1ClassPullbackNaturalityStatement
+import Definitions.hex_d4.hex_59.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GenericPointNonvanishingCoordinateSectionStatement
+import Definitions.hex_be.hex_4c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_CoordinateDivisorMultiplicitySumStatement
+import Definitions.hex_89.hex_35.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_EulerCharacteristicDimensionZeroStatement
+import Definitions.hex_a1.hex_5d.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_VertEq
+import Theorems.hex_34.hex_a8.Thm_GlobalTheory_CompanionTheory_MixZ_Vert_key
+import Theorems.hex_ec.hex_14.Thm_Formalism_DivisionValues_LocalCovolumeBasis_key
+import Theorems.hex_47.hex_47.Thm_Formalism_FrobeniusOrbits_Group_key
+import Theorems.hex_1d.hex_2a.Thm_Formalism_FrobeniusOrbits_ThickOrbit_key
+import Theorems.hex_aa.hex_72.Thm_Formalism_HermitianLattices_FiltrationBoundaryCriterion_PfN_key
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_a1.hex_97.Thm_GlobalTheory_CechPic_cls_pull
+import Theorems.hex_19.hex_51.Thm_GlobalTheory_CompanionTheory_Ar_HodgeIP_isLB
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_6d.hex_be.Thm_GlobalTheory_PsiScalIn_key
+import Theorems.hex_ac.hex_71.Thm_GlobalTheory_SW_TransComp_key
+import Theorems.hex_f4.hex_1e.Thm_GlobalTheory_T_cls_pullO_one_comp_eq_pull
+import Theorems.hex_72.hex_3c.Thm_GlobalTheory_T_hermRep_class_decomposition
+import Theorems.hex_ad.hex_19.Thm_GlobalTheory_Vert_VertDiv_cls_pull
+import Theorems.hex_f7.hex_7d.Thm_GlobalTheory_VeryAmplePow_key
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_9f.hex_4a.Thm_P2M_GroundTheory_Heights__Heights_FieldNumbers_PFContracted_key_d10b44fcabab
+import Theorems.hex_45.hex_be.Thm_ReciprocityTheory_ChartRestriction_G_FD_BlockIdentityExpansion_key
+import Theorems.hex_9f.hex_68.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_pull_isLB
+import Theorems.hex_80.hex_bb.Thm_ReciprocityTheory_ChartRestriction_G_I2_DimC_key
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.Vert.VertDiv.cls_pull
+
+
+
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry Limits TopologicalSpace MvPolynomial
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.AbLaw GlobalTheory.CechPic GlobalTheory.ProjSpace GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.ArInt
+open GroundTheory.Arith.SchemeCoh GroundTheory.Arith.SchemeCoh.ProjSpace
+open ReciprocityTheory.ChartRestriction.G.Geo (MRing IsMultiHomog IsRelevant IsMultiProjPrime divSupp multAt geoNum charOf)
+open GlobalTheory.CompanionTheory.MPDict GlobalTheory.CompanionTheory.MixZ GlobalTheory GlobalTheory.ProjBlowup
+open GlobalTheory GlobalTheory.CompanionTheory GlobalTheory.CompanionTheory.MixZ GlobalTheory.CompanionTheory.MixZ.Vert
+namespace GlobalTheory.CompanionTheory.MixZ.Vert
+theorem _root_.solution : VertEq := by
+  intro m n M A hA X i _ Z _ j _ p _ _ d hd
+  refine key p A.a d Z (j ≫ i) hd _ (pull_isLB (pull_isLB M.isLB _) _) ?_
+  rw [cls_pull (pull_isLB M.isLB _), cls_pull M.isLB, GlobalTheory.T.hermRep_class_decomposition m n M A hA, map_sum, map_sum]
+  refine Finset.sum_congr rfl fun k _ => ?_
+  rw [map_zsmul, map_zsmul, Category.assoc, GlobalTheory.T.cls_pullO_one_comp_eq_pull, GlobalTheory.T.cls_pullO_one_comp_eq_pull]
+end GlobalTheory.CompanionTheory.MixZ.Vert

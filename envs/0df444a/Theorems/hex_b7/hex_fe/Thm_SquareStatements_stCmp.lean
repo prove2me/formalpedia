@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_fe.Thm_SquareStatements_stCmp
 -- name    : SquareStatements.stCmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:02.175348+00:00
 -- url     : https://prove2.me/theorems/b7fe7457-c5ca-5163-b385-9a31cecf9e68

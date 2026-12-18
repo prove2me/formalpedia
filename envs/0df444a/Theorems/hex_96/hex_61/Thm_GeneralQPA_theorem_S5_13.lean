@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_61.Thm_GeneralQPA_theorem_S5_13
 -- name    : GeneralQPA.theorem_S5_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:42.02978+00:00
 -- url     : https://prove2.me/theorems/9661ea32-aa96-554f-82c8-fa83a89bd6c3

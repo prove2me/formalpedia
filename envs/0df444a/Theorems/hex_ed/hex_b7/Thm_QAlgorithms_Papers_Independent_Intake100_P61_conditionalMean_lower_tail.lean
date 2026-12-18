@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_b7.Thm_QAlgorithms_Papers_Independent_Intake100_P61_conditionalMean_lower_tail
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.conditionalMean_lower_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:04:57.468862+00:00
 -- url     : https://prove2.me/theorems/edb7a42a-0d81-4fc0-bb8f-af5222f16818

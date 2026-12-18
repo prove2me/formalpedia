@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_0d.Thm_GlobalTheory_T_cechCocycle_mem_coboundary_add_maximal_smul
 -- name    : GlobalTheory.T.cechCocycle_mem_coboundary_add_maximal_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:36.040638+00:00
 -- url     : https://prove2.me/theorems/210d5dac-11a4-5272-9d57-1f07980fffd4

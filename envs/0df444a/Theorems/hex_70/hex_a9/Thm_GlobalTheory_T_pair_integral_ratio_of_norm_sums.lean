@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a9.Thm_GlobalTheory_T_pair_integral_ratio_of_norm_sums
 -- name    : GlobalTheory.T.pair_integral_ratio_of_norm_sums
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:19.638801+00:00
 -- url     : https://prove2.me/theorems/70a96326-77f5-5d29-b20c-e3d4ce3d3c41

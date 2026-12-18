@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5a.Thm_GlobalTheory_T_height_one_prime_etale_stalk_comap
 -- name    : GlobalTheory.T.height_one_prime_etale_stalk_comap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:18:26.319578+00:00
 -- url     : https://prove2.me/theorems/c55a6827-c5b4-572f-81e0-c0fa385bf923

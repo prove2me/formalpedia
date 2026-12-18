@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_92.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerTwoPlanes
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenIntertwinerTwoPlanes
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-18T10:53:51.241907+00:00
+-- url     : https://prove2.me/theorems/92e55f8c-5349-5e80-810b-76d5af7ecdbe
+-- title:
+--   Eigen Intertwiner Two Planes
+-- statement:
+--   Definitions and structural lemmas for Eigen Intertwiner Two Planes, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EigenIntertwinerTwoPlanes.lean
+
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_90.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VacGlueIndicator
+import Definitions.hex_c8.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneTransformBijectiveStatement
+import Definitions.hex_b7.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneTransformSymplecticStatement
+import Definitions.hex_af.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneTransformCardEqStatement
+import Definitions.hex_eb.hex_96.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneTransformRationalPointsStatement
+import Definitions.hex_ad.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PlaneTransformRestrictionStatement
+import Definitions.hex_6e.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedRingEmbeddingRowsStatement
+import Definitions.hex_04.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPlaceRingOverPrimeStatement
+import Definitions.hex_0a.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExtensionDerivativeGlueCommuteStatement
+import Definitions.hex_0d.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GlueZeroEqExtZeroStatement
+import Definitions.hex_20.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KernelRationalityOfReciprocityStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.ThK.PlaneCo
+open scoped TensorProduct Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+end GlobalTheory.ThK.PlaneCo
+end
+
+

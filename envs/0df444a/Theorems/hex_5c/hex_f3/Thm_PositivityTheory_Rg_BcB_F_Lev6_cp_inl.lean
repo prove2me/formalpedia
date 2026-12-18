@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_f3.Thm_PositivityTheory_Rg_BcB_F_Lev6_cp_inl
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.cp_inl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:14.876043+00:00
 -- url     : https://prove2.me/theorems/5cf3e7a1-4016-52d3-96dc-86c946198d2d

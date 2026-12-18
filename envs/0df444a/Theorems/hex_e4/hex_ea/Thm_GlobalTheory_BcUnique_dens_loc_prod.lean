@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ea.Thm_GlobalTheory_BcUnique_dens_loc_prod
 -- name    : GlobalTheory.BcUnique.dens_loc_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:52:10.538502+00:00
 -- url     : https://prove2.me/theorems/e4ea1727-9b6c-5600-a784-c4a1c1fc44ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_48.Thm_GlobalTheory_T_matched_triple_base_character_condition
 -- name    : GlobalTheory.T.matched_triple_base_character_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:47:57.159586+00:00
 -- url     : https://prove2.me/theorems/44486c74-e432-58b0-83cf-ee416b37bd22

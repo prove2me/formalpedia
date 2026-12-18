@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_16.Thm_BPQMLDPC_lemma_24
 -- name    : BPQMLDPC.lemma_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:23.010831+00:00
 -- url     : https://prove2.me/theorems/411673af-695f-50a0-be26-6507b4e8c65f

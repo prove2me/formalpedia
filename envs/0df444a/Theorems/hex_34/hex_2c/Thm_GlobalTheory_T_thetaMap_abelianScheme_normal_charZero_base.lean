@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2c.Thm_GlobalTheory_T_thetaMap_abelianScheme_normal_charZero_base
 -- name    : GlobalTheory.T.thetaMap_abelianScheme_normal_charZero_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:47:10.622612+00:00
 -- url     : https://prove2.me/theorems/342cac63-cc61-5ff8-9ff0-0ce38d51c16c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_76.Thm_Mendonca2026_first_correction
 -- name    : Mendonca2026.first_correction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:36:32.779585+00:00
 -- url     : https://prove2.me/theorems/e376350d-2220-5285-9875-7d1b394f6b01

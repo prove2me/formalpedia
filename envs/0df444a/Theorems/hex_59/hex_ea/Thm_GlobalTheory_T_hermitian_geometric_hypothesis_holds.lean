@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_ea.Thm_GlobalTheory_T_hermitian_geometric_hypothesis_holds
 -- name    : GlobalTheory.T.hermitian_geometric_hypothesis_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:37.182209+00:00
 -- url     : https://prove2.me/theorems/59eafe5d-cae7-5c8f-ad90-b61b1f62f1fd

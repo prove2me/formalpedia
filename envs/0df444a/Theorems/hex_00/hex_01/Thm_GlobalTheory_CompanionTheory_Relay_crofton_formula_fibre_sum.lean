@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_01.Thm_GlobalTheory_CompanionTheory_Relay_crofton_formula_fibre_sum
 -- name    : GlobalTheory.CompanionTheory.Relay.crofton_formula_fibre_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:00:10.609173+00:00
 -- url     : https://prove2.me/theorems/00018848-fcd7-5497-b5a0-0333616fbb9b

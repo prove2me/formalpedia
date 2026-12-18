@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b4.Thm_Kahana2026_main_algorithm
 -- name    : Kahana2026.main_algorithm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:26:29.017486+00:00
 -- url     : https://prove2.me/theorems/50b41352-bdcd-5a8b-bc13-b5adfec945b0

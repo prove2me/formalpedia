@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_72.Thm_GlobalTheory_T_toroidalFlagProportionality_of_goodChernWeil
 -- name    : GlobalTheory.T.toroidalFlagProportionality_of_goodChernWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:30:01.199555+00:00
 -- url     : https://prove2.me/theorems/dc72457d-3a57-57d3-b188-0b52363f7774

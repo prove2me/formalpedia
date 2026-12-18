@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_52.Thm_GlobalTheory_WtMatchBar_exists_pow_mul_mem_cusp
 -- name    : GlobalTheory.WtMatchBar.exists_pow_mul_mem_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:19:08.998471+00:00
 -- url     : https://prove2.me/theorems/a4524680-4331-5532-ad4a-77829bab624e

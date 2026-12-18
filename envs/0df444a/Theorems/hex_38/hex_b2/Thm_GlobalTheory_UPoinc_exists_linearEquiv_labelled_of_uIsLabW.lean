@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_b2.Thm_GlobalTheory_UPoinc_exists_linearEquiv_labelled_of_uIsLabW
 -- name    : GlobalTheory.UPoinc.exists_linearEquiv_labelled_of_uIsLabW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:36:33.370398+00:00
 -- url     : https://prove2.me/theorems/38b2fc72-c19c-5ff6-a071-1d9523b74713

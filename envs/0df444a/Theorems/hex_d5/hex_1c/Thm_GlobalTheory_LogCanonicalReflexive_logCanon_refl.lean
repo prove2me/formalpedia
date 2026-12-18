@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_1c.Thm_GlobalTheory_LogCanonicalReflexive_logCanon_refl
 -- name    : GlobalTheory.LogCanonicalReflexive.logCanon_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:20.380575+00:00
 -- url     : https://prove2.me/theorems/d51c63ea-5959-5d96-8d74-416ca98b66c7

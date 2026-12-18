@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_33.Thm_OnlineSelfishLB_lemma_18
 -- name    : OnlineSelfishLB.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:56:51.972712+00:00
 -- url     : https://prove2.me/theorems/c1331f04-af1e-590b-8b17-4546f2490790

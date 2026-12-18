@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_73.Thm_GlobalTheory_Unframe_exists_shift
 -- name    : GlobalTheory.Unframe.exists_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:08.27183+00:00
 -- url     : https://prove2.me/theorems/5e73ba15-f4b4-5aba-a521-d3536ac23181

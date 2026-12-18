@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_47.Thm_GlobalTheory_CompanionTheory_Ar_hodgeLattices_isVB
 -- name    : GlobalTheory.CompanionTheory.Ar.hodgeLattices_isVB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:17.677982+00:00
 -- url     : https://prove2.me/theorems/34474a5f-9a99-5669-92c2-a90ede556b43

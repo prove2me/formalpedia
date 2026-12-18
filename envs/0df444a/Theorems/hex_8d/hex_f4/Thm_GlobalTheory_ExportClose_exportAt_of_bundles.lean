@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_f4.Thm_GlobalTheory_ExportClose_exportAt_of_bundles
 -- name    : GlobalTheory.ExportClose.exportAt_of_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:31:39.311204+00:00
 -- url     : https://prove2.me/theorems/8df41597-abd4-5e50-943d-a9123c411c50

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6b.Thm_RenyiGapFreeGirth_theorem_4_7
 -- name    : RenyiGapFreeGirth.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:40.803979+00:00
 -- url     : https://prove2.me/theorems/3f6bf7e9-fc6b-505f-a2ae-23a8e45f641f

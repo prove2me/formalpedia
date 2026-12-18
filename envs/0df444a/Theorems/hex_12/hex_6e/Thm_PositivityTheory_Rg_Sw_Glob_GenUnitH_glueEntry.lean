@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6e.Thm_PositivityTheory_Rg_Sw_Glob_GenUnitH_glueEntry
 -- name    : PositivityTheory.Rg.Sw.Glob.GenUnitH.glueEntry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:21.333778+00:00
 -- url     : https://prove2.me/theorems/126e27c6-99b2-5bc8-b8e5-2aac14187c38

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_88.Thm_GlobalTheory_Mum_exists_lift_of_lam_lift_sq
 -- name    : GlobalTheory.Mum.exists_lift_of_lam_lift_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:12.28963+00:00
 -- url     : https://prove2.me/theorems/e2886a30-8cf7-561c-910d-8874aac38ac4

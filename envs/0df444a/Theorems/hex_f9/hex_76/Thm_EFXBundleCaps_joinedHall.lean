@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_f9.hex_76.Thm_EFXBundleCaps_joinedHall
 -- name    : EFXBundleCaps.joinedHall
 -- status  : Proved
--- author  : @MahmoudFakhry
+-- author  : @Mahmoud Fakhry
 -- created : 2026-12-17T00:26:37.177483+00:00
 -- url     : https://prove2.me/theorems/f976f8ee-f1f5-5958-abc7-214ac61e8b40
 -- title:

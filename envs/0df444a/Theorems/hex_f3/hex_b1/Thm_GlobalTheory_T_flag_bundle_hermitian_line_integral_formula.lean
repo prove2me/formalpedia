@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_b1.Thm_GlobalTheory_T_flag_bundle_hermitian_line_integral_formula
 -- name    : GlobalTheory.T.flag_bundle_hermitian_line_integral_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:17:06.317919+00:00
 -- url     : https://prove2.me/theorems/f3b117a4-8374-5dfe-9f08-9b03d1afa5a1

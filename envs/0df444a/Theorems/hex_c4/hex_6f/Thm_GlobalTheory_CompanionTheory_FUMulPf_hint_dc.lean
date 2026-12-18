@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_6f.Thm_GlobalTheory_CompanionTheory_FUMulPf_hint_dc
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.hint_dc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:31:44.466475+00:00
 -- url     : https://prove2.me/theorems/c46feedd-46eb-5a66-8a60-f4099f6bc6ad

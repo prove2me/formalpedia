@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_b9.Thm_sudoku16_xor_weight55_exterior_cell_exclusions_residual_obligation
 -- name    : sudoku16_xor_weight55_exterior_cell_exclusions_residual_obligation
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T01:09:49.069932+00:00
 -- url     : https://prove2.me/theorems/d4b901bd-e043-5fd4-810d-ed1c9c43f156

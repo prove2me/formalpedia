@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_fd.Thm_Han2026Stern_psi_mahler
 -- name    : Han2026Stern.psi_mahler
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:19:04.726479+00:00
 -- url     : https://prove2.me/theorems/e3fd24da-f0d3-5f2a-853f-91876b7243b1

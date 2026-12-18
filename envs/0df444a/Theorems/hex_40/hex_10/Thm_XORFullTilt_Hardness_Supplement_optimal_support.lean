@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_10.Thm_XORFullTilt_Hardness_Supplement_optimal_support
 -- name    : XORFullTilt.Hardness.Supplement.optimal_support
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:26:48.097464+00:00
 -- url     : https://prove2.me/theorems/4010bb9b-004e-4f94-b70e-7803aa9407f5

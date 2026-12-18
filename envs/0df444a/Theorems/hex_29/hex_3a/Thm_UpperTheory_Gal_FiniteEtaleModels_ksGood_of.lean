@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_3a.Thm_UpperTheory_Gal_FiniteEtaleModels_ksGood_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.ksGood_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:22.987168+00:00
 -- url     : https://prove2.me/theorems/293a2176-c30e-5039-8295-2644a86ad2d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_df.Thm_QAlgorithms_Papers_Independent_Intake100_P61_conditionalMean_upper_tail
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.conditionalMean_upper_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:04:07.292978+00:00
 -- url     : https://prove2.me/theorems/10df8b5c-b7f2-4805-9346-28f6e60833c5

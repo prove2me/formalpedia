@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_QAdvOpNorm_corollary_3_6_salted
 -- name    : QAdvOpNorm.corollary_3_6_salted
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:57.711009+00:00
 -- url     : https://prove2.me/theorems/e2c41e70-1c41-5d69-8e3a-0de1fda96f0d

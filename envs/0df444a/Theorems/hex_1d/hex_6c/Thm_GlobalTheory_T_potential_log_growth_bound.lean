@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_6c.Thm_GlobalTheory_T_potential_log_growth_bound
 -- name    : GlobalTheory.T.potential_log_growth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:22.75526+00:00
 -- url     : https://prove2.me/theorems/1d6ca37f-3410-576d-a0c1-10e820d731c6

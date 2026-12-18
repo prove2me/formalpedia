@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_37.Thm_CliffStabSim_Update_proposition_3
 -- name    : CliffStabSim.Update.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:51.080482+00:00
 -- url     : https://prove2.me/theorems/d1375b4b-9e63-5d8e-be7b-51c45860015e

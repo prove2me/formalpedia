@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3f.Thm_PositivityTheory_Rg_BcB_F_MB_fixIdem
 -- name    : PositivityTheory.Rg.BcB.F.MB.fixIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:01.395379+00:00
 -- url     : https://prove2.me/theorems/e53f03f6-dc31-52eb-a272-9802de8f1fe1

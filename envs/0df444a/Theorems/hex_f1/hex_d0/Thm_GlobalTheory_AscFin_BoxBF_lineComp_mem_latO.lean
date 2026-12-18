@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_d0.Thm_GlobalTheory_AscFin_BoxBF_lineComp_mem_latO
 -- name    : GlobalTheory.AscFin.BoxBF.lineComp_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:54.268756+00:00
 -- url     : https://prove2.me/theorems/f1d0b31e-4a1d-51f0-9205-20d08212c97b

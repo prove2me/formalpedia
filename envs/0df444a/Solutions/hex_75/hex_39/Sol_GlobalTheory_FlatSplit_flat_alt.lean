@@ -1,0 +1,82 @@
+-- Prove2me | solution 1 for GlobalTheory.FlatSplit.flat_alt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-17T23:36:49.828826+00:00
+-- url     : https://prove2.me/submissions/42215173-28be-4d3b-84f4-c25acc9434bc
+
+import Definitions.hex_44.hex_9e.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary
+import Definitions.hex_32.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatBoundOfAnchor
+import Definitions.hex_a2.hex_09.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf
+import Definitions.hex_13.hex_7b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_UnramifiedPointsAtDeepLevel
+import Definitions.hex_11.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatBoundOfAnchorStatement
+import Definitions.hex_6c.hex_9a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_FlatAtOfSplitCovering
+import Theorems.hex_b5.hex_fb.Thm_GlobalTheory_FlatSplit_flat_at_of_split_covering
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_11.hex_35.Thm_Formalism_MainNotions_Closed_and
+import Theorems.hex_88.hex_09.Thm_Formalism_MainNotions_Closed_imp
+import Theorems.hex_22.hex_0f.Thm_Formalism_MainNotions_DIV_Ev_and
+import Theorems.hex_2b.hex_2d.Thm_Formalism_MainNotions_DIV_Ev_imp
+import Theorems.hex_3a.hex_6b.Thm_Formalism_MainNotions_FamU_and
+import Theorems.hex_29.hex_7e.Thm_Formalism_MainNotions_G_ColumnFamilies_Top_a2
+import Theorems.hex_84.hex_c6.Thm_Formalism_MainNotions_G_Ev_and
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_1c.hex_c8.Thm_Formalism_MainNotions_Pk_EvD_and
+import Theorems.hex_ea.hex_6e.Thm_Formalism_MainNotions_S_LargeEv_and
+import Theorems.hex_bb.hex_24.Thm_Formalism_MainNotions_S_OwnEv_and
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_1a.hex_98.Thm_GlobalTheory_BigTop_EvPt_and
+import Theorems.hex_87.hex_fe.Thm_GlobalTheory_CovTop_EvTied_and
+import Theorems.hex_50.hex_68.Thm_GlobalTheory_CovTop_Sizes_hostN
+import Theorems.hex_c8.hex_f4.Thm_GlobalTheory_EX_DC_HostExQW_imp
+import Theorems.hex_96.hex_b4.Thm_GlobalTheory_EX_DC_HostWW_imp
+import Theorems.hex_88.hex_aa.Thm_GlobalTheory_EX_DC_ObjC_imp
+import Theorems.hex_69.hex_e8.Thm_GlobalTheory_EX_HostExP_imp
+import Theorems.hex_89.hex_29.Thm_GlobalTheory_EX_HostExW_imp
+import Theorems.hex_f4.hex_52.Thm_GlobalTheory_EX_KitExW_imp
+import Theorems.hex_fa.hex_81.Thm_GlobalTheory_EX_KitEx_imp
+import Theorems.hex_4e.hex_02.Thm_GlobalTheory_EX_OB_RecEx_imp
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_88.hex_09.Thm_GlobalTheory_LevCover_ClopenCond_and
+import Theorems.hex_1b.hex_7b.Thm_GlobalTheory_Mem_Top_EvG_imp
+import Theorems.hex_6e.hex_4e.Thm_GlobalTheory_Mem_Top_LgOn_imp
+import Theorems.hex_72.hex_ce.Thm_GlobalTheory_Mem_Top_RecAtG_imp
+import Theorems.hex_58.hex_6c.Thm_GlobalTheory_T_flat_line_c1_log_bound
+import Theorems.hex_11.hex_28.Thm_GlobalTheory_T_weight_bound_holds
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_9b.hex_4a.Thm_P2M_GlobalTheory_Mem_Top_large__imp_d2106af18c96
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+import Theorems.hex_18.hex_1d.Thm_ReciprocityTheory_PGsh_L2_h3
+import Theorems.hex_06.hex_18.Thm_ReciprocityTheory_PGsh_a1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 400000
+noncomputable section
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions Formalism.L2 Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Pj Formalism.IndefR.Links Formalism.IndefR.FWT
+open ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.BigTop GlobalTheory.CovTop GlobalTheory.FlatLine GlobalTheory.FlatTw
+open GlobalTheory GlobalTheory.FlatSplit
+namespace GlobalTheory.FlatSplit
+theorem _root_.solution : _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → DeepGood → FlatDeg → Anchor → Flat := by
+  intro hP hDG hFD hA
+  refine Closed.imp (Closed.and (Closed.and (Closed.and (Closed.and hDG (GlobalTheory.T.flat_line_c1_log_bound hFD)) hA) GlobalTheory.T.weight_bound_holds)
+    (GlobalTheory.CovTop.Sizes.hostN 0)) ?_
+  rintro eps Fm CH - ⟨⟨⟨⟨⟨C1, -, h1⟩, ⟨C2, -, h2⟩⟩, ⟨CA, hCA, h3⟩⟩, ⟨C4, -, h4⟩⟩, ⟨C5, -, h5⟩⟩
+  refine ⟨11 * CA + 83, by positivity, ?_⟩
+  obtain ⟨x0, hx⟩ := (((h1.and h2).and h3).and h4).and h5
+  refine ⟨x0, fun x hx' hle ι p hp i hi Y hY => ?_⟩
+  obtain ⟨⟨⟨⟨a1, a2⟩, a3⟩, a4⟩, a5⟩ := hx x hx' hle ι p hp
+  exact _root_.GlobalTheory.FlatSplit.flat_at_of_split_covering p i Y hY hP (a1 i hi Y hY) (a2 i hi Y hY) (a3 i) (a4 i) (a5 i)
+end GlobalTheory.FlatSplit

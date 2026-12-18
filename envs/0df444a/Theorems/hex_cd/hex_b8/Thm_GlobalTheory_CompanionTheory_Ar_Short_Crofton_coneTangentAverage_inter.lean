@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b8.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_coneTangentAverage_inter
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.coneTangentAverage_inter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:20:06.793488+00:00
 -- url     : https://prove2.me/theorems/cdb8301e-b5f8-528a-8a6b-f38a02a8afdf

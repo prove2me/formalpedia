@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_91.Thm_RamanujanNotebooks_entry_4_10
 -- name    : RamanujanNotebooks.entry_4_10
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-10-06T21:48:54.311415+00:00
 -- url     : https://prove2.me/theorems/609105a0-7c96-4549-82e0-1c8b24868c43

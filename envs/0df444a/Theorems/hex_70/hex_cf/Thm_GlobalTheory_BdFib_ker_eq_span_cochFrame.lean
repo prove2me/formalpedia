@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_cf.Thm_GlobalTheory_BdFib_ker_eq_span_cochFrame
 -- name    : GlobalTheory.BdFib.ker_eq_span_cochFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:06.305866+00:00
 -- url     : https://prove2.me/theorems/70cf4334-bec9-58a6-ac36-be3e10376ec9

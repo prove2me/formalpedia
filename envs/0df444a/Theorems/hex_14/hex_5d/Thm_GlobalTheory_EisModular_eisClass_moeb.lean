@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5d.Thm_GlobalTheory_EisModular_eisClass_moeb
 -- name    : GlobalTheory.EisModular.eisClass_moeb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:26:21.086112+00:00
 -- url     : https://prove2.me/theorems/145dec41-5f10-5300-8869-df8ebe863f69

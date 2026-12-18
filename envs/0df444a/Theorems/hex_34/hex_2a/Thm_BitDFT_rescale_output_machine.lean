@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_2a.Thm_BitDFT_rescale_output_machine
 -- name    : BitDFT.rescale_output_machine
--- status  : Open
+-- status  : Proved
 -- author  : @marwahaha
 -- created : 2026-10-24T12:22:30.028649+00:00
 -- url     : https://prove2.me/theorems/342a7489-388f-42ff-bbb8-d7038108d95c

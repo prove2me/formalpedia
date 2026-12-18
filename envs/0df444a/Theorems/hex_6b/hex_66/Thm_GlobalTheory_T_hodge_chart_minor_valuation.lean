@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_66.Thm_GlobalTheory_T_hodge_chart_minor_valuation
 -- name    : GlobalTheory.T.hodge_chart_minor_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:13.151885+00:00
 -- url     : https://prove2.me/theorems/6b66502f-f1d3-5649-a16b-742e754f0f5a

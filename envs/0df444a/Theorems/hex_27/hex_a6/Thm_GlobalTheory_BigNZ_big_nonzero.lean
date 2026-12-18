@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a6.Thm_GlobalTheory_BigNZ_big_nonzero
 -- name    : GlobalTheory.BigNZ.big_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:41.290488+00:00
 -- url     : https://prove2.me/theorems/27a6950a-4d43-5689-8b86-6dfb21737fb3

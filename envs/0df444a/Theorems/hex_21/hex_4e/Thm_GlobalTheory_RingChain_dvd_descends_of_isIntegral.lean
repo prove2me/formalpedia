@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_4e.Thm_GlobalTheory_RingChain_dvd_descends_of_isIntegral
 -- name    : GlobalTheory.RingChain.dvd_descends_of_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:17:36.176247+00:00
 -- url     : https://prove2.me/theorems/214e1367-990e-55ca-b680-2f814148b3ff

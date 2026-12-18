@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_78.Thm_GlobalTheory_FamPlaced_placed_of_true
 -- name    : GlobalTheory.FamPlaced.placed_of_true
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:10:29.19361+00:00
 -- url     : https://prove2.me/theorems/cf789c8f-a214-5c45-b36d-ed00f4b69dca

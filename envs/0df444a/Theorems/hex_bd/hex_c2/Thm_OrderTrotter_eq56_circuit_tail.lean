@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c2.Thm_OrderTrotter_eq56_circuit_tail
 -- name    : OrderTrotter.eq56_circuit_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:35.05147+00:00
 -- url     : https://prove2.me/theorems/bdc2bfd9-5e0c-5cfa-badc-3454c00f2572

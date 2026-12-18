@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_67.Thm_GlobalTheory_UPoinc_USum_GLab_norms
 -- name    : GlobalTheory.UPoinc.USum.GLab.norms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:17:40.662732+00:00
 -- url     : https://prove2.me/theorems/f867e509-f8d7-5440-bb42-6ad36214ac4a

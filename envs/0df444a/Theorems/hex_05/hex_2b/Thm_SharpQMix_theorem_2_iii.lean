@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_2b.Thm_SharpQMix_theorem_2_iii
 -- name    : SharpQMix.theorem_2_iii
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:44:19.647918+00:00
 -- url     : https://prove2.me/theorems/052ba41c-07b2-5953-8d20-0e869e2bf869

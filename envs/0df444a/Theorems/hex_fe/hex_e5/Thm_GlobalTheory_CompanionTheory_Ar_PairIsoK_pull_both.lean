@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e5.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_pull_both
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.pull_both
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:03.184974+00:00
 -- url     : https://prove2.me/theorems/fee5c8ec-6e75-5c5d-be61-c96b52aea076

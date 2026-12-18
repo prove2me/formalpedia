@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_f8.Thm_GlobalTheory_T_curvaturePowerSums_dbarCohomologous
 -- name    : GlobalTheory.T.curvaturePowerSums_dbarCohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:21.222786+00:00
 -- url     : https://prove2.me/theorems/f1f85109-f751-59ed-ada7-565087be5350

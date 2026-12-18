@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ea.Thm_GlobalTheory_Published_ToroidalForFanKS_exists_model
 -- name    : GlobalTheory.Published.ToroidalForFanKS.exists_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:38:00.791792+00:00
 -- url     : https://prove2.me/theorems/22ea6dd7-a7d6-5460-9053-9d899767d72c

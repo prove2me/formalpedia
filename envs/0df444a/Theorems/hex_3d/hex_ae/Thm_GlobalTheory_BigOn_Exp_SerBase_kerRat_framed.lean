@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_ae.Thm_GlobalTheory_BigOn_Exp_SerBase_kerRat_framed
 -- name    : GlobalTheory.BigOn.Exp.SerBase.kerRat_framed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:32.188199+00:00
 -- url     : https://prove2.me/theorems/3daea51e-d81d-5ee1-9fad-21c78f3c729b

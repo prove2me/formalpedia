@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_e9.Thm_GlobalTheory_IndLine_lowPart_frobInf_line
 -- name    : GlobalTheory.IndLine.lowPart_frobInf_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:49.839865+00:00
 -- url     : https://prove2.me/theorems/a6e997ec-3722-5353-9515-dee212e1fb63

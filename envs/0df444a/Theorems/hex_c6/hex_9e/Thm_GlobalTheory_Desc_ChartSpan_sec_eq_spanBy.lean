@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_9e.Thm_GlobalTheory_Desc_ChartSpan_sec_eq_spanBy
 -- name    : GlobalTheory.Desc.ChartSpan.sec_eq_spanBy
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:53.481942+00:00
 -- url     : https://prove2.me/theorems/c69eff7d-5020-5f89-b0a3-795283528d9b

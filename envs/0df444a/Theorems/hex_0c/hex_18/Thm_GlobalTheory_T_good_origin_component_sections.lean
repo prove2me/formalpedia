@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_18.Thm_GlobalTheory_T_good_origin_component_sections
 -- name    : GlobalTheory.T.good_origin_component_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:16.589498+00:00
 -- url     : https://prove2.me/theorems/0c185e6c-f1db-5e1f-b69b-96283e4eada0

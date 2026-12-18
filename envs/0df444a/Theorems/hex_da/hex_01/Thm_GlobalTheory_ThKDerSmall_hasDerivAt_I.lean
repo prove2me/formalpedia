@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_01.Thm_GlobalTheory_ThKDerSmall_hasDerivAt_I
 -- name    : GlobalTheory.ThKDerSmall.hasDerivAt_I
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:04:35.352592+00:00
 -- url     : https://prove2.me/theorems/da013a4d-9c34-5ee1-8ddb-9c274491ce80

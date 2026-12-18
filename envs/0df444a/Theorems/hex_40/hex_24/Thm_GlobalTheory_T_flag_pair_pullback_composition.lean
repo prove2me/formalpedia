@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_24.Thm_GlobalTheory_T_flag_pair_pullback_composition
 -- name    : GlobalTheory.T.flag_pair_pullback_composition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:28:47.804635+00:00
 -- url     : https://prove2.me/theorems/40247bd2-f4cf-5323-adfe-316777892b01

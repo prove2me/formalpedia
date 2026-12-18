@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_34.Thm_GaussEITomo_theorem_14
 -- name    : GaussEITomo.theorem_14
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:10.361409+00:00
 -- url     : https://prove2.me/theorems/f134f51c-9e4e-5b07-8292-603b58b5c0c1

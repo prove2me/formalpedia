@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b1.Thm_GlobalTheory_PairCov_FinLine_symLog_one
 -- name    : GlobalTheory.PairCov.FinLine.symLog_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:15.343609+00:00
 -- url     : https://prove2.me/theorems/2fb105f4-3629-509e-98b7-b080d5ba1950

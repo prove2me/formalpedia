@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_3d.Thm_GlobalTheory_T_root_origin_height_comparison_three
 -- name    : GlobalTheory.T.root_origin_height_comparison_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:06.675278+00:00
 -- url     : https://prove2.me/theorems/9f3d43f3-b127-506d-8b40-e2bcf01c660e

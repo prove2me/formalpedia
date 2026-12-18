@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_48.Thm_OptCorrEqEFG_proposition_8
 -- name    : OptCorrEqEFG.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:59.322498+00:00
 -- url     : https://prove2.me/theorems/28483f82-ba32-5659-95ca-80519d140e99

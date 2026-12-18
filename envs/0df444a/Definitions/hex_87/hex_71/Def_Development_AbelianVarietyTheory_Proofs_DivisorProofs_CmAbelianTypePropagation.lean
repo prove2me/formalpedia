@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_87.hex_71.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmAbelianTypePropagation
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmAbelianTypePropagation
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-17T23:11:53.254083+00:00
+-- url     : https://prove2.me/theorems/8771d3ca-f683-59c4-b116-a6ef33e7be6b
+-- title:
+--   Cm Abelian Type Propagation
+-- statement:
+--   Definitions and structural lemmas for Cm Abelian Type Propagation, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CmAbelianTypePropagation.lean
+
+import Mathlib
+import Definitions.hex_33.hex_70.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ZetaSuccPow
+import Definitions.hex_43.hex_e9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPDivisibleGroupTorsionTowerStatement
+import Definitions.hex_38.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PDivisibleHeightEqSignatureDegreeStatement
+import Definitions.hex_a7.hex_4e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TateMapEquivariantIntegersStatement
+import Definitions.hex_ca.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TatePointSurjectiveOnFiniteLevelStatement
+import Definitions.hex_ea.hex_d7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPolarizationWeilPairingEqStatement
+import Definitions.hex_5d.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualMapsEqOfEqualPairingsStatement
+import Definitions.hex_23.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilPairingFormulaAllPointsStatement
+import Definitions.hex_2c.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizationUniqueOfPairingInjectiveStatement
+import Definitions.hex_a5.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolarizationUniqueAmongDualMapsStatement
+import Definitions.hex_8d.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProperPolarizationFromPairingStatement
+import Definitions.hex_cc.hex_67.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OmegaTrivialOfPUnitStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.PDiv GlobalTheory.PDivGroup WithConv
+open GlobalTheory.DeRham (spOver spOver_comp)
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.GroupBplus.Closed
+end GlobalTheory.GroupBplus.Closed
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_98.Thm_GlobalTheory_RowOneCos_latV_iff_of_le
 -- name    : GlobalTheory.RowOneCos.latV_iff_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:31:11.799124+00:00
 -- url     : https://prove2.me/theorems/3898d6b9-df46-5339-a58e-9249c98e73cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_91.Thm_GlobalTheory_T_exists_thetaTripleOfSquareGrid_latticeCompatible
 -- name    : GlobalTheory.T.exists_thetaTripleOfSquareGrid_latticeCompatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:12:09.417668+00:00
 -- url     : https://prove2.me/theorems/1191fa09-56c2-552d-b5c6-baff52b70614

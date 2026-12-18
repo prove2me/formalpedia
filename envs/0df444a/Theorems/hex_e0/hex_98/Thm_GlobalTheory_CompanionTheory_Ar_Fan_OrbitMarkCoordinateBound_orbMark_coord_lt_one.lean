@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_98.Thm_GlobalTheory_CompanionTheory_Ar_Fan_OrbitMarkCoordinateBound_orbMark_coord_lt_one
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.OrbitMarkCoordinateBound.orbMark_coord_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:37:21.292712+00:00
 -- url     : https://prove2.me/theorems/e09853d0-d6c2-581c-8b6f-b5ce4983d340

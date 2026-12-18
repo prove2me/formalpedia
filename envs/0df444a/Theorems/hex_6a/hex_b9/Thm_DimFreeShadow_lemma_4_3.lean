@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b9.Thm_DimFreeShadow_lemma_4_3
 -- name    : DimFreeShadow.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:05:43.573567+00:00
 -- url     : https://prove2.me/theorems/6ab9d30e-a43f-463f-aab3-40ac823f6828

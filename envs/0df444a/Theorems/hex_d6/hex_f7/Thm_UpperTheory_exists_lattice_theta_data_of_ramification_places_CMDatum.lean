@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_f7.Thm_UpperTheory_exists_lattice_theta_data_of_ramification_places_CMDatum
 -- name    : UpperTheory.exists_lattice_theta_data_of_ramification_places_CMDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:57.058111+00:00
 -- url     : https://prove2.me/theorems/d6f7bd23-2357-52b5-a60f-79a6cea214b3

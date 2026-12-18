@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_bd.Thm_FinDisclosure_Threshold_lemma_4
 -- name    : FinDisclosure.Threshold.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-18T22:20:27.35719+00:00
 -- url     : https://prove2.me/theorems/ecbd15d0-c164-4b59-86aa-3c6dada83a57

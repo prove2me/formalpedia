@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_20.Thm_GlobalTheory_ThKSoCont_soCont
 -- name    : GlobalTheory.ThKSoCont.soCont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:18.683379+00:00
 -- url     : https://prove2.me/theorems/90207a84-e40a-56a2-9333-c6afa7e96bdc

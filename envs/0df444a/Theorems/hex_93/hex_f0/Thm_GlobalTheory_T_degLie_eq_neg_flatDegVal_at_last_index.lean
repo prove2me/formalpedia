@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f0.Thm_GlobalTheory_T_degLie_eq_neg_flatDegVal_at_last_index
 -- name    : GlobalTheory.T.degLie_eq_neg_flatDegVal_at_last_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:45.978759+00:00
 -- url     : https://prove2.me/theorems/93f01b81-b246-5a98-96fb-0e1fddd53c53

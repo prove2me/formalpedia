@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_26.Thm_GlobalTheory_T_howe_condition_of_weil
 -- name    : GlobalTheory.T.howe_condition_of_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:14:45.756372+00:00
 -- url     : https://prove2.me/theorems/c426ccbd-bf0b-520a-86f9-6b6b8e7749db

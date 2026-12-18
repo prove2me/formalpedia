@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_61.Thm_GlobalTheory_FieldProj_interNum_pull_eq_mul
 -- name    : GlobalTheory.FieldProj.interNum_pull_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:48:39.07418+00:00
 -- url     : https://prove2.me/theorems/0f61ee32-8c5d-5027-9392-d62f0451c0ed

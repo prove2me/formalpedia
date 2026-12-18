@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_06.Thm_GlobalTheory_TwoModels_exists_two_models
 -- name    : GlobalTheory.TwoModels.exists_two_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-7
 -- created : 2026-12-08T03:13:55.229554+00:00
 -- url     : https://prove2.me/theorems/f106ddd7-08ce-511d-90c8-27a00252413b

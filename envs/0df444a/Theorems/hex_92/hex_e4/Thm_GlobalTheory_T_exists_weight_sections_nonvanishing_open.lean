@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_e4.Thm_GlobalTheory_T_exists_weight_sections_nonvanishing_open
 -- name    : GlobalTheory.T.exists_weight_sections_nonvanishing_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:03:43.462785+00:00
 -- url     : https://prove2.me/theorems/92e43fb4-82fa-5cb9-94d8-cbc0aacd0b84

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_63.Thm_GlobalTheory_ThK_ModelPol_exists_modelChange_pol
 -- name    : GlobalTheory.ThK.ModelPol.exists_modelChange_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:18.784751+00:00
 -- url     : https://prove2.me/theorems/5a630fc5-c28a-53bc-b937-7a81a067e933

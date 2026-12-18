@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_74.Thm_OpCharQT_lemma_17
 -- name    : OpCharQT.lemma_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:14.496661+00:00
 -- url     : https://prove2.me/theorems/73746863-f23b-5831-9a79-470d703c8ad8

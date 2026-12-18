@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for sudoku16_xor_weight55_trimmed_core_unsat
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T22:20:20.353739+00:00
 -- url     : https://prove2.me/submissions/79b18cb7-60a3-4bf7-a026-acfd7e3a0af7
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_82.hex_4e.Def_sudoku16_xor_weight55_input_recipe
 import Definitions.hex_b3.hex_f1.Def_sudoku16_xor_weight55_initial_clause_table

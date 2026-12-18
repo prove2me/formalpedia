@@ -1,0 +1,54 @@
+-- Prove2me | solution 1 for GlobalTheory.Unf.unfoldings_of_chain
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-17T23:23:34.216993+00:00
+-- url     : https://prove2.me/submissions/03984374-1ec2-4440-ae87-8b7df9f0da02
+
+import Mathlib
+import Definitions.hex_7b.hex_f1.Def_Development_AbelianVarietyTheory_Definitions_LatticeFrames_IsQuasiFam
+import Definitions.hex_aa.hex_01.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_ThetaAbsoluteSum
+import Definitions.hex_e4.hex_33.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_TransvectionAction
+import Definitions.hex_25.hex_92.Def_Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_WeilDatumExistence
+import Definitions.hex_31.hex_4c.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodThetaLiftUnfoldingStatement
+import Definitions.hex_f1.hex_52.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodEvaluationUnfoldingOfWittDescentStatement
+import Definitions.hex_e2.hex_7c.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_FourierJacobiPeriodUnfoldingOfWittDescentStatement
+import Definitions.hex_0b.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleStepEqTwoThetaColumnLiftsStatement
+import Definitions.hex_1d.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_BesselPeriodDoubleStepUnfoldingOfDescentStatement
+import Definitions.hex_01.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IteratedThetaUnfoldingOfWeilDatumDescentStatement
+import Definitions.hex_f9.hex_8b.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_DoubleLiftPeriodRankZeroFubiniCompactQuotientStatement
+import Definitions.hex_9f.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LastSeeSawThetaIdentityStatement
+import Definitions.hex_da.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WeilDatumDescendsToWittCoreStatement
+import Definitions.hex_77.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_UnfoldingsOfChain
+import Theorems.hex_c7.hex_ac.Thm_GlobalTheory_T_besselPeriod_double_step_unfolding_of_descent
+import Theorems.hex_fb.hex_8d.Thm_GlobalTheory_T_besselPeriod_thetaLift_unfolding
+import Theorems.hex_eb.hex_a9.Thm_GlobalTheory_T_bessel_period_evaluation_unfolding_of_witt_descent
+import Theorems.hex_a4.hex_94.Thm_GlobalTheory_T_doubleLiftPeriod_rankZero_fubini_compactQuotient
+import Theorems.hex_3a.hex_e8.Thm_GlobalTheory_T_doubleStep_eq_two_thetaColumnLifts
+import Theorems.hex_e4.hex_55.Thm_GlobalTheory_T_fourierJacobi_period_unfolding_of_witt_descent
+import Theorems.hex_c6.hex_a1.Thm_GlobalTheory_T_iteratedThetaUnfolding_of_weilDatumDescent
+import Theorems.hex_7e.hex_05.Thm_GlobalTheory_T_lastSeeSaw_thetaIdentity
+import Theorems.hex_b7.hex_f7.Thm_GlobalTheory_T_weilDatum_descends_to_wittCore
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR.Datum MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Unf
+open GlobalTheory GlobalTheory.Unf
+namespace GlobalTheory.Unf
+theorem _root_.solution :
+    ∀ D : D7, UnfBF D ∧ EvalBF D ∧ UnfFB D ∧ DoubleStep D ∧ LastLaw D ∧ IT D ∧ ContrLaw D ∧ SeeLast D := by
+  intro D
+  have hD : Descent D := GlobalTheory.T.weilDatum_descends_to_wittCore D
+  exact ⟨GlobalTheory.T.besselPeriod_thetaLift_unfolding D hD, GlobalTheory.T.bessel_period_evaluation_unfolding_of_witt_descent D hD, GlobalTheory.T.fourierJacobi_period_unfolding_of_witt_descent D hD, GlobalTheory.T.besselPeriod_double_step_unfolding_of_descent D hD,
+    GlobalTheory.T.doubleLiftPeriod_rankZero_fubini_compactQuotient D, GlobalTheory.T.iteratedThetaUnfolding_of_weilDatumDescent D hD, GlobalTheory.T.doubleStep_eq_two_thetaColumnLifts D, GlobalTheory.T.lastSeeSaw_thetaIdentity D⟩
+end GlobalTheory.Unf

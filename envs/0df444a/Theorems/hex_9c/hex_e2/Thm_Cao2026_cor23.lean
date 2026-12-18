@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_e2.Thm_Cao2026_cor23
 -- name    : Cao2026.cor23
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:46:27.018388+00:00
 -- url     : https://prove2.me/theorems/9ce2a129-6a7f-5441-8334-ec9a3f099881

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_81.Thm_PositivityTheory_Xgn_test_order_sections
 -- name    : PositivityTheory.Xgn.test_order_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:30:55.724656+00:00
 -- url     : https://prove2.me/theorems/62819488-32c3-5ce6-94d8-75a980b872e7

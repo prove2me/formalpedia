@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_f9.Thm_GlobalTheory_ConeSoB_coneFin_mem_SB_of_norm
 -- name    : GlobalTheory.ConeSoB.coneFin_mem_SB_of_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:22:21.452047+00:00
 -- url     : https://prove2.me/theorems/daf9ba19-0173-5450-a9ca-15fa93cc6dab

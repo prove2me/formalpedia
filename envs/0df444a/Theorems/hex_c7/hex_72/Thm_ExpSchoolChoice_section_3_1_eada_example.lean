@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_72.Thm_ExpSchoolChoice_section_3_1_eada_example
 -- name    : ExpSchoolChoice.section_3_1_eada_example
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:21:32.479437+00:00
 -- url     : https://prove2.me/theorems/c7729ff9-e7a2-5068-b331-d87117138195

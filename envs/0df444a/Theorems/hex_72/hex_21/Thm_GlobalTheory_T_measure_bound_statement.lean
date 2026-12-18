@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_21.Thm_GlobalTheory_T_measure_bound_statement
 -- name    : GlobalTheory.T.measure_bound_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:55:26.657066+00:00
 -- url     : https://prove2.me/theorems/72218a4a-b52f-51d5-a9d3-98689d697708

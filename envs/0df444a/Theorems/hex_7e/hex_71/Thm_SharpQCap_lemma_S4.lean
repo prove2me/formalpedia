@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_71.Thm_SharpQCap_lemma_S4
 -- name    : SharpQCap.lemma_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:11:29.039899+00:00
 -- url     : https://prove2.me/theorems/7e7145fe-6b80-551f-872f-23896f589dd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_d6.Thm_GlobalTheory_ZConv_zconv
 -- name    : GlobalTheory.ZConv.zconv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:15.582491+00:00
 -- url     : https://prove2.me/theorems/0ed65c0e-476f-525d-89ae-8fd80603d61f

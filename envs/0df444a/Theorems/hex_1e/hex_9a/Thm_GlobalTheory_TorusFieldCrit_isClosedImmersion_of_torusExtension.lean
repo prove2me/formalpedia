@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9a.Thm_GlobalTheory_TorusFieldCrit_isClosedImmersion_of_torusExtension
 -- name    : GlobalTheory.TorusFieldCrit.isClosedImmersion_of_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:01.427645+00:00
 -- url     : https://prove2.me/theorems/1e9a5727-7ba2-5d00-b4b4-6a67d09553b0

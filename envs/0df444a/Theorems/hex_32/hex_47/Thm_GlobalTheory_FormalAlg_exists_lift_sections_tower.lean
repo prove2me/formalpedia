@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_47.Thm_GlobalTheory_FormalAlg_exists_lift_sections_tower
 -- name    : GlobalTheory.FormalAlg.exists_lift_sections_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:16:36.374717+00:00
 -- url     : https://prove2.me/theorems/324704e6-34c2-5077-97ea-4b9f94749dd3

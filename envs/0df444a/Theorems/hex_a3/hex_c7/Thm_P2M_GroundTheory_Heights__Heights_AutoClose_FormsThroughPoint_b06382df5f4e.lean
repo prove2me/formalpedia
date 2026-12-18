@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_c7.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_FormsThroughPoint_b06382df5f4e
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_FormsThroughPoint_b06382df5f4e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:58:48.419662+00:00
 -- url     : https://prove2.me/theorems/a3c7c614-72e7-5269-acfa-bba9e6fe9685

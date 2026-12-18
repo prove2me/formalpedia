@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fc.Thm_GlobalTheory_ThKTermCont_cont
 -- name    : GlobalTheory.ThKTermCont.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:06.586006+00:00
 -- url     : https://prove2.me/theorems/bafcaaeb-725b-54fa-b79a-02c7ee2abc95

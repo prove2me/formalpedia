@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_63.Thm_GlobalTheory_FlagMoment_exists_unitary
 -- name    : GlobalTheory.FlagMoment.exists_unitary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:59.407354+00:00
 -- url     : https://prove2.me/theorems/fd639f70-672e-5e99-b87a-72226da6ba65

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_e5.Thm_CumulantFermion_lemma_3_7
 -- name    : CumulantFermion.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:45:07.309927+00:00
 -- url     : https://prove2.me/theorems/52e569da-889c-5669-9cab-507fc0443b9c

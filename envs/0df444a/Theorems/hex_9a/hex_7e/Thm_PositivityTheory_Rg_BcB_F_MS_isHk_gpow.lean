@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_7e.Thm_PositivityTheory_Rg_BcB_F_MS_isHk_gpow
 -- name    : PositivityTheory.Rg.BcB.F.MS.isHk_gpow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:33:44.62936+00:00
 -- url     : https://prove2.me/theorems/9a7e824c-e6c7-55d3-b1af-49f60995bb2b

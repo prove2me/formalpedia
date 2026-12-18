@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_0d.Thm_GlobalTheory_RowStart_rowStart
 -- name    : GlobalTheory.RowStart.rowStart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:29:07.483222+00:00
 -- url     : https://prove2.me/theorems/0b0d90d7-e821-569e-bd4f-9fba2eba3807

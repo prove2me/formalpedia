@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b8.Thm_GlobalTheory_FlagCls_BaseChange_bears_tri
 -- name    : GlobalTheory.FlagCls.BaseChange.bears_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:33:32.017943+00:00
 -- url     : https://prove2.me/theorems/4ab8bc7f-17b7-5bc7-ae2f-b1dec23c1ff0

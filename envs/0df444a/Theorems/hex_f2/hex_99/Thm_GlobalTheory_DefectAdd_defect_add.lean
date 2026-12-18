@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_99.Thm_GlobalTheory_DefectAdd_defect_add
 -- name    : GlobalTheory.DefectAdd.defect_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:45:44.113655+00:00
 -- url     : https://prove2.me/theorems/f2997173-169a-5be0-9290-5ebffd69db22

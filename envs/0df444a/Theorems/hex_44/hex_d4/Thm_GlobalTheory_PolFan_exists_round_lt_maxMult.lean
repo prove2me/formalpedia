@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_d4.Thm_GlobalTheory_PolFan_exists_round_lt_maxMult
 -- name    : GlobalTheory.PolFan.exists_round_lt_maxMult
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:55.363736+00:00
 -- url     : https://prove2.me/theorems/44d4e414-b706-5742-9b42-125a9d572a29

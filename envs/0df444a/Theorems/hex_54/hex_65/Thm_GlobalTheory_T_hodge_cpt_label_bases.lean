@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_65.Thm_GlobalTheory_T_hodge_cpt_label_bases
 -- name    : GlobalTheory.T.hodge_cpt_label_bases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:38:37.775222+00:00
 -- url     : https://prove2.me/theorems/5465c24a-bf39-5e69-8d7c-f4c75fa47a68

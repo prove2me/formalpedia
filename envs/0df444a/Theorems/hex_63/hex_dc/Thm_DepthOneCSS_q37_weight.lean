@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_dc.Thm_DepthOneCSS_q37_weight
 -- name    : DepthOneCSS.q37_weight
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:02.600487+00:00
 -- url     : https://prove2.me/theorems/63dc1e76-fe1b-5530-b10e-41bcc86bacef

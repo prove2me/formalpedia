@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_1d.Thm_GlobalTheory_T_abelianScheme_deRham_locallyFree_hodgeDegenerates
 -- name    : GlobalTheory.T.abelianScheme_deRham_locallyFree_hodgeDegenerates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:20.675933+00:00
 -- url     : https://prove2.me/theorems/011db36e-66b6-5b33-9875-6d2268b9b0b7

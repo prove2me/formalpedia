@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9d.Thm_GlobalTheory_T_closed_irreducible_analytic
 -- name    : GlobalTheory.T.closed_irreducible_analytic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:49.599801+00:00
 -- url     : https://prove2.me/theorems/cd9dc984-4546-5aff-8715-a51c810bce1b

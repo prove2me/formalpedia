@@ -92296,13 +92296,13 @@
 {"parent": "PQNormIPM1352_Main_IPM", "child": "ConvexOptimization_selfConcordance", "via": ["statement"]}
 {"parent": "PQNormIPM1352_Main_NewtonSolve", "child": "PQNormIPM1352_Main_Prog", "via": ["statement"]}
 {"parent": "PQNormIPM1352_Main_Prog", "child": "PQNormIPM1352_Main_MatrixClasses", "via": ["statement"]}
-{"parent": "PRUMicrocrypt.lemma_3_1", "child": "PRUMicrocrypt_recorderHat", "via": ["statement"]}
-{"parent": "PRUMicrocrypt.lemma_6_2", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
+{"parent": "PRUMicrocrypt.lemma_3_1", "child": "PRUMicrocrypt_recorderHat", "via": ["solution", "statement"]}
+{"parent": "PRUMicrocrypt.lemma_6_2", "child": "PRUMicrocrypt_sensitivity", "via": ["solution", "statement"]}
 {"parent": "PRUMicrocrypt.lemma_6_3", "child": "PRUMicrocrypt_sensitivity", "via": ["solution", "statement"]}
 {"parent": "PRUMicrocrypt.lemma_6_6", "child": "PRUMicrocrypt_sensitivity", "via": ["solution", "statement"]}
 {"parent": "PRUMicrocrypt.lemma_H_1", "child": "PRUMicrocrypt_QueryAlg", "via": ["solution", "statement"]}
 {"parent": "PRUMicrocrypt.lemma_J_1", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
-{"parent": "PRUMicrocrypt.lemma_J_2", "child": "PRUMicrocrypt_sensitivity", "via": ["statement"]}
+{"parent": "PRUMicrocrypt.lemma_J_2", "child": "PRUMicrocrypt_sensitivity", "via": ["solution", "statement"]}
 {"parent": "PRUMicrocrypt.theorem_4_1", "child": "PRUMicrocrypt_QueryAlg", "via": ["statement"]}
 {"parent": "PRUMicrocrypt.theorem_4_1", "child": "QAlgorithms_Defs_SchurUnitaryEnsembles", "via": ["statement"]}
 {"parent": "PRUMicrocrypt.theorem_H_2", "child": "PRUMicrocrypt_recorderHat", "via": ["statement"]}

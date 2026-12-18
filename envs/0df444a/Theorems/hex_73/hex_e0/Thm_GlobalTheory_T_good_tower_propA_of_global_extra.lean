@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e0.Thm_GlobalTheory_T_good_tower_propA_of_global_extra
 -- name    : GlobalTheory.T.good_tower_propA_of_global_extra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:05:32.248865+00:00
 -- url     : https://prove2.me/theorems/73e0d9d0-4e50-5059-b572-2089dd8f9327

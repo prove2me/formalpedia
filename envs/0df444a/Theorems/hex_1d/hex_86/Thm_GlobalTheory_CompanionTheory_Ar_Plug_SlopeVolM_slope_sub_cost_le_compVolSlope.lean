@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_86.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SlopeVolM_slope_sub_cost_le_compVolSlope
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SlopeVolM.slope_sub_cost_le_compVolSlope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:10.966488+00:00
 -- url     : https://prove2.me/theorems/1d86681e-b907-5615-986c-cd91be3cd391

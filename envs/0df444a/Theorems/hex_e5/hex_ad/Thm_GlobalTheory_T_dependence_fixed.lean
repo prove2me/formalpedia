@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_ad.Thm_GlobalTheory_T_dependence_fixed
 -- name    : GlobalTheory.T.dependence_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:02:04.465175+00:00
 -- url     : https://prove2.me/theorems/e5adb843-5d81-5cad-b787-975f182667cd

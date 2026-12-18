@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_3c.Thm_GlobalTheory_BdryUnit_unit_at_eqChar_points
 -- name    : GlobalTheory.BdryUnit.unit_at_eqChar_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:14:02.693274+00:00
 -- url     : https://prove2.me/theorems/8a3c1b4f-55fe-5e52-a2d5-6437823eee7d

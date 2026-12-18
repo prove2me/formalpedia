@@ -1,0 +1,33 @@
+-- Prove2me | solution 1 for GlobalTheory.RefSum.sumPt_of_size_alt
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-18T01:58:03.742825+00:00
+-- url     : https://prove2.me/submissions/5ba814cb-ee7b-4d87-ba6a-857a7dfaf1b4
+
+import Definitions.hex_46.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumPointOfSize
+import Definitions.hex_68.hex_78.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_CohomologicalCsdTempered
+import Definitions.hex_76.hex_a8.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LiftLambdaBound
+import Definitions.hex_a9.hex_8a.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_RefTheta
+import Definitions.hex_1e.hex_52.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_SumPtOfSizesStatement
+import Definitions.hex_21.hex_ca.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_WtPtOfSizeStatement
+import Definitions.hex_74.hex_33.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_NumPtOfSizeStatement
+import Definitions.hex_82.hex_26.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_SumPtOfSize
+import Theorems.hex_66.hex_6e.Thm_GlobalTheory_T_numerical_point_statement_of_size
+import Theorems.hex_16.hex_6b.Thm_GlobalTheory_T_sum_pt_of_wt_pt_num_pt
+import Theorems.hex_7f.hex_0e.Thm_GlobalTheory_T_weight_pt_of_size
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option synthInstance.maxHeartbeats 200000
+open GlobalTheory.RefSum GlobalTheory.CovTop GlobalTheory.BigTop
+open GlobalTheory GlobalTheory.RefSum
+namespace GlobalTheory.RefSum
+theorem _root_.solution : _root_.GlobalTheory.CovTop.SizeCondition → _root_.GlobalTheory.RefSum.SumPtAlt := fun h => _root_.GlobalTheory.T.sum_pt_of_wt_pt_num_pt (_root_.GlobalTheory.T.weight_pt_of_size h) (_root_.GlobalTheory.T.numerical_point_statement_of_size h)
+end GlobalTheory.RefSum

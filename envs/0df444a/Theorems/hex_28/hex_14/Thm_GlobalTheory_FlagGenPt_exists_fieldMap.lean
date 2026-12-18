@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_14.Thm_GlobalTheory_FlagGenPt_exists_fieldMap
 -- name    : GlobalTheory.FlagGenPt.exists_fieldMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:03.206302+00:00
 -- url     : https://prove2.me/theorems/2814587b-282d-568a-8d87-c79cf38509f0

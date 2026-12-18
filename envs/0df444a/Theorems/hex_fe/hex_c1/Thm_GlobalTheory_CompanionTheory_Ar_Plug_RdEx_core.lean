@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c1.Thm_GlobalTheory_CompanionTheory_Ar_Plug_RdEx_core
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.RdEx.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:28:10.757483+00:00
 -- url     : https://prove2.me/theorems/fec1c602-157c-5b0a-bdac-a260ed71a3b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_16.Thm_GlobalTheory_AbCoh_oStr_of_noetherian
 -- name    : GlobalTheory.AbCoh.oStr_of_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:08.392955+00:00
 -- url     : https://prove2.me/theorems/c016d183-1f7e-5220-a2d7-8af4d0f187b4

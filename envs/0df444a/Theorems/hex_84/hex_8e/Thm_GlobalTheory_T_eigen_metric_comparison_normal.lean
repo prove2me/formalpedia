@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_8e.Thm_GlobalTheory_T_eigen_metric_comparison_normal
 -- name    : GlobalTheory.T.eigen_metric_comparison_normal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:16:16.780058+00:00
 -- url     : https://prove2.me/theorems/848e4f19-90a1-5ce2-bef2-ca8898fb3f42

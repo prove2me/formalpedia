@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_ca.Thm_GlobalTheory_BcUnique_integral_eq_of_isExact
 -- name    : GlobalTheory.BcUnique.integral_eq_of_isExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:09.322321+00:00
 -- url     : https://prove2.me/theorems/7ecaa429-db33-524f-bd0e-db41f848c33b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a5.Thm_GlobalTheory_T_witt_frame_dual_so_type
 -- name    : GlobalTheory.T.witt_frame_dual_so_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:02.118468+00:00
 -- url     : https://prove2.me/theorems/baa54e8a-0998-588e-9168-973a8acbc67a

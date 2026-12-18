@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e4.Thm_GlobalTheory_LocMod_StdTheta_theta_placeModel_std
 -- name    : GlobalTheory.LocMod.StdTheta.theta_placeModel_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:04.343635+00:00
 -- url     : https://prove2.me/theorems/f2e4a071-74a6-5c45-84fc-6b642e092c62

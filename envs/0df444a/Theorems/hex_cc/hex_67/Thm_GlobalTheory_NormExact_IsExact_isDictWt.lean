@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_67.Thm_GlobalTheory_NormExact_IsExact_isDictWt
 -- name    : GlobalTheory.NormExact.IsExact.isDictWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:53:54.09962+00:00
 -- url     : https://prove2.me/theorems/cc67b74f-b9e3-5fc1-a021-7b498e191063

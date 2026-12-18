@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c0.Thm_OptDQI_theorem_IV_7
 -- name    : OptDQI.theorem_IV_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:04.327398+00:00
 -- url     : https://prove2.me/theorems/e4c07b53-5c48-5a84-a229-79ee4cde1cd1

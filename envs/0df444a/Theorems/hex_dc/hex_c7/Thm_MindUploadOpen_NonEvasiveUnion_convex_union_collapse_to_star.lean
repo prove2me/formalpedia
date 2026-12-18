@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_c7.Thm_MindUploadOpen_NonEvasiveUnion_convex_union_collapse_to_star
 -- name    : MindUploadOpen.NonEvasiveUnion.convex_union_collapse_to_star
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-12T23:04:25.523894+00:00
 -- url     : https://prove2.me/theorems/dcc74b44-3f12-5aa1-bb21-610a7920ef39

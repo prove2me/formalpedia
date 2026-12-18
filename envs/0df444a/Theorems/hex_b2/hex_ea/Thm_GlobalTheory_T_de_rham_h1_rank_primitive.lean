@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ea.Thm_GlobalTheory_T_de_rham_h1_rank_primitive
 -- name    : GlobalTheory.T.de_rham_h1_rank_primitive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:08:48.260228+00:00
 -- url     : https://prove2.me/theorems/b2ea65bd-b516-5804-9d8a-1c2674d0bc2f

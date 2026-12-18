@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_d5.Thm_GlobalTheory_RealMult_Rule_eq_of_eq_on_rapoport_unit_six
 -- name    : GlobalTheory.RealMult.Rule.eq_of_eq_on_rapoport_unit_six
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:51:39.791325+00:00
 -- url     : https://prove2.me/theorems/08d563d3-0c74-5698-a9a0-fe3c69c657d6

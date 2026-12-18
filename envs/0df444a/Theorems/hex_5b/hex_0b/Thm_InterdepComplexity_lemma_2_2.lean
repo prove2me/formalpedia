@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_0b.Thm_InterdepComplexity_lemma_2_2
 -- name    : InterdepComplexity.lemma_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:16:03.286264+00:00
 -- url     : https://prove2.me/theorems/5b0b2534-08dd-5961-9666-6f15ef2b64dc

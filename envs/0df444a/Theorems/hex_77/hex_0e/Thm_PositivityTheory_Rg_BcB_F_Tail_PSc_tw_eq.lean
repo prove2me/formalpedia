@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0e.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_tw_eq
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.tw_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:32:07.440777+00:00
 -- url     : https://prove2.me/theorems/770e4077-cd6a-5cb0-91fe-7f388d532b46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_06.Thm_QNICNoGo_fact_2_2
 -- name    : QNICNoGo.fact_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:19.978317+00:00
 -- url     : https://prove2.me/theorems/b106e3f1-6bf6-5fb1-83c4-e7de21214364

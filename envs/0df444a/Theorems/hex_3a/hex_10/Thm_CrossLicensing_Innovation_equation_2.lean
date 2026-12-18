@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_10.Thm_CrossLicensing_Innovation_equation_2
 -- name    : CrossLicensing.Innovation.equation_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-16T13:00:00.719002+00:00
 -- url     : https://prove2.me/theorems/3a10f165-6320-4c95-9679-c787355be9b3

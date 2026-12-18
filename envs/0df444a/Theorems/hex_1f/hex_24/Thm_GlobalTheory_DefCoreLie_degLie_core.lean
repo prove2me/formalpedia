@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_24.Thm_GlobalTheory_DefCoreLie_degLie_core
 -- name    : GlobalTheory.DefCoreLie.degLie_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:52.596467+00:00
 -- url     : https://prove2.me/theorems/1f241bb9-a70b-5bc7-a5ae-e090df589e76

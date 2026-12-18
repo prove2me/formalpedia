@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_b5.Thm_GlobalTheory_T_exists_twisted_centre_set
 -- name    : GlobalTheory.T.exists_twisted_centre_set
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:25.292194+00:00
 -- url     : https://prove2.me/theorems/4fb55aec-0108-5b01-a45f-9379c8c5d13c

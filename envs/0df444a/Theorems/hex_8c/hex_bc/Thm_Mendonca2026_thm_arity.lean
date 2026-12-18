@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_bc.Thm_Mendonca2026_thm_arity
 -- name    : Mendonca2026.thm_arity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:24:51.328504+00:00
 -- url     : https://prove2.me/theorems/8cbce268-3ee3-5ee2-bafb-98f158712614

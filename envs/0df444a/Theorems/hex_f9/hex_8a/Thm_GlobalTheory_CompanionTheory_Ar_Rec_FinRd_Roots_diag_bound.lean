@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8a.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_diag_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.diag_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:58.817609+00:00
 -- url     : https://prove2.me/theorems/f98a2d23-713a-50dd-af0c-d49162674ea5

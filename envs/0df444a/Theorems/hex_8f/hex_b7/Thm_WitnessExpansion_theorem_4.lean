@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_b7.Thm_WitnessExpansion_theorem_4
 -- name    : WitnessExpansion.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:52:26.950438+00:00
 -- url     : https://prove2.me/theorems/8fb7e9e1-e106-5184-9d9e-7c6bcbf9e053

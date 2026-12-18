@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5c.Thm_GlobalTheory_T_arithReciprocity_noCommonDivisor_projective
 -- name    : GlobalTheory.T.arithReciprocity_noCommonDivisor_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:47:31.215723+00:00
 -- url     : https://prove2.me/theorems/4b5c2e1f-cd82-566e-bb07-4da0222010ea

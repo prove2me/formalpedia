@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_cb.Thm_StationarityTest_remark_1_2
 -- name    : StationarityTest.remark_1_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T12:24:55.312099+00:00
 -- url     : https://prove2.me/theorems/17cb64e6-b974-47e8-9efa-97e15224bc60

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_02.Thm_GlobalTheory_FlagZ_Univ_isFlagBundle_flag
 -- name    : GlobalTheory.FlagZ.Univ.isFlagBundle_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:53:40.364071+00:00
 -- url     : https://prove2.me/theorems/c2024df8-fc35-5635-927b-4f7132846382

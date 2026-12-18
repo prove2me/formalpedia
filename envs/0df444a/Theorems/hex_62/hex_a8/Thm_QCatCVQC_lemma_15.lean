@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_a8.Thm_QCatCVQC_lemma_15
 -- name    : QCatCVQC.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:02.479502+00:00
 -- url     : https://prove2.me/theorems/62a82dc6-45d9-5130-bbd2-a64d2231505b

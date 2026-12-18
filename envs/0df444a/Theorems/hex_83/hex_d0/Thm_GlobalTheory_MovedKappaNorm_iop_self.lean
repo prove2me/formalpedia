@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d0.Thm_GlobalTheory_MovedKappaNorm_iop_self
 -- name    : GlobalTheory.MovedKappaNorm.iop_self
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:03.20459+00:00
 -- url     : https://prove2.me/theorems/83d00b36-9a42-5b5a-bd40-0d2604d0a579

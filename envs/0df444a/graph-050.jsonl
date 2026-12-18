@@ -46716,51 +46716,51 @@
 {"parent": "TolProdTest.Supplement.theorem_4_2", "child": "TolProdTest_Supplement_learnSuccess", "via": ["statement"]}
 {"parent": "TolProdTest.Supplement.theorem_4_2", "child": "TolProdTest_fprod", "via": ["statement"]}
 {"parent": "TolProdTest.Supplement.theorem_4_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.claim_2_1", "child": "TolProdTest_fprod", "via": ["statement"]}
-{"parent": "TolProdTest.claim_2_1", "child": "TolProdTest_zk", "via": ["statement"]}
-{"parent": "TolProdTest.claim_2_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.corollary_3_2", "child": "TolProdTest_fC", "via": ["statement"]}
-{"parent": "TolProdTest.corollary_3_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.corollary_3_5", "child": "TolProdTest_fC", "via": ["statement"]}
-{"parent": "TolProdTest.corollary_3_5", "child": "TolProdTest_zk", "via": ["statement"]}
-{"parent": "TolProdTest.corollary_3_5", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.eq_40", "child": "TolProdTest_fprod", "via": ["statement"]}
-{"parent": "TolProdTest.eq_40", "child": "TolProdTest_zk", "via": ["statement"]}
-{"parent": "TolProdTest.eq_56", "child": "OptimalSpectrum_Entangled_uniformSphere", "via": ["statement"]}
-{"parent": "TolProdTest.eq_56", "child": "TolProdTest_hk", "via": ["statement"]}
-{"parent": "TolProdTest.eq_66", "child": "TolProdTest_hk", "via": ["statement"]}
+{"parent": "TolProdTest.claim_2_1", "child": "TolProdTest_fprod", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.claim_2_1", "child": "TolProdTest_zk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.claim_2_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.corollary_3_2", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.corollary_3_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.corollary_3_5", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.corollary_3_5", "child": "TolProdTest_zk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.corollary_3_5", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.eq_40", "child": "TolProdTest_fprod", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.eq_40", "child": "TolProdTest_zk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.eq_56", "child": "OptimalSpectrum_Entangled_uniformSphere", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.eq_56", "child": "TolProdTest_hk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.eq_66", "child": "TolProdTest_hk", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.fact_3_1", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.fact_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "TolProdTest.lemma_3_3_i", "child": "TolProdTest_fprod", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_3_i", "child": "TolProdTest_lambdaCc", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_fC", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_lambdaCc", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_zk", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_3_ii", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "TolProdTest.lemma_3_3_i", "child": "TolProdTest_fprod", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_3_i", "child": "TolProdTest_lambdaCc", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_lambdaCc", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_3_ii", "child": "TolProdTest_zk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_3_ii", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.lemma_3_6", "child": "TolProdTest_fC", "via": ["statement"]}
 {"parent": "TolProdTest.lemma_3_6", "child": "TolProdTest_omegaHi", "via": ["statement"]}
 {"parent": "TolProdTest.lemma_3_6", "child": "TolProdTest_zk", "via": ["statement"]}
 {"parent": "TolProdTest.lemma_3_6", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_7", "child": "TolProdTest_fprod", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_7", "child": "TolProdTest_protoT", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_7", "child": "TolProdTest_zk", "via": ["statement"]}
-{"parent": "TolProdTest.lemma_3_7", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_1_1", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_1_1", "child": "TolProdTest_acceptProbMixed", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_1_1", "child": "TolProdTest_fprod", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_1_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_1", "child": "TolProdTest_fC", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_4", "child": "TolProdTest_fC", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_4", "child": "TolProdTest_zk", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_4", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "TolProdTest.lemma_3_7", "child": "TolProdTest_fprod", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_7", "child": "TolProdTest_protoT", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_7", "child": "TolProdTest_zk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.lemma_3_7", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_1_1", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_1_1", "child": "TolProdTest_acceptProbMixed", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_1_1", "child": "TolProdTest_fprod", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_1_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_1", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_4", "child": "TolProdTest_fC", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_4", "child": "TolProdTest_zk", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_4", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.theorem_3_8_copies", "child": "TolProdTest_protoT", "via": ["solution", "statement"]}
 {"parent": "TolProdTest.theorem_3_8_implementation", "child": "TolProdTest_acceptProbMixed", "via": ["statement"]}
 {"parent": "TolProdTest.theorem_3_8_implementation", "child": "TolProdTest_idealAccept", "via": ["statement"]}
 {"parent": "TolProdTest.theorem_3_8_implementation", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_8_statistical", "child": "TolProdTest_fprod", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_8_statistical", "child": "TolProdTest_idealAccept", "via": ["statement"]}
-{"parent": "TolProdTest.theorem_3_8_statistical", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "TolProdTest.theorem_3_8_statistical", "child": "TolProdTest_fprod", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_8_statistical", "child": "TolProdTest_idealAccept", "via": ["solution", "statement"]}
+{"parent": "TolProdTest.theorem_3_8_statistical", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "TolProdTest_Supplement_decodeProd", "child": "ShiShallow_Core", "via": ["statement"]}
 {"parent": "TolProdTest_Supplement_learnSuccess", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
 {"parent": "TolProdTest_Supplement_learnSuccess", "child": "TolProdTest_Supplement_decodeProd", "via": ["statement"]}
@@ -70004,9 +70004,9 @@
 {"parent": "TwoAgentSched.cpLoop_cost", "child": "TwoAgentSched_cpAlgo", "via": ["solution", "statement"]}
 {"parent": "TwoAgentSched.deadline_exists", "child": "TwoAgentSched_IsDeadline", "via": ["solution", "statement"]}
 {"parent": "TwoAgentSched.largest_deadline", "child": "TwoAgentSched_IsDeadline", "via": ["solution", "statement"]}
-{"parent": "TwoAgentSched.lawler_spec", "child": "TwoAgentSched_Feasible", "via": ["statement"]}
-{"parent": "TwoAgentSched.lawler_spec", "child": "TwoAgentSched_Timed", "via": ["statement"]}
-{"parent": "TwoAgentSched.lawler_spec", "child": "TwoAgentSched_lawler", "via": ["statement"]}
+{"parent": "TwoAgentSched.lawler_spec", "child": "TwoAgentSched_Feasible", "via": ["solution", "statement"]}
+{"parent": "TwoAgentSched.lawler_spec", "child": "TwoAgentSched_Timed", "via": ["solution", "statement"]}
+{"parent": "TwoAgentSched.lawler_spec", "child": "TwoAgentSched_lawler", "via": ["solution", "statement"]}
 {"parent": "TwoAgentSched.no_idle", "child": "TwoAgentSched_Feasible", "via": ["solution", "statement"]}
 {"parent": "TwoAgentSched.no_idle", "child": "TwoAgentSched_fAmax", "via": ["solution", "statement"]}
 {"parent": "TwoAgentSched.reduction", "child": "TwoAgentSched_Feasible", "via": ["solution", "statement"]}

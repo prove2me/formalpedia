@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_a6.Thm_GlobalTheory_CompanionTheory_MatchPow_pow_add_q
 -- name    : GlobalTheory.CompanionTheory.MatchPow.pow_add_q
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:19:08.230768+00:00
 -- url     : https://prove2.me/theorems/25a6c3c4-9aee-5a4a-aa36-a418a0b0f61b

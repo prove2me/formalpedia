@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_9e.Thm_GlobalTheory_BigOn_Exp_conjBase_of
 -- name    : GlobalTheory.BigOn.Exp.conjBase_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:10:46.976404+00:00
 -- url     : https://prove2.me/theorems/709e98a1-a3d1-5f12-b442-6c654ff2c80a

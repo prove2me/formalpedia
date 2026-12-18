@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_44.Thm_GlobalTheory_IndLine_twPart_irred_real_beta
 -- name    : GlobalTheory.IndLine.twPart_irred_real_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:22.39852+00:00
 -- url     : https://prove2.me/theorems/36446f43-8a2c-50c2-a897-5163c757e6ab

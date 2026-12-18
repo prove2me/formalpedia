@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_ec.Thm_GlobalTheory_T_flag_bundle_chern_integral_pull_third
 -- name    : GlobalTheory.T.flag_bundle_chern_integral_pull_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:33:19.775493+00:00
 -- url     : https://prove2.me/theorems/47ecc8fa-c9f1-5dbc-a1c7-4b6da977f6bd

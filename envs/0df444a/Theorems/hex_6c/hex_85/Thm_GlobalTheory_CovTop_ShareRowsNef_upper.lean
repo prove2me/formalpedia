@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_85.Thm_GlobalTheory_CovTop_ShareRowsNef_upper
 -- name    : GlobalTheory.CovTop.ShareRowsNef.upper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:28:26.270289+00:00
 -- url     : https://prove2.me/theorems/6c859465-8019-5796-a5c9-32c5bc6d0a23

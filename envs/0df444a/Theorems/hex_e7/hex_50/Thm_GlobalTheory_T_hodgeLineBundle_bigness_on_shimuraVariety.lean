@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_50.Thm_GlobalTheory_T_hodgeLineBundle_bigness_on_shimuraVariety
 -- name    : GlobalTheory.T.hodgeLineBundle_bigness_on_shimuraVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:07.706085+00:00
 -- url     : https://prove2.me/theorems/e750ce6a-2316-56b8-a500-6cc8feff2380

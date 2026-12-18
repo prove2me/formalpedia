@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_74.Thm_GlobalTheory_RowOneCos_moves_of_le
 -- name    : GlobalTheory.RowOneCos.moves_of_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:34:45.389818+00:00
 -- url     : https://prove2.me/theorems/ec74a0f4-d9a2-5e54-91be-ca329d4993da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_72.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_mult_eq_multAt
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.mult_eq_multAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:57:57.941946+00:00
 -- url     : https://prove2.me/theorems/17727b99-04cd-5432-9b46-e086b2488fa2

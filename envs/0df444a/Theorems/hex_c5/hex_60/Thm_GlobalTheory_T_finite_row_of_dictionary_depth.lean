@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_60.Thm_GlobalTheory_T_finite_row_of_dictionary_depth
 -- name    : GlobalTheory.T.finite_row_of_dictionary_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:54.518382+00:00
 -- url     : https://prove2.me/theorems/c560c79a-1511-5e82-b9a9-4ad323f37709

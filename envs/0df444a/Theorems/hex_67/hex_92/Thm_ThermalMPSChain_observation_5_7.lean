@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_92.Thm_ThermalMPSChain_observation_5_7
 -- name    : ThermalMPSChain.observation_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:53:28.011322+00:00
 -- url     : https://prove2.me/theorems/6792b081-0280-5690-b23e-def5369ea7c1

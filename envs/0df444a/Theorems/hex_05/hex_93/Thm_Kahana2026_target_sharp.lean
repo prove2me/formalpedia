@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_93.Thm_Kahana2026_target_sharp
 -- name    : Kahana2026.target_sharp
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:31:02.963481+00:00
 -- url     : https://prove2.me/theorems/05932670-d5f2-564b-aecc-d4fd1b6423d4

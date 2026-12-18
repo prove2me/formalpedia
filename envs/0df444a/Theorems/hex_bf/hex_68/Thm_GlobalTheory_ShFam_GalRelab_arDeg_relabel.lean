@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_68.Thm_GlobalTheory_ShFam_GalRelab_arDeg_relabel
 -- name    : GlobalTheory.ShFam.GalRelab.arDeg_relabel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:08.15677+00:00
 -- url     : https://prove2.me/theorems/bf68c6b7-7e7a-56ef-a937-a6f4f975332b

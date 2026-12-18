@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_c5.Thm_GlobalTheory_LineForm_GeoInt_part_eq_chernPart
 -- name    : GlobalTheory.LineForm.GeoInt.part_eq_chernPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:29:01.643508+00:00
 -- url     : https://prove2.me/theorems/e6c57eb7-5b03-5109-be75-2c86bc78ace0

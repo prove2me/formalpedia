@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_df.Thm_LefebvreVariations_beal_bases_le_1000_exponents_le_40
 -- name    : LefebvreVariations.beal_bases_le_1000_exponents_le_40
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:31:03.754661+00:00
 -- url     : https://prove2.me/theorems/cbdf9b74-e6c7-4cd5-b1b7-88f9149e60c7

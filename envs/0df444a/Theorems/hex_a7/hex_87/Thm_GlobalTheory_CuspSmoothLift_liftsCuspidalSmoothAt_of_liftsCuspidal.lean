@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_87.Thm_GlobalTheory_CuspSmoothLift_liftsCuspidalSmoothAt_of_liftsCuspidal
 -- name    : GlobalTheory.CuspSmoothLift.liftsCuspidalSmoothAt_of_liftsCuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:01:11.377626+00:00
 -- url     : https://prove2.me/theorems/a787e838-b04d-5025-91ef-df6dc8eaed7d

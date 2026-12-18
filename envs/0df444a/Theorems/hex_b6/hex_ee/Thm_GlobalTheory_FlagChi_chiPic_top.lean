@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_ee.Thm_GlobalTheory_FlagChi_chiPic_top
 -- name    : GlobalTheory.FlagChi.chiPic_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:27:11.054615+00:00
 -- url     : https://prove2.me/theorems/b6ee3541-2fde-5b52-9bc5-ea058966e33b

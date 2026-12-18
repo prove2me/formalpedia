@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_16.Thm_QAdvOpNorm_lemma_B_1
 -- name    : QAdvOpNorm.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:25.281945+00:00
 -- url     : https://prove2.me/theorems/40162d39-b3b5-5d99-b8ec-375037259f28

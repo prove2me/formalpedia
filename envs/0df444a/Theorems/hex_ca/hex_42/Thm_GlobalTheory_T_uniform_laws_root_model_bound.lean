@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_42.Thm_GlobalTheory_T_uniform_laws_root_model_bound
 -- name    : GlobalTheory.T.uniform_laws_root_model_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:15.96556+00:00
 -- url     : https://prove2.me/theorems/ca428ad6-76a3-5498-a98d-1fa9f15cc26c

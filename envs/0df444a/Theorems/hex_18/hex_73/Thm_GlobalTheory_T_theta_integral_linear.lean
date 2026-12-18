@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_73.Thm_GlobalTheory_T_theta_integral_linear
 -- name    : GlobalTheory.T.theta_integral_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:00:37.795907+00:00
 -- url     : https://prove2.me/theorems/1873aaff-4207-5ae1-a698-81db019f49a7

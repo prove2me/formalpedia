@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_9a.Thm_GlobalTheory_T_self_intersection_eq_half_sum_weights
 -- name    : GlobalTheory.T.self_intersection_eq_half_sum_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:22.171306+00:00
 -- url     : https://prove2.me/theorems/5f9abafb-2142-50fa-adf9-5c69e21d8c9a

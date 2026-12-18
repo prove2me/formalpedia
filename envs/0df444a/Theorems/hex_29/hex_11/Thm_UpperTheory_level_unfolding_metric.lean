@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_11.Thm_UpperTheory_level_unfolding_metric
 -- name    : UpperTheory.level_unfolding_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:15.346519+00:00
 -- url     : https://prove2.me/theorems/2911c432-4dca-5f2a-a0ff-e86ca916883d

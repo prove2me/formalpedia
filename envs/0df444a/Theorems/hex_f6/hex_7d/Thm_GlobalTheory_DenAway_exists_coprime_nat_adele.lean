@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_7d.Thm_GlobalTheory_DenAway_exists_coprime_nat_adele
 -- name    : GlobalTheory.DenAway.exists_coprime_nat_adele
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:16.35222+00:00
 -- url     : https://prove2.me/theorems/f67dfd1f-575e-5d65-8275-b2d06e04b3bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_09.Thm_GlobalTheory_FlatRootTwist_flat_root_twist
 -- name    : GlobalTheory.FlatRootTwist.flat_root_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:15.587291+00:00
 -- url     : https://prove2.me/theorems/f209e0e7-e09c-5713-bca8-8d36f79340d2

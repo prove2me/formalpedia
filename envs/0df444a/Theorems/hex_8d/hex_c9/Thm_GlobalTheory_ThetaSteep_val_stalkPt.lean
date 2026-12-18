@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_c9.Thm_GlobalTheory_ThetaSteep_val_stalkPt
 -- name    : GlobalTheory.ThetaSteep.val_stalkPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:02:43.134547+00:00
 -- url     : https://prove2.me/theorems/8dc98175-8e17-5960-93a6-8c8dbcd8cbf4

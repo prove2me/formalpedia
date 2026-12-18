@@ -1,0 +1,87 @@
+-- Prove2me | Theorems.hex_cd.hex_8e.Thm_GlobalTheory_ArDegIndep_CurvOther_lnRatio_germ
+-- name    : GlobalTheory.ArDegIndep.CurvOther.lnRatio_germ
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-18T01:13:42.248061+00:00
+-- url     : https://prove2.me/theorems/cd8e01b3-174e-54f3-8aa9-c7f046e52e80
+-- title:
+--   Curv Other: ln Ratio germ
+-- statement:
+--   The Curv Other construction uses the ln Ratio germ property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PoincarePotentialPshLimit.lean#L179-L208
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/PoincarePotentialPshLimit.lean#L179-L208
+
+import Mathlib
+import Definitions.hex_00.hex_8e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SemiposAtOfPositive
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_e4.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChgEqChgWith
+import Definitions.hex_ce.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TruncatedPlurisubharmonicCorrectionStatement
+import Definitions.hex_d0.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TruncatedPotentialSmooth
+import Definitions.hex_62.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjInvGradedReferenceLines
+import Definitions.hex_5f.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSetupCore
+import Definitions.hex_33.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SncComponentsLocalSnc
+import Definitions.hex_a2.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HalfMetWeightEqPotentialHolo
+import Definitions.hex_f8.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeviAtLinearCombinationPotential
+import Definitions.hex_d3.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincarePotentialPshLimit
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_b4.hex_77.Thm_GlobalTheory_AddLaw_Proportional_symm
+import Theorems.hex_89.hex_9d.Thm_GlobalTheory_ConjugateMultiplicity_target
+import Theorems.hex_9f.hex_05.Thm_GlobalTheory_DivisibleUnits_target
+import Theorems.hex_f9.hex_9d.Thm_GlobalTheory_FibreFlat_FlatOver_target
+import Theorems.hex_8d.hex_46.Thm_GlobalTheory_FormalLog_CZ_pt
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_af.hex_16.Thm_GlobalTheory_FrameCmp_Cmp_symm
+import Theorems.hex_2e.hex_5f.Thm_GlobalTheory_FrameCmp_TraitCmp_symm
+import Theorems.hex_f2.hex_81.Thm_GlobalTheory_GradedPieces_Diag_symm
+import Theorems.hex_29.hex_ca.Thm_GlobalTheory_LocalQuad_HermClass_Congr_symm
+import Theorems.hex_cd.hex_43.Thm_GlobalTheory_NatMulMemUnitaryExistence_target
+import Theorems.hex_13.hex_6f.Thm_GlobalTheory_RepUniq_Same_symm
+import Theorems.hex_8c.hex_d8.Thm_GlobalTheory_RigidGeneric_Agr_symm
+import Theorems.hex_ab.hex_8b.Thm_GlobalTheory_SS_ArcInf_Rel_symm
+import Theorems.hex_b4.hex_6b.Thm_GlobalTheory_SS_OrdMono_chart
+import Theorems.hex_45.hex_f2.Thm_GlobalTheory_SecRingIso_Corresp_symm
+import Theorems.hex_5c.hex_2d.Thm_GlobalTheory_SepPoints_SameGerms_symm
+import Theorems.hex_04.hex_63.Thm_GlobalTheory_Specialise_HasCoords_chart
+import Theorems.hex_73.hex_34.Thm_GlobalTheory_TUniq_GeoGood_symm
+import Theorems.hex_ff.hex_60.Thm_GlobalTheory_TorusConst_Glue_symm
+import Theorems.hex_80.hex_8d.Thm_GlobalTheory_Weight_SemiPos_chart
+import Theorems.hex_79.hex_7c.Thm_GlobalTheory_Weight_StrictPos_chart
+import Theorems.hex_71.hex_de.Thm_GlobalTheory_ZH_PowSec_GV_chart
+import Theorems.hex_94.hex_eb.Thm_GlobalTheory_ZH_PowSec_Ratio_chart
+import Theorems.hex_dc.hex_0a.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_LBIso_symm
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+import Theorems.hex_02.hex_44.Thm_ReciprocityTheory_ChartRestriction_G_Sh_PTAgree_symm
+import Theorems.hex_3d.hex_7e.Thm_ReciprocityTheory_L2DbarEstimates_Ck_re
+import Theorems.hex_10.hex_a4.Thm_ReciprocityTheory_L2DbarEstimates_Y_hy
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.BasicNotions.TH Formalism.L2.Theta ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Mean4 GlobalTheory.Mean4O
+open scoped ENNReal Classical
+open MvPolynomial Formalism.DegreeFormula Formalism.BasicNotions.DV Formalism.MainNotions.WeightThresholdDefs GlobalTheory.FlagPoly GlobalTheory.FlagAr Filter Topology
+open GlobalTheory.ArDegIndep
+open ReciprocityTheory.AnForm ReciprocityTheory.AnForm.M
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.ArDegIndep GlobalTheory.ArDegIndep.CurvOther
+open CategoryTheory AlgebraicGeometry TopologicalSpace
+open GlobalTheory.Toroidal GlobalTheory.Cartier GlobalTheory.ProjVar GlobalTheory.TrueGeo GlobalTheory.CxPts GlobalTheory.ShFam GlobalTheory.Mean4O.CombForm
+open scoped ContDiff
+variable {F : Type} [Field F] [NumberField F] {Y : Var F} {σ : F →+* ℂ} {e e' : ℕ} {X X' : Type} [TopologicalSpace X]
+  [TopologicalSpace X'] {A : FinHolAtlas e X} {A' : FinHolAtlas e' X'}
+
+theorem GlobalTheory.ArDegIndep.CurvOther.lnRatio_germ (pt : X ≃ₜ Pts Y σ) (pt' : X' ≃ₜ Pts Y σ) (hA : IsAlgAtlas (tAtlas A pt)) {g : X → X'}
+    (hgpt : ∀ z, pt' (g z) = pt z) {Δ : Y.Dv} {m m' : (cxSt F).Met Y σ Δ} (hm : ∀ v, PosAt m v) (hm' : ∀ v, PosAt m' v)
+    {Q : LocPot X} (hQ : IsPot pt m Q) {Q' : LocPot X'} (hQ' : IsPot pt' m' Q') {j : Fin A.n} {y : Fin e → ℂ}
+    (hy : y ∈ (A.chart j).target) : ∃ G : (Fin e → ℂ) → ℂ, AnalyticAt ℂ G y ∧
+      (fun v => lnRatio m' m (pt ((A.chart j).symm v))) =ᶠ[𝓝 y] fun v =>
+        Q.φ ((A.chart j).symm y) ((A.chart j).symm v) + (-1) * Q'.φ (g ((A.chart j).symm y)) (g ((A.chart j).symm v)) +
+          (G v).re := by sorry

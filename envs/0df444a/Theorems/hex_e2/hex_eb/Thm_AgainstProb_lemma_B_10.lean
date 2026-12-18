@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_eb.Thm_AgainstProb_lemma_B_10
 -- name    : AgainstProb.lemma_B_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:32.208068+00:00
 -- url     : https://prove2.me/theorems/e2eb8cc8-f26f-54e5-8f77-e59e3c9631ee

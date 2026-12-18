@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_89.Thm_IncompatRoI_proposition_4
 -- name    : IncompatRoI.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:12.732273+00:00
 -- url     : https://prove2.me/theorems/2e89ccd6-8474-56f6-9389-4277354dabb5

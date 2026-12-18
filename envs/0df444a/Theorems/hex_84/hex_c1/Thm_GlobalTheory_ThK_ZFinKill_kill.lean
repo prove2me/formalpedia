@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_c1.Thm_GlobalTheory_ThK_ZFinKill_kill
 -- name    : GlobalTheory.ThK.ZFinKill.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:45.520422+00:00
 -- url     : https://prove2.me/theorems/84c14c39-e0fa-5383-b679-e29130f4bac2

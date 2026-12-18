@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_51.Thm_OptLindbladSim_proposition_4_1
 -- name    : OptLindbladSim.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:53:24.142914+00:00
 -- url     : https://prove2.me/theorems/345110ef-d12f-5a94-b66e-32fa5c878630

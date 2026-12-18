@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_a3.Thm_GlobalTheory_ThK_thetaIntegral_continuous
 -- name    : GlobalTheory.ThK.thetaIntegral_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:00:46.399335+00:00
 -- url     : https://prove2.me/theorems/72a3e5c8-64ce-5aab-b304-a2bba11c7700

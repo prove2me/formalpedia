@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_17.Thm_CoherentQLDPC_lemma_10
 -- name    : CoherentQLDPC.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:52.705435+00:00
 -- url     : https://prove2.me/theorems/47175db9-4f51-52bd-9360-22fe2294086b

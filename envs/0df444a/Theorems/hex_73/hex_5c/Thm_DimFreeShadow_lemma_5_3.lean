@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5c.Thm_DimFreeShadow_lemma_5_3
 -- name    : DimFreeShadow.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:03:25.186667+00:00
 -- url     : https://prove2.me/theorems/735cccda-e075-44a2-97c3-264f2292b1b6

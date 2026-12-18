@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_71.Thm_GlobalTheory_T_tangent_basis_ultrametric_norm
 -- name    : GlobalTheory.T.tangent_basis_ultrametric_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:39:38.228609+00:00
 -- url     : https://prove2.me/theorems/5c7103d7-2192-507a-a4df-19907a05606c

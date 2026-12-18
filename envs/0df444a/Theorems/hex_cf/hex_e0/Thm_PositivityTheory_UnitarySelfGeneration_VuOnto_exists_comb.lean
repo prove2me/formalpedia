@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_e0.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_exists_comb
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.exists_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:21.117024+00:00
 -- url     : https://prove2.me/theorems/cfe00dde-846c-5317-b49e-4f6899e8d39f

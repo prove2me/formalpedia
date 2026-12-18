@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_4a.Thm_BPQMLDPC_appendix_b_criterion
 -- name    : BPQMLDPC.appendix_b_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:41.068575+00:00
 -- url     : https://prove2.me/theorems/be4a24b3-433a-5ee4-b163-452a2999a2c0

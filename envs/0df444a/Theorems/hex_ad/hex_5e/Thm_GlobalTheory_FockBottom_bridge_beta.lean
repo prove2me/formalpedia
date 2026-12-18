@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_5e.Thm_GlobalTheory_FockBottom_bridge_beta
 -- name    : GlobalTheory.FockBottom.bridge_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:12:17.646383+00:00
 -- url     : https://prove2.me/theorems/ad5e011e-f978-5c60-b683-44cfb927cf95

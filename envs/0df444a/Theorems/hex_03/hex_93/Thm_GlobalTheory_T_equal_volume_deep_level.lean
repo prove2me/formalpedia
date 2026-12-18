@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_93.Thm_GlobalTheory_T_equal_volume_deep_level
 -- name    : GlobalTheory.T.equal_volume_deep_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:53.463389+00:00
 -- url     : https://prove2.me/theorems/0393de8a-3c2b-5ebd-b552-c1fcbe844544

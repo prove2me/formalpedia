@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_2b.Thm_GlobalTheory_LatDRSpan_latDR_eq_latC
 -- name    : GlobalTheory.LatDRSpan.latDR_eq_latC
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:44:49.390484+00:00
 -- url     : https://prove2.me/theorems/dc2b8923-d444-54ec-9b70-0c9656ab4c36

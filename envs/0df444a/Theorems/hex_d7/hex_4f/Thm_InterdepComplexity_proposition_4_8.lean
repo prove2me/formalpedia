@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_4f.Thm_InterdepComplexity_proposition_4_8
 -- name    : InterdepComplexity.proposition_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:08:41.951481+00:00
 -- url     : https://prove2.me/theorems/d74f02ca-eeb1-51df-9523-d8d679d1c4c0

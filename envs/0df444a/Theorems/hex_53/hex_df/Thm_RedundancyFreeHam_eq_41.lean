@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_df.Thm_RedundancyFreeHam_eq_41
 -- name    : RedundancyFreeHam.eq_41
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:24:39.382491+00:00
 -- url     : https://prove2.me/theorems/53df583b-637b-5c0d-aff7-593c0e399975

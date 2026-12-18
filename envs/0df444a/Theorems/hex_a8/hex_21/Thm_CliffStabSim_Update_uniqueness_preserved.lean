@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_21.Thm_CliffStabSim_Update_uniqueness_preserved
 -- name    : CliffStabSim.Update.uniqueness_preserved
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:43.15955+00:00
 -- url     : https://prove2.me/theorems/a8210941-cd26-525b-b546-8dfe6d5489c5

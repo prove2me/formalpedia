@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_94.Thm_GlobalTheory_T_selfDual_modulus_shift_hom_lattice_own_annihilator
 -- name    : GlobalTheory.T.selfDual_modulus_shift_hom_lattice_own_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:19.116916+00:00
 -- url     : https://prove2.me/theorems/8e941b92-c162-5e43-a5aa-45d48453f495

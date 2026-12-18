@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_51.Thm_GlobalTheory_T_theta_lift_vertical_cuspidal_sum
 -- name    : GlobalTheory.T.theta_lift_vertical_cuspidal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:01.528488+00:00
 -- url     : https://prove2.me/theorems/2f51e301-ca1f-5cca-91e4-88fee0aac904

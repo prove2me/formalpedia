@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_e3.Thm_DeFinettiAnyDist_proposition_2
 -- name    : DeFinettiAnyDist.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:28:18.500271+00:00
 -- url     : https://prove2.me/theorems/12e3bcbc-3477-5751-9300-7af88ab3aeef

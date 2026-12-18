@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_1d.Thm_GlobalTheory_RankOnto_sumOnto_of_goodRange
 -- name    : GlobalTheory.RankOnto.sumOnto_of_goodRange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:25:54.049785+00:00
 -- url     : https://prove2.me/theorems/931d39a3-0e96-5101-adea-be68cbf39f85

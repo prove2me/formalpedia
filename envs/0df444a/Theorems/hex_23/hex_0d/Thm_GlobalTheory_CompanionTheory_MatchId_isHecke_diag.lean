@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_0d.Thm_GlobalTheory_CompanionTheory_MatchId_isHecke_diag
 -- name    : GlobalTheory.CompanionTheory.MatchId.isHecke_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:47.159494+00:00
 -- url     : https://prove2.me/theorems/230da61a-7ceb-5506-a9a5-babc1d1bb177

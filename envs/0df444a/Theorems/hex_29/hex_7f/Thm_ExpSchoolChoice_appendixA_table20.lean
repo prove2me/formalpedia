@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_7f.Thm_ExpSchoolChoice_appendixA_table20
 -- name    : ExpSchoolChoice.appendixA_table20
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:21:32.715261+00:00
 -- url     : https://prove2.me/theorems/297f79b7-eb24-58e6-b814-cdf0db11a979

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8b.Thm_GlobalTheory_CovTop_VolUp_MassLow_massLow
 -- name    : GlobalTheory.CovTop.VolUp.MassLow.massLow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:28:02.093496+00:00
 -- url     : https://prove2.me/theorems/418b6886-03ba-5396-99a2-7092dc6751fe

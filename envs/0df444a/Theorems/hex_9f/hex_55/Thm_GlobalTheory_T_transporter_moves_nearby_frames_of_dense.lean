@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_55.Thm_GlobalTheory_T_transporter_moves_nearby_frames_of_dense
 -- name    : GlobalTheory.T.transporter_moves_nearby_frames_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:02.278842+00:00
 -- url     : https://prove2.me/theorems/9f556ffe-f61c-5682-9d12-ca43bbbaccad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_95.Thm_GlobalTheory_T_matched_triple_base_additive_character
 -- name    : GlobalTheory.T.matched_triple_base_additive_character
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:38:33.004924+00:00
 -- url     : https://prove2.me/theorems/a8959e4a-bfd7-5fc8-9f91-5b1ce7dad659

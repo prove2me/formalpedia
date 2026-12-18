@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_38.Thm_GlobalTheory_T_de_rham_hodge_short_exact
 -- name    : GlobalTheory.T.de_rham_hodge_short_exact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:04.840344+00:00
 -- url     : https://prove2.me/theorems/75389dc8-5979-52e6-be4a-19253ed50084

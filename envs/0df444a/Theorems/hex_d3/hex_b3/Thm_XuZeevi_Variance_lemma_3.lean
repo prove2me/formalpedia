@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b3.Thm_XuZeevi_Variance_lemma_3
 -- name    : XuZeevi.Variance.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T15:09:13.711974+00:00
 -- url     : https://prove2.me/theorems/d3b3b4cc-11aa-4d12-97a2-2f55f97c2f3a

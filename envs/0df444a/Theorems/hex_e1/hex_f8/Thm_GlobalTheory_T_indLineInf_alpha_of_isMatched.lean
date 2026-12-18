@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_f8.Thm_GlobalTheory_T_indLineInf_alpha_of_isMatched
 -- name    : GlobalTheory.T.indLineInf_alpha_of_isMatched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:27:30.227299+00:00
 -- url     : https://prove2.me/theorems/e1f88406-e527-50a8-bd95-c9aa719a856d

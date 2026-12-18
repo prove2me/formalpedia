@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_81.Thm_GlobalTheory_BdFib_GenRk_exists_open_torRk_of_specializes
 -- name    : GlobalTheory.BdFib.GenRk.exists_open_torRk_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:17.785142+00:00
 -- url     : https://prove2.me/theorems/4681c724-d97c-51c9-b018-af7938b55470

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_24.Thm_GlobalTheory_CompProport_growthOn_eq_topSelf
 -- name    : GlobalTheory.CompProport.growthOn_eq_topSelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:43:52.996572+00:00
 -- url     : https://prove2.me/theorems/f924608e-02db-566f-9b5b-7c475b392306

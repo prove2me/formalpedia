@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_cd.Thm_GlobalTheory_T_hodge_local_of_good_embedding
 -- name    : GlobalTheory.T.hodge_local_of_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:17:13.163237+00:00
 -- url     : https://prove2.me/theorems/9ecde667-a223-5ef1-951f-1bf02f7a9696

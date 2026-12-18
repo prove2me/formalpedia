@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_b7.Thm_GlobalTheory_HSShortRun_gapGe_wt_of_wtBig
 -- name    : GlobalTheory.HSShortRun.gapGe_wt_of_wtBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:29.21834+00:00
 -- url     : https://prove2.me/theorems/0eb764da-84cc-5765-8815-364e0cfa2b93

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9b.Thm_GlobalTheory_T_exists_rationalScalar_normalised_standardFrame
 -- name    : GlobalTheory.T.exists_rationalScalar_normalised_standardFrame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:30:07.055484+00:00
 -- url     : https://prove2.me/theorems/e59b4bab-7f74-523f-bde5-e7e860407202

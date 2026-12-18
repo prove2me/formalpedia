@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_30.Thm_ShortPathDequant_theorem_3_5
 -- name    : ShortPathDequant.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:48.193481+00:00
 -- url     : https://prove2.me/theorems/a63019ee-5a9d-56dc-a7a8-b63f038f21dd

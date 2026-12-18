@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_42.Thm_GlobalTheory_T_exists_starSubdivision_removes_maxMultiplicity_cells
 -- name    : GlobalTheory.T.exists_starSubdivision_removes_maxMultiplicity_cells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:37.478784+00:00
 -- url     : https://prove2.me/theorems/17420a84-45b1-571e-9837-f1f6c5da6584

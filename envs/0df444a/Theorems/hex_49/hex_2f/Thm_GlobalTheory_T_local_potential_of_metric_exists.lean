@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2f.Thm_GlobalTheory_T_local_potential_of_metric_exists
 -- name    : GlobalTheory.T.local_potential_of_metric_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:16.801394+00:00
 -- url     : https://prove2.me/theorems/492f6d2b-2bc6-5fe4-9e18-6e4f3fed578f

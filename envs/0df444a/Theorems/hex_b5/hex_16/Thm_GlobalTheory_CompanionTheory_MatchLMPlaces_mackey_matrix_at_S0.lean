@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_16.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_mackey_matrix_at_S0
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.mackey_matrix_at_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:49.584756+00:00
 -- url     : https://prove2.me/theorems/b516351c-50e4-5abf-b0b4-2f78afeffbcd

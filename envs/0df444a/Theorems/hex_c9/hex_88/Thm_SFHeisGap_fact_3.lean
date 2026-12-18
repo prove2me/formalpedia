@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_88.Thm_SFHeisGap_fact_3
 -- name    : SFHeisGap.fact_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:15.677408+00:00
 -- url     : https://prove2.me/theorems/c9882c32-8421-5de9-bb31-ac0f7ce87510

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_22.Thm_XORFullTilt_Hardness_symmetric_structure
 -- name    : XORFullTilt.Hardness.symmetric_structure
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:53:35.823198+00:00
 -- url     : https://prove2.me/theorems/cc221c16-de00-48ac-8af8-2d37b8185f07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e9.Thm_GlobalTheory_T_exists_latticeIso_of_two_padicAlgCl_uniformisations
 -- name    : GlobalTheory.T.exists_latticeIso_of_two_padicAlgCl_uniformisations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:26:02.865404+00:00
 -- url     : https://prove2.me/theorems/57e979ff-5452-57d7-9b87-e7f298e6855a

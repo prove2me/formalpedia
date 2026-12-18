@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_dc.Thm_RightEntanglement_proposition_15
 -- name    : RightEntanglement.proposition_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:49.403606+00:00
 -- url     : https://prove2.me/theorems/4bdcfd25-720e-5ed3-b57b-3cc84f3a9b1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_74.Thm_GlobalTheory_T_exists_level_abelianLocus_toroidalChart
 -- name    : GlobalTheory.T.exists_level_abelianLocus_toroidalChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:09:29.357993+00:00
 -- url     : https://prove2.me/theorems/9874d837-a5a4-5851-b3ab-9c952b0ed937

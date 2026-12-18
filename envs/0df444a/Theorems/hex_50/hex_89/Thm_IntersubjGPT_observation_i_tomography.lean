@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_89.Thm_IntersubjGPT_observation_i_tomography
 -- name    : IntersubjGPT.observation_i_tomography
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:24.651874+00:00
 -- url     : https://prove2.me/theorems/5089d681-31e7-54f0-bbf3-d00f2a980fd3

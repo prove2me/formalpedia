@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_0a.Thm_GlobalTheory_RegLow_lowSt
 -- name    : GlobalTheory.RegLow.lowSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:57.599208+00:00
 -- url     : https://prove2.me/theorems/1c0ae621-6156-5987-83f2-1e9abcdb7b5c

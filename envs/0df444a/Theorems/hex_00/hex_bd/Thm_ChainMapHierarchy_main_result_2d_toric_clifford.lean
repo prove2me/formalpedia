@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_bd.Thm_ChainMapHierarchy_main_result_2d_toric_clifford
 -- name    : ChainMapHierarchy.main_result_2d_toric_clifford
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:43:12.290463+00:00
 -- url     : https://prove2.me/theorems/00bde60f-09e0-556f-824e-a0b0f32b4c65

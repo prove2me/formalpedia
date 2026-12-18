@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_17.Thm_DeFinettiAnyDist_lemma_2
 -- name    : DeFinettiAnyDist.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:01.259777+00:00
 -- url     : https://prove2.me/theorems/ab1704f1-1acf-5ec2-bb9c-467a477e8c73

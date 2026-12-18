@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_db.Thm_GlobalTheory_HSAmp_SelfPoly_selfInter_poly
 -- name    : GlobalTheory.HSAmp.SelfPoly.selfInter_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:26.903492+00:00
 -- url     : https://prove2.me/theorems/43dba1e2-eb48-5d98-9597-1f83fca56660

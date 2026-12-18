@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_73.Thm_GlobalTheory_CovTop_MassBridge_mass_bridge
 -- name    : GlobalTheory.CovTop.MassBridge.mass_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:36:44.851183+00:00
 -- url     : https://prove2.me/theorems/b273bbd9-097e-5026-a0fc-790b832a15db

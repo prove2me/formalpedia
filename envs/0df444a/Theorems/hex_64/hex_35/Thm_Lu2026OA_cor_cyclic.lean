@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_35.Thm_Lu2026OA_cor_cyclic
 -- name    : Lu2026OA.cor_cyclic
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:14:25.946529+00:00
 -- url     : https://prove2.me/theorems/64357bfb-9b74-5cf0-93dc-a8ae65466183

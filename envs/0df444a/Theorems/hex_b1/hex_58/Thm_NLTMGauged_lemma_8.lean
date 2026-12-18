@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_58.Thm_NLTMGauged_lemma_8
 -- name    : NLTMGauged.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:15.86394+00:00
 -- url     : https://prove2.me/theorems/b1585898-ddb1-5f66-b2df-419eda955a2f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_d3.Thm_GlobalTheory_T_rosatiAdjoint_genericFibre_of_acts_star
 -- name    : GlobalTheory.T.rosatiAdjoint_genericFibre_of_acts_star
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:37:27.477794+00:00
 -- url     : https://prove2.me/theorems/cad30fa9-da13-5f7e-ae21-1df8437beb37

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_7d.Thm_GlobalTheory_T_siegel_family_refined_fan_pullback
 -- name    : GlobalTheory.T.siegel_family_refined_fan_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:31.318085+00:00
 -- url     : https://prove2.me/theorems/1f7d9693-f3b8-5aa8-9310-564078fc7d1d

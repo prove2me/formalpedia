@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_a3.Thm_GlobalTheory_T_heckeOperator_preserves_supLattice_realSide
 -- name    : GlobalTheory.T.heckeOperator_preserves_supLattice_realSide
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:58:54.537609+00:00
 -- url     : https://prove2.me/theorems/eca341e4-e60c-5f4a-a9ac-f9ffbc18920a

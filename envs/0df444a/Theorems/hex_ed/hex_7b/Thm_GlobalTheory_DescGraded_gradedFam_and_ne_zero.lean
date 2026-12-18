@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7b.Thm_GlobalTheory_DescGraded_gradedFam_and_ne_zero
 -- name    : GlobalTheory.DescGraded.gradedFam_and_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:24:34.772572+00:00
 -- url     : https://prove2.me/theorems/ed7bdea4-ee74-531a-bff8-d9fe34a27c1e

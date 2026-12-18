@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_09.Thm_GlobalTheory_JetRank_rkC_le
 -- name    : GlobalTheory.JetRank.rkC_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:34.941437+00:00
 -- url     : https://prove2.me/theorems/1809ed50-5fd2-5e7d-9516-c212c6c43e8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_d1.Thm_GlobalTheory_FlatForm_flat_eq_gauss_smul_om
 -- name    : GlobalTheory.FlatForm.flat_eq_gauss_smul_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:49:26.09938+00:00
 -- url     : https://prove2.me/theorems/a1d1bb2b-c067-5171-b8a3-c6ef74a32c04

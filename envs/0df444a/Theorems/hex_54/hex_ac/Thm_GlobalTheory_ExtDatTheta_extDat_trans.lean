@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_ac.Thm_GlobalTheory_ExtDatTheta_extDat_trans
 -- name    : GlobalTheory.ExtDatTheta.extDat_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:21:14.659583+00:00
 -- url     : https://prove2.me/theorems/54ac3561-585e-5bfd-962e-f1596585f1b6

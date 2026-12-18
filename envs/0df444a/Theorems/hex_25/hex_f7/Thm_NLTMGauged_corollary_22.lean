@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f7.Thm_NLTMGauged_corollary_22
 -- name    : NLTMGauged.corollary_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:20.159586+00:00
 -- url     : https://prove2.me/theorems/25f76402-553e-5ab9-9567-fac12645223a

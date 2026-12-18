@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_df.Thm_GlobalTheory_QVal_Inv_left_jac
 -- name    : GlobalTheory.QVal.Inv.left_jac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:42:02.524317+00:00
 -- url     : https://prove2.me/theorems/78dfe142-695a-52eb-a77e-08baff28e412

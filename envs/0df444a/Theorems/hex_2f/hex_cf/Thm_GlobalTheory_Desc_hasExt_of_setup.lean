@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cf.Thm_GlobalTheory_Desc_hasExt_of_setup
 -- name    : GlobalTheory.Desc.hasExt_of_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:09:48.302439+00:00
 -- url     : https://prove2.me/theorems/2fcfe2f3-7788-599b-8152-609dc946caae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_aa.Thm_GlobalTheory_KeyValsGen_keyVal_unit
 -- name    : GlobalTheory.KeyValsGen.keyVal_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:50.906852+00:00
 -- url     : https://prove2.me/theorems/e1aa51b0-8321-5507-819c-963eb8d2e207

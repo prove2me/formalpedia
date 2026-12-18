@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0a.Thm_GlobalTheory_CurvInterp_HodgeGood_chart_of_rank
 -- name    : GlobalTheory.CurvInterp.HodgeGood.chart_of_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:07.342229+00:00
 -- url     : https://prove2.me/theorems/d80a02e7-1026-5ff3-ad39-84f917aaf7c6

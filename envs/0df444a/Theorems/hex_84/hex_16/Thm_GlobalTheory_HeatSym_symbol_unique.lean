@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_16.Thm_GlobalTheory_HeatSym_symbol_unique
 -- name    : GlobalTheory.HeatSym.symbol_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:59.969948+00:00
 -- url     : https://prove2.me/theorems/841683cb-7b9d-5859-8ef6-eb4bac96a481

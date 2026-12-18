@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_e8.Thm_UpperTheory_WildA_moveTop
 -- name    : UpperTheory.WildA.moveTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:04.208871+00:00
 -- url     : https://prove2.me/theorems/51e8f652-8479-56f2-8f79-715c0d5d0aae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_9a.Thm_GlobalTheory_T_algebraisation_properFormalScheme_ampleBundle
 -- name    : GlobalTheory.T.algebraisation_properFormalScheme_ampleBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:53.411506+00:00
 -- url     : https://prove2.me/theorems/469a5060-6c10-5b05-ad9c-07d0de0c9f02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_21.Thm_GlobalTheory_T_factorPairing_mumfordBundle_principal_polarisation
 -- name    : GlobalTheory.T.factorPairing_mumfordBundle_principal_polarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:36.673318+00:00
 -- url     : https://prove2.me/theorems/9d219606-8fe2-55be-a254-10d0afc94b03

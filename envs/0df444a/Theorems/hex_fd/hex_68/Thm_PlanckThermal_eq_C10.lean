@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_68.Thm_PlanckThermal_eq_C10
 -- name    : PlanckThermal.eq_C10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:11.515434+00:00
 -- url     : https://prove2.me/theorems/fd68c811-2659-5c56-89a0-69c72e052c97

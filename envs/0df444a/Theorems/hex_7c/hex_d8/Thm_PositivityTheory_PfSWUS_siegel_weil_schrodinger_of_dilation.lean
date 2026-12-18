@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_d8.Thm_PositivityTheory_PfSWUS_siegel_weil_schrodinger_of_dilation
 -- name    : PositivityTheory.PfSWUS.siegel_weil_schrodinger_of_dilation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:10:24.553048+00:00
 -- url     : https://prove2.me/theorems/7cd83967-d416-54b6-a5b9-3d2bfb36fa62

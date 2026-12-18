@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ce.Thm_AnonPricingLarge_lower_bound_A1
 -- name    : AnonPricingLarge.lower_bound_A1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:15:53.756739+00:00
 -- url     : https://prove2.me/theorems/6cce8f91-fa9d-584e-9e2f-c46c1ca5e9d6

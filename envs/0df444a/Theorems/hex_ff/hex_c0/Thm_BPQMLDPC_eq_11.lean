@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_c0.Thm_BPQMLDPC_eq_11
 -- name    : BPQMLDPC.eq_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:48.324481+00:00
 -- url     : https://prove2.me/theorems/ffc0ad7a-a776-5c56-897f-0f4b95d322ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_ef.Thm_GaussFlowTest_lemma_F_5
 -- name    : GaussFlowTest.lemma_F_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:36:17.054545+00:00
 -- url     : https://prove2.me/theorems/2eef67b8-2b96-5424-9a28-3e1406a0bbe3

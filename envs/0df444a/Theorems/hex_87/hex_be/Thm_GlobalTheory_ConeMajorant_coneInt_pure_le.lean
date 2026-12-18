@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_be.Thm_GlobalTheory_ConeMajorant_coneInt_pure_le
 -- name    : GlobalTheory.ConeMajorant.coneInt_pure_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:11:45.173497+00:00
 -- url     : https://prove2.me/theorems/87be7b89-d4cd-5caa-80e8-4a4a19ceee02

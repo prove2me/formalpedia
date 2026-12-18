@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_d7.Thm_Mendonca2026_zigzag_recurrence
 -- name    : Mendonca2026.zigzag_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:44:22.632731+00:00
 -- url     : https://prove2.me/theorems/0dd7a553-b6fb-55c0-b556-19baf5c8ac3c

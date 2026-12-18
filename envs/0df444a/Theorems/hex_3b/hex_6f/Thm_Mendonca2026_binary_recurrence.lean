@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_6f.Thm_Mendonca2026_binary_recurrence
 -- name    : Mendonca2026.binary_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:51:04.272772+00:00
 -- url     : https://prove2.me/theorems/3b6f373d-634f-5cee-a043-fabed057a1db

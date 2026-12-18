@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d5.Thm_MindUploadOpen_LocalMinor_perfect_implies_great
 -- name    : MindUploadOpen.LocalMinor.perfect_implies_great
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:41.894328+00:00
 -- url     : https://prove2.me/theorems/fcd5375b-1575-5b7c-9bcd-2896bf3f58cd

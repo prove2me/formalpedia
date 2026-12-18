@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_21.Thm_FermiLindbladLearn_lemma_4_7
 -- name    : FermiLindbladLearn.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:03.373709+00:00
 -- url     : https://prove2.me/theorems/4c21f43a-5060-5844-bc5d-4f5ad65fd931

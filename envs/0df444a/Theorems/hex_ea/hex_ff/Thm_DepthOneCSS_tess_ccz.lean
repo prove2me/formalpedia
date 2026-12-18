@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_ff.Thm_DepthOneCSS_tess_ccz
 -- name    : DepthOneCSS.tess_ccz
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:14:17.564392+00:00
 -- url     : https://prove2.me/theorems/eaff608d-b028-5d2f-b90f-c3dc8811a3ff

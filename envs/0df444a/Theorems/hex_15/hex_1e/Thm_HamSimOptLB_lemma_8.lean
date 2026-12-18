@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_1e.Thm_HamSimOptLB_lemma_8
 -- name    : HamSimOptLB.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:36.160903+00:00
 -- url     : https://prove2.me/theorems/151e7b61-6428-5e86-bd88-51357a79a16e

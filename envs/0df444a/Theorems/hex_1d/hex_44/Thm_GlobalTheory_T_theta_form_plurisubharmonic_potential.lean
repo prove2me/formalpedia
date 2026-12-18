@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_44.Thm_GlobalTheory_T_theta_form_plurisubharmonic_potential
 -- name    : GlobalTheory.T.theta_form_plurisubharmonic_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:53:34.267501+00:00
 -- url     : https://prove2.me/theorems/1d4429f5-4395-51d1-9cd9-cce9c1f808c0

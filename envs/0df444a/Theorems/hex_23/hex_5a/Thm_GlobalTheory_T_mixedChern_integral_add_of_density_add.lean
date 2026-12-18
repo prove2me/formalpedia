@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_5a.Thm_GlobalTheory_T_mixedChern_integral_add_of_density_add
 -- name    : GlobalTheory.T.mixedChern_integral_add_of_density_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:02.562205+00:00
 -- url     : https://prove2.me/theorems/235ab530-596a-5a1f-bc09-c1d3347da089

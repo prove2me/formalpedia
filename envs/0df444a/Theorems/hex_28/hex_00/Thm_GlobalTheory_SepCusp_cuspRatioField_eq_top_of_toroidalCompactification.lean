@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_00.Thm_GlobalTheory_SepCusp_cuspRatioField_eq_top_of_toroidalCompactification
 -- name    : GlobalTheory.SepCusp.cuspRatioField_eq_top_of_toroidalCompactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:48:27.876506+00:00
 -- url     : https://prove2.me/theorems/2800620e-45ad-5569-80c5-353127973530

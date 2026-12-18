@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_82.Thm_GlobalTheory_LocTypeDiffs_diffs_locType
 -- name    : GlobalTheory.LocTypeDiffs.diffs_locType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:56.720393+00:00
 -- url     : https://prove2.me/theorems/b182597f-0309-5eb2-9488-4304da48663b

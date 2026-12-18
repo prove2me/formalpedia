@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_45.Thm_Erdos1950_large_prime_tuple_sieve
 -- name    : Erdos1950.large_prime_tuple_sieve
--- status  : Open
+-- status  : Proved
 -- author  : @pets
 -- created : 2026-12-07T00:48:04.505011+00:00
 -- url     : https://prove2.me/theorems/c945bb2e-5d8c-5c25-9a0e-1456217b7a12

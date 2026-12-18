@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_2e.Thm_P2M_GlobalTheory_NefWt_isNef_L__cd1c670361b8
 -- name    : P2M_GlobalTheory_NefWt_isNef_L__cd1c670361b8
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:50.758495+00:00
 -- url     : https://prove2.me/theorems/e82ee96e-5e78-5295-bbd2-55863dbb9031

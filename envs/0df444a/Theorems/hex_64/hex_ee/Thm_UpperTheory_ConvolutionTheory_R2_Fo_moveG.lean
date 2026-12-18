@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_ee.Thm_UpperTheory_ConvolutionTheory_R2_Fo_moveG
 -- name    : UpperTheory.ConvolutionTheory.R2.Fo.moveG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:01:58.962628+00:00
 -- url     : https://prove2.me/theorems/64ee8c7b-5cbb-51f3-a0bb-b9f54fa494e6

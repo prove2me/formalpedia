@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_9c.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Rig_log_v_pow_mul
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Rig.log_v_pow_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:49.83355+00:00
 -- url     : https://prove2.me/theorems/2b9c53ef-7e87-5387-8bdd-938efaf49555

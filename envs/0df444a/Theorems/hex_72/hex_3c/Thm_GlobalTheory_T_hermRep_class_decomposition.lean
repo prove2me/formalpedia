@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3c.Thm_GlobalTheory_T_hermRep_class_decomposition
 -- name    : GlobalTheory.T.hermRep_class_decomposition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:54.887855+00:00
 -- url     : https://prove2.me/theorems/723cf85a-aefd-5a65-92e2-2111f7677d17

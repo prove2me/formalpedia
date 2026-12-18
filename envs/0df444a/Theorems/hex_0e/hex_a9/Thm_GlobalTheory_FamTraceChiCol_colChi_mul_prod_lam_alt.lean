@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a9.Thm_GlobalTheory_FamTraceChiCol_colChi_mul_prod_lam_alt
 -- name    : GlobalTheory.FamTraceChiCol.colChi_mul_prod_lam_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:37:06.352185+00:00
 -- url     : https://prove2.me/theorems/0ea97fce-767b-50b3-a583-1a2e9ed7ebc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_00.Thm_LossyGBS_eq_S13
 -- name    : LossyGBS.eq_S13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:10.737479+00:00
 -- url     : https://prove2.me/theorems/6600fd80-8491-5772-b10c-3153e719749d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_2a.Thm_P2M_GlobalTheory_ZarhinFam_Rig_zarhinBundle_rigidified_symmetric__cb81d7687731
 -- name    : P2M_GlobalTheory_ZarhinFam_Rig_zarhinBundle_rigidified_symmetric__cb81d7687731
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:37:39.3658+00:00
 -- url     : https://prove2.me/theorems/b82a359c-2228-5911-9aa3-f126fa15eded

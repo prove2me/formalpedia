@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_5f.Thm_QCapStrongConverse_lemma_11
 -- name    : QCapStrongConverse.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:05:41.22348+00:00
 -- url     : https://prove2.me/theorems/f15f49df-f62d-5915-a97c-40e7178eb5b6

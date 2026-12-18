@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_4c.Thm_GlobalTheory_MixLogSec_intg_logSec
 -- name    : GlobalTheory.MixLogSec.intg_logSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:42.09907+00:00
 -- url     : https://prove2.me/theorems/7b4c3152-c308-598b-ac29-58a1bb33712a

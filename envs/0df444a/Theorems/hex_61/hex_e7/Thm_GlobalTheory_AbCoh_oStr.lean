@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_e7.Thm_GlobalTheory_AbCoh_oStr
 -- name    : GlobalTheory.AbCoh.oStr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:53:10.56715+00:00
 -- url     : https://prove2.me/theorems/61e7ca71-572c-5029-8b30-ab1052e58a31

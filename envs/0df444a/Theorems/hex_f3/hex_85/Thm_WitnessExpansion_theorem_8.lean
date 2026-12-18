@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_85.Thm_WitnessExpansion_theorem_8
 -- name    : WitnessExpansion.theorem_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:27.871329+00:00
 -- url     : https://prove2.me/theorems/f3851f4f-90bd-50e7-883c-93797c2f3822

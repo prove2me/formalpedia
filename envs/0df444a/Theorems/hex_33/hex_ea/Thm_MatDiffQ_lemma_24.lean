@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ea.Thm_MatDiffQ_lemma_24
 -- name    : MatDiffQ.lemma_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:33:03.876693+00:00
 -- url     : https://prove2.me/theorems/33ea88bf-ef7a-5b4a-ac37-a4413bb7c3f8

@@ -30330,13 +30330,13 @@
 {"parent": "P2M_GlobalTheory_IwaFlag_cA_mem_idAt__2672cc0dcda3", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FlagUnipotentFourierJacobiGroupStructure", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_IwaFlag_cA_mem_idAt__2672cc0dcda3", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacuaStatement", "via": ["solution", "statement"]}
 {"parent": "P2M_GlobalTheory_IwaFlag_cA_mem_idAt__2672cc0dcda3", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_WittCoreEmbeddingPreservesSupportedUnitarySubgro", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMeasY", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsModelsExt", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfExt", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelsWith", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["statement"]}
-{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "P2M_GlobalTheory_UnipotentInvariant_BiInvariant_what__0c48a7516dd9", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMeasY", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsModelsExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_OneMapOfExt", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ModelsWith", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "P2M_GlobalTheory_JointHarm_Minor_what__15a22b439849", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TupExt.isFam_ext", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_NormalFam", "via": ["solution", "statement"]}
 {"parent": "WeilConjectures_CurveTrace_TraceCurveFinalMixedTraceLevel", "child": "AlgebraicGeometry_NeronModelPropertyBundleCarrier", "via": ["statement"]}
 {"parent": "WeilConjectures_CurveTrace_TraceCurveFinalMixedTraceLevel", "child": "WeilConjectures_CurveTrace_LccFrameTorsor", "via": ["statement"]}
 {"parent": "WeilConjectures_CurveTrace_TraceCurveFinalMixedTraceLevel", "child": "AlgebraicCurve_CurveModel", "via": ["statement"]}

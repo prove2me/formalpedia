@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c3.Thm_GlobalTheory_RowVal_linAt_big
 -- name    : GlobalTheory.RowVal.linAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:40:52.275798+00:00
 -- url     : https://prove2.me/theorems/40c306b7-8510-52e6-8d6e-40cb2d9d8057

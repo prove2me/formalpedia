@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_2e.Thm_GlobalTheory_UnitsAlong_unitTau_along
 -- name    : GlobalTheory.UnitsAlong.unitTau_along
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:00:35.115692+00:00
 -- url     : https://prove2.me/theorems/0a2ea8d9-d412-59bc-a33d-5d69809ef34c

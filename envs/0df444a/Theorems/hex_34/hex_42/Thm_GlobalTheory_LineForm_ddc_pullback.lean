@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_42.Thm_GlobalTheory_LineForm_ddc_pullback
 -- name    : GlobalTheory.LineForm.ddc_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:05.867666+00:00
 -- url     : https://prove2.me/theorems/3442a9c6-8542-5975-9de3-3005c619cc8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b2.Thm_FillingPositions_decomposition_identity
 -- name    : FillingPositions.decomposition_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:27:29.464185+00:00
 -- url     : https://prove2.me/theorems/41b2db24-d7e9-5a58-921c-bea5fcc101b7

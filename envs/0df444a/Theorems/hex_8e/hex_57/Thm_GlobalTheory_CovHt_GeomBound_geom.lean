@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_57.Thm_GlobalTheory_CovHt_GeomBound_geom
 -- name    : GlobalTheory.CovHt.GeomBound.geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:32:20.708247+00:00
 -- url     : https://prove2.me/theorems/8e57a0c8-1576-513b-b763-a4ef7a70d36e

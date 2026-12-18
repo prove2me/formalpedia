@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_45.Thm_GlobalTheory_BdFib_isCochFrame_linearIndependent
 -- name    : GlobalTheory.BdFib.isCochFrame_linearIndependent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:32:35.491547+00:00
 -- url     : https://prove2.me/theorems/9545379b-372e-56d9-88f4-1ea1764cc0e7

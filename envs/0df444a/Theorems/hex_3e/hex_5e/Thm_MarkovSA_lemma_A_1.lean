@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5e.Thm_MarkovSA_lemma_A_1
 -- name    : MarkovSA.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-10-31T09:52:20.690493+00:00
 -- url     : https://prove2.me/theorems/3e5e2e7d-df19-448f-85e9-fd12879e6665

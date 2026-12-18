@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_a7.Thm_DuelingMultiPieces_lemma_3
 -- name    : DuelingMultiPieces.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:29:46.879922+00:00
 -- url     : https://prove2.me/theorems/20a7c7a0-36de-5066-a30a-981905fde3b9

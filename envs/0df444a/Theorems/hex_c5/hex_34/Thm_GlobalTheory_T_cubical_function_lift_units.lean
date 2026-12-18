@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_34.Thm_GlobalTheory_T_cubical_function_lift_units
 -- name    : GlobalTheory.T.cubical_function_lift_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:18.220004+00:00
 -- url     : https://prove2.me/theorems/c534354a-1977-5071-8adb-d9af83630083

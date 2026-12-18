@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_7e.Thm_PositivityTheory_Rg_BcB_F_LocOk_dcos_left
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.dcos_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:00.477968+00:00
 -- url     : https://prove2.me/theorems/d07e20fa-0fb3-5221-8042-066efa4ce530

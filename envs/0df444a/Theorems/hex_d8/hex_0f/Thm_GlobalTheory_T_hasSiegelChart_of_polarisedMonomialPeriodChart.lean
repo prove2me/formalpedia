@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_0f.Thm_GlobalTheory_T_hasSiegelChart_of_polarisedMonomialPeriodChart
 -- name    : GlobalTheory.T.hasSiegelChart_of_polarisedMonomialPeriodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:30.768677+00:00
 -- url     : https://prove2.me/theorems/d80f6171-91d0-5dab-b422-fc6b1e2d7558

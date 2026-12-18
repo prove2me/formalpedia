@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_40.Thm_GlobalTheory_T_real_datum_rational_normalization_alt
 -- name    : GlobalTheory.T.real_datum_rational_normalization_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:21:00.229948+00:00
 -- url     : https://prove2.me/theorems/b14027d0-1b1e-5150-896d-39fc4646a1a9

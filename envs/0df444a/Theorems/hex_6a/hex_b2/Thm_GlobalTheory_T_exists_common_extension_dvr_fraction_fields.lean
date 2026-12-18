@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_b2.Thm_GlobalTheory_T_exists_common_extension_dvr_fraction_fields
 -- name    : GlobalTheory.T.exists_common_extension_dvr_fraction_fields
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:03:26.889615+00:00
 -- url     : https://prove2.me/theorems/6ab2c951-a6b6-5399-ae99-7bfdaf870f9a

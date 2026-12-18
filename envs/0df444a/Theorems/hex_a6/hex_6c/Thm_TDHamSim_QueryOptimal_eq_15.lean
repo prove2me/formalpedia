@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6c.Thm_TDHamSim_QueryOptimal_eq_15
 -- name    : TDHamSim.QueryOptimal.eq_15
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:18:24.404288+00:00
 -- url     : https://prove2.me/theorems/a66c6b53-42a7-4b2d-9c15-e609921308bc

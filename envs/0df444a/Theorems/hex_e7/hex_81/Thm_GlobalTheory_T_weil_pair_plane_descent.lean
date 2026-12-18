@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_81.Thm_GlobalTheory_T_weil_pair_plane_descent
 -- name    : GlobalTheory.T.weil_pair_plane_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:06:49.138489+00:00
 -- url     : https://prove2.me/theorems/e781aa68-6913-5d49-8200-bebccf6435c3

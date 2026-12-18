@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_88.Thm_GlobalTheory_HalfDoubleAnn_frames_stdHom
 -- name    : GlobalTheory.HalfDoubleAnn.frames_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:15.677616+00:00
 -- url     : https://prove2.me/theorems/8a88aa91-5e33-5d3c-ab4c-da42c5994829

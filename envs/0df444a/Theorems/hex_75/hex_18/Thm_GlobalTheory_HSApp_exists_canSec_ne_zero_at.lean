@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_18.Thm_GlobalTheory_HSApp_exists_canSec_ne_zero_at
 -- name    : GlobalTheory.HSApp.exists_canSec_ne_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:24.906123+00:00
 -- url     : https://prove2.me/theorems/75184b29-e1e4-5863-9089-d6914c460bed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_ed.Thm_GlobalTheory_DualConStep_step
 -- name    : GlobalTheory.DualConStep.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:34:15.564505+00:00
 -- url     : https://prove2.me/theorems/99ed9c51-6c87-5794-9bb4-7f0da10690f9

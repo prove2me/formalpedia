@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e1.Thm_GlobalTheory_CompanionTheory_Relay_chow_form_fibre_specialization
 -- name    : GlobalTheory.CompanionTheory.Relay.chow_form_fibre_specialization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:07.58149+00:00
 -- url     : https://prove2.me/theorems/66e15c4e-bda8-5e3f-8eb3-0458f7c0351e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_af.Thm_GlobalTheory_Vert_Model_GenIso_cls_div_shortExact
 -- name    : GlobalTheory.Vert.Model.GenIso.cls_div_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:24:15.091632+00:00
 -- url     : https://prove2.me/theorems/06afc2a2-84c0-53a8-96ac-a54632bb3fa1

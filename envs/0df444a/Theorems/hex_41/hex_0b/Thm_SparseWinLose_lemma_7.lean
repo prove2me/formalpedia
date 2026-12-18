@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_0b.Thm_SparseWinLose_lemma_7
 -- name    : SparseWinLose.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:14.127437+00:00
 -- url     : https://prove2.me/theorems/410b1ea3-776a-59a4-aaa6-d71fe25ea81c

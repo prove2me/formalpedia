@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ae.Thm_GlobalTheory_EvZeroUniq_proj_zero_mem_adm
 -- name    : GlobalTheory.EvZeroUniq.proj_zero_mem_adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:45.000571+00:00
 -- url     : https://prove2.me/theorems/c8aecf33-c011-546d-b2dc-dacfa6314754

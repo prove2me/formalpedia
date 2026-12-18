@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_5f.Thm_GlobalTheory_T_theta_lift_adapted_growth
 -- name    : GlobalTheory.T.theta_lift_adapted_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:36.237877+00:00
 -- url     : https://prove2.me/theorems/445f3643-6fc3-5d78-81e5-3857ecbd1ba9

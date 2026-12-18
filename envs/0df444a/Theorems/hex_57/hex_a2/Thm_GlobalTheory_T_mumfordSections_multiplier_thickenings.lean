@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a2.Thm_GlobalTheory_T_mumfordSections_multiplier_thickenings
 -- name    : GlobalTheory.T.mumfordSections_multiplier_thickenings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:04.121694+00:00
 -- url     : https://prove2.me/theorems/57a2177b-eea7-5ebd-b75c-51728943871a

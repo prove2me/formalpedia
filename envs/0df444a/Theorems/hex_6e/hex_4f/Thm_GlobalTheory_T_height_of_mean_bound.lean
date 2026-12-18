@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_4f.Thm_GlobalTheory_T_height_of_mean_bound
 -- name    : GlobalTheory.T.height_of_mean_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:28.943237+00:00
 -- url     : https://prove2.me/theorems/6e4fd2e1-36e3-5a84-b3eb-cc1cdf6b5665

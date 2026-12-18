@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3d.Thm_GlobalTheory_CechAff_exists_dlog_add_coboundary_affine
 -- name    : GlobalTheory.CechAff.exists_dlog_add_coboundary_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:34:22.559111+00:00
 -- url     : https://prove2.me/theorems/2c3d6c19-ae03-5498-a5d2-8bfcc00e6046

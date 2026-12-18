@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_c8.Thm_GlobalTheory_ThKSmallLin_smallI_add_smul
 -- name    : GlobalTheory.ThKSmallLin.smallI_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:05.976786+00:00
 -- url     : https://prove2.me/theorems/75c82b0b-7335-5429-9afa-0344011329b4

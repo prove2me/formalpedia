@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_16.Thm_P2M_LevelTowerAlt_Comparison__pull_on_36698ce05bca
 -- name    : P2M_LevelTowerAlt_Comparison__pull_on_36698ce05bca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:55.467406+00:00
 -- url     : https://prove2.me/theorems/ce1691f1-6e00-5eb0-94fe-f782cf2ec89a

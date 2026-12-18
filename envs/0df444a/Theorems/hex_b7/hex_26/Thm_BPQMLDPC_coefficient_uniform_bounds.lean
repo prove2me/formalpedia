@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_26.Thm_BPQMLDPC_coefficient_uniform_bounds
 -- name    : BPQMLDPC.coefficient_uniform_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:17.542654+00:00
 -- url     : https://prove2.me/theorems/b7266919-bdaf-5539-be3c-f92ae060311c

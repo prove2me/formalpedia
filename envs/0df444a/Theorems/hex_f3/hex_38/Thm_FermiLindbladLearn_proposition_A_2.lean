@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_38.Thm_FermiLindbladLearn_proposition_A_2
 -- name    : FermiLindbladLearn.proposition_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:18.724797+00:00
 -- url     : https://prove2.me/theorems/f3383dbf-a4c4-5422-9808-0e650a06e265

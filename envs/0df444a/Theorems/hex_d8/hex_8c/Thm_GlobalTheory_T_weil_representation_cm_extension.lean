@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8c.Thm_GlobalTheory_T_weil_representation_cm_extension
 -- name    : GlobalTheory.T.weil_representation_cm_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:05:19.990953+00:00
 -- url     : https://prove2.me/theorems/d88cb4e6-bb6c-58ee-b532-36dbcb512644

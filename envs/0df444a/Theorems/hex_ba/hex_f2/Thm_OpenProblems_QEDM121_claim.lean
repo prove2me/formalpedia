@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_f2.Thm_OpenProblems_QEDM121_claim
 -- name    : OpenProblems.QEDM121.claim
--- status  : Open
+-- status  : Proved
 -- author  : @floration
 -- created : 2026-11-28T10:56:17.212962+00:00
 -- url     : https://prove2.me/theorems/baf26128-b807-4ac8-a868-bb8d59e5a8d5

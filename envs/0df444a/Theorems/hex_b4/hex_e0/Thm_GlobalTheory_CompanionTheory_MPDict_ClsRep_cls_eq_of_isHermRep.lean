@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_e0.Thm_GlobalTheory_CompanionTheory_MPDict_ClsRep_cls_eq_of_isHermRep
 -- name    : GlobalTheory.CompanionTheory.MPDict.ClsRep.cls_eq_of_isHermRep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:59.623173+00:00
 -- url     : https://prove2.me/theorems/b4e0ef3b-1193-503c-9761-589c8fbb96e7

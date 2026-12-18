@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_d8.Thm_InvariantMeasures_symplectic_det_one
 -- name    : InvariantMeasures.symplectic_det_one
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T18:43:35.323825+00:00
 -- url     : https://prove2.me/theorems/7ed8133f-625f-5898-8de3-82ec225b6694

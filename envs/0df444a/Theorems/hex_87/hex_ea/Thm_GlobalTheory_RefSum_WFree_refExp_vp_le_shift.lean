@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ea.Thm_GlobalTheory_RefSum_WFree_refExp_vp_le_shift
 -- name    : GlobalTheory.RefSum.WFree.refExp_vp_le_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:33:53.66318+00:00
 -- url     : https://prove2.me/theorems/87ea79bf-8414-5747-b2bd-9c5bab24845c

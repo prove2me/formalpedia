@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_ea.Thm_GlobalTheory_AdjMix_two_steps
 -- name    : GlobalTheory.AdjMix.two_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:01:21.828148+00:00
 -- url     : https://prove2.me/theorems/96ea7f8f-464f-5775-8436-39ec9f7493d4

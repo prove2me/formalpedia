@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_36.Thm_GlobalTheory_RowChain_bplus_eq_per
 -- name    : GlobalTheory.RowChain.bplus_eq_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:23:47.582486+00:00
 -- url     : https://prove2.me/theorems/20363901-534f-515e-82cb-87222abfad1e

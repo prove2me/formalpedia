@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_7b.Thm_GlobalTheory_T_dual_flag_bott_chern_sum
 -- name    : GlobalTheory.T.dual_flag_bott_chern_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:16.801688+00:00
 -- url     : https://prove2.me/theorems/bf7b9300-b79c-5824-b89b-bb0fd8a29991

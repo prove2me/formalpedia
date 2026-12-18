@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_c7.Thm_DuelingMultiPieces_proposition_9
 -- name    : DuelingMultiPieces.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:49.716487+00:00
 -- url     : https://prove2.me/theorems/7ac78d35-dd00-5d18-acc8-f742ace3a650

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2c.Thm_MatDiffQ_lemma_3
 -- name    : MatDiffQ.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:23.512623+00:00
 -- url     : https://prove2.me/theorems/372c57b2-30a2-5270-aa5d-4a08dda4e7a2

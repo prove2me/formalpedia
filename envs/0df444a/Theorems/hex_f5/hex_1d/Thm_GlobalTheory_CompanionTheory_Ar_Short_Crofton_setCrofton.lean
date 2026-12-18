@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_1d.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_setCrofton
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.setCrofton
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:05:03.618205+00:00
 -- url     : https://prove2.me/theorems/f51d9913-c2e1-5940-90ff-b6355f50e74e

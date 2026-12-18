@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_3f.Thm_UnivCorrDetect_theorem_16
 -- name    : UnivCorrDetect.theorem_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:56.494353+00:00
 -- url     : https://prove2.me/theorems/0d3faa8a-4244-503d-ae15-a5d5877e540c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5f.Thm_GlobalTheory_QuotSep_sections_separate_quotient_fibre
 -- name    : GlobalTheory.QuotSep.sections_separate_quotient_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:38:01.581968+00:00
 -- url     : https://prove2.me/theorems/c55fbced-c408-51b6-92d8-227024a69b82

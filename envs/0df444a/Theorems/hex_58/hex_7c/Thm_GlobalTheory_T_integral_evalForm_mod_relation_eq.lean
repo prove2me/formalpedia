@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_7c.Thm_GlobalTheory_T_integral_evalForm_mod_relation_eq
 -- name    : GlobalTheory.T.integral_evalForm_mod_relation_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:10.357517+00:00
 -- url     : https://prove2.me/theorems/587c0bed-ac82-56cb-b983-10bbb2a26504

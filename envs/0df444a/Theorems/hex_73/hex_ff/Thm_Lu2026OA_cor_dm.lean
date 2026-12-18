@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ff.Thm_Lu2026OA_cor_dm
 -- name    : Lu2026OA.cor_dm
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:14:46.487956+00:00
 -- url     : https://prove2.me/theorems/73ff4c13-013b-5143-8252-83106b0c5357

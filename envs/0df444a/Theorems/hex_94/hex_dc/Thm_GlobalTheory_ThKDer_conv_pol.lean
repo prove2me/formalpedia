@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_dc.Thm_GlobalTheory_ThKDer_conv_pol
 -- name    : GlobalTheory.ThKDer.conv_pol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:19.078163+00:00
 -- url     : https://prove2.me/theorems/94dcbd9d-6df3-50a6-9b33-c0d75060a02c

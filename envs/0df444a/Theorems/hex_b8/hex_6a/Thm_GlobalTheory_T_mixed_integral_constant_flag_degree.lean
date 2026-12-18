@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6a.Thm_GlobalTheory_T_mixed_integral_constant_flag_degree
 -- name    : GlobalTheory.T.mixed_integral_constant_flag_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:37.36161+00:00
 -- url     : https://prove2.me/theorems/b86aa0dd-f8de-5d89-82d3-52df2d342fa5

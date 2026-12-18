@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_9d.Thm_CortildKetels2026_pgd_step
 -- name    : CortildKetels2026.pgd_step
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T09:39:14.484363+00:00
 -- url     : https://prove2.me/theorems/5c9d8611-6f33-54ce-ae1c-a91cb959a72b

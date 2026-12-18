@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for EFXBundleCaps.prepareDeepCap
 -- status  : ACCEPTED   (prove)
--- author  : @MahmoudFakhry
+-- author  : @Mahmoud Fakhry
 -- created : 2026-12-17T00:55:48.805482+00:00
 -- url     : https://prove2.me/submissions/8d1986f3-786d-43d9-9e6f-08308be49e20
 

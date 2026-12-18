@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_95.Thm_GlobalTheory_T_generatedBundles_reciprocity_semiPositive
 -- name    : GlobalTheory.T.generatedBundles_reciprocity_semiPositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:40:42.288982+00:00
 -- url     : https://prove2.me/theorems/1a959a50-a40d-5146-ba47-5df2294f25c1

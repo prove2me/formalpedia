@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_96.Thm_GlobalTheory_T_exists_twisted_section_with_deep_root
 -- name    : GlobalTheory.T.exists_twisted_section_with_deep_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:40:12.622829+00:00
 -- url     : https://prove2.me/theorems/2f96c56b-d4d5-56de-82d2-8ed16be4a30b

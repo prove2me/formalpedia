@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_88.Thm_GlobalTheory_doubledEv_form
 -- name    : GlobalTheory.doubledEv_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:36.296729+00:00
 -- url     : https://prove2.me/theorems/9488c326-00e8-5d3a-bf35-9d7a19453450

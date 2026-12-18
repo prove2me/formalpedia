@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3a.Thm_GlobalTheory_T_thetaKeyRule_isUnit_at_bad_level_place
 -- name    : GlobalTheory.T.thetaKeyRule_isUnit_at_bad_level_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:41:58.354072+00:00
 -- url     : https://prove2.me/theorems/313ab4fc-0545-5dd3-922b-311966b6d4e3

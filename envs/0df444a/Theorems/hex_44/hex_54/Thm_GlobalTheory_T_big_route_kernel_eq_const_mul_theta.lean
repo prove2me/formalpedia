@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_54.Thm_GlobalTheory_T_big_route_kernel_eq_const_mul_theta
 -- name    : GlobalTheory.T.big_route_kernel_eq_const_mul_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:21.312581+00:00
 -- url     : https://prove2.me/theorems/4454fdf8-00f1-5347-b118-6b5a386f8b70

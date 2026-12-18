@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_64.Thm_GlobalTheory_T_lift_vector_eq_unit_mul_dilated_flat_datum
 -- name    : GlobalTheory.T.lift_vector_eq_unit_mul_dilated_flat_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:58:04.979485+00:00
 -- url     : https://prove2.me/theorems/f264b624-5c27-5322-8a5f-af3eb3b5a007

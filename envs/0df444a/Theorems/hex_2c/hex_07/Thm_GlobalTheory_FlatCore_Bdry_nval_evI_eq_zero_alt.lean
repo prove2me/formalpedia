@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_07.Thm_GlobalTheory_FlatCore_Bdry_nval_evI_eq_zero_alt
 -- name    : GlobalTheory.FlatCore.Bdry.nval_evI_eq_zero_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:10.221587+00:00
 -- url     : https://prove2.me/theorems/2c07dbbb-3500-51b8-8bbf-e38a46e13602

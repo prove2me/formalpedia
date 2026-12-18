@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a2.Thm_GlobalTheory_ChernWeilLine_locDens_combPot_eq_chernTop
 -- name    : GlobalTheory.ChernWeilLine.locDens_combPot_eq_chernTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:48:16.8909+00:00
 -- url     : https://prove2.me/theorems/47a255a0-46ea-5d96-8037-c8beff40e06e

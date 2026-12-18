@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_db.Thm_GlobalTheory_RealSep_exists_integral_ne_zero
 -- name    : GlobalTheory.RealSep.exists_integral_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:37.809488+00:00
 -- url     : https://prove2.me/theorems/cadb4806-7adf-51c6-b511-0149c354dfbe

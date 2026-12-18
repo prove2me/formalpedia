@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c6.Thm_GlobalTheory_KSExists_cocycle
 -- name    : GlobalTheory.KSExists.cocycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:09:31.822043+00:00
 -- url     : https://prove2.me/theorems/efc66872-ebcd-581a-8a8b-08dae40779c7

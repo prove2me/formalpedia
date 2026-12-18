@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_79.Thm_GlobalTheory_ShFam_Hor_PerChart_exists_periodChart_hodge
 -- name    : GlobalTheory.ShFam.Hor.PerChart.exists_periodChart_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:03:49.919855+00:00
 -- url     : https://prove2.me/theorems/1779ed14-d9d8-5d29-96d4-91fab9793f6b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_22.Thm_BorsukRetracts_isANR_of_isOpen
 -- name    : BorsukRetracts.isANR_of_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-17T13:20:13.376744+00:00
 -- url     : https://prove2.me/theorems/3e22990e-a431-5cec-b6b6-b886909101d0

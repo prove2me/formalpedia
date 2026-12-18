@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_06.Thm_GlobalTheory_formCalculus
 -- name    : GlobalTheory.formCalculus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:38.595488+00:00
 -- url     : https://prove2.me/theorems/ab063e86-0c06-5ece-bd2c-a48b594a869c

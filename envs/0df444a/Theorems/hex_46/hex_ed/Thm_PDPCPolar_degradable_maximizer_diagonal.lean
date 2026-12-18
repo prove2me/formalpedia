@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ed.Thm_PDPCPolar_degradable_maximizer_diagonal
 -- name    : PDPCPolar.degradable_maximizer_diagonal
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:11.749681+00:00
 -- url     : https://prove2.me/theorems/46ed15d7-9701-54c5-9b2a-a81473325c70

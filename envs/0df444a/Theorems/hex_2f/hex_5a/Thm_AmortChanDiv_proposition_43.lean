@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_5a.Thm_AmortChanDiv_proposition_43
 -- name    : AmortChanDiv.proposition_43
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:41.846578+00:00
 -- url     : https://prove2.me/theorems/2f5ad4e8-021f-59ef-818c-76770f4a0c27

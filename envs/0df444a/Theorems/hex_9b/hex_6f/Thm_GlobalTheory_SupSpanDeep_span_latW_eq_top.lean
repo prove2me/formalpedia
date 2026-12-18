@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_6f.Thm_GlobalTheory_SupSpanDeep_span_latW_eq_top
 -- name    : GlobalTheory.SupSpanDeep.span_latW_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:29.861533+00:00
 -- url     : https://prove2.me/theorems/9b6ffbea-ea8e-5bc7-9dae-fe31e5f28b99

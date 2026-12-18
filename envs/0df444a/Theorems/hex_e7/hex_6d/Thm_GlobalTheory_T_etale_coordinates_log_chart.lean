@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6d.Thm_GlobalTheory_T_etale_coordinates_log_chart
 -- name    : GlobalTheory.T.etale_coordinates_log_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:59.0859+00:00
 -- url     : https://prove2.me/theorems/e76dd375-8bdf-5437-9ec6-a816a818a28e

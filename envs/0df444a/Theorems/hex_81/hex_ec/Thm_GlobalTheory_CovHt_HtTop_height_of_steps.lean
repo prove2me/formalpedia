@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_ec.Thm_GlobalTheory_CovHt_HtTop_height_of_steps
 -- name    : GlobalTheory.CovHt.HtTop.height_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:05.55849+00:00
 -- url     : https://prove2.me/theorems/81ec7e71-634a-556b-919e-4e445a520ee4

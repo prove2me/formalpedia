@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_61.Thm_GlobalTheory_PSpaceDeg_chern_mass_hermitian_O_one_projective
 -- name    : GlobalTheory.PSpaceDeg.chern_mass_hermitian_O_one_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:36:18.255762+00:00
 -- url     : https://prove2.me/theorems/80612e04-067b-5951-ab6c-18b6c74c15fe

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_5e.Thm_StationaryBipMatching_fact_2_11
 -- name    : StationaryBipMatching.fact_2_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:30:03.775126+00:00
 -- url     : https://prove2.me/theorems/f75e2625-3432-5d2a-af00-7f1fde489f5c

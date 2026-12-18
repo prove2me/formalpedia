@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ce.Thm_GlobalTheory_FubiniStudyPull_fubiniStudy_pullback_chern_mass_eq_degree
 -- name    : GlobalTheory.FubiniStudyPull.fubiniStudy_pullback_chern_mass_eq_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:05.207164+00:00
 -- url     : https://prove2.me/theorems/82ce15dc-8a7a-500d-a536-aa6c36141384

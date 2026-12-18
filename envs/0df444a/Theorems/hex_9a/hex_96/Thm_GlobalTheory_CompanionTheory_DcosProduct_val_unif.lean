@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_96.Thm_GlobalTheory_CompanionTheory_DcosProduct_val_unif
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.val_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:17.382605+00:00
 -- url     : https://prove2.me/theorems/9a966258-27ba-55d5-bd28-ffe1afd58313

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_95.Thm_GlobalTheory_CompanionTheory_Ar_Plug_exists_geoRead
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.exists_geoRead
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:52.644783+00:00
 -- url     : https://prove2.me/theorems/c0958e52-73c7-57b8-b235-33359de85719

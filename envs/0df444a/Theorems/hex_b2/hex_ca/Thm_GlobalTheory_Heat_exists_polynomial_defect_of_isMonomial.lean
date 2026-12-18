@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_ca.Thm_GlobalTheory_Heat_exists_polynomial_defect_of_isMonomial
 -- name    : GlobalTheory.Heat.exists_polynomial_defect_of_isMonomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:41:10.486159+00:00
 -- url     : https://prove2.me/theorems/b2ca8736-83f2-5ffb-b651-149ce0200105

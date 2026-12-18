@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_f0.Thm_GlobalTheory_HTQuot_exists_representing_family_of_level_structure
 -- name    : GlobalTheory.HTQuot.exists_representing_family_of_level_structure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:22:20.591581+00:00
 -- url     : https://prove2.me/theorems/c4f0f57d-5669-5cbc-b143-682bb28db661

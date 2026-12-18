@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_67.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_SphereMeanLinearBall_7117f54e4715
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_SphereMeanLinearBall_7117f54e4715
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:32:36.737736+00:00
 -- url     : https://prove2.me/theorems/006785a6-20af-54ff-a7e8-4bec5fcaf23e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d9.Thm_GlobalTheory_T_pol_data_witt_frame_decomp
 -- name    : GlobalTheory.T.pol_data_witt_frame_decomp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:23.464729+00:00
 -- url     : https://prove2.me/theorems/dfd9003c-2401-53ea-91bd-89c56b6203b0

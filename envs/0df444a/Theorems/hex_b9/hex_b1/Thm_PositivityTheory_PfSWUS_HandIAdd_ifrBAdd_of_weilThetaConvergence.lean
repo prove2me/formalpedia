@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_b1.Thm_PositivityTheory_PfSWUS_HandIAdd_ifrBAdd_of_weilThetaConvergence
 -- name    : PositivityTheory.PfSWUS.HandIAdd.ifrBAdd_of_weilThetaConvergence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:51.220714+00:00
 -- url     : https://prove2.me/theorems/b9b1e241-32ee-500e-9d93-6bd1f3c0b0b5

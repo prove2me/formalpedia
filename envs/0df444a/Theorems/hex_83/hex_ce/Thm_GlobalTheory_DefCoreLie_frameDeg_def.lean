@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ce.Thm_GlobalTheory_DefCoreLie_frameDeg_def
 -- name    : GlobalTheory.DefCoreLie.frameDeg_def
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:14.744934+00:00
 -- url     : https://prove2.me/theorems/83ced2db-4905-585d-9f48-dfd25ead30fd

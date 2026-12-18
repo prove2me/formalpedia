@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_14.Thm_GlobalTheory_ThetaFac_coinvLe_span_ker
 -- name    : GlobalTheory.ThetaFac.coinvLe_span_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:46.238492+00:00
 -- url     : https://prove2.me/theorems/3d14afa8-5d9d-577b-a3d6-8ff03af5f168

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_a9.Thm_GlobalTheory_RankTwoChern_capDeg_vp_eq_zero
 -- name    : GlobalTheory.RankTwoChern.capDeg_vp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:37:34.357766+00:00
 -- url     : https://prove2.me/theorems/8aa9e8fd-c0e2-54e1-bb10-66c5a2dd6e00

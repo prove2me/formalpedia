@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_53.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_compare
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:15.056943+00:00
 -- url     : https://prove2.me/theorems/0d53dcce-391b-57f2-8e2c-1d962aa5c7a3

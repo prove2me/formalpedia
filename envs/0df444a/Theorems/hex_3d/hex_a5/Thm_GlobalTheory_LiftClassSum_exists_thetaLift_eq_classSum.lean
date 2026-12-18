@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a5.Thm_GlobalTheory_LiftClassSum_exists_thetaLift_eq_classSum
 -- name    : GlobalTheory.LiftClassSum.exists_thetaLift_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:32:35.991638+00:00
 -- url     : https://prove2.me/theorems/3da55b32-0b0c-5c1e-98d6-03b4f7e09e5e

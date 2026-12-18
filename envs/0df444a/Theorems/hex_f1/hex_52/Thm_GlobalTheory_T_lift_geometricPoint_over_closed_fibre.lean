@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_52.Thm_GlobalTheory_T_lift_geometricPoint_over_closed_fibre
 -- name    : GlobalTheory.T.lift_geometricPoint_over_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:02.037428+00:00
 -- url     : https://prove2.me/theorems/f15222cc-1f9b-5d51-a929-59921b7af6d9

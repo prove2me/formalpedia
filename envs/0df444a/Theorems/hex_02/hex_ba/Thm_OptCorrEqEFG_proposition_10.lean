@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ba.Thm_OptCorrEqEFG_proposition_10
 -- name    : OptCorrEqEFG.proposition_10
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:33.28603+00:00
 -- url     : https://prove2.me/theorems/02baf5cc-3cdc-590b-9660-7e2b2e09bb79

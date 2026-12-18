@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_eb.Thm_PositivityTheory_Rg_Sw_Glob_GenGlueH_glueFull
 -- name    : PositivityTheory.Rg.Sw.Glob.GenGlueH.glueFull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:05.061258+00:00
 -- url     : https://prove2.me/theorems/31eb8014-8393-515e-89ba-54ea0a3256f9

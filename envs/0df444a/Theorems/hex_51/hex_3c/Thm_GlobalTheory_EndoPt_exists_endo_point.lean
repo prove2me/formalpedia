@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3c.Thm_GlobalTheory_EndoPt_exists_endo_point
 -- name    : GlobalTheory.EndoPt.exists_endo_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:07:09.425479+00:00
 -- url     : https://prove2.me/theorems/513c333d-79f3-52f8-a5d7-1617812d3263

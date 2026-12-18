@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_9f.Thm_RandQLDPCGV_corollary_3_9
 -- name    : RandQLDPCGV.corollary_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:52.432362+00:00
 -- url     : https://prove2.me/theorems/4b9f2b08-0ac4-5145-9d76-45a083a1a873

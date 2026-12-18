@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_f8.Thm_DepolGaussian_lemma_IV_5
 -- name    : DepolGaussian.lemma_IV_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:08.097072+00:00
 -- url     : https://prove2.me/theorems/90f81978-764e-5feb-8f19-2152824c0ace

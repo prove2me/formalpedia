@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_d0.Thm_PositivityTheory_Rg_BcB_F_LocOk_maximal_pair_is_level
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.maximal_pair_is_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:38:09.767482+00:00
 -- url     : https://prove2.me/theorems/3ad0f3e8-f916-5984-8a21-7e4c006f76b8

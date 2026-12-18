@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_2d.Thm_GlobalTheory_CuspDbl_anisoFamily
 -- name    : GlobalTheory.CuspDbl.anisoFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:18:21.34869+00:00
 -- url     : https://prove2.me/theorems/c42d18d5-463b-5fc9-9ea9-b71b6ce5383e

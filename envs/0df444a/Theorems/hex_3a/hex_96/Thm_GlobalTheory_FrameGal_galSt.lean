@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_96.Thm_GlobalTheory_FrameGal_galSt
 -- name    : GlobalTheory.FrameGal.galSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:17.509682+00:00
 -- url     : https://prove2.me/theorems/3a960b44-1b8e-58c5-9c17-22b506c29960

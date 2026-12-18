@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_47.Thm_GlobalTheory_T_model_base_change_number_field
 -- name    : GlobalTheory.T.model_base_change_number_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:11:58.17291+00:00
 -- url     : https://prove2.me/theorems/8547056d-0b38-516e-a739-a32f4b821e42

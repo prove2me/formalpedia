@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_06.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_CycleSectionChow_5743b5856a51
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_CycleSectionChow_5743b5856a51
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:54:14.015404+00:00
 -- url     : https://prove2.me/theorems/c806ab49-810d-5c79-9af4-3237339bf8e5

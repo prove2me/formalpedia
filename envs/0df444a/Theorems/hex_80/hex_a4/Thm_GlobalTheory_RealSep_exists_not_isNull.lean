@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a4.Thm_GlobalTheory_RealSep_exists_not_isNull
 -- name    : GlobalTheory.RealSep.exists_not_isNull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:08:07.225986+00:00
 -- url     : https://prove2.me/theorems/80a4a245-20b9-5186-b621-6bbc2dd5ef33

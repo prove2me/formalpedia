@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_8a.Thm_GlobalTheory_T_polynomial_theta_kernel_moderate_growth
 -- name    : GlobalTheory.T.polynomial_theta_kernel_moderate_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:49.75258+00:00
 -- url     : https://prove2.me/theorems/e18a7d65-b6b5-509e-8b49-b45623eca244

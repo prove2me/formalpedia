@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_2f.Thm_GlobalTheory_AscFin_BidualLattice_dual_extX
 -- name    : GlobalTheory.AscFin.BidualLattice.dual_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:34.70212+00:00
 -- url     : https://prove2.me/theorems/9f2f59c4-f51b-5847-9aa8-1bfbeba35d5d

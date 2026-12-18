@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_82.Thm_GlobalTheory_HTSheaf_fibLat_preSub_spanSub_le
 -- name    : GlobalTheory.HTSheaf.fibLat_preSub_spanSub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:15:51.647482+00:00
 -- url     : https://prove2.me/theorems/9b824919-6b9f-5546-9aa2-0a717e636d09

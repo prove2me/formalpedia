@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ca.Thm_GlobalTheory_T_short_span_composition_closed
 -- name    : GlobalTheory.T.short_span_composition_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:31.781843+00:00
 -- url     : https://prove2.me/theorems/f8ca6e94-f378-52ec-a0de-988332581b07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e9.Thm_GlobalTheory_T_prime_divisor_integral_subscheme_dimension
 -- name    : GlobalTheory.T.prime_divisor_integral_subscheme_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:26:50.575125+00:00
 -- url     : https://prove2.me/theorems/ffe9af9f-07f4-5cd7-9151-bcb091e3380f

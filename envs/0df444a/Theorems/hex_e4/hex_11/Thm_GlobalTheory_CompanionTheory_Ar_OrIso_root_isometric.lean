@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_11.Thm_GlobalTheory_CompanionTheory_Ar_OrIso_root_isometric
 -- name    : GlobalTheory.CompanionTheory.Ar.OrIso.root_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:15.858824+00:00
 -- url     : https://prove2.me/theorems/e4111939-0989-58ce-ab6e-83476a5b01ae

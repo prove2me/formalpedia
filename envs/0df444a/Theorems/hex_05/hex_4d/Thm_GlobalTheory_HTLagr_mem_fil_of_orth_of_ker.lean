@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4d.Thm_GlobalTheory_HTLagr_mem_fil_of_orth_of_ker
 -- name    : GlobalTheory.HTLagr.mem_fil_of_orth_of_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:45:04.348368+00:00
 -- url     : https://prove2.me/theorems/054deda9-8259-5b9e-97a1-d27e05dbc98c

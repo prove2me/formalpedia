@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_6d.Thm_AtomicOrbitalSim_theorem_2
 -- name    : AtomicOrbitalSim.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:06:34.626115+00:00
 -- url     : https://prove2.me/theorems/106d1481-b5ec-5004-b2a2-96d7c47efc1b

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DimFreeShadow.lemma_5_3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-02T03:32:37.015123+00:00
 -- url     : https://prove2.me/submissions/d41d6f16-a81e-4d74-9c87-b37f7fe2b7f3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_17.hex_00.Def_ShadowTomography_UpperBound_tensorPow

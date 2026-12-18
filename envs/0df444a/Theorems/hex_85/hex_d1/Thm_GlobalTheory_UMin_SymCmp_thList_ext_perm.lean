@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d1.Thm_GlobalTheory_UMin_SymCmp_thList_ext_perm
 -- name    : GlobalTheory.UMin.SymCmp.thList_ext_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:54:52.709258+00:00
 -- url     : https://prove2.me/theorems/85d1bef5-38fb-5043-bf3d-82ccb5694994

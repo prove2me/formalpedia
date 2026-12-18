@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_91.Thm_GlobalTheory_RealMult_isChartFun_unique
 -- name    : GlobalTheory.RealMult.isChartFun_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:52:52.329487+00:00
 -- url     : https://prove2.me/theorems/04910efa-ff0e-5f87-9925-7b56ddfc8746

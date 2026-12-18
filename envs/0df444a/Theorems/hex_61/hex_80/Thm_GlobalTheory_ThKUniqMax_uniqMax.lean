@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_80.Thm_GlobalTheory_ThKUniqMax_uniqMax
 -- name    : GlobalTheory.ThKUniqMax.uniqMax
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:19:47.099733+00:00
 -- url     : https://prove2.me/theorems/61804db0-e05d-523b-bec9-9061792f0b97

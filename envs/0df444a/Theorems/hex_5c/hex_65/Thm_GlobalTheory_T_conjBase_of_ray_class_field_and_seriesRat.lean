@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_65.Thm_GlobalTheory_T_conjBase_of_ray_class_field_and_seriesRat
 -- name    : GlobalTheory.T.conjBase_of_ray_class_field_and_seriesRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:58:55.969506+00:00
 -- url     : https://prove2.me/theorems/5c65234a-c202-5c36-9721-29cb61cd2cec

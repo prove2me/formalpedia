@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_32.Thm_GlobalTheory_Mean4O_OnModel_onModel
 -- name    : GlobalTheory.Mean4O.OnModel.onModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:59.115298+00:00
 -- url     : https://prove2.me/theorems/03324586-665d-586d-ad5d-268d6c9d165e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_60.Thm_IntersubjGPT_lemma_S_6
 -- name    : IntersubjGPT.lemma_S_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:08.419573+00:00
 -- url     : https://prove2.me/theorems/4a606425-2704-5686-a0a4-4707209deb13

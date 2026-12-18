@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_98.Thm_GlobalTheory_FibGlob_integral_local
 -- name    : GlobalTheory.FibGlob.integral_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:15:54.748914+00:00
 -- url     : https://prove2.me/theorems/3698570b-8c50-523e-8cf9-a4912915b467

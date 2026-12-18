@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_0b.Thm_QAdviceGoodCodes_lemma_6_4
 -- name    : QAdviceGoodCodes.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:23.266691+00:00
 -- url     : https://prove2.me/theorems/7a0b48b2-45da-59c5-8c59-1520c66504fa

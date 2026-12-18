@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_db.Thm_QCircuitGrowth_linear_growth_second_proof
 -- name    : QCircuitGrowth.linear_growth_second_proof
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:04.923+00:00
 -- url     : https://prove2.me/theorems/20db4a03-1eae-589d-9d58-2967682f7311

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_09.Thm_GlobalTheory_ExtUnique_IsTorsor_loc
 -- name    : GlobalTheory.ExtUnique.IsTorsor.loc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:36.395528+00:00
 -- url     : https://prove2.me/theorems/9509ec50-b66c-52d3-8cba-95b42ed2f68f

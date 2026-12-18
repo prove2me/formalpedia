@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9c.Thm_GlobalTheory_T_reference_exponent_prime_bound
 -- name    : GlobalTheory.T.reference_exponent_prime_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:12:53.935064+00:00
 -- url     : https://prove2.me/theorems/419c5bb7-88d1-5174-a33e-e09d44eb8a54

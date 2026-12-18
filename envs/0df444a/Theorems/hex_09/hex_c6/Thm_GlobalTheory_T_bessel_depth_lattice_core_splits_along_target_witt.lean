@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c6.Thm_GlobalTheory_T_bessel_depth_lattice_core_splits_along_target_witt
 -- name    : GlobalTheory.T.bessel_depth_lattice_core_splits_along_target_witt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:33.844234+00:00
 -- url     : https://prove2.me/theorems/09c681c8-979f-5296-a2b5-b325ceb56d9f

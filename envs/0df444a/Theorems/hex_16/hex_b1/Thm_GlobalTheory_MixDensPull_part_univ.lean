@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b1.Thm_GlobalTheory_MixDensPull_part_univ
 -- name    : GlobalTheory.MixDensPull.part_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:36:32.52855+00:00
 -- url     : https://prove2.me/theorems/16b154d1-ff29-5fd3-a64c-f9ac86775afc

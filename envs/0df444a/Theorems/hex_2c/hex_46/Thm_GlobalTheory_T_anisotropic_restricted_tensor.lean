@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_46.Thm_GlobalTheory_T_anisotropic_restricted_tensor
 -- name    : GlobalTheory.T.anisotropic_restricted_tensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:05.312649+00:00
 -- url     : https://prove2.me/theorems/2c465d10-af70-5534-bf26-d1a423cf061e

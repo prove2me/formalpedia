@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_b7.Thm_GlobalTheory_T_kernel_rationality_of_reciprocity
 -- name    : GlobalTheory.T.kernel_rationality_of_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:50.934294+00:00
 -- url     : https://prove2.me/theorems/d0b7d765-23b1-5ec8-904c-a430f56e4dd3

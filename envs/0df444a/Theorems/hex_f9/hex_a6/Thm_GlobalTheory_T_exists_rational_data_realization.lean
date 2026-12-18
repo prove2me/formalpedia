@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_a6.Thm_GlobalTheory_T_exists_rational_data_realization
 -- name    : GlobalTheory.T.exists_rational_data_realization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:40:03.940439+00:00
 -- url     : https://prove2.me/theorems/f9a68286-cf35-5bf7-b95f-91bc31bc42ac

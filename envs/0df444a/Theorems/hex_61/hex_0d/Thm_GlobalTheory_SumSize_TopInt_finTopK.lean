@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0d.Thm_GlobalTheory_SumSize_TopInt_finTopK
 -- name    : GlobalTheory.SumSize.TopInt.finTopK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:22:57.152902+00:00
 -- url     : https://prove2.me/theorems/610d1df9-d575-5be5-a2ce-0a70fba34a70

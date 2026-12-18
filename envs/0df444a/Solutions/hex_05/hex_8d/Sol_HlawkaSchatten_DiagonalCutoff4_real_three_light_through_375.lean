@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff4.real_three_light_through_375
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @DavidDenisov
 -- created : 2026-11-28T22:12:56.643683+00:00
 -- url     : https://prove2.me/submissions/6894560a-506e-42f5-ae20-60f102ba6c09
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_13.hex_c9.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_350_to_375
 import Theorems.hex_8f.hex_db.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_light_through_350

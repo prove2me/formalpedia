@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_74.Thm_GlobalTheory_T_arith_variety_model_prime_degree
 -- name    : GlobalTheory.T.arith_variety_model_prime_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:38.408949+00:00
 -- url     : https://prove2.me/theorems/9d745429-f760-51aa-b579-656346d9ee3c

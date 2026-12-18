@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_38.Thm_AutobidShopping_example_2
 -- name    : AutobidShopping.example_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:56.212903+00:00
 -- url     : https://prove2.me/theorems/5738dbc8-c86e-55bf-a5f7-13f248404829

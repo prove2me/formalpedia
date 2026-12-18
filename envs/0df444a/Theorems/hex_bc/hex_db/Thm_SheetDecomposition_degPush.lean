@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_db.Thm_SheetDecomposition_degPush
 -- name    : SheetDecomposition.degPush
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:11.257359+00:00
 -- url     : https://prove2.me/theorems/bcdb5edb-95c0-52c3-8d65-aa35ebdaa06b

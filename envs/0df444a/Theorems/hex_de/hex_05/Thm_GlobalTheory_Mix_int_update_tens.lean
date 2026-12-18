@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_05.Thm_GlobalTheory_Mix_int_update_tens
 -- name    : GlobalTheory.Mix.int_update_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:54.390875+00:00
 -- url     : https://prove2.me/theorems/de05c1cc-067c-56f2-a827-1107c9a1a6e0

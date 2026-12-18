@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_09.Thm_GlobalTheory_T_complete_unramified_residue_lift
 -- name    : GlobalTheory.T.complete_unramified_residue_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:07.78333+00:00
 -- url     : https://prove2.me/theorems/170962b8-4eb5-5a9e-bb99-7ee4747a2a7a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a4.Thm_GlobalTheory_T_config_B_matched_theta_local
 -- name    : GlobalTheory.T.config_B_matched_theta_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:43:40.995049+00:00
 -- url     : https://prove2.me/theorems/f6a4e089-85e5-5571-8a81-3ec5587b5764

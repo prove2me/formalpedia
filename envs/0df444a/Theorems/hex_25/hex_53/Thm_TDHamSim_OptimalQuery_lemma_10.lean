@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_53.Thm_TDHamSim_OptimalQuery_lemma_10
 -- name    : TDHamSim.OptimalQuery.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:08:13.143599+00:00
 -- url     : https://prove2.me/theorems/25535d53-9a37-536c-af42-605efb532a51

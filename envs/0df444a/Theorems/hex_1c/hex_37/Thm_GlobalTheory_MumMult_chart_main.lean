@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_37.Thm_GlobalTheory_MumMult_chart_main
 -- name    : GlobalTheory.MumMult.chart_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:35.306478+00:00
 -- url     : https://prove2.me/theorems/1c37bd2d-101b-571c-9d9f-c22067641eca

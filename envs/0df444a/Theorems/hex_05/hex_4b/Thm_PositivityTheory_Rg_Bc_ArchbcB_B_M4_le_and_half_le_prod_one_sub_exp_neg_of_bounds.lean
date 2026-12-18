@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_4b.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_le_and_half_le_prod_one_sub_exp_neg_of_bounds
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.le_and_half_le_prod_one_sub_exp_neg_of_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:17.01286+00:00
 -- url     : https://prove2.me/theorems/054b6060-16bb-528e-aa6d-e45a495f3d61

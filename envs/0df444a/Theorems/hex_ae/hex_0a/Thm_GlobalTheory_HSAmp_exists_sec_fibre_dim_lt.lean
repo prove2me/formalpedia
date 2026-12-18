@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_0a.Thm_GlobalTheory_HSAmp_exists_sec_fibre_dim_lt
 -- name    : GlobalTheory.HSAmp.exists_sec_fibre_dim_lt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:35:36.022906+00:00
 -- url     : https://prove2.me/theorems/ae0a8f60-d05e-5cb6-8667-497b6a460f1a

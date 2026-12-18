@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7a.Thm_GlobalTheory_BigNZ_exists_integral_ne_zero
 -- name    : GlobalTheory.BigNZ.exists_integral_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:53:11.5726+00:00
 -- url     : https://prove2.me/theorems/6e7a9a73-6cba-5633-95c1-8d8f080115ca

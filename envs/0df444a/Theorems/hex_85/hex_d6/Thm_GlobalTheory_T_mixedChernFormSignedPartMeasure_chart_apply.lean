@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d6.Thm_GlobalTheory_T_mixedChernFormSignedPartMeasure_chart_apply
 -- name    : GlobalTheory.T.mixedChernFormSignedPartMeasure_chart_apply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:04:38.140929+00:00
 -- url     : https://prove2.me/theorems/85d6f9a5-23a0-5cdc-b5e2-f00672012704

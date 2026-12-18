@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_51.Thm_GlobalTheory_RatInvTheta_thetaSum_rat_inv
 -- name    : GlobalTheory.RatInvTheta.thetaSum_rat_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:56:57.401628+00:00
 -- url     : https://prove2.me/theorems/c15108cd-4ab6-51df-9d67-97a629074907

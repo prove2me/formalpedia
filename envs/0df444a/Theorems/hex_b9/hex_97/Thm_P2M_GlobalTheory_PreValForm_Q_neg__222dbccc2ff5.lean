@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_97.Thm_P2M_GlobalTheory_PreValForm_Q_neg__222dbccc2ff5
 -- name    : P2M_GlobalTheory_PreValForm_Q_neg__222dbccc2ff5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:42:24.930041+00:00
 -- url     : https://prove2.me/theorems/b9978c3f-fd30-5fa7-87c5-765bd028cb4f

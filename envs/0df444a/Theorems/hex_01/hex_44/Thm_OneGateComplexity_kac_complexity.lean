@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_44.Thm_OneGateComplexity_kac_complexity
 -- name    : OneGateComplexity.kac_complexity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:21.629535+00:00
 -- url     : https://prove2.me/theorems/01448be7-3af9-584d-8592-13d52021af85

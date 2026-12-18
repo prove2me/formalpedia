@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_1f.Thm_GlobalTheory_TripleDarboux_exists_transport_isWeil
 -- name    : GlobalTheory.TripleDarboux.exists_transport_isWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:01:28.579397+00:00
 -- url     : https://prove2.me/theorems/761f7d71-6f62-5001-9f4a-d9495b5ea74d

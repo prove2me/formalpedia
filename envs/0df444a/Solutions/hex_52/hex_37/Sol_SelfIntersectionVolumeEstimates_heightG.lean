@@ -1,0 +1,59 @@
+-- Prove2me | solution 1 for SelfIntersectionVolumeEstimates.heightG
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T12:04:43.719894+00:00
+-- url     : https://prove2.me/submissions/4a06f621-3434-4a87-8170-6142f1e7e926
+
+import Mathlib
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_8c.hex_f3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CovolXOfCovol
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_e2.hex_ca.Def_Development_AbelianVarietyTheory_Definitions_Divisors_WellChosen
+import Definitions.hex_b0.hex_6e.Def_Development_AbelianVarietyTheory_Definitions_Divisors_BudgetAt
+import Definitions.hex_0d.hex_28.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GrothendieckDeformation_ff6b09ea23de3379
+import Definitions.hex_12.hex_d1.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactificationBis_b38c45fba9756034
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_63.hex_41.Def_Development_AutomorphicSpectrum_Definitions_GlobalGeometry_ModelSmall
+import Definitions.hex_1c.hex_23.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsCarryingSectionOrdersStatement
+import Definitions.hex_5e.hex_89.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CarryingSectionIntegralFrameStatement
+import Definitions.hex_cd.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ShortOfInputsStatement
+import Definitions.hex_92.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricOfPublishedInputsStatement
+import Definitions.hex_ad.hex_67.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BudgetOfSizeAndWeightStatement
+import Definitions.hex_42.hex_36.Def_Development_WeilBound_CoreStatements_NefModelVolumes_TwoLtHalfFinrank
+import Definitions.hex_73.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReferenceWeightOfDeepGoodStatement
+import Definitions.hex_45.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HostBoundHoldsStatement
+import Definitions.hex_7d.hex_39.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightBoundHoldsStatement
+import Definitions.hex_70.hex_4c.Def_Development_WeilBound_CoreStatements_NefModelVolumes_HeightG
+import Theorems.hex_5c.hex_2f.Thm_Formalism_FourierDecayAlt_P_CapelliCoordinates_Sup_lie
+import Theorems.hex_ab.hex_0f.Thm_Formalism_FourierDecayAlt_P_NFx3_ks
+import Theorems.hex_9f.hex_09.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hF
+import Theorems.hex_fa.hex_47.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hX
+import Theorems.hex_dc.hex_e6.Thm_GlobalTheory_AnValPh1_hX
+import Theorems.hex_ce.hex_5b.Thm_GlobalTheory_CovHt_HtTopG_height_of_steps
+import Theorems.hex_05.hex_b0.Thm_GlobalTheory_FrameBiextId_hF
+import Theorems.hex_c4.hex_97.Thm_GlobalTheory_FrameBiextId_hX
+import Theorems.hex_c0.hex_ce.Thm_GlobalTheory_T_budget_of_size_and_weight
+import Theorems.hex_e6.hex_01.Thm_GlobalTheory_T_carrying_section_integral_frame
+import Theorems.hex_f4.hex_bb.Thm_GlobalTheory_T_exists_carrying_section_orders
+import Theorems.hex_d8.hex_8c.Thm_GlobalTheory_T_geometric_of_published_inputs
+import Theorems.hex_d0.hex_a5.Thm_GlobalTheory_T_host_bound_holds
+import Theorems.hex_d0.hex_3d.Thm_GlobalTheory_T_reference_weight_of_deep_good
+import Theorems.hex_cb.hex_7c.Thm_GlobalTheory_T_short_of_inputs
+import Theorems.hex_11.hex_28.Thm_GlobalTheory_T_weight_bound_holds
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.CovTop GlobalTheory.BigTop
+open SelfIntersectionVolumeEstimates
+set_option maxHeartbeats 1000000
+namespace SelfIntersectionVolumeEstimates
+theorem _root_.solution : SelfIntersectionVolumeEstimates.VolInputs → GlobalTheory.CovTop.HypothesesX → GlobalTheory.Published.GrothendieckDeformation → GlobalTheory.HSCore.Quoted → Hypotheses2 → GlobalTheory.CovHt.HypothesesH → GlobalTheory.CompanionTheory.Ar.Plug.DeepStR → DeepGood → Size → Deg → FlatDeg → Height :=
+  fun hSB hX hGD hQ hP hH hD hG hS hDg hF => GlobalTheory.CovHt.HtTopG.height_of_steps hSB hP hG hS hDg (GlobalTheory.T.short_of_inputs hP hG hS hF) (GlobalTheory.T.geometric_of_published_inputs hX hGD hQ hP hH.sieg hX.ks hX.lie hG hS) (GlobalTheory.T.carrying_section_integral_frame (GlobalTheory.T.reference_weight_of_deep_good hP hG hS hF) (GlobalTheory.T.exists_carrying_section_orders hP hH hG hS hF)) (GlobalTheory.T.budget_of_size_and_weight GlobalTheory.T.host_bound_holds GlobalTheory.T.weight_bound_holds hS) hD
+end SelfIntersectionVolumeEstimates

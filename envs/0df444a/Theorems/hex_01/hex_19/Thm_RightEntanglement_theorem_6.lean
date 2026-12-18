@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_19.Thm_RightEntanglement_theorem_6
 -- name    : RightEntanglement.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:00.886333+00:00
 -- url     : https://prove2.me/theorems/01194923-15dd-5a8b-9690-4925a5377906

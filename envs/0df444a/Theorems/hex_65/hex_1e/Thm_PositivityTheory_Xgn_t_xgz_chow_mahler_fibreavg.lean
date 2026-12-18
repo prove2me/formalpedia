@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_1e.Thm_PositivityTheory_Xgn_t_xgz_chow_mahler_fibreavg
 -- name    : PositivityTheory.Xgn.t_xgz_chow_mahler_fibreavg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:23.099493+00:00
 -- url     : https://prove2.me/theorems/651e1a52-da3e-5717-8c18-37ac4a1a3d5b

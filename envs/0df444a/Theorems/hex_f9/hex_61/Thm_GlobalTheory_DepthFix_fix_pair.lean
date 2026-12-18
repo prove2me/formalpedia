@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_61.Thm_GlobalTheory_DepthFix_fix_pair
 -- name    : GlobalTheory.DepthFix.fix_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:45.012573+00:00
 -- url     : https://prove2.me/theorems/f961e41e-2b65-53ec-bc94-cdcc9ae2d470

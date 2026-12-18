@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_92.Thm_Gambini2026_lem_polynomial
 -- name    : Gambini2026.lem_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:25:35.281456+00:00
 -- url     : https://prove2.me/theorems/ec923b7f-74b7-52f6-b0d2-8560f9f87d75

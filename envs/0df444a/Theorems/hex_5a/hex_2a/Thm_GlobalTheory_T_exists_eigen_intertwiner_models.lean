@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_2a.Thm_GlobalTheory_T_exists_eigen_intertwiner_models
 -- name    : GlobalTheory.T.exists_eigen_intertwiner_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:17:49.403529+00:00
 -- url     : https://prove2.me/theorems/5a2a1252-a808-5d8e-9158-44792de77ef2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_cf.Thm_GlobalTheory_PairCovGen_exists_map
 -- name    : GlobalTheory.PairCovGen.exists_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:57.039102+00:00
 -- url     : https://prove2.me/theorems/99cfa571-6020-5966-9188-202299f70c75

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_35.Thm_GlobalTheory_HSApp_exists_cusp_value_le_phi_of_hilbertSamuel_alt
 -- name    : GlobalTheory.HSApp.exists_cusp_value_le_phi_of_hilbertSamuel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:09.987233+00:00
 -- url     : https://prove2.me/theorems/40358eb5-23cb-503a-9196-b44a0c9424d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d6.Thm_GlobalTheory_ArchLim_tendsto_curv_eigMetAt
 -- name    : GlobalTheory.ArchLim.tendsto_curv_eigMetAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:48:12.500537+00:00
 -- url     : https://prove2.me/theorems/73d6bef9-33ba-5a40-bafb-4daf91be7c17

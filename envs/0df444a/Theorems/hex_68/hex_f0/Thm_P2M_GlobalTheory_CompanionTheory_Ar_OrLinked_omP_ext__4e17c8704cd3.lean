@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f0.Thm_P2M_GlobalTheory_CompanionTheory_Ar_OrLinked_omP_ext__4e17c8704cd3
 -- name    : P2M_GlobalTheory_CompanionTheory_Ar_OrLinked_omP_ext__4e17c8704cd3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:12:05.839963+00:00
 -- url     : https://prove2.me/theorems/68f04956-61ce-5a6b-8a22-262b63665903

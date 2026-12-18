@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_17.Thm_GlobalTheory_SiegChart_exists_local_cone
 -- name    : GlobalTheory.SiegChart.exists_local_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:49.326603+00:00
 -- url     : https://prove2.me/theorems/5e174540-2418-5a3b-a80e-babc974c82f2

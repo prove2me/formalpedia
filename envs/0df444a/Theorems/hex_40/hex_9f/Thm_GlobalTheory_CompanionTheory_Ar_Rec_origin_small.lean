@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_Rec_origin_small
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.origin_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:02.944836+00:00
 -- url     : https://prove2.me/theorems/409fffca-f9f9-5775-869c-fe0cb8eca985

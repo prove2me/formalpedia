@@ -49437,8 +49437,8 @@
 {"parent": "CertRandQROM.lemma_4_1_local_stability", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_flipOn", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_4_3_reprogramming", "child": "CertRandQROM_queryNorm", "via": ["solution", "statement"]}
-{"parent": "CertRandQROM.lemma_5_2_code_family", "child": "CertRandQROM_code", "via": ["statement"]}
-{"parent": "CertRandQROM.lemma_5_2_code_family", "child": "TFNPRom_IsListRecoverable", "via": ["statement"]}
+{"parent": "CertRandQROM.lemma_5_2_code_family", "child": "CertRandQROM_code", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.lemma_5_2_code_family", "child": "TFNPRom_IsListRecoverable", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_7_3_low_entropy_heavy", "child": "CertRandQROM_Event3", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_7_3_low_entropy_heavy", "child": "ErasureQTanner_noisyProb", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_7_4_no_heavy_correct", "child": "CertRandQROM_Event2", "via": ["solution", "statement"]}
@@ -49449,11 +49449,11 @@
 {"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event1", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event2", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM.lemma_7_7_events", "child": "CertRandQROM_Event3", "via": ["solution", "statement"]}
-{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_Event1", "via": ["statement"]}
-{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_biasP", "via": ["statement"]}
-{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_code", "via": ["statement"]}
-{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CommitOpen_Benign_Model", "via": ["statement"]}
-{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "ErasureQTanner_noisyProb", "via": ["statement"]}
+{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_Event1", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_biasP", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CertRandQROM_code", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "CommitOpen_Benign_Model", "via": ["solution", "statement"]}
+{"parent": "CertRandQROM.theorem_7_1_certifiable_min_entropy", "child": "ErasureQTanner_noisyProb", "via": ["solution", "statement"]}
 {"parent": "CertRandQROM_Event1", "child": "CertRandQROM_accProb", "via": ["statement"]}
 {"parent": "CertRandQROM_Event1", "child": "CommitOpen_Benign_Model", "via": ["statement"]}
 {"parent": "CertRandQROM_Event2", "child": "CertRandQROM_IsCorrect", "via": ["statement"]}

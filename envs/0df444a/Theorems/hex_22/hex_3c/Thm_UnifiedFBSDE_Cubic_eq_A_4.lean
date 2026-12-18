@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_3c.Thm_UnifiedFBSDE_Cubic_eq_A_4
 -- name    : UnifiedFBSDE.Cubic.eq_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-09T08:17:08.78799+00:00
 -- url     : https://prove2.me/theorems/223c7105-2950-4e6f-a271-d2cde75a5f76

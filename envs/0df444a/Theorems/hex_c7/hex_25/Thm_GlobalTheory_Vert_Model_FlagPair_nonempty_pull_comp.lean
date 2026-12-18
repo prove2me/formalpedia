@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_25.Thm_GlobalTheory_Vert_Model_FlagPair_nonempty_pull_comp
 -- name    : GlobalTheory.Vert.Model.FlagPair.nonempty_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:19:41.360724+00:00
 -- url     : https://prove2.me/theorems/c725f96b-a792-5e67-9793-6efd3c2d441c

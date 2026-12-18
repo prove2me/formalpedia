@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_54.Thm_GlobalTheory_BdFib_torusExt_of_fibAt
 -- name    : GlobalTheory.BdFib.torusExt_of_fibAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:47.896105+00:00
 -- url     : https://prove2.me/theorems/6b541e45-aa78-5ffa-a2d2-42c8a5d796aa

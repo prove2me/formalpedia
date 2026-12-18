@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_64.Thm_AdessoEoF_eq_S68
 -- name    : AdessoEoF.eq_S68
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:42.900484+00:00
 -- url     : https://prove2.me/theorems/046477b1-72df-52b7-bd15-723663fa8943

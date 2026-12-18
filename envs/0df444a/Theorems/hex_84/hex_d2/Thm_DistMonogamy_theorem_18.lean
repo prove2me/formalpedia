@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d2.Thm_DistMonogamy_theorem_18
 -- name    : DistMonogamy.theorem_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:49:08.803628+00:00
 -- url     : https://prove2.me/theorems/84d21a94-5af8-57af-bb2d-ed428a426520

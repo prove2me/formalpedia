@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_82.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArchimedeanInputsImply
+-- name    : Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArchimedeanInputsImply
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-18T09:24:15.575687+00:00
+-- url     : https://prove2.me/theorems/825a95ff-37f0-5f8c-b80e-9151976e8e4d
+-- title:
+--   Archimedean Inputs Imply
+-- statement:
+--   Definitions and structural lemmas for Archimedean Inputs Imply, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/ArchimedeanInputsImply.lean
+
+import Mathlib
+import Definitions.hex_53.hex_b7.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RowRatW
+import Definitions.hex_dd.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesCoverExistsIff_7eb5d24567d9e698
+import Definitions.hex_21.hex_77.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_BesselFormsTrivialNeBot
+import Definitions.hex_ed.hex_72.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8
+import Definitions.hex_96.hex_4e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece
+import Definitions.hex_18.hex_f3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelEisensteinSimplePoleOfDoublingMethod_eea702fa33a2d0b6
+import Definitions.hex_f7.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitarySchrodinger_b1606ba69d90bc85
+import Definitions.hex_21.hex_63.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemConnectedComponentOfOneOfPos
+import Definitions.hex_38.hex_28.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PrincipalIdealSt
+import Definitions.hex_11.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ImportsBis
+import Definitions.hex_9e.hex_24.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OfClassification
+import Definitions.hex_2a.hex_02.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowsFinDimLink
+import Definitions.hex_1c.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselFrameTranslatedPerpOfIsFrame
+import Definitions.hex_14.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MassRatioAllUnramifiedCmFields
+import Definitions.hex_58.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DiscreteSeriesThreeOfHyp
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.LiteralAutomorphy
+namespace GlobalTheory
+end GlobalTheory
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_30.Thm_GlobalTheory_MixRec_exists_extension
 -- name    : GlobalTheory.MixRec.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:03:04.428798+00:00
 -- url     : https://prove2.me/theorems/7730b209-2f9e-5525-b87f-645cfd942929

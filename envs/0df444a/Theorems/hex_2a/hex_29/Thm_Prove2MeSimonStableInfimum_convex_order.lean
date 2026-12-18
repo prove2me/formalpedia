@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_29.Thm_Prove2MeSimonStableInfimum_convex_order
 -- name    : Prove2MeSimonStableInfimum.convex_order
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:44:06.719485+00:00
 -- url     : https://prove2.me/theorems/2a2907a5-fe5d-5f8f-9654-772ff3df685d

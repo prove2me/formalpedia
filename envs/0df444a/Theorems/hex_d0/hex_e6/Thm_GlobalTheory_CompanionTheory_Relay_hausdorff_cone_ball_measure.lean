@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_e6.Thm_GlobalTheory_CompanionTheory_Relay_hausdorff_cone_ball_measure
 -- name    : GlobalTheory.CompanionTheory.Relay.hausdorff_cone_ball_measure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:40:33.021097+00:00
 -- url     : https://prove2.me/theorems/d0e6cc93-d006-52fb-bc44-9f26865cc575

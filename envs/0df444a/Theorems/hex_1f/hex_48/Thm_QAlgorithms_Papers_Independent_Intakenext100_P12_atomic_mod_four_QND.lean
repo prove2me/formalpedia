@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_48.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_atomic_mod_four_QND
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.atomic_mod_four_QND
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T00:11:59.991666+00:00
 -- url     : https://prove2.me/theorems/1f483f3c-c416-4677-ac85-db2f518df274

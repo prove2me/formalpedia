@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_3e.Thm_GlobalTheory_BigOn_Exp_TwConj_twOne_of_steps
 -- name    : GlobalTheory.BigOn.Exp.TwConj.twOne_of_steps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:53.623594+00:00
 -- url     : https://prove2.me/theorems/5d3e89b5-9310-547a-a990-57b49d3bb775

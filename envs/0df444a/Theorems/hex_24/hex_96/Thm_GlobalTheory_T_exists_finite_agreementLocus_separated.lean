@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_96.Thm_GlobalTheory_T_exists_finite_agreementLocus_separated
 -- name    : GlobalTheory.T.exists_finite_agreementLocus_separated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:53:33.157132+00:00
 -- url     : https://prove2.me/theorems/24960259-0b94-54b2-9422-94f13351c020

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_5d.Thm_IntersubjGPT_example_4
 -- name    : IntersubjGPT.example_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:31.436571+00:00
 -- url     : https://prove2.me/theorems/a05dc809-9d8b-52e8-ad8c-d2c629d3f77f

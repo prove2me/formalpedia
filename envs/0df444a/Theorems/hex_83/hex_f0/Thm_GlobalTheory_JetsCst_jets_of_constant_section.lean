@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_f0.Thm_GlobalTheory_JetsCst_jets_of_constant_section
 -- name    : GlobalTheory.JetsCst.jets_of_constant_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:38:16.109833+00:00
 -- url     : https://prove2.me/theorems/83f0ff63-ca2b-59a7-8ff4-758103195052

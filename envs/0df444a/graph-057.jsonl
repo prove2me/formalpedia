@@ -51774,7 +51774,7 @@
 {"parent": "GlobalTheory.T.test_height_bound", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_HeckeSectionsIsotropicCommutatorPairingPower", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.test_height_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.test_height_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.test_height_bound", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["statement"]}
+{"parent": "GlobalTheory.T.test_height_bound", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.test_height_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestHeightBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.test_height_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_DeRhamFormTraceProjectionFormulaStatement", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_KaehlerOneFormsToExtensionDeRhamMulSelf", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_01.Thm_DiffusionBanner_myerson_price_truthful
 -- name    : DiffusionBanner.myerson_price_truthful
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:32:22.594219+00:00
 -- url     : https://prove2.me/theorems/d101ec45-3621-5b91-8f23-e0319f688dad

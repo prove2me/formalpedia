@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_5e.Thm_MixedTomoReduction_lemma_5_8
 -- name    : MixedTomoReduction.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:18.945085+00:00
 -- url     : https://prove2.me/theorems/6b5e90f2-51eb-589f-bf2e-3e3d519b0382

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_32.Thm_GlobalTheory_T_polarized_data_integral_identity
 -- name    : GlobalTheory.T.polarized_data_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:45.236685+00:00
 -- url     : https://prove2.me/theorems/c632f6f4-f6e5-5520-abad-088e19a7c72d

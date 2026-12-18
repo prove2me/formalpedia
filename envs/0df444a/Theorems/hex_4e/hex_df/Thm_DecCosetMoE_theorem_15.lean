@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_df.Thm_DecCosetMoE_theorem_15
 -- name    : DecCosetMoE.theorem_15
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:49:35.014576+00:00
 -- url     : https://prove2.me/theorems/4edf1503-8c8b-511c-86c8-6ef9a6fe7520

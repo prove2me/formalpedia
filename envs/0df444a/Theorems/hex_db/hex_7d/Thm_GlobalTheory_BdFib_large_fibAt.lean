@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7d.Thm_GlobalTheory_BdFib_large_fibAt
 -- name    : GlobalTheory.BdFib.large_fibAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:21.570705+00:00
 -- url     : https://prove2.me/theorems/db7d72d5-17eb-597b-8551-9c9d2bcd9e87

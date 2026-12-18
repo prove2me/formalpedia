@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_d8.Thm_GlobalTheory_NormExact_IsExact_norm_eq
 -- name    : GlobalTheory.NormExact.IsExact.norm_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:41:35.349709+00:00
 -- url     : https://prove2.me/theorems/1dd8bd18-5ed0-5445-baf5-1b26f5fec9ad

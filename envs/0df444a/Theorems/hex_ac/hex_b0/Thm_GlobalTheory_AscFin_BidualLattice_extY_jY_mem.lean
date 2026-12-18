@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_b0.Thm_GlobalTheory_AscFin_BidualLattice_extY_jY_mem
 -- name    : GlobalTheory.AscFin.BidualLattice.extY_jY_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:04.661095+00:00
 -- url     : https://prove2.me/theorems/acb0cac5-8966-5398-b1f1-52c9f475a9ce

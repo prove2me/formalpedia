@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_7c.Thm_CompanionTheory_PfDual_trivLocusFlat
 -- name    : CompanionTheory.PfDual.trivLocusFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:56:47.671619+00:00
 -- url     : https://prove2.me/theorems/df7ccf9e-c67c-5e88-8939-ae767e6ced4e

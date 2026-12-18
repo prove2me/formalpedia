@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_ed.Thm_SymQStab_CK_balancedCKBounded
 -- name    : SymQStab.CK.balancedCKBounded
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-11T09:05:03.887418+00:00
 -- url     : https://prove2.me/theorems/eeed590b-9c29-5a50-a1c6-3ef37f2d2f65

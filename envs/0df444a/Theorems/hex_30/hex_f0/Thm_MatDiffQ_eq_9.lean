@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_f0.Thm_MatDiffQ_eq_9
 -- name    : MatDiffQ.eq_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:26.735114+00:00
 -- url     : https://prove2.me/theorems/30f06a93-5c26-55b3-914e-b6401a27e82e

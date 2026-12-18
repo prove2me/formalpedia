@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_ea.Thm_ShadowIncapacity_remark_S10
 -- name    : ShadowIncapacity.remark_S10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:35.708422+00:00
 -- url     : https://prove2.me/theorems/ccea87bf-cda4-5fc6-aec6-01f9a2e62eec

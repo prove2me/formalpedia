@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_b4.Thm_GlobalTheory_TripleDarboux_exists_reading
 -- name    : GlobalTheory.TripleDarboux.exists_reading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:01:37.795478+00:00
 -- url     : https://prove2.me/theorems/c3b4c542-16c3-53c3-b24b-12bad00314eb

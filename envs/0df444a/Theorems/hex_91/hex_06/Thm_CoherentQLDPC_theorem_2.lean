@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_06.Thm_CoherentQLDPC_theorem_2
 -- name    : CoherentQLDPC.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:17.08774+00:00
 -- url     : https://prove2.me/theorems/9106c740-226f-5016-8f39-74b9fa3aff05

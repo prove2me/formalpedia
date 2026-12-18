@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_29.Thm_GlobalTheory_CurvInterp_hodgeLocal
 -- name    : GlobalTheory.CurvInterp.hodgeLocal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:21.616808+00:00
 -- url     : https://prove2.me/theorems/07299ee3-9ca2-5dee-a0df-3f09c546f493

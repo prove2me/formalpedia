@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_68.Thm_GlobalTheory_T_triple_polynomial_local_functionals
 -- name    : GlobalTheory.T.triple_polynomial_local_functionals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:00:39.196187+00:00
 -- url     : https://prove2.me/theorems/6768bdb0-ca45-5cef-948f-c66bc8921866

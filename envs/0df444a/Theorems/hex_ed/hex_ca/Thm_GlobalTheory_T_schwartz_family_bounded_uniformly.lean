@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ca.Thm_GlobalTheory_T_schwartz_family_bounded_uniformly
 -- name    : GlobalTheory.T.schwartz_family_bounded_uniformly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:55.061932+00:00
 -- url     : https://prove2.me/theorems/edca750a-4541-5e99-8655-be35809aec1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_f5.Thm_AdvFaultPCP_lemma_3_5
 -- name    : AdvFaultPCP.lemma_3_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:46.707362+00:00
 -- url     : https://prove2.me/theorems/1df5fdb2-33ce-5cb4-986f-a9fde2d1125b

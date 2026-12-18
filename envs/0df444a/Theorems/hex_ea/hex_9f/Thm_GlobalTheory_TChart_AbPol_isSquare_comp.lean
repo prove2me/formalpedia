@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9f.Thm_GlobalTheory_TChart_AbPol_isSquare_comp
 -- name    : GlobalTheory.TChart.AbPol.isSquare_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:41.689353+00:00
 -- url     : https://prove2.me/theorems/ea9fe4bf-8c74-5186-9be0-562d5df843e0

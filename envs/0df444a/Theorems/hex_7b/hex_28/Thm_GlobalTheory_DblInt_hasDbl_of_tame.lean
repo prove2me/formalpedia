@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_28.Thm_GlobalTheory_DblInt_hasDbl_of_tame
 -- name    : GlobalTheory.DblInt.hasDbl_of_tame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:09:03.007562+00:00
 -- url     : https://prove2.me/theorems/7b289e3d-306b-5416-9634-01e88e027745

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_a2.Thm_GlobalTheory_CompanionTheory_Ar_CmpBundK_bund
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpBundK.bund
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:20:27.10355+00:00
 -- url     : https://prove2.me/theorems/b0a2bd08-b64d-51d9-9d8e-190c463ff9bb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_24.Thm_GlobalTheory_T_torus_extension_open_locus
 -- name    : GlobalTheory.T.torus_extension_open_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:41.001483+00:00
 -- url     : https://prove2.me/theorems/8f24dbab-b8b5-5fbf-8742-ae61c2702af1

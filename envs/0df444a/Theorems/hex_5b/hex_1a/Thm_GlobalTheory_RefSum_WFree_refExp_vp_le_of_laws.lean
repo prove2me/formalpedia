@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_1a.Thm_GlobalTheory_RefSum_WFree_refExp_vp_le_of_laws
 -- name    : GlobalTheory.RefSum.WFree.refExp_vp_le_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:42.677888+00:00
 -- url     : https://prove2.me/theorems/5b1a839d-d9be-548a-90e7-fd94eeed4c71

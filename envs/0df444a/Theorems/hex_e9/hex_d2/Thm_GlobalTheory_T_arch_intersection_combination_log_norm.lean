@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d2.Thm_GlobalTheory_T_arch_intersection_combination_log_norm
 -- name    : GlobalTheory.T.arch_intersection_combination_log_norm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:03:21.787814+00:00
 -- url     : https://prove2.me/theorems/e9d25846-c7c1-58f2-a154-d9cb25f98338

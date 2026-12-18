@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_91.Thm_GlobalTheory_T_conjugate_base_of_reciprocity
 -- name    : GlobalTheory.T.conjugate_base_of_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:52:42.246673+00:00
 -- url     : https://prove2.me/theorems/d1919e47-a366-5f3d-8853-2b897f4c3922

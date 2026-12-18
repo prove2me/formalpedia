@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_69.Thm_GlobalTheory_T_exists_qW_automorphism_eighthPower_lattice_labels
 -- name    : GlobalTheory.T.exists_qW_automorphism_eighthPower_lattice_labels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:00.837089+00:00
 -- url     : https://prove2.me/theorems/7869d381-c951-5a99-b86f-848cc4212831

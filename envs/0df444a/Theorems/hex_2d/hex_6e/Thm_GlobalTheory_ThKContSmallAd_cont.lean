@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_6e.Thm_GlobalTheory_ThKContSmallAd_cont
 -- name    : GlobalTheory.ThKContSmallAd.cont
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:08:14.059507+00:00
 -- url     : https://prove2.me/theorems/2d6e3e81-d74e-56bc-92af-02f3d02460b4

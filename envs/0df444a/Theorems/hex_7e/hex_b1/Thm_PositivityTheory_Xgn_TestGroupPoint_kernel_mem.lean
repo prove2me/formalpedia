@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_b1.Thm_PositivityTheory_Xgn_TestGroupPoint_kernel_mem
 -- name    : PositivityTheory.Xgn.TestGroupPoint.kernel_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:58.646137+00:00
 -- url     : https://prove2.me/theorems/7eb1b851-3d63-5f82-bcf6-8bde222eaac3

@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_86.hex_48.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionPointsDefinedOverSubfieldAbelianModel
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionPointsDefinedOverSubfieldAbelianModel
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-18T00:52:33.155076+00:00
+-- url     : https://prove2.me/theorems/86480b6f-4dbe-5bfe-b1a8-f18087108e02
+-- title:
+--   Torsion Points Defined Over Subfield Abelian Model
+-- statement:
+--   Definitions and structural lemmas for Torsion Points Defined Over Subfield Abelian Model, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TorsionPointsDefinedOverSubfieldAbelianModel.lean
+
+import Mathlib
+import Definitions.hex_44.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SepAtBIff
+import Definitions.hex_08.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPolAV
+import Definitions.hex_33.hex_25.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_RigidifiedSymmetricKernelTrivialDescendFieldExt
+import Definitions.hex_10.hex_10.Def_Development_AbelianVarietyTheory_Proofs_HeightProofs_IsRigTransport
+import Definitions.hex_66.hex_00.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsIsCoordPtLocal
+import Definitions.hex_2d.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_DegenerationProofs_IsCoordPtFibre
+import Definitions.hex_1d.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionIsoOfGroupPullbackGeneric
+import Definitions.hex_11.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DefOverOfFiniteOrbit
+import Definitions.hex_22.hex_cc.Def_Development_AbelianVarietyTheory_Proofs_AbelianSchemeLawProofs_AbelianSchemeLawsUnconditional
+import Definitions.hex_be.hex_d8.Def_Development_AbelianVarietyTheory_Proofs_ModuliProofs_IsAbelianSchemeOfIsGrpPullback
+import Definitions.hex_38.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_ThetaFamilyOrigin_IsThetaPtOverOfSubsingleton
+import Definitions.hex_9f.hex_db.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionCoordinatesScalarMulSubfieldValuedStatement
+import Definitions.hex_69.hex_e7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PolAVPointDefinedOverOfCoordsProportionalStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZH GlobalTheory.Poinc GlobalTheory.UPoinc GlobalTheory.TorRef
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.USep
+namespace GlobalTheory.USep
+end GlobalTheory.USep
+
+

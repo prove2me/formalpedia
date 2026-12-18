@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9b.Thm_TDHamSim_QueryOptimal_Supplement_lemma_14
 -- name    : TDHamSim.QueryOptimal.Supplement.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T18:13:49.401979+00:00
 -- url     : https://prove2.me/theorems/099b4ea9-33ea-4329-80a7-3bd6eaa311a7

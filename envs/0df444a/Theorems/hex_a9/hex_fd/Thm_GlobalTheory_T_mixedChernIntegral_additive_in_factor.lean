@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_fd.Thm_GlobalTheory_T_mixedChernIntegral_additive_in_factor
 -- name    : GlobalTheory.T.mixedChernIntegral_additive_in_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:20.936525+00:00
 -- url     : https://prove2.me/theorems/a9fdbba7-5656-57de-a541-59585a5af231

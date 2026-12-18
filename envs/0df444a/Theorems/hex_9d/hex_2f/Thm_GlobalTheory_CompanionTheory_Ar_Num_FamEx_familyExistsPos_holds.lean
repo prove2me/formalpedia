@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_2f.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_familyExistsPos_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.familyExistsPos_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:01.981865+00:00
 -- url     : https://prove2.me/theorems/9d2fbffc-3a23-55d4-b6a8-afe58f89e796

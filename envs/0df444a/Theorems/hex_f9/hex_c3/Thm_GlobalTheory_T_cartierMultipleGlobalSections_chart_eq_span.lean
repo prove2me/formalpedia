@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_c3.Thm_GlobalTheory_T_cartierMultipleGlobalSections_chart_eq_span
 -- name    : GlobalTheory.T.cartierMultipleGlobalSections_chart_eq_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:33:27.605697+00:00
 -- url     : https://prove2.me/theorems/f9c3fce6-f3e6-5b07-af3d-4279d1233a96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_f3.Thm_GlobalTheory_T_term_volume_class_sum
 -- name    : GlobalTheory.T.term_volume_class_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:17.963366+00:00
 -- url     : https://prove2.me/theorems/f9f329d0-8c94-50a1-9324-bd0b2e6846f6

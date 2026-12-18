@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f2.Thm_GlobalTheory_BdFib_abLe_chart
 -- name    : GlobalTheory.BdFib.abLe_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:19.688643+00:00
 -- url     : https://prove2.me/theorems/27f2dfef-b64b-5c5f-a3f0-31053cc9e963

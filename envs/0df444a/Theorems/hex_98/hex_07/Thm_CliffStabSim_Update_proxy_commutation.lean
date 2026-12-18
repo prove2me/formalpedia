@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_07.Thm_CliffStabSim_Update_proxy_commutation
 -- name    : CliffStabSim.Update.proxy_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:35.458481+00:00
 -- url     : https://prove2.me/theorems/98078f52-d115-5cc5-af0f-298b12f018a8

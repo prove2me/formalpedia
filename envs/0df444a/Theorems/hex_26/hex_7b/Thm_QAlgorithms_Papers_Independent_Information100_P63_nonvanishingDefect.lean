@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7b.Thm_QAlgorithms_Papers_Independent_Information100_P63_nonvanishingDefect
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.nonvanishingDefect
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:45:18.522629+00:00
 -- url     : https://prove2.me/theorems/267b0fa7-7a93-42f1-ad0d-ea2fe5f1ed42

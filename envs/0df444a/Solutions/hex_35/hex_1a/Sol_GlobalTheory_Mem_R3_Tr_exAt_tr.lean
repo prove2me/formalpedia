@@ -1,0 +1,79 @@
+-- Prove2me | solution 1 for GlobalTheory.Mem.R3.Tr.exAt_tr
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T12:15:30.547749+00:00
+-- url     : https://prove2.me/submissions/39a167f5-7979-4391-8342-2c543a895a58
+
+import Mathlib
+import Definitions.hex_0b.hex_3d.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RealIoX
+import Definitions.hex_c9.hex_fc.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_GoodPartEq
+import Theorems.hex_2a.hex_fe.Thm_GlobalTheory_Mem_R3_Tr_pTh_eq
+import Theorems.hex_cc.hex_21.Thm_GlobalTheory_Mem_R3_Tr_pThF_eq
+import Theorems.hex_22.hex_e9.Thm_Formalism_FrobeniusOrbits_Final_real
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.TH NumberField IsDedekindDomain Formalism.L2.Theta Formalism.L2.DIV Formalism.L2.Indef Formalism.IndefR Formalism.IndefR.Links
+open Formalism.IndefR.Mult Formalism.IndefR.Datum Formalism.IndefR.Lev Formalism.L2.Pj Formalism.L2.Host
+open GlobalTheory GlobalTheory.Mem GlobalTheory.Mem.R3 GlobalTheory.Mem.R3.Tr
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+variable {B : Base} {C : Cols B} {a : Late B C} (b : Late B C) {G : Type} [Group G] [Fintype G] {Pl0 I0 T : Type}
+variable {Ks : Type} [Field Ks] [NumberField Ks] [iK : Algebra Ks a.D.what₂.LL]
+set_option linter.style.haveILetI false
+variable {A : FamIn a.D.what₂.LL G Pl0 T a.D.R.m} {R : RealDat a.D A Ks} {F : Face a.D A}
+set_option maxHeartbeats 800000
+namespace GlobalTheory.Mem.R3.Tr
+set_option maxHeartbeats 4000000 in
+theorem _root_.solution (h : R.ExAt) : letI := alg b iK; (real b R).ExAt := by
+  set_option backward.isDefEq.lazyProjDelta false in
+  letI := alg b iK
+  constructor
+  case ItY => (((try
+    delta
+      RealDat.chain_vY RealDat.models_HE RealDat.thP_vP RealDat.cw_ItX RealDat.cw_ItY RealDat.chain_vX IsStepVecOf
+      RealDat.models_HW RealDat.EEat RealDat.ex_ItX RealDat.ex_ItY RealDat3.full_P RealDat3.full_X
+      WeilFull.RealAtO WeilFull.SphInertAtO RealDat3.full_Y RealDat3.in_tie RealDat.thP_pt_theta IsThPVecOf
+      RealDat.thP_ωP RealDat.PItX RealDat.PItY RealDat.chain_ptX RealDat.chain_ptY IsThetaAt IsVacO
+      RealDat.chain_ωX RealDat.chain_ωY RealDat.Wall Mult.goodPart RealDat.fam_tie); ((
+      (try rewrite [mult_eq a b])
+      (try rewrite [thetaFun_eq a b])
+      (try rewrite [vacuum_eq a b])
+      (try rewrite [placeModel_eq a b])
+      (try rewrite [itW_eq a b])
+      (try rewrite [pairSetup_eq a b])
+      (try rewrite [inertTie_eq a b])
+      (try rewrite [famTie_eq a b])
+      (try rewrite [weilDatum_eq a b])
+      (try rewrite [weilFull_eq a b]))); (exact (h.ItY))))
+  case ItX => (((try
+    delta
+      RealDat.chain_vY RealDat.models_HE RealDat.thP_vP RealDat.cw_ItX RealDat.cw_ItY RealDat.chain_vX IsStepVecOf
+      RealDat.models_HW RealDat.EEat RealDat.ex_ItX RealDat.ex_ItY RealDat3.full_P RealDat3.full_X
+      WeilFull.RealAtO WeilFull.SphInertAtO RealDat3.full_Y RealDat3.in_tie RealDat.thP_pt_theta IsThPVecOf
+      RealDat.thP_ωP RealDat.PItX RealDat.PItY RealDat.chain_ptX RealDat.chain_ptY IsThetaAt IsVacO
+      RealDat.chain_ωX RealDat.chain_ωY RealDat.Wall Mult.goodPart RealDat.fam_tie); ((
+      (try rewrite [mult_eq a b])
+      (try rewrite [thetaFun_eq a b])
+      (try rewrite [vacuum_eq a b])
+      (try rewrite [placeModel_eq a b])
+      (try rewrite [itW_eq a b])
+      (try rewrite [pairSetup_eq a b])
+      (try rewrite [inertTie_eq a b])
+      (try rewrite [famTie_eq a b])
+      (try rewrite [weilDatum_eq a b])
+      (try rewrite [weilFull_eq a b]))); (exact (h.ItX))))
+  case ioY => ((exact ((cast (congrArg (fun m : type_of% (@MultT a.D) => ∀ t k, k + 1 < a.D.R.m → ∃ y, pIoYW (@m) R t k y) (multT_eq b a)) (((by (exact (h.ioY)))))))))
+  case ioX => ((exact ((cast (congrArg (fun m : type_of% (@MultT a.D) => ∀ t, ∃ y, pIoXW (@m) R t y) (multT_eq b a)) (((by (exact (h.ioX)))))))))
+  case Th => ((exact ((cast (congrArg (fun p : type_of% R.PTh => ∀ t, ∃ y, p t y) (pTh_eq b R)) (((by (exact (h.Th)))))))))
+  case ioP => exact (by with_unfolding_all exact (h.ioP :))
+  case thF => ((exact ((cast (congrArg (fun p : type_of% R.PThF => ∀ i t, ∃ y, p i t y) (pThF_eq b R)) (((by (exact (h.thF)))))))))
+  case thG => (exact (h.thG))
+end GlobalTheory.Mem.R3.Tr

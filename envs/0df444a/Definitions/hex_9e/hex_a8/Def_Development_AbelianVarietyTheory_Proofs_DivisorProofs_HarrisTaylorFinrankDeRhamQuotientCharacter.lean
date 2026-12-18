@@ -1,0 +1,42 @@
+-- Prove2me | Definitions.hex_9e.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorFinrankDeRhamQuotientCharacter
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorFinrankDeRhamQuotientCharacter
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-18T05:06:00.101674+00:00
+-- url     : https://prove2.me/theorems/9ea89626-4977-5ea0-b3db-6a422ed5be26
+-- title:
+--   Harris Taylor Finrank De Rham Quotient Character
+-- statement:
+--   Definitions and structural lemmas for Harris Taylor Finrank De Rham Quotient Character, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HarrisTaylorFinrankDeRhamQuotientCharacter.lean
+
+import Mathlib
+import Definitions.hex_56.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrysActApply
+import Definitions.hex_b1.hex_c4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_QActMSubAlgebraMap
+import Definitions.hex_85.hex_fa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FirstDeRhamHomologyProjectiveOverTensorIntegers
+import Definitions.hex_05.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeFirstDeRhamStructure
+import Definitions.hex_7c.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRelativeDimensionAbelianVarietyField
+import Definitions.hex_e3.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankFirstDeRhamHomologyHodgeFiltrationOfField
+import Definitions.hex_fc.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharpolyLaEqPowStatement
+import Definitions.hex_43.hex_92.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankJointWeightSpaceEqOfCharpolyStatement
+import Definitions.hex_50.hex_96.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FinrankWeightSpaceProjectiveTensorEqStatement
+import Definitions.hex_d3.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeightSpaceTensorRingHomFinrankPosStatement
+import Definitions.hex_eb.hex_da.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharpolyDeRhamHomologyEndomorphismEqMapLadicStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.UPel.Sm GlobalTheory.Cris GlobalTheory.DeRham
+open scoped TensorProduct
+noncomputable section
+namespace GlobalTheory.HTRank
+end GlobalTheory.HTRank
+
+

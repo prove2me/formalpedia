@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0b.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_weyl_commutation
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.weyl_commutation
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:49:23.263034+00:00
 -- url     : https://prove2.me/theorems/960b67bf-d40a-4832-89b5-b34005ee69d3

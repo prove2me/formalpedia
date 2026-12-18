@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_cb.Thm_GlobalTheory_Mum_canon_isBiRig
 -- name    : GlobalTheory.Mum.canon_isBiRig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:14.98593+00:00
 -- url     : https://prove2.me/theorems/18cbdb10-38e0-5ee6-9654-37560ac7c74a

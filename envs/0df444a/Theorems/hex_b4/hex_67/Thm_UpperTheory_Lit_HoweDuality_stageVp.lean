@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_67.Thm_UpperTheory_Lit_HoweDuality_stageVp
 -- name    : UpperTheory.Lit.HoweDuality.stageVp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:35:57.12894+00:00
 -- url     : https://prove2.me/theorems/b4674be2-48ca-5b77-9eca-34567b702a43

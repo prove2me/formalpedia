@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1a.Thm_GlobalTheory_T_detTwistedFrame_operatorIdentity_denominator
 -- name    : GlobalTheory.T.detTwistedFrame_operatorIdentity_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:36.936262+00:00
 -- url     : https://prove2.me/theorems/d31ab486-b06a-577e-a423-d6a65b4a072b

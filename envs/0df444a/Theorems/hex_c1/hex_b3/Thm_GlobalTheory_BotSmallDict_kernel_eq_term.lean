@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_b3.Thm_GlobalTheory_BotSmallDict_kernel_eq_term
 -- name    : GlobalTheory.BotSmallDict.kernel_eq_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:38:08.334214+00:00
 -- url     : https://prove2.me/theorems/c1b3512e-ff36-5da8-933f-5285b18d6d83

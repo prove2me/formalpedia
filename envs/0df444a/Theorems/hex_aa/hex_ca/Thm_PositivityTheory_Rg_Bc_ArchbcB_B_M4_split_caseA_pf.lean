@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_ca.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_split_caseA_pf
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.split_caseA_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:56.324473+00:00
 -- url     : https://prove2.me/theorems/aaca1cf0-a10a-5c63-bafd-8b413aa5a0bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e7.Thm_GlobalTheory_CompanionTheory_HCCusp_bd_of_casimir
 -- name    : GlobalTheory.CompanionTheory.HCCusp.bd_of_casimir
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:16:31.604641+00:00
 -- url     : https://prove2.me/theorems/7be798ab-7fe9-5e3e-8a52-8bbfa6c44595

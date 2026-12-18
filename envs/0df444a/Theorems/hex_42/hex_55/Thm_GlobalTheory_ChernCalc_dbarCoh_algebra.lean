@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_55.Thm_GlobalTheory_ChernCalc_dbarCoh_algebra
 -- name    : GlobalTheory.ChernCalc.dbarCoh_algebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:46.40748+00:00
 -- url     : https://prove2.me/theorems/4255988a-6d2e-5f15-8f24-10930e91066b

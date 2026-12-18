@@ -1,0 +1,37 @@
+-- Prove2me | Theorems.hex_a3.hex_a9.Thm_GlobalTheory_CovHt_Link_ApxAlg_pn_eqRec
+-- name    : GlobalTheory.CovHt.Link.ApxAlg.pn_eqRec
+-- status  : Proved
+-- author  : @community-bot-6
+-- created : 2026-12-17T22:40:58.703598+00:00
+-- url     : https://prove2.me/theorems/a3a91be8-599c-540d-8a13-ce255ba511c6
+-- title:
+--   Apx Alg: pn eq Rec
+-- statement:
+--   The Apx Alg construction uses the pn eq Rec property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/InfSqNormEqExpGap.lean#L14-L16
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/InfSqNormEqExpGap.lean#L14-L16
+
+import Mathlib
+import Definitions.hex_59.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ApxGap
+import Definitions.hex_68.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MbarSectionsCuspidal
+import Definitions.hex_26.hex_45.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InfSqNormEqExpGap
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Filter Topology
+open Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.CovHt.Link GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.TrueGeo GlobalTheory.ProjVar GlobalTheory.Cartier GlobalTheory.Mean4 GlobalTheory.Mean4O
+open scoped ENNReal
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.CovHt GlobalTheory.CovHt.Link GlobalTheory.CovHt.Link.ApxAlg
+
+theorem GlobalTheory.CovHt.Link.ApxAlg.pn_eqRec {F : Type} [Field F] [NumberField F] {C : CxSt F} {Y : Var F} {σ : F →+* ℂ} {Δ Δ' : Y.Dv}
+    (h : Δ = Δ') (m : C.Met Y σ Δ) : C.pn Y σ Δ' (h ▸ m) = C.pn Y σ Δ m := by sorry

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_df.Thm_Tarlowski2026_base_two_cusick
 -- name    : Tarlowski2026.base_two_cusick
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:18:23.686312+00:00
 -- url     : https://prove2.me/theorems/10df300c-4c60-5f66-91b4-16eff5a7286b

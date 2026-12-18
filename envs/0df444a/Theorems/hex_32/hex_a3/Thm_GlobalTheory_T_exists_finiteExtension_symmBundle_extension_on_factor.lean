@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_a3.Thm_GlobalTheory_T_exists_finiteExtension_symmBundle_extension_on_factor
 -- name    : GlobalTheory.T.exists_finiteExtension_symmBundle_extension_on_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:27.884542+00:00
 -- url     : https://prove2.me/theorems/32a386ea-18ed-5a14-b93b-4cfc595d2c95

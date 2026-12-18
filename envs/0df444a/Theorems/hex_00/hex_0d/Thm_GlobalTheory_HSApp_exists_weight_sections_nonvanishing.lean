@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0d.Thm_GlobalTheory_HSApp_exists_weight_sections_nonvanishing
 -- name    : GlobalTheory.HSApp.exists_weight_sections_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:22.773119+00:00
 -- url     : https://prove2.me/theorems/000d6297-d48d-59c2-b75d-9ead20bd4ef2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_fb.Thm_GlobalTheory_VacStabNonSplit_fixesVac
 -- name    : GlobalTheory.VacStabNonSplit.fixesVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:28.727311+00:00
 -- url     : https://prove2.me/theorems/49fb4f9b-3926-5b4b-a7b4-c71d59f375af

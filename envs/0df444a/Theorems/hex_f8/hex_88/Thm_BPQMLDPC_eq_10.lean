@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_88.Thm_BPQMLDPC_eq_10
 -- name    : BPQMLDPC.eq_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:17.830844+00:00
 -- url     : https://prove2.me/theorems/f8882ad4-ed58-5e45-88b4-3b978aa85521

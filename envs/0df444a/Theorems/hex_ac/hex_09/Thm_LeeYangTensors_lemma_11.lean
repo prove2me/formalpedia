@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_09.Thm_LeeYangTensors_lemma_11
 -- name    : LeeYangTensors.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:47.357611+00:00
 -- url     : https://prove2.me/theorems/ac0956c6-1084-59cb-b290-0f7ada5ef1b8

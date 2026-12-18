@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_87.Thm_GlobalTheory_T_isSeesawHermitianTriple_gridSquare_of_standing
 -- name    : GlobalTheory.T.isSeesawHermitianTriple_gridSquare_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:24:19.84148+00:00
 -- url     : https://prove2.me/theorems/1987eb06-132d-51e2-a819-d1e15c19d274

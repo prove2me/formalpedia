@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e4.Thm_RealTsirelson_theorem_12
 -- name    : RealTsirelson.theorem_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:07.813939+00:00
 -- url     : https://prove2.me/theorems/cee4258b-f368-5ef0-a22e-316b456df8fc

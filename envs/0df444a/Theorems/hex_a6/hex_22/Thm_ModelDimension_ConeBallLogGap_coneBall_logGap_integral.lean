@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_22.Thm_ModelDimension_ConeBallLogGap_coneBall_logGap_integral
 -- name    : ModelDimension.ConeBallLogGap.coneBall_logGap_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:39.077363+00:00
 -- url     : https://prove2.me/theorems/a6225bfa-04a1-566d-af3c-0d03e9dc3e3b

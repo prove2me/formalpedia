@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_74.Thm_GlobalTheory_T_flagCell_coords_bijective_onto_chart_prod
 -- name    : GlobalTheory.T.flagCell_coords_bijective_onto_chart_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:38.705089+00:00
 -- url     : https://prove2.me/theorems/057444e7-1beb-5f7e-b337-d2be90def766

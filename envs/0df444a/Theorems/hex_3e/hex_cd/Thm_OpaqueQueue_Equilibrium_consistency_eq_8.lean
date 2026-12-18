@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_cd.Thm_OpaqueQueue_Equilibrium_consistency_eq_8
 -- name    : OpaqueQueue.Equilibrium.consistency_eq_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:15:56.526062+00:00
 -- url     : https://prove2.me/theorems/3ecd01e3-13f2-4833-88f0-b80d5819c925

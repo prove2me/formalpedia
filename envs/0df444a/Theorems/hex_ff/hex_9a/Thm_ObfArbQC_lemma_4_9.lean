@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_9a.Thm_ObfArbQC_lemma_4_9
 -- name    : ObfArbQC.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:15.356491+00:00
 -- url     : https://prove2.me/theorems/ff9a6989-c6a6-5fea-b6c8-097be6eea2d0

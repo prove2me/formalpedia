@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_1f.Thm_GlobalTheory_T_l2_dbar_local_chart_estimate
 -- name    : GlobalTheory.T.l2_dbar_local_chart_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:50.087835+00:00
 -- url     : https://prove2.me/theorems/d61fcf6b-b633-5494-9278-5b407f1352a4

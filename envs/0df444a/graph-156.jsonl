@@ -83011,7 +83011,7 @@
 {"parent": "GlobalTheory.RowTieRead.rhs_zero", "child": "Formalism_LocalToGlobal_IndefiniteReal_IsMultMapUnivZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowTieRead.rhs_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsHermPosChainRealEndSpaceTuple", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.RowTieRead.rhs_zero", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_WeakCompatibilityOfRealRowSideAdelicChain", "via": ["solution", "statement"]}
-{"parent": "LL_Decomp327a.delay_partial_sums", "child": "LL_Decomp327a_delayTerm", "via": ["statement"]}
+{"parent": "LL_Decomp327a.delay_partial_sums", "child": "LL_Decomp327a_delayTerm", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelCone.cone_integral_zero_vars_lt_top", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_LintegralSiegelConeInvModulusLtTopWeilStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelCone.cone_integral_zero_vars_lt_top", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsSmoothModerateOfIsAutFunSm_10e9c0855567bdca", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.SiegelCone.cone_integral_zero_vars_lt_top", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__WeilThetaConvergence_fa24687589fc1f8b", "via": ["solution", "statement"]}

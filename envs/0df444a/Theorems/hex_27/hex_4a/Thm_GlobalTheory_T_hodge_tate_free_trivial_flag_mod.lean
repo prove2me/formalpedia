@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4a.Thm_GlobalTheory_T_hodge_tate_free_trivial_flag_mod
 -- name    : GlobalTheory.T.hodge_tate_free_trivial_flag_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:10.718391+00:00
 -- url     : https://prove2.me/theorems/274a51e9-84df-5f58-96cd-04bdf9c14b58

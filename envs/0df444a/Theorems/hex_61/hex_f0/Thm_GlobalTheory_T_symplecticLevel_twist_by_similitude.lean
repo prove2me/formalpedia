@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_f0.Thm_GlobalTheory_T_symplecticLevel_twist_by_similitude
 -- name    : GlobalTheory.T.symplecticLevel_twist_by_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:58:27.578064+00:00
 -- url     : https://prove2.me/theorems/61f0e1f7-bfb9-5aca-acd1-1715b284446e

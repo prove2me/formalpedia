@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_3b.Thm_UpperTheory_TP_brEx
 -- name    : UpperTheory.TP.brEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:16.841317+00:00
 -- url     : https://prove2.me/theorems/723bcb75-d2fa-5f4a-b135-028dedd41c38

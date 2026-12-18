@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_78.Thm_GlobalTheory_EvZeroUniq_main
 -- name    : GlobalTheory.EvZeroUniq.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:00:52.00466+00:00
 -- url     : https://prove2.me/theorems/d678e11e-a48b-5521-a41e-ca74b0e6dcca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1d.Thm_RoulletRioul2026_prop_sym
 -- name    : RoulletRioul2026.prop_sym
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T17:17:23.113587+00:00
 -- url     : https://prove2.me/theorems/281d349f-cccd-5544-a2a9-04f81d07c172

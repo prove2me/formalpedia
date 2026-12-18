@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d5.Thm_GlobalTheory_ThK_ThetaKV_theta_sum_intertw
 -- name    : GlobalTheory.ThK.ThetaKV.theta_sum_intertw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:29.377355+00:00
 -- url     : https://prove2.me/theorems/9bd5ecf1-532d-58eb-8760-180e5f12d002

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_1c.Thm_GlobalTheory_NormRatio_wcoef_fock
 -- name    : GlobalTheory.NormRatio.wcoef_fock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:49.808532+00:00
 -- url     : https://prove2.me/theorems/2d1c9be7-b0ab-58cb-a5b1-989c79cd3bd7

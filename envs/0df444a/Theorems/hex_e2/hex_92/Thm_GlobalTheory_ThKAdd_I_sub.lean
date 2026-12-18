@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_92.Thm_GlobalTheory_ThKAdd_I_sub
 -- name    : GlobalTheory.ThKAdd.I_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:58:19.173311+00:00
 -- url     : https://prove2.me/theorems/e2926a86-3ac5-51b2-92a9-925cbc5d8a2c

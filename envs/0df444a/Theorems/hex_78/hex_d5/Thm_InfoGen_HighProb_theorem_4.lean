@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d5.Thm_InfoGen_HighProb_theorem_4
 -- name    : InfoGen.HighProb.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:28:09.346775+00:00
 -- url     : https://prove2.me/theorems/78d58bc5-b5c5-40eb-b8ea-0544935e081e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_9d.Thm_GlobalTheory_CxForm_DbarLocStokes_integral_dbar_fn_mul_eq_zero
 -- name    : GlobalTheory.CxForm.DbarLocStokes.integral_dbar_fn_mul_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:38.227862+00:00
 -- url     : https://prove2.me/theorems/479d39de-0043-5281-8ca0-6cba4c1d1e01

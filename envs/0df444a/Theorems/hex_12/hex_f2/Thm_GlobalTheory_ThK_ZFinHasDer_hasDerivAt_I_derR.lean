@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_f2.Thm_GlobalTheory_ThK_ZFinHasDer_hasDerivAt_I_derR
 -- name    : GlobalTheory.ThK.ZFinHasDer.hasDerivAt_I_derR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:50:11.208481+00:00
 -- url     : https://prove2.me/theorems/12f2e2d8-d4ca-5919-adaf-c68817f0552a

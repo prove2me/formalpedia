@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_c2.Thm_ConstTimeSurgeryHGP_proposition_8
 -- name    : ConstTimeSurgeryHGP.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:25.760123+00:00
 -- url     : https://prove2.me/theorems/39c2e3e6-f2be-574c-a14f-a3a8ea411406

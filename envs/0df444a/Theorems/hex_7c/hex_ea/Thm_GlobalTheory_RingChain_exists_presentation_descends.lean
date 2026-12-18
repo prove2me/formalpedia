@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_ea.Thm_GlobalTheory_RingChain_exists_presentation_descends
 -- name    : GlobalTheory.RingChain.exists_presentation_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:35.299426+00:00
 -- url     : https://prove2.me/theorems/7cea8a61-5ee2-52cf-ab4e-b97ea820290d

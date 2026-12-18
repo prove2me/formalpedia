@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9b.Thm_GlobalTheory_T_zarhinBundle_rigidified_symmetric
 -- name    : GlobalTheory.T.zarhinBundle_rigidified_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:00:22.42493+00:00
 -- url     : https://prove2.me/theorems/419bf173-5f69-5415-a808-27210d91339f

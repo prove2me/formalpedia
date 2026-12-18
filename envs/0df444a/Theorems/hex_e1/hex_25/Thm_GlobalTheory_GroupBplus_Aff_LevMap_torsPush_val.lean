@@ -1,0 +1,48 @@
+-- Prove2me | Theorems.hex_e1.hex_25.Thm_GlobalTheory_GroupBplus_Aff_LevMap_torsPush_val
+-- name    : GlobalTheory.GroupBplus.Aff.LevMap.torsPush_val
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-18T01:32:14.293856+00:00
+-- url     : https://prove2.me/theorems/e1251393-cc1f-5517-9412-2bdbddaa8df5
+-- title:
+--   Lev Map: tors Push val
+-- statement:
+--   The Lev Map construction uses the tors Push val property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LevelStructureDivisibilityMap.lean#L36-L37
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LevelStructureDivisibilityMap.lean#L36-L37
+
+import Mathlib
+import Definitions.hex_3a.hex_e0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsMulVal
+import Definitions.hex_82.hex_93.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteHopfPointsSeparateStatement
+import Definitions.hex_46.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelStructureLocalPointsStatement
+import Definitions.hex_a2.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TorsionPairingFunctorialStatement
+import Definitions.hex_52.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalPointSection
+import Definitions.hex_8a.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGlobalOfLocalPrime
+import Definitions.hex_f1.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LevelStructureDivisibilityMap
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory Limits AlgebraicGeometry MonoidalCategory CartesianMonoidalCategory MonObj NumberField WithConv
+open scoped TensorProduct
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.PDiv GlobalTheory.PDivGroup GlobalTheory.PerfdLat GlobalTheory.GroupBplus GlobalTheory.GroupBplus.Aff
+open Coalgebra Bialgebra
+open GlobalTheory.DeRham (spOver spOver_comp)
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.GroupBplus GlobalTheory.GroupBplus.Aff GlobalTheory.GroupBplus.Aff.LevMap
+variable {R : Type} [CommRing R] {G : Over (Sp R)} [GrpObj G] [IsCommMonObj G]
+variable {N N' : ℕ} (h : N ∣ N') (f : G ⟶ G) [IsMonHom f]
+
+theorem GlobalTheory.GroupBplus.Aff.LevMap.torsPush_val {B : Type} [CommRing B] [Algebra R B] (z : Tors G N B) :
+    (torsPush h f z).1 = z.1 ≫ f := by sorry
+
+attribute [defeq] GlobalTheory.GroupBplus.Aff.LevMap.torsPush_val

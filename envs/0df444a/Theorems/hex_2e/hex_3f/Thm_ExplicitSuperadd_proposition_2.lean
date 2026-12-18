@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_3f.Thm_ExplicitSuperadd_proposition_2
 -- name    : ExplicitSuperadd.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:05.622166+00:00
 -- url     : https://prove2.me/theorems/2e3fab34-6a6d-53d4-9d9c-9eb79125ee23

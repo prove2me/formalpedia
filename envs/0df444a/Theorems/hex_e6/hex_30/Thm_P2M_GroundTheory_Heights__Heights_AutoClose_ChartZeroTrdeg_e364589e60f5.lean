@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_30.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ChartZeroTrdeg_e364589e60f5
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ChartZeroTrdeg_e364589e60f5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:29:32.617516+00:00
 -- url     : https://prove2.me/theorems/e630aed8-5f72-5957-bffd-647438d91970

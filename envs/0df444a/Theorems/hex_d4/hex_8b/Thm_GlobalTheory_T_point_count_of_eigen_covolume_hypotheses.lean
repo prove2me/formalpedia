@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_8b.Thm_GlobalTheory_T_point_count_of_eigen_covolume_hypotheses
 -- name    : GlobalTheory.T.point_count_of_eigen_covolume_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:33:53.654481+00:00
 -- url     : https://prove2.me/theorems/d48b85a2-c974-57bd-b9be-c0c1195ec0a6

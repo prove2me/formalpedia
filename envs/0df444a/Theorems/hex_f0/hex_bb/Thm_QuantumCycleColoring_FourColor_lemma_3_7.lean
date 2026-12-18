@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_bb.Thm_QuantumCycleColoring_FourColor_lemma_3_7
 -- name    : QuantumCycleColoring.FourColor.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:00:10.036727+00:00
 -- url     : https://prove2.me/theorems/f0bbe731-996d-4ddd-9e12-52890e80a037

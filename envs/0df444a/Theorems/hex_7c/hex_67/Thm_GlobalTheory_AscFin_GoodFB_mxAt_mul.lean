@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_67.Thm_GlobalTheory_AscFin_GoodFB_mxAt_mul
 -- name    : GlobalTheory.AscFin.GoodFB.mxAt_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:43.094812+00:00
 -- url     : https://prove2.me/theorems/7c67b4ab-5567-52b7-98ef-b4f8b7792be6

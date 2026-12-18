@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_b8.Thm_ShortPathDequant_theorem_4_5
 -- name    : ShortPathDequant.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:22:03.084922+00:00
 -- url     : https://prove2.me/theorems/b4b825bd-4368-53a4-9de5-f323933543a9

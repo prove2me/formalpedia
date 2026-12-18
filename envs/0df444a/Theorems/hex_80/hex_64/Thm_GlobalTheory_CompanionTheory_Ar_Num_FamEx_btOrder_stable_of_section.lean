@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_64.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_btOrder_stable_of_section
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.btOrder_stable_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:04.13302+00:00
 -- url     : https://prove2.me/theorems/806451bb-d933-557d-92f2-865ec94e01a9

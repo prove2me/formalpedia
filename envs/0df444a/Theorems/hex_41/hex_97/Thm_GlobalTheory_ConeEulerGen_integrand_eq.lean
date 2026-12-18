@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_97.Thm_GlobalTheory_ConeEulerGen_integrand_eq
 -- name    : GlobalTheory.ConeEulerGen.integrand_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:00:03.841327+00:00
 -- url     : https://prove2.me/theorems/41972bd6-4f48-561e-b4bd-18776f87b41e

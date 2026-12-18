@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ec.Thm_GlobalTheory_SquareComm_commutesWith_all
 -- name    : GlobalTheory.SquareComm.commutesWith_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:28:41.937232+00:00
 -- url     : https://prove2.me/theorems/d4ec77f1-8b22-5d27-a70d-7a57d05a1034

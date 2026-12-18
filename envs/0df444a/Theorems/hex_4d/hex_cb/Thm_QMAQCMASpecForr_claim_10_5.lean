@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_cb.Thm_QMAQCMASpecForr_claim_10_5
 -- name    : QMAQCMASpecForr.claim_10_5
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:44:05.349642+00:00
 -- url     : https://prove2.me/theorems/4dcb5f45-7be2-52c2-817f-3de1f7a4e893

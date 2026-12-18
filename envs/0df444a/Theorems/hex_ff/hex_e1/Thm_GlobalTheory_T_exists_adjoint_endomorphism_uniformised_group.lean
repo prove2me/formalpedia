@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e1.Thm_GlobalTheory_T_exists_adjoint_endomorphism_uniformised_group
 -- name    : GlobalTheory.T.exists_adjoint_endomorphism_uniformised_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:56:19.445252+00:00
 -- url     : https://prove2.me/theorems/ffe156d1-f4ab-5b38-bbbd-2d375f4db19d

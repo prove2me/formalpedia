@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_6e.Thm_GlobalTheory_UPel_HT_siegPre_actPB_pullback
 -- name    : GlobalTheory.UPel.HT.siegPre_actPB_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:04.508509+00:00
 -- url     : https://prove2.me/theorems/376e66f5-3cba-5812-b36e-d1b9d5cf3055

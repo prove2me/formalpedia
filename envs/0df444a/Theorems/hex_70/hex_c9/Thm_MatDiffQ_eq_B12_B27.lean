@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_c9.Thm_MatDiffQ_eq_B12_B27
 -- name    : MatDiffQ.eq_B12_B27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:30:30.998643+00:00
 -- url     : https://prove2.me/theorems/70c925b7-fcf2-58b1-bbb6-3d8dafa9f354

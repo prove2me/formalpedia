@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_22.Thm_SharpQCap_eq_45
 -- name    : SharpQCap.eq_45
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:14:42.137368+00:00
 -- url     : https://prove2.me/theorems/0e222553-bc9e-56b0-a371-2825705ee1e3

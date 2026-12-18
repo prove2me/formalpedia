@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_59.Thm_GlobalTheory_T_weight_match_pow_mul_cuspidal
 -- name    : GlobalTheory.T.weight_match_pow_mul_cuspidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:52:25.534479+00:00
 -- url     : https://prove2.me/theorems/e25998a8-c53c-526a-a372-3e96ee620230

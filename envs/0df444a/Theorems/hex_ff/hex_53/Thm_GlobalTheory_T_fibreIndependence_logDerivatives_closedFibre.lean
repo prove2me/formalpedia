@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_53.Thm_GlobalTheory_T_fibreIndependence_logDerivatives_closedFibre
 -- name    : GlobalTheory.T.fibreIndependence_logDerivatives_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:44.172883+00:00
 -- url     : https://prove2.me/theorems/ff53f201-1916-5daa-bc98-28d8c213d512

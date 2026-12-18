@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_6a.Thm_GlobalTheory_T_fibre_iso_grpPullback_identity_transport
 -- name    : GlobalTheory.T.fibre_iso_grpPullback_identity_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:48:25.754575+00:00
 -- url     : https://prove2.me/theorems/396a282c-210e-56d5-ba73-f81d36834fe5

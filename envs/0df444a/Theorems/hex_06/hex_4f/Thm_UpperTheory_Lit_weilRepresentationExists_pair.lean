@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_4f.Thm_UpperTheory_Lit_weilRepresentationExists_pair
 -- name    : UpperTheory.Lit.weilRepresentationExists_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:59:52.366068+00:00
 -- url     : https://prove2.me/theorems/064f9271-5082-5925-8eec-18d9f56b2424

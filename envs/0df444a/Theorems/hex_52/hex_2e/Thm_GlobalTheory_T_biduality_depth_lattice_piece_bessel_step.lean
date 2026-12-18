@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_2e.Thm_GlobalTheory_T_biduality_depth_lattice_piece_bessel_step
 -- name    : GlobalTheory.T.biduality_depth_lattice_piece_bessel_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:16.864777+00:00
 -- url     : https://prove2.me/theorems/522eec0b-0e45-5267-83ce-f61eda2ba062

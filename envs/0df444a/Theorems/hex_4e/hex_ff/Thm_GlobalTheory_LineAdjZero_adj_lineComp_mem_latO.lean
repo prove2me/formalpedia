@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ff.Thm_GlobalTheory_LineAdjZero_adj_lineComp_mem_latO
 -- name    : GlobalTheory.LineAdjZero.adj_lineComp_mem_latO
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:56.136312+00:00
 -- url     : https://prove2.me/theorems/4eff34a1-5c83-533b-af3c-b53ac568aa50

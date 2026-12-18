@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_80.Thm_GlobalTheory_T_weight_positivity_principalisation_deep
 -- name    : GlobalTheory.T.weight_positivity_principalisation_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:24.478343+00:00
 -- url     : https://prove2.me/theorems/78803267-6125-5bb6-9374-9c5562f17d35

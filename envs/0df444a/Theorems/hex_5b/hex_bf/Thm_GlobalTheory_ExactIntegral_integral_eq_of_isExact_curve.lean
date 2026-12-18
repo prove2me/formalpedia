@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_bf.Thm_GlobalTheory_ExactIntegral_integral_eq_of_isExact_curve
 -- name    : GlobalTheory.ExactIntegral.integral_eq_of_isExact_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:32:08.050737+00:00
 -- url     : https://prove2.me/theorems/5bbf9342-e5c6-54b9-912e-b94ab7e1d38b

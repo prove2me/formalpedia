@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_fe.Thm_GlobalTheory_CompanionTheory_ThTot_thTotal_of
 -- name    : GlobalTheory.CompanionTheory.ThTot.thTotal_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:06:17.448154+00:00
 -- url     : https://prove2.me/theorems/04fe2e67-c77b-5e6e-9e1d-a58e85551ab9

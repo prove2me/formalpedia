@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_9f.Thm_ProphetLDP_proposition_4_3
 -- name    : ProphetLDP.proposition_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:20:30.926327+00:00
 -- url     : https://prove2.me/theorems/809fb062-3cb1-596f-9914-4c4d608fdb50

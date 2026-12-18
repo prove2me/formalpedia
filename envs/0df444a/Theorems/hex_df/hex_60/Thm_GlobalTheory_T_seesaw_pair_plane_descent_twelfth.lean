@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_60.Thm_GlobalTheory_T_seesaw_pair_plane_descent_twelfth
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_twelfth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:28.786745+00:00
 -- url     : https://prove2.me/theorems/df602f2a-c7eb-5dc2-997d-a2cff47357e6

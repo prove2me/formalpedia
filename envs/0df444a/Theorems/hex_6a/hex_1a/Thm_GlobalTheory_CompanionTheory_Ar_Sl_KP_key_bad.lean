@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_1a.Thm_GlobalTheory_CompanionTheory_Ar_Sl_KP_key_bad
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.KP.key_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:14:55.668097+00:00
 -- url     : https://prove2.me/theorems/6a1ad443-fd9d-55f3-aecf-b0d1250ac934

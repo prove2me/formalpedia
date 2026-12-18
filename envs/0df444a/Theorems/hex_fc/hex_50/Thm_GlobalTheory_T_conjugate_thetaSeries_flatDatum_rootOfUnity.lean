@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_50.Thm_GlobalTheory_T_conjugate_thetaSeries_flatDatum_rootOfUnity
 -- name    : GlobalTheory.T.conjugate_thetaSeries_flatDatum_rootOfUnity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:10:34.375496+00:00
 -- url     : https://prove2.me/theorems/fc50c84b-6ab0-560e-8b48-b052e425c5ed

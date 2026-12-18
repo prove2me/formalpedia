@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_06.Thm_GlobalTheory_CycPush_cycInt_pull
 -- name    : GlobalTheory.CycPush.cycInt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:46.743613+00:00
 -- url     : https://prove2.me/theorems/d106a75a-2dad-56d6-b718-3d5bbf089dea

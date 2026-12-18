@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_46.Thm_QCatCVQC_claim_6
 -- name    : QCatCVQC.claim_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:36:45.509105+00:00
 -- url     : https://prove2.me/theorems/c446af52-9f55-5818-bb54-3e1cb0e0dbe4

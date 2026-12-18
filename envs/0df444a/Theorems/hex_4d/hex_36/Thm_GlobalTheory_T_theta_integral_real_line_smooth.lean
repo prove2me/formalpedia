@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_36.Thm_GlobalTheory_T_theta_integral_real_line_smooth
 -- name    : GlobalTheory.T.theta_integral_real_line_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:03.018577+00:00
 -- url     : https://prove2.me/theorems/4d36e331-be31-51d4-b3f3-d8e8ca56a009

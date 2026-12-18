@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_82.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutStairNonzero_fd410bc71081
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutStairNonzero_fd410bc71081
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:55:00.500778+00:00
 -- url     : https://prove2.me/theorems/af82d2e9-bc94-5de6-8342-7f83dd02716d

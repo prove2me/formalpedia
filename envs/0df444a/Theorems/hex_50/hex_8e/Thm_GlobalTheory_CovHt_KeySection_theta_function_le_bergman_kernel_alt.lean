@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_8e.Thm_GlobalTheory_CovHt_KeySection_theta_function_le_bergman_kernel_alt
 -- name    : GlobalTheory.CovHt.KeySection.theta_function_le_bergman_kernel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:18.949994+00:00
 -- url     : https://prove2.me/theorems/508e1d48-0337-5aad-90de-8606bdf23d2e

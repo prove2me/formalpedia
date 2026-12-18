@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_50.Thm_GlobalTheory_T_weil_theta_imaginary_scalar
 -- name    : GlobalTheory.T.weil_theta_imaginary_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:52.979371+00:00
 -- url     : https://prove2.me/theorems/5b50600c-709c-5851-b1a3-b6db9c23cd94

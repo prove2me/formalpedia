@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_a7.Thm_GlobalTheory_RSTheta_isCompact_latt
 -- name    : GlobalTheory.RSTheta.isCompact_latt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:28.219864+00:00
 -- url     : https://prove2.me/theorems/aea72b2f-360c-5cb1-8c8b-98d5c170c3ab

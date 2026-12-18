@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_c7.Thm_GlobalTheory_ThKLieTriple_lie_kills
 -- name    : GlobalTheory.ThKLieTriple.lie_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:44:19.24283+00:00
 -- url     : https://prove2.me/theorems/0dc72527-b882-5039-b2ae-a65e079db73d

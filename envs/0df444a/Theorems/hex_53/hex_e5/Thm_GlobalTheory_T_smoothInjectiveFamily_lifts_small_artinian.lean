@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e5.Thm_GlobalTheory_T_smoothInjectiveFamily_lifts_small_artinian
 -- name    : GlobalTheory.T.smoothInjectiveFamily_lifts_small_artinian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:02.058166+00:00
 -- url     : https://prove2.me/theorems/53e5ed72-950a-5cc5-96a8-e2df50d96a52

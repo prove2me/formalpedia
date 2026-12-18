@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ef.Thm_GlobalTheory_T_moves_equivalence_of_prints2
 -- name    : GlobalTheory.T.moves_equivalence_of_prints2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:27:16.212898+00:00
 -- url     : https://prove2.me/theorems/44ef194f-5b26-55ed-87b9-7cb424061994

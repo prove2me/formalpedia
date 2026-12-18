@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_ca.Thm_GlobalTheory_SquareLM_localMatching
 -- name    : GlobalTheory.SquareLM.localMatching
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:17:18.84529+00:00
 -- url     : https://prove2.me/theorems/b5ca18bc-70d7-5120-b8dc-da37b7346e91

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_6c.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_SymmetricIndexCases_hasVals_of_prod
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.SymmetricIndexCases.hasVals_of_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:00:28.541717+00:00
 -- url     : https://prove2.me/theorems/756c72d6-0d16-578e-8254-a4d3813c87fd

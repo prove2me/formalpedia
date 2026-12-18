@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_ae.Thm_FrictionAuction_proposition_3_11
 -- name    : FrictionAuction.proposition_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:31:15.5763+00:00
 -- url     : https://prove2.me/theorems/01ae5385-5399-55a6-989f-c01df3a68183

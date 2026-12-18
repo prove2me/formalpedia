@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_86.Thm_OneGateComplexity_theorem_1
 -- name    : OneGateComplexity.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:28.722364+00:00
 -- url     : https://prove2.me/theorems/2b86426a-de4c-5a18-9ec2-57b1bbc96d84

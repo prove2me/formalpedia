@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_f8.Thm_GlobalTheory_T_flat_section_eq_horizontal_generator
 -- name    : GlobalTheory.T.flat_section_eq_horizontal_generator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:42.926256+00:00
 -- url     : https://prove2.me/theorems/52f805cd-36f9-5e0b-b495-0ac7e939e7db

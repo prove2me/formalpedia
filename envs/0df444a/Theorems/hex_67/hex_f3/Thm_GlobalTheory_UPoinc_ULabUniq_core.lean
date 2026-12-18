@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_f3.Thm_GlobalTheory_UPoinc_ULabUniq_core
 -- name    : GlobalTheory.UPoinc.ULabUniq.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:15:53.750589+00:00
 -- url     : https://prove2.me/theorems/67f3559d-17af-5429-b099-86c818c34b9c

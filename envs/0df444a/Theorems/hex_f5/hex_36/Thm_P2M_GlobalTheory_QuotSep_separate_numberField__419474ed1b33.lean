@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_36.Thm_P2M_GlobalTheory_QuotSep_separate_numberField__419474ed1b33
 -- name    : P2M_GlobalTheory_QuotSep_separate_numberField__419474ed1b33
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:14.405765+00:00
 -- url     : https://prove2.me/theorems/f5365e89-8c71-5768-9d34-e29ae9fe6f0a

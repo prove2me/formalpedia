@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_13.Thm_GlobalTheory_ThK_ExpVExps_re_cuspExp
 -- name    : GlobalTheory.ThK.ExpVExps.re_cuspExp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:38.731363+00:00
 -- url     : https://prove2.me/theorems/5813f564-74a6-538d-9299-d8f02eceb301

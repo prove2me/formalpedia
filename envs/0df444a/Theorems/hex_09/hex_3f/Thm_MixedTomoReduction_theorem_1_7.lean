@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3f.Thm_MixedTomoReduction_theorem_1_7
 -- name    : MixedTomoReduction.theorem_1_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:57.887469+00:00
 -- url     : https://prove2.me/theorems/093f6488-174e-57a3-a93d-62205ecb7740

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_4b.Thm_GlobalTheory_CosDatum_isLatVac_mono
 -- name    : GlobalTheory.CosDatum.isLatVac_mono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:28.088321+00:00
 -- url     : https://prove2.me/theorems/7a4b6fce-00c6-55c0-a1d9-38183c6668ca

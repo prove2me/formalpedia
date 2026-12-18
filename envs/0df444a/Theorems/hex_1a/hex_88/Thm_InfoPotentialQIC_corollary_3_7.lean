@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_88.Thm_InfoPotentialQIC_corollary_3_7
 -- name    : InfoPotentialQIC.corollary_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:37.193485+00:00
 -- url     : https://prove2.me/theorems/1a88d643-19d9-5753-9e27-12579f7cc442

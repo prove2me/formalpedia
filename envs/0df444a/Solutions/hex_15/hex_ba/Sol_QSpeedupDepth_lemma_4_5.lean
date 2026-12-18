@@ -1,0 +1,792 @@
+-- Prove2me | solution 1 for QSpeedupDepth.lemma_4_5
+-- status  : ACCEPTED   (prove)
+-- author  : @wurtle
+-- created : 2026-12-18T00:43:53.716364+00:00
+-- url     : https://prove2.me/submissions/b3a86a6f-2379-48dd-b155-982104b53582
+
+import Mathlib
+import Definitions.hex_cf.hex_f1.Def_QSpeedupDepth_QueryModel
+import Definitions.hex_5c.hex_0e.Def_QSpeedupDepth_Distances
+import Theorems.hex_47.hex_3e.Thm_TalagrandConc1995_thm4_1_1_convex_hull_faithful
+import Theorems.hex_50.hex_8c.Thm_QSpeedupDepth_proposition_B_1
+
+set_option autoImplicit false
+set_option linter.unusedSimpArgs false
+set_option linter.unusedVariables false
+set_option linter.unusedSectionVars false
+set_option linter.deprecated false
+set_option linter.unusedTactic false
+set_option linter.unreachableTactic false
+set_option linter.unnecessarySeqFocus false
+
+open QSpeedupDepth
+
+namespace C64
+
+open MeasureTheory
+
+/-- the uniform probability measure on `Bool` -/
+noncomputable def μB : Measure Bool := (PMF.uniformOfFintype Bool).toMeasure
+
+instance : IsProbabilityMeasure μB := by unfold μB; infer_instance
+
+lemma μB_singleton (b : Bool) : μB {b} = 2⁻¹ := by
+  unfold μB
+  rw [PMF.toMeasure_apply_singleton _ _ (measurableSet_singleton b), PMF.uniformOfFintype_apply]
+  simp
+
+lemma P_singleton (N : ℕ) (x : Cube N) :
+    Measure.pi (fun _ : Fin N => μB) {x} = (2⁻¹ : ENNReal) ^ N := by
+  have : ({x} : Set (Cube N)) = Set.pi Set.univ (fun i => {x i}) := by
+    ext y; simp [funext_iff]
+  rw [this, Measure.pi_pi]
+  simp [μB_singleton]
+
+lemma P_set (N : ℕ) (S : Set (Cube N)) :
+    (Measure.pi (fun _ : Fin N => μB) S).toReal = prX (fun x => x ∈ S) := by
+  classical
+  have hS : S = ↑(Finset.univ.filter (· ∈ S)) := by ext; simp
+  rw [hS, ← sum_measure_singleton]
+  rw [ENNReal.toReal_sum (fun _ _ => measure_ne_top _ _)]
+  simp only [P_singleton]
+  unfold prX
+  rw [Finset.sum_const, nsmul_eq_mul]
+  simp only [Finset.coe_filter, Finset.mem_univ, true_and, Set.setOf_mem_eq]
+  rw [ENNReal.toReal_pow, ENNReal.toReal_inv]
+  simp [div_eq_mul_inv]
+
+lemma cs_sqrt {N : ℕ} (w s : Fin N → ℝ) :
+    ∑ i, w i * s i ≤ Real.sqrt (∑ i, w i ^ 2) * Real.sqrt (∑ i, s i ^ 2) := by
+  have h := Finset.sum_mul_sq_le_sq_mul_sq Finset.univ w s
+  have h1 : ∑ i, w i * s i ≤ |∑ i, w i * s i| := le_abs_self _
+  rw [← Real.sqrt_sq_eq_abs] at h1
+  refine h1.trans ?_
+  rw [← Real.sqrt_mul (Finset.sum_nonneg (fun i _ => sq_nonneg _))]
+  exact Real.sqrt_le_sqrt h
+
+/-- the all-ones vector lies in `U_A(x)` -/
+lemma ones_mem_U {N : ℕ} (A : Set (Cube N)) (hA : A.Nonempty) (x : Cube N) :
+    (fun _ => (1 : ℝ)) ∈ TalagrandConc.ConvexHull.U A x := by
+  obtain ⟨y, hy⟩ := hA
+  exact ⟨fun i => Or.inr rfl, y, hy, fun i h => absurd h one_ne_zero⟩
+
+lemma fc_ne_top {N : ℕ} (A : Set (Cube N)) (hA : A.Nonempty) (x : Cube N) :
+    TalagrandConc.ConvexHull.fc A x ≠ ⊤ := by
+  have hmem : (fun _ => (1 : ℝ)) ∈ TalagrandConc.ConvexHull.V A x :=
+    subset_convexHull ℝ _ (ones_mem_U A hA x)
+  have : TalagrandConc.ConvexHull.fc A x ≤ ENNReal.ofReal (Real.sqrt (∑ i : Fin N, (1 : ℝ) ^ 2)) := by
+    unfold TalagrandConc.ConvexHull.fc
+    exact iInf₂_le _ hmem
+  exact ne_top_of_le_ne_top ENNReal.ofReal_ne_top this
+
+lemma dist_le_fc {N : ℕ} (A : Set (Cube N)) (hA : A.Nonempty) (w : Fin N → ℝ)
+    (hw0 : ∀ i, 0 ≤ w i) (x : Cube N) :
+    distWSet w x A ≤ Real.sqrt (∑ i, w i ^ 2) * (TalagrandConc.ConvexHull.fc A x).toReal := by
+  set d := distWSet w x A with hd
+  set K := Real.sqrt (∑ i, w i ^ 2) with hK
+  -- d is below the linear functional on V
+  have hbdd : BddBelow ((fun y => distW w x y) '' A) := by
+    refine ⟨0, ?_⟩
+    rintro _ ⟨y, _, rfl⟩
+    exact Finset.sum_nonneg (fun i _ => hw0 i)
+  have hU : TalagrandConc.ConvexHull.U A x ⊆ {s | d ≤ ∑ i, w i * s i} := by
+    rintro u ⟨hu01, y, hy, hu⟩
+    show d ≤ ∑ i, w i * u i
+    have h1 : d ≤ distW w x y := csInf_le hbdd ⟨y, hy, rfl⟩
+    refine h1.trans ?_
+    unfold distW delta
+    rw [Finset.sum_filter]
+    apply Finset.sum_le_sum
+    intro i _
+    split_ifs with hne
+    · have : u i = 1 := by
+        rcases hu01 i with h | h
+        · exact absurd (hu i h) hne
+        · exact h
+      rw [this, mul_one]
+    · rcases hu01 i with h | h <;> rw [h] <;> simp [hw0 i]
+  have hconv : Convex ℝ {s : Fin N → ℝ | d ≤ ∑ i, w i * s i} := by
+    intro a ha b hb α β hα hβ hαβ
+    simp only [Set.mem_setOf_eq] at ha hb ⊢
+    simp only [Pi.add_apply, Pi.smul_apply, smul_eq_mul]
+    have : ∑ i, w i * (α * a i + β * b i) = α * ∑ i, w i * a i + β * ∑ i, w i * b i := by
+      rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
+      apply Finset.sum_congr rfl; intro i _; ring
+    rw [this]
+    have e : α * d + β * d = d := by rw [← add_mul, hαβ, one_mul]
+    nlinarith [mul_le_mul_of_nonneg_left ha hα, mul_le_mul_of_nonneg_left hb hβ]
+  have hV : ∀ s ∈ TalagrandConc.ConvexHull.V A x, d ≤ K * Real.sqrt (∑ i, s i ^ 2) := by
+    intro s hs
+    have h1 : d ≤ ∑ i, w i * s i := convexHull_min hU hconv hs
+    exact h1.trans (cs_sqrt w s)
+  have hfin := fc_ne_top A hA x
+  rcases (Real.sqrt_nonneg (∑ i, w i ^ 2)).lt_or_eq with hKpos | hK0
+  · have h2 : ENNReal.ofReal (d / K) ≤ TalagrandConc.ConvexHull.fc A x := by
+      unfold TalagrandConc.ConvexHull.fc
+      apply le_iInf₂
+      intro s hs
+      apply ENNReal.ofReal_le_ofReal
+      rw [div_le_iff₀ hKpos]
+      have := hV s hs
+      linarith
+    have h3 := (ENNReal.ofReal_le_iff_le_toReal hfin).mp h2
+    rw [div_le_iff₀ hKpos] at h3
+    linarith
+  · have hmem : (fun _ => (1 : ℝ)) ∈ TalagrandConc.ConvexHull.V A x :=
+      subset_convexHull ℝ _ (ones_mem_U A hA x)
+    have := hV _ hmem
+    have hK0' : K = 0 := by rw [hK]; exact hK0.symm
+    rw [hK0'] at this ⊢
+    simp only [zero_mul] at this ⊢
+    exact this
+
+end C64
+
+namespace C64
+
+lemma prX_eq_zero {N : ℕ} (P : Cube N → Prop) (h : ∀ x, ¬ P x) : prX P = 0 := by
+  unfold prX; simp [h]
+
+lemma prX_mul_le {N : ℕ} (P : Cube N → Prop) (g : Cube N → ℝ) (a : ℝ) (hg0 : ∀ x, 0 ≤ g x)
+    (hP : ∀ x, P x → a ≤ g x) : prX P * a ≤ ∑ x, g x / 2 ^ N := by
+  classical
+  unfold prX
+  calc ((Finset.univ.filter P).card : ℝ) / 2 ^ N * a = ∑ x ∈ Finset.univ.filter P, a / 2 ^ N := by
+        rw [Finset.sum_const, nsmul_eq_mul]; ring
+    _ ≤ ∑ x ∈ Finset.univ.filter P, g x / 2 ^ N := by
+        apply Finset.sum_le_sum
+        intro x hx
+        apply div_le_div_of_nonneg_right _ (by positivity)
+        exact hP x (Finset.mem_filter.mp hx).2
+    _ ≤ ∑ x, g x / 2 ^ N := by
+        apply Finset.sum_le_sum_of_subset_of_nonneg (Finset.filter_subset _ _)
+        intro x _ _; exact div_nonneg (hg0 x) (by positivity)
+
+end C64
+
+open MeasureTheory C64 in
+theorem C64.talagrand_cor : ∀ (N : ℕ) (A : Set (Cube N)) (W : Cube N → Fin N → ℝ),
+    (∀ x i, 0 ≤ W x i) → ∀ t : ℕ, (∀ x, ∑ i, W x i ≤ t) → ∀ γ ε : ℝ, 0 < γ → 0 < ε →
+      prSet A * prX (fun x => (∀ i, W x i ≤ γ) ∧ ε ≤ distWSet (W x) x A) ≤
+        Real.exp (-(1 / 4 * ε ^ 2 / (γ * t))) := by
+  intro N A W hW0 t ht γ ε hγ hε
+  rcases Set.eq_empty_or_nonempty A with hA | hA
+  · have : prSet A = 0 := by unfold prSet prX; rw [hA]; simp
+    rw [this, zero_mul]; exact (Real.exp_pos _).le
+  rcases Nat.eq_zero_or_pos t with ht0 | htpos
+  · have hE : prX (fun x => (∀ i, W x i ≤ γ) ∧ ε ≤ distWSet (W x) x A) = 0 := by
+      apply prX_eq_zero
+      rintro x ⟨_, hdist⟩
+      have hz : ∀ i, W x i = 0 := by
+        intro i
+        have h1 := ht x
+        rw [ht0] at h1; push_cast at h1
+        exact (Finset.sum_eq_zero_iff_of_nonneg (fun i _ => hW0 x i)).mp
+          (le_antisymm h1 (Finset.sum_nonneg (fun i _ => hW0 x i))) i (Finset.mem_univ _)
+      have : distWSet (W x) x A = 0 := by
+        unfold distWSet distW
+        have hf : (fun y => ∑ i ∈ delta x y, W x i) = fun _ => (0 : ℝ) := by
+          funext y; simp [hz]
+        rw [hf, hA.image_const, csInf_singleton]
+      linarith
+    rw [hE, mul_zero]; exact (Real.exp_pos _).le
+  -- main case
+  set P := Measure.pi (fun _ : Fin N => μB) with hP
+  have hT := (TalagrandConc1995.thm4_1_1_convex_hull_faithful μB A (MeasurableSet.of_discrete)
+    (Measurable.of_discrete)).1
+  rw [← hP, lintegral_fintype] at hT
+  simp only [hP, P_singleton] at hT
+  set g : Cube N → ℝ := fun x => Real.exp ((TalagrandConc.ConvexHull.fc A x).toReal ^ 2 / 4) with hg
+  have hg0 : ∀ x, 0 < g x := fun x => Real.exp_pos _
+  -- prSet A is positive
+  have hPA : (P A).toReal = prSet A := P_set N A
+  have hprA : 0 < prSet A := by
+    obtain ⟨y, hy⟩ := hA
+    unfold prSet prX
+    apply div_pos _ (by positivity)
+    exact_mod_cast Finset.card_pos.mpr ⟨y, by simp [hy]⟩
+  have hPA0 : P A ≠ 0 := by
+    intro h; rw [h] at hPA; simp at hPA; linarith
+  have hreal : ∑ x, g x / 2 ^ N ≤ 1 / prSet A := by
+    have h1 := ENNReal.toReal_mono (ENNReal.inv_ne_top.mpr hPA0) hT
+    rw [ENNReal.toReal_inv, hPA, ENNReal.toReal_sum (fun x _ => by
+      apply ENNReal.mul_ne_top ENNReal.ofReal_ne_top; simp)] at h1
+    rw [one_div]
+    refine le_trans (le_of_eq ?_) h1
+    apply Finset.sum_congr rfl
+    intro x _
+    rw [ENNReal.toReal_mul, ENNReal.toReal_ofReal (hg0 x).le, ENNReal.toReal_pow, ENNReal.toReal_inv]
+    simp [hg, div_eq_mul_inv]
+  -- the event forces a large value of g
+  set a := Real.exp (ε ^ 2 / (4 * (γ * t))) with ha
+  have htR : (0 : ℝ) < t := by exact_mod_cast htpos
+  have hgt : 0 < γ * t := mul_pos hγ htR
+  have hev : ∀ x, ((∀ i, W x i ≤ γ) ∧ ε ≤ distWSet (W x) x A) → a ≤ g x := by
+    rintro x ⟨hle, hdist⟩
+    have h1 := dist_le_fc A hA (W x) (hW0 x) x
+    set F := (TalagrandConc.ConvexHull.fc A x).toReal with hF
+    have hF0 : 0 ≤ F := ENNReal.toReal_nonneg
+    have hS : ∑ i, W x i ^ 2 ≤ γ * t := by
+      calc ∑ i, W x i ^ 2 = ∑ i, W x i * W x i := by congr 1; ext i; ring
+        _ ≤ ∑ i, γ * W x i := Finset.sum_le_sum (fun i _ =>
+            mul_le_mul_of_nonneg_right (hle i) (hW0 x i))
+        _ = γ * ∑ i, W x i := by rw [Finset.mul_sum]
+        _ ≤ γ * t := mul_le_mul_of_nonneg_left (ht x) hγ.le
+    have h2 : Real.sqrt (∑ i, W x i ^ 2) ≤ Real.sqrt (γ * t) := Real.sqrt_le_sqrt hS
+    have h3 : ε ≤ Real.sqrt (γ * t) * F := by
+      calc ε ≤ distWSet (W x) x A := hdist
+        _ ≤ Real.sqrt (∑ i, W x i ^ 2) * F := h1
+        _ ≤ Real.sqrt (γ * t) * F := mul_le_mul_of_nonneg_right h2 hF0
+    have h4 : ε ^ 2 ≤ (γ * t) * F ^ 2 := by
+      have h5 : ε ^ 2 ≤ (Real.sqrt (γ * t) * F) ^ 2 := by
+        exact pow_le_pow_left₀ hε.le h3 2
+      rw [mul_pow, Real.sq_sqrt hgt.le] at h5
+      exact h5
+    show Real.exp (ε ^ 2 / (4 * (γ * t))) ≤ Real.exp (F ^ 2 / 4)
+    apply Real.exp_le_exp.mpr
+    rw [div_le_div_iff₀ (by positivity) (by norm_num)]
+    nlinarith
+  -- counting
+  have hcount : prX (fun x => (∀ i, W x i ≤ γ) ∧ ε ≤ distWSet (W x) x A) * a ≤ 1 / prSet A :=
+    (prX_mul_le _ g a (fun x => (hg0 x).le) hev).trans hreal
+  have ha0 : 0 < a := Real.exp_pos _
+  have hfinal : prSet A * prX (fun x => (∀ i, W x i ≤ γ) ∧ ε ≤ distWSet (W x) x A) ≤ 1 / a := by
+    rw [le_div_iff₀ ha0]
+    have := mul_le_mul_of_nonneg_left hcount hprA.le
+    rw [mul_one_div_cancel hprA.ne'] at this
+    linarith
+  refine hfinal.trans (le_of_eq ?_)
+  rw [ha, one_div, ← Real.exp_neg]
+  congr 1
+  field_simp
+
+namespace L62
+
+variable {N t d : ℕ}
+
+lemma phase_norm {anc : ℕ} (x : Cube N) (b : QBasis N t anc) : ‖phase x b‖ = 1 := by
+  unfold phase
+  rw [norm_prod]
+  apply Finset.prod_eq_one
+  intro j _
+  split_ifs <;> simp
+
+lemma phase_eq {anc : ℕ} (x y : Cube N) (b : QBasis N t anc) (h : ∀ i ∈ qset b, x i = y i) :
+    phase x b = phase y b := by
+  unfold phase
+  apply Finset.prod_congr rfl
+  intro j _
+  have : x (b.1 j).1 = y (b.1 j).1 := h _ (by unfold qset; simp)
+  rw [this]
+
+lemma oracle_apply {anc : ℕ} (x : Cube N) (v : QState N t anc) (b : QBasis N t anc) :
+    (oracle x v) b = phase x b * v b := rfl
+
+lemma oracle_norm {anc : ℕ} (x : Cube N) (v : QState N t anc) : ‖oracle x v‖ = ‖v‖ := by
+  rw [EuclideanSpace.norm_eq, EuclideanSpace.norm_eq]
+  congr 1
+  apply Finset.sum_congr rfl
+  intro b _
+  rw [oracle_apply, norm_mul, phase_norm, one_mul]
+
+lemma oracle_sub {anc : ℕ} (x : Cube N) (u v : QState N t anc) :
+    oracle x u - oracle x v = oracle x (u - v) := by
+  ext b
+  simp only [PiLp.sub_apply, oracle_apply]
+  ring
+
+lemma preAux_norm (A : ParallelQueryAlg N t d) (x : Cube N) :
+    ∀ (k : ℕ) (h : k < d), ‖A.preAux x k h‖ = 1
+  | 0, h => by
+      show ‖A.U ⟨0, h⟩ A.init‖ = 1
+      rw [LinearIsometryEquiv.norm_map]; exact A.init_norm
+  | k + 1, h => by
+      show ‖A.U ⟨k + 1, h⟩ (oracle x (A.preAux x k (Nat.lt_of_succ_lt h)))‖ = 1
+      rw [LinearIsometryEquiv.norm_map, oracle_norm]
+      exact preAux_norm A x k _
+
+lemma psi_norm (A : ParallelQueryAlg N t d) (x : Cube N) (r : ℕ) (h1 : 1 ≤ r) (h2 : r ≤ d) :
+    ‖A.psi r x‖ = 1 := by
+  unfold ParallelQueryAlg.psi
+  rw [dif_pos ⟨h1, h2⟩]
+  exact preAux_norm A x _ _
+
+lemma final_norm (A : ParallelQueryAlg N t d) (hd : 1 ≤ d) (x : Cube N) : ‖A.finalState x‖ = 1 := by
+  unfold ParallelQueryAlg.finalState
+  rw [if_pos hd, oracle_norm]
+  exact psi_norm A x d hd le_rfl
+
+lemma acc_le_one (A : ParallelQueryAlg N t d) (hd : 1 ≤ d) (x : Cube N) : A.acc x ≤ 1 := by
+  unfold ParallelQueryAlg.acc
+  have h := A.M0_contr (A.finalState x)
+  rw [final_norm A hd] at h
+  have h0 := norm_nonneg (A.M0 (A.finalState x))
+  nlinarith
+
+lemma acc_nonneg (A : ParallelQueryAlg N t d) (x : Cube N) : 0 ≤ A.acc x := by
+  unfold ParallelQueryAlg.acc; positivity
+
+lemma card_qset {anc : ℕ} (b : QBasis N t anc) : (qset b).card ≤ t := by
+  unfold qset
+  exact le_trans Finset.card_image_le (by simp)
+
+/-- the total index weight of a unit vector is at most `t` -/
+lemma sum_weights_le {anc : ℕ} (v : QState N t anc) (hv : ‖v‖ = 1) :
+    ∑ i : Fin N, ∑ b ∈ Finset.univ.filter (fun b : QBasis N t anc => i ∈ qset b), ‖v b‖ ^ 2 ≤ t := by
+  have hsum : ∑ b, ‖v b‖ ^ 2 = 1 := by
+    rw [EuclideanSpace.norm_eq, Real.sqrt_eq_one] at hv; exact hv
+  simp only [Finset.sum_filter]
+  rw [Finset.sum_comm]
+  have : ∀ b : QBasis N t anc, (∑ i : Fin N, if i ∈ qset b then ‖v b‖ ^ 2 else 0) ≤
+      t * ‖v b‖ ^ 2 := by
+    intro b
+    rw [← Finset.sum_filter, Finset.sum_const, nsmul_eq_mul]
+    apply mul_le_mul_of_nonneg_right _ (sq_nonneg _)
+    have : (Finset.univ.filter (fun i => i ∈ qset b)) = qset b := by ext; simp
+    rw [this]; exact_mod_cast card_qset b
+  calc _ ≤ ∑ b : QBasis N t anc, (t : ℝ) * ‖v b‖ ^ 2 := Finset.sum_le_sum (fun b _ => this b)
+    _ = t := by rw [← Finset.mul_sum, hsum, mul_one]
+
+lemma sum_w_le (A : ParallelQueryAlg N t d) (x : Cube N) (r : ℕ) (h1 : 1 ≤ r) (h2 : r ≤ d) :
+    ∑ i, A.w i r x ≤ t := by
+  unfold ParallelQueryAlg.w
+  exact sum_weights_le _ (psi_norm A x r h1 h2)
+
+lemma w_nonneg (A : ParallelQueryAlg N t d) (i : Fin N) (r : ℕ) (x : Cube N) : 0 ≤ A.w i r x :=
+  Finset.sum_nonneg (fun _ _ => sq_nonneg _)
+
+/-- union bound for the hitting projector -/
+lemma projHit_sq {anc : ℕ} (B : Finset (Fin N)) (v : QState N t anc) :
+    ‖projHit B v‖ ^ 2 ≤
+      ∑ i ∈ B, ∑ b ∈ Finset.univ.filter (fun b : QBasis N t anc => i ∈ qset b), ‖v b‖ ^ 2 := by
+  rw [EuclideanSpace.norm_eq, Real.sq_sqrt (Finset.sum_nonneg (fun _ _ => sq_nonneg _))]
+  simp only [Finset.sum_filter]
+  rw [Finset.sum_comm]
+  apply Finset.sum_le_sum
+  intro b _
+  unfold projHit
+  simp only [PiLp.toLp_apply]
+  split_ifs with h
+  · obtain ⟨i, hi⟩ := h
+    rw [Finset.mem_inter] at hi
+    have := Finset.single_le_sum (f := fun i => if i ∈ qset b then ‖v b‖ ^ 2 else 0)
+      (fun i _ => by split_ifs <;> positivity) hi.2
+    simpa [hi.1] using this
+  · simp only [norm_zero, ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, zero_pow]
+    exact Finset.sum_nonneg (fun i _ => by split_ifs <;> positivity)
+
+/-- the last oracle call -/
+lemma oracle_step {anc : ℕ} (x y : Cube N) (u v : QState N t anc) :
+    ‖oracle x u - oracle y v‖ ≤ ‖u - v‖ + 2 * ‖projHit (delta x y) u‖ := by
+  have h1 : ‖oracle x u - oracle y v‖ ≤ ‖oracle x u - oracle y u‖ + ‖oracle y u - oracle y v‖ :=
+    norm_sub_le_norm_sub_add_norm_sub _ _ _
+  rw [oracle_sub, oracle_norm] at h1
+  have h2 : ‖oracle x u - oracle y u‖ ≤ 2 * ‖projHit (delta x y) u‖ := by
+    rw [EuclideanSpace.norm_eq, EuclideanSpace.norm_eq]
+    rw [show (2 : ℝ) = Real.sqrt (2 ^ 2) by rw [Real.sqrt_sq (by norm_num)],
+      ← Real.sqrt_mul (by norm_num)]
+    apply Real.sqrt_le_sqrt
+    rw [Finset.mul_sum]
+    apply Finset.sum_le_sum
+    intro b _
+    rw [PiLp.sub_apply, oracle_apply, oracle_apply, ← sub_mul, norm_mul, mul_pow]
+    unfold projHit
+    simp only [PiLp.toLp_apply]
+    split_ifs with h
+    · have : ‖phase x b - phase y b‖ ≤ 2 := by
+        calc ‖phase x b - phase y b‖ ≤ ‖phase x b‖ + ‖phase y b‖ := norm_sub_le _ _
+          _ = 2 := by rw [phase_norm, phase_norm]; norm_num
+      have h0 := norm_nonneg (phase x b - phase y b)
+      have : ‖phase x b - phase y b‖ ^ 2 ≤ 2 ^ 2 := by nlinarith
+      exact mul_le_mul_of_nonneg_right this (sq_nonneg _)
+    · have : phase x b = phase y b := by
+        apply phase_eq
+        intro i hi
+        by_contra hne
+        apply h
+        exact ⟨i, Finset.mem_inter.mpr ⟨hi, by unfold delta; simp [hne]⟩⟩
+      rw [this, sub_self]; simp
+  linarith
+
+end L62
+
+namespace L62
+
+variable {N t d : ℕ}
+
+lemma chain (A : ParallelQueryAlg N t d) (x y : Cube N) :
+    ∀ r : ℕ, 1 ≤ r → r ≤ d →
+      ‖A.psi r x - A.psi r y‖ ≤ 2 * ∑ r' ∈ Finset.Ico 1 r, ‖projHit (delta x y) (A.psi r' x)‖
+  | 0, h, _ => absurd h (by norm_num)
+  | 1, _, _ => by
+      have := (proposition_B_1 N t d A x y).1
+      rw [this]; simp
+  | r + 2, _, h2 => by
+      have hB := ((proposition_B_1 N t d A x y).2.1 (r + 2) (by omega) h2).1
+      have ih := chain A x y (r + 1) (by omega) (by omega)
+      rw [show r + 2 - 1 = r + 1 by omega] at hB
+      rw [Finset.sum_Ico_succ_top (by omega : 1 ≤ r + 1)]
+      linarith
+
+lemma final_chain (A : ParallelQueryAlg N t d) (hd : 1 ≤ d) (x y : Cube N) :
+    ‖A.finalState x - A.finalState y‖ ≤
+      2 * ∑ r ∈ Finset.Icc 1 d, ‖projHit (delta x y) (A.psi r x)‖ := by
+  unfold ParallelQueryAlg.finalState
+  rw [if_pos hd, if_pos hd]
+  have h1 := oracle_step x y (A.psi d x) (A.psi d y)
+  have h2 := chain A x y d hd le_rfl
+  have : Finset.Icc 1 d = Finset.Ico 1 (d + 1) := rfl
+  rw [this, Finset.sum_Ico_succ_top (by omega : 1 ≤ d)]
+  linarith
+
+/-- the total weight vector -/
+noncomputable def Wv (A : ParallelQueryAlg N t d) (x : Cube N) : Fin N → ℝ := fun i => A.W i x
+
+lemma dist_lower (A : ParallelQueryAlg N t d) (hd : 1 ≤ d) (x y : Cube N) :
+    ‖A.finalState x - A.finalState y‖ ^ 2 ≤ 4 * d * distW (Wv A x) x y := by
+  have h1 := final_chain A hd x y
+  set a : ℕ → ℝ := fun r => ‖projHit (delta x y) (A.psi r x)‖ with ha
+  have hcs : (∑ r ∈ Finset.Icc 1 d, a r) ^ 2 ≤ (Finset.Icc 1 d).card * ∑ r ∈ Finset.Icc 1 d, a r ^ 2 :=
+    sq_sum_le_card_mul_sum_sq
+  have hcard : ((Finset.Icc 1 d).card : ℝ) = d := by simp
+  have hproj : ∀ r ∈ Finset.Icc 1 d, a r ^ 2 ≤ ∑ i ∈ delta x y, A.w i r x := by
+    intro r _
+    exact projHit_sq (delta x y) (A.psi r x)
+  have hsum : ∑ r ∈ Finset.Icc 1 d, a r ^ 2 ≤ distW (Wv A x) x y := by
+    unfold distW Wv ParallelQueryAlg.W
+    rw [Finset.sum_comm]
+    exact Finset.sum_le_sum hproj
+  have h0 : 0 ≤ ‖A.finalState x - A.finalState y‖ := norm_nonneg _
+  have hS0 : 0 ≤ ∑ r ∈ Finset.Icc 1 d, a r := Finset.sum_nonneg (fun r _ => norm_nonneg _)
+  calc ‖A.finalState x - A.finalState y‖ ^ 2 ≤ (2 * ∑ r ∈ Finset.Icc 1 d, a r) ^ 2 :=
+        pow_le_pow_left₀ h0 h1 2
+    _ = 4 * (∑ r ∈ Finset.Icc 1 d, a r) ^ 2 := by ring
+    _ ≤ 4 * (d * ∑ r ∈ Finset.Icc 1 d, a r ^ 2) := by rw [← hcard]; linarith
+    _ ≤ 4 * d * distW (Wv A x) x y := by
+        have := mul_le_mul_of_nonneg_left hsum (Nat.cast_nonneg d : (0 : ℝ) ≤ d)
+        linarith
+
+lemma sep (A : ParallelQueryAlg N t d) (hd : 1 ≤ d) (x y : Cube N) (hx : x ∈ A.RejSet)
+    (hy : y ∈ A.AccSet) : 1 / 36 ≤ ‖A.finalState x - A.finalState y‖ ^ 2 := by
+  have hB := (proposition_B_1 N t d A x y).2.2
+  have hfx : A.acc x ≤ 1 / 3 := hx
+  have hfy : 2 / 3 ≤ A.acc y := hy
+  have hx0 := acc_nonneg A x
+  have hy1 := acc_le_one A hd y
+  set sx := Real.sqrt (A.acc x) with hsx
+  set sy := Real.sqrt (A.acc y) with hsy
+  have hsx0 : 0 ≤ sx := Real.sqrt_nonneg _
+  have hsy0 : 0 ≤ sy := Real.sqrt_nonneg _
+  have hsx2 : sx ^ 2 = A.acc x := Real.sq_sqrt hx0
+  have hsy2 : sy ^ 2 = A.acc y := Real.sq_sqrt (by linarith)
+  have hsx1 : sx ≤ 1 := by nlinarith
+  have hsy1 : sy ≤ 1 := by nlinarith
+  have hdiff : 1 / 6 ≤ sy - sx := by nlinarith
+  have h2 : 0 ≤ (Real.sqrt (1 - A.acc x) - Real.sqrt (1 - A.acc y)) ^ 2 := sq_nonneg _
+  nlinarith
+
+end L62
+
+namespace L45
+
+open L62 C64
+
+variable {N t d : ℕ}
+
+lemma w_eq_proj (A : ParallelQueryAlg N t d) (i : Fin N) (r : ℕ) (x : Cube N) :
+    A.w i r x = ‖projHit {i} (A.psi r x)‖ ^ 2 := by
+  rw [EuclideanSpace.norm_eq, Real.sq_sqrt (Finset.sum_nonneg (fun _ _ => sq_nonneg _))]
+  unfold ParallelQueryAlg.w projHit
+  rw [Finset.sum_filter]
+  apply Finset.sum_congr rfl
+  intro b _
+  simp only [PiLp.toLp_apply]
+  by_cases h : i ∈ qset b
+  · rw [if_pos h, if_pos ⟨i, by simp [h]⟩]
+  · rw [if_neg h, if_neg (by
+      rintro ⟨j, hj⟩
+      rw [Finset.mem_inter, Finset.mem_singleton] at hj
+      exact h (hj.2 ▸ hj.1))]
+    simp
+
+lemma projHit_sub {anc : ℕ} (B : Finset (Fin N)) (u v : QState N t anc) :
+    projHit B u - projHit B v = projHit B (u - v) := by
+  ext b
+  simp only [projHit, PiLp.sub_apply, PiLp.toLp_apply]
+  split_ifs <;> simp
+
+lemma projHit_le {anc : ℕ} (B : Finset (Fin N)) (v : QState N t anc) : ‖projHit B v‖ ≤ ‖v‖ := by
+  rw [EuclideanSpace.norm_eq, EuclideanSpace.norm_eq]
+  apply Real.sqrt_le_sqrt
+  apply Finset.sum_le_sum
+  intro b _
+  simp only [projHit, PiLp.toLp_apply]
+  split_ifs <;> simp
+
+lemma sqrt_w_lip (A : ParallelQueryAlg N t d) (i : Fin N) (r : ℕ) (x y : Cube N) :
+    |Real.sqrt (A.w i r x) - Real.sqrt (A.w i r y)| ≤ ‖A.psi r x - A.psi r y‖ := by
+  rw [w_eq_proj, w_eq_proj, Real.sqrt_sq (norm_nonneg _), Real.sqrt_sq (norm_nonneg _)]
+  calc |‖projHit {i} (A.psi r x)‖ - ‖projHit {i} (A.psi r y)‖|
+      ≤ ‖projHit {i} (A.psi r x) - projHit {i} (A.psi r y)‖ := abs_norm_sub_norm_le _ _
+    _ = ‖projHit {i} (A.psi r x - A.psi r y)‖ := by rw [projHit_sub]
+    _ ≤ ‖A.psi r x - A.psi r y‖ := projHit_le _ _
+
+/-- the weight vector of the rounds before `r` -/
+noncomputable def Wlt (A : ParallelQueryAlg N t d) (r : ℕ) (x : Cube N) : Fin N → ℝ :=
+  fun j => ∑ r' ∈ Finset.Ico 1 r, A.w j r' x
+
+lemma Wlt_nonneg (A : ParallelQueryAlg N t d) (r : ℕ) (x : Cube N) (j : Fin N) : 0 ≤ Wlt A r x j :=
+  Finset.sum_nonneg (fun r' _ => w_nonneg A j r' x)
+
+lemma psi_diff_le (A : ParallelQueryAlg N t d) (r : ℕ) (hr1 : 1 ≤ r) (hrd : r ≤ d) (x y : Cube N) :
+    ‖A.psi r x - A.psi r y‖ ^ 2 ≤ 4 * ((r : ℝ) - 1) * distW (Wlt A r x) x y := by
+  have h1 := chain A x y r hr1 hrd
+  set a : ℕ → ℝ := fun r' => ‖projHit (delta x y) (A.psi r' x)‖ with ha
+  have hcs : (∑ r' ∈ Finset.Ico 1 r, a r') ^ 2 ≤ (Finset.Ico 1 r).card * ∑ r' ∈ Finset.Ico 1 r, a r' ^ 2 :=
+    sq_sum_le_card_mul_sum_sq
+  have hcard : ((Finset.Ico 1 r).card : ℝ) = (r : ℝ) - 1 := by
+    rw [Nat.card_Ico]; push_cast [Nat.cast_sub hr1]; ring
+  have hproj : ∀ r' ∈ Finset.Ico 1 r, a r' ^ 2 ≤ ∑ i ∈ delta x y, A.w i r' x := by
+    intro r' _
+    exact projHit_sq (delta x y) (A.psi r' x)
+  have hsum : ∑ r' ∈ Finset.Ico 1 r, a r' ^ 2 ≤ distW (Wlt A r x) x y := by
+    unfold distW Wlt
+    rw [Finset.sum_comm]
+    exact Finset.sum_le_sum hproj
+  have h0 : 0 ≤ ‖A.psi r x - A.psi r y‖ := norm_nonneg _
+  have hr1' : (0 : ℝ) ≤ (r : ℝ) - 1 := by
+    have : (1 : ℝ) ≤ r := by exact_mod_cast hr1
+    linarith
+  calc ‖A.psi r x - A.psi r y‖ ^ 2 ≤ (2 * ∑ r' ∈ Finset.Ico 1 r, a r') ^ 2 :=
+        pow_le_pow_left₀ h0 h1 2
+    _ = 4 * (∑ r' ∈ Finset.Ico 1 r, a r') ^ 2 := by ring
+    _ ≤ 4 * (((r : ℝ) - 1) * ∑ r' ∈ Finset.Ico 1 r, a r' ^ 2) := by rw [← hcard]; linarith
+    _ ≤ 4 * ((r : ℝ) - 1) * distW (Wlt A r x) x y := by
+        have := mul_le_mul_of_nonneg_left hsum hr1'
+        linarith
+
+lemma prX_union {N : ℕ} (P Q R : Cube N → Prop) (h : ∀ x, P x → Q x ∨ R x) :
+    prX P ≤ prX Q + prX R := by
+  classical
+  unfold prX
+  rw [← add_div]
+  apply div_le_div_of_nonneg_right _ (by positivity)
+  have h1 : Finset.univ.filter P ⊆ Finset.univ.filter Q ∪ Finset.univ.filter R := by
+    intro x hx
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and, Finset.mem_union] at hx ⊢
+    exact h x hx
+  have h2 := (Finset.card_le_card h1).trans (Finset.card_union_le _ _)
+  exact_mod_cast h2
+
+lemma prX_markov {N : ℕ} (f : Cube N → ℝ) (hf : ∀ x, 0 ≤ f x) (a : ℝ) (ha : 0 < a) :
+    prX (fun x => a ≤ f x) * a ≤ EX f := by
+  classical
+  unfold prX EX
+  rw [div_mul_eq_mul_div]
+  apply div_le_div_of_nonneg_right _ (by positivity)
+  calc ((Finset.univ.filter (fun x => a ≤ f x)).card : ℝ) * a
+      = ∑ x ∈ Finset.univ.filter (fun x => a ≤ f x), a := by rw [Finset.sum_const, nsmul_eq_mul]
+    _ ≤ ∑ x ∈ Finset.univ.filter (fun x => a ≤ f x), f x :=
+        Finset.sum_le_sum (fun x hx => (Finset.mem_filter.mp hx).2)
+    _ ≤ ∑ x, f x := Finset.sum_le_sum_of_subset_of_nonneg (Finset.filter_subset _ _)
+        (fun x _ _ => hf x)
+
+lemma prX_compl {N : ℕ} (P : Cube N → Prop) : prX P + prX (fun x => ¬ P x) = 1 := by
+  classical
+  unfold prX
+  rw [← add_div, div_eq_one_iff_eq (by positivity)]
+  have := Finset.card_filter_add_card_filter_not (s := (Finset.univ : Finset (Cube N))) P
+  have h2 : (Finset.univ : Finset (Cube N)).card = 2 ^ N := by simp
+  rw [h2] at this
+  have h3 : ((Finset.univ.filter P).card : ℝ) + ((Finset.univ.filter (fun x => ¬ P x)).card : ℝ)
+      = 2 ^ N := by exact_mod_cast this
+  convert h3
+
+end L45
+
+namespace L62
+
+lemma prX_mono' {N : ℕ} (P Q : Cube N → Prop) (h : ∀ x, P x → Q x) : prX P ≤ prX Q := by
+  classical
+  unfold prX
+  apply div_le_div_of_nonneg_right _ (by positivity)
+  exact_mod_cast Finset.card_le_card (fun x hx => by
+    simp only [Finset.mem_filter, Finset.mem_univ, true_and] at hx ⊢; exact h x hx)
+
+end L62
+
+open L62 L45 C64 in
+theorem solution : ∃ c : ℝ, 0 < c ∧ ∀ (N t d : ℕ) (A : ParallelQueryAlg N t d) (i : Fin N) (r : ℕ),
+    2 ≤ r → r ≤ d → ∀ γr γr' : ℝ, EX (fun x => A.w i r x) ≤ γr →
+      prX (fun x => 4 * γr ≤ A.w i r x) ≤
+        prX (fun x => ∃ r' ∈ Finset.Icc 1 (r - 1), ∃ j : Fin N, γr' ≤ A.w j r' x) +
+          Real.exp (-(c * γr ^ 2 / (γr' * (r : ℝ) ^ 4 * t))) := by
+  refine ⟨1 / 2048, by norm_num, ?_⟩
+  intro N t d A i r hr2 hrd γr γr' hE
+  have hf0 : ∀ x, 0 ≤ A.w i r x := fun x => w_nonneg A i r x
+  have hEX0 : 0 ≤ EX (fun x => A.w i r x) := by
+    unfold EX; exact div_nonneg (Finset.sum_nonneg (fun x _ => hf0 x)) (by positivity)
+  set PB := prX (fun x => ∃ r' ∈ Finset.Icc 1 (r - 1), ∃ j : Fin N, γr' ≤ A.w j r' x) with hPB
+  have hPB0 : 0 ≤ PB := by rw [hPB]; unfold prX; positivity
+  have hle1 : ∀ P : Cube N → Prop, prX P ≤ 1 := by
+    intro P
+    have h1 := prX_compl P
+    have h2 : 0 ≤ prX (fun x => ¬ P x) := by unfold prX; positivity
+    linarith
+  -- the case γr ≤ 0
+  by_cases hγr : γr ≤ 0
+  · have h0 : γr = 0 := le_antisymm hγr (hEX0.trans hE)
+    rw [h0]
+    simp only [ne_eq, OfNat.ofNat_ne_zero, not_false_eq_true, zero_pow, mul_zero, zero_div,
+      neg_zero, Real.exp_zero]
+    linarith [hle1 (fun x => 0 ≤ A.w i r x)]
+  rw [not_le] at hγr
+  -- Markov: the event has probability at most 1/4
+  have hM4 : prX (fun x => 4 * γr ≤ A.w i r x) ≤ 1 / 4 := by
+    have := prX_markov (fun x => A.w i r x) hf0 (4 * γr) (by positivity)
+    rw [le_div_iff₀ (by norm_num)]
+    nlinarith
+  set D := γr' * (r : ℝ) ^ 4 * t with hD
+  -- if the denominator is not positive, the exponential is at least 1
+  by_cases hDpos : D ≤ 0
+  · have : 1 ≤ Real.exp (-(1 / 2048 * γr ^ 2 / D)) := by
+      apply Real.one_le_exp
+      have : 1 / 2048 * γr ^ 2 / D ≤ 0 := div_nonpos_of_nonneg_of_nonpos (by positivity) hDpos
+      linarith
+    linarith
+  rw [not_le] at hDpos
+  set Z := 1 / 2048 * γr ^ 2 / D with hZ
+  by_cases hZ2 : Z ≤ Real.log 2
+  · have : 1 / 2 ≤ Real.exp (-Z) := by
+      rw [show (1 / 2 : ℝ) = Real.exp (-Real.log 2) by rw [Real.exp_neg, Real.exp_log (by norm_num)]; norm_num]
+      exact Real.exp_le_exp.mpr (by linarith)
+    linarith
+  rw [not_le] at hZ2
+  -- positivity facts
+  have hr1 : 1 ≤ r := by omega
+  have hrR : (2 : ℝ) ≤ r := by exact_mod_cast hr2
+  have hγr'pos : 0 < γr' := by
+    by_contra hcon
+    rw [not_lt] at hcon
+    have : D ≤ 0 := by rw [hD, mul_assoc]; exact mul_nonpos_of_nonpos_of_nonneg hcon (by positivity)
+    linarith
+  have htpos : (0 : ℝ) < t := by
+    by_contra hcon
+    rw [not_lt] at hcon
+    have : D ≤ 0 := by
+      rw [hD]; exact mul_nonpos_of_nonneg_of_nonpos (mul_nonneg hγr'pos.le (by positivity)) hcon
+    linarith
+  -- the set of inputs with small weight has probability ≥ 1/2
+  set S : Set (Cube N) := {x | A.w i r x ≤ 2 * γr} with hS
+  have hSprob : 1 / 2 ≤ prSet S := by
+    have h1 := prX_markov (fun x => A.w i r x) hf0 (2 * γr) (by positivity)
+    have h2 : prX (fun x => 2 * γr ≤ A.w i r x) ≤ 1 / 2 := by
+      rw [le_div_iff₀ (by norm_num)]; nlinarith
+    have h3 : prX (fun x => ¬ (x ∈ S)) ≤ prX (fun x => 2 * γr ≤ A.w i r x) := by
+      apply prX_mono'
+      intro x hx
+      simp only [hS, Set.mem_setOf_eq, not_le] at hx
+      exact hx.le
+    have h4 := prX_compl (fun x => x ∈ S)
+    unfold prSet
+    linarith
+  have hSne : S.Nonempty := by
+    by_contra hcon
+    rw [Set.not_nonempty_iff_eq_empty] at hcon
+    have : prSet S = 0 := by unfold prSet prX; rw [hcon]; simp
+    linarith
+  -- Talagrand's corollary for the weights of the earlier rounds
+  set ε : ℝ := γr / (16 * ((r : ℝ) - 1)) with hε
+  have hr1R : (1 : ℝ) ≤ (r : ℝ) - 1 := by linarith
+  have hεpos : 0 < ε := by rw [hε]; positivity
+  have hWt : ∀ x, ∑ j, Wlt A r x j ≤ (((r - 1) * t : ℕ) : ℝ) := by
+    intro x
+    unfold Wlt
+    rw [Finset.sum_comm]
+    calc ∑ r' ∈ Finset.Ico 1 r, ∑ j, A.w j r' x ≤ ∑ r' ∈ Finset.Ico 1 r, (t : ℝ) := by
+          apply Finset.sum_le_sum
+          intro r' hr'
+          rw [Finset.mem_Ico] at hr'
+          exact sum_w_le A x r' hr'.1 (by omega)
+      _ = (((r - 1) * t : ℕ) : ℝ) := by
+          rw [Finset.sum_const, Nat.card_Ico, nsmul_eq_mul]; push_cast; ring
+  have hT := talagrand_cor N S (Wlt A r) (fun x j => Wlt_nonneg A r x j) ((r - 1) * t) hWt
+    (((r : ℝ) - 1) * γr') ε (by positivity) hεpos
+  -- inclusion of events
+  have hincl : prX (fun x => 4 * γr ≤ A.w i r x) ≤ PB +
+      prX (fun x => (∀ j, Wlt A r x j ≤ ((r : ℝ) - 1) * γr') ∧ ε ≤ distWSet (Wlt A r x) x S) := by
+    apply prX_union
+    intro x hx
+    by_cases hB : ∃ r' ∈ Finset.Icc 1 (r - 1), ∃ j : Fin N, γr' ≤ A.w j r' x
+    · left; exact hB
+    · right
+      push_neg at hB
+      constructor
+      · intro j
+        unfold Wlt
+        calc ∑ r' ∈ Finset.Ico 1 r, A.w j r' x ≤ ∑ r' ∈ Finset.Ico 1 r, γr' := by
+              apply Finset.sum_le_sum
+              intro r' hr'
+              rw [Finset.mem_Ico] at hr'
+              exact (hB r' (Finset.mem_Icc.mpr ⟨hr'.1, by omega⟩) j).le
+          _ = ((r : ℝ) - 1) * γr' := by
+              rw [Finset.sum_const, Nat.card_Ico, nsmul_eq_mul]; push_cast [Nat.cast_sub hr1]; ring
+      · unfold distWSet
+        apply le_csInf (hSne.image _)
+        rintro _ ⟨y, hy, rfl⟩
+        have hyS : A.w i r y ≤ 2 * γr := hy
+        have hlip := sqrt_w_lip A i r x y
+        have hdiff := psi_diff_le A r hr1 hrd x y
+        have hsx : 2 * Real.sqrt γr ≤ Real.sqrt (A.w i r x) := by
+          rw [show 2 * Real.sqrt γr = Real.sqrt (4 * γr) by
+            rw [Real.sqrt_mul (by norm_num), show Real.sqrt 4 = 2 by
+              rw [show (4 : ℝ) = 2 ^ 2 by norm_num, Real.sqrt_sq (by norm_num)]]]
+          exact Real.sqrt_le_sqrt hx
+        have hsy : Real.sqrt (A.w i r y) ≤ 3 / 2 * Real.sqrt γr := by
+          have h1 : Real.sqrt (A.w i r y) ≤ Real.sqrt (2 * γr) := Real.sqrt_le_sqrt hyS
+          have h2 : Real.sqrt (2 * γr) ≤ 3 / 2 * Real.sqrt γr := by
+            rw [Real.sqrt_mul (by norm_num)]
+            have : Real.sqrt 2 ≤ 3 / 2 := by
+              rw [Real.sqrt_le_left (by norm_num)]; norm_num
+            exact mul_le_mul_of_nonneg_right this (Real.sqrt_nonneg _)
+          linarith
+        have hgap : Real.sqrt γr / 2 ≤ ‖A.psi r x - A.psi r y‖ := by
+          rw [abs_le] at hlip; linarith [hlip.2]
+        have hsq : γr / 4 ≤ ‖A.psi r x - A.psi r y‖ ^ 2 := by
+          have h0 : 0 ≤ Real.sqrt γr / 2 := by positivity
+          have := pow_le_pow_left₀ h0 hgap 2
+          rw [div_pow, Real.sq_sqrt hγr.le] at this
+          linarith
+        rw [hε, div_le_iff₀ (by positivity)]
+        nlinarith
+  -- conclude
+  have hprS0 : 0 < prSet S := by linarith
+  have hE' : prX (fun x => (∀ j, Wlt A r x j ≤ ((r : ℝ) - 1) * γr') ∧ ε ≤ distWSet (Wlt A r x) x S)
+      ≤ 2 * Real.exp (-(1 / 4 * ε ^ 2 / (((r : ℝ) - 1) * γr' * (((r - 1) * t : ℕ) : ℝ)))) := by
+    have h0 : 0 ≤ prX (fun x => (∀ j, Wlt A r x j ≤ ((r : ℝ) - 1) * γr') ∧
+        ε ≤ distWSet (Wlt A r x) x S) := by unfold prX; positivity
+    nlinarith
+  have hexp : 2 * Real.exp (-(1 / 4 * ε ^ 2 / (((r : ℝ) - 1) * γr' * (((r - 1) * t : ℕ) : ℝ)))) ≤
+      Real.exp (-Z) := by
+    have hY : 2 * Z ≤ 1 / 4 * ε ^ 2 / (((r : ℝ) - 1) * γr' * (((r - 1) * t : ℕ) : ℝ)) := by
+      have hc1 : (((r - 1) * t : ℕ) : ℝ) = ((r : ℝ) - 1) * t := by push_cast [Nat.cast_sub hr1]; ring
+      rw [hc1]
+      have hL : 2 * Z = γr ^ 2 / (1024 * ((r : ℝ) ^ 4 * (γr' * t))) := by
+        rw [hZ, hD]; field_simp; ring
+      have hR : 1 / 4 * ε ^ 2 / (((r : ℝ) - 1) * γr' * (((r : ℝ) - 1) * t)) =
+          γr ^ 2 / (1024 * (((r : ℝ) - 1) ^ 4 * (γr' * t))) := by
+        rw [hε]; field_simp; ring
+      rw [hL, hR]
+      have hr4 : ((r : ℝ) - 1) ^ 4 ≤ (r : ℝ) ^ 4 := pow_le_pow_left₀ (by linarith) (by linarith) 4
+      apply div_le_div_of_nonneg_left (sq_nonneg _) (by positivity)
+      have hgt : 0 < γr' * t := mul_pos hγr'pos htpos
+      nlinarith
+    calc 2 * Real.exp (-(1 / 4 * ε ^ 2 / (((r : ℝ) - 1) * γr' * (((r - 1) * t : ℕ) : ℝ))))
+        ≤ 2 * Real.exp (-(2 * Z)) := by
+          apply mul_le_mul_of_nonneg_left _ (by norm_num)
+          exact Real.exp_le_exp.mpr (by linarith)
+      _ = Real.exp (Real.log 2 - 2 * Z) := by
+          rw [Real.exp_sub, Real.exp_log (by norm_num), Real.exp_neg]; field_simp
+      _ ≤ Real.exp (-Z) := Real.exp_le_exp.mpr (by linarith)
+  linarith
+

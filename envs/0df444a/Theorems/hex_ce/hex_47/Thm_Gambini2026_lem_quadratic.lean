@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_47.Thm_Gambini2026_lem_quadratic
 -- name    : Gambini2026.lem_quadratic
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:25:57.75468+00:00
 -- url     : https://prove2.me/theorems/ce47e68e-b507-523e-a2f0-34e4803167ad

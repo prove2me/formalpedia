@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_d9.Thm_GlobalTheory_ThK_ZFinV_zfin_thetaIntegral
 -- name    : GlobalTheory.ThK.ZFinV.zfin_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:44.508664+00:00
 -- url     : https://prove2.me/theorems/85d93362-bdf7-5e9d-9ee6-fada099d8d2c

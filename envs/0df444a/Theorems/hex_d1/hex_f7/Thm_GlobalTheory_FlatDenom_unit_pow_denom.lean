@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f7.Thm_GlobalTheory_FlatDenom_unit_pow_denom
 -- name    : GlobalTheory.FlatDenom.unit_pow_denom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:39:49.665311+00:00
 -- url     : https://prove2.me/theorems/d1f7c17c-caaf-5aae-a7d0-f37da97c8b6f

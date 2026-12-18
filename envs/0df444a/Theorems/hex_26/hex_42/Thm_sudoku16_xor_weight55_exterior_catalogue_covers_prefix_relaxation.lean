@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_42.Thm_sudoku16_xor_weight55_exterior_catalogue_covers_prefix_relaxation
 -- name    : sudoku16_xor_weight55_exterior_catalogue_covers_prefix_relaxation
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T22:50:48.842399+00:00
 -- url     : https://prove2.me/theorems/2642131f-edaf-5bbf-b891-9af2de0114c2

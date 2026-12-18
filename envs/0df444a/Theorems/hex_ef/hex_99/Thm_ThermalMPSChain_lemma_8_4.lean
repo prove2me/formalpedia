@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_99.Thm_ThermalMPSChain_lemma_8_4
 -- name    : ThermalMPSChain.lemma_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:32.744232+00:00
 -- url     : https://prove2.me/theorems/ef995f45-57c2-536f-96ce-c56759d5a9e0

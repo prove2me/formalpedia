@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_8a.Thm_BoundInfo_eq_I_9
 -- name    : BoundInfo.eq_I_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:20:13.94207+00:00
 -- url     : https://prove2.me/theorems/b08a8b56-b991-5b91-9ce1-0291fb484cba

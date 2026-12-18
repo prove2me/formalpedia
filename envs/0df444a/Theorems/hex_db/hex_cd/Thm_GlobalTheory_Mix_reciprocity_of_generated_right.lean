@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_cd.Thm_GlobalTheory_Mix_reciprocity_of_generated_right
 -- name    : GlobalTheory.Mix.reciprocity_of_generated_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:08:10.336536+00:00
 -- url     : https://prove2.me/theorems/dbcd30da-b2ea-5401-8a67-6c066c5dc394

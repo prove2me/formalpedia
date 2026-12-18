@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5d.Thm_GlobalTheory_T_polynomial_data_local_expansion
 -- name    : GlobalTheory.T.polynomial_data_local_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:02.649653+00:00
 -- url     : https://prove2.me/theorems/015df214-0612-5139-bd8d-8b988a46e741

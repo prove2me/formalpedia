@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_03.Thm_GlobalTheory_KerKilledLocal_down_one
 -- name    : GlobalTheory.KerKilledLocal.down_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:13:06.149485+00:00
 -- url     : https://prove2.me/theorems/f90368ff-8c29-586d-a797-d5a354293c53

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_6c.Thm_GlobalTheory_T_theta_kernel_decay
 -- name    : GlobalTheory.T.theta_kernel_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:36.693538+00:00
 -- url     : https://prove2.me/theorems/126c483f-1b35-522c-a0d1-331956656b92

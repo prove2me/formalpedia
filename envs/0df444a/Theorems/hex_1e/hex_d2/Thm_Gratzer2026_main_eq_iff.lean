@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_d2.Thm_Gratzer2026_main_eq_iff
 -- name    : Gratzer2026.main_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:23:52.193472+00:00
 -- url     : https://prove2.me/theorems/1ed2505f-ecda-5793-ac9d-4350693ba69b

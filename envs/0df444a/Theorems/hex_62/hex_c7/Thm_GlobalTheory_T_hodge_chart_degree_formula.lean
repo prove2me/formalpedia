@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_c7.Thm_GlobalTheory_T_hodge_chart_degree_formula
 -- name    : GlobalTheory.T.hodge_chart_degree_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:15:51.420484+00:00
 -- url     : https://prove2.me/theorems/62c78e02-7cc0-5831-a32e-7c9a5c2531ac

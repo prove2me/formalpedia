@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f1.Thm_P2M_PositivityTheory_Rg_BcB_F_PSeen_lev__ok_8c4803be3708
 -- name    : P2M_PositivityTheory_Rg_BcB_F_PSeen_lev__ok_8c4803be3708
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:28.685484+00:00
 -- url     : https://prove2.me/theorems/a9f12ba0-f112-5a10-8712-e4ed4075115b

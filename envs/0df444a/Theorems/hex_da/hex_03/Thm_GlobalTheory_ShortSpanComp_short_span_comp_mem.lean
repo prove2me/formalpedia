@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_03.Thm_GlobalTheory_ShortSpanComp_short_span_comp_mem
 -- name    : GlobalTheory.ShortSpanComp.short_span_comp_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:26:10.303607+00:00
 -- url     : https://prove2.me/theorems/da037e19-8ebc-5cbe-adb0-82dc0d9dbff0

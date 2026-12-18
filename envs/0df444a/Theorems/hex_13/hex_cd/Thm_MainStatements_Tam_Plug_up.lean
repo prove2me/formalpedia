@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_cd.Thm_MainStatements_Tam_Plug_up
 -- name    : MainStatements.Tam.Plug.up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:29.329427+00:00
 -- url     : https://prove2.me/theorems/13cd69fd-5bd5-5cce-85cd-1d59d0bb7533

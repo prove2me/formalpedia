@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_7d.Thm_GlobalTheory_CompanionTheory_ThetaContraction_contraction
 -- name    : GlobalTheory.CompanionTheory.ThetaContraction.contraction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:02:28.197791+00:00
 -- url     : https://prove2.me/theorems/5e7d5c3e-2915-52bc-9140-d7ba4b080843

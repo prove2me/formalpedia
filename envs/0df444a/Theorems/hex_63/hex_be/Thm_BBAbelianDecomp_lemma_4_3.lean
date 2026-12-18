@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_be.Thm_BBAbelianDecomp_lemma_4_3
 -- name    : BBAbelianDecomp.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:59.404898+00:00
 -- url     : https://prove2.me/theorems/63be6b10-7bc6-597d-b31f-7e709a69d76c

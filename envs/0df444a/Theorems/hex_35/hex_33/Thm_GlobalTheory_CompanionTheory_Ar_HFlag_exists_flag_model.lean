@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_33.Thm_GlobalTheory_CompanionTheory_Ar_HFlag_exists_flag_model
 -- name    : GlobalTheory.CompanionTheory.Ar.HFlag.exists_flag_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:29:56.414402+00:00
 -- url     : https://prove2.me/theorems/35337b0b-d516-55bb-981f-cceb6931a0e9

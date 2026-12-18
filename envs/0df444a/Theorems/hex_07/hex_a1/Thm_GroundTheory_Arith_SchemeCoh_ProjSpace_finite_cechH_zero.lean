@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_a1.Thm_GroundTheory_Arith_SchemeCoh_ProjSpace_finite_cechH_zero
 -- name    : GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-11-29T08:21:11.226518+00:00
 -- url     : https://prove2.me/theorems/07a1abdf-3d03-5a26-8491-c3f1c0109953

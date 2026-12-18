@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_38.Thm_PairwiseQHT_eq_A1
 -- name    : PairwiseQHT.eq_A1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:28:28.971353+00:00
 -- url     : https://prove2.me/theorems/3b38e223-8911-5f3c-8e81-7d0f7ab5a307

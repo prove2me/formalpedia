@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_06.Thm_GlobalTheory_MixHt_finsum_mult_resCyc_indicator_symm
 -- name    : GlobalTheory.MixHt.finsum_mult_resCyc_indicator_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:51:10.227924+00:00
 -- url     : https://prove2.me/theorems/730620ef-b0b6-5e56-9771-3376f9f56a91

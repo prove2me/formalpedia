@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_ea.Thm_GlobalTheory_CompanionTheory_Relay_arith_variety_model_hodge_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.arith_variety_model_hodge_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:37:53.418673+00:00
 -- url     : https://prove2.me/theorems/15eab091-af99-515e-976f-45e71b3a569d

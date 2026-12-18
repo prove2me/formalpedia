@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_16.Thm_WernerNondistill_corollary_9_5
 -- name    : WernerNondistill.corollary_9_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:43:31.113058+00:00
 -- url     : https://prove2.me/theorems/e016629f-8acc-59f5-b50a-29271234e835

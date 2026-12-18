@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_56.Thm_GlobalTheory_TopFlip_match_tens
 -- name    : GlobalTheory.TopFlip.match_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:00:58.601578+00:00
 -- url     : https://prove2.me/theorems/8156397c-8547-5a09-bf3a-538acb46bf78

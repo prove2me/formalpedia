@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_58.Thm_GlobalTheory_LineNorm_exists_model_lgOf
 -- name    : GlobalTheory.LineNorm.exists_model_lgOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:45.915565+00:00
 -- url     : https://prove2.me/theorems/e85874b3-c9a1-5b11-b078-b4710d045ea0

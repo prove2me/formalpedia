@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_fd.Thm_GlobalTheory_KeyIntegralVal_exists_tied_det
 -- name    : GlobalTheory.KeyIntegralVal.exists_tied_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:43.09552+00:00
 -- url     : https://prove2.me/theorems/85fd765b-df5f-5f54-b496-9f9a49d8d823

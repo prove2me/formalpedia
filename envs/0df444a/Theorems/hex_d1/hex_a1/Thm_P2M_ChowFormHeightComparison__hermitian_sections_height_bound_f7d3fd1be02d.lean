@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_a1.Thm_P2M_ChowFormHeightComparison__hermitian_sections_height_bound_f7d3fd1be02d
 -- name    : P2M_ChowFormHeightComparison__hermitian_sections_height_bound_f7d3fd1be02d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:52:19.156277+00:00
 -- url     : https://prove2.me/theorems/d1a16588-a3f8-5d8f-b063-7c9a5c9eea7f

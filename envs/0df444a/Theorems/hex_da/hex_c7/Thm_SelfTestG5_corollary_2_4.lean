@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_c7.Thm_SelfTestG5_corollary_2_4
 -- name    : SelfTestG5.corollary_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T03:36:21.537416+00:00
 -- url     : https://prove2.me/theorems/dac7855d-97a0-5653-b85d-9c32a2562b2b

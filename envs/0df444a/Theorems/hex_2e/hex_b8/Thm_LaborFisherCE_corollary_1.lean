@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_b8.Thm_LaborFisherCE_corollary_1
 -- name    : LaborFisherCE.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:18.674808+00:00
 -- url     : https://prove2.me/theorems/2eb8d435-6e06-58fe-8cc4-16f75b71eba9

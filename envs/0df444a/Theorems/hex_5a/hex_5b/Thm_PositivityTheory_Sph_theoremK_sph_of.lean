@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_5b.Thm_PositivityTheory_Sph_theoremK_sph_of
 -- name    : PositivityTheory.Sph.theoremK_sph_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:51:24.456077+00:00
 -- url     : https://prove2.me/theorems/5a5b6854-11d6-5c2c-aac6-9cd860905d3c

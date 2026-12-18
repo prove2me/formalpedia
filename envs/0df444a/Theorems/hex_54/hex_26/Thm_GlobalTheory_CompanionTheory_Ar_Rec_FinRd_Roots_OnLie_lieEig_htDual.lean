@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_26.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_OnLie_lieEig_htDual
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.OnLie.lieEig_htDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:01:31.779652+00:00
 -- url     : https://prove2.me/theorems/54261dcf-9fb6-5aa2-994f-c2835a2ecdc6

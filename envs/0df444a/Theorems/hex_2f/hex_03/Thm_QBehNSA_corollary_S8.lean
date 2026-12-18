@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_03.Thm_QBehNSA_corollary_S8
 -- name    : QBehNSA.corollary_S8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:13:21.005073+00:00
 -- url     : https://prove2.me/theorems/2f0394bf-27a5-5c20-b361-4476ee3bd431

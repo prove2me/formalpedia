@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_94.Thm_LevelTowerAlt_abelian_part_integral_point_bis
 -- name    : LevelTowerAlt.abelian_part_integral_point_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:36:45.549465+00:00
 -- url     : https://prove2.me/theorems/f0940d1f-2022-57bf-8d12-60758d295c45

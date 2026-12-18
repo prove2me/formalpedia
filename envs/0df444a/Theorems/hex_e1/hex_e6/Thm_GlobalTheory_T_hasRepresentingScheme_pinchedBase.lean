@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_e6.Thm_GlobalTheory_T_hasRepresentingScheme_pinchedBase
 -- name    : GlobalTheory.T.hasRepresentingScheme_pinchedBase
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:00.25858+00:00
 -- url     : https://prove2.me/theorems/e1e63c5f-a1d2-5885-8650-a85fcb767919

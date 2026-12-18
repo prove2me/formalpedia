@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_1b.Thm_GlobalTheory_LKGeo_actAf_inAf
 -- name    : GlobalTheory.LKGeo.actAf_inAf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:50.432389+00:00
 -- url     : https://prove2.me/theorems/b31bba2f-b3e6-56e4-8d21-b71d39a63125

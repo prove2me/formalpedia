@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_8f.Thm_QaryBPQM_lemma_12
 -- name    : QaryBPQM.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:51.366264+00:00
 -- url     : https://prove2.me/theorems/c98f8d1b-6d63-5702-b75e-a4c3460798a7

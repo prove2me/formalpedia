@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_4d.Thm_GlobalTheory_BigOn_Exp_seriesUnit
 -- name    : GlobalTheory.BigOn.Exp.seriesUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:36:27.761481+00:00
 -- url     : https://prove2.me/theorems/ff4d1aa7-5c17-5070-81a1-7fa60bae67ba

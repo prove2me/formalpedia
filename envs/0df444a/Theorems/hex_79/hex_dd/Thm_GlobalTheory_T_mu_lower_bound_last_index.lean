@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_dd.Thm_GlobalTheory_T_mu_lower_bound_last_index
 -- name    : GlobalTheory.T.mu_lower_bound_last_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:08.428313+00:00
 -- url     : https://prove2.me/theorems/79ddd888-4918-50cf-b45b-32771f915c4f

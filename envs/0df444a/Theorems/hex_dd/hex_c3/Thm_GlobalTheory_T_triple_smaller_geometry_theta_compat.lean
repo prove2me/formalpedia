@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_c3.Thm_GlobalTheory_T_triple_smaller_geometry_theta_compat
 -- name    : GlobalTheory.T.triple_smaller_geometry_theta_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:52.844672+00:00
 -- url     : https://prove2.me/theorems/ddc33ab7-1b2a-5bb8-9514-82c503333350

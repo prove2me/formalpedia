@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_d9.Thm_StabPolytopeMagic_k_lt_d
 -- name    : StabPolytopeMagic.k_lt_d
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:56.993386+00:00
 -- url     : https://prove2.me/theorems/97d952bf-ce46-52e0-acc7-54cb469cf3fd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6c.Thm_GlobalTheory_ThKTorusBound_decay_one
 -- name    : GlobalTheory.ThKTorusBound.decay_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:08:29.877928+00:00
 -- url     : https://prove2.me/theorems/976c9715-70db-5bc4-9498-fdf8257ff5e2

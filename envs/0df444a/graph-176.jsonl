@@ -32323,9 +32323,9 @@
 {"parent": "GlobalTheory.SplitDelta.iter_lt_one", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UniversalAnticyclotomicCharacterLaws", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitDelta.iter_lt_one", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_ChangeOfSplittingPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SplitDelta.iter_lt_one", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_IsPlaceOverMoveValCc", "via": ["solution", "statement"]}
-{"parent": "SquareStatements.antisymmetry_transposition_factor", "child": "Development_WeilBound_CoreStatements_MultihomogeneousSquares_AntisymmetryFibreSquares", "via": ["statement"]}
-{"parent": "SquareStatements.antisymmetry_transposition_factor", "child": "Development_WeilBound_CoreStatements_MultihomogeneousSquares_AntisymmetryTranspositionFactor", "via": ["statement"]}
-{"parent": "SquareStatements.antisymmetry_transposition_factor", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_EvalRhoAntisymDeltaNe", "via": ["statement"]}
+{"parent": "SquareStatements.antisymmetry_transposition_factor", "child": "Development_WeilBound_CoreStatements_MultihomogeneousSquares_AntisymmetryFibreSquares", "via": ["solution", "statement"]}
+{"parent": "SquareStatements.antisymmetry_transposition_factor", "child": "Development_WeilBound_CoreStatements_MultihomogeneousSquares_AntisymmetryTranspositionFactor", "via": ["solution", "statement"]}
+{"parent": "SquareStatements.antisymmetry_transposition_factor", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_EvalRhoAntisymDeltaNe", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hostIntegerCharacter_comp_conj_eq_conjEmbedding", "child": "GlobalTheory.IntegralExpansion.SecIsMul.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hostIntegerCharacter_comp_conj_eq_conjEmbedding", "child": "GlobalTheory.UU.InK.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.hostIntegerCharacter_comp_conj_eq_conjEmbedding", "child": "GlobalTheory.IsAdicFamily.comp", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_72.Thm_ChanTomoPT_lemma_4_2
 -- name    : ChanTomoPT.lemma_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:16.575506+00:00
 -- url     : https://prove2.me/theorems/ba72a9bd-84e5-5778-9fef-1cfc2b040772

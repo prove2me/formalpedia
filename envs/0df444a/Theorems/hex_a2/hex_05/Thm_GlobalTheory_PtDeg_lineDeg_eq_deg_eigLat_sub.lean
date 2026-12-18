@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_05.Thm_GlobalTheory_PtDeg_lineDeg_eq_deg_eigLat_sub
 -- name    : GlobalTheory.PtDeg.lineDeg_eq_deg_eigLat_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:40.358484+00:00
 -- url     : https://prove2.me/theorems/a20557a7-14a6-5e44-ad38-b32c31c17c9e

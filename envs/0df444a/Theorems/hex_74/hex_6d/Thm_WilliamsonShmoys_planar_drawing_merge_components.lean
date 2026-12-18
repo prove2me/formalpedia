@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_6d.Thm_WilliamsonShmoys_planar_drawing_merge_components
 -- name    : WilliamsonShmoys.planar_drawing_merge_components
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-28T01:52:25.227081+00:00
 -- url     : https://prove2.me/theorems/746d7574-5a7c-455b-b6b2-68643c73927d

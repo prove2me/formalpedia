@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b3.Thm_PositivityTheory_Rg_Sw_Glob_val_zero_of_tens
 -- name    : PositivityTheory.Rg.Sw.Glob.val_zero_of_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:08.133115+00:00
 -- url     : https://prove2.me/theorems/19b36442-c203-5959-9591-5c47fd210ddb

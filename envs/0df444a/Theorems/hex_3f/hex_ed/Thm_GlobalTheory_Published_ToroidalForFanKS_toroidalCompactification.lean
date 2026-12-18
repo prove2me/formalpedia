@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_ed.Thm_GlobalTheory_Published_ToroidalForFanKS_toroidalCompactification
 -- name    : GlobalTheory.Published.ToroidalForFanKS.toroidalCompactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:40:30.783789+00:00
 -- url     : https://prove2.me/theorems/3fed28c2-2aec-5f4c-90b2-42b0886d8439

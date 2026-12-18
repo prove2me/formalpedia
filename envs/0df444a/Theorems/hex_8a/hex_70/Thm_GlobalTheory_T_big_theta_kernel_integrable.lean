@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_70.Thm_GlobalTheory_T_big_theta_kernel_integrable
 -- name    : GlobalTheory.T.big_theta_kernel_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:55.64439+00:00
 -- url     : https://prove2.me/theorems/8a7072d7-fdf2-55c4-898c-a632cfd74d8e

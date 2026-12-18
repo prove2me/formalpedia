@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_b5.Thm_ExactEmbezzlement_corollary_4_17
 -- name    : ExactEmbezzlement.corollary_4_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:50.91689+00:00
 -- url     : https://prove2.me/theorems/c5b57d53-0976-5f26-ba97-497c835dfd6a

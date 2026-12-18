@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_38.Thm_RightEntanglement_sec_1_2_poly_lower_bound
 -- name    : RightEntanglement.sec_1_2_poly_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:20.716485+00:00
 -- url     : https://prove2.me/theorems/ac3896a5-da24-594e-b4f1-076ecf53cb20

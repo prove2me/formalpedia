@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_e5.Thm_GlobalTheory_MetFam_InterpFam_vFam_interp
 -- name    : GlobalTheory.MetFam.InterpFam.vFam_interp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:25.816918+00:00
 -- url     : https://prove2.me/theorems/1ee53bda-49cb-5a0a-b8d2-b732b46fdd20

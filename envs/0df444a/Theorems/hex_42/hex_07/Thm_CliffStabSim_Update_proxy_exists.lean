@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_07.Thm_CliffStabSim_Update_proxy_exists
 -- name    : CliffStabSim.Update.proxy_exists
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:31.349838+00:00
 -- url     : https://prove2.me/theorems/420706da-336d-5aa9-bed4-522c8fad1983

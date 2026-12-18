@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_10.Thm_GlobalTheory_T_hermitian_lattice_sections_good_three
 -- name    : GlobalTheory.T.hermitian_lattice_sections_good_three
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:09:29.771365+00:00
 -- url     : https://prove2.me/theorems/c810e086-2aed-5245-9b07-3fb100e0853b

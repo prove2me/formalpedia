@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c3.Thm_ParSparseBlossom_claim_S8_parameters
 -- name    : ParSparseBlossom.claim_S8_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:22:01.004486+00:00
 -- url     : https://prove2.me/theorems/c5c3a8b8-e94b-544f-ade6-2027c18418ee

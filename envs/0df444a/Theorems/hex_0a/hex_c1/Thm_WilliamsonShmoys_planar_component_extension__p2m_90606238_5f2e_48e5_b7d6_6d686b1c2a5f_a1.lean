@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c1.Thm_WilliamsonShmoys_planar_component_extension__p2m_90606238_5f2e_48e5_b7d6_6d686b1c2a5f_a1
 -- name    : WilliamsonShmoys.planar_component_extension__p2m_90606238_5f2e_48e5_b7d6_6d686b1c2a5f_a1
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-31T22:07:50.330189+00:00
 -- url     : https://prove2.me/theorems/0ac1f81c-3fb8-44a1-92c7-855048ff841d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_1e.Thm_GlobalTheory_T_de_rham_base_good_embedding
 -- name    : GlobalTheory.T.de_rham_base_good_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:01:35.541148+00:00
 -- url     : https://prove2.me/theorems/ac1ef77c-848c-54f2-a1d2-71bb62e7e9a3

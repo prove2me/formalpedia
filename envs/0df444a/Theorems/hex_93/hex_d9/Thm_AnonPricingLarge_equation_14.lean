@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d9.Thm_AnonPricingLarge_equation_14
 -- name    : AnonPricingLarge.equation_14
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:16:42.146721+00:00
 -- url     : https://prove2.me/theorems/93d9f7f6-aec0-5601-be3e-a3f2277e12b8

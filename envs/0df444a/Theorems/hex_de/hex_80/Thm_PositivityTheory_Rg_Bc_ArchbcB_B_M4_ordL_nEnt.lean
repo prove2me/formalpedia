@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_80.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_ordL_nEnt
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.ordL_nEnt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:26:23.565484+00:00
 -- url     : https://prove2.me/theorems/de80a0fd-3427-53da-95ed-28cefcd31f12

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_ed.Thm_GlobalTheory_AscFin_DualParts_symplectic_form_extension_first_inclusion
 -- name    : GlobalTheory.AscFin.DualParts.symplectic_form_extension_first_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:29.415394+00:00
 -- url     : https://prove2.me/theorems/4fedaf9f-4f04-5dbe-9d17-9cdff8a7b195

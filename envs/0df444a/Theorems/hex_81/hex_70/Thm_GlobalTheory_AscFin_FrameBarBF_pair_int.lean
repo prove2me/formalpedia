@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_70.Thm_GlobalTheory_AscFin_FrameBarBF_pair_int
 -- name    : GlobalTheory.AscFin.FrameBarBF.pair_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:18.003023+00:00
 -- url     : https://prove2.me/theorems/8170c8c1-be9d-509d-8fa5-43cbd587d5e6

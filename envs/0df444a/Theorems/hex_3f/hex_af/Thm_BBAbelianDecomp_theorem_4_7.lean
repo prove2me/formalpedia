@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_af.Thm_BBAbelianDecomp_theorem_4_7
 -- name    : BBAbelianDecomp.theorem_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:14.987689+00:00
 -- url     : https://prove2.me/theorems/3fafb557-1ad3-5d03-8613-d7e0308d62bc

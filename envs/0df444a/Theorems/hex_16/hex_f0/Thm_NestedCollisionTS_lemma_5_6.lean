@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_f0.Thm_NestedCollisionTS_lemma_5_6
 -- name    : NestedCollisionTS.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:10:14.880148+00:00
 -- url     : https://prove2.me/theorems/16f0dea4-5f14-5e77-88f0-eb1db3ed251f

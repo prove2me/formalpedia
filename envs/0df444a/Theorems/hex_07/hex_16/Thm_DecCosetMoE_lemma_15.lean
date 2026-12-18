@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_16.Thm_DecCosetMoE_lemma_15
 -- name    : DecCosetMoE.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:45.862398+00:00
 -- url     : https://prove2.me/theorems/07169500-909b-50b5-89c6-2145beb331c5

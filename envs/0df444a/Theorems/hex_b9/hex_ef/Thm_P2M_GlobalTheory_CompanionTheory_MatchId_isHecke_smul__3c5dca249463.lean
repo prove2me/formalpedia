@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_ef.Thm_P2M_GlobalTheory_CompanionTheory_MatchId_isHecke_smul__3c5dca249463
 -- name    : P2M_GlobalTheory_CompanionTheory_MatchId_isHecke_smul__3c5dca249463
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:20.606112+00:00
 -- url     : https://prove2.me/theorems/b9ef19f3-1e38-5728-a8ef-4b94ba5068a8

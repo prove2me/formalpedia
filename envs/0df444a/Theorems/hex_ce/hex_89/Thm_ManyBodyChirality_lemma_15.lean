@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_89.Thm_ManyBodyChirality_lemma_15
 -- name    : ManyBodyChirality.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:12.666784+00:00
 -- url     : https://prove2.me/theorems/ce89461c-5f20-5b76-b0ed-dc16e2f50fcc

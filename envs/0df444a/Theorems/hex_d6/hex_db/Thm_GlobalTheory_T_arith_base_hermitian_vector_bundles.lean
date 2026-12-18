@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_db.Thm_GlobalTheory_T_arith_base_hermitian_vector_bundles
 -- name    : GlobalTheory.T.arith_base_hermitian_vector_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:37.079138+00:00
 -- url     : https://prove2.me/theorems/d6db9ee2-8f6f-5b63-b8b6-f58b83a68a65

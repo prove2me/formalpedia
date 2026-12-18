@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_10.Thm_GlobalTheory_T_hodge_chart_norm_comparison
 -- name    : GlobalTheory.T.hodge_chart_norm_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:05.403117+00:00
 -- url     : https://prove2.me/theorems/3c100ce2-512b-5219-96c1-62705da3d651

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_58.Thm_GlobalTheory_T_exists_orderTwo_section_evenTranslate_samePolarisedData
 -- name    : GlobalTheory.T.exists_orderTwo_section_evenTranslate_samePolarisedData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:06:53.776835+00:00
 -- url     : https://prove2.me/theorems/77585ff9-980c-58d6-8f40-ec7b35499c2e

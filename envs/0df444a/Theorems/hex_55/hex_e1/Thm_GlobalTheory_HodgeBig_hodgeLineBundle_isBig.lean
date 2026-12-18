@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_e1.Thm_GlobalTheory_HodgeBig_hodgeLineBundle_isBig
 -- name    : GlobalTheory.HodgeBig.hodgeLineBundle_isBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:03.925548+00:00
 -- url     : https://prove2.me/theorems/55e11abd-1e84-5e2e-ba5b-e8a5d91dcdc8

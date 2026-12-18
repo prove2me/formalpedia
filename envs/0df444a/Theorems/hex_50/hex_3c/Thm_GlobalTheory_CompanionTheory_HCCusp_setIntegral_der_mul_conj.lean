@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_3c.Thm_GlobalTheory_CompanionTheory_HCCusp_setIntegral_der_mul_conj
 -- name    : GlobalTheory.CompanionTheory.HCCusp.setIntegral_der_mul_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:35:47.461023+00:00
 -- url     : https://prove2.me/theorems/503c461d-2308-59a5-98c4-e7040a82bde0

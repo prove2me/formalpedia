@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_08.Thm_P2M_GlobalTheory_ShareOn_isTransp_one_of_mem___6dc8ff1247e4
 -- name    : P2M_GlobalTheory_ShareOn_isTransp_one_of_mem___6dc8ff1247e4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:34.440087+00:00
 -- url     : https://prove2.me/theorems/74086368-ccd5-5105-922e-8eb47e65e634

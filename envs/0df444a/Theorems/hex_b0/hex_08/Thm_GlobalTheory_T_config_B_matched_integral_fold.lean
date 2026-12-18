@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_08.Thm_GlobalTheory_T_config_B_matched_integral_fold
 -- name    : GlobalTheory.T.config_B_matched_integral_fold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:00.366365+00:00
 -- url     : https://prove2.me/theorems/b008a846-b345-5f1f-ba0b-fe29fa411593

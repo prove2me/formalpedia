@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_b8.Thm_GlobalTheory_KeyValZero_twSec_keyRoot_val
 -- name    : GlobalTheory.KeyValZero.twSec_keyRoot_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:43:48.739391+00:00
 -- url     : https://prove2.me/theorems/c7b8f8ac-0c54-5546-8d91-d730d7c1430c

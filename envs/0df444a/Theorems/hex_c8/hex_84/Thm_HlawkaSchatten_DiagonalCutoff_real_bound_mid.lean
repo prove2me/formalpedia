@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_84.Thm_HlawkaSchatten_DiagonalCutoff_real_bound_mid
 -- name    : HlawkaSchatten.DiagonalCutoff.real_bound_mid
--- status  : Open
+-- status  : Proved
 -- author  : @Nihal
 -- created : 2026-10-28T01:02:03.520444+00:00
 -- url     : https://prove2.me/theorems/c88417e5-f952-4084-91a9-e22306de22c0

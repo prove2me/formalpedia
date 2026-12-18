@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_81.Thm_SparseWinLose_lemma_9
 -- name    : SparseWinLose.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:24.802486+00:00
 -- url     : https://prove2.me/theorems/6c81c2cc-c19d-55eb-ba19-7092ad48882d

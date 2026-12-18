@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_55.Thm_GlobalTheory_T_exists_semiabelianModel_proper_over_thetaSetup
 -- name    : GlobalTheory.T.exists_semiabelianModel_proper_over_thetaSetup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:32.267096+00:00
 -- url     : https://prove2.me/theorems/eb551abd-8ffe-5591-9da2-36b7c4969a88

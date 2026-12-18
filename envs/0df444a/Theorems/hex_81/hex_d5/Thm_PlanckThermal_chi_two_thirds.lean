@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_d5.Thm_PlanckThermal_chi_two_thirds
 -- name    : PlanckThermal.chi_two_thirds
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:38.4732+00:00
 -- url     : https://prove2.me/theorems/81d57646-e410-5cdf-90d2-1e36f98e545b

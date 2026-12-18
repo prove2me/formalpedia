@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_53.Thm_GlobalTheory_TorRef_PhiDivO_comb_linearOn
 -- name    : GlobalTheory.TorRef.PhiDivO.comb_linearOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:31:44.661584+00:00
 -- url     : https://prove2.me/theorems/b25348f9-f9bc-5671-a2a8-41af1adb98d5

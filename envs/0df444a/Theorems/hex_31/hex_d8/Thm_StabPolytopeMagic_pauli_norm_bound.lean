@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_d8.Thm_StabPolytopeMagic_pauli_norm_bound
 -- name    : StabPolytopeMagic.pauli_norm_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:34:37.641306+00:00
 -- url     : https://prove2.me/theorems/31d83aa0-0814-559e-8b48-d9e391898462

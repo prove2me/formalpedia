@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_52.Thm_IncompatRoI_proposition_6
 -- name    : IncompatRoI.proposition_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:01.719489+00:00
 -- url     : https://prove2.me/theorems/a75204de-1df2-503b-9053-1f301a564114

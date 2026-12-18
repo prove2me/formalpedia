@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2a.Thm_RenyiNonaddAllP_lemma_III_4
 -- name    : RenyiNonaddAllP.lemma_III_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:17:03.124437+00:00
 -- url     : https://prove2.me/theorems/e32a247d-b8fe-56df-9f5c-b9cd5496e565

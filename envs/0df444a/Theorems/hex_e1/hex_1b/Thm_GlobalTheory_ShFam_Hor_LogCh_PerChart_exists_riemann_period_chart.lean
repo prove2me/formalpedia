@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1b.Thm_GlobalTheory_ShFam_Hor_LogCh_PerChart_exists_riemann_period_chart
 -- name    : GlobalTheory.ShFam.Hor.LogCh.PerChart.exists_riemann_period_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:41:12.075549+00:00
 -- url     : https://prove2.me/theorems/e11bc86f-035f-5bef-a283-196681f838b8

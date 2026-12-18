@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_0f.Thm_GlobalTheory_T_tendsto_logDet_gram_change_semiPositive_metric
 -- name    : GlobalTheory.T.tendsto_logDet_gram_change_semiPositive_metric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:12.703713+00:00
 -- url     : https://prove2.me/theorems/6f0f796a-b01e-5972-bd1d-b0da9bc1e8bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_1c.Thm_ObfArbQC_claim_4_11
 -- name    : ObfArbQC.claim_4_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:03.083615+00:00
 -- url     : https://prove2.me/theorems/fa1c95c9-80b5-57a7-b4a1-adee618ed1fa

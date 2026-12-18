@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_37.Thm_GlobalTheory_FlatSecCover_exists_ratSec_vertical_constNorm
 -- name    : GlobalTheory.FlatSecCover.exists_ratSec_vertical_constNorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:18.072979+00:00
 -- url     : https://prove2.me/theorems/10378684-4537-59bd-b778-5ec717958086

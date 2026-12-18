@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a4.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_iwf_theta_KGL
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.iwf_theta_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:44:34.375243+00:00
 -- url     : https://prove2.me/theorems/93a41c3f-b7a1-56c8-8129-79f9ad230a16

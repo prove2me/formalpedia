@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_37.Thm_GlobalTheory_CochGram_dual_raw
 -- name    : GlobalTheory.CochGram.dual_raw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:44:32.359911+00:00
 -- url     : https://prove2.me/theorems/63370f73-8a36-54b2-8666-9535e1baa504

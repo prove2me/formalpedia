@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for HlawkaSchatten.DiagonalCutoff4.real_three_threshold_to_four
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @DavidDenisov
 -- created : 2026-11-28T16:28:58.253581+00:00
 -- url     : https://prove2.me/submissions/48ed3075-5138-4893-a0a7-846b3ab2e180
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ff.hex_2b.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_398_to_four
 import Theorems.hex_c1.hex_09.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_375_to_398

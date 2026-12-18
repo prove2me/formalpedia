@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_f2.Thm_GlobalTheory_CompanionTheory_FUMulPf_fuMul
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.fuMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:23.986378+00:00
 -- url     : https://prove2.me/theorems/28f2f831-0f3b-5a34-80a7-5b387095a800

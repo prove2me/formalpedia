@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_75.Thm_GlobalTheory_AbelianRR_ringdeg
 -- name    : GlobalTheory.AbelianRR.ringdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:23.503856+00:00
 -- url     : https://prove2.me/theorems/4575b943-c3be-5986-bfd8-c232a0b27f86

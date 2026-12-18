@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_f6.Thm_DCPSim_theorem_3
 -- name    : DCPSim.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:31.213218+00:00
 -- url     : https://prove2.me/theorems/29f6379d-5021-5a9d-b166-c5ba7d937c5c

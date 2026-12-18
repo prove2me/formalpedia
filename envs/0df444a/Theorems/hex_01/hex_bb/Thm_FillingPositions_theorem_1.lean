@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_bb.Thm_FillingPositions_theorem_1
 -- name    : FillingPositions.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:25:44.946671+00:00
 -- url     : https://prove2.me/theorems/01bbf2cc-080d-5da3-a699-16b94546e3e7

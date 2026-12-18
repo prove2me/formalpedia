@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1a.Thm_AgainstProb_corollary_7
 -- name    : AgainstProb.corollary_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:31.001732+00:00
 -- url     : https://prove2.me/theorems/961a2c67-3aa5-51d6-8af3-8fe0e6f93416

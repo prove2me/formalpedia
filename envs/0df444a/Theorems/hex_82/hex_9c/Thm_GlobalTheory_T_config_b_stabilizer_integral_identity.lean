@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9c.Thm_GlobalTheory_T_config_b_stabilizer_integral_identity
 -- name    : GlobalTheory.T.config_b_stabilizer_integral_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:40:07.568036+00:00
 -- url     : https://prove2.me/theorems/829c8794-9465-5609-94e2-c80e42673a8b

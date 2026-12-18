@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_5e.Thm_GlobalTheory_T_vandermonde_integral_density
 -- name    : GlobalTheory.T.vandermonde_integral_density
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:07:02.869125+00:00
 -- url     : https://prove2.me/theorems/cd5e0b86-2a27-514b-9fd5-3b45d5927833

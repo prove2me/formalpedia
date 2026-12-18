@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_72.Thm_GlobalTheory_StdRead_reads_std
 -- name    : GlobalTheory.StdRead.reads_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:39.531463+00:00
 -- url     : https://prove2.me/theorems/f0720c5a-4a2d-5310-9981-f9f195032640

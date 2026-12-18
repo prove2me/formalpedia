@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_25.Thm_ThermalShadow_corollary_2
 -- name    : ThermalShadow.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:56.075374+00:00
 -- url     : https://prove2.me/theorems/b2259794-b421-5c4a-8ce4-310935f51b2b

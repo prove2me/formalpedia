@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_22.Thm_InfoCausalityGW_result_2
 -- name    : InfoCausalityGW.result_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:41.033136+00:00
 -- url     : https://prove2.me/theorems/e5228457-d212-5c04-9b7b-017524bba825

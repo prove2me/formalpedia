@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2f.Thm_BBAbelianDecomp_proposition_4_16
 -- name    : BBAbelianDecomp.proposition_4_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:10.001082+00:00
 -- url     : https://prove2.me/theorems/622fbb27-4dc8-566f-a0a8-3b0128666fb1

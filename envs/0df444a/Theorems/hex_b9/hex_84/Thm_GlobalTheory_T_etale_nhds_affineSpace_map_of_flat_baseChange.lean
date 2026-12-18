@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_84.Thm_GlobalTheory_T_etale_nhds_affineSpace_map_of_flat_baseChange
 -- name    : GlobalTheory.T.etale_nhds_affineSpace_map_of_flat_baseChange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:30.535849+00:00
 -- url     : https://prove2.me/theorems/b984c76c-ea5c-5617-a332-b1b46eddd2e6

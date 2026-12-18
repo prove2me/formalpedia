@@ -86397,11 +86397,11 @@
 {"parent": "DiscreteGroups.T1.G.pt_bd", "child": "Development_DiscreteGroups_PiInvariants_CompactSupportTwists_IntegralMulRightFd", "via": ["solution", "statement"]}
 {"parent": "DiscreteGroups.T1.G.pt_bd", "child": "Development_DiscreteGroups_PiInvariants_CompactSupportTwists_IntegrableOfBd", "via": ["solution", "statement"]}
 {"parent": "DiscreteGroups.T1.G.pt_bd", "child": "Development_DiscreteGroups_PiInvariants_CompactSupportTwists_LogAbsEqLogIdeleNorm", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSumLeFrameNormSqGoodPartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Formalism_LocalToGlobal_Divisibility_ColPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesTildeGammaValues", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSumLeFrameNormSqGoodPartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Formalism_LocalToGlobal_Divisibility_ColPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesTildeGammaValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaAutoPf.l2_word_tendsto", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsWeilDatumDoubledOfSchrodingerFormulas", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaAutoPf.l2_word_tendsto", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegrableThetaKernelWeilRange", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.ThetaAutoPf.l2_word_tendsto", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AbsThetaIntegralLeSobolevSeminormStatement", "via": ["solution", "statement"]}
@@ -90857,24 +90857,24 @@
 {"parent": "GlobalTheory.BigOn.Exp.Adapt.withTau_e", "child": "GlobalTheory.RelExp.HolAt.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.Adapt.withTau_e", "child": "GlobalTheory.IsGradedMap.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BigOn.Exp.Adapt.withTau_e", "child": "GlobalTheory.MemKL.comp", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.InvariantFactorPaths.GelfandTsetlinBases.SpanImageLemmas.basis", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Col.mtildeKOk", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSumLeFrameNormSqGoodPartStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.MainNotions.ExistsIdealDenominator.ConjPl.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.G.LogP.hX0", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "UpperTheory.MUQ.mu", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Th1.H.IsQuadFn0.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Col.SameAt.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.MainNotions.BridgeLemma.GeoDec.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.GlobalTheoryTheory.FamCol.SameNumbers.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism_LocalToGlobal_Divisibility_ColPins", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.fam", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Ker.Cong1.symm", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.basis", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesTildeGammaValues", "via": ["statement"]}
-{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.MainNotions.Lnk.Mod.hm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.InvariantFactorPaths.GelfandTsetlinBases.SpanImageLemmas.basis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Col.mtildeKOk", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSumLeFrameNormSqGoodPartStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.MainNotions.ExistsIdealDenominator.ConjPl.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.G.LogP.hX0", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Th1.H.IsQuadFn.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "UpperTheory.MUQ.mu", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Th1.H.IsQuadFn0.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Col.SameAt.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.MainNotions.BridgeLemma.GeoDec.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.GlobalTheoryTheory.FamCol.SameNumbers.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism_LocalToGlobal_Divisibility_ColPins", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.fam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.Ker.Cong1.symm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Formalism.L2.GlobalTheoryTheory.IntegralLatticeDensity.FS.PLat.basis", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_FramesTildeGammaValues", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ColEvNorm.ipAt_le_of_ties", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_FactorBounds", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAlg.exists_aPlus_ptF", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsPolynomialFockThetaVectorOrthogonalBoxProduct", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAlg.exists_aPlus_ptF", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SquareStanding", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SquareAlg.exists_aPlus_ptF", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsIsGridFr", "via": ["solution", "statement"]}

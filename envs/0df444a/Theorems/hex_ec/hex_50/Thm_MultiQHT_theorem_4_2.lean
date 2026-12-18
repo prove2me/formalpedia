@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_50.Thm_MultiQHT_theorem_4_2
 -- name    : MultiQHT.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:05:10.641035+00:00
 -- url     : https://prove2.me/theorems/ec5066f9-6bb2-5124-b159-76fa2204bc4e

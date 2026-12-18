@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_ec.Thm_GlobalTheory_PeriodFamily_periodComparison_holds
 -- name    : GlobalTheory.PeriodFamily.periodComparison_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:52.195591+00:00
 -- url     : https://prove2.me/theorems/85ecb1c9-a814-597d-ac09-f99ee778716f

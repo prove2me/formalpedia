@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_b7.Thm_GlobalTheory_T_true_geometry_family_property
 -- name    : GlobalTheory.T.true_geometry_family_property
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:22.805398+00:00
 -- url     : https://prove2.me/theorems/dbb7e84f-e023-5252-954b-fe4ab49e0bb1

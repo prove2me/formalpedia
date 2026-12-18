@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_18.Thm_GlobalTheory_T_exists_model_presenting_divisor
 -- name    : GlobalTheory.T.exists_model_presenting_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:12:29.105298+00:00
 -- url     : https://prove2.me/theorems/a318f63e-dfb9-513a-a7bd-ed74ea27eeee

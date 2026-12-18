@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_20.Thm_GlobalTheory_Vert_Model_GenIso_nsmul_cls_div_of_root
 -- name    : GlobalTheory.Vert.Model.GenIso.nsmul_cls_div_of_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:05:02.823924+00:00
 -- url     : https://prove2.me/theorems/4420c6ad-fb94-5198-8453-9e6dfff87bc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_3b.Thm_GlobalTheory_Poinc_exists_zhModel_proper_over_setup
 -- name    : GlobalTheory.Poinc.exists_zhModel_proper_over_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:21.677516+00:00
 -- url     : https://prove2.me/theorems/d03bb49f-ad65-53a4-91fc-df8fb2f66d58

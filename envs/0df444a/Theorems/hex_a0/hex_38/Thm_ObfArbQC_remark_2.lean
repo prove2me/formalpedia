@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_38.Thm_ObfArbQC_remark_2
 -- name    : ObfArbQC.remark_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:25.638137+00:00
 -- url     : https://prove2.me/theorems/a0380045-6a0f-5799-ad8b-149e48213636

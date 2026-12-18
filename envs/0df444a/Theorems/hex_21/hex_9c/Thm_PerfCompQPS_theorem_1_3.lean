@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_9c.Thm_PerfCompQPS_theorem_1_3
 -- name    : PerfCompQPS.theorem_1_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:03.983265+00:00
 -- url     : https://prove2.me/theorems/219c8d9a-99fb-537e-be5a-667e48df2bc3

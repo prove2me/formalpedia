@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_34.Thm_TransvCZAlmostGood_invariant_form_I_xi
 -- name    : TransvCZAlmostGood.invariant_form_I_xi
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:27.499628+00:00
 -- url     : https://prove2.me/theorems/5e347c93-4165-51fc-ba1d-def174e13624

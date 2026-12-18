@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_a4.Thm_GlobalTheory_EqvAct_eqvLin_pull
 -- name    : GlobalTheory.EqvAct.eqvLin_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:59:32.951131+00:00
 -- url     : https://prove2.me/theorems/04a46080-79d0-5efe-ad9c-8c0ea04ea9ce

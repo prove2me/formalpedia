@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_70.Thm_GlobalTheory_T_torsion_galoisFixed_canonical_nDivided_family
 -- name    : GlobalTheory.T.torsion_galoisFixed_canonical_nDivided_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:44.587184+00:00
 -- url     : https://prove2.me/theorems/bb707bf7-dabe-5e04-93c2-a273f673a105

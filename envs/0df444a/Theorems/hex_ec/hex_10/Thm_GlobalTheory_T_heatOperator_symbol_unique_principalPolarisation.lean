@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_10.Thm_GlobalTheory_T_heatOperator_symbol_unique_principalPolarisation
 -- name    : GlobalTheory.T.heatOperator_symbol_unique_principalPolarisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:26.706541+00:00
 -- url     : https://prove2.me/theorems/ec104bf6-c7db-545c-8b7e-33a5e30cc361

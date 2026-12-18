@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_07.Thm_UpperTheory_Lit_Bur_separate_of_burGapPos
 -- name    : UpperTheory.Lit.Bur.separate_of_burGapPos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-10T21:55:10.204569+00:00
 -- url     : https://prove2.me/theorems/2307dbac-c0c2-54f2-9669-2797b898be5b

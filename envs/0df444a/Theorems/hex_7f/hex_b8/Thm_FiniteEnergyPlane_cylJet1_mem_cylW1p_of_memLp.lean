@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_b8.Thm_FiniteEnergyPlane_cylJet1_mem_cylW1p_of_memLp
 -- name    : FiniteEnergyPlane.cylJet1_mem_cylW1p_of_memLp
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-16T10:24:41.394092+00:00
 -- url     : https://prove2.me/theorems/7fb829b1-3507-5434-80ab-06b99e44e4df

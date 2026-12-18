@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ea.Thm_GlobalTheory_ExtGlue_hasExt_of_locally
 -- name    : GlobalTheory.ExtGlue.hasExt_of_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:31.471088+00:00
 -- url     : https://prove2.me/theorems/e4ea3a49-9076-548e-9e7a-134e61f7536b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b5.Thm_GlobalTheory_NormBigProof_normBig
 -- name    : GlobalTheory.NormBigProof.normBig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:47:09.473798+00:00
 -- url     : https://prove2.me/theorems/80b58510-9405-5bbc-aba8-011bdc8f3803

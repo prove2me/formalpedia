@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_b5.Thm_GlobalTheory_T_adapted_plane_evaluation_representation
 -- name    : GlobalTheory.T.adapted_plane_evaluation_representation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:34:21.514097+00:00
 -- url     : https://prove2.me/theorems/adb514e4-9d73-5e68-98cb-25934f49b1d6

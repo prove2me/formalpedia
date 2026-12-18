@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_9a.Thm_GlobalTheory_ThKSwapLoc_sum_norm_bdd
 -- name    : GlobalTheory.ThKSwapLoc.sum_norm_bdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:27.14723+00:00
 -- url     : https://prove2.me/theorems/279aae0d-ec52-5727-9801-4c1a7540fbf1

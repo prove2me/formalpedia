@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_0a.Thm_GlobalTheory_Core_Mi_LatMatch_chainFacts
 -- name    : GlobalTheory.Core.Mi.LatMatch.chainFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:02:20.148911+00:00
 -- url     : https://prove2.me/theorems/e40ad5ff-adba-5438-beb3-bb65e900ad28

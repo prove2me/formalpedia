@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_0b.Thm_GlobalTheory_T_flat_exists_at_last_index
 -- name    : GlobalTheory.T.flat_exists_at_last_index
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:27:17.605401+00:00
 -- url     : https://prove2.me/theorems/4b0bea70-0fb5-541f-bf29-5e4b83e6a32f

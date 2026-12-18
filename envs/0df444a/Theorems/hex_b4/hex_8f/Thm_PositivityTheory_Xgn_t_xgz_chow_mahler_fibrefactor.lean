@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_8f.Thm_PositivityTheory_Xgn_t_xgz_chow_mahler_fibrefactor
 -- name    : PositivityTheory.Xgn.t_xgz_chow_mahler_fibrefactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:34.689545+00:00
 -- url     : https://prove2.me/theorems/b48f8015-8bd5-59b1-a1ce-b756b812136f

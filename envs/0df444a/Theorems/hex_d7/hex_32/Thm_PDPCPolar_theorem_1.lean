@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_32.Thm_PDPCPolar_theorem_1
 -- name    : PDPCPolar.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:32.311358+00:00
 -- url     : https://prove2.me/theorems/d7320895-838a-514d-b22b-0ac5b47aef5d

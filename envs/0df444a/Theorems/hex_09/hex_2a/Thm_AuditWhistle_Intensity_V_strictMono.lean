@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2a.Thm_AuditWhistle_Intensity_V_strictMono
 -- name    : AuditWhistle.Intensity.V_strictMono
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T05:18:19.236367+00:00
 -- url     : https://prove2.me/theorems/092a481c-ae1c-49d0-b3c8-0a280244dea6

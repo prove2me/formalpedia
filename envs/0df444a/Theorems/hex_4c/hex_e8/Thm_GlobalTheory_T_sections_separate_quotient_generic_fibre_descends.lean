@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_e8.Thm_GlobalTheory_T_sections_separate_quotient_generic_fibre_descends
 -- name    : GlobalTheory.T.sections_separate_quotient_generic_fibre_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:17:08.451484+00:00
 -- url     : https://prove2.me/theorems/4ce8db7d-ba21-553d-9e50-1b6c645d3ff1

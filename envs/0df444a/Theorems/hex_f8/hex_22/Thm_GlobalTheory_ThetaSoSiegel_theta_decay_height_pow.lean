@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_22.Thm_GlobalTheory_ThetaSoSiegel_theta_decay_height_pow
 -- name    : GlobalTheory.ThetaSoSiegel.theta_decay_height_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:13:58.127478+00:00
 -- url     : https://prove2.me/theorems/f82254e8-d5ae-5b86-abe1-71197d5f45a7

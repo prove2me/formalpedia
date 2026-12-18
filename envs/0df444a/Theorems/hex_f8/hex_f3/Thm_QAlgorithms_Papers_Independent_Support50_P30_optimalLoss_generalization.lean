@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_f3.Thm_QAlgorithms_Papers_Independent_Support50_P30_optimalLoss_generalization
 -- name    : QAlgorithms.Papers.Independent.Support50.P30.optimalLoss_generalization
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T21:24:51.478757+00:00
 -- url     : https://prove2.me/theorems/f8f399dc-12f2-41b0-9788-772952f5f17b

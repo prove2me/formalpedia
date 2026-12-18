@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_aa.Thm_GlobalTheory_T_config_b_local_part_stabilizer
 -- name    : GlobalTheory.T.config_b_local_part_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:48:09.639645+00:00
 -- url     : https://prove2.me/theorems/7baa153e-8ad3-5697-a27e-1b18b1c464fe

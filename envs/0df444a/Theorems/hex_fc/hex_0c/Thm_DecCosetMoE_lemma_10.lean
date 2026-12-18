@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0c.Thm_DecCosetMoE_lemma_10
 -- name    : DecCosetMoE.lemma_10
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:44:10.570673+00:00
 -- url     : https://prove2.me/theorems/fc0c9ab7-e25a-5426-8cb2-5461ad3231e2

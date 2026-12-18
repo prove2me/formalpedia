@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_f1.Thm_ShadowIncapacity_claim_physical_reconstruction
 -- name    : ShadowIncapacity.claim_physical_reconstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:14.010016+00:00
 -- url     : https://prove2.me/theorems/6af1402c-2eb3-50cc-9357-996d57f1658c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_94.Thm_GlobalTheory_CuspTransfer_exists_cusp_germ
 -- name    : GlobalTheory.CuspTransfer.exists_cusp_germ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:58.619386+00:00
 -- url     : https://prove2.me/theorems/8294b57c-ef5e-5a8a-9744-ec517ff577ac

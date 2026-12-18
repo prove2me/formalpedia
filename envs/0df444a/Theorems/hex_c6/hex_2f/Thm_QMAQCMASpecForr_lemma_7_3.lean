@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_2f.Thm_QMAQCMASpecForr_lemma_7_3
 -- name    : QMAQCMASpecForr.lemma_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:13.234609+00:00
 -- url     : https://prove2.me/theorems/c62f5988-6173-5add-8158-50fdbfdf0977

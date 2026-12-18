@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_f5.Thm_CollectivityEntanglement_proposition_4
 -- name    : CollectivityEntanglement.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:22:02.784656+00:00
 -- url     : https://prove2.me/theorems/68f52dfc-abfe-5278-bfdd-2d9bcfb79104

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_9a.Thm_DistMonogamy_lemma_3
 -- name    : DistMonogamy.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:50:08.734077+00:00
 -- url     : https://prove2.me/theorems/139a4946-c9bf-544c-93a6-2c2ef11d6c54

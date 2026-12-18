@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_0e.Thm_GeneralQPA_theorem_S5_25
 -- name    : GeneralQPA.theorem_S5_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:28.38348+00:00
 -- url     : https://prove2.me/theorems/eb0e44bd-f862-5cbf-a661-f180c51c1196

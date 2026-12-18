@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_2c.Thm_UpperTheory_Gal_FiniteEtaleModels_forget_of
 -- name    : UpperTheory.Gal.FiniteEtaleModels.forget_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:25.418733+00:00
 -- url     : https://prove2.me/theorems/f32c611d-fca7-5d2d-89c3-ffdc5928e4a6

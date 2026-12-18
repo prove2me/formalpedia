@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a4.Thm_GlobalTheory_LargeCover_exists_smul_nonneg_all
 -- name    : GlobalTheory.LargeCover.exists_smul_nonneg_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T10:43:24.863483+00:00
 -- url     : https://prove2.me/theorems/3da477c6-5ad1-59f4-9fac-5dc21c22b2fe

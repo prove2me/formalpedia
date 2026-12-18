@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_96.Thm_RandomStreamCI_CodeIntersection_Supplement_few_high_value_polynomials
 -- name    : RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:50:16.86947+00:00
 -- url     : https://prove2.me/theorems/47967f19-888b-4224-abf7-2a6cf67350f4

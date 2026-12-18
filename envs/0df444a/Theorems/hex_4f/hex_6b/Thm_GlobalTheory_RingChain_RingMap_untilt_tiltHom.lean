@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_6b.Thm_GlobalTheory_RingChain_RingMap_untilt_tiltHom
 -- name    : GlobalTheory.RingChain.RingMap.untilt_tiltHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:00:21.501494+00:00
 -- url     : https://prove2.me/theorems/4f6b30be-fbeb-5aab-8728-48ff68512930

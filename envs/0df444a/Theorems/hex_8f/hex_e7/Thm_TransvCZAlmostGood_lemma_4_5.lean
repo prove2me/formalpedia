@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e7.Thm_TransvCZAlmostGood_lemma_4_5
 -- name    : TransvCZAlmostGood.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:30:21.670821+00:00
 -- url     : https://prove2.me/theorems/8fe75c9d-3ec5-5503-944a-260b8a7152c5

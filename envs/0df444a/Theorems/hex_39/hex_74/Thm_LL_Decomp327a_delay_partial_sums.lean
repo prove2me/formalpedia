@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_74.Thm_LL_Decomp327a_delay_partial_sums
 -- name    : LL_Decomp327a.delay_partial_sums
--- status  : Open
+-- status  : Proved
 -- author  : @sthubbar
 -- created : 2026-12-04T21:28:56.809157+00:00
 -- url     : https://prove2.me/theorems/397472d6-b222-5399-8a7f-247a26f8dec9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_e7.Thm_P2M_GlobalTheory_AscFin_finLat_pcBF_A__b68624360ed2
 -- name    : P2M_GlobalTheory_AscFin_finLat_pcBF_A__b68624360ed2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:18.144704+00:00
 -- url     : https://prove2.me/theorems/c3e7835a-a803-5e61-9a13-400527da6f37

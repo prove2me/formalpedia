@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_14.Thm_GlobalTheory_PeriodFrame_exists_frame_of_latFam
 -- name    : GlobalTheory.PeriodFrame.exists_frame_of_latFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:32:56.664528+00:00
 -- url     : https://prove2.me/theorems/7a141b63-3118-5602-ae33-2f680057bb09

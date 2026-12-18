@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_16.Thm_GlobalTheory_HeatUniq_exists_affine_scalar
 -- name    : GlobalTheory.HeatUniq.exists_affine_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:29:58.039659+00:00
 -- url     : https://prove2.me/theorems/c4168821-75e5-517a-affd-39c5848dfac3

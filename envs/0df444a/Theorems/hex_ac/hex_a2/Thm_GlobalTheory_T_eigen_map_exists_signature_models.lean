@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_a2.Thm_GlobalTheory_T_eigen_map_exists_signature_models
 -- name    : GlobalTheory.T.eigen_map_exists_signature_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:58.148486+00:00
 -- url     : https://prove2.me/theorems/aca217bf-7561-50e3-93e0-64e28bb5e146

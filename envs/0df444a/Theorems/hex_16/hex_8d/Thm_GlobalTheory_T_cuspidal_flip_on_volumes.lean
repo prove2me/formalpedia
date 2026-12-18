@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_8d.Thm_GlobalTheory_T_cuspidal_flip_on_volumes
 -- name    : GlobalTheory.T.cuspidal_flip_on_volumes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:45.016164+00:00
 -- url     : https://prove2.me/theorems/168dd7e3-7e85-5a97-a7a1-bd28e7e51e52

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_55.Thm_GlobalTheory_T_exists_nonzero_cusp_form
 -- name    : GlobalTheory.T.exists_nonzero_cusp_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:37:54.531216+00:00
 -- url     : https://prove2.me/theorems/fd5592c6-f63a-5f77-a26b-2ff904893991

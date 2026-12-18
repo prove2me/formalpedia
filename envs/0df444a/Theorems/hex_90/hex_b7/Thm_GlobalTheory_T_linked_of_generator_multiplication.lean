@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_b7.Thm_GlobalTheory_T_linked_of_generator_multiplication
 -- name    : GlobalTheory.T.linked_of_generator_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:29.063433+00:00
 -- url     : https://prove2.me/theorems/90b74a07-ac8d-5c3f-913c-65f9ba91af79

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_20.Thm_PositivityTheory_UnitarySelfGeneration_cmpHodgeTiedAlt
 -- name    : PositivityTheory.UnitarySelfGeneration.cmpHodgeTiedAlt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:41.027009+00:00
 -- url     : https://prove2.me/theorems/e920ffe8-e49d-5287-a1b7-1c469412698f

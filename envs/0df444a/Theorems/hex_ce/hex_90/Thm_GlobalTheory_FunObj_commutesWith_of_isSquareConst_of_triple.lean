@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_90.Thm_GlobalTheory_FunObj_commutesWith_of_isSquareConst_of_triple
 -- name    : GlobalTheory.FunObj.commutesWith_of_isSquareConst_of_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:06:24.13332+00:00
 -- url     : https://prove2.me/theorems/ce905405-2c9e-5ab2-bd70-5870b575853e

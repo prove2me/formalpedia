@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_6b.Thm_GlobalTheory_T_torusInvariant_heatOperators_difference_global
 -- name    : GlobalTheory.T.torusInvariant_heatOperators_difference_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:44.877844+00:00
 -- url     : https://prove2.me/theorems/176bc192-3f1f-597f-aa65-ff2aee975341

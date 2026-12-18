@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_5b.Thm_GlobalTheory_T_cosetSupported_coefficient_congruenceSubgroup
 -- name    : GlobalTheory.T.cosetSupported_coefficient_congruenceSubgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:12.659725+00:00
 -- url     : https://prove2.me/theorems/b05b8ca2-c8bd-525a-be67-a2642762a70f

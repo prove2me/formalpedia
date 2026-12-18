@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_25.Thm_GlobalTheory_DblDatum_vol_ne
 -- name    : GlobalTheory.DblDatum.vol_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:57:37.317863+00:00
 -- url     : https://prove2.me/theorems/b1251313-fc78-57e0-a5d3-161246accba8

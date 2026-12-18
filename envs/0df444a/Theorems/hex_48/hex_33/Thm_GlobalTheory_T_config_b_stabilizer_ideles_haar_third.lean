@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_33.Thm_GlobalTheory_T_config_b_stabilizer_ideles_haar_third
 -- name    : GlobalTheory.T.config_b_stabilizer_ideles_haar_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:44.230082+00:00
 -- url     : https://prove2.me/theorems/4833869d-c782-5b64-9a7c-a28fc257eae4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_11.Thm_ScroogeSRQC_Main_claim_2
 -- name    : ScroogeSRQC.Main.claim_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:55.454633+00:00
 -- url     : https://prove2.me/theorems/73111baa-9c61-52aa-b284-a2c8c72ad12c

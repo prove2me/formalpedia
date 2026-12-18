@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_5a.Thm_GlobalTheory_T_schwartz_orbit_decay
 -- name    : GlobalTheory.T.schwartz_orbit_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:16:25.290795+00:00
 -- url     : https://prove2.me/theorems/495a3413-9a70-570a-a69b-7c39da232c16

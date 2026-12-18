@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e0.Thm_GlobalTheory_BdDim_UnivExt_exists_universal
 -- name    : GlobalTheory.BdDim.UnivExt.exists_universal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:18.912758+00:00
 -- url     : https://prove2.me/theorems/06e07c53-4235-590f-acdd-2667d401d342

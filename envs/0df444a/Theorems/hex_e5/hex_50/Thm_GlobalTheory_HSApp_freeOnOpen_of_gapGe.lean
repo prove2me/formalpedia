@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_50.Thm_GlobalTheory_HSApp_freeOnOpen_of_gapGe
 -- name    : GlobalTheory.HSApp.freeOnOpen_of_gapGe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:38:16.452487+00:00
 -- url     : https://prove2.me/theorems/e5502cca-1d52-5d34-943d-347320465c2c

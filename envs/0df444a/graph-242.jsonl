@@ -1103,7 +1103,7 @@
 {"parent": "Noba2021.Bridges.upperLegOppositeContact", "child": "Noba2021.Bridges.stieltjesPostJumpClip", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.upperLegOppositeContact", "child": "Noba2021.Bridges.runningSupUnchangedAtDrawdown", "via": ["solution", "statement"]}
 {"parent": "Noba2021.Bridges.upperLegOppositeContact", "child": "Noba2021.Bridges.runningSupForCadlag", "via": ["solution", "statement"]}
-{"parent": "Gratzer2026.cor52_numCon", "child": "Gratzer2026_Defs", "via": ["statement"]}
+{"parent": "Gratzer2026.cor52_numCon", "child": "Gratzer2026_Defs", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rowCounts_uniform_constants_families", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rowCounts_uniform_constants_families", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowCountsUniformConstantsFamilies", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.rowCounts_uniform_constants_families", "child": "Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowCountsUniformConstantsFamiliesStatement", "via": ["solution", "statement"]}
@@ -5179,192 +5179,192 @@
 {"parent": "GlobalTheory.Mem.SDFrameStd.lamHat_iff_int", "child": "Formalism.BasicNotions.D7.NuFull.rank", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.SDFrameStd.lamHat_iff_int", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_MemCompletedSelfDualLatticeIffIntegralStdFrame", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.SDFrameStd.lamHat_iff_int", "child": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelHyperspecialTrivialCharacterSplitsOffPlaces", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CMGeneratorSquareModuli.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CubNondeg.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyOnPol.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SpreadLevel.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThetaEigen.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SmoothLimit.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EighthPower.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LevelVanishing.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SectionsDescent.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.SmallZero.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedPowerSeriesEvaluationDivisibility", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AddEig.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.AdicValSum.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CharacterSumInverse.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BaseExpansionExists.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.ExpExt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.Calc.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteFieldCountEstimate.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KS.ProdLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullInt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.BoxSec.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.ModelBasis.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullIntegral.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PadicComplexHost.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.DenseFibreIso.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IrreducibleGeneralizations.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiZero.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.QBox.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullGenG.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SemiAbelianDescent.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.FESection.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LengthQuotientSpanValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.LabelKernel.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TwistBC.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.RedOnto.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Balanced.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SplitChartsField.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BXOf.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteImage.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.TestVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.OLinEnd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyBasis.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.OneGen.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.TorusVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LengthDualFunctional.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.ProdConv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.RationalIntegralCoordinates.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NonzeroClosedFibre.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.Transl.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.ActPt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UnitBallFree.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.WeightZeroUnit.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LiftTest.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullbackValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.RedTotal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.PrimitiveExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EquivDesc.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IsoLimitIdeal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.PsiForm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SummableSeriesBounds.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralExpansionLocal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AddClosure.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AddCoeff.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PullExp.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UnitBallVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ExpInt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.IntVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AdaptedBasis.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PhiOrder.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BiextTriv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.TxVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GermDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LatticeBoundedAction.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SS.OrdTwist.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TestValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PhiValue.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LocTriv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NatMulMemUnitaryExistence.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CubeTop.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralMultiples.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ClosedPol.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.SymFrame.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyVia.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ClosedFibreTerm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.ValLat.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.MulSupp.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.SmallPoint.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.WeightBound.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SatLin.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.AdaptedFamily.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AbelianPartLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.ExpFUniq.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.SeriesProd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.Shift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KS.InvField.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PowerTangent.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TauValues.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.DiscEval.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.OLinTors.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusQuotientGlue.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.RedAdd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AnalyticLineDerivative.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NotLeSqSup.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThetaIrred.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NormValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NullExp.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.SeriesAtPoint.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.SchurConst.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ValuedPrincipal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LocalWeightUnits.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CompleteBaseExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SectionsProduct.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EpsAct.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SecSpread.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteDVRValuation.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IsoLimit.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThickDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.IntGen.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CuspFormEvaluationComplement.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FormalExt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GenericExt.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LocalNormNegOne.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BoxFamScalar.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.AbPartIso.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.QuasiAffineTorus.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PrimPull.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiScalUnit.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiCoordLocal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThetaLin.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BoxExpansion.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.Weight.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PELOfUnif.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.EndBaseChange.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralCombination.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LevelOneIdeal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.EndTors.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusQuotLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FullExtend.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.MatchTerm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BilinCalc.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ExtDiv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PowerPullback.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "UpperTheory.Reformulated.B.SelectionLemmas.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Formalism.DivisionValues.ReductionFirst.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CMGeneratorSquare.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GoodReductionUnif.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NearFibreIso.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IotaInj.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.PointImage.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.AdicNormSum.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ExactTerm.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.UnifLoc.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CompRat.Acts.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.TorPtEx.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteFlatKilled.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.RatioVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.Eqv.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_SummableNormBoundedSeries", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ConvOfProd.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KS.SquareField.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PullDescent.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiQuadratic.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FamDimension.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SummableNormMulPowOfBounded", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GBasis.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.ThetaConstVal.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.WeightTwo.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LowerTriangularMul.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusModel.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FamBaseChange.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SmoothNilLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralCoord.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteOnePoint.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LabelsAgree.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyIota.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegerShiftSingle.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NilpotentLift.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteBirationalNear.main", "via": ["statement"]}
-{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.CoefVal.main", "via": ["statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CMGeneratorSquareModuli.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CubNondeg.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyOnPol.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SpreadLevel.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThetaEigen.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SmoothLimit.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EighthPower.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LevelVanishing.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SectionsDescent.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.SmallZero.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedPowerSeriesEvaluationDivisibility", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AddEig.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.AdicValSum.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CharacterSumInverse.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BaseExpansionExists.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.ExpExt.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.Calc.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteFieldCountEstimate.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KS.ProdLift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullInt.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.BoxSec.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.ModelBasis.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullIntegral.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PadicComplexHost.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.DenseFibreIso.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IrreducibleGeneralizations.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiZero.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.QBox.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullGenG.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SemiAbelianDescent.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.FESection.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LengthQuotientSpanValuation.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.LabelKernel.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TwistBC.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.RedOnto.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Balanced.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SplitChartsField.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BXOf.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteImage.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusLift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.TestVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.OLinEnd.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyBasis.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.OneGen.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.TorusVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LengthDualFunctional.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.ProdConv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.RationalIntegralCoordinates.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NonzeroClosedFibre.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.Transl.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.ActPt.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UnitBallFree.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.WeightZeroUnit.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LiftTest.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PullbackValuation.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.RedTotal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.PrimitiveExpansion.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EquivDesc.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IsoLimitIdeal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.PsiForm.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SummableSeriesBounds.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralExpansionLocal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AddClosure.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AddCoeff.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PullExp.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UnitBallVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ExpInt.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.IntVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AdaptedBasis.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PhiOrder.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BiextTriv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.TxVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GermDiv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LatticeBoundedAction.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SS.OrdTwist.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TestValuation.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PhiValue.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LocTriv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NatMulMemUnitaryExistence.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CubeTop.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralMultiples.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ClosedPol.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.SymFrame.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyVia.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ClosedFibreTerm.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.ValLat.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.MulSupp.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.SmallPoint.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.WeightBound.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SatLin.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.AdaptedFamily.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AbelianPartLift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.ExpFUniq.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.SeriesProd.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.Shift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KS.InvField.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PowerTangent.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TauValues.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.DiscEval.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.OLinTors.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusQuotientGlue.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.RedAdd.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.AnalyticLineDerivative.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NotLeSqSup.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThetaIrred.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NormValuation.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NullExp.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ZH.SeriesAtPoint.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.SchurConst.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ValuedPrincipal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LocalWeightUnits.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CompleteBaseExpansion.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SectionsProduct.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.EpsAct.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SecSpread.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralExpansion.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteDVRValuation.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IsoLimit.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThickDiv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.IntGen.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CuspFormEvaluationComplement.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FormalExt.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GenericExt.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LocalNormNegOne.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BoxFamScalar.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.AbPartIso.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.QuasiAffineTorus.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PrimPull.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiScalUnit.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiCoordLocal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ThetaLin.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BoxExpansion.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.Weight.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PELOfUnif.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.EndBaseChange.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralCombination.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LevelOneIdeal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.EndTors.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusQuotLift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FullExtend.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.MatchTerm.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.BilinCalc.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ExtDiv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PowerPullback.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "UpperTheory.Reformulated.B.SelectionLemmas.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Formalism.DivisionValues.ReductionFirst.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CMGeneratorSquare.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GoodReductionUnif.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NearFibreIso.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IotaInj.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.PointImage.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.Ex.AdicNormSum.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ExactTerm.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.OneBasis.UnifLoc.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.CompRat.Acts.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.TorPtEx.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteFlatKilled.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.RatioVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UU.Eqv.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_SummableNormBoundedSeries", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.ConvOfProd.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KS.SquareField.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.PullDescent.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.PsiQuadratic.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FamDimension.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SummableNormMulPowOfBounded", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.GBasis.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.ThetaConstVal.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.WeightTwo.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LowerTriangularMul.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.TorusModel.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FamBaseChange.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.SmoothNilLift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegralCoord.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteOnePoint.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.LabelsAgree.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.KeyIota.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.IntegerShiftSingle.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.NilpotentLift.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.FiniteBirationalNear.main", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.MBLow.BddPS.main", "child": "GlobalTheory.UT.CoefVal.main", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.redMQ_inv_mul", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_RatKDeg", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.redMQ_inv_mul", "child": "Formalism_LocalToGlobal_KernelLattices_KernelLocalFactors_KerHypAll", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Ker.redMQ_inv_mul", "child": "Formalism_LocalToGlobal_Columns_ChainLawTw", "via": ["solution", "statement"]}
@@ -15935,7 +15935,7 @@
 {"parent": "GlobalTheory.MBLow.BasisChange.comb_iff", "child": "GlobalTheory.TwistBC.comb_iff", "via": ["statement"]}
 {"parent": "GlobalTheory.MBLow.BasisChange.comb_iff", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.MBLow.BasisChange.comb_iff", "child": "Formalism.L2.Pj.LieRel.comb_iff", "via": ["statement"]}
-{"parent": "Gratzer2026.cor71_le", "child": "Gratzer2026_Defs", "via": ["statement"]}
+{"parent": "Gratzer2026.cor71_le", "child": "Gratzer2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Abuhlail2026.ex_4_3", "child": "Abuhlail2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PeriodAllDataProductsEqFourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_JacobiActionsMatchThroughLinkMap", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_PeriodAllDataProductsEqFourierJacobiPeriod", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ThetaTensorRuleOrthogonalSumSource", "via": ["statement"]}

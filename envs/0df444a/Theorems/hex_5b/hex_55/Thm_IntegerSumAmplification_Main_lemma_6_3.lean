@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_55.Thm_IntegerSumAmplification_Main_lemma_6_3
 -- name    : IntegerSumAmplification.Main.lemma_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:03:19.275419+00:00
 -- url     : https://prove2.me/theorems/5b554637-f715-4172-b8e6-7c814bd41074

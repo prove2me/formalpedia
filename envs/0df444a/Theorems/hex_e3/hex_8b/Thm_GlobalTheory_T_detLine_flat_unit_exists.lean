@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_8b.Thm_GlobalTheory_T_detLine_flat_unit_exists
 -- name    : GlobalTheory.T.detLine_flat_unit_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:55:52.810595+00:00
 -- url     : https://prove2.me/theorems/e38bcf17-f35d-583e-9653-91feba9da1bc

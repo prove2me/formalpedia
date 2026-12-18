@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_22.Thm_GlobalTheory_T_twistFiniteDatum_theta_at_levelPrime
 -- name    : GlobalTheory.T.twistFiniteDatum_theta_at_levelPrime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:08:11.481259+00:00
 -- url     : https://prove2.me/theorems/952233cb-5bc9-514a-aebf-70a5dc70116b

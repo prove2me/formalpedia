@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_de.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Rig_twisted_conj_diagonal_valuation_units
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Rig.twisted_conj_diagonal_valuation_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:22.713274+00:00
 -- url     : https://prove2.me/theorems/25de14c1-37f6-5b48-9bc0-63176c41b10f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_16.Thm_GlobalTheory_UnframePt_rat_unframe_alt
 -- name    : GlobalTheory.UnframePt.rat_unframe_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:20:39.451318+00:00
 -- url     : https://prove2.me/theorems/861618d3-d509-50fc-83fb-afc4b4a3e93d

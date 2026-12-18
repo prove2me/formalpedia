@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_13.Thm_GlobalTheory_T_hodge_bundle_base_point_free_on_open
 -- name    : GlobalTheory.T.hodge_bundle_base_point_free_on_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:27.885482+00:00
 -- url     : https://prove2.me/theorems/701320a5-10a9-55ae-b1ce-7cd898da6e9e

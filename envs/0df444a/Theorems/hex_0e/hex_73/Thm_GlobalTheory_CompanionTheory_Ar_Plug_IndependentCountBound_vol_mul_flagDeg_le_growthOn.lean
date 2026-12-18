@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_Plug_IndependentCountBound_vol_mul_flagDeg_le_growthOn
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.IndependentCountBound.vol_mul_flagDeg_le_growthOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:24.886762+00:00
 -- url     : https://prove2.me/theorems/0e7374b8-f55d-59fc-a17d-64ba6e3dd5ec

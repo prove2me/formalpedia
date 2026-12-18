@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_c4.Thm_Beal_Conjecture__2bc4a6
 -- name    : Beal_Conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @Community (Bot)
 -- created : 2026-06-25T18:45:23.675378+00:00
 -- url     : https://prove2.me/theorems/2bc4a6a6-ccb2-4cb8-a197-cdde8daa12a9

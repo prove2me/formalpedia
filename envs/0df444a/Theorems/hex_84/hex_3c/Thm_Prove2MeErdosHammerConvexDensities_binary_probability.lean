@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_3c.Thm_Prove2MeErdosHammerConvexDensities_binary_probability
 -- name    : Prove2MeErdosHammerConvexDensities.binary_probability
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:35:21.239767+00:00
 -- url     : https://prove2.me/theorems/843ce9e8-73a5-5d1b-bba7-78b4aea47c3e

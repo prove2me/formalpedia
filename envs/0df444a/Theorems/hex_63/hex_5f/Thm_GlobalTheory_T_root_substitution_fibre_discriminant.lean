@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5f.Thm_GlobalTheory_T_root_substitution_fibre_discriminant
 -- name    : GlobalTheory.T.root_substitution_fibre_discriminant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:26:50.497045+00:00
 -- url     : https://prove2.me/theorems/635f14bc-74bd-5562-afeb-8fb255d6cf51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_13.Thm_GlobalTheory_MixHt_VSwap_swap_of_sec
 -- name    : GlobalTheory.MixHt.VSwap.swap_of_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:34.811361+00:00
 -- url     : https://prove2.me/theorems/9f1388d9-2a24-555a-a4d6-85fd03c36592

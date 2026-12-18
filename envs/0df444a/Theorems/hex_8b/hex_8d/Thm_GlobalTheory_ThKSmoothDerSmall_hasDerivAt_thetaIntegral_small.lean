@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_8d.Thm_GlobalTheory_ThKSmoothDerSmall_hasDerivAt_thetaIntegral_small
 -- name    : GlobalTheory.ThKSmoothDerSmall.hasDerivAt_thetaIntegral_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:21.186319+00:00
 -- url     : https://prove2.me/theorems/8b8d6c31-3038-5202-8b13-031356845ce9

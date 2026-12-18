@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_6f.Thm_GlobalTheory_FirstRowTermLaw_main
 -- name    : GlobalTheory.FirstRowTermLaw.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:15.371373+00:00
 -- url     : https://prove2.me/theorems/436fe63f-ae22-508c-b889-1df31ba6aa01

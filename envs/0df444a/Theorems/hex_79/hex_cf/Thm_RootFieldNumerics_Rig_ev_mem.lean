@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cf.Thm_RootFieldNumerics_Rig_ev_mem
 -- name    : RootFieldNumerics.Rig.ev_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:56.110227+00:00
 -- url     : https://prove2.me/theorems/79cf84ea-c0a4-5105-99eb-761317851798

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_28.Thm_Kahana2026_turn_partition
 -- name    : Kahana2026.turn_partition
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:28:34.290026+00:00
 -- url     : https://prove2.me/theorems/35283618-2f35-5258-980a-b1622ed2d9b3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_da.Thm_EntAssistOneWay_Separation_theorem_4_3
 -- name    : EntAssistOneWay.Separation.theorem_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:45:43.656213+00:00
 -- url     : https://prove2.me/theorems/c4da77fc-6520-4e96-a315-1afec619408d

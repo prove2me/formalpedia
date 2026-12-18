@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6f.Thm_GlobalTheory_T_arithmetic_bundle_frame_assignment
 -- name    : GlobalTheory.T.arithmetic_bundle_frame_assignment
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:42.780117+00:00
 -- url     : https://prove2.me/theorems/c66f52b4-4239-5a7e-aaac-f3f766156484

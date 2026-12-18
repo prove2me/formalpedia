@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_0e.Thm_GlobalTheory_CompanionTheory_FUMulPf_exists_intMod_levelPrimePow_eq_add_mul
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.exists_intMod_levelPrimePow_eq_add_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:17.926357+00:00
 -- url     : https://prove2.me/theorems/4e0e00cb-d555-58f8-9c20-ab05bb0bc64d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_32.Thm_ModelDimension_chow_form_product_formula
 -- name    : ModelDimension.chow_form_product_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:13.459483+00:00
 -- url     : https://prove2.me/theorems/f532529c-6f5a-5986-aa1d-3a721c76fd85

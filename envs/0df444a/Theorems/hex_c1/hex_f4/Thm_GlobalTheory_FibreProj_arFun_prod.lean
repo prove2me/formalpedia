@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_f4.Thm_GlobalTheory_FibreProj_arFun_prod
 -- name    : GlobalTheory.FibreProj.arFun_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:43.32822+00:00
 -- url     : https://prove2.me/theorems/c1f4ccd2-26af-5537-97fb-98255b575bd1

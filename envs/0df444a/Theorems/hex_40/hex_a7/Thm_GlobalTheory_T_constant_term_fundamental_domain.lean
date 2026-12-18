@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a7.Thm_GlobalTheory_T_constant_term_fundamental_domain
 -- name    : GlobalTheory.T.constant_term_fundamental_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:49.744246+00:00
 -- url     : https://prove2.me/theorems/40a71dc8-8623-558b-ad5c-44053f7ce58f

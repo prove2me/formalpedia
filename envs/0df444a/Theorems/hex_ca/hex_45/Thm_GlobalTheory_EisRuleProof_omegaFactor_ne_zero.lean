@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_45.Thm_GlobalTheory_EisRuleProof_omegaFactor_ne_zero
 -- name    : GlobalTheory.EisRuleProof.omegaFactor_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:34:40.4684+00:00
 -- url     : https://prove2.me/theorems/ca459002-cef4-5018-b1df-afd821a20a9c

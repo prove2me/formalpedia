@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a3.Thm_QObliqueEig_theorem_1
 -- name    : QObliqueEig.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:40.888196+00:00
 -- url     : https://prove2.me/theorems/93a39ce2-01b1-57a2-b6b0-dec950d663e6

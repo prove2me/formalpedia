@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_43.Thm_ApproxQCA1D_proposition_2_3
 -- name    : ApproxQCA1D.proposition_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:44.787408+00:00
 -- url     : https://prove2.me/theorems/c643c1f9-ec07-546f-9f8f-94f012bb4191

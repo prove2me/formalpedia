@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_d4.Thm_GlobalTheory_CompanionTheory_Ar_HTCoh_htOm_coherent
 -- name    : GlobalTheory.CompanionTheory.Ar.HTCoh.htOm_coherent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:03:51.444422+00:00
 -- url     : https://prove2.me/theorems/4cd4b70a-be33-5d41-9809-1720612b3616

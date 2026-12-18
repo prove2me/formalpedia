@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_eb.Thm_GlobalTheory_WeilBridge_exists_isTransport
 -- name    : GlobalTheory.WeilBridge.exists_isTransport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:46:44.966033+00:00
 -- url     : https://prove2.me/theorems/dbebe083-3362-556e-80d3-f65ecb3f9d2e

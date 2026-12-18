@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_80.Thm_GlobalTheory_FibTriv_exists_chart_infPart
 -- name    : GlobalTheory.FibTriv.exists_chart_infPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:49.720466+00:00
 -- url     : https://prove2.me/theorems/de80d1cc-3b95-562f-be15-7185ef9be515

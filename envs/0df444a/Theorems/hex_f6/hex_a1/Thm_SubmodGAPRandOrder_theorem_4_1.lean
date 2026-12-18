@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_a1.Thm_SubmodGAPRandOrder_theorem_4_1
 -- name    : SubmodGAPRandOrder.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:59:21.45674+00:00
 -- url     : https://prove2.me/theorems/f6a1f84d-f258-5bbb-9439-ebbfcd30f279

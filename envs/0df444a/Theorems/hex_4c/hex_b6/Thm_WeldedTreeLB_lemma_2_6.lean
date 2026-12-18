@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_b6.Thm_WeldedTreeLB_lemma_2_6
 -- name    : WeldedTreeLB.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:03.377914+00:00
 -- url     : https://prove2.me/theorems/4cb63dac-798b-5a91-8b29-cbd88d7c8a0b

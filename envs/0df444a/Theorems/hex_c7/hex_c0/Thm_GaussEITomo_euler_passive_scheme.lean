@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_c0.Thm_GaussEITomo_euler_passive_scheme
 -- name    : GaussEITomo.euler_passive_scheme
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:57:52.805485+00:00
 -- url     : https://prove2.me/theorems/c7c0d004-c1c1-5070-bf3e-cc1bd152c243

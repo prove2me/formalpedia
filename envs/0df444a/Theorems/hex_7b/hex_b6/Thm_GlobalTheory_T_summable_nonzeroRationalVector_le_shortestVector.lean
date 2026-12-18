@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_b6.Thm_GlobalTheory_T_summable_nonzeroRationalVector_le_shortestVector
 -- name    : GlobalTheory.T.summable_nonzeroRationalVector_le_shortestVector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:40:51.792257+00:00
 -- url     : https://prove2.me/theorems/7bb614f7-0203-5a48-8729-2a0e4e56b05d

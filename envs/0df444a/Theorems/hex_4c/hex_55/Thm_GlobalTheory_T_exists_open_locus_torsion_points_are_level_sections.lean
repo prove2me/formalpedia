@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_55.Thm_GlobalTheory_T_exists_open_locus_torsion_points_are_level_sections
 -- name    : GlobalTheory.T.exists_open_locus_torsion_points_are_level_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:20:01.395242+00:00
 -- url     : https://prove2.me/theorems/4c550462-3393-517e-914b-138bb456c7c8

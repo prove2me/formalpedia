@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_e8.Thm_GlobalTheory_T_exists_differential_operator_infinite_place
 -- name    : GlobalTheory.T.exists_differential_operator_infinite_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:11:32.648594+00:00
 -- url     : https://prove2.me/theorems/13e84486-3e8c-5c7c-a00e-bcd9076709da

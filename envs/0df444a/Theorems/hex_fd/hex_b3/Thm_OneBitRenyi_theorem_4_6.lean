@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_b3.Thm_OneBitRenyi_theorem_4_6
 -- name    : OneBitRenyi.theorem_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:11.514427+00:00
 -- url     : https://prove2.me/theorems/fdb36281-3553-524b-9810-5144ff2bfd5a

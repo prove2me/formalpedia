@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_72.Thm_GlobalTheory_T_unitPart_periods_constant_along_tangent
 -- name    : GlobalTheory.T.unitPart_periods_constant_along_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:53:34.880478+00:00
 -- url     : https://prove2.me/theorems/2572554f-9f7e-5ed5-bcc2-1ccdd8ea7138

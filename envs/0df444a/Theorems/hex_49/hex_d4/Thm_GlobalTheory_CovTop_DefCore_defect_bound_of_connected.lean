@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_d4.Thm_GlobalTheory_CovTop_DefCore_defect_bound_of_connected
 -- name    : GlobalTheory.CovTop.DefCore.defect_bound_of_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:56:10.189612+00:00
 -- url     : https://prove2.me/theorems/49d49adf-8624-5bc0-aebb-14a8c83ae445

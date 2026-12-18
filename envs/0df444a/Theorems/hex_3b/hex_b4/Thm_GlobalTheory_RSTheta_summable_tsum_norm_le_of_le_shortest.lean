@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_b4.Thm_GlobalTheory_RSTheta_summable_tsum_norm_le_of_le_shortest
 -- name    : GlobalTheory.RSTheta.summable_tsum_norm_le_of_le_shortest
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:10:30.292108+00:00
 -- url     : https://prove2.me/theorems/3bb426cd-a654-5e27-9cc5-d3e9159dab98

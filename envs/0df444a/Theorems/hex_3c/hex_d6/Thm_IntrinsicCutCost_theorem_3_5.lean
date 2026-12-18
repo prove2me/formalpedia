@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_d6.Thm_IntrinsicCutCost_theorem_3_5
 -- name    : IntrinsicCutCost.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:20.357492+00:00
 -- url     : https://prove2.me/theorems/3cd6ee73-63ce-5a8c-a81d-38d1d379b8a0

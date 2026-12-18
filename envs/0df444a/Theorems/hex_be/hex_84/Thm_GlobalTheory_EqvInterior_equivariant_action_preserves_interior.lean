@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_84.Thm_GlobalTheory_EqvInterior_equivariant_action_preserves_interior
 -- name    : GlobalTheory.EqvInterior.equivariant_action_preserves_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:24:04.138367+00:00
 -- url     : https://prove2.me/theorems/be847668-192a-5a18-b25a-a4e10a400e43

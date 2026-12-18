@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_26.Thm_P2M_FubiniStudyChowHeightFormula__Fs_stMain_e6326401deef
 -- name    : P2M_FubiniStudyChowHeightFormula__Fs_stMain_e6326401deef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:51.361966+00:00
 -- url     : https://prove2.me/theorems/052689ef-91a1-56e8-aa82-6812a0333dbd

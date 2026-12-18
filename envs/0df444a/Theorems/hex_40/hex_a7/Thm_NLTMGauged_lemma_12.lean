@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_a7.Thm_NLTMGauged_lemma_12
 -- name    : NLTMGauged.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:45.989073+00:00
 -- url     : https://prove2.me/theorems/40a7196c-b442-52ce-bff2-a3c5f3d43d83

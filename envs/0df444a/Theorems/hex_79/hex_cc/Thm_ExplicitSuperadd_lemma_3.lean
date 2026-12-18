@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_cc.Thm_ExplicitSuperadd_lemma_3
 -- name    : ExplicitSuperadd.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:05.46376+00:00
 -- url     : https://prove2.me/theorems/79cc3d35-a0b5-5640-b2cc-577311c5e8e5

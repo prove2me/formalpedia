@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9c.Thm_DiffusionBanner_composite_score_closed_form
 -- name    : DiffusionBanner.composite_score_closed_form
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:35.54886+00:00
 -- url     : https://prove2.me/theorems/869c34b1-c014-5ffd-81bf-db442aefb5ae

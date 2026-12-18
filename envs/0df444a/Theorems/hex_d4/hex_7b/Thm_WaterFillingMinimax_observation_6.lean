@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_7b.Thm_WaterFillingMinimax_observation_6
 -- name    : WaterFillingMinimax.observation_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:29:07.598485+00:00
 -- url     : https://prove2.me/theorems/d47bcf8f-18e5-5cf3-96f3-6ef8080a6584

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_1c.Thm_GlobalTheory_CompanionTheory_Relay_ordinary_curve_model_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.ordinary_curve_model_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:14:50.018487+00:00
 -- url     : https://prove2.me/theorems/e51ca72e-d56e-55e1-9004-956786e13755

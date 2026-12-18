@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_03.Thm_GlobalTheory_FibTriv_triv_slope
 -- name    : GlobalTheory.FibTriv.triv_slope
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:54.897847+00:00
 -- url     : https://prove2.me/theorems/3b032360-0c3b-5b76-9589-2b7147e006dc

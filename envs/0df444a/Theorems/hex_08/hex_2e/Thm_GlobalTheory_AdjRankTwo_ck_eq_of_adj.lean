@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_2e.Thm_GlobalTheory_AdjRankTwo_ck_eq_of_adj
 -- name    : GlobalTheory.AdjRankTwo.ck_eq_of_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:29.720345+00:00
 -- url     : https://prove2.me/theorems/082eb187-0ef4-5c08-8902-8d365b82a221

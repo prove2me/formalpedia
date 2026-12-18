@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_36.Thm_GlobalTheory_ChernCalc_integral_evalF_c1W_eq_interPoly
 -- name    : GlobalTheory.ChernCalc.integral_evalF_c1W_eq_interPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:42.367113+00:00
 -- url     : https://prove2.me/theorems/3d36313d-b1e1-5782-bb70-69a45fad85a8

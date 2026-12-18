@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_8a.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutTermEq_2b3ebce782eb
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutTermEq_2b3ebce782eb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:54:32.751815+00:00
 -- url     : https://prove2.me/theorems/6d8adffe-e5b8-5144-9692-ab114a0d5236

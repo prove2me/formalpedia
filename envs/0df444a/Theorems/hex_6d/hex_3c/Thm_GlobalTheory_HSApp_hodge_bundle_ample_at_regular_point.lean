@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_3c.Thm_GlobalTheory_HSApp_hodge_bundle_ample_at_regular_point
 -- name    : GlobalTheory.HSApp.hodge_bundle_ample_at_regular_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:07:03.862229+00:00
 -- url     : https://prove2.me/theorems/6d3c4a9f-c5cf-5d2f-9981-0aa84164691c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_0a.Thm_GlobalTheory_CompProport_growth_eq_covolume
 -- name    : GlobalTheory.CompProport.growth_eq_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:41.529459+00:00
 -- url     : https://prove2.me/theorems/720a57cb-a88c-5b75-8f8b-9a598a8100a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a8.Thm_GlobalTheory_CompanionTheory_MatchUnit_ctMu_lone
 -- name    : GlobalTheory.CompanionTheory.MatchUnit.ctMu_lone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:32:46.180348+00:00
 -- url     : https://prove2.me/theorems/7ba80110-a30f-50fa-9a45-3e4092a464d6

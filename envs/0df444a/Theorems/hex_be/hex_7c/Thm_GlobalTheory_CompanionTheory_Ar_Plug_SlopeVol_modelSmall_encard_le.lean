@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_Plug_SlopeVol_modelSmall_encard_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.SlopeVol.modelSmall_encard_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:16:09.727474+00:00
 -- url     : https://prove2.me/theorems/be7c858e-c445-5e44-b812-31b0435a2838

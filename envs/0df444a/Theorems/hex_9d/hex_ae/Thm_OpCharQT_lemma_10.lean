@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ae.Thm_OpCharQT_lemma_10
 -- name    : OpCharQT.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:44.821786+00:00
 -- url     : https://prove2.me/theorems/9dae4b81-da9a-5457-ad82-5719f84ee622

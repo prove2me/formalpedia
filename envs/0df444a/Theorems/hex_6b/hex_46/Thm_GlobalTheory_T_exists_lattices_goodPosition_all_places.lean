@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_46.Thm_GlobalTheory_T_exists_lattices_goodPosition_all_places
 -- name    : GlobalTheory.T.exists_lattices_goodPosition_all_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:36.453744+00:00
 -- url     : https://prove2.me/theorems/6b46a77e-34cb-5059-8667-032e16097d8b

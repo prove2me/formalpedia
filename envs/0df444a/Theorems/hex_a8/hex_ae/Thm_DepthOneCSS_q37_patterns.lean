@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ae.Thm_DepthOneCSS_q37_patterns
 -- name    : DepthOneCSS.q37_patterns
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:06.427145+00:00
 -- url     : https://prove2.me/theorems/a8ae5310-261a-57a3-9ed3-6c8671d52327

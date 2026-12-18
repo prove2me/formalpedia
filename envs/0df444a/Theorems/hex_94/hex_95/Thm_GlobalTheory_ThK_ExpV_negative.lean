@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_95.Thm_GlobalTheory_ThK_ExpV_negative
 -- name    : GlobalTheory.ThK.ExpV.negative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:05.593552+00:00
 -- url     : https://prove2.me/theorems/9495d680-89d8-5029-a171-3083695266dc

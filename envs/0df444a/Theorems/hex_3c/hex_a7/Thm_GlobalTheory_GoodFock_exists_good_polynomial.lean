@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_a7.Thm_GlobalTheory_GoodFock_exists_good_polynomial
 -- name    : GlobalTheory.GoodFock.exists_good_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:20:31.353139+00:00
 -- url     : https://prove2.me/theorems/3ca75f3c-8701-5da5-b14e-8e926dfcc0fe

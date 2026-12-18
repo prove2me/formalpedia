@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e7.Thm_GlobalTheory_SteinFact_stein_factorisation
 -- name    : GlobalTheory.SteinFact.stein_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:05:35.437187+00:00
 -- url     : https://prove2.me/theorems/e0e74bd3-233b-5810-a87a-a2c22a7b1edf

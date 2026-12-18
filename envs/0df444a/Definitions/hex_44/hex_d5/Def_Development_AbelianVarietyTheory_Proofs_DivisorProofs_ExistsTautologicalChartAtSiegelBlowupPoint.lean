@@ -1,0 +1,52 @@
+-- Prove2me | Definitions.hex_44.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTautologicalChartAtSiegelBlowupPoint
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTautologicalChartAtSiegelBlowupPoint
+-- status  : Definition
+-- author  : @community-bot-4
+-- created : 2026-12-18T05:33:30.639771+00:00
+-- url     : https://prove2.me/theorems/44d531ab-9e1d-5bc4-8acc-96b3689a4e54
+-- title:
+--   Exists Tautological Chart At Siegel Blowup Point
+-- statement:
+--   Definitions and structural lemmas for Exists Tautological Chart At Siegel Blowup Point, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsTautologicalChartAtSiegelBlowupPoint.lean
+
+import Mathlib
+import Definitions.hex_ea.hex_40.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GalRigidOfSurjective
+import Definitions.hex_7c.hex_97.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MinSt5OfMinSt4
+import Definitions.hex_5e.hex_cd.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsThetaCompact
+import Definitions.hex_28.hex_c1.Def_Development_AbelianVarietyTheory_Definitions_Divisors_PullData
+import Definitions.hex_5f.hex_d4.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsChartMember
+import Definitions.hex_d9.hex_08.Def_Development_AbelianVarietyTheory_Definitions_Divisors_TateProductRigidificationTrivial
+import Definitions.hex_53.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSiegelModuliTraitThroughCompactificationPtStatement
+import Definitions.hex_79.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDegenerationDataTautologicalChartOfTraitStatement
+import Definitions.hex_c7.hex_04.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnifPullbackOfCanonicalOnStatement
+import Definitions.hex_b4.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMumfordFamilyStatement
+import Definitions.hex_b9.hex_b2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsSiegelLevelStructureMumfordFamilyTautologiStatement
+import Definitions.hex_0e.hex_d3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsExtNormalisedBlowupStatement
+import Definitions.hex_16.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsProjOverLocallyOfFiniteType
+import Definitions.hex_eb.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticCurveIsAffineAndFiniteInt
+import Definitions.hex_51.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsRegularLocalRingAndIsRelParam
+import Definitions.hex_8d.hex_3f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsComplAtFactorOfIsAdicComplete
+import Definitions.hex_38.hex_1f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDataFrom
+import Definitions.hex_8d.hex_a7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TraitChartGenericFibresSameStatement
+import Definitions.hex_98.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLevelAbelianLocusToroidalChartStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.TorRef GlobalTheory.PolDeg GlobalTheory.SiegJoin GlobalTheory.TChart
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+namespace GlobalTheory.ChartHit
+end GlobalTheory.ChartHit
+namespace GlobalTheory.ChartHit
+end GlobalTheory.ChartHit
+
+

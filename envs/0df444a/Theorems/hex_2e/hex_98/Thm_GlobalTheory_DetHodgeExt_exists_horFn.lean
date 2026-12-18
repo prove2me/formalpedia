@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_98.Thm_GlobalTheory_DetHodgeExt_exists_horFn
 -- name    : GlobalTheory.DetHodgeExt.exists_horFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:56:22.675043+00:00
 -- url     : https://prove2.me/theorems/2e98aa88-7284-5515-91d9-d711e6c28302

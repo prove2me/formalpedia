@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7d.Thm_GlobalTheory_CtTypLocSmall_ct_local
 -- name    : GlobalTheory.CtTypLocSmall.ct_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:30:04.604295+00:00
 -- url     : https://prove2.me/theorems/4c7db606-82e8-52ab-abe8-63b1f77ec040

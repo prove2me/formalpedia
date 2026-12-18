@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_7a.Thm_GlobalTheory_T_exists_translate_of_mumfordBundle_match
 -- name    : GlobalTheory.T.exists_translate_of_mumfordBundle_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:18.400343+00:00
 -- url     : https://prove2.me/theorems/e57ae5ed-3503-50f6-87d4-584ead34f270

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_40.Thm_GlobalTheory_Mum_etale_chart_at_closed_point
 -- name    : GlobalTheory.Mum.etale_chart_at_closed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:52:36.830481+00:00
 -- url     : https://prove2.me/theorems/9f400ccf-be92-5808-935e-6cdf7818621d

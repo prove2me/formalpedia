@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_97.Thm_MainStatements_Hodge_Free_h1Le
 -- name    : MainStatements.Hodge.Free.h1Le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:52:48.618477+00:00
 -- url     : https://prove2.me/theorems/4597e458-bff4-5bf9-9167-a3d6d8eb415d

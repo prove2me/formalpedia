@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_89.Thm_StationaryBipMatching_lemma_3_5
 -- name    : StationaryBipMatching.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:30:39.210487+00:00
 -- url     : https://prove2.me/theorems/d489de3a-861e-53d7-bdf2-6af02ec73073

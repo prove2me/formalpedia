@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_85.Thm_FullNonlocality_equal_tail_remark
 -- name    : FullNonlocality.equal_tail_remark
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:47:15.67242+00:00
 -- url     : https://prove2.me/theorems/a885f9d6-3911-5d88-bf70-ab1043d5b303

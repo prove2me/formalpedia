@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_35.Thm_GlobalTheory_MixXTorusValue_torus_value
 -- name    : GlobalTheory.MixXTorusValue.torus_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:53:14.903912+00:00
 -- url     : https://prove2.me/theorems/a135861a-3895-5d23-9fd5-a3640c4e82ac

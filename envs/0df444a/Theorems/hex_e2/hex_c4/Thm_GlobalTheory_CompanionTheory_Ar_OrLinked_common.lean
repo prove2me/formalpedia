@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_c4.Thm_GlobalTheory_CompanionTheory_Ar_OrLinked_common
 -- name    : GlobalTheory.CompanionTheory.Ar.OrLinked.common
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:30:06.6428+00:00
 -- url     : https://prove2.me/theorems/e2c46dfc-4cf9-5f44-98bf-1ef9b88c8e78

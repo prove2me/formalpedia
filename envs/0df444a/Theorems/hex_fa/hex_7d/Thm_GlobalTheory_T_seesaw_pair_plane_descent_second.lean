@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7d.Thm_GlobalTheory_T_seesaw_pair_plane_descent_second
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:57.523483+00:00
 -- url     : https://prove2.me/theorems/fa7d0b74-9dcd-5835-8efb-c25f021999e7

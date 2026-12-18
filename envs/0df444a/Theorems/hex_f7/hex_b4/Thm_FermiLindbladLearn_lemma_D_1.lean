@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_b4.Thm_FermiLindbladLearn_lemma_D_1
 -- name    : FermiLindbladLearn.lemma_D_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:21:29.261453+00:00
 -- url     : https://prove2.me/theorems/f7b49662-61ba-568c-ba34-7546ac36d5b2

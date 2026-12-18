@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_c5.hex_92.Def_Development_AutomorphicArithmetic_CharacterBoxes_ShapeWin
+-- name    : Development_AutomorphicArithmetic_CharacterBoxes_ShapeWin
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-18T01:22:31.611515+00:00
+-- url     : https://prove2.me/theorems/c592d45a-3ab6-5aed-97c6-220e9fbd45b3
+-- title:
+--   Shape Win
+-- statement:
+--   Definitions and structural lemmas for Shape Win, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/CharacterBoxes/ShapeWin.lean
+
+import Mathlib
+import Definitions.hex_2f.hex_a3.Def_Development_AbelianVarietyTheory_Definitions_GlobalTwisting_TopShape
+import Definitions.hex_1e.hex_0b.Def_Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LabelDatum
+import Definitions.hex_c6.hex_cf.Def_Formalism_SharpRestriction_Divisibility_ClosedSizeLink_AdmissibleFamilyOfThreshold
+import Definitions.hex_9a.hex_4c.Def_Formalism_LocalToGlobal_TieTwRecOf
+import Definitions.hex_7d.hex_99.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_JoinSISel
+import Definitions.hex_f3.hex_f3.Def_Development_AutomorphicArithmetic_CharacterBoxes_DesWin
+import Definitions.hex_23.hex_04.Def_Development_AutomorphicArithmetic_CharacterBoxes_ZeroFreeAllOfTopG
+import Definitions.hex_f7.hex_54.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkEx
+import Definitions.hex_69.hex_f0.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkG
+import Definitions.hex_d3.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkEta
+import Definitions.hex_75.hex_34.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkGl
+import Definitions.hex_09.hex_f1.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkIRROfJoinEx
+import Definitions.hex_6f.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SmallLevelRankEqClosedOfLevelProjectionSurjective
+import Definitions.hex_d0.hex_98.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkAlt
+import Definitions.hex_fd.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_ClosedFamilyAdmissibleTwistLink
+import Definitions.hex_e4.hex_50.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_SelectionClosedOfWuDecay
+import Definitions.hex_b8.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkBrest
+import Definitions.hex_1d.hex_34.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_WireSel
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.Pk Formalism.MainNotions.Lnk Formalism.MainNotions.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory Formalism.MainNotions.RT Formalism.L2.Top3 Formalism.L2.Top4
+end
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_4c.Thm_PlanckThermal_eq_A4
 -- name    : PlanckThermal.eq_A4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:28.260164+00:00
 -- url     : https://prove2.me/theorems/414c163f-bcd0-511c-9a51-3e60eca603ab

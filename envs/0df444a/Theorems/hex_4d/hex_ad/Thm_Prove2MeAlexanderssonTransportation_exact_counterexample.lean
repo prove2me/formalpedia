@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ad.Thm_Prove2MeAlexanderssonTransportation_exact_counterexample
 -- name    : Prove2MeAlexanderssonTransportation.exact_counterexample
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:26:14.723669+00:00
 -- url     : https://prove2.me/theorems/4dadb692-2d76-59d8-98d4-fe0ec45b3f44

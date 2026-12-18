@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_87.Thm_PositivityTheory_Rg_BcB_F_LocOk_isCompact_KGL
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.isCompact_KGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:53.049128+00:00
 -- url     : https://prove2.me/theorems/058760c4-e1b3-5fbe-9184-57c248ba5571

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_55.Thm_GlobalTheory_CompanionTheory_HCCusp_GenEig_bd_of_quad
 -- name    : GlobalTheory.CompanionTheory.HCCusp.GenEig.bd_of_quad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:04.62861+00:00
 -- url     : https://prove2.me/theorems/7355c8f1-9a00-5ba0-86dd-87175ebecc35

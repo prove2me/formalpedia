@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_76.Thm_GeneralQPA_lemma_S6_1
 -- name    : GeneralQPA.lemma_S6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:30:31.76856+00:00
 -- url     : https://prove2.me/theorems/90762182-38c8-5183-aff2-6ef90b456d16

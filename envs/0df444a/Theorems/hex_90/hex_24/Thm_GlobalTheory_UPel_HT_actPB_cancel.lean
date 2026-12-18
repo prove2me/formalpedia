@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_24.Thm_GlobalTheory_UPel_HT_actPB_cancel
 -- name    : GlobalTheory.UPel.HT.actPB_cancel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:19:50.068793+00:00
 -- url     : https://prove2.me/theorems/90241f4f-c02c-546c-b680-de2d8d574bf3

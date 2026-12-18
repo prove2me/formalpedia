@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7b.Thm_RoulletRioul2026_lem_entropy_order3
 -- name    : RoulletRioul2026.lem_entropy_order3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T16:56:55.123374+00:00
 -- url     : https://prove2.me/theorems/337bc743-a03d-5ae0-9c6d-9e55cd7e323f

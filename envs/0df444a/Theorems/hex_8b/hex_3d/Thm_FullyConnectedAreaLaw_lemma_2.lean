@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_3d.Thm_FullyConnectedAreaLaw_lemma_2
 -- name    : FullyConnectedAreaLaw.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:26:20.846488+00:00
 -- url     : https://prove2.me/theorems/8b3d37af-dcee-5a4c-844a-2c47689cf945

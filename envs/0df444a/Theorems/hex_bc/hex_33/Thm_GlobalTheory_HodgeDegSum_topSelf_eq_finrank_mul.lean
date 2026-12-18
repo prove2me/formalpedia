@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_33.Thm_GlobalTheory_HodgeDegSum_topSelf_eq_finrank_mul
 -- name    : GlobalTheory.HodgeDegSum.topSelf_eq_finrank_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:51.829972+00:00
 -- url     : https://prove2.me/theorems/bc3394d4-b93b-5b6e-9dd5-a27ee67b86e1

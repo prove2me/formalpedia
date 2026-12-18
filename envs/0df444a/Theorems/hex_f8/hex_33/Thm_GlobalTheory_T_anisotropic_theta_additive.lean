@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_33.Thm_GlobalTheory_T_anisotropic_theta_additive
 -- name    : GlobalTheory.T.anisotropic_theta_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:51.334996+00:00
 -- url     : https://prove2.me/theorems/f8337172-2158-5e9a-83f7-96a966ae20dd

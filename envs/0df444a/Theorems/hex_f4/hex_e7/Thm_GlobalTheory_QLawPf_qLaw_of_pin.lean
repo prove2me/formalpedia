@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e7.Thm_GlobalTheory_QLawPf_qLaw_of_pin
 -- name    : GlobalTheory.QLawPf.qLaw_of_pin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:58:03.217815+00:00
 -- url     : https://prove2.me/theorems/f4e73f2a-b812-5f40-a43c-f5dc0c865e93

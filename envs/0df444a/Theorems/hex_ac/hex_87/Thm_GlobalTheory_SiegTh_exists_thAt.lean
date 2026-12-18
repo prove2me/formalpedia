@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_87.Thm_GlobalTheory_SiegTh_exists_thAt
 -- name    : GlobalTheory.SiegTh.exists_thAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:45:25.55243+00:00
 -- url     : https://prove2.me/theorems/ac87764c-1b6a-5090-a2fc-788c8d9d7abd

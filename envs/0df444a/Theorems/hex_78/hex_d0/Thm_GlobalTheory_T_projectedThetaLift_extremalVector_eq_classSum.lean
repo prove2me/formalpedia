@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_d0.Thm_GlobalTheory_T_projectedThetaLift_extremalVector_eq_classSum
 -- name    : GlobalTheory.T.projectedThetaLift_extremalVector_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:34:44.124304+00:00
 -- url     : https://prove2.me/theorems/78d0b499-e079-51cc-8187-4694cffa5971

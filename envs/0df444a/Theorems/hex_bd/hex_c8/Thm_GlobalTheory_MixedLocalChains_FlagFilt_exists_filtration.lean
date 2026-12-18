@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_c8.Thm_GlobalTheory_MixedLocalChains_FlagFilt_exists_filtration
 -- name    : GlobalTheory.MixedLocalChains.FlagFilt.exists_filtration
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:37:03.08159+00:00
 -- url     : https://prove2.me/theorems/bdc8e2fe-253e-5e49-b1ea-b35e8e08f89f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_GlobalTheory_T_isPlaceModel_comp_idempotentSplitTensor
 -- name    : GlobalTheory.T.isPlaceModel_comp_idempotentSplitTensor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:16:56.08224+00:00
 -- url     : https://prove2.me/theorems/b94d49cf-7481-5a59-bb89-c33c20f87bb1

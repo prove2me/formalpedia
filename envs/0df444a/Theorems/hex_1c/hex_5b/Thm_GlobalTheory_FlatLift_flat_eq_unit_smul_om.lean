@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_5b.Thm_GlobalTheory_FlatLift_flat_eq_unit_smul_om
 -- name    : GlobalTheory.FlatLift.flat_eq_unit_smul_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:02.468044+00:00
 -- url     : https://prove2.me/theorems/1c5ba6e6-6368-5f38-8f21-18aec6063698

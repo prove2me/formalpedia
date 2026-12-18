@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_11.Thm_GlobalTheory_T_bottom_triangle_nonzero_constant_second
 -- name    : GlobalTheory.T.bottom_triangle_nonzero_constant_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:31:29.516653+00:00
 -- url     : https://prove2.me/theorems/c5114925-ab86-5a9f-a6de-a02295258031

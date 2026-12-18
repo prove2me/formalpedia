@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1c.Thm_TensorNP_SymEigen_max_cubicForm_isEigenvalue
 -- name    : TensorNP.SymEigen.max_cubicForm_isEigenvalue
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-07T17:08:33.757709+00:00
 -- url     : https://prove2.me/theorems/1c1c1f55-5be9-4283-9d0c-7ee43a2300db

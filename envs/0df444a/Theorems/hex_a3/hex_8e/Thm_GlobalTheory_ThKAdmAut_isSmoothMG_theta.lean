@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_8e.Thm_GlobalTheory_ThKAdmAut_isSmoothMG_theta
 -- name    : GlobalTheory.ThKAdmAut.isSmoothMG_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:58.219482+00:00
 -- url     : https://prove2.me/theorems/a38e3afc-47f8-5642-a2dd-fe6cd07a65dc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_3a.Thm_GlobalTheory_T_log_ratio_lower_bound
 -- name    : GlobalTheory.T.log_ratio_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:24.286569+00:00
 -- url     : https://prove2.me/theorems/663a4aef-b099-5be0-886f-d77a058badf9

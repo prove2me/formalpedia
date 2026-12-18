@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_03.Thm_GlobalTheory_CompanionTheory_Relay_full_torsion_twist_compat
 -- name    : GlobalTheory.CompanionTheory.Relay.full_torsion_twist_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:52:30.430025+00:00
 -- url     : https://prove2.me/theorems/9e03f237-6e68-50cf-a645-ae34967f352e

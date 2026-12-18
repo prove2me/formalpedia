@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_b0.Thm_GlobalTheory_KeyTwDeep_exists_twSec_keyRoot_deep
 -- name    : GlobalTheory.KeyTwDeep.exists_twSec_keyRoot_deep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:03:25.750471+00:00
 -- url     : https://prove2.me/theorems/88b03d3a-645e-5676-b961-8f608f1b92a6

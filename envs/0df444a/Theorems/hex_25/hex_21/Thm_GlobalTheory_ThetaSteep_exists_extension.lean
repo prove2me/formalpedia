@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_21.Thm_GlobalTheory_ThetaSteep_exists_extension
 -- name    : GlobalTheory.ThetaSteep.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:09:47.725959+00:00
 -- url     : https://prove2.me/theorems/2521e7e9-5baf-5460-a425-64f5bebcf930

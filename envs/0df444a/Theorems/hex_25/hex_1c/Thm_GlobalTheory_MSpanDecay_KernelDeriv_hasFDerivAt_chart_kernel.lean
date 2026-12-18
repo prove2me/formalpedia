@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_1c.Thm_GlobalTheory_MSpanDecay_KernelDeriv_hasFDerivAt_chart_kernel
 -- name    : GlobalTheory.MSpanDecay.KernelDeriv.hasFDerivAt_chart_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:52:19.949796+00:00
 -- url     : https://prove2.me/theorems/251c0f73-9468-58c0-a757-57c48705d76d

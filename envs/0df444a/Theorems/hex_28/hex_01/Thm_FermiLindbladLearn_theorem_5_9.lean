@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_01.Thm_FermiLindbladLearn_theorem_5_9
 -- name    : FermiLindbladLearn.theorem_5_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:41:20.169727+00:00
 -- url     : https://prove2.me/theorems/2801f2ad-1cbe-5880-a5a7-39b7b6c9284c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_9e.Thm_TriangleMagic_lemma_2
 -- name    : TriangleMagic.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:29:58.228485+00:00
 -- url     : https://prove2.me/theorems/909e8ee0-fe67-5ec5-be61-26f37133c0a9

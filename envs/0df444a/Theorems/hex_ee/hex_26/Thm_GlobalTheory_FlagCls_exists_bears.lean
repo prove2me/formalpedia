@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_26.Thm_GlobalTheory_FlagCls_exists_bears
 -- name    : GlobalTheory.FlagCls.exists_bears
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:32.993317+00:00
 -- url     : https://prove2.me/theorems/ee26c9fd-2c62-5a63-987e-5d81fdeef42c

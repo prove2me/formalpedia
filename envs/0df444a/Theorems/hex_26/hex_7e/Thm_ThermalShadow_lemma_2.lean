@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_7e.Thm_ThermalShadow_lemma_2
 -- name    : ThermalShadow.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:33.795475+00:00
 -- url     : https://prove2.me/theorems/267e1d01-9e8b-5bd0-8874-9e113b213769

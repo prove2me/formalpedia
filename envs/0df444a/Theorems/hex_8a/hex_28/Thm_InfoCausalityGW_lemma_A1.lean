@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_28.Thm_InfoCausalityGW_lemma_A1
 -- name    : InfoCausalityGW.lemma_A1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:55.659669+00:00
 -- url     : https://prove2.me/theorems/8a288a3a-081a-5ca0-8c69-80cc74e647ad

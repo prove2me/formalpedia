@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_4e.Thm_GlobalTheory_T_exists_connection_sumWedgeCurvature_abelianScheme
 -- name    : GlobalTheory.T.exists_connection_sumWedgeCurvature_abelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:47.33714+00:00
 -- url     : https://prove2.me/theorems/c04e6ddf-f1d1-5dcf-87e1-a8b67f06a5e8

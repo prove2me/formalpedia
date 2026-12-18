@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_5c.Thm_GlobalTheory_KeyIntegralVal_key_unit
 -- name    : GlobalTheory.KeyIntegralVal.key_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:39:27.302024+00:00
 -- url     : https://prove2.me/theorems/955cffec-786f-5e62-b433-c65d1c9d851d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_6f.Thm_GlobalTheory_XiBound_main
 -- name    : GlobalTheory.XiBound.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:00.764509+00:00
 -- url     : https://prove2.me/theorems/cb6f68d6-2ebc-5e8a-b68b-fe89156c3be6

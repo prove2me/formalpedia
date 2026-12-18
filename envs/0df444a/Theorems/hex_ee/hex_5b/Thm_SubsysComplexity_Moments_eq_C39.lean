@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_5b.Thm_SubsysComplexity_Moments_eq_C39
 -- name    : SubsysComplexity.Moments.eq_C39
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:42.511865+00:00
 -- url     : https://prove2.me/theorems/ee5bc471-5992-590f-ad79-fa700e206797

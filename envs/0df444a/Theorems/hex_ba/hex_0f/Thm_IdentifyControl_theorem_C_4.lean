@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_0f.Thm_IdentifyControl_theorem_C_4
 -- name    : IdentifyControl.theorem_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:57:40.97643+00:00
 -- url     : https://prove2.me/theorems/ba0ff22c-07b8-50aa-bf48-b482540f0903

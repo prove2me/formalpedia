@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b7.Thm_GlobalTheory_Mum_UpExt_exists_eqv_ext
 -- name    : GlobalTheory.Mum.UpExt.exists_eqv_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:05.407627+00:00
 -- url     : https://prove2.me/theorems/52b7fe7d-b162-5c55-9c1c-2b9099238c33

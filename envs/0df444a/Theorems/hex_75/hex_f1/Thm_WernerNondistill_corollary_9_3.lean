@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f1.Thm_WernerNondistill_corollary_9_3
 -- name    : WernerNondistill.corollary_9_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:41:24.209435+00:00
 -- url     : https://prove2.me/theorems/75f15e07-2987-5aea-b24a-392490c529e5

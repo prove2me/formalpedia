@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_0b.Thm_GlobalTheory_DualFlag_isFlagCh2_dual
 -- name    : GlobalTheory.DualFlag.isFlagCh2_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:07.568112+00:00
 -- url     : https://prove2.me/theorems/5c0b3f3a-eab3-5bbb-b91c-530aa529ee22

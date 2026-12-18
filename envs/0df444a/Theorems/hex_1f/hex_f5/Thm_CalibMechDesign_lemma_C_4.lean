@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f5.Thm_CalibMechDesign_lemma_C_4
 -- name    : CalibMechDesign.lemma_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:54:39.378067+00:00
 -- url     : https://prove2.me/theorems/1ff54cb4-339b-5087-b8f9-e0e6a1b04b45

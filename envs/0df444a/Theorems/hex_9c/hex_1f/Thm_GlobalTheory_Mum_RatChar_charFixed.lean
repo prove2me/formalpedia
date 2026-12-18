@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_1f.Thm_GlobalTheory_Mum_RatChar_charFixed
 -- name    : GlobalTheory.Mum.RatChar.charFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:00:53.605257+00:00
 -- url     : https://prove2.me/theorems/9c1f7819-6901-5521-9f03-2a9950c411d4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_78.Thm_WilliamsonShmoys_safe_bridge_between_unreachable_vertices
 -- name    : WilliamsonShmoys.safe_bridge_between_unreachable_vertices
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-28T11:46:45.154343+00:00
 -- url     : https://prove2.me/theorems/127851b9-b2d3-4002-82f8-72b653ff1c80

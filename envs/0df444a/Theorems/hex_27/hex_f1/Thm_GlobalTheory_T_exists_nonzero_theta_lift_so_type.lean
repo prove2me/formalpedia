@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_f1.Thm_GlobalTheory_T_exists_nonzero_theta_lift_so_type
 -- name    : GlobalTheory.T.exists_nonzero_theta_lift_so_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:33:00.304212+00:00
 -- url     : https://prove2.me/theorems/27f19221-7043-5f6c-8509-faaa71455970

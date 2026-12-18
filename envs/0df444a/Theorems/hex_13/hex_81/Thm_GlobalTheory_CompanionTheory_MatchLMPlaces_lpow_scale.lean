@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_81.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_lpow_scale
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.lpow_scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:11.256948+00:00
 -- url     : https://prove2.me/theorems/1381bd65-cf42-55d4-b177-eeadb64cdfa7

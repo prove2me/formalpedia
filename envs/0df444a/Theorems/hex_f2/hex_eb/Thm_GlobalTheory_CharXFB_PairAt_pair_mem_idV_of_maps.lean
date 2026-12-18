@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_eb.Thm_GlobalTheory_CharXFB_PairAt_pair_mem_idV_of_maps
 -- name    : GlobalTheory.CharXFB.PairAt.pair_mem_idV_of_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:11:26.463235+00:00
 -- url     : https://prove2.me/theorems/f2eb45d6-6127-5688-b932-d2575f8a9ab5

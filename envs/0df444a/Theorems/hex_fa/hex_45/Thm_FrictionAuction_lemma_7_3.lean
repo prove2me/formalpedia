@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_45.Thm_FrictionAuction_lemma_7_3
 -- name    : FrictionAuction.lemma_7_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:35:01.083493+00:00
 -- url     : https://prove2.me/theorems/fa459eb2-4ece-54fb-9317-a62a123b9f02

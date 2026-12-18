@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_e8.Thm_GlobalTheory_T_exists_kodairaSpencer_interior_affine_open
 -- name    : GlobalTheory.T.exists_kodairaSpencer_interior_affine_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:36.216613+00:00
 -- url     : https://prove2.me/theorems/a4e8a2c1-184a-5fc6-b2b8-3a652758d784

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_3d.Thm_CoherentQLDPC_theorem_19
 -- name    : CoherentQLDPC.theorem_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:03.700484+00:00
 -- url     : https://prove2.me/theorems/513d2948-c1c0-5ed9-867e-4ee718c52df3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_01.Thm_GlobalTheory_T_cechCocycle_eq_coboundary_add_logDerivatives_affine
 -- name    : GlobalTheory.T.cechCocycle_eq_coboundary_add_logDerivatives_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:27:46.134215+00:00
 -- url     : https://prove2.me/theorems/46017b85-8a34-5341-bc23-054c5b78b4dd

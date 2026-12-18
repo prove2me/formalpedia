@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_1a.Thm_GlobalTheory_FibreSpread_exists_fg_sameFibre
 -- name    : GlobalTheory.FibreSpread.exists_fg_sameFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:28:55.671207+00:00
 -- url     : https://prove2.me/theorems/d71ac9e8-0cd3-5907-b00d-3931a1f7cbad

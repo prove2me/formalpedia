@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1d.Thm_ThermalMPSChain_corollary_2_2
 -- name    : ThermalMPSChain.corollary_2_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:54:56.597476+00:00
 -- url     : https://prove2.me/theorems/281d1720-8685-5f4a-9834-fbfadb90b8cd

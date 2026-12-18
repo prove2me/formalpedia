@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_38.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_trace_test_function_eq
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.trace_test_function_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:34:04.875601+00:00
 -- url     : https://prove2.me/theorems/7338a0d9-752a-5ab2-8a5a-fce5730a6056

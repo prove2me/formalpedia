@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_2c.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_chartD_fun_clauses
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.chartD_fun_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:40:17.327714+00:00
 -- url     : https://prove2.me/theorems/622c1837-33cc-59d9-99f4-8d2fdcc76b44

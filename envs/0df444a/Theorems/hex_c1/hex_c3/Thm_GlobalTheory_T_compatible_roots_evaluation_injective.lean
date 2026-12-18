@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_c3.Thm_GlobalTheory_T_compatible_roots_evaluation_injective
 -- name    : GlobalTheory.T.compatible_roots_evaluation_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:46:00.578696+00:00
 -- url     : https://prove2.me/theorems/c1c3446e-efc6-551e-b13e-7c4295ebc35d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_f5.Thm_GlobalTheory_T_hodge_tate_weil_pullback
 -- name    : GlobalTheory.T.hodge_tate_weil_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:51:31.342543+00:00
 -- url     : https://prove2.me/theorems/33f53340-6a4b-5d0f-a079-21b4b38766a1

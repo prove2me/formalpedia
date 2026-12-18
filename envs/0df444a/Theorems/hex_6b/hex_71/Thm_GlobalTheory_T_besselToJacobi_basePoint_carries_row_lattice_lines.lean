@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_71.Thm_GlobalTheory_T_besselToJacobi_basePoint_carries_row_lattice_lines
 -- name    : GlobalTheory.T.besselToJacobi_basePoint_carries_row_lattice_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:29.791718+00:00
 -- url     : https://prove2.me/theorems/6b71e68d-0e94-51e4-9379-4f577db4416b

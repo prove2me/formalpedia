@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b1.Thm_GlobalTheory_LevPrimeAll_exists_choice
 -- name    : GlobalTheory.LevPrimeAll.exists_choice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:13:06.9016+00:00
 -- url     : https://prove2.me/theorems/56b12e09-39b4-5b96-ba8c-1d709e02520f

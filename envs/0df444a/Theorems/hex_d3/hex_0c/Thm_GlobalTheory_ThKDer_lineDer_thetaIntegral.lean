@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_0c.Thm_GlobalTheory_ThKDer_lineDer_thetaIntegral
 -- name    : GlobalTheory.ThKDer.lineDer_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:59:51.820208+00:00
 -- url     : https://prove2.me/theorems/d30cda3c-16f6-5b48-b33a-1cf445fd3d0f

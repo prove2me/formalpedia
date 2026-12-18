@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_7e.Thm_GlobalTheory_CompanionTheory_UnifFix_unifEx
 -- name    : GlobalTheory.CompanionTheory.UnifFix.unifEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:23.937486+00:00
 -- url     : https://prove2.me/theorems/c57e2329-f880-5637-9f0f-83778bf94acb

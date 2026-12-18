@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_b2.Thm_GlobalTheory_ConeSoB_coneFin_mem_soLoc
 -- name    : GlobalTheory.ConeSoB.coneFin_mem_soLoc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:27:05.428972+00:00
 -- url     : https://prove2.me/theorems/8db2d074-585e-583a-8d5a-2d5c7c01a91a

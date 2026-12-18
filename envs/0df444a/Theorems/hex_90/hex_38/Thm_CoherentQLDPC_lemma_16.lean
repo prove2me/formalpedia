@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_38.Thm_CoherentQLDPC_lemma_16
 -- name    : CoherentQLDPC.lemma_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:28.677387+00:00
 -- url     : https://prove2.me/theorems/9038e83b-e84b-5b78-80ab-4e30af9026b5

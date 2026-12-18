@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_56.Thm_OracleDistill_theorem_2b
 -- name    : OracleDistill.theorem_2b
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:55:31.335418+00:00
 -- url     : https://prove2.me/theorems/db5601c4-cc84-56c6-ac9c-8e92300a3d51

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_e5.Thm_IdentifyControl_corollary_4_2
 -- name    : IdentifyControl.corollary_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:59:25.801274+00:00
 -- url     : https://prove2.me/theorems/0fe52341-ec60-55f4-8da0-84bc736912e5

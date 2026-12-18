@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_76.Thm_GlobalTheory_CompanionTheory_Relay_global_reference_gap_positive
 -- name    : GlobalTheory.CompanionTheory.Relay.global_reference_gap_positive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:40:26.321024+00:00
 -- url     : https://prove2.me/theorems/4e76d29e-2f16-5727-bf2b-69bc4511ce91

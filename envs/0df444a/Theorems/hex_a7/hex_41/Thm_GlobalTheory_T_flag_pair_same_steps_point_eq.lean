@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_41.Thm_GlobalTheory_T_flag_pair_same_steps_point_eq
 -- name    : GlobalTheory.T.flag_pair_same_steps_point_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:03:58.69982+00:00
 -- url     : https://prove2.me/theorems/a7419317-641a-528d-b167-d9a711bdcfa4

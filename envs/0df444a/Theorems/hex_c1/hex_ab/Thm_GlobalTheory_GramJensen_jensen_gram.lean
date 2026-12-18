@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_ab.Thm_GlobalTheory_GramJensen_jensen_gram
 -- name    : GlobalTheory.GramJensen.jensen_gram
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:57.295272+00:00
 -- url     : https://prove2.me/theorems/c1ab240f-10a4-5bbb-90b4-7b207f5dba2f

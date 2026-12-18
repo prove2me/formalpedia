@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_51.Thm_GlobalTheory_CompanionTheory_Relay_nefOnFibres_block_xdeg_sums_of_rootLines
 -- name    : GlobalTheory.CompanionTheory.Relay.nefOnFibres_block_xdeg_sums_of_rootLines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:32:50.516862+00:00
 -- url     : https://prove2.me/theorems/6c51e121-df17-525d-a1e0-26cfb785a053

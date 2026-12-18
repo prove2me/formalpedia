@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_09.Thm_GlobalTheory_DualFlagBc_sum_bcMeas_dualFlag
 -- name    : GlobalTheory.DualFlagBc.sum_bcMeas_dualFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:56:15.51849+00:00
 -- url     : https://prove2.me/theorems/ca09178d-9a7d-5b25-8f41-09c9e1606f8d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_35.Thm_GlobalTheory_PolFan_exists_fine_invariant_fan
 -- name    : GlobalTheory.PolFan.exists_fine_invariant_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:03:26.937645+00:00
 -- url     : https://prove2.me/theorems/623569b2-7b39-53b5-a1bb-d08ff972c41f

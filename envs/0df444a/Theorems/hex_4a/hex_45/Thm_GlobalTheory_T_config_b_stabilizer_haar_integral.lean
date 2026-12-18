@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_45.Thm_GlobalTheory_T_config_b_stabilizer_haar_integral
 -- name    : GlobalTheory.T.config_b_stabilizer_haar_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:43.770535+00:00
 -- url     : https://prove2.me/theorems/4a4510f4-0f6f-5480-8c70-cba7783b2fef

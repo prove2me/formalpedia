@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_20.Thm_GlobalTheory_TwistRank_flat_twist_rank_eq
 -- name    : GlobalTheory.TwistRank.flat_twist_rank_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:45.393362+00:00
 -- url     : https://prove2.me/theorems/9f20bb8e-fc61-586d-97d2-14788684d0ce

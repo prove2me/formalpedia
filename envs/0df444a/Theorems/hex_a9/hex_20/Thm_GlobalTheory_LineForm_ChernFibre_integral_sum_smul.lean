@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_20.Thm_GlobalTheory_LineForm_ChernFibre_integral_sum_smul
 -- name    : GlobalTheory.LineForm.ChernFibre.integral_sum_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:43.728669+00:00
 -- url     : https://prove2.me/theorems/a92013a2-9e4d-5d9e-9c15-25baef268b9b

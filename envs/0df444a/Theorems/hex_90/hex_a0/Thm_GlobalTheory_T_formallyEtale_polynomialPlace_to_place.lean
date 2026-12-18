@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_a0.Thm_GlobalTheory_T_formallyEtale_polynomialPlace_to_place
 -- name    : GlobalTheory.T.formallyEtale_polynomialPlace_to_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:50:51.748487+00:00
 -- url     : https://prove2.me/theorems/90a00bf5-8b4f-5d25-a3aa-c08f89e66423

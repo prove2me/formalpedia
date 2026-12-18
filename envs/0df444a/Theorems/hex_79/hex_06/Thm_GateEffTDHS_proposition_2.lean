@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_06.Thm_GateEffTDHS_proposition_2
 -- name    : GateEffTDHS.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:02:04.508695+00:00
 -- url     : https://prove2.me/theorems/7906478a-798d-5bc1-9148-6f630ff3c8e1

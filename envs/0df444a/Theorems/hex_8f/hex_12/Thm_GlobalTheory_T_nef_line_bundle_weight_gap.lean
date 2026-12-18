@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_12.Thm_GlobalTheory_T_nef_line_bundle_weight_gap
 -- name    : GlobalTheory.T.nef_line_bundle_weight_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:40:41.909555+00:00
 -- url     : https://prove2.me/theorems/8f12faf3-093d-5c67-b27e-7028c281c76f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3d.Thm_GlobalTheory_CompanionTheory_Ar_Top_Link_link_step
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.Link.link_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:56.587739+00:00
 -- url     : https://prove2.me/theorems/1f3df561-0ce0-52ff-abf5-8913fe2878cb

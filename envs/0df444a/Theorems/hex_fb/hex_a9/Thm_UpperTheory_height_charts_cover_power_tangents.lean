@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_a9.Thm_UpperTheory_height_charts_cover_power_tangents
 -- name    : UpperTheory.height_charts_cover_power_tangents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:46.573803+00:00
 -- url     : https://prove2.me/theorems/fba986e3-3803-52ea-9cd4-22eefc83e4e9

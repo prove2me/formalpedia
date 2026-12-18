@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d6.Thm_GlobalTheory_T_quadratic_form_relabelling
 -- name    : GlobalTheory.T.quadratic_form_relabelling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:00.523984+00:00
 -- url     : https://prove2.me/theorems/ccd66505-c516-5569-b18c-b09a32d5416d

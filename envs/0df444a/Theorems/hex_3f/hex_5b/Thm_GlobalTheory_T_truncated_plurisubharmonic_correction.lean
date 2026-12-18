@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_5b.Thm_GlobalTheory_T_truncated_plurisubharmonic_correction
 -- name    : GlobalTheory.T.truncated_plurisubharmonic_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:46.143406+00:00
 -- url     : https://prove2.me/theorems/3f5b78bd-7a1a-5c6f-85a9-95d70a8e063d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_b9.Thm_PositivityTheory_Rg_BcB_F_MB_mb_isHecke_lone
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_isHecke_lone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:20:26.473513+00:00
 -- url     : https://prove2.me/theorems/f0b9f397-f457-5a34-9f01-2ae0ade6b0bc

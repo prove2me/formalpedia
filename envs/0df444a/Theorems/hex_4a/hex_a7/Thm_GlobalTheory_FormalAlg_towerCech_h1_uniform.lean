@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_a7.Thm_GlobalTheory_FormalAlg_towerCech_h1_uniform
 -- name    : GlobalTheory.FormalAlg.towerCech_h1_uniform
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:13.509281+00:00
 -- url     : https://prove2.me/theorems/4aa7db18-18a6-5e6e-8e05-97cb9006ab4f

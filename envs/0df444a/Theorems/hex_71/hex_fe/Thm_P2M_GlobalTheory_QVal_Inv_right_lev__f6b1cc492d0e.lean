@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_fe.Thm_P2M_GlobalTheory_QVal_Inv_right_lev__f6b1cc492d0e
 -- name    : P2M_GlobalTheory_QVal_Inv_right_lev__f6b1cc492d0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:35:27.183485+00:00
 -- url     : https://prove2.me/theorems/71fee1a1-5d4e-5e3a-aab1-cfacc172035a

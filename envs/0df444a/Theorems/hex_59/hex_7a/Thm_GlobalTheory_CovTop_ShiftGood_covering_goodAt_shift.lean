@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_7a.Thm_GlobalTheory_CovTop_ShiftGood_covering_goodAt_shift
 -- name    : GlobalTheory.CovTop.ShiftGood.covering_goodAt_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:36.815604+00:00
 -- url     : https://prove2.me/theorems/597a8448-3a98-561b-9387-a5e0637f2713

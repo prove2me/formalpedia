@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_2b.Thm_GlobalTheory_T_base_lower_bound
 -- name    : GlobalTheory.T.base_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:11.061925+00:00
 -- url     : https://prove2.me/theorems/5b2b7024-2714-55f0-8129-ec90fb354fe4

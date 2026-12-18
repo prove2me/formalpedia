@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_9a.Thm_CliffStabSim_Update_lemma_1
 -- name    : CliffStabSim.Update.lemma_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:20.137288+00:00
 -- url     : https://prove2.me/theorems/359a5559-dc41-595b-b16b-039259d890ad

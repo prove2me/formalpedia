@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_32.Thm_ExpAssortNest_theorem_7
 -- name    : ExpAssortNest.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:26:20.482046+00:00
 -- url     : https://prove2.me/theorems/3a3220ed-36a3-5d0c-b2bf-68cffc1e38ab

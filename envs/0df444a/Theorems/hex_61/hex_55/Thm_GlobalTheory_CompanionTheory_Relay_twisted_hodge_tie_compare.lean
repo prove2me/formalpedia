@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_55.Thm_GlobalTheory_CompanionTheory_Relay_twisted_hodge_tie_compare
 -- name    : GlobalTheory.CompanionTheory.Relay.twisted_hodge_tie_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:21:45.577484+00:00
 -- url     : https://prove2.me/theorems/6155cd37-ef7a-525e-b630-2265c2dfb106

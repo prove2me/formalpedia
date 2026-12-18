@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_65.Thm_GlobalTheory_FamTraceChiCol_lam_eq_colLam
 -- name    : GlobalTheory.FamTraceChiCol.lam_eq_colLam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:10:00.27759+00:00
 -- url     : https://prove2.me/theorems/fb65b3b1-d139-51ca-8768-c631203738c1

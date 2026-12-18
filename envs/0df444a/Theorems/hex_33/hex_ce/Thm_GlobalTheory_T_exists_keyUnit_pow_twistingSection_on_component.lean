@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ce.Thm_GlobalTheory_T_exists_keyUnit_pow_twistingSection_on_component
 -- name    : GlobalTheory.T.exists_keyUnit_pow_twistingSection_on_component
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:30:40.85482+00:00
 -- url     : https://prove2.me/theorems/33ceab92-2bba-52e0-9963-b4f43992fc85

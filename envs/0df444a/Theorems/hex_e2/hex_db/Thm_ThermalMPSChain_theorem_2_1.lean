@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_db.Thm_ThermalMPSChain_theorem_2_1
 -- name    : ThermalMPSChain.theorem_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:54:01.447558+00:00
 -- url     : https://prove2.me/theorems/e2dbbd6b-413c-5e09-af22-73c7d91af8f4

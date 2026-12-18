@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_98.Thm_GlobalTheory_CompanionTheory_HtLink_exists_chart
 -- name    : GlobalTheory.CompanionTheory.HtLink.exists_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:50:27.983005+00:00
 -- url     : https://prove2.me/theorems/b5982a8a-0eaa-50e6-af33-2edf336f4b66

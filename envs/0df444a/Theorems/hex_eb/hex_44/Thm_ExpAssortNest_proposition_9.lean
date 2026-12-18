@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_44.Thm_ExpAssortNest_proposition_9
 -- name    : ExpAssortNest.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:26:05.13459+00:00
 -- url     : https://prove2.me/theorems/eb443ed5-4e7a-5d68-8e7a-13e8bad5a362

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_e4.Thm_GlobalTheory_GenShift_span_latW_wtOf
 -- name    : GlobalTheory.GenShift.span_latW_wtOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:48:49.002237+00:00
 -- url     : https://prove2.me/theorems/28e47fc6-2a45-5ba4-833f-44cc533c875a

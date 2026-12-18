@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_1c.Thm_GlobalTheory_DivPullStr_main
 -- name    : GlobalTheory.DivPullStr.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:53:27.075778+00:00
 -- url     : https://prove2.me/theorems/d91cd416-e16c-5cd7-8830-dc33a3e5c2c2

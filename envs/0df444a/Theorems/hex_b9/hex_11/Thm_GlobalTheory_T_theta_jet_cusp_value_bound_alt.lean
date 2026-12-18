@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_11.Thm_GlobalTheory_T_theta_jet_cusp_value_bound_alt
 -- name    : GlobalTheory.T.theta_jet_cusp_value_bound_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:30.057914+00:00
 -- url     : https://prove2.me/theorems/b91183fe-d7b1-53b0-b18b-9268fddc9514

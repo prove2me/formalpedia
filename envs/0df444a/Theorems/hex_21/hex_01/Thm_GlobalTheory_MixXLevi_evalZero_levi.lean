@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_01.Thm_GlobalTheory_MixXLevi_evalZero_levi
 -- name    : GlobalTheory.MixXLevi.evalZero_levi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:18:31.44947+00:00
 -- url     : https://prove2.me/theorems/2101341f-eafd-51d9-8bdc-1ed577cdee8b

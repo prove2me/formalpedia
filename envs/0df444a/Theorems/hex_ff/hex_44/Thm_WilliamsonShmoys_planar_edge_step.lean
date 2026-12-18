@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_44.Thm_WilliamsonShmoys_planar_edge_step
 -- name    : WilliamsonShmoys.planar_edge_step
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-28T12:47:42.102976+00:00
 -- url     : https://prove2.me/theorems/ff44cd39-699f-466f-9c05-c6c71a53ea89

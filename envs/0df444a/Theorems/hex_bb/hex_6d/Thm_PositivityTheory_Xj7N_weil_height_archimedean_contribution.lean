@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_6d.Thm_PositivityTheory_Xj7N_weil_height_archimedean_contribution
 -- name    : PositivityTheory.Xj7N.weil_height_archimedean_contribution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:44.195664+00:00
 -- url     : https://prove2.me/theorems/bb6df50e-2db4-5d74-aa79-a65364d101b8

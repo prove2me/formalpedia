@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_30.Thm_GlobalTheory_T_theta_lift_along_real_line_bound
 -- name    : GlobalTheory.T.theta_lift_along_real_line_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:54.701143+00:00
 -- url     : https://prove2.me/theorems/7e301087-f6f2-5b7f-b59b-b099ef759522

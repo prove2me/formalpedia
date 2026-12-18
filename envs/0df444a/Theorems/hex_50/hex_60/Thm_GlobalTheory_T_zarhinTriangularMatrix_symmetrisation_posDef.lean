@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_60.Thm_GlobalTheory_T_zarhinTriangularMatrix_symmetrisation_posDef
 -- name    : GlobalTheory.T.zarhinTriangularMatrix_symmetrisation_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:06.134506+00:00
 -- url     : https://prove2.me/theorems/50602940-f3dc-557a-b0cf-a0c7b0f55bd5

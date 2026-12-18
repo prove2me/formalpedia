@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_e2.Thm_GlobalTheory_Fam_MemberSizes_parameters_scale_rank_gap_bounds
 -- name    : GlobalTheory.Fam.MemberSizes.parameters_scale_rank_gap_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:27.11749+00:00
 -- url     : https://prove2.me/theorems/b3e2b701-bc5c-5ffd-b719-54c9af42bde4

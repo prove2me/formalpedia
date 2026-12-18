@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_89.Thm_MixedTomoReduction_theorem_1_9
 -- name    : MixedTomoReduction.theorem_1_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:25.987565+00:00
 -- url     : https://prove2.me/theorems/fa89e3d1-114a-5d5a-8312-4d9240c25d93

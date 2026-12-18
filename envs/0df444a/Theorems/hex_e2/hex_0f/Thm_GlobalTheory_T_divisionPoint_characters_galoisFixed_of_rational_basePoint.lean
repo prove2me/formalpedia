@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_0f.Thm_GlobalTheory_T_divisionPoint_characters_galoisFixed_of_rational_basePoint
 -- name    : GlobalTheory.T.divisionPoint_characters_galoisFixed_of_rational_basePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:15.086543+00:00
 -- url     : https://prove2.me/theorems/e20f86f9-545d-5098-9086-096683bec4e4

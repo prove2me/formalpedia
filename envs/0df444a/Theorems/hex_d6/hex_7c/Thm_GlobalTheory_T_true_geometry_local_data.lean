@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_7c.Thm_GlobalTheory_T_true_geometry_local_data
 -- name    : GlobalTheory.T.true_geometry_local_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:02:33.451932+00:00
 -- url     : https://prove2.me/theorems/d67ca0ce-505b-5ca7-b335-678280a0ebcb

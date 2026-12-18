@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_c0.Thm_QMAQCMASpecForr_lemma_10_3
 -- name    : QMAQCMASpecForr.lemma_10_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:45:12.759458+00:00
 -- url     : https://prove2.me/theorems/72c05204-d0df-5dc2-af03-09127b2a016e

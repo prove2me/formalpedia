@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_db.Thm_GlobalTheory_CoreOnto_datumEx
 -- name    : GlobalTheory.CoreOnto.datumEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:24.655623+00:00
 -- url     : https://prove2.me/theorems/22db48db-bdf7-5854-965b-038f1887918a

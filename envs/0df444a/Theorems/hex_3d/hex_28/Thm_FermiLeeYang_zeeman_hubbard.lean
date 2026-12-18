@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_28.Thm_FermiLeeYang_zeeman_hubbard
 -- name    : FermiLeeYang.zeeman_hubbard
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:35:18.198799+00:00
 -- url     : https://prove2.me/theorems/3d289232-e008-525d-b7df-ca4189227605

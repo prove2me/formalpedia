@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_dc.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutFlagKillsIdeal_c8613fe3c473
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutFlagKillsIdeal_c8613fe3c473
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:30:31.124521+00:00
 -- url     : https://prove2.me/theorems/c6dcb024-6828-5977-be33-1b4f382a2f70

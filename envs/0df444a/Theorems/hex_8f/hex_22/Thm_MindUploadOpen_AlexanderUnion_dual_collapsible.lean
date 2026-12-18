@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_22.Thm_MindUploadOpen_AlexanderUnion_dual_collapsible
 -- name    : MindUploadOpen.AlexanderUnion.dual_collapsible
--- status  : Open
+-- status  : Proved
 -- author  : @Yasufumi Nakata
 -- created : 2026-12-11T09:39:32.954935+00:00
 -- url     : https://prove2.me/theorems/8f221bab-acce-5742-ba3d-5ebb8be64e97

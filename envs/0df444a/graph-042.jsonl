@@ -7497,15 +7497,15 @@
 {"parent": "QLocalCert_rep1Effect", "child": "QLocalCert_swapOp", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.bgh_lemma_4_1", "child": "QMA2ClassicalSep.Main.bgh_product_overlap", "via": ["solution"]}
 {"parent": "QMA2ClassicalSep.Main.bgh_lemma_4_1", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["solution", "statement"]}
-{"parent": "QMA2ClassicalSep.Main.bgh_product_overlap", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["statement"]}
-{"parent": "QMA2ClassicalSep.Main.lemma_5_2", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["statement"]}
+{"parent": "QMA2ClassicalSep.Main.bgh_product_overlap", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["solution", "statement"]}
+{"parent": "QMA2ClassicalSep.Main.lemma_5_2", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["solution", "statement"]}
 {"parent": "QMA2ClassicalSep.Main.lemma_6_10", "child": "QMA2ClassicalSep_Main_Completion", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.lemma_6_11", "child": "QMA2ClassicalSep_Main_Completion", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.lemma_6_12", "child": "QMA2ClassicalSep_Main_Compression", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.lemma_6_7", "child": "QMA2ClassicalSep_Main_Completion", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.lemma_6_8", "child": "QMA2ClassicalSep_Main_Completion", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.lemma_6_9", "child": "QMA2ClassicalSep_Main_Completion", "via": ["statement"]}
-{"parent": "QMA2ClassicalSep.Main.proposition_4_2", "child": "QMA2ClassicalSep_Main_QueryModel", "via": ["statement"]}
+{"parent": "QMA2ClassicalSep.Main.proposition_4_2", "child": "QMA2ClassicalSep_Main_QueryModel", "via": ["solution", "statement"]}
 {"parent": "QMA2ClassicalSep.Main.proposition_5_1", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["solution", "statement"]}
 {"parent": "QMA2ClassicalSep.Main.proposition_5_3", "child": "QMA2ClassicalSep_Main_HardDist", "via": ["statement"]}
 {"parent": "QMA2ClassicalSep.Main.proposition_6_13", "child": "QMA2ClassicalSep_Main_Compression", "via": ["statement"]}
@@ -15000,7 +15000,7 @@
 {"parent": "QNatProofs.lemma_4_6", "child": "QNatProofs_IsAmplitudeOracle", "via": ["statement"]}
 {"parent": "QNatProofs.par25_lemma_6_3", "child": "QNatProofs_MHLevel", "via": ["statement"]}
 {"parent": "QNatProofs.par25_lemma_6_3", "child": "QNatProofs_ThrCircuit", "via": ["statement"]}
-{"parent": "QNatProofs.theorem_2_1", "child": "QNatProofs_IsPRAL", "via": ["statement"]}
+{"parent": "QNatProofs.theorem_2_1", "child": "QNatProofs_IsPRAL", "via": ["solution", "statement"]}
 {"parent": "QNatProofs.theorem_3_1", "child": "QNatProofs_psiState", "via": ["statement"]}
 {"parent": "QNatProofs.theorem_3_3", "child": "QNatProofs_pralFamily", "via": ["statement"]}
 {"parent": "QNatProofs.theorem_3_4", "child": "QNatProofs_pralFamily", "via": ["statement"]}
@@ -20447,11 +20447,11 @@
 {"parent": "QThermalClassical.Supplement.theorem_35_low_intersection", "child": "QThermalClassical_ent35Coeff", "via": ["statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_35_low_intersection", "child": "QThermalClassical_gibbs", "via": ["statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_35_low_intersection", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_IsSeparable", "via": ["statement"]}
-{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_Supplement_powerLawJ", "via": ["statement"]}
-{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_ent35Coeff", "via": ["statement"]}
-{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_gibbs", "via": ["statement"]}
-{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_ham", "via": ["statement"]}
+{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_IsSeparable", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_Supplement_powerLawJ", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_ent35Coeff", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_gibbs", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.Supplement.theorem_35_power_law", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_36", "child": "QThermalClassical_IsLongRangePauli", "via": ["statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_36", "child": "QThermalClassical_Supplement_STAB", "via": ["statement"]}
 {"parent": "QThermalClassical.Supplement.theorem_36", "child": "QThermalClassical_Supplement_betaStab", "via": ["statement"]}
@@ -20472,43 +20472,43 @@
 {"parent": "QThermalClassical.Supplement.theorem_5", "child": "QThermalClassical_ham", "via": ["statement"]}
 {"parent": "QThermalClassical.lemma_10", "child": "QThermalClassical_IsHermitianMonomial", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.lemma_11", "child": "QThermalClassical_pinStep", "via": ["solution", "statement"]}
-{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_HasStepExpect", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_propagator", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_restrictTouching", "via": ["statement"]}
+{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_HasStepExpect", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_propagator", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_12", "child": "QThermalClassical_restrictTouching", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.lemma_13", "child": "QThermalClassical_pinStep", "via": ["solution", "statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_Config", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_IsPauliProd", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_IsSeparable", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_Sampler", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_gibbs", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_propagator", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_restrictTouching", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_7", "child": "QThermalClassical_PauliProductCone", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_IsConnectedSeq", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_IsLongRangePauli", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_IsPauliProd", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_propagator", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_restrictTouching", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_IsLongRangePauli", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_IsPauliProd", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_Sampler", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_propagator", "via": ["statement"]}
-{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_restrictTouching", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_IsCommutingPauli", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_IsLongRangePauli", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_IsSeparable", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_betaSep", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_gibbs", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_ham", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_IsCommutingPauli", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_IsSeparable", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_ent35Coeff", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_gibbs", "via": ["statement"]}
-{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_ham", "via": ["statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_Config", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_IsPauliProd", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_IsSeparable", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_Sampler", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_gibbs", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_propagator", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_14", "child": "QThermalClassical_restrictTouching", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_7", "child": "QThermalClassical_PauliProductCone", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_IsConnectedSeq", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_IsLongRangePauli", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_IsPauliProd", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_propagator", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_8", "child": "QThermalClassical_restrictTouching", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_IsLongRangePauli", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_IsPauliProd", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_Sampler", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_propagator", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.lemma_9", "child": "QThermalClassical_restrictTouching", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_IsCommutingPauli", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_IsLongRangePauli", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_IsSeparable", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_betaSep", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_gibbs", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_1_a", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_IsCommutingPauli", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_IsSeparable", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_ent35Coeff", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_gibbs", "via": ["solution", "statement"]}
+{"parent": "QThermalClassical.theorem_35", "child": "QThermalClassical_ham", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.theorem_35_long_range", "child": "QThermalClassical_IsLongRangePauli", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical.theorem_35_long_range", "child": "QThermalClassical_ent35Coeff", "via": ["solution", "statement"]}
 {"parent": "QThermalClassical_Config", "child": "QThermalClassical_IsConnectedSeq", "via": ["statement"]}
@@ -20587,26 +20587,26 @@
 {"parent": "QTolTest1673_Unified_Supplement_Records", "child": "QTolTest1673_Unified_Supplement_Model", "via": ["statement"]}
 {"parent": "QTolTest1673_Unified_Supplement_Rows", "child": "QTolTest1673_Unified_Supplement_Model", "via": ["statement"]}
 {"parent": "QTolTest1673_Unified_Tester", "child": "FourierDimTesting102_Quantum_Algorithm", "via": ["statement"]}
-{"parent": "QVolKLS.Supplement.theorem_3_1", "child": "QVolKLS_Supplement_GeneralWarmSpectrum", "via": ["statement"]}
+{"parent": "QVolKLS.Supplement.theorem_3_1", "child": "QVolKLS_Supplement_GeneralWarmSpectrum", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.Supplement.theorem_5_2", "child": "QVolKLS_Supplement_LatticeWalk", "via": ["statement"]}
 {"parent": "QVolKLS.Supplement.theorem_7_3", "child": "QVolKLS_Supplement_UnrestrictedMemAlgorithm", "via": ["statement"]}
 {"parent": "QVolKLS.Supplement.theorem_B_7", "child": "QVolKLS_Supplement_LatticeWalk", "via": ["statement"]}
 {"parent": "QVolKLS.corollary_5_3", "child": "QVolKLS_fourthMomentNorm", "via": ["statement"]}
 {"parent": "QVolKLS.corollary_5_3", "child": "QVolKLS_logAffineZ", "via": ["statement"]}
 {"parent": "QVolKLS.corollary_5_3", "child": "SongZhangKLS_cheegerPsi", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_2_1", "child": "KLSModular_FunctionalInequalities_Probability_LogConcave", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_2_1", "child": "QVolKLS_logAffineZ", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_3_4", "child": "QVolKLS_SampleOp", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_3_5", "child": "QVolKLS_fourthMomentNorm", "via": ["statement"]}
+{"parent": "QVolKLS.lemma_2_1", "child": "KLSModular_FunctionalInequalities_Probability_LogConcave", "via": ["solution", "statement"]}
+{"parent": "QVolKLS.lemma_2_1", "child": "QVolKLS_logAffineZ", "via": ["solution", "statement"]}
+{"parent": "QVolKLS.lemma_3_4", "child": "QVolKLS_SampleOp", "via": ["solution", "statement"]}
+{"parent": "QVolKLS.lemma_3_5", "child": "QVolKLS_fourthMomentNorm", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.lemma_3_6", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.lemma_3_6", "child": "QVolKLS_fourthMomentNorm", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.lemma_4_1", "child": "QVolKLS_productOracles", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_5_4", "child": "QVolKLS_fourthMomentNorm", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_6_2", "child": "QVolKLS_pencil", "via": ["statement"]}
+{"parent": "QVolKLS.lemma_5_4", "child": "QVolKLS_fourthMomentNorm", "via": ["solution", "statement"]}
+{"parent": "QVolKLS.lemma_6_2", "child": "QVolKLS_pencil", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.lemma_6_3", "child": "QAlgorithms_Defs_GradientMethods", "via": ["statement"]}
 {"parent": "QVolKLS.lemma_6_3", "child": "QVolKLS_fourthMomentNorm", "via": ["statement"]}
 {"parent": "QVolKLS.lemma_6_3", "child": "QVolKLS_pencil", "via": ["statement"]}
-{"parent": "QVolKLS.lemma_B_2", "child": "QVolKLS_logAffineZ", "via": ["statement"]}
+{"parent": "QVolKLS.lemma_B_2", "child": "QVolKLS_logAffineZ", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.section_2_4_dyadic_rescaling", "child": "QVolKLS_IsConvexBody", "via": ["solution", "statement"]}
 {"parent": "QVolKLS.section_6_1_dimension_one", "child": "QVolKLS_MemAlgorithm", "via": ["statement"]}
 {"parent": "QVolKLS.theorem_3_3", "child": "QVolKLS_MixTime2Le", "via": ["statement"]}
@@ -20633,13 +20633,13 @@
 {"parent": "QVolTransducer.Supplement.theorem_2_12", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["solution", "statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_2_12", "child": "QVolTransducer_Supplement_UniCanonical", "via": ["solution", "statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_2_12", "child": "QVolTransducer_transductionComplexity", "via": ["solution", "statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_2_4", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_3_2", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_3_2", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_3_2", "child": "QVolTransducer_ampState", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_3_3", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_3_3", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_3_3", "child": "QVolTransducer_ampState", "via": ["statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_2_4", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_3_2", "child": "QAlgorithms_Defs_Query", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_3_2", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_3_2", "child": "QVolTransducer_ampState", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_3_3", "child": "QAlgorithms_Defs_Query", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_3_3", "child": "QVolTransducer_Supplement_IsBiAdvSolution", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_3_3", "child": "QVolTransducer_ampState", "via": ["solution", "statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_3_5", "child": "QVolTransducer_BiCanonical", "via": ["statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_3_5", "child": "QVolTransducer_Supplement_perpVec", "via": ["statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_3_6", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
@@ -20665,14 +20665,14 @@
 {"parent": "QVolTransducer.Supplement.theorem_3_9", "child": "QVolTransducer_readMean", "via": ["statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_3_9", "child": "QVolTransducer_starState", "via": ["statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_3_9", "child": "mm_basic", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QVolTransducer_Supplement_ElecNetwork", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QVolTransducer_starState", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QVolTransducer_transductionComplexity", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_6_10", "child": "QVolTransducer_Supplement_measCond", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_6_8", "child": "QVolTransducer_Supplement_measCond", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_6_8", "child": "mm_basic", "via": ["statement"]}
-{"parent": "QVolTransducer.Supplement.theorem_6_9", "child": "mm_basic", "via": ["statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QAlgorithms_Defs_Query", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QVolTransducer_Supplement_ElecNetwork", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QVolTransducer_starState", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_4_4", "child": "QVolTransducer_transductionComplexity", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_6_10", "child": "QVolTransducer_Supplement_measCond", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_6_8", "child": "QVolTransducer_Supplement_measCond", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_6_8", "child": "mm_basic", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.Supplement.theorem_6_9", "child": "mm_basic", "via": ["solution", "statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_7_7", "child": "QVolTransducer_IsPiecewiseLipschitz", "via": ["statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_7_7", "child": "QVolTransducer_Supplement_measCond", "via": ["statement"]}
 {"parent": "QVolTransducer.Supplement.theorem_7_7", "child": "QVolTransducer_Supplement_metroKernel", "via": ["statement"]}
@@ -20692,10 +20692,10 @@
 {"parent": "QVolTransducer.corollary_3_4", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QVolTransducer.corollary_3_4", "child": "QVolTransducer_BiCanonical", "via": ["statement"]}
 {"parent": "QVolTransducer.corollary_3_4", "child": "QVolTransducer_ampState", "via": ["statement"]}
-{"parent": "QVolTransducer.lemma_10_4", "child": "QVolTransducer_partitionFn", "via": ["statement"]}
-{"parent": "QVolTransducer.lemma_10_5", "child": "QVolTransducer_partitionFn", "via": ["statement"]}
-{"parent": "QVolTransducer.lemma_9_18", "child": "QVolTransducer_coolSched", "via": ["statement"]}
-{"parent": "QVolTransducer.lemma_9_8", "child": "QVolTransducer_partitionFn", "via": ["statement"]}
+{"parent": "QVolTransducer.lemma_10_4", "child": "QVolTransducer_partitionFn", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.lemma_10_5", "child": "QVolTransducer_partitionFn", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.lemma_9_18", "child": "QVolTransducer_coolSched", "via": ["solution", "statement"]}
+{"parent": "QVolTransducer.lemma_9_8", "child": "QVolTransducer_partitionFn", "via": ["solution", "statement"]}
 {"parent": "QVolTransducer.theorem_10_2", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "QVolTransducer.theorem_10_2", "child": "QVolTransducer_BiCanonical", "via": ["statement"]}
 {"parent": "QVolTransducer.theorem_10_2", "child": "QVolTransducer_IsPiecewiseLipschitz", "via": ["statement"]}
@@ -24881,49 +24881,49 @@
 {"parent": "QuantumBipartiteTesting_Bipartiteness_Supplement_Expansion", "child": "QuantumBipartiteTesting_Bipartiteness_Query", "via": ["statement"]}
 {"parent": "QuantumBipartiteTesting_Bipartiteness_Supplement_Unsigned", "child": "QuantumBipartiteTesting_Bipartiteness_Polynomials", "via": ["statement"]}
 {"parent": "QuantumBipartiteTesting_Bipartiteness_Supplement_Unsigned", "child": "QuantumBipartiteTesting_Bipartiteness_Supplement_Constructions", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.Supplement.lemma_B_2", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.Supplement.lemma_B_3", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "QuantumCycleColoring_FourColor_Supplement_AlgorithmFamily", "via": ["statement"]}
+{"parent": "QuantumCycleColoring.FourColor.Supplement.lemma_B_2", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.Supplement.lemma_B_3", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_6_1", "child": "QuantumCycleColoring_FourColor_Supplement_AlgorithmFamily", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_B_1", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.Supplement.theorem_B_1", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
-{"parent": "QuantumCycleColoring.FourColor.collision_eq_energy", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.collision_eq_energy", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.collision_eq_energy", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
+{"parent": "QuantumCycleColoring.FourColor.collision_eq_energy", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.collision_eq_energy", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.collision_eq_energy", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.fact_4_8", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
 {"parent": "QuantumCycleColoring.FourColor.fact_4_8", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_3_7", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_3_7", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_3_7", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_3_7", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_4_2", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_4_2", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_4_7", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_4_7", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_4_9", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_4_9", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_5_5", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_5_5", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_5_8", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_5_8", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_4_9", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_4_9", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_5_5", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_5_5", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_5_8", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_5_8", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_6_2", "child": "QuantumCycleColoring_FourColor_DependentProcess", "via": ["statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_6_3", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
 {"parent": "QuantumCycleColoring.FourColor.lemma_6_3", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_6_7", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.lemma_6_7", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.normal_form_eq_26", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.normal_form_eq_26", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.normal_form_eq_26", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_6_7", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.lemma_6_7", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.normal_form_eq_26", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.normal_form_eq_26", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.normal_form_eq_26", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.theorem_1_1", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.theorem_1_1", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring.FourColor.theorem_1_1", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_5_1", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_5_1", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_5_6", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_5_6", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_6_5", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_6_5", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["statement"]}
-{"parent": "QuantumCycleColoring.FourColor.theorem_6_5", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_5_1", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_5_1", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_5_6", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_5_6", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_6_5", "child": "FuchsVdGraaf_IsPOVM", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_6_5", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["solution", "statement"]}
+{"parent": "QuantumCycleColoring.FourColor.theorem_6_5", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["solution", "statement"]}
 {"parent": "QuantumCycleColoring_FourColor_CycleAlgorithm", "child": "QuantumCycleColoring_FourColor_MatrixAnalysis", "via": ["statement"]}
 {"parent": "QuantumCycleColoring_FourColor_Supplement_AlgorithmFamily", "child": "FuchsVdGraaf_IsPOVM", "via": ["statement"]}
 {"parent": "QuantumCycleColoring_FourColor_Supplement_AlgorithmFamily", "child": "QuantumCycleColoring_FourColor_CycleAlgorithm", "via": ["statement"]}
@@ -29246,7 +29246,7 @@
 {"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_4", "child": "QuantumSepPoly_Frobenius_Supplement_Construction", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_4", "child": "QuantumSepPoly_Frobenius_Supplement_Parameters", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_5", "child": "QuantumSepPoly_Frobenius_Supplement_Reduction", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_7", "child": "QuantumSepPoly_Frobenius_Supplement_IdealState", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_7", "child": "QuantumSepPoly_Frobenius_Supplement_IdealState", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_8", "child": "QuantumSepPoly_Frobenius_Supplement_Sampling", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.Supplement.lemma_6_9", "child": "QuantumSepPoly_Frobenius_Supplement_Sampling", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.Supplement.theorem_6_1", "child": "QuantumSepPoly_Frobenius_Supplement_CNF", "via": ["statement"]}
@@ -29254,22 +29254,22 @@
 {"parent": "QuantumSepPoly.Frobenius.claim_4_5", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.corollary_5_9", "child": "QuantumSepPoly_Frobenius_AlgorithmIO", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.corollary_5_9", "child": "QuantumSepPoly_Frobenius_SeparableStates", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.disk_net_spec", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.disk_net_spec", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.haar_sampler", "child": "QuantumSepPoly_Frobenius_FlatIO", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_2_1", "child": "QuantumSepPoly_Frobenius_Gaussian", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_2_3", "child": "QuantumSepPoly_Frobenius_Gaussian", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_2_3", "child": "QuantumSepPoly_Frobenius_Gaussian", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_3_1", "child": "QuantumSepPoly_Frobenius_HaarQR", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_3_3", "child": "QuantumSepPoly_Frobenius_FlatIO", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_4_1", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_4_1", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_4_2", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_4_3", "child": "QuantumSepPoly_Frobenius_Quartic", "via": ["solution", "statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_4_4", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_5_3", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_4_4", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["solution", "statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_5_3", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_4", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_5", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.lemma_5_6", "child": "QuantumSepPoly_Frobenius_CSPReduction", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.lemma_5_8", "child": "QuantumSepPoly_Frobenius_FrankWolfe", "via": ["statement"]}
-{"parent": "QuantumSepPoly.Frobenius.optimization_geometry", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["statement"]}
+{"parent": "QuantumSepPoly.Frobenius.lemma_5_8", "child": "QuantumSepPoly_Frobenius_FrankWolfe", "via": ["solution", "statement"]}
+{"parent": "QuantumSepPoly.Frobenius.optimization_geometry", "child": "QuantumSepPoly_Frobenius_DiskNet", "via": ["solution", "statement"]}
 {"parent": "QuantumSepPoly.Frobenius.proposition_3_2", "child": "QuantumSepPoly_Frobenius_HaarQR", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.theorem_5_2", "child": "QuantumSepPoly_Frobenius_AlgorithmIO", "via": ["statement"]}
 {"parent": "QuantumSepPoly.Frobenius.theorem_5_7", "child": "QuantumSepPoly_Frobenius_AlgorithmIO", "via": ["statement"]}

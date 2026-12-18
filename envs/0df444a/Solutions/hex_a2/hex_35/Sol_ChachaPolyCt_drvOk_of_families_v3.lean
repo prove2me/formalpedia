@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ChachaPolyCt.drvOk_of_families_v3
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-14T03:42:30.249937+00:00
 -- url     : https://prove2.me/submissions/fa2324a1-c581-40ad-aef3-9e130e03cee0
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_2c.hex_e3.Def_ChachaPolyCt_Driver
 import Definitions.hex_ce.hex_30.Def_ChachaPolyCt_DrvTok

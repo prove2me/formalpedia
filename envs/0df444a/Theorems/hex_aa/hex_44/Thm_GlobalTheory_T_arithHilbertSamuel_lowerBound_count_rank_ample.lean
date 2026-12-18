@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_44.Thm_GlobalTheory_T_arithHilbertSamuel_lowerBound_count_rank_ample
 -- name    : GlobalTheory.T.arithHilbertSamuel_lowerBound_count_rank_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:06.949209+00:00
 -- url     : https://prove2.me/theorems/aa44c236-68dd-5d36-8b27-29456fb7eeac

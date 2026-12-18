@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_19.Thm_CoherentZThreshold_eq_69
 -- name    : CoherentZThreshold.eq_69
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:05.016046+00:00
 -- url     : https://prove2.me/theorems/fb197c3d-6f31-5d67-b7ea-35bcb2f8f078

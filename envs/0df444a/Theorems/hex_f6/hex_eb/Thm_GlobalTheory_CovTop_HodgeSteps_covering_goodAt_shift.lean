@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_eb.Thm_GlobalTheory_CovTop_HodgeSteps_covering_goodAt_shift
 -- name    : GlobalTheory.CovTop.HodgeSteps.covering_goodAt_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:45.548482+00:00
 -- url     : https://prove2.me/theorems/f6eb17dd-0ee7-5306-b94f-e834301f7a0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_10.Thm_GlobalTheory_ThKAutV_KFin_kfin_thetaIntegral
 -- name    : GlobalTheory.ThKAutV.KFin.kfin_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:55:25.243857+00:00
 -- url     : https://prove2.me/theorems/42101fed-ec69-52cf-9594-0d773621cb7e

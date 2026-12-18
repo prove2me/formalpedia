@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c1.Thm_GlobalTheory_T_determinant_line_chern_form_flat
 -- name    : GlobalTheory.T.determinant_line_chern_form_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:34.224488+00:00
 -- url     : https://prove2.me/theorems/33c10a63-fd3b-51ef-a0ed-1a25b8653b5e

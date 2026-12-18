@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2a.Thm_SharpQCap_eq_46
 -- name    : SharpQCap.eq_46
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:14:42.558885+00:00
 -- url     : https://prove2.me/theorems/762abd02-001f-556c-ab36-919bb659acc3

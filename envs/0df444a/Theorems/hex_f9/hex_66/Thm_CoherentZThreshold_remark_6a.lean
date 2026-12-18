@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_66.Thm_CoherentZThreshold_remark_6a
 -- name    : CoherentZThreshold.remark_6a
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:45.727122+00:00
 -- url     : https://prove2.me/theorems/f966a600-23d3-5b2f-9365-ee544aefc29e

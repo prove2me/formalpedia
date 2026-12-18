@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_e1.Thm_GlobalTheory_CovTop_ShareRowsNef_nef_share_lower_bound
 -- name    : GlobalTheory.CovTop.ShareRowsNef.nef_share_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:13:17.598116+00:00
 -- url     : https://prove2.me/theorems/70e1a2b2-691e-5400-b6fd-3b9472d84860

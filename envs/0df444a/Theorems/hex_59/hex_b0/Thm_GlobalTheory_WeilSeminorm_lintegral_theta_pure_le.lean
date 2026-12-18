@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_b0.Thm_GlobalTheory_WeilSeminorm_lintegral_theta_pure_le
 -- name    : GlobalTheory.WeilSeminorm.lintegral_theta_pure_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:40:48.109267+00:00
 -- url     : https://prove2.me/theorems/59b0b67a-1f0e-5927-b66a-2682d397bdc6

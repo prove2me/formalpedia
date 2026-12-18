@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_ce.Thm_GlobalTheory_CxForm_ByParts_integral_fn_mul_ddc
 -- name    : GlobalTheory.CxForm.ByParts.integral_fn_mul_ddc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:34.608487+00:00
 -- url     : https://prove2.me/theorems/f0ce36af-c777-54ad-8586-27056a652b94

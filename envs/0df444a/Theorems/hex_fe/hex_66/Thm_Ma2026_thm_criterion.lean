@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_66.Thm_Ma2026_thm_criterion
 -- name    : Ma2026.thm_criterion
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:52:53.726524+00:00
 -- url     : https://prove2.me/theorems/fe66dc8b-ba1a-509a-af12-fa014d6b1080

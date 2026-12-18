@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_f2.Thm_BeyondKappaQLS_theorem_4
 -- name    : BeyondKappaQLS.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:04.148127+00:00
 -- url     : https://prove2.me/theorems/9ff2a281-ca1c-5c7f-8d31-1dfc182a9e5a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_25.Thm_GlobalTheory_T_seeSaw_latticeFramePins_finiteIntegralLaws
 -- name    : GlobalTheory.T.seeSaw_latticeFramePins_finiteIntegralLaws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:10.247979+00:00
 -- url     : https://prove2.me/theorems/5a253719-3420-5332-af15-a4a11381d120

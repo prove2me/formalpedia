@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_4d.Thm_MultiunitProphetEVT_ce_ratio_gamma_one
 -- name    : MultiunitProphetEVT.ce_ratio_gamma_one
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T17:33:49.533438+00:00
 -- url     : https://prove2.me/theorems/4e4db0c5-5843-5439-a009-05412a3c0187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_4b.Thm_PositivityTheory_RgBcC_lef_of_kChain
 -- name    : PositivityTheory.RgBcC.lef_of_kChain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:24.605798+00:00
 -- url     : https://prove2.me/theorems/134b7698-a18e-5aa7-8c6a-674bd38acafe

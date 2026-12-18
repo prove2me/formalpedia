@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_22.Thm_MixedTomoReduction_lemma_3_6
 -- name    : MixedTomoReduction.lemma_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:17.076497+00:00
 -- url     : https://prove2.me/theorems/7522f9d6-4d01-5a7d-af9e-5e1c6793074d

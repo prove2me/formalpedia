@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_16.Thm_GlobalTheory_ThKSpanAut_isAut_small_of_le_kInf
 -- name    : GlobalTheory.ThKSpanAut.isAut_small_of_le_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:17:58.749567+00:00
 -- url     : https://prove2.me/theorems/03164eb9-a214-55d9-90ff-f2cf020bbc03

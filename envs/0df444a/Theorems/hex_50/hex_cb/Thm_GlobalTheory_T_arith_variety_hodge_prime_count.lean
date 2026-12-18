@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cb.Thm_GlobalTheory_T_arith_variety_hodge_prime_count
 -- name    : GlobalTheory.T.arith_variety_hodge_prime_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:15.182555+00:00
 -- url     : https://prove2.me/theorems/50cb1631-4182-5fd9-879c-0d1c7f31e9af

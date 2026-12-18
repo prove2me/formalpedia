@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e8.Thm_GlobalTheory_T_two_mul_defBound_sub_le_muCore_of_gramAt
 -- name    : GlobalTheory.T.two_mul_defBound_sub_le_muCore_of_gramAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:39:48.250961+00:00
 -- url     : https://prove2.me/theorems/1be85fc9-b377-5271-9dde-1bf7c9f0178c

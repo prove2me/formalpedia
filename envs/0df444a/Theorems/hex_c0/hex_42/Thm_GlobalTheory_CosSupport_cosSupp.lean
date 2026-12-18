@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_42.Thm_GlobalTheory_CosSupport_cosSupp
 -- name    : GlobalTheory.CosSupport.cosSupp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:30.166341+00:00
 -- url     : https://prove2.me/theorems/c042ae70-d0d3-5229-934e-d781b8a61cb1

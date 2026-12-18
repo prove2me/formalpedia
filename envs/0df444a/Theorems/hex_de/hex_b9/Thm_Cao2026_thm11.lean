@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_b9.Thm_Cao2026_thm11
 -- name    : Cao2026.thm11
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:48:16.895366+00:00
 -- url     : https://prove2.me/theorems/deb9acd7-be6b-5f1f-bb5e-ebcda38316a2

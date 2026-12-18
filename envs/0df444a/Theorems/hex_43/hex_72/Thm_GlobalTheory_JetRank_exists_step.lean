@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_72.Thm_GlobalTheory_JetRank_exists_step
 -- name    : GlobalTheory.JetRank.exists_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:29.423636+00:00
 -- url     : https://prove2.me/theorems/4372a62e-7943-559d-a35c-ddc8f2d3d3f2

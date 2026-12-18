@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_da.Thm_UpperTheory_Lit_HoweDuality_allVp
 -- name    : UpperTheory.Lit.HoweDuality.allVp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:42.407935+00:00
 -- url     : https://prove2.me/theorems/a6dafb4a-e692-5450-acb9-3ee23a5f8e93

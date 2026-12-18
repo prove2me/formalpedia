@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_7f.Thm_GlobalTheory_FinPl_vertexAll
 -- name    : GlobalTheory.FinPl.vertexAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T06:28:42.810281+00:00
 -- url     : https://prove2.me/theorems/ab7fcbe6-ae85-5def-a235-4d35b8135013

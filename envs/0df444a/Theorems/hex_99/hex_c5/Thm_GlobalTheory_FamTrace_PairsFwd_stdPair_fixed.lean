@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_c5.Thm_GlobalTheory_FamTrace_PairsFwd_stdPair_fixed
 -- name    : GlobalTheory.FamTrace.PairsFwd.stdPair_fixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:25:59.996392+00:00
 -- url     : https://prove2.me/theorems/99c599d7-cb1f-5403-9f25-b6fc3fdd1282

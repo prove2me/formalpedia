@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f9.Thm_GlobalTheory_T_integral_frame_point_stalk_compat_third_place_series
 -- name    : GlobalTheory.T.integral_frame_point_stalk_compat_third_place_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:34.854607+00:00
 -- url     : https://prove2.me/theorems/9ef9abda-8fee-5fd9-b7d4-bef028331ba3

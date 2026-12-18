@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_e6.Thm_GlobalTheory_T_standardPairFirst_conj_eq_sum_cosetIndicators
 -- name    : GlobalTheory.T.standardPairFirst_conj_eq_sum_cosetIndicators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:29.765415+00:00
 -- url     : https://prove2.me/theorems/98e6ffac-9be3-58da-926e-243b00174c40

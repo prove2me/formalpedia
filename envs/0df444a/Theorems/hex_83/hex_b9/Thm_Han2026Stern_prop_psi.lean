@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_b9.Thm_Han2026Stern_prop_psi
 -- name    : Han2026Stern.prop_psi
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:17:16.47081+00:00
 -- url     : https://prove2.me/theorems/83b906c3-8866-5101-af70-e37630ee58a9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_01.Thm_LeftoverQKD_proposition_11
 -- name    : LeftoverQKD.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:14.508009+00:00
 -- url     : https://prove2.me/theorems/c90147d8-7a98-5b99-ae37-73be6a5cd021

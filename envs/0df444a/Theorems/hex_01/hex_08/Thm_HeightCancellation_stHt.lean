@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_08.Thm_HeightCancellation_stHt
 -- name    : HeightCancellation.stHt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:01:18.050509+00:00
 -- url     : https://prove2.me/theorems/0108e69f-4116-5c40-8f1d-d1307859b324

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3f.Thm_GlobalTheory_T_theta_integral_lie_derivative_invariant
 -- name    : GlobalTheory.T.theta_integral_lie_derivative_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:51.9443+00:00
 -- url     : https://prove2.me/theorems/2c3f39aa-024b-560d-8325-468f5bbb8d2b

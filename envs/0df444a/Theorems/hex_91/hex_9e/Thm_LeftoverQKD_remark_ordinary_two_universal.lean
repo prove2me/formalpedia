@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_9e.Thm_LeftoverQKD_remark_ordinary_two_universal
 -- name    : LeftoverQKD.remark_ordinary_two_universal
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:02.033153+00:00
 -- url     : https://prove2.me/theorems/919eefc4-e2a5-53d3-9b16-82fb521e9a14

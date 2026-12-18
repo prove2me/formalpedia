@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f9.Thm_GlobalTheory_T_abelian_cech_h1_basis_cocycles
 -- name    : GlobalTheory.T.abelian_cech_h1_basis_cocycles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:25:33.748603+00:00
 -- url     : https://prove2.me/theorems/e8f95b91-c71a-5b0c-8a3f-30750279a3d6

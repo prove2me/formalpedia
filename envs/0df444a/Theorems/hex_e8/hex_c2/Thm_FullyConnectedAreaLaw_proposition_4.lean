@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c2.Thm_FullyConnectedAreaLaw_proposition_4
 -- name    : FullyConnectedAreaLaw.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:27:22.678061+00:00
 -- url     : https://prove2.me/theorems/e8c21614-4a57-5b41-bd59-6a92b67f9c87

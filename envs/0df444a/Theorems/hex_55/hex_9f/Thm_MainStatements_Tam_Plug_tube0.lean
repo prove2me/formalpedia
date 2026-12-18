@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9f.Thm_MainStatements_Tam_Plug_tube0
 -- name    : MainStatements.Tam.Plug.tube0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:46:54.734059+00:00
 -- url     : https://prove2.me/theorems/559f9165-e249-5e12-8f3d-c4617fc5eb9c

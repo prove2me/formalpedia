@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_65.Thm_PositivityTheory_Rg_BcB_F_PSeen_isHecke_smul
 -- name    : PositivityTheory.Rg.BcB.F.PSeen.isHecke_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:10.514384+00:00
 -- url     : https://prove2.me/theorems/ef650f5e-dd56-58ac-b2b2-0282471c748d

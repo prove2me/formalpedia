@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_be.Thm_GlobalTheory_T_arithHeight_projectionFormula_inductiveStep
 -- name    : GlobalTheory.T.arithHeight_projectionFormula_inductiveStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:07:33.552841+00:00
 -- url     : https://prove2.me/theorems/52be10c6-6401-5a0b-b4d0-c5478e77b1ae

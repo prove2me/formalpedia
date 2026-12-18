@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e6.Thm_OptCorrEqEFG_theorem_3
 -- name    : OptCorrEqEFG.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:56:05.553964+00:00
 -- url     : https://prove2.me/theorems/93e61191-5c33-5a7a-b32b-c4e170582845

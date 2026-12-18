@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_10.Thm_GlobalTheory_PolFan_exists_star_drop_multCells
 -- name    : GlobalTheory.PolFan.exists_star_drop_multCells
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:24.197074+00:00
 -- url     : https://prove2.me/theorems/eb10a4e7-22c2-5228-b5f8-668116c924d3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_26.Thm_GlobalTheory_NormExact_IsExact_reads_om
 -- name    : GlobalTheory.NormExact.IsExact.reads_om
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:38:51.52114+00:00
 -- url     : https://prove2.me/theorems/4026f90e-c29c-53d8-a7da-ac8c3a0edac9

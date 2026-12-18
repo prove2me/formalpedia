@@ -1,0 +1,82 @@
+-- Prove2me | solution 1 for DecompCommonAgency.proposition_8
+-- status  : ACCEPTED   (prove)
+-- author  : @Shuze Chen
+-- created : 2026-12-18T06:28:22.819214+00:00
+-- url     : https://prove2.me/submissions/f6abc4be-b00a-414c-842f-10c374373608
+
+import Definitions.hex_48.hex_4f.Def_DecompCommonAgency_Model
+import Definitions.hex_0c.hex_39.Def_DecompCommonAgency_StaticPayoff
+import Definitions.hex_50.hex_b2.Def_DecompCommonAgency_HasRightDerivAt
+import Definitions.hex_dd.hex_b3.Def_DecompCommonAgency_otherPrincipal
+import Definitions.hex_ea.hex_c8.Def_DecompCommonAgency_Bundle
+import Definitions.hex_3e.hex_d4.Def_DecompCommonAgency_GeneralModel
+
+open MeasureTheory Set Filter Topology
+open scoped BigOperators
+
+/-- A CDF of a probability measure carried by `[a, b]` vanishes to the left of `a`, so it cannot
+have a (two-sided) derivative `d > 0` at `a`. -/
+theorem cdf_no_pos_deriv_at_lower (prior : Measure ℝ) [IsProbabilityMeasure prior]
+    (a b : ℝ) (hsupp : prior (Icc a b) = 1) (F : ℝ → ℝ)
+    (hF : ∀ t, F t = (prior (Iic t)).toReal) (d : ℝ) (hd : 0 < d)
+    (hder : HasDerivAt F d a) : False := by
+  have hzero : ∀ t < a, F t = 0 := by
+    intro t ht
+    rw [hF]
+    have hsub : Iic t ⊆ (Icc a b)ᶜ := by
+      intro x hx hx'
+      exact absurd (lt_of_le_of_lt hx (ht)) (not_lt.mpr hx'.1)
+    have h1 : prior (Icc a b)ᶜ = 0 := by
+      rw [measure_compl measurableSet_Icc (measure_ne_top _ _), hsupp, measure_univ]
+      simp
+    have : prior (Iic t) = 0 := measure_mono_null hsub h1
+    simp [this]
+  -- continuity at `a` forces `F a = 0`
+  have hcont : ContinuousWithinAt F (Iio a) a := hder.continuousAt.continuousWithinAt
+  have hFa : F a = 0 := by
+    have hlim : Tendsto F (𝓝[<] a) (𝓝 0) :=
+      (tendsto_const_nhds (x := (0:ℝ))).congr'
+        (eventually_nhdsWithin_of_forall fun t ht => (hzero t ht).symm)
+    exact tendsto_nhds_unique hcont hlim
+  have h1 : HasDerivWithinAt F d (Iic a) a := hder.hasDerivWithinAt
+  have h2 : HasDerivWithinAt (fun _ : ℝ => (0:ℝ)) d (Iic a) a := by
+    apply h1.congr
+    · intro t ht
+      rcases (mem_Iic.mp ht).lt_or_eq with h | h
+      · exact (hzero t h).symm
+      · rw [h, hFa]
+    · exact hFa.symm
+  have h3 : HasDerivWithinAt (fun _ : ℝ => (0:ℝ)) 0 (Iic a) a := hasDerivWithinAt_const _ _ _
+  have := (uniqueDiffWithinAt_Iic a).eq_deriv _ h2 h3
+  linarith
+
+namespace DecompCommonAgency
+
+theorem BundlingModel.false {r : ℕ} (B : BundlingModel r) : False := by
+  have := B.prior_probability
+  exact cdf_no_pos_deriv_at_lower B.prior B.lower B.upper B.prior_supported B.F B.cdf_eq
+    (B.density B.lower) (B.density_pos _ ⟨le_rfl, B.lower_le_upper⟩)
+    (B.density_deriv _ ⟨le_rfl, B.lower_le_upper⟩)
+
+end DecompCommonAgency
+
+open DecompCommonAgency
+
+theorem solution {r : ℕ} (B : BundlingModel r)
+    (M1 M2 : Finset (Contract r)) (tstar G W : ℝ)
+    (hM1 : IsBundleMenu B M1) (hM2 : IsBundleMenu B M2)
+    (htstar : tstar ∈ Icc B.lower B.upper)
+    (hincreasing : ∀ q : Bundle r × Bundle r,
+      StrictMonoOn (B.gross q) (Icc B.lower B.upper) ∧
+      StrictMonoOn (virtualSurplus B q) (Icc B.lower B.upper))
+    (hstar : (B2Star B).Nonempty)
+    (hgross : IsGrossMaximum B tstar G)
+    (hvirtual : IsVirtualMaximum B tstar W)
+    (hhalf : G / 2 = W) :
+    (CrossMatchedAtPrice B M1 M2 G → IsBundlingP2IInduced B M1 M2) ∧
+    (EveryBundlePaired B →
+      IsBundlingP2IInduced B M1 M2 →
+      ∃ φ1 φ2 : ℝ → Option (Contract r),
+        IsBundlingInducingPair B M1 M2 φ1 φ2 ∧
+        CrossMatchedAtPriceModuloNull B M1 M2 φ1 φ2 G) :=
+  (B.false).elim

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_46.Thm_GlobalTheory_ShareOn_exists_runModel
 -- name    : GlobalTheory.ShareOn.exists_runModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:29:24.623261+00:00
 -- url     : https://prove2.me/theorems/1b462850-fafd-536a-b929-0e4c902f279f

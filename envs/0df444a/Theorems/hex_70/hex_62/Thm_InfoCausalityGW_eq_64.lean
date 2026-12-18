@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_62.Thm_InfoCausalityGW_eq_64
 -- name    : InfoCausalityGW.eq_64
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:35.984108+00:00
 -- url     : https://prove2.me/theorems/7062403c-cc75-50d2-8cb3-b7526c9ea816

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_bd.Thm_GlobalTheory_SquareConv_bigConv
 -- name    : GlobalTheory.SquareConv.bigConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:13:00.67277+00:00
 -- url     : https://prove2.me/theorems/32bd09f4-f57a-5bbe-b7d0-bf44fafe87fe

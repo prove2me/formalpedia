@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_0b.Thm_GlobalTheory_T_exists_labelled_lattice_equiv_of_common_fibre
 -- name    : GlobalTheory.T.exists_labelled_lattice_equiv_of_common_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:45.918197+00:00
 -- url     : https://prove2.me/theorems/8f0b920b-b1cb-5016-9985-aa8e3efdc4f0

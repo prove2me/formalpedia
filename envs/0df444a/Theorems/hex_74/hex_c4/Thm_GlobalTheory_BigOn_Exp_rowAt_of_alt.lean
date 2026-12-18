@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c4.Thm_GlobalTheory_BigOn_Exp_rowAt_of_alt
 -- name    : GlobalTheory.BigOn.Exp.rowAt_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:17.88783+00:00
 -- url     : https://prove2.me/theorems/74c4aa82-fab4-5dbd-8fca-4bc263dec230

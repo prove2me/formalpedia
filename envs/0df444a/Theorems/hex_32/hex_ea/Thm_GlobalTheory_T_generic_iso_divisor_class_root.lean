@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_ea.Thm_GlobalTheory_T_generic_iso_divisor_class_root
 -- name    : GlobalTheory.T.generic_iso_divisor_class_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:17:27.798879+00:00
 -- url     : https://prove2.me/theorems/32ea7146-1811-53d0-beae-ce726198cf4b

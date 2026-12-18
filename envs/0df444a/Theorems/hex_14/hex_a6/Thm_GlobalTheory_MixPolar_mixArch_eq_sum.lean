@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a6.Thm_GlobalTheory_MixPolar_mixArch_eq_sum
 -- name    : GlobalTheory.MixPolar.mixArch_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:35:27.423481+00:00
 -- url     : https://prove2.me/theorems/14a6b39b-37c3-52c5-b2bb-8bb661162c2a

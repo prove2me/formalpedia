@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_48.Thm_GlobalTheory_EqvAct_eqvAct_ext
 -- name    : GlobalTheory.EqvAct.eqvAct_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:54.776477+00:00
 -- url     : https://prove2.me/theorems/1a480011-1287-5e81-9ded-37a83e63c8bf

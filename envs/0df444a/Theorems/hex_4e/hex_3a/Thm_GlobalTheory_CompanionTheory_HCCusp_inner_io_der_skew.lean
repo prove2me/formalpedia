@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_3a.Thm_GlobalTheory_CompanionTheory_HCCusp_inner_io_der_skew
 -- name    : GlobalTheory.CompanionTheory.HCCusp.inner_io_der_skew
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:40:02.243093+00:00
 -- url     : https://prove2.me/theorems/4e3a1c67-029a-508f-a163-b322d37eff9b

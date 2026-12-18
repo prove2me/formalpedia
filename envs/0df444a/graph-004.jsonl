@@ -20305,23 +20305,23 @@
 {"parent": "CompPermOracle.lemma_4_11", "child": "CompPermOracle_incidence", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_11", "child": "CompPermOracle_opTensor", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_11", "child": "CompPermOracle_swapOp", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_Levels", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_cpO", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_opTensor", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_swapOp", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_Levels", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_cpO", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_incidence", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_opTensor", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_swapOp", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_Levels", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_cpO", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_oneQuery", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_opTensor", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_swapOp", "via": ["statement"]}
+{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_Levels", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_PartialPerm", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_cpO", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_opTensor", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_12", "child": "CompPermOracle_swapOp", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_Levels", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_PartialPerm", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_cpO", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_incidence", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_opTensor", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_13", "child": "CompPermOracle_swapOp", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_Levels", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_PartialPerm", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_cpO", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_oneQuery", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_opTensor", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_14", "child": "CompPermOracle_swapOp", "via": ["solution", "statement"]}
 {"parent": "CompPermOracle.lemma_4_15", "child": "CompPermOracle_Levels", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_15", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_15", "child": "CompPermOracle_cpO", "via": ["statement"]}
@@ -20334,17 +20334,17 @@
 {"parent": "CompPermOracle.lemma_4_16", "child": "CompPermOracle_oneQuery", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_16", "child": "CompPermOracle_opTensor", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_16", "child": "CompPermOracle_swapOp", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_Alg", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_Levels", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_cpO", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_opTensor", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_swapOp", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_Levels", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_cpO", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_opTensor", "via": ["statement"]}
-{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_swapOp", "via": ["statement"]}
+{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_Alg", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_Levels", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_PartialPerm", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_cpO", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_opTensor", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_5", "child": "CompPermOracle_swapOp", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_Levels", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_PartialPerm", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_cpO", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_opTensor", "via": ["solution", "statement"]}
+{"parent": "CompPermOracle.lemma_4_6", "child": "CompPermOracle_swapOp", "via": ["solution", "statement"]}
 {"parent": "CompPermOracle.lemma_4_9", "child": "CompPermOracle_Levels", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_9", "child": "CompPermOracle_PartialPerm", "via": ["statement"]}
 {"parent": "CompPermOracle.lemma_4_9", "child": "CompPermOracle_cpO", "via": ["statement"]}
@@ -30648,19 +30648,19 @@
 {"parent": "ConcurrentStochasticApprox.Approx.lemma_5_7", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.lemma_5_7", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.lemma_5_7", "child": "ConcurrentStochasticApprox_Approx_Problems", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_1", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_1", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.lemma_6_10", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.lemma_6_10", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_2", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_2", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_3", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_4", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_4", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_5", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_5", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_8", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_9", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
-{"parent": "ConcurrentStochasticApprox.Approx.lemma_7_1", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_2", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_2", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_3", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_4", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_4", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_5", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_5", "child": "ConcurrentStochasticApprox_Approx_PowerSeries", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_8", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_6_9", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
+{"parent": "ConcurrentStochasticApprox.Approx.lemma_7_1", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["solution", "statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.lemma_7_2", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.theorem_2_1", "child": "ConcurrentStochasticApprox_Approx_Game", "via": ["statement"]}
 {"parent": "ConcurrentStochasticApprox.Approx.theorem_3_1", "child": "ConcurrentStochasticApprox_Approx_Problems", "via": ["statement"]}
@@ -31605,16 +31605,16 @@
 {"parent": "CongruencyTU.lemma_25", "child": "CongruencyTU_Appendable", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_25", "child": "CongruencyTU_Instance", "via": ["statement"]}
 {"parent": "CongruencyTU.lemma_25", "child": "CongruencyTU_Machine", "via": ["statement"]}
-{"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Instance", "via": ["statement"]}
-{"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Machine", "via": ["statement"]}
-{"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Pattern", "via": ["statement"]}
+{"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Instance", "via": ["solution", "statement"]}
+{"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Machine", "via": ["solution", "statement"]}
+{"parent": "CongruencyTU.lemma_54", "child": "CongruencyTU_Pattern", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_57", "child": "CongruencyTU_Pattern", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_7", "child": "CongruencyTU_Appendable", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_7", "child": "CongruencyTU_Instance", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_7", "child": "CongruencyTU_Machine", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.lemma_8", "child": "CongruencyTU_Pattern", "via": ["solution", "statement"]}
-{"parent": "CongruencyTU.theorem_1", "child": "CongruencyTU_Instance", "via": ["statement"]}
-{"parent": "CongruencyTU.theorem_1", "child": "CongruencyTU_Machine", "via": ["statement"]}
+{"parent": "CongruencyTU.theorem_1", "child": "CongruencyTU_Instance", "via": ["solution", "statement"]}
+{"parent": "CongruencyTU.theorem_1", "child": "CongruencyTU_Machine", "via": ["solution", "statement"]}
 {"parent": "CongruencyTU.theorem_14", "child": "CongruencyTU_Instance", "via": ["statement"]}
 {"parent": "CongruencyTU.theorem_14", "child": "CongruencyTU_Machine", "via": ["statement"]}
 {"parent": "CongruencyTU.theorem_14", "child": "CongruencyTU_Seymour", "via": ["statement"]}
@@ -34484,8 +34484,8 @@
 {"parent": "ConstDepthUnitary.Supplement.continuous_three_query_synthesis", "child": "ConstDepthUnitary_Supplement_encode", "via": ["statement"]}
 {"parent": "ConstDepthUnitary.Supplement.continuous_three_query_synthesis", "child": "ConstDepthUnitary_Supplement_quadPhase", "via": ["statement"]}
 {"parent": "ConstDepthUnitary.Supplement.continuous_three_query_synthesis", "child": "ConstDepthUnitary_contF", "via": ["statement"]}
-{"parent": "ConstDepthUnitary.all_unitaries_constant_depth", "child": "ConstDepthUnitary_Circuit", "via": ["statement"]}
-{"parent": "ConstDepthUnitary.all_unitaries_constant_depth", "child": "ConstDepthUnitary_CleanlyImplements", "via": ["statement"]}
+{"parent": "ConstDepthUnitary.all_unitaries_constant_depth", "child": "ConstDepthUnitary_Circuit", "via": ["solution", "statement"]}
+{"parent": "ConstDepthUnitary.all_unitaries_constant_depth", "child": "ConstDepthUnitary_CleanlyImplements", "via": ["solution", "statement"]}
 {"parent": "ConstDepthUnitary.all_unitaries_shallow", "child": "ConstDepthUnitary_Circuit", "via": ["statement"]}
 {"parent": "ConstDepthUnitary.all_unitaries_shallow", "child": "ConstDepthUnitary_ImplementsWithin", "via": ["statement"]}
 {"parent": "ConstDepthUnitary.all_unitaries_shallow", "child": "ConstDepthUnitary_Lg", "via": ["statement"]}
@@ -80371,7 +80371,7 @@
 {"parent": "CrossLicensing.ExPost.proposition_1", "child": "CrossLicensing_ExPost_Model", "via": ["solution", "statement"]}
 {"parent": "CrossLicensing.Innovation.boundary_solution", "child": "CrossLicensing_Innovation_ClosedForms", "via": ["statement"]}
 {"parent": "CrossLicensing.Innovation.boundary_solution", "child": "CrossLicensing_Innovation_Model", "via": ["statement"]}
-{"parent": "CrossLicensing.Innovation.equation_2", "child": "CrossLicensing_Innovation_Model", "via": ["statement"]}
+{"parent": "CrossLicensing.Innovation.equation_2", "child": "CrossLicensing_Innovation_Model", "via": ["solution", "statement"]}
 {"parent": "CrossLicensing.Innovation.interior_solution", "child": "CrossLicensing_Innovation_ClosedForms", "via": ["statement"]}
 {"parent": "CrossLicensing.Innovation.interior_solution", "child": "CrossLicensing_Innovation_Model", "via": ["statement"]}
 {"parent": "CrossLicensing.Innovation.khat2_decreasing", "child": "CrossLicensing_Innovation_ClosedForms", "via": ["solution", "statement"]}
@@ -82637,12 +82637,12 @@
 {"parent": "CubeSampling.lemma_5_1", "child": "CubeSampling_IsHarmonic", "via": ["statement"]}
 {"parent": "CubeSampling.lemma_5_1", "child": "CubeSampling_coordSum", "via": ["statement"]}
 {"parent": "CubeSampling.lemma_5_1", "child": "CubeSampling_cubeMean", "via": ["statement"]}
-{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_IsOrthonormalFamily", "via": ["statement"]}
-{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_cubeMeasure", "via": ["statement"]}
-{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_cubeProb", "via": ["statement"]}
-{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_empCov", "via": ["statement"]}
-{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_outsideCov", "via": ["statement"]}
-{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_outsideEnergy", "via": ["statement"]}
+{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_IsOrthonormalFamily", "via": ["solution", "statement"]}
+{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_cubeMeasure", "via": ["solution", "statement"]}
+{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_cubeProb", "via": ["solution", "statement"]}
+{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_empCov", "via": ["solution", "statement"]}
+{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_outsideCov", "via": ["solution", "statement"]}
+{"parent": "CubeSampling.lemma_6_1", "child": "CubeSampling_outsideEnergy", "via": ["solution", "statement"]}
 {"parent": "CubeSampling.lemma_E_1", "child": "CubeSampling_Npar", "via": ["statement"]}
 {"parent": "CubeSampling.lemma_E_1", "child": "CubeSampling_dimLowDeg", "via": ["statement"]}
 {"parent": "CubeSampling.proposition_3_3", "child": "CubeSampling_Lambda", "via": ["statement"]}

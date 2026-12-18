@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_19.Thm_IntersubjGPT_observation_iii_perfect_distinguishability
 -- name    : IntersubjGPT.observation_iii_perfect_distinguishability
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:29.854669+00:00
 -- url     : https://prove2.me/theorems/1419a75e-e7b5-58ee-8368-31d057eacecd

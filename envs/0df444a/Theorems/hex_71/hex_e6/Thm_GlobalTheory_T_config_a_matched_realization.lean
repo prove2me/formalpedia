@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_e6.Thm_GlobalTheory_T_config_a_matched_realization
 -- name    : GlobalTheory.T.config_a_matched_realization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:10.48749+00:00
 -- url     : https://prove2.me/theorems/71e6583d-91c9-5829-a0c9-a41045d2a4aa

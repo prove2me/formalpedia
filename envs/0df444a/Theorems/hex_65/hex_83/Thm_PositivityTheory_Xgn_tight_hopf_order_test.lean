@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_83.Thm_PositivityTheory_Xgn_tight_hopf_order_test
 -- name    : PositivityTheory.Xgn.tight_hopf_order_test
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:13.322384+00:00
 -- url     : https://prove2.me/theorems/658364a5-ca86-5953-82f7-753970fee543

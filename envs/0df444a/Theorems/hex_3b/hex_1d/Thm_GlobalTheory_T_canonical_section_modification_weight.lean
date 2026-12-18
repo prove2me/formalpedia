@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1d.Thm_GlobalTheory_T_canonical_section_modification_weight
 -- name    : GlobalTheory.T.canonical_section_modification_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:50.259658+00:00
 -- url     : https://prove2.me/theorems/3b1d8f76-c0ce-5971-a5d4-c78cff9e6d6a

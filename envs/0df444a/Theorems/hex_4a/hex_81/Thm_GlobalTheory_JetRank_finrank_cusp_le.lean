@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_81.Thm_GlobalTheory_JetRank_finrank_cusp_le
 -- name    : GlobalTheory.JetRank.finrank_cusp_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:39:51.58652+00:00
 -- url     : https://prove2.me/theorems/4a81d0d8-937f-5069-90ea-7076e42dbdd0

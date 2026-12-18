@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_97.Thm_DepthOneCSS_const_depth
 -- name    : DepthOneCSS.const_depth
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:11:08.964243+00:00
 -- url     : https://prove2.me/theorems/a697cf33-fca2-5da2-889a-d08efdba579a

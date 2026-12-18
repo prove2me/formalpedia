@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_GlobalTheory_HomWtBd_sizeSt
 -- name    : GlobalTheory.HomWtBd.sizeSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:04:25.528065+00:00
 -- url     : https://prove2.me/theorems/70a54d04-b4bd-53fb-be44-435a91cdd569

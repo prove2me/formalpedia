@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4e.Thm_P2M_ChowFormHeightComparison__CF_M_core_c71c203c43de
 -- name    : P2M_ChowFormHeightComparison__CF_M_core_c71c203c43de
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:53:04.353234+00:00
 -- url     : https://prove2.me/theorems/9e4ec1d7-55f7-59c0-abf4-b983e837f70d

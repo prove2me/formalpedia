@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_a9.Thm_GlobalTheory_ChernCalc_chernTopPart_eq_part
 -- name    : GlobalTheory.ChernCalc.chernTopPart_eq_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:19:58.007614+00:00
 -- url     : https://prove2.me/theorems/93a979f0-bb96-5201-b442-cfddd3fcae7e

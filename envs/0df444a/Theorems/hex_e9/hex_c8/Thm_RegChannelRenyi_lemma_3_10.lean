@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_c8.Thm_RegChannelRenyi_lemma_3_10
 -- name    : RegChannelRenyi.lemma_3_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:55:55.797936+00:00
 -- url     : https://prove2.me/theorems/e9c8df40-38b9-53e0-a84d-b04573c28ecc

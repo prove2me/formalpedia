@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_f6.Thm_GlobalTheory_T_baseGe_of_cuspRapidDecay_artin_rayClassField_seriesRat
 -- name    : GlobalTheory.T.baseGe_of_cuspRapidDecay_artin_rayClassField_seriesRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:11:20.989817+00:00
 -- url     : https://prove2.me/theorems/18f6bf61-e849-57aa-bee7-d3b8392ddfb2

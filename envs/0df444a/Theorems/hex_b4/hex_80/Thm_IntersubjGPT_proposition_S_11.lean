@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_80.Thm_IntersubjGPT_proposition_S_11
 -- name    : IntersubjGPT.proposition_S_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:15.448461+00:00
 -- url     : https://prove2.me/theorems/b480edb2-48eb-58b5-b01b-0ab076cd771c

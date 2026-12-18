@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_d7.Thm_GlobalTheory_SiegExtend_exists_principal_extension
 -- name    : GlobalTheory.SiegExtend.exists_principal_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:52.201269+00:00
 -- url     : https://prove2.me/theorems/fbd74879-8f25-5df9-a4c5-f3509a216b4c

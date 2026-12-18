@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_46.Thm_PositivityTheory_SiegelWeilCoefficients_coefND
 -- name    : PositivityTheory.SiegelWeilCoefficients.coefND
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:39.86949+00:00
 -- url     : https://prove2.me/theorems/924614ab-862b-552a-a552-17bc1c7ac9db

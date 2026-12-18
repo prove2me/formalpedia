@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_30.Thm_UpperTheory_Gal_LocalSmoothExtension_RootW_holds
 -- name    : UpperTheory.Gal.LocalSmoothExtension.RootW_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:18.801553+00:00
 -- url     : https://prove2.me/theorems/b030114c-bde9-58b2-868d-c30436f8477f

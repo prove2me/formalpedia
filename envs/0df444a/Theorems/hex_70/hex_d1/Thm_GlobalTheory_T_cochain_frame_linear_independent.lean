@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d1.Thm_GlobalTheory_T_cochain_frame_linear_independent
 -- name    : GlobalTheory.T.cochain_frame_linear_independent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:58.383405+00:00
 -- url     : https://prove2.me/theorems/70d11d62-f337-5f61-b388-edf962478c33

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_38.Thm_GlobalTheory_T_placeModel_standardLattice_values_are_theta
 -- name    : GlobalTheory.T.placeModel_standardLattice_values_are_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:46.585514+00:00
 -- url     : https://prove2.me/theorems/8038ae89-ff8f-5f05-9564-e0de5a6b5941

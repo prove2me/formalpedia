@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_5e.Thm_GlobalTheory_T_vacuum_invariant_nonsplit_place
 -- name    : GlobalTheory.T.vacuum_invariant_nonsplit_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:20:32.894339+00:00
 -- url     : https://prove2.me/theorems/1f5e78a3-02f2-52f0-8ad3-8d117d3cfe59

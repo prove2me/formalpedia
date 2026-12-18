@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_4f.Thm_GlobalTheory_ThKLinSo_thetaIntegral_linear_So
 -- name    : GlobalTheory.ThKLinSo.thetaIntegral_linear_So
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:01.60734+00:00
 -- url     : https://prove2.me/theorems/704ffd1e-d58c-5a9f-961c-33b5dd6d1078

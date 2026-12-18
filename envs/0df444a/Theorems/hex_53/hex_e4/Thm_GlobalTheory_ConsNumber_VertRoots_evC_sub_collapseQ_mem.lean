@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e4.Thm_GlobalTheory_ConsNumber_VertRoots_evC_sub_collapseQ_mem
 -- name    : GlobalTheory.ConsNumber.VertRoots.evC_sub_collapseQ_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:55:05.71355+00:00
 -- url     : https://prove2.me/theorems/53e4799e-f23d-5881-9fb9-b86c7e9a10a2

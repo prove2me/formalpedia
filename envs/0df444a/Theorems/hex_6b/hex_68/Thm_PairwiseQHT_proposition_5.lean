@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_68.Thm_PairwiseQHT_proposition_5
 -- name    : PairwiseQHT.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:28:13.737176+00:00
 -- url     : https://prove2.me/theorems/6b6885e5-65ea-549c-91d1-b573cd119e3f

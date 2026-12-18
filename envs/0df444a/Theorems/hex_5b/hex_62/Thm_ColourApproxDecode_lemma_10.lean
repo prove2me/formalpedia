@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_62.Thm_ColourApproxDecode_lemma_10
 -- name    : ColourApproxDecode.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:24.802782+00:00
 -- url     : https://prove2.me/theorems/5b62177e-d43b-5cb2-a3f7-e4297333ad23

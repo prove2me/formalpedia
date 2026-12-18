@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_ee.Thm_GlobalTheory_JetsCst_jets_cst
 -- name    : GlobalTheory.JetsCst.jets_cst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:47:16.346165+00:00
 -- url     : https://prove2.me/theorems/d4eeb4e5-e0c3-51c6-a68b-691572b7a2f0

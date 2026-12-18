@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_0b.Thm_GlobalTheory_T_bessel_step_pieces_B_finite_adelic_lattices
 -- name    : GlobalTheory.T.bessel_step_pieces_B_finite_adelic_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:25.017563+00:00
 -- url     : https://prove2.me/theorems/760bb9c2-3e39-5145-83ae-1bc8356b9ca4

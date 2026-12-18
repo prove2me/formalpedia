@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_7f.Thm_GlobalTheory_DiagAmpleLocus_diag_relAmple_locus
 -- name    : GlobalTheory.DiagAmpleLocus.diag_relAmple_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:07:42.676189+00:00
 -- url     : https://prove2.me/theorems/d27f961f-f66f-515a-a838-e97c2444c149

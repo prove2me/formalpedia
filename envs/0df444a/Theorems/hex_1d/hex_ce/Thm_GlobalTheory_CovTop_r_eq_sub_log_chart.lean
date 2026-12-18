@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ce.Thm_GlobalTheory_CovTop_r_eq_sub_log_chart
 -- name    : GlobalTheory.CovTop.r_eq_sub_log_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:26:18.302235+00:00
 -- url     : https://prove2.me/theorems/1dce4f9e-5919-516a-9d0e-637b7d2f247e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_c7.Thm_GlobalTheory_T_abelian_cm_comp_laws_bound
 -- name    : GlobalTheory.T.abelian_cm_comp_laws_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:33:42.117258+00:00
 -- url     : https://prove2.me/theorems/7dc71e2c-3f31-5c89-851c-bd302d846c5f

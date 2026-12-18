@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_78.Thm_GlobalTheory_AdSpan_span_std
 -- name    : GlobalTheory.AdSpan.span_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:38:01.802101+00:00
 -- url     : https://prove2.me/theorems/0c78c1bc-f5da-5a37-8973-e12a917c69d6

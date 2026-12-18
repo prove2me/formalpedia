@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_39.Thm_GlobalTheory_TChart_AbPol_isPPol_of_field
 -- name    : GlobalTheory.TChart.AbPol.isPPol_of_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:51.614437+00:00
 -- url     : https://prove2.me/theorems/16391bb1-c38e-5c31-a809-20cb2a0c4adc

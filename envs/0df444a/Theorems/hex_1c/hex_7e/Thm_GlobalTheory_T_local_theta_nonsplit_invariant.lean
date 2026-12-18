@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7e.Thm_GlobalTheory_T_local_theta_nonsplit_invariant
 -- name    : GlobalTheory.T.local_theta_nonsplit_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:28:08.478142+00:00
 -- url     : https://prove2.me/theorems/1c7ee4c1-0de3-5410-9c20-419da41527c0

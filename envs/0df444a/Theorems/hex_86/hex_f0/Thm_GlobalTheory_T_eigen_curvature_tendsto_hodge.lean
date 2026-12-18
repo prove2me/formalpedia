@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_f0.Thm_GlobalTheory_T_eigen_curvature_tendsto_hodge
 -- name    : GlobalTheory.T.eigen_curvature_tendsto_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:03.44896+00:00
 -- url     : https://prove2.me/theorems/86f0ae3a-4fca-5d44-98de-385d7be11b98

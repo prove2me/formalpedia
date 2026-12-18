@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_78.Thm_GlobalTheory_T_theta_integral_local_dominated
 -- name    : GlobalTheory.T.theta_integral_local_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:58.927699+00:00
 -- url     : https://prove2.me/theorems/8b78a50b-53e5-5f71-9990-55d7f7d6c160

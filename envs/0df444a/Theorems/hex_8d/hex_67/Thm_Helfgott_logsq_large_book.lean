@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_67.Thm_Helfgott_logsq_large_book
 -- name    : Helfgott.logsq_large_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T07:50:18.334504+00:00
 -- url     : https://prove2.me/theorems/8d67a755-6258-5fa1-b9e1-b9102639c373

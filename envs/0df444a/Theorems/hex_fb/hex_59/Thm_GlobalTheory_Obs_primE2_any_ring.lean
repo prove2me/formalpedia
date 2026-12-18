@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_59.Thm_GlobalTheory_Obs_primE2_any_ring
 -- name    : GlobalTheory.Obs.primE2_any_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:00:59.269889+00:00
 -- url     : https://prove2.me/theorems/fb59f877-69b9-5543-835b-44c584e5ce6a

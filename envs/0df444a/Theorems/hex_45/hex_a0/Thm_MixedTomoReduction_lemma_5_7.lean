@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a0.Thm_MixedTomoReduction_lemma_5_7
 -- name    : MixedTomoReduction.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:19.084483+00:00
 -- url     : https://prove2.me/theorems/45a0454c-0ec9-5a22-8507-5f3cf1facce6

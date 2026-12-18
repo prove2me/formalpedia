@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_32.Thm_GlobalTheory_CompEqVol_eqVolume_good
 -- name    : GlobalTheory.CompEqVol.eqVolume_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:59:54.67977+00:00
 -- url     : https://prove2.me/theorems/523252d0-3ff6-5f49-99b4-02029aeecca6

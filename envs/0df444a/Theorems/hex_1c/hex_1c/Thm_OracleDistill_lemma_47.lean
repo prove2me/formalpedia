@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_1c.Thm_OracleDistill_lemma_47
 -- name    : OracleDistill.lemma_47
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:54.277379+00:00
 -- url     : https://prove2.me/theorems/1c1c5a00-fc17-5152-bf83-d5d4bad2952d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_44.Thm_QFTLocalOps_lemma_42
 -- name    : QFTLocalOps.lemma_42
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:35:29.580634+00:00
 -- url     : https://prove2.me/theorems/4344625f-ae59-51f7-9b69-8e99452f9ed6

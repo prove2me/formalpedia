@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_c8.Thm_GlobalTheory_LowTypeMap_exists_lowType_map
 -- name    : GlobalTheory.LowTypeMap.exists_lowType_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:04:01.504887+00:00
 -- url     : https://prove2.me/theorems/d5c804ff-2acc-547e-a3a4-47a1c2b845c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_6f.Thm_GlobalTheory_CoreComp_qA_maps
 -- name    : GlobalTheory.CoreComp.qA_maps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:20.140258+00:00
 -- url     : https://prove2.me/theorems/216fa357-7acf-5038-9540-3115ce6d5651

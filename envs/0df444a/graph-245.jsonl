@@ -33634,8 +33634,8 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeesawOneSourceOrthogonalSumTargets", "child": "Formalism_LocalToGlobal_BesselHermitianTheta_LemmasChr", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SeesawOneSourceOrthogonalSumTargets", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExternalProductOnHermitianSumSmulLeft", "via": ["statement"]}
 {"parent": "GRHReadable.New.Lift.KummerChart.PairingSide.SidePairing.exists_isSafePath_of_stop", "child": "GRHReadableT124", "via": ["statement"]}
-{"parent": "SymQStab.Half.regime3", "child": "SymQStabStructure", "via": ["statement"]}
-{"parent": "SymQStab.Half.regime3", "child": "SymQStabSpec", "via": ["statement"]}
+{"parent": "SymQStab.Half.regime3", "child": "SymQStabStructure", "via": ["solution", "statement"]}
+{"parent": "SymQStab.Half.regime3", "child": "SymQStabSpec", "via": ["solution", "statement"]}
 {"parent": "GRHReadable.New.Data.CriticalPair.trivialLift_ne_zero", "child": "GRHReadableT144", "via": ["statement"]}
 {"parent": "GlobalTheory.DRFlag.initSpan_eq_of_le", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DRFlag.initSpan_eq_of_le", "child": "GlobalTheory.CxPts.ev_res", "via": ["solution", "statement"]}
@@ -68789,9 +68789,9 @@
 {"parent": "GlobalTheory.LevPullNorm.goodOf_eF", "child": "GlobalTheory.ZH.RatModel.IsHom.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullNorm.goodOf_eF", "child": "GlobalTheory.ZV.ActsBy.comp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LevPullNorm.goodOf_eF", "child": "ReciprocityTheory.ChartRestriction.G.Geo.Tor.IsGrpPullback.comp", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.F0.archEx_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ArchFinal", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.F0.archEx_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ArchPlug", "via": ["statement"]}
-{"parent": "PositivityTheory.Rg.BcB.F.F0.archEx_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_PCompat", "via": ["statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.F0.archEx_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ArchFinal", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.F0.archEx_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_HyperbolicEntryBounds_ArchPlug", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.Rg.BcB.F.F0.archEx_holds", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_HeckeFubiniCompatibility_PCompat", "via": ["solution", "statement"]}
 {"parent": "Cao2026.d4_sq_trace", "child": "Cao2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FibreIntegralEqZero", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_IsCompactBall", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FibreIntegralEqZero", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_IntegralCoefEqZero", "via": ["statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_6b.Thm_GlobalTheory_Vert_VertDiv_isSum_of_local
 -- name    : GlobalTheory.Vert.VertDiv.isSum_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:27:56.981526+00:00
 -- url     : https://prove2.me/theorems/846b827c-80ed-5d6a-bf22-05a05e70c909

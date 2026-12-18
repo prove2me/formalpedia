@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_1d.hex_58.Thm_GlobalTheory_HeightParts_htIntSt_of_hypotheses
+-- name    : GlobalTheory.HeightParts.htIntSt_of_hypotheses
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-18T07:00:12.770265+00:00
+-- url     : https://prove2.me/theorems/1d5800f2-193a-5c09-8437-11e5751281a2
+-- title:
+--   Height Parts: ht Int St of hypotheses
+-- statement:
+--   The Height Parts construction uses the ht Int St of hypotheses property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightIntegralLieSlope.lean#L49-L254
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/HeightIntegralLieSlope.lean#L49-L254
+
+import Definitions.hex_05.hex_34.Def_Development_AbelianVarietyTheory_Definitions_Divisors_KernelSt
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_80.hex_74.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__DemaillyRegularisation_c3be44530b344356
+import Definitions.hex_aa.hex_0a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__MatrixLemma_65ec0581b03e3cb3
+import Definitions.hex_86.hex_7b.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8
+import Definitions.hex_52.hex_e7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ScholzeWeinsteinB_b46feb887be11d09
+import Definitions.hex_91.hex_ca.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_QuasiPlurisubharmonic
+import Definitions.hex_3f.hex_7b.Def_Development_AbelianVarietyTheory_BlockTheory_DivisorBase_LieAlgebraMaps
+import Definitions.hex_34.hex_8a.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_AdmissibleRepresentationFactorisation
+import Definitions.hex_f3.hex_38.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PointIntegralityStatementStatement
+import Definitions.hex_5e.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LieSlopePointIntegralityStatement
+import Definitions.hex_78.hex_cf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlatHeightStatementStatement
+import Definitions.hex_cb.hex_63.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FaltingsStatementOfFlatHeightStatement
+import Definitions.hex_55.hex_47.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightAdditiveInSymbolsStatement
+import Definitions.hex_ab.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeightIntegralLieSlope
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField Formalism.BasicNotions Formalism.MainNotions ReciprocityTheory.GeometryOfNumbersTheory GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Mean4 GlobalTheory.Mean4O GlobalTheory.LieHt GlobalTheory.HeightParts
+open GlobalTheory.ShFam GlobalTheory.ShFam.Pad ReciprocityTheory.ChartRestriction.G.Geo.Tor
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory GlobalTheory.HeightParts
+open IntLower
+
+theorem GlobalTheory.HeightParts.htIntSt_of_hypotheses : Hypotheses2 → HypothesesH → GlobalTheory.Published.ScholzeWeinsteinB → LieSlope → HtIntSt := by sorry

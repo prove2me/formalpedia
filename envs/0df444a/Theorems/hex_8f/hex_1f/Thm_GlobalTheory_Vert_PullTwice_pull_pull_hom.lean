@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_1f.Thm_GlobalTheory_Vert_PullTwice_pull_pull_hom
 -- name    : GlobalTheory.Vert.PullTwice.pull_pull_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:26.20376+00:00
 -- url     : https://prove2.me/theorems/8f1fc3da-f658-5677-b6e0-0bd7336edf39

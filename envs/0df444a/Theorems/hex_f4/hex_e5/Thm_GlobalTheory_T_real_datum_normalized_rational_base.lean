@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_e5.Thm_GlobalTheory_T_real_datum_normalized_rational_base
 -- name    : GlobalTheory.T.real_datum_normalized_rational_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:05.060387+00:00
 -- url     : https://prove2.me/theorems/f4e5279d-7360-536c-bf71-f2fbe9784fe2

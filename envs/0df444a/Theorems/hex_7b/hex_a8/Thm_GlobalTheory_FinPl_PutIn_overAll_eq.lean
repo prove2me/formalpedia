@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a8.Thm_GlobalTheory_FinPl_PutIn_overAll_eq
 -- name    : GlobalTheory.FinPl.PutIn.overAll_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:27:26.497979+00:00
 -- url     : https://prove2.me/theorems/7ba87afe-9e23-594b-b291-7942567d239e

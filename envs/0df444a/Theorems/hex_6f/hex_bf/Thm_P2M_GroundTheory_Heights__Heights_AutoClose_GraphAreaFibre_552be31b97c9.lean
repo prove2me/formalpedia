@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_bf.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_GraphAreaFibre_552be31b97c9
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_GraphAreaFibre_552be31b97c9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:53:02.566479+00:00
 -- url     : https://prove2.me/theorems/6fbfa981-7f5f-5138-ab81-88af27cf10ba

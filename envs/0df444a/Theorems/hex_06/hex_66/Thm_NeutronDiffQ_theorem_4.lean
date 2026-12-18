@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_66.Thm_NeutronDiffQ_theorem_4
 -- name    : NeutronDiffQ.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:05.387574+00:00
 -- url     : https://prove2.me/theorems/0666d1ff-d7d8-5e3d-a7a6-44d7569ab82e

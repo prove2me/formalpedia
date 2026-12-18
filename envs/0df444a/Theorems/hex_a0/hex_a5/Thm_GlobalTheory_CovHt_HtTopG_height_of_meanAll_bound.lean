@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_a5.Thm_GlobalTheory_CovHt_HtTopG_height_of_meanAll_bound
 -- name    : GlobalTheory.CovHt.HtTopG.height_of_meanAll_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:09:18.82112+00:00
 -- url     : https://prove2.me/theorems/a0a5b864-2324-5ebc-bffc-b81af639cd97

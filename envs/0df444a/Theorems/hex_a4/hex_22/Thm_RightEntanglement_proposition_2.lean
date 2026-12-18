@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_22.Thm_RightEntanglement_proposition_2
 -- name    : RightEntanglement.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:35:35.096004+00:00
 -- url     : https://prove2.me/theorems/a422189b-c42c-5730-ad01-a8e11133827c

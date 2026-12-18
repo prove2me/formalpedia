@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_9d.Thm_ExpAssortNest_theorem_11
 -- name    : ExpAssortNest.theorem_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:18:50.314387+00:00
 -- url     : https://prove2.me/theorems/559d328e-7e30-54e3-ae76-84eb7766981d

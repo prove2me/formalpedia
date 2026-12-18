@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ea.Thm_GlobalTheory_T_pair_adapted_plane_fourier
 -- name    : GlobalTheory.T.pair_adapted_plane_fourier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:02:42.494227+00:00
 -- url     : https://prove2.me/theorems/60ea452c-d781-5c7c-9a20-299c58fac959

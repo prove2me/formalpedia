@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_79.Thm_GlobalTheory_AscFin_GoodFB_goodAt_stdAt_fb
 -- name    : GlobalTheory.AscFin.GoodFB.goodAt_stdAt_fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:40.474782+00:00
 -- url     : https://prove2.me/theorems/8b797197-99a9-526b-ac30-9ae687c68347

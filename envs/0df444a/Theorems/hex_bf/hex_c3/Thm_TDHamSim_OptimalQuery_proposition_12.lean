@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_c3.Thm_TDHamSim_OptimalQuery_proposition_12
 -- name    : TDHamSim.OptimalQuery.proposition_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:58.214591+00:00
 -- url     : https://prove2.me/theorems/bfc3c9f1-4117-5931-b3d6-25d6ca5e526c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_c8.Thm_SparseWinLose_lemma_11
 -- name    : SparseWinLose.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:39.452753+00:00
 -- url     : https://prove2.me/theorems/fec8d87d-2457-534c-ab94-652ca11ed075

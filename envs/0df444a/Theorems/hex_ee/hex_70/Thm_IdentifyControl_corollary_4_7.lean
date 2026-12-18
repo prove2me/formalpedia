@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_70.Thm_IdentifyControl_corollary_4_7
 -- name    : IdentifyControl.corollary_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:57:21.435747+00:00
 -- url     : https://prove2.me/theorems/ee706b8b-ee33-56c8-84ff-b3416834985a

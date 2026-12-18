@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_59.Thm_GlobalTheory_T_galois_statement_of_small
 -- name    : GlobalTheory.T.galois_statement_of_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:00.17519+00:00
 -- url     : https://prove2.me/theorems/8f59ebe3-e341-53b9-85c4-60b8ce6e16cb

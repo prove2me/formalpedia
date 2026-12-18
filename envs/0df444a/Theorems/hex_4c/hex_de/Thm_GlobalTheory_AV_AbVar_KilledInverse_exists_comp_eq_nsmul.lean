@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_de.Thm_GlobalTheory_AV_AbVar_KilledInverse_exists_comp_eq_nsmul
 -- name    : GlobalTheory.AV.AbVar.KilledInverse.exists_comp_eq_nsmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:36.66938+00:00
 -- url     : https://prove2.me/theorems/4cde83e6-0a4e-511f-bfd3-d85514ab37c5

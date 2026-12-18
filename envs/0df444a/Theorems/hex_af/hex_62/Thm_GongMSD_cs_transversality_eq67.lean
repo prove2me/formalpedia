@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_62.Thm_GongMSD_cs_transversality_eq67
 -- name    : GongMSD.cs_transversality_eq67
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:14.312662+00:00
 -- url     : https://prove2.me/theorems/af62f82b-eaf4-5637-b7fe-0a4fe315fb0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_51.Thm_GlobalTheory_T_integral_model_map_uniqueness
 -- name    : GlobalTheory.T.integral_model_map_uniqueness
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:35.612649+00:00
 -- url     : https://prove2.me/theorems/0a515ac6-0276-595d-85ae-0d1a9ce6e7aa

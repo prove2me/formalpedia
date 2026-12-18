@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_fb.Thm_RoulletRioul2026_thm_binary_mgl
 -- name    : RoulletRioul2026.thm_binary_mgl
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T04:15:45.530546+00:00
 -- url     : https://prove2.me/theorems/6bfbc669-95b9-5452-af70-95284975fac9

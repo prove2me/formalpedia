@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_99.Thm_AgriChain_LandAlloc_lemma_2
 -- name    : AgriChain.LandAlloc.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:47:11.970237+00:00
 -- url     : https://prove2.me/theorems/1c99a1cf-bb23-42a0-902e-2354756cb1a5

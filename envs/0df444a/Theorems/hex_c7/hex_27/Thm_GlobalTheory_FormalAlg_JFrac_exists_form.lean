@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_27.Thm_GlobalTheory_FormalAlg_JFrac_exists_form
 -- name    : GlobalTheory.FormalAlg.JFrac.exists_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:27.524389+00:00
 -- url     : https://prove2.me/theorems/c727a807-22ee-5634-a0ac-76d027102e82

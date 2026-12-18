@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_96.Thm_GlobalTheory_LemUB_coneFin_vac
 -- name    : GlobalTheory.LemUB.coneFin_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:52.771166+00:00
 -- url     : https://prove2.me/theorems/0a96d8fd-1544-5ab4-9f11-b92157e03b06

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_55.Thm_FrictionAuction_lemma_2_5
 -- name    : FrictionAuction.lemma_2_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:28:39.646487+00:00
 -- url     : https://prove2.me/theorems/bc555dbe-96ea-5422-b557-c9832c7d893f

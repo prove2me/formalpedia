@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_cc.Thm_LevelTowerAlt_exists_pull
 -- name    : LevelTowerAlt.exists_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:37:49.458866+00:00
 -- url     : https://prove2.me/theorems/fccca209-1eef-5404-b042-3f51f8e1e90c

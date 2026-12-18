@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_5d.Thm_QCatCVQC_lemma_3
 -- name    : QCatCVQC.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:51.455874+00:00
 -- url     : https://prove2.me/theorems/5b5d20fe-7549-5243-8d5a-29db4333323c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_68.Thm_GlobalTheory_T_triple_local_stabiliser_invariance
 -- name    : GlobalTheory.T.triple_local_stabiliser_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:01:12.812716+00:00
 -- url     : https://prove2.me/theorems/556840f0-c2dc-5b50-b6d6-aa001f8b79d9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_03.Thm_GlobalTheory_T_truncated_potential_approximation
 -- name    : GlobalTheory.T.truncated_potential_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:48.705556+00:00
 -- url     : https://prove2.me/theorems/1a03462b-560e-5b55-9757-f639e5f3f239

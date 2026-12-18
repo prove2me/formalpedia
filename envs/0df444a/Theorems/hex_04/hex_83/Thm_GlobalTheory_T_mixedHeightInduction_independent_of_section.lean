@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_83.Thm_GlobalTheory_T_mixedHeightInduction_independent_of_section
 -- name    : GlobalTheory.T.mixedHeightInduction_independent_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:47.627918+00:00
 -- url     : https://prove2.me/theorems/048361b9-bbfe-5725-a6f5-fbf14820605b

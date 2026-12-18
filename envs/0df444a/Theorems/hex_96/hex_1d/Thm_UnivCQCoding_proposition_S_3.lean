@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_1d.Thm_UnivCQCoding_proposition_S_3
 -- name    : UnivCQCoding.proposition_S_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:58.72132+00:00
 -- url     : https://prove2.me/theorems/961dfe59-9670-5f8f-ad77-bd05a6893960

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_52.Thm_GlobalTheory_HSRep_sections_eq_sum_aeval_bounded
 -- name    : GlobalTheory.HSRep.sections_eq_sum_aeval_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:34.676486+00:00
 -- url     : https://prove2.me/theorems/e052d825-e806-59bf-a061-9a1614a5b338

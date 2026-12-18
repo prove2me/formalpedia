@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_10.Thm_GlobalTheory_CompanionTheory_HCCusp_bd_ktype
 -- name    : GlobalTheory.CompanionTheory.HCCusp.bd_ktype
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:08:06.825487+00:00
 -- url     : https://prove2.me/theorems/d510f458-872a-5711-aab8-0de224a3c000

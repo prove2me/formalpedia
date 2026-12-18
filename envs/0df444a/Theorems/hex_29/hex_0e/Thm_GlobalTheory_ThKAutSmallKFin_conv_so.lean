@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0e.Thm_GlobalTheory_ThKAutSmallKFin_conv_so
 -- name    : GlobalTheory.ThKAutSmallKFin.conv_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:57.54758+00:00
 -- url     : https://prove2.me/theorems/290ef52a-24e4-55e7-880e-ec1b23bfe741

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_80.Thm_GlobalTheory_ChernPoly_archInt_sum_eq_wInt
 -- name    : GlobalTheory.ChernPoly.archInt_sum_eq_wInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:26.952544+00:00
 -- url     : https://prove2.me/theorems/85807441-dddd-5876-8360-dc97957148b5

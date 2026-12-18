@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_f8.Thm_GlobalTheory_T_zarhinProduct_relation_algebraic_clauses
 -- name    : GlobalTheory.T.zarhinProduct_relation_algebraic_clauses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:36:17.219584+00:00
 -- url     : https://prove2.me/theorems/f6f8549c-c4b6-5743-a5dc-5badb6162016

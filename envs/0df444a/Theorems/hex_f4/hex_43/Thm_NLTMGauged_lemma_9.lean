@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_43.Thm_NLTMGauged_lemma_9
 -- name    : NLTMGauged.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:51.487603+00:00
 -- url     : https://prove2.me/theorems/f4435963-9a43-5505-be79-65a7becb10af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_94.Thm_GlobalTheory_XTermBound_bound
 -- name    : GlobalTheory.XTermBound.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:44:18.443133+00:00
 -- url     : https://prove2.me/theorems/6894a6d1-3e83-5104-8bd7-ca9583e641cc

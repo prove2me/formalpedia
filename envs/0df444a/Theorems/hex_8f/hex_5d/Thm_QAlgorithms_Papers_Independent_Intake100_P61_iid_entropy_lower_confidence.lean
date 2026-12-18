@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_5d.Thm_QAlgorithms_Papers_Independent_Intake100_P61_iid_entropy_lower_confidence
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.iid_entropy_lower_confidence
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:05:43.946003+00:00
 -- url     : https://prove2.me/theorems/8f5df4ac-87a1-4b42-ad7e-442df0ef2d99

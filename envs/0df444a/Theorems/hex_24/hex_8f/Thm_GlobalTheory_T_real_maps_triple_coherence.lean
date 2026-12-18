@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_8f.Thm_GlobalTheory_T_real_maps_triple_coherence
 -- name    : GlobalTheory.T.real_maps_triple_coherence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:40.76859+00:00
 -- url     : https://prove2.me/theorems/248f09ff-018a-5c1d-aa6c-17efe2443046

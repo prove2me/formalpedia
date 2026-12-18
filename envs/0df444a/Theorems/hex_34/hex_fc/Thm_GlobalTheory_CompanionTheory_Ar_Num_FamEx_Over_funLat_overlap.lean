@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_fc.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_funLat_overlap
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.funLat_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:20:58.733336+00:00
 -- url     : https://prove2.me/theorems/34fc2b65-fb4b-514f-b23b-2caf613b95fb

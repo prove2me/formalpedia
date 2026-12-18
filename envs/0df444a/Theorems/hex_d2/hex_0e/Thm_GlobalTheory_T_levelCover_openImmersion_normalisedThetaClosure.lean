@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_0e.Thm_GlobalTheory_T_levelCover_openImmersion_normalisedThetaClosure
 -- name    : GlobalTheory.T.levelCover_openImmersion_normalisedThetaClosure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:08.669586+00:00
 -- url     : https://prove2.me/theorems/d20efc51-893a-55ab-8408-0452568adcd8

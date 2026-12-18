@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_2a.Thm_GlobalTheory_T_hodgeLineBundle_rational_linear_equiv_class
 -- name    : GlobalTheory.T.hodgeLineBundle_rational_linear_equiv_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:09.377741+00:00
 -- url     : https://prove2.me/theorems/8e2a89c1-34e1-5962-8bfe-2b1c612f27f8

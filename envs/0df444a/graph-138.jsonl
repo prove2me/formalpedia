@@ -73390,7 +73390,7 @@
 {"parent": "GlobalTheory.T.tower_weil_inputs_combined", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tower_weil_inputs_combined", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_RefLinked", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tower_weil_inputs_combined", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerWeilInputsCombinedStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.tower_weil_inputs_combined", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["statement"]}
+{"parent": "GlobalTheory.T.tower_weil_inputs_combined", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.tower_weil_inputs_combined", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerWeilInputsCombined", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryAvg.integrable_term", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_UnitaryAverageKillsFockComplementRelInvariants", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.UnitaryAvg.integrable_term", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProdMinorsMemInv", "via": ["solution", "statement"]}

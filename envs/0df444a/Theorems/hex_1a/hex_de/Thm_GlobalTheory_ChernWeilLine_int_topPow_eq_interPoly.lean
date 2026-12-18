@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_de.Thm_GlobalTheory_ChernWeilLine_int_topPow_eq_interPoly
 -- name    : GlobalTheory.ChernWeilLine.int_topPow_eq_interPoly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:16.562172+00:00
 -- url     : https://prove2.me/theorems/1ade79f5-9d7c-527d-b729-712c7577fd39

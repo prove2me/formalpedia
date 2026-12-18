@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_3e.Thm_GlobalTheory_TwistSec_exists_sec_compare
 -- name    : GlobalTheory.TwistSec.exists_sec_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:04.219345+00:00
 -- url     : https://prove2.me/theorems/6c3ec4cc-83f4-5953-9acb-8701fb1d9c39

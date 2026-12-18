@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9a.Thm_GlobalTheory_T_zarhinSymplecticTransfer_bijective_mod
 -- name    : GlobalTheory.T.zarhinSymplecticTransfer_bijective_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:30:01.836221+00:00
 -- url     : https://prove2.me/theorems/ba9a0755-0c70-5374-a7be-ea7478c1303e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_6b.Thm_GlobalTheory_T_exists_square_commutativity_projection
 -- name    : GlobalTheory.T.exists_square_commutativity_projection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:08:38.972546+00:00
 -- url     : https://prove2.me/theorems/416b81d8-e0ee-557f-89a9-3ba1173f4e28

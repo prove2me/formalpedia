@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_ba.Thm_GlobalTheory_HSApp_exists_cusp_value_le_phi
 -- name    : GlobalTheory.HSApp.exists_cusp_value_le_phi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:24:43.093476+00:00
 -- url     : https://prove2.me/theorems/d6ba7b93-8903-5a0b-8682-1d3c6983e1db

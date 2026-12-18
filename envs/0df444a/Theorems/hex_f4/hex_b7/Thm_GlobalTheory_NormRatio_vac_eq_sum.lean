@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_b7.Thm_GlobalTheory_NormRatio_vac_eq_sum
 -- name    : GlobalTheory.NormRatio.vac_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:31:51.737397+00:00
 -- url     : https://prove2.me/theorems/f4b7a475-3bc9-598e-9376-984fa1edf712

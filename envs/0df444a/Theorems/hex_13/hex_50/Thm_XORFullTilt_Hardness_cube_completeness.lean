@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_50.Thm_XORFullTilt_Hardness_cube_completeness
 -- name    : XORFullTilt.Hardness.cube_completeness
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:52:55.288429+00:00
 -- url     : https://prove2.me/theorems/1350d0a8-b213-4da9-91f1-63c8da888c2c

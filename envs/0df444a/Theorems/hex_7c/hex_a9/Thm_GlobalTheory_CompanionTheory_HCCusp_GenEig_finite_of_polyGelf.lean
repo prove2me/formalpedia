@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_a9.Thm_GlobalTheory_CompanionTheory_HCCusp_GenEig_finite_of_polyGelf
 -- name    : GlobalTheory.CompanionTheory.HCCusp.GenEig.finite_of_polyGelf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:38:59.507806+00:00
 -- url     : https://prove2.me/theorems/7ca91855-4424-5b43-aad4-fdd16a94f077

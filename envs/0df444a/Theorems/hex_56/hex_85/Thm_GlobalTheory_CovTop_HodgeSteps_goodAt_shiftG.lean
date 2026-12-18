@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_85.Thm_GlobalTheory_CovTop_HodgeSteps_goodAt_shiftG
 -- name    : GlobalTheory.CovTop.HodgeSteps.goodAt_shiftG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:54.630758+00:00
 -- url     : https://prove2.me/theorems/56854eb7-5875-5984-8d7b-5aed0b4528af

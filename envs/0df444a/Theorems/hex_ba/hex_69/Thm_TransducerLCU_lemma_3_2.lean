@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_69.Thm_TransducerLCU_lemma_3_2
 -- name    : TransducerLCU.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:03.645691+00:00
 -- url     : https://prove2.me/theorems/ba695c49-abde-51ad-b63d-66343dad13ac

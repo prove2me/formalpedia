@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_8e.Thm_GlobalTheory_ZariskiConn_isPreconnected_closedFibre
 -- name    : GlobalTheory.ZariskiConn.isPreconnected_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:27:20.655486+00:00
 -- url     : https://prove2.me/theorems/cb8ebc6f-ad62-5a40-ac5d-88525ec2d3b7

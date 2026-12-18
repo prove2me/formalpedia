@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cf.Thm_GlobalTheory_FlipMatch_exists_tiedBoth
 -- name    : GlobalTheory.FlipMatch.exists_tiedBoth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:54:18.149004+00:00
 -- url     : https://prove2.me/theorems/42cf8608-69f2-555f-9a96-ccff8e969771

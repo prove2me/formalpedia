@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_1c.Thm_GlobalTheory_isometry_fixing_rowSpace_shift
 -- name    : GlobalTheory.isometry_fixing_rowSpace_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:21.616847+00:00
 -- url     : https://prove2.me/theorems/481c5e94-d807-585d-b2d4-cfa045a7f27f

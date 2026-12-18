@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_fa.Thm_QSpeedupDepth_claim_9_3
 -- name    : QSpeedupDepth.claim_9_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:46.025538+00:00
 -- url     : https://prove2.me/theorems/90fa249d-7b90-54f1-985e-0f3871b292e8

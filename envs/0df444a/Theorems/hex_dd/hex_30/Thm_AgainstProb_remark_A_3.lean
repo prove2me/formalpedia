@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_30.Thm_AgainstProb_remark_A_3
 -- name    : AgainstProb.remark_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:50.338333+00:00
 -- url     : https://prove2.me/theorems/dd30fa98-70fe-5127-b4a1-7eed3b4909cd

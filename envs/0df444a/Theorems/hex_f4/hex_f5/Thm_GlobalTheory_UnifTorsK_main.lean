@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f5.Thm_GlobalTheory_UnifTorsK_main
 -- name    : GlobalTheory.UnifTorsK.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:07.783509+00:00
 -- url     : https://prove2.me/theorems/f4f5ad06-aac6-5ffa-b8e7-b6056d724e40

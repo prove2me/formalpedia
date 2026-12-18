@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_97.Thm_GlobalTheory_T_standard_frames_successive_levels
 -- name    : GlobalTheory.T.standard_frames_successive_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:07:09.328881+00:00
 -- url     : https://prove2.me/theorems/e9979aac-6052-5a40-9819-b823bd3c4684

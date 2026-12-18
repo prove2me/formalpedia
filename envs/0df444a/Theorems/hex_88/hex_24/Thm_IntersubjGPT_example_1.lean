@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_24.Thm_IntersubjGPT_example_1
 -- name    : IntersubjGPT.example_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:31.55526+00:00
 -- url     : https://prove2.me/theorems/88248b8e-4017-57f1-8c99-dc1c902528cf

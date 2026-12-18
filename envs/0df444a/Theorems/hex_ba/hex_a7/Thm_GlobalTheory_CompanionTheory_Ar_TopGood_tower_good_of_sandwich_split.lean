@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a7.Thm_GlobalTheory_CompanionTheory_Ar_TopGood_tower_good_of_sandwich_split
 -- name    : GlobalTheory.CompanionTheory.Ar.TopGood.tower_good_of_sandwich_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:36.734373+00:00
 -- url     : https://prove2.me/theorems/baa76e1e-a059-5525-a8ee-dca35a485e24

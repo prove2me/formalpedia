@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_58.Thm_Formalism_L2_G_ServT_servF_of_servT
 -- name    : Formalism.L2.G.ServT.servF_of_servT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:43:32.006899+00:00
 -- url     : https://prove2.me/theorems/7958c382-718e-51f3-9bb9-eb22f2406cd6

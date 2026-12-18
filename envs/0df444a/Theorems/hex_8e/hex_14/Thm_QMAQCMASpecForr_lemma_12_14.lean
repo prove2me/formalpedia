@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_14.Thm_QMAQCMASpecForr_lemma_12_14
 -- name    : QMAQCMASpecForr.lemma_12_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:47:22.981234+00:00
 -- url     : https://prove2.me/theorems/8e14c066-97cd-549b-b4f3-3d014d94036c

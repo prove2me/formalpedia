@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_db.Thm_GlobalTheory_FibTheta_thetaF_eq_pull_qMat
 -- name    : GlobalTheory.FibTheta.thetaF_eq_pull_qMat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:18:12.092112+00:00
 -- url     : https://prove2.me/theorems/bfdb110d-eb08-57ff-8ee7-8d7de56cf500

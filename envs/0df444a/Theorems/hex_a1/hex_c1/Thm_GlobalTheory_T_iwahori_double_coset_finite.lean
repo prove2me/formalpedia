@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_c1.Thm_GlobalTheory_T_iwahori_double_coset_finite
 -- name    : GlobalTheory.T.iwahori_double_coset_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:39.764494+00:00
 -- url     : https://prove2.me/theorems/a1c14cb1-baa7-532d-b3c0-75454596c09c

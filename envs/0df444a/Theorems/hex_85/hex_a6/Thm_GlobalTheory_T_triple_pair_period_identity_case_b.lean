@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_a6.Thm_GlobalTheory_T_triple_pair_period_identity_case_b
 -- name    : GlobalTheory.T.triple_pair_period_identity_case_b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:33.334687+00:00
 -- url     : https://prove2.me/theorems/85a644f2-dfcd-596f-bdf4-98a6927ef724

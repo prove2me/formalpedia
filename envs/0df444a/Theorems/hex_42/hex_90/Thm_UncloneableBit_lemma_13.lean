@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_90.Thm_UncloneableBit_lemma_13
 -- name    : UncloneableBit.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:19.362288+00:00
 -- url     : https://prove2.me/theorems/42905fa4-c26c-59bf-8a5e-cad2412e6c72

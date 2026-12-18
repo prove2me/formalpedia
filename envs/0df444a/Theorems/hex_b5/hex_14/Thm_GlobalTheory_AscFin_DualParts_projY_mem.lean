@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_14.Thm_GlobalTheory_AscFin_DualParts_projY_mem
 -- name    : GlobalTheory.AscFin.DualParts.projY_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:44.207236+00:00
 -- url     : https://prove2.me/theorems/b5147173-2e5f-5f45-b70f-7d13ab13fd1e

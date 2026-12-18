@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_cd.Thm_GlobalTheory_T_finrank_functionField_quotientSubfield_eq_degree
 -- name    : GlobalTheory.T.finrank_functionField_quotientSubfield_eq_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:50.067357+00:00
 -- url     : https://prove2.me/theorems/3fcd154c-b6e4-5e9c-a511-072fa87a617b

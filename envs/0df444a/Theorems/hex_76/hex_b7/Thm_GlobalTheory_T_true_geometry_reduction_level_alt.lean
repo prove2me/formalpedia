@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_b7.Thm_GlobalTheory_T_true_geometry_reduction_level_alt
 -- name    : GlobalTheory.T.true_geometry_reduction_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:47.430888+00:00
 -- url     : https://prove2.me/theorems/76b7aa6f-83dc-5079-b360-da1e0136f6e8

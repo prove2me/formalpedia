@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_6f.Thm_GlobalTheory_T_demailly_regularisation_estimate
 -- name    : GlobalTheory.T.demailly_regularisation_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:48:03.324517+00:00
 -- url     : https://prove2.me/theorems/fd6fb848-b48e-5a30-b338-70c70449f369

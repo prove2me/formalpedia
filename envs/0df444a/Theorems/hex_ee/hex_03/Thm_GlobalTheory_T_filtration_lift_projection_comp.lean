@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_03.Thm_GlobalTheory_T_filtration_lift_projection_comp
 -- name    : GlobalTheory.T.filtration_lift_projection_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:20:38.767298+00:00
 -- url     : https://prove2.me/theorems/ee030909-a854-50bd-8be1-a2a9d6d4d2c3

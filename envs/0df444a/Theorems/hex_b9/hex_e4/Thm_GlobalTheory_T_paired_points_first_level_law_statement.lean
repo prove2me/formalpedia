@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e4.Thm_GlobalTheory_T_paired_points_first_level_law_statement
 -- name    : GlobalTheory.T.paired_points_first_level_law_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:08:14.48162+00:00
 -- url     : https://prove2.me/theorems/b9e4305a-e988-5bff-b893-68a5be630983

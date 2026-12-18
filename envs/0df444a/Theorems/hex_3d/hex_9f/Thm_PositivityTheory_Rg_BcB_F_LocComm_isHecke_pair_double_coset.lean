@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_9f.Thm_PositivityTheory_Rg_BcB_F_LocComm_isHecke_pair_double_coset
 -- name    : PositivityTheory.Rg.BcB.F.LocComm.isHecke_pair_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:15:24.972116+00:00
 -- url     : https://prove2.me/theorems/3d9fb1ea-4a31-577d-babc-d9cf23306a69

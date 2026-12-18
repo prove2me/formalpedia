@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_16.Thm_PositivityTheory_Rg_BcB_F_Fok_ctT_hecke
 -- name    : PositivityTheory.Rg.BcB.F.Fok.ctT_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:01:21.666691+00:00
 -- url     : https://prove2.me/theorems/541678f4-821d-5ddf-8620-4b8c3824381c

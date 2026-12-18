@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_5b.Thm_GlobalTheory_RowChain_TopPer_blockX_diag
 -- name    : GlobalTheory.RowChain.TopPer.blockX_diag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:57:37.266798+00:00
 -- url     : https://prove2.me/theorems/ba5b401b-68cf-5ffe-bb97-be3dfd4b6e1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_HT_hodgeTate_family_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.hodgeTate_family_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:38:23.031376+00:00
 -- url     : https://prove2.me/theorems/47738c39-158b-5d4f-a6a2-ad77b1f379f9

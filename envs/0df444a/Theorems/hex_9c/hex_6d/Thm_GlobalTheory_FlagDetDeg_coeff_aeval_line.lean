@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_6d.Thm_GlobalTheory_FlagDetDeg_coeff_aeval_line
 -- name    : GlobalTheory.FlagDetDeg.coeff_aeval_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:37.448459+00:00
 -- url     : https://prove2.me/theorems/9c6d1a60-5846-5790-9af2-5916f94298f2

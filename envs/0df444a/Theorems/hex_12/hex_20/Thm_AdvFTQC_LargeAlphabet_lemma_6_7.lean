@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_20.Thm_AdvFTQC_LargeAlphabet_lemma_6_7
 -- name    : AdvFTQC.LargeAlphabet.lemma_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T09:03:06.023605+00:00
 -- url     : https://prove2.me/theorems/12206ba9-2868-5bfb-a3c7-ef259515920c

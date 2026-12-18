@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_29.Thm_PlanckThermal_ub_chi
 -- name    : PlanckThermal.ub_chi
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:32.573621+00:00
 -- url     : https://prove2.me/theorems/4d2988e1-3cd0-5f63-9f06-5c575b3ca386

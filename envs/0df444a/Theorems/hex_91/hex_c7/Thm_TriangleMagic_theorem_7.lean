@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_c7.Thm_TriangleMagic_theorem_7
 -- name    : TriangleMagic.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:22.347217+00:00
 -- url     : https://prove2.me/theorems/91c7f8ff-2284-5eb6-aab9-3192e7f312e1

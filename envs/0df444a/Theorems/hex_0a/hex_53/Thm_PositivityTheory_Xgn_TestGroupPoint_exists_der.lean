@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_53.Thm_PositivityTheory_Xgn_TestGroupPoint_exists_der
 -- name    : PositivityTheory.Xgn.TestGroupPoint.exists_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:04:35.359815+00:00
 -- url     : https://prove2.me/theorems/0a537243-ade4-50aa-8299-709388c3ae4a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_4b.Thm_GlobalTheory_DblTargetSiegel_siegelRule_dblTarget
 -- name    : GlobalTheory.DblTargetSiegel.siegelRule_dblTarget
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:41:20.13026+00:00
 -- url     : https://prove2.me/theorems/484b8686-cee5-5366-8bac-2a5fc60b0efd

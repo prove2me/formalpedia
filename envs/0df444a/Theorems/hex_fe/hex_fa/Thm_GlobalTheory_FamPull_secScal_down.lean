@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_fa.Thm_GlobalTheory_FamPull_secScal_down
 -- name    : GlobalTheory.FamPull.secScal_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:19:36.229807+00:00
 -- url     : https://prove2.me/theorems/fefadd58-25cf-5bf2-99b4-50e8a77cbe02

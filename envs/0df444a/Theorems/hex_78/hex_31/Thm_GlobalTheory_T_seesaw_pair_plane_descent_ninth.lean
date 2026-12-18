@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_31.Thm_GlobalTheory_T_seesaw_pair_plane_descent_ninth
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_ninth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:04.329986+00:00
 -- url     : https://prove2.me/theorems/7831e160-5f04-5463-af78-c7cb1ed9e836

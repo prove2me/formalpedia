@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d7.Thm_GlobalTheory_JetRank_globalSections_dim_le_div_add_restriction
 -- name    : GlobalTheory.JetRank.globalSections_dim_le_div_add_restriction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:32.993017+00:00
 -- url     : https://prove2.me/theorems/a0d72bb2-aba2-559b-a561-12645ba58b09

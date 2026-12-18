@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_8e.Thm_OrderTrotter_fact_5
 -- name    : OrderTrotter.fact_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:25.199036+00:00
 -- url     : https://prove2.me/theorems/708ec2e1-e21d-5eed-a9c9-c25112b2b4d4

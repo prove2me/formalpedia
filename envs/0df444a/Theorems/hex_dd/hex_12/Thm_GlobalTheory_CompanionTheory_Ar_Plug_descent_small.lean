@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_12.Thm_GlobalTheory_CompanionTheory_Ar_Plug_descent_small
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.descent_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:41.07842+00:00
 -- url     : https://prove2.me/theorems/dd1205d6-0efb-5eec-af4b-6d2723f1a00e

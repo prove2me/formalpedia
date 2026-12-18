@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_7e.Thm_MinimaxRegretRL_Bernstein_l1_deviation
 -- name    : MinimaxRegretRL.Bernstein.l1_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T16:45:31.015991+00:00
 -- url     : https://prove2.me/theorems/2d7ea7f3-5ff3-4aae-98fa-edaebb42b6a8

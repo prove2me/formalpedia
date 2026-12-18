@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_ee.Thm_AutobidShopping_lemma_3
 -- name    : AutobidShopping.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:18:14.042573+00:00
 -- url     : https://prove2.me/theorems/1dee25db-61f5-5b20-b51e-d4311baebb31

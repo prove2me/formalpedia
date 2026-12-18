@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_4c.Thm_WaterFillingMinimax_lemma_2
 -- name    : WaterFillingMinimax.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:26:24.953488+00:00
 -- url     : https://prove2.me/theorems/cb4c11b4-b692-590c-afd4-82cb6b17b7da

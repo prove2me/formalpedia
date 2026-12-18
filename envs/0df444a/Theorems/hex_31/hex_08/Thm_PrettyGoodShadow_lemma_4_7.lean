@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_08.Thm_PrettyGoodShadow_lemma_4_7
 -- name    : PrettyGoodShadow.lemma_4_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-07T02:26:34.551001+00:00
 -- url     : https://prove2.me/theorems/31083edf-daf3-4a50-9f03-0a44d24c4e9d

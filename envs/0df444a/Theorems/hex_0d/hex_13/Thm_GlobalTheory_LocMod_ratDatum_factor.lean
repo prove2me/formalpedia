@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_13.Thm_GlobalTheory_LocMod_ratDatum_factor
 -- name    : GlobalTheory.LocMod.ratDatum_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:32:15.618337+00:00
 -- url     : https://prove2.me/theorems/0d13a84c-37eb-5672-b3be-1a69dfb7a297

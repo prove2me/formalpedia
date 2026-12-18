@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ce.Thm_PlanckThermal_eq_C15
 -- name    : PlanckThermal.eq_C15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:02.765378+00:00
 -- url     : https://prove2.me/theorems/4dce1e63-d779-58e5-9760-3e1db0b4a83c

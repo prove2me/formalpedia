@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_68.Thm_GlobalTheory_ThetaDerivZero_hasDerivAt_transl
 -- name    : GlobalTheory.ThetaDerivZero.hasDerivAt_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:41.081559+00:00
 -- url     : https://prove2.me/theorems/6a681a85-c5a7-569b-a2b9-aa4384cd283b

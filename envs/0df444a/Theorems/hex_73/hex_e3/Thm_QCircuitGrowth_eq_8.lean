@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e3.Thm_QCircuitGrowth_eq_8
 -- name    : QCircuitGrowth.eq_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:47.202708+00:00
 -- url     : https://prove2.me/theorems/73e30089-ef32-5b07-8ead-fd5743d29cd5

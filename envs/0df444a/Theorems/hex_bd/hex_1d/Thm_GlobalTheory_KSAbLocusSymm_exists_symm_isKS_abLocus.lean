@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_1d.Thm_GlobalTheory_KSAbLocusSymm_exists_symm_isKS_abLocus
 -- name    : GlobalTheory.KSAbLocusSymm.exists_symm_isKS_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:19.78134+00:00
 -- url     : https://prove2.me/theorems/bd1d48bb-f399-57fe-98fd-f0f46f07c202

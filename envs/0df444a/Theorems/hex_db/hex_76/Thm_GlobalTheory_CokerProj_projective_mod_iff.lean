@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_76.Thm_GlobalTheory_CokerProj_projective_mod_iff
 -- name    : GlobalTheory.CokerProj.projective_mod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:58:59.836558+00:00
 -- url     : https://prove2.me/theorems/db762b1e-00bb-5ee5-ad15-c044a4dedfc1

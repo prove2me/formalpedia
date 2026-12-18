@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_6a.Thm_GlobalTheory_T_inverse_of_flat_unit_isIntegral
 -- name    : GlobalTheory.T.inverse_of_flat_unit_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:18:24.700488+00:00
 -- url     : https://prove2.me/theorems/3c6aad5b-86bc-5dc3-be73-4af89bf92744

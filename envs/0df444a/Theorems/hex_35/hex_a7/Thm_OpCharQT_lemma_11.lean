@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_a7.Thm_OpCharQT_lemma_11
 -- name    : OpCharQT.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:44.936296+00:00
 -- url     : https://prove2.me/theorems/35a7dcec-968f-5ce5-a674-56a2a6dddf8f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_6e.Thm_BPQMLDPC_theorem_26
 -- name    : BPQMLDPC.theorem_26
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:52.10118+00:00
 -- url     : https://prove2.me/theorems/336e9b3e-e76a-5b87-8d75-e577d9cba192

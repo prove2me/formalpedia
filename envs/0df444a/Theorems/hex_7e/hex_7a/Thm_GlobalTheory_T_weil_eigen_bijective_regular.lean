@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_7a.Thm_GlobalTheory_T_weil_eigen_bijective_regular
 -- name    : GlobalTheory.T.weil_eigen_bijective_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:58:49.54558+00:00
 -- url     : https://prove2.me/theorems/7e7aabe3-b8e8-5565-87bd-20f6a08f4a40

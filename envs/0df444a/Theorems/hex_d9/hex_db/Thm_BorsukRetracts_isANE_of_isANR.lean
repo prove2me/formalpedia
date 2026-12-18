@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_db.Thm_BorsukRetracts_isANE_of_isANR
 -- name    : BorsukRetracts.isANE_of_isANR
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-17T09:31:20.772074+00:00
 -- url     : https://prove2.me/theorems/d9db4733-2a19-5b37-8efc-2f6cd09df3f0

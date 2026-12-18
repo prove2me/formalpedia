@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_d5.Thm_GlobalTheory_ThKTypes_types_transport
 -- name    : GlobalTheory.ThKTypes.types_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:21.994432+00:00
 -- url     : https://prove2.me/theorems/eed5aca7-235d-53b6-8a3c-3e171386e70b

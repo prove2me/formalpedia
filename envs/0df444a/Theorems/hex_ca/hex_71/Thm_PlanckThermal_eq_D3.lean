@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_71.Thm_PlanckThermal_eq_D3
 -- name    : PlanckThermal.eq_D3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:32.554952+00:00
 -- url     : https://prove2.me/theorems/ca71fc43-20c3-5b4d-8c4e-7e9b03b00c74

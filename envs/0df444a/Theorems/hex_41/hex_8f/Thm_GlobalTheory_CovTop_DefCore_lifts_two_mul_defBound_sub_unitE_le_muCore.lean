@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_8f.Thm_GlobalTheory_CovTop_DefCore_lifts_two_mul_defBound_sub_unitE_le_muCore
 -- name    : GlobalTheory.CovTop.DefCore.lifts_two_mul_defBound_sub_unitE_le_muCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:29:52.322934+00:00
 -- url     : https://prove2.me/theorems/418fe251-7d3e-5c61-8dad-fdab2223bebc

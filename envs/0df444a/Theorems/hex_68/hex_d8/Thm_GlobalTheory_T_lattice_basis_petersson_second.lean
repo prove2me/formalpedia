@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_d8.Thm_GlobalTheory_T_lattice_basis_petersson_second
 -- name    : GlobalTheory.T.lattice_basis_petersson_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:24:48.06248+00:00
 -- url     : https://prove2.me/theorems/68d83834-6219-5805-a868-77cce7b09061

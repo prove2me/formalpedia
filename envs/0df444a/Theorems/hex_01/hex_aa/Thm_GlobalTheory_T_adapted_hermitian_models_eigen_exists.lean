@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_aa.Thm_GlobalTheory_T_adapted_hermitian_models_eigen_exists
 -- name    : GlobalTheory.T.adapted_hermitian_models_eigen_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:28:45.265574+00:00
 -- url     : https://prove2.me/theorems/01aa0159-40be-5f68-b394-771429ba9ff6

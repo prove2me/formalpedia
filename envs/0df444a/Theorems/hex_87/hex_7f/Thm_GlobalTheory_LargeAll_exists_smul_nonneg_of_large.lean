@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_7f.Thm_GlobalTheory_LargeAll_exists_smul_nonneg_of_large
 -- name    : GlobalTheory.LargeAll.exists_smul_nonneg_of_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-10T17:03:36.542131+00:00
 -- url     : https://prove2.me/theorems/877f39d1-0ddd-5864-bff6-5f94dfc510ea

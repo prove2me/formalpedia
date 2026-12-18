@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a7.Thm_GlobalTheory_T_matched_pair_theta_local_global
 -- name    : GlobalTheory.T.matched_pair_theta_local_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:59:13.271148+00:00
 -- url     : https://prove2.me/theorems/5ba7934f-a5d4-57ff-861b-97d7670ef84d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_7c.Thm_PositivityTheory_Xj7N_small_sections_injective
 -- name    : PositivityTheory.Xj7N.small_sections_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:01:58.309161+00:00
 -- url     : https://prove2.me/theorems/ce7c30eb-f23c-57b7-a781-471582b3fb8f

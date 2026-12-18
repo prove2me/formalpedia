@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_25.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_V1_ordL_prod
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.V1.ordL_prod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:48:25.904856+00:00
 -- url     : https://prove2.me/theorems/92259664-7f9b-5477-998c-8760ef77b584

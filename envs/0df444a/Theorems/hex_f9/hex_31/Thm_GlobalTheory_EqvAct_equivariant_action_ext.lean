@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_31.Thm_GlobalTheory_EqvAct_equivariant_action_ext
 -- name    : GlobalTheory.EqvAct.equivariant_action_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:04.91749+00:00
 -- url     : https://prove2.me/theorems/f9316db4-124f-5b08-963c-546b059a1635

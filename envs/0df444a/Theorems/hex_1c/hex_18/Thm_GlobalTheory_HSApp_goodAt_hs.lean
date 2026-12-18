@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_18.Thm_GlobalTheory_HSApp_goodAt_hs
 -- name    : GlobalTheory.HSApp.goodAt_hs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:05.760248+00:00
 -- url     : https://prove2.me/theorems/1c18d59b-06a7-5f70-a51c-d96c21c32c49

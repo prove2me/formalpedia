@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_74.Thm_GlobalTheory_T_mu_character_exists
 -- name    : GlobalTheory.T.mu_character_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:38:48.761484+00:00
 -- url     : https://prove2.me/theorems/c274425b-1bc1-5b07-9a40-94f8737f6f51

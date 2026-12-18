@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_61.Thm_OpaqueQueue_Equilibrium_unique_maximizer
 -- name    : OpaqueQueue.Equilibrium.unique_maximizer
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:15:57.352976+00:00
 -- url     : https://prove2.me/theorems/6f614719-709c-46de-83a9-e4af67fea9e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_27.Thm_GlobalTheory_T_seesaw_identity_config_b_third
 -- name    : GlobalTheory.T.seesaw_identity_config_b_third
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:29.898707+00:00
 -- url     : https://prove2.me/theorems/97271088-965b-545b-b480-4de0361244c3

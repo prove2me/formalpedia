@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f0.Thm_SharpQMix_eq_13
 -- name    : SharpQMix.eq_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:48.845596+00:00
 -- url     : https://prove2.me/theorems/2af03187-551f-51e6-bc2e-e96fa80f25d3

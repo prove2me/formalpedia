@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_6c.Thm_GlobalTheory_T_levelPrime_law_last_two_steps_all_tuples
 -- name    : GlobalTheory.T.levelPrime_law_last_two_steps_all_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:29:26.730673+00:00
 -- url     : https://prove2.me/theorems/f26c72b7-73ea-5b0e-a14e-be802be01fff

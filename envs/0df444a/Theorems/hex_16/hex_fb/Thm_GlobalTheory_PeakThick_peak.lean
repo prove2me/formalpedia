@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_fb.Thm_GlobalTheory_PeakThick_peak
 -- name    : GlobalTheory.PeakThick.peak
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:52:59.328487+00:00
 -- url     : https://prove2.me/theorems/16fbbd84-9cba-5cc0-a5d9-28d5c7fb73ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_24.Thm_GlobalTheory_FlipRun_cuspStep_big
 -- name    : GlobalTheory.FlipRun.cuspStep_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:50:41.825904+00:00
 -- url     : https://prove2.me/theorems/03245932-598e-5ac4-a385-bffda68fc59b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_31.Thm_P2M_GlobalTheory_CompanionTheory_MatchId_lev__ok_a432c581e24f
 -- name    : P2M_GlobalTheory_CompanionTheory_MatchId_lev__ok_a432c581e24f
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:37:19.648843+00:00
 -- url     : https://prove2.me/theorems/f9319537-76a8-570b-9aa3-c48aeda43bae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_7a.Thm_GlobalTheory_AdForm_ReadLaw_law_read
 -- name    : GlobalTheory.AdForm.ReadLaw.law_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:03:56.960031+00:00
 -- url     : https://prove2.me/theorems/d97ade69-7947-52fb-9db0-3a2ce4819dd9

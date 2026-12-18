@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_69.Thm_GlobalTheory_TwistVal_cuspOn_local_hom_valuation_of_four_dvd
 -- name    : GlobalTheory.TwistVal.cuspOn_local_hom_valuation_of_four_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:18.300605+00:00
 -- url     : https://prove2.me/theorems/c0693fb7-3efd-5d98-ae35-935c8acf23a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a2.Thm_GlobalTheory_Mix_finsum_cycInt_push
 -- name    : GlobalTheory.Mix.finsum_cycInt_push
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:59.529356+00:00
 -- url     : https://prove2.me/theorems/2da2438d-d6d1-50f8-8e98-fc99533a230b

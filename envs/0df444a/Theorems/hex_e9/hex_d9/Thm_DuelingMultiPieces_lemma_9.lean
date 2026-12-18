@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_d9.Thm_DuelingMultiPieces_lemma_9
 -- name    : DuelingMultiPieces.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:44:54.781733+00:00
 -- url     : https://prove2.me/theorems/e9d9fc0a-85a7-5cc4-9ca2-90506f355d07

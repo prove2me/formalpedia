@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ba.Thm_GlobalTheory_CompanionTheory_FUMulPf_lo_conj
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.lo_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:14:58.652615+00:00
 -- url     : https://prove2.me/theorems/87ba0178-de80-5f01-a725-9f6c2331189e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_f7.Thm_GlobalTheory_PolFan_OrbMark_centres_exists
 -- name    : GlobalTheory.PolFan.OrbMark.centres_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:34:36.183773+00:00
 -- url     : https://prove2.me/theorems/5af74f5e-32aa-5d19-b108-99eec8278467

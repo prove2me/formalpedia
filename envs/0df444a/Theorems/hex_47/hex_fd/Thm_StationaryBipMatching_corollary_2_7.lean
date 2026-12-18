@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_fd.Thm_StationaryBipMatching_corollary_2_7
 -- name    : StationaryBipMatching.corollary_2_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:29:23.146163+00:00
 -- url     : https://prove2.me/theorems/47fdc7d2-65b7-5fb8-934b-a30b0549598c

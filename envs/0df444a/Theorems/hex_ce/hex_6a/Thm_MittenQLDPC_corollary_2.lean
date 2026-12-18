@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_6a.Thm_MittenQLDPC_corollary_2
 -- name    : MittenQLDPC.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:49:53.277478+00:00
 -- url     : https://prove2.me/theorems/ce6a8327-c740-5334-91b3-a4c80dcc7996

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_19.Thm_QBehNSA_theorem_1
 -- name    : QBehNSA.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:16:26.181237+00:00
 -- url     : https://prove2.me/theorems/05195bfc-4f36-5134-8025-e93e6450c676

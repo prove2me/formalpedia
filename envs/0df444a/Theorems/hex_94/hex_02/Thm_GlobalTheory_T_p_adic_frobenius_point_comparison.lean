@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_02.Thm_GlobalTheory_T_p_adic_frobenius_point_comparison
 -- name    : GlobalTheory.T.p_adic_frobenius_point_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:24:04.844615+00:00
 -- url     : https://prove2.me/theorems/94020ea0-e573-507a-84b9-f4e68cdf5df5

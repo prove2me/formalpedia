@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_59.Thm_PositivityTheory_Rg_BcB_SpectralAccumulation_Cz_NoLogarithmTerms_trace_ss
 -- name    : PositivityTheory.Rg.BcB.SpectralAccumulation.Cz.NoLogarithmTerms.trace_ss
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:32:18.6005+00:00
 -- url     : https://prove2.me/theorems/e859e041-1d86-5303-a149-986dfcb31577

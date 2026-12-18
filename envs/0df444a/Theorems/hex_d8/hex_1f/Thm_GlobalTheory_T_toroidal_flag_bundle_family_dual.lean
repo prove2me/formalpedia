@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1f.Thm_GlobalTheory_T_toroidal_flag_bundle_family_dual
 -- name    : GlobalTheory.T.toroidal_flag_bundle_family_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:59:36.352484+00:00
 -- url     : https://prove2.me/theorems/d81f6b57-598d-5089-ab30-556bd8ab5ea6

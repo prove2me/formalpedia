@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_fb.Thm_RandomStreamCI_CodeIntersection_potential_evolution
 -- name    : RandomStreamCI.CodeIntersection.potential_evolution
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:31:31.999041+00:00
 -- url     : https://prove2.me/theorems/91fb3514-c6cf-444f-afc1-322a60abb564

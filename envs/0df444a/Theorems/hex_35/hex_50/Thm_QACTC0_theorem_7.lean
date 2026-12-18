@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_50.Thm_QACTC0_theorem_7
 -- name    : QACTC0.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:19:04.959984+00:00
 -- url     : https://prove2.me/theorems/35500c7f-77fe-50ba-aa67-9349f61c01a6

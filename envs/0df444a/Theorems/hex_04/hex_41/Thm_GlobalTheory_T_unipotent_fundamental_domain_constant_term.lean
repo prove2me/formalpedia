@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_41.Thm_GlobalTheory_T_unipotent_fundamental_domain_constant_term
 -- name    : GlobalTheory.T.unipotent_fundamental_domain_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:08:01.50943+00:00
 -- url     : https://prove2.me/theorems/0441fc1c-e729-5739-9ae1-fee5021b7385

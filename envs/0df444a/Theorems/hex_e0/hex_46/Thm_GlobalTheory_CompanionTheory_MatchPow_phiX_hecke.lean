@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_46.Thm_GlobalTheory_CompanionTheory_MatchPow_phiX_hecke
 -- name    : GlobalTheory.CompanionTheory.MatchPow.phiX_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:25.453703+00:00
 -- url     : https://prove2.me/theorems/e046fbc9-5dcd-53b4-9d50-0e0053cede8a

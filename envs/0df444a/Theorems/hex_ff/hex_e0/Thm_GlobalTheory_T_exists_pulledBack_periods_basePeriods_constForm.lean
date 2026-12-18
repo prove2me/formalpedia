@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_e0.Thm_GlobalTheory_T_exists_pulledBack_periods_basePeriods_constForm
 -- name    : GlobalTheory.T.exists_pulledBack_periods_basePeriods_constForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:25.507826+00:00
 -- url     : https://prove2.me/theorems/ffe09dd6-07c7-5e49-8090-103976dc2fce

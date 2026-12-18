@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_e9.Thm_Prove2MeFanTringaliPowerLengths_same_spectrum_both_monoids
 -- name    : Prove2MeFanTringaliPowerLengths.same_spectrum_both_monoids
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:36:02.156289+00:00
 -- url     : https://prove2.me/theorems/bee982de-7fbb-5a1b-a0ca-4da3ec5b3e5d

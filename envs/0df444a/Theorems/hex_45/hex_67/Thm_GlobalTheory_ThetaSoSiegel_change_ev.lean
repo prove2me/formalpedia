@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_67.Thm_GlobalTheory_ThetaSoSiegel_change_ev
 -- name    : GlobalTheory.ThetaSoSiegel.change_ev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:32.373489+00:00
 -- url     : https://prove2.me/theorems/45676f27-1626-55e5-9b14-104892eadf80

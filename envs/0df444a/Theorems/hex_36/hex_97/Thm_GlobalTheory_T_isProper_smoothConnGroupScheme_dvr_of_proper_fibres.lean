@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_97.Thm_GlobalTheory_T_isProper_smoothConnGroupScheme_dvr_of_proper_fibres
 -- name    : GlobalTheory.T.isProper_smoothConnGroupScheme_dvr_of_proper_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:41:41.184299+00:00
 -- url     : https://prove2.me/theorems/3697213d-75ee-5bd8-9b23-f39b0147a913

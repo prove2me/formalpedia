@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_fe.Thm_GlobalTheory_T_canonical_modification_ks_iso
 -- name    : GlobalTheory.T.canonical_modification_ks_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:52.080947+00:00
 -- url     : https://prove2.me/theorems/23fe719f-38bd-5420-be65-2c7862c83ca7

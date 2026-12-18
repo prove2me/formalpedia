@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_4a.Thm_GlobalTheory_T_exists_invariant_orbitCentre_marking_polyFan
 -- name    : GlobalTheory.T.exists_invariant_orbitCentre_marking_polyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:27:38.587752+00:00
 -- url     : https://prove2.me/theorems/734ad4be-3237-5550-a150-fb1975de428e

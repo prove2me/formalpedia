@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8d.Thm_GlobalTheory_T_choice_free_section_construction
 -- name    : GlobalTheory.T.choice_free_section_construction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:32:35.861231+00:00
 -- url     : https://prove2.me/theorems/0e8d6dc8-fba2-5d31-bbc9-45dc657f1277

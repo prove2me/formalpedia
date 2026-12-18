@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_a0.Thm_GlobalTheory_CompanionTheory_MatchUnit_hint_ind_conv
 -- name    : GlobalTheory.CompanionTheory.MatchUnit.hint_ind_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:16.822484+00:00
 -- url     : https://prove2.me/theorems/86a0bf82-6fd1-55c8-b6c6-aca17d943241

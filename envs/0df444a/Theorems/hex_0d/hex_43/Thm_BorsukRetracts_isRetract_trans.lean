@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_43.Thm_BorsukRetracts_isRetract_trans
 -- name    : BorsukRetracts.isRetract_trans
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:56:17.084583+00:00
 -- url     : https://prove2.me/theorems/0d4312f2-fcf8-5af7-bdb7-f986d7b45318

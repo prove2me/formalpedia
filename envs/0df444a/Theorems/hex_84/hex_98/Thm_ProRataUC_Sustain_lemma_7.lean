@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_98.Thm_ProRataUC_Sustain_lemma_7
 -- name    : ProRataUC.Sustain.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T02:16:24.824855+00:00
 -- url     : https://prove2.me/theorems/84986413-bca5-4650-892d-b499f26f3836

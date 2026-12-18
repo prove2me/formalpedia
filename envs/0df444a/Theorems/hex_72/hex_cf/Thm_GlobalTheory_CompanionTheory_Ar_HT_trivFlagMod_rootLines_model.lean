@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_cf.Thm_GlobalTheory_CompanionTheory_Ar_HT_trivFlagMod_rootLines_model
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.trivFlagMod_rootLines_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:11:12.405213+00:00
 -- url     : https://prove2.me/theorems/72cf6990-9646-5189-91de-9f5214f20ac6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_87.Thm_GlobalTheory_RealMult_ChartIndep_eq_of_coprime
 -- name    : GlobalTheory.RealMult.ChartIndep.eq_of_coprime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:23.52449+00:00
 -- url     : https://prove2.me/theorems/be87f43d-1d1b-59df-8100-ae793255df11

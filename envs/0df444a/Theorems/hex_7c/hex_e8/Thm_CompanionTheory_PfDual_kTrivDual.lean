@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_e8.Thm_CompanionTheory_PfDual_kTrivDual
 -- name    : CompanionTheory.PfDual.kTrivDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:45:10.125542+00:00
 -- url     : https://prove2.me/theorems/7ce835b6-1688-59bf-b8a8-38599f83cadb

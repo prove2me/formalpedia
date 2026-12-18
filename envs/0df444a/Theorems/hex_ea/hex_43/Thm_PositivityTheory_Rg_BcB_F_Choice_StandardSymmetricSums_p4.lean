@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_43.Thm_PositivityTheory_Rg_BcB_F_Choice_StandardSymmetricSums_p4
 -- name    : PositivityTheory.Rg.BcB.F.Choice.StandardSymmetricSums.p4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:30:02.571735+00:00
 -- url     : https://prove2.me/theorems/ea43f889-cc82-5190-9fd2-3f549326772e

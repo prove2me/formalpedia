@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_8c.Thm_GlobalTheory_T_geometric_of_published_inputs
 -- name    : GlobalTheory.T.geometric_of_published_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:37.135255+00:00
 -- url     : https://prove2.me/theorems/d88c8fbc-c132-5f65-aab5-6145518e064d

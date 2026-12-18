@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_49.Thm_GlobalTheory_ThetaLieInt_exists_deriv_I_eq_zero
 -- name    : GlobalTheory.ThetaLieInt.exists_deriv_I_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:42:21.522185+00:00
 -- url     : https://prove2.me/theorems/c0491b24-d29e-5c75-b524-192332c678aa

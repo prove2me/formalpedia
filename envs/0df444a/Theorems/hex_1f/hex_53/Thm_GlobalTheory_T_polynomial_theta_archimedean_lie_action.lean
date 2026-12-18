@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_53.Thm_GlobalTheory_T_polynomial_theta_archimedean_lie_action
 -- name    : GlobalTheory.T.polynomial_theta_archimedean_lie_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:16:24.394073+00:00
 -- url     : https://prove2.me/theorems/1f53838a-9421-5aaf-9fba-015f7ff2bd05

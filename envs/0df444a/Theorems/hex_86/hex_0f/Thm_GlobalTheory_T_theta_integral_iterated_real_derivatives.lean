@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_0f.Thm_GlobalTheory_T_theta_integral_iterated_real_derivatives
 -- name    : GlobalTheory.T.theta_integral_iterated_real_derivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:50:57.197454+00:00
 -- url     : https://prove2.me/theorems/860f6b89-8214-54c9-bfba-cc0d0bfc9c4a

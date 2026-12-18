@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3d.Thm_GlobalTheory_CharXFB_PairAt_pair_mem_AA_AAbar
 -- name    : GlobalTheory.CharXFB.PairAt.pair_mem_AA_AAbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:38.140254+00:00
 -- url     : https://prove2.me/theorems/2c3dfaca-48ba-55d0-99af-5947f9104d0e

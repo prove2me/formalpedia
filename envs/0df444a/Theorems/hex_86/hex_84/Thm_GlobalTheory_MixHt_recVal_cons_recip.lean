@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_84.Thm_GlobalTheory_MixHt_recVal_cons_recip
 -- name    : GlobalTheory.MixHt.recVal_cons_recip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:42:39.271485+00:00
 -- url     : https://prove2.me/theorems/86840d57-8bc9-58e4-af16-bc2cbf5ed66d

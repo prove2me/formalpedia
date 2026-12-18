@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_62.Thm_GlobalTheory_Twist_CoreOntoAssembly_coreOnto_of_hypotheses
 -- name    : GlobalTheory.Twist.CoreOntoAssembly.coreOnto_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:30:08.992524+00:00
 -- url     : https://prove2.me/theorems/38623ede-79bd-5f68-a4de-1df19d83912e

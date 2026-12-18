@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_5c.Thm_GlobalTheory_T_seesaw_pair_plane_descent_eleventh
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_eleventh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:04.648487+00:00
 -- url     : https://prove2.me/theorems/5d5c960b-b930-535d-b4a3-9ba59feaaad3

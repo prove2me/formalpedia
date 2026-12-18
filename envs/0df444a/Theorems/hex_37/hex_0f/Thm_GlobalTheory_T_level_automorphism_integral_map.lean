@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0f.Thm_GlobalTheory_T_level_automorphism_integral_map
 -- name    : GlobalTheory.T.level_automorphism_integral_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:30:20.95758+00:00
 -- url     : https://prove2.me/theorems/370ff6e7-f31c-565d-9c0e-b4b1d50c2be6

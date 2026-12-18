@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_51.Thm_CollectivityEntanglement_lemma_1
 -- name    : CollectivityEntanglement.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:19:32.213378+00:00
 -- url     : https://prove2.me/theorems/1a518dd9-22ee-5ab4-8740-1f1483bd578d

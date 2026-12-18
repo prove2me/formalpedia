@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_7c.Thm_GlobalTheory_FibGlob_isForm_up
 -- name    : GlobalTheory.FibGlob.isForm_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:10:09.257482+00:00
 -- url     : https://prove2.me/theorems/be7cea11-93b3-5a47-a3bf-fa1226207ba2

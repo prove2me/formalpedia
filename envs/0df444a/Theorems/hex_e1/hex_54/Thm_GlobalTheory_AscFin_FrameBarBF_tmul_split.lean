@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_54.Thm_GlobalTheory_AscFin_FrameBarBF_tmul_split
 -- name    : GlobalTheory.AscFin.FrameBarBF.tmul_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:46.157996+00:00
 -- url     : https://prove2.me/theorems/e1542619-0c3d-5822-b86f-a7c8fe7f047f

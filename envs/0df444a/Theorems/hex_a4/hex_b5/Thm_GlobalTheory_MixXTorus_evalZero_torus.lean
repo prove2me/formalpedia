@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_b5.Thm_GlobalTheory_MixXTorus_evalZero_torus
 -- name    : GlobalTheory.MixXTorus.evalZero_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:46:59.828158+00:00
 -- url     : https://prove2.me/theorems/a4b52d5e-f8e3-5815-8f47-01a8df4659fc

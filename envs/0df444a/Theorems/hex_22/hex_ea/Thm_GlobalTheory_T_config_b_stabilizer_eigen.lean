@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_ea.Thm_GlobalTheory_T_config_b_stabilizer_eigen
 -- name    : GlobalTheory.T.config_b_stabilizer_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:09.609673+00:00
 -- url     : https://prove2.me/theorems/22eaeb9f-6539-50fb-9548-74e5b9c78bf1

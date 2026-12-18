@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_94.Thm_GlobalTheory_T_invariant_vector_fields_basis_tangent
 -- name    : GlobalTheory.T.invariant_vector_fields_basis_tangent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:31.205992+00:00
 -- url     : https://prove2.me/theorems/4594af28-349b-580a-9915-5730a96e778a

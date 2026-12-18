@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_7b.Thm_IncompatRoI_theorem_1
 -- name    : IncompatRoI.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:43.92849+00:00
 -- url     : https://prove2.me/theorems/a47bcccc-a9ed-5fb4-994f-44c9115891c6

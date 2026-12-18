@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_3e.Thm_P2M_GlobalTheory_QVal_Inv_left__5e2f57f4ea88
 -- name    : P2M_GlobalTheory_QVal_Inv_left__5e2f57f4ea88
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:33:38.189767+00:00
 -- url     : https://prove2.me/theorems/f83e4999-3beb-56f4-9186-e6fa41c7faa4

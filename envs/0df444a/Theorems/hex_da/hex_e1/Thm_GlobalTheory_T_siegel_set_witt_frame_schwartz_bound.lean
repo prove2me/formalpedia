@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_e1.Thm_GlobalTheory_T_siegel_set_witt_frame_schwartz_bound
 -- name    : GlobalTheory.T.siegel_set_witt_frame_schwartz_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:16.672532+00:00
 -- url     : https://prove2.me/theorems/dae14801-cd57-5d88-800f-ed40bbb316b8

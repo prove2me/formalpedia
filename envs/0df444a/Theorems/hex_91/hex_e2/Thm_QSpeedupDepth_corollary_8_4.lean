@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_e2.Thm_QSpeedupDepth_corollary_8_4
 -- name    : QSpeedupDepth.corollary_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:26:13.01115+00:00
 -- url     : https://prove2.me/theorems/91e28d37-ec0f-53d3-9e21-94c224a119d4

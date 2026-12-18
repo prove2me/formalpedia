@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_eb.Thm_QMA2ClassicalSep_Main_proposition_4_2
 -- name    : QMA2ClassicalSep.Main.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:14.697787+00:00
 -- url     : https://prove2.me/theorems/25eb4f82-ff56-40de-8b48-873746c63806

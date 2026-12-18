@@ -1,0 +1,386 @@
+-- Prove2me | solution 1 for QObliqueEig.lemma_10
+-- status  : ACCEPTED   (prove)
+-- author  : @wurtle
+-- created : 2026-12-17T21:16:44.77974+00:00
+-- url     : https://prove2.me/submissions/f3cfa9bc-6b6d-44c7-975c-b34977e81499
+
+import Mathlib
+import Definitions.hex_78.hex_9d.Def_QObliqueEig_Core
+
+set_option autoImplicit false
+
+open scoped Matrix
+
+open QObliqueEig
+
+namespace L10Aux
+
+variable {N : ℕ}
+
+attribute [local instance] Matrix.linftyOpNormedRing Matrix.linftyOpNormedAlgebra
+
+/-- The resolvent entry `z ↦ ((1 - z⁻¹ A)⁻¹)_{ij}`. -/
+noncomputable def res (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (z : ℂ) : ℂ :=
+  ((1 - z⁻¹ • A)⁻¹) i j
+
+lemma isUnit_one_sub (A : Matrix (Fin N) (Fin N) ℂ) (z : ℂ) (hz0 : z ≠ 0)
+    (hz : z ∉ spectrum ℂ A) : IsUnit ((1 : Matrix (Fin N) (Fin N) ℂ) - z⁻¹ • A) := by
+  rw [spectrum.mem_iff, not_not] at hz
+  have e : (1 : Matrix (Fin N) (Fin N) ℂ) - z⁻¹ • A =
+      (algebraMap ℂ (Matrix (Fin N) (Fin N) ℂ) z⁻¹) * (algebraMap ℂ _ z - A) := by
+    rw [Algebra.algebraMap_eq_smul_one, Algebra.algebraMap_eq_smul_one, mul_sub, smul_mul_assoc,
+      one_mul, smul_smul, inv_mul_cancel₀ hz0, one_smul, smul_one_mul]
+  rw [e]
+  exact (IsUnit.map _ (isUnit_iff_ne_zero.mpr (inv_ne_zero hz0))).mul hz
+
+/-- Entry evaluation as a continuous linear map. -/
+noncomputable def entryCLM (i j : Fin N) : Matrix (Fin N) (Fin N) ℂ →L[ℂ] ℂ :=
+  LinearMap.toContinuousLinearMap
+    { toFun := fun M => M i j
+      map_add' := fun _ _ => rfl
+      map_smul' := fun _ _ => rfl }
+
+lemma diffAt_res (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (z : ℂ) (hz0 : z ≠ 0)
+    (hz : z ∉ spectrum ℂ A) : DifferentiableAt ℂ (res A i j) z := by
+  have hu := isUnit_one_sub A z hz0 hz
+  have h1 : DifferentiableAt ℂ (fun w : ℂ => (1 : Matrix (Fin N) (Fin N) ℂ) - w⁻¹ • A) z :=
+    (differentiableAt_const _).sub ((differentiableAt_inv hz0).smul_const A)
+  have h2 : DifferentiableAt ℂ
+      ((Ring.inverse : Matrix (Fin N) (Fin N) ℂ → Matrix (Fin N) (Fin N) ℂ) ∘
+        fun w : ℂ => (1 : Matrix (Fin N) (Fin N) ℂ) - w⁻¹ • A) z :=
+    DifferentiableAt.comp z (differentiableAt_inverse hu) h1
+  have h3 := (entryCLM (N := N) i j).differentiableAt.comp z h2
+  have e : res A i j = (entryCLM (N := N) i j) ∘
+      ((Ring.inverse : Matrix (Fin N) (Fin N) ℂ → Matrix (Fin N) (Fin N) ℂ) ∘
+        fun w : ℂ => (1 : Matrix (Fin N) (Fin N) ℂ) - w⁻¹ • A) := by
+    funext w
+    simp only [res, Function.comp, Matrix.nonsing_inv_eq_ringInverse]
+    rfl
+  rw [e]
+  exact h3
+
+lemma exists_annulus (A : Matrix (Fin N) (Fin N) ℂ) (hA : NoUnitEig A) :
+    ∃ r R : ℝ, 0 < r ∧ r < 1 ∧ 1 < R ∧
+      ∀ z : ℂ, r ≤ ‖z‖ → ‖z‖ ≤ R → z ∉ spectrum ℂ A := by
+  have hfin := Matrix.finite_spectrum A
+  set T : Finset ℝ := hfin.toFinset.image (fun μ => ‖μ‖) with hT
+  set a := (insert (1 / 2 : ℝ) (T.filter (· < 1))).max' (Finset.insert_nonempty _ _) with ha
+  set b := (insert (2 : ℝ) (T.filter (1 < ·))).min' (Finset.insert_nonempty _ _) with hb
+  have ha1 : a < 1 := by
+    rw [ha, Finset.max'_lt_iff]
+    intro y hy
+    rw [Finset.mem_insert, Finset.mem_filter] at hy
+    rcases hy with rfl | ⟨_, h⟩
+    · norm_num
+    · exact h
+  have hb1 : 1 < b := by
+    rw [hb, Finset.lt_min'_iff]
+    intro y hy
+    rw [Finset.mem_insert, Finset.mem_filter] at hy
+    rcases hy with rfl | ⟨_, h⟩
+    · norm_num
+    · exact h
+  have ha0 : 1 / 2 ≤ a := Finset.le_max' _ _ (Finset.mem_insert_self _ _)
+  refine ⟨(a + 1) / 2, (1 + b) / 2, by linarith, by linarith, by linarith, ?_⟩
+  intro z h1 h2 hz
+  have hzT : ‖z‖ ∈ T := Finset.mem_image.mpr ⟨z, hfin.mem_toFinset.mpr hz, rfl⟩
+  rcases lt_trichotomy ‖z‖ 1 with hlt | heq | hgt
+  · have : ‖z‖ ≤ a := Finset.le_max' _ _
+      (Finset.mem_insert_of_mem (Finset.mem_filter.mpr ⟨hzT, hlt⟩))
+    linarith
+  · exact hA z heq hz
+  · have : b ≤ ‖z‖ := Finset.min'_le _ _
+      (Finset.mem_insert_of_mem (Finset.mem_filter.mpr ⟨hzT, hgt⟩))
+    linarith
+
+/-- The Fourier coefficient as a contour integral over the unit circle. -/
+lemma fourierRes_eq_circle (A : Matrix (Fin N) (Fin N) ℂ) (k : ℤ) (i j : Fin N) :
+    fourierRes A k i j =
+      (2 * (Real.pi : ℂ) * Complex.I)⁻¹ * ∮ z in C(0, 1), z ^ (k - 1) * res A i j z := by
+  unfold fourierRes circleIntegral
+  have hint : ∀ θ : ℝ, deriv (circleMap 0 1) θ • ((circleMap 0 1 θ) ^ (k - 1) *
+      res A i j (circleMap 0 1 θ)) = Complex.I * (Complex.exp ((k : ℂ) * θ * Complex.I) *
+        (1 - Complex.exp (-((θ : ℂ) * Complex.I)) • A)⁻¹ i j) := by
+    intro θ
+    rw [deriv_circleMap]
+    have hc : circleMap 0 1 θ = Complex.exp (θ * Complex.I) := by simp [circleMap]
+    rw [hc, smul_eq_mul]
+    have hne : Complex.exp (θ * Complex.I) ≠ 0 := Complex.exp_ne_zero _
+    have hz : Complex.exp (θ * Complex.I) * Complex.exp (θ * Complex.I) ^ (k - 1) =
+        Complex.exp ((k : ℂ) * θ * Complex.I) := by
+      rw [← zpow_one_add₀ hne, add_sub_cancel, ← Complex.exp_int_mul]
+      ring_nf
+    have hinv : (Complex.exp (θ * Complex.I))⁻¹ = Complex.exp (-((θ : ℂ) * Complex.I)) := by
+      rw [Complex.exp_neg]
+    simp only [res, hinv]
+    rw [← hz]
+    ring
+  simp_rw [hint]
+  rw [intervalIntegral.integral_const_mul, ← mul_assoc]
+  congr 1
+  have hpi : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+  field_simp
+
+
+lemma diffAt_g (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (k : ℤ) (z : ℂ) (hz0 : z ≠ 0)
+    (hz : z ∉ spectrum ℂ A) : DifferentiableAt ℂ (fun w : ℂ => w ^ (k - 1) * res A i j w) z :=
+  ((differentiableAt_zpow).mpr (Or.inl hz0)).mul (diffAt_res A i j z hz0 hz)
+
+lemma circle_shift (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (k : ℤ) (ρ₁ ρ₂ : ℝ) (h0 : 0 < ρ₁)
+    (hle : ρ₁ ≤ ρ₂) (hann : ∀ z : ℂ, ρ₁ ≤ ‖z‖ → ‖z‖ ≤ ρ₂ → z ∉ spectrum ℂ A) :
+    (∮ z in C(0, ρ₂), z ^ (k - 1) * res A i j z) = ∮ z in C(0, ρ₁), z ^ (k - 1) * res A i j z := by
+  have hd : ∀ z : ℂ, ρ₁ ≤ ‖z‖ → ‖z‖ ≤ ρ₂ →
+      DifferentiableAt ℂ (fun w : ℂ => w ^ (k - 1) * res A i j w) z := by
+    intro z h1 h2
+    have hz0 : z ≠ 0 := by
+      intro h; rw [h, norm_zero] at h1; linarith
+    exact diffAt_g A i j k z hz0 (hann z h1 h2)
+  refine Complex.circleIntegral_eq_of_differentiable_on_annulus_off_countable h0 hle Set.countable_empty
+    ?_ ?_
+  · intro z hz
+    rw [Set.mem_diff, Metric.mem_closedBall, Metric.mem_ball] at hz
+    simp only [dist_zero_right, not_lt] at hz
+    exact (hd z hz.2 hz.1).continuousAt.continuousWithinAt
+  · intro z hz
+    rw [Set.diff_empty, Set.mem_diff, Metric.mem_ball, Metric.mem_closedBall] at hz
+    simp only [dist_zero_right, not_le] at hz
+    exact hd z hz.2.le hz.1.le
+
+lemma fourier_bound (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (ρ : ℝ) (hρ : 0 < ρ)
+    (hshift : ∀ k : ℤ, (∮ z in C(0, 1), z ^ (k - 1) * res A i j z) =
+      ∮ z in C(0, ρ), z ^ (k - 1) * res A i j z)
+    (hspec : ∀ z : ℂ, ‖z‖ = ρ → z ∉ spectrum ℂ A) :
+    ∃ C : ℝ, ∀ k : ℤ, ‖fourierRes A k i j‖ ≤ C * ρ ^ k := by
+  have hcont : ContinuousOn (res A i j) (Metric.sphere (0 : ℂ) ρ) := by
+    intro z hz
+    rw [mem_sphere_zero_iff_norm] at hz
+    have hz0 : z ≠ 0 := by intro h; rw [h, norm_zero] at hz; linarith
+    exact (diffAt_res A i j z hz0 (hspec z hz)).continuousAt.continuousWithinAt
+  obtain ⟨C, hC⟩ := (isCompact_sphere (0 : ℂ) ρ).exists_bound_of_continuousOn hcont
+  refine ⟨C, fun k => ?_⟩
+  rw [fourierRes_eq_circle, hshift k, norm_mul]
+  have hb : ∀ z ∈ Metric.sphere (0 : ℂ) ρ, ‖z ^ (k - 1) * res A i j z‖ ≤ ρ ^ (k - 1) * C := by
+    intro z hz
+    rw [norm_mul, norm_zpow]
+    have hz' : ‖z‖ = ρ := by rwa [mem_sphere_zero_iff_norm] at hz
+    rw [hz']
+    exact mul_le_mul_of_nonneg_left (hC z hz) (by positivity)
+  have hI := circleIntegral.norm_integral_le_of_norm_le_const hρ.le hb
+  have hn : ‖(2 * (Real.pi : ℂ) * Complex.I)⁻¹‖ = (2 * Real.pi)⁻¹ := by
+    rw [norm_inv, norm_mul, norm_mul, Complex.norm_I, mul_one, Complex.norm_real,
+      Real.norm_of_nonneg Real.pi_pos.le]
+    norm_num
+  rw [hn]
+  have hpi : 0 < 2 * Real.pi := by positivity
+  calc (2 * Real.pi)⁻¹ * ‖∮ z in C(0, ρ), z ^ (k - 1) * res A i j z‖
+      ≤ (2 * Real.pi)⁻¹ * (2 * Real.pi * ρ * (ρ ^ (k - 1) * C)) :=
+        mul_le_mul_of_nonneg_left hI (by positivity)
+    _ = C * (ρ * ρ ^ (k - 1)) := by field_simp
+    _ = C * ρ ^ k := by
+        rw [← zpow_one_add₀ hρ.ne', add_sub_cancel]
+
+lemma summable_fourier (A : Matrix (Fin N) (Fin N) ℂ) (hA : NoUnitEig A) (i j : Fin N) :
+    Summable (fun k : ℤ => fourierRes A k i j) := by
+  obtain ⟨r, R, hr0, hr1, hR1, hann⟩ := exists_annulus A hA
+  obtain ⟨C₁, hC₁⟩ := fourier_bound A i j r hr0
+    (fun k => circle_shift A i j k r 1 hr0 hr1.le (fun z h1 h2 => hann z h1 (by linarith)))
+    (fun z hz => hann z hz.ge (by linarith))
+  obtain ⟨C₂, hC₂⟩ := fourier_bound A i j R (by linarith)
+    (fun k => (circle_shift A i j k 1 R one_pos hR1.le
+      (fun z h1 h2 => hann z (by linarith) h2)).symm)
+    (fun z hz => hann z (by linarith) hz.le)
+  apply Summable.of_nat_of_neg_add_one
+  · refine Summable.of_norm_bounded ((summable_geometric_of_lt_one hr0.le hr1).mul_left C₁) ?_
+    intro k
+    have := hC₁ k
+    rw [zpow_natCast] at this
+    exact this
+  · have hRi : R⁻¹ < 1 := inv_lt_one_of_one_lt₀ hR1
+    have hRi0 : 0 ≤ R⁻¹ := by positivity
+    refine Summable.of_norm_bounded
+      (((summable_geometric_of_lt_one hRi0 hRi).mul_left (C₂ * R⁻¹))) ?_
+    intro k
+    have := hC₂ (-((k : ℤ) + 1))
+    have e : R ^ (-((k : ℤ) + 1)) = R⁻¹ * R⁻¹ ^ k := by
+      rw [zpow_neg, ← inv_zpow, zpow_add₀ (inv_ne_zero (by linarith)), zpow_natCast, zpow_one]
+      ring
+    rw [e] at this
+    calc ‖fourierRes A (-((k : ℤ) + 1)) i j‖ ≤ C₂ * (R⁻¹ * R⁻¹ ^ k) := this
+      _ = C₂ * R⁻¹ * R⁻¹ ^ k := by ring
+
+
+/-- The resolvent entry along the unit circle. -/
+noncomputable def Fθ (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (θ : ℝ) : ℂ :=
+  ((1 - Complex.exp (-((θ : ℂ) * Complex.I)) • A)⁻¹) i j
+
+lemma Fθ_eq (A : Matrix (Fin N) (Fin N) ℂ) (i j : Fin N) (θ : ℝ) :
+    Fθ A i j θ = res A i j (Complex.exp (θ * Complex.I)) := by
+  simp [Fθ, res, Complex.exp_neg]
+
+lemma cont_Fθ (A : Matrix (Fin N) (Fin N) ℂ) (hA : NoUnitEig A) (i j : Fin N) :
+    Continuous (Fθ A i j) := by
+  have e : Fθ A i j = res A i j ∘ (fun θ : ℝ => Complex.exp (θ * Complex.I)) :=
+    funext (Fθ_eq A i j)
+  rw [e]
+  apply continuous_iff_continuousAt.mpr
+  intro θ
+  apply ContinuousAt.comp
+  · have hn : ‖Complex.exp (θ * Complex.I)‖ = 1 := Complex.norm_exp_ofReal_mul_I θ
+    exact (diffAt_res A i j _ (Complex.exp_ne_zero _) (hA _ hn)).continuousAt
+  · exact (Complex.continuous_exp.comp
+      (Complex.continuous_ofReal.mul continuous_const)).continuousAt
+
+lemma fourier_inv (A : Matrix (Fin N) (Fin N) ℂ) (hA : NoUnitEig A) (i j : Fin N) (θ : ℝ)
+    (hθ : θ ∈ Set.Ico 0 (2 * Real.pi)) :
+    HasSum (fun k : ℤ => fourierRes A k i j * Complex.exp (-(k : ℂ) * θ * Complex.I))
+      (Fθ A i j θ) := by
+  haveI hT : Fact (0 < 2 * Real.pi) := ⟨by positivity⟩
+  have hper : Fθ A i j 0 = Fθ A i j (0 + 2 * Real.pi) := by
+    simp only [Fθ, zero_add]
+    congr 3
+    rw [Complex.ofReal_zero, zero_mul, neg_zero, Complex.exp_zero]
+    have : -((((2 * Real.pi : ℝ)) : ℂ) * Complex.I) = -(2 * Real.pi * Complex.I) := by push_cast; ring
+    rw [this, Complex.exp_neg, Complex.exp_two_pi_mul_I, inv_one]
+  let Fc : C(AddCircle (2 * Real.pi), ℂ) :=
+    ⟨AddCircle.liftIco (2 * Real.pi) 0 (Fθ A i j),
+      AddCircle.liftIco_continuous hper (cont_Fθ A hA i j).continuousOn⟩
+  have hcoef : ∀ n : ℤ, fourierCoeff Fc n = fourierRes A (-n) i j := by
+    intro n
+    have h1 := fourierCoeff_liftIco_eq (T := 2 * Real.pi) (a := 0) (Fθ A i j) n
+    have h2 : fourierCoeff Fc n = fourierCoeff (AddCircle.liftIco (2 * Real.pi) 0 (Fθ A i j)) n := rfl
+    rw [h2, h1, fourierCoeffOn_eq_integral]
+    unfold fourierRes
+    have hint : (∫ x in (0 : ℝ)..0 + 2 * Real.pi,
+        fourier (-n) (x : AddCircle (0 + 2 * Real.pi - 0)) • Fθ A i j x) =
+        ∫ θ in (0 : ℝ)..2 * Real.pi, Complex.exp (((-n : ℤ) : ℂ) * θ * Complex.I) *
+          (1 - Complex.exp (-((θ : ℂ) * Complex.I)) • A)⁻¹ i j := by
+      rw [zero_add]
+      refine intervalIntegral.integral_congr (fun x _ => ?_)
+      simp only [fourier_coe_apply, Fθ, smul_eq_mul]
+      congr 2
+      have hpi : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+      push_cast
+      field_simp
+      ring
+    rw [hint, Complex.real_smul]
+    push_cast
+    ring
+  have hsum : Summable (fourierCoeff Fc) := by
+    have h := (summable_fourier A hA i j).comp_injective neg_injective
+    have e : fourierCoeff Fc = (fun k : ℤ => fourierRes A k i j) ∘ Neg.neg := by
+      funext n
+      simp [hcoef]
+    rw [e]
+    exact h
+  have h := has_pointwise_sum_fourier_series_of_summable hsum (θ : AddCircle (2 * Real.pi))
+  have hval : Fc (θ : AddCircle (2 * Real.pi)) = Fθ A i j θ :=
+    AddCircle.liftIco_coe_apply (a := 0) (p := 2 * Real.pi) (f := Fθ A i j)
+      (by rw [zero_add]; exact hθ)
+  rw [hval] at h
+  rw [← (Equiv.neg ℤ).hasSum_iff] at h
+  convert h using 1
+  funext k
+  simp only [Function.comp, Equiv.neg_apply, hcoef, neg_neg, smul_eq_mul, fourier_coe_apply]
+  congr 1
+  congr 1
+  push_cast
+  have hpi : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+  field_simp
+
+end L10Aux
+
+open L10Aux in
+/-- **Lemma 10** (Aliasing identity; arXiv:2609.40254v1, p. 25). For `A` with no eigenvalue on the
+unit circle (standing in Appendix B.2) and `n ≥ 1`, the discrete Fourier transform (65) of the
+resolvent and its continuous Fourier coefficients (67) satisfy `S_m = Σ_{q ∈ ℤ} C_{m+qn}` (68), the
+series converging (here for every integer `m`; the paper's `m = 0, …, n − 1` are among them). -/
+theorem solution {N : ℕ} (A : Matrix (Fin N) (Fin N) ℂ) (hA : NoUnitEig A) (n : ℕ) (hn : 0 < n)
+    (m : ℤ) :
+    HasSum (fun q : ℤ => fourierRes A (m + q * n)) (dftRes A n m) := by
+  have hω0 : omega n ≠ 0 := Complex.exp_ne_zero _
+  have hprim : IsPrimitiveRoot (omega n) n := Complex.isPrimitiveRoot_exp n hn.ne'
+  have hn0 : (n : ℂ) ≠ 0 := by exact_mod_cast hn.ne'
+  have hnR : (0 : ℝ) < n := by exact_mod_cast hn
+  refine Pi.hasSum.mpr (fun i => Pi.hasSum.mpr (fun j => ?_))
+  set c : ℤ → ℂ := fun k => fourierRes A k i j with hc
+  have hdft : dftRes A n m i j = ∑ j' : Fin n, (n : ℂ)⁻¹ *
+      (omega n ^ ((j' : ℤ) * m) * Fθ A i j (2 * Real.pi * j' / n)) := by
+    unfold dftRes
+    rw [Matrix.smul_apply, Matrix.sum_apply, smul_eq_mul, Finset.mul_sum]
+    refine Finset.sum_congr rfl (fun j' _ => ?_)
+    rw [Matrix.smul_apply, smul_eq_mul]
+    congr 2
+    unfold Fθ omega
+    congr 4
+    rw [← Complex.exp_int_mul]
+    congr 1
+    have hpi : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+    push_cast
+    field_simp
+  have hterm : ∀ j' : Fin n, HasSum (fun k : ℤ => (n : ℂ)⁻¹ * (omega n ^ ((j' : ℤ) * m) *
+      (c k * Complex.exp (-(k : ℂ) * ((2 * Real.pi * j' / n : ℝ) : ℂ) * Complex.I))))
+      ((n : ℂ)⁻¹ * (omega n ^ ((j' : ℤ) * m) * Fθ A i j (2 * Real.pi * j' / n))) := by
+    intro j'
+    have hθ : (2 * Real.pi * j' / n : ℝ) ∈ Set.Ico 0 (2 * Real.pi) := by
+      refine ⟨by positivity, ?_⟩
+      rw [div_lt_iff₀ hnR]
+      have : (j' : ℝ) < n := by exact_mod_cast j'.isLt
+      nlinarith [Real.pi_pos]
+    exact ((fourier_inv A hA i j _ hθ).mul_left _).mul_left _
+  have hsum := hasSum_sum (s := Finset.univ) (fun j' _ => hterm j')
+  rw [← hdft] at hsum
+  have hgeom : ∀ k : ℤ, ∑ j' : Fin n, (n : ℂ)⁻¹ * (omega n ^ ((j' : ℤ) * m) *
+      (c k * Complex.exp (-(k : ℂ) * ((2 * Real.pi * j' / n : ℝ) : ℂ) * Complex.I))) =
+      c k * (if (n : ℤ) ∣ m - k then 1 else 0) := by
+    intro k
+    have he : ∀ j' : Fin n, Complex.exp (-(k : ℂ) * ((2 * Real.pi * j' / n : ℝ) : ℂ) * Complex.I) =
+        omega n ^ (-(k * (j' : ℤ))) := by
+      intro j'
+      unfold omega
+      rw [← Complex.exp_int_mul]
+      congr 1
+      have hpi : (Real.pi : ℂ) ≠ 0 := by exact_mod_cast Real.pi_ne_zero
+      push_cast
+      field_simp
+    have hω : ∀ j' : Fin n, omega n ^ ((j' : ℤ) * m) * omega n ^ (-(k * (j' : ℤ))) =
+        (omega n ^ (m - k)) ^ (j' : ℕ) := by
+      intro j'
+      rw [← zpow_add₀ hω0, ← zpow_natCast, ← zpow_mul]
+      congr 1
+      ring
+    calc ∑ j' : Fin n, (n : ℂ)⁻¹ * (omega n ^ ((j' : ℤ) * m) *
+          (c k * Complex.exp (-(k : ℂ) * ((2 * Real.pi * j' / n : ℝ) : ℂ) * Complex.I)))
+        = c k * ((n : ℂ)⁻¹ * ∑ j' : Fin n, (omega n ^ (m - k)) ^ (j' : ℕ)) := by
+          rw [Finset.mul_sum, Finset.mul_sum]
+          refine Finset.sum_congr rfl (fun j' _ => ?_)
+          rw [he j', ← hω j']
+          ring
+      _ = c k * (if (n : ℤ) ∣ m - k then 1 else 0) := by
+          congr 1
+          rw [Fin.sum_univ_eq_sum_range (fun l => (omega n ^ (m - k)) ^ l) n]
+          split_ifs with hdvd
+          · have h1 : omega n ^ (m - k) = 1 := (hprim.zpow_eq_one_iff_dvd (m - k)).mpr hdvd
+            rw [h1]
+            simp only [one_pow, Finset.sum_const, Finset.card_range, nsmul_eq_mul, mul_one]
+            field_simp
+          · have hne : omega n ^ (m - k) ≠ 1 :=
+              fun h => hdvd ((hprim.zpow_eq_one_iff_dvd (m - k)).mp h)
+            have hpow : (omega n ^ (m - k)) ^ n = 1 := by
+              rw [← zpow_natCast, ← zpow_mul, mul_comm, zpow_mul, zpow_natCast, hprim.pow_eq_one,
+                one_zpow]
+            rw [geom_sum_eq hne, hpow, sub_self, zero_div, mul_zero]
+  simp_rw [hgeom] at hsum
+  have hinj : Function.Injective (fun q : ℤ => m + q * n) := by
+    intro q₁ q₂ h
+    have h' : q₁ * (n : ℤ) = q₂ * n := by simpa using h
+    exact mul_right_cancel₀ (by exact_mod_cast hn.ne') h'
+  rw [← hinj.hasSum_iff] at hsum
+  · convert hsum using 1
+    funext q
+    simp only [Function.comp]
+    rw [if_pos ⟨-q, by ring⟩, mul_one]
+  · intro k hk
+    rw [if_neg, mul_zero]
+    rintro ⟨d, hd⟩
+    apply hk
+    exact ⟨-d, by linarith⟩

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_59.Thm_GlobalTheory_T_uniformizer_exists
 -- name    : GlobalTheory.T.uniformizer_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:35.763487+00:00
 -- url     : https://prove2.me/theorems/4859b9a6-cce4-54d7-b1fb-d7dc539d6374

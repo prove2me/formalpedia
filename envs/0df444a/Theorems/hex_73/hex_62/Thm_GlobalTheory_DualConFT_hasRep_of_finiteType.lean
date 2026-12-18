@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_62.Thm_GlobalTheory_DualConFT_hasRep_of_finiteType
 -- name    : GlobalTheory.DualConFT.hasRep_of_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:32.457187+00:00
 -- url     : https://prove2.me/theorems/736200ad-6544-53af-bf24-fbfddcf7e93f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e9.Thm_DuelingMultiPieces_proposition_5
 -- name    : DuelingMultiPieces.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:44:57.032247+00:00
 -- url     : https://prove2.me/theorems/8fe94f41-995d-5e04-8d1e-b9c8db94de4e

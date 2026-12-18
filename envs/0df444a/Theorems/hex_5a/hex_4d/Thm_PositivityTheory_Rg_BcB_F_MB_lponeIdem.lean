@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_4d.Thm_PositivityTheory_Rg_BcB_F_MB_lponeIdem
 -- name    : PositivityTheory.Rg.BcB.F.MB.lponeIdem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:15:20.38362+00:00
 -- url     : https://prove2.me/theorems/5a4d8c35-dfe2-5ee5-a93e-5db2f301df1b

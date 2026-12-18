@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_0e.Thm_ThermalMPSChain_theorem_6_3
 -- name    : ThermalMPSChain.theorem_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:50:21.011818+00:00
 -- url     : https://prove2.me/theorems/d10e2047-e86c-59a7-951e-61ef7997ed5c

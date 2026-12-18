@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a3.Thm_GlobalTheory_ZarhinFam_nsmul_pull_diag_zCls
 -- name    : GlobalTheory.ZarhinFam.nsmul_pull_diag_zCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:39:09.849821+00:00
 -- url     : https://prove2.me/theorems/9fa3babc-981c-5a8a-8432-ab06b043091f

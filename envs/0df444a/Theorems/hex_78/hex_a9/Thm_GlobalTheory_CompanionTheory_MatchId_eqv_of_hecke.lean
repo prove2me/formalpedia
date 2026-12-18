@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a9.Thm_GlobalTheory_CompanionTheory_MatchId_eqv_of_hecke
 -- name    : GlobalTheory.CompanionTheory.MatchId.eqv_of_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:48.861327+00:00
 -- url     : https://prove2.me/theorems/78a94363-4d50-5ab2-8ae7-c64032ed1d20

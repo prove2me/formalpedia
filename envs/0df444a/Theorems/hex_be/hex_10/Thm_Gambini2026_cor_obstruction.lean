@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_10.Thm_Gambini2026_cor_obstruction
 -- name    : Gambini2026.cor_obstruction
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:26:34.380145+00:00
 -- url     : https://prove2.me/theorems/be1003e6-3008-53ee-ab91-7f9fdc078479

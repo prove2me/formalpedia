@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_9f.Thm_GlobalTheory_CompanionTheory_Ar_HcptFlat_hodgeCpt_pull_smooth
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptFlat.hodgeCpt_pull_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:01:39.3649+00:00
 -- url     : https://prove2.me/theorems/829fd749-7b5c-5bf4-a20a-6547e1cba09b

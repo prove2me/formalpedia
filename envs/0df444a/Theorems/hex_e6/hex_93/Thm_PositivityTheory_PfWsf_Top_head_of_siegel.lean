@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_93.Thm_PositivityTheory_PfWsf_Top_head_of_siegel
 -- name    : PositivityTheory.PfWsf.Top.head_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:02:49.682049+00:00
 -- url     : https://prove2.me/theorems/e69307c7-c783-5e97-b98f-1624ddb83075

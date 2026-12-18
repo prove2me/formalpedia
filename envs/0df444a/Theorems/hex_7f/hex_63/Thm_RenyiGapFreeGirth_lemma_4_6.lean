@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_63.Thm_RenyiGapFreeGirth_lemma_4_6
 -- name    : RenyiGapFreeGirth.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:09.796555+00:00
 -- url     : https://prove2.me/theorems/7f634a7b-df62-5816-8b79-a4b260add7b3

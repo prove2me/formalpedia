@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_1e.Thm_GlobalTheory_T_restrictedArchIntegral_eq_sum_closureIntegrals
 -- name    : GlobalTheory.T.restrictedArchIntegral_eq_sum_closureIntegrals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:28:02.688611+00:00
 -- url     : https://prove2.me/theorems/831e214c-4a2b-5b07-8af4-bf44d497bcaa

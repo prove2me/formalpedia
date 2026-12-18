@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_39.Thm_GlobalTheory_HSApp_nef_big_A
 -- name    : GlobalTheory.HSApp.nef_big_A
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:13:11.822013+00:00
 -- url     : https://prove2.me/theorems/a4398247-1012-57f4-9225-ca4c9ad9fa03

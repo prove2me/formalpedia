@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_66.Thm_CliffStabSim_Update_hook_square_commutes
 -- name    : CliffStabSim.Update.hook_square_commutes
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:30.961659+00:00
 -- url     : https://prove2.me/theorems/1b666844-8fb8-5419-a140-ef6992912104

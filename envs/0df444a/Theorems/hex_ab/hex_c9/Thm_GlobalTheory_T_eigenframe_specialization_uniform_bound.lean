@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c9.Thm_GlobalTheory_T_eigenframe_specialization_uniform_bound
 -- name    : GlobalTheory.T.eigenframe_specialization_uniform_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:37:56.688186+00:00
 -- url     : https://prove2.me/theorems/abc99b2e-766f-5a5d-be7f-845430a490e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_52.Thm_FrictionAuction_theorem_3_5
 -- name    : FrictionAuction.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:29:02.657801+00:00
 -- url     : https://prove2.me/theorems/2752523c-5166-5437-9608-68023d1e1904

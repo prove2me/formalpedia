@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_34.Thm_Gambini2026_hensel_example
 -- name    : Gambini2026.hensel_example
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:28:27.826906+00:00
 -- url     : https://prove2.me/theorems/40348d35-0e53-53da-9505-2ca22a0ecba2

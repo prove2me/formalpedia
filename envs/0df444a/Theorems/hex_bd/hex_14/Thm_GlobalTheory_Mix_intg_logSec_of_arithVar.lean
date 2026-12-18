@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_14.Thm_GlobalTheory_Mix_intg_logSec_of_arithVar
 -- name    : GlobalTheory.Mix.intg_logSec_of_arithVar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:50.661111+00:00
 -- url     : https://prove2.me/theorems/bd14bb73-516d-544b-afff-e098947b4d93

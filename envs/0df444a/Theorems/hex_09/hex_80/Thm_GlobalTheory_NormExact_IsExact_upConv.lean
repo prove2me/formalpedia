@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_80.Thm_GlobalTheory_NormExact_IsExact_upConv
 -- name    : GlobalTheory.NormExact.IsExact.upConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:42:37.778148+00:00
 -- url     : https://prove2.me/theorems/0980e83a-2a83-5a7d-b1dc-dc1a35ea752b

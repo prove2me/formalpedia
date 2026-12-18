@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6e.Thm_SwapSchur_lemma_3
 -- name    : SwapSchur.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:48.752586+00:00
 -- url     : https://prove2.me/theorems/f36ed5b8-d3a8-5cb7-8fb4-7cd64cd30a49

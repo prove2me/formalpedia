@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_5f.Thm_GlobalTheory_CompanionTheory_UnitarySide_s2
 -- name    : GlobalTheory.CompanionTheory.UnitarySide.s2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:43.034357+00:00
 -- url     : https://prove2.me/theorems/0a5fbdb4-a409-5aad-b214-e6f493472b40

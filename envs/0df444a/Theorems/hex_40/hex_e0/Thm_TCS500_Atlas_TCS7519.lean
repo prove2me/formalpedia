@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_e0.Thm_TCS500_Atlas_TCS7519
 -- name    : TCS500.Atlas.TCS7519
--- status  : Open
+-- status  : Disproved
 -- author  : @vasek rozhon
 -- created : 2026-12-08T04:41:07.840125+00:00
 -- url     : https://prove2.me/theorems/40e08d38-daec-5322-910c-38e4789404cc

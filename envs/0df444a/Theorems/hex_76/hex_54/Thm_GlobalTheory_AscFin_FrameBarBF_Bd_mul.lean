@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_54.Thm_GlobalTheory_AscFin_FrameBarBF_Bd_mul
 -- name    : GlobalTheory.AscFin.FrameBarBF.Bd.mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:36.178121+00:00
 -- url     : https://prove2.me/theorems/7654091f-1ba9-53c2-876b-b9f1780474f4

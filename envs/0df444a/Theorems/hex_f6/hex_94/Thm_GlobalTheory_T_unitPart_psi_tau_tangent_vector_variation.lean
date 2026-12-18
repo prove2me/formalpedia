@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_94.Thm_GlobalTheory_T_unitPart_psi_tau_tangent_vector_variation
 -- name    : GlobalTheory.T.unitPart_psi_tau_tangent_vector_variation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:56:41.249203+00:00
 -- url     : https://prove2.me/theorems/f6941cb1-0210-5606-8d4d-afe2a5820a71

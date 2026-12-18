@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_bd.hex_85.Thm_GlobalTheory_TorRef_polExSt_of_siegel_of_fan
+-- name    : GlobalTheory.TorRef.polExSt_of_siegel_of_fan
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-18T02:00:44.165304+00:00
+-- url     : https://prove2.me/theorems/bd857287-fa72-5422-bc4f-b02a488419ad
+-- title:
+--   Tor Ref: pol Ex St of siegel of fan
+-- statement:
+--   The Tor Ref construction uses the pol Ex St of siegel of fan property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PolExStOfPublished.lean#L24-L29
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/IwasawaDecomposition/PolExStOfPublished.lean#L24-L29
+
+import Mathlib
+import Definitions.hex_8d.hex_38.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_BlowPolSt
+import Definitions.hex_5b.hex_d7.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__SiegelToroidalIntegral_e42d91fa8fb07a06
+import Definitions.hex_b6.hex_71.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ToroidalChartsForFan_6a43ab9cb065e27d
+import Definitions.hex_cb.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolynomialSupportHolds
+import Definitions.hex_6b.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationExistsOfComponentsStatement
+import Definitions.hex_d0.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SiegelLocalOfToroidalIntegralStatement
+import Definitions.hex_60.hex_84.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolarizationGlueHoldsStatement
+import Definitions.hex_2a.hex_29.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PhiDivisorIntegralHoldsStatement
+import Definitions.hex_fd.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PhiDivisorOrderHoldsStatement
+import Definitions.hex_b3.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_UniformHoldsStatement
+import Definitions.hex_d1.hex_73.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_RefinementHoldsStatement
+import Definitions.hex_06.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GenericFanOfToroidalChartsStatement
+import Definitions.hex_45.hex_c0.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GenericMapHoldsStatement
+import Definitions.hex_45.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BlowupExistsHoldsStatement
+import Definitions.hex_1f.hex_48.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BlowupOrderHoldsStatement
+import Definitions.hex_33.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_BlowupPolarizationHoldsStatement
+import Definitions.hex_f4.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ConeArcHoldsStatement
+import Definitions.hex_ea.hex_56.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DominationHoldsStatement
+import Definitions.hex_4a.hex_00.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PolExStOfPublished
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.TorRef GlobalTheory.ShFam
+open GlobalTheory GlobalTheory.TorRef
+
+theorem GlobalTheory.TorRef.polExSt_of_siegel_of_fan
+    (hSieg : GlobalTheory.Published.SiegelToroidalIntegral)
+    (hFan : GlobalTheory.Published.ToroidalChartsForFan) : PolExSt := by sorry

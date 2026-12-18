@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_8d.Thm_GlobalTheory_T_matching_split_of
 -- name    : GlobalTheory.T.matching_split_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:03:16.09433+00:00
 -- url     : https://prove2.me/theorems/3a8d95c9-965a-55d4-9322-0298886cb3a7

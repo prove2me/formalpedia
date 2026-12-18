@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_ae.Thm_ModelDimension_generic_frame_root_origin
 -- name    : ModelDimension.generic_frame_root_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:35:34.177378+00:00
 -- url     : https://prove2.me/theorems/00ae3c14-7def-5bde-a769-4fbfb0d766ff

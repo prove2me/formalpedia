@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_00.Thm_OneGateComplexity_lemma_2
 -- name    : OneGateComplexity.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:31.342617+00:00
 -- url     : https://prove2.me/theorems/9f00e7ab-210c-59f5-913e-8eca3dba1194

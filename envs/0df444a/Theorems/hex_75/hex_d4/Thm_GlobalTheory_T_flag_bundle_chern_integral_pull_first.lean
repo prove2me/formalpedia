@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_d4.Thm_GlobalTheory_T_flag_bundle_chern_integral_pull_first
 -- name    : GlobalTheory.T.flag_bundle_chern_integral_pull_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:06.605722+00:00
 -- url     : https://prove2.me/theorems/75d4bdbe-96bf-59bd-abf5-5d8f5bb38908

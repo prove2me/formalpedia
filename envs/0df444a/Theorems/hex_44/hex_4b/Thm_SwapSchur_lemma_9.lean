@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_4b.Thm_SwapSchur_lemma_9
 -- name    : SwapSchur.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:49.047532+00:00
 -- url     : https://prove2.me/theorems/444b870e-40d9-5aac-9ae7-c41c08296ebf

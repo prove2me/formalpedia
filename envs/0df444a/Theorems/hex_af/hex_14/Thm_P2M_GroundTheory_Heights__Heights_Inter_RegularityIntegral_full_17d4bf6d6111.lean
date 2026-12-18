@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_14.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityIntegral_full_17d4bf6d6111
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityIntegral_full_17d4bf6d6111
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:24.850769+00:00
 -- url     : https://prove2.me/theorems/af140060-c943-5953-a9ef-401e2e7f88df

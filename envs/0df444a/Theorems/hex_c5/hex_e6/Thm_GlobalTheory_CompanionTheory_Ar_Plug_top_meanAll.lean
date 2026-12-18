@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e6.Thm_GlobalTheory_CompanionTheory_Ar_Plug_top_meanAll
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.top_meanAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:04:23.051853+00:00
 -- url     : https://prove2.me/theorems/c5e6a734-675f-59f3-b331-2f0a2e81fa58

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_98.Thm_GlobalTheory_CuspBlock_block_bridge
 -- name    : GlobalTheory.CuspBlock.block_bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:23:27.608309+00:00
 -- url     : https://prove2.me/theorems/c3986840-0334-5c5e-86a8-995b930f3803

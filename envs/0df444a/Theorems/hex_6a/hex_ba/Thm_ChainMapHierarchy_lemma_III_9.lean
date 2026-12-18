@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_ba.Thm_ChainMapHierarchy_lemma_III_9
 -- name    : ChainMapHierarchy.lemma_III_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:40:16.950769+00:00
 -- url     : https://prove2.me/theorems/6aba73b5-8b14-50bf-a2af-40ae4e67b7df

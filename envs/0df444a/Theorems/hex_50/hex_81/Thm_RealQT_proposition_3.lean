@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_81.Thm_RealQT_proposition_3
 -- name    : RealQT.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:13.881867+00:00
 -- url     : https://prove2.me/theorems/50817451-f350-55c2-a275-578a54c87217

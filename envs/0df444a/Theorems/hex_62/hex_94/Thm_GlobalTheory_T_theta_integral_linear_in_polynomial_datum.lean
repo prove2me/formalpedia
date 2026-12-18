@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_94.Thm_GlobalTheory_T_theta_integral_linear_in_polynomial_datum
 -- name    : GlobalTheory.T.theta_integral_linear_in_polynomial_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:29.565193+00:00
 -- url     : https://prove2.me/theorems/62940da1-ebd0-5ffc-9d18-adeaad2c90c3

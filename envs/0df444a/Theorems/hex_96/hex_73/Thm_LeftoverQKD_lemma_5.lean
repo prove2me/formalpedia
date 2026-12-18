@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_73.Thm_LeftoverQKD_lemma_5
 -- name    : LeftoverQKD.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:48.305706+00:00
 -- url     : https://prove2.me/theorems/967387ad-409a-5d88-9c45-bdb78d311e3d

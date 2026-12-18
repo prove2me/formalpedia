@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_14.Thm_PositivityTheory_Rg_Sw_Glob_top2
 -- name    : PositivityTheory.Rg.Sw.Glob.top2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:00.235926+00:00
 -- url     : https://prove2.me/theorems/6614fb3e-2a56-52f0-8625-2c8a9d90ada0

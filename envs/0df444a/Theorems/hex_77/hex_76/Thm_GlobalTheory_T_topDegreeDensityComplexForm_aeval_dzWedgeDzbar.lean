@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_76.Thm_GlobalTheory_T_topDegreeDensityComplexForm_aeval_dzWedgeDzbar
 -- name    : GlobalTheory.T.topDegreeDensityComplexForm_aeval_dzWedgeDzbar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:19:45.161642+00:00
 -- url     : https://prove2.me/theorems/77764034-f7e2-5ac6-aa67-e35e32f9f226

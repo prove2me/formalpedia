@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_95.Thm_RenyiGapFreeGirth_proposition_4_1
 -- name    : RenyiGapFreeGirth.proposition_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:35.503025+00:00
 -- url     : https://prove2.me/theorems/089506a7-b404-5906-b7b3-c07baadc9fd5

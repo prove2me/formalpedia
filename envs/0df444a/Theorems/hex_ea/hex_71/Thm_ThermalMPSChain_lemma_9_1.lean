@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_71.Thm_ThermalMPSChain_lemma_9_1
 -- name    : ThermalMPSChain.lemma_9_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:52:18.187867+00:00
 -- url     : https://prove2.me/theorems/ea71edcd-9101-513d-9be4-4b079e296a21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_30.Thm_GlobalTheory_RealSep_exists_read
 -- name    : GlobalTheory.RealSep.exists_read
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:15.91491+00:00
 -- url     : https://prove2.me/theorems/3930290d-a225-5588-97c1-3cbc17fed856

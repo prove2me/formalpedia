@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3f.Thm_GlobalTheory_CompanionTheory_Relay_good_origin_intersection_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.good_origin_intersection_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:08:53.19893+00:00
 -- url     : https://prove2.me/theorems/5f3fe9ed-e700-5797-a675-b8871770dcd3

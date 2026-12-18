@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_16.Thm_GlobalTheory_CharXFB_HeisenbergPairBadPlaces_traceCharacter_trivial_heisenbergPair_at_badPlaces
 -- name    : GlobalTheory.CharXFB.HeisenbergPairBadPlaces.traceCharacter_trivial_heisenbergPair_at_badPlaces
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:01:20.315146+00:00
 -- url     : https://prove2.me/theorems/4a164e23-51ab-5363-9573-fb092ad13deb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_84.Thm_NLTMGauged_lemma_7
 -- name    : NLTMGauged.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:19.933545+00:00
 -- url     : https://prove2.me/theorems/86842b56-9109-5341-8491-fae69dc2c3ca

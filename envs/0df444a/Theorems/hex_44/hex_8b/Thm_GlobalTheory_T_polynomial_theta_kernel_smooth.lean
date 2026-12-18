@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_8b.Thm_GlobalTheory_T_polynomial_theta_kernel_smooth
 -- name    : GlobalTheory.T.polynomial_theta_kernel_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:14.63239+00:00
 -- url     : https://prove2.me/theorems/448b615e-fe49-5cef-8b74-e8434d2a2b3d

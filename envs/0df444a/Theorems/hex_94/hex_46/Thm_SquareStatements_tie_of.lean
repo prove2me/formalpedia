@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_46.Thm_SquareStatements_tie_of
 -- name    : SquareStatements.tie_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:44.289949+00:00
 -- url     : https://prove2.me/theorems/9446e2b7-746a-5b10-bd14-426737cff2da

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_13.Thm_GlobalTheory_T_cusp_form_good_birational_bound
 -- name    : GlobalTheory.T.cusp_form_good_birational_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:24.925311+00:00
 -- url     : https://prove2.me/theorems/b513e2f0-d105-5f01-a79d-a3474fd8975a

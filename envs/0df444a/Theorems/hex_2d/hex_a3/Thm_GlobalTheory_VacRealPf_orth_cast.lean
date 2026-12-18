@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_a3.Thm_GlobalTheory_VacRealPf_orth_cast
 -- name    : GlobalTheory.VacRealPf.orth_cast
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:49.15449+00:00
 -- url     : https://prove2.me/theorems/2da3f2cb-c6b2-5f3f-bcf3-90c9dcbdf8ba

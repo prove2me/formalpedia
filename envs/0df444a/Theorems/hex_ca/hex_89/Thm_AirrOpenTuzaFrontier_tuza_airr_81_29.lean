@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_89.Thm_AirrOpenTuzaFrontier_tuza_airr_81_29
 -- name    : AirrOpenTuzaFrontier.tuza_airr_81_29
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-14T06:19:40.675141+00:00
 -- url     : https://prove2.me/theorems/ca89fad3-f7f9-5055-a316-7a8589822ff4

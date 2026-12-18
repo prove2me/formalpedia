@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_2a.Thm_GlobalTheory_ThK_MidJacGlobal_exists_intertwiners
 -- name    : GlobalTheory.ThK.MidJacGlobal.exists_intertwiners
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:52.286733+00:00
 -- url     : https://prove2.me/theorems/e22a1739-9b01-5cd9-8dd2-9f4df721d982

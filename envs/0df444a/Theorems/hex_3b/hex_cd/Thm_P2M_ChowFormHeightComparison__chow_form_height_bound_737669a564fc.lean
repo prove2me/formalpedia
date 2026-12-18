@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_cd.Thm_P2M_ChowFormHeightComparison__chow_form_height_bound_737669a564fc
 -- name    : P2M_ChowFormHeightComparison__chow_form_height_bound_737669a564fc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:38:57.457081+00:00
 -- url     : https://prove2.me/theorems/3bcdce6f-53c6-50e9-a19c-de249f3fe9d6

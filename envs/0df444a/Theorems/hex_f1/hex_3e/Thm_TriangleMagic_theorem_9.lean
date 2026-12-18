@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_3e.Thm_TriangleMagic_theorem_9
 -- name    : TriangleMagic.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:21.132249+00:00
 -- url     : https://prove2.me/theorems/f13ea3ab-2d33-593e-936b-2c9f074dc180

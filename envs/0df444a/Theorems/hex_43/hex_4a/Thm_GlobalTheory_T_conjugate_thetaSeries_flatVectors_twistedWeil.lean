@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_4a.Thm_GlobalTheory_T_conjugate_thetaSeries_flatVectors_twistedWeil
 -- name    : GlobalTheory.T.conjugate_thetaSeries_flatVectors_twistedWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:20:12.367889+00:00
 -- url     : https://prove2.me/theorems/434a71b1-ea26-5ddb-9e6b-6881c64dd0bd

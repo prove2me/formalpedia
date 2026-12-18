@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_08.Thm_TCS500_Atlas_TCS7290
 -- name    : TCS500.Atlas.TCS7290
--- status  : Open
+-- status  : Proved
 -- author  : @vasek rozhon
 -- created : 2026-12-08T04:50:03.926888+00:00
 -- url     : https://prove2.me/theorems/6b08115f-80b8-558f-991c-1b53cd753e0b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_42.Thm_SuperaddPerm_theorem_3_4
 -- name    : SuperaddPerm.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:36:07.083657+00:00
 -- url     : https://prove2.me/theorems/4d428b9a-a474-5cc1-afb8-ea985d6dc0a3

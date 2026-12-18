@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_2e.Thm_GlobalTheory_T_exists_class_torsionPoint_localScheme
 -- name    : GlobalTheory.T.exists_class_torsionPoint_localScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:09:47.881607+00:00
 -- url     : https://prove2.me/theorems/fe2e2e53-5286-57c7-a724-1998d6a06918

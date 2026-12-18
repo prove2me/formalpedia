@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3c.Thm_GlobalTheory_CompanionTheory_FUMulPf_wexp_anti
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.wexp_anti
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:32:22.741417+00:00
 -- url     : https://prove2.me/theorems/e13c6306-5c8b-539f-bc72-68c564205bc6

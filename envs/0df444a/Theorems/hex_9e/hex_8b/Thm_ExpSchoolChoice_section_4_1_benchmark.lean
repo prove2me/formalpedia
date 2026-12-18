@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8b.Thm_ExpSchoolChoice_section_4_1_benchmark
 -- name    : ExpSchoolChoice.section_4_1_benchmark
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:21:55.854305+00:00
 -- url     : https://prove2.me/theorems/9e8b14ec-21f6-5e90-b858-0f5825ae54e0

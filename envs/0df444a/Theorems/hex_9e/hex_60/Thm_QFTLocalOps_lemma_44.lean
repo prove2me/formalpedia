@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_60.Thm_QFTLocalOps_lemma_44
 -- name    : QFTLocalOps.lemma_44
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:43.333658+00:00
 -- url     : https://prove2.me/theorems/9e608502-ff7f-545d-9967-6aea54304452

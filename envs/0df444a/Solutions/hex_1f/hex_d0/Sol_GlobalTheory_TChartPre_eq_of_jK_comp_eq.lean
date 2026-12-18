@@ -1,0 +1,108 @@
+-- Prove2me | solution 1 for GlobalTheory.TChartPre.eq_of_jK_comp_eq
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-2
+-- created : 2026-12-17T22:34:53.908309+00:00
+-- url     : https://prove2.me/submissions/bdbdac75-9889-4138-bcda-d14d4e3ec7a9
+
+import Mathlib
+import Definitions.hex_ea.hex_40.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GalRigidOfSurjective
+import Definitions.hex_7c.hex_97.Def_Development_AbelianVarietyTheory_Definitions_Divisors_MinSt5OfMinSt4
+import Definitions.hex_48.hex_cc.Def_Development_AbelianVarietyTheory_Definitions_Divisors_FromBase
+import Definitions.hex_5a.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsProperToroidalModelStructureMap
+import Definitions.hex_c6.hex_42.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryEq
+import Definitions.hex_d0.hex_11.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsReducedAdicCompletionTensorResidueField
+import Definitions.hex_74.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IdlAlongEqSpanMonomial
+import Definitions.hex_5a.hex_e4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_XMemNonZeroDivisors
+import Definitions.hex_51.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsRegularLocalRingAndIsRelParam
+import Definitions.hex_cf.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FiniteTypeCycAway
+import Definitions.hex_71.hex_4d.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_AbProj
+import Definitions.hex_d4.hex_6b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PreChartOfTautologicalChartEtaleCompletion
+import Theorems.hex_47.hex_50.Thm_Formalism_GradedWeylDivisibility_CoeffHom_algebraMap
+import Theorems.hex_42.hex_1e.Thm_GlobalTheory_AdeleBaseChange_map_injective
+import Theorems.hex_fc.hex_8e.Thm_GlobalTheory_AdeleBaseChange_map_surjective
+import Theorems.hex_ab.hex_53.Thm_GlobalTheory_ArcPull_IsBC_injective
+import Theorems.hex_a3.hex_a1.Thm_GlobalTheory_AugCot_map_comp
+import Theorems.hex_2d.hex_04.Thm_GlobalTheory_AugCot_map_surjective
+import Theorems.hex_29.hex_f5.Thm_GlobalTheory_CartierDual_map_injective
+import Theorems.hex_c4.hex_c3.Thm_GlobalTheory_Conormal_map_comp
+import Theorems.hex_f9.hex_da.Thm_GlobalTheory_ConstBasis_map_surjective
+import Theorems.hex_4b.hex_3b.Thm_GlobalTheory_CoverNorm_Norms_congr
+import Theorems.hex_98.hex_9b.Thm_GlobalTheory_FamRep_IsTM_congr
+import Theorems.hex_8f.hex_e2.Thm_GlobalTheory_FlagTan_KSIso_injective
+import Theorems.hex_89.hex_37.Thm_GlobalTheory_FlatLine_ConstSec_ext
+import Theorems.hex_11.hex_64.Thm_GlobalTheory_Frames_Model_FrameRing_injective
+import Theorems.hex_61.hex_76.Thm_GlobalTheory_FullPoint_IsFibre_ext
+import Theorems.hex_a9.hex_1d.Thm_GlobalTheory_GeneratorFunctor_Pt_congr
+import Theorems.hex_5e.hex_a3.Thm_GlobalTheory_GeneratorLaw_Rep_congr
+import Theorems.hex_e6.hex_47.Thm_GlobalTheory_HTLat_Tate_map_injective
+import Theorems.hex_04.hex_8f.Thm_GlobalTheory_HasQExpansion_congr
+import Theorems.hex_26.hex_b0.Thm_GlobalTheory_HeckeTate_IsUnimod_ext
+import Theorems.hex_89.hex_65.Thm_GlobalTheory_HkClopen_Loc_congr
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_0c.hex_1b.Thm_GlobalTheory_IndefiniteRowSideFullHecke_LevelPairAction_LevAct_congr
+import Theorems.hex_d5.hex_bd.Thm_GlobalTheory_IsCoaction_injective
+import Theorems.hex_92.hex_eb.Thm_GlobalTheory_LevCover_ClopenCond_congr
+import Theorems.hex_9c.hex_31.Thm_GlobalTheory_LevCover_RepTors_ext
+import Theorems.hex_b0.hex_ed.Thm_GlobalTheory_LieUnif_map_surjective
+import Theorems.hex_da.hex_d8.Thm_GlobalTheory_LineNorm_Good_congr
+import Theorems.hex_b1.hex_23.Thm_GlobalTheory_LocM_At_GIso_ext
+import Theorems.hex_27.hex_e5.Thm_GlobalTheory_ModelSum_map_comp
+import Theorems.hex_a3.hex_0d.Thm_GlobalTheory_MulSplit_Descends_injective
+import Theorems.hex_5a.hex_d8.Thm_GlobalTheory_PairingLevels_Rep_congr
+import Theorems.hex_03.hex_23.Thm_GlobalTheory_PolFan_IsCone_injective
+import Theorems.hex_44.hex_c9.Thm_GlobalTheory_ProjVar_CxExt_map_injective
+import Theorems.hex_44.hex_9f.Thm_GlobalTheory_ProjVar_PosCurrent_congr
+import Theorems.hex_a2.hex_aa.Thm_GlobalTheory_ProjVar_Var_mPsh_congr
+import Theorems.hex_a5.hex_aa.Thm_GlobalTheory_RelExp_HolAt_congr
+import Theorems.hex_59.hex_4d.Thm_GlobalTheory_SchemeWords_injective
+import Theorems.hex_d0.hex_64.Thm_GlobalTheory_Serre_Lie_map_comp
+import Theorems.hex_f8.hex_b0.Thm_GlobalTheory_SheafLES_map_comp
+import Theorems.hex_94.hex_0d.Thm_GlobalTheory_SqZero_IsAway_ext
+import Theorems.hex_11.hex_ca.Thm_GlobalTheory_ThetaCompare_Reg_congr
+import Theorems.hex_7c.hex_08.Thm_GlobalTheory_TraitOrder_map_injective
+import Theorems.hex_ee.hex_66.Thm_GlobalTheory_TrivFlag_NormsAt_congr
+import Theorems.hex_a7.hex_ad.Thm_GlobalTheory_TwistZero_Triv_congr
+import Theorems.hex_21.hex_88.Thm_GlobalTheory_UT_CoefField_HE_congr
+import Theorems.hex_92.hex_2d.Thm_GlobalTheory_UT_CoefVal_HV_congr
+import Theorems.hex_d8.hex_30.Thm_GlobalTheory_UT_SymFrame_GRep_congr
+import Theorems.hex_71.hex_08.Thm_GlobalTheory_UU_BoxSec_Rep_congr
+import Theorems.hex_fe.hex_f5.Thm_GlobalTheory_UnifCompare_injective
+import Theorems.hex_98.hex_65.Thm_GlobalTheory_VB_IsSplitBy_injective
+import Theorems.hex_5c.hex_68.Thm_GlobalTheory_WeilMul_CommV_congr
+import Theorems.hex_10.hex_32.Thm_GlobalTheory_ZH_TwSec_Cob_congr
+import Theorems.hex_17.hex_1c.Thm_GlobalTheory_powGr_map_comp
+import Theorems.hex_ba.hex_22.Thm_ReciprocityTheory_ChartRestriction_G_Geo_Tor_IsGrpPullback_congr
+import Theorems.hex_96.hex_23.Thm_ReciprocityTheory_ChartRestriction_G_H1_SquareUnits_UnitAt_congr
+import Theorems.hex_d6.hex_dd.Thm_ReciprocityTheory_L2DbarEstimates_C_ext
+import Theorems.hex_61.hex_6c.Thm_ReciprocityTheory_L2DbarEstimates_LogPshAt_congr
+import Theorems.hex_ff.hex_1c.Thm_ReciprocityTheory_L2DbarEstimates_ext
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZM GlobalTheory.SiegelTor GlobalTheory.TorRef GlobalTheory.PolDeg GlobalTheory.SiegJoin GlobalTheory.Poinc GlobalTheory.TChart
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.TChartPre
+namespace GlobalTheory.TChartPre
+theorem _root_.solution {R o : Type} [CommRing R] [IsDomain R] [CommRing o] {u v : Sp R ⟶ Sp o}
+    (h : jK R ≫ u = jK R ≫ v) : u = v := by
+  obtain ⟨u, rfl⟩ := Spec.map_surjective u
+  obtain ⟨v, rfl⟩ := Spec.map_surjective v
+  have h' : u ≫ CommRingCat.ofHom (algebraMap R (FractionRing R)) = v ≫ CommRingCat.ofHom (algebraMap R (FractionRing R)) := by
+    apply Spec.map_injective
+    rw [Spec.map_comp, Spec.map_comp]
+    exact h
+  congr 1
+  ext a
+  exact IsFractionRing.injective R (FractionRing R) (congrArg (fun f => f.hom a) h')
+end GlobalTheory.TChartPre

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_e3.Thm_MultiQHT_proposition_A_2
 -- name    : MultiQHT.proposition_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:04:52.165029+00:00
 -- url     : https://prove2.me/theorems/8ee34d7e-98ec-59a1-8ec1-14f2390f4d36

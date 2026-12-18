@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_d0.Thm_GlobalTheory_T_isClosedImmersion_splitTorus_into_torusExtension
 -- name    : GlobalTheory.T.isClosedImmersion_splitTorus_into_torusExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:17.388345+00:00
 -- url     : https://prove2.me/theorems/6cd07863-6fc0-5a84-9e24-723c8c32848f

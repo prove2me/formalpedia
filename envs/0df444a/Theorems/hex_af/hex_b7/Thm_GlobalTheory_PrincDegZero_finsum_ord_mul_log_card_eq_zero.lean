@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_b7.Thm_GlobalTheory_PrincDegZero_finsum_ord_mul_log_card_eq_zero
 -- name    : GlobalTheory.PrincDegZero.finsum_ord_mul_log_card_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:44.899579+00:00
 -- url     : https://prove2.me/theorems/afb76b8c-3717-557a-b83b-ee93cbca9eaf

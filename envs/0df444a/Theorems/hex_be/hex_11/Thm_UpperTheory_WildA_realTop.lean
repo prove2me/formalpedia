@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_11.Thm_UpperTheory_WildA_realTop
 -- name    : UpperTheory.WildA.realTop
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:30.666195+00:00
 -- url     : https://prove2.me/theorems/be115f85-f474-5e3a-a0f7-22118a30200d

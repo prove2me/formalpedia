@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_5f.Thm_GlobalTheory_T_exists_cech_kodairaSpencer_class_abelianTriple
 -- name    : GlobalTheory.T.exists_cech_kodairaSpencer_class_abelianTriple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:34:16.348714+00:00
 -- url     : https://prove2.me/theorems/d65fe565-ae32-5ea8-8ffe-ff6f6b6acae2

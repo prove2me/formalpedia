@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_11.Thm_GlobalTheory_ShFam_Horiz_rdU_eq_horizGen
 -- name    : GlobalTheory.ShFam.Horiz.rdU_eq_horizGen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:42.687044+00:00
 -- url     : https://prove2.me/theorems/b411453c-0e7e-5538-809f-6e47c25fcb89

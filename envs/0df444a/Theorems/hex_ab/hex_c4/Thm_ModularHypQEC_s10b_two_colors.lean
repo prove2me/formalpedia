@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c4.Thm_ModularHypQEC_s10b_two_colors
 -- name    : ModularHypQEC.s10b_two_colors
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:42.154568+00:00
 -- url     : https://prove2.me/theorems/abc44068-826b-51c1-ba0b-54127c70349c

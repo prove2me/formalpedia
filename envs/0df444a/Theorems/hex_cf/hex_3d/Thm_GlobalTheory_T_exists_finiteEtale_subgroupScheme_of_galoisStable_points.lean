@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_3d.Thm_GlobalTheory_T_exists_finiteEtale_subgroupScheme_of_galoisStable_points
 -- name    : GlobalTheory.T.exists_finiteEtale_subgroupScheme_of_galoisStable_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:14:50.953928+00:00
 -- url     : https://prove2.me/theorems/cf3d2efe-e4d4-5321-8cb8-25b96214c557

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_45.Thm_GlobalTheory_T_polynomial_theta_kernel_continuous
 -- name    : GlobalTheory.T.polynomial_theta_kernel_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:51:37.41248+00:00
 -- url     : https://prove2.me/theorems/36456ba8-8c3c-5600-b443-148641511df3

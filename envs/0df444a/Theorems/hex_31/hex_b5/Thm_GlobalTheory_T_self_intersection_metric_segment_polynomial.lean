@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_b5.Thm_GlobalTheory_T_self_intersection_metric_segment_polynomial
 -- name    : GlobalTheory.T.self_intersection_metric_segment_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:43.187778+00:00
 -- url     : https://prove2.me/theorems/31b542d0-c345-57b4-8f0e-c44ef5b674ba

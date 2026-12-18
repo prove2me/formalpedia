@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_84.Thm_PositivityTheory_UnitarySelfGeneration_lattice_stalk_dvr_twisted_models
 -- name    : PositivityTheory.UnitarySelfGeneration.lattice_stalk_dvr_twisted_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:11.263363+00:00
 -- url     : https://prove2.me/theorems/0884aeed-ebca-5c96-8a8b-67328390ab8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_32.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_smVec_sum
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.smVec_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:58.96648+00:00
 -- url     : https://prove2.me/theorems/78325d07-ebbd-5d5f-a839-7ef55337d6fa

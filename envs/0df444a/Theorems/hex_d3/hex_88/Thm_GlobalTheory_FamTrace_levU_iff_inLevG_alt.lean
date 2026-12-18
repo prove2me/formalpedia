@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_88.Thm_GlobalTheory_FamTrace_levU_iff_inLevG_alt
 -- name    : GlobalTheory.FamTrace.levU_iff_inLevG_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:09:08.67071+00:00
 -- url     : https://prove2.me/theorems/d38850f5-2d6a-51b0-990b-743ec73abe9d

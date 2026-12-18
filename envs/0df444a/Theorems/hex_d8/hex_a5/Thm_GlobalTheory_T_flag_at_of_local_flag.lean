@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a5.Thm_GlobalTheory_T_flag_at_of_local_flag
 -- name    : GlobalTheory.T.flag_at_of_local_flag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:37:32.876729+00:00
 -- url     : https://prove2.me/theorems/d8a50360-dfad-5578-834b-5ec15868adac

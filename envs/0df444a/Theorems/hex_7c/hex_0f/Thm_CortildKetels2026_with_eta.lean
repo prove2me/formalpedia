@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_0f.Thm_CortildKetels2026_with_eta
 -- name    : CortildKetels2026.with_eta
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T08:20:42.989279+00:00
 -- url     : https://prove2.me/theorems/7c0fa582-83eb-5044-97d2-8728d35ac0e1

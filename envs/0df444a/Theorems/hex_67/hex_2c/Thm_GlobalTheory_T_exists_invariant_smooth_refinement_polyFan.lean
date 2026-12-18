@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_2c.Thm_GlobalTheory_T_exists_invariant_smooth_refinement_polyFan
 -- name    : GlobalTheory.T.exists_invariant_smooth_refinement_polyFan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:13.276588+00:00
 -- url     : https://prove2.me/theorems/672c1ab3-22c0-5dc6-89df-7e6dcdeef100

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_e8.Thm_NoLowDegTest_theorem_3_7
 -- name    : NoLowDegTest.theorem_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:47:51.25594+00:00
 -- url     : https://prove2.me/theorems/27e8380d-e1f9-5e84-ab14-a09280da2a1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_96.Thm_GlobalTheory_CochGram_gram_lower_bound
 -- name    : GlobalTheory.CochGram.gram_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:32:44.141751+00:00
 -- url     : https://prove2.me/theorems/3e96d122-6195-5035-9390-12725853517b

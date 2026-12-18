@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_89.Thm_GlobalTheory_T_binomial_flag_dimension_degree_bound
 -- name    : GlobalTheory.T.binomial_flag_dimension_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:25:45.614786+00:00
 -- url     : https://prove2.me/theorems/d789325a-2b98-5a0e-a3ad-d3d6cac852c7

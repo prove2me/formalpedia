@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_1d.Thm_P2M_FubiniStudyChowHeightFormula__fubiniStudy_chowHeight_formula_cd69164bf3fe
 -- name    : P2M_FubiniStudyChowHeightFormula__fubiniStudy_chowHeight_formula_cd69164bf3fe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:27.471503+00:00
 -- url     : https://prove2.me/theorems/ad1d226b-a24c-550a-83fd-9862b8926b84

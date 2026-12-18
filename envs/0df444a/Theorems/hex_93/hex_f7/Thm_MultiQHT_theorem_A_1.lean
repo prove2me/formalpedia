@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f7.Thm_MultiQHT_theorem_A_1
 -- name    : MultiQHT.theorem_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:04:56.229567+00:00
 -- url     : https://prove2.me/theorems/93f7e080-2386-5e26-aa88-30767e0cd16e

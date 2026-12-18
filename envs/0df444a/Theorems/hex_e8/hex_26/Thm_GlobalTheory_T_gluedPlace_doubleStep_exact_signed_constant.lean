@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_26.Thm_GlobalTheory_T_gluedPlace_doubleStep_exact_signed_constant
 -- name    : GlobalTheory.T.gluedPlace_doubleStep_exact_signed_constant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:19.823599+00:00
 -- url     : https://prove2.me/theorems/e8263749-a197-542a-b8d6-79ccd580dcfb

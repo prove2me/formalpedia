@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_43.Thm_AgainstProb_lemma_C_13
 -- name    : AgainstProb.lemma_C_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:20.106888+00:00
 -- url     : https://prove2.me/theorems/f1438474-8487-5caf-bfc4-5285b8b731d1

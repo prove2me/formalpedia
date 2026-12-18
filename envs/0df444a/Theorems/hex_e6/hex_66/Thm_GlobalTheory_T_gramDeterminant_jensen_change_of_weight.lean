@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_66.Thm_GlobalTheory_T_gramDeterminant_jensen_change_of_weight
 -- name    : GlobalTheory.T.gramDeterminant_jensen_change_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:50:32.170346+00:00
 -- url     : https://prove2.me/theorems/e6667530-9329-5118-a6da-63b33a13d1cc

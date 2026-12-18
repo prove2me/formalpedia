@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_39.Thm_GlobalTheory_FlatSplit_flat_alt
 -- name    : GlobalTheory.FlatSplit.flat_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:59:17.278485+00:00
 -- url     : https://prove2.me/theorems/7539caf6-6468-52f2-bf91-933db4c2fb3a

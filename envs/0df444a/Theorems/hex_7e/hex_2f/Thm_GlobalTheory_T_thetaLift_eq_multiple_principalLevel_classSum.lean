@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2f.Thm_GlobalTheory_T_thetaLift_eq_multiple_principalLevel_classSum
 -- name    : GlobalTheory.T.thetaLift_eq_multiple_principalLevel_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:36.296411+00:00
 -- url     : https://prove2.me/theorems/7e2fb9f6-26e0-5297-8269-dfd958dca8e2

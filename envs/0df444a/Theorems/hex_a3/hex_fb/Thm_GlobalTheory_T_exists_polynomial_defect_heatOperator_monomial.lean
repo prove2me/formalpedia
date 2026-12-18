@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_fb.Thm_GlobalTheory_T_exists_polynomial_defect_heatOperator_monomial
 -- name    : GlobalTheory.T.exists_polynomial_defect_heatOperator_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:04.703476+00:00
 -- url     : https://prove2.me/theorems/a3fb677a-24a0-5033-a186-f83ce90a42be

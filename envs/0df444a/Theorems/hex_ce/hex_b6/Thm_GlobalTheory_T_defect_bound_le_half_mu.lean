@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b6.Thm_GlobalTheory_T_defect_bound_le_half_mu
 -- name    : GlobalTheory.T.defect_bound_le_half_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:46:17.32178+00:00
 -- url     : https://prove2.me/theorems/ceb696dd-606b-5a7e-9199-dce2d8096c92

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_dc.Thm_GlobalTheory_T_lattice_sections_height_bound
 -- name    : GlobalTheory.T.lattice_sections_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:38.922157+00:00
 -- url     : https://prove2.me/theorems/05dcb149-f468-5a0b-8a61-6f1c6ede940a

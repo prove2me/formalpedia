@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b5.Thm_GlobalTheory_T_config_b_stabilizer_theta
 -- name    : GlobalTheory.T.config_b_stabilizer_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:44:37.462136+00:00
 -- url     : https://prove2.me/theorems/9fb573dd-a8cb-5f31-9b51-6b84875cb1d5

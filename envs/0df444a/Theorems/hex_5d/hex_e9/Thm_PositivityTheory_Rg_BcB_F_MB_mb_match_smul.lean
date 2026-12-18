@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_e9.Thm_PositivityTheory_Rg_BcB_F_MB_mb_match_smul
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_match_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:27:02.088792+00:00
 -- url     : https://prove2.me/theorems/5de9fed1-9e25-5ea7-884b-f20d2ffe9803

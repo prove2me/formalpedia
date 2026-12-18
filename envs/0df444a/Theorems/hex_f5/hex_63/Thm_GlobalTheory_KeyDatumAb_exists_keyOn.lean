@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_63.Thm_GlobalTheory_KeyDatumAb_exists_keyOn
 -- name    : GlobalTheory.KeyDatumAb.exists_keyOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:43.836485+00:00
 -- url     : https://prove2.me/theorems/f563d498-f993-5f5d-a3d2-3b59c5c1f0f4

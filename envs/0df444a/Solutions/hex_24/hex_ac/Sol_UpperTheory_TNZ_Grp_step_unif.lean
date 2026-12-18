@@ -1,0 +1,55 @@
+-- Prove2me | solution 1 for UpperTheory.TNZ.Grp.step_unif
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-18T10:51:18.612054+00:00
+-- url     : https://prove2.me/submissions/745923b0-dc02-4d99-95d6-1c2b73adc942
+
+import Definitions.hex_99.hex_66.Def_PositivityTheory_AutomorphicForms_PublishedInputs_NonzeroTypes_NonzeroLeviEigenvectorExists
+import Definitions.hex_74.hex_70.Def_P2M_Def_PositivityTheory_AutomorphicForms_PublishedInputs_NonzeroTypes_Uniformizer__b26d8868feb98403
+import Theorems.hex_1f.hex_d1.Thm_P2M_UpperTheory_TNZ_Grp_Uniformizer__algebraMap_ne_zero_d59da8c0bffd
+import Theorems.hex_cc.hex_58.Thm_Formalism_DivisionValues_SemilocalBasisHermitianTwistDivisors_algebraMap_ne_zero
+import Theorems.hex_25.hex_bf.Thm_Formalism_HermitianLattices_Ext_L3_HU_IsUnif0_ne_zero
+import Theorems.hex_17.hex_1c.Thm_Formalism_L2_Col_BasePi_ne_zero
+import Theorems.hex_d7.hex_ee.Thm_Formalism_L2_GlobalTheoryTheory_LocalLatticeBases_LocB_algebraMap_ne_zero
+import Theorems.hex_fd.hex_85.Thm_Formalism_L2_SG_Pf_OrthogonalComplementGenusMass_algebraMap_ne_zero
+import Theorems.hex_50.hex_bb.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_Rep_ne_zero
+import Theorems.hex_de.hex_ec.Thm_Formalism_MainNotions_FormalGroupSystem_Pf_vEqK_ne_zero
+import Theorems.hex_58.hex_a0.Thm_Formalism_MainNotions_G_HEv_ne_zero
+import Theorems.hex_f0.hex_89.Thm_GlobalTheory_AddLaw_Represents_ne_zero
+import Theorems.hex_f1.hex_00.Thm_GlobalTheory_ArcPts_GenPts_LevelPt_ne_zero
+import Theorems.hex_65.hex_5f.Thm_GlobalTheory_Cartier_IsRegularFn_ne_zero
+import Theorems.hex_1f.hex_30.Thm_GlobalTheory_ChowHt_IsChowFormCycle_ne_zero
+import Theorems.hex_f2.hex_99.Thm_GlobalTheory_Ex_OneGen_UnivBasis_ne_zero
+import Theorems.hex_17.hex_3f.Thm_GlobalTheory_FamFree_IsSecBasis_ne_zero
+import Theorems.hex_32.hex_b3.Thm_GlobalTheory_FinWeil_IsHeis_ne_zero
+import Theorems.hex_c0.hex_f8.Thm_GlobalTheory_Glob_ExtraTie_ne_zero
+import Theorems.hex_f6.hex_73.Thm_GlobalTheory_IndefiniteRowSideFullHecke_CharacterValuation_UnitAt_ne_zero
+import Theorems.hex_18.hex_69.Thm_GlobalTheory_IndefiniteRowSideFullHecke_ClassZetaValuationBounds_ToricDenominatorLevel_exact
+import Theorems.hex_b7.hex_49.Thm_GlobalTheory_KeyRoot_IsValAt_ne_zero
+import Theorems.hex_b9.hex_f6.Thm_GlobalTheory_LFun_Converges_ne_zero
+import Theorems.hex_92.hex_4d.Thm_GlobalTheory_LFun_IsParamVec_ne_zero
+import Theorems.hex_a0.hex_69.Thm_GlobalTheory_LatBasisAt_algebraMap_ne_zero
+import Theorems.hex_66.hex_5d.Thm_GlobalTheory_LocSplit_exists_irreducible
+import Theorems.hex_88.hex_cf.Thm_GlobalTheory_TameQuot_IsUnifRoot_ne_zero
+import Theorems.hex_61.hex_61.Thm_GlobalTheory_ThetaFn_HasAnConst_ne_zero
+import Theorems.hex_ba.hex_29.Thm_ReciprocityTheory_PGsh_L2_SecondCohomologyLattice_algebraMap_ne_zero
+import Theorems.hex_78.hex_7f.Thm_ReciprocityTheory_PGsh_Up_U3_IsTeich_ne_zero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open ValuativeRel
+open UpperTheory UpperTheory.TNZ UpperTheory.TNZ.Grp
+variable {k : Type} [Field k] [ValuativeRel k] [TopologicalSpace k] [IsNonarchimedeanLocalField k]
+namespace UpperTheory.TNZ.Grp
+theorem _root_.solution : UniformizerProp (k := k) := by
+  obtain ⟨w, hw⟩ := IsDiscreteValuationRing.exists_irreducible 𝒪[k]
+  exact ⟨Units.mk0 _ (Uniformizer₂.algebraMap_ne_zero hw.ne_zero), w, hw, rfl⟩
+end UpperTheory.TNZ.Grp

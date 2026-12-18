@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_f3.Thm_GlobalTheory_KeyTwDeep_exists_twisted_section_root_of_depth
 -- name    : GlobalTheory.KeyTwDeep.exists_twisted_section_root_of_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:37:58.082808+00:00
 -- url     : https://prove2.me/theorems/93f326ae-1dbb-51fa-bb67-61428e580837

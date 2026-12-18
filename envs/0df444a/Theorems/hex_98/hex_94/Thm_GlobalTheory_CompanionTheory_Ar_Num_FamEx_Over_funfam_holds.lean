@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_funfam_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.funfam_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:21:54.931071+00:00
 -- url     : https://prove2.me/theorems/9894ece0-4a80-5ec8-a39c-92a3677218f8

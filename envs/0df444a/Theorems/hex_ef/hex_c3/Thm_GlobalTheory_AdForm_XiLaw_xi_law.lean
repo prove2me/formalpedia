@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_c3.Thm_GlobalTheory_AdForm_XiLaw_xi_law
 -- name    : GlobalTheory.AdForm.XiLaw.xi_law
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:02:32.91005+00:00
 -- url     : https://prove2.me/theorems/efc3e2e9-f454-58e4-a7d5-d54313bfbe67

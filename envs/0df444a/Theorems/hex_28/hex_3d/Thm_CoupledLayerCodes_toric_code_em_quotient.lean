@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_3d.Thm_CoupledLayerCodes_toric_code_em_quotient
 -- name    : CoupledLayerCodes.toric_code_em_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:44.034591+00:00
 -- url     : https://prove2.me/theorems/283daad6-37e9-51be-96e6-72da2e0b30c7

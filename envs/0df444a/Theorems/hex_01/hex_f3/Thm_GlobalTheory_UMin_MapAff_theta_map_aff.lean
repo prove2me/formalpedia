@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f3.Thm_GlobalTheory_UMin_MapAff_theta_map_aff
 -- name    : GlobalTheory.UMin.MapAff.theta_map_aff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:57:55.720663+00:00
 -- url     : https://prove2.me/theorems/01f33d52-a4d6-5c58-8406-e9d9c0a2985c

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for ContractMechDesigner.theorem_4_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-17T18:48:33.31142+00:00
 -- url     : https://prove2.me/submissions/aa0c6cb1-5a36-48c6-823d-c948788ea8d3
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_ae.hex_4b.Thm_ContractMechDesigner_theorem_4_2_lower
 import Theorems.hex_fa.hex_c3.Thm_ContractMechDesigner_theorem_4_2_poa

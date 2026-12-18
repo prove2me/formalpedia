@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_df.Thm_FullNonlocality_maxent_fnl_d_ge_4
 -- name    : FullNonlocality.maxent_fnl_d_ge_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:12.540316+00:00
 -- url     : https://prove2.me/theorems/afdf5571-bd5c-576b-b644-880a05bf7d24

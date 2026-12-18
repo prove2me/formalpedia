@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7b.Thm_GlobalTheory_HSApp_hodge_bundle_nef_and_big
 -- name    : GlobalTheory.HSApp.hodge_bundle_nef_and_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:11:11.472689+00:00
 -- url     : https://prove2.me/theorems/4c7b8daa-d987-57bc-a62c-691b1f4cc065

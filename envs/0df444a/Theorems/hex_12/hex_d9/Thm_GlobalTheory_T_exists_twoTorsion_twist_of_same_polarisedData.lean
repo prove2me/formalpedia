@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d9.Thm_GlobalTheory_T_exists_twoTorsion_twist_of_same_polarisedData
 -- name    : GlobalTheory.T.exists_twoTorsion_twist_of_same_polarisedData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:23.318611+00:00
 -- url     : https://prove2.me/theorems/12d93c27-3cc7-50ef-9d4f-a6b737666e76

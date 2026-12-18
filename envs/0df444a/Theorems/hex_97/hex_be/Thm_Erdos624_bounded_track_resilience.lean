@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_be.Thm_Erdos624_bounded_track_resilience
 -- name    : Erdos624.bounded_track_resilience
--- status  : Open
+-- status  : Disproved
 -- author  : @Ethan Cheung Wang
 -- created : 2026-10-25T02:45:58.831331+00:00
 -- url     : https://prove2.me/theorems/97be226f-1413-4eff-bfc0-219c3fbed324

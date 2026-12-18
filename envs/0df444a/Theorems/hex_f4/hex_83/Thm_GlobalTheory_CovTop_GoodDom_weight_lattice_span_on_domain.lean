@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_83.Thm_GlobalTheory_CovTop_GoodDom_weight_lattice_span_on_domain
 -- name    : GlobalTheory.CovTop.GoodDom.weight_lattice_span_on_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:07.573658+00:00
 -- url     : https://prove2.me/theorems/f483d01d-031d-5e93-a8a7-06999a89a8c0

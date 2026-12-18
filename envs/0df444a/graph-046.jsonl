@@ -28754,7 +28754,7 @@
 {"parent": "RelationalReciprocity.Dynamics.final_period_comparison", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.kkt_monotone", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_1", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
-{"parent": "RelationalReciprocity.Dynamics.lemma_2_existence", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
+{"parent": "RelationalReciprocity.Dynamics.lemma_2_existence", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_3", "child": "RelationalReciprocity_Dynamics_Model", "via": ["solution", "statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_4", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
 {"parent": "RelationalReciprocity.Dynamics.lemma_5", "child": "RelationalReciprocity_Dynamics_Model", "via": ["statement"]}
@@ -43238,7 +43238,7 @@
 {"parent": "RoundRobinEq.CancelableBluff.domination_ordering", "child": "RoundRobinEq_CancelableBluff_Setting", "via": ["statement"]}
 {"parent": "RoundRobinEq.CancelableBluff.fact_3_1", "child": "RoundRobinEq_CancelableBluff_Setting", "via": ["solution", "statement"]}
 {"parent": "RoundRobinEq.CancelableBluff.lemma_2_2", "child": "RoundRobinEq_CancelableBluff_Setting", "via": ["solution", "statement"]}
-{"parent": "RoundRobinEq.CancelableBluff.lemma_3_3", "child": "RoundRobinEq_CancelableBluff_Setting", "via": ["statement"]}
+{"parent": "RoundRobinEq.CancelableBluff.lemma_3_3", "child": "RoundRobinEq_CancelableBluff_Setting", "via": ["solution", "statement"]}
 {"parent": "RoundRobinEq.CancelableBluff.theorem_3_2", "child": "RoundRobinEq_CancelableBluff_Setting", "via": ["solution", "statement"]}
 {"parent": "RoundRobinEq.CancelableEF1.closing_bound", "child": "RoundRobinEq_CancelableEF1_DeviationOrders", "via": ["solution", "statement"]}
 {"parent": "RoundRobinEq.CancelableEF1.closing_bound", "child": "RoundRobinEq_CancelableEF1_Setting", "via": ["solution", "statement"]}
@@ -50536,7 +50536,7 @@
 {"parent": "SYKCavity.lemma_43", "child": "SYKCavity_Correlator", "via": ["statement"]}
 {"parent": "SYKCavity.lemma_43", "child": "SYKCavity_Pairing", "via": ["statement"]}
 {"parent": "SYKCavity.lemma_5", "child": "SYKCavity_Ladder", "via": ["statement"]}
-{"parent": "SYKCavity.lemma_60", "child": "SYKCavity_Ladder", "via": ["statement"]}
+{"parent": "SYKCavity.lemma_60", "child": "SYKCavity_Ladder", "via": ["solution", "statement"]}
 {"parent": "SYKCavity.lemma_61", "child": "SYKCavity_Correlator", "via": ["statement"]}
 {"parent": "SYKCavity.theorem_2", "child": "SYKCavity_Machine", "via": ["statement"]}
 {"parent": "SYKCavity.theorem_2", "child": "SYKCavity_Majorana", "via": ["statement"]}
@@ -55103,42 +55103,42 @@
 {"parent": "SatisfiableOrderingCSP_Optimal_LocalModel", "child": "SatisfiableOrderingCSP_Optimal_Ordering", "via": ["statement"]}
 {"parent": "SatisfiableOrderingCSP_Optimal_Ordering", "child": "FuchsVdGraaf_IsProbDist", "via": ["statement"]}
 {"parent": "SatisfiableOrderingCSP_Optimal_Transformations", "child": "SatisfiableOrderingCSP_Optimal_Ordering", "via": ["statement"]}
-{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_IsBenchmark", "via": ["statement"]}
-{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_IsModel", "via": ["statement"]}
-{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_hist", "via": ["statement"]}
-{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_obs", "via": ["statement"]}
-{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_IsBenchmark", "via": ["statement"]}
-{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_IsModel", "via": ["statement"]}
-{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_hist", "via": ["statement"]}
-{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_obs", "via": ["statement"]}
-{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_IsBenchmark", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_IsModel", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_infoRatio", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_obs", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_sRegret", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_supReward", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "ThompsonTutorial_InfoRatio_meanReward", "via": ["statement"]}
-{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["statement"]}
+{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_IsBenchmark", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_IsModel", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_hist", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "SatisficingTS_obs", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.condMutualInfo_benchmark_hist_eq_zero", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_IsBenchmark", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_IsModel", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_hist", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "SatisficingTS_obs", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.mutualInfo_benchmark_hist_le", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_IsBenchmark", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_IsModel", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_infoRatio", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_obs", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_sRegret", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "SatisficingTS_supReward", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "ThompsonTutorial_InfoRatio_meanReward", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sRegret_le_sqrt_infoRatio_mul_mutualInfo", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["solution", "statement"]}
 {"parent": "SatisficingTS.sRegret_le_tsum_discounted_gap", "child": "SatisficingTS_obs", "via": ["solution", "statement"]}
 {"parent": "SatisficingTS.sRegret_le_tsum_discounted_gap", "child": "SatisficingTS_sRegret", "via": ["solution", "statement"]}
 {"parent": "SatisficingTS.sRegret_le_tsum_discounted_gap", "child": "SatisficingTS_supReward", "via": ["solution", "statement"]}
 {"parent": "SatisficingTS.sRegret_le_tsum_discounted_gap", "child": "ThompsonTutorial_InfoRatio_meanReward", "via": ["solution", "statement"]}
-{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsBenchmark", "via": ["statement"]}
-{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsModel", "via": ["statement"]}
-{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_hist", "via": ["statement"]}
-{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_obs", "via": ["statement"]}
-{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsBenchmark", "via": ["statement"]}
-{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsModel", "via": ["statement"]}
-{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_hist", "via": ["statement"]}
-{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_obs", "via": ["statement"]}
-{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["statement"]}
-{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["statement"]}
+{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsBenchmark", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsModel", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_hist", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_obs", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.sum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsBenchmark", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_IsModel", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_hist", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "SatisficingTS_obs", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_condMutualInfo", "via": ["solution", "statement"]}
+{"parent": "SatisficingTS.tsum_condMutualInfo_le_mutualInfo", "child": "ThompsonTutorial_InfoRatio_mutualInfo", "via": ["solution", "statement"]}
 {"parent": "SatisficingTS.tsum_discounted_gap_le_sqrt_mul_sqrt", "child": "SatisficingTS_hist", "via": ["statement"]}
 {"parent": "SatisficingTS.tsum_discounted_gap_le_sqrt_mul_sqrt", "child": "SatisficingTS_infoRatioTerm", "via": ["solution", "statement"]}
 {"parent": "SatisficingTS.tsum_discounted_gap_le_sqrt_mul_sqrt", "child": "SatisficingTS_obs", "via": ["statement"]}
@@ -58854,7 +58854,7 @@
 {"parent": "SecretaryAdvice.Memoryless.theorem_8", "child": "SecretaryAdvice_Memoryless_Setting", "via": ["solution", "statement"]}
 {"parent": "SecretaryAdvice.Samples.best_so_far_reduction", "child": "SecretaryAdvice_Samples_Setting", "via": ["solution", "statement"]}
 {"parent": "SecretaryAdvice.Samples.claim_i", "child": "SecretaryAdvice_Samples_LP", "via": ["statement"]}
-{"parent": "SecretaryAdvice.Samples.claim_ii", "child": "SecretaryAdvice_Samples_LP", "via": ["statement"]}
+{"parent": "SecretaryAdvice.Samples.claim_ii", "child": "SecretaryAdvice_Samples_LP", "via": ["solution", "statement"]}
 {"parent": "SecretaryAdvice.Samples.coeff_a", "child": "SecretaryAdvice_Samples_LP", "via": ["statement"]}
 {"parent": "SecretaryAdvice.Samples.coeff_a", "child": "SecretaryAdvice_Samples_Setting", "via": ["statement"]}
 {"parent": "SecretaryAdvice.Samples.coeff_c", "child": "SecretaryAdvice_Samples_LP", "via": ["statement"]}
@@ -64624,14 +64624,14 @@
 {"parent": "SemisimpleQFT.corollary_4_24", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.corollary_4_25", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.lemma_2_13", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
-{"parent": "SemisimpleQFT.lemma_3_5", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "SemisimpleQFT.lemma_3_5", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_4_22", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_4_4", "child": "SemisimpleQFT_Diagram", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_5_3", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.lemma_5_4", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.standard_gt_exists", "child": "SemisimpleQFT_Chains", "via": ["statement"]}
 {"parent": "SemisimpleQFT.theorem_2_11", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
-{"parent": "SemisimpleQFT.theorem_3_4", "child": "SemisimpleQFT_Fourier", "via": ["statement"]}
+{"parent": "SemisimpleQFT.theorem_3_4", "child": "SemisimpleQFT_Fourier", "via": ["solution", "statement"]}
 {"parent": "SemisimpleQFT.theorem_4_16", "child": "SemisimpleQFT_Chains", "via": ["statement"]}
 {"parent": "SemisimpleQFT.theorem_4_26", "child": "SemisimpleQFT_Diagram", "via": ["statement"]}
 {"parent": "SemisimpleQFT.theorem_6_12", "child": "SemisimpleQFT_Circuit", "via": ["statement"]}

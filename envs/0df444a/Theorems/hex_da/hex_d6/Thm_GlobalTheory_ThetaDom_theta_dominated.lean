@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_d6.Thm_GlobalTheory_ThetaDom_theta_dominated
 -- name    : GlobalTheory.ThetaDom.theta_dominated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:21:33.678194+00:00
 -- url     : https://prove2.me/theorems/dad629d8-bf07-5237-bebf-315f99ad30dc

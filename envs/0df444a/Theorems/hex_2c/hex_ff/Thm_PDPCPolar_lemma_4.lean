@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ff.Thm_PDPCPolar_lemma_4
 -- name    : PDPCPolar.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:21:03.309279+00:00
 -- url     : https://prove2.me/theorems/2cff6bbc-4e7b-5319-8a4b-9b73ce6cbbc9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_87.Thm_ChoiAlmostIID_lemma_2
 -- name    : ChoiAlmostIID.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:20.749929+00:00
 -- url     : https://prove2.me/theorems/ba87b84e-6433-5e13-821e-fddaf2f18495

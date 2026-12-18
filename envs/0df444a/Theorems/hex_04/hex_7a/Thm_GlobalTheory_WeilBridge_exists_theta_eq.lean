@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_7a.Thm_GlobalTheory_WeilBridge_exists_theta_eq
 -- name    : GlobalTheory.WeilBridge.exists_theta_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:46:05.725231+00:00
 -- url     : https://prove2.me/theorems/047a23a8-dc91-5c59-babb-20a69cc5d3bc

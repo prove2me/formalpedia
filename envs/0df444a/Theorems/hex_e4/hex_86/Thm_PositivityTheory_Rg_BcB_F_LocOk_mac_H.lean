@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_86.Thm_PositivityTheory_Rg_BcB_F_LocOk_mac_H
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.mac_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:49.880728+00:00
 -- url     : https://prove2.me/theorems/e486cdc0-1151-55d0-bd1c-8c788e6abe10

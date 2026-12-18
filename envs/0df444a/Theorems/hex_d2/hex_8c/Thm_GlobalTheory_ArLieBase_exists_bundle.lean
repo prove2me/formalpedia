@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8c.Thm_GlobalTheory_ArLieBase_exists_bundle
 -- name    : GlobalTheory.ArLieBase.exists_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:51.059509+00:00
 -- url     : https://prove2.me/theorems/d28c55f0-c99d-539d-a9bd-4ee1f0163db2

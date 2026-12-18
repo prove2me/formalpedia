@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_b2.Thm_GlobalTheory_AbCoh_axesO1_of_isAbelianScheme
 -- name    : GlobalTheory.AbCoh.axesO1_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:30:58.636674+00:00
 -- url     : https://prove2.me/theorems/65b2437f-da6a-5ec0-9235-1f260ee30e5f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_cb.Thm_GlobalTheory_ThKSmoothDerSmall_exists_fockDer_small
 -- name    : GlobalTheory.ThKSmoothDerSmall.exists_fockDer_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:38.621693+00:00
 -- url     : https://prove2.me/theorems/42cb4af1-096c-53a1-b955-f039d4e96885

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_b8.Thm_sudoku16_xor_weight55_paired_panel_cases
 -- name    : sudoku16_xor_weight55_paired_panel_cases
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T22:20:12.838653+00:00
 -- url     : https://prove2.me/theorems/2fb878ec-79f0-5122-8155-7b444122f201

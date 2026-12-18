@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_26.Thm_GlobalTheory_HodgeDominates_exists_weight_hodgeBundle_dominates
 -- name    : GlobalTheory.HodgeDominates.exists_weight_hodgeBundle_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:21.553551+00:00
 -- url     : https://prove2.me/theorems/ac26ecef-cded-5bd4-a756-44b1b895d4ef

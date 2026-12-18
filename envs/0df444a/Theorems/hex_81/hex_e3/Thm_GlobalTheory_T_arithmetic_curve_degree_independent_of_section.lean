@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_e3.Thm_GlobalTheory_T_arithmetic_curve_degree_independent_of_section
 -- name    : GlobalTheory.T.arithmetic_curve_degree_independent_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:30.692478+00:00
 -- url     : https://prove2.me/theorems/81e303b6-882b-535e-bcd5-689995f1cc61

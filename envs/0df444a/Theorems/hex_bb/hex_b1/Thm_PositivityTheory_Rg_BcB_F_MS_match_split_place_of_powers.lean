@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_b1.Thm_PositivityTheory_Rg_BcB_F_MS_match_split_place_of_powers
 -- name    : PositivityTheory.Rg.BcB.F.MS.match_split_place_of_powers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:44:36.291796+00:00
 -- url     : https://prove2.me/theorems/bbb1ab4d-e165-52f2-b3fd-21094c19e36e

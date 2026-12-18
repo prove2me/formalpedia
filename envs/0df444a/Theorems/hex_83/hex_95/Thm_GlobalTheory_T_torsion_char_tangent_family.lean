@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_95.Thm_GlobalTheory_T_torsion_char_tangent_family
 -- name    : GlobalTheory.T.torsion_char_tangent_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:48:09.150633+00:00
 -- url     : https://prove2.me/theorems/83957f81-d408-50bf-bd3f-8375d9f9104d

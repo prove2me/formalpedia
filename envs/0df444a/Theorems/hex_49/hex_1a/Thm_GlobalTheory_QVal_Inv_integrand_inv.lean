@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_1a.Thm_GlobalTheory_QVal_Inv_integrand_inv
 -- name    : GlobalTheory.QVal.Inv.integrand_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:50:58.916584+00:00
 -- url     : https://prove2.me/theorems/491a806a-a62a-5f06-9bb1-ac2a363cf939

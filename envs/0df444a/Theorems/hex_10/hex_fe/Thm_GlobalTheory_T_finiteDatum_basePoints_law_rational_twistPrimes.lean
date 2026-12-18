@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_fe.Thm_GlobalTheory_T_finiteDatum_basePoints_law_rational_twistPrimes
 -- name    : GlobalTheory.T.finiteDatum_basePoints_law_rational_twistPrimes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:51:02.7532+00:00
 -- url     : https://prove2.me/theorems/10fe79cb-4334-54c1-9c62-be571a1f4156

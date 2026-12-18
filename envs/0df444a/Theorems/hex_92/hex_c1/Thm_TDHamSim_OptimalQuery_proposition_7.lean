@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c1.Thm_TDHamSim_OptimalQuery_proposition_7
 -- name    : TDHamSim.OptimalQuery.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:12.502473+00:00
 -- url     : https://prove2.me/theorems/92c127e1-e81c-5c4e-b4d6-346d440355cb

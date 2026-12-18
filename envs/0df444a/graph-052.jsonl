@@ -90860,7 +90860,7 @@
 {"parent": "WeldedPath.intertwiner_isometry", "child": "WeldedPath_exactCpO", "via": ["solution"]}
 {"parent": "WeldedPath.lemma_2_8", "child": "WeldedPath_exactCpO", "via": ["statement"]}
 {"parent": "WeldedPath.lemma_3_11", "child": "WeldedPath_piIntertwiner", "via": ["statement"]}
-{"parent": "WeldedPath.lemma_3_2", "child": "WeldedPath_gammaCount", "via": ["statement"]}
+{"parent": "WeldedPath.lemma_3_2", "child": "WeldedPath_gammaCount", "via": ["solution", "statement"]}
 {"parent": "WeldedPath.lemma_4_13", "child": "QAlgorithms.coupled_acceptance_bound", "via": ["solution"]}
 {"parent": "WeldedPath.lemma_4_13", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "WeldedPath.lemma_4_13", "child": "WeldedPath.single_cycle_coupling", "via": ["solution"]}
@@ -96135,7 +96135,7 @@
 {"parent": "WilliamsonShmoys.disconnected_drawable_strict_extension__p2m_638cd013_f422_4f43_912d_3f97f91e2a69_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_drawable_vertices_separated__p2m_a393ff4b_017d_46ee_b1cc_c797bd54a679_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_drawing_has_addable_bridge__p2m_6953b2d1_377a_4f12_a204_4d1226429a63_a1", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
-{"parent": "WilliamsonShmoys.disconnected_drawing_has_clear_connector__p2m_b040671a_9a8e_4ac4_8063_016043362478_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["statement"]}
+{"parent": "WilliamsonShmoys.disconnected_drawing_has_clear_connector__p2m_b040671a_9a8e_4ac4_8063_016043362478_a4", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_drawing_has_free_arc", "child": "WilliamsonShmoys_HasFreeConnectingArc", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_drawing_has_free_arc", "child": "WilliamsonShmoys_IsPlanarDrawingData", "via": ["solution", "statement"]}
 {"parent": "WilliamsonShmoys.disconnected_drawing_has_free_arc", "child": "WilliamsonShmoys_PlanarDrawingOn", "via": ["solution"]}

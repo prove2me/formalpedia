@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_09.Thm_GeneralQPA_lemma_S5_11
 -- name    : GeneralQPA.lemma_S5_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:43.029976+00:00
 -- url     : https://prove2.me/theorems/e009f35c-b8f6-59ef-84db-abcc77a9e8f8

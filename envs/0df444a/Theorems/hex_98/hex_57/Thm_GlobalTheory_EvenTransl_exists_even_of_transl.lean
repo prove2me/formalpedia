@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_57.Thm_GlobalTheory_EvenTransl_exists_even_of_transl
 -- name    : GlobalTheory.EvenTransl.exists_even_of_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:11.283355+00:00
 -- url     : https://prove2.me/theorems/98572c41-796e-50a1-b5b5-b7641f22f3ea

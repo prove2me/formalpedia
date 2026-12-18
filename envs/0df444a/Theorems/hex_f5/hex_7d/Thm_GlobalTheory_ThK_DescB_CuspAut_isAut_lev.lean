@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_7d.Thm_GlobalTheory_ThK_DescB_CuspAut_isAut_lev
 -- name    : GlobalTheory.ThK.DescB.CuspAut.isAut_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:52:12.356553+00:00
 -- url     : https://prove2.me/theorems/f57dc96a-23de-553b-b96e-ef173f821303

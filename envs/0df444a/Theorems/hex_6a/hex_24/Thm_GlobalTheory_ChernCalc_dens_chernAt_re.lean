@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_24.Thm_GlobalTheory_ChernCalc_dens_chernAt_re
 -- name    : GlobalTheory.ChernCalc.dens_chernAt_re
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:16:17.181345+00:00
 -- url     : https://prove2.me/theorems/6a2428bf-0cda-5e91-956f-9b2e33ddb0f8

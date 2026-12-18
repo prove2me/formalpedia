@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_1f.Thm_GlobalTheory_CompanionTheory_Ar_Plug_vs_arch
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.vs_arch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:28:08.958528+00:00
 -- url     : https://prove2.me/theorems/031f9db0-ccd4-51f6-bdf0-4181b60b2dd1

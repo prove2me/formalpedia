@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_5d.Thm_GlobalTheory_Mum_exists_even_translate_split
 -- name    : GlobalTheory.Mum.exists_even_translate_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:12:03.124475+00:00
 -- url     : https://prove2.me/theorems/715dac54-90a5-57b1-98d5-65e8a2d01834

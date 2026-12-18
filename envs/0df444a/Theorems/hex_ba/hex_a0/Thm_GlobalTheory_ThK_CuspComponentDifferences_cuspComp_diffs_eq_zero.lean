@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_a0.Thm_GlobalTheory_ThK_CuspComponentDifferences_cuspComp_diffs_eq_zero
 -- name    : GlobalTheory.ThK.CuspComponentDifferences.cuspComp_diffs_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:41.552177+00:00
 -- url     : https://prove2.me/theorems/baa0c03d-52f2-5dfe-a283-cfb734d7f10c

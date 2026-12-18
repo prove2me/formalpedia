@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_6a.Thm_PositivityTheory_Rg_BcB_F_MB_mb_avg_mul
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_avg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:15:21.49257+00:00
 -- url     : https://prove2.me/theorems/256adfe4-dce5-518d-929c-b59030b5b757

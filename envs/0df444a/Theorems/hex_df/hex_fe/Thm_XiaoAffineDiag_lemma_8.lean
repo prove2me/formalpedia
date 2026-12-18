@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_fe.Thm_XiaoAffineDiag_lemma_8
 -- name    : XiaoAffineDiag.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:06.484124+00:00
 -- url     : https://prove2.me/theorems/dffef476-6336-54a5-b3d7-79633b70df7a

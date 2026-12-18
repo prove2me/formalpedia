@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_8f.Thm_MittenQLDPC_lemma_3
 -- name    : MittenQLDPC.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:49.624821+00:00
 -- url     : https://prove2.me/theorems/818f44b7-8954-5c00-83ea-bb56604c98ab

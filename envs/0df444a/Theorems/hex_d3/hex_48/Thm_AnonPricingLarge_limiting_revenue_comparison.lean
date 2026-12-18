@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_48.Thm_AnonPricingLarge_limiting_revenue_comparison
 -- name    : AnonPricingLarge.limiting_revenue_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:27:23.821794+00:00
 -- url     : https://prove2.me/theorems/d3488dde-90aa-57e5-95e8-8738346df045

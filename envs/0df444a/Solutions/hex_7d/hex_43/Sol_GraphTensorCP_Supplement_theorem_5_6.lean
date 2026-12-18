@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GraphTensorCP.Supplement.theorem_5_6
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @OvermanOu
 -- created : 2026-12-16T21:42:14.775402+00:00
 -- url     : https://prove2.me/submissions/401c1e4b-f599-4d6c-80a4-fc267120129c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_70.hex_e3.Def_GraphTensorCP_IsDimMatrix

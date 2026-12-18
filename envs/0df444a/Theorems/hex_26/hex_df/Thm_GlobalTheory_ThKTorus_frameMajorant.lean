@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_df.Thm_GlobalTheory_ThKTorus_frameMajorant
 -- name    : GlobalTheory.ThKTorus.frameMajorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:25.485998+00:00
 -- url     : https://prove2.me/theorems/26df1143-7556-571c-957d-331f402070c8

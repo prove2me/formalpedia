@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_68.Thm_GlobalTheory_T_degeneration_rescale_even_bimult_exists
 -- name    : GlobalTheory.T.degeneration_rescale_even_bimult_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:13.352621+00:00
 -- url     : https://prove2.me/theorems/1b68869c-c9d4-5d13-ae8f-9098b57631ab

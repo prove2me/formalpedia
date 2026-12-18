@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_38.Thm_GlobalTheory_T_zarhinBundle_kernel_firstCoord_equations
 -- name    : GlobalTheory.T.zarhinBundle_kernel_firstCoord_equations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:59.337998+00:00
 -- url     : https://prove2.me/theorems/35389a98-1bde-5cbc-a33c-97759aa3ca12

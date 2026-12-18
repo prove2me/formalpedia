@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_18.Thm_LefebvreVariations_ramanujan_zeta_formula_positive_index
 -- name    : LefebvreVariations.ramanujan_zeta_formula_positive_index
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:49:10.974897+00:00
 -- url     : https://prove2.me/theorems/d31826de-1827-5010-ac43-524fd3948f12

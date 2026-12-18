@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_f4.Thm_GlobalTheory_MumCmp_exists_twist_of_samePol
 -- name    : GlobalTheory.MumCmp.exists_twist_of_samePol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:42.546819+00:00
 -- url     : https://prove2.me/theorems/5bf4d2cb-32b2-5c5b-aae4-0d9c57d72687

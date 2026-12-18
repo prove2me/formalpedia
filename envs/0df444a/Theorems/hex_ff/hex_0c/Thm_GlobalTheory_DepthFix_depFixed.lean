@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_0c.Thm_GlobalTheory_DepthFix_depFixed
 -- name    : GlobalTheory.DepthFix.depFixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:12:23.77347+00:00
 -- url     : https://prove2.me/theorems/ff0c5ee1-21e0-550f-b753-20f2708cddf3

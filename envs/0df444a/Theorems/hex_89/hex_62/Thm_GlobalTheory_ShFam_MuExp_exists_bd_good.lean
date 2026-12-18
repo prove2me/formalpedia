@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_62.Thm_GlobalTheory_ShFam_MuExp_exists_bd_good
 -- name    : GlobalTheory.ShFam.MuExp.exists_bd_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:10.87406+00:00
 -- url     : https://prove2.me/theorems/89625d12-f5c1-5e93-8cfe-153eb1a78867

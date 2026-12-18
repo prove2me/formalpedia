@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_bf.Thm_GlobalTheory_ZarhinFam_zClsDiag_sum_sig
 -- name    : GlobalTheory.ZarhinFam.zClsDiag_sum_sig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:36:23.043656+00:00
 -- url     : https://prove2.me/theorems/f5bf01ff-57a8-5086-9339-4d43a8f41fe6

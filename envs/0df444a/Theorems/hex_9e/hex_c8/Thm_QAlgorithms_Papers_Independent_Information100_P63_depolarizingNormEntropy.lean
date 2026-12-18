@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_c8.Thm_QAlgorithms_Papers_Independent_Information100_P63_depolarizingNormEntropy
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.depolarizingNormEntropy
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:40:55.433611+00:00
 -- url     : https://prove2.me/theorems/9ec8d5e3-1166-4de8-8984-d0d0d8253129

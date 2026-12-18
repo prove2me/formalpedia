@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a0.Thm_GlobalTheory_T_boundary_isUnit_at_eqChar_points
 -- name    : GlobalTheory.T.boundary_isUnit_at_eqChar_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:46:31.229479+00:00
 -- url     : https://prove2.me/theorems/f0a01627-97f0-5760-84b9-0cd57aa3e325

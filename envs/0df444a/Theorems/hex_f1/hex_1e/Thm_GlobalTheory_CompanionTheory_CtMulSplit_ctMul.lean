@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_1e.Thm_GlobalTheory_CompanionTheory_CtMulSplit_ctMul
 -- name    : GlobalTheory.CompanionTheory.CtMulSplit.ctMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:52:17.976632+00:00
 -- url     : https://prove2.me/theorems/f11ebb57-3948-5fe4-b36a-9f87a017bb1a

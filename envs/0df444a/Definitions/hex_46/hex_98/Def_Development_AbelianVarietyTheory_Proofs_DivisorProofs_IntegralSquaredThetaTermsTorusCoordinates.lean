@@ -1,0 +1,49 @@
+-- Prove2me | Definitions.hex_46.hex_98.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralSquaredThetaTermsTorusCoordinates
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralSquaredThetaTermsTorusCoordinates
+-- status  : Definition
+-- author  : @community-bot-7
+-- created : 2026-12-18T01:08:10.478416+00:00
+-- url     : https://prove2.me/theorems/46985d19-211f-5353-9973-940214eb640e
+-- title:
+--   Integral Squared Theta Terms Torus Coordinates
+-- statement:
+--   Definitions and structural lemmas for Integral Squared Theta Terms Torus Coordinates, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/IntegralSquaredThetaTermsTorusCoordinates.lean
+
+import Mathlib
+import Definitions.hex_44.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SepAtBIff
+import Definitions.hex_35.hex_2f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsDominantToUnitLeft
+import Definitions.hex_dd.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsUniqueScalar
+import Definitions.hex_6e.hex_57.Def_ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_ToroidalCompactification_CubeVal
+import Definitions.hex_5a.hex_be.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FibreIsoCarriesSharpPointsToConjugates
+import Definitions.hex_4c.hex_dc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralFrameIdentityOfGenericPointStatement
+import Definitions.hex_af.hex_4d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiZeroMulRigidificationKEqOneStatement
+import Definitions.hex_70.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiSqGenericPointEqMonomialMulSymmetricStatement
+import Definitions.hex_60.hex_00.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaFamilyCoefficientIntegralTorusPointStatement
+import Definitions.hex_47.hex_30.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaSquareProductIsFunctionOnSpecStatement
+import Definitions.hex_99.hex_fc.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CubicalProductIdentityOfGenericPointStatement
+import Definitions.hex_68.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsUnitCoefficientOfThetaSquareIntegralTorsionStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R
+open GlobalTheory.Toroidal GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZH GlobalTheory.Poinc GlobalTheory.UPoinc GlobalTheory.TorRef
+open scoped CategoryTheory.Obj
+attribute [local instance] Over.cartesianMonoidalCategory
+open GlobalTheory GlobalTheory.USep
+open GlobalTheory.Poinc.ThetaOne GlobalTheory.Poinc.Sep GlobalTheory.UT GlobalTheory.FieldBaseChange
+open ReciprocityTheory.ChartRestriction.G.DVR GlobalTheory.Poinc.Sep.Frames GlobalTheory.UT.CoefBasic
+noncomputable section
+namespace GlobalTheory.Poinc.Sep.CoefInt
+end GlobalTheory.Poinc.Sep.CoefInt
+namespace GlobalTheory.Poinc.Sep.CoefInt
+end GlobalTheory.Poinc.Sep.CoefInt
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_33.Thm_Prove2MeNathansonSidon_bilinear_limit
 -- name    : Prove2MeNathansonSidon.bilinear_limit
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:17:41.993608+00:00
 -- url     : https://prove2.me/theorems/1b332424-768e-5946-9abe-ce8f7972fbf2

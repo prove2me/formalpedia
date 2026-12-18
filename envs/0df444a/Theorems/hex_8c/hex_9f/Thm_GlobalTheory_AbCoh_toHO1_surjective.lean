@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_9f.Thm_GlobalTheory_AbCoh_toHO1_surjective
 -- name    : GlobalTheory.AbCoh.toHO1_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:47:59.323477+00:00
 -- url     : https://prove2.me/theorems/8c9f534c-ad7d-5ccc-8d5e-8f79cc0c87f1

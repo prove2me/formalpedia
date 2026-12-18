@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_70.Thm_RootFieldNumerics_global_model_tower_fifth_condition
 -- name    : RootFieldNumerics.global_model_tower_fifth_condition
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:55.37733+00:00
 -- url     : https://prove2.me/theorems/4370f9c1-eb1c-58e6-892a-ea6de06b9592

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_07.Thm_GlobalTheory_T_root_origin_comparison_subset
 -- name    : GlobalTheory.T.root_origin_comparison_subset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:05:28.052269+00:00
 -- url     : https://prove2.me/theorems/3f07f80a-e086-5a73-9a96-b30afcac74b8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_98.Thm_PositivityTheory_Rg_BcB_F_FA_MatrixConvolutionPowers_hasLev_sum
 -- name    : PositivityTheory.Rg.BcB.F.FA.MatrixConvolutionPowers.hasLev_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:38.430701+00:00
 -- url     : https://prove2.me/theorems/ed987152-e742-520c-8d64-caf82b0fcf9b

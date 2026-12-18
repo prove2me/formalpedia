@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_20.Thm_GlobalTheory_AscFin_BidualLattice_bidual_main
 -- name    : GlobalTheory.AscFin.BidualLattice.bidual_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:25.137247+00:00
 -- url     : https://prove2.me/theorems/1c2057b3-8b01-5414-b64d-58b8d871efe3

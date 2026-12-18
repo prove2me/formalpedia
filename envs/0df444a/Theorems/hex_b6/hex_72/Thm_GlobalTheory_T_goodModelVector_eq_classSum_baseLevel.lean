@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_72.Thm_GlobalTheory_T_goodModelVector_eq_classSum_baseLevel
 -- name    : GlobalTheory.T.goodModelVector_eq_classSum_baseLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:11.748489+00:00
 -- url     : https://prove2.me/theorems/b6724416-705a-5183-a683-20365be1b3dd

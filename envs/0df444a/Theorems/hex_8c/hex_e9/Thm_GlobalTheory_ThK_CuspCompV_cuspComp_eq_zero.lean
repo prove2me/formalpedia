@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_e9.Thm_GlobalTheory_ThK_CuspCompV_cuspComp_eq_zero
 -- name    : GlobalTheory.ThK.CuspCompV.cuspComp_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:25:52.444003+00:00
 -- url     : https://prove2.me/theorems/8ce9480b-e05c-5a58-b9b7-5bea485fde15

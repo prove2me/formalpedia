@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_38.Thm_GlobalTheory_T_orientedTheta_eq_finite_heisenbergTranslates_vacua
 -- name    : GlobalTheory.T.orientedTheta_eq_finite_heisenbergTranslates_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:53.202489+00:00
 -- url     : https://prove2.me/theorems/77387854-66c2-5a11-bc87-d83ad199e4f8

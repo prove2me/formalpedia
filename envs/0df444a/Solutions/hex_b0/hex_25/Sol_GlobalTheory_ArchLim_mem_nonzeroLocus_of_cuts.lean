@@ -1,0 +1,129 @@
+-- Prove2me | solution 1 for GlobalTheory.ArchLim.mem_nonzeroLocus_of_cuts
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-18T07:05:42.316099+00:00
+-- url     : https://prove2.me/submissions/6e1678ef-3f34-4dd9-b125-61192515c9e8
+
+import Mathlib
+import Definitions.hex_51.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernDensity
+import Definitions.hex_1d.hex_49.Def_Development_AbelianVarietyTheory_Definitions_Divisors_HypothesesX
+import Definitions.hex_4e.hex_39.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__RegularAlteration_b78583d90351b40e
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_a8.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagVarietyValueUnique
+import Definitions.hex_e3.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernMatrixIsForm
+import Definitions.hex_fa.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernMatLinearCombination
+import Definitions.hex_3e.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClosedSubsetPartitionNull
+import Definitions.hex_39.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntersectionNumberGlobalSectionEqSumCycle
+import Definitions.hex_3d.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothOnNhdOffBoundary
+import Definitions.hex_cf.hex_91.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_IsOpenAbelianLocus
+import Definitions.hex_31.hex_96.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagVarietyArithDimensionStatement
+import Definitions.hex_30.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogNormIntegrablePoincareStatement
+import Definitions.hex_c1.hex_9c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmoothClosureReducedSubschemeMapStatement
+import Definitions.hex_10.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleChartLiftBisStatement
+import Definitions.hex_a0.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ChernMatrixPullbackCellStatement
+import Definitions.hex_46.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VandermondeIntegralDensityStatement
+import Definitions.hex_6d.hex_13.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernDensityChartFormulaStatement
+import Definitions.hex_27.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DensityIntegralLinearCombinationStatement
+import Definitions.hex_22.hex_49.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DensityPushforwardIntegralStatement
+import Definitions.hex_64.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SignedDensityPartitionStatement
+import Definitions.hex_a9.hex_cd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SecondChernDensityCurvatureBoundStatement
+import Definitions.hex_91.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHolomorphicFrameNearBoundaryStatement
+import Definitions.hex_fa.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenCurvatureTendstoHodgeStatement
+import Definitions.hex_15.hex_6a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SumSecondChernHodgeVanishesStatement
+import Definitions.hex_bb.hex_4f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundarySettingNormBoundStatement
+import Definitions.hex_fb.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundarySettingRestrictSubvarietyStatement
+import Definitions.hex_40.hex_44.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogNormSectionDifferenceBoundStatement
+import Definitions.hex_28.hex_56.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPotentialSectionBoundedStatement
+import Definitions.hex_51.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompactProjectiveAnalyticStatement
+import Definitions.hex_a8.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBoundaryStrataSubvarietyStatement
+import Definitions.hex_23.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundaryIntegralOffStrataStatement
+import Definitions.hex_59.hex_38.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RegularIntegralBoundaryPotentialStatement
+import Definitions.hex_87.hex_27.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArchimedeanTermTendstoZero
+import Theorems.hex_80.hex_2c.Thm_Formalism_FrobeniusOrbits_Cond_emb
+import Theorems.hex_51.hex_7a.Thm_Formalism_MainNotions_G_EpDef_le
+import Theorems.hex_c3.hex_34.Thm_Formalism_MainNotions_G_KapIDef_le
+import Theorems.hex_d8.hex_ff.Thm_GlobalTheory_AbLaw_SecKernel_Computes_refine
+import Theorems.hex_5d.hex_a0.Thm_GlobalTheory_AmpleLocal_IsLoc_le
+import Theorems.hex_ab.hex_53.Thm_GlobalTheory_ArcPull_IsBC_injective
+import Theorems.hex_da.hex_41.Thm_GlobalTheory_Cartier_nonzeroLocus_secPull
+import Theorems.hex_93.hex_94.Thm_GlobalTheory_DetExtendZero_IsExtValue_change
+import Theorems.hex_9f.hex_37.Thm_GlobalTheory_DvrModel_isLocallyNoetherian
+import Theorems.hex_b7.hex_10.Thm_GlobalTheory_Ex_ArcF_charZero
+import Theorems.hex_6e.hex_e3.Thm_GlobalTheory_Ex_Full_charZero
+import Theorems.hex_25.hex_13.Thm_GlobalTheory_FlagChain_Same_le
+import Theorems.hex_70.hex_53.Thm_GlobalTheory_FlagEmb_LeftInv_change
+import Theorems.hex_8f.hex_e2.Thm_GlobalTheory_FlagTan_KSIso_injective
+import Theorems.hex_2b.hex_6e.Thm_GlobalTheory_FlagZ_charZero
+import Theorems.hex_11.hex_64.Thm_GlobalTheory_Frames_Model_FrameRing_injective
+import Theorems.hex_f0.hex_0e.Thm_GlobalTheory_IndefiniteRowSideFullHecke_TateUniformizationInput_ArcInput_charZero
+import Theorems.hex_08.hex_f7.Thm_GlobalTheory_IsArithVar_isLocallyNoetherian
+import Theorems.hex_d5.hex_bd.Thm_GlobalTheory_IsCoaction_injective
+import Theorems.hex_92.hex_9d.Thm_GlobalTheory_IsLatticeEmb_extend_apply
+import Theorems.hex_06.hex_52.Thm_GlobalTheory_LocM_Diag_isLocallyNoetherian
+import Theorems.hex_5d.hex_70.Thm_GlobalTheory_LogResBound_secPull
+import Theorems.hex_a3.hex_0d.Thm_GlobalTheory_MulSplit_Descends_injective
+import Theorems.hex_03.hex_23.Thm_GlobalTheory_PolFan_IsCone_injective
+import Theorems.hex_2e.hex_33.Thm_GlobalTheory_RingIface_X_le
+import Theorems.hex_59.hex_4d.Thm_GlobalTheory_SchemeWords_injective
+import Theorems.hex_7c.hex_f6.Thm_GlobalTheory_SecCycle_mult_divOfSec_ne_zero
+import Theorems.hex_5d.hex_b4.Thm_GlobalTheory_Specialise_Specializes_change
+import Theorems.hex_9f.hex_77.Thm_GlobalTheory_TopOfFamily_isLocallyNoetherian
+import Theorems.hex_3a.hex_ad.Thm_GlobalTheory_TorusUnit_IsCharNear_residueField
+import Theorems.hex_ec.hex_60.Thm_GlobalTheory_UT_CoefVal_HV_le
+import Theorems.hex_fe.hex_f5.Thm_GlobalTheory_UnifCompare_injective
+import Theorems.hex_bb.hex_49.Thm_GlobalTheory_UnivPol_isLocallyNoetherian
+import Theorems.hex_98.hex_65.Thm_GlobalTheory_VB_IsSplitBy_injective
+import Theorems.hex_3a.hex_5e.Thm_GlobalTheory_ZH_TestVal_charZero
+import Theorems.hex_29.hex_3e.Thm_GlobalTheory_ZH_TwSec_Cob_refine
+import Theorems.hex_a8.hex_d2.Thm_GlobalTheory_ZH_WeightZeroUnit_charZero
+import Theorems.hex_59.hex_4c.Thm_GlobalTheory_ZJ_Core_Test_charZero
+import Theorems.hex_1c.hex_a8.Thm_GlobalTheory_nonzeroLocus_secPull
+import Theorems.hex_03.hex_2a.Thm_P2M_GlobalTheory_VdmWd_red__clo_aca10159f173
+import Theorems.hex_38.hex_f6.Thm_ReciprocityTheory_L2DbarEstimates_Y_b
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+attribute [local simp] GlobalTheory.IsLatticeEmb.extend_apply
+
+
+
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology MeasureTheory Matrix NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.Points GlobalTheory.CxPts GlobalTheory.VB GlobalTheory.HermFrame GlobalTheory.ArInt GlobalTheory.CovTest GlobalTheory.VdmRec GlobalTheory.ArchLim
+open GlobalTheory.MixDens (part IsDens chernMat emb)
+open GlobalTheory.FlagFibre (Low uni)
+open ReciprocityTheory.L2DbarEstimates (V cHess bas)
+open ReciprocityTheory.AnForm.M (LocPot FinHolAtlas IsPotential IsSection)
+open GlobalTheory.IndefiniteRowSideFullHecke.BoundaryPolynomialFunctions (IsProjective IsIrreducibleAnalytic IsIrreducibleComponent regularLocus regIntegral normSec absLogNorm boundary rFun poincarePot IsBoundarySetting)
+open Formalism.BasicNotions Formalism.L2.Pj GlobalTheory.Toroidal GlobalTheory.ShFam GlobalTheory.ShFam.Hor GlobalTheory.Mean4O
+open scoped ContDiff ComplexOrder ENNReal Classical
+open GlobalTheory.Cartier GlobalTheory.Published GlobalTheory.VdmWd
+open GlobalTheory GlobalTheory.ArchLim
+variable {D : D7} {O : Setup D} {c : O.s.Comp} {M : DRBase O c} {I : M.Emb} {z : M.B} {e m : ℕ} {s : (lbPow M.lamB m).Sec}
+namespace GlobalTheory.ArchLim
+theorem _root_.solution (hC : I.Cuts s z e) {v : (Scheme.IdealSheafData.vanishingIdeal (clo z)).subscheme}
+    (hb : (redι (clo z) ≫ M.b) v ∉ abLocus O.s.T.Z.t.G)
+    (hc : CharZero ((Scheme.IdealSheafData.vanishingIdeal (clo z)).subscheme.residueField v)) (h1 : Order.coheight v = 1) :
+    redι (clo z) v ∈ Out.nonzeroLocus s := by
+  by_contra hv
+  have : IsLocallyNoetherian (Scheme.IdealSheafData.vanishingIdeal (clo z)).subscheme :=
+    LocallyOfFiniteType.isLocallyNoetherian (redι (clo z))
+  have hs : genericPoint _ ∈ Out.nonzeroLocus (GlobalTheory.ZM.RepBC.secPull _ (redι (clo z)) s) := by
+    change _ ∈ Out.nonzeroLocus (Cartier.secPull s (redι (clo z)))
+    rw [Cartier.nonzeroLocus_secPull]
+    change redι (clo z) (genericPoint _) ∈ Out.nonzeroLocus s
+    rw [redι_clo]
+    exact hC.1
+  refine (hC.2 (redι (clo z) v) ?_).2.2 ((redι (clo z)).residueFieldMap v).hom.charZero hb
+  rw [cutMult, dif_pos hs, (redι (clo z)).isClosedEmbedding.injective.extend_apply]
+  exact SecCycle.mult_divOfSec_ne_zero _ _ hs h1 fun h => hv ((Cartier.nonzeroLocus_secPull s _).le h)
+end GlobalTheory.ArchLim

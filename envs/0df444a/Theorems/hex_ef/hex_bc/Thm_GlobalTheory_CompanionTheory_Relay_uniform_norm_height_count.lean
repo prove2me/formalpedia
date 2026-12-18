@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_bc.Thm_GlobalTheory_CompanionTheory_Relay_uniform_norm_height_count
 -- name    : GlobalTheory.CompanionTheory.Relay.uniform_norm_height_count
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:26:29.53386+00:00
 -- url     : https://prove2.me/theorems/efbca81a-06f1-5f3b-aa44-299ebcc26558

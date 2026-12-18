@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_24.Thm_GlobalTheory_CechFin_cech_h1_finite
 -- name    : GlobalTheory.CechFin.cech_h1_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:37.565349+00:00
 -- url     : https://prove2.me/theorems/492461d5-e81a-50e0-9a22-973bc6e50d2c

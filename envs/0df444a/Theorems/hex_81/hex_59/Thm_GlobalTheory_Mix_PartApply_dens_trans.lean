@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_59.Thm_GlobalTheory_Mix_PartApply_dens_trans
 -- name    : GlobalTheory.Mix.PartApply.dens_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:48.180304+00:00
 -- url     : https://prove2.me/theorems/81598e65-4ba9-549a-878c-0de7f046d34f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_5f.Thm_GlobalTheory_CompProport_invariant_volume_eq_covolume
 -- name    : GlobalTheory.CompProport.invariant_volume_eq_covolume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:56:46.405573+00:00
 -- url     : https://prove2.me/theorems/875f0fff-b34b-5319-9c67-bde9e8c82bc7

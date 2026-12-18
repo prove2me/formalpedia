@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_2c.Thm_GlobalTheory_UPel_HT_GTateGlue_exists_gTateIso
 -- name    : GlobalTheory.UPel.HT.GTateGlue.exists_gTateIso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:04:31.60717+00:00
 -- url     : https://prove2.me/theorems/c72cbcd6-db4a-5a19-8430-b1f9f3bde4f9

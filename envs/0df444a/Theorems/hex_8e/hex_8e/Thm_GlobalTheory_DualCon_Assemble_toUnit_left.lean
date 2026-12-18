@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8e.Thm_GlobalTheory_DualCon_Assemble_toUnit_left
 -- name    : GlobalTheory.DualCon.Assemble.toUnit_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:40.52239+00:00
 -- url     : https://prove2.me/theorems/8e8ec414-1d43-5943-8abd-4ce364b8fe41

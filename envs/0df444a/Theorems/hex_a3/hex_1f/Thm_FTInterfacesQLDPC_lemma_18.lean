@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_1f.Thm_FTInterfacesQLDPC_lemma_18
 -- name    : FTInterfacesQLDPC.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:09.881562+00:00
 -- url     : https://prove2.me/theorems/a31f4205-8b39-5ad0-84ac-5799f0e6149c

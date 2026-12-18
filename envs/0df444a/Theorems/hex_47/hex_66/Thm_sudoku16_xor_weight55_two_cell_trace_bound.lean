@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_66.Thm_sudoku16_xor_weight55_two_cell_trace_bound
 -- name    : sudoku16_xor_weight55_two_cell_trace_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T20:01:15.033746+00:00
 -- url     : https://prove2.me/theorems/47667158-e240-507f-af08-2a0dc800e2ba

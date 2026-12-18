@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f0.Thm_GlobalTheory_ReBase_fin_scalar
 -- name    : GlobalTheory.ReBase.fin_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:45:19.098431+00:00
 -- url     : https://prove2.me/theorems/f2f0f474-2fe7-5b28-bb5c-398204cf1e24

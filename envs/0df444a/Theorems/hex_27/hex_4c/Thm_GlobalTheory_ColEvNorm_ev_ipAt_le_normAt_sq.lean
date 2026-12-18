@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4c.Thm_GlobalTheory_ColEvNorm_ev_ipAt_le_normAt_sq
 -- name    : GlobalTheory.ColEvNorm.ev_ipAt_le_normAt_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T10:04:12.418511+00:00
 -- url     : https://prove2.me/theorems/274c10fc-74be-5524-a360-8041769cc707

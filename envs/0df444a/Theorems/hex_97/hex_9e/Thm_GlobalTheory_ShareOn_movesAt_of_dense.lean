@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9e.Thm_GlobalTheory_ShareOn_movesAt_of_dense
 -- name    : GlobalTheory.ShareOn.movesAt_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:42:27.854383+00:00
 -- url     : https://prove2.me/theorems/979eb887-b7c4-5530-b19b-01ddd42daf59

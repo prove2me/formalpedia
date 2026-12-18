@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_d4.Thm_GlobalTheory_T_hermitian_adapted_plane_theta_integral
 -- name    : GlobalTheory.T.hermitian_adapted_plane_theta_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:05:48.784156+00:00
 -- url     : https://prove2.me/theorems/9bd4b13a-37d4-5063-9334-4534e1bd4f99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_61.Thm_GongMSD_concatenated_412_monomial_A3
 -- name    : GongMSD.concatenated_412_monomial_A3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:24:52.52331+00:00
 -- url     : https://prove2.me/theorems/ba61d62a-bb24-5023-980f-8b3ea72d7e7c

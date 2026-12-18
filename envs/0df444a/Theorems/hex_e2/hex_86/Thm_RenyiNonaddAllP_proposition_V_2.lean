@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_86.Thm_RenyiNonaddAllP_proposition_V_2
 -- name    : RenyiNonaddAllP.proposition_V_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:17:02.98848+00:00
 -- url     : https://prove2.me/theorems/e286514d-22d5-5285-b5bf-aa0cfcf982d0

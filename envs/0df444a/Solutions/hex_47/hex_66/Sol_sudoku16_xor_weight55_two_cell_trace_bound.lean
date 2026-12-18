@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for sudoku16_xor_weight55_two_cell_trace_bound
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T20:37:53.941121+00:00
 -- url     : https://prove2.me/submissions/c3f44e16-276e-4239-afc4-23fb38b9f5ca
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_51.hex_5b.Def_sudoku16_xor_weight55_trace_cnf
 import Theorems.hex_74.hex_20.Thm_sudoku16_xor_weight55_trace_cnf_unsat

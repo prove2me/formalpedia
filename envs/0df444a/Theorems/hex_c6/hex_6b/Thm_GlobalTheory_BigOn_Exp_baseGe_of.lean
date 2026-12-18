@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6b.Thm_GlobalTheory_BigOn_Exp_baseGe_of
 -- name    : GlobalTheory.BigOn.Exp.baseGe_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:36:23.588853+00:00
 -- url     : https://prove2.me/theorems/c66bf54b-6112-5a77-bd32-b7ad8a415c20

@@ -95723,11 +95723,11 @@
 {"parent": "GlobalTheory.GLq.SuppCusp.char_hcL", "child": "Development_AbelianVarietyTheory_Definitions_NonGaloisDescent_LabelDatum", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLq.SuppCusp.char_hcL", "child": "Formalism_SharpRestriction_LevelLetterCocycles_ArithmeticCylinders", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.GLq.SuppCusp.char_hcL", "child": "Development_AbelianVarietyTheory_Proofs_InertiaEigenvalues_HarishChandraProductListIsCharacterAndPermInvariStatement", "via": ["solution", "statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_NaturalLeray", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_Ordered", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["statement"]}
-{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology", "via": ["statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_NaturalLeray", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_CechNaturality_Ordered", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_TwistingSheaf", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology_PSpaceFinite", "via": ["solution", "statement"]}
+{"parent": "GroundTheory.Arith.SchemeCoh.ProjSpace.finite_cechH_zero", "child": "GroundTheory_ArithmeticGeometry_SchemeCohomology_ProjectiveCohomology", "via": ["solution", "statement"]}
 {"parent": "Hlawka330.advB2Span6p2", "child": "HlawkaSchatten_DiagonalCutoff4_Localization", "via": ["statement"]}
 {"parent": "GlobalTheory.ZJ.GenericWt.le_push", "child": "Development_AbelianVarietyTheory_Definitions_Degenerations_IsNormalSchemeSp", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ZJ.GenericWt.le_push", "child": "P2M_GlobalTheory_exists_baseChange_surjective_of_dense__a932f7bbd364", "via": ["solution", "statement"]}

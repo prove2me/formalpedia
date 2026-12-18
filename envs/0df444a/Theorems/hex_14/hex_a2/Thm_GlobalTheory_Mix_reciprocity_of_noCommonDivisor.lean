@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a2.Thm_GlobalTheory_Mix_reciprocity_of_noCommonDivisor
 -- name    : GlobalTheory.Mix.reciprocity_of_noCommonDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:13:57.24618+00:00
 -- url     : https://prove2.me/theorems/14a21497-b5ed-5bbe-8523-69d66d9b83c3

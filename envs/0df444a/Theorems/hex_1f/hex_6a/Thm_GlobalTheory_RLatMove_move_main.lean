@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6a.Thm_GlobalTheory_RLatMove_move_main
 -- name    : GlobalTheory.RLatMove.move_main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:36:31.290656+00:00
 -- url     : https://prove2.me/theorems/1f6a2b74-5000-5c73-9f5e-7b44656226dd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_d6.Thm_GlobalTheory_T_flag_bundle_hermitian_line_curvature
 -- name    : GlobalTheory.T.flag_bundle_hermitian_line_curvature
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:24.423056+00:00
 -- url     : https://prove2.me/theorems/21d6068c-1227-585c-8a8c-02d54135ab76

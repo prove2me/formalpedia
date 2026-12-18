@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_11.Thm_GlobalTheory_T_green_correction_log_growth
 -- name    : GlobalTheory.T.green_correction_log_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:19.766792+00:00
 -- url     : https://prove2.me/theorems/1611d2d5-ef77-56c3-84b1-a774a5c839e9

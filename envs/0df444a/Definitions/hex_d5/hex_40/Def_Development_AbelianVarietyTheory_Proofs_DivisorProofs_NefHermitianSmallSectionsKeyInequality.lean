@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_d5.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefHermitianSmallSectionsKeyInequality
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefHermitianSmallSectionsKeyInequality
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-18T08:54:10.821907+00:00
+-- url     : https://prove2.me/theorems/d5408d22-bb41-53c0-8090-fae45eb3e594
+-- title:
+--   Nef Hermitian Small Sections Key Inequality
+-- statement:
+--   Definitions and structural lemmas for Nef Hermitian Small Sections Key Inequality, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/NefHermitianSmallSectionsKeyInequality.lean
+
+import Mathlib
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_9c.hex_a9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqOfIsometricTrivShift_3fe2b75811f752db
+import Definitions.hex_31.hex_ac.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsometricShiftOfIsometric
+import Definitions.hex_03.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLineBundleIsNefShiftOfNonneg
+import Definitions.hex_06.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoxFamilyMovingPartsChainBoundStatement
+import Definitions.hex_9e.hex_64.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFubiniStudyOfTotallyOrderedRatFnFamilyStatement
+import Definitions.hex_fc.hex_12.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FubiniStudyBundleIsNefOfNonnegWeightsStatement
+import Definitions.hex_d8.hex_df.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FubiniStudyLeShiftOfSmallSectionsStatement
+import Definitions.hex_30.hex_72.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GeometricDegreePullBirationalModelStatement
+import Definitions.hex_9c.hex_35.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermLBLeBySmallSectionTensorIsometricTransShiftStatement
+import Definitions.hex_bb.hex_3b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsBirationalModelTotallyOrderedFamilyStatement
+import Definitions.hex_7f.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithSelfIntersectionMonoOfIsNefStatement
+import Definitions.hex_7a.hex_c8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLineBundleIsNefPullbackStatement
+import Definitions.hex_52.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RatFnFamilySmallPullbackBirationalModelStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSNef
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.HSNefCore
+end GlobalTheory.HSNefCore
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_d8.Thm_GlobalTheory_SeeSaw_ShapeExProof_shapeEx
 -- name    : GlobalTheory.SeeSaw.ShapeExProof.shapeEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:22.759402+00:00
 -- url     : https://prove2.me/theorems/09d8188b-58c3-5909-a963-6d5c2c264981

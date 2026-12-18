@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_d8.Thm_CalibMechDesign_theorem_4
 -- name    : CalibMechDesign.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:54:55.823413+00:00
 -- url     : https://prove2.me/theorems/c1d8043c-0d2a-59be-8675-02763b503ba3

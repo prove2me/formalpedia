@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_31.Thm_ResidualReplay_chunk124
 -- name    : ResidualReplay.chunk124
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T16:05:09.438608+00:00
 -- url     : https://prove2.me/theorems/723167fc-4790-53fe-86fc-458235635afd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_38.Thm_GlobalTheory_CompanionTheory_Ar_OrArch_comp_bound
 -- name    : GlobalTheory.CompanionTheory.Ar.OrArch.comp_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:51:20.316579+00:00
 -- url     : https://prove2.me/theorems/c838b95d-2409-5bd5-8eb9-2a3c2d9f817f

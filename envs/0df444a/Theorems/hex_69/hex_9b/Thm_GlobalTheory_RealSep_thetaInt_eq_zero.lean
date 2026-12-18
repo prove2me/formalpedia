@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_9b.Thm_GlobalTheory_RealSep_thetaInt_eq_zero
 -- name    : GlobalTheory.RealSep.thetaInt_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:05:21.880777+00:00
 -- url     : https://prove2.me/theorems/699b4758-c788-5e27-b889-8e7797211228

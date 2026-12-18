@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_20.Thm_GlobalTheory_CompanionTheory_Ar_HT_rootModel_nefAt_of_hodgeCpt
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.rootModel_nefAt_of_hodgeCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:25:15.92642+00:00
 -- url     : https://prove2.me/theorems/b8205d5b-3572-5ef1-8270-f552768552ec

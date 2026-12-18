@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_f2.Thm_GlobalTheory_T_true_geometry_final_scalar
 -- name    : GlobalTheory.T.true_geometry_final_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:43.068904+00:00
 -- url     : https://prove2.me/theorems/4af20e75-734c-5192-a648-1d95e636a8f7

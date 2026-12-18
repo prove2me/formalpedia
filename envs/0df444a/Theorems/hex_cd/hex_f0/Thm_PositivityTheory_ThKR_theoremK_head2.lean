@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_f0.Thm_PositivityTheory_ThKR_theoremK_head2
 -- name    : PositivityTheory.ThKR.theoremK_head2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:07:11.320827+00:00
 -- url     : https://prove2.me/theorems/cdf02a26-313a-5316-be04-5e72c535f8dc

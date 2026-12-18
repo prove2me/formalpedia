@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_eb.Thm_GlobalTheory_T_exists_uniformization_at_point
 -- name    : GlobalTheory.T.exists_uniformization_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:00:48.594333+00:00
 -- url     : https://prove2.me/theorems/a6eb9177-e8b8-51a2-a95e-bc01ab8f2067

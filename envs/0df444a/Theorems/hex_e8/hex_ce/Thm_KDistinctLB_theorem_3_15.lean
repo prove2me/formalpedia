@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_ce.Thm_KDistinctLB_theorem_3_15
 -- name    : KDistinctLB.theorem_3_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:57.184642+00:00
 -- url     : https://prove2.me/theorems/e8ce301f-bd20-5335-a6cf-cc54faf19e79

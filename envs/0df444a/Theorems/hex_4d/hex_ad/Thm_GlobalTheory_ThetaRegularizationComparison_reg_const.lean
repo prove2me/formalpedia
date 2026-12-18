@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_ad.Thm_GlobalTheory_ThetaRegularizationComparison_reg_const
 -- name    : GlobalTheory.ThetaRegularizationComparison.reg_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:48:52.581612+00:00
 -- url     : https://prove2.me/theorems/4dad24c5-18d8-55be-a4de-82817f2c1864

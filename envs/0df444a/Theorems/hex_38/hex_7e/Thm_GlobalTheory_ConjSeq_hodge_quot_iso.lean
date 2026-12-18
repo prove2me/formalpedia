@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_7e.Thm_GlobalTheory_ConjSeq_hodge_quot_iso
 -- name    : GlobalTheory.ConjSeq.hodge_quot_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:12:34.89738+00:00
 -- url     : https://prove2.me/theorems/387e3685-180a-5dcf-86eb-afd4a1e80b38

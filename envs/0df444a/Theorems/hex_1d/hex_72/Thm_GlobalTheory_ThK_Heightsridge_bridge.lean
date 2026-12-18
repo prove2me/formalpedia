@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_72.Thm_GlobalTheory_ThK_Heightsridge_bridge
 -- name    : GlobalTheory.ThK.Heightsridge.bridge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:32.414585+00:00
 -- url     : https://prove2.me/theorems/1d729667-ebbf-50a9-882d-94b5774b6a7f

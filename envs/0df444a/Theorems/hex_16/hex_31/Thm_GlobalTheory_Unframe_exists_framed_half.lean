@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_31.Thm_GlobalTheory_Unframe_exists_framed_half
 -- name    : GlobalTheory.Unframe.exists_framed_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:26.666383+00:00
 -- url     : https://prove2.me/theorems/1631ee8f-f433-5aa3-8446-15aedabd113c

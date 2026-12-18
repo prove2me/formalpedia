@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_cf.Thm_GlobalTheory_PreLift_prelift
 -- name    : GlobalTheory.PreLift.prelift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:47:09.870671+00:00
 -- url     : https://prove2.me/theorems/40cf8aa5-d58c-5aaf-8c0e-d1f98fa69d7c

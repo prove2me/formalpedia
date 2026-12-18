@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_ea.Thm_UncloneableBit_lemma_11
 -- name    : UncloneableBit.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:59:58.092949+00:00
 -- url     : https://prove2.me/theorems/6fea9925-1443-5de7-8a09-7929dbc9af5c

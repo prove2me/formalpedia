@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_ae.Thm_GlobalTheory_ConeSmallMero_ct_mero
 -- name    : GlobalTheory.ConeSmallMero.ct_mero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:55:05.560943+00:00
 -- url     : https://prove2.me/theorems/45aef949-bd21-5a06-8c8a-956d50837896

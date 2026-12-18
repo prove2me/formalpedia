@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_93.Thm_PositivityTheory_Xgn_TightHopfOrder_core
 -- name    : PositivityTheory.Xgn.TightHopfOrder.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:03.602606+00:00
 -- url     : https://prove2.me/theorems/9a9365aa-bdd8-53cb-bbb6-bcdf6c0b68ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_09.Thm_GlobalTheory_RealMult_exists_rule_allObj_of_extend
 -- name    : GlobalTheory.RealMult.exists_rule_allObj_of_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:08.200914+00:00
 -- url     : https://prove2.me/theorems/2209c529-07c5-57b2-b134-72c8bd06984a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_31.Thm_GlobalTheory_T_norm_ratio_realization_same_dual
 -- name    : GlobalTheory.T.norm_ratio_realization_same_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:38.428635+00:00
 -- url     : https://prove2.me/theorems/b53177d3-4555-547e-8467-0af561ceae6a

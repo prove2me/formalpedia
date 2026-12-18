@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_ae.Thm_P2M_GlobalTheory_T_refW_of_refTheta__106df3ac233d
 -- name    : P2M_GlobalTheory_T_refW_of_refTheta__106df3ac233d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:48:53.003609+00:00
 -- url     : https://prove2.me/theorems/71ae06b6-e76e-51ec-a0de-3ac2b6406128

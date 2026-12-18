@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_a0.Thm_GlobalTheory_T_chernFormPowerIntegral_hermLineBundle_pow
 -- name    : GlobalTheory.T.chernFormPowerIntegral_hermLineBundle_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:46.945477+00:00
 -- url     : https://prove2.me/theorems/d4a043b1-129d-5a23-aadd-f25bbca2a95e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_5a.Thm_GlobalTheory_T_puNZ_of_truePack
 -- name    : GlobalTheory.T.puNZ_of_truePack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:13:57.117798+00:00
 -- url     : https://prove2.me/theorems/bc5a258d-e2cb-5059-86a0-15ed2f8122ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_9b.Thm_GlobalTheory_T_finite_unitary_multiplication
 -- name    : GlobalTheory.T.finite_unitary_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:35.898615+00:00
 -- url     : https://prove2.me/theorems/639bef8c-fcbd-5e48-9ac4-407674c54393

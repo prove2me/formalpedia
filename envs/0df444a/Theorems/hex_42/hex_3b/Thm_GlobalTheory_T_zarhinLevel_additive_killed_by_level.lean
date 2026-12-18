@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_3b.Thm_GlobalTheory_T_zarhinLevel_additive_killed_by_level
 -- name    : GlobalTheory.T.zarhinLevel_additive_killed_by_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:36:23.066486+00:00
 -- url     : https://prove2.me/theorems/423b7979-b596-52af-87dd-64ed907ca26d

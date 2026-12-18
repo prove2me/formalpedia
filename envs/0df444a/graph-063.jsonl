@@ -68872,7 +68872,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "GroundTheory_HeightsAndTheta_Heights_RemainderTerms_RestAt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArithmeticIntersection_MultihomogeneousIdeals_ExistsUniqueStatement", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TestPolynomialShiftTotalStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.testRest_bound", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_ArakelovGeometry_KleimanNefness_KleimanSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CovolIndep.isFundamentalDomain_of_ae_eq", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_AeMeasureSetOfSmulMemEqZero", "via": ["solution", "statement"]}

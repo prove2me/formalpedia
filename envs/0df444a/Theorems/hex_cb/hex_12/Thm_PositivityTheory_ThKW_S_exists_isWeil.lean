@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_12.Thm_PositivityTheory_ThKW_S_exists_isWeil
 -- name    : PositivityTheory.ThKW.S.exists_isWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:03.848373+00:00
 -- url     : https://prove2.me/theorems/cb12ae7f-4fca-5331-ae63-0b15436fc584

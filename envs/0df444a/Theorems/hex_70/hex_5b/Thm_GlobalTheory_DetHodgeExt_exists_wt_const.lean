@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_5b.Thm_GlobalTheory_DetHodgeExt_exists_wt_const
 -- name    : GlobalTheory.DetHodgeExt.exists_wt_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:49.464119+00:00
 -- url     : https://prove2.me/theorems/705b3d45-d3f3-545b-a38a-75e521d63eec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0e.Thm_GlobalTheory_ZConvIdent_translates_kerSmall_le_theta
 -- name    : GlobalTheory.ZConvIdent.translates_kerSmall_le_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:42:06.530114+00:00
 -- url     : https://prove2.me/theorems/260e8ab1-fb2c-5f65-9644-3b304a89026b

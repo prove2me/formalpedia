@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_b7.Thm_SpecBeyondKW_corollary_5_7
 -- name    : SpecBeyondKW.corollary_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:32:10.811218+00:00
 -- url     : https://prove2.me/theorems/d6b7aa57-8534-5bc8-a2ad-a68950db882e

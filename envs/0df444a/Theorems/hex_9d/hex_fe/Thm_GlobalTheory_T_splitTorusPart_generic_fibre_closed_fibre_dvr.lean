@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_fe.Thm_GlobalTheory_T_splitTorusPart_generic_fibre_closed_fibre_dvr
 -- name    : GlobalTheory.T.splitTorusPart_generic_fibre_closed_fibre_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:24.050928+00:00
 -- url     : https://prove2.me/theorems/9dfe2686-99b4-5a3a-aaab-7cc1199b9658

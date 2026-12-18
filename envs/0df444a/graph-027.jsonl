@@ -66058,7 +66058,7 @@
 {"parent": "OAI.NuclearUltrapower.SOS.row_length_bound", "child": "OAI.NuclearUltrapower.SOS.row_lengths", "via": ["solution"]}
 {"parent": "OAI.NuclearUltrapower.SOS.row_length_bound", "child": "OAIQ019N049", "via": ["solution", "statement"]}
 {"parent": "OAI.NuclearUltrapower.SOS.row_length_bound_ca", "child": "OAI.NuclearUltrapower.SOS.row_lengths_ca", "via": ["solution"]}
-{"parent": "OAI.NuclearUltrapower.SOS.row_length_bound_ca", "child": "OAIQ229C027", "via": ["statement"]}
+{"parent": "OAI.NuclearUltrapower.SOS.row_length_bound_ca", "child": "OAIQ229C027", "via": ["solution", "statement"]}
 {"parent": "OAI.NuclearUltrapower.SOS.row_length_bound_ca", "child": "OAIQ229C031", "via": ["solution"]}
 {"parent": "OAI.NuclearUltrapower.SOS.row_lengths", "child": "OAI.NuclearUltrapower.SOS.row_length_0", "via": ["solution"]}
 {"parent": "OAI.NuclearUltrapower.SOS.row_lengths", "child": "OAI.NuclearUltrapower.SOS.row_length_1", "via": ["solution"]}

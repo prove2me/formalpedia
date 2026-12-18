@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_bb.Thm_GlobalTheory_T_exists_carrying_section_orders
 -- name    : GlobalTheory.T.exists_carrying_section_orders
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:00.727456+00:00
 -- url     : https://prove2.me/theorems/f4bb75a7-cc36-5111-8bda-5af93492f0c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c3.Thm_StreamDQI_lemma_C_4
 -- name    : StreamDQI.lemma_C_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:11.269771+00:00
 -- url     : https://prove2.me/theorems/96c3752d-aeba-54f6-a966-f6c42d46252e

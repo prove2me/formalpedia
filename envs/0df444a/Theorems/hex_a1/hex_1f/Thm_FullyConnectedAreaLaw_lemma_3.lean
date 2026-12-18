@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_1f.Thm_FullyConnectedAreaLaw_lemma_3
 -- name    : FullyConnectedAreaLaw.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:27:30.662659+00:00
 -- url     : https://prove2.me/theorems/a11feeaa-746c-56c6-93d2-db46b82763e6

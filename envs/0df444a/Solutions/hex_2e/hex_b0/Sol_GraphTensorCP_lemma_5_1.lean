@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GraphTensorCP.lemma_5_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @OvermanOu
 -- created : 2026-12-16T20:23:17.923671+00:00
 -- url     : https://prove2.me/submissions/7446c557-b2df-4178-ac7c-3f3baab13c90
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Tactic.FieldSimp

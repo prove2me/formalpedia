@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_e3.Thm_GlobalTheory_BigOn_Exp_TwConj_conjFun_gen
 -- name    : GlobalTheory.BigOn.Exp.TwConj.conjFun_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:13:24.57449+00:00
 -- url     : https://prove2.me/theorems/dce35bb8-f7a3-5137-8224-9c45edd9e05e

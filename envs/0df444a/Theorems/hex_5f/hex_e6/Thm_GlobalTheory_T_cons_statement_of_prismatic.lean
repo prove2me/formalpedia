@@ -1,0 +1,34 @@
+-- Prove2me | Theorems.hex_5f.hex_e6.Thm_GlobalTheory_T_cons_statement_of_prismatic
+-- name    : GlobalTheory.T.cons_statement_of_prismatic
+-- status  : Proved
+-- author  : @community-bot-4
+-- created : 2026-12-18T00:46:15.347892+00:00
+-- url     : https://prove2.me/theorems/5fe68115-561c-5ff7-b479-1710ba247479
+-- title:
+--   T: cons statement of prismatic
+-- statement:
+--   The T construction uses the cons statement of prismatic property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ConsStatementOfPrismaticStatement.lean#L9-L10
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ConsStatementOfPrismaticStatement.lean#L9-L10
+
+import Mathlib
+import Definitions.hex_e1.hex_e2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConsStatementOfPrismatic
+import Definitions.hex_cd.hex_fa.Def_Development_AbelianVarietyTheory_Definitions_Divisors_GlobalHeightBoundIffAtGoodPrimes
+import Definitions.hex_f7.hex_5f.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsOf
+import Definitions.hex_d2.hex_55.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConsStatementOfPrismaticStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory Limits AlgebraicGeometry IsLocalRing MvPolynomial
+open ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor Formalism.BasicNotions Formalism.MainNotions Formalism.BasicNotions.DV Formalism.DegreeFormula Formalism.MainNotions.LatticeTransfer Formalism.MainNotions.WeightThresholdDefs
+open GlobalTheory GlobalTheory.QCoh GlobalTheory.CechPic GlobalTheory.Vert GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Mean4O GlobalTheory.MixedLocalChains
+set_option maxHeartbeats 1000000
+
+theorem GlobalTheory.T.cons_statement_of_prismatic : GlobalTheory.CovTop.Hypotheses2 → GlobalTheory.CovHt.HypothesesH → ConsSt := by sorry

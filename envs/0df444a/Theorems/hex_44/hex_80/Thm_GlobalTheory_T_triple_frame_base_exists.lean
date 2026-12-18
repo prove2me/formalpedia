@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_80.Thm_GlobalTheory_T_triple_frame_base_exists
 -- name    : GlobalTheory.T.triple_frame_base_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:57:26.284598+00:00
 -- url     : https://prove2.me/theorems/4480c7e2-503e-59fb-b49c-2daf9759a2a4

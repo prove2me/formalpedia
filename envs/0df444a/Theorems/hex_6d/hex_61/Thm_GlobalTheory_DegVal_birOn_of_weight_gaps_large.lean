@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_61.Thm_GlobalTheory_DegVal_birOn_of_weight_gaps_large
 -- name    : GlobalTheory.DegVal.birOn_of_weight_gaps_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:59.450587+00:00
 -- url     : https://prove2.me/theorems/6d61caed-27c9-51d4-bb3f-50af3dd60225

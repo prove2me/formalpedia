@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_6e.Thm_GlobalTheory_RingChain_RingMap_exists_over
 -- name    : GlobalTheory.RingChain.RingMap.exists_over
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:19:54.375507+00:00
 -- url     : https://prove2.me/theorems/976ef25b-cb10-5eb7-81ba-857438939b44

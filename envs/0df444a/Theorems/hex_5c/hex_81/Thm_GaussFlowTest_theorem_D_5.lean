@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_81.Thm_GaussFlowTest_theorem_D_5
 -- name    : GaussFlowTest.theorem_D_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:25:55.032964+00:00
 -- url     : https://prove2.me/theorems/5c81226f-77d2-5529-921f-2d3c91727bce

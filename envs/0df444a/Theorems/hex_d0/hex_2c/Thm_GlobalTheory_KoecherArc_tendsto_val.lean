@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_2c.Thm_GlobalTheory_KoecherArc_tendsto_val
 -- name    : GlobalTheory.KoecherArc.tendsto_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:06:11.700896+00:00
 -- url     : https://prove2.me/theorems/d02c23a1-34bf-5191-be49-27ab0deec3f5

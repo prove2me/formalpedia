@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_a5.Thm_InterdepComplexity_theorem_5
 -- name    : InterdepComplexity.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:25:29.541633+00:00
 -- url     : https://prove2.me/theorems/70a56e80-fed9-52a3-a5d8-54f5afaef828

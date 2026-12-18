@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e0.Thm_GlobalTheory_T_mumford_thickening_endomorphism_maps_sections
 -- name    : GlobalTheory.T.mumford_thickening_endomorphism_maps_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:19.934596+00:00
 -- url     : https://prove2.me/theorems/6be0d0c5-3ad1-5c02-b14a-8b1b1749fa95

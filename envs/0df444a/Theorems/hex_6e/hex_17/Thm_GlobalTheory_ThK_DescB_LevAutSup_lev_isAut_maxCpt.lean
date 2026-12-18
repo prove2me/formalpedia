@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_17.Thm_GlobalTheory_ThK_DescB_LevAutSup_lev_isAut_maxCpt
 -- name    : GlobalTheory.ThK.DescB.LevAutSup.lev_isAut_maxCpt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:36:29.076264+00:00
 -- url     : https://prove2.me/theorems/6e1785ae-93ec-56c8-ac2c-50f3c818f178

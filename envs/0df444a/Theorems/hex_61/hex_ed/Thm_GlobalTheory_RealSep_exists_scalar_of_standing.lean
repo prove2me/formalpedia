@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_ed.Thm_GlobalTheory_RealSep_exists_scalar_of_standing
 -- name    : GlobalTheory.RealSep.exists_scalar_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:21:44.43072+00:00
 -- url     : https://prove2.me/theorems/61edf1ba-76b6-548c-aeb7-2ef92d2a23e6

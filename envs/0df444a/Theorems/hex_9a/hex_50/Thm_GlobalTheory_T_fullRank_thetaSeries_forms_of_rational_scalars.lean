@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_50.Thm_GlobalTheory_T_fullRank_thetaSeries_forms_of_rational_scalars
 -- name    : GlobalTheory.T.fullRank_thetaSeries_forms_of_rational_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:52:08.784891+00:00
 -- url     : https://prove2.me/theorems/9a503f07-8d42-5850-a989-ff0af639654e

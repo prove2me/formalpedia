@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_77.Thm_GlobalTheory_T_bergman_kernel_thin_part_estimate_alt
 -- name    : GlobalTheory.T.bergman_kernel_thin_part_estimate_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:48:07.799698+00:00
 -- url     : https://prove2.me/theorems/477706d9-6841-5233-b8c7-37285fecd696

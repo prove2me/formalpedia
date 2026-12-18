@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_6a.Thm_PositivityTheory_Rg_BcB_F_locComm
 -- name    : PositivityTheory.Rg.BcB.F.locComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:29.152485+00:00
 -- url     : https://prove2.me/theorems/b56ac8a1-8c01-570c-b975-f7edc1575441

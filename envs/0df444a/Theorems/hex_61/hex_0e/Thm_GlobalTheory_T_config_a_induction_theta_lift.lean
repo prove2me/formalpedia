@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0e.Thm_GlobalTheory_T_config_a_induction_theta_lift
 -- name    : GlobalTheory.T.config_a_induction_theta_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:24:09.158017+00:00
 -- url     : https://prove2.me/theorems/610e2d60-fbfb-5bf3-a437-b2704aa4cab8

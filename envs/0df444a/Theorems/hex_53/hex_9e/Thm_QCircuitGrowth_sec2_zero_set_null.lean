@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_9e.Thm_QCircuitGrowth_sec2_zero_set_null
 -- name    : QCircuitGrowth.sec2_zero_set_null
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:30:00.530931+00:00
 -- url     : https://prove2.me/theorems/539e17ce-9ebd-5390-a821-984a94dc7a57

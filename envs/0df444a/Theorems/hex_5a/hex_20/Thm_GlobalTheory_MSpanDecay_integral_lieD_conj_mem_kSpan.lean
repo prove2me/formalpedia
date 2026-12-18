@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_20.Thm_GlobalTheory_MSpanDecay_integral_lieD_conj_mem_kSpan
 -- name    : GlobalTheory.MSpanDecay.integral_lieD_conj_mem_kSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:45:00.910295+00:00
 -- url     : https://prove2.me/theorems/5a2074de-54e7-560d-aa25-77e700788006

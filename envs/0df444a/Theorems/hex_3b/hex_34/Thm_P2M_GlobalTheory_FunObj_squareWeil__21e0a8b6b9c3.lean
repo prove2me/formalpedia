@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_34.Thm_P2M_GlobalTheory_FunObj_squareWeil__21e0a8b6b9c3
 -- name    : P2M_GlobalTheory_FunObj_squareWeil__21e0a8b6b9c3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:06:06.986549+00:00
 -- url     : https://prove2.me/theorems/3b341cc2-b61c-548b-8d62-980572a20e55

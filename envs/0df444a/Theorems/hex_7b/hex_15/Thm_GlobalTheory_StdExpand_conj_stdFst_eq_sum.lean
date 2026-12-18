@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_15.Thm_GlobalTheory_StdExpand_conj_stdFst_eq_sum
 -- name    : GlobalTheory.StdExpand.conj_stdFst_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:24:47.570122+00:00
 -- url     : https://prove2.me/theorems/7b1501b2-cb34-53c0-a852-3f1ad6ce6e40

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_8b.Thm_WernerNondistill_lemma_8_1
 -- name    : WernerNondistill.lemma_8_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:43:07.475486+00:00
 -- url     : https://prove2.me/theorems/8c8be7ff-962c-5038-84cd-6a65d5e38c9a

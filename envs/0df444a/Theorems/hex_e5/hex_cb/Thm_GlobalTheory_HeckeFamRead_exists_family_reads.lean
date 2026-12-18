@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cb.Thm_GlobalTheory_HeckeFamRead_exists_family_reads
 -- name    : GlobalTheory.HeckeFamRead.exists_family_reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:27:41.260593+00:00
 -- url     : https://prove2.me/theorems/e5cb62ae-623b-5f30-9b04-70cb1acae61b

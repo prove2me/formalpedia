@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_e4.Thm_GlobalTheory_T_continuous_theta_lift_transfer
 -- name    : GlobalTheory.T.continuous_theta_lift_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:33:10.863539+00:00
 -- url     : https://prove2.me/theorems/62e47f48-91f1-50b9-93fc-72788331bad5

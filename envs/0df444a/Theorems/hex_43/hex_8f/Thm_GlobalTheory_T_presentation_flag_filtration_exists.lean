@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_8f.Thm_GlobalTheory_T_presentation_flag_filtration_exists
 -- name    : GlobalTheory.T.presentation_flag_filtration_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:01:51.234565+00:00
 -- url     : https://prove2.me/theorems/438f1560-d2e3-500a-a8d1-035a1a00f1af

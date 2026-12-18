@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_19.Thm_HlawkaSchatten_DiagonalCutoff4_real_three_light_through_320
 -- name    : HlawkaSchatten.DiagonalCutoff4.real_three_light_through_320
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-11-29T08:34:55.721383+00:00
 -- url     : https://prove2.me/theorems/25191fb4-a88d-5fb9-be28-915f2f4b30c0

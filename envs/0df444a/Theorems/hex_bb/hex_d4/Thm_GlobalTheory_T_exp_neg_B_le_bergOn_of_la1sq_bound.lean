@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_d4.Thm_GlobalTheory_T_exp_neg_B_le_bergOn_of_la1sq_bound
 -- name    : GlobalTheory.T.exp_neg_B_le_bergOn_of_la1sq_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:12.328622+00:00
 -- url     : https://prove2.me/theorems/bbd49046-9425-573d-8150-0736b47290f7

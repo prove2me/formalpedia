@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_8e.Thm_GlobalTheory_CompanionTheory_UnifFix_cj_real
 -- name    : GlobalTheory.CompanionTheory.UnifFix.cj_real
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:21:09.502392+00:00
 -- url     : https://prove2.me/theorems/b68ea962-9e55-5f08-9c87-7b1cde9ea5a0

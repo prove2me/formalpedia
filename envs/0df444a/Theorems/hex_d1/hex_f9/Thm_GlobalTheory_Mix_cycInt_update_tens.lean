@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_f9.Thm_GlobalTheory_Mix_cycInt_update_tens
 -- name    : GlobalTheory.Mix.cycInt_update_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:29:55.321386+00:00
 -- url     : https://prove2.me/theorems/d1f969f9-0089-55cd-915b-4aa83cdb08b0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_33.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_goodT_id
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.goodT_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:52:17.032309+00:00
 -- url     : https://prove2.me/theorems/50335ec5-54b2-5c4d-828b-d1dbc092ce3a

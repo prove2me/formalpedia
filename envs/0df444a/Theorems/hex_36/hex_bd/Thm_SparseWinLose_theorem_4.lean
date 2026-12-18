@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_bd.Thm_SparseWinLose_theorem_4
 -- name    : SparseWinLose.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:12.014061+00:00
 -- url     : https://prove2.me/theorems/36bdfe17-3edd-5e5b-be08-3664f1559bde

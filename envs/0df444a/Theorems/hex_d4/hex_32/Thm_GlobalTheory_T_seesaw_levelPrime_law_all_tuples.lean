@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_32.Thm_GlobalTheory_T_seesaw_levelPrime_law_all_tuples
 -- name    : GlobalTheory.T.seesaw_levelPrime_law_all_tuples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:27:06.857515+00:00
 -- url     : https://prove2.me/theorems/d432f123-095e-551a-9717-c21c42ef888d

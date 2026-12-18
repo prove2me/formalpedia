@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_9d.Thm_GlobalTheory_ThetaIntegralLine_hasDerivAt_I_line
 -- name    : GlobalTheory.ThetaIntegralLine.hasDerivAt_I_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:47.571345+00:00
 -- url     : https://prove2.me/theorems/979d3aa5-831f-50fd-923d-488ae4688dfd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_91.Thm_GlobalTheory_CompanionTheory_Relay_root_origin_generic_frame_relay
 -- name    : GlobalTheory.CompanionTheory.Relay.root_origin_generic_frame_relay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:33:17.245478+00:00
 -- url     : https://prove2.me/theorems/1f91baaf-2153-509b-bec4-2956010c7454

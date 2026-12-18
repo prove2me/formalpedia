@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_89.Thm_GlobalTheory_BigKernel_kerBig_eq_theta
 -- name    : GlobalTheory.BigKernel.kerBig_eq_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:16:36.057123+00:00
 -- url     : https://prove2.me/theorems/51899f41-1579-54d2-8296-11b779e4a747

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_5c.Thm_GlobalTheory_T_hodge_tate_free_cm_type_weight
 -- name    : GlobalTheory.T.hodge_tate_free_cm_type_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:33.479368+00:00
 -- url     : https://prove2.me/theorems/885c362c-9759-5cc4-9347-493b32cbe29b

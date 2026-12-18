@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_26.Thm_GlobalTheory_ChainCol_locVec_col
 -- name    : GlobalTheory.ChainCol.locVec_col
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:04:04.352869+00:00
 -- url     : https://prove2.me/theorems/3f26cc7d-b9e9-5d63-8d9f-d0301d57ecd1

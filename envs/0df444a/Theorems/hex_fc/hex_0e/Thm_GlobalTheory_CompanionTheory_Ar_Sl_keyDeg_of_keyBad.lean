@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_0e.Thm_GlobalTheory_CompanionTheory_Ar_Sl_keyDeg_of_keyBad
 -- name    : GlobalTheory.CompanionTheory.Ar.Sl.keyDeg_of_keyBad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:41.149267+00:00
 -- url     : https://prove2.me/theorems/fc0e857f-fe24-50c5-8f48-c64247e97af7

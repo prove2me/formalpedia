@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3c.Thm_GlobalTheory_T_rowTest_exists_combinations_of_expansion
 -- name    : GlobalTheory.T.rowTest_exists_combinations_of_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:27.472495+00:00
 -- url     : https://prove2.me/theorems/173c3ca4-574c-577d-84a0-8a76f25842e3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_88.Thm_GlobalTheory_T_exists_placewise_seesaw_triple_over_hermitian
 -- name    : GlobalTheory.T.exists_placewise_seesaw_triple_over_hermitian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:28:34.891353+00:00
 -- url     : https://prove2.me/theorems/bf8897e9-327d-50d8-adb3-7f2b292fb7eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0d.Thm_GlobalTheory_T_ddc_integration_by_parts
 -- name    : GlobalTheory.T.ddc_integration_by_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:36.474181+00:00
 -- url     : https://prove2.me/theorems/8a0ddde8-40b2-5957-adee-e662357ebbc0

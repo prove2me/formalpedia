@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5d.Thm_GlobalTheory_ThKSmoothDer_hasDerivAt_thetaIntegral
 -- name    : GlobalTheory.ThKSmoothDer.hasDerivAt_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:24.542955+00:00
 -- url     : https://prove2.me/theorems/c75dc535-118c-52c0-8c1b-eec252d82e7d

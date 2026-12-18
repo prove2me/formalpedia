@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_66.Thm_GlobalTheory_ProjFormulaTop_topSelf_pull_eq_mul
 -- name    : GlobalTheory.ProjFormulaTop.topSelf_pull_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:14.324393+00:00
 -- url     : https://prove2.me/theorems/dd664a21-fdb2-5e1f-84d5-242a6ceaa588

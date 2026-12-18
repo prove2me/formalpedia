@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_84.Thm_GlobalTheory_T_finsum_divisorIntegral_pushforward
 -- name    : GlobalTheory.T.finsum_divisorIntegral_pushforward
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:28.882825+00:00
 -- url     : https://prove2.me/theorems/1a843753-c060-5d26-80ee-1c2e7511044c

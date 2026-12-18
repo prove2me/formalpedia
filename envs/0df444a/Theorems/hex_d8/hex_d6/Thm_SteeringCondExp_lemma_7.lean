@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d6.Thm_SteeringCondExp_lemma_7
 -- name    : SteeringCondExp.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:34:21.55016+00:00
 -- url     : https://prove2.me/theorems/d8d67228-1aa4-5eac-895a-42b20e28dc85

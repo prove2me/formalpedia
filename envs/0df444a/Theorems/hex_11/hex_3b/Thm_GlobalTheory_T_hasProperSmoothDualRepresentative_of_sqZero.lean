@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_3b.Thm_GlobalTheory_T_hasProperSmoothDualRepresentative_of_sqZero
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentative_of_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:47.725639+00:00
 -- url     : https://prove2.me/theorems/113ba15e-5254-59ad-b023-ef009fc40806

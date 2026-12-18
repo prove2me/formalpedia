@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_a1.Thm_GlobalTheory_T_inverse_invariant_integral
 -- name    : GlobalTheory.T.inverse_invariant_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:01.837102+00:00
 -- url     : https://prove2.me/theorems/c3a11155-2400-5db9-9d45-700139b43750

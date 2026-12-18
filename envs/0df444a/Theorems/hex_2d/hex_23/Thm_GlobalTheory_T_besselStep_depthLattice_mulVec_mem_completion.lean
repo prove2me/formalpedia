@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_23.Thm_GlobalTheory_T_besselStep_depthLattice_mulVec_mem_completion
 -- name    : GlobalTheory.T.besselStep_depthLattice_mulVec_mem_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:26:09.356178+00:00
 -- url     : https://prove2.me/theorems/2d23c6d9-fac9-5772-990e-7a3741d42325

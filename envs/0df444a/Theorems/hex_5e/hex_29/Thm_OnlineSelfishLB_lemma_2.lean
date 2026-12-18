@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_29.Thm_OnlineSelfishLB_lemma_2
 -- name    : OnlineSelfishLB.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:56:50.149481+00:00
 -- url     : https://prove2.me/theorems/5e2937a7-1c9e-5490-8f7f-e57787e13c4c

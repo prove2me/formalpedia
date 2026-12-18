@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_b2.Thm_AgainstProb_corollary_8
 -- name    : AgainstProb.corollary_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:47.326028+00:00
 -- url     : https://prove2.me/theorems/5bb2279b-b8c3-5f15-9553-de105d64fad7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_e3.Thm_QaryBPQM_lemma_8
 -- name    : QaryBPQM.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:54.461489+00:00
 -- url     : https://prove2.me/theorems/10e39cde-8a91-5ee3-92cc-24db5e0d9be5

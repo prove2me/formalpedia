@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_20.Thm_GlobalTheory_ZarhinFam_AdjPf_zf_adj
 -- name    : GlobalTheory.ZarhinFam.AdjPf.zf_adj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:25.637486+00:00
 -- url     : https://prove2.me/theorems/792056f9-21ee-50a8-9eb1-2792484622e5

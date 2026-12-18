@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_83.Thm_IdentifyControl_theorem_4_1
 -- name    : IdentifyControl.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:12.808068+00:00
 -- url     : https://prove2.me/theorems/6a833864-f5c0-562a-b944-9935135a4e28

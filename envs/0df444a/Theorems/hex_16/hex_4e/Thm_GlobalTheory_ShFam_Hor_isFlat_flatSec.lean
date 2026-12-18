@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_4e.Thm_GlobalTheory_ShFam_Hor_isFlat_flatSec
 -- name    : GlobalTheory.ShFam.Hor.isFlat_flatSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:05.639355+00:00
 -- url     : https://prove2.me/theorems/164e9f15-b923-519a-98c3-6ffd89754a13

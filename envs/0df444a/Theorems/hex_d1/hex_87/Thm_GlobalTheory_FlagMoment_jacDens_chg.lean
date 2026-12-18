@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_87.Thm_GlobalTheory_FlagMoment_jacDens_chg
 -- name    : GlobalTheory.FlagMoment.jacDens_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:57.962203+00:00
 -- url     : https://prove2.me/theorems/d1871803-71e4-58a2-ba5c-a4715ce1a347

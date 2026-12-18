@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_61.Thm_GlobalTheory_T_matching_transfer_of
 -- name    : GlobalTheory.T.matching_transfer_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:27:31.722596+00:00
 -- url     : https://prove2.me/theorems/d761b21c-edaa-5f27-88f1-74f0c93c3e76

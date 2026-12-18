@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_e2.Thm_DistMonogamy_proposition_17
 -- name    : DistMonogamy.proposition_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:25.384902+00:00
 -- url     : https://prove2.me/theorems/84e2681d-3d93-548c-aac7-a547b1fcbba9

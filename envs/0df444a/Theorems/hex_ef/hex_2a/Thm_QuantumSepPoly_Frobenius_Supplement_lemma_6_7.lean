@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_2a.Thm_QuantumSepPoly_Frobenius_Supplement_lemma_6_7
 -- name    : QuantumSepPoly.Frobenius.Supplement.lemma_6_7
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T11:54:20.989089+00:00
 -- url     : https://prove2.me/theorems/ef2ad5be-935c-4107-a241-5fb071160fc4

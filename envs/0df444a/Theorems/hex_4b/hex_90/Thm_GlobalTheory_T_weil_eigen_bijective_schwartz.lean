@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_90.Thm_GlobalTheory_T_weil_eigen_bijective_schwartz
 -- name    : GlobalTheory.T.weil_eigen_bijective_schwartz
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:37:31.789819+00:00
 -- url     : https://prove2.me/theorems/4b90eb0d-c2ee-59e2-9518-dfc4ed6df8b0

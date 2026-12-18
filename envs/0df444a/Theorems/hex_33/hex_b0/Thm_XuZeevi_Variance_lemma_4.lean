@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_b0.Thm_XuZeevi_Variance_lemma_4
 -- name    : XuZeevi.Variance.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-10-30T15:09:37.092647+00:00
 -- url     : https://prove2.me/theorems/33b03dd7-da0b-471f-aa5f-1592cc16152b

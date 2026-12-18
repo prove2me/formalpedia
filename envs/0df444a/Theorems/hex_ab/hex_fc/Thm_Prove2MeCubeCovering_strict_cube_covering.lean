@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_fc.Thm_Prove2MeCubeCovering_strict_cube_covering
 -- name    : Prove2MeCubeCovering.strict_cube_covering
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:51:02.616679+00:00
 -- url     : https://prove2.me/theorems/abfc70e0-4459-5108-a2ab-3b82b827638a

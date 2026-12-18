@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_c1.Thm_ExplicitSuperadd_lemma_4
 -- name    : ExplicitSuperadd.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:22.432585+00:00
 -- url     : https://prove2.me/theorems/6dc1c6e9-0f8f-5fcb-9cdb-2cb02d94cd0a

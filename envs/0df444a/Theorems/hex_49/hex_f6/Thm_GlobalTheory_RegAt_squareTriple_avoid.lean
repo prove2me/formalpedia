@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f6.Thm_GlobalTheory_RegAt_squareTriple_avoid
 -- name    : GlobalTheory.RegAt.squareTriple_avoid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:52:57.21857+00:00
 -- url     : https://prove2.me/theorems/49f66e84-4123-5910-8606-270136854e96

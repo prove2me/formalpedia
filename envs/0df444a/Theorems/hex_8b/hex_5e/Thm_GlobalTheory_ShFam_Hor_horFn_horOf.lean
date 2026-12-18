@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5e.Thm_GlobalTheory_ShFam_Hor_horFn_horOf
 -- name    : GlobalTheory.ShFam.Hor.horFn_horOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:26:35.064826+00:00
 -- url     : https://prove2.me/theorems/8b5e3a71-0a4c-5b94-b2ee-87efc199d7ac

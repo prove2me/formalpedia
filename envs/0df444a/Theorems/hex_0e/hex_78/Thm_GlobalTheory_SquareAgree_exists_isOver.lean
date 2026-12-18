@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_78.Thm_GlobalTheory_SquareAgree_exists_isOver
 -- name    : GlobalTheory.SquareAgree.exists_isOver
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:59.455728+00:00
 -- url     : https://prove2.me/theorems/0e7878e8-1e0c-500b-ba75-9e6baef0779a

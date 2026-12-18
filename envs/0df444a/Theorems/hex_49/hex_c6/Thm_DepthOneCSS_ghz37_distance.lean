@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c6.Thm_DepthOneCSS_ghz37_distance
 -- name    : DepthOneCSS.ghz37_distance
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:15:01.869265+00:00
 -- url     : https://prove2.me/theorems/49c63154-3660-502c-a046-c71ce99db66d

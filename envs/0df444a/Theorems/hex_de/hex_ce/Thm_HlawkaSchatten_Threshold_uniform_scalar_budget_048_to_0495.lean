@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ce.Thm_HlawkaSchatten_Threshold_uniform_scalar_budget_048_to_0495
 -- name    : HlawkaSchatten.Threshold.uniform_scalar_budget_048_to_0495
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-17T19:01:20.636264+00:00
 -- url     : https://prove2.me/theorems/dece630e-0766-5791-9dc2-be082936c51e

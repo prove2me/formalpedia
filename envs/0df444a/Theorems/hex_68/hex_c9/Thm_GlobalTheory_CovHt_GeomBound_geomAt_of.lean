@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_c9.Thm_GlobalTheory_CovHt_GeomBound_geomAt_of
 -- name    : GlobalTheory.CovHt.GeomBound.geomAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:38.602165+00:00
 -- url     : https://prove2.me/theorems/68c92151-9d99-5949-a83f-18c5464c0214

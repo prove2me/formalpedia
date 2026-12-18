@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_2d.Thm_GlobalTheory_T_tower_origin_component_bound
 -- name    : GlobalTheory.T.tower_origin_component_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:58:34.927808+00:00
 -- url     : https://prove2.me/theorems/ef2d8bdd-2906-5e01-aa72-50cee14d8fca

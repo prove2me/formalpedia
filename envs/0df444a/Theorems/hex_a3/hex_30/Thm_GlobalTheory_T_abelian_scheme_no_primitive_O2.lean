@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_30.Thm_GlobalTheory_T_abelian_scheme_no_primitive_O2
 -- name    : GlobalTheory.T.abelian_scheme_no_primitive_O2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:57.061771+00:00
 -- url     : https://prove2.me/theorems/a330f1f9-819a-5c71-a03b-046f9de7b98d

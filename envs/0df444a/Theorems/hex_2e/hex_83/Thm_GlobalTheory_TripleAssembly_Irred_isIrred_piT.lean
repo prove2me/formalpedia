@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_83.Thm_GlobalTheory_TripleAssembly_Irred_isIrred_piT
 -- name    : GlobalTheory.TripleAssembly.Irred.isIrred_piT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:14.47231+00:00
 -- url     : https://prove2.me/theorems/2e836be4-dda9-57df-938a-cf24fa8e4c48

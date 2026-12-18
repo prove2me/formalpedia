@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_35.Thm_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_half
 -- name    : PositivityTheory.Rg.BcB.F.Choice.IndefiniteRowSideFullHecke.half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:06.433478+00:00
 -- url     : https://prove2.me/theorems/5e35d440-b8d0-5ccf-a84b-2bc10868b1d4

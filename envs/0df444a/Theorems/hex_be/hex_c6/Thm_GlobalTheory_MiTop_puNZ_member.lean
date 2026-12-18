@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_c6.Thm_GlobalTheory_MiTop_puNZ_member
 -- name    : GlobalTheory.MiTop.puNZ_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:10:06.441069+00:00
 -- url     : https://prove2.me/theorems/bec69873-260b-53c9-8114-a2bfbd2285ae

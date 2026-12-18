@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_74.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_GraphAreaIntegral_3cf6bb61837e
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_GraphAreaIntegral_3cf6bb61837e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:32:20.344123+00:00
 -- url     : https://prove2.me/theorems/24743c07-4186-5085-a513-0661c03f6396

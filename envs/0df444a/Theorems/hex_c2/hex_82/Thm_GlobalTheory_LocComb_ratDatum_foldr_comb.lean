@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_82.Thm_GlobalTheory_LocComb_ratDatum_foldr_comb
 -- name    : GlobalTheory.LocComb.ratDatum_foldr_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:33:38.873921+00:00
 -- url     : https://prove2.me/theorems/c282e245-9dce-5241-bc5c-a33651b6a119

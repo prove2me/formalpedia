@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_6f.Thm_UntelegraphableEnc_lemma_1
 -- name    : UntelegraphableEnc.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:02:31.540511+00:00
 -- url     : https://prove2.me/theorems/ec6f6443-c385-5cf7-8ea5-d8f2f71cc4c0

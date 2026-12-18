@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_95.Thm_GlobalTheory_T_true_geometry_final_bound
 -- name    : GlobalTheory.T.true_geometry_final_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:07.183654+00:00
 -- url     : https://prove2.me/theorems/c595cbd5-2e1d-578f-8fdb-7673f1fe31b8

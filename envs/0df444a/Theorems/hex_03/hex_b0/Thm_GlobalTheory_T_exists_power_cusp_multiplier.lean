@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_b0.Thm_GlobalTheory_T_exists_power_cusp_multiplier
 -- name    : GlobalTheory.T.exists_power_cusp_multiplier
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:05.461373+00:00
 -- url     : https://prove2.me/theorems/03b05d29-91ea-58ac-be97-4cdfd7cd680f

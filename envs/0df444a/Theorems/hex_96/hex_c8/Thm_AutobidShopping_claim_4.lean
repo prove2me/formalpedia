@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_c8.Thm_AutobidShopping_claim_4
 -- name    : AutobidShopping.claim_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:17:55.328685+00:00
 -- url     : https://prove2.me/theorems/96c856b5-7ec8-509b-b3c2-273800ffb2a5

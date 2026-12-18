@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_1b.Thm_QAlgorithms_Papers_Independent_Intake100_P48_fusionEntropies
 -- name    : QAlgorithms.Papers.Independent.Intake100.P48.fusionEntropies
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:24:43.448763+00:00
 -- url     : https://prove2.me/theorems/ea1b3c0c-cf59-4c21-b6c7-f86e614c3f0c

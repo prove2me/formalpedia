@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_d4.Thm_IntersubjGPT_lemma_S_10
 -- name    : IntersubjGPT.lemma_S_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:07.858904+00:00
 -- url     : https://prove2.me/theorems/e8d4c3de-bb3a-57e2-88c2-b6c93e6b86b3

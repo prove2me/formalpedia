@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_c4.Thm_GlobalTheory_T_symplectic_level_over_cyclotomic
 -- name    : GlobalTheory.T.symplectic_level_over_cyclotomic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:11:48.883588+00:00
 -- url     : https://prove2.me/theorems/e8c4f852-624f-5b23-b07a-1d8d0b419b9f

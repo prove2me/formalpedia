@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_b9.Thm_AgainstProb_lemma_B_3
 -- name    : AgainstProb.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:31.249404+00:00
 -- url     : https://prove2.me/theorems/ceb995df-3fe8-5143-990f-fb939401a061

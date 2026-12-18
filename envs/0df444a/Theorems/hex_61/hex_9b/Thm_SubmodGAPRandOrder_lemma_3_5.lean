@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_9b.Thm_SubmodGAPRandOrder_lemma_3_5
 -- name    : SubmodGAPRandOrder.lemma_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:57:12.241697+00:00
 -- url     : https://prove2.me/theorems/619b049a-0355-5573-b7c2-c80eac544b8c

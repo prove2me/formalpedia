@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_79.Thm_P2M_GlobalTheory_FlatGlue_eval__pull_fdabcdaf040c
 -- name    : P2M_GlobalTheory_FlatGlue_eval__pull_fdabcdaf040c
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:49:49.633639+00:00
 -- url     : https://prove2.me/theorems/227937fb-52bc-5d7c-9ab4-d3ba6a34446a

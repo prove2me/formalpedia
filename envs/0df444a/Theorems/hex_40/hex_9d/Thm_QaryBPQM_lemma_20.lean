@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9d.Thm_QaryBPQM_lemma_20
 -- name    : QaryBPQM.lemma_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:35.51631+00:00
 -- url     : https://prove2.me/theorems/409dc1de-37a3-5f9d-b0b3-17e6b689b0f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_7f.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Arch_bound_at_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Arch.bound_at_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:19.626905+00:00
 -- url     : https://prove2.me/theorems/7c7f44e1-cd56-579c-9082-387093e7804b

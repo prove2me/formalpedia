@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_dd.Thm_GlobalTheory_T_exists_hermitian_bundle_canonical_of_vertical
 -- name    : GlobalTheory.T.exists_hermitian_bundle_canonical_of_vertical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:59.737563+00:00
 -- url     : https://prove2.me/theorems/9edd4806-1abd-5f9c-be92-8e507ff9a043

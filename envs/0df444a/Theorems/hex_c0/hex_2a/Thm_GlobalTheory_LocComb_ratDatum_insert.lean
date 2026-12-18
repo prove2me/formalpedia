@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_2a.Thm_GlobalTheory_LocComb_ratDatum_insert
 -- name    : GlobalTheory.LocComb.ratDatum_insert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:44.217598+00:00
 -- url     : https://prove2.me/theorems/c02a3fa2-f1a6-5ecf-bea6-a30102f8d510

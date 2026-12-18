@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_b5.Thm_GlobalTheory_T_pol_data_so_witt_frame
 -- name    : GlobalTheory.T.pol_data_so_witt_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:57.361729+00:00
 -- url     : https://prove2.me/theorems/1cb5d3ce-54df-5f27-96b0-b2ce01c262b7

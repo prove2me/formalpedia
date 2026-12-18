@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b9.Thm_PositivityTheory_ThKW_S_exists_dbl_target_k
 -- name    : PositivityTheory.ThKW.S.exists_dbl_target_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:17.097389+00:00
 -- url     : https://prove2.me/theorems/29b93791-62b4-5bae-9241-14b74ad2d241

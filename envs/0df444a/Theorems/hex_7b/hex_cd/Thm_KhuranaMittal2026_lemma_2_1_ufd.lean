@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_cd.Thm_KhuranaMittal2026_lemma_2_1_ufd
 -- name    : KhuranaMittal2026.lemma_2_1_ufd
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T00:04:55.429146+00:00
 -- url     : https://prove2.me/theorems/7bcdf38f-68d5-5f27-82e5-192374c04ae1

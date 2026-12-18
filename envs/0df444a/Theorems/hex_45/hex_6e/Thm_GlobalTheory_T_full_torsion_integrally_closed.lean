@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6e.Thm_GlobalTheory_T_full_torsion_integrally_closed
 -- name    : GlobalTheory.T.full_torsion_integrally_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:54:04.674764+00:00
 -- url     : https://prove2.me/theorems/456e8df1-520d-52c9-8076-5c080f95cdd0

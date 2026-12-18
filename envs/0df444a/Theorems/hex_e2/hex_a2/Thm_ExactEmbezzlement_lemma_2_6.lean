@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_a2.Thm_ExactEmbezzlement_lemma_2_6
 -- name    : ExactEmbezzlement.lemma_2_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:25.113407+00:00
 -- url     : https://prove2.me/theorems/e2a26484-2350-562c-bf03-be6af4dba530

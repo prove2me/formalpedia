@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ed.Thm_SimplifiedQWR_claim_3_6
 -- name    : SimplifiedQWR.claim_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:24:43.391754+00:00
 -- url     : https://prove2.me/theorems/beed3bc2-1892-57bf-90f8-c737f8a4891f

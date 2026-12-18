@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_4c.Thm_BorsukRetracts_borsuk_homotopy_extension
 -- name    : BorsukRetracts.borsuk_homotopy_extension
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T23:24:47.560554+00:00
 -- url     : https://prove2.me/theorems/f84ca6fb-52af-5976-8d24-539c275d4dcd

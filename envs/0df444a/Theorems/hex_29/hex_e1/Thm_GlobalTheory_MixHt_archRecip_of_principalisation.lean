@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e1.Thm_GlobalTheory_MixHt_archRecip_of_principalisation
 -- name    : GlobalTheory.MixHt.archRecip_of_principalisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:21.33888+00:00
 -- url     : https://prove2.me/theorems/29e128f9-71c3-5e65-8f30-5d7d5a346c4e

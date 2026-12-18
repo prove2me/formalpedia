@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_06.Thm_GlobalTheory_T_full_level_self_dual_lattice
 -- name    : GlobalTheory.T.full_level_self_dual_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:34.462699+00:00
 -- url     : https://prove2.me/theorems/5506fec9-1db1-5f9d-ae5a-0e3587921560

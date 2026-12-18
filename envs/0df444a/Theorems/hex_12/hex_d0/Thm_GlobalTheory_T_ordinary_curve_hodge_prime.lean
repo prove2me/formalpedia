@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_d0.Thm_GlobalTheory_T_ordinary_curve_hodge_prime
 -- name    : GlobalTheory.T.ordinary_curve_hodge_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:44.268539+00:00
 -- url     : https://prove2.me/theorems/12d0f86b-804f-5cfb-9031-6ba92ce0f477

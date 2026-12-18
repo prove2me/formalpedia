@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_0e.Thm_ProphetLDP_theorem_6_3
 -- name    : ProphetLDP.theorem_6_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:23:13.255913+00:00
 -- url     : https://prove2.me/theorems/080e39a1-7264-509f-b283-32169d654644

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_07.Thm_CompanionTheory_PfDual_fewEquations
 -- name    : CompanionTheory.PfDual.fewEquations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:54:43.774024+00:00
 -- url     : https://prove2.me/theorems/52076ac3-f904-5a93-a2e7-939a1acfe7a0

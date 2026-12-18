@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_4e.Thm_MinimaxRegretRL_Hoeffding_eq9_bernstein
 -- name    : MinimaxRegretRL.Hoeffding.eq9_bernstein
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T06:22:43.653523+00:00
 -- url     : https://prove2.me/theorems/a04e359f-5bf2-4eea-902c-67d446644a78

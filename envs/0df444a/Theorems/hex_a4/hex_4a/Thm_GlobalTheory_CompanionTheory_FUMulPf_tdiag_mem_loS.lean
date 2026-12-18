@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_4a.Thm_GlobalTheory_CompanionTheory_FUMulPf_tdiag_mem_loS
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.tdiag_mem_loS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:15.94852+00:00
 -- url     : https://prove2.me/theorems/a44a9e4e-cbb3-5177-9389-69f809f59645

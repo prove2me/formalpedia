@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fc.Thm_GlobalTheory_CovTop_LowNonzero_exists_nonzero_cusp_form_uM_of_charts
 -- name    : GlobalTheory.CovTop.LowNonzero.exists_nonzero_cusp_form_uM_of_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:19.397484+00:00
 -- url     : https://prove2.me/theorems/c2fc8074-86d1-59e0-a81b-55c919a95eeb

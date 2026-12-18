@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_fd.Thm_GlobalTheory_T_flag_height_pairing_pullback_degree
 -- name    : GlobalTheory.T.flag_height_pairing_pullback_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:00:24.382975+00:00
 -- url     : https://prove2.me/theorems/5efddd5f-3121-502d-b631-564ad712e808

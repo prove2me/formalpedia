@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_14.Thm_GlobalTheory_T_doubleThetaStep_integrand_invariant_at_succ_places
 -- name    : GlobalTheory.T.doubleThetaStep_integrand_invariant_at_succ_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:56:38.970332+00:00
 -- url     : https://prove2.me/theorems/f914b24c-4103-5b90-a714-1b55f6b43122

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_9d.Thm_GlobalTheory_ThinBerg_thin_bergOn
 -- name    : GlobalTheory.ThinBerg.thin_bergOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:33.230879+00:00
 -- url     : https://prove2.me/theorems/c49de35f-96de-5899-9152-f88f03357992

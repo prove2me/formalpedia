@@ -2994,19 +2994,19 @@
 {"parent": "GlobalTheory.CollapseFactor.collapse_factor", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IntegralQuotientEqIntegralFactorQuotient", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CollapseFactor.collapse_factor", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CollapseFactor.collapse_factor", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRestrictionCompatiblePairStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompReixMemAdm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ZetaOn", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "PI.VolStabS.IsAdmS.adm", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRestrictionCompatiblePair", "via": ["statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRestrictionCompatiblePairStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompReixMemAdm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ZetaOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "PI.VolStabS.IsAdmS.adm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.hecke_character_restriction_compatible_pair", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRestrictionCompatiblePair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocFlat.CellsContr.opE_const_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalDoublingIntegralOddCase", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocFlat.CellsContr.opE_const_mul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LocFlat.CellsContr.opE_const_mul", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LocalZetaIntegralOpenSubgroup", "via": ["solution", "statement"]}
@@ -3078,26 +3078,26 @@
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LastSeeSawCombinationsOperatorDatum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_AdelicPointComponentsAtPlacesLatticesVacua", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LastSeeSawCombinationsOperatorDatum", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HermitianLinkMapAdditiveRationalEquivariant", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LastSeeSawCombinationsOperatorDatum", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompReixMemAdm", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharactersRestrictionEta", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsGoodModel", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallySelfDualLatticeIndicatorIsVacuum", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGoodSchrodingerModel", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFinitePlaceVacuumAnyDarbouxCoordinatesStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Formalism.L2.Host.Frame.range", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ZetaOn", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "PI.VolStabS.IsAdmS.adm", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenBijectiveSchwartz", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenBijectiveGoodModel", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenSchwartzSurjective", "via": ["statement"]}
-{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRestrictionCompatiblePair", "via": ["statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompReixMemAdm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharactersRestrictionEta", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsGoodModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.HkB.LocSplit.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallySelfDualLatticeIndicatorIsVacuum", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGoodSchrodingerModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsFinitePlaceVacuumAnyDarbouxCoordinatesStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Formalism.L2.Host.Frame.range", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.SqZero.UnitInChart.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.LFun.IsSatVecU.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.RestrMeas.IsHaarProd.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_ZetaOn", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "PI.VolStabS.IsAdmS.adm", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenBijectiveSchwartz", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "GlobalTheory.Orb.IsRegSS.map", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenBijectiveGoodModel", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenSchwartzSurjective", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.TwoModels.exists_two_models", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_HeckeCharacterRestrictionCompatiblePair", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.T.Nil.Four.Phi2.Pr_smul", "child": "Development_WeilBound_RepresentationTheoryGL_UnitaryDualProof_CompactOrbits_NilpotentOrbits_FourierTransforms_CompP", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.T.Nil.Four.Phi2.Pr_smul", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_PadicIsNonarchimedeanLocalField", "via": ["solution", "statement"]}
 {"parent": "PositivityTheory.RgUd.T.Nil.Four.Phi2.Pr_smul", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocallyConstantAddChar", "via": ["solution", "statement"]}
@@ -4672,16 +4672,16 @@
 {"parent": "GlobalTheory.Mem.Col2.GStep.prefRep_normal", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_TameHeckeCharLocalEqInvTypeCharacter", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.GStep.prefRep_normal", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_LatAtLattice", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Mem.Col2.GStep.prefRep_normal", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ValuedLtOfMem", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenBijectiveSchwartzStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdelicSchwartzThetaDistributionSumNeZero", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIInfScaleMul", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsRationalPoints", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsGoodModelStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenSchwartzSurjectiveStatement", "via": ["statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenBijectiveSchwartzStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsAdelicSchwartzThetaDistributionSumNeZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_EvIInfScaleMul", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "ReciprocityTheory.L2DbarEstimates.Ck.d", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsRationalPoints", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_DarbouxCoordsGoodModelStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.ModelChangeTo.change_to_coordinates", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilEigenSchwartzSurjectiveStatement", "via": ["solution", "statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzLatticeSumBounded", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_IsSchwartzBruhatAdelicMatrixOfMemAdelicSchwartz", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzLatticeSumBounded", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_SchwartzBruhatAdelicMatrixContinuousLeMajorantStatement", "via": ["statement"]}
 {"parent": "Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SchwartzLatticeSumBounded", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSummableBoundSchwartzMajorantRationalTransStatement", "via": ["statement"]}
@@ -14232,7 +14232,7 @@
 {"parent": "GlobalTheory.CurveDictionary.ePhi1_scale", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntSerOfIsWq", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.ePhi1_scale", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_KurComplete", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CurveDictionary.ePhi1_scale", "child": "Formalism_LocalToGlobal_TorsionIntegrality_GaussSumParity_SecondLevelOfNorm", "via": ["solution", "statement"]}
-{"parent": "Prove2MeDisjointSquareBlocks.square_product_families", "child": "Prove2MeDisjointSquareBlocks", "via": ["statement"]}
+{"parent": "Prove2MeDisjointSquareBlocks.square_product_families", "child": "Prove2MeDisjointSquareBlocks", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResW.HeckeCT.tri_blk", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_SatakeParametersOfTwist", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResW.HeckeCT.tri_blk", "child": "GlobalTheory.LocalData.isLocalField", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ResW.HeckeCT.tri_blk", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_GaloisCohomology__SquareIntegrableSegment_bbefeb6d10c2f3c2", "via": ["solution", "statement"]}

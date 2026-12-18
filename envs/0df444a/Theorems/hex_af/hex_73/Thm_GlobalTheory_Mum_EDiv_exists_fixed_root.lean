@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_73.Thm_GlobalTheory_Mum_EDiv_exists_fixed_root
 -- name    : GlobalTheory.Mum.EDiv.exists_fixed_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:47.071571+00:00
 -- url     : https://prove2.me/theorems/af734a9a-4bcf-5ccc-93c2-8914c3fcca91

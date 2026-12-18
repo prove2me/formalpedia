@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_12.Thm_GlobalTheory_T_weil_theta_imaginary_vanish
 -- name    : GlobalTheory.T.weil_theta_imaginary_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:19:06.060483+00:00
 -- url     : https://prove2.me/theorems/2e12145c-befe-5811-a9de-8b6fdcd5063c

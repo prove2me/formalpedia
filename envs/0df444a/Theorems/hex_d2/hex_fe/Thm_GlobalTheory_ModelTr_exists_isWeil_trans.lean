@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_fe.Thm_GlobalTheory_ModelTr_exists_isWeil_trans
 -- name    : GlobalTheory.ModelTr.exists_isWeil_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:56:12.594828+00:00
 -- url     : https://prove2.me/theorems/d2fe99a8-8869-50f1-abc2-6cf5032231bc

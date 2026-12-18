@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_23.Thm_QAdviceGoodCodes_claim_7_2
 -- name    : QAdviceGoodCodes.claim_7_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:07:25.944355+00:00
 -- url     : https://prove2.me/theorems/4e2384b8-f4a5-5b3d-8d8a-3f381f11b2df

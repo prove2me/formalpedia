@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_0f.Thm_GlobalTheory_NormRatio_om_mul_one
 -- name    : GlobalTheory.NormRatio.om_mul_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:54:20.239409+00:00
 -- url     : https://prove2.me/theorems/f90f2c58-b2da-50df-87c0-3b3eb4bfe3d5

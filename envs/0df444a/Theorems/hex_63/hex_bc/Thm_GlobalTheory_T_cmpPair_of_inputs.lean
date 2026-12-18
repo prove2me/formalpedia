@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_bc.Thm_GlobalTheory_T_cmpPair_of_inputs
 -- name    : GlobalTheory.T.cmpPair_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:52:17.573898+00:00
 -- url     : https://prove2.me/theorems/63bc7d0f-72da-5a55-a7a8-23ce34557ef9

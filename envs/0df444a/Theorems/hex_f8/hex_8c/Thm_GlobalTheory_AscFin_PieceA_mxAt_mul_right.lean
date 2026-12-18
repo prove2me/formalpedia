@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_8c.Thm_GlobalTheory_AscFin_PieceA_mxAt_mul_right
 -- name    : GlobalTheory.AscFin.PieceA.mxAt_mul_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:54:10.995701+00:00
 -- url     : https://prove2.me/theorems/f88c76a7-0d14-542f-875d-bd71f8d310f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_45.Thm_GlobalTheory_FinPl_RebaseProof_swap_bwd
 -- name    : GlobalTheory.FinPl.RebaseProof.swap_bwd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:27:55.003878+00:00
 -- url     : https://prove2.me/theorems/85457499-d23c-5fda-845c-2d24b9df9a09

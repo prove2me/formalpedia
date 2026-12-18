@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_5e.Thm_GlobalTheory_T_operatorPolynomial_of_realising_value
 -- name    : GlobalTheory.T.operatorPolynomial_of_realising_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:30.060776+00:00
 -- url     : https://prove2.me/theorems/805e4c97-a41b-5aa8-ac11-6a49a21a72fb

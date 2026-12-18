@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_ab.Thm_GlobalTheory_T_relAmple_of_genericFibre_normalLocalDomain
 -- name    : GlobalTheory.T.relAmple_of_genericFibre_normalLocalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:09.55749+00:00
 -- url     : https://prove2.me/theorems/70ab93c2-f910-5ed7-9ad5-900965b50822

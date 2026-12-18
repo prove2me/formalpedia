@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_62.Thm_PerfCompQPS_soundness_qma
 -- name    : PerfCompQPS.soundness_qma
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:32:04.27814+00:00
 -- url     : https://prove2.me/theorems/af6205ff-bdcb-5e69-89e8-5a3073c301ac

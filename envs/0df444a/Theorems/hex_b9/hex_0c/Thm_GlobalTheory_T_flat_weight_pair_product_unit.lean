@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_0c.Thm_GlobalTheory_T_flat_weight_pair_product_unit
 -- name    : GlobalTheory.T.flat_weight_pair_product_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:10:21.910262+00:00
 -- url     : https://prove2.me/theorems/b90c2873-bf66-58ae-927e-721168240742

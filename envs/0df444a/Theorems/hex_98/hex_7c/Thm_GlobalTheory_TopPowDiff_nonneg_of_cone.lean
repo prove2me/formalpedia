@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_7c.Thm_GlobalTheory_TopPowDiff_nonneg_of_cone
 -- name    : GlobalTheory.TopPowDiff.nonneg_of_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:42.014122+00:00
 -- url     : https://prove2.me/theorems/987c1f27-5235-59fc-8f2c-18ecf27cecc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_73.Thm_ParSparseBlossom_theorem_4
 -- name    : ParSparseBlossom.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:24:42.668699+00:00
 -- url     : https://prove2.me/theorems/af734fb7-3076-5aaf-be9e-7a6785732ef2

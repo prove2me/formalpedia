@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_5e.Thm_GlobalTheory_T_pol_data_theta_linear
 -- name    : GlobalTheory.T.pol_data_theta_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:34.695003+00:00
 -- url     : https://prove2.me/theorems/af5eb154-2306-5bc7-853c-6d883f706b5b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_18.Thm_PositivityTheory_Xgn_TightHopfOrder_exists_struct
 -- name    : PositivityTheory.Xgn.TightHopfOrder.exists_struct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:45.043192+00:00
 -- url     : https://prove2.me/theorems/4318d853-7f60-5704-98f4-ca248ccbc892

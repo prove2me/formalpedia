@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_6e.Thm_Prove2MeAlexanderssonFussCatalanSimpleRoots_simple_negative_roots
 -- name    : Prove2MeAlexanderssonFussCatalanSimpleRoots.simple_negative_roots
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:22:55.491909+00:00
 -- url     : https://prove2.me/theorems/506e594c-4432-576f-9d6b-6524d55173d0

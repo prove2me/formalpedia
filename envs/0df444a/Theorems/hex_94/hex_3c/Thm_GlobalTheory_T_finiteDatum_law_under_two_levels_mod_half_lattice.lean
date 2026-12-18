@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_3c.Thm_GlobalTheory_T_finiteDatum_law_under_two_levels_mod_half_lattice
 -- name    : GlobalTheory.T.finiteDatum_law_under_two_levels_mod_half_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:48:56.806616+00:00
 -- url     : https://prove2.me/theorems/943c9260-57c3-51ab-989b-ee8d2ce99a2c

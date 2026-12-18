@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_10.Thm_Kahana2026_main_joint
 -- name    : Kahana2026.main_joint
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:27:13.021579+00:00
 -- url     : https://prove2.me/theorems/9010aef9-dd7b-5e84-95cb-854e1faaceb9

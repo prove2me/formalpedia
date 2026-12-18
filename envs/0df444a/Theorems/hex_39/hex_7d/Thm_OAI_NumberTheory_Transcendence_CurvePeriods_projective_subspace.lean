@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7d.Thm_OAI_NumberTheory_Transcendence_CurvePeriods_projective_subspace
 -- name    : OAI.NumberTheory.Transcendence.CurvePeriods.projective_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T20:22:17.645486+00:00
 -- url     : https://prove2.me/theorems/397de4d6-0c4c-5566-83e2-fc67e7c2ec2f

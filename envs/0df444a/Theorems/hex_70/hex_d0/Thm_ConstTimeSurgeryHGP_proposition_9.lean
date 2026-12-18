@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_d0.Thm_ConstTimeSurgeryHGP_proposition_9
 -- name    : ConstTimeSurgeryHGP.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:27.677302+00:00
 -- url     : https://prove2.me/theorems/70d0e8c3-8a11-5ba5-9650-0627b08ffddd

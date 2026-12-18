@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_cf.Thm_InfoGen_HighProb_monitor_info_bound
 -- name    : InfoGen.HighProb.monitor_info_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:28:00.684015+00:00
 -- url     : https://prove2.me/theorems/50cfee2f-165e-40f2-bb54-3cf4f33513a1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_04.Thm_GlobalTheory_T_flat_constant_abs_le_nine_explicit
 -- name    : GlobalTheory.T.flat_constant_abs_le_nine_explicit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:31:40.930321+00:00
 -- url     : https://prove2.me/theorems/aa04e4df-2c2c-5bb4-9b18-f159ae220ee8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_85.Thm_ChainMapHierarchy_main_result_3d_toric_ccz
 -- name    : ChainMapHierarchy.main_result_3d_toric_ccz
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:43:23.497487+00:00
 -- url     : https://prove2.me/theorems/2d8595bb-f086-5e31-8197-a42fda91b836

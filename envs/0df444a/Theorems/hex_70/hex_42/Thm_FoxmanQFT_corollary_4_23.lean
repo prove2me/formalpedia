@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_42.Thm_FoxmanQFT_corollary_4_23
 -- name    : FoxmanQFT.corollary_4_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:09.813414+00:00
 -- url     : https://prove2.me/theorems/7042b13c-2d70-573e-8b9a-4bd3cd29ca00

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_17.Thm_GlobalTheory_TwistSeriesConj_conj_series_twisted
 -- name    : GlobalTheory.TwistSeriesConj.conj_series_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:24:58.116937+00:00
 -- url     : https://prove2.me/theorems/2a17b054-ddb4-5b68-8c02-66fcafa15bfb

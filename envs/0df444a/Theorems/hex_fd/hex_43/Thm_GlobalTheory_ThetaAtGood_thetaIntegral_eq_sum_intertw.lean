@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_43.Thm_GlobalTheory_ThetaAtGood_thetaIntegral_eq_sum_intertw
 -- name    : GlobalTheory.ThetaAtGood.thetaIntegral_eq_sum_intertw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:24:33.794488+00:00
 -- url     : https://prove2.me/theorems/fd435cca-78f6-59b0-9e88-1fa4f54840c5

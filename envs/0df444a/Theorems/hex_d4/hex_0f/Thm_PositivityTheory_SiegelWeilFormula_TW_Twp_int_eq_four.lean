@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_0f.Thm_PositivityTheory_SiegelWeilFormula_TW_Twp_int_eq_four
 -- name    : PositivityTheory.SiegelWeilFormula.TW.Twp.int_eq_four
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:56:16.624038+00:00
 -- url     : https://prove2.me/theorems/d40f4171-f586-5f51-a5a0-0cddfd0ee6e8

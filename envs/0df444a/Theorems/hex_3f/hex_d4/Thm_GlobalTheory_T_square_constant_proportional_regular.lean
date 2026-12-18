@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d4.Thm_GlobalTheory_T_square_constant_proportional_regular
 -- name    : GlobalTheory.T.square_constant_proportional_regular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:04.035256+00:00
 -- url     : https://prove2.me/theorems/3fd4edf7-a924-5f49-89f9-1f7f16d86898

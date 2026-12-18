@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_a0.Thm_GlobalTheory_RSTheta_isSmallKernel_rsPsi
 -- name    : GlobalTheory.RSTheta.isSmallKernel_rsPsi
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:41:34.893274+00:00
 -- url     : https://prove2.me/theorems/4fa09def-4f97-5102-84b1-680a035d4105

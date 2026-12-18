@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_3c.Thm_GlobalTheory_T_green_function_pullback_equality
 -- name    : GlobalTheory.T.green_function_pullback_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:30.946198+00:00
 -- url     : https://prove2.me/theorems/253c8398-ee72-5dad-b529-16de54b0fa1e

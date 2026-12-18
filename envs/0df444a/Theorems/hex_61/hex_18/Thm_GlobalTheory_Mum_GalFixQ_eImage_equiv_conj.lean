@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_18.Thm_GlobalTheory_Mum_GalFixQ_eImage_equiv_conj
 -- name    : GlobalTheory.Mum.GalFixQ.eImage_equiv_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:46:15.354341+00:00
 -- url     : https://prove2.me/theorems/61188da6-718b-5aa8-a31e-220f59d02005

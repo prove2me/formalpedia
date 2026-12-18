@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_9c.Thm_ChainMapHierarchy_theorem_III_8
 -- name    : ChainMapHierarchy.theorem_III_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:41:42.977767+00:00
 -- url     : https://prove2.me/theorems/1a9c5f7a-c9b4-5d4f-ba5e-17ef535ed131

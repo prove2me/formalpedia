@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_ad.Thm_PositivityTheory_HtPt_Narrow_zarhin
 -- name    : PositivityTheory.HtPt.Narrow.zarhin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:47:47.391295+00:00
 -- url     : https://prove2.me/theorems/f6ad3fe3-fb15-56d1-adba-1b173ae1d080

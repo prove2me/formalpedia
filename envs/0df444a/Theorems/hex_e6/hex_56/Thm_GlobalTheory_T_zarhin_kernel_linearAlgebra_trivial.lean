@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_56.Thm_GlobalTheory_T_zarhin_kernel_linearAlgebra_trivial
 -- name    : GlobalTheory.T.zarhin_kernel_linearAlgebra_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:00:23.869043+00:00
 -- url     : https://prove2.me/theorems/e656447c-f658-53a0-8c50-2282ec2d6881

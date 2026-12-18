@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d5.Thm_QAlgorithms_Papers_Independent_Intake100_P61_haarComplex_half_norm_tails
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.haarComplex_half_norm_tails
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:01:34.358882+00:00
 -- url     : https://prove2.me/theorems/f6d53e14-fc68-4798-8ff2-3496722b1124

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4f.Thm_GlobalTheory_FibGlob_isForm_down
 -- name    : GlobalTheory.FibGlob.isForm_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:08:17.733523+00:00
 -- url     : https://prove2.me/theorems/d94f0409-23d9-5e1e-aec1-60b5141cf3d1

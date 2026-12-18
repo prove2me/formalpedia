@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_0e.Thm_MatDiffQ_lemma_9
 -- name    : MatDiffQ.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:19:08.161961+00:00
 -- url     : https://prove2.me/theorems/610e7620-f0f3-53c0-8cc8-4f66b7595c1a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_23.Thm_GlobalTheory_PairCov_WholeFin_lnStep_padic
 -- name    : GlobalTheory.PairCov.WholeFin.lnStep_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:36.188668+00:00
 -- url     : https://prove2.me/theorems/712339b7-0b0b-5e47-ad7e-aca9170a3de4

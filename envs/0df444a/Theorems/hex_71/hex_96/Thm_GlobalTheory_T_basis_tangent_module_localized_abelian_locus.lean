@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_96.Thm_GlobalTheory_T_basis_tangent_module_localized_abelian_locus
 -- name    : GlobalTheory.T.basis_tangent_module_localized_abelian_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:35.680483+00:00
 -- url     : https://prove2.me/theorems/71964bc2-0eed-5285-b17f-306079b5e5c5

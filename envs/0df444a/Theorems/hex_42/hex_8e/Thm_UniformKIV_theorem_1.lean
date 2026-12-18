@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_8e.Thm_UniformKIV_theorem_1
 -- name    : UniformKIV.theorem_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:27:23.751556+00:00
 -- url     : https://prove2.me/theorems/428e79b9-c9e3-57b6-acd6-8f71dc2c072e

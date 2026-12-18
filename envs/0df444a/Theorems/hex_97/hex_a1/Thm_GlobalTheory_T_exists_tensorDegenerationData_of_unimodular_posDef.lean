@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_a1.Thm_GlobalTheory_T_exists_tensorDegenerationData_of_unimodular_posDef
 -- name    : GlobalTheory.T.exists_tensorDegenerationData_of_unimodular_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:29.981431+00:00
 -- url     : https://prove2.me/theorems/97a1529d-3ee6-5530-80fe-eb972dcd7614

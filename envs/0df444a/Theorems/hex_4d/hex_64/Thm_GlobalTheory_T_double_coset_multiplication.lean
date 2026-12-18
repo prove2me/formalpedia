@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_64.Thm_GlobalTheory_T_double_coset_multiplication
 -- name    : GlobalTheory.T.double_coset_multiplication
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:37:54.026066+00:00
 -- url     : https://prove2.me/theorems/4d64f08e-bc82-5d58-8341-30fc6715f71d

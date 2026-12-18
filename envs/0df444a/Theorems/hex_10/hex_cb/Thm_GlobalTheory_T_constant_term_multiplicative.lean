@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_cb.Thm_GlobalTheory_T_constant_term_multiplicative
 -- name    : GlobalTheory.T.constant_term_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:23.179898+00:00
 -- url     : https://prove2.me/theorems/10cbcada-ade2-5594-9d7d-696a4db66ba7

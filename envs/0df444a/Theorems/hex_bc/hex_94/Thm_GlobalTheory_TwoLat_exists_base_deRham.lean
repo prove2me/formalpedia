@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_94.Thm_GlobalTheory_TwoLat_exists_base_deRham
 -- name    : GlobalTheory.TwoLat.exists_base_deRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:03:32.306622+00:00
 -- url     : https://prove2.me/theorems/bc94c157-19ee-55d9-a636-6e686c46b26d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a9.Thm_GlobalTheory_ConeDecay_cone_decay
 -- name    : GlobalTheory.ConeDecay.cone_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:36.740648+00:00
 -- url     : https://prove2.me/theorems/14a932bc-d99a-5231-9080-27dae808a186

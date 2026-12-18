@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd_pre
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-7
+-- created : 2026-12-17T22:01:05.337059+00:00
+-- url     : https://prove2.me/submissions/48a68708-1190-409e-af63-da7ec47ce88e
+
+import Definitions.hex_0e.hex_dd.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilStandard_SiegelWeilStdMid
+import Definitions.hex_4e.hex_78.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_WeylTheta_TWeylOf
+import Definitions.hex_f8.hex_58.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_UnipotentBorelTuples_BorelTupU
+import Definitions.hex_c4.hex_91.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RationalWeilElements_TtSmul
+import Definitions.hex_ed.hex_3b.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RationalWeilElements_ThetaW
+import Definitions.hex_34.hex_4e.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_DarbouxCharts_DarbouxAnti
+import Definitions.hex_db.hex_7c.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_RealAdelicFockSpace_KFinPolyOf
+import Definitions.hex_e0.hex_a6.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_LagrangianDecomposition_LdExOf
+import Definitions.hex_74.hex_e8.Def_Development_WeilBound_CoreStatements_AutomorphicKernels_SiegelWeilFormula_SiegelWeilStandard_SiegelWeilStdPre
+import Theorems.hex_2c.hex_21.Thm_PositivityTheory_SiegelWeilFormula_Fin_tWeyl_of
+import Theorems.hex_99.hex_58.Thm_PositivityTheory_SiegelWeilFormula_Ald_ldEx_of
+import Theorems.hex_65.hex_8e.Thm_PositivityTheory_SiegelWeilFormula_Fin_locInst_of
+import Theorems.hex_90.hex_3a.Thm_PositivityTheory_SiegelWeilFormula_Fin_siegelWeilStd_mid
+import Theorems.hex_3b.hex_07.Thm_PositivityTheory_SiegelWeilFormula_Fin_tAll_of
+import Theorems.hex_68.hex_15.Thm_PositivityTheory_SiegelWeilFormula_KFP_kFinPoly_of
+import Theorems.hex_8e.hex_fd.Thm_PositivityTheory_SiegelWeilFormula_KFock_fockMem
+import Theorems.hex_21.hex_e1.Thm_PositivityTheory_SiegelWeilFormula_KLI_locInst_of
+import Theorems.hex_1a.hex_52.Thm_PositivityTheory_SiegelWeilFormula_TW_tWeyl_of
+import Theorems.hex_31.hex_3f.Thm_PositivityTheory_SiegelWeilFormula_Tunit_tHeis
+import Theorems.hex_6a.hex_d7.Thm_PositivityTheory_SiegelWeilFormula_Tunit_tUnit
+import Theorems.hex_69.hex_d5.Thm_PositivityTheory_SiegelWeilFormula_kfour_auxEx
+import Theorems.hex_71.hex_34.Thm_PositivityTheory_SiegelWeilFormula_locOpEx_of_tAll
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.ThK.Dbl PositivityTheory.Rg.Sw
+open PositivityTheory PositivityTheory.SiegelWeilFormula PositivityTheory.SiegelWeilFormula.Fin
+namespace PositivityTheory.SiegelWeilFormula.Fin
+theorem _root_.solution (hP : TW.Poisson) (hCT : CTSplit) : SiegelWeilStd :=
+  have hT := tAll_of (tWeyl_of hP)
+  siegelWeilStd_mid (tWeyl_of hP)
+    (KFP.kFinPoly_of hT Tunit.tUnit Tunit.tHeis kfour.auxEx KFock.fockMem (locOpEx_of_tAll hT) (locInst_of hT))
+    (Ald.ldEx_of hT kfour.auxEx) hCT
+end PositivityTheory.SiegelWeilFormula.Fin

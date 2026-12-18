@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_cb.Thm_GlobalTheory_BotIntertw_bottom_intertwining
 -- name    : GlobalTheory.BotIntertw.bottom_intertwining
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:05:01.905173+00:00
 -- url     : https://prove2.me/theorems/f5cb945f-9a7e-54b8-802d-f43e5d9da10b

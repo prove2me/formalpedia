@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_47.Thm_GlobalTheory_LogCanon_log_canonical_pair_iff
 -- name    : GlobalTheory.LogCanon.log_canonical_pair_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:21:31.366331+00:00
 -- url     : https://prove2.me/theorems/fc4721e3-fb63-5e25-b386-47fab2aade39

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.Half.lowMidBounded
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-11T03:11:53.148679+00:00
 -- url     : https://prove2.me/submissions/f7ddefca-ffa7-46ca-9292-dd9e44229d71
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec
 import Definitions.hex_6f.hex_fc.Def_SymQStabStructure

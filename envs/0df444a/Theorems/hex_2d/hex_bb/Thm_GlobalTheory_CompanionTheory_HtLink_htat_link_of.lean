@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_bb.Thm_GlobalTheory_CompanionTheory_HtLink_htat_link_of
 -- name    : GlobalTheory.CompanionTheory.HtLink.htat_link_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:05:51.888633+00:00
 -- url     : https://prove2.me/theorems/2dbbdd77-30c4-522a-bb27-d237a189551c

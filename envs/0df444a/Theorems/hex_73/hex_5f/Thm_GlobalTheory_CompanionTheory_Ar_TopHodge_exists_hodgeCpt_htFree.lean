@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_5f.Thm_GlobalTheory_CompanionTheory_Ar_TopHodge_exists_hodgeCpt_htFree
 -- name    : GlobalTheory.CompanionTheory.Ar.TopHodge.exists_hodgeCpt_htFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:30.867484+00:00
 -- url     : https://prove2.me/theorems/735fc64c-cfa1-5be9-a8ba-43f712ecb68c

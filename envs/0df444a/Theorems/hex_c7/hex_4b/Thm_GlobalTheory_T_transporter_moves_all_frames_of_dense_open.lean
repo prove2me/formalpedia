@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4b.Thm_GlobalTheory_T_transporter_moves_all_frames_of_dense_open
 -- name    : GlobalTheory.T.transporter_moves_all_frames_of_dense_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:44.359393+00:00
 -- url     : https://prove2.me/theorems/c74b18b2-6c35-5bba-87e2-f37acd1629d4

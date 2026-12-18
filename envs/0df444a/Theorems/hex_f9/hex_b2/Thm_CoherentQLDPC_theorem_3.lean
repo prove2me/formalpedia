@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b2.Thm_CoherentQLDPC_theorem_3
 -- name    : CoherentQLDPC.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:07.209716+00:00
 -- url     : https://prove2.me/theorems/f9b26124-dcde-563c-9ecd-02638e48cfd9

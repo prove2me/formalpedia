@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_92.Thm_GlobalTheory_InterpMetricLog_abs_phR_le
 -- name    : GlobalTheory.InterpMetricLog.abs_phR_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:43:45.131497+00:00
 -- url     : https://prove2.me/theorems/51923965-5397-526b-b89a-23eceec6081f

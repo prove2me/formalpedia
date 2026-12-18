@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_21.Thm_WitnessExpansion_theorem_5
 -- name    : WitnessExpansion.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:53:06.644173+00:00
 -- url     : https://prove2.me/theorems/2e210c14-8f84-546b-809c-1d66617de643

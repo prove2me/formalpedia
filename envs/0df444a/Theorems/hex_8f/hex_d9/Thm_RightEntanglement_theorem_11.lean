@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d9.Thm_RightEntanglement_theorem_11
 -- name    : RightEntanglement.theorem_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:39.42852+00:00
 -- url     : https://prove2.me/theorems/8fd9628b-e4c7-57a7-bb6d-d5918c15fcf2

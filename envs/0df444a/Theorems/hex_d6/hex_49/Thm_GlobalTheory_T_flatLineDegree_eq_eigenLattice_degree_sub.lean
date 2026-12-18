@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_49.Thm_GlobalTheory_T_flatLineDegree_eq_eigenLattice_degree_sub
 -- name    : GlobalTheory.T.flatLineDegree_eq_eigenLattice_degree_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:02.827278+00:00
 -- url     : https://prove2.me/theorems/d649c665-449c-50cd-a3b0-ccf2d8d23ac6

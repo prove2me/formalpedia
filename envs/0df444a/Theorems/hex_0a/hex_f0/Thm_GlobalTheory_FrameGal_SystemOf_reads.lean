@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f0.Thm_GlobalTheory_FrameGal_SystemOf_reads
 -- name    : GlobalTheory.FrameGal.SystemOf.reads
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:00:54.291668+00:00
 -- url     : https://prove2.me/theorems/0af0b601-8a9c-5e84-81f1-a92ca19b7527

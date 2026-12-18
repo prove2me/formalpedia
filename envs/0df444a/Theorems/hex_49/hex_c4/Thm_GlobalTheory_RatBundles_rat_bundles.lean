@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_c4.Thm_GlobalTheory_RatBundles_rat_bundles
 -- name    : GlobalTheory.RatBundles.rat_bundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:20:54.261571+00:00
 -- url     : https://prove2.me/theorems/49c4acde-8b73-5892-8585-f03f031cd1d9

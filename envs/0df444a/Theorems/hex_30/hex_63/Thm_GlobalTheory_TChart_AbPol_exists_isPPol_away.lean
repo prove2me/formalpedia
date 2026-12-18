@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_63.Thm_GlobalTheory_TChart_AbPol_exists_isPPol_away
 -- name    : GlobalTheory.TChart.AbPol.exists_isPPol_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:56.322991+00:00
 -- url     : https://prove2.me/theorems/3063c9c0-5769-5c18-b600-f3ad1e29fb5c

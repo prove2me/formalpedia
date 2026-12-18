@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_37.Thm_QAlgorithms_Papers_Independent_Information100_P63_logDeterminantOrdering
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.logDeterminantOrdering
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:35:57.138355+00:00
 -- url     : https://prove2.me/theorems/413720d6-e8d6-47dc-9fbc-820b0c40f2ea

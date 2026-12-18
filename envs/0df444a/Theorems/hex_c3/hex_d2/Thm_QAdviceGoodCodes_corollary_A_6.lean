@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d2.Thm_QAdviceGoodCodes_corollary_A_6
 -- name    : QAdviceGoodCodes.corollary_A_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:58:35.193291+00:00
 -- url     : https://prove2.me/theorems/c3d2a767-f14c-5e66-a03f-2e816d224bd6

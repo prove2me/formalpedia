@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_c1.Thm_ProphetLDP_corollary_5_4
 -- name    : ProphetLDP.corollary_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:19:31.461072+00:00
 -- url     : https://prove2.me/theorems/13c16066-fe92-55b0-80d1-0364eba527c8

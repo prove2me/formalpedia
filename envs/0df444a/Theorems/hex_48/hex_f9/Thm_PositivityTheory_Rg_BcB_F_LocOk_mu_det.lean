@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f9.Thm_PositivityTheory_Rg_BcB_F_LocOk_mu_det
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.mu_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:06.935015+00:00
 -- url     : https://prove2.me/theorems/48f95397-8746-54d8-85f4-07cfac3b446c

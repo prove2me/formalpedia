@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_26.Thm_GlobalTheory_AdSpan_range_thF
 -- name    : GlobalTheory.AdSpan.range_thF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:36:36.21512+00:00
 -- url     : https://prove2.me/theorems/4e261701-cebc-5270-8906-d2f8c520ec03

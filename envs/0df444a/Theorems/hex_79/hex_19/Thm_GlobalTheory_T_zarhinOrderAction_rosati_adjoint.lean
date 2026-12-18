@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_19.Thm_GlobalTheory_T_zarhinOrderAction_rosati_adjoint
 -- name    : GlobalTheory.T.zarhinOrderAction_rosati_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:22:20.802484+00:00
 -- url     : https://prove2.me/theorems/79195b19-0ea0-588f-b697-5ce7f3fc6770

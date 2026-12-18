@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_cd.Thm_GlobalTheory_T_true_geometry_reduction_level
 -- name    : GlobalTheory.T.true_geometry_reduction_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:04:34.261413+00:00
 -- url     : https://prove2.me/theorems/83cd0037-dba9-5211-82cc-4aedb95547fc

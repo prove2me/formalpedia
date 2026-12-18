@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_51.Thm_GlobalTheory_NormExact_normConst_pos
 -- name    : GlobalTheory.NormExact.normConst_pos
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:39:16.848762+00:00
 -- url     : https://prove2.me/theorems/a6517d3a-db0f-54a8-9f82-0b8df5a9a052

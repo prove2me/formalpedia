@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_6d.Thm_GlobalTheory_KeyValAny_key_valuation_nonneg
 -- name    : GlobalTheory.KeyValAny.key_valuation_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:09:55.233864+00:00
 -- url     : https://prove2.me/theorems/2b6d6b6d-4f63-5300-bd77-75c486c55ba0

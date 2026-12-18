@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_dd.Thm_GlobalTheory_Mean4O_OnModel_exists_herm
 -- name    : GlobalTheory.Mean4O.OnModel.exists_herm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:34.838092+00:00
 -- url     : https://prove2.me/theorems/d2dd4ceb-b19b-5282-83a1-62d90533eac3

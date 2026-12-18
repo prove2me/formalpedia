@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_c2.Thm_GlobalTheory_FibGlob_dens_prodChart
 -- name    : GlobalTheory.FibGlob.dens_prodChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:19:16.353863+00:00
 -- url     : https://prove2.me/theorems/74c287ae-f336-5869-a23d-442fedd9040f

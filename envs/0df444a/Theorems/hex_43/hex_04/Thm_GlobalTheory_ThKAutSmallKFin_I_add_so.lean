@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_04.Thm_GlobalTheory_ThKAutSmallKFin_I_add_so
 -- name    : GlobalTheory.ThKAutSmallKFin.I_add_so
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:09:10.890805+00:00
 -- url     : https://prove2.me/theorems/43046ce7-e006-5844-bb91-e5e9b1f04587

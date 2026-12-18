@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b5.Thm_GlobalTheory_T_archimedean_mass_product_lower_bound_unitary_pq
 -- name    : GlobalTheory.T.archimedean_mass_product_lower_bound_unitary_pq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:45:11.664831+00:00
 -- url     : https://prove2.me/theorems/e5b56358-a7d3-5926-a76a-a63db9b0e2df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_be.Thm_IdentifyControl_theorem_C_4_hard
 -- name    : IdentifyControl.theorem_C_4_hard
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:07:28.778483+00:00
 -- url     : https://prove2.me/theorems/90beea2d-4dcc-5102-aebd-182c554fe90d

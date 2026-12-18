@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_88.Thm_BorsukRetracts_isANR_prod
 -- name    : BorsukRetracts.isANR_prod
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-17T14:06:12.49849+00:00
 -- url     : https://prove2.me/theorems/65885210-0487-5625-b8a8-48e439dcdbf6

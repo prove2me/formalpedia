@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_3e.Thm_GlobalTheory_FieldTraitExt_exists_trait
 -- name    : GlobalTheory.FieldTraitExt.exists_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:35:33.130362+00:00
 -- url     : https://prove2.me/theorems/393e3ff0-aaa4-574e-bdda-f46c083e75d6

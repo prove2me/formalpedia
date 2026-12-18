@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_cb.Thm_GlobalTheory_T_log_metric_cutoff_integrable
 -- name    : GlobalTheory.T.log_metric_cutoff_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:59.9445+00:00
 -- url     : https://prove2.me/theorems/e5cbd722-0996-52cd-a5ce-927cdceaf7dc

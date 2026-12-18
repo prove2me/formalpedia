@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_a3.Thm_GlobalTheory_WtMatchBar_exists_pow_mul_mem_cuspForms_of_weight_match
 -- name    : GlobalTheory.WtMatchBar.exists_pow_mul_mem_cuspForms_of_weight_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:33.722286+00:00
 -- url     : https://prove2.me/theorems/57a30ced-6ec0-51d4-aeec-3c2413d63df8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_51.Thm_GlobalTheory_ShareOn_exists_transport
 -- name    : GlobalTheory.ShareOn.exists_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:34.959676+00:00
 -- url     : https://prove2.me/theorems/7351b6ea-07e1-5231-802b-ea1fde829ed1

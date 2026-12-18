@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_1b.Thm_GlobalTheory_ThK_LemF_coneFinInt_finSum
 -- name    : GlobalTheory.ThK.LemF.coneFinInt_finSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:45:12.38016+00:00
 -- url     : https://prove2.me/theorems/131bcf70-9793-549c-ad4c-5bca3d1ffd8c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_6e.Thm_GlobalTheory_T_free_on_open_cusp_iso
 -- name    : GlobalTheory.T.free_on_open_cusp_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:04:35.692835+00:00
 -- url     : https://prove2.me/theorems/936e498f-aac3-5962-8dc2-faf2442ef463

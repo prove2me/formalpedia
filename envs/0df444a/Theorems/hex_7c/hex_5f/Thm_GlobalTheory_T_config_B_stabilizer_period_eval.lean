@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_5f.Thm_GlobalTheory_T_config_B_stabilizer_period_eval
 -- name    : GlobalTheory.T.config_B_stabilizer_period_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:50:43.600472+00:00
 -- url     : https://prove2.me/theorems/7c5f164c-1b0f-5ccb-9122-7d6895fadc1b

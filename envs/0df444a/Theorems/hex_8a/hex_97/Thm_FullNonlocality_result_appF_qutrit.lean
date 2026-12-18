@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_97.Thm_FullNonlocality_result_appF_qutrit
 -- name    : FullNonlocality.result_appF_qutrit
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:44:45.003287+00:00
 -- url     : https://prove2.me/theorems/8a974ccf-107a-559c-85d5-c7fdcfa817b9

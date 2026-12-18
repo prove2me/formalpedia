@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_ce.Thm_GlobalTheory_DualExist_hasRep_affineOpen
 -- name    : GlobalTheory.DualExist.hasRep_affineOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:36:43.872285+00:00
 -- url     : https://prove2.me/theorems/60ce61f1-447d-51e3-9565-5b170f259f6d

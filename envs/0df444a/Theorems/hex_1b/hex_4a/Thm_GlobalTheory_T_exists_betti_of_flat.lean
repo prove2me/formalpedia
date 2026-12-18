@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4a.Thm_GlobalTheory_T_exists_betti_of_flat
 -- name    : GlobalTheory.T.exists_betti_of_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:55.728343+00:00
 -- url     : https://prove2.me/theorems/1b4ad64a-4e7a-58c1-8d4a-3113a8f17488

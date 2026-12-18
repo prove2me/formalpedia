@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_47.Thm_DepthOneCSS_q37_dpart
 -- name    : DepthOneCSS.q37_dpart
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:16:46.664075+00:00
 -- url     : https://prove2.me/theorems/b747def3-24cc-5f5f-a589-5022ab0688c0

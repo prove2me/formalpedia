@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_ea.Thm_GlobalTheory_CompHS_arcZero_cusp
 -- name    : GlobalTheory.CompHS.arcZero_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:44:42.934018+00:00
 -- url     : https://prove2.me/theorems/2ceab984-0671-5f7c-a641-3170547d30bc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_83.Thm_GlobalTheory_T_exists_fan_lower_max_multiplicity
 -- name    : GlobalTheory.T.exists_fan_lower_max_multiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:50:55.44924+00:00
 -- url     : https://prove2.me/theorems/2383f8eb-bd88-5180-8287-ec9302c27b89

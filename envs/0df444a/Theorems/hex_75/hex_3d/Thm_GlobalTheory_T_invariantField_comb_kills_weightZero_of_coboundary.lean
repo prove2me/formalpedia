@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_3d.Thm_GlobalTheory_T_invariantField_comb_kills_weightZero_of_coboundary
 -- name    : GlobalTheory.T.invariantField_comb_kills_weightZero_of_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:02.405664+00:00
 -- url     : https://prove2.me/theorems/753dfd4a-c9bc-5007-b8c3-aa4b4d798968

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_d5.Thm_GlobalTheory_T_de_rham_global_forms_base_change
 -- name    : GlobalTheory.T.de_rham_global_forms_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:07.677501+00:00
 -- url     : https://prove2.me/theorems/4ad53f13-d7fe-53b4-ad40-c8e88b85fcca

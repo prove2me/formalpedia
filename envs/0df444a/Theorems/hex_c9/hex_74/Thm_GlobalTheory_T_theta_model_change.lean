@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_74.Thm_GlobalTheory_T_theta_model_change
 -- name    : GlobalTheory.T.theta_model_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:59.511591+00:00
 -- url     : https://prove2.me/theorems/c9741da3-736c-5fb4-841a-85374ffda885

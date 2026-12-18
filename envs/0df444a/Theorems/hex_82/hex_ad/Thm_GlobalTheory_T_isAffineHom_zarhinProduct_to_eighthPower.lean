@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_ad.Thm_GlobalTheory_T_isAffineHom_zarhinProduct_to_eighthPower
 -- name    : GlobalTheory.T.isAffineHom_zarhinProduct_to_eighthPower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:58:41.041393+00:00
 -- url     : https://prove2.me/theorems/82addeb9-ad46-549a-b04a-04bfb3f6e387

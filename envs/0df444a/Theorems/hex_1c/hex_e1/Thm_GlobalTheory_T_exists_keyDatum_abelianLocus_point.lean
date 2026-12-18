@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e1.Thm_GlobalTheory_T_exists_keyDatum_abelianLocus_point
 -- name    : GlobalTheory.T.exists_keyDatum_abelianLocus_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:09.733786+00:00
 -- url     : https://prove2.me/theorems/1ce14fc7-8ea7-5bef-8074-fcec21a91c85

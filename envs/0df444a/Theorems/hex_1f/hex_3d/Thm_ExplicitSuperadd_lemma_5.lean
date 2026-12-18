@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_3d.Thm_ExplicitSuperadd_lemma_5
 -- name    : ExplicitSuperadd.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:28.152819+00:00
 -- url     : https://prove2.me/theorems/1f3db6bb-71ab-5a0f-bd5c-ccb3a5568bc4

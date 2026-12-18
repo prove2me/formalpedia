@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_5b.Thm_ExplicitSuperadd_corollary_1
 -- name    : ExplicitSuperadd.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:10.129252+00:00
 -- url     : https://prove2.me/theorems/6f5ba561-4ce2-51ff-889b-1d9917c45a19

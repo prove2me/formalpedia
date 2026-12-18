@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9c.Thm_GlobalTheory_WeilSchrodinger_DblTarget_exists_dbl_target
 -- name    : GlobalTheory.WeilSchrodinger.DblTarget.exists_dbl_target
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:26:51.283717+00:00
 -- url     : https://prove2.me/theorems/d09c6a65-58a6-5e33-b1cf-4a04eb92b8ae

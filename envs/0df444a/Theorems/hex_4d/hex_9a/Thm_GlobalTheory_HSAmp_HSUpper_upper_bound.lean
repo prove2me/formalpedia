@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9a.Thm_GlobalTheory_HSAmp_HSUpper_upper_bound
 -- name    : GlobalTheory.HSAmp.HSUpper.upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:39.484873+00:00
 -- url     : https://prove2.me/theorems/4d9af58d-9959-5d5e-88f2-89926cdc3416

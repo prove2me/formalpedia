@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_ef.Thm_DuelingMultiPieces_proposition_3
 -- name    : DuelingMultiPieces.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:45:12.238965+00:00
 -- url     : https://prove2.me/theorems/9aef1a10-9e55-5e3c-8e20-963b19d8755e

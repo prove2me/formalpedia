@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_dc.Thm_GlobalTheory_T_true_geometry_final_vector_alt
 -- name    : GlobalTheory.T.true_geometry_final_vector_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:59:46.154403+00:00
 -- url     : https://prove2.me/theorems/46dc9e44-063f-5364-a56a-73717362ec63

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_exists_componentData_origin
 -- name    : GlobalTheory.CompanionTheory.Ar.exists_componentData_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:27:49.907578+00:00
 -- url     : https://prove2.me/theorems/e841a7fb-e5ac-59f0-a441-78dd3ce603d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_c5.Thm_GlobalTheory_FlatValZero_flat_val_zero
 -- name    : GlobalTheory.FlatValZero.flat_val_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:05:49.898165+00:00
 -- url     : https://prove2.me/theorems/abc58948-97ab-582c-868d-e57e3c640007

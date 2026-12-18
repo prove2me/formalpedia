@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_67.Thm_GlobalTheory_T_frame_degree_cm_log_period
 -- name    : GlobalTheory.T.frame_degree_cm_log_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:03:55.054635+00:00
 -- url     : https://prove2.me/theorems/2367e58a-7d85-5e0b-af6c-759e454752b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_92.Thm_GlobalTheory_CompPropObj_main
 -- name    : GlobalTheory.CompPropObj.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:03:21.165668+00:00
 -- url     : https://prove2.me/theorems/e0920bdb-b0de-587f-8529-905064a1aea7

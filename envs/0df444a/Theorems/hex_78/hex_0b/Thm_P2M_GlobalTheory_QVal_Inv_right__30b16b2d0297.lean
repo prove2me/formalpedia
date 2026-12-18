@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_0b.Thm_P2M_GlobalTheory_QVal_Inv_right__30b16b2d0297
 -- name    : P2M_GlobalTheory_QVal_Inv_right__30b16b2d0297
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:39:01.729344+00:00
 -- url     : https://prove2.me/theorems/780be189-33e8-5563-a373-a2cc74d6b77b

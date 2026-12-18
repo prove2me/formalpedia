@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_28.Thm_PositivityTheory_Rg_BcB_F_FG_goodLOf_holds
 -- name    : PositivityTheory.Rg.BcB.F.FG.goodLOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:01.591252+00:00
 -- url     : https://prove2.me/theorems/1b28a438-db3f-5877-b84b-ac5c6a46d4f9

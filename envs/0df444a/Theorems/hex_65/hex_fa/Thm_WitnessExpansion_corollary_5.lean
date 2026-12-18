@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fa.Thm_WitnessExpansion_corollary_5
 -- name    : WitnessExpansion.corollary_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:56.275225+00:00
 -- url     : https://prove2.me/theorems/65fa0f1a-d418-51cd-86da-d7005b8653b9

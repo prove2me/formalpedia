@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_2b.Thm_GlobalTheory_T_root_origin_frame_total_bound
 -- name    : GlobalTheory.T.root_origin_frame_total_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:13:33.850481+00:00
 -- url     : https://prove2.me/theorems/292bdb55-5cfb-518e-8298-6a9f1a0e8126

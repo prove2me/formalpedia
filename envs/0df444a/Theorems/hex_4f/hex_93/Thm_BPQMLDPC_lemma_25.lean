@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_93.Thm_BPQMLDPC_lemma_25
 -- name    : BPQMLDPC.lemma_25
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:16.919741+00:00
 -- url     : https://prove2.me/theorems/4f93156a-e9fe-53c1-b71f-04d903227ccd

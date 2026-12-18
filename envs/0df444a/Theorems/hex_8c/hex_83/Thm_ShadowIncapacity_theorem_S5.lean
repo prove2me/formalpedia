@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_83.Thm_ShadowIncapacity_theorem_S5
 -- name    : ShadowIncapacity.theorem_S5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:04.985932+00:00
 -- url     : https://prove2.me/theorems/8c83ac96-7e47-545b-99bf-695169ad21b8

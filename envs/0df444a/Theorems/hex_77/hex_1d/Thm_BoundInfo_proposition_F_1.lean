@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_1d.Thm_BoundInfo_proposition_F_1
 -- name    : BoundInfo.proposition_F_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:19:01.814223+00:00
 -- url     : https://prove2.me/theorems/771d2716-235a-5a5c-9c03-f01154aaf821

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_c7.Thm_GlobalTheory_CompanionTheory_Ar_HFlag_omP_ext
 -- name    : GlobalTheory.CompanionTheory.Ar.HFlag.omP_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:33:49.778998+00:00
 -- url     : https://prove2.me/theorems/4cc78dd9-ffbd-5937-b25a-207e33f8d4cd

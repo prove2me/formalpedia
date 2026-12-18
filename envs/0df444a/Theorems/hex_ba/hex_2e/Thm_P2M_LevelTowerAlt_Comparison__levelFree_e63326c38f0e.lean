@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_2e.Thm_P2M_LevelTowerAlt_Comparison__levelFree_e63326c38f0e
 -- name    : P2M_LevelTowerAlt_Comparison__levelFree_e63326c38f0e
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:33.120915+00:00
 -- url     : https://prove2.me/theorems/ba2e3c68-0cd4-5278-a775-348f6452952b

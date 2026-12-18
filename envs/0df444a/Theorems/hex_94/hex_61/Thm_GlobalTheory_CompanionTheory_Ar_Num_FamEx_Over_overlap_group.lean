@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_61.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Over_overlap_group
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Over.overlap_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:11:03.360592+00:00
 -- url     : https://prove2.me/theorems/9461b1b2-efb3-5934-aab0-27cf4e405964

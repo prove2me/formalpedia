@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_b5.Thm_GlobalTheory_TwistVal_twist_keeps_val
 -- name    : GlobalTheory.TwistVal.twist_keeps_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:09.960489+00:00
 -- url     : https://prove2.me/theorems/c8b5e8c7-e684-5a85-ad7d-a3e9c1d01065

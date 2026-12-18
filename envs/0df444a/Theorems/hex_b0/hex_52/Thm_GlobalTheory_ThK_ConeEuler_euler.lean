@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_52.Thm_GlobalTheory_ThK_ConeEuler_euler
 -- name    : GlobalTheory.ThK.ConeEuler.euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:34:31.358587+00:00
 -- url     : https://prove2.me/theorems/b052a8cd-c829-543a-ab73-766c3a4ab886

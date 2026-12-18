@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_41.Thm_OracleDistill_lemma_14
 -- name    : OracleDistill.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:50:36.8345+00:00
 -- url     : https://prove2.me/theorems/63416261-214e-5239-927d-34b182d54f09

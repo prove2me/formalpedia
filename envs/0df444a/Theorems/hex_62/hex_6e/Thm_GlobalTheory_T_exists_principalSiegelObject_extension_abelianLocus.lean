@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_6e.Thm_GlobalTheory_T_exists_principalSiegelObject_extension_abelianLocus
 -- name    : GlobalTheory.T.exists_principalSiegelObject_extension_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:04:07.401381+00:00
 -- url     : https://prove2.me/theorems/626ea069-5dcb-57e5-a1c0-0f10831e7594

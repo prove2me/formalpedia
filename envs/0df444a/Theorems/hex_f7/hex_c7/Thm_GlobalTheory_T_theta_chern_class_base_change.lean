@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_c7.Thm_GlobalTheory_T_theta_chern_class_base_change
 -- name    : GlobalTheory.T.theta_chern_class_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:12.260293+00:00
 -- url     : https://prove2.me/theorems/f7c7dd1e-9f6b-5b65-86d2-0efba2d39820

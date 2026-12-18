@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_62.Thm_GlobalTheory_T_harrisTaylor_lie_condition_of_basicOpen_cover
 -- name    : GlobalTheory.T.harrisTaylor_lie_condition_of_basicOpen_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:10.182201+00:00
 -- url     : https://prove2.me/theorems/e862b5cd-cfce-5c2c-9a6c-897cfa97ef02

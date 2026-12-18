@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_69.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_FsLogAverage_619efe7cee16
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_FsLogAverage_619efe7cee16
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:54:54.925489+00:00
 -- url     : https://prove2.me/theorems/3b69ab6f-2715-5163-b4e1-52371b61ae9b

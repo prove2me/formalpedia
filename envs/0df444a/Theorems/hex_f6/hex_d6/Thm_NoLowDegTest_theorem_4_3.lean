@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_d6.Thm_NoLowDegTest_theorem_4_3
 -- name    : NoLowDegTest.theorem_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:56:16.668079+00:00
 -- url     : https://prove2.me/theorems/f6d68959-e99c-54ba-bdb6-a53bce51de35

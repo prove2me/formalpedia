@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_75.Thm_GlobalTheory_FinPl_Patch_mulVec_eq_of_ne
 -- name    : GlobalTheory.FinPl.Patch.mulVec_eq_of_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:46.157851+00:00
 -- url     : https://prove2.me/theorems/c075d919-472b-5628-82fd-af07c65ff837

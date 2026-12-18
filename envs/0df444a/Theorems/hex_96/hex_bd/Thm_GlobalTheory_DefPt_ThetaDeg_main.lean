@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bd.Thm_GlobalTheory_DefPt_ThetaDeg_main
 -- name    : GlobalTheory.DefPt.ThetaDeg.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:09:06.543224+00:00
 -- url     : https://prove2.me/theorems/96bdba49-f63f-58d9-b5f9-87d2479d8f15

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_7b.Thm_WitnessExpansion_theorem_14
 -- name    : WitnessExpansion.theorem_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:56:53.732051+00:00
 -- url     : https://prove2.me/theorems/767b6d7e-1c69-529c-8b0f-18bd6cb42566

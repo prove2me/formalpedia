@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_13.Thm_TriangleMagic_theorem_10
 -- name    : TriangleMagic.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:29:58.808773+00:00
 -- url     : https://prove2.me/theorems/f7134e0f-af2b-5d84-afa0-9d1a721640bf

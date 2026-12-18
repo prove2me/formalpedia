@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for QuantumCycleColoring.FourColor.Supplement.theorem_B_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-02T04:01:57.283579+00:00
 -- url     : https://prove2.me/submissions/1b4220a3-c4b5-4482-a76b-090aa6a00d04
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_f9.hex_35.Def_FuchsVdGraaf_IsPOVM

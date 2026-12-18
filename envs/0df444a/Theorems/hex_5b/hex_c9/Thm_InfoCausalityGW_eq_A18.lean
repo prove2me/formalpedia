@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_c9.Thm_InfoCausalityGW_eq_A18
 -- name    : InfoCausalityGW.eq_A18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:55.244344+00:00
 -- url     : https://prove2.me/theorems/5bc9e2f2-0739-5b1d-b651-0f50c67e5220

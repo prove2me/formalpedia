@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_84.Thm_GlobalTheory_CompanionTheory_SplitLevel_isLevel_lev
 -- name    : GlobalTheory.CompanionTheory.SplitLevel.isLevel_lev
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:22:03.806215+00:00
 -- url     : https://prove2.me/theorems/7084e9bd-aa14-5a4b-9318-d13290b78b3c

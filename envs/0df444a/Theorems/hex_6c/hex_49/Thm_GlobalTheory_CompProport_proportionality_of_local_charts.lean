@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_49.Thm_GlobalTheory_CompProport_proportionality_of_local_charts
 -- name    : GlobalTheory.CompProport.proportionality_of_local_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:12:15.350707+00:00
 -- url     : https://prove2.me/theorems/6c49c9e5-51d7-5091-a4d6-6e4ba8963f7b

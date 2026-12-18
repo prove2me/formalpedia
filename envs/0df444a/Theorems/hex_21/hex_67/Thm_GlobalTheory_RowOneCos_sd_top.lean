@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_67.Thm_GlobalTheory_RowOneCos_sd_top
 -- name    : GlobalTheory.RowOneCos.sd_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:50.563767+00:00
 -- url     : https://prove2.me/theorems/2167f345-3685-5ce7-ae6c-d3448a4b4567

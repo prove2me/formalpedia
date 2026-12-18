@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_ee.Thm_GlobalTheory_CompanionTheory_Ar_Short_mahlerSection
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.mahlerSection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:14:10.861343+00:00
 -- url     : https://prove2.me/theorems/53ee8be5-4d2d-5399-b4b6-4cfc7c8031a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_aa.Thm_GlobalTheory_T_potentialGoodReduction_of_lieMult_zero
 -- name    : GlobalTheory.T.potentialGoodReduction_of_lieMult_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:58.611474+00:00
 -- url     : https://prove2.me/theorems/7faac19d-3cc6-54b7-b3c9-4e97966d34c1

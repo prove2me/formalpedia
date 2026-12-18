@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_a4.Thm_GlobalTheory_ShFam_Hor_LogCh_exists_periodChart_of_latFam
 -- name    : GlobalTheory.ShFam.Hor.LogCh.exists_periodChart_of_latFam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:25:49.024582+00:00
 -- url     : https://prove2.me/theorems/38a4cda3-21c8-5fe1-9352-898a9b5a1886

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_e6.Thm_QBehNSA_remark_S5
 -- name    : QBehNSA.remark_S5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:49.697487+00:00
 -- url     : https://prove2.me/theorems/cee6f744-65cc-503d-ab2f-c60bd255a84d

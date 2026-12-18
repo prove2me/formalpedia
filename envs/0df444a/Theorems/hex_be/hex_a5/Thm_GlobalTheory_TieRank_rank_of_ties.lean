@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a5.Thm_GlobalTheory_TieRank_rank_of_ties
 -- name    : GlobalTheory.TieRank.rank_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:24.046865+00:00
 -- url     : https://prove2.me/theorems/bea5305c-ebca-5b46-b7b6-e18c70c553e2

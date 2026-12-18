@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_41.Thm_GlobalTheory_CovTop_DgShare_choose_mul_compDeg_le
 -- name    : GlobalTheory.CovTop.DgShare.choose_mul_compDeg_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:23:24.142983+00:00
 -- url     : https://prove2.me/theorems/45419c1e-ef0a-575f-ac08-8f20c228fa2a

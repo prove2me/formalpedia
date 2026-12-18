@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e1.Thm_GlobalTheory_ChernCalc_DensTop_dens_aeval_sym
 -- name    : GlobalTheory.ChernCalc.DensTop.dens_aeval_sym
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:19:32.923014+00:00
 -- url     : https://prove2.me/theorems/22e186de-9d69-52e6-a2d5-15687a628c7c

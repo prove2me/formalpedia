@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_dd.Thm_GlobalTheory_SiegLoc_siegLocSt_of_siegelToroidalIntegral
 -- name    : GlobalTheory.SiegLoc.siegLocSt_of_siegelToroidalIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:28.947259+00:00
 -- url     : https://prove2.me/theorems/d8dd7f32-f98c-5aa7-83a5-8a59026d2a9b

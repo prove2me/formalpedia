@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_b6.Thm_GlobalTheory_MumMult_exists_mult_of_posN
 -- name    : GlobalTheory.MumMult.exists_mult_of_posN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:41:55.995157+00:00
 -- url     : https://prove2.me/theorems/71b6c892-3786-5942-9564-325c304b892e

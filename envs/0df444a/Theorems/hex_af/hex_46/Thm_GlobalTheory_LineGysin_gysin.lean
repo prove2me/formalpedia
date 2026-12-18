@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_46.Thm_GlobalTheory_LineGysin_gysin
 -- name    : GlobalTheory.LineGysin.gysin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:22.457375+00:00
 -- url     : https://prove2.me/theorems/af46d1cc-dbff-5760-8288-95ab09499500

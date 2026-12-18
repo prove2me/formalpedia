@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_e5.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityOrder_full_ab8d3b47d003
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityOrder_full_ab8d3b47d003
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:23.269105+00:00
 -- url     : https://prove2.me/theorems/e0e51299-f12f-59ca-9d7b-708d7f644095

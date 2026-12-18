@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_5d.Thm_GlobalTheory_AnnSum_ann_sum
 -- name    : GlobalTheory.AnnSum.ann_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:28:49.717305+00:00
 -- url     : https://prove2.me/theorems/925d8628-349e-5a54-9675-dae717ce1dd4

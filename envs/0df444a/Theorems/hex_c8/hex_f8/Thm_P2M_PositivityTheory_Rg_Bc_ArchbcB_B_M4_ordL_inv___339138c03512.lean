@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_f8.Thm_P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_ordL_inv___339138c03512
 -- name    : P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_ordL_inv___339138c03512
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:54:38.698565+00:00
 -- url     : https://prove2.me/theorems/c8f88600-9703-58a1-8656-3918af1b40ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_8f.Thm_WeldedTreeHard_observation_4_27
 -- name    : WeldedTreeHard.observation_4_27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:21:40.016506+00:00
 -- url     : https://prove2.me/theorems/a88f3338-3bd8-55ab-97b5-f7f4a4cb26fe

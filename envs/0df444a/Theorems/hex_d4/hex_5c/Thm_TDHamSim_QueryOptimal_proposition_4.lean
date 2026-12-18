@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_5c.Thm_TDHamSim_QueryOptimal_proposition_4
 -- name    : TDHamSim.QueryOptimal.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:22:46.623+00:00
 -- url     : https://prove2.me/theorems/d45c287d-284a-46a2-beb4-f010cb5731f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f1.Thm_P2M_GlobalTheory_RingChain_Examples__exists_rChain_48286a15cbd0
 -- name    : P2M_GlobalTheory_RingChain_Examples__exists_rChain_48286a15cbd0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:45:10.57666+00:00
 -- url     : https://prove2.me/theorems/7ef149bc-0ec1-5399-87e6-ff3478c2f338

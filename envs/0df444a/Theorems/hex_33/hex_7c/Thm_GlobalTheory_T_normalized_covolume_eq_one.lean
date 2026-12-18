@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_7c.Thm_GlobalTheory_T_normalized_covolume_eq_one
 -- name    : GlobalTheory.T.normalized_covolume_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:08:19.775984+00:00
 -- url     : https://prove2.me/theorems/337cc01c-1726-54c1-a35d-1d144b252455

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_60.Thm_GlobalTheory_T_covering_shift_preserves_goodAt
 -- name    : GlobalTheory.T.covering_shift_preserves_goodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:06:59.425919+00:00
 -- url     : https://prove2.me/theorems/1060721b-6267-51c3-801a-fe07df61da47

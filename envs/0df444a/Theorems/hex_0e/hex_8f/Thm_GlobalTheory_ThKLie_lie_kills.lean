@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_8f.Thm_GlobalTheory_ThKLie_lie_kills
 -- name    : GlobalTheory.ThKLie.lie_kills
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:14:52.655263+00:00
 -- url     : https://prove2.me/theorems/0e8f67e8-c712-5c90-9418-9b4acd3b8d61

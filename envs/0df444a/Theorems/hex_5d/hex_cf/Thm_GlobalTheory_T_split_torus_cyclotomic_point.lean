@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_cf.Thm_GlobalTheory_T_split_torus_cyclotomic_point
 -- name    : GlobalTheory.T.split_torus_cyclotomic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:57.726079+00:00
 -- url     : https://prove2.me/theorems/5dcf59aa-0923-5471-b66d-be4f4ba32f3e

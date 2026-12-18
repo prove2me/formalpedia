@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_21.Thm_GlobalTheory_T_matched_local_real_place_scaling
 -- name    : GlobalTheory.T.matched_local_real_place_scaling
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:43.018161+00:00
 -- url     : https://prove2.me/theorems/c8210737-f27e-5076-9414-feb57260d7f4

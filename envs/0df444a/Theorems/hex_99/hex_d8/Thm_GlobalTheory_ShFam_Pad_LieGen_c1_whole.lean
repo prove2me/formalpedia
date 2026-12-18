@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_d8.Thm_GlobalTheory_ShFam_Pad_LieGen_c1_whole
 -- name    : GlobalTheory.ShFam.Pad.LieGen.c1_whole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:33:00.080156+00:00
 -- url     : https://prove2.me/theorems/99d816a8-23ee-58a1-9c4c-f28b38932b8e

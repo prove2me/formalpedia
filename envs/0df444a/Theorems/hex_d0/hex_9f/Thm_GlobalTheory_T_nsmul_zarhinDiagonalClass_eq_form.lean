@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_9f.Thm_GlobalTheory_T_nsmul_zarhinDiagonalClass_eq_form
 -- name    : GlobalTheory.T.nsmul_zarhinDiagonalClass_eq_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:56:58.256809+00:00
 -- url     : https://prove2.me/theorems/d09fa1c6-4b59-5309-bc94-fbb74d7853a9

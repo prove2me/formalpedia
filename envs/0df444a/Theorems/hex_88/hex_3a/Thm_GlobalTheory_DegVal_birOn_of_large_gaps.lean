@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_3a.Thm_GlobalTheory_DegVal_birOn_of_large_gaps
 -- name    : GlobalTheory.DegVal.birOn_of_large_gaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:05.511588+00:00
 -- url     : https://prove2.me/theorems/883a8d42-84fb-546a-8ef2-d242d9b1f4bf

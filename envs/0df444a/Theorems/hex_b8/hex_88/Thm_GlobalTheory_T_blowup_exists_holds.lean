@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_88.Thm_GlobalTheory_T_blowup_exists_holds
 -- name    : GlobalTheory.T.blowup_exists_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:59.142701+00:00
 -- url     : https://prove2.me/theorems/b888c508-b738-5cc8-ad57-c38436cede94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_e1.Thm_PositivityTheory_ThKR_thetaIntegralsAgree_and_localMatching_of_siegelWeil
 -- name    : PositivityTheory.ThKR.thetaIntegralsAgree_and_localMatching_of_siegelWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:49:21.977766+00:00
 -- url     : https://prove2.me/theorems/3ce1eaa0-46de-5926-b31f-044788381191

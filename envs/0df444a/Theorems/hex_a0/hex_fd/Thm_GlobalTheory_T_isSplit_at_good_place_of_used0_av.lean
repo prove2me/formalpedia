@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_fd.Thm_GlobalTheory_T_isSplit_at_good_place_of_used0_av
 -- name    : GlobalTheory.T.isSplit_at_good_place_of_used0_av
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:52:23.330357+00:00
 -- url     : https://prove2.me/theorems/a0fdc299-0c39-51d7-b7ef-5371804d40af

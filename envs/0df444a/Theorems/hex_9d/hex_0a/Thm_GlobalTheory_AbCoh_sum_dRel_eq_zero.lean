@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_0a.Thm_GlobalTheory_AbCoh_sum_dRel_eq_zero
 -- name    : GlobalTheory.AbCoh.sum_dRel_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:09:24.445528+00:00
 -- url     : https://prove2.me/theorems/9d0a212f-6971-5fe6-838d-509243850e2c

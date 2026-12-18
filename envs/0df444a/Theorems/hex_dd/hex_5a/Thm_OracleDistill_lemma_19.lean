@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5a.Thm_OracleDistill_lemma_19
 -- name    : OracleDistill.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:51:59.370934+00:00
 -- url     : https://prove2.me/theorems/dd5a5c28-1466-50a3-838b-a659f5dcb3b0

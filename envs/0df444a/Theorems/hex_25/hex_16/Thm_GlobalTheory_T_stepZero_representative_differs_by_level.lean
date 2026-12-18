@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_16.Thm_GlobalTheory_T_stepZero_representative_differs_by_level
 -- name    : GlobalTheory.T.stepZero_representative_differs_by_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:39:02.812611+00:00
 -- url     : https://prove2.me/theorems/2516bd4f-92c7-540e-8ec6-c82de23ada35

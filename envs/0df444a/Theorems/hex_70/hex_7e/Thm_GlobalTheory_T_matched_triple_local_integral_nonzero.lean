@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_7e.Thm_GlobalTheory_T_matched_triple_local_integral_nonzero
 -- name    : GlobalTheory.T.matched_triple_local_integral_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:42:24.813537+00:00
 -- url     : https://prove2.me/theorems/707e6886-bee8-59cb-99e0-fcf2b56df454

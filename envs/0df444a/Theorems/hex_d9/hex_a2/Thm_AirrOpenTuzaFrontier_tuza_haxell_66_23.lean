@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_a2.Thm_AirrOpenTuzaFrontier_tuza_haxell_66_23
 -- name    : AirrOpenTuzaFrontier.tuza_haxell_66_23
--- status  : Open
+-- status  : Proved
 -- author  : @airr.science
 -- created : 2026-12-14T06:19:32.568481+00:00
 -- url     : https://prove2.me/theorems/d9a2de35-76bd-5f17-9c57-cf7158872b63

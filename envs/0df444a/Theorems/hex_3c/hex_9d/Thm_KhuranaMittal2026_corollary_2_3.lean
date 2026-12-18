@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_9d.Thm_KhuranaMittal2026_corollary_2_3
 -- name    : KhuranaMittal2026.corollary_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T00:26:23.97399+00:00
 -- url     : https://prove2.me/theorems/3c9d98fa-5164-5d93-b5ad-43d6a7de7108

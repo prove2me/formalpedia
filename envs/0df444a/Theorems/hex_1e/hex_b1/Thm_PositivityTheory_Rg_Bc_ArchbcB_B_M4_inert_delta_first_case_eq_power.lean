@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_b1.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_inert_delta_first_case_eq_power
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.inert_delta_first_case_eq_power
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:47:20.443151+00:00
 -- url     : https://prove2.me/theorems/1eb1fc62-1ae9-50c7-8830-4d340847c8fe

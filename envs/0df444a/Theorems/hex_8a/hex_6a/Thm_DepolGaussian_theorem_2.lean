@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_6a.Thm_DepolGaussian_theorem_2
 -- name    : DepolGaussian.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:48:12.991008+00:00
 -- url     : https://prove2.me/theorems/8a6a198d-7f27-5e2b-b203-c65fae5650cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_9e.Thm_GongMSD_gate_packaging
 -- name    : GongMSD.gate_packaging
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:21:29.799963+00:00
 -- url     : https://prove2.me/theorems/099e4135-6a29-51e8-bb48-f3119f63e71f

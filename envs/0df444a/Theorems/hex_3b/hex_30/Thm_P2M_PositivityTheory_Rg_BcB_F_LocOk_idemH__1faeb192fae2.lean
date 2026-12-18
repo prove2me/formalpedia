@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_30.Thm_P2M_PositivityTheory_Rg_BcB_F_LocOk_idemH__1faeb192fae2
 -- name    : P2M_PositivityTheory_Rg_BcB_F_LocOk_idemH__1faeb192fae2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:26:14.918486+00:00
 -- url     : https://prove2.me/theorems/3b30d201-1e2b-571a-88bc-5256cbfbccc8

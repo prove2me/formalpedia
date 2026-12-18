@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6f.Thm_GlobalTheory_MiTop_exists_isAt
 -- name    : GlobalTheory.MiTop.exists_isAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:19:01.918702+00:00
 -- url     : https://prove2.me/theorems/f56f50f7-ba2f-5aa2-a026-c01455f7e4f8

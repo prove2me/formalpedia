@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_89.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_rotor_exact_correction
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.rotor_exact_correction
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:45:50.674069+00:00
 -- url     : https://prove2.me/theorems/c189340e-1c04-41d6-80c4-839b635f0210

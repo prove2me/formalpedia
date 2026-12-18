@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_fb.Thm_GlobalTheory_T_thetaSeries_base_twisted_universal_rational
 -- name    : GlobalTheory.T.thetaSeries_base_twisted_universal_rational
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:48:56.834431+00:00
 -- url     : https://prove2.me/theorems/d9fb90ac-d89b-53be-8278-c92c7c030d3d

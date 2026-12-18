@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_ae.Thm_GlobalTheory_T_tautological_flag_exists
 -- name    : GlobalTheory.T.tautological_flag_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:47:15.145139+00:00
 -- url     : https://prove2.me/theorems/1caedc05-7170-5da8-a454-7d7964ccaba0

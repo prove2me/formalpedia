@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_91.Thm_Prove2MeOrientedTreeGP_minimum_chain_partition
 -- name    : Prove2MeOrientedTreeGP.minimum_chain_partition
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:40:33.868626+00:00
 -- url     : https://prove2.me/theorems/b991f72d-626f-5755-871f-f4a285d56eb3

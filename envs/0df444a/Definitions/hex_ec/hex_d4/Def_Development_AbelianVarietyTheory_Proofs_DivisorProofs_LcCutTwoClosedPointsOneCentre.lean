@@ -1,0 +1,44 @@
+-- Prove2me | Definitions.hex_ec.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LcCutTwoClosedPointsOneCentre
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_LcCutTwoClosedPointsOneCentre
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-18T01:22:07.713749+00:00
+-- url     : https://prove2.me/theorems/ecd4ad9b-1de7-5ddc-8ac0-e4fa3a88c457
+-- title:
+--   Lc Cut Two Closed Points One Centre
+-- statement:
+--   Definitions and structural lemmas for Lc Cut Two Closed Points One Centre, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/LcCutTwoClosedPointsOneCentre.lean
+
+import Mathlib
+import Definitions.hex_12.hex_0a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CentreAtOfIsAt
+import Definitions.hex_a4.hex_56.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__GeometricallyConnectedOfIsIsoRestrict_f3ea578707b0384e
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_ce.hex_87.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PointSeparationPair_dc3de5feb595dd3f
+import Definitions.hex_e0.hex_c3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MultNsmulOfQadd
+import Definitions.hex_cf.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KltAtAddSmulOfLcAtStatement
+import Definitions.hex_c2.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsDivisorNonKltAtPointsNotContainingCentreStatement
+import Definitions.hex_dd.hex_ea.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRationalLogCanonicalThresholdAtPointStatement
+import Definitions.hex_c9.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NonKltLocusDimLtAfterPerturbationStatement
+import Definitions.hex_b1.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_KltAtLcAtOfLeCoeffStatement
+import Definitions.hex_ac.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EffQCartierNumEquivMultipleNonnegSmulStatement
+import Definitions.hex_78.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsEffectiveQCartierDivisorConvexConeStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open ReciprocityTheory.ChartRestriction.G.Out (nonzeroLocus)
+open GlobalTheory GlobalTheory.CechPic GlobalTheory.Cartier GlobalTheory.TopForm GlobalTheory.QCoh GlobalTheory.Discrepancy GlobalTheory.PairStep
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.PairStep
+end GlobalTheory.PairStep
+
+

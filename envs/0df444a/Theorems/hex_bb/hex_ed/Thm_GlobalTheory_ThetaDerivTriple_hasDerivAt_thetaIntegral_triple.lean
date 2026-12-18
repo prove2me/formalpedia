@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_ed.Thm_GlobalTheory_ThetaDerivTriple_hasDerivAt_thetaIntegral_triple
 -- name    : GlobalTheory.ThetaDerivTriple.hasDerivAt_thetaIntegral_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:31:50.582726+00:00
 -- url     : https://prove2.me/theorems/bbedb8e0-9bfc-5fd9-968d-06ad75de517a

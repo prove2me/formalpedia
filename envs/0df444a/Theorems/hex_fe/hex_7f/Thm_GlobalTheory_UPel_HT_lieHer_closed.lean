@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_7f.Thm_GlobalTheory_UPel_HT_lieHer_closed
 -- name    : GlobalTheory.UPel.HT.lieHer_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:10:44.080057+00:00
 -- url     : https://prove2.me/theorems/fe7f5b80-c1d2-5ff1-8ec2-644332882bec

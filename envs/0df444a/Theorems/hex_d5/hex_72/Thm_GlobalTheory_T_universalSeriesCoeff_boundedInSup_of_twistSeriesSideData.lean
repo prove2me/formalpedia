@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_72.Thm_GlobalTheory_T_universalSeriesCoeff_boundedInSup_of_twistSeriesSideData
 -- name    : GlobalTheory.T.universalSeriesCoeff_boundedInSup_of_twistSeriesSideData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:40:03.438575+00:00
 -- url     : https://prove2.me/theorems/d57249e3-a3f6-5e6f-8df9-e177288e768b

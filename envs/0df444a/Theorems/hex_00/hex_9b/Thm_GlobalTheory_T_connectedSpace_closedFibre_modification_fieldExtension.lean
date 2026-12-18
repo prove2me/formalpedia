@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_9b.Thm_GlobalTheory_T_connectedSpace_closedFibre_modification_fieldExtension
 -- name    : GlobalTheory.T.connectedSpace_closedFibre_modification_fieldExtension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:45.676054+00:00
 -- url     : https://prove2.me/theorems/009bbf30-1bca-5d84-9f00-cd9782f9ce59

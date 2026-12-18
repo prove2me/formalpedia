@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_da.Thm_GlobalTheory_CovHt_VolUp_volL_le
 -- name    : GlobalTheory.CovHt.VolUp.volL_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:46:13.790023+00:00
 -- url     : https://prove2.me/theorems/f5da4991-2100-5f04-b060-71bbe84cc527

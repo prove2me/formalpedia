@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_62.Thm_InfoPotentialQIC_theorem_3_5
 -- name    : InfoPotentialQIC.theorem_3_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:18:21.398147+00:00
 -- url     : https://prove2.me/theorems/fb62f46c-4bbb-50fa-80de-5c1be6f61b40

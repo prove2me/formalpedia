@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b8.Thm_GlobalTheory_ZarhinFam_zRel_alg
 -- name    : GlobalTheory.ZarhinFam.zRel_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:14:02.126848+00:00
 -- url     : https://prove2.me/theorems/e8b8f02e-ec37-5114-b7eb-92683c7b2ecf

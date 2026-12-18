@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_91.Thm_GlobalTheory_T_bounded_power_series_evaluation_divisibility
 -- name    : GlobalTheory.T.bounded_power_series_evaluation_divisibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-09T21:11:20.607387+00:00
 -- url     : https://prove2.me/theorems/a691ff2d-0e87-552c-ae94-5e0d0846f195

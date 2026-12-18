@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_df.Thm_KDistinctLB_theorem_6_9
 -- name    : KDistinctLB.theorem_6_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:14.792921+00:00
 -- url     : https://prove2.me/theorems/ffdf71a2-a359-5750-8659-bb652f022ef3

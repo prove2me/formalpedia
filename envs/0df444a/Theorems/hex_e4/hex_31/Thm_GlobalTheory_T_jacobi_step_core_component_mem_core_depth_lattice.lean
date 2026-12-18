@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_31.Thm_GlobalTheory_T_jacobi_step_core_component_mem_core_depth_lattice
 -- name    : GlobalTheory.T.jacobi_step_core_component_mem_core_depth_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:56.527929+00:00
 -- url     : https://prove2.me/theorems/e431e065-bc05-55f0-8bc7-6c5754e68344

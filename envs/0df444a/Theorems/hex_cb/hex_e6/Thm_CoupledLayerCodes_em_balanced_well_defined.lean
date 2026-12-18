@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_e6.Thm_CoupledLayerCodes_em_balanced_well_defined
 -- name    : CoupledLayerCodes.em_balanced_well_defined
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:48.599949+00:00
 -- url     : https://prove2.me/theorems/cbe60680-8028-51d5-84fd-774cbc115bc9

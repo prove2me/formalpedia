@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_96.Thm_InfoPotentialQIC_lemma_A_2
 -- name    : InfoPotentialQIC.lemma_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:49.809181+00:00
 -- url     : https://prove2.me/theorems/5c9600b0-09ac-5e22-8f77-ea41053541ac

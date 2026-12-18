@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_6e.Thm_PrivPACLower_ICP_lemma_28
 -- name    : PrivPACLower.ICP.lemma_28
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T13:47:00.560191+00:00
 -- url     : https://prove2.me/theorems/ef6e8b32-1549-4960-95d8-2a0eb1025e26

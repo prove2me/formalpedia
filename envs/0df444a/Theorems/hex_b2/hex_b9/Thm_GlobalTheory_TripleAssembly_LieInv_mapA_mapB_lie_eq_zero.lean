@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b9.Thm_GlobalTheory_TripleAssembly_LieInv_mapA_mapB_lie_eq_zero
 -- name    : GlobalTheory.TripleAssembly.LieInv.mapA_mapB_lie_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:40.62416+00:00
 -- url     : https://prove2.me/theorems/b2b9e1d3-79c4-5d1b-91ce-e405bda9cb12

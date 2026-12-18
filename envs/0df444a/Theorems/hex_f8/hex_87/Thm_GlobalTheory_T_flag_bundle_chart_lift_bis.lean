@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_87.Thm_GlobalTheory_T_flag_bundle_chart_lift_bis
 -- name    : GlobalTheory.T.flag_bundle_chart_lift_bis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:50.896403+00:00
 -- url     : https://prove2.me/theorems/f887b23a-de44-501f-88a0-80283cad517d

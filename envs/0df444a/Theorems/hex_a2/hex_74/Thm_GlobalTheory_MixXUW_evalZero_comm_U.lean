@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_74.Thm_GlobalTheory_MixXUW_evalZero_comm_U
 -- name    : GlobalTheory.MixXUW.evalZero_comm_U
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:49:18.056278+00:00
 -- url     : https://prove2.me/theorems/a27413d4-ca6f-5201-b145-536cc8ab589c

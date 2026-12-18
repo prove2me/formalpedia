@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_b4.Thm_GlobalTheory_T_idempotent_endomorphism_image_commutes_base_change
 -- name    : GlobalTheory.T.idempotent_endomorphism_image_commutes_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:11.837581+00:00
 -- url     : https://prove2.me/theorems/b1b4acfe-601e-576c-a084-1dbf1d352870

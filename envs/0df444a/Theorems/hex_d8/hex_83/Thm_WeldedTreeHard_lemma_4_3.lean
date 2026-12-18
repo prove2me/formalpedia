@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_83.Thm_WeldedTreeHard_lemma_4_3
 -- name    : WeldedTreeHard.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:19:17.264564+00:00
 -- url     : https://prove2.me/theorems/d883601d-7e9d-5e6d-84a8-750276abfcab

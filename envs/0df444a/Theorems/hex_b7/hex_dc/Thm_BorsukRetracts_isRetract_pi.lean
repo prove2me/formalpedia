@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_dc.Thm_BorsukRetracts_isRetract_pi
 -- name    : BorsukRetracts.isRetract_pi
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:57:09.10252+00:00
 -- url     : https://prove2.me/theorems/b7dc671b-9a4c-51b8-a461-16a68e095eb3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_d8.Thm_FoxmanQFT_eq_6_38
 -- name    : FoxmanQFT.eq_6_38
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:00.820488+00:00
 -- url     : https://prove2.me/theorems/c7d8c643-4619-5db0-80f6-e8ee557ecc46

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_59.Thm_GlobalTheory_BigOn_Exp_conjBase_of_cusp_decay_and_reciprocity
 -- name    : GlobalTheory.BigOn.Exp.conjBase_of_cusp_decay_and_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:33:09.116919+00:00
 -- url     : https://prove2.me/theorems/01591a90-5333-5977-9397-9ffd41fe502b

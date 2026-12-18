@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_a9.Thm_InfoPotentialQIC_lemma_6_5
 -- name    : InfoPotentialQIC.lemma_6_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:50.954176+00:00
 -- url     : https://prove2.me/theorems/99a99788-b65b-50b7-8a90-861c9114eb21

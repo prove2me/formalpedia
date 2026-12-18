@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_94.Thm_GlobalTheory_T_exists_archimedean_section_flat
 -- name    : GlobalTheory.T.exists_archimedean_section_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:02:01.398036+00:00
 -- url     : https://prove2.me/theorems/ae947927-bdd1-5e6b-8427-7b8228dcaa24

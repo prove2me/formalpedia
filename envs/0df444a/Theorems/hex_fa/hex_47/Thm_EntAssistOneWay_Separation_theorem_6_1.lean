@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_47.Thm_EntAssistOneWay_Separation_theorem_6_1
 -- name    : EntAssistOneWay.Separation.theorem_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:46:36.906189+00:00
 -- url     : https://prove2.me/theorems/fa47e510-e0df-4512-add2-67bc35e5e96c

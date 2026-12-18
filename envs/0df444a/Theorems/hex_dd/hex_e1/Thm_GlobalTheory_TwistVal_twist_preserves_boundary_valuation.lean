@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_e1.Thm_GlobalTheory_TwistVal_twist_preserves_boundary_valuation
 -- name    : GlobalTheory.TwistVal.twist_preserves_boundary_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:25.615929+00:00
 -- url     : https://prove2.me/theorems/dde1fa41-781b-5dfa-b43a-43870aeb15ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_3d.Thm_RoulletRioul2026_lem_cosine
 -- name    : RoulletRioul2026.lem_cosine
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T16:53:41.452105+00:00
 -- url     : https://prove2.me/theorems/d23dea20-47e7-50c0-b1a4-46054644edff

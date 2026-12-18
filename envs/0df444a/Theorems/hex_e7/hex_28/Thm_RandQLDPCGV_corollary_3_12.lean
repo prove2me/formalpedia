@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_28.Thm_RandQLDPCGV_corollary_3_12
 -- name    : RandQLDPCGV.corollary_3_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:07.06164+00:00
 -- url     : https://prove2.me/theorems/e7289d7e-dd71-5480-8b45-c16aa077c6e3

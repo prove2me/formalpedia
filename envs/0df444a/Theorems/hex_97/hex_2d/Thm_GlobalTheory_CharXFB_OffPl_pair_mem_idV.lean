@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2d.Thm_GlobalTheory_CharXFB_OffPl_pair_mem_idV
 -- name    : GlobalTheory.CharXFB.OffPl.pair_mem_idV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:23.210856+00:00
 -- url     : https://prove2.me/theorems/972d3576-ebbd-5c26-879d-13cd3aa9e192

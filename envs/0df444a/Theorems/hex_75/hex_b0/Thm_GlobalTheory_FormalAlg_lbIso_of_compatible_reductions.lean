@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_b0.Thm_GlobalTheory_FormalAlg_lbIso_of_compatible_reductions
 -- name    : GlobalTheory.FormalAlg.lbIso_of_compatible_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:31.681231+00:00
 -- url     : https://prove2.me/theorems/75b0910f-e451-50e6-a06d-fa93cbc3cd52

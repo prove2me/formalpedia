@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_4b.Thm_GlobalTheory_FamPull_fam_transport
 -- name    : GlobalTheory.FamPull.fam_transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:10.307119+00:00
 -- url     : https://prove2.me/theorems/514bd62b-cf43-5b90-b105-a12c7cdbe521

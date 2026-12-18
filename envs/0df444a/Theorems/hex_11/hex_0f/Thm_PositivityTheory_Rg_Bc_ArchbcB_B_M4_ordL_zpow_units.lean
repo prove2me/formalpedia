@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_0f.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_ordL_zpow_units
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.ordL_zpow_units
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:01:38.587802+00:00
 -- url     : https://prove2.me/theorems/110f9878-8e83-5145-b5fc-46a7c49fd0cb

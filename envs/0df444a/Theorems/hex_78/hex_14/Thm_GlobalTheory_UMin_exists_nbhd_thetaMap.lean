@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_14.Thm_GlobalTheory_UMin_exists_nbhd_thetaMap
 -- name    : GlobalTheory.UMin.exists_nbhd_thetaMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:00.324906+00:00
 -- url     : https://prove2.me/theorems/78145ba8-e25a-5f6f-a95d-c4c0d0a88bb5

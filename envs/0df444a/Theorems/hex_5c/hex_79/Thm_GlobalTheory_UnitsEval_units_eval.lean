@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_79.Thm_GlobalTheory_UnitsEval_units_eval
 -- name    : GlobalTheory.UnitsEval.units_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:09:08.080711+00:00
 -- url     : https://prove2.me/theorems/5c79e33a-8201-5e9e-8104-e84f8f9ebf09

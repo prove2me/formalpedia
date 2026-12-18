@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c8.Thm_GlobalTheory_T_hodge_bundle_ample_on_regular_locus
 -- name    : GlobalTheory.T.hodge_bundle_ample_on_regular_locus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:03:10.836729+00:00
 -- url     : https://prove2.me/theorems/80c89754-88cb-54c4-8b9f-5270897343a8

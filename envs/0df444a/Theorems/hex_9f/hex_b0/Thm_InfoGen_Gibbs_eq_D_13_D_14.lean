@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_b0.Thm_InfoGen_Gibbs_eq_D_13_D_14
 -- name    : InfoGen.Gibbs.eq_D_13_D_14
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:27:59.501909+00:00
 -- url     : https://prove2.me/theorems/9fb0cbc1-45e2-4f55-bae5-13037136a86d

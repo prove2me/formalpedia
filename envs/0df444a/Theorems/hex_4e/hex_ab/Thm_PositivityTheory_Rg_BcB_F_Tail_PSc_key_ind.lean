@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_ab.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_key_ind
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.key_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:29.136546+00:00
 -- url     : https://prove2.me/theorems/4eab5e4b-8cfc-576a-a936-f30d9def00bb

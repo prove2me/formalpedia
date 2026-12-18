@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_c2.Thm_ExponentialClosedness_exponential_closedness_one_variable
 -- name    : ExponentialClosedness.exponential_closedness_one_variable
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-14T18:10:33.230943+00:00
 -- url     : https://prove2.me/theorems/edc23048-e65d-5490-b2e6-da6cb1dbf875

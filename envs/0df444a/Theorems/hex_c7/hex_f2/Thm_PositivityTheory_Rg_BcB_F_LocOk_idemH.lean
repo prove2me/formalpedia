@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f2.Thm_PositivityTheory_Rg_BcB_F_LocOk_idemH
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.idemH
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:29.037511+00:00
 -- url     : https://prove2.me/theorems/c7f268b9-8c9d-5872-b354-2f9b8a760a28

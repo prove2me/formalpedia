@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8e.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_SymmetricIndexCases_prod_of_hasVals
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.SymmetricIndexCases.prod_of_hasVals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:27.777541+00:00
 -- url     : https://prove2.me/theorems/498e1fc7-e310-5c26-8a52-b2078a951988

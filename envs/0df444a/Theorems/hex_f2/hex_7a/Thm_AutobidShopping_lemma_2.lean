@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_7a.Thm_AutobidShopping_lemma_2
 -- name    : AutobidShopping.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:18:11.614476+00:00
 -- url     : https://prove2.me/theorems/f27a232c-070f-52a1-a8ee-0da85d827a4d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_fc.Thm_QObliqueEig_proposition_7
 -- name    : QObliqueEig.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:25.295982+00:00
 -- url     : https://prove2.me/theorems/56fcb3b4-399d-52ed-9f45-a5137b5cf567

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_f8.Thm_GlobalTheory_FormalAlg_exists_isGen_of_reductions
 -- name    : GlobalTheory.FormalAlg.exists_isGen_of_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:35:36.742558+00:00
 -- url     : https://prove2.me/theorems/48f84136-b9ec-5b25-8d1c-6f4419663510

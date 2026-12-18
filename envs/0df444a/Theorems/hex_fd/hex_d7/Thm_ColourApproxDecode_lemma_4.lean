@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_d7.Thm_ColourApproxDecode_lemma_4
 -- name    : ColourApproxDecode.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:55.369235+00:00
 -- url     : https://prove2.me/theorems/fdd738d4-4c38-5759-ae0f-719193040665

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_2e.Thm_GlobalTheory_T_configuration_b_haar_measure_unfolding
 -- name    : GlobalTheory.T.configuration_b_haar_measure_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:42:41.636688+00:00
 -- url     : https://prove2.me/theorems/772eb747-a536-532e-a8d5-302071bc9229

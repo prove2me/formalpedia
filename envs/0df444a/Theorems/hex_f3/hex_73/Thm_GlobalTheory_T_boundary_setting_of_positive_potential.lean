@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_73.Thm_GlobalTheory_T_boundary_setting_of_positive_potential
 -- name    : GlobalTheory.T.boundary_setting_of_positive_potential
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:42.252035+00:00
 -- url     : https://prove2.me/theorems/f37399c7-ba19-5d36-9d6e-ffdd84b5975c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_03.Thm_LaborFisherCE_theorem_4
 -- name    : LaborFisherCE.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:11.239522+00:00
 -- url     : https://prove2.me/theorems/f5035742-b581-5fe4-8ef9-30104b0d4e4c

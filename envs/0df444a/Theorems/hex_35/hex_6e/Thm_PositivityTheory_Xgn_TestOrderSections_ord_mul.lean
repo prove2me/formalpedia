@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_6e.Thm_PositivityTheory_Xgn_TestOrderSections_ord_mul
 -- name    : PositivityTheory.Xgn.TestOrderSections.ord_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:11:02.831519+00:00
 -- url     : https://prove2.me/theorems/356ecd2d-3db5-583d-91e6-add263c315f3

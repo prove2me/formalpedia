@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_51.Thm_UniformKIV_proposition_1
 -- name    : UniformKIV.proposition_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:25:59.759522+00:00
 -- url     : https://prove2.me/theorems/f651ed87-1769-52aa-8cb6-13bb2357d61c

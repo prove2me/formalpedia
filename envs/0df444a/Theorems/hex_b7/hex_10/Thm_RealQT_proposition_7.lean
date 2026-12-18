@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_10.Thm_RealQT_proposition_7
 -- name    : RealQT.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:24.47262+00:00
 -- url     : https://prove2.me/theorems/b710525a-112e-5e7a-a187-773bbc86416c

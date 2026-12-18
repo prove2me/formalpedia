@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_13.Thm_QuantumCycleColoring_FourColor_lemma_5_8
 -- name    : QuantumCycleColoring.FourColor.lemma_5_8
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:00:04.03051+00:00
 -- url     : https://prove2.me/theorems/bb1338f7-b799-4118-b0e4-8660138e69e6

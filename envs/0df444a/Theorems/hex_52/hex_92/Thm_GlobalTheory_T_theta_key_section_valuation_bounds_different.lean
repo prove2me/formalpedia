@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_92.Thm_GlobalTheory_T_theta_key_section_valuation_bounds_different
 -- name    : GlobalTheory.T.theta_key_section_valuation_bounds_different
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:14:47.251845+00:00
 -- url     : https://prove2.me/theorems/52925cae-1ae8-5096-ab35-ed2a38f648aa

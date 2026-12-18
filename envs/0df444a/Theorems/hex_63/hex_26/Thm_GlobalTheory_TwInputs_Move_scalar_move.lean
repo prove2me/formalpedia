@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_26.Thm_GlobalTheory_TwInputs_Move_scalar_move
 -- name    : GlobalTheory.TwInputs.Move.scalar_move
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-07T20:03:14.918103+00:00
 -- url     : https://prove2.me/theorems/63261f17-c38f-544b-b4ed-7ac5b98fed2f

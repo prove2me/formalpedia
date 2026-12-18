@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_9e.Thm_MultiunitProphetEVT_proposition_6_4
 -- name    : MultiunitProphetEVT.proposition_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:56:47.880303+00:00
 -- url     : https://prove2.me/theorems/a19e018c-eb7f-514e-b9e6-ce8c845cdb7b

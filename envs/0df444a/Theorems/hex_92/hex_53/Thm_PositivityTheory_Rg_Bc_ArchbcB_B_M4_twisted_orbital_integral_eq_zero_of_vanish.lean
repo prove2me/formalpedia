@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_53.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_twisted_orbital_integral_eq_zero_of_vanish
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.twisted_orbital_integral_eq_zero_of_vanish
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:52:21.26337+00:00
 -- url     : https://prove2.me/theorems/92537522-cf4d-5728-a1c2-88f9ec64855e

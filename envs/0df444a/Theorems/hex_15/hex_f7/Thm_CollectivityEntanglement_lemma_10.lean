@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_f7.Thm_CollectivityEntanglement_lemma_10
 -- name    : CollectivityEntanglement.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:09:57.093493+00:00
 -- url     : https://prove2.me/theorems/15f7588f-ac84-51e5-9039-872c105c506a

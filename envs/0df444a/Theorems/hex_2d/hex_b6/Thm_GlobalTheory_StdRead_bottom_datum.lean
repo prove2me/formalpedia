@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b6.Thm_GlobalTheory_StdRead_bottom_datum
 -- name    : GlobalTheory.StdRead.bottom_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:33.835348+00:00
 -- url     : https://prove2.me/theorems/2db6b527-3e29-5582-a961-35bee85b3145

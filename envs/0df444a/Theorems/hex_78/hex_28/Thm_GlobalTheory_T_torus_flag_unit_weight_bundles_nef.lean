@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_28.Thm_GlobalTheory_T_torus_flag_unit_weight_bundles_nef
 -- name    : GlobalTheory.T.torus_flag_unit_weight_bundles_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:29:11.189132+00:00
 -- url     : https://prove2.me/theorems/782854d7-c806-5a00-933e-c842c8ce1656

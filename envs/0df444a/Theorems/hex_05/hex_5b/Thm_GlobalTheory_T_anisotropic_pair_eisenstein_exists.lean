@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_5b.Thm_GlobalTheory_T_anisotropic_pair_eisenstein_exists
 -- name    : GlobalTheory.T.anisotropic_pair_eisenstein_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:26:27.138222+00:00
 -- url     : https://prove2.me/theorems/055b771d-d6c3-5733-b94e-ec8fd1d4ee57

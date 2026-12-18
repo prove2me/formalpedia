@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_36.Thm_GlobalTheory_LatChain_moves_equivalence
 -- name    : GlobalTheory.LatChain.moves_equivalence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:27.596331+00:00
 -- url     : https://prove2.me/theorems/fd368734-0c67-57e8-8966-ae7dcce0028b

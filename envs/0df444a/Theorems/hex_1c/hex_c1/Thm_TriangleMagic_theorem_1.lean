@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_c1.Thm_TriangleMagic_theorem_1
 -- name    : TriangleMagic.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:20.911302+00:00
 -- url     : https://prove2.me/theorems/1cc1fd45-72d7-5aa2-872c-b4385c0bbe9d

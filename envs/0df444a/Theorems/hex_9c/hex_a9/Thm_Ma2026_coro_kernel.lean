@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a9.Thm_Ma2026_coro_kernel
 -- name    : Ma2026.coro_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:59:00.352587+00:00
 -- url     : https://prove2.me/theorems/9ca96564-5aae-5a12-afef-c7ec681d8b6e

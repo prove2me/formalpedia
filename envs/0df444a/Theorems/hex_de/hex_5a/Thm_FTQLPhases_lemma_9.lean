@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_5a.Thm_FTQLPhases_lemma_9
 -- name    : FTQLPhases.lemma_9
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:01.150858+00:00
 -- url     : https://prove2.me/theorems/de5a91df-a7a7-5f2d-a6b8-3fb6fadd178e

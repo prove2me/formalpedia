@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a6.Thm_BorsukRetracts_functor_map_retract
 -- name    : BorsukRetracts.functor_map_retract
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T22:58:15.279216+00:00
 -- url     : https://prove2.me/theorems/bea62c33-3141-55a9-bfef-ec0ada9cfbf2

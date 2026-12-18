@@ -1,0 +1,38 @@
+-- Prove2me | Theorems.hex_92.hex_c8.Thm_P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_sqOk__878fb7fad751
+-- name    : P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_sqOk__878fb7fad751
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-17T20:00:05.029167+00:00
+-- url     : https://prove2.me/theorems/92c8fe9a-cf3f-566c-b72f-4e09cb01508b
+-- title:
+--   P2 M Positivity Theory Rg Bc B F Block Finite Convolution sq Ok  878fb7fad751: P2 M Positivity Theory Rg Bc B F Block Finite Convolution sq Ok  878fb7fad751
+-- statement:
+--   The P2 M Positivity Theory Rg Bc B F Block Finite Convolution sq Ok  878fb7fad751 construction uses the P2 M Positivity Theory Rg Bc B F Block Finite Convolution sq Ok  878fb7fad751 property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/AdelicHeckeBlocks/Imports.lean#L30-L30
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/AdelicHeckeBlocks/Imports.lean#L30-L30
+
+import Definitions.hex_d8.hex_69.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_BlkGrowth
+import Definitions.hex_f3.hex_72.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_IsCompactMaximalPairPlace
+import Definitions.hex_eb.hex_f4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_PLocOk
+import Definitions.hex_ae.hex_ab.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_PLocComm
+import Definitions.hex_ee.hex_b2.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LocalOperatorSums_LocOp3
+import Definitions.hex_8b.hex_7b.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveFinal
+import Definitions.hex_e7.hex_58.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_IsHeckeSmul
+import Definitions.hex_44.hex_86.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_SelfAdj
+import Definitions.hex_ec.hex_e4.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_AdelicHeckeBlocks_Imports
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.BlockFiniteConvolution
+open PositivityTheory.RgBcC
+
+theorem P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_sqOk__878fb7fad751 : SqOk := by sorry
+
+alias «PositivityTheory».«Rg».«BcB».«F».«BlockFiniteConvolution».«sqOk₀» := P2M_PositivityTheory_Rg_BcB_F_BlockFiniteConvolution_sqOk__878fb7fad751

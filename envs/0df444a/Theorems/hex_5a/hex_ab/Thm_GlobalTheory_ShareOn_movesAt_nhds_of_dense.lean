@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_ab.Thm_GlobalTheory_ShareOn_movesAt_nhds_of_dense
 -- name    : GlobalTheory.ShareOn.movesAt_nhds_of_dense
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:10.020122+00:00
 -- url     : https://prove2.me/theorems/5aab218e-e2e1-5223-a8f7-634d0f5ecf6c

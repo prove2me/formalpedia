@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_ee.Thm_QACTC0_corollary_26
 -- name    : QACTC0.corollary_26
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:23:30.346654+00:00
 -- url     : https://prove2.me/theorems/e4eefff8-576a-5cfb-ae69-6f0b82583139

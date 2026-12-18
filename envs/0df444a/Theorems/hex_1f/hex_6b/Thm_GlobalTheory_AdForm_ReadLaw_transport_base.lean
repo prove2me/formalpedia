@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_6b.Thm_GlobalTheory_AdForm_ReadLaw_transport_base
 -- name    : GlobalTheory.AdForm.ReadLaw.transport_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:01:17.574233+00:00
 -- url     : https://prove2.me/theorems/1f6b9717-d3b4-5674-8ba4-6a119fa3f4e6

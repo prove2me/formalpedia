@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_59.Thm_GlobalTheory_T_CmpHodgeTied_holds
 -- name    : GlobalTheory.T.CmpHodgeTied_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:52:05.686243+00:00
 -- url     : https://prove2.me/theorems/d75956e6-b961-555f-8087-bbb44a72d605

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b2.Thm_OrderTrotter_eq68_q_trotter_bound
 -- name    : OrderTrotter.eq68_q_trotter_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:37.5567+00:00
 -- url     : https://prove2.me/theorems/02b29a2b-ced1-51a1-b753-cb1fc0c3869f

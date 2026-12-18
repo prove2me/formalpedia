@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_4f.Thm_GlobalTheory_AbelianRR_isArForm_add
 -- name    : GlobalTheory.AbelianRR.isArForm_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:20:15.623774+00:00
 -- url     : https://prove2.me/theorems/bc4f9f34-4d33-56d1-ba68-45643ddbfceb

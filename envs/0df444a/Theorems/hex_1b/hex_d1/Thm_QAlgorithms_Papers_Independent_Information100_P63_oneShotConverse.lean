@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_d1.Thm_QAlgorithms_Papers_Independent_Information100_P63_oneShotConverse
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.oneShotConverse
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:41:25.375295+00:00
 -- url     : https://prove2.me/theorems/1bd14623-2b47-4078-b46f-ca582b5fcb2d

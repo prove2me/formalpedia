@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_97.Thm_GlobalTheory_T_exists_kodairaSpencer_abelianLocus_chartRing
 -- name    : GlobalTheory.T.exists_kodairaSpencer_abelianLocus_chartRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:34.141479+00:00
 -- url     : https://prove2.me/theorems/5e9764e9-87d9-535a-9699-4a24ff81ce13

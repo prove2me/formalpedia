@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d9.Thm_GlobalTheory_CovTop_DgShare_nef_share_lower_bound
 -- name    : GlobalTheory.CovTop.DgShare.nef_share_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:23:53.618129+00:00
 -- url     : https://prove2.me/theorems/92d9a82f-0213-528f-96c2-c680879b2b8a

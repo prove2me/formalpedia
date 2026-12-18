@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_11.Thm_P2M_GlobalTheory_BotRealInv_ker__minorF_mul_real_7904d9a4a608
 -- name    : P2M_GlobalTheory_BotRealInv_ker__minorF_mul_real_7904d9a4a608
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:50:14.364368+00:00
 -- url     : https://prove2.me/theorems/b211f87d-b6b4-547b-aa11-7e1540a83b15

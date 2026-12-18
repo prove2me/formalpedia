@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_4e.Thm_GlobalTheory_LineCos_map_cosSq_part_le
 -- name    : GlobalTheory.LineCos.map_cosSq_part_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:39.118336+00:00
 -- url     : https://prove2.me/theorems/1b4e1935-ac96-55aa-b7e4-ddd73abe972a

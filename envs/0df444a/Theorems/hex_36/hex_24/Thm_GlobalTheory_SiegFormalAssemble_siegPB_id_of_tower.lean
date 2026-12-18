@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_24.Thm_GlobalTheory_SiegFormalAssemble_siegPB_id_of_tower
 -- name    : GlobalTheory.SiegFormalAssemble.siegPB_id_of_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:50:49.126481+00:00
 -- url     : https://prove2.me/theorems/362438aa-0dea-550b-aa58-985355873f92

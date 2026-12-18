@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_0f.Thm_GlobalTheory_ArLieBase_exists_base
 -- name    : GlobalTheory.ArLieBase.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:05.359101+00:00
 -- url     : https://prove2.me/theorems/4a0f900c-5cbd-5a73-86f1-507b99786b55

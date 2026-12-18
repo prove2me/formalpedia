@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_95.Thm_GlobalTheory_T_markedForm_coordinate_lt_one_in_primitiveCell
 -- name    : GlobalTheory.T.markedForm_coordinate_lt_one_in_primitiveCell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:48.22759+00:00
 -- url     : https://prove2.me/theorems/d59524ce-0ca6-5db0-85af-7225f868e91f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_9f.Thm_LeftoverQKD_lemma_4
 -- name    : LeftoverQKD.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:51.426503+00:00
 -- url     : https://prove2.me/theorems/109f4c67-a846-5a01-9ab4-ab468f105632

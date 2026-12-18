@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_ec.Thm_GlobalTheory_ConjTwist_FlatSeries_conj_flat_series
 -- name    : GlobalTheory.ConjTwist.FlatSeries.conj_flat_series
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:35:58.90707+00:00
 -- url     : https://prove2.me/theorems/deec2bf5-81bd-5970-bac0-e977f304a355

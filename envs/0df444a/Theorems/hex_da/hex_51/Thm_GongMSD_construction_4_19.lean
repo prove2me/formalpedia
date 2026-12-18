@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_51.Thm_GongMSD_construction_4_19
 -- name    : GongMSD.construction_4_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:25:47.045068+00:00
 -- url     : https://prove2.me/theorems/da51c211-9f96-53b7-a00f-6496a024a1c8

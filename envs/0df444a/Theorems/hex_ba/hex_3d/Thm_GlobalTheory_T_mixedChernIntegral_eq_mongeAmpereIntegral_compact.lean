@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_3d.Thm_GlobalTheory_T_mixedChernIntegral_eq_mongeAmpereIntegral_compact
 -- name    : GlobalTheory.T.mixedChernIntegral_eq_mongeAmpereIntegral_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:01:13.75993+00:00
 -- url     : https://prove2.me/theorems/ba3dbd32-1c06-56c6-b3ea-481b4a9f342e

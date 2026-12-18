@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6e.Thm_GlobalTheory_T_boundary_setting_curvature_bound
 -- name    : GlobalTheory.T.boundary_setting_curvature_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:59:05.626514+00:00
 -- url     : https://prove2.me/theorems/286ebee9-5c4c-538a-8675-bcc65f0247e9

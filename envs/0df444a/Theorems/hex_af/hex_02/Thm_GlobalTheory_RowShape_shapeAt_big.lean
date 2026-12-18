@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_02.Thm_GlobalTheory_RowShape_shapeAt_big
 -- name    : GlobalTheory.RowShape.shapeAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:46:48.057484+00:00
 -- url     : https://prove2.me/theorems/af02e761-86ba-5799-9fae-6cd23ecb3e77

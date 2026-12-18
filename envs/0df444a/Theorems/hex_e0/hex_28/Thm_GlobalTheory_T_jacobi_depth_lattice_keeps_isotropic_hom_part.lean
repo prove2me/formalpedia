@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_28.Thm_GlobalTheory_T_jacobi_depth_lattice_keeps_isotropic_hom_part
 -- name    : GlobalTheory.T.jacobi_depth_lattice_keeps_isotropic_hom_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:08:06.560971+00:00
 -- url     : https://prove2.me/theorems/e028e1a5-c1eb-5072-b225-4ff17cf9319e

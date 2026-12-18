@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_fe.Thm_GlobalTheory_BoxFB_vacG_boxT_fb
 -- name    : GlobalTheory.BoxFB.vacG_boxT_fb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:13:59.569103+00:00
 -- url     : https://prove2.me/theorems/eafee635-dbe9-54b3-b993-996bdc7ef898

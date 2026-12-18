@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_79.Thm_MixedTomoReduction_lemma_5_4
 -- name    : MixedTomoReduction.lemma_5_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:18.869946+00:00
 -- url     : https://prove2.me/theorems/fe79e13c-7519-5933-aa3f-5791dd3d9f91

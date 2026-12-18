@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a4.Thm_UpperTheory_Gal_W2_Seed_RealIso_holds
 -- name    : UpperTheory.Gal.W2.Seed.RealIso_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:35.243156+00:00
 -- url     : https://prove2.me/theorems/3ba4dc2d-2a01-52df-8db1-3124cac5040f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_49.Thm_GlobalTheory_T_iteratedWeilDivisorSum_symm_no_common_divisor
 -- name    : GlobalTheory.T.iteratedWeilDivisorSum_symm_no_common_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:22.044484+00:00
 -- url     : https://prove2.me/theorems/de4981b1-8d98-5a5d-9a36-d278e90c1fbe

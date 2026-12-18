@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_1c.Thm_GlobalTheory_T_exists_torusInvariant_heatOperator_commuting_periods
 -- name    : GlobalTheory.T.exists_torusInvariant_heatOperator_commuting_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:24:32.15394+00:00
 -- url     : https://prove2.me/theorems/3b1cb98a-f955-55c7-b48b-4ae6a0a8135c

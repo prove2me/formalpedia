@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_35.Thm_GlobalTheory_T_structure_h1_nakayama_closed_fibre
 -- name    : GlobalTheory.T.structure_h1_nakayama_closed_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:06:55.64063+00:00
 -- url     : https://prove2.me/theorems/8c35e870-7805-5523-a1da-d0a05dd3698f

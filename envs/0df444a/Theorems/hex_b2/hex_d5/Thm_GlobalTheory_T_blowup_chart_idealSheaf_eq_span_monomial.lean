@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_d5.Thm_GlobalTheory_T_blowup_chart_idealSheaf_eq_span_monomial
 -- name    : GlobalTheory.T.blowup_chart_idealSheaf_eq_span_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:19:48.272364+00:00
 -- url     : https://prove2.me/theorems/b2d5e0a7-ff44-5005-91cc-0fe70312e5cd

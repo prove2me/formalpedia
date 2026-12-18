@@ -96562,7 +96562,7 @@
 {"parent": "DynApproxIdx.Main.native_good_canonical_distinct_patch_input", "child": "DynApproxIdx_Main_NativeGoodCanonicalDistinctPatchInput", "via": ["solution", "statement"]}
 {"parent": "SetColoringErdosGyarfasSharp.unionCardFin_take_le", "child": "SetColoringErdosGyarfasSharpComplete_9XZARR", "via": ["solution", "statement"]}
 {"parent": "HeilHomogeneousGeometry", "child": "HeilHeilbronnStatement", "via": ["statement"]}
-{"parent": "Helfgott.g2_tail_tv_table_1_book", "child": "V2T22a_G2TailNumCore", "via": ["statement"]}
+{"parent": "Helfgott.g2_tail_tv_table_1_book", "child": "V2T22a_G2TailNumCore", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp07_k3436", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "Airr_994VCY.OV100.five_vec_Plb_delta_nonneg", "child": "OV100Rank2S4HBSICAdditivityPinch_994VCY", "via": ["solution", "statement"]}
 {"parent": "UnconditionalPebbling.theorem_1_2_path_phi0_step", "child": "UnconditionalPebblingCore_8EJRFV", "via": ["solution", "statement"]}

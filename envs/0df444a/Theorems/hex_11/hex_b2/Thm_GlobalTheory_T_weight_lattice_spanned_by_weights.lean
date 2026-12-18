@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_b2.Thm_GlobalTheory_T_weight_lattice_spanned_by_weights
 -- name    : GlobalTheory.T.weight_lattice_spanned_by_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:34:10.982484+00:00
 -- url     : https://prove2.me/theorems/11b22c50-ee7d-5020-806e-115c27a229de

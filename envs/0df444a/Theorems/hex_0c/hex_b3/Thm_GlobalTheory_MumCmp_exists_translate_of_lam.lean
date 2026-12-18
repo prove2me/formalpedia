@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_b3.Thm_GlobalTheory_MumCmp_exists_translate_of_lam
 -- name    : GlobalTheory.MumCmp.exists_translate_of_lam
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:09.629489+00:00
 -- url     : https://prove2.me/theorems/0cb3d6a7-048f-5d95-be03-2bb16dad2365

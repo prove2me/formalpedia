@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_82.Thm_DiffusionBanner_two_agent_score_cases
 -- name    : DiffusionBanner.two_agent_score_cases
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:25.950585+00:00
 -- url     : https://prove2.me/theorems/4282bf2a-99a3-5de5-a5d9-b680b0fb812d

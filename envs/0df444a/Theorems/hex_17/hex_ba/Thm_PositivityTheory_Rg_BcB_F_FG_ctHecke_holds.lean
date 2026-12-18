@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_ba.Thm_PositivityTheory_Rg_BcB_F_FG_ctHecke_holds
 -- name    : PositivityTheory.Rg.BcB.F.FG.ctHecke_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:24.773482+00:00
 -- url     : https://prove2.me/theorems/17ba9ab4-cc7b-5eca-9aa0-bac78b30c896

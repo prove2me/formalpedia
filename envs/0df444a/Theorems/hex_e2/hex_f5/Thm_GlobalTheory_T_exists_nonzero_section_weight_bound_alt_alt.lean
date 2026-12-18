@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_f5.Thm_GlobalTheory_T_exists_nonzero_section_weight_bound_alt_alt
 -- name    : GlobalTheory.T.exists_nonzero_section_weight_bound_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:21.326882+00:00
 -- url     : https://prove2.me/theorems/e2f5e5d3-acda-5638-84ae-402b10408ff2

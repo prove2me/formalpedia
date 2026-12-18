@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a4.Thm_GlobalTheory_CompanionTheory_MatchId_mac_hecke
 -- name    : GlobalTheory.CompanionTheory.MatchId.mac_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:37.861523+00:00
 -- url     : https://prove2.me/theorems/bfa4161f-8c5c-50aa-a4be-ac39c786d58d

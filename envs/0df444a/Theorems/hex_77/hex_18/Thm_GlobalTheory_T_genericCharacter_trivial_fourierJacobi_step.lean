@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_18.Thm_GlobalTheory_T_genericCharacter_trivial_fourierJacobi_step
 -- name    : GlobalTheory.T.genericCharacter_trivial_fourierJacobi_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:31.5839+00:00
 -- url     : https://prove2.me/theorems/771858c9-223e-5dc9-a673-192b7c215faa

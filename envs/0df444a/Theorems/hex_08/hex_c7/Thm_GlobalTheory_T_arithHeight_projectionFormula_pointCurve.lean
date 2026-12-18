@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_c7.Thm_GlobalTheory_T_arithHeight_projectionFormula_pointCurve
 -- name    : GlobalTheory.T.arithHeight_projectionFormula_pointCurve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:06.874775+00:00
 -- url     : https://prove2.me/theorems/08c70d9f-7471-5908-b538-9b31a367ad22

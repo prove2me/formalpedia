@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_24.Thm_NestedCollisionTS_corollary_4_4
 -- name    : NestedCollisionTS.corollary_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:08:09.087056+00:00
 -- url     : https://prove2.me/theorems/3b2473e4-104e-516b-9403-b64343a0c526

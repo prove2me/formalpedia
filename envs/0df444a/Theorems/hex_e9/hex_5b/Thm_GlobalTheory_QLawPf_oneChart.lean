@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_5b.Thm_GlobalTheory_QLawPf_oneChart
 -- name    : GlobalTheory.QLawPf.oneChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:58:07.376843+00:00
 -- url     : https://prove2.me/theorems/e95b2fd6-2d40-523c-9a7e-28ea0aaaaf0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_4e.Thm_GlobalTheory_ExtUnique_exists_iso_isMonHom_of_isGt
 -- name    : GlobalTheory.ExtUnique.exists_iso_isMonHom_of_isGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:38.922712+00:00
 -- url     : https://prove2.me/theorems/1a4e2c26-6397-5f12-9d0a-bf73a9ea0aaa

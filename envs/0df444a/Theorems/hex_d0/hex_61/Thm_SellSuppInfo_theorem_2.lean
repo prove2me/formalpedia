@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_61.Thm_SellSuppInfo_theorem_2
 -- name    : SellSuppInfo.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:31:01.744611+00:00
 -- url     : https://prove2.me/theorems/d061afaa-8f07-5db2-a549-5509865315a7

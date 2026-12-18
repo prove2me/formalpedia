@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_91.Thm_PositivityTheory_Rg_BcB_F_PSeen_lev_eq
 -- name    : PositivityTheory.Rg.BcB.F.PSeen.lev_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:04.900173+00:00
 -- url     : https://prove2.me/theorems/639128f2-7192-560e-a4e9-41455b25f033

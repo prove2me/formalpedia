@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_b9.Thm_DeFinettiAnyDist_theorem_1
 -- name    : DeFinettiAnyDist.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:01.339119+00:00
 -- url     : https://prove2.me/theorems/d3b98cc0-271a-548d-a081-9f3a64d86d57

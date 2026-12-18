@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_22.Thm_GlobalTheory_Fam_MemberSizes_parameters_scale_size_bounds_of_member
 -- name    : GlobalTheory.Fam.MemberSizes.parameters_scale_size_bounds_of_member
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:10:41.267284+00:00
 -- url     : https://prove2.me/theorems/7b22d282-26ad-5ae6-9257-b8ce3c75a88a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_09.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_tendsto_arc_readsZ
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.tendsto_arc_readsZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:55.367122+00:00
 -- url     : https://prove2.me/theorems/21096c55-b9d7-5b6b-b644-b41895dba5fc

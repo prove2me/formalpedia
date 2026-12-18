@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b1.Thm_GlobalTheory_T_cuspForms_extend_vanish_compactifiedFlagSpace
 -- name    : GlobalTheory.T.cuspForms_extend_vanish_compactifiedFlagSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:12:58.669657+00:00
 -- url     : https://prove2.me/theorems/5cb1ee07-a775-5620-8b06-b5e4c476aede

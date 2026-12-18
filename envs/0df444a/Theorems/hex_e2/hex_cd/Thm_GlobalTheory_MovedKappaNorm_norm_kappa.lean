@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_cd.Thm_GlobalTheory_MovedKappaNorm_norm_kappa
 -- name    : GlobalTheory.MovedKappaNorm.norm_kappa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:51:54.762045+00:00
 -- url     : https://prove2.me/theorems/e2cdd587-7667-5500-851d-64afa7ba1ace

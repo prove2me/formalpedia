@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_40.Thm_GlobalTheory_AV_AbVar_exists_quot_of_galois_stable
 -- name    : GlobalTheory.AV.AbVar.exists_quot_of_galois_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:35:56.212478+00:00
 -- url     : https://prove2.me/theorems/d140c701-ba91-5745-837a-8d4fb40ef387

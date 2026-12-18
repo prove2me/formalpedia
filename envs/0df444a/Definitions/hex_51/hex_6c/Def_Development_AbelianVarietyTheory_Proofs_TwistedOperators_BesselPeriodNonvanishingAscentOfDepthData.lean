@@ -1,0 +1,45 @@
+-- Prove2me | Definitions.hex_51.hex_6c.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselPeriodNonvanishingAscentOfDepthData
+-- name    : Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselPeriodNonvanishingAscentOfDepthData
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-18T04:11:05.105247+00:00
+-- url     : https://prove2.me/theorems/516c1908-80c6-5d3e-8d4a-bb7aad5fc321
+-- title:
+--   Bessel Period Nonvanishing Ascent Of Depth Data
+-- statement:
+--   Definitions and structural lemmas for Bessel Period Nonvanishing Ascent Of Depth Data, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/TwistedOperators/BesselPeriodNonvanishingAscentOfDepthData.lean
+
+import Mathlib
+import Definitions.hex_18.hex_56.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_PartFixed
+import Definitions.hex_9c.hex_88.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsVacFOfIsVacVec
+import Definitions.hex_63.hex_de.Def_Development_AbelianVarietyTheory_Definitions_TwistedInnerProducts_IsAuxiliaryVectorWittDec
+import Definitions.hex_bd.hex_14.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselPeriodAscentOfTowerRungsStatement
+import Definitions.hex_8a.hex_36.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FirstRowDataHaveDepthStatement
+import Definitions.hex_ba.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FockConjugatesSpanDepthDataStatement
+import Definitions.hex_91.hex_14.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_GridLiftsFixedByCongruenceDepthOfDepthDataStatement
+import Definitions.hex_d8.hex_62.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_NonvanishingThetaTowerBottomRungStatement
+import Definitions.hex_47.hex_74.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_FourierJacobiToBesselNonvanishingTowerStatement
+import Definitions.hex_12.hex_1a.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselToFourierJacobiNonvanishingTowerStatement
+import Definitions.hex_d8.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_TwistedOperators_ExistsGoodGridFramesOfDepthFixedStatement
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.BasicNotions.TH Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes Formalism.MainNotions.StandardLattice Formalism.L2.Theta Formalism.IndefR Formalism.IndefR.Datum Formalism.IndefR.Links MeasureTheory IsDedekindDomain NumberField Matrix
+open GlobalTheory.MixModel GlobalTheory.MixPer GlobalTheory.Grow GlobalTheory.Unf GlobalTheory.ChiGrid GlobalTheory.FunObj GlobalTheory.SepRows
+open scoped TensorProduct
+attribute [local instance] Formalism.BasicNotions.Host.cmStar
+open GlobalTheory.Asc
+namespace GlobalTheory.Asc
+end GlobalTheory.Asc
+
+

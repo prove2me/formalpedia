@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_ae.Thm_Han2026Stern_det4_ii
 -- name    : Han2026Stern.det4_ii
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:51:30.039671+00:00
 -- url     : https://prove2.me/theorems/f1aec1dc-12c7-5507-9c9c-e736865365d9

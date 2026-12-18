@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1a.Thm_GlobalTheory_T_integrable_logNormSection_mixedChernForms
 -- name    : GlobalTheory.T.integrable_logNormSection_mixedChernForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:53.018099+00:00
 -- url     : https://prove2.me/theorems/d81a60b9-a82a-5455-b8ac-25f466af7883

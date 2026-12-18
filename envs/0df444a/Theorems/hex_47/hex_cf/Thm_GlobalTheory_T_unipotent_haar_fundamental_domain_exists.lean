@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_cf.Thm_GlobalTheory_T_unipotent_haar_fundamental_domain_exists
 -- name    : GlobalTheory.T.unipotent_haar_fundamental_domain_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:44.31539+00:00
 -- url     : https://prove2.me/theorems/47cfdf18-f1e5-5621-9d73-48ea4b34bed2

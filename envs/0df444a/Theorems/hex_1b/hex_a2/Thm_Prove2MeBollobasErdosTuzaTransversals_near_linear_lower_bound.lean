@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_a2.Thm_Prove2MeBollobasErdosTuzaTransversals_near_linear_lower_bound
 -- name    : Prove2MeBollobasErdosTuzaTransversals.near_linear_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:28:31.90849+00:00
 -- url     : https://prove2.me/theorems/1ba28d7d-776f-5720-a6dc-8c8a2070687d

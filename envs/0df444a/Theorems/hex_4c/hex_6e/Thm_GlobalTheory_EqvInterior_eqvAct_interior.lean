@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_6e.Thm_GlobalTheory_EqvInterior_eqvAct_interior
 -- name    : GlobalTheory.EqvInterior.eqvAct_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-11T06:17:12.688397+00:00
 -- url     : https://prove2.me/theorems/4c6e7bda-5a72-5d4b-9a15-7dd88996cd05

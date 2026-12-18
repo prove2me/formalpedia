@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_d7.Thm_GlobalTheory_CuspSpan_exists_mem_span
 -- name    : GlobalTheory.CuspSpan.exists_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:01.894132+00:00
 -- url     : https://prove2.me/theorems/e2d7b0e8-d130-5af4-b094-9e1c7b312ffa

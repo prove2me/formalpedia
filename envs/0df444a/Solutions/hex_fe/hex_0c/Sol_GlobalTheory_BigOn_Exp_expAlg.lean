@@ -1,0 +1,44 @@
+-- Prove2me | solution 1 for GlobalTheory.BigOn.Exp.expAlg
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T03:31:11.407296+00:00
+-- url     : https://prove2.me/submissions/e54c7324-5608-4220-bb1f-0455d30d31d7
+
+import Mathlib
+import Definitions.hex_d2.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjRootOfExp
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_eb.hex_9b.Def_Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_NonemptyAlgHomOfIsRayOfDvd
+import Definitions.hex_24.hex_f9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAlgebraicOfPowEqOne
+import Definitions.hex_5b.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ScaleRootOfPrintStatement
+import Definitions.hex_0d.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalSeriesOfReciprocityHypothesesStatement
+import Definitions.hex_7e.hex_b1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExponentialAlgebraicityFromReciprocity
+import Theorems.hex_4b.hex_6a.Thm_Formalism_IndefR_Cx_CxCore_h2
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+import Theorems.hex_13.hex_10.Thm_Formalism_NormUnitaryCountingLemmas_Final_h2
+import Theorems.hex_c3.hex_74.Thm_GlobalTheory_BigOn_Exp_expAlg_of_serAlg
+import Theorems.hex_19.hex_fc.Thm_GlobalTheory_BigOn_Exp_serAlg_of_ref
+import Theorems.hex_0a.hex_f3.Thm_GlobalTheory_T_rational_series_of_reciprocity_hypotheses
+import Theorems.hex_99.hex_19.Thm_GlobalTheory_T_scaleRoot_of_cuspRapidDecay_of_reciprocity_of_rayClassField
+import Theorems.hex_2a.hex_32.Thm_ReciprocityTheory_PGsh_L2_h1
+import Theorems.hex_b5.hex_f6.Thm_ReciprocityTheory_PGsh_L2_h2
+import Theorems.hex_18.hex_1d.Thm_ReciprocityTheory_PGsh_L2_h3
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+noncomputable section
+open GlobalTheory.BigTop GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+open GlobalTheory GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+namespace GlobalTheory.BigOn.Exp
+theorem _root_.solution : GlobalTheory.Published.CuspRapidDecay → GlobalTheory.Published.GlobalArtinReciprocity → GlobalTheory.Published.RayClassFieldSt →
+    GlobalTheory.IndefiniteRowSideFullHecke.RationalRayLevels.SeriesRat → ExpAlg := fun h1 h2 h3 h4 =>
+  expAlg_of_serAlg (serAlg_of_ref (GlobalTheory.T.rational_series_of_reciprocity_hypotheses h1 h2 h3 h4) (GlobalTheory.T.scaleRoot_of_cuspRapidDecay_of_reciprocity_of_rayClassField h1 h2 h3 h4))
+end GlobalTheory.BigOn.Exp

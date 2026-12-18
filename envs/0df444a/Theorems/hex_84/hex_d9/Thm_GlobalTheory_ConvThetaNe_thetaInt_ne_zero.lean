@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_d9.Thm_GlobalTheory_ConvThetaNe_thetaInt_ne_zero
 -- name    : GlobalTheory.ConvThetaNe.thetaInt_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:32.161249+00:00
 -- url     : https://prove2.me/theorems/84d96541-9572-5850-a56f-f1a0b32a5a4c

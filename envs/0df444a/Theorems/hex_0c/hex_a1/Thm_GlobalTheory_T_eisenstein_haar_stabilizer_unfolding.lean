@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_a1.Thm_GlobalTheory_T_eisenstein_haar_stabilizer_unfolding
 -- name    : GlobalTheory.T.eisenstein_haar_stabilizer_unfolding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:43.809477+00:00
 -- url     : https://prove2.me/theorems/0ca13083-9559-54c3-9bb8-244125a9c346

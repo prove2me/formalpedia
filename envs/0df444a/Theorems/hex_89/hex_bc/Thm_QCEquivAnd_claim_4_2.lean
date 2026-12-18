@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_bc.Thm_QCEquivAnd_claim_4_2
 -- name    : QCEquivAnd.claim_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:11.210492+00:00
 -- url     : https://prove2.me/theorems/89bc5439-4fab-5e65-8443-4cab771dba85

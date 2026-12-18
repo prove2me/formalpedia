@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_62.Thm_SFHeisGap_qmc_reduction
 -- name    : SFHeisGap.qmc_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:35.324072+00:00
 -- url     : https://prove2.me/theorems/35623a1a-c88d-5f47-8fac-68dc12724178

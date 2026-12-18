@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b5.Thm_AgainstProb_lemma_B_5
 -- name    : AgainstProb.lemma_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:03.451681+00:00
 -- url     : https://prove2.me/theorems/2db541fb-5121-571f-9bf3-0dd42ed2479b

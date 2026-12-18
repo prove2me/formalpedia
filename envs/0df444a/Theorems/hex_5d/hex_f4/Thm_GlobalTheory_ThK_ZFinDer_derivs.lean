@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f4.Thm_GlobalTheory_ThK_ZFinDer_derivs
 -- name    : GlobalTheory.ThK.ZFinDer.derivs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:50:50.253464+00:00
 -- url     : https://prove2.me/theorems/5df44e6d-b249-5a3b-a9b7-5f7c80baf536

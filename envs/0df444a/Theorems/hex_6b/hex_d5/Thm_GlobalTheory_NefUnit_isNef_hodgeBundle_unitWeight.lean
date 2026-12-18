@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_d5.Thm_GlobalTheory_NefUnit_isNef_hodgeBundle_unitWeight
 -- name    : GlobalTheory.NefUnit.isNef_hodgeBundle_unitWeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:12.130853+00:00
 -- url     : https://prove2.me/theorems/6bd58bf7-eda7-5196-913c-247e7c04c824

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_e5.Thm_GlobalTheory_FlatUnit_exists_flat_unit
 -- name    : GlobalTheory.FlatUnit.exists_flat_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:37.80796+00:00
 -- url     : https://prove2.me/theorems/b5e5673f-9595-5ba4-a6f3-0177cf6a81a2

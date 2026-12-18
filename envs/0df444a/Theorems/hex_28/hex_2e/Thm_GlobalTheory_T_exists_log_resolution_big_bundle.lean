@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_2e.Thm_GlobalTheory_T_exists_log_resolution_big_bundle
 -- name    : GlobalTheory.T.exists_log_resolution_big_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:48.38894+00:00
 -- url     : https://prove2.me/theorems/282eb92f-68d1-5964-b924-95c39f3a421c

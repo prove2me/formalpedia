@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_ac.Thm_GlobalTheory_T_arithmetic_degree_mets_root
 -- name    : GlobalTheory.T.arithmetic_degree_mets_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:57.271921+00:00
 -- url     : https://prove2.me/theorems/2dacbafc-236b-5cc0-b065-9f0e7e1da3e0

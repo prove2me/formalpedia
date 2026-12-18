@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_f7.Thm_GlobalTheory_ThK_exists_so_integral_ne_zero
 -- name    : GlobalTheory.ThK.exists_so_integral_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:48.97249+00:00
 -- url     : https://prove2.me/theorems/17f70e8e-6985-58f0-b58c-60058531a9be

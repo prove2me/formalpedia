@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_4a.Thm_GlobalTheory_SerRefPt_fw_eq_zero_or_exists_norm_algComb
 -- name    : GlobalTheory.SerRefPt.fw_eq_zero_or_exists_norm_algComb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:59:28.070707+00:00
 -- url     : https://prove2.me/theorems/714a6cc6-6234-5d5d-8487-89ef7f375042

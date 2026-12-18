@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_e6.Thm_GlobalTheory_ShFam_Hor_logGrowth_of_eq_perVal
 -- name    : GlobalTheory.ShFam.Hor.logGrowth_of_eq_perVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:09:18.811792+00:00
 -- url     : https://prove2.me/theorems/1be6bc38-c81a-59e3-b72a-213476c2dff3

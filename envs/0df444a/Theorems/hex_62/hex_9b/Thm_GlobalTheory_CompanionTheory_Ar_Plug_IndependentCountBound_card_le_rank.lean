@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_9b.Thm_GlobalTheory_CompanionTheory_Ar_Plug_IndependentCountBound_card_le_rank
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.IndependentCountBound.card_le_rank
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:33:11.706438+00:00
 -- url     : https://prove2.me/theorems/629b2060-0ace-5e70-8444-310110b4bcb3

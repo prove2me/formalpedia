@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_d5.Thm_GlobalTheory_T_truncated_potential_log_growth
 -- name    : GlobalTheory.T.truncated_potential_log_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:47:54.982958+00:00
 -- url     : https://prove2.me/theorems/92d59dcc-4359-5f11-8d66-07183075eb5e

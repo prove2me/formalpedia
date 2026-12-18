@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4d.Thm_P2M_GlobalTheory_PreValForm_bOf_add_left__65065650f3ac
 -- name    : P2M_GlobalTheory_PreValForm_bOf_add_left__65065650f3ac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:12:07.673827+00:00
 -- url     : https://prove2.me/theorems/f94dab77-3c0b-5fb5-8550-650ea548fca4

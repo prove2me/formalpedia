@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_4f.Thm_GlobalTheory_TorusSpread_exists_spread
 -- name    : GlobalTheory.TorusSpread.exists_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:14.350471+00:00
 -- url     : https://prove2.me/theorems/aa4f8ae2-7217-51ff-8c97-7a04e8c30174

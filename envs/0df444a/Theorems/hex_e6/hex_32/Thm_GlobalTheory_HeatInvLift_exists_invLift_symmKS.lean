@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_32.Thm_GlobalTheory_HeatInvLift_exists_invLift_symmKS
 -- name    : GlobalTheory.HeatInvLift.exists_invLift_symmKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:24:41.058038+00:00
 -- url     : https://prove2.me/theorems/e632f832-a1ca-5871-84cb-1652db2c8b88

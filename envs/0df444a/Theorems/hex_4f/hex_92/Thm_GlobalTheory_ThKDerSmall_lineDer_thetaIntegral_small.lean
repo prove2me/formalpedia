@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_92.Thm_GlobalTheory_ThKDerSmall_lineDer_thetaIntegral_small
 -- name    : GlobalTheory.ThKDerSmall.lineDer_thetaIntegral_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:03:00.001228+00:00
 -- url     : https://prove2.me/theorems/4f92790e-8885-5f6a-925a-95942daec4ef

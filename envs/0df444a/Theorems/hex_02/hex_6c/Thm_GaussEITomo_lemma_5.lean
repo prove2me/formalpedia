@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6c.Thm_GaussEITomo_lemma_5
 -- name    : GaussEITomo.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:58:21.213372+00:00
 -- url     : https://prove2.me/theorems/026cd88d-84fb-5db9-91a6-3923f3b218d9

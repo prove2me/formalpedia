@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_3e.Thm_GlobalTheory_KerKilledLocal_kerKilledOn_of_local
 -- name    : GlobalTheory.KerKilledLocal.kerKilledOn_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:21:35.071032+00:00
 -- url     : https://prove2.me/theorems/dc3e59a4-5960-511d-92ab-3260aec0a47e

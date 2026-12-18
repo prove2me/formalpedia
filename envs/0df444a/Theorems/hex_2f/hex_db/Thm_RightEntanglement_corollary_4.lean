@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_db.Thm_RightEntanglement_corollary_4
 -- name    : RightEntanglement.corollary_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:06.445765+00:00
 -- url     : https://prove2.me/theorems/2fdb9ee0-5e91-5e9d-8a8f-924557fe5354

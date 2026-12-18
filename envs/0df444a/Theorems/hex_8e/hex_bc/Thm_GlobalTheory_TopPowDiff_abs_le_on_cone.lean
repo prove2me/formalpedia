@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_bc.Thm_GlobalTheory_TopPowDiff_abs_le_on_cone
 -- name    : GlobalTheory.TopPowDiff.abs_le_on_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:56:23.437114+00:00
 -- url     : https://prove2.me/theorems/8ebc4fbe-8bc3-5ee0-9839-26fd09913790

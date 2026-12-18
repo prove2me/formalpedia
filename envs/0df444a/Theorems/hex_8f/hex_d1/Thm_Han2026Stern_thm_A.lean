@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_d1.Thm_Han2026Stern_thm_A
 -- name    : Han2026Stern.thm_A
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:16:28.360482+00:00
 -- url     : https://prove2.me/theorems/8fd1c2a2-4c07-5ba2-a167-806c52c55056

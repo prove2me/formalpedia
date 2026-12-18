@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_d0.Thm_TCS500_Atlas_TCS7314
 -- name    : TCS500.Atlas.TCS7314
--- status  : Open
+-- status  : Proved
 -- author  : @vasek rozhon
 -- created : 2026-12-08T04:41:10.468684+00:00
 -- url     : https://prove2.me/theorems/cbd05fed-23db-57eb-9483-118f898903d3

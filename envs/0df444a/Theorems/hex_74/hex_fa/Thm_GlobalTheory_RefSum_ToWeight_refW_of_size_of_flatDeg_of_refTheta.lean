@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fa.Thm_GlobalTheory_RefSum_ToWeight_refW_of_size_of_flatDeg_of_refTheta
 -- name    : GlobalTheory.RefSum.ToWeight.refW_of_size_of_flatDeg_of_refTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:03:33.131458+00:00
 -- url     : https://prove2.me/theorems/74fad75b-25e2-55f7-b58e-acb7b6b2ee39

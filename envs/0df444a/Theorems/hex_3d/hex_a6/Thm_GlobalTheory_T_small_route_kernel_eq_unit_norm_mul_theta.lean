@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_a6.Thm_GlobalTheory_T_small_route_kernel_eq_unit_norm_mul_theta
 -- name    : GlobalTheory.T.small_route_kernel_eq_unit_norm_mul_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:53:41.643053+00:00
 -- url     : https://prove2.me/theorems/3da6c560-c6ca-5dda-b96b-c24857c4bb5f

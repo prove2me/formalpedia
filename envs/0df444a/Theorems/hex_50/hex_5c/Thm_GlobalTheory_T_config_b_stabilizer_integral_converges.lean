@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_5c.Thm_GlobalTheory_T_config_b_stabilizer_integral_converges
 -- name    : GlobalTheory.T.config_b_stabilizer_integral_converges
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:25.718329+00:00
 -- url     : https://prove2.me/theorems/505c297f-de8e-53c9-997c-800d7237fb39

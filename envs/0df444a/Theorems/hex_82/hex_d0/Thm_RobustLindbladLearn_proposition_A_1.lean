@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_d0.Thm_RobustLindbladLearn_proposition_A_1
 -- name    : RobustLindbladLearn.proposition_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:33.159205+00:00
 -- url     : https://prove2.me/theorems/82d0b1d8-fe2f-59fa-9d4b-a5c3b46eab92

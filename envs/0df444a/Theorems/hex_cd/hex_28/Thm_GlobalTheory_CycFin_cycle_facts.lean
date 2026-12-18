@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_28.Thm_GlobalTheory_CycFin_cycle_facts
 -- name    : GlobalTheory.CycFin.cycle_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:48.793856+00:00
 -- url     : https://prove2.me/theorems/cd28a786-7c61-54e8-bd7e-97cf7a6461c8

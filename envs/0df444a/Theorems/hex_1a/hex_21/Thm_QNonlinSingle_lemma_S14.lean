@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_21.Thm_QNonlinSingle_lemma_S14
 -- name    : QNonlinSingle.lemma_S14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:21.855731+00:00
 -- url     : https://prove2.me/theorems/1a218f62-4083-524f-9ff9-561c682de066

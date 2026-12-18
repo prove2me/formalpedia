@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3b.Thm_SuperaddPerm_sec44_rectangle_identity
 -- name    : SuperaddPerm.sec44_rectangle_identity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:51.413042+00:00
 -- url     : https://prove2.me/theorems/f03b5a66-2903-5130-8e2e-da276937b60e

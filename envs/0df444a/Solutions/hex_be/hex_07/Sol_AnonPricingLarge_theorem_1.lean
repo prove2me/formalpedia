@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for AnonPricingLarge.theorem_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:12:18.285349+00:00
 -- url     : https://prove2.me/submissions/d5733190-7481-4a7b-82a2-b47940279110
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a0.hex_4b.Thm_AnonPricingLarge_equation_13
 import Theorems.hex_93.hex_d9.Thm_AnonPricingLarge_equation_14

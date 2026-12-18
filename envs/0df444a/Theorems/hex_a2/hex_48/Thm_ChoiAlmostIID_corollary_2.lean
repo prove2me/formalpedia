@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_48.Thm_ChoiAlmostIID_corollary_2
 -- name    : ChoiAlmostIID.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:59.585587+00:00
 -- url     : https://prove2.me/theorems/a2482e98-d3d9-5513-ae52-10d461959a49

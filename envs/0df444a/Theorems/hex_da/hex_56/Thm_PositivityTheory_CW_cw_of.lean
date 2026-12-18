@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_56.Thm_PositivityTheory_CW_cw_of
 -- name    : PositivityTheory.CW.cw_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:29.511572+00:00
 -- url     : https://prove2.me/theorems/da56b4a8-9214-51d9-a1cb-6ef6474fcd90

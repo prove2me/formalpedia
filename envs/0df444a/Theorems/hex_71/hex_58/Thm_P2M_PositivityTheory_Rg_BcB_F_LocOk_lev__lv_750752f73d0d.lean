@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_58.Thm_P2M_PositivityTheory_Rg_BcB_F_LocOk_lev__lv_750752f73d0d
 -- name    : P2M_PositivityTheory_Rg_BcB_F_LocOk_lev__lv_750752f73d0d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:15.231684+00:00
 -- url     : https://prove2.me/theorems/715898af-570c-5e60-8b42-a144b97eb7df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_f1.Thm_QuantumCycleColoring_FourColor_Supplement_theorem_6_1
 -- name    : QuantumCycleColoring.FourColor.Supplement.theorem_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:32:05.842879+00:00
 -- url     : https://prove2.me/theorems/0bf114bf-c883-4f29-bf12-7a95df9bbbf0

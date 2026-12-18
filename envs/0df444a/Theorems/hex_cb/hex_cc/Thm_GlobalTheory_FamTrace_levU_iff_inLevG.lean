@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_cc.Thm_GlobalTheory_FamTrace_levU_iff_inLevG
 -- name    : GlobalTheory.FamTrace.levU_iff_inLevG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:00:54.429663+00:00
 -- url     : https://prove2.me/theorems/cbccf4e8-4839-5886-9b55-7ad93b00e25d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_05.Thm_GlobalTheory_T_relation_flags_dual_adeles
 -- name    : GlobalTheory.T.relation_flags_dual_adeles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:33:46.225477+00:00
 -- url     : https://prove2.me/theorems/c1050ec5-14db-59ac-bd62-9cddabe010fb

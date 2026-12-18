@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_6f.Thm_GlobalTheory_RowEx_constEx_of
 -- name    : GlobalTheory.RowEx.constEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:41:25.904125+00:00
 -- url     : https://prove2.me/theorems/276ff9b3-0249-5717-9991-3cc782024100

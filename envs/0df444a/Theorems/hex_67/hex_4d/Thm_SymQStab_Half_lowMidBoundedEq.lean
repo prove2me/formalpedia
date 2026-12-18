@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_4d.Thm_SymQStab_Half_lowMidBoundedEq
 -- name    : SymQStab.Half.lowMidBoundedEq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:51.318033+00:00
 -- url     : https://prove2.me/theorems/674d4256-c1f6-54ab-8444-199e25b1056e

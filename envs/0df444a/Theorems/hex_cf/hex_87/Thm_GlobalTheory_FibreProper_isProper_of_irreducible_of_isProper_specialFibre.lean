@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_87.Thm_GlobalTheory_FibreProper_isProper_of_irreducible_of_isProper_specialFibre
 -- name    : GlobalTheory.FibreProper.isProper_of_irreducible_of_isProper_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:13:03.893413+00:00
 -- url     : https://prove2.me/theorems/cf87e0b5-49df-58e0-8023-5e8d9db4709a

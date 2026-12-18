@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_e2.Thm_GlobalTheory_T_exists_line_bundle_descends_hodge
 -- name    : GlobalTheory.T.exists_line_bundle_descends_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:02:00.367539+00:00
 -- url     : https://prove2.me/theorems/34e2311c-f55c-5e1c-8ab6-cb2fd91f8464

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_08.Thm_GlobalTheory_KeyValsGen_keyVals
 -- name    : GlobalTheory.KeyValsGen.keyVals
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:14.719108+00:00
 -- url     : https://prove2.me/theorems/18085d57-6e30-5563-ad8c-632d91a3d8c2

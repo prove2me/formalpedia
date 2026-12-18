@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_b1.Thm_GlobalTheory_T_exists_conjugate_heatOperator_periodShift
 -- name    : GlobalTheory.T.exists_conjugate_heatOperator_periodShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:34:33.59434+00:00
 -- url     : https://prove2.me/theorems/52b1c037-9283-5029-9683-14eaad631236

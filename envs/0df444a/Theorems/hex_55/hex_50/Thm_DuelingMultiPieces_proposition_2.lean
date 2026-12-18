@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_50.Thm_DuelingMultiPieces_proposition_2
 -- name    : DuelingMultiPieces.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:44:54.045774+00:00
 -- url     : https://prove2.me/theorems/5550c5cc-fe98-5466-8ef0-475d9c793f21

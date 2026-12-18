@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_82.Thm_AgainstProb_theorem_6
 -- name    : AgainstProb.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:29.41482+00:00
 -- url     : https://prove2.me/theorems/65823a08-9274-5ff7-bc7d-a2f5cbc9b849

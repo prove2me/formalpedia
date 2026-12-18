@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_40.Thm_GlobalTheory_HSAmp_toProj_gens
 -- name    : GlobalTheory.HSAmp.toProj_gens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:55.421408+00:00
 -- url     : https://prove2.me/theorems/bf405f50-43c8-5b39-ac64-fd21a1c8eefa

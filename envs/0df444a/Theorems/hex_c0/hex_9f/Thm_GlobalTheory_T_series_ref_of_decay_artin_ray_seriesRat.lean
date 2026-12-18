@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_9f.Thm_GlobalTheory_T_series_ref_of_decay_artin_ray_seriesRat
 -- name    : GlobalTheory.T.series_ref_of_decay_artin_ray_seriesRat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:07:30.541634+00:00
 -- url     : https://prove2.me/theorems/c09ff361-e692-5f97-9232-1c33b5f2c517

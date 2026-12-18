@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_57.Thm_GlobalTheory_ThetaDeriv_hasDerivAt_thetaIntegral
 -- name    : GlobalTheory.ThetaDeriv.hasDerivAt_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:21:01.094486+00:00
 -- url     : https://prove2.me/theorems/40570caf-8664-5657-a010-b57f567802d4

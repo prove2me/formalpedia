@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_e8.Thm_GlobalTheory_CompanionTheory_HCCusp_GenEig_bd_der
 -- name    : GlobalTheory.CompanionTheory.HCCusp.GenEig.bd_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:01.996045+00:00
 -- url     : https://prove2.me/theorems/22e80eb6-71a0-542e-8f4c-b2088a393587

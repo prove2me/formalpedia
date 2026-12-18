@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ba.Thm_GlobalTheory_QVal_Inv_left_bes
 -- name    : GlobalTheory.QVal.Inv.left_bes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:33.307114+00:00
 -- url     : https://prove2.me/theorems/cbbac528-ba3b-5c5e-bc0b-91ebcc089fd0

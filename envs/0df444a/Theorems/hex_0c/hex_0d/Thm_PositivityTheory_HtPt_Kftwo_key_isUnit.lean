@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0d.Thm_PositivityTheory_HtPt_Kftwo_key_isUnit
 -- name    : PositivityTheory.HtPt.Kftwo.key_isUnit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:43:08.795859+00:00
 -- url     : https://prove2.me/theorems/0c0d639c-0e01-5a14-b76f-c9e97b3541e9

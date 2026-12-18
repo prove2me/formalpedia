@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_fa.Thm_GlobalTheory_LineForm_GeoInt_integral_eq_chernInt
 -- name    : GlobalTheory.LineForm.GeoInt.integral_eq_chernInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:44:42.251187+00:00
 -- url     : https://prove2.me/theorems/8efa89ac-0f27-54e9-aaf3-8ea7b345f6ac

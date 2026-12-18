@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_9d.Thm_MatDiffQ_eq_A28
 -- name    : MatDiffQ.eq_A28
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:49.767713+00:00
 -- url     : https://prove2.me/theorems/869d5341-1ca7-5e12-bb8e-6f268e578684

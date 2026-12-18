@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_01.Thm_GlobalTheory_T_matched_rep_local_factor_second
 -- name    : GlobalTheory.T.matched_rep_local_factor_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:39.438598+00:00
 -- url     : https://prove2.me/theorems/5201461b-c776-5e8d-9b29-3564bd17d7de

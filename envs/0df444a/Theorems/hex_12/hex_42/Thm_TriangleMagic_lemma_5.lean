@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_42.Thm_TriangleMagic_lemma_5
 -- name    : TriangleMagic.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:31:19.091231+00:00
 -- url     : https://prove2.me/theorems/1242c3ea-f6ca-51bc-b7c3-34ef57ac6dfb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_f5.Thm_GlobalTheory_HTSympCover_sympCond_twist
 -- name    : GlobalTheory.HTSympCover.sympCond_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:38:40.130333+00:00
 -- url     : https://prove2.me/theorems/76f522e1-49e0-511e-9d11-81d2e881cbc0

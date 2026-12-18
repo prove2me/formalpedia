@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_65.Thm_GlobalTheory_T_matched_theta_descent_smooth
 -- name    : GlobalTheory.T.matched_theta_descent_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:24.769804+00:00
 -- url     : https://prove2.me/theorems/5365f475-747a-56e6-be55-837c33d886e0

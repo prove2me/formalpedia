@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_6b.Thm_QCapStrongConverse_eq_22_23
 -- name    : QCapStrongConverse.eq_22_23
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:11:46.181375+00:00
 -- url     : https://prove2.me/theorems/e76b2903-e211-5432-99b6-ac2fd42d5f32

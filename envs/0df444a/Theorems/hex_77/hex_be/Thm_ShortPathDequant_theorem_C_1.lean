@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_be.Thm_ShortPathDequant_theorem_C_1
 -- name    : ShortPathDequant.theorem_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:30.029481+00:00
 -- url     : https://prove2.me/theorems/77be7a20-e1cc-5526-91f4-868ff24d0dbf

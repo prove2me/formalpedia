@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f7.Thm_GlobalTheory_AbDatum_IsHodgeIncl_split
 -- name    : GlobalTheory.AbDatum.IsHodgeIncl.split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:03:55.262561+00:00
 -- url     : https://prove2.me/theorems/25f7feed-f8f6-5c58-b141-5428856840de

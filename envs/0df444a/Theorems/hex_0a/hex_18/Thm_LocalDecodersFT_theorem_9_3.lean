@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_18.Thm_LocalDecodersFT_theorem_9_3
 -- name    : LocalDecodersFT.theorem_9_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:44:49.802487+00:00
 -- url     : https://prove2.me/theorems/0a18a054-eb9e-5752-8f9d-43df28bd3933

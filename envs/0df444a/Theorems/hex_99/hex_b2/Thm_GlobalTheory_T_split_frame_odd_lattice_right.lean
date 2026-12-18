@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_b2.Thm_GlobalTheory_T_split_frame_odd_lattice_right
 -- name    : GlobalTheory.T.split_frame_odd_lattice_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:28.558485+00:00
 -- url     : https://prove2.me/theorems/99b26732-3fe1-5a74-a20e-755956325b67

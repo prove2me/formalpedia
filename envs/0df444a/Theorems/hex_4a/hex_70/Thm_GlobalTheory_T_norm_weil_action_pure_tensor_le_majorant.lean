@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_70.Thm_GlobalTheory_T_norm_weil_action_pure_tensor_le_majorant
 -- name    : GlobalTheory.T.norm_weil_action_pure_tensor_le_majorant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:53:50.466274+00:00
 -- url     : https://prove2.me/theorems/4a70bece-83cc-5db1-bb48-74cb5480c7a6

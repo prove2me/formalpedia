@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_9e.Thm_GlobalTheory_ThetaSideK_theta_finite_sum_intertw
 -- name    : GlobalTheory.ThetaSideK.theta_finite_sum_intertw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:22.114672+00:00
 -- url     : https://prove2.me/theorems/e59e2816-93a1-511d-b692-26b5158520d6

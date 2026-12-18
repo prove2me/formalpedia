@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_a3.Thm_GlobalTheory_DualCon_hasRep_of_liftAt
 -- name    : GlobalTheory.DualCon.hasRep_of_liftAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:19.399681+00:00
 -- url     : https://prove2.me/theorems/bea356e8-ccaa-5b89-9e7a-9a78bba2d861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_99.Thm_RandQLDPCGV_lemma_4_3
 -- name    : RandQLDPCGV.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:07.282192+00:00
 -- url     : https://prove2.me/theorems/2999ab77-6a96-5889-8d0a-e2c271e9e8e7

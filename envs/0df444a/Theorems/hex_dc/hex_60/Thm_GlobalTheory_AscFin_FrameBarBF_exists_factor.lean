@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_60.Thm_GlobalTheory_AscFin_FrameBarBF_exists_factor
 -- name    : GlobalTheory.AscFin.FrameBarBF.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:26.78466+00:00
 -- url     : https://prove2.me/theorems/dc6040f6-6738-56b1-bc38-9a66cbf7d010

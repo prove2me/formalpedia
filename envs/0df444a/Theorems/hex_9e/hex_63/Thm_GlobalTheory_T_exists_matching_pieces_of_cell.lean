@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_63.Thm_GlobalTheory_T_exists_matching_pieces_of_cell
 -- name    : GlobalTheory.T.exists_matching_pieces_of_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:18.4926+00:00
 -- url     : https://prove2.me/theorems/9e6303ab-9a61-59a4-bfd0-f065f048ad8e

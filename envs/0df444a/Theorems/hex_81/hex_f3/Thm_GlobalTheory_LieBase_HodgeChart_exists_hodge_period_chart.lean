@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_f3.Thm_GlobalTheory_LieBase_HodgeChart_exists_hodge_period_chart
 -- name    : GlobalTheory.LieBase.HodgeChart.exists_hodge_period_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:52:04.193624+00:00
 -- url     : https://prove2.me/theorems/81f36bf0-022e-5849-8a06-5ffdd1945113

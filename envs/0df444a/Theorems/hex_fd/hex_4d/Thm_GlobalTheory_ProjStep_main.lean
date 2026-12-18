@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4d.Thm_GlobalTheory_ProjStep_main
 -- name    : GlobalTheory.ProjStep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:16.102829+00:00
 -- url     : https://prove2.me/theorems/fd4d3490-b829-5dd8-9d07-e16dbbe11e2a

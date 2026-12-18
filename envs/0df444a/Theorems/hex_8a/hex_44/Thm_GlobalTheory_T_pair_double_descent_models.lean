@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_44.Thm_GlobalTheory_T_pair_double_descent_models
 -- name    : GlobalTheory.T.pair_double_descent_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:11:21.573837+00:00
 -- url     : https://prove2.me/theorems/8a44e206-00ea-5927-9b78-ce23c80a511c

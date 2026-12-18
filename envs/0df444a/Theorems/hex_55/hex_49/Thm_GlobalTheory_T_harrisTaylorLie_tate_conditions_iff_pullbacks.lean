@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_49.Thm_GlobalTheory_T_harrisTaylorLie_tate_conditions_iff_pullbacks
 -- name    : GlobalTheory.T.harrisTaylorLie_tate_conditions_iff_pullbacks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:01:05.842506+00:00
 -- url     : https://prove2.me/theorems/5549512a-b7b2-5adf-a136-6e5756fbbb5b

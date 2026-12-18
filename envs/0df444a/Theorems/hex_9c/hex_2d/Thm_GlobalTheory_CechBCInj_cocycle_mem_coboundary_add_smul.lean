@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_2d.Thm_GlobalTheory_CechBCInj_cocycle_mem_coboundary_add_smul
 -- name    : GlobalTheory.CechBCInj.cocycle_mem_coboundary_add_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:40:53.922162+00:00
 -- url     : https://prove2.me/theorems/9c2d81b1-ecf2-5dd7-95ee-4ec257418d0d

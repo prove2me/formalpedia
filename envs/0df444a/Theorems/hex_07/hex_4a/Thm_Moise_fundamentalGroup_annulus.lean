@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_4a.Thm_Moise_fundamentalGroup_annulus
 -- name    : Moise.fundamentalGroup_annulus
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T23:31:39.530237+00:00
 -- url     : https://prove2.me/theorems/074a7974-1f8b-5a3f-92d9-4a37508bc5e4

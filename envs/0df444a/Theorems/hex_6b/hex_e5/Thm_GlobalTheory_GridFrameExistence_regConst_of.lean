@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_e5.Thm_GlobalTheory_GridFrameExistence_regConst_of
 -- name    : GlobalTheory.GridFrameExistence.regConst_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:38.201646+00:00
 -- url     : https://prove2.me/theorems/6be54985-de6c-53df-a184-e8cf2be3ef99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_5b.Thm_GlobalTheory_DetLineFlat_first_chern_form_determinant_line_eq_zero
 -- name    : GlobalTheory.DetLineFlat.first_chern_form_determinant_line_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:28.476069+00:00
 -- url     : https://prove2.me/theorems/275ba589-3762-5224-8b58-12d6a659c345

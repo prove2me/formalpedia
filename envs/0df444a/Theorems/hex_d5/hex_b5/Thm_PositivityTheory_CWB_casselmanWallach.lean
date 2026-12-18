@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_b5.Thm_PositivityTheory_CWB_casselmanWallach
 -- name    : PositivityTheory.CWB.casselmanWallach
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:49:59.309484+00:00
 -- url     : https://prove2.me/theorems/d5b5984b-fa67-5512-a614-b24c4596804d

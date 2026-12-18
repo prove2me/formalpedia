@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_94.Thm_GlobalTheory_T_abelian_generic_extends_over_open
 -- name    : GlobalTheory.T.abelian_generic_extends_over_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:13.874338+00:00
 -- url     : https://prove2.me/theorems/de943cab-7098-5b87-a3d5-8aa89b82c17f

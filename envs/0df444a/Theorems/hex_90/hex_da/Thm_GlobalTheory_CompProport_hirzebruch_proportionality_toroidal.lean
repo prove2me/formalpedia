@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_da.Thm_GlobalTheory_CompProport_hirzebruch_proportionality_toroidal
 -- name    : GlobalTheory.CompProport.hirzebruch_proportionality_toroidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:55.306662+00:00
 -- url     : https://prove2.me/theorems/90da2cab-9d86-5847-a30b-f3a723a35064

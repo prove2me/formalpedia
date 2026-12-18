@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_c9.Thm_GlobalTheory_ThK_EvZeroOnto_infRel_onto
 -- name    : GlobalTheory.ThK.EvZeroOnto.infRel_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:00.499156+00:00
 -- url     : https://prove2.me/theorems/f0c9e0ad-8a74-52b8-8112-21261e13f521

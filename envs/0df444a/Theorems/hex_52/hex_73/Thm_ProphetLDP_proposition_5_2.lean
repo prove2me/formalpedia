@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_73.Thm_ProphetLDP_proposition_5_2
 -- name    : ProphetLDP.proposition_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:19:30.698022+00:00
 -- url     : https://prove2.me/theorems/5273f54f-210b-5e8b-9ca4-1aed34df811d

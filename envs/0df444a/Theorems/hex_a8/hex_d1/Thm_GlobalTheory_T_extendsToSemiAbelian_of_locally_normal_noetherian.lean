@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_d1.Thm_GlobalTheory_T_extendsToSemiAbelian_of_locally_normal_noetherian
 -- name    : GlobalTheory.T.extendsToSemiAbelian_of_locally_normal_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:43:28.760625+00:00
 -- url     : https://prove2.me/theorems/a8d13a43-ff89-5681-ad8e-09510c77316a

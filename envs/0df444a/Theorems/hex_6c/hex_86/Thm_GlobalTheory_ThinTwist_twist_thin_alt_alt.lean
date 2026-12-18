@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_86.Thm_GlobalTheory_ThinTwist_twist_thin_alt_alt
 -- name    : GlobalTheory.ThinTwist.twist_thin_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:26.808262+00:00
 -- url     : https://prove2.me/theorems/6c866d43-9056-5421-8115-5a7622b0f9e1

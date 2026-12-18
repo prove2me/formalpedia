@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_55.Thm_GlobalTheory_T_flag_bundle_geometrically_connected
 -- name    : GlobalTheory.T.flag_bundle_geometrically_connected
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:14.388864+00:00
 -- url     : https://prove2.me/theorems/845542fb-4b26-5eda-942b-df27b4ff2714

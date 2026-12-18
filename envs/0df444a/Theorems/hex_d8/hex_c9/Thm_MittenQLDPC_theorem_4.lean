@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_c9.Thm_MittenQLDPC_theorem_4
 -- name    : MittenQLDPC.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:51:07.868485+00:00
 -- url     : https://prove2.me/theorems/d8c92e28-db82-5596-96ed-89dd7729fac5

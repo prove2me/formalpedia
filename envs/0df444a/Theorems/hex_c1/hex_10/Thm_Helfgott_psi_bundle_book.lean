@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_10.Thm_Helfgott_psi_bundle_book
 -- name    : Helfgott.psi_bundle_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T12:32:28.958103+00:00
 -- url     : https://prove2.me/theorems/c110793e-8c1d-566b-9733-bf4283ab4467

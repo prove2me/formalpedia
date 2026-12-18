@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_36.Thm_GlobalTheory_T_siegelObjects_pullback_of_compatibleTower_adic
 -- name    : GlobalTheory.T.siegelObjects_pullback_of_compatibleTower_adic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:26:13.198484+00:00
 -- url     : https://prove2.me/theorems/a8362134-3320-5b05-a176-ab268836a8d4

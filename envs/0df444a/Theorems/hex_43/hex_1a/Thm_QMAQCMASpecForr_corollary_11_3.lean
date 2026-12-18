@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_1a.Thm_QMAQCMASpecForr_corollary_11_3
 -- name    : QMAQCMASpecForr.corollary_11_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:50:12.058406+00:00
 -- url     : https://prove2.me/theorems/431adb7a-f000-5825-a3d5-e68110c0b1be

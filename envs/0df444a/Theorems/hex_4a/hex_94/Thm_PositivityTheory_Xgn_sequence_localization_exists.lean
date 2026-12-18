@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_94.Thm_PositivityTheory_Xgn_sequence_localization_exists
 -- name    : PositivityTheory.Xgn.sequence_localization_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:22.332373+00:00
 -- url     : https://prove2.me/theorems/4a9433a2-ead6-5501-802c-9af905f3d1dc

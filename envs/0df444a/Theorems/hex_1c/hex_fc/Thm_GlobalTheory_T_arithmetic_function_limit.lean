@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_fc.Thm_GlobalTheory_T_arithmetic_function_limit
 -- name    : GlobalTheory.T.arithmetic_function_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:40.410294+00:00
 -- url     : https://prove2.me/theorems/1cfcb8d0-dc21-58e2-9c8e-6f902c6c8d35

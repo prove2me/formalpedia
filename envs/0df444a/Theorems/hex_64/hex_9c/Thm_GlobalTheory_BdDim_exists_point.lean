@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_9c.Thm_GlobalTheory_BdDim_exists_point
 -- name    : GlobalTheory.BdDim.exists_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:13:23.463769+00:00
 -- url     : https://prove2.me/theorems/649c05af-30c0-5628-8f77-8b2182e25e87

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_19.Thm_GlobalTheory_AscFin_srcSplit_pcBF
 -- name    : GlobalTheory.AscFin.srcSplit_pcBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:40.481783+00:00
 -- url     : https://prove2.me/theorems/2a191ea6-3277-5bfc-a2da-d448f37421f6

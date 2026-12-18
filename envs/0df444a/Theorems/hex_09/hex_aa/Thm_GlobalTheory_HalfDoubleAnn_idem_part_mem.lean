@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_aa.Thm_GlobalTheory_HalfDoubleAnn_idem_part_mem
 -- name    : GlobalTheory.HalfDoubleAnn.idem_part_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:38:45.354889+00:00
 -- url     : https://prove2.me/theorems/09aa0c72-3408-5e61-9a70-fd7545ebce41

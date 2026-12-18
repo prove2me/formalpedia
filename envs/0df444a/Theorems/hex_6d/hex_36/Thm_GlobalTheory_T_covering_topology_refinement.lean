@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_36.Thm_GlobalTheory_T_covering_topology_refinement
 -- name    : GlobalTheory.T.covering_topology_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:51:55.814599+00:00
 -- url     : https://prove2.me/theorems/6d361be5-e2cb-58f3-a6fb-46b8ab3f8c2f

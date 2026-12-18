@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_32.Thm_GlobalTheory_T_de_rham_conjugate_filtration_exists
 -- name    : GlobalTheory.T.de_rham_conjugate_filtration_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:36:54.794582+00:00
 -- url     : https://prove2.me/theorems/30327e0b-cfb3-579f-be37-30ef5016680d

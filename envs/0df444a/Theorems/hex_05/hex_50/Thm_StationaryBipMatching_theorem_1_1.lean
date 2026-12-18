@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_50.Thm_StationaryBipMatching_theorem_1_1
 -- name    : StationaryBipMatching.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:23:59.159418+00:00
 -- url     : https://prove2.me/theorems/055042e0-2a15-571e-b32a-81d52acd1c55

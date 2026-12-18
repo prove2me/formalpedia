@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_20.Thm_InfoGen_Gibbs_theorem_5
 -- name    : InfoGen.Gibbs.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:27:43.544358+00:00
 -- url     : https://prove2.me/theorems/8320ae58-f426-4078-962d-913370cf9d91

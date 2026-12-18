@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_0f.Thm_GlobalTheory_ThK_DiffSmooth_contDiff_diff
 -- name    : GlobalTheory.ThK.DiffSmooth.contDiff_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:53.812749+00:00
 -- url     : https://prove2.me/theorems/0c0f6400-5b5e-5eb4-9b3d-8200eb70fb47

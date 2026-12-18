@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_0e.Thm_GlobalTheory_T_exists_genericFibreHom_of_formalSectionRatios
 -- name    : GlobalTheory.T.exists_genericFibreHom_of_formalSectionRatios
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:44.46949+00:00
 -- url     : https://prove2.me/theorems/370e71c5-c06b-5284-b4e9-5f53f2c09441

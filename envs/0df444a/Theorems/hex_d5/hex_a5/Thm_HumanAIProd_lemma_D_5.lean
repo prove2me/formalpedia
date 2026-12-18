@@ -1,0 +1,46 @@
+-- Prove2me | Theorems.hex_d5.hex_a5.Thm_HumanAIProd_lemma_D_5
+-- name    : HumanAIProd.lemma_D_5
+-- status  : Open
+-- author  : @Iris Ye
+-- created : 2026-12-17T20:56:05.78949+00:00
+-- url     : https://prove2.me/theorems/d5a5a761-3bc9-56cd-a6a7-89f53d905f27
+-- title:
+--   Lemma D.5 — ω ≥ 0, q < 1/2: effort non-monotonic (or decreasing) for every ā ≥ 1/β − s̃
+-- statement:
+--   Same setting as Lemma D.4 ($p(x)=\min(1,\beta x)$, $\beta>\gamma>0$, $v$ weakly increasing, concave, differentiable, $v(0)=1/2$, $\omega\ge0$, $0<q<1/2$, $\tilde s$ finite with $\tilde s<1/\beta$).
+--   1. If $\tilde s+\frac{(1-2q)v(\tilde s)+q}{(1-2q)v'(\tilde s)}<\frac1\beta$, then $e^\star_v(s,\bar a,q)$ is non-monotonic in $s$ for every $\bar a\ge\frac1\beta-\tilde s$.
+--   2. Otherwise, $e^\star_v(s,\bar a,q)$ is (weakly) decreasing in $s$ for every $\bar a\ge\frac1\beta-\tilde s$.
+--
+--   Differences from the source:
+--   - encoding: p(x) = min(1, βx) on x ≥ 0 → fun x => min 1 (β * x) on ℝ; reason: only evaluated at x ≥ 0
+--   - encoding: s̃ = v⁻¹(·) with v⁻¹(y) = ∞ when y is not achieved (footnote 11), s̃ < 1/β → a finite st that is the least s ≥ 0 with v(s) ≥ the crossing level (IsCritSkill), and st < 1/β; reason: the crossing point; Lemmas D.4–D.5 assume v only weakly increasing, so v⁻¹ is read as the first crossing
+--   - encoding: s̃ + ((1 − 2q)v(s̃) + q)/((1 − 2q)v'(s̃)) < 1/β → (1 − 2q)v(s̃) + q < (1/β − s̃)(1 − 2q)v'(s̃); reason: equivalent when v'(s̃) > 0 (q < 1/2); when v'(s̃) = 0 the quotient is undefined (+∞) and both forms are false
+--   - reading: 'e⋆_v decreasing in s' → AntitoneOn (s ↦ e⋆_v(s, ā, q)) [0, ∞) (weak); reason: e⋆_v is 0 for all s ≥ 1/β, so only the weak reading can hold; the proofs (pp. 43, 45) use it weakly
+--   - encoding: 'non-monotonic in s' → neither MonotoneOn nor AntitoneOn on [0, ∞); reason: skills are ≥ 0 (v is defined on [0, ∞))
+--   - reading: q (Section 5: 0 < q < 1, Theorem 3 and Lemma 5.4) → 0 < q (with q < 1/2 from the lemma); reason: the lemmas state only q < 1/2; they serve the proof of Lemma 5.4, where 0 < q < 1
+-- source:
+--   Ali Aouad, Thodoris Lykouris and Huiying Zhong, Human-AI Productivity Paradoxes: Modeling the Interplay of Skill, Effort, and AI Assistance, arXiv:2605.11350v2, Lemma D.5, p. 43
+
+import Definitions.hex_f4.hex_d7.Def_HumanAIProd_Literacy
+
+namespace HumanAIProd
+
+open Set
+
+/-- Lemma D.5 (arXiv:2605.11350v2, p. 43). Same setting as Lemma D.4 (`p(x) = min(1, βx)`,
+`β > γ > 0`, `v` (weakly) increasing, concave, differentiable, `v(0) = 1/2`, `ω ≥ 0`,
+`0 < q < 1/2`, `s̃` finite with `s̃ < 1/β`).
+1. If `s̃ + ((1 − 2q)v(s̃) + q)/((1 − 2q)v'(s̃)) < 1/β` (multiplied out), `e⋆_v(·, ā, q)` is
+   non-monotonic for every `ā ≥ 1/β − s̃`.
+2. Otherwise `e⋆_v(·, ā, q)` is (weakly) decreasing in `s` for every `ā ≥ 1/β − s̃`. -/
+theorem lemma_D_5 (β γ q : ℝ) (v : ℝ → ℝ) (hγ : 0 < γ) (hβ : γ < β) (hq0 : 0 < q)
+    (hv : IsAccuracyWeak v) (hω : 0 ≤ omega β γ q) (hq : q < 1 / 2)
+    (st : ℝ) (hst : IsCritSkill v β γ q st) (hst1 : st < 1 / β) :
+    ((1 - 2 * q) * v st + q < (1 / β - st) * ((1 - 2 * q) * deriv v st) →
+        ∀ abar, 1 / β - st ≤ abar →
+          NonMonotonic (fun s => effortV (fun x => min 1 (β * x)) γ v s abar q)) ∧
+      (¬ ((1 - 2 * q) * v st + q < (1 / β - st) * ((1 - 2 * q) * deriv v st)) →
+        ∀ abar, 1 / β - st ≤ abar →
+          AntitoneOn (fun s => effortV (fun x => min 1 (β * x)) γ v s abar q) (Ici 0)) := by sorry
+
+end HumanAIProd

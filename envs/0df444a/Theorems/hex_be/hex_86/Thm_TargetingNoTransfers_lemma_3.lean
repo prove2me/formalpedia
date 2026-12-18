@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_86.Thm_TargetingNoTransfers_lemma_3
 -- name    : TargetingNoTransfers.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:02:16.645973+00:00
 -- url     : https://prove2.me/theorems/be8650b0-8b19-51d6-a08e-c6db7b8f480e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_0c.Thm_GlobalTheory_HodgeDominates_exists_lb_dominates
 -- name    : GlobalTheory.HodgeDominates.exists_lb_dominates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:47.059146+00:00
 -- url     : https://prove2.me/theorems/a20c240d-f3d4-5d1c-910e-5ab8f154b457

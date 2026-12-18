@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b1.Thm_LefebvreVariations_ramanujan_two_prime_factors_asymptotic
 -- name    : LefebvreVariations.ramanujan_two_prime_factors_asymptotic
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-27T07:50:09.871321+00:00
 -- url     : https://prove2.me/theorems/6bb14513-1a31-42c8-ae26-e686d3737b67

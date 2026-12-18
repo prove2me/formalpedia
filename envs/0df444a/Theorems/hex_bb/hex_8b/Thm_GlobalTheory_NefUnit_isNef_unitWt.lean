@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_8b.Thm_GlobalTheory_NefUnit_isNef_unitWt
 -- name    : GlobalTheory.NefUnit.isNef_unitWt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:59:34.585581+00:00
 -- url     : https://prove2.me/theorems/bb8baa55-3164-5b3b-8d6b-ad88c9005ee6

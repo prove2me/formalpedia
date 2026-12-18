@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_df.Thm_GlobalTheory_ArithmeticHeightTower_Read1_heights_of_form_mix
 -- name    : GlobalTheory.ArithmeticHeightTower.Read1.heights_of_form_mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:26:23.774714+00:00
 -- url     : https://prove2.me/theorems/2adfc62d-944a-50e4-92da-bd2a742b202a

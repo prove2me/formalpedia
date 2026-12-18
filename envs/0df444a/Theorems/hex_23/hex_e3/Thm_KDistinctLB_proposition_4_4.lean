@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_e3.Thm_KDistinctLB_proposition_4_4
 -- name    : KDistinctLB.proposition_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:28.046647+00:00
 -- url     : https://prove2.me/theorems/23e34fcb-d7b9-5380-a7fa-6b009cceab61

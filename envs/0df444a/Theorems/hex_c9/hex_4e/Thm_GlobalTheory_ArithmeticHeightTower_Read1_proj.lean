@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_4e.Thm_GlobalTheory_ArithmeticHeightTower_Read1_proj
 -- name    : GlobalTheory.ArithmeticHeightTower.Read1.proj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:10:19.730923+00:00
 -- url     : https://prove2.me/theorems/c94e7bc9-9cc4-5c15-9e88-05b567109bd5

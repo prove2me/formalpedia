@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_bb.Thm_GlobalTheory_ThKAutKInf_isAut_thetaIntegral_of_le_kInf
 -- name    : GlobalTheory.ThKAutKInf.isAut_thetaIntegral_of_le_kInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:03:17.728036+00:00
 -- url     : https://prove2.me/theorems/bbbb8f6b-97bc-5c73-8332-7d8f11aaf1a2

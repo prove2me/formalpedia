@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_30.Thm_GlobalTheory_QVal_valQr_succ
 -- name    : GlobalTheory.QVal.valQr_succ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:09.517077+00:00
 -- url     : https://prove2.me/theorems/d030e027-7390-5aeb-8386-41b1edf44c64

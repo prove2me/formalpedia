@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_ec.Thm_BosonAntiConc_theorem_2_B
 -- name    : BosonAntiConc.theorem_2_B
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:16.561407+00:00
 -- url     : https://prove2.me/theorems/9bec2723-050b-59ee-a253-0b44cd82e193

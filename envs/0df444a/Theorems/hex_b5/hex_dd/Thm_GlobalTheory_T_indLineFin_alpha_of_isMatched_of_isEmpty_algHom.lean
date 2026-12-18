@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_dd.Thm_GlobalTheory_T_indLineFin_alpha_of_isMatched_of_isEmpty_algHom
 -- name    : GlobalTheory.T.indLineFin_alpha_of_isMatched_of_isEmpty_algHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:03:50.690335+00:00
 -- url     : https://prove2.me/theorems/b5dd4f45-3a04-52a9-ba40-2461bd66a9ea

@@ -1,0 +1,68 @@
+-- Prove2me | solution 1 for GlobalTheory.hypA_of_artinReciprocity
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-18T09:32:53.739995+00:00
+-- url     : https://prove2.me/submissions/fddd1e47-24a0-4309-a568-49be4d14ab30
+
+import Mathlib
+import Definitions.hex_53.hex_b7.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_RowRatW
+import Definitions.hex_dd.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__DiscreteSeriesCoverExistsIff_7eb5d24567d9e698
+import Definitions.hex_21.hex_77.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_BesselFormsTrivialNeBot
+import Definitions.hex_ed.hex_72.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__FormalDegreeCompactDualIff_d708c1b4fa6cfda8
+import Definitions.hex_96.hex_4e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitaryConvergent_6cdf70ad939a5ece
+import Definitions.hex_18.hex_f3.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelEisensteinSimplePoleOfDoublingMethod_eea702fa33a2d0b6
+import Definitions.hex_f7.hex_c8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_SiegelWeil__SiegelWeilUnitarySchrodinger_b1606ba69d90bc85
+import Definitions.hex_21.hex_63.Def_Development_AbelianVarietyTheory_Proofs_FoundationProofs_MemConnectedComponentOfOneOfPos
+import Definitions.hex_38.hex_28.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_PrincipalIdealSt
+import Definitions.hex_11.hex_02.Def_Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ImportsBis
+import Definitions.hex_9e.hex_24.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_OfClassification
+import Definitions.hex_2a.hex_02.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_RowsFinDimLink
+import Definitions.hex_1c.hex_ce.Def_Development_AbelianVarietyTheory_Proofs_FlagMeasures_BesselFrameTranslatedPerpOfIsFrame
+import Definitions.hex_14.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_MassRatioAllUnramifiedCmFields
+import Definitions.hex_58.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_DiscreteSeriesThreeOfHyp
+import Definitions.hex_82.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ArchimedeanInputsImply
+import Theorems.hex_69.hex_ee.Thm_Formalism_FourierDecayAlt_P_MAx3_NF_sw
+import Theorems.hex_7c.hex_32.Thm_Formalism_FourierDecayAlt_P_NFx1_TC_CD_cw
+import Theorems.hex_38.hex_0c.Thm_Formalism_HC_Der_cm
+import Theorems.hex_55.hex_91.Thm_Formalism_InvariantFactorPaths_PW_GlRel_sw
+import Theorems.hex_81.hex_51.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_fd
+import Theorems.hex_7e.hex_dc.Thm_Formalism_MainNotions_G_SymmetricFormBlocks_fd
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_1c.hex_18.Thm_Formalism_MainNotions_Lnk_Mod_hm
+import Theorems.hex_ef.hex_61.Thm_GlobalTheory_BesselMapOne_besselMapUniq_of_besselUniqueness
+import Theorems.hex_46.hex_1b.Thm_GlobalTheory_DiscreteSeriesConsequences_of_classification
+import Theorems.hex_60.hex_dd.Thm_GlobalTheory_Mass_massRatio_all_unramified_cmFields
+import Theorems.hex_f0.hex_54.Thm_GlobalTheory_Mem_Col2_ColIn_Ok_hm
+import Theorems.hex_1c.hex_89.Thm_GlobalTheory_Published_GlobalArtinReciprocity_principalIdealSt
+import Theorems.hex_8f.hex_b5.Thm_GlobalTheory_Published_GlobalArtinReciprocity_rayClassFieldSt
+import Theorems.hex_49.hex_4a.Thm_GlobalTheory_Published_HasseNorm_cm
+import Theorems.hex_14.hex_e1.Thm_GlobalTheory_Published_discreteSeriesUpqUnique_of_classification
+import Theorems.hex_58.hex_24.Thm_GlobalTheory_ShFam_Amb_cm
+import Theorems.hex_e6.hex_00.Thm_GlobalTheory_ZJ_Core_Test_cl
+import Theorems.hex_15.hex_e8.Thm_GlobalTheory_discreteSeries_three_of_hypotheses
+import Theorems.hex_7e.hex_51.Thm_GlobalTheory_rowsFinDim_link
+import Theorems.hex_d3.hex_a2.Thm_GlobalTheory_weilRepresentationUnitaryPair
+import Theorems.hex_29.hex_d5.Thm_PI_ScPiBuildW_Loc_LocFrame_we
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.Mem.Top.Bl GlobalTheory.Mem.LiteralAutomorphy
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : GlobalTheory.Published.GlobalArtinReciprocity → GlobalTheory.Published.CMCurveGoodOutsidePrimeSt → GlobalTheory.Published.WeberRayFieldSt → GlobalTheory.Published.HarishChandraModules → GlobalTheory.Published.CuspRapidDecay → GlobalTheory.Published.CasselmanWallach → GlobalTheory.Published.HarishChandraFinite → GlobalTheory.Published.DiscreteSeriesClassification → GlobalTheory.Published.DiscreteSeriesCoverExists → GlobalTheory.Published.BesselUniquenessReal → GlobalTheory.Published.FormalDegreeCompactDual → HeckeCharacterZeroLocus.SiegelWeilU.SiegelWeilUnitaryConvergent → HypA :=
+fun ar cm we hm cd cw hf cl ce bu fd sw =>
+  have c := GlobalTheory.DiscreteSeriesConsequences.of_classification cl
+  have u : GlobalTheory.Published.DiscreteSeriesUpqUnique := GlobalTheory.Published.discreteSeriesUpqUnique_of_classification cl
+  have d := GlobalTheory.discreteSeries_three_of_hypotheses ce c.2.2.2.2 u
+  ⟨ar.rayClassFieldSt, ar.principalIdealSt, cm, hm, cd, cw, GlobalTheory.weilRepresentationUnitaryPair, c.2.2.1, hf, c.2.1, u,
+    GlobalTheory.rowsFinDim_link, sw, GlobalTheory.BesselMapOne.besselMapUniq_of_besselUniqueness bu, c.2.2.2.2, fd, GlobalTheory.Mass.massRatio_all_unramified_cmFields,
+    d.1, d.2.1, d.2.2, ar, we⟩
+end GlobalTheory

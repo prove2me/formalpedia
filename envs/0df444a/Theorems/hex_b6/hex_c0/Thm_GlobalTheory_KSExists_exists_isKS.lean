@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_c0.Thm_GlobalTheory_KSExists_exists_isKS
 -- name    : GlobalTheory.KSExists.exists_isKS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:42.853879+00:00
 -- url     : https://prove2.me/theorems/b6c0005c-0fd3-56d1-954b-517a69caf464

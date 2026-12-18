@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_ff.Thm_GlobalTheory_T_inv_AA_multiple_depth_lattice_maps_completion
 -- name    : GlobalTheory.T.inv_AA_multiple_depth_lattice_maps_completion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:19.781699+00:00
 -- url     : https://prove2.me/theorems/a3ff1ac6-d405-525e-b415-a3ad97ccd723

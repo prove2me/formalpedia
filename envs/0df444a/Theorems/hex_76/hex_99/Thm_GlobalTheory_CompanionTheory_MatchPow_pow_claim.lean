@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_99.Thm_GlobalTheory_CompanionTheory_MatchPow_pow_claim
 -- name    : GlobalTheory.CompanionTheory.MatchPow.pow_claim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:41.590808+00:00
 -- url     : https://prove2.me/theorems/76993b6c-aa5d-5683-86d3-55250d7508b6

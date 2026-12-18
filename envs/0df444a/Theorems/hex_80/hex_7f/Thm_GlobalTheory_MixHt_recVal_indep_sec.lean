@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_7f.Thm_GlobalTheory_MixHt_recVal_indep_sec
 -- name    : GlobalTheory.MixHt.recVal_indep_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:39.095304+00:00
 -- url     : https://prove2.me/theorems/807f6488-ddeb-58d2-98ce-a31930ba91e4

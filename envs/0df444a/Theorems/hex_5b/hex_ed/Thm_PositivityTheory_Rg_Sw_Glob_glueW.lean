@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ed.Thm_PositivityTheory_Rg_Sw_Glob_glueW
 -- name    : PositivityTheory.Rg.Sw.Glob.glueW
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:46:46.106325+00:00
 -- url     : https://prove2.me/theorems/5bed59dd-0d65-58b1-8b0d-a52863a6bf25

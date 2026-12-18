@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_45.Thm_GlobalTheory_CompanionTheory_FUMulPf_diag_unit
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.diag_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:20:14.754832+00:00
 -- url     : https://prove2.me/theorems/4945a2ae-cd08-599b-a9ab-9aea2a9517bc

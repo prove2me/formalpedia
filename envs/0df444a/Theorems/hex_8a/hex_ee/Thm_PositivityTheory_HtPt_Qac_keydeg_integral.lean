@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ee.Thm_PositivityTheory_HtPt_Qac_keydeg_integral
 -- name    : PositivityTheory.HtPt.Qac.keydeg_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:01:49.035464+00:00
 -- url     : https://prove2.me/theorems/8aee564a-a6cf-5ada-aa96-bb5c599de3d6

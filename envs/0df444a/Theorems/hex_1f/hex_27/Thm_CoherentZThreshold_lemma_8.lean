@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_27.Thm_CoherentZThreshold_lemma_8
 -- name    : CoherentZThreshold.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:29.963829+00:00
 -- url     : https://prove2.me/theorems/1f27fa5a-0902-540f-9de9-afc13aea8e08

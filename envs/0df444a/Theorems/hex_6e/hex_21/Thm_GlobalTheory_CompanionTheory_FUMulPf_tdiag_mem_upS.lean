@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_21.Thm_GlobalTheory_CompanionTheory_FUMulPf_tdiag_mem_upS
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.tdiag_mem_upS
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:14:58.648492+00:00
 -- url     : https://prove2.me/theorems/6e212baf-8778-5781-8169-9b2707520400

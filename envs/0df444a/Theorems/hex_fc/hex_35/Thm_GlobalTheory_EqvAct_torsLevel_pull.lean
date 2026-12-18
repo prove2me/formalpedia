@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_35.Thm_GlobalTheory_EqvAct_torsLevel_pull
 -- name    : GlobalTheory.EqvAct.torsLevel_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:27:59.491365+00:00
 -- url     : https://prove2.me/theorems/fc3504c8-4e07-5a1b-a18c-f143b7897eef

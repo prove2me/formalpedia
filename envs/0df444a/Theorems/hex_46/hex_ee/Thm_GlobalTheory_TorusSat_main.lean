@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_ee.Thm_GlobalTheory_TorusSat_main
 -- name    : GlobalTheory.TorusSat.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:54:47.598199+00:00
 -- url     : https://prove2.me/theorems/46ee4ef2-a08b-5974-9dd3-476a4068a873

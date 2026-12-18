@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c7.Thm_HlawkaSchatten_DiagonalCutoff4_cutoff_275
 -- name    : HlawkaSchatten.DiagonalCutoff4.cutoff_275
--- status  : Open
+-- status  : Proved
 -- author  : @DavidDenisov
 -- created : 2026-12-17T19:00:23.363805+00:00
 -- url     : https://prove2.me/theorems/30c745f6-cc20-5a1e-9678-956bb20beec1

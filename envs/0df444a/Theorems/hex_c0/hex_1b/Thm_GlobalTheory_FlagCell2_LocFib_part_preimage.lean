@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_1b.Thm_GlobalTheory_FlagCell2_LocFib_part_preimage
 -- name    : GlobalTheory.FlagCell2.LocFib.part_preimage
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:02.179215+00:00
 -- url     : https://prove2.me/theorems/c01b6675-a971-55bd-abf6-4aab52975f6d

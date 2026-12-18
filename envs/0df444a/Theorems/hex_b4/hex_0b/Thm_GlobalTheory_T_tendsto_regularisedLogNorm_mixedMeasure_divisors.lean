@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0b.Thm_GlobalTheory_T_tendsto_regularisedLogNorm_mixedMeasure_divisors
 -- name    : GlobalTheory.T.tendsto_regularisedLogNorm_mixedMeasure_divisors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:08.284123+00:00
 -- url     : https://prove2.me/theorems/b40b9a51-e05f-5e96-a373-c68d93960a02

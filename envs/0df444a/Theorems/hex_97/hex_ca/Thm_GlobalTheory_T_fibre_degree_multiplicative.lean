@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_ca.Thm_GlobalTheory_T_fibre_degree_multiplicative
 -- name    : GlobalTheory.T.fibre_degree_multiplicative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:48:32.149369+00:00
 -- url     : https://prove2.me/theorems/97caa23c-7b6d-5e21-a190-8b425eaa6438

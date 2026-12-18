@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_e5.Thm_GlobalTheory_ArDegIndep_CloseOther_abs_log_grSq_sub_le
 -- name    : GlobalTheory.ArDegIndep.CloseOther.abs_log_grSq_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:26:23.18296+00:00
 -- url     : https://prove2.me/theorems/65e5a672-f28a-53f6-accb-145ff3e5842a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_95.Thm_GlobalTheory_FrameBerg_frames_short_berg
 -- name    : GlobalTheory.FrameBerg.frames_short_berg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:08.67649+00:00
 -- url     : https://prove2.me/theorems/fb95ee52-5001-570b-8683-9e98ea749c23

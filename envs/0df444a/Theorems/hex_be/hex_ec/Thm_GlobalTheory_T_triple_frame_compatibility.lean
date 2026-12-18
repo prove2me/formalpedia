@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ec.Thm_GlobalTheory_T_triple_frame_compatibility
 -- name    : GlobalTheory.T.triple_frame_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:04:59.397642+00:00
 -- url     : https://prove2.me/theorems/beec0832-800a-5073-8687-ff3d0e2ea79d

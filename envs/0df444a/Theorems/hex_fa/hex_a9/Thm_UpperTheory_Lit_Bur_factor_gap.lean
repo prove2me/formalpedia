@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_a9.Thm_UpperTheory_Lit_Bur_factor_gap
 -- name    : UpperTheory.Lit.Bur.factor_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:55.474316+00:00
 -- url     : https://prove2.me/theorems/faa96d2d-8054-57f2-9ee3-75ec1383499d

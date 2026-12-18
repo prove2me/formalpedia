@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_4d.Thm_Prove2MeDisjointSquareBlocks_square_product_families
 -- name    : Prove2MeDisjointSquareBlocks.square_product_families
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:39:27.54019+00:00
 -- url     : https://prove2.me/theorems/ec4de00f-df45-5ff1-87d9-7c5ed78d7dea

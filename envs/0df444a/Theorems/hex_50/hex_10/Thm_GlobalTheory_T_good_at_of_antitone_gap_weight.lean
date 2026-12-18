@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_10.Thm_GlobalTheory_T_good_at_of_antitone_gap_weight
 -- name    : GlobalTheory.T.good_at_of_antitone_gap_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:25:10.253493+00:00
 -- url     : https://prove2.me/theorems/501072f6-2a2d-5608-970c-274450f6799d

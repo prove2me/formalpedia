@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_a5.Thm_UpperTheory_conjugate_embeddings_cut_and_dual
 -- name    : UpperTheory.conjugate_embeddings_cut_and_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:29:46.890607+00:00
 -- url     : https://prove2.me/theorems/f0a562c9-677d-56c5-89b1-a22e60b718d3

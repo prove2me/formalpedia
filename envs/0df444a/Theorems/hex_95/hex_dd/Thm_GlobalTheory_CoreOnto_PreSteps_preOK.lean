@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_dd.Thm_GlobalTheory_CoreOnto_PreSteps_preOK
 -- name    : GlobalTheory.CoreOnto.PreSteps.preOK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:42:42.956367+00:00
 -- url     : https://prove2.me/theorems/95ddd651-1256-5b38-bc54-e0313bee3f89

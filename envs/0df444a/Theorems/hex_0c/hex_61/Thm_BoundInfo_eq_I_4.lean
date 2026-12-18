@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_61.Thm_BoundInfo_eq_I_4
 -- name    : BoundInfo.eq_I_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:57.258002+00:00
 -- url     : https://prove2.me/theorems/0c616327-4521-5b89-a3c4-730fafc23636

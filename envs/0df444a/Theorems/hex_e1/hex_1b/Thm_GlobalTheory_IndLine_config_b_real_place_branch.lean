@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_1b.Thm_GlobalTheory_IndLine_config_b_real_place_branch
 -- name    : GlobalTheory.IndLine.config_b_real_place_branch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:26:55.785034+00:00
 -- url     : https://prove2.me/theorems/e11bb429-6a36-5931-a573-7e6ac1ed23f8

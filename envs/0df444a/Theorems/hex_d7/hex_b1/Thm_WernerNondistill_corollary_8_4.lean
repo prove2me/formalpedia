@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_b1.Thm_WernerNondistill_corollary_8_4
 -- name    : WernerNondistill.corollary_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:43:05.194207+00:00
 -- url     : https://prove2.me/theorems/d7b1d5b6-e172-5430-a3fd-6ec8c0724ba9

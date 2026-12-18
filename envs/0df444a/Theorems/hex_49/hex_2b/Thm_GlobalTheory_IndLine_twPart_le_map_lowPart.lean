@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2b.Thm_GlobalTheory_IndLine_twPart_le_map_lowPart
 -- name    : GlobalTheory.IndLine.twPart_le_map_lowPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:55:17.045611+00:00
 -- url     : https://prove2.me/theorems/492b0573-7264-5554-8cf2-54d0550d052a

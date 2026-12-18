@@ -60224,26 +60224,26 @@
 {"parent": "LabelConnected_Treewidth_Encoding", "child": "MinDegST_AddOne_Machine", "via": ["statement"]}
 {"parent": "LabelConnected_Treewidth_Temporal", "child": "LabelConnected_Treewidth_Multigraph", "via": ["statement"]}
 {"parent": "LabelConnected_Treewidth_Witnesses", "child": "LabelConnected_Treewidth_Multigraph", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.claim_4_12", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.claim_4_13", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.claim_4_12", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.claim_4_13", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.claim_4_8", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.claim_4_9", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.collision_time_space_lower_bounds", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.corollary_4_16", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.corollary_4_18", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.collision_time_space_lower_bounds", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.corollary_4_16", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.corollary_4_18", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.fact_4_14", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["solution", "statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_3_2", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_3_2", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_3", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.lemma_3_4", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_3_5", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_3_6", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_4_10", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_4_11", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_4_17", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.lemma_4_3", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_3_5", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_3_6", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_4_10", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_4_11", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_4_17", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.lemma_4_3", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.theorem_4_15", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215.Collision.theorem_4_6", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["statement"]}
-{"parent": "LabelSymmetricCollision215.Collision.theorem_4_7", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["statement"]}
+{"parent": "LabelSymmetricCollision215.Collision.theorem_4_7", "child": "LabelSymmetricCollision215_Collision_Specht", "via": ["solution", "statement"]}
 {"parent": "LabelSymmetricCollision215_Collision_Model", "child": "QAlgorithms_Defs_Query", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215_Collision_Recording", "child": "LabelSymmetricCollision215_Collision_Model", "via": ["statement"]}
 {"parent": "LabelSymmetricCollision215_Collision_Specht", "child": "LabelSymmetricCollision215_Collision_Tensor", "via": ["statement"]}
@@ -90400,8 +90400,8 @@
 {"parent": "Lean4LPD.weighted_prod_eq", "child": "LeanPool_LowWeightPauliDynamics_Ladder_Weighted", "via": ["solution", "statement"]}
 {"parent": "LeanEval.AlgebraicGeometry.Faltings.Adele.exists_algHom_range_eq_principal", "child": "LeanEval_AlgebraicGeometry_Faltings_Adeles", "via": ["statement"]}
 {"parent": "LeanEval.AlgebraicGeometry.Faltings.Adele.exists_algHom_range_eq_principal", "child": "LeanEval_AlgebraicGeometry_Faltings_Places", "via": ["statement"]}
-{"parent": "LeanEval.AlgebraicGeometry.Faltings.faltings", "child": "LeanEval_AlgebraicGeometry_Faltings_Adeles", "via": ["statement"]}
-{"parent": "LeanEval.AlgebraicGeometry.Faltings.faltings", "child": "LeanEval_AlgebraicGeometry_Faltings_Places", "via": ["statement"]}
+{"parent": "LeanEval.AlgebraicGeometry.Faltings.faltings", "child": "LeanEval_AlgebraicGeometry_Faltings_Adeles", "via": ["solution", "statement"]}
+{"parent": "LeanEval.AlgebraicGeometry.Faltings.faltings", "child": "LeanEval_AlgebraicGeometry_Faltings_Places", "via": ["solution", "statement"]}
 {"parent": "LeanEval.AlgebraicGeometry.Faltings.finite_setOf_place_notMem", "child": "LeanEval_AlgebraicGeometry_Faltings_Places", "via": ["solution", "statement"]}
 {"parent": "LeanEval.Geometry.SpaceGroupsProblem.SpaceGroupCatalog.spaceGroupCatalog_affine_cover", "child": "LeanEval_SpaceGroups_Definitions", "via": ["solution", "statement"]}
 {"parent": "LeanEval.Geometry.SpaceGroupsProblem.SpaceGroupCatalog.spaceGroupCatalog_affine_cover", "child": "SpaceGroupCatalog", "via": ["solution", "statement"]}

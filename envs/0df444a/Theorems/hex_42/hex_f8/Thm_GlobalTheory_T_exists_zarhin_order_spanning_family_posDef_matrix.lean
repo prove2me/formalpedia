@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_f8.Thm_GlobalTheory_T_exists_zarhin_order_spanning_family_posDef_matrix
 -- name    : GlobalTheory.T.exists_zarhin_order_spanning_family_posDef_matrix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:25:47.197642+00:00
 -- url     : https://prove2.me/theorems/42f89f08-230e-515d-8065-3164e4e92353

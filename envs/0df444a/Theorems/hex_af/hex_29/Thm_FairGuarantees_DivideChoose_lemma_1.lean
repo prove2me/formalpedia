@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_29.Thm_FairGuarantees_DivideChoose_lemma_1
 -- name    : FairGuarantees.DivideChoose.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:42:33.32011+00:00
 -- url     : https://prove2.me/theorems/af293a61-75b5-49f4-abf5-e53fe6a8992b

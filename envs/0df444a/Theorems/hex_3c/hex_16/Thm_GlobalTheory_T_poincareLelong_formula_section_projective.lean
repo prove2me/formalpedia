@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_16.Thm_GlobalTheory_T_poincareLelong_formula_section_projective
 -- name    : GlobalTheory.T.poincareLelong_formula_section_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:26.516957+00:00
 -- url     : https://prove2.me/theorems/3c165c90-1eeb-5f45-8370-2beb6a46cf1d

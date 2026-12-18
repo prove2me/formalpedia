@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_6d.Thm_GlobalTheory_InterpMetricObj_size_inR
 -- name    : GlobalTheory.InterpMetricObj.size_inR
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:02.311908+00:00
 -- url     : https://prove2.me/theorems/af6d78d5-acf3-5e8e-9880-fc27ed48887d

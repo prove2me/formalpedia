@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_0f.Thm_Gratzer2026_cor52_numCon
 -- name    : Gratzer2026.cor52_numCon
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:03.878268+00:00
 -- url     : https://prove2.me/theorems/9f0fc881-fb1f-5557-9edb-1deb9e26344e

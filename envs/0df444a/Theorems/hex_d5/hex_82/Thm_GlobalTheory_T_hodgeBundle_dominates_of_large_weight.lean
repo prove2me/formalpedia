@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_82.Thm_GlobalTheory_T_hodgeBundle_dominates_of_large_weight
 -- name    : GlobalTheory.T.hodgeBundle_dominates_of_large_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:45.009724+00:00
 -- url     : https://prove2.me/theorems/d5825fa8-d34a-50ec-9f48-a11f996bd190

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_36.Thm_GlobalTheory_T_hodge_tate_weil_local
 -- name    : GlobalTheory.T.hodge_tate_weil_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:45.134498+00:00
 -- url     : https://prove2.me/theorems/f33641cf-9687-5280-9ee6-1c22e4258ad6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_4b.Thm_PositivityTheory_Rg_BcB_F_sphComm
 -- name    : PositivityTheory.Rg.BcB.F.sphComm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:25.450831+00:00
 -- url     : https://prove2.me/theorems/1d4bc84a-eca3-58d5-ac84-1b75b794425a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9b.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_PrimeQuasiFiniteSheets_a64f1e2ec6fd
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_PrimeQuasiFiniteSheets_a64f1e2ec6fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:55:50.071732+00:00
 -- url     : https://prove2.me/theorems/b89ba9fb-d5c7-5c76-a783-c352066870a7

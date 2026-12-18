@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_af.Thm_GlobalTheory_ThK_ZonePolynomials_pure_poly
 -- name    : GlobalTheory.ThK.ZonePolynomials.pure_poly
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:02:14.736243+00:00
 -- url     : https://prove2.me/theorems/c6afc596-d0c7-5e67-a2de-a28736275b7c

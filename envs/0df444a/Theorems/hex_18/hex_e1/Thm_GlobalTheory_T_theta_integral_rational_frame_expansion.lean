@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_e1.Thm_GlobalTheory_T_theta_integral_rational_frame_expansion
 -- name    : GlobalTheory.T.theta_integral_rational_frame_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:41:03.483491+00:00
 -- url     : https://prove2.me/theorems/18e1d08c-c695-5f4a-a08e-3688326bd40e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_cf.Thm_GlobalTheory_KeyRootTw_exists_twSec_keyRoot
 -- name    : GlobalTheory.KeyRootTw.exists_twSec_keyRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:04.568603+00:00
 -- url     : https://prove2.me/theorems/04cf15d3-7318-57ea-8e14-1f37773e8c23

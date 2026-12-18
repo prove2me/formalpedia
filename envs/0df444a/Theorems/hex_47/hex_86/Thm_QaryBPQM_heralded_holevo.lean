@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_86.Thm_QaryBPQM_heralded_holevo
 -- name    : QaryBPQM.heralded_holevo
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:33:54.169679+00:00
 -- url     : https://prove2.me/theorems/47869c6f-8424-550f-b877-0f393d4ad21f

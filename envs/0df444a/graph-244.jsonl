@@ -31222,13 +31222,13 @@
 {"parent": "ParityPackingRigidityCore.thm_amgm_cube_raw", "child": "ParityPackingRigidityCore_9F19NQ", "via": ["solution", "statement"]}
 {"parent": "Ilic2026.line_modRandic_ge", "child": "Ilic2026_Defs", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp02_k1411", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedPowerSeriesEvaluationDivisibility", "via": ["statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedPowerSeriesEvaluationDivisibilityStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedPowerSeriesEvaluationDivisibility", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__AbsoluteSiegel_820f6195fb592ab8", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_KeyPBIff", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoeffTopMonEqZero", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BoundedPowerSeriesEvaluationDivisibilityStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.bounded_power_series_evaluation_divisibility", "child": "GlobalTheory.EvenTriv.Compat.ev", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cusp.ConjLevi.ratAct_one_apply", "child": "Development_AbelianVarietyTheory_BlockTheory_TwistedDiscreteSeries_CentralizerTensorForms", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cusp.ConjLevi.ratAct_one_apply", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_LabesseWaldspurger", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Cusp.ConjLevi.ratAct_one_apply", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMemStandardLeviWittFrame", "via": ["solution", "statement"]}

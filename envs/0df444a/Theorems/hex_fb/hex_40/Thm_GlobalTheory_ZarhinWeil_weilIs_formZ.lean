@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_40.Thm_GlobalTheory_ZarhinWeil_weilIs_formZ
 -- name    : GlobalTheory.ZarhinWeil.weilIs_formZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:43:47.938069+00:00
 -- url     : https://prove2.me/theorems/fb401044-c87a-58ee-95ec-2a67d348a2ec

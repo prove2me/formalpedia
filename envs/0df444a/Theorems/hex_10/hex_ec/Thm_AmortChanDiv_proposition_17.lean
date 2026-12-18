@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ec.Thm_AmortChanDiv_proposition_17
 -- name    : AmortChanDiv.proposition_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:39:35.781066+00:00
 -- url     : https://prove2.me/theorems/10ec51f2-54e3-5c85-84c4-58802ed2fb89

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_50.Thm_GlobalTheory_SerRefPt_serRef_of_reciprocity_ray_class
 -- name    : GlobalTheory.SerRefPt.serRef_of_reciprocity_ray_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:31.77235+00:00
 -- url     : https://prove2.me/theorems/2f50c427-20f7-5149-8cc0-9b79d72e01d3

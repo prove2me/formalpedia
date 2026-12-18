@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_7c.Thm_GlobalTheory_T_short_of_inputs
 -- name    : GlobalTheory.T.short_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:43:26.061364+00:00
 -- url     : https://prove2.me/theorems/cb7c58de-eabd-599e-b462-7bb6b8780d99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_31.Thm_GlobalTheory_T_eigen_family_relabelled_signs
 -- name    : GlobalTheory.T.eigen_family_relabelled_signs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:52.880114+00:00
 -- url     : https://prove2.me/theorems/9d31c9fe-208d-5c43-ae6c-d0d0f9789f7b

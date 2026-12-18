@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_8c.Thm_ConstructiveMOE_theorem_1_1
 -- name    : ConstructiveMOE.theorem_1_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:36:15.701756+00:00
 -- url     : https://prove2.me/theorems/fa8cd824-7c70-5896-a9a1-296dd26f7110

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_7d.Thm_GlobalTheory_T_curvaturePowerSum_transgression_isForm
 -- name    : GlobalTheory.T.curvaturePowerSum_transgression_isForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:06:47.391996+00:00
 -- url     : https://prove2.me/theorems/e37d5fda-7ed8-5c36-ab30-dd77981280e3

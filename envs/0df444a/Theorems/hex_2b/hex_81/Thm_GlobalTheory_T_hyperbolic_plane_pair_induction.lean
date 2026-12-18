@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_81.Thm_GlobalTheory_T_hyperbolic_plane_pair_induction
 -- name    : GlobalTheory.T.hyperbolic_plane_pair_induction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:10:39.099962+00:00
 -- url     : https://prove2.me/theorems/2b81365f-cae4-5f77-a3de-fbf565210bbd

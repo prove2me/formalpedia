@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_3a.Thm_GlobalTheory_FieldPair_formallyEtale_polyPlace
 -- name    : GlobalTheory.FieldPair.formallyEtale_polyPlace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:29.261908+00:00
 -- url     : https://prove2.me/theorems/d13aeeb8-becf-5aa4-9bf4-67e0cbeaa081

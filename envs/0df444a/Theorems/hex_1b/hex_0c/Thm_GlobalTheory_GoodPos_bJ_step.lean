@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_0c.Thm_GlobalTheory_GoodPos_bJ_step
 -- name    : GlobalTheory.GoodPos.bJ_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:12:35.601591+00:00
 -- url     : https://prove2.me/theorems/1b0ca91b-161a-5c2b-a23d-94d01ba42fac

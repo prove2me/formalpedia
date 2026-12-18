@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_a0.Thm_OrderTrotter_eq47_evolution_tail
 -- name    : OrderTrotter.eq47_evolution_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:28.736965+00:00
 -- url     : https://prove2.me/theorems/bfa0e424-c9ce-52d8-a288-ddb05ee60982

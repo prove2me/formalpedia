@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_37.Thm_GlobalTheory_T_nonzero_scalars_roots_of_unity
 -- name    : GlobalTheory.T.nonzero_scalars_roots_of_unity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:05:32.869657+00:00
 -- url     : https://prove2.me/theorems/ea379c90-e299-5024-b011-378e6711cfa9

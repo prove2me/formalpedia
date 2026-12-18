@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_04.Thm_GlobalTheory_T_exists_nonzero_theta_relevant
 -- name    : GlobalTheory.T.exists_nonzero_theta_relevant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:16.555207+00:00
 -- url     : https://prove2.me/theorems/80045cdb-529a-5ac2-bd14-c46210f2299a

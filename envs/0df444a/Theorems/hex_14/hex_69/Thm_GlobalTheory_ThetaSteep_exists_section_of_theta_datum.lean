@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_69.Thm_GlobalTheory_ThetaSteep_exists_section_of_theta_datum
 -- name    : GlobalTheory.ThetaSteep.exists_section_of_theta_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:11:19.534089+00:00
 -- url     : https://prove2.me/theorems/1469a7b4-14e8-55ab-967f-1a5e37c37d55

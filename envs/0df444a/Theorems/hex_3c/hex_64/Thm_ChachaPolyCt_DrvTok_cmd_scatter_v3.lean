@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_64.Thm_ChachaPolyCt_DrvTok_cmd_scatter_v3
 -- name    : ChachaPolyCt.DrvTok.cmd_scatter_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:41.721006+00:00
 -- url     : https://prove2.me/theorems/3c645be3-069c-5182-aff3-97515375ad17

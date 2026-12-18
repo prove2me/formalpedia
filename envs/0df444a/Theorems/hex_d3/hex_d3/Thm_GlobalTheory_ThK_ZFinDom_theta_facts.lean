@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_d3.Thm_GlobalTheory_ThK_ZFinDom_theta_facts
 -- name    : GlobalTheory.ThK.ZFinDom.theta_facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:57.193699+00:00
 -- url     : https://prove2.me/theorems/d3d38176-d824-58e1-906f-d63bd14a0e88

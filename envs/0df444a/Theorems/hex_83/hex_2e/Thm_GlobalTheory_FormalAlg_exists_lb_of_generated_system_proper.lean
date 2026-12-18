@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_2e.Thm_GlobalTheory_FormalAlg_exists_lb_of_generated_system_proper
 -- name    : GlobalTheory.FormalAlg.exists_lb_of_generated_system_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:23:39.18249+00:00
 -- url     : https://prove2.me/theorems/832e1f17-fd2d-52b9-9187-c6995ddcd31b

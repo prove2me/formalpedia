@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_69.Thm_GlobalTheory_T_movedDatum_eq_finiteDatum_representativePair
 -- name    : GlobalTheory.T.movedDatum_eq_finiteDatum_representativePair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:47:24.182589+00:00
 -- url     : https://prove2.me/theorems/fd6984a6-1bf4-5ed5-9c6d-a0365c430b0d

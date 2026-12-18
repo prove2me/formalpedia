@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f5.Thm_GlobalTheory_ChernCalc_PairForm_isForm_pow_trans
 -- name    : GlobalTheory.ChernCalc.PairForm.isForm_pow_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:34:02.322103+00:00
 -- url     : https://prove2.me/theorems/56f54757-dc9b-572d-9f98-d8531c78878c

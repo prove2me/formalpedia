@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_7f.Thm_GlobalTheory_T_integrable_logNormSection_arithmeticVariety
 -- name    : GlobalTheory.T.integrable_logNormSection_arithmeticVariety
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:08:35.236835+00:00
 -- url     : https://prove2.me/theorems/8f7fcd90-0297-54af-aecd-e3d0be4c395f

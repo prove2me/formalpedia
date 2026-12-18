@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_76.Thm_GlobalTheory_LineMeet_tendsto_integral_conc
 -- name    : GlobalTheory.LineMeet.tendsto_integral_conc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:36.905066+00:00
 -- url     : https://prove2.me/theorems/8076e91f-786c-504d-baf6-5380d7c3e37c

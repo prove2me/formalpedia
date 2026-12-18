@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_57.Thm_GlobalTheory_T_kernel_rationality_of_reciprocity_hypotheses_alt
 -- name    : GlobalTheory.T.kernel_rationality_of_reciprocity_hypotheses_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:46.116358+00:00
 -- url     : https://prove2.me/theorems/3c57420d-a113-578d-b13a-1069adc163c0

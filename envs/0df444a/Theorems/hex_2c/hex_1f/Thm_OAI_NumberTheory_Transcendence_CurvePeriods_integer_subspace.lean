@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_1f.Thm_OAI_NumberTheory_Transcendence_CurvePeriods_integer_subspace
 -- name    : OAI.NumberTheory.Transcendence.CurvePeriods.integer_subspace
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T20:22:16.271269+00:00
 -- url     : https://prove2.me/theorems/2c1f5ca1-5005-53a2-9c24-554589659d20

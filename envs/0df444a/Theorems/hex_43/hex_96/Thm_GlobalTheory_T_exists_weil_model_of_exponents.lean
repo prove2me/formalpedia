@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_96.Thm_GlobalTheory_T_exists_weil_model_of_exponents
 -- name    : GlobalTheory.T.exists_weil_model_of_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:47:28.027744+00:00
 -- url     : https://prove2.me/theorems/43964909-f264-59e1-a51d-809cb79b0b74

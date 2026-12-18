@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_b0.Thm_GlobalTheory_CovTop_GoodDom_span_latW_dom
 -- name    : GlobalTheory.CovTop.GoodDom.span_latW_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:52:18.524515+00:00
 -- url     : https://prove2.me/theorems/a8b07b47-c8b9-54dd-8158-74d1c52c53b5

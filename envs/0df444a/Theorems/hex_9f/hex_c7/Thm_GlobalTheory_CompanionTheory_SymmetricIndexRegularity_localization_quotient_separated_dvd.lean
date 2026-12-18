@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_c7.Thm_GlobalTheory_CompanionTheory_SymmetricIndexRegularity_localization_quotient_separated_dvd
 -- name    : GlobalTheory.CompanionTheory.SymmetricIndexRegularity.localization_quotient_separated_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:00.552613+00:00
 -- url     : https://prove2.me/theorems/9fc7ae79-93a1-5e75-aff2-6d7755815831

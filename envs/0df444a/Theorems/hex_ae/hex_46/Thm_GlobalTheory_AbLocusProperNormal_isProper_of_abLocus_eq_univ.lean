@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_46.Thm_GlobalTheory_AbLocusProperNormal_isProper_of_abLocus_eq_univ
 -- name    : GlobalTheory.AbLocusProperNormal.isProper_of_abLocus_eq_univ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:36:14.190493+00:00
 -- url     : https://prove2.me/theorems/ae46e8ef-cc51-5108-b0ea-7ae085f39243

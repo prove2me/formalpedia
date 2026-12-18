@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_58.Thm_GlobalTheory_T_boundary_valuation_twist_invariant
 -- name    : GlobalTheory.T.boundary_valuation_twist_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:47:36.601558+00:00
 -- url     : https://prove2.me/theorems/e8588931-9edf-5ed3-a538-ec2d0abc04c4

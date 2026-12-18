@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_65.Thm_GlobalTheory_AdForm_TwMovedVal_moved_datum_val_tw
 -- name    : GlobalTheory.AdForm.TwMovedVal.moved_datum_val_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:27:50.050859+00:00
 -- url     : https://prove2.me/theorems/be65778c-b52a-5601-8d2b-df3c9af2371a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_4a.Thm_GlobalTheory_AscFin_latBig_ann_right
 -- name    : GlobalTheory.AscFin.latBig_ann_right
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:45.929496+00:00
 -- url     : https://prove2.me/theorems/e24af03c-dc81-5876-abce-1579c8b5b5e9

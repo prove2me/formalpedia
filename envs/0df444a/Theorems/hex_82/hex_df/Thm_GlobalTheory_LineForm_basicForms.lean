@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_df.Thm_GlobalTheory_LineForm_basicForms
 -- name    : GlobalTheory.LineForm.basicForms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:42.01729+00:00
 -- url     : https://prove2.me/theorems/82dfe12a-4bb1-502d-bf24-9553c84f397b

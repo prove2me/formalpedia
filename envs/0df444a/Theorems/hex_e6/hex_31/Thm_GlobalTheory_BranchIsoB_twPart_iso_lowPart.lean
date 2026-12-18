@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_31.Thm_GlobalTheory_BranchIsoB_twPart_iso_lowPart
 -- name    : GlobalTheory.BranchIsoB.twPart_iso_lowPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:35.088079+00:00
 -- url     : https://prove2.me/theorems/e631f262-289d-56a4-8eb7-9fc886e5ffd2

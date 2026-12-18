@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b5.Thm_GlobalTheory_T_generic_isomorphism_subbundle_lift
 -- name    : GlobalTheory.T.generic_isomorphism_subbundle_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:18.640669+00:00
 -- url     : https://prove2.me/theorems/dab52446-dbf4-5f18-84e9-5a13c664bd10

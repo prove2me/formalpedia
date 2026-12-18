@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_23.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ChartNormAlgClosed_565418e16d68
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ChartNormAlgClosed_565418e16d68
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:33:55.622792+00:00
 -- url     : https://prove2.me/theorems/1b237bc0-2b30-50f6-9aea-5c619086e8bf

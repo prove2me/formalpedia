@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_b0.Thm_FairGuarantees_DivideChoose_theorem_1_i
 -- name    : FairGuarantees.DivideChoose.theorem_1_i
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:43:32.76296+00:00
 -- url     : https://prove2.me/theorems/d2b0c5ed-44f7-4419-8afe-7fc471683102

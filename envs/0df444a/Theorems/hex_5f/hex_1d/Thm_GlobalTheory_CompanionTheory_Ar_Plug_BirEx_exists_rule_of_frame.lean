@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_1d.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_exists_rule_of_frame
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.exists_rule_of_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:45:59.023462+00:00
 -- url     : https://prove2.me/theorems/5f1d3ff8-f2ce-5eac-947e-29c14eb4e698

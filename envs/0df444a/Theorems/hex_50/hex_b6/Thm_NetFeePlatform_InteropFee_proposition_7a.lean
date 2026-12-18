@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_b6.Thm_NetFeePlatform_InteropFee_proposition_7a
 -- name    : NetFeePlatform.InteropFee.proposition_7a
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T10:13:21.038974+00:00
 -- url     : https://prove2.me/theorems/50b63175-a0b7-43e2-917a-8cc6b055ed0f

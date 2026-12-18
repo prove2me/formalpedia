@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_4f.Thm_GlobalTheory_T_exists_doubled_schrodingerModel_transposed_siegelRule
 -- name    : GlobalTheory.T.exists_doubled_schrodingerModel_transposed_siegelRule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:15:52.092041+00:00
 -- url     : https://prove2.me/theorems/c74fb8ce-e400-588c-83e9-818fb1b29f64

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_5d.Thm_GlobalTheory_RowChain_TopPer_bplus_eq_topLev_per
 -- name    : GlobalTheory.RowChain.TopPer.bplus_eq_topLev_per
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:53:47.802072+00:00
 -- url     : https://prove2.me/theorems/305d4dc9-7bd2-5eb5-84dc-5aa69dda4c33

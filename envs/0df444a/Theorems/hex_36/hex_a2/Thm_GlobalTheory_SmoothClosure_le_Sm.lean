@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_a2.Thm_GlobalTheory_SmoothClosure_le_Sm
 -- name    : GlobalTheory.SmoothClosure.le_Sm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:01.257929+00:00
 -- url     : https://prove2.me/theorems/36a2fc63-3f02-5dee-b683-b73b5a7960d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_3d.Thm_GlobalTheory_NormRatio_normBig_ratio
 -- name    : GlobalTheory.NormRatio.normBig_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:43.195332+00:00
 -- url     : https://prove2.me/theorems/533d2368-b4c4-5113-9567-5eb8659287ed

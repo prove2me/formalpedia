@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7e.Thm_UntelegraphableEnc_theorem_2
 -- name    : UntelegraphableEnc.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:05:04.767306+00:00
 -- url     : https://prove2.me/theorems/397e8c81-7a8a-52e4-92be-52d348d2beb9

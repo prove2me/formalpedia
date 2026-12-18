@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_40.Thm_GlobalTheory_T_matched_pair_theta_archimedean
 -- name    : GlobalTheory.T.matched_pair_theta_archimedean
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:57.715714+00:00
 -- url     : https://prove2.me/theorems/2940c498-3a81-57a7-8f01-aa552273891d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_31.Thm_GaussConstCopies_lemma_3_1
 -- name    : GaussConstCopies.lemma_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:56:13.334487+00:00
 -- url     : https://prove2.me/theorems/63314795-bfb3-5757-9fb5-ccc904312076

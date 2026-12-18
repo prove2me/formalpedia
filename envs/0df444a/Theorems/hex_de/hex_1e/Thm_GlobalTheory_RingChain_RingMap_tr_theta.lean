@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_1e.Thm_GlobalTheory_RingChain_RingMap_tr_theta
 -- name    : GlobalTheory.RingChain.RingMap.tr_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:15:23.331642+00:00
 -- url     : https://prove2.me/theorems/de1e5271-5b4d-5254-b905-832dc4cc986b

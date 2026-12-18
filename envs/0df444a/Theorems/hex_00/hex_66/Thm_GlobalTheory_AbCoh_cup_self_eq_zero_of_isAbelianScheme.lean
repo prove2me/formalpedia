@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_66.Thm_GlobalTheory_AbCoh_cup_self_eq_zero_of_isAbelianScheme
 -- name    : GlobalTheory.AbCoh.cup_self_eq_zero_of_isAbelianScheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:04:18.297899+00:00
 -- url     : https://prove2.me/theorems/00666465-7a8c-5f7d-ade3-9793343eba22

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_2b.Thm_BuenoPerez2026_lower_bound
 -- name    : BuenoPerez2026.lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-14T01:24:46.066049+00:00
 -- url     : https://prove2.me/theorems/b32bf2a2-704e-51d3-9ae3-3ba34be27e0b

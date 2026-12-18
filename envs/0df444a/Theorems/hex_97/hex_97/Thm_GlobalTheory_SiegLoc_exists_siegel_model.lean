@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_97.Thm_GlobalTheory_SiegLoc_exists_siegel_model
 -- name    : GlobalTheory.SiegLoc.exists_siegel_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:00.370703+00:00
 -- url     : https://prove2.me/theorems/9797b9f0-b6f8-5ea8-b451-2bc2291e9e9e

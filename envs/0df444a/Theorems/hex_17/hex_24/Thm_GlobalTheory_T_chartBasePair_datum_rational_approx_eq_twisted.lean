@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_24.Thm_GlobalTheory_T_chartBasePair_datum_rational_approx_eq_twisted
 -- name    : GlobalTheory.T.chartBasePair_datum_rational_approx_eq_twisted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:32:37.666512+00:00
 -- url     : https://prove2.me/theorems/1724d2d9-8ff0-560e-9a76-ddcd6c4de7b2

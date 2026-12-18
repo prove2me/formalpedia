@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_b1.Thm_QSpeedupDepth_lemma_6_1
 -- name    : QSpeedupDepth.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:20.956135+00:00
 -- url     : https://prove2.me/theorems/cdb17c64-6d7b-5ed2-8c0d-8ac79fb73aea

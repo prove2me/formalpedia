@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_20.Thm_GlobalTheory_T_jacobian_density_of_triangular
 -- name    : GlobalTheory.T.jacobian_density_of_triangular
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:37.436433+00:00
 -- url     : https://prove2.me/theorems/b92068e3-724c-58d5-bce3-9ca6cd2bcbff

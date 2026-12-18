@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_66.Thm_GlobalTheory_Mum_GroupAdjoint_exists_adjoint
 -- name    : GlobalTheory.Mum.GroupAdjoint.exists_adjoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:50:35.70161+00:00
 -- url     : https://prove2.me/theorems/1266f345-e89a-5d4a-b915-e0edd2d6c3b9

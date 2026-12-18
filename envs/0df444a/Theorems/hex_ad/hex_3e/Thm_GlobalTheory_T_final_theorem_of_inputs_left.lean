@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_3e.Thm_GlobalTheory_T_final_theorem_of_inputs_left
 -- name    : GlobalTheory.T.final_theorem_of_inputs_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:08:46.457956+00:00
 -- url     : https://prove2.me/theorems/ad3e5fc6-010b-5797-a824-c16d3d96ddd3

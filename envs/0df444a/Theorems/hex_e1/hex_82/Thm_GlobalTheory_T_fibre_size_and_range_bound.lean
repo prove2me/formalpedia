@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_82.Thm_GlobalTheory_T_fibre_size_and_range_bound
 -- name    : GlobalTheory.T.fibre_size_and_range_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:16.991556+00:00
 -- url     : https://prove2.me/theorems/e1826c82-1a1b-57fc-9aa8-55bec26a8974

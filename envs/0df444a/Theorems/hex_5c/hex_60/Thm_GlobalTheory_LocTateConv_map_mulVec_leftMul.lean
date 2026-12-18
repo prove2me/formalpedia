@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_60.Thm_GlobalTheory_LocTateConv_map_mulVec_leftMul
 -- name    : GlobalTheory.LocTateConv.map_mulVec_leftMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:21.575784+00:00
 -- url     : https://prove2.me/theorems/5c60e1b6-b5ad-54b5-b238-5e70d9ac9525

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_14.Thm_GlobalTheory_T_local_matching_of_howe_duality
 -- name    : GlobalTheory.T.local_matching_of_howe_duality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:40:49.51852+00:00
 -- url     : https://prove2.me/theorems/07144b6f-6f84-59bf-9f9f-04e62f88ce9c

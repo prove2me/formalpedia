@@ -1,0 +1,29 @@
+-- Prove2me | Definitions.hex_f9.hex_26.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRankOneChangeImprovesImageRealPrimeStatement
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRankOneChangeImprovesImageRealPrimeStatement
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-18T00:38:00.61043+00:00
+-- url     : https://prove2.me/theorems/f926fca2-c31b-5d5d-99b2-82070c36e3c4
+-- title:
+--   Exists Rank One Change Improves Image Real Prime Statement
+-- statement:
+--   Definitions and structural lemmas for Exists Rank One Change Improves Image Real Prime Statement, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExistsRankOneChangeImprovesImageRealPrimeStatement.lean
+
+import Mathlib
+import Definitions.hex_fc.hex_5d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsRankOneChangeImprovesImageRealPrime
+import Mathlib
+import Definitions.hex_59.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CmHostUnitAddConjEqOne
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+open NumberField ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.LowDat GlobalTheory.LowFilt
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_cd.Thm_GlobalTheory_T_rationalDatum_splitPlace_combination_mul_local
 -- name    : GlobalTheory.T.rationalDatum_splitPlace_combination_mul_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:22:40.534005+00:00
 -- url     : https://prove2.me/theorems/4acd5427-5d5c-57e0-b137-f5b638ad680c

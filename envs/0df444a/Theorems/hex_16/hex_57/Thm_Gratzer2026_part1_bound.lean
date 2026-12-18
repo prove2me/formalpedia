@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_57.Thm_Gratzer2026_part1_bound
 -- name    : Gratzer2026.part1_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:23:14.390989+00:00
 -- url     : https://prove2.me/theorems/16574915-1e86-56d8-aea9-ee23f85369a6

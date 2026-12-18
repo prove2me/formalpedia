@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_fa.Thm_GlobalTheory_CompanionTheory_Ar_Rec_FinRd_Roots_reads_roots
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.FinRd.Roots.reads_roots
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:05.22427+00:00
 -- url     : https://prove2.me/theorems/c2fa4a06-9a33-5cbb-857c-7d62fb32d849

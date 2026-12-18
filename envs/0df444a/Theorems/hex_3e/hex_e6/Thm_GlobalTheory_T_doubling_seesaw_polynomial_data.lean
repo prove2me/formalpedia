@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_e6.Thm_GlobalTheory_T_doubling_seesaw_polynomial_data
 -- name    : GlobalTheory.T.doubling_seesaw_polynomial_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:55:14.704117+00:00
 -- url     : https://prove2.me/theorems/3ee66cb7-9a38-5f0b-a114-6f48ac2f34b2

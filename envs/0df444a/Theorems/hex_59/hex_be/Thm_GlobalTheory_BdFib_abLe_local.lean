@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_be.Thm_GlobalTheory_BdFib_abLe_local
 -- name    : GlobalTheory.BdFib.abLe_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:00:46.134988+00:00
 -- url     : https://prove2.me/theorems/59beeaca-3d88-559f-b186-31df796da93b

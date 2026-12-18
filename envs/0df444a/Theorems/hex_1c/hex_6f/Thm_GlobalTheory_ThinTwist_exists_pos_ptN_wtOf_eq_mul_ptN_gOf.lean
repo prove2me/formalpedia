@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_6f.Thm_GlobalTheory_ThinTwist_exists_pos_ptN_wtOf_eq_mul_ptN_gOf
 -- name    : GlobalTheory.ThinTwist.exists_pos_ptN_wtOf_eq_mul_ptN_gOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:57:19.777338+00:00
 -- url     : https://prove2.me/theorems/1c6fe934-6d80-5468-bf9b-fe9809fb9180

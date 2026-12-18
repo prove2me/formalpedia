@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8c.Thm_GlobalTheory_DualExist_exists_dual
 -- name    : GlobalTheory.DualExist.exists_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:35:03.656667+00:00
 -- url     : https://prove2.me/theorems/9f8c7c81-8ffc-5c1c-abee-641dc91b38f6

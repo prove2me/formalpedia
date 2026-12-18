@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_7f.Thm_GlobalTheory_CovTop_hypotheses3_of_slim
 -- name    : GlobalTheory.CovTop.hypotheses3_of_slim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:37:35.266113+00:00
 -- url     : https://prove2.me/theorems/727f9e12-45b7-5d56-85c0-af98a4f96e31

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_b7.Thm_GlobalTheory_FieldPair_formOrd_append_of_ord_eq
 -- name    : GlobalTheory.FieldPair.formOrd_append_of_ord_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:42.164943+00:00
 -- url     : https://prove2.me/theorems/9cb7d639-9355-5a27-bfda-c4414f7a2532

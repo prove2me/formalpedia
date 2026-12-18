@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_1e.Thm_GlobalTheory_RSThetaLow_integral_low_eq
 -- name    : GlobalTheory.RSThetaLow.integral_low_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:36.234487+00:00
 -- url     : https://prove2.me/theorems/301e03fd-3d14-5e2a-82ad-f3479d1cd071

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_24.Thm_GlobalTheory_T_hermitian_adapted_plane_integral
 -- name    : GlobalTheory.T.hermitian_adapted_plane_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:03:16.916232+00:00
 -- url     : https://prove2.me/theorems/fd24548c-0407-5362-a0b1-b838a7cdb4ee

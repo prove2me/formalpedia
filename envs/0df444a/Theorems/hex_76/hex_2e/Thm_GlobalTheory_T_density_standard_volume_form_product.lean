@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_2e.Thm_GlobalTheory_T_density_standard_volume_form_product
 -- name    : GlobalTheory.T.density_standard_volume_form_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:42.288664+00:00
 -- url     : https://prove2.me/theorems/762e3295-06c3-582e-8cfb-a8ad13fe7ae1

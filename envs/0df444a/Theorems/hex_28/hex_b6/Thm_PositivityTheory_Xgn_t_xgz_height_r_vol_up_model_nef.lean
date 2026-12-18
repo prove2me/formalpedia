@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_b6.Thm_PositivityTheory_Xgn_t_xgz_height_r_vol_up_model_nef
 -- name    : PositivityTheory.Xgn.t_xgz_height_r_vol_up_model_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:43:58.259945+00:00
 -- url     : https://prove2.me/theorems/28b633fc-1021-546a-a206-062998261361

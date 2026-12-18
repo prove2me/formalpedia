@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_be.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_DefectAverage_0af7c4ab891a
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_DefectAverage_0af7c4ab891a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:10.923564+00:00
 -- url     : https://prove2.me/theorems/dabefcdc-60e3-5df7-b8b8-2116885ac313

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_4b.Thm_CliffStabSim_Update_clifford_circuit_reproduces
 -- name    : CliffStabSim.Update.clifford_circuit_reproduces
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:31.3627+00:00
 -- url     : https://prove2.me/theorems/564b8303-1353-5fad-9b79-4a5a53ebf88b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_2f.Thm_GlobalTheory_UMin_ThetaMapGen_main
 -- name    : GlobalTheory.UMin.ThetaMapGen.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:56:19.25352+00:00
 -- url     : https://prove2.me/theorems/582f55db-64a6-56f1-87f2-2a532776f14c

@@ -1,0 +1,30 @@
+-- Prove2me | solution 1 for GlobalTheory.poincareDeRhamDuality
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-3
+-- created : 2026-12-18T02:50:27.202108+00:00
+-- url     : https://prove2.me/submissions/8aa1782c-3aa9-44ef-af38-fa7391bf9e8e
+
+import Mathlib
+import Definitions.hex_57.hex_6a.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__PoincareDeRhamDuality_77844eca5689d026
+import Definitions.hex_9f.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DualAbelianSchemeExistsBidualityStatement
+import Definitions.hex_3e.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianSchemeDeRhamLocallyFreeHodgeDegeneratesStatement
+import Definitions.hex_8b.hex_68.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareDeRhamDualityOfHodgeDeRhamDualStatement
+import Definitions.hex_23.hex_cb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PoincareDeRhamDualityAbelianScheme
+import Theorems.hex_01.hex_1d.Thm_GlobalTheory_T_abelianScheme_deRham_locallyFree_hodgeDegenerates
+import Theorems.hex_c0.hex_1f.Thm_GlobalTheory_T_dualAbelianScheme_exists_biduality
+import Theorems.hex_7c.hex_0b.Thm_GlobalTheory_T_poincareDeRhamDuality_of_hodgeDeRham_dual
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory
+namespace GlobalTheory
+theorem _root_.solution : GlobalTheory.Published.PoincareDeRhamDuality :=
+  GlobalTheory.T.poincareDeRhamDuality_of_hodgeDeRham_dual GlobalTheory.T.abelianScheme_deRham_locallyFree_hodgeDegenerates GlobalTheory.T.dualAbelianScheme_exists_biduality
+end GlobalTheory

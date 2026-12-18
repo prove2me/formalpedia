@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_49.Thm_UpperTheory_Gal_W2_Seed_CodiffUnit_holds
 -- name    : UpperTheory.Gal.W2.Seed.CodiffUnit_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:13:10.671403+00:00
 -- url     : https://prove2.me/theorems/ce49668d-4786-5a3e-9bfc-f3cbf1fcdda0

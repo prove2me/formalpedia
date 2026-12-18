@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_e4.Thm_GlobalTheory_T_second_chern_density_curvature_bound
 -- name    : GlobalTheory.T.second_chern_density_curvature_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:09.461885+00:00
 -- url     : https://prove2.me/theorems/e2e4106f-0d99-5c73-9445-fcdfd7f59a8a

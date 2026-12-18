@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_c4.Thm_GlobalTheory_NormRatio_supp_transl
 -- name    : GlobalTheory.NormRatio.supp_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:43.855781+00:00
 -- url     : https://prove2.me/theorems/acc49d87-a1de-5f3e-804f-0978202f9c90

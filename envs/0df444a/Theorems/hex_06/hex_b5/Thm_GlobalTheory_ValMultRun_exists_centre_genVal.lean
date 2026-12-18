@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_b5.Thm_GlobalTheory_ValMultRun_exists_centre_genVal
 -- name    : GlobalTheory.ValMultRun.exists_centre_genVal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:21:00.222517+00:00
 -- url     : https://prove2.me/theorems/06b5d8e9-394d-552b-82ab-de55a9dbe614

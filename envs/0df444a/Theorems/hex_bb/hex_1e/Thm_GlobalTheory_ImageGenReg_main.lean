@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1e.Thm_GlobalTheory_ImageGenReg_main
 -- name    : GlobalTheory.ImageGenReg.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:50.117535+00:00
 -- url     : https://prove2.me/theorems/bb1edb4a-0367-50e3-b5e1-8723304a1aa3

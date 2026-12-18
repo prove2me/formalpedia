@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_57.Thm_GlobalTheory_T_fundamental_domain_volume_lower
 -- name    : GlobalTheory.T.fundamental_domain_volume_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:02:21.201669+00:00
 -- url     : https://prove2.me/theorems/ae5772ce-fc86-5ac9-979e-22290e4eaf52

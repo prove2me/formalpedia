@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_e8.Thm_AdessoEoF_theorem_S2
 -- name    : AdessoEoF.theorem_S2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:29.759595+00:00
 -- url     : https://prove2.me/theorems/11e8bde5-f6dc-5d1d-ac4d-fa2dfddc6601

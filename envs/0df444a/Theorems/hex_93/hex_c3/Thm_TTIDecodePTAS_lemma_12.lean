@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_c3.Thm_TTIDecodePTAS_lemma_12
 -- name    : TTIDecodePTAS.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:42.034665+00:00
 -- url     : https://prove2.me/theorems/93c3d657-962f-57cb-a29d-635540dbd60c

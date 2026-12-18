@@ -25241,15 +25241,15 @@
 {"parent": "PathORAMCap_regionF", "child": "PathORAMCap_targetLoads", "via": ["statement"]}
 {"parent": "PathORAMCap_stashSize", "child": "PathORAMCap_Leaf", "via": ["statement"]}
 {"parent": "PathORAMCap_targetLoads", "child": "PathORAMCap_stashSize", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_1_3", "child": "PathRecording_Supplement_DualData", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_1_3", "child": "PathRecording_Supplement_matOracle", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_1_3", "child": "PathRecording_fourier", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_4_1", "child": "PathRecording_Supplement_CGPair", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_4_1", "child": "PathRecording_Supplement_matOracle", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_Supplement_matOracle", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_Supplement_pathOracleT", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_fourier", "via": ["statement"]}
-{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_pathOracle", "via": ["statement"]}
+{"parent": "PathRecording.Supplement.theorem_1_3", "child": "PathRecording_Supplement_DualData", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_1_3", "child": "PathRecording_Supplement_matOracle", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_1_3", "child": "PathRecording_fourier", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_4_1", "child": "PathRecording_Supplement_CGPair", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_4_1", "child": "PathRecording_Supplement_matOracle", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_Supplement_matOracle", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_Supplement_pathOracleT", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_fourier", "via": ["solution", "statement"]}
+{"parent": "PathRecording.Supplement.theorem_5_8", "child": "PathRecording_pathOracle", "via": ["solution", "statement"]}
 {"parent": "PathRecording.Supplement.theorem_5_9", "child": "PathRecording_Supplement_IsIrrepAlg", "via": ["solution", "statement"]}
 {"parent": "PathRecording.Supplement.theorem_7_7", "child": "PRUPermLayer_dnpSub", "via": ["statement"]}
 {"parent": "PathRecording.Supplement.theorem_7_7", "child": "PRUPermLayer_projMat", "via": ["statement"]}
@@ -25269,7 +25269,7 @@
 {"parent": "PathRecording.omega_reweightPlus", "child": "PathRecording_reweight", "via": ["solution", "statement"]}
 {"parent": "PathRecording.reweight_identities", "child": "PathRecording_reweight", "via": ["solution", "statement"]}
 {"parent": "PathRecording.theorem_3_11", "child": "PathRecording_SchurWeylData", "via": ["statement"]}
-{"parent": "PathRecording.theorem_5_3", "child": "PathRecording_adversary", "via": ["statement"]}
+{"parent": "PathRecording.theorem_5_3", "child": "PathRecording_adversary", "via": ["solution", "statement"]}
 {"parent": "PathRecording_Gamma", "child": "PathRecording_omega", "via": ["statement"]}
 {"parent": "PathRecording_SchurWeylData", "child": "PathRecording_tensorPow", "via": ["statement"]}
 {"parent": "PathRecording_SchurWeylData", "child": "SymTensorNet_IrrepCatalogue", "via": ["statement"]}
@@ -33449,9 +33449,9 @@
 {"parent": "PersuadeFly.azuma_step", "child": "PersuadeFly_IsSignalingAlgorithm", "via": ["statement"]}
 {"parent": "PersuadeFly.azuma_step", "child": "PersuadeFly_pathEventProb", "via": ["statement"]}
 {"parent": "PersuadeFly.azuma_step", "child": "PersuadeFly_value", "via": ["statement"]}
-{"parent": "PersuadeFly.lemma_1", "child": "PersuadeFly_empiricalDist", "via": ["statement"]}
-{"parent": "PersuadeFly.lemma_1", "child": "PersuadeFly_iidEventProb", "via": ["statement"]}
-{"parent": "PersuadeFly.lemma_1", "child": "PersuadeFly_l1Dist", "via": ["statement"]}
+{"parent": "PersuadeFly.lemma_1", "child": "PersuadeFly_empiricalDist", "via": ["solution", "statement"]}
+{"parent": "PersuadeFly.lemma_1", "child": "PersuadeFly_iidEventProb", "via": ["solution", "statement"]}
+{"parent": "PersuadeFly.lemma_1", "child": "PersuadeFly_l1Dist", "via": ["solution", "statement"]}
 {"parent": "PersuadeFly.lemma_2", "child": "PersuadeFly_IsRai", "via": ["statement"]}
 {"parent": "PersuadeFly.lemma_2", "child": "PersuadeFly_gap", "via": ["statement"]}
 {"parent": "PersuadeFly.lemma_2", "child": "PersuadeFly_historyAt", "via": ["statement"]}
@@ -69561,27 +69561,27 @@
 {"parent": "PretorsionImageClosed_Subcategories_Trace", "child": "PretorsionImageClosed_Subcategories_Basic", "via": ["statement"]}
 {"parent": "PretorsionImageClosed_Subcategories_Trace", "child": "PretorsionImageClosed_Subobjects_Preimage", "via": ["statement"]}
 {"parent": "PretorsionImageClosed_Subobjects_Quotients", "child": "PretorsionImageClosed_Subobjects_Preimage", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.Supplement.theorem_2", "child": "HoneycombCodes_M2", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.Supplement.theorem_2", "child": "HoneycombCodes_RMQC", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.Supplement.theorem_2", "child": "PrettyGoodCriterion_rateFunction", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.Supplement.theorem_3", "child": "HoneycombCodes_M2", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.Supplement.theorem_3", "child": "HoneycombCodes_R2MQC", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.Supplement.theorem_3", "child": "PrettyGoodCriterion_rateFunction", "via": ["statement"]}
+{"parent": "PrettyGoodCriterion.Supplement.theorem_2", "child": "HoneycombCodes_M2", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.Supplement.theorem_2", "child": "HoneycombCodes_RMQC", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.Supplement.theorem_2", "child": "PrettyGoodCriterion_rateFunction", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.Supplement.theorem_3", "child": "HoneycombCodes_M2", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.Supplement.theorem_3", "child": "HoneycombCodes_R2MQC", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.Supplement.theorem_3", "child": "PrettyGoodCriterion_rateFunction", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion.Supplement.theorem_4", "child": "HoneycombCodes_M2", "via": ["statement"]}
 {"parent": "PrettyGoodCriterion.Supplement.theorem_4", "child": "PrettyGoodCriterion_Supplement_ldpcRateFunction", "via": ["statement"]}
 {"parent": "PrettyGoodCriterion.Supplement.theorem_4", "child": "PrettyGoodCriterion_Supplement_oneCheckPSC", "via": ["statement"]}
 {"parent": "PrettyGoodCriterion.Supplement.theorem_4", "child": "PrettyGoodCriterion_Supplement_shangguanYang3", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_codePGM", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_pgmError", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_rateFunction", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.corollary_18", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.lemma_10", "child": "PrettyGoodCriterion_pgmError", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.lemma_10", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.lemma_10", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.lemma_11", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.lemma_11", "child": "PrettyGoodCriterion_pgmError", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.lemma_11", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_codePGM", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.corollary_18", "child": "PrettyGoodCriterion_rateFunction", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.corollary_18", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.lemma_10", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.lemma_10", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.lemma_10", "child": "WildeQIT_EntBreaking_IsQuantumChannel", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.lemma_11", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.lemma_11", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.lemma_11", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion.lemma_31", "child": "WildeQIT_traceNorm", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion.lemma_8", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion.lemma_8", "child": "PrettyGoodCriterion_pushState", "via": ["solution", "statement"]}
@@ -69590,20 +69590,20 @@
 {"parent": "PrettyGoodCriterion.lemma_9", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion.lemma_9", "child": "PrettyGoodCriterion_pushState", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion.lemma_9", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
-{"parent": "PrettyGoodCriterion.theorem_17", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_17", "child": "PrettyGoodCriterion_codePGM", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_17", "child": "PrettyGoodCriterion_pgmError", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_17", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_holevoUniform", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_pgmError", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_rateFunction", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_codePGM", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_holevoUniform", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_rateFunction", "via": ["statement"]}
-{"parent": "PrettyGoodCriterion.theorem_7", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "PrettyGoodCriterion.theorem_17", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_17", "child": "PrettyGoodCriterion_codePGM", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_17", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_17", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_holevoUniform", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_pgmError", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "PrettyGoodCriterion_rateFunction", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_1_pretty_good_criterion", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_OutputSymmetric", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_codePGM", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_holevoUniform", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_7", "child": "PrettyGoodCriterion_rateFunction", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodCriterion.theorem_7", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodCriterion_Supplement_ldpcRateFunction", "child": "BeatingGV42_MinDistAtLeast", "via": ["statement"]}
 {"parent": "PrettyGoodCriterion_Supplement_oneCheckPSC", "child": "HoneycombCodes_H2", "via": ["statement"]}
 {"parent": "PrettyGoodCriterion_codePGM", "child": "HolevoCQ_wordState", "via": ["statement"]}
@@ -69615,55 +69615,55 @@
 {"parent": "PrettyGoodShadow.Supplement.theorem_1_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.Supplement.theorem_1_1", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.Supplement.theorem_1_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.copy_accounting", "child": "PrettyGoodShadow_failureProb", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.copy_accounting", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.copy_accounting", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_Splus", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_Splus", "child": "PrettyGoodShadow_measureLast", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.copy_accounting", "child": "PrettyGoodShadow_failureProb", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.copy_accounting", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.copy_accounting", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.data_processing_Splus", "child": "PrettyGoodShadow_Delta", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.data_processing_Splus", "child": "PrettyGoodShadow_measureLast", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.data_processing_Splus", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_Splus", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_label", "child": "DimFreeShadow_recoveryEffect", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_label", "child": "PrettyGoodShadow_labelRelEntropy", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_label", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.data_processing_label", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.definition_3_1_validity", "child": "PrettyGoodShadow_pgmEffect", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.definition_3_1_validity", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.data_processing_Splus", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.data_processing_label", "child": "DimFreeShadow_recoveryEffect", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.data_processing_label", "child": "PrettyGoodShadow_labelRelEntropy", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.data_processing_label", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.data_processing_label", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.definition_3_1_validity", "child": "PrettyGoodShadow_pgmEffect", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.definition_3_1_validity", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.eq_11_derivative_log", "child": "PrettyGoodShadow_divS", "via": ["solution", "statement"]}
-{"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "PrettyGoodShadow_Delta", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.eq_25_entropy_gap", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.eq_26_laplace", "child": "PrettyGoodShadow_laplaceRisk", "via": ["solution", "statement"]}
-{"parent": "PrettyGoodShadow.eq_29_30_boosting", "child": "PrettyGoodShadow_failureProb", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.eq_29_30_boosting", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_3_2", "child": "PrettyGoodShadow_divS", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.eq_29_30_boosting", "child": "PrettyGoodShadow_failureProb", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.eq_29_30_boosting", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_3_2", "child": "PrettyGoodShadow_divS", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.lemma_3_2", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_3_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_10", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.lemma_3_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_10", "child": "PrettyGoodShadow_Delta", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_10", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_10", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_10", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_13", "child": "PrettyGoodShadow_coinEntropy", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_3", "child": "PrettyGoodShadow_alg1Law", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_3", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_3_normalized", "child": "PrettyGoodShadow_alg1Law", "via": ["statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_3_normalized", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_3_normalized", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_7", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_7", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_7", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_8", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_8", "child": "PrettyGoodShadow_pgmEffect", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_3_normalized", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_7", "child": "PrettyGoodShadow_Delta", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_7", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_7", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_8", "child": "PrettyGoodShadow_Delta", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_8", "child": "PrettyGoodShadow_pgmEffect", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow.lemma_4_8", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_8", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_9", "child": "PrettyGoodShadow_Delta", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_9", "child": "PrettyGoodShadow_labelRelEntropy", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_9", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.lemma_4_9", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.median_bound", "child": "PrettyGoodShadow_failureProb", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.median_bound", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.theorem_4_2", "child": "PrettyGoodShadow_failureProb", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.theorem_4_2", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "PrettyGoodShadow.theorem_4_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_8", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_9", "child": "PrettyGoodShadow_Delta", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_9", "child": "PrettyGoodShadow_labelRelEntropy", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_9", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.lemma_4_9", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.median_bound", "child": "PrettyGoodShadow_failureProb", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.median_bound", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.theorem_4_2", "child": "PrettyGoodShadow_failureProb", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.theorem_4_2", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "PrettyGoodShadow.theorem_4_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "PrettyGoodShadow_Delta", "child": "DimFreeShadow_recoveryEffect", "via": ["statement"]}
 {"parent": "PrettyGoodShadow_Delta", "child": "PrettyGoodShadow_obs", "via": ["statement"]}
 {"parent": "PrettyGoodShadow_Delta", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
@@ -79501,8 +79501,8 @@
 {"parent": "PrivPACLower.ICP.lemma_21", "child": "PrivateUniformGen_Characterization_Privacy", "via": ["statement"]}
 {"parent": "PrivPACLower.ICP.lemma_22", "child": "PrivPACLower_ICP_Exponential", "via": ["statement"]}
 {"parent": "PrivPACLower.ICP.lemma_22", "child": "PrivateUniformGen_Characterization_Privacy", "via": ["statement"]}
-{"parent": "PrivPACLower.ICP.lemma_28", "child": "PrivPACLower_ICP_Learning", "via": ["statement"]}
-{"parent": "PrivPACLower.ICP.lemma_28", "child": "PrivateUniformGen_Characterization_Privacy", "via": ["statement"]}
+{"parent": "PrivPACLower.ICP.lemma_28", "child": "PrivPACLower_ICP_Learning", "via": ["solution", "statement"]}
+{"parent": "PrivPACLower.ICP.lemma_28", "child": "PrivateUniformGen_Characterization_Privacy", "via": ["solution", "statement"]}
 {"parent": "PrivPACLower.ICP.lemma_29", "child": "PrivPACLower_ICP_Reductions", "via": ["statement"]}
 {"parent": "PrivPACLower.ICP.lemma_29", "child": "PrivateUniformGen_Characterization_Privacy", "via": ["statement"]}
 {"parent": "PrivPACLower.ICP.lemma_3", "child": "PrivPACLower_ICP_Reductions", "via": ["solution", "statement"]}
@@ -79705,7 +79705,7 @@
 {"parent": "PrivSeqLearn_QueryComplexity_OB", "child": "PrivSeqLearn_QueryComplexity_Setting", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.claim_1", "child": "PrivacyParadox_Alloc_Model", "via": ["solution", "statement"]}
 {"parent": "PrivacyParadox.Alloc.claim_2", "child": "PrivacyParadox_Alloc_Model", "via": ["solution", "statement"]}
-{"parent": "PrivacyParadox.Alloc.claim_3", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
+{"parent": "PrivacyParadox.Alloc.claim_3", "child": "PrivacyParadox_Alloc_Model", "via": ["solution", "statement"]}
 {"parent": "PrivacyParadox.Alloc.claim_4", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.corollary_1", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
 {"parent": "PrivacyParadox.Alloc.corollary_2", "child": "PrivacyParadox_Alloc_Model", "via": ["statement"]}
@@ -83142,7 +83142,7 @@
 {"parent": "ProRataUC.Sustain.eq_11", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.lemma_1", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
 {"parent": "ProRataUC.Sustain.lemma_6", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
-{"parent": "ProRataUC.Sustain.lemma_7", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
+{"parent": "ProRataUC.Sustain.lemma_7", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC.Sustain.theorem_1", "child": "ProRataUC_Sustain_Setting", "via": ["solution", "statement"]}
 {"parent": "ProRataUC_Sustain_Supplement_CoalitionValue", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
 {"parent": "ProRataUC_Sustain_Supplement_Core", "child": "ProRataUC_Sustain_Setting", "via": ["statement"]}
@@ -93570,7 +93570,7 @@
 {"parent": "QAlgorithms.Papers.GAW19.probOracle_to_phaseOracle", "child": "QAlgorithms_Defs_PhaseOracles", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.GSLW19.polyEigenvalueTransform_arbitraryParity", "child": "QAlgorithms_Defs_CircuitResources", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.GSLW19.robustBlockHamiltonianSimulation", "child": "QAlgorithms_Defs_CircuitResources", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.GuptaHeODonnell25.certify_single_qubit_measurements", "child": "QAlgorithms_Defs_SingleQubitCert", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.GuptaHeODonnell25.certify_single_qubit_measurements", "child": "QAlgorithms_Defs_SingleQubitCert", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Haah19.qsp_product_decomposition", "child": "QAlgorithms_Defs_LaurentQSP", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Hanneke16.sampleComplexity_theta", "child": "QAlgorithms_Defs_PACSampleComplexity", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.IQAE21.iqae_clopperPearson_correct", "child": "QAlgorithms_Defs_IQAE", "via": ["statement"]}
@@ -99894,7 +99894,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.cyclic_pure_state_exponent", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.diagonal_convexity", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.diagonal_second_derivative", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P56.finite_block_preprocessing", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P56.finite_block_preprocessing", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.four_use_moment_certificate", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.hybrid_derivative", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.hybrid_entropy_formula", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
@@ -99906,7 +99906,7 @@
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.product_lower_bound", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.renyi_order_one_continuity", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.repetition_benchmarks", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
-{"parent": "QAlgorithms.Papers.Independent.Information100.P56.repetition_is_pair", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["statement"]}
+{"parent": "QAlgorithms.Papers.Independent.Information100.P56.repetition_is_pair", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.tensor_fourier_formula", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.translation_invariance", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}
 {"parent": "QAlgorithms.Papers.Independent.Information100.P56.two_use_noise_representation", "child": "QAlgorithms_Papers_Independent_Information100_P56", "via": ["solution", "statement"]}

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e0.Thm_GlobalTheory_PoinBase_poincare_curvBound
 -- name    : GlobalTheory.PoinBase.poincare_curvBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:38:57.552683+00:00
 -- url     : https://prove2.me/theorems/c5e05944-2e6d-509a-b64d-c1c90e6fd928

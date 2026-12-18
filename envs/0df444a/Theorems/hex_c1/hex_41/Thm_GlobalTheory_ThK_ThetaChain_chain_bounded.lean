@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_41.Thm_GlobalTheory_ThK_ThetaChain_chain_bounded
 -- name    : GlobalTheory.ThK.ThetaChain.chain_bounded
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:50:06.799029+00:00
 -- url     : https://prove2.me/theorems/c14118bb-694c-5101-aa4b-bb6b304b6364

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_c0.Thm_GlobalTheory_CovTop_DefLow_lowDef
 -- name    : GlobalTheory.CovTop.DefLow.lowDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:46:51.689528+00:00
 -- url     : https://prove2.me/theorems/94c05998-66d2-525b-a6eb-871c2a5e5681

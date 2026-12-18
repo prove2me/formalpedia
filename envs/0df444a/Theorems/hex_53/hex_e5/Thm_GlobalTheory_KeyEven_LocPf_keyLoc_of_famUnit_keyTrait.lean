@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_e5.Thm_GlobalTheory_KeyEven_LocPf_keyLoc_of_famUnit_keyTrait
 -- name    : GlobalTheory.KeyEven.LocPf.keyLoc_of_famUnit_keyTrait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:36.857484+00:00
 -- url     : https://prove2.me/theorems/53e5a5c7-a3a0-593d-a950-c6cb49abae19

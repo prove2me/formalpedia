@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_02.Thm_GlobalTheory_T_exists_weilRep_squarePair_characters_alpha_quotient
 -- name    : GlobalTheory.T.exists_weilRep_squarePair_characters_alpha_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:42:28.380653+00:00
 -- url     : https://prove2.me/theorems/80026166-4573-59f8-9b23-3d75d06d1213

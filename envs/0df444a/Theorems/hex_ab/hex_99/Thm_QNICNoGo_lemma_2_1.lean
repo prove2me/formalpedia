@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_99.Thm_QNICNoGo_lemma_2_1
 -- name    : QNICNoGo.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:43:19.9275+00:00
 -- url     : https://prove2.me/theorems/ab993db9-85cd-5df7-ac8d-1bc10622d326

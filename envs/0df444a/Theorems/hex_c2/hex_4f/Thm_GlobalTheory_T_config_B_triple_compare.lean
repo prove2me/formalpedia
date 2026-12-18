@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4f.Thm_GlobalTheory_T_config_B_triple_compare
 -- name    : GlobalTheory.T.config_B_triple_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:50.253045+00:00
 -- url     : https://prove2.me/theorems/c24fe209-f929-5be8-869c-d8ebe524ba92

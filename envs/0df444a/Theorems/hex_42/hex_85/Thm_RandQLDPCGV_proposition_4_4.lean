@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_85.Thm_RandQLDPCGV_proposition_4_4
 -- name    : RandQLDPCGV.proposition_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:07.133675+00:00
 -- url     : https://prove2.me/theorems/4285aa88-f863-51bd-b48c-34a2d098ace0

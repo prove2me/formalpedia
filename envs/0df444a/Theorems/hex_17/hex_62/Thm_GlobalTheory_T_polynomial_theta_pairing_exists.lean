@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_62.Thm_GlobalTheory_T_polynomial_theta_pairing_exists
 -- name    : GlobalTheory.T.polynomial_theta_pairing_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:27:50.655489+00:00
 -- url     : https://prove2.me/theorems/17625dc4-e6b5-5a18-a8bf-2ae871c24239

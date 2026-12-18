@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_de.Thm_IntersubjGPT_observation_ii_discrimination
 -- name    : IntersubjGPT.observation_ii_discrimination
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:27.05978+00:00
 -- url     : https://prove2.me/theorems/a6ded678-ec57-5248-8e80-c30aa7aa0437

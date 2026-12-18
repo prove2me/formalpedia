@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_05.Thm_GlobalTheory_ThKWeil_weilConv
 -- name    : GlobalTheory.ThKWeil.weilConv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:17:43.755957+00:00
 -- url     : https://prove2.me/theorems/8e05c228-a86d-55c9-9457-03d394ade4b7

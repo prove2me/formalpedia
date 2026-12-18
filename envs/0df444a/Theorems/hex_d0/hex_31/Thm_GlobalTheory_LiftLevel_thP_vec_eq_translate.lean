@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_31.Thm_GlobalTheory_LiftLevel_thP_vec_eq_translate
 -- name    : GlobalTheory.LiftLevel.thP_vec_eq_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:54:49.157049+00:00
 -- url     : https://prove2.me/theorems/d0310650-7b93-5d5c-b3b8-2d34d35568f9

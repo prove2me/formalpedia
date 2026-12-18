@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_ef.Thm_PositivityTheory_Rg_BcB_F_FX_satCompAt
 -- name    : PositivityTheory.Rg.BcB.F.FX.satCompAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:00.713109+00:00
 -- url     : https://prove2.me/theorems/0befdc23-3ea4-5822-8caf-009443f48add

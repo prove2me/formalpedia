@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_ad.Thm_PositivityTheory_SiegelWeilCoefficients_lit
 -- name    : PositivityTheory.SiegelWeilCoefficients.lit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:59.139767+00:00
 -- url     : https://prove2.me/theorems/05ad0b22-9091-5314-ac59-dfba5b118d54

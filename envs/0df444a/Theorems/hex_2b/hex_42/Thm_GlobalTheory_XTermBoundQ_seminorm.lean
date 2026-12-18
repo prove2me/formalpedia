@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_42.Thm_GlobalTheory_XTermBoundQ_seminorm
 -- name    : GlobalTheory.XTermBoundQ.seminorm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:40:11.25614+00:00
 -- url     : https://prove2.me/theorems/2b42bee8-0eff-5d25-a4d1-055f707c288d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_28.Thm_GlobalTheory_CompanionTheory_SplitLevel_congSub_conj
 -- name    : GlobalTheory.CompanionTheory.SplitLevel.congSub_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:44.486022+00:00
 -- url     : https://prove2.me/theorems/fc282c90-530a-51c4-b1a3-e3717855cfd3

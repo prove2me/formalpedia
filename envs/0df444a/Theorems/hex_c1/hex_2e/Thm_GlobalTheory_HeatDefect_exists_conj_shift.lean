@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2e.Thm_GlobalTheory_HeatDefect_exists_conj_shift
 -- name    : GlobalTheory.HeatDefect.exists_conj_shift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:04:03.929033+00:00
 -- url     : https://prove2.me/theorems/c12ecc92-58c4-53f3-9643-7d80cd0b024a

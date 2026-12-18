@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_d5.Thm_GlobalTheory_T_nonvanishing_from_true_pack
 -- name    : GlobalTheory.T.nonvanishing_from_true_pack
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:46:04.939655+00:00
 -- url     : https://prove2.me/theorems/d8d5d509-3427-513c-8008-9b74e45f3969

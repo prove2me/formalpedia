@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_11.Thm_MixedTomoReduction_proposition_5_3
 -- name    : MixedTomoReduction.proposition_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:40:16.589374+00:00
 -- url     : https://prove2.me/theorems/e4110964-ff63-57c0-807a-924d8ee319ab

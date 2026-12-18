@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_26.Thm_GlobalTheory_ThickBerg_thick_bound
 -- name    : GlobalTheory.ThickBerg.thick_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:56:01.058088+00:00
 -- url     : https://prove2.me/theorems/6d268964-bb7b-530d-90f4-e47e9453e530

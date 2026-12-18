@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_02.Thm_GlobalTheory_Mum_exists_near_galois_quotient
 -- name    : GlobalTheory.Mum.exists_near_galois_quotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:29:11.582501+00:00
 -- url     : https://prove2.me/theorems/4402fa8e-b3fb-585d-9934-4bcd6536d51b

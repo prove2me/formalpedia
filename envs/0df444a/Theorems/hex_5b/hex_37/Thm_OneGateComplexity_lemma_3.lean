@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_37.Thm_OneGateComplexity_lemma_3
 -- name    : OneGateComplexity.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:22.79904+00:00
 -- url     : https://prove2.me/theorems/5b37670f-bfc4-5d10-abf5-d03285aa06fb

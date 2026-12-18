@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_01.Thm_GlobalTheory_T_exists_lineBundle_lift_of_mumfordBundle_lift_sqZero
 -- name    : GlobalTheory.T.exists_lineBundle_lift_of_mumfordBundle_lift_sqZero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:47.467576+00:00
 -- url     : https://prove2.me/theorems/5701f696-55b7-5362-8067-c20cb006b3d0

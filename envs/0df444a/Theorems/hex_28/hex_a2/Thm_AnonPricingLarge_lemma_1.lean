@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_a2.Thm_AnonPricingLarge_lemma_1
 -- name    : AnonPricingLarge.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:59:08.114308+00:00
 -- url     : https://prove2.me/theorems/28a20836-7c6f-5cf8-a599-1276530bee0b

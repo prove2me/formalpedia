@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_e2.Thm_GlobalTheory_T_mumfordMultiplier_thickening_chart_sections
 -- name    : GlobalTheory.T.mumfordMultiplier_thickening_chart_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:09.871578+00:00
 -- url     : https://prove2.me/theorems/e6e28ca5-70d6-5605-9abe-9cbc6ec9cd9d

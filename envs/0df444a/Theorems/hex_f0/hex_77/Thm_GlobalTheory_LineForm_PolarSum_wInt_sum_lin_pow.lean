@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_77.Thm_GlobalTheory_LineForm_PolarSum_wInt_sum_lin_pow
 -- name    : GlobalTheory.LineForm.PolarSum.wInt_sum_lin_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:08.553469+00:00
 -- url     : https://prove2.me/theorems/f077a0d2-b35e-5ebf-89db-be6360f9b48d

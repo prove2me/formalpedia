@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_b7.Thm_GlobalTheory_T_centreEigen_thetaFunction_finite_sum_fockPolynomials
 -- name    : GlobalTheory.T.centreEigen_thetaFunction_finite_sum_fockPolynomials
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:32:36.733214+00:00
 -- url     : https://prove2.me/theorems/b5b7e750-03f4-57ee-9272-6d3e887d9ca8

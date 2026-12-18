@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_67.Thm_GlobalTheory_RingChain_RingMap_tr_mem_H
 -- name    : GlobalTheory.RingChain.RingMap.tr_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:05:32.152792+00:00
 -- url     : https://prove2.me/theorems/e3674110-9849-5311-a376-266ce5beaeaf

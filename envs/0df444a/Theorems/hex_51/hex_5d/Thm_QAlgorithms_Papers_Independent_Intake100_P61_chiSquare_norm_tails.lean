@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5d.Thm_QAlgorithms_Papers_Independent_Intake100_P61_chiSquare_norm_tails
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.chiSquare_norm_tails
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:08:08.967991+00:00
 -- url     : https://prove2.me/theorems/515dd149-c649-4b7e-9f17-e60a37c52275

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_97.Thm_GlobalTheory_T_witt_frame_polynomial_data_dual
 -- name    : GlobalTheory.T.witt_frame_polynomial_data_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:20:15.574965+00:00
 -- url     : https://prove2.me/theorems/df9713e5-95da-5179-b920-c96a48f7e889

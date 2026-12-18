@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_18.Thm_GlobalTheory_T_exists_bottom_triple_period_const_dual
 -- name    : GlobalTheory.T.exists_bottom_triple_period_const_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:27.459772+00:00
 -- url     : https://prove2.me/theorems/6118bb9c-4ebc-55b1-a906-3c0b06c1c1ae

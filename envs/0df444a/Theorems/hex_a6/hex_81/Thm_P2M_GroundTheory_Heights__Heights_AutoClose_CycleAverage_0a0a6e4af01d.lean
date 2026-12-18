@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_81.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_CycleAverage_0a0a6e4af01d
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_CycleAverage_0a0a6e4af01d
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:34:15.2482+00:00
 -- url     : https://prove2.me/theorems/a68184bc-782c-57b7-84e3-e3502e671b08

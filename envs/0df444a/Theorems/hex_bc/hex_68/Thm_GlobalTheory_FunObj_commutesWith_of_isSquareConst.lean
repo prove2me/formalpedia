@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_68.Thm_GlobalTheory_FunObj_commutesWith_of_isSquareConst
 -- name    : GlobalTheory.FunObj.commutesWith_of_isSquareConst
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:49:13.865856+00:00
 -- url     : https://prove2.me/theorems/bc68b507-686b-58f0-be7b-c0fe2885112b

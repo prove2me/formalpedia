@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_df.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_finite_general_perfect
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.finite_general_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:44:59.117087+00:00
 -- url     : https://prove2.me/theorems/f4df923c-2d54-4666-8a1a-5167e15d1016

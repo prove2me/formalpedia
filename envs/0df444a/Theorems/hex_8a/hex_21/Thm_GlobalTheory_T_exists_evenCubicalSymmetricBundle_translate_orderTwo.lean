@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_21.Thm_GlobalTheory_T_exists_evenCubicalSymmetricBundle_translate_orderTwo
 -- name    : GlobalTheory.T.exists_evenCubicalSymmetricBundle_translate_orderTwo
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:12.468241+00:00
 -- url     : https://prove2.me/theorems/8a21b75a-62da-5e57-85e2-d92ebe0accb9

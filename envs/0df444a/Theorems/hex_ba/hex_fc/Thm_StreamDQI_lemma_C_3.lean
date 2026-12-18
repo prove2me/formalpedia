@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_fc.Thm_StreamDQI_lemma_C_3
 -- name    : StreamDQI.lemma_C_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:06.936623+00:00
 -- url     : https://prove2.me/theorems/bafc86c9-a46c-5ba8-b797-dcc9ff01307e

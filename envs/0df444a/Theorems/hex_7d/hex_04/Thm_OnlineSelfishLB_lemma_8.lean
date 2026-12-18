@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_04.Thm_OnlineSelfishLB_lemma_8
 -- name    : OnlineSelfishLB.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:46:13.629908+00:00
 -- url     : https://prove2.me/theorems/7d049739-b842-5c17-83b3-cafce0aff1f3

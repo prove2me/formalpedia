@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_76.Thm_GlobalTheory_Vert_Model_fnFld_closure_eq_top
 -- name    : GlobalTheory.Vert.Model.fnFld_closure_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:26:20.056133+00:00
 -- url     : https://prove2.me/theorems/a776be0d-bcdd-53d5-a9e5-56eceb7710a9

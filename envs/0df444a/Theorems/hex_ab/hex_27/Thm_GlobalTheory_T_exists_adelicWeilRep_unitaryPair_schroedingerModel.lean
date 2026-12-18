@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_27.Thm_GlobalTheory_T_exists_adelicWeilRep_unitaryPair_schroedingerModel
 -- name    : GlobalTheory.T.exists_adelicWeilRep_unitaryPair_schroedingerModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:58:23.189559+00:00
 -- url     : https://prove2.me/theorems/ab2733ac-85a5-5191-b960-c113a34fc8e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_93.Thm_GlobalTheory_T_eisenstein_theta_pairing_stabilizer
 -- name    : GlobalTheory.T.eisenstein_theta_pairing_stabilizer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:42.707605+00:00
 -- url     : https://prove2.me/theorems/bd93ae0a-84b7-5163-bd6f-3fec2081c5de

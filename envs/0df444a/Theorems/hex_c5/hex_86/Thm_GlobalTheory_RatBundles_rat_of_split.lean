@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_86.Thm_GlobalTheory_RatBundles_rat_of_split
 -- name    : GlobalTheory.RatBundles.rat_of_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:39:57.530417+00:00
 -- url     : https://prove2.me/theorems/c5867511-f145-565d-8f05-d9f301bd23ac

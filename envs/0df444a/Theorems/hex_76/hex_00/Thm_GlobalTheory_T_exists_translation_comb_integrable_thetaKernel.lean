@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_00.Thm_GlobalTheory_T_exists_translation_comb_integrable_thetaKernel
 -- name    : GlobalTheory.T.exists_translation_comb_integrable_thetaKernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:57:50.417478+00:00
 -- url     : https://prove2.me/theorems/76009923-ae10-5ef9-9dd7-5e62710a2d49

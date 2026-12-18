@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_55.Thm_SubmodGAPRandOrder_lemma_A_1
 -- name    : SubmodGAPRandOrder.lemma_A_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:58:59.432167+00:00
 -- url     : https://prove2.me/theorems/4855dfe1-e58c-5bfd-a82f-e713c5445333

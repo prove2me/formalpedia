@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_eb.Thm_Prove2MeZeroSector_question_false
 -- name    : Prove2MeZeroSector.question_false
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T04:50:06.29293+00:00
 -- url     : https://prove2.me/theorems/73ebe7b2-f1be-55b9-af22-0b971bf78f54

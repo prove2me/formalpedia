@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_11.Thm_ShortPathDequant_proposition_C_2
 -- name    : ShortPathDequant.proposition_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:22:18.881572+00:00
 -- url     : https://prove2.me/theorems/1f1162dc-b546-511d-9807-b4e776073e16

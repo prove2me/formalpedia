@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_fc.Thm_GlobalTheory_T_adapted_plane_pair_local_factor
 -- name    : GlobalTheory.T.adapted_plane_pair_local_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:52:31.852841+00:00
 -- url     : https://prove2.me/theorems/20fce16e-cdb0-5a30-bad2-9d7ecae10dac

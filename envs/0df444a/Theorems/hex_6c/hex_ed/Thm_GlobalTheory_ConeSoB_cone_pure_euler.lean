@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ed.Thm_GlobalTheory_ConeSoB_cone_pure_euler
 -- name    : GlobalTheory.ConeSoB.cone_pure_euler
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:49.284483+00:00
 -- url     : https://prove2.me/theorems/6ced8573-a67a-5710-8d0b-c4a04a2bb84c

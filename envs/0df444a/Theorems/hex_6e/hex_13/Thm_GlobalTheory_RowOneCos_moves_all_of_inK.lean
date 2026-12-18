@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_13.Thm_GlobalTheory_RowOneCos_moves_all_of_inK
 -- name    : GlobalTheory.RowOneCos.moves_all_of_inK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:39.6735+00:00
 -- url     : https://prove2.me/theorems/6e132b0f-c35c-553d-800b-736c8221fc81

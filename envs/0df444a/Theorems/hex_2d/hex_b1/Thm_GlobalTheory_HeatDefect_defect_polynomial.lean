@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_b1.Thm_GlobalTheory_HeatDefect_defect_polynomial
 -- name    : GlobalTheory.HeatDefect.defect_polynomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:45.410996+00:00
 -- url     : https://prove2.me/theorems/2db196ca-53d8-5cf3-96c6-9fe12d0fb981

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_2a.Thm_GlobalTheory_Mum_OLinRosati_main
 -- name    : GlobalTheory.Mum.OLinRosati.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:17.739228+00:00
 -- url     : https://prove2.me/theorems/782ab9c5-2bd5-5d19-ad5e-2c5caf69670f

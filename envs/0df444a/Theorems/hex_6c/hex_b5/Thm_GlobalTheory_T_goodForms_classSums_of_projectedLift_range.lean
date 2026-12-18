@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b5.Thm_GlobalTheory_T_goodForms_classSums_of_projectedLift_range
 -- name    : GlobalTheory.T.goodForms_classSums_of_projectedLift_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:08:27.179118+00:00
 -- url     : https://prove2.me/theorems/6cb5e2c6-5997-539d-a948-8b5a796f8b02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_d7.Thm_GlobalTheory_GeomCore_core
 -- name    : GlobalTheory.GeomCore.core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:26:20.086025+00:00
 -- url     : https://prove2.me/theorems/add7fe9c-6323-53cc-9b06-1945903ff1fa

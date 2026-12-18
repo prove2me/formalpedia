@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_cc.Thm_GlobalTheory_T_chern_evaluation_collapse_vertical
 -- name    : GlobalTheory.T.chern_evaluation_collapse_vertical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:18:21.503602+00:00
 -- url     : https://prove2.me/theorems/51ccaf3a-6881-509f-b04a-3b0ae9153151

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_0e.Thm_QAlgorithms_Papers_Independent_Support50_P30_generalization_sample_sufficiency
 -- name    : QAlgorithms.Papers.Independent.Support50.P30.generalization_sample_sufficiency
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T21:24:15.151474+00:00
 -- url     : https://prove2.me/theorems/700e79ee-1acc-4b06-8c29-3df4cb5579d3

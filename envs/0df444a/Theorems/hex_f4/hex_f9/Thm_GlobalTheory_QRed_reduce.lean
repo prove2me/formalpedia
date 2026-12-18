@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_f9.Thm_GlobalTheory_QRed_reduce
 -- name    : GlobalTheory.QRed.reduce
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:38:50.70913+00:00
 -- url     : https://prove2.me/theorems/f4f949d8-7c01-5313-9b9c-ebe8684f6330

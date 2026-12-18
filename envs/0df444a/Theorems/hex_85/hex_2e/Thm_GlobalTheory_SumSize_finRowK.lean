@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_2e.Thm_GlobalTheory_SumSize_finRowK
 -- name    : GlobalTheory.SumSize.finRowK
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:19:18.52241+00:00
 -- url     : https://prove2.me/theorems/852e8f08-934c-534e-81f4-073b55272ddf

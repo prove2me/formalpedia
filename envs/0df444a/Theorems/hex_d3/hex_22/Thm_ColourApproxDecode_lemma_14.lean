@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_22.Thm_ColourApproxDecode_lemma_14
 -- name    : ColourApproxDecode.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:52.094873+00:00
 -- url     : https://prove2.me/theorems/d3228420-4253-505b-bd6b-47ca7c4c340d

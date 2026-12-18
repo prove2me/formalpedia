@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_8c.Thm_GlobalTheory_AV_AbVar_tmap_injective_card_coker_of_isIsogeny
 -- name    : GlobalTheory.AV.AbVar.tmap_injective_card_coker_of_isIsogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:37:31.122748+00:00
 -- url     : https://prove2.me/theorems/1e8c8a64-e4c2-5512-9cfe-93c2c10e478c

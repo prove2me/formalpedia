@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_e1.Thm_GlobalTheory_T_card_lPowerTorsion_kernel_eq_lPart_isogenyDegree
 -- name    : GlobalTheory.T.card_lPowerTorsion_kernel_eq_lPart_isogenyDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:14.213994+00:00
 -- url     : https://prove2.me/theorems/68e10369-7f6e-51b3-b3fd-3f6c1c8b6586

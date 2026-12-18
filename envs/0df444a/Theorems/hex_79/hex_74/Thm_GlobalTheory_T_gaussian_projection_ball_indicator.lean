@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_74.Thm_GlobalTheory_T_gaussian_projection_ball_indicator
 -- name    : GlobalTheory.T.gaussian_projection_ball_indicator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:11:03.720181+00:00
 -- url     : https://prove2.me/theorems/7974227f-23a3-5b54-8db8-f733f7f116a7

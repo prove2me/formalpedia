@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_81.Thm_GlobalTheory_UPel_HT_GTateGlue_sys_left
 -- name    : GlobalTheory.UPel.HT.GTateGlue.sys_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:15:39.778156+00:00
 -- url     : https://prove2.me/theorems/f781eb73-f0f7-5909-b90f-5591ea093b0f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_e1.Thm_GlobalTheory_TupExt_isFam_ext
 -- name    : GlobalTheory.TupExt.isFam_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:02:17.835833+00:00
 -- url     : https://prove2.me/theorems/c4e172a2-ef17-55ea-abe2-b31c017dc8de

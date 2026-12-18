@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_45.Thm_GlobalTheory_ThKEvKernel_kernel_basic
 -- name    : GlobalTheory.ThKEvKernel.kernel_basic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:12:43.121587+00:00
 -- url     : https://prove2.me/theorems/39455072-d8c9-56b6-b0cd-d93c22203588

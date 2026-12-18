@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_41.Thm_GlobalTheory_T_semiabelian_iso_of_extension_iso
 -- name    : GlobalTheory.T.semiabelian_iso_of_extension_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:29:22.729097+00:00
 -- url     : https://prove2.me/theorems/2c41fa4a-dcf2-5508-94af-4dccad5b867e

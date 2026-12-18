@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f1.Thm_SheetDecomposition_volEq_of
 -- name    : SheetDecomposition.volEq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:59.580951+00:00
 -- url     : https://prove2.me/theorems/2af157da-b859-5317-8763-b24ae615dedd

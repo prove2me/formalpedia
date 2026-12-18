@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_28.Thm_GlobalTheory_T_ample_line_bundle_weight_gap
 -- name    : GlobalTheory.T.ample_line_bundle_weight_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:08.749356+00:00
 -- url     : https://prove2.me/theorems/74286999-a5ac-5aca-bf21-b1868c6ac741

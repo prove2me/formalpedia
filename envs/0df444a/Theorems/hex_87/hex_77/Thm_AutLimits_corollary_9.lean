@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_77.Thm_AutLimits_corollary_9
 -- name    : AutLimits.corollary_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:48:02.238481+00:00
 -- url     : https://prove2.me/theorems/8777d3d8-b273-51ba-a43a-1e59509adff6

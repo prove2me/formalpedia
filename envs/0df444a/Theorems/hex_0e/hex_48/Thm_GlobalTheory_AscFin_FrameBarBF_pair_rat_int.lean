@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_48.Thm_GlobalTheory_AscFin_FrameBarBF_pair_rat_int
 -- name    : GlobalTheory.AscFin.FrameBarBF.pair_rat_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:26.661861+00:00
 -- url     : https://prove2.me/theorems/0e48c851-db23-517a-90f4-17b1374c9108

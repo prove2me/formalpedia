@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_78.Thm_QAdviceGoodCodes_corollary_5_11
 -- name    : QAdviceGoodCodes.corollary_5_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:17.639912+00:00
 -- url     : https://prove2.me/theorems/d17842e9-adf5-5e22-a3b3-d9ec83018404

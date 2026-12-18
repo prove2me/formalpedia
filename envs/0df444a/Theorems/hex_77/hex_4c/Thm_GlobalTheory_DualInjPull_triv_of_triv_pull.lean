@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_4c.Thm_GlobalTheory_DualInjPull_triv_of_triv_pull
 -- name    : GlobalTheory.DualInjPull.triv_of_triv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:21:48.33026+00:00
 -- url     : https://prove2.me/theorems/774c3bcc-070b-5932-81f0-b7a93028803a

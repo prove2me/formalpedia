@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_50.Thm_GlobalTheory_T_flag_bundle_chern_integral_pull_fourth
 -- name    : GlobalTheory.T.flag_bundle_chern_integral_pull_fourth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:04:57.912425+00:00
 -- url     : https://prove2.me/theorems/5950978f-3248-59d8-9d6d-4f410866d1e1

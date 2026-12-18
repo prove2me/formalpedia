@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_08.Thm_LindbladShallow_lemma_3_3
 -- name    : LindbladShallow.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-11T04:12:38.758783+00:00
 -- url     : https://prove2.me/theorems/88082ff8-df20-4f0f-960a-f35eeecbd9a6

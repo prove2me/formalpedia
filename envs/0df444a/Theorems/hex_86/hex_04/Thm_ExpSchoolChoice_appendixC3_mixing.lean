@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_04.Thm_ExpSchoolChoice_appendixC3_mixing
 -- name    : ExpSchoolChoice.appendixC3_mixing
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:44.324402+00:00
 -- url     : https://prove2.me/theorems/86041d5c-0c37-5b55-a2b4-ceecf02847af

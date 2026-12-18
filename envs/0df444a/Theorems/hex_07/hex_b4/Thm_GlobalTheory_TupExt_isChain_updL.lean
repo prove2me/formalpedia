@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_b4.Thm_GlobalTheory_TupExt_isChain_updL
 -- name    : GlobalTheory.TupExt.isChain_updL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-07T20:02:29.924931+00:00
 -- url     : https://prove2.me/theorems/07b4fa7e-9ee2-5a84-8532-d474a39d206d

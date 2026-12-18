@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_7c.Thm_GlobalTheory_TorsSpec_fromSpecStalk_killed
 -- name    : GlobalTheory.TorsSpec.fromSpecStalk_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:59.824305+00:00
 -- url     : https://prove2.me/theorems/6a7c2a56-212f-572c-8b56-133a62817dd4

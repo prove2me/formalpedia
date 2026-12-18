@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_f4.Thm_RightEntanglement_corollary_7
 -- name    : RightEntanglement.corollary_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:22.276046+00:00
 -- url     : https://prove2.me/theorems/d3f48178-c748-5255-9bbd-cdf915de05a3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_7a.Thm_GlobalTheory_VertBound_abs_num_le
 -- name    : GlobalTheory.VertBound.abs_num_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:18:23.636038+00:00
 -- url     : https://prove2.me/theorems/157a2841-f472-5d1b-9d0b-a80d4076c95c

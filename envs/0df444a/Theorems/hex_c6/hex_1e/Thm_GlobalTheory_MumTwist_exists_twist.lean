@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_1e.Thm_GlobalTheory_MumTwist_exists_twist
 -- name    : GlobalTheory.MumTwist.exists_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:39:13.08434+00:00
 -- url     : https://prove2.me/theorems/c61e5840-e197-584f-b8fe-1c5fc236e0b2

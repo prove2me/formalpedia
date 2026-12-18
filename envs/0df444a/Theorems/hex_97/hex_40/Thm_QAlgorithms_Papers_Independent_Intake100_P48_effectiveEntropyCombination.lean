@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_40.Thm_QAlgorithms_Papers_Independent_Intake100_P48_effectiveEntropyCombination
 -- name    : QAlgorithms.Papers.Independent.Intake100.P48.effectiveEntropyCombination
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T13:25:23.184431+00:00
 -- url     : https://prove2.me/theorems/97406f72-1ea3-4b1a-b2cb-73e678fc0bb1

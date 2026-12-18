@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_60.Thm_GlobalTheory_SpecChain_fibre_chain
 -- name    : GlobalTheory.SpecChain.fibre_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:36.547311+00:00
 -- url     : https://prove2.me/theorems/8f6066ce-bd23-550d-b317-7014c5a944c8

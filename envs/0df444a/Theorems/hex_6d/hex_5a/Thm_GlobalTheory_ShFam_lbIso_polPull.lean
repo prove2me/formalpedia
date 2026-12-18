@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_5a.Thm_GlobalTheory_ShFam_lbIso_polPull
 -- name    : GlobalTheory.ShFam.lbIso_polPull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:11:04.62292+00:00
 -- url     : https://prove2.me/theorems/6d5a276d-9add-59e2-a6b7-9071be40e23a

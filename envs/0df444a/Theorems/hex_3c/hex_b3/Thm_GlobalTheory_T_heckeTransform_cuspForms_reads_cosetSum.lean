@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_b3.Thm_GlobalTheory_T_heckeTransform_cuspForms_reads_cosetSum
 -- name    : GlobalTheory.T.heckeTransform_cuspForms_reads_cosetSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:34.644686+00:00
 -- url     : https://prove2.me/theorems/3cb33a00-6ec4-5143-b03e-d64abe93362c

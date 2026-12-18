@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_21.Thm_GlobalTheory_RegAt_exists_regulariser_at
 -- name    : GlobalTheory.RegAt.exists_regulariser_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:55:07.301492+00:00
 -- url     : https://prove2.me/theorems/4621ca80-7cb3-5a44-accc-070d0fafb7b5

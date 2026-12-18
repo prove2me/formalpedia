@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_88.Thm_GlobalTheory_T_matched_triple_witt_tower_descent
 -- name    : GlobalTheory.T.matched_triple_witt_tower_descent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:19:33.650479+00:00
 -- url     : https://prove2.me/theorems/b388ba9f-7e1f-5cc8-9981-7e51ccb168f6

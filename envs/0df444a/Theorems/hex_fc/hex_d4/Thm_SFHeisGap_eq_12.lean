@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_d4.Thm_SFHeisGap_eq_12
 -- name    : SFHeisGap.eq_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:44.188877+00:00
 -- url     : https://prove2.me/theorems/fcd45a1c-cdfa-5703-a69e-78dc5c3d871e

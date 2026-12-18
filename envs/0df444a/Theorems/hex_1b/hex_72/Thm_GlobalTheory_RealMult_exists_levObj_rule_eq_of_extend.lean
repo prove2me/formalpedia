@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_72.Thm_GlobalTheory_RealMult_exists_levObj_rule_eq_of_extend
 -- name    : GlobalTheory.RealMult.exists_levObj_rule_eq_of_extend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:18:08.853944+00:00
 -- url     : https://prove2.me/theorems/1b72ddf6-2a2c-56fb-b7e1-5e145de982d2

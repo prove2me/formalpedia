@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_14.Thm_GlobalTheory_RealProj_avg_monomial
 -- name    : GlobalTheory.RealProj.avg_monomial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:16.828264+00:00
 -- url     : https://prove2.me/theorems/aa149604-02ef-5649-b25e-e57c0789bdc7

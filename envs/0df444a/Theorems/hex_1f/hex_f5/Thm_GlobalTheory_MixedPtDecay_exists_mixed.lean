@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_f5.Thm_GlobalTheory_MixedPtDecay_exists_mixed
 -- name    : GlobalTheory.MixedPtDecay.exists_mixed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:07:04.449374+00:00
 -- url     : https://prove2.me/theorems/1ff56774-914d-56fb-80d3-9c7c90bebf78

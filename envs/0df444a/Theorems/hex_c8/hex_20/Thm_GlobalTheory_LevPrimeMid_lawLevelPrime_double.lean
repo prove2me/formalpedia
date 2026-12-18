@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_20.Thm_GlobalTheory_LevPrimeMid_lawLevelPrime_double
 -- name    : GlobalTheory.LevPrimeMid.lawLevelPrime_double
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:30:17.623727+00:00
 -- url     : https://prove2.me/theorems/c8202c8f-3f3a-54d9-9a76-d9aeecb55288

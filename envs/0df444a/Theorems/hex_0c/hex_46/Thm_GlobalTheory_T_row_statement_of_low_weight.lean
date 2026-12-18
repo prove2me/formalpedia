@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_46.Thm_GlobalTheory_T_row_statement_of_low_weight
 -- name    : GlobalTheory.T.row_statement_of_low_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:46.617839+00:00
 -- url     : https://prove2.me/theorems/0c4600f0-9000-5d2c-b720-9f9318af942b

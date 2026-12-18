@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_a4.Thm_GlobalTheory_UPoinc_exists_zhModel_proper_over_uSetup
 -- name    : GlobalTheory.UPoinc.exists_zhModel_proper_over_uSetup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:35.297284+00:00
 -- url     : https://prove2.me/theorems/71a4817e-9d9b-5903-9204-81e738a7844c

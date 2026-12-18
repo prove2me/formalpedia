@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_81.Thm_MultiunitProphetEVT_dp_ratio_gamma_one
 -- name    : MultiunitProphetEVT.dp_ratio_gamma_one
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T17:34:46.876092+00:00
 -- url     : https://prove2.me/theorems/41811b7a-adc8-5781-ac39-b30f1815c92f

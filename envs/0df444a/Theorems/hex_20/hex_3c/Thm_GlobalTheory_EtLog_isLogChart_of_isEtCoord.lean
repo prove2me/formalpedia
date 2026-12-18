@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_3c.Thm_GlobalTheory_EtLog_isLogChart_of_isEtCoord
 -- name    : GlobalTheory.EtLog.isLogChart_of_isEtCoord
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:21:22.769237+00:00
 -- url     : https://prove2.me/theorems/203cd499-2ade-584a-9a30-fede0a5c7dcb

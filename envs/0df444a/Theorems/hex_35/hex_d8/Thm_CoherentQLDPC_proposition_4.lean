@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_d8.Thm_CoherentQLDPC_proposition_4
 -- name    : CoherentQLDPC.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:22:58.019437+00:00
 -- url     : https://prove2.me/theorems/35d89988-73dd-5583-9d31-319ff46ba162

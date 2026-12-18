@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_01.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_divOfSec_cycle
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.divOfSec_cycle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:44.852889+00:00
 -- url     : https://prove2.me/theorems/f601b891-9fd2-56ef-805f-3e473633f6bb

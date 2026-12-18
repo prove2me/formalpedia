@@ -96290,17 +96290,17 @@
 {"parent": "FourierNeuralOperator.psi_fno_universal_approximation", "child": "FourierNeuralOperator_Basic", "via": ["solution", "statement"]}
 {"parent": "FourierNeuralOperator.psi_fno_universal_reduction_to_l2", "child": "FourierNeuralOperator_Basic", "via": ["statement"]}
 {"parent": "FourierNeuralOperator.single_layer_fno_approximates_fourier_projection", "child": "FourierNeuralOperator_Basic", "via": ["solution", "statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_Supplement_dirOracles", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_Supplement_matPhaseOracle", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_boolSign", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_haarO", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "BlockBochner_lamMin", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_Supplement_dirOracles", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_Supplement_matPhaseOracle", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_Supplement_symPart", "via": ["statement"]}
-{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_gd", "via": ["statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_Supplement_dirOracles", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_Supplement_matPhaseOracle", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_boolSign", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_5", "child": "FourierRankQLB_haarO", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "BlockBochner_lamMin", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_Supplement_dirOracles", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_Supplement_matPhaseOracle", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_Supplement_symPart", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.Supplement.theorem_3_9", "child": "FourierRankQLB_gd", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.Supplement.theorem_6_1", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["statement"]}
 {"parent": "FourierRankQLB.Supplement.theorem_6_1", "child": "FourierRankQLB_Supplement_IsSCSmoothQuadratic", "via": ["statement"]}
 {"parent": "FourierRankQLB.Supplement.theorem_6_1", "child": "FourierRankQLB_Supplement_dirOracles", "via": ["statement"]}
@@ -96322,10 +96322,10 @@
 {"parent": "FourierRankQLB.Supplement.theorem_7_7", "child": "FourierRankQLB_exactSuccess", "via": ["statement"]}
 {"parent": "FourierRankQLB.Supplement.theorem_7_7", "child": "FourierRankQLB_hardOracle", "via": ["statement"]}
 {"parent": "FourierRankQLB.Supplement.theorem_7_7", "child": "FourierRankQLB_rs", "via": ["statement"]}
-{"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["statement"]}
-{"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_boolSign", "via": ["statement"]}
+{"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_boolSign", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_haarO", "via": ["statement"]}
-{"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_thresholdOracle", "via": ["statement"]}
+{"parent": "FourierRankQLB.corollary_4_5", "child": "FourierRankQLB_thresholdOracle", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.eq_39", "child": "FourierRankQLB_Rs", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.eq_39", "child": "FourierRankQLB_hardBody", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.eq_39", "child": "FourierRankQLB_rs", "via": ["solution", "statement"]}
@@ -96334,42 +96334,42 @@
 {"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_padObj", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.eq_52", "child": "FourierRankQLB_supportFn", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_2_7", "child": "FourierRankQLB_approxSuccess", "via": ["solution", "statement"]}
-{"parent": "FourierRankQLB.lemma_3_2", "child": "FourierRankQLB_Wr", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Ar", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Vr", "via": ["statement"]}
+{"parent": "FourierRankQLB.lemma_3_2", "child": "FourierRankQLB_Wr", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Ar", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_3_4", "child": "FourierRankQLB_Vr", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_3_7", "child": "FourierRankQLB_angleCount", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_7", "child": "FourierRankQLB_muMinus", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_7", "child": "FourierRankQLB_muPlus", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_7", "child": "FourierRankQLB_rhoMinus", "via": ["statement"]}
 {"parent": "FourierRankQLB.lemma_3_7", "child": "FourierRankQLB_rhoPlus", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_2", "child": "FourierRankQLB_Vr", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_2", "child": "FourierRankQLB_phase", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_Ar", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_HasFourierRankCost", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_QueryCircuit_finalState", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_hardOracle", "via": ["statement"]}
+{"parent": "FourierRankQLB.lemma_4_2", "child": "FourierRankQLB_Vr", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_2", "child": "FourierRankQLB_phase", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_Ar", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_HasFourierRankCost", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_QueryCircuit_finalState", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_3", "child": "FourierRankQLB_hardOracle", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_4_6", "child": "FourierRankQLB_signAvg", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.lemma_4_6", "child": "FourierRankQLB_signObj", "via": ["solution", "statement"]}
-{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_Zstat", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_alpha", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_muMinus", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_muPlus", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_signAvg", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_signObj", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_8", "child": "FourierRankQLB_Zstat", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_8", "child": "FourierRankQLB_predictorSuccess", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_4_8", "child": "FourierRankQLB_signObj", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_A_1", "child": "FourierRankQLB_Wr", "via": ["statement"]}
-{"parent": "FourierRankQLB.lemma_A_1", "child": "FourierRankQLB_phase", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_Ar", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_HasFourierRankCost", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_POVM_prob", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_QueryCircuit_finalState", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_boolSign", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_boolSign", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_haarO", "via": ["statement"]}
-{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_hardOracle", "via": ["statement"]}
+{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_Zstat", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_alpha", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_muMinus", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_muPlus", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_signAvg", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_7", "child": "FourierRankQLB_signObj", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_8", "child": "FourierRankQLB_Zstat", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_8", "child": "FourierRankQLB_predictorSuccess", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_4_8", "child": "FourierRankQLB_signObj", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_A_1", "child": "FourierRankQLB_Wr", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.lemma_A_1", "child": "FourierRankQLB_phase", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_Ar", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_HasFourierRankCost", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_POVM_prob", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_QueryCircuit_finalState", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_3_3", "child": "FourierRankQLB_boolSign", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_boolSign", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_haarO", "via": ["solution", "statement"]}
+{"parent": "FourierRankQLB.theorem_4_4", "child": "FourierRankQLB_hardOracle", "via": ["solution", "statement"]}
 {"parent": "FourierRankQLB.theorem_5_1", "child": "FourierRankQLB_QueryAlg_outcomeProb", "via": ["statement"]}
 {"parent": "FourierRankQLB.theorem_5_1", "child": "FourierRankQLB_Rs", "via": ["statement"]}
 {"parent": "FourierRankQLB.theorem_5_1", "child": "FourierRankQLB_approxSuccess", "via": ["statement"]}

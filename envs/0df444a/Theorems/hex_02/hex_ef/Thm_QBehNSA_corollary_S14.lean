@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ef.Thm_QBehNSA_corollary_S14
 -- name    : QBehNSA.corollary_S14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:16:47.562734+00:00
 -- url     : https://prove2.me/theorems/02ef97c0-c8d2-54c5-ba68-2aad5930de28

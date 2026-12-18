@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_44.Thm_GlobalTheory_T_exists_cosetFockVacuumDatum
 -- name    : GlobalTheory.T.exists_cosetFockVacuumDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:20.305485+00:00
 -- url     : https://prove2.me/theorems/5544b34b-a063-5afc-a6df-0641683428e8

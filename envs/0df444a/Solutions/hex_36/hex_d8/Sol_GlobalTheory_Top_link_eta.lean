@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for GlobalTheory.Top.link_eta
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T21:53:44.764249+00:00
+-- url     : https://prove2.me/submissions/e435fc22-9845-48ba-b01b-0552b36d8143
+
+import Mathlib
+import Definitions.hex_9a.hex_4c.Def_Formalism_LocalToGlobal_TieTwRecOf
+import Definitions.hex_7d.hex_99.Def_Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_JoinSISel
+import Definitions.hex_75.hex_26.Def_Formalism_LocalToGlobal_NormalizedHeckeFactors_EtaClosed
+import Definitions.hex_d3.hex_a8.Def_Development_AbelianVarietyTheory_Proofs_GlobalInterpolation_LinkEta
+import Theorems.hex_99.hex_d3.Thm_Formalism_FourierDecayAlt_P_LEx1_L2
+import Theorems.hex_45.hex_b3.Thm_Formalism_FourierDecayAlt_P_LEx2_L2
+import Theorems.hex_8c.hex_ef.Thm_Formalism_FourierDecayAlt_P_TwoByOneBlock_trans
+import Theorems.hex_93.hex_00.Thm_Formalism_GaloisIrreducibility_BorderedIndexCases_Equi_trans
+import Theorems.hex_0f.hex_1a.Thm_Formalism_L2_Col_SameAt_trans
+import Theorems.hex_94.hex_b9.Thm_Formalism_L2_NG_AlgWt_Iso_trans
+import Theorems.hex_a1.hex_50.Thm_Formalism_L2_NG_IsoRep_trans
+import Theorems.hex_a0.hex_4a.Thm_Formalism_L2_Top3_tied_families_of_choice
+import Theorems.hex_10.hex_24.Thm_Formalism_L2_linkEta_closed
+import Theorems.hex_a3.hex_da.Thm_Formalism_LFunctionChainParameters_PrimeWindowSizeBounds_Facts_x1__a3dada
+import Theorems.hex_10.hex_c7.Thm_Formalism_MainNotions_Pk_Closed_of_class
+import Theorems.hex_93.hex_0e.Thm_Formalism_NormUnitaryCountingLemmas_Final_h1
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open Formalism.BasicNotions Formalism.MainNotions Formalism.MainNotions.Pk Formalism.MainNotions.Lnk Formalism.MainNotions.GlobalTheoryTheory Formalism.L2.GlobalTheoryTheory Formalism.MainNotions.RT Formalism.L2.Top3 Formalism.L2.Top4
+namespace GlobalTheory.Top
+theorem _root_.solution : ∀ (𝒜 : FamClass)
+    (sel : Formalism.L2.TSel 𝒜)
+    (hduty : ∀ {eps : ℝ} (Fm : FamP eps), 𝒜 Fm → Duty Fm), Closed (D3 3 𝒜) fun Fm _ => LinkEta Fm := by
+  intro 𝒜 sel _
+  refine Closed.of_class fun Fm _ hc => ?_
+  obtain ⟨x0, hx0⟩ := tied_families_of_choice (sel Fm (d3_a hc))
+  refine Formalism.L2.linkEta_closed Fm ⟨max x0 (Fm.x1 + 1), fun x hx i => ?_⟩
+  have h1 : Fm.x1 < x := lt_of_lt_of_le (lt_add_one _) ((le_max_right _ _).trans hx)
+  obtain ⟨T⟩ := hx0 x h1 ((le_max_left _ _).trans hx) i
+  exact ⟨T.n.gal.mt, T.n.cover, T.n.gal.hecke⟩
+end GlobalTheory.Top

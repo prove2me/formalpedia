@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_bd.Thm_PositivityTheory_Xj7N_local_unit_map_surjective
 -- name    : PositivityTheory.Xj7N.local_unit_map_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:11:13.123413+00:00
 -- url     : https://prove2.me/theorems/0fbd39ec-7489-5ba5-b141-5cf06f65d913

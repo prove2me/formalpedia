@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_fe.Thm_GlobalTheory_CompChern_interPoly_homog
 -- name    : GlobalTheory.CompChern.interPoly_homog
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:43.529816+00:00
 -- url     : https://prove2.me/theorems/08fee26c-c3df-5e42-91a4-b8bbdf5a3fc4

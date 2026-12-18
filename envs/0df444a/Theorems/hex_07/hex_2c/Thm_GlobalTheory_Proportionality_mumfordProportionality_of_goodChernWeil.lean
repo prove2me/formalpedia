@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_2c.Thm_GlobalTheory_Proportionality_mumfordProportionality_of_goodChernWeil
 -- name    : GlobalTheory.Proportionality.mumfordProportionality_of_goodChernWeil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:31.747216+00:00
 -- url     : https://prove2.me/theorems/072cb882-6518-545e-8f25-25233e24bd9d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_58.Thm_PositivityTheory_SiegelWeilFormula_Ald_ldEx_of
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.ldEx_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:24.440134+00:00
 -- url     : https://prove2.me/theorems/9958c8db-5b43-5656-b6f2-c683537e65cb

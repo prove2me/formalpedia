@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_41.Thm_PositivityTheory_Xgn_teichmuller_test_function
 -- name    : PositivityTheory.Xgn.teichmuller_test_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:03.571302+00:00
 -- url     : https://prove2.me/theorems/13415221-3186-5c72-874f-cf00ff4607da

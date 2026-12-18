@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_8f.Thm_CoupledLayerCodes_tcn_em_symmetry
 -- name    : CoupledLayerCodes.tcn_em_symmetry
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:48.391488+00:00
 -- url     : https://prove2.me/theorems/c28fcb62-3a3c-5975-9bda-564ec7c133ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_0a.Thm_GlobalTheory_ThetaIntCont_continuous_and_invariant
 -- name    : GlobalTheory.ThetaIntCont.continuous_and_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:06.76121+00:00
 -- url     : https://prove2.me/theorems/fa0aec65-f46f-5e77-acf9-2be6eb3fc95d

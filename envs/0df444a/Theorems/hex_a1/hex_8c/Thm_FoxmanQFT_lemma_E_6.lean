@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8c.Thm_FoxmanQFT_lemma_E_6
 -- name    : FoxmanQFT.lemma_E_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:09.009705+00:00
 -- url     : https://prove2.me/theorems/a18cb42c-7326-5342-a19d-f70d54a24177

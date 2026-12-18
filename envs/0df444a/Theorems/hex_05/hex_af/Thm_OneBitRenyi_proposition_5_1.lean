@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_af.Thm_OneBitRenyi_proposition_5_1
 -- name    : OneBitRenyi.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:14.129814+00:00
 -- url     : https://prove2.me/theorems/05af0093-b7c1-50e3-b0f0-587e207db77b

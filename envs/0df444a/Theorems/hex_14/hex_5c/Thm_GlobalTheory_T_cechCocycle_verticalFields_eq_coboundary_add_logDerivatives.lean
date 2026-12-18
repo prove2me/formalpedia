@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_5c.Thm_GlobalTheory_T_cechCocycle_verticalFields_eq_coboundary_add_logDerivatives
 -- name    : GlobalTheory.T.cechCocycle_verticalFields_eq_coboundary_add_logDerivatives
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:40.631602+00:00
 -- url     : https://prove2.me/theorems/145c850d-797a-5f30-b2f6-a6de27973e1e

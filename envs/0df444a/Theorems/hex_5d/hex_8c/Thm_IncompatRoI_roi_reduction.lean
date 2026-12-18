@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_8c.Thm_IncompatRoI_roi_reduction
 -- name    : IncompatRoI.roi_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:12.688551+00:00
 -- url     : https://prove2.me/theorems/5d8c7775-41f4-539a-9b0b-dd375d65b08e

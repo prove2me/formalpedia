@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_f5.Thm_GlobalTheory_T_hodge_bundle_degree_squeeze
 -- name    : GlobalTheory.T.hodge_bundle_degree_squeeze
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:00.131572+00:00
 -- url     : https://prove2.me/theorems/11f5eef9-cab5-5f54-b136-671da8df0d0e

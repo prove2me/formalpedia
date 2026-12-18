@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_23.Thm_GlobalTheory_FinUniq_finMaps_unique
 -- name    : GlobalTheory.FinUniq.finMaps_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:46:49.786003+00:00
 -- url     : https://prove2.me/theorems/04235f09-d6cb-53b4-bed6-156260b24946

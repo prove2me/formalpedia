@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_5e.Thm_GlobalTheory_GoodFock_Killed_mixS_eq_zero
 -- name    : GlobalTheory.GoodFock.Killed.mixS_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:27.727378+00:00
 -- url     : https://prove2.me/theorems/d35e9f88-b4a1-5660-85c4-5752326b6fb4

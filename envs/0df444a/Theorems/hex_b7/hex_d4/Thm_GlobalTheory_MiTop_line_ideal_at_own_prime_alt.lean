@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_d4.Thm_GlobalTheory_MiTop_line_ideal_at_own_prime_alt
 -- name    : GlobalTheory.MiTop.line_ideal_at_own_prime_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:13:05.384929+00:00
 -- url     : https://prove2.me/theorems/b7d439e5-6b6a-593a-b488-fddbdbac4cac

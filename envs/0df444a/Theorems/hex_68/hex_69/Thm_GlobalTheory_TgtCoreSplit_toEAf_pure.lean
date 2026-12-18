@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_69.Thm_GlobalTheory_TgtCoreSplit_toEAf_pure
 -- name    : GlobalTheory.TgtCoreSplit.toEAf_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:28.669029+00:00
 -- url     : https://prove2.me/theorems/6869c6d3-5ad9-5167-a671-7dc9cdf2e279

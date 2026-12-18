@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_91.Thm_GlobalTheory_T_crofton_formula_open_cone
 -- name    : GlobalTheory.T.crofton_formula_open_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:47:14.541356+00:00
 -- url     : https://prove2.me/theorems/ae910cec-b71e-5617-bb7b-795ce7ec10ec

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_21.Thm_GlobalTheory_FlatSecCover_unitAt_flatSec_div_detFn
 -- name    : GlobalTheory.FlatSecCover.unitAt_flatSec_div_detFn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:41:01.83682+00:00
 -- url     : https://prove2.me/theorems/5f21db81-db10-56e0-a119-fd71f43ed857

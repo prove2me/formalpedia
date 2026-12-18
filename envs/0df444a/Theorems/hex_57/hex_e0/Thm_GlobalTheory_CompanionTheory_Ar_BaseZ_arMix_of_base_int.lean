@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e0.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_arMix_of_base_int
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.arMix_of_base_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:55:56.732397+00:00
 -- url     : https://prove2.me/theorems/57e008ac-1f81-534e-b9ea-9b3ed2f7f963

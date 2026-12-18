@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_98.Thm_GlobalTheory_PairCov_WholeFin_lnStep_eq
 -- name    : GlobalTheory.PairCov.WholeFin.lnStep_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:09.071952+00:00
 -- url     : https://prove2.me/theorems/c498df50-d944-5ead-b304-491bcc7b70a2

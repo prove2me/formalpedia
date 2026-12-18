@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_e4.Thm_GlobalTheory_ThKTorusBound_exists_transfer
 -- name    : GlobalTheory.ThKTorusBound.exists_transfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T07:21:47.31599+00:00
 -- url     : https://prove2.me/theorems/9de4436a-bbcb-5476-a17d-8fc70babe1cb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b3.Thm_RandRegSparse_theorem_4_3_b
 -- name    : RandRegSparse.theorem_4_3_b
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:43:32.212959+00:00
 -- url     : https://prove2.me/theorems/2ab37d80-efc8-5d49-b64c-cb9b075e642d

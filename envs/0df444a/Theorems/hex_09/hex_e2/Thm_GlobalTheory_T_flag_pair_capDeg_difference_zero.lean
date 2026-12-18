@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e2.Thm_GlobalTheory_T_flag_pair_capDeg_difference_zero
 -- name    : GlobalTheory.T.flag_pair_capDeg_difference_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:43:48.318103+00:00
 -- url     : https://prove2.me/theorems/09e2f542-431e-5325-a55e-f61030c04d43

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_4e.Thm_Ma2026_thm_direct
 -- name    : Ma2026.thm_direct
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T01:41:50.015758+00:00
 -- url     : https://prove2.me/theorems/9e4e37ef-9c3c-5ba7-88cc-6b7715b29cdf

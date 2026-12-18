@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_ca.Thm_NLTMGauged_lemma_11
 -- name    : NLTMGauged.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:30.451714+00:00
 -- url     : https://prove2.me/theorems/07cab41c-5fa0-5f94-9b96-bd3b9882c0b4

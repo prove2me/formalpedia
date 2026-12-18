@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_9a.Thm_GlobalTheory_T_uniform_norm_degree_bound
 -- name    : GlobalTheory.T.uniform_norm_degree_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:39.816563+00:00
 -- url     : https://prove2.me/theorems/419ac7bc-ae8e-577c-b327-55eac9562131

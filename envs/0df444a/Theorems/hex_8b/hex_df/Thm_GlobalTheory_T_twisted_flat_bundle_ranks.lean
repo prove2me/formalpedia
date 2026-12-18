@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_df.Thm_GlobalTheory_T_twisted_flat_bundle_ranks
 -- name    : GlobalTheory.T.twisted_flat_bundle_ranks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:41:30.133115+00:00
 -- url     : https://prove2.me/theorems/8bdf117f-7fb0-50a6-b3c9-34a7fb47efa7

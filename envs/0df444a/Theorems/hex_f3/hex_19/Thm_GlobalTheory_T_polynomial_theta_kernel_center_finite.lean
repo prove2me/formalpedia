@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_19.Thm_GlobalTheory_T_polynomial_theta_kernel_center_finite
 -- name    : GlobalTheory.T.polynomial_theta_kernel_center_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:10:46.626562+00:00
 -- url     : https://prove2.me/theorems/f31957dd-137c-50fc-899c-7f09b1d698f3

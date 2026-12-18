@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_e8.Thm_GlobalTheory_T_potential_combination_chart
 -- name    : GlobalTheory.T.potential_combination_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:00.5546+00:00
 -- url     : https://prove2.me/theorems/94e84403-e1f5-5f7c-ad02-ccb14afaa6d2

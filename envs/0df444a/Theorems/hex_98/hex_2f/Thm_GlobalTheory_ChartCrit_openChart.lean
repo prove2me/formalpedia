@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_2f.Thm_GlobalTheory_ChartCrit_openChart
 -- name    : GlobalTheory.ChartCrit.openChart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:15:37.205021+00:00
 -- url     : https://prove2.me/theorems/982fcec7-9422-57d8-81a1-afc104e992bd

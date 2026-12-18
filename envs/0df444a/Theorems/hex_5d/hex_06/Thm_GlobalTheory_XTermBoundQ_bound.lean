@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_06.Thm_GlobalTheory_XTermBoundQ_bound
 -- name    : GlobalTheory.XTermBoundQ.bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:12.780132+00:00
 -- url     : https://prove2.me/theorems/5d060de7-4d8a-5198-af14-506daba1a550

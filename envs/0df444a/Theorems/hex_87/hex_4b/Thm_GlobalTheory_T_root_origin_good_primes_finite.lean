@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4b.Thm_GlobalTheory_T_root_origin_good_primes_finite
 -- name    : GlobalTheory.T.root_origin_good_primes_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:41.997618+00:00
 -- url     : https://prove2.me/theorems/874bdf04-2253-5361-bf2c-a56d158695c5

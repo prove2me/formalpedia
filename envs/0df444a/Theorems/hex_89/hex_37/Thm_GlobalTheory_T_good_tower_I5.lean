@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_37.Thm_GlobalTheory_T_good_tower_I5
 -- name    : GlobalTheory.T.good_tower_I5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:21:17.822707+00:00
 -- url     : https://prove2.me/theorems/8937732f-15e5-5454-8718-c99025894214

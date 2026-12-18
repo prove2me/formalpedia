@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_b0.Thm_GlobalTheory_Poinc_GSetup_exists_setup
 -- name    : GlobalTheory.Poinc.GSetup.exists_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:25.945552+00:00
 -- url     : https://prove2.me/theorems/5ab0c725-362a-5a01-8aa8-de23d75bb429

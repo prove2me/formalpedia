@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_a2.Thm_LeanEval_AlgebraicGeometry_Faltings_faltings
 -- name    : LeanEval.AlgebraicGeometry.Faltings.faltings
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-11-24T01:48:33.663828+00:00
 -- url     : https://prove2.me/theorems/9aa2cb64-e17e-4567-83de-4a4686094eef

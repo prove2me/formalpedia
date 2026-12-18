@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_f3.Thm_GlobalTheory_ThK_ExponentNeZero_blocks_initial
 -- name    : GlobalTheory.ThK.ExponentNeZero.blocks_initial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:40:13.048195+00:00
 -- url     : https://prove2.me/theorems/05f35f49-4e47-5c2b-b3be-a5ad8a59585e

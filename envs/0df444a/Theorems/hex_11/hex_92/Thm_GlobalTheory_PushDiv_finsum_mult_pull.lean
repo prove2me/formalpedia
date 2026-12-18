@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_92.Thm_GlobalTheory_PushDiv_finsum_mult_pull
 -- name    : GlobalTheory.PushDiv.finsum_mult_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:55.702585+00:00
 -- url     : https://prove2.me/theorems/11921bf7-371c-5c7f-90bc-159f17453059

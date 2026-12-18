@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_2f.Thm_GlobalTheory_Poinc_FibLat_exists_equiv_of_fibre
 -- name    : GlobalTheory.Poinc.FibLat.exists_equiv_of_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:18.351758+00:00
 -- url     : https://prove2.me/theorems/6c2f5807-8876-583d-b85e-f7efe2469342

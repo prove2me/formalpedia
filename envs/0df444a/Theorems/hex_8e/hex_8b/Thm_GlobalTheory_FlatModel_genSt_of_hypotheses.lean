@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_8b.Thm_GlobalTheory_FlatModel_genSt_of_hypotheses
 -- name    : GlobalTheory.FlatModel.genSt_of_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:53:43.080382+00:00
 -- url     : https://prove2.me/theorems/8e8b43bb-2fd6-5aa5-a383-9bcd1bc7e0df

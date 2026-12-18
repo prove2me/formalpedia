@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_47.Thm_LocalDecodersFT_section_4_3_open_boundary_erosion
 -- name    : LocalDecodersFT.section_4_3_open_boundary_erosion
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:41:51.348937+00:00
 -- url     : https://prove2.me/theorems/e8476fcd-189f-5267-9a6a-aa8b11cbf6b5

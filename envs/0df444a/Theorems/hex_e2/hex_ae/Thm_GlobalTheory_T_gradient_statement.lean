@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_ae.Thm_GlobalTheory_T_gradient_statement
 -- name    : GlobalTheory.T.gradient_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:15.761489+00:00
 -- url     : https://prove2.me/theorems/e2ae7bb2-35f5-5697-9c82-fab17ec4ce82

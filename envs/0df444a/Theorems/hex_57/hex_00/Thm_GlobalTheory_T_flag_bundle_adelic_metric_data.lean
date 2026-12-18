@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_00.Thm_GlobalTheory_T_flag_bundle_adelic_metric_data
 -- name    : GlobalTheory.T.flag_bundle_adelic_metric_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:43.731125+00:00
 -- url     : https://prove2.me/theorems/57005313-9aac-565a-ba0b-d5d871ba947a

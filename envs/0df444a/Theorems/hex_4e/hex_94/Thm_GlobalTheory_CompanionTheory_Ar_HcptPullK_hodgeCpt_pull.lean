@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_94.Thm_GlobalTheory_CompanionTheory_Ar_HcptPullK_hodgeCpt_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.HcptPullK.hodgeCpt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:06:44.679614+00:00
 -- url     : https://prove2.me/theorems/4e946e8e-613a-5367-8ae4-d2f991f5acc6

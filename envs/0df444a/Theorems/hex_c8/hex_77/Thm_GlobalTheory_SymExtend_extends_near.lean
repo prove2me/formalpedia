@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_77.Thm_GlobalTheory_SymExtend_extends_near
 -- name    : GlobalTheory.SymExtend.extends_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:07:54.059717+00:00
 -- url     : https://prove2.me/theorems/c877994f-70a1-5c34-9d78-4b844dad4dd1

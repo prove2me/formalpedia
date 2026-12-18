@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_29.Thm_P2M_ChowFormHeightComparison__CF_chowFormHeight_of_arch_89dc216069fa
 -- name    : P2M_ChowFormHeightComparison__CF_chowFormHeight_of_arch_89dc216069fa
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:12:52.942046+00:00
 -- url     : https://prove2.me/theorems/a3292064-8651-5ddb-abe0-43ffa453d8b4

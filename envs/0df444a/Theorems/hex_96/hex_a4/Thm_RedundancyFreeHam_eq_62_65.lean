@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_a4.Thm_RedundancyFreeHam_eq_62_65
 -- name    : RedundancyFreeHam.eq_62_65
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:34.926429+00:00
 -- url     : https://prove2.me/theorems/96a445d3-13a2-5324-b6fc-3b06deb94631

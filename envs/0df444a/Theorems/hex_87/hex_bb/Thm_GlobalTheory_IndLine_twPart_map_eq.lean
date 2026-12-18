@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_bb.Thm_GlobalTheory_IndLine_twPart_map_eq
 -- name    : GlobalTheory.IndLine.twPart_map_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:17:46.724491+00:00
 -- url     : https://prove2.me/theorems/87bb90ed-8331-5a02-8fa5-11375320635b

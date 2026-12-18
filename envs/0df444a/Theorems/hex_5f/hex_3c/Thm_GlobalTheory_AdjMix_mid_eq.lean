@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_3c.Thm_GlobalTheory_AdjMix_mid_eq
 -- name    : GlobalTheory.AdjMix.mid_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:33.242511+00:00
 -- url     : https://prove2.me/theorems/5f3c7cb7-0fbb-569f-b677-e19612370aec

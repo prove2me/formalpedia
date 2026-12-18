@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_d8.Thm_GlobalTheory_T_lastRowLatticesGoodPosition_large_depth
 -- name    : GlobalTheory.T.lastRowLatticesGoodPosition_large_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:12:11.399487+00:00
 -- url     : https://prove2.me/theorems/f3d822b9-024c-5357-baae-03a9ff6b2306

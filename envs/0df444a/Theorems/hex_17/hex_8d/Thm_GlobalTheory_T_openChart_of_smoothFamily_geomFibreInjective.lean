@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_8d.Thm_GlobalTheory_T_openChart_of_smoothFamily_geomFibreInjective
 -- name    : GlobalTheory.T.openChart_of_smoothFamily_geomFibreInjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:15.220846+00:00
 -- url     : https://prove2.me/theorems/178d86b7-5001-5725-9012-aac8dbe9ffd6

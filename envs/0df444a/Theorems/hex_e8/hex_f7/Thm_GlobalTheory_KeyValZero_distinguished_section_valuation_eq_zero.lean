@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_f7.Thm_GlobalTheory_KeyValZero_distinguished_section_valuation_eq_zero
 -- name    : GlobalTheory.KeyValZero.distinguished_section_valuation_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:24:53.83103+00:00
 -- url     : https://prove2.me/theorems/e8f7a61b-5690-5411-8278-68b8c57e22ee

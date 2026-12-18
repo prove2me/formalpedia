@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_7c.Thm_PositivityTheory_Rg_Sw_Glob_top7
 -- name    : PositivityTheory.Rg.Sw.Glob.top7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:31:01.597489+00:00
 -- url     : https://prove2.me/theorems/cf7c1dc6-b3fe-5cb5-a4f1-ebc79d7a9422

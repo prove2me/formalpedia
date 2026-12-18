@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_f4.Thm_AgainstProb_corollary_B_11
 -- name    : AgainstProb.corollary_B_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:41.468037+00:00
 -- url     : https://prove2.me/theorems/49f47ee0-b404-545c-ade0-ce08a0415daf

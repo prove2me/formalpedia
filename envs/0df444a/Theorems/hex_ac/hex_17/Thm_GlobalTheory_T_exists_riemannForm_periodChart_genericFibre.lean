@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_17.Thm_GlobalTheory_T_exists_riemannForm_periodChart_genericFibre
 -- name    : GlobalTheory.T.exists_riemannForm_periodChart_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:16.686695+00:00
 -- url     : https://prove2.me/theorems/ac17e972-74b1-5a12-8907-4ac912c79a90

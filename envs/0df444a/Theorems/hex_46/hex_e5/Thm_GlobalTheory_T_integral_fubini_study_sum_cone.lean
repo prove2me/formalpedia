@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_e5.Thm_GlobalTheory_T_integral_fubini_study_sum_cone
 -- name    : GlobalTheory.T.integral_fubini_study_sum_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:29.730953+00:00
 -- url     : https://prove2.me/theorems/46e5bbdf-8d07-5ad5-80eb-aa492424d38b

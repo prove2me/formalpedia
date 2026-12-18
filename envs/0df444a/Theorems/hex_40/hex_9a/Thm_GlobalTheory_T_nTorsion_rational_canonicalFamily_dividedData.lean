@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_9a.Thm_GlobalTheory_T_nTorsion_rational_canonicalFamily_dividedData
 -- name    : GlobalTheory.T.nTorsion_rational_canonicalFamily_dividedData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:31:54.800512+00:00
 -- url     : https://prove2.me/theorems/409a9efc-7847-530a-a162-ecafa90a0bbd

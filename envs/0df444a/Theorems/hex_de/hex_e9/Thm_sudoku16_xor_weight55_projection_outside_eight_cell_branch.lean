@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_e9.Thm_sudoku16_xor_weight55_projection_outside_eight_cell_branch
 -- name    : sudoku16_xor_weight55_projection_outside_eight_cell_branch
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T23:55:51.145635+00:00
 -- url     : https://prove2.me/theorems/dee980e0-d8d9-5dd3-9ec7-6f7cf9819bf8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_d0.Thm_GlobalTheory_HSShortRun_claim_at
 -- name    : GlobalTheory.HSShortRun.claim_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:44:02.347031+00:00
 -- url     : https://prove2.me/theorems/b1d02062-a64e-597b-baa1-fabf8750b453

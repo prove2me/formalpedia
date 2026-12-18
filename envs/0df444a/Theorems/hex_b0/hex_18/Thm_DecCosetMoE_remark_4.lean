@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_18.Thm_DecCosetMoE_remark_4
 -- name    : DecCosetMoE.remark_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:38.266426+00:00
 -- url     : https://prove2.me/theorems/b0183eba-629d-5a39-b3fd-1267805afef9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_17.Thm_GlobalTheory_ThKConeB_continuous_I_pure
 -- name    : GlobalTheory.ThKConeB.continuous_I_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:02:31.546038+00:00
 -- url     : https://prove2.me/theorems/b1179bb0-b6af-5870-90db-c9d5902cb82b

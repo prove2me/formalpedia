@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_3e.Thm_GlobalTheory_T_heatOperator_defect_polynomial_monomial_periods
 -- name    : GlobalTheory.T.heatOperator_defect_polynomial_monomial_periods
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:18.338237+00:00
 -- url     : https://prove2.me/theorems/3b3e044d-5c27-504a-82c8-7bf7154d3df6

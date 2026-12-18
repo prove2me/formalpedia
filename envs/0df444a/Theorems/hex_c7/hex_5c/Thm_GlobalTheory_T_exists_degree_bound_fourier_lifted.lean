@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_5c.Thm_GlobalTheory_T_exists_degree_bound_fourier_lifted
 -- name    : GlobalTheory.T.exists_degree_bound_fourier_lifted
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:37.105529+00:00
 -- url     : https://prove2.me/theorems/c75cdd28-2987-56b6-9b3b-aee9ae3ea403

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_28.Thm_QAlgorithms_Papers_Independent_Information100_P63_varyingReference
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.varyingReference
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:38:13.061167+00:00
 -- url     : https://prove2.me/theorems/5e289e3a-d786-4d29-9e4e-f05806e8f562

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_27.Thm_GlobalTheory_CompanionTheory_HCCusp_cuspFinite
 -- name    : GlobalTheory.CompanionTheory.HCCusp.cuspFinite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:14:58.662225+00:00
 -- url     : https://prove2.me/theorems/d2270f5b-8a27-5f88-8117-f0dfa7bf4186

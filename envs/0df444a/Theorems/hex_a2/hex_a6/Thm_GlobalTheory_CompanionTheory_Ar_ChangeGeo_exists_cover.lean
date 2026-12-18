@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_a6.Thm_GlobalTheory_CompanionTheory_Ar_ChangeGeo_exists_cover
 -- name    : GlobalTheory.CompanionTheory.Ar.ChangeGeo.exists_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:33.402016+00:00
 -- url     : https://prove2.me/theorems/a2a69fdc-9133-5ab1-bda7-8a5d16aeff5e

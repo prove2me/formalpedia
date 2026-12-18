@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_b1.Thm_GlobalTheory_T_heckeChoice_flatScalar_conj_twist
 -- name    : GlobalTheory.T.heckeChoice_flatScalar_conj_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:01:58.06274+00:00
 -- url     : https://prove2.me/theorems/6bb139c4-ec36-5f56-9442-8a4ad31ba957

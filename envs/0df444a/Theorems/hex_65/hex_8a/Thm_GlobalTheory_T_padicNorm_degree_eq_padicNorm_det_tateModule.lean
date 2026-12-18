@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_8a.Thm_GlobalTheory_T_padicNorm_degree_eq_padicNorm_det_tateModule
 -- name    : GlobalTheory.T.padicNorm_degree_eq_padicNorm_det_tateModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:23:19.696055+00:00
 -- url     : https://prove2.me/theorems/658a7db6-cf2e-5904-a034-ce84ebc3a095

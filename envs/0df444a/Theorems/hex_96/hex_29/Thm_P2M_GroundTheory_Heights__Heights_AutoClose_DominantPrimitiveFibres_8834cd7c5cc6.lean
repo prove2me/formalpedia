@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_29.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_DominantPrimitiveFibres_8834cd7c5cc6
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_DominantPrimitiveFibres_8834cd7c5cc6
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:31:31.498904+00:00
 -- url     : https://prove2.me/theorems/96295e30-38e3-5d6b-9017-3bf5a97210de

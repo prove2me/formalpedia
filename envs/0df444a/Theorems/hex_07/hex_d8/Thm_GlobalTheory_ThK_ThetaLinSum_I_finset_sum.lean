@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_d8.Thm_GlobalTheory_ThK_ThetaLinSum_I_finset_sum
 -- name    : GlobalTheory.ThK.ThetaLinSum.I_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:34.129486+00:00
 -- url     : https://prove2.me/theorems/07d80ea2-9f86-54d9-9859-1dc8463fe983

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_54.Thm_RootFieldNumerics_global_model_real_tower
 -- name    : RootFieldNumerics.global_model_real_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:23:10.158679+00:00
 -- url     : https://prove2.me/theorems/185459e0-f55e-5633-9d95-1ca30320ecc3

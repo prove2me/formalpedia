@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f4.Thm_GlobalTheory_T_exists_thetaMap_eighthPower_siegelModuli
 -- name    : GlobalTheory.T.exists_thetaMap_eighthPower_siegelModuli
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:44:52.281307+00:00
 -- url     : https://prove2.me/theorems/b5f45a2c-c001-5cad-b1eb-1ffa576f8e13

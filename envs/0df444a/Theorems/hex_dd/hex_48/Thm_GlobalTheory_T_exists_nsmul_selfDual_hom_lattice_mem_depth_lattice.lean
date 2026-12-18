@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_48.Thm_GlobalTheory_T_exists_nsmul_selfDual_hom_lattice_mem_depth_lattice
 -- name    : GlobalTheory.T.exists_nsmul_selfDual_hom_lattice_mem_depth_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:41:27.688574+00:00
 -- url     : https://prove2.me/theorems/dd489a76-fd10-5d19-944a-8caf15c23f6d

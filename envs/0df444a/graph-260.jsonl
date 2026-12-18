@@ -88068,19 +88068,19 @@
 {"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsSelfDualCHyperbolicExtensionLatticeConjStable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SeeSaw.SplitLat.isSelfDualC_splitL", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_BurGapOfHyp", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselCharacterRealPlaceUnipotentEqTraceStatement", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SeparationLineOfBessel", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsBesselFrameOfBesselDatumRealPlaceStatement", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TopLineFromSeparation", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FactorisationFromTopLine", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_GapArith", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_SepGap", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_StandardCharTraceSingleRealPlaceStatement", "via": ["statement"]}
-{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_InfFam", "via": ["statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.MAx2.R2.hT", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_BurGapOfHyp", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_BesselCharacterRealPlaceUnipotentEqTraceStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SeparationLineOfBessel", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_IsBesselFrameOfBesselDatumRealPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_TopLineFromSeparation", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_FactorisationFromTopLine", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_GapArith", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_BesselModels_SepGap", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_StandardCharTraceSingleRealPlaceStatement", "via": ["solution", "statement"]}
+{"parent": "UpperTheory.Lit.Bur.separate_of_burGapPos", "child": "Formalism_LocalToGlobal_IndefiniteReal_LevelTypeEquivalence_InfFam", "via": ["solution", "statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelPrimeFunctionalsMoveRationalLatticeAut", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_TwistEmptyOfChartsEx", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelPrimeFunctionalsMoveRationalLatticeAut", "child": "Development_AbelianVarietyTheory_Definitions_GaloisGeometry_UnderTie", "via": ["statement"]}
 {"parent": "Development_AbelianVarietyTheory_Proofs_SatakeParameters_LevelPrimeFunctionalsMoveRationalLatticeAut", "child": "Development_AbelianVarietyTheory_Definitions_GlobalTwisting_RedPEqZeroOfDiv", "via": ["statement"]}
@@ -93426,20 +93426,20 @@
 {"parent": "GlobalTheory.BaseLevelInj.eq_one_of_lev_sub_mem_Mb", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseLevelInj.eq_one_of_lev_sub_mem_Mb", "child": "Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_ThirdPlaceSeries_LiftLambdaBound", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.BaseLevelInj.eq_one_of_lev_sub_mem_Mb", "child": "Formalism.FourierDecayAlt.P.LEx1.L2", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsEtCoord", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLifted", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedEquationPullbackEtaleOverAffineSpace", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RootOfMonomialQuotientIntegral", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_CechModulesFunctorShortExactOfIsAffineOpen", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSubsingletonCohTwistTensLbPow", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CechFam", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageOfIsPullback", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_FiniteCohPushforwardIffOfIsClosedImmersion", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIntegrallyClosedOfIsEtaleTowerOverNormalLocal", "via": ["statement"]}
-{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__KawamataViehweg_a8796e91b38fe205", "via": ["statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Formalism.GradedWeylDivisibility.CoeffHom.algebraMap", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsEtCoord", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__IsLogCanonicalMultipleCanonical_ba147a4b1805030e", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_IsLifted", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReducedEquationPullbackEtaleOverAffineSpace", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_RootOfMonomialQuotientIntegral", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_CoherentCohomologyProofs_CechModulesFunctorShortExactOfIsAffineOpen", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "ReciprocityTheory.L2DbarEstimates.Y.b", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_ExistsSubsingletonCohTwistTensLbPow", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CechFam", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsAffineOpenPreimageOfIsPullback", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Definitions_QuasicoherentCohomology_FiniteCohPushforwardIffOfIsClosedImmersion", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsIntegrallyClosedOfIsEtaleTowerOverNormalLocal", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.EtRoot.div_prod_coords_mem_of_pow", "child": "P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__KawamataViehweg_a8796e91b38fe205", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_2_grp04_k1349", "child": "GoldbachSieve", "via": ["solution", "statement"]}
 {"parent": "GRHPackT058", "child": "GRHPackT041", "via": ["statement"]}
 {"parent": "GRHPackT058", "child": "GRHPackT040", "via": ["statement"]}

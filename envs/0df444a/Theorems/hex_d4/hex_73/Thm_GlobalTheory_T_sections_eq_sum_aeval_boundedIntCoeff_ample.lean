@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_73.Thm_GlobalTheory_T_sections_eq_sum_aeval_boundedIntCoeff_ample
 -- name    : GlobalTheory.T.sections_eq_sum_aeval_boundedIntCoeff_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:57.306843+00:00
 -- url     : https://prove2.me/theorems/d4735bee-90f6-5cef-bc56-b163fad5b308

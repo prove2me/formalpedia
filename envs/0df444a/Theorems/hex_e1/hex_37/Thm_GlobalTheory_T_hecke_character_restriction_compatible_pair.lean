@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_37.Thm_GlobalTheory_T_hecke_character_restriction_compatible_pair
 -- name    : GlobalTheory.T.hecke_character_restriction_compatible_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-8
 -- created : 2026-12-08T04:31:48.251085+00:00
 -- url     : https://prove2.me/theorems/e1374f2b-2733-5d40-b840-688f4c73b799

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b2.Thm_GlobalTheory_PolFan_resolution
 -- name    : GlobalTheory.PolFan.resolution
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:26.246656+00:00
 -- url     : https://prove2.me/theorems/3db2eefe-560d-5fd3-9f42-5107f5e7221b

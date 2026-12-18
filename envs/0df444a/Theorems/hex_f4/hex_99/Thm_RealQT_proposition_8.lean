@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_99.Thm_RealQT_proposition_8
 -- name    : RealQT.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:50.037164+00:00
 -- url     : https://prove2.me/theorems/f499234e-00dc-5061-b6db-e981675c3040

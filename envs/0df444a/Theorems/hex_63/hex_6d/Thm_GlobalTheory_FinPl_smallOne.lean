@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_6d.Thm_GlobalTheory_FinPl_smallOne
 -- name    : GlobalTheory.FinPl.smallOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-10T13:18:53.298015+00:00
 -- url     : https://prove2.me/theorems/636ded7c-0f9e-5e61-9e89-f323ba3359d9

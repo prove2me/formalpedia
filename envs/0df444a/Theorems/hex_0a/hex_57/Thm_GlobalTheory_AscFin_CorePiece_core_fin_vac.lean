@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_57.Thm_GlobalTheory_AscFin_CorePiece_core_fin_vac
 -- name    : GlobalTheory.AscFin.CorePiece.core_fin_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:03.414802+00:00
 -- url     : https://prove2.me/theorems/0a57a824-65d5-5a15-a3a7-b7867dbc347e

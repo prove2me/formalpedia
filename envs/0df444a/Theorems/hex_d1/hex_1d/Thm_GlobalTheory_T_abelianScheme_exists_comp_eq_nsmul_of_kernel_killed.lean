@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_1d.Thm_GlobalTheory_T_abelianScheme_exists_comp_eq_nsmul_of_kernel_killed
 -- name    : GlobalTheory.T.abelianScheme_exists_comp_eq_nsmul_of_kernel_killed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:25.485658+00:00
 -- url     : https://prove2.me/theorems/d11d5730-bd07-5781-9a74-0bceb7a26d2e

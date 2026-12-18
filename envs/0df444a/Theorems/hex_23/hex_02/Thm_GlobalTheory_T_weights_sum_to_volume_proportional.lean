@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_02.Thm_GlobalTheory_T_weights_sum_to_volume_proportional
 -- name    : GlobalTheory.T.weights_sum_to_volume_proportional
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:21:25.191062+00:00
 -- url     : https://prove2.me/theorems/23022fd5-5e7c-52b2-80e7-e0e5129a3e21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_0b.Thm_IntersubjGPT_theorem_S_7
 -- name    : IntersubjGPT.theorem_S_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:47:05.148855+00:00
 -- url     : https://prove2.me/theorems/740bfb26-11fa-5c78-a0c4-a8a7d0cb246f

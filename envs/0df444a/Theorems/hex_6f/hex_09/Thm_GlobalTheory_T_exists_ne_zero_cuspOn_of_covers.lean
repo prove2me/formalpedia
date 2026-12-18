@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_09.Thm_GlobalTheory_T_exists_ne_zero_cuspOn_of_covers
 -- name    : GlobalTheory.T.exists_ne_zero_cuspOn_of_covers
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:12.73643+00:00
 -- url     : https://prove2.me/theorems/6f092d95-972f-517f-aa81-d8b16ba82862

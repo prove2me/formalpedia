@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_03.Thm_GlobalTheory_FlatDenom_exists_horizontal_section_flat_model
 -- name    : GlobalTheory.FlatDenom.exists_horizontal_section_flat_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:06.533113+00:00
 -- url     : https://prove2.me/theorems/1103b5bb-1176-56c5-8359-5e588286048a

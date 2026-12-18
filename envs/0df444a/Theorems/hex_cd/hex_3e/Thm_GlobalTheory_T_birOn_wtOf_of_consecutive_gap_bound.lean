@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_3e.Thm_GlobalTheory_T_birOn_wtOf_of_consecutive_gap_bound
 -- name    : GlobalTheory.T.birOn_wtOf_of_consecutive_gap_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:46:53.774039+00:00
 -- url     : https://prove2.me/theorems/cd3e7010-f038-53a4-82f4-d19969af973b

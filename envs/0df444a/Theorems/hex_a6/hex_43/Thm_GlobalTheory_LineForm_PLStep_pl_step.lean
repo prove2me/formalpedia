@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_43.Thm_GlobalTheory_LineForm_PLStep_pl_step
 -- name    : GlobalTheory.LineForm.PLStep.pl_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:11:52.120145+00:00
 -- url     : https://prove2.me/theorems/a643a74f-ddcc-55a1-9d68-02a5a5f73f04

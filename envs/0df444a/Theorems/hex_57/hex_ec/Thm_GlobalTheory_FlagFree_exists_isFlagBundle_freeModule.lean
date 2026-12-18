@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_ec.Thm_GlobalTheory_FlagFree_exists_isFlagBundle_freeModule
 -- name    : GlobalTheory.FlagFree.exists_isFlagBundle_freeModule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:00:32.541864+00:00
 -- url     : https://prove2.me/theorems/57ecd916-3dea-5075-ad85-95c6bf67dbcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_db.Thm_GlobalTheory_UPel_HT_lieGeom_locus_closed
 -- name    : GlobalTheory.UPel.HT.lieGeom_locus_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:05:22.017152+00:00
 -- url     : https://prove2.me/theorems/a4db040a-3e3e-5bdb-a7d1-2e8689f9434f

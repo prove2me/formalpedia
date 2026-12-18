@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_7f.Thm_P2M_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_shufEx__c3e36f3d0a4b
 -- name    : P2M_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_shufEx__c3e36f3d0a4b
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:29.914433+00:00
 -- url     : https://prove2.me/theorems/9f7ff3d6-53cc-5bbb-9acc-cde233086623

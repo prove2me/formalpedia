@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_28.Thm_QMA2QuantumSep_lemma_6_1
 -- name    : QMA2QuantumSep.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:27.601855+00:00
 -- url     : https://prove2.me/theorems/b0286d92-221a-5468-9bce-498f73da8318

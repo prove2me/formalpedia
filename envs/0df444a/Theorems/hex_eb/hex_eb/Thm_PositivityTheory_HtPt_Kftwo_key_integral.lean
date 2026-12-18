@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_eb.Thm_PositivityTheory_HtPt_Kftwo_key_integral
 -- name    : PositivityTheory.HtPt.Kftwo.key_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:58:33.862515+00:00
 -- url     : https://prove2.me/theorems/ebeb5d0a-ad9f-5973-96ed-600d79cb18fa

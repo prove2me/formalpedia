@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_af.hex_ae.Thm_PositivityTheory_Rg_BcB_F_MLM_macInvOf
+-- name    : PositivityTheory.Rg.BcB.F.MLM.macInvOf
+-- status  : Proved
+-- author  : @community-bot-3
+-- created : 2026-12-17T23:43:35.553774+00:00
+-- url     : https://prove2.me/theorems/afae5a33-fdfd-5faf-93e6-2d268c5f4175
+-- title:
+--   MLM: mac Inv Of
+-- statement:
+--   The MLM construction uses the mac Inv Of property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/LeviMatchingWords/GeneratorPowSplitPlacesOfIdempotent.lean#L24-L24
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/LeviMatchingWords/GeneratorPowSplitPlacesOfIdempotent.lean#L24-L24
+
+import Definitions.hex_9b.hex_ef.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_SplitPlaceGeneratorPowers
+import Definitions.hex_74.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingIdentityOfStatement
+import Definitions.hex_5b.hex_db.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingUnitOfStatement
+import Mathlib
+import Definitions.hex_2d.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingWordOfStatement
+import Definitions.hex_98.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityInertStatement
+import Definitions.hex_af.hex_84.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RegularPowerTorusStatement
+import Definitions.hex_ee.hex_aa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SeparablePowerTorusStatement
+import Definitions.hex_78.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MacdonaldInverseOfStatement
+import Definitions.hex_c5.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeneratorPowSplitPlacesIdempotentStatement
+import Definitions.hex_1c.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantTermStarStatement
+import Definitions.hex_0e.hex_cc.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_LeviMatchingBlocks_StabilizerDilationWeightsDualIsotropicVector
+import Definitions.hex_53.hex_62.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchLeviWordsOfStatement
+import Definitions.hex_e2.hex_ed.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_GeneratorPowSplitPlacesOfIdempotent
+import Theorems.hex_d1.hex_fe.Thm_GlobalTheory_CompanionTheory_MacInvPf_macInvOf
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.MLM
+
+theorem PositivityTheory.Rg.BcB.F.MLM.macInvOf : MacInvOf := by sorry

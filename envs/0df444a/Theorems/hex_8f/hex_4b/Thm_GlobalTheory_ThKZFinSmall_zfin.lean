@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4b.Thm_GlobalTheory_ThKZFinSmall_zfin
 -- name    : GlobalTheory.ThKZFinSmall.zfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:34:51.078703+00:00
 -- url     : https://prove2.me/theorems/8f4bf8c9-b825-5ed2-8387-fd252797aa67

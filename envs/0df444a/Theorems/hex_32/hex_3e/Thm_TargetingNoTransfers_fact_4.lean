@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_3e.Thm_TargetingNoTransfers_fact_4
 -- name    : TargetingNoTransfers.fact_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:57:46.000989+00:00
 -- url     : https://prove2.me/theorems/323edda8-11a0-5712-be17-4ad5cf6e7624

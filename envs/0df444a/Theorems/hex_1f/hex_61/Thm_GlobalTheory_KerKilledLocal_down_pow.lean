@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_61.Thm_GlobalTheory_KerKilledLocal_down_pow
 -- name    : GlobalTheory.KerKilledLocal.down_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:31:38.59828+00:00
 -- url     : https://prove2.me/theorems/1f61738a-7ceb-58b2-86a6-07398e2056b0

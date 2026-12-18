@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_55.Thm_GlobalTheory_T_config_a_theta_lift_recursion
 -- name    : GlobalTheory.T.config_a_theta_lift_recursion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:22.824795+00:00
 -- url     : https://prove2.me/theorems/aa5523f8-9162-5f4e-85db-495ae65a5504

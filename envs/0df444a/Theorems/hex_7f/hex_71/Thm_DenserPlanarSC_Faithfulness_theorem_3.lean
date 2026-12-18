@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_71.Thm_DenserPlanarSC_Faithfulness_theorem_3
 -- name    : DenserPlanarSC.Faithfulness.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-14T22:14:56.518379+00:00
 -- url     : https://prove2.me/theorems/7f71ebf6-4599-5c12-98b1-3fcccbf0f149

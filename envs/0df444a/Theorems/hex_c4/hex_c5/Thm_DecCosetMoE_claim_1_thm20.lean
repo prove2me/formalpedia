@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_c5.Thm_DecCosetMoE_claim_1_thm20
 -- name    : DecCosetMoE.claim_1_thm20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:45:03.935986+00:00
 -- url     : https://prove2.me/theorems/c4c5ed3b-5787-52f8-b936-be87520e1799

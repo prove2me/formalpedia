@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_b8.Thm_GlobalTheory_GoodRedTorsion_hasGoodReduction_of_torsion
 -- name    : GlobalTheory.GoodRedTorsion.hasGoodReduction_of_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:44.846482+00:00
 -- url     : https://prove2.me/theorems/95b87313-ce59-5124-90a4-ef92de9cadda

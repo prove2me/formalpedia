@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b0.Thm_QNonlinSingle_lemma_S10
 -- name    : QNonlinSingle.lemma_S10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:32.089589+00:00
 -- url     : https://prove2.me/theorems/55b0c0b1-d8ce-529b-af34-f3fa087551bd

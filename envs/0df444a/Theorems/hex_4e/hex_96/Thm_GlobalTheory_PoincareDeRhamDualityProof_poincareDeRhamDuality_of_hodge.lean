@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_96.Thm_GlobalTheory_PoincareDeRhamDualityProof_poincareDeRhamDuality_of_hodge
 -- name    : GlobalTheory.PoincareDeRhamDualityProof.poincareDeRhamDuality_of_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:09:51.801076+00:00
 -- url     : https://prove2.me/theorems/4e96ddb3-04e1-55a1-80e7-270d2087500e

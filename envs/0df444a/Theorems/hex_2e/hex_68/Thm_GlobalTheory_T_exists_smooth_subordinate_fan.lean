@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_68.Thm_GlobalTheory_T_exists_smooth_subordinate_fan
 -- name    : GlobalTheory.T.exists_smooth_subordinate_fan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:54.429257+00:00
 -- url     : https://prove2.me/theorems/2e686657-2100-5d64-b598-c7115d677472

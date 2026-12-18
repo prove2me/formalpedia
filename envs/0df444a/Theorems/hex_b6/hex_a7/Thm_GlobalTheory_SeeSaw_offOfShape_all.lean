@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_a7.Thm_GlobalTheory_SeeSaw_offOfShape_all
 -- name    : GlobalTheory.SeeSaw.offOfShape_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:10.563115+00:00
 -- url     : https://prove2.me/theorems/b6a7f22e-33e9-597b-b59a-a916970eafef

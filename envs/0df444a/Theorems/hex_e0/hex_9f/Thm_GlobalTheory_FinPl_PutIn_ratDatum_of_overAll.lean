@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9f.Thm_GlobalTheory_FinPl_PutIn_ratDatum_of_overAll
 -- name    : GlobalTheory.FinPl.PutIn.ratDatum_of_overAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:27:29.718311+00:00
 -- url     : https://prove2.me/theorems/e09f2c0f-6388-57b6-a961-bb35175790e4

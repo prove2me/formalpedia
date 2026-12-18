@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_86.Thm_GlobalTheory_T_exists_weightZeroCocycle_eq_logDerivative_comb_add_coboundary
 -- name    : GlobalTheory.T.exists_weightZeroCocycle_eq_logDerivative_comb_add_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:48.583556+00:00
 -- url     : https://prove2.me/theorems/3486d246-882e-5459-9818-bf575363a693

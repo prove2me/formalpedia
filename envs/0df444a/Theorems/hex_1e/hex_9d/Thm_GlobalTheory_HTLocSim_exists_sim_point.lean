@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_9d.Thm_GlobalTheory_HTLocSim_exists_sim_point
 -- name    : GlobalTheory.HTLocSim.exists_sim_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:17:11.895692+00:00
 -- url     : https://prove2.me/theorems/1e9d1981-2c23-5585-935c-e24eefe6266e

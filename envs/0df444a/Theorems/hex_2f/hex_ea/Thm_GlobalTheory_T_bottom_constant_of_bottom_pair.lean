@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_ea.Thm_GlobalTheory_T_bottom_constant_of_bottom_pair
 -- name    : GlobalTheory.T.bottom_constant_of_bottom_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:38:34.685485+00:00
 -- url     : https://prove2.me/theorems/2feaa8ae-6f11-5b34-a792-cc50182f7b56

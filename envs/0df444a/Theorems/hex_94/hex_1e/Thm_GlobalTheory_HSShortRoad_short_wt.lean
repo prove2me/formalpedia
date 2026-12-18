@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_1e.Thm_GlobalTheory_HSShortRoad_short_wt
 -- name    : GlobalTheory.HSShortRoad.short_wt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:11.547614+00:00
 -- url     : https://prove2.me/theorems/941ec637-b359-54ba-b34c-1b254d19ce40

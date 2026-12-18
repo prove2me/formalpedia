@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_3c.Thm_GlobalTheory_T_norm_sum_choice_bound
 -- name    : GlobalTheory.T.norm_sum_choice_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:06:33.081233+00:00
 -- url     : https://prove2.me/theorems/823c1547-6ab5-5044-9a27-cb8e7a031dce

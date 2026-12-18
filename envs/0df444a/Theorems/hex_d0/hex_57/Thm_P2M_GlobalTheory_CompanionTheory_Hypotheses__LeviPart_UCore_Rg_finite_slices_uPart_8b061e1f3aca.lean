@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_57.Thm_P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Rg_finite_slices_uPart_8b061e1f3aca
 -- name    : P2M_GlobalTheory_CompanionTheory_Hypotheses__LeviPart_UCore_Rg_finite_slices_uPart_8b061e1f3aca
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:12:42.824304+00:00
 -- url     : https://prove2.me/theorems/d0574922-16b8-518e-a186-bd18ba168de0

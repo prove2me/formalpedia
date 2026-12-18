@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_d1.Thm_GlobalTheory_ProjCurve_main
 -- name    : GlobalTheory.ProjCurve.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:21:34.854687+00:00
 -- url     : https://prove2.me/theorems/39d1e7a1-1e37-50bb-9257-fe35b33fd781

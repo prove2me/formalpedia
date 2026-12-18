@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ba.Thm_GlobalTheory_Mum_Emb_lift_closedPoint
 -- name    : GlobalTheory.Mum.Emb.lift_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:22.00268+00:00
 -- url     : https://prove2.me/theorems/f8ba568f-1f6a-5906-a44b-880279d23b95

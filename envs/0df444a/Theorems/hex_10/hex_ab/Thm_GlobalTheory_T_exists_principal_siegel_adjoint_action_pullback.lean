@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ab.Thm_GlobalTheory_T_exists_principal_siegel_adjoint_action_pullback
 -- name    : GlobalTheory.T.exists_principal_siegel_adjoint_action_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:31:33.264199+00:00
 -- url     : https://prove2.me/theorems/10ab8800-8baa-5e3c-b6ab-569e07a9b78a

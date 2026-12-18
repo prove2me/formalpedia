@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_49.Thm_GlobalTheory_CompanionTheory_MatchPow_iwahori_pair_index_ne_zero
 -- name    : GlobalTheory.CompanionTheory.MatchPow.iwahori_pair_index_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:21:05.274494+00:00
 -- url     : https://prove2.me/theorems/2149efdb-b2a2-5a27-b3eb-cc430b8bc11c

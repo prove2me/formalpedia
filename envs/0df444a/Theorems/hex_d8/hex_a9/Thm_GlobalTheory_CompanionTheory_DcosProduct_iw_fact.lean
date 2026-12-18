@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_a9.Thm_GlobalTheory_CompanionTheory_DcosProduct_iw_fact
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.iw_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:33.784259+00:00
 -- url     : https://prove2.me/theorems/d8a9237b-0ea0-5ec1-b4af-70623ec4c01b

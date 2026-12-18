@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_28.Thm_RightEntanglement_corollary_8
 -- name    : RightEntanglement.corollary_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:30.986505+00:00
 -- url     : https://prove2.me/theorems/6d2851a4-45b7-55b5-92f4-e8268e066f7d

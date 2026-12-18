@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_bb.Thm_GlobalTheory_T_exists_functionField_basis_of_sections
 -- name    : GlobalTheory.T.exists_functionField_basis_of_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:58:32.593553+00:00
 -- url     : https://prove2.me/theorems/4cbb662f-0bd1-5f9e-82fc-ee5e2f4c19b1

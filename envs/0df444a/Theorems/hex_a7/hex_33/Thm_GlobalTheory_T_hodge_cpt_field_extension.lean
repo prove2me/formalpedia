@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_33.Thm_GlobalTheory_T_hodge_cpt_field_extension
 -- name    : GlobalTheory.T.hodge_cpt_field_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:07:38.002487+00:00
 -- url     : https://prove2.me/theorems/a73361fc-24f1-5bbe-b08f-bc2631320cd9

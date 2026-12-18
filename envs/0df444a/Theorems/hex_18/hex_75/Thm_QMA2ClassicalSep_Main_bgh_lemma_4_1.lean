@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_75.Thm_QMA2ClassicalSep_Main_bgh_lemma_4_1
 -- name    : QMA2ClassicalSep.Main.bgh_lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T21:03:09.101343+00:00
 -- url     : https://prove2.me/theorems/187579ad-8be5-4277-ad39-a947626225b2

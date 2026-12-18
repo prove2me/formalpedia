@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1c.Thm_GlobalTheory_ThKAnisoSmallReG_nonZero_reG
 -- name    : GlobalTheory.ThKAnisoSmallReG.nonZero_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:52.465983+00:00
 -- url     : https://prove2.me/theorems/381cd835-4d41-513d-a4ec-bbad4b3fdf54

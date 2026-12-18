@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_82.Thm_AnonPricingLarge_single_unit_revenue_enclosure
 -- name    : AnonPricingLarge.single_unit_revenue_enclosure
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:26:32.971773+00:00
 -- url     : https://prove2.me/theorems/3282c1e5-dfff-5fda-876f-a01bef572a7b

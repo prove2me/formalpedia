@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_67.Thm_GlobalTheory_ShFam_MuLoc_hodge_comparison_near
 -- name    : GlobalTheory.ShFam.MuLoc.hodge_comparison_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:30:45.098338+00:00
 -- url     : https://prove2.me/theorems/ce677bd8-fedc-5c64-ac4f-db5c1ba336e3

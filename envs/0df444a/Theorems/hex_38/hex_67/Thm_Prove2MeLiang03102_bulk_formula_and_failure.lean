@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_67.Thm_Prove2MeLiang03102_bulk_formula_and_failure
 -- name    : Prove2MeLiang03102.bulk_formula_and_failure
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:49:56.458421+00:00
 -- url     : https://prove2.me/theorems/3867d4e0-c3fe-514f-9d9b-c9bedd451afa

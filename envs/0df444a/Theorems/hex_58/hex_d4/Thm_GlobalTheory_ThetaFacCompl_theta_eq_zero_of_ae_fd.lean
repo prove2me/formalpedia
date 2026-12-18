@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_d4.Thm_GlobalTheory_ThetaFacCompl_theta_eq_zero_of_ae_fd
 -- name    : GlobalTheory.ThetaFacCompl.theta_eq_zero_of_ae_fd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:23:18.339508+00:00
 -- url     : https://prove2.me/theorems/58d4b8ec-db5c-5a08-8e09-47b679ddb30e

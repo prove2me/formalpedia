@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_e9.Thm_GlobalTheory_T_path_convergence_horizontal_theta
 -- name    : GlobalTheory.T.path_convergence_horizontal_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:07:28.949637+00:00
 -- url     : https://prove2.me/theorems/2de9ee70-7194-59f7-aa33-e90a2bfd9186

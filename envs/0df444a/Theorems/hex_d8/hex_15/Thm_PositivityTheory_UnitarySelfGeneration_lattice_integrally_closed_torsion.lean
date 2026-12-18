@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_15.Thm_PositivityTheory_UnitarySelfGeneration_lattice_integrally_closed_torsion
 -- name    : PositivityTheory.UnitarySelfGeneration.lattice_integrally_closed_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:27:10.578905+00:00
 -- url     : https://prove2.me/theorems/d815cbe7-8f15-5b4b-8b3e-1f0d176919e6

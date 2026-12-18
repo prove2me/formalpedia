@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_95.Thm_GlobalTheory_GridFrameExistence_match_scalar
 -- name    : GlobalTheory.GridFrameExistence.match_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:24:36.68477+00:00
 -- url     : https://prove2.me/theorems/5a95da46-6be9-5183-ab0a-115c1904ed91

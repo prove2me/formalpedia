@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f1.Thm_GlobalTheory_T_family_pos_of_hodge_tate_inputs
 -- name    : GlobalTheory.T.family_pos_of_hodge_tate_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:06.814483+00:00
 -- url     : https://prove2.me/theorems/4df1be2c-0e40-52f8-861c-cf617a01ea17

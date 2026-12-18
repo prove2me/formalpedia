@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_18.Thm_PositivityTheory_Xgn_TeichmullerTest_der_act
 -- name    : PositivityTheory.Xgn.TeichmullerTest.der_act
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:28.709414+00:00
 -- url     : https://prove2.me/theorems/a41822e7-cff7-5858-a0b4-b849c0330111

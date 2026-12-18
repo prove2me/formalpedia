@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_e6.Thm_GlobalTheory_T_seesaw_support_off_level_of_lattice_shape
 -- name    : GlobalTheory.T.seesaw_support_off_level_of_lattice_shape
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:12.412628+00:00
 -- url     : https://prove2.me/theorems/21e643c8-4c82-5db1-9024-e44efd72e44c

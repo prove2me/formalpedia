@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_2e.Thm_GlobalTheory_ThKAutSmallGrowth_uniformGrowth_thetaIntegral_small
 -- name    : GlobalTheory.ThKAutSmallGrowth.uniformGrowth_thetaIntegral_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:59:08.105617+00:00
 -- url     : https://prove2.me/theorems/862e641e-f1bb-52e7-84d8-2d4aba5e1733

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_bf.Thm_GlobalTheory_T_cusp_germ_transfer_of_boundary
 -- name    : GlobalTheory.T.cusp_germ_transfer_of_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:49:54.617415+00:00
 -- url     : https://prove2.me/theorems/1abfc6a7-42cf-5ce1-b972-4133b889f453

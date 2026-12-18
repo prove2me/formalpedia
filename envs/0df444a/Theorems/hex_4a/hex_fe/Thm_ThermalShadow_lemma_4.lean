@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fe.Thm_ThermalShadow_lemma_4
 -- name    : ThermalShadow.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:00:55.863481+00:00
 -- url     : https://prove2.me/theorems/4afe36a2-495d-5b1a-9841-fa93e68a7439

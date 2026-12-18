@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c3.Thm_InfoCausalityGW_result_1
 -- name    : InfoCausalityGW.result_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:15.352183+00:00
 -- url     : https://prove2.me/theorems/cfc321f0-97d6-5f08-aadd-4f0e9e4c9928

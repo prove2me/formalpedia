@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_cb.Thm_GlobalTheory_FibreUnram_map_comap_eq_maximalIdeal
 -- name    : GlobalTheory.FibreUnram.map_comap_eq_maximalIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:32:13.58927+00:00
 -- url     : https://prove2.me/theorems/bccbd408-ad87-5c0c-96e2-b23387cf6e6b

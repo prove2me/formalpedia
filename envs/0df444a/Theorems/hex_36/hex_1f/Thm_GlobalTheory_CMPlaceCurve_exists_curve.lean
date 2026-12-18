@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_1f.Thm_GlobalTheory_CMPlaceCurve_exists_curve
 -- name    : GlobalTheory.CMPlaceCurve.exists_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:16:28.118783+00:00
 -- url     : https://prove2.me/theorems/361ffca6-e531-5c60-b48d-15d2e17f43b0

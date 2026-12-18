@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c9.Thm_WaterFillingMinimax_fact_2
 -- name    : WaterFillingMinimax.fact_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:18:15.937553+00:00
 -- url     : https://prove2.me/theorems/30c949c0-97ab-5206-8097-80f202b40e8d

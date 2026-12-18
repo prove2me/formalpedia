@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f4.hex_4f.Thm_GlobalTheory_T_real_datum_normalized_rational_base_alt
 -- name    : GlobalTheory.T.real_datum_normalized_rational_base_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:14:06.289285+00:00
 -- url     : https://prove2.me/theorems/f44f30f5-2dc2-5a40-b835-c5380a632824

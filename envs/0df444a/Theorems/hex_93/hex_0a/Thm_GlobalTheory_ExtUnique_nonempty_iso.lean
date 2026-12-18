@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_0a.Thm_GlobalTheory_ExtUnique_nonempty_iso
 -- name    : GlobalTheory.ExtUnique.nonempty_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:00.806487+00:00
 -- url     : https://prove2.me/theorems/930ae5be-62e2-54d3-a2f6-605407021a60

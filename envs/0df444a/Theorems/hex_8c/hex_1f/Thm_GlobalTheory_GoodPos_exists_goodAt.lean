@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1f.Thm_GlobalTheory_GoodPos_exists_goodAt
 -- name    : GlobalTheory.GoodPos.exists_goodAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:21:00.775042+00:00
 -- url     : https://prove2.me/theorems/8c1f80bf-c755-56d5-9372-e5afb9d9c074

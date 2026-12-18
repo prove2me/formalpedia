@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_e7.Thm_PositivityTheory_Rg_BcB_F_MB_mb_lconv_lone
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_lconv_lone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:22:20.825875+00:00
 -- url     : https://prove2.me/theorems/a8e72fe1-af92-5991-8816-8b1fee66d305

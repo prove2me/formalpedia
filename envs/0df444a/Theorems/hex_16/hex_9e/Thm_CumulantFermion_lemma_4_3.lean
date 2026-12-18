@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_9e.Thm_CumulantFermion_lemma_4_3
 -- name    : CumulantFermion.lemma_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:40:43.659675+00:00
 -- url     : https://prove2.me/theorems/169e743a-0d63-5d43-a174-c3988b65f083

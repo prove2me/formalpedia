@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_e5.Thm_GlobalTheory_T_latticeCompletion_eq_of_local_agreement
 -- name    : GlobalTheory.T.latticeCompletion_eq_of_local_agreement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-11T05:36:27.156552+00:00
 -- url     : https://prove2.me/theorems/ebe5f89d-6a6c-5860-8802-743e92a62efa

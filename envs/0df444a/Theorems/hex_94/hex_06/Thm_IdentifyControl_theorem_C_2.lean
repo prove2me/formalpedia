@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_06.Thm_IdentifyControl_theorem_C_2
 -- name    : IdentifyControl.theorem_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:57:37.661574+00:00
 -- url     : https://prove2.me/theorems/9406918b-31e7-5f77-ada0-90d2ae9f581d

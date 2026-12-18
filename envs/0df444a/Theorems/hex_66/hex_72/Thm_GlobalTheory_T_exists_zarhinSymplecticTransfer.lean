@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_72.Thm_GlobalTheory_T_exists_zarhinSymplecticTransfer
 -- name    : GlobalTheory.T.exists_zarhinSymplecticTransfer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:09:25.960415+00:00
 -- url     : https://prove2.me/theorems/6672cd54-0563-5075-8a09-0939724c94bc

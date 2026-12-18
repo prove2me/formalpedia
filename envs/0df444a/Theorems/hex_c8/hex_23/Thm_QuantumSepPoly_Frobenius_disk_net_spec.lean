@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_23.Thm_QuantumSepPoly_Frobenius_disk_net_spec
 -- name    : QuantumSepPoly.Frobenius.disk_net_spec
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:11:49.339831+00:00
 -- url     : https://prove2.me/theorems/c8236fa7-d518-4450-9d5a-92a47ba293aa

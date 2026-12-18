@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_1e.Thm_KDistinctLB_lemma_6_8
 -- name    : KDistinctLB.lemma_6_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:27.929534+00:00
 -- url     : https://prove2.me/theorems/be1e0927-8eb1-51bc-a8d8-1f72a59947e1

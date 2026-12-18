@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_8a.Thm_GlobalTheory_BotMatch_match_of_tri
 -- name    : GlobalTheory.BotMatch.match_of_tri
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:17:23.54219+00:00
 -- url     : https://prove2.me/theorems/998ac960-afb3-5623-9b85-49b39fa96b64

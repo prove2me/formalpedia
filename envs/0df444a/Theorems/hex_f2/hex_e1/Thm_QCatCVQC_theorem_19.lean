@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e1.Thm_QCatCVQC_theorem_19
 -- name    : QCatCVQC.theorem_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:26.3646+00:00
 -- url     : https://prove2.me/theorems/f2e151d4-445d-5ba3-8b26-548fd3dba98a

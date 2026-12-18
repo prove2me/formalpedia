@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_bb.Thm_PositivityTheory_Rg_BcB_F_MB_mb_twOrb_mul
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_twOrb_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:20:17.255757+00:00
 -- url     : https://prove2.me/theorems/39bb6b9b-5f00-5b61-9d2b-a01a8e79434c

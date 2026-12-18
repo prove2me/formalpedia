@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0b.Thm_GlobalTheory_LKGeo_DenEnd_exists_nsmul_mem
 -- name    : GlobalTheory.LKGeo.DenEnd.exists_nsmul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:53.032379+00:00
 -- url     : https://prove2.me/theorems/5e0bb65e-3c82-5a19-a13e-75f398ad8013

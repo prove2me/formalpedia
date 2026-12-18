@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_e9.Thm_GlobalTheory_FamPull_phiRel_down
 -- name    : GlobalTheory.FamPull.phiRel_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:15.825863+00:00
 -- url     : https://prove2.me/theorems/eee9b02f-1b88-55a7-bf53-e81e8b73a280

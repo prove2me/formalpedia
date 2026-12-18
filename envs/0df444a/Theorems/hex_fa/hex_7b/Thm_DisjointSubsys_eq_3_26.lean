@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7b.Thm_DisjointSubsys_eq_3_26
 -- name    : DisjointSubsys.eq_3_26
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:06.530615+00:00
 -- url     : https://prove2.me/theorems/fa7bb340-7755-5f9c-948c-95e1b2ea90fb

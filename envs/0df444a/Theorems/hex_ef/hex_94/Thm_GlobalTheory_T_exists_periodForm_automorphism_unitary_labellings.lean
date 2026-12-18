@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_94.Thm_GlobalTheory_T_exists_periodForm_automorphism_unitary_labellings
 -- name    : GlobalTheory.T.exists_periodForm_automorphism_unitary_labellings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:26.33534+00:00
 -- url     : https://prove2.me/theorems/ef9461b7-0cd5-5ba5-9dce-706bdae5ce9a

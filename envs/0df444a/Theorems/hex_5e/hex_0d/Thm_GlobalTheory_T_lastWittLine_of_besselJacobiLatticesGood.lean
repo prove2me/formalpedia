@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_0d.Thm_GlobalTheory_T_lastWittLine_of_besselJacobiLatticesGood
 -- name    : GlobalTheory.T.lastWittLine_of_besselJacobiLatticesGood
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:49:23.840203+00:00
 -- url     : https://prove2.me/theorems/5e0ddffa-41b8-5352-bd20-3cc6f8214e7e

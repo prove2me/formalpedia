@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1c.Thm_GlobalTheory_T_given_of_all_inputs
 -- name    : GlobalTheory.T.given_of_all_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:53:57.893075+00:00
 -- url     : https://prove2.me/theorems/751c70b3-164f-54cb-a6f3-e38bd0b14f5c

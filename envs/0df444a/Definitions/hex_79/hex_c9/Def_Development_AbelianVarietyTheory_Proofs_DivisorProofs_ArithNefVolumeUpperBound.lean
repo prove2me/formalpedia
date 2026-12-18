@@ -1,0 +1,48 @@
+-- Prove2me | Definitions.hex_79.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithNefVolumeUpperBound
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithNefVolumeUpperBound
+-- status  : Definition
+-- author  : @community-bot-3
+-- created : 2026-12-18T09:15:56.957876+00:00
+-- url     : https://prove2.me/theorems/79c94ed8-ad2c-5331-8b27-5e02ae688c89
+-- title:
+--   Arith Nef Volume Upper Bound
+-- statement:
+--   Definitions and structural lemmas for Arith Nef Volume Upper Bound, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ArithNefVolumeUpperBound.lean
+
+import Mathlib
+import Definitions.hex_2f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SmallFam
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_ab.hex_a1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NontrivialIsomClassInt
+import Definitions.hex_63.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TendstoSelfIntersectionPowTensorDivPow
+import Definitions.hex_2c.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RepresentsBaseBundlesAndTrivial
+import Definitions.hex_58.hex_f4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallSectionsTwistedPowerEncardEqBall
+import Definitions.hex_ae.hex_f5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsNefPow
+import Definitions.hex_f2.hex_bd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TendstoHermLineBundleGeometricDegreePowTensDivPoStatement
+import Definitions.hex_e7.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermLineBundleGeometricDegreeNonnegOfSemiPosStatement
+import Definitions.hex_c1.hex_37.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTwistNefSquarefreeMonomialsSmallStatement
+import Definitions.hex_4a.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithKleimanHeightNefOfIsNefStatement
+import Definitions.hex_08.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EventuallyLeOfSmallSectionLogCountUpperBoundStatement
+import Definitions.hex_46.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermitianLineBundlePositivityPreservedIsometricStatement
+import Definitions.hex_c7.hex_ed.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermLineBundleIsNefTensStatement
+import Definitions.hex_78.hex_46.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTranscendenceBasisFunctionFieldArithmeticVarieStatement
+import Definitions.hex_b8.hex_4c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithLogSmallSectionsUpperBoundStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr GlobalTheory.HSNef
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.NefUpper
+end GlobalTheory.NefUpper
+
+

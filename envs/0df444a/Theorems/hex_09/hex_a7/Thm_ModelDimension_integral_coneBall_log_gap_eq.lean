@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_a7.Thm_ModelDimension_integral_coneBall_log_gap_eq
 -- name    : ModelDimension.integral_coneBall_log_gap_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:58:33.214585+00:00
 -- url     : https://prove2.me/theorems/09a71acf-af91-507b-a671-29d0603fcb5d

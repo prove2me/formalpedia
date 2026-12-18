@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_cb.Thm_GlobalTheory_BigOn_Exp_expConj_alt
 -- name    : GlobalTheory.BigOn.Exp.expConj_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:11:40.284824+00:00
 -- url     : https://prove2.me/theorems/84cb0fa6-d863-5671-bd8d-d512d4b3d43e

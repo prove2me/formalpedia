@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_d9.Thm_P2M_FubiniStudyChowHeightFormula__fubiniStudyChowHeight_of_hypotheses_f1b0adc5a9b7
 -- name    : P2M_FubiniStudyChowHeightFormula__fubiniStudyChowHeight_of_hypotheses_f1b0adc5a9b7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:53:45.750296+00:00
 -- url     : https://prove2.me/theorems/28d9bf5e-d90a-5e96-9f17-4b50275d7279

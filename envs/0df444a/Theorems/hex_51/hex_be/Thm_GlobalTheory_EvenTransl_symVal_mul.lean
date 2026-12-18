@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_be.Thm_GlobalTheory_EvenTransl_symVal_mul
 -- name    : GlobalTheory.EvenTransl.symVal_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:20:36.549192+00:00
 -- url     : https://prove2.me/theorems/51be5f5f-f939-5f7f-9ebe-8d4dcfd6207c

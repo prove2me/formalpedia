@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_bb.Thm_RandQLDPCGV_proposition_5_7
 -- name    : RandQLDPCGV.proposition_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:39:39.188269+00:00
 -- url     : https://prove2.me/theorems/afbbef7a-6c6f-5bb6-932b-81588be5aeb8

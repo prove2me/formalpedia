@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_48.Thm_RoulletRioul2026_prop_local_rep
 -- name    : RoulletRioul2026.prop_local_rep
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T16:49:46.718099+00:00
 -- url     : https://prove2.me/theorems/7e48ae3a-a0f3-5277-a3dc-e1774eb6f02a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_28.Thm_GlobalTheory_ShFam_GalCarry_carry
 -- name    : GlobalTheory.ShFam.GalCarry.carry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:33:22.792961+00:00
 -- url     : https://prove2.me/theorems/7928992b-0fab-5173-afde-e3520dea27da

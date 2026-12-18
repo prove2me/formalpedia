@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_ed.Thm_GlobalTheory_RegCompare_reg_of_const
 -- name    : GlobalTheory.RegCompare.reg_of_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:42:12.634436+00:00
 -- url     : https://prove2.me/theorems/cbed5ced-69b2-5b4c-ab23-f670be95213a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_c6.Thm_GlobalTheory_T_mixedArchLogNormIntegral_eq_sum_embeddings
 -- name    : GlobalTheory.T.mixedArchLogNormIntegral_eq_sum_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:56:11.837925+00:00
 -- url     : https://prove2.me/theorems/33c698b7-b461-5038-be3e-870e85efeef1

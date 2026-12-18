@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_89.Thm_GlobalTheory_T_true_geometry_local_data_alt
 -- name    : GlobalTheory.T.true_geometry_local_data_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:48.597679+00:00
 -- url     : https://prove2.me/theorems/ae89355d-6ddc-53c2-a4e3-a8d97299a5fb

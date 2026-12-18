@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_04.Thm_ExpSchoolChoice_footnote_3
 -- name    : ExpSchoolChoice.footnote_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:19:57.609586+00:00
 -- url     : https://prove2.me/theorems/f5049b79-1808-59df-a4ed-b08dc7abeba6

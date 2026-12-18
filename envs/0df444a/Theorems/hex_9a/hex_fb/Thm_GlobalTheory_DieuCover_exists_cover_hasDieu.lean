@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_fb.Thm_GlobalTheory_DieuCover_exists_cover_hasDieu
 -- name    : GlobalTheory.DieuCover.exists_cover_hasDieu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:09.620642+00:00
 -- url     : https://prove2.me/theorems/9afbce06-7ac9-5943-8861-d7d6a7c07d2a

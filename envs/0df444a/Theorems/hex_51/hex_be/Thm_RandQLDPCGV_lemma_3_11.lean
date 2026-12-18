@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_be.Thm_RandQLDPCGV_lemma_3_11
 -- name    : RandQLDPCGV.lemma_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:49.861211+00:00
 -- url     : https://prove2.me/theorems/51be8a08-9d9d-5dfd-83b7-022ae2513ef4

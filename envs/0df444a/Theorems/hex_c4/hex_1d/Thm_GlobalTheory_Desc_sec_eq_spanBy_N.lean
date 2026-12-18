@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_1d.Thm_GlobalTheory_Desc_sec_eq_spanBy_N
 -- name    : GlobalTheory.Desc.sec_eq_spanBy_N
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:21:25.412475+00:00
 -- url     : https://prove2.me/theorems/c41d919d-c831-5a10-bb19-eb1bb4042fa8

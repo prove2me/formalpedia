@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_b4.Thm_RedundancyFreeHam_lemma_8
 -- name    : RedundancyFreeHam.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:21.080674+00:00
 -- url     : https://prove2.me/theorems/fbb4805d-a600-528d-8514-1bec15fc247a

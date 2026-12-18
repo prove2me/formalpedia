@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_bd.Thm_GlobalTheory_T_restricted_tensor_schwartz_function
 -- name    : GlobalTheory.T.restricted_tensor_schwartz_function
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:22.41544+00:00
 -- url     : https://prove2.me/theorems/f1bd1c14-676e-5ef1-a35e-28a79fee75ac

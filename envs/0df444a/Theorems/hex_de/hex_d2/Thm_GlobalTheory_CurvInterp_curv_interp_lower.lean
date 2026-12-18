@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_d2.Thm_GlobalTheory_CurvInterp_curv_interp_lower
 -- name    : GlobalTheory.CurvInterp.curv_interp_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:48:49.469349+00:00
 -- url     : https://prove2.me/theorems/ded20dd1-d622-5469-ab84-a786aa63d20c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_f9.Thm_InfoPotentialQIC_lemma_6_4
 -- name    : InfoPotentialQIC.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:03.92969+00:00
 -- url     : https://prove2.me/theorems/f2f9484a-a5a8-56e5-918e-40a7f03d4cfb

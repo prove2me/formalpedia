@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_0b.Thm_OptCorrEqEFG_proposition_11
 -- name    : OptCorrEqEFG.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:48:17.249911+00:00
 -- url     : https://prove2.me/theorems/340bf6fd-bea8-5994-8651-c7db77224714

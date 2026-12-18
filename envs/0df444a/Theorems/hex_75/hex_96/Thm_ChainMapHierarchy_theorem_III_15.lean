@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_96.Thm_ChainMapHierarchy_theorem_III_15
 -- name    : ChainMapHierarchy.theorem_III_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:42:15.016299+00:00
 -- url     : https://prove2.me/theorems/7596513a-7316-566a-8e76-25f00f2f79bd

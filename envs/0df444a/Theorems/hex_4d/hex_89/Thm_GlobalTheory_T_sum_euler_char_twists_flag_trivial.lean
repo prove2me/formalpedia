@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_89.Thm_GlobalTheory_T_sum_euler_char_twists_flag_trivial
 -- name    : GlobalTheory.T.sum_euler_char_twists_flag_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:42:21.664236+00:00
 -- url     : https://prove2.me/theorems/4d89bf1e-5f75-5611-8abd-4c9aa4ae456f

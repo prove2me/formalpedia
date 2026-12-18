@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_75.Thm_GlobalTheory_T_jet_scalar_unit_modulus
 -- name    : GlobalTheory.T.jet_scalar_unit_modulus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:22:14.99498+00:00
 -- url     : https://prove2.me/theorems/8a758856-0b4e-5128-aebd-4a5bcb41171d

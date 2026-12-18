@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_98.Thm_GlobalTheory_OtherInterpLog_abs_psiOf_le
 -- name    : GlobalTheory.OtherInterpLog.abs_psiOf_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:44.251776+00:00
 -- url     : https://prove2.me/theorems/1598b96e-c767-5aba-9ec5-d13f782e2cca

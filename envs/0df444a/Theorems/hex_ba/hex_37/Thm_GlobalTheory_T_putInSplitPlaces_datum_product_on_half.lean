@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_37.Thm_GlobalTheory_T_putInSplitPlaces_datum_product_on_half
 -- name    : GlobalTheory.T.putInSplitPlaces_datum_product_on_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:19:11.949554+00:00
 -- url     : https://prove2.me/theorems/ba37112f-aed3-5486-a99b-b5012fa78683

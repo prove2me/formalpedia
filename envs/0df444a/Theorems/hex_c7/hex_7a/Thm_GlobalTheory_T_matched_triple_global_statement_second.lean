@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_7a.Thm_GlobalTheory_T_matched_triple_global_statement_second
 -- name    : GlobalTheory.T.matched_triple_global_statement_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:37:31.395472+00:00
 -- url     : https://prove2.me/theorems/c77a2952-ddfd-5f55-b88f-37677004a341

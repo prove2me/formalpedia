@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_32.Thm_LevelTowerAlt_exists_root
 -- name    : LevelTowerAlt.exists_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:55:42.167607+00:00
 -- url     : https://prove2.me/theorems/63324f39-b350-5509-a07c-1ef79b2077b9

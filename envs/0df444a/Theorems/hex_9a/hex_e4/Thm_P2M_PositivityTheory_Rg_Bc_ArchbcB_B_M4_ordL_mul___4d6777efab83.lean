@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_e4.Thm_P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_ordL_mul___4d6777efab83
 -- name    : P2M_PositivityTheory_Rg_Bc_ArchbcB_B_M4_ordL_mul___4d6777efab83
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:01:50.01311+00:00
 -- url     : https://prove2.me/theorems/9ae43573-0342-505d-b303-51ef9db8a432

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_f3.Thm_PositivityTheory_Rg_BcB_F_MB_matchBadIOf2
 -- name    : PositivityTheory.Rg.BcB.F.MB.matchBadIOf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:38:38.164833+00:00
 -- url     : https://prove2.me/theorems/71f368c1-c4ce-5045-a691-abf14a271b17

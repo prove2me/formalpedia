@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_13.Thm_P2M_GlobalTheory_RingChain_Examples__exists_ring_rChain_900ee7d97299
 -- name    : P2M_GlobalTheory_RingChain_Examples__exists_ring_rChain_900ee7d97299
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:45:05.495586+00:00
 -- url     : https://prove2.me/theorems/3313fee1-7102-559a-b719-e9dc4dafb388

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_58.Thm_GlobalTheory_CompanionTheory_MatchUnit_isHecke_lone_KL
 -- name    : GlobalTheory.CompanionTheory.MatchUnit.isHecke_lone_KL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:00.156809+00:00
 -- url     : https://prove2.me/theorems/fb585ddc-904b-5166-b360-3947b5e36772

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_d6.Thm_GlobalTheory_Mum_exists_invariant_nbhd_closedFibre
 -- name    : GlobalTheory.Mum.exists_invariant_nbhd_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:57:03.515876+00:00
 -- url     : https://prove2.me/theorems/14d6399e-92de-5a73-97fb-cc0b9ae8d7a5

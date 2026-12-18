@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_bf.Thm_GlobalTheory_DualCon_hasRep_affine
 -- name    : GlobalTheory.DualCon.hasRep_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:26.824273+00:00
 -- url     : https://prove2.me/theorems/d6bf2886-c0dc-51ca-9cb3-f6d5d6822c7d

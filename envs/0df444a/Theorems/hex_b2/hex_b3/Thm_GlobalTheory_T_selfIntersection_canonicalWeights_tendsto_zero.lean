@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_b3.Thm_GlobalTheory_T_selfIntersection_canonicalWeights_tendsto_zero
 -- name    : GlobalTheory.T.selfIntersection_canonicalWeights_tendsto_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:54:26.630965+00:00
 -- url     : https://prove2.me/theorems/b2b33c93-c3ac-5809-84c1-662ad4ba5af7

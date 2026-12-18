@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_f1.Thm_GlobalTheory_CompanionTheory_DcosProduct_int_entries
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.int_entries
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:12:05.529733+00:00
 -- url     : https://prove2.me/theorems/f3f1465f-7ab6-563a-b3ce-11ba56537616

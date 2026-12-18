@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_5b.Thm_GlobalTheory_FinPl_RebaseProof_front
 -- name    : GlobalTheory.FinPl.RebaseProof.front
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:22:12.342748+00:00
 -- url     : https://prove2.me/theorems/3b5bda52-05e1-508a-beff-81b686083004

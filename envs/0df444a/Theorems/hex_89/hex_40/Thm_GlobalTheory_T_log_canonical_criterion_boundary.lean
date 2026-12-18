@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_40.Thm_GlobalTheory_T_log_canonical_criterion_boundary
 -- name    : GlobalTheory.T.log_canonical_criterion_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:32:27.708404+00:00
 -- url     : https://prove2.me/theorems/89408498-b540-5c2f-9beb-41235a6f1afa

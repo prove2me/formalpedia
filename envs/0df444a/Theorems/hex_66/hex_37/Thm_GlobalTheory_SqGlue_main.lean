@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_37.Thm_GlobalTheory_SqGlue_main
 -- name    : GlobalTheory.SqGlue.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T18:35:54.732741+00:00
 -- url     : https://prove2.me/theorems/6637b47e-8493-5d3a-97b6-0535194ea43a

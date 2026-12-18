@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_d5.Thm_DuelingMultiPieces_theorem_2
 -- name    : DuelingMultiPieces.theorem_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:44:57.014555+00:00
 -- url     : https://prove2.me/theorems/71d59e42-8119-5462-bdc4-e2ebbdc9ff56

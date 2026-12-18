@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_0c.Thm_GlobalTheory_T_proportional_positive_volumes
 -- name    : GlobalTheory.T.proportional_positive_volumes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:23:22.109836+00:00
 -- url     : https://prove2.me/theorems/d00c24fa-f882-5de6-b55f-0356e995907f

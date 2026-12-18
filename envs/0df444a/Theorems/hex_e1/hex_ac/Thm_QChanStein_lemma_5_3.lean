@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_ac.Thm_QChanStein_lemma_5_3
 -- name    : QChanStein.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:40:04.332488+00:00
 -- url     : https://prove2.me/theorems/e1acb395-8657-5cdd-be9a-3ede61f864e1

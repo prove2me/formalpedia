@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_6e.Thm_GlobalTheory_CovTop_Hypotheses2_toClassicalTheorems
 -- name    : GlobalTheory.CovTop.Hypotheses2.toClassicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:53:05.934754+00:00
 -- url     : https://prove2.me/theorems/456e4173-60f4-5544-b72a-6fa2ce742494

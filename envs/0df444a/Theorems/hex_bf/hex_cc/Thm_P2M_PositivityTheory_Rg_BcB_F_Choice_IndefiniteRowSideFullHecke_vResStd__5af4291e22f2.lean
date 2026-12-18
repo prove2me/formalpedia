@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_cc.Thm_P2M_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_vResStd__5af4291e22f2
 -- name    : P2M_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_vResStd__5af4291e22f2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:19.801524+00:00
 -- url     : https://prove2.me/theorems/bfcc5bc6-e6d1-56a1-937d-288f14bf1cfd

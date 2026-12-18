@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_74.Thm_IdentifyControl_corollary_3_6
 -- name    : IdentifyControl.corollary_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:12.495888+00:00
 -- url     : https://prove2.me/theorems/b4742400-ef6e-5e2a-b2c6-e509169495c7

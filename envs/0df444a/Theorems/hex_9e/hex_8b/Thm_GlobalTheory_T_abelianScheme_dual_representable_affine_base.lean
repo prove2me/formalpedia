@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_8b.Thm_GlobalTheory_T_abelianScheme_dual_representable_affine_base
 -- name    : GlobalTheory.T.abelianScheme_dual_representable_affine_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:10:00.794768+00:00
 -- url     : https://prove2.me/theorems/9e8beaef-b7c7-56ee-a2ab-4a7058124237

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_31.Thm_GlobalTheory_T_generic_torsion_noetherian_chart
 -- name    : GlobalTheory.T.generic_torsion_noetherian_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:59:07.090487+00:00
 -- url     : https://prove2.me/theorems/62317898-2351-500d-87db-c2e03455f960

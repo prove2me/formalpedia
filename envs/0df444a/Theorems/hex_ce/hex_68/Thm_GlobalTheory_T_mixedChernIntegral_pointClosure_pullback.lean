@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_68.Thm_GlobalTheory_T_mixedChernIntegral_pointClosure_pullback
 -- name    : GlobalTheory.T.mixedChernIntegral_pointClosure_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:56.124757+00:00
 -- url     : https://prove2.me/theorems/ce68ab36-04e2-5cca-9f10-720cc6ab8903

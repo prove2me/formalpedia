@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_9d.Thm_GlobalTheory_T_arith_variety_model_prime_bound
 -- name    : GlobalTheory.T.arith_variety_model_prime_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:56:47.740167+00:00
 -- url     : https://prove2.me/theorems/509d072c-ca38-5034-b3ab-6f8921f5f051

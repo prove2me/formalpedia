@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_e9.Thm_GlobalTheory_T_local_cone_regular_point
 -- name    : GlobalTheory.T.local_cone_regular_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:35:28.467091+00:00
 -- url     : https://prove2.me/theorems/aee96473-8a73-56b4-bc61-c0b97a382612

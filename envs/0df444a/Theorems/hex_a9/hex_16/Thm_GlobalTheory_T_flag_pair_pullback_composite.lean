@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_16.Thm_GlobalTheory_T_flag_pair_pullback_composite
 -- name    : GlobalTheory.T.flag_pair_pullback_composite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:17:22.869027+00:00
 -- url     : https://prove2.me/theorems/a916252d-f0e1-5282-b6e3-3846114842d6

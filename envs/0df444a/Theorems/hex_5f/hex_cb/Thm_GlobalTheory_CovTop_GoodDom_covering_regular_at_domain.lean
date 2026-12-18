@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_cb.Thm_GlobalTheory_CovTop_GoodDom_covering_regular_at_domain
 -- name    : GlobalTheory.CovTop.GoodDom.covering_regular_at_domain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:18.707053+00:00
 -- url     : https://prove2.me/theorems/5fcb0f2f-858b-57d8-8ffd-635d19e60cf4

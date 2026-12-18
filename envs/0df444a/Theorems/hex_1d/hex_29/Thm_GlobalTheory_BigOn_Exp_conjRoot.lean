@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_29.Thm_GlobalTheory_BigOn_Exp_conjRoot
 -- name    : GlobalTheory.BigOn.Exp.conjRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:34:49.184145+00:00
 -- url     : https://prove2.me/theorems/1d2977fb-b2b2-50ea-8d9d-9de867ad6878

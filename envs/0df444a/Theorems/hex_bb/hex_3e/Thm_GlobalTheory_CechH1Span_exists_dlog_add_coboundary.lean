@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_3e.Thm_GlobalTheory_CechH1Span_exists_dlog_add_coboundary
 -- name    : GlobalTheory.CechH1Span.exists_dlog_add_coboundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:12:28.674797+00:00
 -- url     : https://prove2.me/theorems/bb3e9b03-c21c-50c0-8fa7-9319ca0e9f07

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_3e.Thm_GlobalTheory_T_eigenlattice_slope_lower_bound_definite_case
 -- name    : GlobalTheory.T.eigenlattice_slope_lower_bound_definite_case
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:47:01.44843+00:00
 -- url     : https://prove2.me/theorems/173eac8a-b132-597b-b7f7-4a7beb9d2ae4

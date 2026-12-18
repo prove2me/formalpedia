@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9a.Thm_GlobalTheory_T_frame_exponential_volume_small
 -- name    : GlobalTheory.T.frame_exponential_volume_small
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:45.629491+00:00
 -- url     : https://prove2.me/theorems/7f9a25b2-d9d9-51df-bcd7-2ac52f02f1db

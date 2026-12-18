@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_6a.Thm_P2M_GlobalTheory_T_type_frame_all_members__e1697d973801
 -- name    : P2M_GlobalTheory_T_type_frame_all_members__e1697d973801
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:59:03.025173+00:00
 -- url     : https://prove2.me/theorems/2f6a1e2c-e664-540f-a136-e38e27bba2f6

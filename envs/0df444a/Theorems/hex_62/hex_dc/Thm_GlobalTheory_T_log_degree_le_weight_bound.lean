@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_dc.Thm_GlobalTheory_T_log_degree_le_weight_bound
 -- name    : GlobalTheory.T.log_degree_le_weight_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:10:07.974487+00:00
 -- url     : https://prove2.me/theorems/62dc0c67-fd1f-5260-abe3-beb2effff54d

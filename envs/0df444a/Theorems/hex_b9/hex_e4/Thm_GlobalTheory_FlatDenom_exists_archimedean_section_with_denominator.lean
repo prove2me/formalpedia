@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e4.Thm_GlobalTheory_FlatDenom_exists_archimedean_section_with_denominator
 -- name    : GlobalTheory.FlatDenom.exists_archimedean_section_with_denominator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:17:44.451052+00:00
 -- url     : https://prove2.me/theorems/b9e42613-7b0f-5c59-b786-e849c1eda452

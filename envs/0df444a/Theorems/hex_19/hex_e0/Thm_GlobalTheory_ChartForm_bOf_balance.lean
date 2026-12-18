@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e0.Thm_GlobalTheory_ChartForm_bOf_balance
 -- name    : GlobalTheory.ChartForm.bOf_balance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T06:02:03.724321+00:00
 -- url     : https://prove2.me/theorems/19e06ece-f427-57cc-a481-7479262048d0

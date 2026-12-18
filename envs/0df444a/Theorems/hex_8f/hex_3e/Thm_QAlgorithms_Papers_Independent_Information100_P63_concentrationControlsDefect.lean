@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_3e.Thm_QAlgorithms_Papers_Independent_Information100_P63_concentrationControlsDefect
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.concentrationControlsDefect
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:37:10.127949+00:00
 -- url     : https://prove2.me/theorems/8f3ec6c6-2fc1-4ba4-abc8-af10f3c7deee

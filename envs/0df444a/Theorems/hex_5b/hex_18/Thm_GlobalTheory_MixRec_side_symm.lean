@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_18.Thm_GlobalTheory_MixRec_side_symm
 -- name    : GlobalTheory.MixRec.side_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:59:50.060313+00:00
 -- url     : https://prove2.me/theorems/5b18fdd5-6931-5c87-bd8e-b68f443c7014

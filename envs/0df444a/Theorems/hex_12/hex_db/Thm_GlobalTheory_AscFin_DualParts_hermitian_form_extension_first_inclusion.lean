@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_db.Thm_GlobalTheory_AscFin_DualParts_hermitian_form_extension_first_inclusion
 -- name    : GlobalTheory.AscFin.DualParts.hermitian_form_extension_first_inclusion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:58.952482+00:00
 -- url     : https://prove2.me/theorems/12dbed43-219e-5a67-8ea3-60f062ca4f2b

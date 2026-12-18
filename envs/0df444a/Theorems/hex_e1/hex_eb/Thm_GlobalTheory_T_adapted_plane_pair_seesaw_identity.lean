@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_eb.Thm_GlobalTheory_T_adapted_plane_pair_seesaw_identity
 -- name    : GlobalTheory.T.adapted_plane_pair_seesaw_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:30:27.761328+00:00
 -- url     : https://prove2.me/theorems/e1ebf9ad-dac2-5d85-a3da-82977556381e

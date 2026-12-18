@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5a.Thm_GlobalTheory_PullbackWeightZero_h1_pull
 -- name    : GlobalTheory.PullbackWeightZero.h1_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:01:58.628775+00:00
 -- url     : https://prove2.me/theorems/015abba5-0baf-56f1-b608-dc3811b28b89

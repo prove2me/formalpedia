@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_f0.Thm_GlobalTheory_T_cm_flag_unramified_prime
 -- name    : GlobalTheory.T.cm_flag_unramified_prime
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:26.884488+00:00
 -- url     : https://prove2.me/theorems/aff0e9ce-327d-53dc-bfec-4b96d91a46b0

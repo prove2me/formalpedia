@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_22.Thm_GlobalTheory_TChart_exists_periods_of_pull
 -- name    : GlobalTheory.TChart.exists_periods_of_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:38:55.80692+00:00
 -- url     : https://prove2.me/theorems/51220179-54b1-5c5d-825f-7f0abf8b896c

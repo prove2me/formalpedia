@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_51.hex_5a.Thm_GlobalTheory_AdSpan_value_mem_span
 -- name    : GlobalTheory.AdSpan.value_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:39:07.985824+00:00
 -- url     : https://prove2.me/theorems/515a6158-44f1-5c97-bc11-db33ac541dba

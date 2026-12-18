@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_82.Thm_PositivityTheory_Rg_BcB_F_seenTr
 -- name    : PositivityTheory.Rg.BcB.F.seenTr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:24.053599+00:00
 -- url     : https://prove2.me/theorems/f7827bd6-378a-5227-8cdd-3e79745e22af

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_cf.Thm_GlobalTheory_CompProport_growth_eq_top_self_intersection
 -- name    : GlobalTheory.CompProport.growth_eq_top_self_intersection
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:11:25.468311+00:00
 -- url     : https://prove2.me/theorems/1bcf3215-70d6-51bc-aa46-c744aed1838a

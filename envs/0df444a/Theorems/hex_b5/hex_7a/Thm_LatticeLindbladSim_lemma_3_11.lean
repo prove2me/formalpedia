@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_7a.Thm_LatticeLindbladSim_lemma_3_11
 -- name    : LatticeLindbladSim.lemma_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:21.354667+00:00
 -- url     : https://prove2.me/theorems/b57a5b75-bbae-5d26-9d1b-924f9aefc118

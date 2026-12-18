@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_47.Thm_OptLindbladSim_proposition_A_3
 -- name    : OptLindbladSim.proposition_A_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:54:12.583017+00:00
 -- url     : https://prove2.me/theorems/6d47a9f2-2c56-56e0-9f86-309f0e080a85

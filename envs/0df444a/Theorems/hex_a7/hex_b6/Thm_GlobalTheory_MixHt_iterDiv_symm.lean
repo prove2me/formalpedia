@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_b6.Thm_GlobalTheory_MixHt_iterDiv_symm
 -- name    : GlobalTheory.MixHt.iterDiv_symm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:49:59.054387+00:00
 -- url     : https://prove2.me/theorems/a7b642ea-5139-55b1-85f7-ffd5a63363e1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_4e.Thm_WernerNondistill_theorem_3_3
 -- name    : WernerNondistill.theorem_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:45:43.764461+00:00
 -- url     : https://prove2.me/theorems/c24eba79-1a66-5f5f-a73f-191b6d827dfe

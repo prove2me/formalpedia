@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_47.Thm_GlobalTheory_RowWt_wtAt_big
 -- name    : GlobalTheory.RowWt.wtAt_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:34:49.163963+00:00
 -- url     : https://prove2.me/theorems/82472294-12f6-5cd2-8bd4-3a802bd17288

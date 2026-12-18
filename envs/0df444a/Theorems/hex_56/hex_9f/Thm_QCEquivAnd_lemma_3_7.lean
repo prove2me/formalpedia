@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9f.Thm_QCEquivAnd_lemma_3_7
 -- name    : QCEquivAnd.lemma_3_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:11:57.056068+00:00
 -- url     : https://prove2.me/theorems/569fe365-f57b-5480-a4d5-162ab16f0bbe

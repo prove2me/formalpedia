@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SymQStab.CK.balancedCKBoundedEq
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @pageman
 -- created : 2026-12-11T13:59:27.409972+00:00
 -- url     : https://prove2.me/submissions/bb876e6c-aeed-426e-a434-64701550bbe6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec

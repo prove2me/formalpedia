@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_ba.Thm_GlobalTheory_T_seeSawIteratedIntegralLaw_at_twist_of_factorisation
 -- name    : GlobalTheory.T.seeSawIteratedIntegralLaw_at_twist_of_factorisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:31:16.400329+00:00
 -- url     : https://prove2.me/theorems/7dba734d-89b8-5fc2-9c0f-53e8e4e241e7

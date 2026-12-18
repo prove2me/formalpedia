@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_43.Thm_GlobalTheory_formalAlgebraisation
 -- name    : GlobalTheory.formalAlgebraisation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:55.38523+00:00
 -- url     : https://prove2.me/theorems/fb430cb8-8df6-5a24-9336-3ee5170f3c04

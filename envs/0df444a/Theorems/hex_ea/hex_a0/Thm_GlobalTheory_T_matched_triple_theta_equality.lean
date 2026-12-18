@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_a0.Thm_GlobalTheory_T_matched_triple_theta_equality
 -- name    : GlobalTheory.T.matched_triple_theta_equality
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:41:23.819892+00:00
 -- url     : https://prove2.me/theorems/eaa05bd7-0a81-56d6-88f9-38f52b5e80d5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_5f.Thm_PositivityTheory_Rg_Rsw_resMu
 -- name    : PositivityTheory.Rg.Rsw.resMu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:42:40.488074+00:00
 -- url     : https://prove2.me/theorems/ab5f7a1b-3a8b-5a66-bc4f-e286edc7b6b5

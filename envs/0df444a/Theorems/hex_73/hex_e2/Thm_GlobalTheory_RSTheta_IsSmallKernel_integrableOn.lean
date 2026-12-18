@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e2.Thm_GlobalTheory_RSTheta_IsSmallKernel_integrableOn
 -- name    : GlobalTheory.RSTheta.IsSmallKernel.integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:44:52.80536+00:00
 -- url     : https://prove2.me/theorems/73e2dc6f-d5ba-5f65-8090-0f0d5d621807

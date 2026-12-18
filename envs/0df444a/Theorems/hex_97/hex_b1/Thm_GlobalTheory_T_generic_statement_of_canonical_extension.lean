@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_b1.Thm_GlobalTheory_T_generic_statement_of_canonical_extension
 -- name    : GlobalTheory.T.generic_statement_of_canonical_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:18.698481+00:00
 -- url     : https://prove2.me/theorems/97b11f95-d022-54fa-b258-c2efd8e27f36

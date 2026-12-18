@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_7a.Thm_GlobalTheory_CloseReg_local_close
 -- name    : GlobalTheory.CloseReg.local_close
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:36.253307+00:00
 -- url     : https://prove2.me/theorems/567a133d-fac2-520f-bfa9-f4fa720f76f0

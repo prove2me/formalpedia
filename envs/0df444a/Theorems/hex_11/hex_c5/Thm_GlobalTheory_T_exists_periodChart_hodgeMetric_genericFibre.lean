@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_c5.Thm_GlobalTheory_T_exists_periodChart_hodgeMetric_genericFibre
 -- name    : GlobalTheory.T.exists_periodChart_hodgeMetric_genericFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:09:12.72551+00:00
 -- url     : https://prove2.me/theorems/11c5781b-b9f3-5666-9df3-a9dee653a16c

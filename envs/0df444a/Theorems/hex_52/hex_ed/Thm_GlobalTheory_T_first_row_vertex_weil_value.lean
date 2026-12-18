@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_ed.Thm_GlobalTheory_T_first_row_vertex_weil_value
 -- name    : GlobalTheory.T.first_row_vertex_weil_value
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:01:09.398239+00:00
 -- url     : https://prove2.me/theorems/52ed61f1-e19f-54d2-a099-12a76e7f117a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_3d.Thm_UpperTheory_holomorphic_reduction_span
 -- name    : UpperTheory.holomorphic_reduction_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:44.166479+00:00
 -- url     : https://prove2.me/theorems/2c3dc490-cd19-527a-a2d9-b90a75b8cbcf

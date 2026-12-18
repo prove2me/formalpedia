@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_e6.Thm_HlawkaSchatten_DiagonalConstruction_campaign_cutoff2
 -- name    : HlawkaSchatten.DiagonalConstruction.campaign_cutoff2
--- status  : Open
+-- status  : Proved
 -- author  : @savarin
 -- created : 2026-10-26T05:37:26.097115+00:00
 -- url     : https://prove2.me/theorems/7fe6f02d-65e5-4c21-9796-c83889b29b9d

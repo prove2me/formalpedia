@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_e4.Thm_Mendonca2026_depth_two_seeds
 -- name    : Mendonca2026.depth_two_seeds
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:41:57.711933+00:00
 -- url     : https://prove2.me/theorems/66e4a93b-cdef-5942-9032-2b098f5e1143

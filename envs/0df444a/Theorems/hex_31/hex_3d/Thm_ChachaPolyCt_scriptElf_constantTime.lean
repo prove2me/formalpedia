@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_3d.Thm_ChachaPolyCt_scriptElf_constantTime
 -- name    : ChachaPolyCt.scriptElf_constantTime
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-13T15:38:23.972797+00:00
 -- url     : https://prove2.me/theorems/313d2b90-11b8-5a5d-9755-9e334199fd0f

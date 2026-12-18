@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_5c.Thm_GlobalTheory_FlagFreeSmooth_isFlagBundle_univFlag
 -- name    : GlobalTheory.FlagFreeSmooth.isFlagBundle_univFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:54:07.167749+00:00
 -- url     : https://prove2.me/theorems/dd5c9c60-74ca-5058-8a60-3381878653ff

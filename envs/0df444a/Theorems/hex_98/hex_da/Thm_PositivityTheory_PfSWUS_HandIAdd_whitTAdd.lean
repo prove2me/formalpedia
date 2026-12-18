@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_da.Thm_PositivityTheory_PfSWUS_HandIAdd_whitTAdd
 -- name    : PositivityTheory.PfSWUS.HandIAdd.whitTAdd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:34.006825+00:00
 -- url     : https://prove2.me/theorems/98daf36e-43d4-508b-87f5-5b8281a81d8f

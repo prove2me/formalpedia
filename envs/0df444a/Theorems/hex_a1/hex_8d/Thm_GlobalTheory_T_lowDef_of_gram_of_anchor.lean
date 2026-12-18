@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_8d.Thm_GlobalTheory_T_lowDef_of_gram_of_anchor
 -- name    : GlobalTheory.T.lowDef_of_gram_of_anchor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:01:14.527045+00:00
 -- url     : https://prove2.me/theorems/a18d9e01-e722-5390-86e4-5ea2238379df

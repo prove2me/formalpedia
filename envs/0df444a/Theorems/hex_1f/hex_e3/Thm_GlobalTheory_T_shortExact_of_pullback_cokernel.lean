@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_e3.Thm_GlobalTheory_T_shortExact_of_pullback_cokernel
 -- name    : GlobalTheory.T.shortExact_of_pullback_cokernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:54.794038+00:00
 -- url     : https://prove2.me/theorems/1fe3e410-2bf8-5972-a6e8-48b041f5ca96

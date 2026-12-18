@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_cc.Thm_QACTC0_lemma_22
 -- name    : QACTC0.lemma_22
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:19:49.16685+00:00
 -- url     : https://prove2.me/theorems/eecc221c-4aee-50b0-b646-f16aca68a7a2

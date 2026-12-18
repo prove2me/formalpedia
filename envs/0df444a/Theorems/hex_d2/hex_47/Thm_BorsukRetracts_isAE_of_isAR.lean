@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_47.Thm_BorsukRetracts_isAE_of_isAR
 -- name    : BorsukRetracts.isAE_of_isAR
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-17T09:19:23.760043+00:00
 -- url     : https://prove2.me/theorems/d24769fa-8cdb-59f8-b927-65ff4c57c453

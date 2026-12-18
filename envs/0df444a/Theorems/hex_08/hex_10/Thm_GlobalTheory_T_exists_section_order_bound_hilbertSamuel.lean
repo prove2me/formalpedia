@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_10.Thm_GlobalTheory_T_exists_section_order_bound_hilbertSamuel
 -- name    : GlobalTheory.T.exists_section_order_bound_hilbertSamuel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:32:54.125871+00:00
 -- url     : https://prove2.me/theorems/0810d451-41a9-5413-a5d0-a0495a5af296

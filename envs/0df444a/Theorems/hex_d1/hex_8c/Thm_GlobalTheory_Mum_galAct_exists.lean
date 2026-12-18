@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_8c.Thm_GlobalTheory_Mum_galAct_exists
 -- name    : GlobalTheory.Mum.galAct_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:19:29.134051+00:00
 -- url     : https://prove2.me/theorems/d18cd22f-ff8d-5824-bad3-bad78e6a2b02

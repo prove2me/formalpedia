@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_c3.Thm_GlobalTheory_T_neat_level_action_unipotent
 -- name    : GlobalTheory.T.neat_level_action_unipotent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:59:51.58811+00:00
 -- url     : https://prove2.me/theorems/fbc30932-d253-5de3-a782-483371bacf11

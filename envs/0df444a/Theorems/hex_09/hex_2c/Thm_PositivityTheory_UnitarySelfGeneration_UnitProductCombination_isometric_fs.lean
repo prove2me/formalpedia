@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_2c.Thm_PositivityTheory_UnitarySelfGeneration_UnitProductCombination_isometric_fs
 -- name    : PositivityTheory.UnitarySelfGeneration.UnitProductCombination.isometric_fs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:00:43.55043+00:00
 -- url     : https://prove2.me/theorems/092ce656-0ad3-5832-81d3-8dc344023c1c

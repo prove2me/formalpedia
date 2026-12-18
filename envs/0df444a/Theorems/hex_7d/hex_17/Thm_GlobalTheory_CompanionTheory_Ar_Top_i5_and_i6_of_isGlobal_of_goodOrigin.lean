@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_17.Thm_GlobalTheory_CompanionTheory_Ar_Top_i5_and_i6_of_isGlobal_of_goodOrigin
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.i5_and_i6_of_isGlobal_of_goodOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:24.477562+00:00
 -- url     : https://prove2.me/theorems/7d17129f-5f9a-5bf8-8ec4-a878bab00e44

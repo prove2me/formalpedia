@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_9c.Thm_IntrinsicCutCost_lemma_3_4
 -- name    : IntrinsicCutCost.lemma_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:10.512576+00:00
 -- url     : https://prove2.me/theorems/329ce1ea-27f3-51a4-b29e-8ed062bed15d

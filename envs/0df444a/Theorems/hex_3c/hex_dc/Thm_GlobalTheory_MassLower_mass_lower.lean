@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_dc.Thm_GlobalTheory_MassLower_mass_lower
 -- name    : GlobalTheory.MassLower.mass_lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:29:35.183118+00:00
 -- url     : https://prove2.me/theorems/3cdcc959-6d0d-5434-9562-587906c3a888

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_5c.Thm_GlobalTheory_ProjBase_chiLen_pullback_eq_mul
 -- name    : GlobalTheory.ProjBase.chiLen_pullback_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:26.047145+00:00
 -- url     : https://prove2.me/theorems/fb5ce2f1-3182-517c-a9a5-7c69e6650f31

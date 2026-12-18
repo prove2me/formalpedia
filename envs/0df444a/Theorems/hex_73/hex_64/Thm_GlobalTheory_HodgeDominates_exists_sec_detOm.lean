@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_64.Thm_GlobalTheory_HodgeDominates_exists_sec_detOm
 -- name    : GlobalTheory.HodgeDominates.exists_sec_detOm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:35:15.022888+00:00
 -- url     : https://prove2.me/theorems/73647d77-5041-56fd-b79d-8a991f4cc705

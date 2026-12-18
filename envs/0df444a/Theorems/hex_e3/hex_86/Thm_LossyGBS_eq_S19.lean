@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_86.Thm_LossyGBS_eq_S19
 -- name    : LossyGBS.eq_S19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:32:17.58447+00:00
 -- url     : https://prove2.me/theorems/e3860574-e465-5d32-b318-cca28b355597

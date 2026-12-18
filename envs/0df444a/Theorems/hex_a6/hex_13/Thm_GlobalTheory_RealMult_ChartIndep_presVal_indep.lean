@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_13.Thm_GlobalTheory_RealMult_ChartIndep_presVal_indep
 -- name    : GlobalTheory.RealMult.ChartIndep.presVal_indep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:53.775046+00:00
 -- url     : https://prove2.me/theorems/a6139df9-268b-5d66-a2f5-ddeb0a21ba99

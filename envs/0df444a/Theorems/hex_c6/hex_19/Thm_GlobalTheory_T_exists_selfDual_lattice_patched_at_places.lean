@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_19.Thm_GlobalTheory_T_exists_selfDual_lattice_patched_at_places
 -- name    : GlobalTheory.T.exists_selfDual_lattice_patched_at_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:42:04.1198+00:00
 -- url     : https://prove2.me/theorems/c61993f8-f967-5f4f-a762-61fe2183258b

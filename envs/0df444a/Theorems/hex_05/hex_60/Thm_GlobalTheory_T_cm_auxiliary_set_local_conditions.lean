@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_60.Thm_GlobalTheory_T_cm_auxiliary_set_local_conditions
 -- name    : GlobalTheory.T.cm_auxiliary_set_local_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:36:58.245279+00:00
 -- url     : https://prove2.me/theorems/05608d69-4569-51c3-b610-9ce09dd5ee6d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_44.Thm_GlobalTheory_Vert_Model_Hom_fibreDeg_one_eq_residueDegree
 -- name    : GlobalTheory.Vert.Model.Hom.fibreDeg_one_eq_residueDegree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:35:19.60187+00:00
 -- url     : https://prove2.me/theorems/08441160-4879-50b9-af9b-d99ec82a7e3a

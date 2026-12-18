@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_3d.Thm_GlobalTheory_CompProport_vZero_eq_covol
 -- name    : GlobalTheory.CompProport.vZero_eq_covol
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:35:59.356925+00:00
 -- url     : https://prove2.me/theorems/a93d7f82-862e-571e-812f-510011349b04

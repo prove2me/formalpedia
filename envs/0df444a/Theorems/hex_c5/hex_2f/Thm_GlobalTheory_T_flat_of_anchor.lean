@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_2f.Thm_GlobalTheory_T_flat_of_anchor
 -- name    : GlobalTheory.T.flat_of_anchor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:55:45.820513+00:00
 -- url     : https://prove2.me/theorems/c52f5912-c444-55b6-9f91-56a7947cc233

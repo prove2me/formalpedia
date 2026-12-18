@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_42.Thm_GlobalTheory_T_exists_section_bounded_by_bergman_kernel_alt
 -- name    : GlobalTheory.T.exists_section_bounded_by_bergman_kernel_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:39.081395+00:00
 -- url     : https://prove2.me/theorems/0d42847e-9ae4-5b9d-854e-dd0ee54ff534

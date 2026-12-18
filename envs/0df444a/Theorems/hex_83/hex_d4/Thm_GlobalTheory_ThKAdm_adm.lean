@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_d4.Thm_GlobalTheory_ThKAdm_adm
 -- name    : GlobalTheory.ThKAdm.adm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:04:07.24297+00:00
 -- url     : https://prove2.me/theorems/83d4a897-0166-5782-aff7-e7d0ab2d4959

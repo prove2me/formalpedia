@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_77.Thm_ChainMapHierarchy_theorem_V_3
 -- name    : ChainMapHierarchy.theorem_V_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:45:20.719572+00:00
 -- url     : https://prove2.me/theorems/8a77b65a-fed6-52c7-96ea-0e21490791b6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_60.Thm_GlobalTheory_T_exists_level_stabilizer_action
 -- name    : GlobalTheory.T.exists_level_stabilizer_action
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:37.417116+00:00
 -- url     : https://prove2.me/theorems/b860a055-9fa1-5a6c-8490-5edbf746ed7a

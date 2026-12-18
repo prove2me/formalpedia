@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_48.Thm_GlobalTheory_HSApp_gap_add_vec
 -- name    : GlobalTheory.HSApp.gap_add_vec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:34:02.897483+00:00
 -- url     : https://prove2.me/theorems/c3484fc1-a1ac-5912-81b7-4ea3099882a9

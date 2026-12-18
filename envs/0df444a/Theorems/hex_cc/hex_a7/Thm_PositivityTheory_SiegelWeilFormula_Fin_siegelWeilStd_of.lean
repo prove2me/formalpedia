@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a7.Thm_PositivityTheory_SiegelWeilFormula_Fin_siegelWeilStd_of
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:46.899167+00:00
 -- url     : https://prove2.me/theorems/cca7d2c6-b370-5e71-af2c-1233347b964e

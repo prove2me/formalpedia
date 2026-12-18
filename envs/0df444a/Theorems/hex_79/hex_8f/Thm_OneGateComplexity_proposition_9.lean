@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8f.Thm_OneGateComplexity_proposition_9
 -- name    : OneGateComplexity.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:41.763192+00:00
 -- url     : https://prove2.me/theorems/798f4d1a-8c3d-5cbb-bd7d-60480e0bfade

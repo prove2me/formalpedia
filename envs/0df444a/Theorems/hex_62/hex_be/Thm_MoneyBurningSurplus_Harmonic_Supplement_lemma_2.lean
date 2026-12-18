@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_be.Thm_MoneyBurningSurplus_Harmonic_Supplement_lemma_2
 -- name    : MoneyBurningSurplus.Harmonic.Supplement.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:00:43.241897+00:00
 -- url     : https://prove2.me/theorems/62be6a51-5044-470a-bd72-bc807a27937a

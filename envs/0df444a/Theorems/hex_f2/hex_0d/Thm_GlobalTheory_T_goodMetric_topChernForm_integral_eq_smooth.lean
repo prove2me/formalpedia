@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_0d.Thm_GlobalTheory_T_goodMetric_topChernForm_integral_eq_smooth
 -- name    : GlobalTheory.T.goodMetric_topChernForm_integral_eq_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:43:31.365818+00:00
 -- url     : https://prove2.me/theorems/f20dcdc2-fc7f-5603-a317-0287a567fcfb

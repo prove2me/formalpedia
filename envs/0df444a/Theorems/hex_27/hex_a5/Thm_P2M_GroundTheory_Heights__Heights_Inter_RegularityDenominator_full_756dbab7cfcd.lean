@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_a5.Thm_P2M_GroundTheory_Heights__Heights_Inter_RegularityDenominator_full_756dbab7cfcd
 -- name    : P2M_GroundTheory_Heights__Heights_Inter_RegularityDenominator_full_756dbab7cfcd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T05:35:26.512704+00:00
 -- url     : https://prove2.me/theorems/27a5ad9f-990d-5cf6-83dc-7e676465b08f

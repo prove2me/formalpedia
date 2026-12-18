@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_87.Thm_GlobalTheory_T_siegel_set_witt_frame_covering
 -- name    : GlobalTheory.T.siegel_set_witt_frame_covering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:35:18.341882+00:00
 -- url     : https://prove2.me/theorems/e487313e-593d-5fe3-b98d-c452daf5858a

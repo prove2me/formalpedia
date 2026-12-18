@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_5b.Thm_QMA2QuantumSep_corollary_6_2
 -- name    : QMA2QuantumSep.corollary_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:57:43.262226+00:00
 -- url     : https://prove2.me/theorems/a45b0643-c921-557b-9609-d9153a1d9390

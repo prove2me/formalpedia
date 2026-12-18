@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_45.Thm_GlobalTheory_T_abelianScheme_structureSheafCohomology_noetherian
 -- name    : GlobalTheory.T.abelianScheme_structureSheafCohomology_noetherian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:28:55.187043+00:00
 -- url     : https://prove2.me/theorems/da45be37-26e1-5a2f-8d85-8273bb8d758b

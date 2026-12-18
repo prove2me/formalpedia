@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_c8.Thm_GlobalTheory_GradFlag_gradSt
 -- name    : GlobalTheory.GradFlag.gradSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:36:00.844493+00:00
 -- url     : https://prove2.me/theorems/42c8443a-35ea-59a2-86fb-3b1a919964bf

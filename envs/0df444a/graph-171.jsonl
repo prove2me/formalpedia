@@ -19678,9 +19678,9 @@
 {"parent": "GlobalTheory.DefPt.Model.finite_not_locFr_one", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_NvalDetFrChgConst", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefPt.Model.finite_not_locFr_one", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsUniformisationDataNonemptyComponentStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.DefPt.Model.finite_not_locFr_one", "child": "Development_AbelianVarietyTheory_Proofs_UnitaryExistence_ExistsHermCoordOfDatum", "via": ["solution", "statement"]}
-{"parent": "PositivityTheory.RgBcC.lef_of_kChain", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_LefOfKChain", "via": ["statement"]}
-{"parent": "PositivityTheory.RgBcC.lef_of_kChain", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_LefTop", "via": ["statement"]}
-{"parent": "PositivityTheory.RgBcC.lef_of_kChain", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveFinal", "via": ["statement"]}
+{"parent": "PositivityTheory.RgBcC.lef_of_kChain", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_LefOfKChain", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.RgBcC.lef_of_kChain", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_LefTop", "via": ["solution", "statement"]}
+{"parent": "PositivityTheory.RgBcC.lef_of_kChain", "child": "Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_WaveFinal", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistLinModel.detAt_exists", "child": "Development_AbelianVarietyTheory_Proofs_TwistedOperators_SplitPlaceMatrixCoordinateOnHalf", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistLinModel.detAt_exists", "child": "Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.TwistLinModel.detAt_exists", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsWeilDatumPowersUnramifiedEtaTilde", "via": ["solution", "statement"]}
@@ -48528,11 +48528,11 @@
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DegreeCountCohomology_HomCount", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_EpsilonEtaMatrices_EpsilonEtaTensorDual", "via": ["statement"]}
 {"parent": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DegreeCountCohomology_HomCount", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_PatchingModules_DegreeCountCohomology_FinAm", "via": ["statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp11_k3651", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilOperatorHaarNormProportional", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilOperatorHaarNormProportionalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMapApply", "via": ["statement"]}
-{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["statement"]}
+{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilOperatorHaarNormProportional", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_WeilOperatorHaarNormProportionalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjMapApply", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.T.weil_operator_haar_norm_proportional", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Bl.noCompl", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_BlockMatrixPlaces_BlockDiagonalOrdinaryGSpRep", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.Ws.Bl.noCompl", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_WeakShimuraTheory_BlockMatrixPlaces_NoCompl", "via": ["solution", "statement"]}
 {"parent": "UpperTheory.V.AlgRepEndIrreducible.alphaReal", "child": "Development_AutomorphicArithmetic_AutomorphicVarieties_GaloisLibrary_WignerHighestWeights_HolMul", "via": ["solution", "statement"]}
@@ -55892,17 +55892,17 @@
 {"parent": "GlobalTheory.SqStepArith.chrW_chs_norm", "child": "Development_AbelianVarietyTheory_Statements_PlaceShiftStatements_NormSmall", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqStepArith.chrW_chs_norm", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseFits", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.SqStepArith.chrW_chs_norm", "child": "Development_AbelianVarietyTheory_BlockTheory_NonGaloisCusps_CentralInvolutionRing", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_KillNoneFormPoly", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_EvalRhoAntisymDeltaNe", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RealTowerArithAgreementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RealTowerGeometricAgreementStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagHeightPolynomialEvalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyBoundaryDimensionDropStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ProportionalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_AgreementPos", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagDegreePolynomialEvalStatement", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_RefLinked", "via": ["statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_KillNoneFormPoly", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_EvalRhoAntisymDeltaNe", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RealTowerArithAgreementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RealTowerGeometricAgreementStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagHeightPolynomialEvalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_FlagVarietyBoundaryDimensionDropStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_MetricProofs_ProportionalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Statements_GeometryStatements_AgreementPos", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagDegreePolynomialEvalStatement", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "Development_AutomorphicSpectrum_Definitions_DivisibilityTowers_RefLinked", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.real_tower_I8", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterSt", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.twistedOrbitalIntegral_productGroup", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistedOrbitalIntegralProductGroupStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.twistedOrbitalIntegral_productGroup", "child": "GlobalTheory.LGrp.LeviDatum.IsOpposite.prod", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.twistedOrbitalIntegral_productGroup", "child": "Formalism.GradedWeylDivisibility.CoeffHom.prod", "via": ["solution", "statement"]}

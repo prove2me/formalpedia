@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_5a.Thm_GlobalTheory_FlagMoment_integral_sq_chg
 -- name    : GlobalTheory.FlagMoment.integral_sq_chg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:16.709372+00:00
 -- url     : https://prove2.me/theorems/665a2d74-9278-58f7-a0af-4b17c158de1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_9f.Thm_GlobalTheory_BdFib_cochMap_add
 -- name    : GlobalTheory.BdFib.cochMap_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:41:38.154169+00:00
 -- url     : https://prove2.me/theorems/e69fef03-13d7-567f-84a6-da3cb881026e

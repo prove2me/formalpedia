@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_d4.Thm_P2M_PositivityTheory_PfSWUS_SwMatch_matchMono_of__2c16394dba93
 -- name    : P2M_PositivityTheory_PfSWUS_SwMatch_matchMono_of__2c16394dba93
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:57:52.216367+00:00
 -- url     : https://prove2.me/theorems/33d45d61-7504-5c76-ae5a-5653c73191c4

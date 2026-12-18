@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_cd.Thm_GlobalTheory_T_sum_schemeOrd_pullback_residueDegree_codimOne
 -- name    : GlobalTheory.T.sum_schemeOrd_pullback_residueDegree_codimOne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:39:57.350155+00:00
 -- url     : https://prove2.me/theorems/77cd0307-a41b-56a1-a7dc-2cf97fe7856a

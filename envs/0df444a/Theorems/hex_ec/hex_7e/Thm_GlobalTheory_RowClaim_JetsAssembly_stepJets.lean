@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_7e.Thm_GlobalTheory_RowClaim_JetsAssembly_stepJets
 -- name    : GlobalTheory.RowClaim.JetsAssembly.stepJets
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:57:37.856203+00:00
 -- url     : https://prove2.me/theorems/ec7ea1cd-8f71-52fe-ada4-e9a9a17b3701

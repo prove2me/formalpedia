@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_54.Thm_Prove2MeOneStableDomination_one_stable_approximation
 -- name    : Prove2MeOneStableDomination.one_stable_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:22:55.116833+00:00
 -- url     : https://prove2.me/theorems/2d54fd84-8558-5473-8291-ae7e6997f598

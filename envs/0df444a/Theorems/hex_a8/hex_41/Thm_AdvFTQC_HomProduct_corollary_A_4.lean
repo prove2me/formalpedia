@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_41.Thm_AdvFTQC_HomProduct_corollary_A_4
 -- name    : AdvFTQC.HomProduct.corollary_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:26:41.950477+00:00
 -- url     : https://prove2.me/theorems/a8413373-bcc3-5c2b-a117-c2cb9db79707

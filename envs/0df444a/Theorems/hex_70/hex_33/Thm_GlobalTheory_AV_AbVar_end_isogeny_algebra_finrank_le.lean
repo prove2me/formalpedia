@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_33.Thm_GlobalTheory_AV_AbVar_end_isogeny_algebra_finrank_le
 -- name    : GlobalTheory.AV.AbVar.end_isogeny_algebra_finrank_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:29.134512+00:00
 -- url     : https://prove2.me/theorems/7033eae4-d278-5006-a4ce-bac170c0cf74

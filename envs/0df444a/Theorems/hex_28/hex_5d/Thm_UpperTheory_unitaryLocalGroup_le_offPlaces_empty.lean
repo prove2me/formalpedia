@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_5d.Thm_UpperTheory_unitaryLocalGroup_le_offPlaces_empty
 -- name    : UpperTheory.unitaryLocalGroup_le_offPlaces_empty
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:49:15.266638+00:00
 -- url     : https://prove2.me/theorems/285d73df-f548-5f42-a5c4-3877a6447ddf

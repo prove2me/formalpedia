@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_36.Thm_GlobalTheory_CovTop_MeasLow_lower
 -- name    : GlobalTheory.CovTop.MeasLow.lower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:18:05.102481+00:00
 -- url     : https://prove2.me/theorems/b5360661-578d-5a27-9f77-999b305bd4db

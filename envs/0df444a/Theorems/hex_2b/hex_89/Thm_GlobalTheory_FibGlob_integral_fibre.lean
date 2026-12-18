@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_89.Thm_GlobalTheory_FibGlob_integral_fibre
 -- name    : GlobalTheory.FibGlob.integral_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:20:08.582509+00:00
 -- url     : https://prove2.me/theorems/2b891f6e-d600-5ab5-9c74-c83d0aa96ddf

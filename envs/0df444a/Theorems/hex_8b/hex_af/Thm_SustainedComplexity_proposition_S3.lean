@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_af.Thm_SustainedComplexity_proposition_S3
 -- name    : SustainedComplexity.proposition_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:12.077328+00:00
 -- url     : https://prove2.me/theorems/8bafa4b6-2846-571c-a3b6-09b52bc727f4

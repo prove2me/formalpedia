@@ -67755,8 +67755,8 @@
 {"parent": "MondererShapley_Participation_participationPayoff", "child": "MondererShapley_Participation_Solution", "via": ["statement"]}
 {"parent": "MondererShapley_Participation_participationPayoff", "child": "MondererShapley_Participation_joiners", "via": ["statement"]}
 {"parent": "MoneyBurningSurplus.Harmonic.Supplement.lemma_1", "child": "MoneyBurningSurplus_Harmonic_Supplement_Bayes", "via": ["statement"]}
-{"parent": "MoneyBurningSurplus.Harmonic.Supplement.lemma_2", "child": "MoneyBurningSurplus_Harmonic_Model", "via": ["statement"]}
-{"parent": "MoneyBurningSurplus.Harmonic.Supplement.lemma_2", "child": "MoneyBurningSurplus_Harmonic_Supplement_Range", "via": ["statement"]}
+{"parent": "MoneyBurningSurplus.Harmonic.Supplement.lemma_2", "child": "MoneyBurningSurplus_Harmonic_Model", "via": ["solution", "statement"]}
+{"parent": "MoneyBurningSurplus.Harmonic.Supplement.lemma_2", "child": "MoneyBurningSurplus_Harmonic_Supplement_Range", "via": ["solution", "statement"]}
 {"parent": "MoneyBurningSurplus.Harmonic.Supplement.theorem_2", "child": "MoneyBurningSurplus_Harmonic_Model", "via": ["statement"]}
 {"parent": "MoneyBurningSurplus.Harmonic.Supplement.theorem_2", "child": "MoneyBurningSurplus_Harmonic_Supplement_Rescaling", "via": ["statement"]}
 {"parent": "MoneyBurningSurplus.Harmonic.Supplement.theorem_3", "child": "MoneyBurningSurplus_Harmonic_Supplement_Bayes", "via": ["statement"]}
@@ -74036,7 +74036,7 @@
 {"parent": "MusicStreaming.Axioms.Supplement.theorem_4", "child": "MusicStreaming_Axioms_Supplement_TwoStage", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Axioms.additive_decomposition", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Axioms.constant_user_total", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}
-{"parent": "MusicStreaming.Axioms.constant_weight", "child": "MusicStreaming_Axioms_Setting", "via": ["statement"]}
+{"parent": "MusicStreaming.Axioms.constant_weight", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Axioms.one_user_form", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Axioms.proRata_axioms", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}
 {"parent": "MusicStreaming.Axioms.proRata_not_rlb_cfp", "child": "MusicStreaming_Axioms_Setting", "via": ["solution", "statement"]}

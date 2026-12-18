@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_3c.Thm_GlobalTheory_KeyTwDeep_twSec_keyRoot
 -- name    : GlobalTheory.KeyTwDeep.twSec_keyRoot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:02:19.114687+00:00
 -- url     : https://prove2.me/theorems/a63c9082-9ecc-5efc-b6cd-88a83b9c5fc0

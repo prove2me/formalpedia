@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_25.Thm_LindbladQueryOptimal_Simulation_proposition_17
 -- name    : LindbladQueryOptimal.Simulation.proposition_17
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-11T04:03:51.578036+00:00
 -- url     : https://prove2.me/theorems/dd25b570-4054-48e8-8180-81fd9bf7c5bf

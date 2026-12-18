@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_57.Thm_BorsukRetracts_dugundji_extension_normed
 -- name    : BorsukRetracts.dugundji_extension_normed
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T23:08:51.244756+00:00
 -- url     : https://prove2.me/theorems/bc57fc2f-97de-5ccf-a483-baa50b03825c

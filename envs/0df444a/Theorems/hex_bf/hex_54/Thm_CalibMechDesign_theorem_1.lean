@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_54.Thm_CalibMechDesign_theorem_1
 -- name    : CalibMechDesign.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:53:13.122867+00:00
 -- url     : https://prove2.me/theorems/bf54d963-d353-54ab-bab1-54f8810d6684

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_29.Thm_GlobalTheory_TripleDarboux_exists_weil
 -- name    : GlobalTheory.TripleDarboux.exists_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:44:22.833696+00:00
 -- url     : https://prove2.me/theorems/ca2933e0-428a-51b0-a24c-d4257ed1aafc

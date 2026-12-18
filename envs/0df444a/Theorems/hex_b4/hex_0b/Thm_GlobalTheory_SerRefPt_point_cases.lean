@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_0b.Thm_GlobalTheory_SerRefPt_point_cases
 -- name    : GlobalTheory.SerRefPt.point_cases
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:50:02.51958+00:00
 -- url     : https://prove2.me/theorems/b40bf32d-5722-5150-8400-cf0c20841ddc

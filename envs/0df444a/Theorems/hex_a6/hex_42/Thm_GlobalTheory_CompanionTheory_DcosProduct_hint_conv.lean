@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_42.Thm_GlobalTheory_CompanionTheory_DcosProduct_hint_conv
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.hint_conv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:24:16.083648+00:00
 -- url     : https://prove2.me/theorems/a642d5a1-e38c-54e8-9be6-fa4d2fff74b7

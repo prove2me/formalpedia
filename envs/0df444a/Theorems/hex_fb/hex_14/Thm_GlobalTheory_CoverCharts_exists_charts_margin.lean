@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_14.Thm_GlobalTheory_CoverCharts_exists_charts_margin
 -- name    : GlobalTheory.CoverCharts.exists_charts_margin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:26:30.438777+00:00
 -- url     : https://prove2.me/theorems/fb14442c-259e-540f-bf40-192b5671bb8e

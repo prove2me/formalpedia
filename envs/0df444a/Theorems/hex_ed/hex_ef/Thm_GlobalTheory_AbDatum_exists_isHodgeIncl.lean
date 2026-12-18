@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_ef.Thm_GlobalTheory_AbDatum_exists_isHodgeIncl
 -- name    : GlobalTheory.AbDatum.exists_isHodgeIncl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:24.259694+00:00
 -- url     : https://prove2.me/theorems/edef8b76-ea3f-578e-832f-ba7db23318d0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_a2.Thm_GlobalTheory_AscRungB_rungB
 -- name    : GlobalTheory.AscRungB.rungB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:02:17.190243+00:00
 -- url     : https://prove2.me/theorems/46a26747-e4df-55aa-9c06-24aa89163707

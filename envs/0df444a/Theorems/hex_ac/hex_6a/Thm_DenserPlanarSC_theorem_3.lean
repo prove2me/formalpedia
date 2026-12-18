@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_6a.Thm_DenserPlanarSC_theorem_3
 -- name    : DenserPlanarSC.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:15:06.689697+00:00
 -- url     : https://prove2.me/theorems/ac6a57f2-76a2-58a5-be7c-61be5435ae9a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_d0.Thm_CoupledLayerCodes_coupled_layer_commute
 -- name    : CoupledLayerCodes.coupled_layer_commute
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:28.444391+00:00
 -- url     : https://prove2.me/theorems/ccd05f91-912b-5e43-a991-ec98fb79c2ef

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_73.Thm_GlobalTheory_AscFin_BidualLattice_bidual_pcBF
 -- name    : GlobalTheory.AscFin.BidualLattice.bidual_pcBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:47.701045+00:00
 -- url     : https://prove2.me/theorems/7e730529-eb7f-54bc-88c1-572ce0424b28

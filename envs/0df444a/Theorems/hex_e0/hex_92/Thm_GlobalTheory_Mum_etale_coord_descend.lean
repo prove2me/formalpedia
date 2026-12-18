@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_92.Thm_GlobalTheory_Mum_etale_coord_descend
 -- name    : GlobalTheory.Mum.etale_coord_descend
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:53:08.53467+00:00
 -- url     : https://prove2.me/theorems/e09226d8-2e77-5492-8d54-a874680edde7

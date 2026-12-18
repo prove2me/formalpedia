@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_f4.Thm_GlobalTheory_KeyValAny_exists_tied_det_any
 -- name    : GlobalTheory.KeyValAny.exists_tied_det_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:03:16.861896+00:00
 -- url     : https://prove2.me/theorems/a9f4e6c1-b86a-560a-bc71-5dc8eb4cfefa

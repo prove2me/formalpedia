@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_af.Thm_StreamDQI_claim_4_2
 -- name    : StreamDQI.claim_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:38:11.357123+00:00
 -- url     : https://prove2.me/theorems/d9afcc83-e907-5804-99b5-3daa1a0b6d02

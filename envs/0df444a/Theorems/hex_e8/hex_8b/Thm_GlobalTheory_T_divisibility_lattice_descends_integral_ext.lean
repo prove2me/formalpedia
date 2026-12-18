@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_8b.Thm_GlobalTheory_T_divisibility_lattice_descends_integral_ext
 -- name    : GlobalTheory.T.divisibility_lattice_descends_integral_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:48.858634+00:00
 -- url     : https://prove2.me/theorems/e88b6a9b-e29c-5d58-901d-c503a94909eb

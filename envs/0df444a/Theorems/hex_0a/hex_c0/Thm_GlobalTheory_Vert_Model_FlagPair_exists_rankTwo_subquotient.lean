@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_c0.Thm_GlobalTheory_Vert_Model_FlagPair_exists_rankTwo_subquotient
 -- name    : GlobalTheory.Vert.Model.FlagPair.exists_rankTwo_subquotient
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:37:18.54538+00:00
 -- url     : https://prove2.me/theorems/0ac027ff-93bb-5ac9-8d6a-2de0d4de1101

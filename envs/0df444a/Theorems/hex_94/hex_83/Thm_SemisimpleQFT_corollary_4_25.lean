@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_83.Thm_SemisimpleQFT_corollary_4_25
 -- name    : SemisimpleQFT.corollary_4_25
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-19T15:13:40.277412+00:00
 -- url     : https://prove2.me/theorems/94835b1a-9a7d-4794-a027-e24f3045c688

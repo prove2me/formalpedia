@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_3d.Thm_GlobalTheory_BigOn_Exp_expOne_level_alt
 -- name    : GlobalTheory.BigOn.Exp.expOne_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:43:13.929567+00:00
 -- url     : https://prove2.me/theorems/f03dd91e-8278-517c-b97c-0d5e7bd21aef

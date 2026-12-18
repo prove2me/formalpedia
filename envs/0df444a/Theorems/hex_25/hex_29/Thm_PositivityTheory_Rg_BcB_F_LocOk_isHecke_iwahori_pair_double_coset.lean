@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_29.Thm_PositivityTheory_Rg_BcB_F_LocOk_isHecke_iwahori_pair_double_coset
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.isHecke_iwahori_pair_double_coset
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:33:34.755499+00:00
 -- url     : https://prove2.me/theorems/252903ad-295b-5e1b-bb50-f52c9ec4be3b

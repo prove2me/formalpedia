@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_ba.Thm_DecCosetMoE_corollary_3
 -- name    : DecCosetMoE.corollary_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:43:55.723192+00:00
 -- url     : https://prove2.me/theorems/73ba3b04-5fc9-52b9-8d3a-e94a4cc0b8d5

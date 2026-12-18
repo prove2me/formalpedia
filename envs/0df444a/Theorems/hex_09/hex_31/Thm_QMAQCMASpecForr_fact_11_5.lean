@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_31.Thm_QMAQCMASpecForr_fact_11_5
 -- name    : QMAQCMASpecForr.fact_11_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:46:57.874897+00:00
 -- url     : https://prove2.me/theorems/09311d82-080f-5962-ab12-bfe53bccb7f7

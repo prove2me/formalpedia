@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_2c.Thm_Prove2MeAthanasiadisChapotonPolar_all_dilations
 -- name    : Prove2MeAthanasiadisChapotonPolar.all_dilations
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:30:45.0514+00:00
 -- url     : https://prove2.me/theorems/cf2c9551-4186-5b67-b10f-199194bdfbde

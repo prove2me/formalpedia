@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_88.Thm_GlobalTheory_ThK_RealPartAlt_realPart
 -- name    : GlobalTheory.ThK.RealPartAlt.realPart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:53:07.592485+00:00
 -- url     : https://prove2.me/theorems/9d88b43a-9bd2-5916-bf96-36529dc47943

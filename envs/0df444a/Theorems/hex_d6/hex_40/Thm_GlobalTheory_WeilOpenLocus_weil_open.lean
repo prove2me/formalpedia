@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_40.Thm_GlobalTheory_WeilOpenLocus_weil_open
 -- name    : GlobalTheory.WeilOpenLocus.weil_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:14:10.407812+00:00
 -- url     : https://prove2.me/theorems/d640c50e-7615-5e07-aba3-9855a7dbf383

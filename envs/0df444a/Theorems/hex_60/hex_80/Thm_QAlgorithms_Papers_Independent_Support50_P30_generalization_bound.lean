@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_80.Thm_QAlgorithms_Papers_Independent_Support50_P30_generalization_bound
 -- name    : QAlgorithms.Papers.Independent.Support50.P30.generalization_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-23T21:23:27.869951+00:00
 -- url     : https://prove2.me/theorems/60801088-a053-4c0e-8099-6aed902c149d

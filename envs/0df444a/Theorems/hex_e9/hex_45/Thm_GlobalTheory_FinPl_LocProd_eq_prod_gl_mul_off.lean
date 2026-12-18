@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_45.Thm_GlobalTheory_FinPl_LocProd_eq_prod_gl_mul_off
 -- name    : GlobalTheory.FinPl.LocProd.eq_prod_gl_mul_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:09:39.009345+00:00
 -- url     : https://prove2.me/theorems/e945f132-a6eb-512e-b2a0-d3817af483ed

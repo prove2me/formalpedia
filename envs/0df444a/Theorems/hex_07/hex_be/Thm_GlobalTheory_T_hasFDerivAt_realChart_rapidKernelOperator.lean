@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_be.Thm_GlobalTheory_T_hasFDerivAt_realChart_rapidKernelOperator
 -- name    : GlobalTheory.T.hasFDerivAt_realChart_rapidKernelOperator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:42:55.455827+00:00
 -- url     : https://prove2.me/theorems/07bed71d-1c69-5e64-9f2f-dd1fb93ba50c

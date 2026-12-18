@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_35.Thm_GlobalTheory_ThK_PureNonzero_exists_pure_ne
 -- name    : GlobalTheory.ThK.PureNonzero.exists_pure_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:50:31.437318+00:00
 -- url     : https://prove2.me/theorems/17355e1d-3e66-5975-8649-58482bc76300

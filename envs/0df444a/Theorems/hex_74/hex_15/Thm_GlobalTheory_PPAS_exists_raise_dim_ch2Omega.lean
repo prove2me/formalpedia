@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_15.Thm_GlobalTheory_PPAS_exists_raise_dim_ch2Omega
 -- name    : GlobalTheory.PPAS.exists_raise_dim_ch2Omega
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:56:09.559728+00:00
 -- url     : https://prove2.me/theorems/74154ab7-a006-5d91-9499-12efc736828d

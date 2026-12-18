@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3f.Thm_GlobalTheory_T_exists_local_frames_of_epimorphism
 -- name    : GlobalTheory.T.exists_local_frames_of_epimorphism
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:43:16.475694+00:00
 -- url     : https://prove2.me/theorems/4a3fc2a6-3a05-5372-b93d-57ca41ff6f1e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_87.Thm_GlobalTheory_ThetaGlobalHalf_thetaIntegral_eq_sum_local
 -- name    : GlobalTheory.ThetaGlobalHalf.thetaIntegral_eq_sum_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:53.857466+00:00
 -- url     : https://prove2.me/theorems/3587a065-24d7-58bb-be8b-daa6c60e41aa

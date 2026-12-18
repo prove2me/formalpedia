@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f6.Thm_NLTMGauged_fact_1
 -- name    : NLTMGauged.fact_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:38.157069+00:00
 -- url     : https://prove2.me/theorems/c9f65537-6c29-511e-825c-e4879aef6326

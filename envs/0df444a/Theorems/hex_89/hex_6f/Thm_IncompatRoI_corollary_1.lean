@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_6f.Thm_IncompatRoI_corollary_1
 -- name    : IncompatRoI.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:18.378571+00:00
 -- url     : https://prove2.me/theorems/896fe768-3942-5633-b1d4-421a63f948d9

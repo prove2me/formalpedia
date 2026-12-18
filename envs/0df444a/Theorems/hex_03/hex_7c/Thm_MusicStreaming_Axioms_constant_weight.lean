@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_7c.Thm_MusicStreaming_Axioms_constant_weight
 -- name    : MusicStreaming.Axioms.constant_weight
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-14T01:18:16.976655+00:00
 -- url     : https://prove2.me/theorems/037c9cd2-f1f8-44f5-b645-0f0b38234c91

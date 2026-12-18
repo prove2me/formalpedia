@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_73.Thm_GlobalTheory_EisRuleProof_eisRule_of
 -- name    : GlobalTheory.EisRuleProof.eisRule_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:28:41.865218+00:00
 -- url     : https://prove2.me/theorems/bc739dd9-080d-5a54-b09b-47ca7cbeae04

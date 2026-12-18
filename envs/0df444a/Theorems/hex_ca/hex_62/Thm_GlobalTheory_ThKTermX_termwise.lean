@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_62.Thm_GlobalTheory_ThKTermX_termwise
 -- name    : GlobalTheory.ThKTermX.termwise
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:20:34.736551+00:00
 -- url     : https://prove2.me/theorems/ca62cf89-0282-5bb1-91b2-15df7b9daa18

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_4e.Thm_RoulletRioul2026_thm_phase
 -- name    : RoulletRioul2026.thm_phase
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T17:03:34.043519+00:00
 -- url     : https://prove2.me/theorems/fc4e0520-cd66-5576-b47a-7892dde6d566

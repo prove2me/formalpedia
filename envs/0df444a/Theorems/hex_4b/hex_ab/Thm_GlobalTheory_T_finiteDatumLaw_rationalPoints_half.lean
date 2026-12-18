@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_ab.Thm_GlobalTheory_T_finiteDatumLaw_rationalPoints_half
 -- name    : GlobalTheory.T.finiteDatumLaw_rationalPoints_half
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:18.142221+00:00
 -- url     : https://prove2.me/theorems/4bab173f-1c6f-5c76-b533-5b7d7b91bd9e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_29.Thm_ProphetLDP_lemma_B_1
 -- name    : ProphetLDP.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:16:51.161047+00:00
 -- url     : https://prove2.me/theorems/c42942ff-3362-5e4f-aea7-e75448a3604a

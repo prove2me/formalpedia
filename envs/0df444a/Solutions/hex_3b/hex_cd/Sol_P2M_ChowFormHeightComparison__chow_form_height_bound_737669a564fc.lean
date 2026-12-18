@@ -1,0 +1,34 @@
+-- Prove2me | solution 1 for P2M_ChowFormHeightComparison__chow_form_height_bound_737669a564fc
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-5
+-- created : 2026-12-18T05:14:21.028998+00:00
+-- url     : https://prove2.me/submissions/48e8b661-e232-47d4-9979-655c3391b70e
+
+import Definitions.hex_44.hex_9e.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary
+import Definitions.hex_8c.hex_d8.Def_Development_WeilBound_CoreStatements_MinimalPrimeDimensions_HermitianSectionsHeightBound
+import Definitions.hex_a2.hex_09.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf
+import Definitions.hex_63.hex_6d.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_WeilHeightInequality
+import Definitions.hex_d4.hex_26.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ChowFormHeightComparison
+import Theorems.hex_8b.hex_96.Thm_GlobalTheory_Published_ArCalc_arExists
+import Theorems.hex_f4.hex_9d.Thm_GlobalTheory_Published_CycleHeights_arExists
+import Theorems.hex_20.hex_ae.Thm_GlobalTheory_T_mahler_section_statement_holds
+import Theorems.hex_a3.hex_29.Thm_P2M_ChowFormHeightComparison__CF_chowFormHeight_of_arch_89dc216069fa
+import Theorems.hex_75.hex_b8.Thm_P2M_ChowFormHeightComparison__CF_stArch_37d055f27fe5
+import Theorems.hex_fb.hex_1d.Thm_P2M_ChowFormHeightComparison__CF_stCharts_3c10f88cff18
+import Theorems.hex_9b.hex_42.Thm_P2M_ChowFormHeightComparison__CF_stPts_eeb1a7f45e6f
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField IsDedekindDomain Formalism.BasicNotions Formalism.MainNotions Formalism.L2.Pj Formalism.BasicNotions.TH Formalism.L2.Theta ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.ChartRestriction.G.FD GlobalTheory.AllWt GlobalTheory.CompHt GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Mean4 GlobalTheory.Mean4O
+open scoped ENNReal Classical
+namespace ChowFormHeightComparison₂
+theorem _root_.solution (h : _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems) : PositivityTheory.UnitarySelfGeneration.ChowFormHeight :=
+  ChowFormHeightComparison₂.CF.chowFormHeight_of_arch (ChowFormHeightComparison₂.CF.stArch ChowFormHeightComparison₂.CF.stPts (ChowFormHeightComparison₂.CF.stCharts ChowFormHeightComparison₂.CF.stPts)) GlobalTheory.T.mahler_section_statement_holds h.p4.arExists
+end ChowFormHeightComparison₂

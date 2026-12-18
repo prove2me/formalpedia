@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_0b.Thm_WernerNondistill_proposition_5_1
 -- name    : WernerNondistill.proposition_5_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:45:50.889483+00:00
 -- url     : https://prove2.me/theorems/f00b63c5-5b4e-5b94-b492-a83d70188516

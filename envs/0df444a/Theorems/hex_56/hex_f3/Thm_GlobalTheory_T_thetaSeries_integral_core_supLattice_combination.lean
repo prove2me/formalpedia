@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_f3.Thm_GlobalTheory_T_thetaSeries_integral_core_supLattice_combination
 -- name    : GlobalTheory.T.thetaSeries_integral_core_supLattice_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:56.209261+00:00
 -- url     : https://prove2.me/theorems/56f30371-605c-5207-802f-9fa6978d08ce

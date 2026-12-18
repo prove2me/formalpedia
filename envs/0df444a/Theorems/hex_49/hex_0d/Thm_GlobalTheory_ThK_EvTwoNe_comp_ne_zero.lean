@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_0d.Thm_GlobalTheory_ThK_EvTwoNe_comp_ne_zero
 -- name    : GlobalTheory.ThK.EvTwoNe.comp_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:38:55.633803+00:00
 -- url     : https://prove2.me/theorems/490dfd52-728e-5029-b98e-556cc2f97681

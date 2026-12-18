@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_17.Thm_GlobalTheory_T_cell_masses_against_level_volumes_large_depth
 -- name    : GlobalTheory.T.cell_masses_against_level_volumes_large_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:40:36.55488+00:00
 -- url     : https://prove2.me/theorems/e31737a3-c0f5-5252-9384-20cbfdb5ca44

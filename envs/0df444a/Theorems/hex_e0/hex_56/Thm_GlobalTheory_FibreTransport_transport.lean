@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_56.Thm_GlobalTheory_FibreTransport_transport
 -- name    : GlobalTheory.FibreTransport.transport
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:24:39.55215+00:00
 -- url     : https://prove2.me/theorems/e05611df-7fb3-5b23-9a10-9b4e6ff009bd

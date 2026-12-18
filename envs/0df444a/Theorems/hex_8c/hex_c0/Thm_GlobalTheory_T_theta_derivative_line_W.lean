@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c0.Thm_GlobalTheory_T_theta_derivative_line_W
 -- name    : GlobalTheory.T.theta_derivative_line_W
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:05.874973+00:00
 -- url     : https://prove2.me/theorems/8cc0f328-3df7-5193-908b-f8476c5f1206

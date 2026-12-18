@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_62.Thm_GlobalTheory_CtInt_integrableOn_ct
 -- name    : GlobalTheory.CtInt.integrableOn_ct
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:46:22.922188+00:00
 -- url     : https://prove2.me/theorems/6b62e239-2a0e-52a2-b2cb-4a35dfe5c93c

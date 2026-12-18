@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_e8.Thm_GlobalTheory_torsFamily_eq_isOpen
 -- name    : GlobalTheory.torsFamily_eq_isOpen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:53.043581+00:00
 -- url     : https://prove2.me/theorems/8fe8f398-3e00-5e01-8b20-a9fd6c695206

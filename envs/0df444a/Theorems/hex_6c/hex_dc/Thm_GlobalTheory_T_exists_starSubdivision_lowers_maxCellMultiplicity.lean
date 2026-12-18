@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_dc.Thm_GlobalTheory_T_exists_starSubdivision_lowers_maxCellMultiplicity
 -- name    : GlobalTheory.T.exists_starSubdivision_lowers_maxCellMultiplicity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:00.028385+00:00
 -- url     : https://prove2.me/theorems/6cdc8c17-3444-5e6b-86d0-d5413af0229e

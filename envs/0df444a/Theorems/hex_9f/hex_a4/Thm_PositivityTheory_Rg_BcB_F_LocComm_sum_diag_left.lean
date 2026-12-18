@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_a4.Thm_PositivityTheory_Rg_BcB_F_LocComm_sum_diag_left
 -- name    : PositivityTheory.Rg.BcB.F.LocComm.sum_diag_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:14:28.237511+00:00
 -- url     : https://prove2.me/theorems/9fa420d8-c62e-5275-9dce-4d9b0df9a45a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b6.Thm_QCircuitGrowth_sec2_first_proof
 -- name    : QCircuitGrowth.sec2_first_proof
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:29:58.696617+00:00
 -- url     : https://prove2.me/theorems/f9b69d0c-d3f6-5c74-b99c-a9218e8e9240

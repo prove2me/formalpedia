@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_96.Thm_PlanckThermal_eq_D4
 -- name    : PlanckThermal.eq_D4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:50.191913+00:00
 -- url     : https://prove2.me/theorems/c896852f-b4c0-5d18-892a-504d03452f1a

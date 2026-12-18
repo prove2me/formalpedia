@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_1e.Thm_GlobalTheory_RealSep_exists_nullSpace
 -- name    : GlobalTheory.RealSep.exists_nullSpace
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:20:34.652799+00:00
 -- url     : https://prove2.me/theorems/fc1e3b47-e296-55fe-b4a4-2b7df648e924

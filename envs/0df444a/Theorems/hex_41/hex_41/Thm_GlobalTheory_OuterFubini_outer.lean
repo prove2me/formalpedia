@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_41.Thm_GlobalTheory_OuterFubini_outer
 -- name    : GlobalTheory.OuterFubini.outer
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:39:16.880486+00:00
 -- url     : https://prove2.me/theorems/41419c15-54f3-5012-a0ac-c9e296f748a1

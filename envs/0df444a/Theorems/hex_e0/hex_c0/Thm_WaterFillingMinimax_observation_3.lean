@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_c0.Thm_WaterFillingMinimax_observation_3
 -- name    : WaterFillingMinimax.observation_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:36:05.654578+00:00
 -- url     : https://prove2.me/theorems/e0c09d6e-f332-50a7-af14-70903c90da38

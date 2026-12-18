@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_8c.Thm_GlobalTheory_IndLine_frobInf_twPart_le_lowPartInf
 -- name    : GlobalTheory.IndLine.frobInf_twPart_le_lowPartInf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:28:58.450799+00:00
 -- url     : https://prove2.me/theorems/8d8c70df-a60d-58b2-977f-ebc4f436f227

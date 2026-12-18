@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_64.Thm_GlobalTheory_CompanionTheory_MatchPow_matchTOf
 -- name    : GlobalTheory.CompanionTheory.MatchPow.matchTOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:05.261723+00:00
 -- url     : https://prove2.me/theorems/bf64f011-788a-5fc8-92a2-5f15d4d5ab42

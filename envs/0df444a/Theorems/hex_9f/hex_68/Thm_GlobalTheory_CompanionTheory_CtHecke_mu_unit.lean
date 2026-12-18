@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_68.Thm_GlobalTheory_CompanionTheory_CtHecke_mu_unit
 -- name    : GlobalTheory.CompanionTheory.CtHecke.mu_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:56:15.560105+00:00
 -- url     : https://prove2.me/theorems/9f685973-b82d-5438-97f9-fb0473e15685

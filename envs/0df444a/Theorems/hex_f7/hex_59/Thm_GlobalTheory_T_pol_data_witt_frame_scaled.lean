@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_59.Thm_GlobalTheory_T_pol_data_witt_frame_scaled
 -- name    : GlobalTheory.T.pol_data_witt_frame_scaled
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:50:58.212873+00:00
 -- url     : https://prove2.me/theorems/f759f368-7973-58be-b636-71c847bf2756

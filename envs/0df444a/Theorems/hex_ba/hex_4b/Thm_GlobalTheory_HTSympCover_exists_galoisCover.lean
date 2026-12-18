@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_4b.Thm_GlobalTheory_HTSympCover_exists_galoisCover
 -- name    : GlobalTheory.HTSympCover.exists_galoisCover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:46:04.547393+00:00
 -- url     : https://prove2.me/theorems/ba4b451d-ad8b-5499-a850-d32901feeaf4

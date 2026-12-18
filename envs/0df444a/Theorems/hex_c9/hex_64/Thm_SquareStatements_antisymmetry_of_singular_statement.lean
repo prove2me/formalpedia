@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_64.Thm_SquareStatements_antisymmetry_of_singular_statement
 -- name    : SquareStatements.antisymmetry_of_singular_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:50.13961+00:00
 -- url     : https://prove2.me/theorems/c964c055-be1b-506f-89cd-43f41ff79936

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_ed.Thm_RealQT_lemma_A_17
 -- name    : RealQT.lemma_A_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:27:26.499519+00:00
 -- url     : https://prove2.me/theorems/02ed7620-5934-53e7-be33-552618bc3c21

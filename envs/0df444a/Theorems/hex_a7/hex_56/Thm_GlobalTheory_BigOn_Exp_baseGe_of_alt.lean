@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_56.Thm_GlobalTheory_BigOn_Exp_baseGe_of_alt
 -- name    : GlobalTheory.BigOn.Exp.baseGe_of_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:27:33.311737+00:00
 -- url     : https://prove2.me/theorems/a7563a6e-1e75-594b-8757-6b9c6df142e5

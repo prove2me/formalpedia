@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_b8.Thm_GlobalTheory_CompanionTheory_MatchPow_tm_hecke
 -- name    : GlobalTheory.CompanionTheory.MatchPow.tm_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:10:42.723296+00:00
 -- url     : https://prove2.me/theorems/46b8adbd-75f1-578b-9e26-aa2c36f0ba18

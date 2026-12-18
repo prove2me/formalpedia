@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7f.Thm_GlobalTheory_ConeCTFin_hasFiniteIntegral_cone
 -- name    : GlobalTheory.ConeCTFin.hasFiniteIntegral_cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:46:19.047932+00:00
 -- url     : https://prove2.me/theorems/ed7fdcf0-9c55-55f7-9829-6ea151bd11c9

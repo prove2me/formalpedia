@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_56.Thm_GlobalTheory_CovTop_GoodDom_goodAt_dom
 -- name    : GlobalTheory.CovTop.GoodDom.goodAt_dom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:41.626223+00:00
 -- url     : https://prove2.me/theorems/b156c471-78df-5545-81a7-384d500e5760

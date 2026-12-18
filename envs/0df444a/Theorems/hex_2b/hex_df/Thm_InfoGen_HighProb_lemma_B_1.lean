@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_df.Thm_InfoGen_HighProb_lemma_B_1
 -- name    : InfoGen.HighProb.lemma_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T01:28:08.420098+00:00
 -- url     : https://prove2.me/theorems/2bdf93ed-0e8e-45a0-95de-0e1c8f2b45bc

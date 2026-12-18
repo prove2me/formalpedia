@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_27.Thm_GlobalTheory_T_good_tower_global_conditions
 -- name    : GlobalTheory.T.good_tower_global_conditions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:56.47952+00:00
 -- url     : https://prove2.me/theorems/07276c04-bfa0-54a8-9741-54f9543e9ecb

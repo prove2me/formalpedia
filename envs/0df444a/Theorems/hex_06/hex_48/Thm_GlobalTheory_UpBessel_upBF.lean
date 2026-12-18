@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_48.Thm_GlobalTheory_UpBessel_upBF
 -- name    : GlobalTheory.UpBessel.upBF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:12:20.347336+00:00
 -- url     : https://prove2.me/theorems/064830b9-58b7-5d39-b105-8155dc42047b

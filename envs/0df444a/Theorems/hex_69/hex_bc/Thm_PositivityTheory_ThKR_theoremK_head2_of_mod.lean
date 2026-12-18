@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bc.Thm_PositivityTheory_ThKR_theoremK_head2_of_mod
 -- name    : PositivityTheory.ThKR.theoremK_head2_of_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:27.636696+00:00
 -- url     : https://prove2.me/theorems/69bc7214-441e-5857-9033-7d13cc3590d2

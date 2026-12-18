@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_96.Thm_GlobalTheory_ThKLinV_thetaIntegral_linear
 -- name    : GlobalTheory.ThKLinV.thetaIntegral_linear
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:10.593565+00:00
 -- url     : https://prove2.me/theorems/c6969d7e-6dab-5554-ab9e-22a17e790780

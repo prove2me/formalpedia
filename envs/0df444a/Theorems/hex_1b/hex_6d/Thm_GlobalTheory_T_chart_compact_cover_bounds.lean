@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_6d.Thm_GlobalTheory_T_chart_compact_cover_bounds
 -- name    : GlobalTheory.T.chart_compact_cover_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:56:33.924718+00:00
 -- url     : https://prove2.me/theorems/1b6d9148-a9b1-5c4a-9f45-ead8b1e706a9

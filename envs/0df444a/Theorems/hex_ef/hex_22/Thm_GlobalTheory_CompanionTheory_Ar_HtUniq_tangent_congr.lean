@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_22.Thm_GlobalTheory_CompanionTheory_Ar_HtUniq_tangent_congr
 -- name    : GlobalTheory.CompanionTheory.Ar.HtUniq.tangent_congr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:19:45.981101+00:00
 -- url     : https://prove2.me/theorems/ef22e5bc-0c63-5f06-9683-4c8233d3ece8

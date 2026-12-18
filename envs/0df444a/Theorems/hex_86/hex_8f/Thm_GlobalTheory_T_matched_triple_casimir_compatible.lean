@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_8f.Thm_GlobalTheory_T_matched_triple_casimir_compatible
 -- name    : GlobalTheory.T.matched_triple_casimir_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:53.633302+00:00
 -- url     : https://prove2.me/theorems/868f6f5a-8481-5818-b67d-199c0dc368b3

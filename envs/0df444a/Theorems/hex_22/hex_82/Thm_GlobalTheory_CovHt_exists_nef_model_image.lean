@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_82.Thm_GlobalTheory_CovHt_exists_nef_model_image
 -- name    : GlobalTheory.CovHt.exists_nef_model_image
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:33.248696+00:00
 -- url     : https://prove2.me/theorems/22826680-b43c-5f36-afd9-8b567d4dbde4

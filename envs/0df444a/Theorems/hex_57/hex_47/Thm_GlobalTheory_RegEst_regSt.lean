@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_47.Thm_GlobalTheory_RegEst_regSt
 -- name    : GlobalTheory.RegEst.regSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:24:10.976168+00:00
 -- url     : https://prove2.me/theorems/57473306-03a5-5404-87cb-72366952cbfc

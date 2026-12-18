@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e9.Thm_GlobalTheory_T_witt_frame_theta_integral_bound
 -- name    : GlobalTheory.T.witt_frame_theta_integral_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:54:42.757057+00:00
 -- url     : https://prove2.me/theorems/19e9037a-5f6c-5dff-a434-1db39dcd465e

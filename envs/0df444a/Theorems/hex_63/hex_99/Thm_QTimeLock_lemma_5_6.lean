@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_99.Thm_QTimeLock_lemma_5_6
 -- name    : QTimeLock.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:58.276217+00:00
 -- url     : https://prove2.me/theorems/6399e54e-6d09-5ba1-a347-ef43ece674a9

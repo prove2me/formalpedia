@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_52.Thm_GlobalTheory_T_log_norm_section_difference_bound
 -- name    : GlobalTheory.T.log_norm_section_difference_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:34.740504+00:00
 -- url     : https://prove2.me/theorems/c552798f-f22a-5dae-84aa-2e9a79c3e336

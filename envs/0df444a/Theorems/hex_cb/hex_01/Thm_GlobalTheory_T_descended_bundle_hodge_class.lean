@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_01.Thm_GlobalTheory_T_descended_bundle_hodge_class
 -- name    : GlobalTheory.T.descended_bundle_hodge_class
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:51:14.838655+00:00
 -- url     : https://prove2.me/theorems/cb01b302-4926-5161-8fd3-25765f4cb4cd

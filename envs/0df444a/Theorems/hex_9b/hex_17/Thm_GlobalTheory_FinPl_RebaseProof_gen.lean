@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_17.Thm_GlobalTheory_FinPl_RebaseProof_gen
 -- name    : GlobalTheory.FinPl.RebaseProof.gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-11T06:14:50.937773+00:00
 -- url     : https://prove2.me/theorems/9b176863-1c4d-5725-8748-8c07eb74efcd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_41.Thm_GlobalTheory_CechFibre_exists_dlog_add_coboundary_mod
 -- name    : GlobalTheory.CechFibre.exists_dlog_add_coboundary_mod
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:45:26.224969+00:00
 -- url     : https://prove2.me/theorems/dd41b000-eb1e-5ca0-8788-50632dabe9a6

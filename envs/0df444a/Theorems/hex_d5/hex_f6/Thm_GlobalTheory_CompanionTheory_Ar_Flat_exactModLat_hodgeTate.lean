@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_f6.Thm_GlobalTheory_CompanionTheory_Ar_Flat_exactModLat_hodgeTate
 -- name    : GlobalTheory.CompanionTheory.Ar.Flat.exactModLat_hodgeTate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:03.24948+00:00
 -- url     : https://prove2.me/theorems/d5f6ddb8-8817-5de0-a033-c6e03d767db1

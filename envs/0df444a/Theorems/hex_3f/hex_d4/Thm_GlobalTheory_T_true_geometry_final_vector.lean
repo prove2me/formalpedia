@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_d4.Thm_GlobalTheory_T_true_geometry_final_vector
 -- name    : GlobalTheory.T.true_geometry_final_vector
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:58:06.071744+00:00
 -- url     : https://prove2.me/theorems/3fd40d6d-b466-5de9-8c4b-60e11b64f5a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_5a.Thm_GlobalTheory_MixVPlaneRescaled_twist_scalar
 -- name    : GlobalTheory.MixVPlaneRescaled.twist_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:11:58.129931+00:00
 -- url     : https://prove2.me/theorems/a15a1795-3ce3-5785-9d94-e7c7a42e8f37

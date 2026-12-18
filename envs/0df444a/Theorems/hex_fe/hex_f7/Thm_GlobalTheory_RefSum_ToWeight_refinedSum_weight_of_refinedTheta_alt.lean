@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_f7.Thm_GlobalTheory_RefSum_ToWeight_refinedSum_weight_of_refinedTheta_alt
 -- name    : GlobalTheory.RefSum.ToWeight.refinedSum_weight_of_refinedTheta_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:40:56.544488+00:00
 -- url     : https://prove2.me/theorems/fef7d756-84d7-505e-9a17-de241ef607cc

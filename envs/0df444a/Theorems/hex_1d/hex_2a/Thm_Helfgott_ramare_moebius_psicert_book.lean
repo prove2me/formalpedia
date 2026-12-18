@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_2a.Thm_Helfgott_ramare_moebius_psicert_book
 -- name    : Helfgott.ramare_moebius_psicert_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-13T03:44:49.384798+00:00
 -- url     : https://prove2.me/theorems/1d2a6fe3-c9cd-50f7-98fc-794616236ada

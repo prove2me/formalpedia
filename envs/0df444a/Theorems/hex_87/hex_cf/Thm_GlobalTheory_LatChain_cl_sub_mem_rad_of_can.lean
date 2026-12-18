@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_cf.Thm_GlobalTheory_LatChain_cl_sub_mem_rad_of_can
 -- name    : GlobalTheory.LatChain.cl_sub_mem_rad_of_can
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:37.769593+00:00
 -- url     : https://prove2.me/theorems/87cf06ae-f517-5b3c-bcfd-68b99323c8d7

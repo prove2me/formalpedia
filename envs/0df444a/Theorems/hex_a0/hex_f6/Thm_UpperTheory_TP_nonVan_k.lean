@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_f6.Thm_UpperTheory_TP_nonVan_k
 -- name    : UpperTheory.TP.nonVan_k
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:02.678494+00:00
 -- url     : https://prove2.me/theorems/a0f66887-3a9d-5928-988b-879c36074988

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_e9.Thm_SFHeisGap_corollary_1_path
 -- name    : SFHeisGap.corollary_1_path
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:35.386476+00:00
 -- url     : https://prove2.me/theorems/07e98133-5fc0-5675-a9c5-473524f631b0

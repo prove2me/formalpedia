@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_ac.Thm_SharpQMix_eq_16
 -- name    : SharpQMix.eq_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:51.424862+00:00
 -- url     : https://prove2.me/theorems/66ac8b92-a992-52cc-b1c1-dbf3e09531f9

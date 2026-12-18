@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_f2.Thm_SmallBufferQueues_theorem_1
 -- name    : SmallBufferQueues.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:26:40.287124+00:00
 -- url     : https://prove2.me/theorems/8bf24a9c-0f47-5cc0-83f3-512755071ea8

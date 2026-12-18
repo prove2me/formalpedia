@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a7.Thm_GlobalTheory_T_topSelfIntersection_pullback_eq_degree_mul
 -- name    : GlobalTheory.T.topSelfIntersection_pullback_eq_degree_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:02.787799+00:00
 -- url     : https://prove2.me/theorems/d5a78b2b-9509-5020-a7e0-ec7d809aa9fc

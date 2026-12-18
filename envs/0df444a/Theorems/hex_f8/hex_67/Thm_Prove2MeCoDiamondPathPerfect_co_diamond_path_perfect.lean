@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_67.Thm_Prove2MeCoDiamondPathPerfect_co_diamond_path_perfect
 -- name    : Prove2MeCoDiamondPathPerfect.co_diamond_path_perfect
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:15:13.196132+00:00
 -- url     : https://prove2.me/theorems/f8674411-0dfc-50a7-b4de-7090b9eab5c6

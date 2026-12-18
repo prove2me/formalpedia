@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_19.Thm_GlobalTheory_CompanionTheory_KExLevel_kEx
 -- name    : GlobalTheory.CompanionTheory.KExLevel.kEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:18:13.690038+00:00
 -- url     : https://prove2.me/theorems/8c19ad26-8d59-56b7-b20b-9433f3e4ceda

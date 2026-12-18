@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_aa.Thm_GlobalTheory_T_kernel_bound_gives_constant_bound
 -- name    : GlobalTheory.T.kernel_bound_gives_constant_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:18:50.458923+00:00
 -- url     : https://prove2.me/theorems/cfaab5ed-c93a-5196-b72c-7fe06d51e45a

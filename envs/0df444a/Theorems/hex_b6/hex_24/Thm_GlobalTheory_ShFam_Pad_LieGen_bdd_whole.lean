@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_24.Thm_GlobalTheory_ShFam_Pad_LieGen_bdd_whole
 -- name    : GlobalTheory.ShFam.Pad.LieGen.bdd_whole
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:35:47.350003+00:00
 -- url     : https://prove2.me/theorems/b624abcc-5d1c-520a-a188-2e18c0861e07

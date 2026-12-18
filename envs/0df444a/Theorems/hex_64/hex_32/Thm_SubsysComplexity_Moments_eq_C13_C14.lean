@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_32.Thm_SubsysComplexity_Moments_eq_C13_C14
 -- name    : SubsysComplexity.Moments.eq_C13_C14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:28.851488+00:00
 -- url     : https://prove2.me/theorems/6432765c-c75d-558d-abfd-c5885ff9638d

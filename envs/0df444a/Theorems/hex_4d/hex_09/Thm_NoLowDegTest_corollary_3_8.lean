@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_09.Thm_NoLowDegTest_corollary_3_8
 -- name    : NoLowDegTest.corollary_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:49:17.624558+00:00
 -- url     : https://prove2.me/theorems/4d096879-d03d-5538-b2bf-77cd32610f28

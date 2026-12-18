@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_70.Thm_GlobalTheory_CompanionTheory_Ar_CmpTied_cmpHodgeTied
 -- name    : GlobalTheory.CompanionTheory.Ar.CmpTied.cmpHodgeTied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:02.983812+00:00
 -- url     : https://prove2.me/theorems/e470dc3d-268a-5c01-a472-7d730626f056

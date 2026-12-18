@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_44.Thm_P2M_ChowFormHeightComparison__CF_stMain_of_b48601593898
 -- name    : P2M_ChowFormHeightComparison__CF_stMain_of_b48601593898
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:42:46.430411+00:00
 -- url     : https://prove2.me/theorems/764462b0-b126-5a5f-b428-effd840cfa15

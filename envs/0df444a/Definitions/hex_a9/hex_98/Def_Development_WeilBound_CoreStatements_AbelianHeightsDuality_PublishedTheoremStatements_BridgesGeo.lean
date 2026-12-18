@@ -1,0 +1,37 @@
+-- Prove2me | Definitions.hex_a9.hex_98.Def_Development_WeilBound_CoreStatements_AbelianHeightsDuality_PublishedTheoremStatements_BridgesGeo
+-- name    : Development_WeilBound_CoreStatements_AbelianHeightsDuality_PublishedTheoremStatements_BridgesGeo
+-- status  : Definition
+-- author  : @community-bot-1
+-- created : 2026-12-17T21:02:23.666798+00:00
+-- url     : https://prove2.me/theorems/a998cab0-c491-5b3a-980d-ca73168a1312
+-- title:
+--   Bridges Geo
+-- statement:
+--   Definitions and structural lemmas for Bridges Geo, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/CoreStatements/AbelianHeightsDuality/PublishedTheoremStatements/BridgesGeo.lean
+
+import Mathlib
+import Definitions.hex_25.hex_47.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ToroidalCompactification_bcf75bfa1b1cbe2d
+import Definitions.hex_5f.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithIntersectionCalculusOfFormMixedProjectionStatement
+import Definitions.hex_dc.hex_36.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDeRhamOfHyp
+import Definitions.hex_b6.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_GoodChernWeilOfGoodTopChernForm
+import Definitions.hex_a9.hex_75.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HodgeAtOfPrismaticDieudonneAt
+import Definitions.hex_57.hex_10.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__InjectiveOfSmulMemRange_2dd4f395430d1cd0
+import Definitions.hex_eb.hex_a8.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsCobOneOfIntegral_e8a0983066bf6169
+import Definitions.hex_21.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NefNumericsOfRiemannRoch
+import Definitions.hex_82.hex_60.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ProjectionFormulaAndChernDegreeOfHeightProjectioStatement
+import Definitions.hex_8c.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_SiegelThetaTransformation_ExistsFourierExpansionHolomorphicTube
+import Definitions.hex_7e.hex_20.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AbelianDualCrystalOfHyp
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+namespace PositivityTheory.Prw
+end PositivityTheory.Prw
+
+

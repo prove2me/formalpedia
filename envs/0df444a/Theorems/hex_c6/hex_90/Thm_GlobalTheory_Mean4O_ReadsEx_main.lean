@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_90.Thm_GlobalTheory_Mean4O_ReadsEx_main
 -- name    : GlobalTheory.Mean4O.ReadsEx.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:26:12.14782+00:00
 -- url     : https://prove2.me/theorems/c690c5c7-7262-511b-b1bd-2e283745f778

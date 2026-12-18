@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_82.Thm_GlobalTheory_AdForm_TwResid_tw_resid_datum
 -- name    : GlobalTheory.AdForm.TwResid.tw_resid_datum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:10:46.036817+00:00
 -- url     : https://prove2.me/theorems/56824c2c-d5dd-53a6-a7d7-500930e5c951

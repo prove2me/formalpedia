@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_51.Thm_GlobalTheory_RingChain_RingMap_mapSt
 -- name    : GlobalTheory.RingChain.RingMap.mapSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:01.952051+00:00
 -- url     : https://prove2.me/theorems/5f514ab6-792a-5386-aea0-9f2eb8456523

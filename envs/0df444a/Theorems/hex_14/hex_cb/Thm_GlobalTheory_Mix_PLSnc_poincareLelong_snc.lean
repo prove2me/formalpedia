@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_cb.Thm_GlobalTheory_Mix_PLSnc_poincareLelong_snc
 -- name    : GlobalTheory.Mix.PLSnc.poincareLelong_snc
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:10.428273+00:00
 -- url     : https://prove2.me/theorems/14cbff55-c40e-590b-9199-8ebbf05b1103

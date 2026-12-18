@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_78.Thm_DecCosetMoE_theorem_20
 -- name    : DecCosetMoE.theorem_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:42:46.902537+00:00
 -- url     : https://prove2.me/theorems/ef78e04b-e723-5c66-98f0-164d3f6d00d7

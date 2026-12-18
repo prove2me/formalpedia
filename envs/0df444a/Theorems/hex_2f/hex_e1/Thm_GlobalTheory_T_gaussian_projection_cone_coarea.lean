@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_e1.Thm_GlobalTheory_T_gaussian_projection_cone_coarea
 -- name    : GlobalTheory.T.gaussian_projection_cone_coarea
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:53:25.703731+00:00
 -- url     : https://prove2.me/theorems/2fe19505-8dca-5430-9d17-ca38526cfefb

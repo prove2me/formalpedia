@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3c.Thm_GlobalTheory_T_thetaLine_degree_ge_half_detLie_definitePoint
 -- name    : GlobalTheory.T.thetaLine_degree_ge_half_detLie_definitePoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:43.901281+00:00
 -- url     : https://prove2.me/theorems/653c6ed4-a7ad-5991-813e-b0ec5cfc6eb2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_db.Thm_GlobalTheory_T_matched_pair_anisotropic_theta_global
 -- name    : GlobalTheory.T.matched_pair_anisotropic_theta_global
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:45:13.690317+00:00
 -- url     : https://prove2.me/theorems/71db1e39-c913-5d50-bb89-7456541bb3f6

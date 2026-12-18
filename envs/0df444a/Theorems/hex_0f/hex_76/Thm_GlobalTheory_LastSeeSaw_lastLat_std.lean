@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_76.Thm_GlobalTheory_LastSeeSaw_lastLat_std
 -- name    : GlobalTheory.LastSeeSaw.lastLat_std
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:23.809316+00:00
 -- url     : https://prove2.me/theorems/0f7637e9-0e35-557e-9178-d0f40c32127b

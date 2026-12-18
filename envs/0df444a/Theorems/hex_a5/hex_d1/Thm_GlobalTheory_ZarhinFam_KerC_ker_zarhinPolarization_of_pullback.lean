@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d1.Thm_GlobalTheory_ZarhinFam_KerC_ker_zarhinPolarization_of_pullback
 -- name    : GlobalTheory.ZarhinFam.KerC.ker_zarhinPolarization_of_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:37:36.948801+00:00
 -- url     : https://prove2.me/theorems/a5d1a697-6db9-5b5b-9b05-442ec5c693f2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_ee.Thm_GlobalTheory_T_cup_self_zero_abelian_h1
 -- name    : GlobalTheory.T.cup_self_zero_abelian_h1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:39:45.909439+00:00
 -- url     : https://prove2.me/theorems/04ee4da5-8f49-5a38-ba6f-35e95c269808

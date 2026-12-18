@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_c8.Thm_GlobalTheory_ShFam_Pad_LieScale_scale
 -- name    : GlobalTheory.ShFam.Pad.LieScale.scale
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:22.223482+00:00
 -- url     : https://prove2.me/theorems/8fc81829-c9b1-5509-bdee-cc74b23d9cb0

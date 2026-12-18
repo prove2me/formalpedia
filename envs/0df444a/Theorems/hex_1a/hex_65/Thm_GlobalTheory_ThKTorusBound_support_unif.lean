@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_65.Thm_GlobalTheory_ThKTorusBound_support_unif
 -- name    : GlobalTheory.ThKTorusBound.support_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:18:39.621423+00:00
 -- url     : https://prove2.me/theorems/1a65fa42-b465-5106-b8ce-2b11c747bd16

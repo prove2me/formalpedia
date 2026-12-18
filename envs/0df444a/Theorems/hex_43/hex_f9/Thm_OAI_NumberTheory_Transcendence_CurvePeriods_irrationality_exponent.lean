@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_f9.Thm_OAI_NumberTheory_Transcendence_CurvePeriods_irrationality_exponent
 -- name    : OAI.NumberTheory.Transcendence.CurvePeriods.irrationality_exponent
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T20:22:15.024311+00:00
 -- url     : https://prove2.me/theorems/43f97267-112e-560c-a190-0a46059ffa87

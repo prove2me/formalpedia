@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_c8.Thm_GlobalTheory_T_flag_bundle_hermitian_line_limit
 -- name    : GlobalTheory.T.flag_bundle_hermitian_line_limit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:04:31.058807+00:00
 -- url     : https://prove2.me/theorems/f2c87177-08bb-5a67-8faa-544a6ea6f76f

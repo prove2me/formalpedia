@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_0c.Thm_GlobalTheory_AbLocusAtPrime_isAbelianScheme_localization
 -- name    : GlobalTheory.AbLocusAtPrime.isAbelianScheme_localization
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:51:54.50289+00:00
 -- url     : https://prove2.me/theorems/260c0efe-bfeb-5883-ad14-8620576c8581

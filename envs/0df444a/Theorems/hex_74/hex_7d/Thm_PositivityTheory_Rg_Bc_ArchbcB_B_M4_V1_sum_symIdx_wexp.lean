@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_7d.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_V1_sum_symIdx_wexp
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.V1.sum_symIdx_wexp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:52:08.797176+00:00
 -- url     : https://prove2.me/theorems/747d2322-bc09-5e99-906b-5fc1491688f2

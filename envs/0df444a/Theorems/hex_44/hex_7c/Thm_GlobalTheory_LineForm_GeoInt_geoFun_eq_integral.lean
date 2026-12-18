@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_7c.Thm_GlobalTheory_LineForm_GeoInt_geoFun_eq_integral
 -- name    : GlobalTheory.LineForm.GeoInt.geoFun_eq_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:15.047612+00:00
 -- url     : https://prove2.me/theorems/447c7368-dc22-5e29-a342-83bf7401ba16

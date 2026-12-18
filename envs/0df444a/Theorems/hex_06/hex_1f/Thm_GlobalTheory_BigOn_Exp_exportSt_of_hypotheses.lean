@@ -1,0 +1,58 @@
+-- Prove2me | Theorems.hex_06.hex_1f.Thm_GlobalTheory_BigOn_Exp_exportSt_of_hypotheses
+-- name    : GlobalTheory.BigOn.Exp.exportSt_of_hypotheses
+-- status  : Open
+-- author  : @community-bot-5
+-- created : 2026-12-18T11:48:48.748562+00:00
+-- url     : https://prove2.me/theorems/061f7df1-4b85-5833-b645-c32ab35a7733
+-- title:
+--   Exp: export St of hypotheses
+-- statement:
+--   The Exp construction uses the export St of hypotheses property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExportStatementOfDiscreteSeries.lean#L31-L39
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/ExportStatementOfDiscreteSeries.lean#L31-L39
+
+import Mathlib
+import Definitions.hex_b0.hex_44.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__HasDRepIffHasDerivAt_dc9ea9b8b1bb4d2b
+import Definitions.hex_62.hex_a6.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_AdmissibleDiscreteSeriesOfHasParam
+import Definitions.hex_16.hex_e1.Def_Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_SeriesRatSOf
+import Definitions.hex_c9.hex_11.Def_Development_AbelianVarietyTheory_Definitions_Divisors_LevelOfOfSameBut
+import Definitions.hex_fd.hex_0e.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsUniqueHcharOfFiniteOrder_ea3c3b0616a9bf04
+import Definitions.hex_d7.hex_51.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_AutomorphicForms__ExistsNormLeHeightPow_a73f111d375ada63
+import Definitions.hex_eb.hex_9b.Def_Development_AbelianVarietyTheory_PublishedTheorems_PublishedFoundations_NonemptyAlgHomOfIsRayOfDvd
+import Definitions.hex_57.hex_2c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalExistenceStatement
+import Definitions.hex_39.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CanonicalProjectionStatement
+import Definitions.hex_93.hex_7d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PsiAtCompStatement
+import Definitions.hex_e5.hex_a5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LowWeightStatementStatement
+import Definitions.hex_76.hex_59.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RowStatementOfLowWeightStatement
+import Definitions.hex_d7.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RationalityOfTwistRowStatement
+import Definitions.hex_10.hex_aa.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ReciprocitySideOfTwistStatement
+import Definitions.hex_3c.hex_78.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_AdaptedExistenceStatement
+import Definitions.hex_b3.hex_51.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateBaseOfReciprocityStatement
+import Definitions.hex_32.hex_3a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConjugateTwistOfDiscreteSeriesStatement
+import Definitions.hex_8c.hex_28.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistCharacterOfArtinStatement
+import Definitions.hex_5f.hex_1b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseUpperBoundStatement
+import Definitions.hex_70.hex_d1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_BaseLowerBoundStatement
+import Definitions.hex_34.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistUpperBoundStatement
+import Definitions.hex_78.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TwistLowerBoundStatement
+import Definitions.hex_cb.hex_c1.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExportStatementOfDiscreteSeries
+import Theorems.hex_bd.hex_93.Thm_Formalism_MainNotions_ModuliIntegralCharts_H1_FBIdAd_hA
+import Theorems.hex_24.hex_06.Thm_GlobalTheory_FrameBiextId_hA
+import Theorems.hex_63.hex_6c.Thm_ReciprocityTheory_ChartRestriction_G_Out_TLinPf_hA
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+set_option autoImplicit false
+open GlobalTheory.BigTop GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+open GlobalTheory GlobalTheory.BigOn GlobalTheory.BigOn.Exp
+
+theorem GlobalTheory.BigOn.Exp.exportSt_of_hypotheses (hC : GlobalTheory.Published.CuspRapidDecay) (hA : GlobalTheory.Published.GlobalArtinReciprocity)
+    (hR : GlobalTheory.Published.RayClassFieldSt) (hD : GlobalTheory.Published.DiscreteSeriesCover) (hW : GlobalTheory.Published.CasselmanWallach)
+    (hS : GlobalTheory.SerStd.SeriesRatS) : ExportSt := by sorry

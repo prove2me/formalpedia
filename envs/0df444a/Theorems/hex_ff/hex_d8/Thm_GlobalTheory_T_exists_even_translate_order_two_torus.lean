@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_d8.Thm_GlobalTheory_T_exists_even_translate_order_two_torus
 -- name    : GlobalTheory.T.exists_even_translate_order_two_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:33.396954+00:00
 -- url     : https://prove2.me/theorems/ffd839d7-7a46-5a4f-9cb6-417f0bba0781

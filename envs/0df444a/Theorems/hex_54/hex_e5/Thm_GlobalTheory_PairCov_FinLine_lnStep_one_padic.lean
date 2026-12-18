@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_e5.Thm_GlobalTheory_PairCov_FinLine_lnStep_one_padic
 -- name    : GlobalTheory.PairCov.FinLine.lnStep_one_padic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:16.765045+00:00
 -- url     : https://prove2.me/theorems/54e58ff5-a700-5637-bd1e-9d4590fef7d7

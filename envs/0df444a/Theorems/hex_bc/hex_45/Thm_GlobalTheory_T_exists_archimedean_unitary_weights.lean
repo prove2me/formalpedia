@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_45.Thm_GlobalTheory_T_exists_archimedean_unitary_weights
 -- name    : GlobalTheory.T.exists_archimedean_unitary_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:27.049568+00:00
 -- url     : https://prove2.me/theorems/bc45fd82-eda4-554c-8cd7-45bd0caa5f92

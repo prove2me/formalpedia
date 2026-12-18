@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_3f.Thm_GlobalTheory_InterpClose_interp_close_hodge
 -- name    : GlobalTheory.InterpClose.interp_close_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:54:34.957964+00:00
 -- url     : https://prove2.me/theorems/103f0e13-17dc-5705-869b-6ef53064ad51

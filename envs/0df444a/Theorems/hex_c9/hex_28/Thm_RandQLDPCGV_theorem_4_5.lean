@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_28.Thm_RandQLDPCGV_theorem_4_5
 -- name    : RandQLDPCGV.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:47.116197+00:00
 -- url     : https://prove2.me/theorems/c928a196-ec00-58c5-b6ff-15c55410f1e8

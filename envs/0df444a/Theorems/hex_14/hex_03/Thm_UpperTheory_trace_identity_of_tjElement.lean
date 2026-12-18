@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_03.Thm_UpperTheory_trace_identity_of_tjElement
 -- name    : UpperTheory.trace_identity_of_tjElement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:34.665135+00:00
 -- url     : https://prove2.me/theorems/1403bc30-f1b2-5f47-bd5f-b0734001944f

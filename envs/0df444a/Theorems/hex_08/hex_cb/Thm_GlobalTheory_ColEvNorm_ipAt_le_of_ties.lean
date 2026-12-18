@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cb.Thm_GlobalTheory_ColEvNorm_ipAt_le_of_ties
 -- name    : GlobalTheory.ColEvNorm.ipAt_le_of_ties
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T09:42:44.118487+00:00
 -- url     : https://prove2.me/theorems/08cb0035-02a2-5583-8ab4-aa645e8634bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_46.hex_79.Thm_Moise_covering_induced_pi1_injective
 -- name    : Moise.covering_induced_pi1_injective
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-17T00:26:41.875063+00:00
 -- url     : https://prove2.me/theorems/4679e1cb-2cab-578c-80bf-c45e57bfb0ca

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_f3.Thm_QuantumSepPoly_Frobenius_lemma_5_6
 -- name    : QuantumSepPoly.Frobenius.lemma_5_6
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:13:25.3012+00:00
 -- url     : https://prove2.me/theorems/36f376aa-74af-46e1-b573-40c37e1dca56

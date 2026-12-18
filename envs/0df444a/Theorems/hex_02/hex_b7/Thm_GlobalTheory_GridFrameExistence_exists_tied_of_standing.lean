@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_b7.Thm_GlobalTheory_GridFrameExistence_exists_tied_of_standing
 -- name    : GlobalTheory.GridFrameExistence.exists_tied_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:46:12.013813+00:00
 -- url     : https://prove2.me/theorems/02b774a4-09d7-5e1a-a402-d4efac65f3d6

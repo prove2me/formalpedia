@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_1a.Thm_WaterFillingMinimax_theorem_1
 -- name    : WaterFillingMinimax.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:30:33.614313+00:00
 -- url     : https://prove2.me/theorems/411a02a9-1782-5651-9ee2-561e275a51b9

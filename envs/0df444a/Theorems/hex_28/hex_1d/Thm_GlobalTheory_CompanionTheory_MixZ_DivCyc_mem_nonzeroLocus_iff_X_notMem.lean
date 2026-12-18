@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_1d.Thm_GlobalTheory_CompanionTheory_MixZ_DivCyc_mem_nonzeroLocus_iff_X_notMem
 -- name    : GlobalTheory.CompanionTheory.MixZ.DivCyc.mem_nonzeroLocus_iff_X_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:07.22804+00:00
 -- url     : https://prove2.me/theorems/281d5697-1d36-5ff7-8ced-f3c00bab967f

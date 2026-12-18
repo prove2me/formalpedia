@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_8f.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_DefectConstZero_7a56202a7c63
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_DefectConstZero_7a56202a7c63
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:55:07.476175+00:00
 -- url     : https://prove2.me/theorems/588f078c-90c4-5827-a56f-3cdd3d0f8b5f

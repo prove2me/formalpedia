@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_17.Thm_GlobalTheory_T_exists_torusInvariant_heatOperator_polynomial_defect
 -- name    : GlobalTheory.T.exists_torusInvariant_heatOperator_polynomial_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:49.261195+00:00
 -- url     : https://prove2.me/theorems/8c170738-145b-5f51-88ef-9ecd88981005

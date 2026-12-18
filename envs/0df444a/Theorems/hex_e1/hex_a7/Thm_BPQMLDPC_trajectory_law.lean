@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_a7.Thm_BPQMLDPC_trajectory_law
 -- name    : BPQMLDPC.trajectory_law
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:25:38.360464+00:00
 -- url     : https://prove2.me/theorems/e1a7ed04-c047-5438-913b-247b7736b535

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_3b.Thm_GlobalTheory_ConeJBPass_pass
 -- name    : GlobalTheory.ConeJBPass.pass
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:35:44.35791+00:00
 -- url     : https://prove2.me/theorems/c03bc223-cc53-51e5-82c6-26404e64e934

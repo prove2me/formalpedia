@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_ba.Thm_OneBitRenyi_lemma_4_4
 -- name    : OneBitRenyi.lemma_4_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:49.176945+00:00
 -- url     : https://prove2.me/theorems/d9ba65ce-ceb1-585f-a712-4f0628fb7a49

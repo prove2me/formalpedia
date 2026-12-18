@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_eb.Thm_GlobalTheory_HSAmp_GoodH_goodFam_H
 -- name    : GlobalTheory.HSAmp.GoodH.goodFam_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:22:37.094701+00:00
 -- url     : https://prove2.me/theorems/08eb7829-d24e-531f-b95e-4ff551590579

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_dc.Thm_GlobalTheory_AdSpan_goodRangeAt
 -- name    : GlobalTheory.AdSpan.goodRangeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:38:45.527948+00:00
 -- url     : https://prove2.me/theorems/7fdc574a-23d4-51ed-9ae2-ec3d8270ef86

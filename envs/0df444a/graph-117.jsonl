@@ -52612,7 +52612,7 @@
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerT1LimitStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerTheoremBStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Development_AutomorphicSpectrum_Proofs_GeometryProofs_DivSuppArithHolds", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["statement"]}
+{"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Formalism.FrobeniusOrbits.Final.frob", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagHeightTestBoundStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerWeilTheoremStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.chain_tower", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_TowerTheoremBAveragedStatement", "via": ["solution", "statement"]}

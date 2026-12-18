@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_c3.Thm_ExpAssortNest_lemma_13
 -- name    : ExpAssortNest.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T22:03:10.126655+00:00
 -- url     : https://prove2.me/theorems/37c3ea5d-56e5-53e0-a380-b31618bc3e7e

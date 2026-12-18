@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_fa.Thm_GlobalTheory_T_local_component_measure_identity_alt_alt
 -- name    : GlobalTheory.T.local_component_measure_identity_alt_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:36:04.394427+00:00
 -- url     : https://prove2.me/theorems/1efadcc2-c7dd-5cae-b862-694f08f0d466

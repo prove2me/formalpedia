@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d6.Thm_Mendonca2026_defect_two
 -- name    : Mendonca2026.defect_two
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:40:34.716535+00:00
 -- url     : https://prove2.me/theorems/5bd6e1c7-b804-5d60-9e09-a77de5ff6228

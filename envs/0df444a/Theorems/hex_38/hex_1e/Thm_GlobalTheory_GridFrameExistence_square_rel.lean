@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_1e.Thm_GlobalTheory_GridFrameExistence_square_rel
 -- name    : GlobalTheory.GridFrameExistence.square_rel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:00.532894+00:00
 -- url     : https://prove2.me/theorems/381e778f-a509-5d32-bcb1-c3bdc2840378

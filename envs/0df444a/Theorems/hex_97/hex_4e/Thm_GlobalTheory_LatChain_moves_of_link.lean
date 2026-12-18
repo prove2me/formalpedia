@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_4e.Thm_GlobalTheory_LatChain_moves_of_link
 -- name    : GlobalTheory.LatChain.moves_of_link
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:02:23.657743+00:00
 -- url     : https://prove2.me/theorems/974e0d02-762c-5431-964f-d25f4d81c57b

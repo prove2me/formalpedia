@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c6.Thm_FermiLindbladLearn_theorem_4_5
 -- name    : FermiLindbladLearn.theorem_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:41:45.009627+00:00
 -- url     : https://prove2.me/theorems/c5c67460-6661-5ccb-841d-f6411e15501d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_d0.Thm_GlobalTheory_ThKGlobLoc_exists_sum_local
 -- name    : GlobalTheory.ThKGlobLoc.exists_sum_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:13.736652+00:00
 -- url     : https://prove2.me/theorems/5ad0f59a-3f58-5c80-a374-0de1f5c652f4

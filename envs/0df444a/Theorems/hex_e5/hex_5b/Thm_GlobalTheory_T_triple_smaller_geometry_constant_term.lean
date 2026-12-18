@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5b.Thm_GlobalTheory_T_triple_smaller_geometry_constant_term
 -- name    : GlobalTheory.T.triple_smaller_geometry_constant_term
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:25:08.298709+00:00
 -- url     : https://prove2.me/theorems/e55bccd6-e6a4-5fda-ba01-9476ae221fcf

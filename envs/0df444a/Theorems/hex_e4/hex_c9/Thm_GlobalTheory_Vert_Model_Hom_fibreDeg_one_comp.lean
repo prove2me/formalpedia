@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c9.Thm_GlobalTheory_Vert_Model_Hom_fibreDeg_one_comp
 -- name    : GlobalTheory.Vert.Model.Hom.fibreDeg_one_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:30:58.342433+00:00
 -- url     : https://prove2.me/theorems/e4c94ca1-54dc-5a74-9706-c4fc35b7e182

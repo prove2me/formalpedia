@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_c2.Thm_QAlgorithms_Papers_Independent_Information100_P63_depolarizingApproximateMajorization
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.depolarizingApproximateMajorization
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:40:00.421305+00:00
 -- url     : https://prove2.me/theorems/a4c28a21-7930-405e-a428-3d585cae1b59

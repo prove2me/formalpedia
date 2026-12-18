@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_5d.Thm_GlobalTheory_CentFlat_centSt
 -- name    : GlobalTheory.CentFlat.centSt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:39.200826+00:00
 -- url     : https://prove2.me/theorems/8b5d02bf-3155-5e89-8144-349001be7255

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_ff.Thm_PositivityTheory_Rg_BcB_F_Lev6_hint_ind_le
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.hint_ind_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:45.916574+00:00
 -- url     : https://prove2.me/theorems/13ff2bbd-388a-5c65-b68f-39523e84b48d

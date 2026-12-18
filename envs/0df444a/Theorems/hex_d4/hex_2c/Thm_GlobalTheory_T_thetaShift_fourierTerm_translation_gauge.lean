@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_2c.Thm_GlobalTheory_T_thetaShift_fourierTerm_translation_gauge
 -- name    : GlobalTheory.T.thetaShift_fourierTerm_translation_gauge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:11.675751+00:00
 -- url     : https://prove2.me/theorems/d42c27e2-4f39-5f8b-99b4-0e2747b3820d

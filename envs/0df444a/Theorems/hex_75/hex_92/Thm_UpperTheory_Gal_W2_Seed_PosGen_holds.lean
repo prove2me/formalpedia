@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_92.Thm_UpperTheory_Gal_W2_Seed_PosGen_holds
 -- name    : UpperTheory.Gal.W2.Seed.PosGen_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:25:53.05035+00:00
 -- url     : https://prove2.me/theorems/75926db7-a724-5a07-b039-d7049c2caa1c

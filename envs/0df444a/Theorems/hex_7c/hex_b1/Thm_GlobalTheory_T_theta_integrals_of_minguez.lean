@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_b1.Thm_GlobalTheory_T_theta_integrals_of_minguez
 -- name    : GlobalTheory.T.theta_integrals_of_minguez
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:35:44.334731+00:00
 -- url     : https://prove2.me/theorems/7cb1b23a-4ccd-5300-a4a0-1c6b097ea835

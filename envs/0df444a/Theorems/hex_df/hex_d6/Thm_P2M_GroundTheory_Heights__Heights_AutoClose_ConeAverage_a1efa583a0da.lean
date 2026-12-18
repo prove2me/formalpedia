@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d6.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_ConeAverage_a1efa583a0da
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_ConeAverage_a1efa583a0da
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:12:59.805962+00:00
 -- url     : https://prove2.me/theorems/dfd6e83e-c6d0-505e-8971-6a64a9fb3e9b

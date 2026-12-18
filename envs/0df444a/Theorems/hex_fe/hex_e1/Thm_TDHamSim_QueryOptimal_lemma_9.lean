@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_e1.Thm_TDHamSim_QueryOptimal_lemma_9
 -- name    : TDHamSim.QueryOptimal.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:23:14.30759+00:00
 -- url     : https://prove2.me/theorems/fee180ee-b667-4955-898c-18b687700421

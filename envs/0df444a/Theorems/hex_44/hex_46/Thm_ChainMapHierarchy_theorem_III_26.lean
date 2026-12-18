@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_46.Thm_ChainMapHierarchy_theorem_III_26
 -- name    : ChainMapHierarchy.theorem_III_26
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:39:03.365864+00:00
 -- url     : https://prove2.me/theorems/44469df3-e775-5a77-88f9-c474bc6f51ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_35.Thm_GlobalTheory_T_exists_galoisAction_on_uniformisedGroup_pulledData
 -- name    : GlobalTheory.T.exists_galoisAction_on_uniformisedGroup_pulledData
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:16:48.678573+00:00
 -- url     : https://prove2.me/theorems/9c357062-a5f1-5685-bfb8-6e5dfa692ff5

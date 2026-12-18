@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_c8.Thm_GlobalTheory_HSApp_exists_subspace_vanishing_order_le_phi_alt
 -- name    : GlobalTheory.HSApp.exists_subspace_vanishing_order_le_phi_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:13:28.390452+00:00
 -- url     : https://prove2.me/theorems/92c8bd30-b97a-59ac-9bec-34957fc3bca9

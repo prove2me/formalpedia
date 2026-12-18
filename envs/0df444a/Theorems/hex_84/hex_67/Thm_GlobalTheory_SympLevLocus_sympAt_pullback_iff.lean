@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_67.Thm_GlobalTheory_SympLevLocus_sympAt_pullback_iff
 -- name    : GlobalTheory.SympLevLocus.sympAt_pullback_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:25.43571+00:00
 -- url     : https://prove2.me/theorems/84670d93-63c1-5e2a-b2ba-885c8c59e75f

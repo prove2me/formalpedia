@@ -30910,9 +30910,9 @@
 {"parent": "GraphSimOT_Gaps_CutRounding", "child": "GraphSimOT_Gaps_Distances", "via": ["statement"]}
 {"parent": "GraphSimOT_Gaps_Distances", "child": "FriezeKannan_CutDecomp_Setting", "via": ["statement"]}
 {"parent": "GraphSimOT_Gaps_LocalEdit", "child": "GraphSimOT_Gaps_Distances", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "GraphTensorCP_IsAlignedPartialSum", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "GraphTensorCP_wt", "via": ["statement"]}
-{"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "mme_degeneration", "via": ["statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "GraphTensorCP_IsAlignedPartialSum", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.Supplement.theorem_3_4", "child": "mme_degeneration", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_Supplement_uCP", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_5_6", "child": "GraphTensorCP_maxCut", "via": ["solution", "statement"]}
@@ -30942,8 +30942,8 @@
 {"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_minCut", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_Supplement_tensorAsymptoticSubrank", "via": ["statement"]}
 {"parent": "GraphTensorCP.Supplement.theorem_B_5", "child": "GraphTensorCP_wt", "via": ["statement"]}
-{"parent": "GraphTensorCP.corollary_3_5", "child": "GraphTensorCP_IsAlignedPartialSum", "via": ["statement"]}
-{"parent": "GraphTensorCP.corollary_3_5", "child": "GraphTensorCP_specWeight", "via": ["statement"]}
+{"parent": "GraphTensorCP.corollary_3_5", "child": "GraphTensorCP_IsAlignedPartialSum", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.corollary_3_5", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_2_25", "child": "GraphTensorCP_IsDimMatrix", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_2_25", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_2_25", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
@@ -30951,12 +30951,12 @@
 {"parent": "GraphTensorCP.lemma_2_28", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_2_28", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_2_28", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
-{"parent": "GraphTensorCP.lemma_3_2", "child": "GraphTensorCP_polyMulTensor", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_3_2", "child": "mme_degeneration", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_3_2", "child": "mme_tensor_rank", "via": ["statement"]}
+{"parent": "GraphTensorCP.lemma_3_2", "child": "GraphTensorCP_polyMulTensor", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.lemma_3_2", "child": "mme_degeneration", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.lemma_3_2", "child": "mme_tensor_rank", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_4_2", "child": "GraphTensorCP_profile", "via": ["solution", "statement"]}
-{"parent": "GraphTensorCP.lemma_4_5", "child": "GraphTensorCP_profile", "via": ["statement"]}
-{"parent": "GraphTensorCP.lemma_4_8", "child": "GraphTensorCP_profile", "via": ["statement"]}
+{"parent": "GraphTensorCP.lemma_4_5", "child": "GraphTensorCP_profile", "via": ["solution", "statement"]}
+{"parent": "GraphTensorCP.lemma_4_8", "child": "GraphTensorCP_profile", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_5_1", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "GraphTensorCP_specWeight", "via": ["solution", "statement"]}
 {"parent": "GraphTensorCP.lemma_5_4", "child": "GraphTensorCP_wt", "via": ["solution", "statement"]}

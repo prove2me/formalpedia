@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_ff.Thm_ChoiAlmostIID_proposition_3
 -- name    : ChoiAlmostIID.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:41.324842+00:00
 -- url     : https://prove2.me/theorems/8aff443b-49a9-5ac3-b761-6f3b4f6b99a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a9.Thm_GlobalTheory_AscFin_SplitX_latRow_extX
 -- name    : GlobalTheory.AscFin.SplitX.latRow_extX
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:19:30.761487+00:00
 -- url     : https://prove2.me/theorems/aba98c09-22ff-53c9-9dc3-7fc97d941e21

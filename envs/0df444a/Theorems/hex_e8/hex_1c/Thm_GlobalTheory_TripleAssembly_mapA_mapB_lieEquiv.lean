@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_1c.Thm_GlobalTheory_TripleAssembly_mapA_mapB_lieEquiv
 -- name    : GlobalTheory.TripleAssembly.mapA_mapB_lieEquiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:39:09.188966+00:00
 -- url     : https://prove2.me/theorems/e81c03a3-a31b-5550-836a-9669e8209e09

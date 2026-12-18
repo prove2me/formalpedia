@@ -1,0 +1,62 @@
+-- Prove2me | Definitions.hex_1a.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TriplePairPeriodIdentityCaseBTwo
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_TriplePairPeriodIdentityCaseBTwo
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-18T12:06:15.24057+00:00
+-- url     : https://prove2.me/theorems/1ad05a0c-535f-5c88-9004-b70f5c7ee53d
+-- title:
+--   Triple Pair Period Identity Case BTwo
+-- statement:
+--   Definitions and structural lemmas for Triple Pair Period Identity Case BTwo, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/TriplePairPeriodIdentityCaseBTwo.lean
+
+import Mathlib
+import Mathlib
+import Definitions.hex_52.hex_3c.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian
+import Definitions.hex_03.hex_e3.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CTSmallCone
+import Definitions.hex_91.hex_c9.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsCompactIsOpenUnitsAt
+import Definitions.hex_c9.hex_b8.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsPairOfIsTriple
+import Definitions.hex_1f.hex_0b.Def_Development_AutomorphicArithmetic_LocalEmbeddings_ConeBumpB
+import Definitions.hex_a4.hex_ed.Def_Development_AutomorphicArithmetic_DivisorFrames_FourierSchwartzBruhatPreserved
+import Definitions.hex_40.hex_b6.Def_Development_AutomorphicArithmetic_DivisorFrames_FourierInjectiveSchwartzBruhat
+import Definitions.hex_66.hex_83.Def_Development_AutomorphicArithmetic_DivisorFrames_HaarIntegralUnitsScaling
+import Definitions.hex_57.hex_fb.Def_Development_AutomorphicArithmetic_DivisorFrames_LocalThetaPartitionTriple
+import Definitions.hex_2b.hex_d0.Def_Development_AutomorphicArithmetic_DivisorFrames_LocalThetaPartitionTripleAlt
+import Definitions.hex_ec.hex_56.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsCompactSubgroupCharacter
+import Definitions.hex_8c.hex_1e.Def_Development_AutomorphicArithmetic_DivisorFrames_ThetaLocalOpenSubgroup
+import Definitions.hex_34.hex_17.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsSchwartzCharacterAverage
+import Definitions.hex_6e.hex_df.Def_Development_AutomorphicArithmetic_DivisorFrames_ExistsSchwartzBruhatNonvanishingIntegral
+import Definitions.hex_fd.hex_18.Def_Development_AutomorphicArithmetic_DivisorFrames_LocalPartEvaluationConfigOne
+import Definitions.hex_bb.hex_df.Def_Development_AutomorphicArithmetic_DivisorFrames_LocalPartEvaluationConfigTwo
+import Definitions.hex_4b.hex_4d.Def_Development_AutomorphicArithmetic_DivisorFrames_SchwartzBruhatIntegralIdentity
+import Definitions.hex_be.hex_03.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ThetaActionExistsStatement
+import Definitions.hex_3f.hex_c9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabilizerCompactStatement
+import Definitions.hex_43.hex_ef.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StandardAdelicCharacterNontrivialAtPlaces
+import Definitions.hex_4d.hex_e3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalStabilizerLocallyConstant
+import Definitions.hex_cb.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ConfigBStabilizerThetaEval
+import Definitions.hex_1f.hex_80.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabilizerLocalPartCaseB
+import Definitions.hex_fe.hex_e5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompactStabilizerLineNormOneStatement
+import Definitions.hex_d9.hex_ca.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermAdaptedCompactOpenVolumeStatement
+import Definitions.hex_7f.hex_5b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LocalCompactIdeleVolumeStatement
+import Definitions.hex_08.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CharacterAbsPowerLocallyConstantStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open scoped TensorProduct NNReal Matrix
+open NumberField IsDedekindDomain MeasureTheory Filter Topology Formalism.MainNotions.GlobalTheoryTheory.GenusMassVolumes
+open GlobalTheory.WeilM GlobalTheory.AdelicU GlobalTheory.LFun GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels GlobalTheory.ThK
+open scoped Classical
+section SlopeTestRemainingChoices
+open GlobalTheory.ConeBumpB
+variable {F E : Type} [Field F] [NumberField F] [Field E] [NumberField E] [Algebra F E] {v : Pl F}
+  {ψ : AddChar (Fv F v) ℂ} [MeasurableSpace (Fv F v ⊗[F] E)] {m : Measure (Fv F v ⊗[F] E)}
+variable [BorelSpace (Fv F v ⊗[F] E)] [m.IsAddHaarMeasure]
+end SlopeTestRemainingChoices
+
+

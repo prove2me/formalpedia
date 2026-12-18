@@ -9796,17 +9796,17 @@
 {"parent": "RamanujanLostNotebook.PartII.entry_10_1_1", "child": "RamanujanLostNotebook_PartII_ch10_ch10QuasiLog", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_10_1_1", "child": "RamanujanLostNotebook_PartII_ch10_ch10Z", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_10_1_1", "child": "RamanujanLostNotebook_PartII_ch10_ch10ZTerm", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Bezout", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11EReps", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11ETerm", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11EWeight", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11G", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11GValid", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Inv", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Inverse", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11QTrunc", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11QuotCoeff", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Sigma", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Bezout", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11EReps", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11ETerm", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11EWeight", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11G", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11GValid", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Inv", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Inverse", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11QTrunc", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11QuotCoeff", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_11_3_1_p01", "child": "RamanujanLostNotebook_PartII_ch11_ch11Sigma", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_12_3_1", "child": "RamanujanLostNotebook_PartII_ch12_ch12Admissible", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_12_3_1", "child": "RamanujanLostNotebook_PartII_ch12_ch12C", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_12_3_1", "child": "RamanujanLostNotebook_PartII_ch12_ch12Count", "via": ["statement"]}
@@ -9851,10 +9851,10 @@
 {"parent": "RamanujanLostNotebook.PartII.entry_6_3_3", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_7_3_2", "child": "RamanujanLostNotebook_PartII_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_7_3_2", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_ch08_ch08P", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_shared_thetaChi", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_shared_thetaPhi", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_ch08_ch08P", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_shared_thetaChi", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartII.entry_8_3_1_quartic", "child": "RamanujanLostNotebook_PartII_shared_thetaPhi", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_9_1_1_n073", "child": "RamanujanLostNotebook_PartII_ch09_ch09EulerRegular", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_9_1_1_n073", "child": "RamanujanLostNotebook_PartII_ch09_ch09F", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.entry_9_1_1_n073", "child": "RamanujanLostNotebook_PartII_ch09_ch09Lambda", "via": ["statement"]}
@@ -9868,14 +9868,14 @@
 {"parent": "RamanujanLostNotebook.PartII.equation_5_2_3", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartII.theorem_1_2_1", "child": "RamanujanLostNotebook_PartII_shared_qPoch", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartII.theorem_1_2_1", "child": "RamanujanLostNotebook_PartII_shared_qPochInf", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_crankProd", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissA", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissB", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissC", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissD", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_shared_rrGProd", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_shared_rrHProd", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_crankProd", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissA", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissB", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissC", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_ch02_dissD", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_shared_rrGProd", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_2_1_1", "child": "RamanujanLostNotebook_PartIII_shared_rrHProd", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_3_7_1", "child": "RamanujanLostNotebook_PartIII_ch03_ch3CrankTrunc", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_3_7_1", "child": "RamanujanLostNotebook_PartIII_ch03_ch3EulerTrunc", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_3_7_1", "child": "RamanujanLostNotebook_PartIII_ch03_ch3LaurentA", "via": ["statement"]}
@@ -9883,17 +9883,17 @@
 {"parent": "RamanujanLostNotebook.PartIII.entry_3_7_1", "child": "RamanujanLostNotebook_PartIII_ch03_ch3MonomialA", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_3_7_1", "child": "RamanujanLostNotebook_PartIII_ch03_ch3ThetaTrunc", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_3_7_1", "child": "RamanujanLostNotebook_PartIII_ch03_ch3UnitInvTrunc", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_4_2_1", "child": "RamanujanLostNotebook_PartIII_ch04_ch04DiffTerm", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_4_2_1", "child": "RamanujanLostNotebook_PartIII_ch04_ch04Sym", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_4_2_1", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_4_2_1", "child": "RamanujanLostNotebook_PartIII_ch04_ch04DiffTerm", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_4_2_1", "child": "RamanujanLostNotebook_PartIII_ch04_ch04Sym", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_4_2_1", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_6_2_1", "child": "RamanujanLostNotebook_PartIII_ch06_ch6EulerPower", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_6_2_1", "child": "RamanujanLostNotebook_PartIII_ch06_ch6Pr", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_6_2_1", "child": "RamanujanLostNotebook_PartIII_shared_eulerF", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_6_2_1", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_deltaTrunc", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_divisorSigma", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_eisensteinQTrunc", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_tau2", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_deltaTrunc", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_divisorSigma", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_eisensteinQTrunc", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.entry_7_1_1", "child": "RamanujanLostNotebook_PartIII_ch07_tau2", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_8_3_1", "child": "RamanujanLostNotebook_PartIII_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_8_3_1", "child": "RamanujanLostNotebook_PartIII_shared_rrG", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.entry_8_3_1", "child": "RamanujanLostNotebook_PartIII_shared_rrH", "via": ["statement"]}
@@ -9913,10 +9913,10 @@
 {"parent": "RamanujanLostNotebook.PartIII.equation_10_71_382", "child": "RamanujanLostNotebook_PartIII_ch10_ch10ZeroS", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.equation_10_71_382", "child": "RamanujanLostNotebook_PartIII_ch10_ch10ZeroSum", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIII.equation_10_71_382", "child": "RamanujanLostNotebook_PartIII_ch10_ch10Zeros", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05EtaCoeff", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05EulerPower", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05Partition", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05PartitionZ", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05EtaCoeff", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05EulerPower", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05Partition", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartIII.equation_5_22_8", "child": "RamanujanLostNotebook_PartIII_ch05_ch05PartitionZ", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_13_3_1_a", "child": "RamanujanLostNotebook_PartIV_ch13_digammaRemainder", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_13_3_1_a", "child": "RamanujanLostNotebook_PartIV_shared_riemannXi", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartIV.entry_13_3_1_a", "child": "RamanujanLostNotebook_PartIV_shared_riemannXiUpper", "via": ["statement"]}
@@ -9942,18 +9942,18 @@
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_shared_mockF3", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_shared_mockOmega3", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.ch17_H_inversion", "child": "RamanujanLostNotebook_PartV_shared_qPoch", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM1", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM2", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM3", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM4", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM5", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_ch11_ch11H", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockChi10", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockPhi10", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockPsi10", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_qPoch", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_thetaPsi", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM1", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM2", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM3", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM4", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.corollary_5_3_1", "child": "RamanujanLostNotebook_PartV_ch05_mtcM5", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_ch11_ch11H", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockChi10", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockPhi10", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockPsi10", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_qPoch", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_11_1_1", "child": "RamanujanLostNotebook_PartV_shared_thetaPsi", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_12_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockPhi10", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_12_1_1", "child": "RamanujanLostNotebook_PartV_shared_mockPsi10", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_12_1_1", "child": "RamanujanLostNotebook_PartV_shared_mordellTenth", "via": ["statement"]}
@@ -9973,21 +9973,21 @@
 {"parent": "RamanujanLostNotebook.PartV.entry_19_2_1", "child": "RamanujanLostNotebook_PartV_shared_rankGen", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_19_2_1", "child": "RamanujanLostNotebook_PartV_shared_rrGProd", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_19_2_1", "child": "RamanujanLostNotebook_PartV_shared_rrHProd", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockF3", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockPhi3", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_qPochInf", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_mockF0", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_mockPhi0", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_rrG", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockF3", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockPhi3", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_qPochInf", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_2_3_1_a", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_mockF0", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_mockPhi0", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_rrG", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_3_4_7", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_4_1_4", "child": "RamanujanLostNotebook_PartV_shared_mockPhi3", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_4_1_4", "child": "RamanujanLostNotebook_PartV_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_4_1_4", "child": "RamanujanLostNotebook_PartV_shared_qPochInf", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_4_1_4", "child": "RamanujanLostNotebook_PartV_shared_rankA", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_4_1_4", "child": "RamanujanLostNotebook_PartV_shared_thetaPsi", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_7_4_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockPhi6", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.entry_7_4_1_a", "child": "RamanujanLostNotebook_PartV_shared_qPochInf", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_7_4_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockPhi6", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.entry_7_4_1_a", "child": "RamanujanLostNotebook_PartV_shared_qPochInf", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_8_4_1", "child": "RamanujanLostNotebook_PartV_shared_mockPhi10", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_8_4_1", "child": "RamanujanLostNotebook_PartV_shared_mockPsi10", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.entry_8_4_1", "child": "RamanujanLostNotebook_PartV_shared_qPoch", "via": ["statement"]}
@@ -9999,13 +9999,13 @@
 {"parent": "RamanujanLostNotebook.PartV.theorem_10_7_2", "child": "RamanujanLostNotebook_PartV_shared_mockBigX10", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_10_7_2", "child": "RamanujanLostNotebook_PartV_shared_tenthK", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook.PartV.theorem_18_4_1_a", "child": "RamanujanLostNotebook_PartV_ch18_ch18GammaH", "via": ["solution", "statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockF0", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_mtcPhi", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_rrG", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_9_7_2", "child": "RamanujanLostNotebook_PartV_shared_mockPsi10", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_9_7_2", "child": "RamanujanLostNotebook_PartV_shared_tenthA1", "via": ["statement"]}
-{"parent": "RamanujanLostNotebook.PartV.theorem_9_7_2", "child": "RamanujanLostNotebook_PartV_shared_tenthH", "via": ["statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_mockF0", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_mtcPhi", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_rrG", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_6_5_1_a", "child": "RamanujanLostNotebook_PartV_shared_thetaPhi", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_9_7_2", "child": "RamanujanLostNotebook_PartV_shared_mockPsi10", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_9_7_2", "child": "RamanujanLostNotebook_PartV_shared_tenthA1", "via": ["solution", "statement"]}
+{"parent": "RamanujanLostNotebook.PartV.theorem_9_7_2", "child": "RamanujanLostNotebook_PartV_shared_tenthH", "via": ["solution", "statement"]}
 {"parent": "RamanujanLostNotebook_PartIII_ch02_crankProd", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook_PartIII_ch02_dissA", "child": "RamanujanLostNotebook_PartIII_shared_qPochInf", "via": ["statement"]}
 {"parent": "RamanujanLostNotebook_PartIII_ch02_dissA", "child": "RamanujanLostNotebook_PartIII_shared_rrGProd", "via": ["statement"]}
@@ -10792,11 +10792,11 @@
 {"parent": "RamanujanNotebooks.entry_21_3_i_a", "child": "RamanujanNotebooks_shared_eisP", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_21_3_i_a", "child": "RamanujanNotebooks_shared_thetaPsi", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_22_29_i", "child": "RamanujanNotebooks_shared_realCbrt", "via": ["solution", "statement"]}
-{"parent": "RamanujanNotebooks.entry_23_13_landau", "child": "RamanujanNotebooks_ch23_ch23SumTwoSqCount", "via": ["statement"]}
+{"parent": "RamanujanNotebooks.entry_23_13_landau", "child": "RamanujanNotebooks_ch23_ch23SumTwoSqCount", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_24_2", "child": "ArtinPrimitiveRoots.siegel_walfisz", "via": ["solution"]}
 {"parent": "RamanujanNotebooks.entry_24_2", "child": "RamanujanNotebooks_ch24_ch24PrimeCount", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_24_2", "child": "RamanujanNotebooks_ch24_ch24PrimePi", "via": ["solution", "statement"]}
-{"parent": "RamanujanNotebooks.entry_25_51", "child": "RamanujanNotebooks_shared_eulerF", "via": ["statement"]}
+{"parent": "RamanujanNotebooks.entry_25_51", "child": "RamanujanNotebooks_shared_eulerF", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_27_8", "child": "RamanujanNotebooks_shared_dilogCont", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_27_8", "child": "RamanujanNotebooks_shared_qPoch", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_28_4", "child": "RamanujanNotebooks_ch28_ch28ReciprocalI", "via": ["statement"]}
@@ -10805,10 +10805,10 @@
 {"parent": "RamanujanNotebooks.entry_32_6", "child": "RamanujanNotebooks_shared_rrcfNum", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_33_2_4", "child": "RamanujanNotebooks_shared_hyp2F1R", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_33_2_4", "child": "RamanujanNotebooks_shared_shiftedFactorialR", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_34_11_7", "child": "RamanujanNotebooks_ch34_ch34InvariantJ", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_34_11_7", "child": "RamanujanNotebooks_ch34_ch34SingularAlpha", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_34_11_7", "child": "RamanujanNotebooks_shared_thetaPhi", "via": ["statement"]}
-{"parent": "RamanujanNotebooks.entry_35_1_i", "child": "RamanujanNotebooks_shared_thetaPhi", "via": ["statement"]}
+{"parent": "RamanujanNotebooks.entry_34_11_7", "child": "RamanujanNotebooks_ch34_ch34InvariantJ", "via": ["solution", "statement"]}
+{"parent": "RamanujanNotebooks.entry_34_11_7", "child": "RamanujanNotebooks_ch34_ch34SingularAlpha", "via": ["solution", "statement"]}
+{"parent": "RamanujanNotebooks.entry_34_11_7", "child": "RamanujanNotebooks_shared_thetaPhi", "via": ["solution", "statement"]}
+{"parent": "RamanujanNotebooks.entry_35_1_i", "child": "RamanujanNotebooks_shared_thetaPhi", "via": ["solution", "statement"]}
 {"parent": "RamanujanNotebooks.entry_36_41_deg11", "child": "RamanujanNotebooks_shared_ellipticNome", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_36_41_deg11", "child": "RamanujanNotebooks_shared_ellipticY", "via": ["statement"]}
 {"parent": "RamanujanNotebooks.entry_36_41_deg11", "child": "RamanujanNotebooks_shared_ellipticZ", "via": ["statement"]}
@@ -21957,26 +21957,26 @@
 {"parent": "RandomSizeStable_Stability_Stability", "child": "StableVotingDistortion_voterMean", "via": ["statement"]}
 {"parent": "RandomSizeStable_Stability_VotingRule", "child": "RandomSizeStable_Stability_DrawLaw", "via": ["statement"]}
 {"parent": "RandomSizeStable_Stability_VotingRule", "child": "StableVotingDistortion_HasDistortionAtMost", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials", "child": "RandomStreamCI_CodeIntersection_Supplement_Agreement", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials", "child": "RandomStreamCI_CodeIntersection_Supplement_Agreement", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.few_high_value_polynomials", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_convexity_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["solution", "statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_growth", "child": "RandomStreamCI_CodeIntersection_Supplement_Agreement", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_growth", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Asymptotics", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Asymptotics", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Quantum", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_growth", "child": "RandomStreamCI_CodeIntersection_Supplement_Agreement", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.generalized_potential_growth", "child": "RandomStreamCI_CodeIntersection_Supplement_Potential", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Asymptotics", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Asymptotics", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.Supplement.opi_quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Supplement_Quantum", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.classical_lower_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.conditional_min_entropy", "child": "RandomStreamCI_CodeIntersection_Branching", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.density_restoring_partition", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.explicit_folded_codes", "child": "RandomStreamCI_CodeIntersection_Codes", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.exponential_quantum_space_advantage", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.exponential_quantum_space_advantage", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.forgetting_potential", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.potential_bounds_success", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["solution", "statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.potential_evolution", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.potential_evolution", "child": "RandomStreamCI_CodeIntersection_Potential", "via": ["solution", "statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.quantum_upper_bound", "child": "RandomStreamCI_CodeIntersection_Separation", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI.CodeIntersection.small_fixed_core", "child": "RandomStreamCI_CodeIntersection_Probability", "via": ["solution", "statement"]}
-{"parent": "RandomStreamCI.CodeIntersection.strong_candidates", "child": "RandomStreamCI_CodeIntersection_Stream", "via": ["statement"]}
+{"parent": "RandomStreamCI.CodeIntersection.strong_candidates", "child": "RandomStreamCI_CodeIntersection_Stream", "via": ["solution", "statement"]}
 {"parent": "RandomStreamCI_CodeIntersection_Branching", "child": "RandomStreamCI_CodeIntersection_Stream", "via": ["statement"]}
 {"parent": "RandomStreamCI_CodeIntersection_Codes", "child": "RandomStreamCI_CodeIntersection_Computation", "via": ["statement"]}
 {"parent": "RandomStreamCI_CodeIntersection_Codes", "child": "RandomStreamCI_CodeIntersection_Stream", "via": ["statement"]}

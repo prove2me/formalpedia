@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_aa.Thm_ChachaPolyCt_DrvTok_cmd_openvd_v3
 -- name    : ChachaPolyCt.DrvTok.cmd_openvd_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:23:41.561718+00:00
 -- url     : https://prove2.me/theorems/8caa4583-6f2f-5598-b1bd-f25e7732856b

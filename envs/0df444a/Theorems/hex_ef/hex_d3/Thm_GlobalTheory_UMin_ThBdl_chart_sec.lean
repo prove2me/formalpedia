@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_d3.Thm_GlobalTheory_UMin_ThBdl_chart_sec
 -- name    : GlobalTheory.UMin.ThBdl.chart_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:04:03.214255+00:00
 -- url     : https://prove2.me/theorems/efd3ba8c-8cc6-5a43-95b7-2873a405d958

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_42.hex_09.Thm_GlobalTheory_ShFam_Pad_exists_isBetti_of_isFlat
 -- name    : GlobalTheory.ShFam.Pad.exists_isBetti_of_isFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:12.655362+00:00
 -- url     : https://prove2.me/theorems/42097b40-89bf-5ccb-a063-8ae368816e9f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e5.Thm_GlobalTheory_KerKilledLocal_gen_pull3
 -- name    : GlobalTheory.KerKilledLocal.gen_pull3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:10:19.860485+00:00
 -- url     : https://prove2.me/theorems/59e5b308-3091-56bc-abda-c4c67a21ba2b

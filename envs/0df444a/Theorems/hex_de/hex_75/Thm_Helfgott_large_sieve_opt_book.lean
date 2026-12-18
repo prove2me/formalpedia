@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_de.hex_75.Thm_Helfgott_large_sieve_opt_book
 -- name    : Helfgott.large_sieve_opt_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T04:59:04.791976+00:00
 -- url     : https://prove2.me/theorems/de7554df-3ce1-543c-9f72-ac37b5ed823d

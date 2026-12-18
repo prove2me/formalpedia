@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_a7.Thm_GlobalTheory_T_flag_variety_lift_exists
 -- name    : GlobalTheory.T.flag_variety_lift_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:44:29.803487+00:00
 -- url     : https://prove2.me/theorems/41a74802-0016-58e6-8575-e4655a59f928

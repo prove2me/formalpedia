@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_72.Thm_FermiLindbladLearn_lemma_3_2
 -- name    : FermiLindbladLearn.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:06.811656+00:00
 -- url     : https://prove2.me/theorems/0a722900-07ae-542f-8102-ecad8e4afdbc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_e3.Thm_GlobalTheory_FlatValZero_flat_valuation_zero_at_integral_frame
 -- name    : GlobalTheory.FlatValZero.flat_valuation_zero_at_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:58:48.246137+00:00
 -- url     : https://prove2.me/theorems/59e3a9a2-e788-5770-a6eb-ef969935099d

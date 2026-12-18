@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_41.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_bir_exists
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.bir_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:02.70348+00:00
 -- url     : https://prove2.me/theorems/ab417e10-2e05-5e88-9802-08e27e17d30e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d0.Thm_GlobalTheory_WholeFlag_GlueProof_Compare_compare_charts
 -- name    : GlobalTheory.WholeFlag.GlueProof.Compare.compare_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:53:27.335542+00:00
 -- url     : https://prove2.me/theorems/9fd07d73-69e8-5a20-8ba5-67e39b6f3507

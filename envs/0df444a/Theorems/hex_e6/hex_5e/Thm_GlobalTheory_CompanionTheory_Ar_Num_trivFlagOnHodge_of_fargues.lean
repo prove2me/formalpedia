@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_5e.Thm_GlobalTheory_CompanionTheory_Ar_Num_trivFlagOnHodge_of_fargues
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.trivFlagOnHodge_of_fargues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:57:27.142307+00:00
 -- url     : https://prove2.me/theorems/e65e3e1a-9fa0-5621-ab8e-cec67cdf70a7

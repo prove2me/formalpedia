@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_5d.Thm_QAlgorithms_Papers_Independent_Information100_P63_iidReference
 -- name    : QAlgorithms.Papers.Independent.Information100.P63.iidReference
--- status  : Open
+-- status  : Proved
 -- author  : @Goku
 -- created : 2026-10-19T12:38:50.601252+00:00
 -- url     : https://prove2.me/theorems/655dfd16-2c94-42ba-b573-03a569b470bc

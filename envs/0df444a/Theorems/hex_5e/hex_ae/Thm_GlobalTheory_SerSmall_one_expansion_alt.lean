@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_ae.Thm_GlobalTheory_SerSmall_one_expansion_alt
 -- name    : GlobalTheory.SerSmall.one_expansion_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:28.206209+00:00
 -- url     : https://prove2.me/theorems/5eae47c7-9a40-5afe-8af3-25f766fc215d

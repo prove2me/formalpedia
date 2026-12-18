@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_00.Thm_GlobalTheory_T_finite_flat_cover_extension
 -- name    : GlobalTheory.T.finite_flat_cover_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:21:41.355995+00:00
 -- url     : https://prove2.me/theorems/b600d161-706a-5aa1-81a8-9b4e0def98eb

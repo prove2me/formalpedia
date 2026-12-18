@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_c3.Thm_GlobalTheory_Poinc_FibLat_latAt_iff_of_specializes
 -- name    : GlobalTheory.Poinc.FibLat.latAt_iff_of_specializes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:32:52.909482+00:00
 -- url     : https://prove2.me/theorems/bcc3bfd4-9e25-566f-bb4c-7c182e7d6744

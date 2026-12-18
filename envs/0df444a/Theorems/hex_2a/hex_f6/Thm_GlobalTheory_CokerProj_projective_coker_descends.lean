@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_f6.Thm_GlobalTheory_CokerProj_projective_coker_descends
 -- name    : GlobalTheory.CokerProj.projective_coker_descends
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:56:09.711031+00:00
 -- url     : https://prove2.me/theorems/2af6a7a3-1839-55d9-93e3-93023c387c6a

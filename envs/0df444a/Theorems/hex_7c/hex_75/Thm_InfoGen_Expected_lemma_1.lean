@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_75.Thm_InfoGen_Expected_lemma_1
 -- name    : InfoGen.Expected.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:26:16.48222+00:00
 -- url     : https://prove2.me/theorems/7c752091-a2f1-454b-b453-55c22c89a711

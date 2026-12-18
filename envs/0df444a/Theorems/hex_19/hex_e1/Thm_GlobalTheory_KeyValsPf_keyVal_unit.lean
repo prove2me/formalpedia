@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_e1.Thm_GlobalTheory_KeyValsPf_keyVal_unit
 -- name    : GlobalTheory.KeyValsPf.keyVal_unit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:14.970754+00:00
 -- url     : https://prove2.me/theorems/19e162e7-0661-592e-8999-aca66a5c15c7

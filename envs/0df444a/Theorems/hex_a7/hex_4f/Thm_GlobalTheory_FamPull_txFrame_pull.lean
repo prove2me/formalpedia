@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_4f.Thm_GlobalTheory_FamPull_txFrame_pull
 -- name    : GlobalTheory.FamPull.txFrame_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:29:55.731481+00:00
 -- url     : https://prove2.me/theorems/a74fee29-4758-50a9-8421-15fe5e18b06c

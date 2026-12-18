@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_98.Thm_PositivityTheory_UnitarySelfGeneration_height_bound_of_chowFormHeight
 -- name    : PositivityTheory.UnitarySelfGeneration.height_bound_of_chowFormHeight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:17.149564+00:00
 -- url     : https://prove2.me/theorems/2a98f1db-f592-58cb-a82b-e4a435507bc3

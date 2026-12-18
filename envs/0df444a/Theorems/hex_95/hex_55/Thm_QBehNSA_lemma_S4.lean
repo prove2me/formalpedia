@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_55.Thm_QBehNSA_lemma_S4
 -- name    : QBehNSA.lemma_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:58.408873+00:00
 -- url     : https://prove2.me/theorems/9555b261-3247-5b43-a634-5d31b3375d59

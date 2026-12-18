@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_78.Thm_GlobalTheory_T_equivariant_linearization_pullback_compat
 -- name    : GlobalTheory.T.equivariant_linearization_pullback_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:12.402384+00:00
 -- url     : https://prove2.me/theorems/977820c8-d17b-5195-9f52-471afb95d6fa

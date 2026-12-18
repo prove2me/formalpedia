@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_0d.Thm_PositivityTheory_Rg_BcB_F_PSeen_inv_letter
 -- name    : PositivityTheory.Rg.BcB.F.PSeen.inv_letter
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:57.877689+00:00
 -- url     : https://prove2.me/theorems/960db8f1-a755-5612-9d8e-3f04dcc579df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_12.Thm_GlobalTheory_T_seeSawLevelPrimeLaw_doubleStep
 -- name    : GlobalTheory.T.seeSawLevelPrimeLaw_doubleStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:26:05.555522+00:00
 -- url     : https://prove2.me/theorems/2d12c287-c435-5841-95c5-7c9a2c8c7861

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_85.Thm_GlobalTheory_HeightParts_ptInt
 -- name    : GlobalTheory.HeightParts.ptInt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:32:49.963097+00:00
 -- url     : https://prove2.me/theorems/3f851ec9-079c-576b-8e89-1b26e39a3092

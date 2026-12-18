@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_47.Thm_GlobalTheory_T_arithmetic_form_pullback_closed
 -- name    : GlobalTheory.T.arithmetic_form_pullback_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:13.928753+00:00
 -- url     : https://prove2.me/theorems/41470c18-4b99-5f5c-ad72-0eac6bab82ac

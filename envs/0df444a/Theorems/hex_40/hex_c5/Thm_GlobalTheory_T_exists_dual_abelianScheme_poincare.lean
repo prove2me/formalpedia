@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_c5.Thm_GlobalTheory_T_exists_dual_abelianScheme_poincare
 -- name    : GlobalTheory.T.exists_dual_abelianScheme_poincare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:02.139482+00:00
 -- url     : https://prove2.me/theorems/40c5ec29-aea4-5ac6-b221-d4bdf2c9c6a5

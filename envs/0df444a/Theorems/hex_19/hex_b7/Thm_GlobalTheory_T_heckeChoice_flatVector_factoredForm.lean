@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_b7.Thm_GlobalTheory_T_heckeChoice_flatVector_factoredForm
 -- name    : GlobalTheory.T.heckeChoice_flatVector_factoredForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:57:45.45442+00:00
 -- url     : https://prove2.me/theorems/19b7de03-1043-524f-98db-0d31c2ef7748

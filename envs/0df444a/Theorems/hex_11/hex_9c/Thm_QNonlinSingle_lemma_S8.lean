@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_9c.Thm_QNonlinSingle_lemma_S8
 -- name    : QNonlinSingle.lemma_S8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:15.808505+00:00
 -- url     : https://prove2.me/theorems/119c562a-c5d3-5b7e-a082-07bd8d52dbab

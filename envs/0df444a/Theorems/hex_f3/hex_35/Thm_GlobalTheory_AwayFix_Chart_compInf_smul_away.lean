@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_35.Thm_GlobalTheory_AwayFix_Chart_compInf_smul_away
 -- name    : GlobalTheory.AwayFix.Chart.compInf_smul_away
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:50:07.47785+00:00
 -- url     : https://prove2.me/theorems/f3357356-12af-5530-9cc1-3636e36318bc

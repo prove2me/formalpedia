@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_7f.Thm_GlobalTheory_FlagChernWeil_integral_evalForm_flag_family_eq
 -- name    : GlobalTheory.FlagChernWeil.integral_evalForm_flag_family_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:29.713404+00:00
 -- url     : https://prove2.me/theorems/407f6eec-8ec4-5780-866d-6877500e7079

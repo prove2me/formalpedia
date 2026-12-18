@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_89.Thm_GlobalTheory_T_core_chain_composites_exist_lift_combinations
 -- name    : GlobalTheory.T.core_chain_composites_exist_lift_combinations
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:39.07087+00:00
 -- url     : https://prove2.me/theorems/41897aca-0e1d-55ae-b9a8-f967acf70480

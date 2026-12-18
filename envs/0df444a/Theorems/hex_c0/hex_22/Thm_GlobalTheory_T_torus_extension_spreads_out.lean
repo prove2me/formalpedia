@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_22.Thm_GlobalTheory_T_torus_extension_spreads_out
 -- name    : GlobalTheory.T.torus_extension_spreads_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:44:27.865696+00:00
 -- url     : https://prove2.me/theorems/c02250ff-e9d2-5d7b-840d-1d9a84000b37

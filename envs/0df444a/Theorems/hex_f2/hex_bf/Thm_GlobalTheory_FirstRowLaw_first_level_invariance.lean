@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_bf.Thm_GlobalTheory_FirstRowLaw_first_level_invariance
 -- name    : GlobalTheory.FirstRowLaw.first_level_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:00:20.860395+00:00
 -- url     : https://prove2.me/theorems/f2bf16a4-3118-56a6-a191-ebd9887f8800

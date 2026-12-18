@@ -1,0 +1,48 @@
+-- Prove2me | solution 1 for UpperTheory.Lit.realInputE_holds
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-18T05:08:48.42006+00:00
+-- url     : https://prove2.me/submissions/ac637a36-1bae-4f94-ab51-9572b22d100b
+
+import Definitions.hex_22.hex_8b.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_BranchInput
+import Definitions.hex_b1.hex_53.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_RealBands_FunctionalsSeparateFromRealInput
+import Definitions.hex_2e.hex_f4.Def_Development_AbelianVarietyTheory_PublishedTheorems_TwistedTraceFormula_ExistsStandardIndModule
+import Definitions.hex_6e.hex_bc.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_WeightOccurrence_Occ
+import Definitions.hex_fa.hex_b0.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_SchurEigenProjections_SeedBaseCases_SeedBOf
+import Definitions.hex_f1.hex_d8.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_SchurEigenProjections_SchurFiniteDimensionality_IsFdOfSchurK
+import Definitions.hex_3d.hex_73.Def_Development_WeilBound_RepresentationTheoryGL_HolomorphicDiscreteSeries_SchurEigenProjections_HolomorphicMoments_MomentHigherEstimateHolds
+import Definitions.hex_63.hex_cf.Def_Development_WeilBound_CoreStatements_OrbitDecayEstimates_CurveDerivativeDecay_LipschitzEstimate
+import Definitions.hex_b7.hex_d2.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsEigOfLow
+import Definitions.hex_a3.hex_05.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ExistsMatrixCoefficientIntertwiner
+import Definitions.hex_84.hex_80.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_FockModels_RealBranch
+import Theorems.hex_d0.hex_66.Thm_UpperTheory_Lit_Branch_projLarge_of
+import Theorems.hex_20.hex_9b.Thm_UpperTheory_Lit_Branch_eigMap_of
+import Theorems.hex_62.hex_d4.Thm_CompanionTheory_Lime_T3_analytic_estimates
+import Theorems.hex_f2.hex_56.Thm_Formalism_LFunctionChainParameters_ThickSetMeanBounds_SZ_T3
+import Theorems.hex_e0.hex_00.Thm_GlobalTheory_CompanionTheory_RgHeA_TMapPf_tMap
+import Theorems.hex_e8.hex_28.Thm_GlobalTheory_CompanionTheory_RgHeA_eigA
+import Theorems.hex_5d.hex_92.Thm_GlobalTheory_Published_DiscreteBranchingUpq_occ
+import Theorems.hex_43.hex_64.Thm_PositivityTheory_RgHe_A_Pf_bigProjP
+import Theorems.hex_42.hex_62.Thm_PositivityTheory_RgHe_A_Pf_momentP
+import Theorems.hex_0e.hex_2a.Thm_PositivityTheory_RgHe_A_Pf_seedB_of
+import Theorems.hex_f8.hex_88.Thm_PositivityTheory_RgHe_LowestKTypeModel_seed
+import Theorems.hex_f5.hex_10.Thm_PositivityTheory_RgHe_occ
+import Theorems.hex_19.hex_34.Thm_UpperTheory_Lit_Branch_realInputE
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open UpperTheory UpperTheory.Lit
+namespace UpperTheory.Lit
+theorem _root_.solution : Branch.RealInputE :=
+  Branch.realInputE
+    (Branch.projLarge_of (PositivityTheory.RgHe.A.Pf.seedB_of PositivityTheory.RgHe.LowestKTypeModel.seed PositivityTheory.RgHe.occ)
+      (PositivityTheory.RgHe.A.Pf.bigProjP PositivityTheory.RgHe.A.Pf.momentP CompanionTheory.Lime.T3.analytic_estimates))
+    (Branch.eigMap_of GlobalTheory.CompanionTheory.RgHeA.eigA GlobalTheory.CompanionTheory.RgHeA.TMapPf.tMap)
+end UpperTheory.Lit

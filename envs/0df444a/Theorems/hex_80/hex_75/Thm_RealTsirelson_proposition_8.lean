@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_75.Thm_RealTsirelson_proposition_8
 -- name    : RealTsirelson.proposition_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:55.532849+00:00
 -- url     : https://prove2.me/theorems/8075bbe2-786d-5b48-b008-e68898299e5f

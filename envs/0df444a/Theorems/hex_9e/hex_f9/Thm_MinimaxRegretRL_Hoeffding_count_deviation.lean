@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_f9.Thm_MinimaxRegretRL_Hoeffding_count_deviation
 -- name    : MinimaxRegretRL.Hoeffding.count_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T06:22:53.922934+00:00
 -- url     : https://prove2.me/theorems/9ef90364-ca40-4d2b-a7c1-bb167708fa21

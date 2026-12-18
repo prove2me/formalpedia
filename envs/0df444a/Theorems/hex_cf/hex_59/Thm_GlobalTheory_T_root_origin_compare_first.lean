@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_59.Thm_GlobalTheory_T_root_origin_compare_first
 -- name    : GlobalTheory.T.root_origin_compare_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:12:27.865336+00:00
 -- url     : https://prove2.me/theorems/cf59a27e-cdc3-570c-812e-a353a8ac14f9

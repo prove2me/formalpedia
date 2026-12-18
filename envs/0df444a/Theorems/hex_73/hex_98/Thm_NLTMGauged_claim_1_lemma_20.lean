@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_98.Thm_NLTMGauged_claim_1_lemma_20
 -- name    : NLTMGauged.claim_1_lemma_20
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:28.404786+00:00
 -- url     : https://prove2.me/theorems/739892f2-375f-5edd-a647-6183185294b5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_de.Thm_GlobalTheory_CompanionTheory_Ar_HtUniq_isHTAt_iff
 -- name    : GlobalTheory.CompanionTheory.Ar.HtUniq.isHTAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:05:32.898224+00:00
 -- url     : https://prove2.me/theorems/e6de10b8-82db-5b46-ab14-db52e0255801

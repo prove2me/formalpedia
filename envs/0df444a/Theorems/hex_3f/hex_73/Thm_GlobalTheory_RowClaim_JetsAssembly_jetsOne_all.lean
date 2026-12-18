@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_73.Thm_GlobalTheory_RowClaim_JetsAssembly_jetsOne_all
 -- name    : GlobalTheory.RowClaim.JetsAssembly.jetsOne_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:04:03.119341+00:00
 -- url     : https://prove2.me/theorems/3f734448-85cb-55a4-9670-4f4f409e4254

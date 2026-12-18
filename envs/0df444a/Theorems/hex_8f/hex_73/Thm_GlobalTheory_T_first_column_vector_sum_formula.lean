@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_73.Thm_GlobalTheory_T_first_column_vector_sum_formula
 -- name    : GlobalTheory.T.first_column_vector_sum_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:24.583695+00:00
 -- url     : https://prove2.me/theorems/8f73f438-72d4-5f2d-bc36-28d26bde420b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_d6.Thm_GlobalTheory_T_birational_on_weight_parameters
 -- name    : GlobalTheory.T.birational_on_weight_parameters
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:19.903827+00:00
 -- url     : https://prove2.me/theorems/73d655ad-a72c-56f0-8f71-b6e907fb5b73

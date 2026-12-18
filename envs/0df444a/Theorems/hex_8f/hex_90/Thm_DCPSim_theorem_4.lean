@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_90.Thm_DCPSim_theorem_4
 -- name    : DCPSim.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:47.282377+00:00
 -- url     : https://prove2.me/theorems/8f902472-2cc9-5137-90c6-e84b408178c3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_a1.Thm_GlobalTheory_ThK_SmoothDiff_isSmoothModerate_diff
 -- name    : GlobalTheory.ThK.SmoothDiff.isSmoothModerate_diff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:52:47.863699+00:00
 -- url     : https://prove2.me/theorems/d0a1e514-8a19-5765-90a5-a2102d727678

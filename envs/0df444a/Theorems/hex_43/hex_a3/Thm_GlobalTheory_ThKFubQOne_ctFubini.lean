@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_a3.Thm_GlobalTheory_ThKFubQOne_ctFubini
 -- name    : GlobalTheory.ThKFubQOne.ctFubini
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:12.908926+00:00
 -- url     : https://prove2.me/theorems/43a37656-c020-575e-a126-d8b4efe253be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_e6.Thm_GlobalTheory_T_exists_theta_translates_convergent_lift_degree
 -- name    : GlobalTheory.T.exists_theta_translates_convergent_lift_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:15.878244+00:00
 -- url     : https://prove2.me/theorems/58e6b299-9163-54e2-b90c-335393300e95

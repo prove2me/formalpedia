@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ec.Thm_DistMonogamy_lemma_1
 -- name    : DistMonogamy.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:44:09.101592+00:00
 -- url     : https://prove2.me/theorems/98ec64cf-3a0d-5c48-ab35-d8116835eedd

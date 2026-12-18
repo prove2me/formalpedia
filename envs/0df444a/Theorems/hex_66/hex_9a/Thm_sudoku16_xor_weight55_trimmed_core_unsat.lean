@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_9a.Thm_sudoku16_xor_weight55_trimmed_core_unsat
 -- name    : sudoku16_xor_weight55_trimmed_core_unsat
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T21:55:35.54842+00:00
 -- url     : https://prove2.me/theorems/669acfd9-a64d-553f-974b-9631848781dd

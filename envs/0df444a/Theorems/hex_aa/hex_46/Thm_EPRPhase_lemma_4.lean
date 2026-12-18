@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_46.Thm_EPRPhase_lemma_4
 -- name    : EPRPhase.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:20:46.379881+00:00
 -- url     : https://prove2.me/theorems/aa46b997-0a14-5ff4-85fa-89b3eb80fc43

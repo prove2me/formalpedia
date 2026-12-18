@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_db.Thm_GlobalTheory_SiegOpen_level_openImmersion
 -- name    : GlobalTheory.SiegOpen.level_openImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:22:52.02553+00:00
 -- url     : https://prove2.me/theorems/5cdb2981-af04-5151-8b98-8caa4afdaa59

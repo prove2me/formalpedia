@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_cb.Thm_GlobalTheory_ExtUnique_nonempty_iso_of_isGt
 -- name    : GlobalTheory.ExtUnique.nonempty_iso_of_isGt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:22:14.804074+00:00
 -- url     : https://prove2.me/theorems/01cb524d-0a4f-5d30-a62e-d907a65f7b52

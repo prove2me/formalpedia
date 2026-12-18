@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_3a.Thm_GlobalTheory_T_darboux_coords_rational_points
 -- name    : GlobalTheory.T.darboux_coords_rational_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-4
 -- created : 2026-12-08T05:46:36.412342+00:00
 -- url     : https://prove2.me/theorems/993aefb7-9067-5afa-8b94-85cb473f4aa2

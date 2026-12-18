@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_0c.Thm_GlobalTheory_T_bergman_kernel_thick_part_estimate
 -- name    : GlobalTheory.T.bergman_kernel_thick_part_estimate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:45:27.116302+00:00
 -- url     : https://prove2.me/theorems/8a0c1f3b-cfae-53c9-88fb-b089376ede8e

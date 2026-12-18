@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_81.Thm_GlobalTheory_T_modelI_eq_zero_of_hasDerivAt_line
 -- name    : GlobalTheory.T.modelI_eq_zero_of_hasDerivAt_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:55.916985+00:00
 -- url     : https://prove2.me/theorems/f3812ecb-c9fc-591f-9f18-281eef82be59

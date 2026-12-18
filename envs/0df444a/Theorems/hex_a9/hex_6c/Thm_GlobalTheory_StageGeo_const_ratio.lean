@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6c.Thm_GlobalTheory_StageGeo_const_ratio
 -- name    : GlobalTheory.StageGeo.const_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:06.192479+00:00
 -- url     : https://prove2.me/theorems/a96c73f2-747c-5d32-ab6e-915729bc97a1

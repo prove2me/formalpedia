@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_88.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_MahlerSectionOfConst_01a10f350158
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_MahlerSectionOfConst_01a10f350158
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:51:32.559694+00:00
 -- url     : https://prove2.me/theorems/2288bd68-8a4e-51c9-96ec-83eb17d1bd7d

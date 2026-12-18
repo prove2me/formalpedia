@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f0.Thm_ChainMapHierarchy_corollary_III_3
 -- name    : ChainMapHierarchy.corollary_III_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:35:48.089981+00:00
 -- url     : https://prove2.me/theorems/9cf056f4-8cef-506f-b8cb-e140adaa7142

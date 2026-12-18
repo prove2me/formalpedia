@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ab.Thm_GlobalTheory_HodgeGradNear_abs_fderiv_lnRatio_le_near
 -- name    : GlobalTheory.HodgeGradNear.abs_fderiv_lnRatio_le_near
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:31:54.459195+00:00
 -- url     : https://prove2.me/theorems/38ab0e82-aac3-50d4-8f47-330362798082

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_34.Thm_GlobalTheory_Mix_int_add_of_dens_add
 -- name    : GlobalTheory.Mix.int_add_of_dens_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:44.300041+00:00
 -- url     : https://prove2.me/theorems/2c34e30e-deaa-596f-8839-82da7efda6d4

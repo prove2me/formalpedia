@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_1d.Thm_PositivityTheory_Rg_BcB_F_LocComm_mconv_zero_left
 -- name    : PositivityTheory.Rg.BcB.F.LocComm.mconv_zero_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:31.843195+00:00
 -- url     : https://prove2.me/theorems/121d4497-b2aa-5ed0-9823-40c64cd7e61f

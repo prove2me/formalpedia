@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_f1.Thm_GlobalTheory_T_arithmetic_bundle_normal_base_setup
 -- name    : GlobalTheory.T.arithmetic_bundle_normal_base_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:40.20302+00:00
 -- url     : https://prove2.me/theorems/01f11ec0-5a94-5b38-b490-a019f1f3f723

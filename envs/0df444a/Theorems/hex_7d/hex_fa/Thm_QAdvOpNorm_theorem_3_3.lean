@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_fa.Thm_QAdvOpNorm_theorem_3_3
 -- name    : QAdvOpNorm.theorem_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:25.00933+00:00
 -- url     : https://prove2.me/theorems/7dfab4e6-d125-50a5-8422-73adf6ac7373

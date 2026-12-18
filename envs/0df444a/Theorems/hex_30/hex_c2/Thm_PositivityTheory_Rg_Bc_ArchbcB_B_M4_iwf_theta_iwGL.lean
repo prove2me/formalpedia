@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_c2.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_iwf_theta_iwGL
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.iwf_theta_iwGL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:47:01.194632+00:00
 -- url     : https://prove2.me/theorems/30c271df-0156-597f-bd29-e5e766c3e553

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_8d.Thm_GlobalTheory_CompanionTheory_Ar_Plug_Arch_homN_eq_of_frBor
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.Arch.homN_eq_of_frBor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:30:35.415481+00:00
 -- url     : https://prove2.me/theorems/d68d6c41-3a98-5431-bb96-707e737882bc

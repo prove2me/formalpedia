@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_f6.Thm_NotMicrocrypt_corollary_A_4
 -- name    : NotMicrocrypt.corollary_A_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:39.285951+00:00
 -- url     : https://prove2.me/theorems/39f62a5a-a533-5847-b4bb-06dfef9ba7f1

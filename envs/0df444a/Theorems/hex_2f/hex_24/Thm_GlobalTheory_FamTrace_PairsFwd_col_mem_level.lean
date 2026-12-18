@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_24.Thm_GlobalTheory_FamTrace_PairsFwd_col_mem_level
 -- name    : GlobalTheory.FamTrace.PairsFwd.col_mem_level
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:23:50.177229+00:00
 -- url     : https://prove2.me/theorems/2f2474f5-5ac1-5c73-a4fd-a674d2be45cc

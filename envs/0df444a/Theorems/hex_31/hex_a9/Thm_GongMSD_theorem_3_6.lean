@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_a9.Thm_GongMSD_theorem_3_6
 -- name    : GongMSD.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:26:12.504054+00:00
 -- url     : https://prove2.me/theorems/31a9761f-1d6f-50ec-b414-c3bc91c608d6

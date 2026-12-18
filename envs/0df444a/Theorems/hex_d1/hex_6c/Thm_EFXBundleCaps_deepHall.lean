@@ -1,7 +1,7 @@
 -- Prove2me | Theorems.hex_d1.hex_6c.Thm_EFXBundleCaps_deepHall
 -- name    : EFXBundleCaps.deepHall
 -- status  : Proved
--- author  : @MahmoudFakhry
+-- author  : @Mahmoud Fakhry
 -- created : 2026-12-17T00:26:14.235391+00:00
 -- url     : https://prove2.me/theorems/d16cbc80-bd67-56a6-8bbe-36569fde272c
 -- title:

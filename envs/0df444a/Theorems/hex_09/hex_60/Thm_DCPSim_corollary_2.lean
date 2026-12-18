@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_60.Thm_DCPSim_corollary_2
 -- name    : DCPSim.corollary_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:01:35.911603+00:00
 -- url     : https://prove2.me/theorems/09600608-adc8-522e-a22f-62f9ff8bc50d

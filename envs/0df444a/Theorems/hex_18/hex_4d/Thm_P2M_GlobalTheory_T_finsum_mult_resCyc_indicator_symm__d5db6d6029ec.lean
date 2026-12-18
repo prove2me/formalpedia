@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_4d.Thm_P2M_GlobalTheory_T_finsum_mult_resCyc_indicator_symm__d5db6d6029ec
 -- name    : P2M_GlobalTheory_T_finsum_mult_resCyc_indicator_symm__d5db6d6029ec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:17.440308+00:00
 -- url     : https://prove2.me/theorems/184daeef-c710-5a2a-8080-7d719d95db97

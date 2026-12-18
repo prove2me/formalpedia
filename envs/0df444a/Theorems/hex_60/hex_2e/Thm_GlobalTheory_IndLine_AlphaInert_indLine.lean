@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_2e.Thm_GlobalTheory_IndLine_AlphaInert_indLine
 -- name    : GlobalTheory.IndLine.AlphaInert.indLine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:33:08.700573+00:00
 -- url     : https://prove2.me/theorems/602e817a-6349-58e0-a8ea-37c099e12bcf

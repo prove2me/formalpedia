@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_81.Thm_GlobalTheory_ChainCol_innerStep
 -- name    : GlobalTheory.ChainCol.innerStep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:10:39.499658+00:00
 -- url     : https://prove2.me/theorems/ad812e3d-c23e-5049-854d-66b71dfc3e09

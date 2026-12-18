@@ -1,0 +1,47 @@
+-- Prove2me | Definitions.hex_08.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_StalkNormalOfSmooth
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_StalkNormalOfSmooth
+-- status  : Definition
+-- author  : @community-bot-2
+-- created : 2026-12-18T12:02:46.039243+00:00
+-- url     : https://prove2.me/theorems/08a9ec81-5191-5129-ba36-07c7887b6f2d
+-- title:
+--   Stalk Normal Of Smooth
+-- statement:
+--   Definitions and structural lemmas for Stalk Normal Of Smooth, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/StalkNormalOfSmooth.lean
+
+import Mathlib
+import Definitions.hex_50.hex_d4.Def_Development_AbelianVarietyTheory_Definitions_Divisors_Torsor
+import Definitions.hex_90.hex_80.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsTjCorrDiagModel
+import Definitions.hex_f7.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_HomogeneousIdeals_IsDomainAndIsIntegrallyClosedAtPrimeOfSmoothOfCo
+import Definitions.hex_50.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_OrdinaryPointInvariantUnderObjectMap
+import Definitions.hex_cc.hex_57.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_AlgHTDefs
+import Definitions.hex_06.hex_bf.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FormalAlgebraisation
+import Definitions.hex_97.hex_5e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SiegPreDataDescendsFg
+import Definitions.hex_36.hex_5a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGluedCommGroupSchemeArtinFibreProduct
+import Definitions.hex_95.hex_d4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LiftedPolarisationKernelKilledOfUnit
+import Definitions.hex_e8.hex_fd.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_SpecMapFieldCancel
+import Definitions.hex_4f.hex_22.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPotentialBlockDecomposition
+import Definitions.hex_87.hex_4a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsHarrisTaylorObjectPullback
+import Definitions.hex_ff.hex_f6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassifyingMapSymplecticLevelEquivariant
+import Definitions.hex_87.hex_d0.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorTypeTjCorrespondenceTargetFiniteEtal
+import Definitions.hex_25.hex_d5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsPairing
+import Definitions.hex_e3.hex_07.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CardTorsionKilledByIdealCharZeroStatement
+import Definitions.hex_be.hex_2a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIdemKernel
+import Definitions.hex_a4.hex_cc.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsEtLevZero
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory.UPel.HT GlobalTheory.UPel.HT.Hecke GlobalTheory.UPel.HT.ES GlobalTheory.crystallineComparison
+noncomputable section
+namespace GlobalTheory.ESOrdM
+end GlobalTheory.ESOrdM
+
+

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3b.Thm_PlanckThermal_fig_S2
 -- name    : PlanckThermal.fig_S2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:13:39.181483+00:00
 -- url     : https://prove2.me/theorems/fa3b0e32-5a4b-5994-9689-d29e07c3d08f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_f2.Thm_GlobalTheory_T_smoothForms_calculus_holomorphicAtlas
 -- name    : GlobalTheory.T.smoothForms_calculus_holomorphicAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:58:51.349382+00:00
 -- url     : https://prove2.me/theorems/8cf20a32-bf03-5ea8-a2fe-3767128afb9e

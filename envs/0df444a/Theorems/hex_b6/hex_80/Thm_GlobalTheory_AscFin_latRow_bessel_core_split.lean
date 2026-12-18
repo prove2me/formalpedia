@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_80.Thm_GlobalTheory_AscFin_latRow_bessel_core_split
 -- name    : GlobalTheory.AscFin.latRow_bessel_core_split
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:00:30.981809+00:00
 -- url     : https://prove2.me/theorems/b680e03f-9bdf-504f-b9b5-58e7c22ff0ae

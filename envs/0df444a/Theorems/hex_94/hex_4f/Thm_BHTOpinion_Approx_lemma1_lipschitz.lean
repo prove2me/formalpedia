@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_4f.Thm_BHTOpinion_Approx_lemma1_lipschitz
 -- name    : BHTOpinion.Approx.lemma1_lipschitz
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T07:38:55.244985+00:00
 -- url     : https://prove2.me/theorems/944f3c40-eab4-4b4e-95e3-cc48d7c35077

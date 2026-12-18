@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_f8.Thm_GlobalTheory_FlatValZero_twSec_flat_val
 -- name    : GlobalTheory.FlatValZero.twSec_flat_val
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:04:38.110009+00:00
 -- url     : https://prove2.me/theorems/a4f8d90b-38dd-55f5-95ed-d16b89f5340a

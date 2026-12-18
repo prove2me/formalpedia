@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_19.Thm_GlobalTheory_KeyIntegralVal_key_valuation_bounds
 -- name    : GlobalTheory.KeyIntegralVal.key_valuation_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:40:21.337577+00:00
 -- url     : https://prove2.me/theorems/29199a68-dbb0-5c6b-a5da-652e10d4142c

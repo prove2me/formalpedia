@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_fe.Thm_GlobalTheory_FibreSpan_fibre_span
 -- name    : GlobalTheory.FibreSpan.fibre_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:41.869227+00:00
 -- url     : https://prove2.me/theorems/a1feedbc-cd0a-5289-97dc-f6b314f4ffcd

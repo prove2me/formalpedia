@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_43.Thm_GlobalTheory_KeyValsPf_mem_abLocus_bG
 -- name    : GlobalTheory.KeyValsPf.mem_abLocus_bG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:11.940462+00:00
 -- url     : https://prove2.me/theorems/2443810d-eb53-564b-aac5-f460f0835633

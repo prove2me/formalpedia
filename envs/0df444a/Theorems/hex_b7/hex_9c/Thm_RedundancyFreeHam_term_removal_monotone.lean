@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_9c.Thm_RedundancyFreeHam_term_removal_monotone
 -- name    : RedundancyFreeHam.term_removal_monotone
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:23:54.334967+00:00
 -- url     : https://prove2.me/theorems/b79c6d5d-1ad9-5017-8316-9485eccd3ec6

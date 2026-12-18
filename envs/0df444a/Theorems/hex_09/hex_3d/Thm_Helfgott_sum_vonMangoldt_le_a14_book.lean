@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_3d.Thm_Helfgott_sum_vonMangoldt_le_a14_book
 -- name    : Helfgott.sum_vonMangoldt_le_a14_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T10:57:42.124108+00:00
 -- url     : https://prove2.me/theorems/093d0e33-f357-5ae1-bec5-20afb234d1a9

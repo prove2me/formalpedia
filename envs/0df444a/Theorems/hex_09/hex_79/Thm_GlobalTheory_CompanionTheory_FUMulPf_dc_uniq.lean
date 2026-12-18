@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_79.Thm_GlobalTheory_CompanionTheory_FUMulPf_dc_uniq
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.dc_uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:44:04.099651+00:00
 -- url     : https://prove2.me/theorems/0979aa6f-114f-5e0a-922a-6fbbaee2f2cc

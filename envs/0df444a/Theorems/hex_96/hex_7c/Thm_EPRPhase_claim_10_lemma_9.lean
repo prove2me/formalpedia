@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_7c.Thm_EPRPhase_claim_10_lemma_9
 -- name    : EPRPhase.claim_10_lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:38.583647+00:00
 -- url     : https://prove2.me/theorems/967c1464-06e7-5195-a948-30fc738693c3

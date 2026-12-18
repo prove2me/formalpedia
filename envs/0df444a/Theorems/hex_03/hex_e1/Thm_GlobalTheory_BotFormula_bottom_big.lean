@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_e1.Thm_GlobalTheory_BotFormula_bottom_big
 -- name    : GlobalTheory.BotFormula.bottom_big
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:36.628669+00:00
 -- url     : https://prove2.me/theorems/03e146bd-0536-5276-a65b-36199e7e920f

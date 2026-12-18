@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_af.hex_97.Thm_GlobalTheory_Pinch_hasRep_pinched
 -- name    : GlobalTheory.Pinch.hasRep_pinched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:36:07.108656+00:00
 -- url     : https://prove2.me/theorems/af97987a-6bed-5fb4-aa8d-bb2d993fd375

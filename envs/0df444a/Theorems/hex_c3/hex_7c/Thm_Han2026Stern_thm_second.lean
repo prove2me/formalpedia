@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_7c.Thm_Han2026Stern_thm_second
 -- name    : Han2026Stern.thm_second
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:15:49.57449+00:00
 -- url     : https://prove2.me/theorems/c37cf1a8-1a6b-5ec3-abc3-9f5058910544

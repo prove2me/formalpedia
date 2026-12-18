@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_a5.Thm_PositivityTheory_PfSWUS_SwMatch_matchMono
 -- name    : PositivityTheory.PfSWUS.SwMatch.matchMono
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:05:18.769477+00:00
 -- url     : https://prove2.me/theorems/81a5332b-06bf-59c9-a99d-a2ade624f8cb

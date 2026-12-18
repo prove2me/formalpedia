@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_b4.Thm_Mendonca2026_multiset_recurrence
 -- name    : Mendonca2026.multiset_recurrence
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:49:20.932058+00:00
 -- url     : https://prove2.me/theorems/4ab42948-9d4f-5c0c-b5b4-ae4f38a75e71

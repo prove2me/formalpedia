@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_7e.Thm_PositivityTheory_Rg_Sw_Glob_unitAE
 -- name    : PositivityTheory.Rg.Sw.Glob.unitAE
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:43:04.276868+00:00
 -- url     : https://prove2.me/theorems/497ec539-9141-584b-aa5c-58fbe31020c5

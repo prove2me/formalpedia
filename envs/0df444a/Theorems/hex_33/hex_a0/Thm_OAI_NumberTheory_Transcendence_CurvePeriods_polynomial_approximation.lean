@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_a0.Thm_OAI_NumberTheory_Transcendence_CurvePeriods_polynomial_approximation
 -- name    : OAI.NumberTheory.Transcendence.CurvePeriods.polynomial_approximation
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-16T20:23:34.517026+00:00
 -- url     : https://prove2.me/theorems/33a09188-ff91-5333-8ac9-c41c0389fd8d

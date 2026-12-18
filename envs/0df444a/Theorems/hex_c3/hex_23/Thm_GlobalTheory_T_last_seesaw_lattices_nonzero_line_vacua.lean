@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_23.Thm_GlobalTheory_T_last_seesaw_lattices_nonzero_line_vacua
 -- name    : GlobalTheory.T.last_seesaw_lattices_nonzero_line_vacua
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:37.981992+00:00
 -- url     : https://prove2.me/theorems/c323d28e-f601-58a5-b041-e380fb2611ed

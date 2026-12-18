@@ -17179,10 +17179,10 @@
 {"parent": "GlobalTheory.Orb.integral_tensor_of_integrable", "child": "Development_AbelianVarietyTheory_Proofs_FoundationProofs_IntegralTensorOfIntegrable", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Orb.integral_tensor_of_integrable", "child": "Formalism.MainNotions.Lnk.Mod.hf", "via": ["solution", "statement"]}
 {"parent": "Richstein2001.segmented_sieve_block_witnesses_chunk_1_range_1_part_1_upper_grp09_k0599", "child": "GoldbachSieve", "via": ["solution", "statement"]}
-{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowDict", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeNonvanishing_Imports", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ECure", "via": ["statement"]}
-{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeepPuVolAR", "via": ["statement"]}
+{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Formalism_LocalToGlobal_SiegelLatticeTheory_FlagStabilizerTensors_RowDict", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Formalism_LocalToGlobal_IndefiniteReal_HeckeNonvanishing_Imports", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Development_AbelianVarietyTheory_Definitions_AutomorphicMembership_ECure", "via": ["solution", "statement"]}
+{"parent": "GlobalTheory.Mem.SRe.KeepD.aR_keep", "child": "Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_KeepPuVolAR", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.frameEntry_last_auxiliary_zero", "child": "Formalism_LocalToGlobal_Columns_FrameEntryAuxiliarySuperdiagonal", "via": ["solution", "statement"]}
 {"parent": "Formalism.L2.Col.frameEntry_last_auxiliary_zero", "child": "Formalism_LocalToGlobal_Columns_StdBasisFlagSubmoduleOfBlockTriangular", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.Jet.MultGap.cas_kHighest", "child": "Formalism_RealPlaceAnalysis_QuotientSettingHolds", "via": ["solution", "statement"]}

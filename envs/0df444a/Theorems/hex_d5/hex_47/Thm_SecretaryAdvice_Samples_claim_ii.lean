@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_47.Thm_SecretaryAdvice_Samples_claim_ii
 -- name    : SecretaryAdvice.Samples.claim_ii
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T00:42:14.512078+00:00
 -- url     : https://prove2.me/theorems/d54769fe-7a26-4da8-96c8-cef4ef358467

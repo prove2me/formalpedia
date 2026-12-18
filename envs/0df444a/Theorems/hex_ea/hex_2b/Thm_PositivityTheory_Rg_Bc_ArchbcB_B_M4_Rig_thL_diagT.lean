@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_2b.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_Rig_thL_diagT
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.Rig.thL_diagT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:36.429384+00:00
 -- url     : https://prove2.me/theorems/ea2b7c09-1724-5cc2-bbdc-7df27d3b1f48

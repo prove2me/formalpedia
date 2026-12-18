@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_06.Thm_GlobalTheory_T_torsion_group_finite_of_proper
 -- name    : GlobalTheory.T.torsion_group_finite_of_proper
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:33:40.882262+00:00
 -- url     : https://prove2.me/theorems/5d06be91-436d-5606-892c-f7c05149b935

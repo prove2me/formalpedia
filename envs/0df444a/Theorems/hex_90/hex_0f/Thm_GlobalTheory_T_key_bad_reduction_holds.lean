@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_0f.Thm_GlobalTheory_T_key_bad_reduction_holds
 -- name    : GlobalTheory.T.key_bad_reduction_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:44:25.268237+00:00
 -- url     : https://prove2.me/theorems/900fffaf-2055-5f6c-b0ef-2e46c00b6d3b

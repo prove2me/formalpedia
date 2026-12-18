@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a8.Thm_GlobalTheory_T_orbit_mark_coordinate_lt_one
 -- name    : GlobalTheory.T.orbit_mark_coordinate_lt_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:01:12.381737+00:00
 -- url     : https://prove2.me/theorems/a5a85973-ada6-512f-81b3-a26808d5c835

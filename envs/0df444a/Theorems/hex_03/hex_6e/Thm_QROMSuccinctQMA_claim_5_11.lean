@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_6e.Thm_QROMSuccinctQMA_claim_5_11
 -- name    : QROMSuccinctQMA.claim_5_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T13:02:27.901763+00:00
 -- url     : https://prove2.me/theorems/036edfe3-a263-5fcd-b9d8-ff65a8c11368

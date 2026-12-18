@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_a3.Thm_Formalism_MainNotions_Pk_sum_over_primes_service
 -- name    : Formalism.MainNotions.Pk.sum_over_primes_service
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:59.221282+00:00
 -- url     : https://prove2.me/theorems/7ea3b714-c30b-5155-89c6-9a150c6c921f

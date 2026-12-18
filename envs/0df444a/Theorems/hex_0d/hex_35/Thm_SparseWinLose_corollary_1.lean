@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_35.Thm_SparseWinLose_corollary_1
 -- name    : SparseWinLose.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:50:31.965469+00:00
 -- url     : https://prove2.me/theorems/0d355caa-bca4-5879-8f78-8e2ee62528b4

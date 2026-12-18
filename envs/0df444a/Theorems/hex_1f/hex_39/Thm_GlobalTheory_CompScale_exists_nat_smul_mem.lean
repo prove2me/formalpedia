@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_39.Thm_GlobalTheory_CompScale_exists_nat_smul_mem
 -- name    : GlobalTheory.CompScale.exists_nat_smul_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-05T23:28:09.564662+00:00
 -- url     : https://prove2.me/theorems/1f3938c5-34f0-5825-a5c5-ea0be31d480e

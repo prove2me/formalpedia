@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_50.Thm_GlobalTheory_ZarhinFam_AdjPf_adj_actZ
 -- name    : GlobalTheory.ZarhinFam.AdjPf.adj_actZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:28.461995+00:00
 -- url     : https://prove2.me/theorems/9750b78f-0f4a-5abf-9719-7a82402e5c0c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_2b.Thm_GlobalTheory_Desc_Setup_hasExt
 -- name    : GlobalTheory.Desc.Setup.hasExt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:03:42.782568+00:00
 -- url     : https://prove2.me/theorems/492bb447-8b38-55ba-81c2-af8fe67611d7

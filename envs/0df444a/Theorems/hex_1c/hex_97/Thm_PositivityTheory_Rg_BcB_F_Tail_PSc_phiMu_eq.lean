@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_97.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_phiMu_eq
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.phiMu_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:25:52.627428+00:00
 -- url     : https://prove2.me/theorems/1c977cb2-3d52-57fb-b9e5-fa47680ccbe5

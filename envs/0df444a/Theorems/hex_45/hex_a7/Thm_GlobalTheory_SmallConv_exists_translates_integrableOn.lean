@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_a7.Thm_GlobalTheory_SmallConv_exists_translates_integrableOn
 -- name    : GlobalTheory.SmallConv.exists_translates_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:13:42.940234+00:00
 -- url     : https://prove2.me/theorems/45a716ad-f25d-551b-9d2e-e15e9406745b

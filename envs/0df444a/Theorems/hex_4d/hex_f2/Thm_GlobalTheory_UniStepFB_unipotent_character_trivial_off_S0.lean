@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f2.Thm_GlobalTheory_UniStepFB_unipotent_character_trivial_off_S0
 -- name    : GlobalTheory.UniStepFB.unipotent_character_trivial_off_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:26:18.522847+00:00
 -- url     : https://prove2.me/theorems/4df226b2-bf24-5b4b-8f66-c19ca73bf9d1

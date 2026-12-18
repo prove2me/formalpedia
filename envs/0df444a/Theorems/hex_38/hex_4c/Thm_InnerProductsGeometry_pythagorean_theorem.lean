@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_4c.Thm_InnerProductsGeometry_pythagorean_theorem
 -- name    : InnerProductsGeometry.pythagorean_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-17T17:52:50.707989+00:00
 -- url     : https://prove2.me/theorems/384c85d3-9f3e-5a2c-99aa-7928301bd0f6

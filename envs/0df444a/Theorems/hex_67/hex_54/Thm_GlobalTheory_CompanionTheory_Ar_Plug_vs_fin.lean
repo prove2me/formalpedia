@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_Plug_vs_fin
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.vs_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:37:35.749879+00:00
 -- url     : https://prove2.me/theorems/6754174c-f2c1-50f3-bfd3-8f96984b05c7

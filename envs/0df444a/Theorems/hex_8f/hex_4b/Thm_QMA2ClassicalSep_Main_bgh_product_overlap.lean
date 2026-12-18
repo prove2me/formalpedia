@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_4b.Thm_QMA2ClassicalSep_Main_bgh_product_overlap
 -- name    : QMA2ClassicalSep.Main.bgh_product_overlap
--- status  : Open
+-- status  : Proved
 -- author  : @Mr Robbins
 -- created : 2026-11-23T03:36:52.954032+00:00
 -- url     : https://prove2.me/theorems/8f4b27d6-2958-409c-af64-c899a9a85e8d

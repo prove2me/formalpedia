@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_65.Thm_GlobalTheory_DetHodgeExt_finite_all
 -- name    : GlobalTheory.DetHodgeExt.finite_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:58:06.289961+00:00
 -- url     : https://prove2.me/theorems/da657ab8-1d68-5039-8ac0-8c3b628309fc

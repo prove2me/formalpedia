@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_ab.Thm_StationaryBipMatching_theorem_4_1
 -- name    : StationaryBipMatching.theorem_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:24:01.50239+00:00
 -- url     : https://prove2.me/theorems/68ab0b09-a381-55f5-98f9-3745e640e3e2

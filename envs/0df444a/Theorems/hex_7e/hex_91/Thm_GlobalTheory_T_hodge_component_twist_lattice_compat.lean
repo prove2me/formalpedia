@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_91.Thm_GlobalTheory_T_hodge_component_twist_lattice_compat
 -- name    : GlobalTheory.T.hodge_component_twist_lattice_compat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:10:05.402745+00:00
 -- url     : https://prove2.me/theorems/7e913267-2bc1-5deb-aded-cc3534a215db

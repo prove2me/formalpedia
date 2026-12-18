@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_2d.Thm_GlobalTheory_SiegTh_exists_thMap_of_affine_cover
 -- name    : GlobalTheory.SiegTh.exists_thMap_of_affine_cover
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:48:25.161749+00:00
 -- url     : https://prove2.me/theorems/372d586f-b0c0-5bb9-90dd-0cefe2f4bace

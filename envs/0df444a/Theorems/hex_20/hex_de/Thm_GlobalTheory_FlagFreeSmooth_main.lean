@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_de.Thm_GlobalTheory_FlagFreeSmooth_main
 -- name    : GlobalTheory.FlagFreeSmooth.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:34.020858+00:00
 -- url     : https://prove2.me/theorems/20de150c-85b2-5a50-b49e-a8c00664feec

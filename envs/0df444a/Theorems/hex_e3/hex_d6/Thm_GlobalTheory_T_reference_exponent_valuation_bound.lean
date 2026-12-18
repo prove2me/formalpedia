@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_d6.Thm_GlobalTheory_T_reference_exponent_valuation_bound
 -- name    : GlobalTheory.T.reference_exponent_valuation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:55:34.865096+00:00
 -- url     : https://prove2.me/theorems/e3d6d39f-a781-5c96-a352-eb2512db331d

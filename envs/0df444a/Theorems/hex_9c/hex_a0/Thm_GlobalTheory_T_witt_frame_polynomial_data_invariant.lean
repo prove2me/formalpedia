@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_a0.Thm_GlobalTheory_T_witt_frame_polynomial_data_invariant
 -- name    : GlobalTheory.T.witt_frame_polynomial_data_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:25:08.955756+00:00
 -- url     : https://prove2.me/theorems/9ca0171f-5663-534d-8fe6-8596e7aa9cf3

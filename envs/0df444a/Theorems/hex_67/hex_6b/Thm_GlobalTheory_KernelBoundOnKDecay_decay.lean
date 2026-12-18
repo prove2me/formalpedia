@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_6b.Thm_GlobalTheory_KernelBoundOnKDecay_decay
 -- name    : GlobalTheory.KernelBoundOnKDecay.decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:30:47.953386+00:00
 -- url     : https://prove2.me/theorems/676badfd-5dae-5da8-88b9-b9e01e429fb2

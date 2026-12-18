@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_d9.Thm_GlobalTheory_CompanionTheory_FUMulPf_absorb
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.absorb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:05.185258+00:00
 -- url     : https://prove2.me/theorems/86d981f9-a0f9-57f7-813d-90f948cf5bb1

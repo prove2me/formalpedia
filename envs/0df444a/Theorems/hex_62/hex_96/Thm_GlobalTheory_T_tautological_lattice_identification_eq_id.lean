@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_96.Thm_GlobalTheory_T_tautological_lattice_identification_eq_id
 -- name    : GlobalTheory.T.tautological_lattice_identification_eq_id
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:25.698001+00:00
 -- url     : https://prove2.me/theorems/6296732f-2ab0-51bc-9847-572294e739dc

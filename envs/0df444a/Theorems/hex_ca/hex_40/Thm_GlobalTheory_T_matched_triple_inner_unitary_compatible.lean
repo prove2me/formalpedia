@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_40.Thm_GlobalTheory_T_matched_triple_inner_unitary_compatible
 -- name    : GlobalTheory.T.matched_triple_inner_unitary_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:15:26.140266+00:00
 -- url     : https://prove2.me/theorems/ca404c87-c767-5423-a3ae-79b2b935d9f6

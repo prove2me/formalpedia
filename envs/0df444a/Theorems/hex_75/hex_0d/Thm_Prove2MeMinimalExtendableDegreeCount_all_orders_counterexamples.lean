@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_0d.Thm_Prove2MeMinimalExtendableDegreeCount_all_orders_counterexamples
 -- name    : Prove2MeMinimalExtendableDegreeCount.all_orders_counterexamples
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T06:16:51.401005+00:00
 -- url     : https://prove2.me/theorems/750dc735-5a27-5808-b04f-ffcf68763291

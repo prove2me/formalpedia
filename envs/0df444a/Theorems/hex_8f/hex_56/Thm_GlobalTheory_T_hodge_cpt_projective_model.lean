@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_56.Thm_GlobalTheory_T_hodge_cpt_projective_model
 -- name    : GlobalTheory.T.hodge_cpt_projective_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:19:55.726597+00:00
 -- url     : https://prove2.me/theorems/8f56fa90-0920-5a1d-b886-a5be5c389fc5

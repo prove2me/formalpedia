@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_50.Thm_IntrinsicCutCost_proposition_F_1
 -- name    : IntrinsicCutCost.proposition_F_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:20.909083+00:00
 -- url     : https://prove2.me/theorems/07507965-91c6-5a1f-9b9d-8f81561899a1

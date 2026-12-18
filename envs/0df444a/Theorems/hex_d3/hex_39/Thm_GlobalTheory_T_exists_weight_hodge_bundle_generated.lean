@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_39.Thm_GlobalTheory_T_exists_weight_hodge_bundle_generated
 -- name    : GlobalTheory.T.exists_weight_hodge_bundle_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:51.056609+00:00
 -- url     : https://prove2.me/theorems/d339a9ad-7011-5ce8-8153-ed7a802d28bb

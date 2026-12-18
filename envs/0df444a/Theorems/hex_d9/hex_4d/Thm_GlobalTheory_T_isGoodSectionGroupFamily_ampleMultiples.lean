@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_4d.Thm_GlobalTheory_T_isGoodSectionGroupFamily_ampleMultiples
 -- name    : GlobalTheory.T.isGoodSectionGroupFamily_ampleMultiples
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:30:52.299328+00:00
 -- url     : https://prove2.me/theorems/d94de507-c59f-5903-b721-16331b3d14f2

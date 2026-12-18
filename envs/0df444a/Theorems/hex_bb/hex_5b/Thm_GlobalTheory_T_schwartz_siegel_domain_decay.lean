@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_5b.Thm_GlobalTheory_T_schwartz_siegel_domain_decay
 -- name    : GlobalTheory.T.schwartz_siegel_domain_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:49.173483+00:00
 -- url     : https://prove2.me/theorems/bb5b7dd5-3a4a-5fae-9742-e1474a359367

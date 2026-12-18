@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_f3.Thm_GlobalTheory_T_exists_nonzero_cusp_form_of_fan_charts
 -- name    : GlobalTheory.T.exists_nonzero_cusp_form_of_fan_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:52.030212+00:00
 -- url     : https://prove2.me/theorems/5ef361b3-9ba1-5829-a367-f5ec16f19cbd

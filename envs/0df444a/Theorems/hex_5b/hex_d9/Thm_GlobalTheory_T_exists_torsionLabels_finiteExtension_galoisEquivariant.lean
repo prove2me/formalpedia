@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_d9.Thm_GlobalTheory_T_exists_torsionLabels_finiteExtension_galoisEquivariant
 -- name    : GlobalTheory.T.exists_torsionLabels_finiteExtension_galoisEquivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:41:58.631419+00:00
 -- url     : https://prove2.me/theorems/5bd9fba2-6644-54df-a0a2-e2728eb66c2d

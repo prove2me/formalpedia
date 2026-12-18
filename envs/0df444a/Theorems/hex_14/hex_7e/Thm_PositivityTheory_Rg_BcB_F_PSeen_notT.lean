@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7e.Thm_PositivityTheory_Rg_BcB_F_PSeen_notT
 -- name    : PositivityTheory.Rg.BcB.F.PSeen.notT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:00.279667+00:00
 -- url     : https://prove2.me/theorems/147ec1c6-961b-5d59-a54a-1831e25c183a

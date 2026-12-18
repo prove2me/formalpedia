@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_ed.Thm_GlobalTheory_ThetaSteep_exists_theta_multiplication_rule
 -- name    : GlobalTheory.ThetaSteep.exists_theta_multiplication_rule
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:53:39.886572+00:00
 -- url     : https://prove2.me/theorems/5fed2fdb-c364-5ee3-b4b5-fca419fe8c1d

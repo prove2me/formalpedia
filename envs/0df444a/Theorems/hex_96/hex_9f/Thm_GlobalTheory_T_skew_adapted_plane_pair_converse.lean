@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_9f.Thm_GlobalTheory_T_skew_adapted_plane_pair_converse
 -- name    : GlobalTheory.T.skew_adapted_plane_pair_converse
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:30:56.320859+00:00
 -- url     : https://prove2.me/theorems/969ff08c-3929-5cdd-aa22-4fc3452f7d77

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_1f.Thm_GlobalTheory_T_exists_keySection_inverseRoot_twistingSection_spread
 -- name    : GlobalTheory.T.exists_keySection_inverseRoot_twistingSection_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:45:48.310698+00:00
 -- url     : https://prove2.me/theorems/bb1f6d95-55cd-5ea8-ada8-4161f2955c58

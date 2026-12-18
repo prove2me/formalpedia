@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_91.Thm_GlobalTheory_MixXUnipPlain_uniq_plain
 -- name    : GlobalTheory.MixXUnipPlain.uniq_plain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:06:31.532477+00:00
 -- url     : https://prove2.me/theorems/9e91d098-a2ab-58d8-b247-3bea8aed74ee

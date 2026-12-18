@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_09.Thm_GlobalTheory_TorusFibre_isClosedImmersion_special_of_local
 -- name    : GlobalTheory.TorusFibre.isClosedImmersion_special_of_local
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:56:27.130586+00:00
 -- url     : https://prove2.me/theorems/16094b67-b402-5fab-b7b6-a729e69a90a1

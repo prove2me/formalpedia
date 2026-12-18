@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b7.Thm_GlobalTheory_CompanionTheory_Ar_Top_or_m1nef
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.or_m1nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:24:28.248175+00:00
 -- url     : https://prove2.me/theorems/8bb7f01e-966a-5e08-8428-787c65e47bb2

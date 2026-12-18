@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_32.Thm_GlobalTheory_T_theta_coordinates_section_exists
 -- name    : GlobalTheory.T.theta_coordinates_section_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:00.363127+00:00
 -- url     : https://prove2.me/theorems/ef320fb9-a24d-5329-88da-50ae44c87152

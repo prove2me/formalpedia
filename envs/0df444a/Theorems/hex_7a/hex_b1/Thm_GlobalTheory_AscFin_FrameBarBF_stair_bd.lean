@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_b1.Thm_GlobalTheory_AscFin_FrameBarBF_stair_bd
 -- name    : GlobalTheory.AscFin.FrameBarBF.stair_bd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:23.475005+00:00
 -- url     : https://prove2.me/theorems/7ab1f031-1a06-5440-a92c-7ca2c2f0de9e

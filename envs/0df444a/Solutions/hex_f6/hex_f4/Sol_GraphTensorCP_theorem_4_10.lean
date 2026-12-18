@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for GraphTensorCP.theorem_4_10
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @OvermanOu
 -- created : 2026-12-16T05:51:35.571321+00:00
 -- url     : https://prove2.me/submissions/f78f621f-26b6-4ed3-9ddf-3fb156866cc8
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib.Analysis.SpecialFunctions.Log.Base
 import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics

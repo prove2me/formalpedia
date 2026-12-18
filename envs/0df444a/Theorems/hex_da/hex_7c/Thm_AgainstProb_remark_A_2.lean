@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_7c.Thm_AgainstProb_remark_A_2
 -- name    : AgainstProb.remark_A_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:38.395582+00:00
 -- url     : https://prove2.me/theorems/da7c986f-ffba-595c-9c39-b24a9348d4da

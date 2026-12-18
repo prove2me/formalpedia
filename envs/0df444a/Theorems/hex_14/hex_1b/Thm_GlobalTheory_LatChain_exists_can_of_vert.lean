@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_1b.Thm_GlobalTheory_LatChain_exists_can_of_vert
 -- name    : GlobalTheory.LatChain.exists_can_of_vert
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:14:59.770756+00:00
 -- url     : https://prove2.me/theorems/141b859c-8870-59a9-83fc-fd349afcdf09

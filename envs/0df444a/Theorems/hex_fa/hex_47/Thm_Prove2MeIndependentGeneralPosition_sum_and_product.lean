@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_47.Thm_Prove2MeIndependentGeneralPosition_sum_and_product
 -- name    : Prove2MeIndependentGeneralPosition.sum_and_product
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:40:17.079621+00:00
 -- url     : https://prove2.me/theorems/fa478520-df43-565c-969a-099a1a3c9335

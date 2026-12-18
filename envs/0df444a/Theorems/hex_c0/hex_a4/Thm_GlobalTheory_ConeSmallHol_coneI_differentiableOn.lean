@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_a4.Thm_GlobalTheory_ConeSmallHol_coneI_differentiableOn
 -- name    : GlobalTheory.ConeSmallHol.coneI_differentiableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:56:57.363158+00:00
 -- url     : https://prove2.me/theorems/c0a447b7-afdc-57f9-a2d3-5174cd869e2b

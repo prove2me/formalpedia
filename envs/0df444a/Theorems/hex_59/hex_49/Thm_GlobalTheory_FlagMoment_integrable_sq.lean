@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_49.Thm_GlobalTheory_FlagMoment_integrable_sq
 -- name    : GlobalTheory.FlagMoment.integrable_sq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:34.385939+00:00
 -- url     : https://prove2.me/theorems/59496e03-fc76-531f-bee2-06aeecee39d8

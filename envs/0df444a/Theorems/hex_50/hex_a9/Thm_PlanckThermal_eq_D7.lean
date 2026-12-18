@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a9.Thm_PlanckThermal_eq_D7
 -- name    : PlanckThermal.eq_D7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:14:17.950827+00:00
 -- url     : https://prove2.me/theorems/50a9f4af-272d-58fa-8ffb-b7f4c4836171

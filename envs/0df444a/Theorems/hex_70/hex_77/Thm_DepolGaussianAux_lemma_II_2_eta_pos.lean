@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_77.Thm_DepolGaussianAux_lemma_II_2_eta_pos
 -- name    : DepolGaussianAux.lemma_II_2_eta_pos
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-16T19:16:56.250485+00:00
 -- url     : https://prove2.me/theorems/70773174-e184-51a5-81b4-26744938225f

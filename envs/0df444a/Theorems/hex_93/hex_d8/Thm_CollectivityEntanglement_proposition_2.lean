@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_d8.Thm_CollectivityEntanglement_proposition_2
 -- name    : CollectivityEntanglement.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:19:21.792485+00:00
 -- url     : https://prove2.me/theorems/93d893d7-d5c5-5ed2-b7ed-03e1f82b1694

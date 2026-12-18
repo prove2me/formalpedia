@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_ef.Thm_LeftoverQKD_proposition_7
 -- name    : LeftoverQKD.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:01.17874+00:00
 -- url     : https://prove2.me/theorems/d1effde0-a83d-5276-8219-7b7396f5cc74

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_15.Thm_ManyBodyChirality_corollary_1
 -- name    : ManyBodyChirality.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:19:33.625522+00:00
 -- url     : https://prove2.me/theorems/9a157e69-14fb-5cd6-85ca-519929ada2c2

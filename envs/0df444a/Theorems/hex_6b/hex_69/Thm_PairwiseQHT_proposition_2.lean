@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_69.Thm_PairwiseQHT_proposition_2
 -- name    : PairwiseQHT.proposition_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:28:57.150489+00:00
 -- url     : https://prove2.me/theorems/6b697dcd-d1ab-559a-9478-8035e25d4140

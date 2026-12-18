@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_58.Thm_GlobalTheory_SepCusp_ratioField_eq_top
 -- name    : GlobalTheory.SepCusp.ratioField_eq_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:41:58.857273+00:00
 -- url     : https://prove2.me/theorems/ba581592-193b-50d9-b549-02441e56f2ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_b5.Thm_GlobalTheory_T_canonical_ideal_weight_section
 -- name    : GlobalTheory.T.canonical_ideal_weight_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:54:57.939476+00:00
 -- url     : https://prove2.me/theorems/b0b51e16-2db2-59cf-8f52-d521778cf99a

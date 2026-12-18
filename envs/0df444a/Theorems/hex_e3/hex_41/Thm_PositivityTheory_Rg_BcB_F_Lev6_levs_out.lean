@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_41.Thm_PositivityTheory_Rg_BcB_F_Lev6_levs_out
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.levs_out
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:23.169029+00:00
 -- url     : https://prove2.me/theorems/e341b603-1378-5f15-bb73-64b931770361

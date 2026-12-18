@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_4e.Thm_GlobalTheory_GoodFock_mixS_dRho
 -- name    : GlobalTheory.GoodFock.mixS_dRho
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:23:45.048788+00:00
 -- url     : https://prove2.me/theorems/f94eaeb4-3ce0-57c3-9ee2-081b16b126f9

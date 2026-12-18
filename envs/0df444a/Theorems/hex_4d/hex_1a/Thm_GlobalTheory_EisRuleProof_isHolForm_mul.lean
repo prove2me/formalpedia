@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_1a.Thm_GlobalTheory_EisRuleProof_isHolForm_mul
 -- name    : GlobalTheory.EisRuleProof.isHolForm_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:29:07.906993+00:00
 -- url     : https://prove2.me/theorems/4d1a4993-135f-58fd-b264-afc0752a7eb1

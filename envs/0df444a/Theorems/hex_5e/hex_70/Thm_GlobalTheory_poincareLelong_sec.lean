@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_70.Thm_GlobalTheory_poincareLelong_sec
 -- name    : GlobalTheory.poincareLelong_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:39:42.731346+00:00
 -- url     : https://prove2.me/theorems/5e706e58-c11d-51a0-a69d-ce6ae894dcd7

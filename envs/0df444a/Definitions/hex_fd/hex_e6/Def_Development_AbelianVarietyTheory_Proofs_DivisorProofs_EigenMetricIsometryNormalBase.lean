@@ -1,0 +1,60 @@
+-- Prove2me | Definitions.hex_fd.hex_e6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenMetricIsometryNormalBase
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenMetricIsometryNormalBase
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-18T06:45:39.429917+00:00
+-- url     : https://prove2.me/theorems/fde64483-5855-510e-8fbe-7668ff45064a
+-- title:
+--   Eigen Metric Isometry Normal Base
+-- statement:
+--   Definitions and structural lemmas for Eigen Metric Isometry Normal Base, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/EigenMetricIsometryNormalBase.lean
+
+import Mathlib
+import Definitions.hex_aa.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqGenericPointOfFinite
+import Definitions.hex_31.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairBaseIff
+import Definitions.hex_a9.hex_c2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ArithmeticBundleRankComparison
+import Definitions.hex_ee.hex_73.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IndepOfIsEigBasis
+import Definitions.hex_9d.hex_2b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagMatrixOfAdaptedCoordinates
+import Definitions.hex_19.hex_69.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagCompactificationFunctionFieldStatement
+import Definitions.hex_ce.hex_b3.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GradedMetricPullbackIsometric
+import Definitions.hex_94.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_InducedMetricOfIsometric
+import Definitions.hex_e8.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagGenericFibreIntegral
+import Definitions.hex_19.hex_8f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagBundleExistsArithmeticVarietyAltBis
+import Definitions.hex_ac.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DimensionOfVarietyComponentStatement
+import Definitions.hex_65.hex_dd.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairCoverHodgeComparisonStatement
+import Definitions.hex_67.hex_40.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairCoverHodgeMetricStatement
+import Definitions.hex_f8.hex_a2.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairCoverHodgeDegreeStatement
+import Definitions.hex_65.hex_ad.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairCoverHodgeHeightStatement
+import Definitions.hex_ae.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FlagPullbackGenericFibreStatement
+import Definitions.hex_3e.hex_91.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrameAssignmentMorphismStatement
+import Definitions.hex_00.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EigenMetricComparisonNormalStatement
+import Definitions.hex_a4.hex_85.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PairCoverCompatibilityStatement
+import Definitions.hex_46.hex_b5.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsGradedRankOne
+import Definitions.hex_44.hex_5a.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ToKnownTheoremsX
+import Definitions.hex_83.hex_0b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VanishingOnRegularFlagged
+import Definitions.hex_cc.hex_e1.Def_Development_AbelianVarietyTheory_Proofs_IwasawaDecomposition_FlagSpaceComponentUniquePointEachFlag
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open NumberField MvPolynomial CategoryTheory AlgebraicGeometry
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open Formalism.BasicNotions Formalism.MainNotions Formalism.DegreeFormula Formalism.L2.Pj GlobalTheory GlobalTheory.ArInt GlobalTheory.VB GlobalTheory.CovTest GlobalTheory.FlagPoly GlobalTheory.Mean4O GlobalTheory.ShFam GlobalTheory.ShFam.Pad GlobalTheory.Toroidal GlobalTheory.ArLieBase
+open GlobalTheory.TwoLat GlobalTheory.OrthFilt GlobalTheory.VdmRec GlobalTheory.MixDens GlobalTheory.CovTop GlobalTheory.CovHt GlobalTheory.Published
+open scoped Classical
+open GlobalTheory.FlagCls
+set_option autoImplicit false
+noncomputable section
+namespace GlobalTheory.FlagCovDeg
+open GlobalTheory.FlagCov GlobalTheory.PairCov GlobalTheory.FlagCovDivCore
+variable {D : D7} {O : Setup D} {c : O.s.Comp}
+end GlobalTheory.FlagCovDeg
+end
+
+

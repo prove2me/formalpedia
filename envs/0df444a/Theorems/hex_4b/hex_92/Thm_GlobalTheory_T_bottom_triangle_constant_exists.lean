@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_92.Thm_GlobalTheory_T_bottom_triangle_constant_exists
 -- name    : GlobalTheory.T.bottom_triangle_constant_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:30.651647+00:00
 -- url     : https://prove2.me/theorems/4b929091-a681-5b81-8c4c-a28051de568d

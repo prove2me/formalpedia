@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_TopTower_comp_data
 -- name    : GlobalTheory.CompanionTheory.Ar.TopTower.comp_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:45:30.22357+00:00
 -- url     : https://prove2.me/theorems/d254d761-b858-54f7-a518-d2beeed9aaf6

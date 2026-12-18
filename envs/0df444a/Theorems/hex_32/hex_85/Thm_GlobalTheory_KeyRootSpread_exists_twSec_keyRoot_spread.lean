@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_85.Thm_GlobalTheory_KeyRootSpread_exists_twSec_keyRoot_spread
 -- name    : GlobalTheory.KeyRootSpread.exists_twSec_keyRoot_spread
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:08:04.500097+00:00
 -- url     : https://prove2.me/theorems/3285ea16-658b-5cef-a656-b6d32a3092d2

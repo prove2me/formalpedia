@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_15.Thm_GlobalTheory_Mem_SRe_KeepD_aR_keep
 -- name    : GlobalTheory.Mem.SRe.KeepD.aR_keep
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-04T04:11:58.478164+00:00
 -- url     : https://prove2.me/theorems/8715f434-99bf-5735-a83b-632a8c6fd55f

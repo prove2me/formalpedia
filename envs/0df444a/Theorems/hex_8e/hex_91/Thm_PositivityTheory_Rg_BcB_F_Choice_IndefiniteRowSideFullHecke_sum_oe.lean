@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_91.Thm_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_sum_oe
 -- name    : PositivityTheory.Rg.BcB.F.Choice.IndefiniteRowSideFullHecke.sum_oe
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:24:59.236459+00:00
 -- url     : https://prove2.me/theorems/8e91b96f-f605-5f00-96ab-5cf3aaa64b93

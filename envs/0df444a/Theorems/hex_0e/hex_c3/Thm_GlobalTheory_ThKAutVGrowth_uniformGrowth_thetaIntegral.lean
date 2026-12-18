@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_c3.Thm_GlobalTheory_ThKAutVGrowth_uniformGrowth_thetaIntegral
 -- name    : GlobalTheory.ThKAutVGrowth.uniformGrowth_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:37.491808+00:00
 -- url     : https://prove2.me/theorems/0ec38e84-d312-5299-becc-0e791223390b

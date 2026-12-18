@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_57.Thm_RedundancyFreeHam_lemma_6
 -- name    : RedundancyFreeHam.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:04.923868+00:00
 -- url     : https://prove2.me/theorems/d157d5d3-2194-5de0-9c4e-3e054486aea7

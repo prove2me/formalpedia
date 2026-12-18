@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_07.Thm_PositivityTheory_SiegelWeilFormula_Fin_tAll_of
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.tAll_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T13:36:32.501765+00:00
 -- url     : https://prove2.me/theorems/3b07c1e0-3260-5509-ae01-7ea55d23d52c

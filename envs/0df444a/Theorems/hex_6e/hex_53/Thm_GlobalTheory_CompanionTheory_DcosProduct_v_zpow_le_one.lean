@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_53.Thm_GlobalTheory_CompanionTheory_DcosProduct_v_zpow_le_one
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.v_zpow_le_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:13:27.452481+00:00
 -- url     : https://prove2.me/theorems/6e53894e-fdb7-566a-b65f-3f1df3f75316

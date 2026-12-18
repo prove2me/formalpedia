@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_50.Thm_GlobalTheory_FlatUnit_exists_flat_unit_section
 -- name    : GlobalTheory.FlatUnit.exists_flat_unit_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:52:55.012647+00:00
 -- url     : https://prove2.me/theorems/ab5000ef-57a6-51ae-8b22-462eb5eab16f

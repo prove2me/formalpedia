@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_40.Thm_PositivityTheory_Xgn_TestOrderSections_ordW_stable
 -- name    : PositivityTheory.Xgn.TestOrderSections.ordW_stable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:09:29.610874+00:00
 -- url     : https://prove2.me/theorems/f7400004-3940-544a-ace9-5bc06d86bd00

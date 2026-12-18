@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_cc.Thm_GlobalTheory_T_compact_fixes_vacuum_nonsplit
 -- name    : GlobalTheory.T.compact_fixes_vacuum_nonsplit
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:33.163813+00:00
 -- url     : https://prove2.me/theorems/c3cca792-8fac-5a07-ae8d-675dd7b2b43f

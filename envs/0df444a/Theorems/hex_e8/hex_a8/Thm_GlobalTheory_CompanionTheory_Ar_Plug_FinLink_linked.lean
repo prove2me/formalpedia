@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_a8.Thm_GlobalTheory_CompanionTheory_Ar_Plug_FinLink_linked
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.FinLink.linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:26:37.86648+00:00
 -- url     : https://prove2.me/theorems/e8a8b72c-5ad4-5c38-af41-f45fbe5d73f6

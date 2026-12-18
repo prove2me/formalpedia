@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_1e.Thm_GlobalTheory_MixHt_VSwap_add_first
 -- name    : GlobalTheory.MixHt.VSwap.add_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:23:05.97695+00:00
 -- url     : https://prove2.me/theorems/d31e7a16-9f23-5c1f-ac35-e41476f08c17

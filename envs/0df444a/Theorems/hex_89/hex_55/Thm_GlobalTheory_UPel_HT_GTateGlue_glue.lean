@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_55.Thm_GlobalTheory_UPel_HT_GTateGlue_glue
 -- name    : GlobalTheory.UPel.HT.GTateGlue.glue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:07:11.316387+00:00
 -- url     : https://prove2.me/theorems/89557416-5ca1-50ff-9c79-aa0ce0d3bf40

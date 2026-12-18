@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_2c.Thm_P2M_GlobalTheory_BotSmallDict_ker__eq_ca88ac95c027
 -- name    : P2M_GlobalTheory_BotSmallDict_ker__eq_ca88ac95c027
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:35:33.938721+00:00
 -- url     : https://prove2.me/theorems/7e2c6657-1a4d-5071-af7f-9d4600595582

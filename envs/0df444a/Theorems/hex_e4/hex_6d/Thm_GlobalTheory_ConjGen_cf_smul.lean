@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_6d.Thm_GlobalTheory_ConjGen_cf_smul
 -- name    : GlobalTheory.ConjGen.cf_smul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:17.661939+00:00
 -- url     : https://prove2.me/theorems/e46d6a22-b617-5aad-be4f-a0865946d228

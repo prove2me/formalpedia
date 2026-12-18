@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_2a.Thm_GlobalTheory_T_geoHyp_of_ready_of_shortFamily
 -- name    : GlobalTheory.T.geoHyp_of_ready_of_shortFamily
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:16:26.015096+00:00
 -- url     : https://prove2.me/theorems/222aeb9a-7e7a-5516-b39e-848eb5d6d3cf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_c7.Thm_GlobalTheory_FlagCovDeg_deg_eq_mul
 -- name    : GlobalTheory.FlagCovDeg.deg_eq_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:49.388883+00:00
 -- url     : https://prove2.me/theorems/e4c77380-71bb-50c1-9ee1-4f745657a0c7

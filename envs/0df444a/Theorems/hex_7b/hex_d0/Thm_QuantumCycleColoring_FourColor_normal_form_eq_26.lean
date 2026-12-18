@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_d0.Thm_QuantumCycleColoring_FourColor_normal_form_eq_26
 -- name    : QuantumCycleColoring.FourColor.normal_form_eq_26
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:01:09.528321+00:00
 -- url     : https://prove2.me/theorems/7bd0167f-670b-46ab-83a8-0960d14c28c0

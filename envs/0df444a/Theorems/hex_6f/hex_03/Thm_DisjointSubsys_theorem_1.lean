@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_03.Thm_DisjointSubsys_theorem_1
 -- name    : DisjointSubsys.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:10:06.593906+00:00
 -- url     : https://prove2.me/theorems/6f0381fd-ef97-52f1-9b4a-9890f9ed4cb1

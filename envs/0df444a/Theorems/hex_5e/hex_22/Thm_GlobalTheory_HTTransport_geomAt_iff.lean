@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_22.Thm_GlobalTheory_HTTransport_geomAt_iff
 -- name    : GlobalTheory.HTTransport.geomAt_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:18:00.635262+00:00
 -- url     : https://prove2.me/theorems/5e22efb9-b2c2-5ffe-af84-c307c6b7a2eb

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_14.Thm_GlobalTheory_DiagSiegelUniq_uniq
 -- name    : GlobalTheory.DiagSiegelUniq.uniq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:27:36.734392+00:00
 -- url     : https://prove2.me/theorems/0c1414db-caf3-53f6-8ada-a08f1897e061

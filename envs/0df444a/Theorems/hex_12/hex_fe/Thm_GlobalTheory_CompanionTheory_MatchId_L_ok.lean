@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_fe.Thm_GlobalTheory_CompanionTheory_MatchId_L_ok
 -- name    : GlobalTheory.CompanionTheory.MatchId.L_ok
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:33:51.177027+00:00
 -- url     : https://prove2.me/theorems/12fe0f04-d32e-537e-b19f-50183cdb9dff

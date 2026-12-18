@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_05.Thm_PositivityTheory_HtPt_Qac_key_isIntegral
 -- name    : PositivityTheory.HtPt.Qac.key_isIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:04:38.860738+00:00
 -- url     : https://prove2.me/theorems/2605a17b-27aa-5673-b962-369814bc31eb

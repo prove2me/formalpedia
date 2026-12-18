@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_6f.Thm_GlobalTheory_CovHt_KeySection_cover_height_section_bound_alt
 -- name    : GlobalTheory.CovHt.KeySection.cover_height_section_bound_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:18.437798+00:00
 -- url     : https://prove2.me/theorems/4e6f8fe2-01a6-541c-ab1d-1b91dc64943a

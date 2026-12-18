@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_99.Thm_GlobalTheory_BigOn_Exp_rowAt_of
 -- name    : GlobalTheory.BigOn.Exp.rowAt_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:42:22.135702+00:00
 -- url     : https://prove2.me/theorems/3a996d95-5c8c-502f-82d8-bf27ba4f58d8

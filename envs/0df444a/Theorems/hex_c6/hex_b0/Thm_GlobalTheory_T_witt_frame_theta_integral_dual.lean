@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_b0.Thm_GlobalTheory_T_witt_frame_theta_integral_dual
 -- name    : GlobalTheory.T.witt_frame_theta_integral_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:37.168995+00:00
 -- url     : https://prove2.me/theorems/c6b0b215-cf42-5eb0-9db6-ef1796c0c6c7

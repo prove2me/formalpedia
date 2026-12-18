@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d0.Thm_GlobalTheory_T_plurisubharmonic_off_boundary
 -- name    : GlobalTheory.T.plurisubharmonic_off_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:00:05.332351+00:00
 -- url     : https://prove2.me/theorems/06d02946-c62d-5255-ac60-da17992fbde3

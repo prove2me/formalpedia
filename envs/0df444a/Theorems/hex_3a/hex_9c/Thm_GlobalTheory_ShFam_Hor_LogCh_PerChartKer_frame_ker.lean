@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_9c.Thm_GlobalTheory_ShFam_Hor_LogCh_PerChartKer_frame_ker
 -- name    : GlobalTheory.ShFam.Hor.LogCh.PerChartKer.frame_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:55.387802+00:00
 -- url     : https://prove2.me/theorems/3a9c6379-452b-568d-8b13-eb4e8b5e4b03

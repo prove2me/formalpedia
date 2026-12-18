@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_4d.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_index_set_at_S0
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.index_set_at_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:33:01.342674+00:00
 -- url     : https://prove2.me/theorems/094d943c-c5ef-532e-87a5-8320d85415f2

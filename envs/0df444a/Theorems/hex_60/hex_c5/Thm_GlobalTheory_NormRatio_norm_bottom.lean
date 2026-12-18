@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_60.hex_c5.Thm_GlobalTheory_NormRatio_norm_bottom
 -- name    : GlobalTheory.NormRatio.norm_bottom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:31:30.713982+00:00
 -- url     : https://prove2.me/theorems/60c5a6f5-7c60-5ceb-9000-2c89b23b72cc

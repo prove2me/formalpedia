@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_92.Thm_sudoku16_xor_84_normalized_weight_55_is_excluded
 -- name    : sudoku16_xor_84_normalized_weight_55_is_excluded
--- status  : Open
+-- status  : Proved
 -- author  : @Gonçalo Perdigão
 -- created : 2026-12-02T14:24:31.278022+00:00
 -- url     : https://prove2.me/theorems/1f924c0d-68e3-5dc0-94ba-bd58e2b9ecea

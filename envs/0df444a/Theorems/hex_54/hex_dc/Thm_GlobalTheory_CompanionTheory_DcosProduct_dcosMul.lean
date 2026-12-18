@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_dc.Thm_GlobalTheory_CompanionTheory_DcosProduct_dcosMul
 -- name    : GlobalTheory.CompanionTheory.DcosProduct.dcosMul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:10:39.327538+00:00
 -- url     : https://prove2.me/theorems/54dc34d5-01ef-5337-8f02-a91f71c2bc62

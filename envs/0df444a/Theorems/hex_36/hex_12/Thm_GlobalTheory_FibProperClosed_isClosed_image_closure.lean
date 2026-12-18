@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_12.Thm_GlobalTheory_FibProperClosed_isClosed_image_closure
 -- name    : GlobalTheory.FibProperClosed.isClosed_image_closure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:28:18.969869+00:00
 -- url     : https://prove2.me/theorems/3612d7c0-b24c-5ed4-8155-571fe23600c0

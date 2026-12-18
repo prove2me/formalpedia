@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_fe.Thm_GlobalTheory_AbLocusProperNormal_isProper_dvr
 -- name    : GlobalTheory.AbLocusProperNormal.isProper_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:38:53.920299+00:00
 -- url     : https://prove2.me/theorems/c5fe6053-5676-544e-b8b9-e39e6687b8c7

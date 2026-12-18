@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_62.Thm_GlobalTheory_ThK_ExpSmall_cuspExp_neg
 -- name    : GlobalTheory.ThK.ExpSmall.cuspExp_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:42:23.157778+00:00
 -- url     : https://prove2.me/theorems/a56204e2-68d4-53e6-9ed2-8b3c8d6b67bb

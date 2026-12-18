@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_af.Thm_GlobalTheory_T_exists_orderTwo_translate_even_cubicalBundle
 -- name    : GlobalTheory.T.exists_orderTwo_translate_even_cubicalBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:59.677224+00:00
 -- url     : https://prove2.me/theorems/b7afa40b-d13a-5bee-bdb9-beb88cb1dc83

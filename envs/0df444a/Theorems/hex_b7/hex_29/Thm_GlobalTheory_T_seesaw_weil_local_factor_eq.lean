@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_29.Thm_GlobalTheory_T_seesaw_weil_local_factor_eq
 -- name    : GlobalTheory.T.seesaw_weil_local_factor_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:48:08.205327+00:00
 -- url     : https://prove2.me/theorems/b729c6da-8ae6-5580-9b3a-e5a57d324fc6

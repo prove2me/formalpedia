@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_78.Thm_ExplicitSuperadd_explicit_family_estimates
 -- name    : ExplicitSuperadd.explicit_family_estimates
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:03:04.703677+00:00
 -- url     : https://prove2.me/theorems/1a784d9f-977e-5d08-8ff6-ce3427c921db

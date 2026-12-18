@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_60.Thm_GlobalTheory_FinPl_PutIn_isPlaceModel_tensHalf
 -- name    : GlobalTheory.FinPl.PutIn.isPlaceModel_tensHalf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:13:00.779412+00:00
 -- url     : https://prove2.me/theorems/f960d68c-cff4-5bb3-b192-f5ab0b09c4a1

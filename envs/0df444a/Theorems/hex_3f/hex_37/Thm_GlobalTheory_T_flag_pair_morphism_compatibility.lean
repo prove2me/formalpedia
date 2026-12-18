@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_37.Thm_GlobalTheory_T_flag_pair_morphism_compatibility
 -- name    : GlobalTheory.T.flag_pair_morphism_compatibility
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:25.531959+00:00
 -- url     : https://prove2.me/theorems/3f37fc0a-43a6-5b5f-b9a9-00f31b1973c4

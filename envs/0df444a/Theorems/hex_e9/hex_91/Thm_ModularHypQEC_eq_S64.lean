@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_91.Thm_ModularHypQEC_eq_S64
 -- name    : ModularHypQEC.eq_S64
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:06:40.900735+00:00
 -- url     : https://prove2.me/theorems/e991c025-3be2-531d-9d71-465bbc4385ca

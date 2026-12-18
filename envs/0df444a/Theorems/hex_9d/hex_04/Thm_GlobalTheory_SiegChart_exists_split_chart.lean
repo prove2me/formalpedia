@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_04.Thm_GlobalTheory_SiegChart_exists_split_chart
 -- name    : GlobalTheory.SiegChart.exists_split_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:36:45.096795+00:00
 -- url     : https://prove2.me/theorems/9d045760-0773-5ad9-ab0f-dcfd8e444791

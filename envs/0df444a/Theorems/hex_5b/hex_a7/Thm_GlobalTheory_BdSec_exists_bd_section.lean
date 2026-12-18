@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_a7.Thm_GlobalTheory_BdSec_exists_bd_section
 -- name    : GlobalTheory.BdSec.exists_bd_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:24:15.979314+00:00
 -- url     : https://prove2.me/theorems/5ba73194-9cce-5128-b296-9c34f2b446fe

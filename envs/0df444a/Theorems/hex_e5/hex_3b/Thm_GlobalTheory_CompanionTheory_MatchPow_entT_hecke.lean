@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_3b.Thm_GlobalTheory_CompanionTheory_MatchPow_entT_hecke
 -- name    : GlobalTheory.CompanionTheory.MatchPow.entT_hecke
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:13.684144+00:00
 -- url     : https://prove2.me/theorems/e53b5e68-e095-5938-bb61-f25a16cef871

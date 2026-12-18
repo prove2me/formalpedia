@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ca.Thm_GlobalTheory_T_siegel_local_of_toroidal_integral
 -- name    : GlobalTheory.T.siegel_local_of_toroidal_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:29:14.590364+00:00
 -- url     : https://prove2.me/theorems/feca6929-b30e-59e3-9eec-3aee1f46b3ae

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_bc.Thm_GlobalTheory_UPel_HT_exists_finite_rep_linLevel
 -- name    : GlobalTheory.UPel.HT.exists_finite_rep_linLevel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:03:12.246678+00:00
 -- url     : https://prove2.me/theorems/a9bc80ed-475d-5468-94e0-538457e111f9

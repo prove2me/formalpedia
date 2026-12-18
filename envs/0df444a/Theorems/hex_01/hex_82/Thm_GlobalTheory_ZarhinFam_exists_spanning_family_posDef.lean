@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_82.Thm_GlobalTheory_ZarhinFam_exists_spanning_family_posDef
 -- name    : GlobalTheory.ZarhinFam.exists_spanning_family_posDef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:07:49.064339+00:00
 -- url     : https://prove2.me/theorems/01828979-2c62-5e34-99b0-eb58e729f1fe

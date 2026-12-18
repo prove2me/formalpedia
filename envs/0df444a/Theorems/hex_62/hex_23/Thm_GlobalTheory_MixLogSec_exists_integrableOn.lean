@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_23.Thm_GlobalTheory_MixLogSec_exists_integrableOn
 -- name    : GlobalTheory.MixLogSec.exists_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:22.937932+00:00
 -- url     : https://prove2.me/theorems/6223ed09-d25d-5418-a2fc-a3e07f0cfa4b

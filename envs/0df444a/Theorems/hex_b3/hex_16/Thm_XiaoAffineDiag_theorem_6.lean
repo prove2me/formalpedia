@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_16.Thm_XiaoAffineDiag_theorem_6
 -- name    : XiaoAffineDiag.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:44.080415+00:00
 -- url     : https://prove2.me/theorems/b3163859-4c3f-58b5-a7a5-fbddc30932ac

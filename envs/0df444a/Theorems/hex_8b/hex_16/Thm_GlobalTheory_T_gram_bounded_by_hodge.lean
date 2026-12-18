@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_16.Thm_GlobalTheory_T_gram_bounded_by_hodge
 -- name    : GlobalTheory.T.gram_bounded_by_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:47.995914+00:00
 -- url     : https://prove2.me/theorems/8b16e181-4d7c-58cb-8e49-5deb8029794e

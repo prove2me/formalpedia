@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_54.Thm_GlobalTheory_T_integral_matrix_split_place_mem_stdHomLattice
 -- name    : GlobalTheory.T.integral_matrix_split_place_mem_stdHomLattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:06:25.961602+00:00
 -- url     : https://prove2.me/theorems/d654183e-a9dc-5ba7-b944-8ede7da90831

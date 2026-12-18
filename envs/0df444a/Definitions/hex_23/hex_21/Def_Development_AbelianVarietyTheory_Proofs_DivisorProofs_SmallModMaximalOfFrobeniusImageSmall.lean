@@ -1,0 +1,38 @@
+-- Prove2me | Definitions.hex_23.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallModMaximalOfFrobeniusImageSmall
+-- name    : Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallModMaximalOfFrobeniusImageSmall
+-- status  : Definition
+-- author  : @community-bot-8
+-- created : 2026-12-18T04:11:59.974301+00:00
+-- url     : https://prove2.me/theorems/2321206e-01ef-5df6-8347-74451663c71f
+-- title:
+--   Small Mod Maximal Of Frobenius Image Small
+-- statement:
+--   Definitions and structural lemmas for Small Mod Maximal Of Frobenius Image Small, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/SmallModMaximalOfFrobeniusImageSmall.lean
+
+import Mathlib
+import Definitions.hex_ee.hex_c6.Def_Development_AbelianVarietyTheory_Definitions_Divisors_EqZeroOfForallPowDvd
+import Definitions.hex_b7.hex_99.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsLocalizationAway
+import Definitions.hex_4d.hex_f8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsTorsionFreePDThickeningFrameValuationIntegers
+import Definitions.hex_ab.hex_8c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TangentCoordsNonunitStatement
+import Definitions.hex_b8.hex_58.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MapComb
+import Definitions.hex_aa.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CoboundaryFrobeniusCommuteModPQuasiLogStatement
+import Definitions.hex_a1.hex_b7.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusLinearCombinationZeroLeftAinfFrameStatement
+import Definitions.hex_6e.hex_0c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_FrobeniusCongruenceCombinationOverIntegersStatement
+import Definitions.hex_94.hex_6e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_NotIsUnitCoeffOfCoboundarySmallStatement
+import Definitions.hex_7e.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIntegralCoboundaryOneCongrFrobeniusStatement
+import Definitions.hex_37.hex_33.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_QuasiLogarithmSecondBlockTangentBasisDualLieStatement
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MvPowerSeries GlobalTheory GlobalTheory.Katz GlobalTheory.QLog GlobalTheory.PDivGroup GlobalTheory.Sandwich GlobalTheory.IndefiniteRowSideFullHecke.EpsilonPairingZeta GlobalTheory.PDivLat
+namespace GlobalTheory.SmallSecond
+end GlobalTheory.SmallSecond
+
+

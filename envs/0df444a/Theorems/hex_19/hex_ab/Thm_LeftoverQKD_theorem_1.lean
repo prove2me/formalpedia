@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_ab.Thm_LeftoverQKD_theorem_1
 -- name    : LeftoverQKD.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:53.381613+00:00
 -- url     : https://prove2.me/theorems/19ab2683-ca47-52e3-955f-6c6308824d65

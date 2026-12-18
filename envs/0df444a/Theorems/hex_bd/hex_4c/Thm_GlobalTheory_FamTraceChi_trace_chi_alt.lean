@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_4c.Thm_GlobalTheory_FamTraceChi_trace_chi_alt
 -- name    : GlobalTheory.FamTraceChi.trace_chi_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:49:00.473931+00:00
 -- url     : https://prove2.me/theorems/bd4cd7e3-b518-5494-8722-2c5a53de5207

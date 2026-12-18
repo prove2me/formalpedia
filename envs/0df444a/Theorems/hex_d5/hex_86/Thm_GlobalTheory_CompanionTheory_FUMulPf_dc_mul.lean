@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_86.Thm_GlobalTheory_CompanionTheory_FUMulPf_dc_mul
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.dc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:29.905217+00:00
 -- url     : https://prove2.me/theorems/d5862441-9b9b-506d-8fae-c8dfcce25ac9

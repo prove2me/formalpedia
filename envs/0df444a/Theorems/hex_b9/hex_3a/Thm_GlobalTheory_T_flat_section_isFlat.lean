@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_3a.Thm_GlobalTheory_T_flat_section_isFlat
 -- name    : GlobalTheory.T.flat_section_isFlat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:32.952301+00:00
 -- url     : https://prove2.me/theorems/b93af438-5e57-5213-b0be-0cebd67748c1

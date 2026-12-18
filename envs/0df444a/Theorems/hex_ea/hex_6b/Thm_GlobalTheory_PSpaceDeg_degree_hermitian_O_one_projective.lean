@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_6b.Thm_GlobalTheory_PSpaceDeg_degree_hermitian_O_one_projective
 -- name    : GlobalTheory.PSpaceDeg.degree_hermitian_O_one_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:54:33.062742+00:00
 -- url     : https://prove2.me/theorems/ea6b3496-3277-59d5-82b1-de40f6efa93b

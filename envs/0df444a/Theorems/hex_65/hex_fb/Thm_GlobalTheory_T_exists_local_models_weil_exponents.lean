@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_fb.Thm_GlobalTheory_T_exists_local_models_weil_exponents
 -- name    : GlobalTheory.T.exists_local_models_weil_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:29:30.35906+00:00
 -- url     : https://prove2.me/theorems/65fbf426-c873-539d-882f-e06a805a1de4

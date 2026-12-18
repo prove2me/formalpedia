@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_94.Thm_PositivityTheory_UnitarySelfGeneration_VuOnto_holoOn_bdZ
 -- name    : PositivityTheory.UnitarySelfGeneration.VuOnto.holoOn_bdZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:16.097804+00:00
 -- url     : https://prove2.me/theorems/c994c73b-117e-5fd5-a59c-e18990f30b1a

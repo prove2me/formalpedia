@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_be.Thm_GlobalTheory_T_exists_holomorphic_subAtlas_smooth_closedSubscheme
 -- name    : GlobalTheory.T.exists_holomorphic_subAtlas_smooth_closedSubscheme
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:18.56004+00:00
 -- url     : https://prove2.me/theorems/22be9226-02fd-539b-98aa-420a1a3ce7ba

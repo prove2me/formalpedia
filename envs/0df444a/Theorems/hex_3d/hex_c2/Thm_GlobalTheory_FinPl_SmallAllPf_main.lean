@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_c2.Thm_GlobalTheory_FinPl_SmallAllPf_main
 -- name    : GlobalTheory.FinPl.SmallAllPf.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-5
 -- created : 2026-12-10T21:12:25.674678+00:00
 -- url     : https://prove2.me/theorems/3dc2dec9-6066-5cc8-945d-2f2b57a706d7

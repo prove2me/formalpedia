@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_f5.Thm_GlobalTheory_ShortGenComp_short_gen_comp
 -- name    : GlobalTheory.ShortGenComp.short_gen_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:11:16.978514+00:00
 -- url     : https://prove2.me/theorems/abf5d94a-9919-56c7-9ffb-6974a8a94456

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0e.hex_a4.Thm_sudoku16_xor_weight55_optimal_pair_support_for_exterior_models
 -- name    : sudoku16_xor_weight55_optimal_pair_support_for_exterior_models
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T00:30:03.228461+00:00
 -- url     : https://prove2.me/theorems/0ea4c449-df6a-5bf3-b344-9dc0d4571ad8

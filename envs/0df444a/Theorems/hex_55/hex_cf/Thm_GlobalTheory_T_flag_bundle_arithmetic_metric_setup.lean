@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_cf.Thm_GlobalTheory_T_flag_bundle_arithmetic_metric_setup
 -- name    : GlobalTheory.T.flag_bundle_arithmetic_metric_setup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:28.405962+00:00
 -- url     : https://prove2.me/theorems/55cf903a-bd9e-58cc-951d-7e817f9bb8f2

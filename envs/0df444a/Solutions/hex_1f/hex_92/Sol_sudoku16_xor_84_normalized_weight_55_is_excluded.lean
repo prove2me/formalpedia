@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for sudoku16_xor_84_normalized_weight_55_is_excluded
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T20:02:07.921984+00:00
 -- url     : https://prove2.me/submissions/68de669f-5249-4a76-86e0-ce4b72937456
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_70.hex_09.Def_sudoku16_xor_84_normalized_case
 import Theorems.hex_47.hex_66.Thm_sudoku16_xor_weight55_two_cell_trace_bound

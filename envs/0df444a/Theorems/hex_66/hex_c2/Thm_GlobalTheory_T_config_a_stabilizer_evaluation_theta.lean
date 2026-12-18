@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_c2.Thm_GlobalTheory_T_config_a_stabilizer_evaluation_theta
 -- name    : GlobalTheory.T.config_a_stabilizer_evaluation_theta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:09.424252+00:00
 -- url     : https://prove2.me/theorems/66c283b7-65e0-56fb-823a-f63490a3ebc4

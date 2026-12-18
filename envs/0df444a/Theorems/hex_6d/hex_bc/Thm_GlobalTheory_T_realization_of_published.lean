@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_bc.Thm_GlobalTheory_T_realization_of_published
 -- name    : GlobalTheory.T.realization_of_published
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:17.232508+00:00
 -- url     : https://prove2.me/theorems/6dbc278a-8f06-5a16-b8e0-bbaad1493b3d

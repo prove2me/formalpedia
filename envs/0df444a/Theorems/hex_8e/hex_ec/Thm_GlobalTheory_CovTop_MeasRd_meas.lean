@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_ec.Thm_GlobalTheory_CovTop_MeasRd_meas
 -- name    : GlobalTheory.CovTop.MeasRd.meas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:00:43.849387+00:00
 -- url     : https://prove2.me/theorems/8eec6556-5eba-52dd-a845-a8c4e1c6f777

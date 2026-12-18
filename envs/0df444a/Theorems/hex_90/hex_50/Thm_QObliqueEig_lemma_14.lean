@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_50.Thm_QObliqueEig_lemma_14
 -- name    : QObliqueEig.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:43.321794+00:00
 -- url     : https://prove2.me/theorems/90504305-8c24-556f-b4d0-935222455352

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_16.Thm_GlobalTheory_T_exists_kodairaSpencer_affine_open_abelian_pullback
 -- name    : GlobalTheory.T.exists_kodairaSpencer_affine_open_abelian_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:08:12.100103+00:00
 -- url     : https://prove2.me/theorems/3016a260-81d5-50cd-b00c-c9af2cbda8df

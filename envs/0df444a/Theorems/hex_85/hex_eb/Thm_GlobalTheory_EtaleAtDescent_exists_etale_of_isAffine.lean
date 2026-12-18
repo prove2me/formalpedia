@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_eb.Thm_GlobalTheory_EtaleAtDescent_exists_etale_of_isAffine
 -- name    : GlobalTheory.EtaleAtDescent.exists_etale_of_isAffine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:11:17.858001+00:00
 -- url     : https://prove2.me/theorems/85ebf6b5-ce2c-5969-a620-ddf67e27ff58

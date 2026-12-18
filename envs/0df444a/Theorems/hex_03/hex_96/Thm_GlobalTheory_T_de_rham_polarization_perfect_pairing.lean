@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_96.Thm_GlobalTheory_T_de_rham_polarization_perfect_pairing
 -- name    : GlobalTheory.T.de_rham_polarization_perfect_pairing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:35:52.35412+00:00
 -- url     : https://prove2.me/theorems/0396a87e-c49f-5b84-841e-cb8680685d9c

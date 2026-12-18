@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_68.Thm_GlobalTheory_FamTrace_levTrace_mem_alt
 -- name    : GlobalTheory.FamTrace.levTrace_mem_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:35:26.326681+00:00
 -- url     : https://prove2.me/theorems/046830a8-5fd5-5485-9550-d525908fa4d6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_24.Thm_WernerNondistill_theorem_9_1
 -- name    : WernerNondistill.theorem_9_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:45:46.563842+00:00
 -- url     : https://prove2.me/theorems/8624d4a8-e722-5516-99f8-cc09bdc84d3e

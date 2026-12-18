@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_8d.Thm_GlobalTheory_BigNZ_Tied_squareTriple_tied
 -- name    : GlobalTheory.BigNZ.Tied.squareTriple_tied
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:33:55.790698+00:00
 -- url     : https://prove2.me/theorems/188d8253-67e2-5c44-8d2d-10781d50b30d

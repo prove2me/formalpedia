@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_f3.Thm_GlobalTheory_T_rational_series_of_reciprocity_hypotheses
 -- name    : GlobalTheory.T.rational_series_of_reciprocity_hypotheses
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:20:03.693608+00:00
 -- url     : https://prove2.me/theorems/0af3da8f-c52a-51ca-b458-039e9a7aa819

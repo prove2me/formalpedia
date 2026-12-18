@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_9e.Thm_GlobalTheory_LogSinElim_pullback_evalF
 -- name    : GlobalTheory.LogSinElim.pullback_evalF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:09:21.862248+00:00
 -- url     : https://prove2.me/theorems/7b9efce3-1651-55d6-82b4-caed8da2f389

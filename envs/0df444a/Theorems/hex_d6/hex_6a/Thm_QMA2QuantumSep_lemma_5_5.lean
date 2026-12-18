@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_6a.Thm_QMA2QuantumSep_lemma_5_5
 -- name    : QMA2QuantumSep.lemma_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:01:13.677695+00:00
 -- url     : https://prove2.me/theorems/d66a8ad2-84c0-5c3d-8e73-906a5c9c0f2a

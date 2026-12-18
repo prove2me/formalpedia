@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_0e.Thm_GlobalTheory_RingChain_FrobLin_main
 -- name    : GlobalTheory.RingChain.FrobLin.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:45.0164+00:00
 -- url     : https://prove2.me/theorems/8b0e4618-ad26-50d7-b1b4-6e0388fa1ec7

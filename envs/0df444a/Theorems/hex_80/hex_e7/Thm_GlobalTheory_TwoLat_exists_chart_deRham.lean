@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_e7.Thm_GlobalTheory_TwoLat_exists_chart_deRham
 -- name    : GlobalTheory.TwoLat.exists_chart_deRham
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:57:32.591096+00:00
 -- url     : https://prove2.me/theorems/80e71bb0-2ce8-5d6e-8330-cc672fba022e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_1e.Thm_GlobalTheory_T_exists_galois_invariant_nbhd_closedFibre
 -- name    : GlobalTheory.T.exists_galois_invariant_nbhd_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:17:52.921554+00:00
 -- url     : https://prove2.me/theorems/ec1e3019-f026-5655-a3b4-31daaf2f6864

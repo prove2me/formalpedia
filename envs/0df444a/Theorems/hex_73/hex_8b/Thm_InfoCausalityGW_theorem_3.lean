@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_8b.Thm_InfoCausalityGW_theorem_3
 -- name    : InfoCausalityGW.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:46.72757+00:00
 -- url     : https://prove2.me/theorems/738b2d72-bc19-5304-9fb2-208873afed56

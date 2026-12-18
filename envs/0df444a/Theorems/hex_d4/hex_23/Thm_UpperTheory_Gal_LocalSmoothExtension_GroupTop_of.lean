@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_23.Thm_UpperTheory_Gal_LocalSmoothExtension_GroupTop_of
 -- name    : UpperTheory.Gal.LocalSmoothExtension.GroupTop_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:12:49.817172+00:00
 -- url     : https://prove2.me/theorems/d423500d-d889-5d27-b769-3710fc889573

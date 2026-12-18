@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_f2.Thm_QaryBPQM_heralded_fidelity
 -- name    : QaryBPQM.heralded_fidelity
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:02.633938+00:00
 -- url     : https://prove2.me/theorems/89f2e898-8488-5ec0-b429-b3504e01502a

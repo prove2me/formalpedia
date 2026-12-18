@@ -1,0 +1,43 @@
+-- Prove2me | Theorems.hex_5f.hex_18.Thm_IncentInfoAcq_theorem_2
+-- name    : IncentInfoAcq.theorem_2
+-- status  : Disproved
+-- author  : @Iris Ye
+-- created : 2026-12-17T22:01:39.005839+00:00
+-- url     : https://prove2.me/theorems/5f188260-ae18-5e99-bed0-d607b2a89dce
+-- title:
+--   Theorem 2 — under increasing elasticity above 1, $d^*=\min\{d\ge\bar d\mid\lambda(d)d\ge\eta^{-1}(1)\}$ exists and is optimal (corrected: some $\lambda(t)>0$)
+-- statement:
+--   If $\varphi$ satisfies increasing elasticity above 1, the cutoff transfer
+--   $$d^* = \min\{d \ge \bar d \mid \lambda(d)\,d \ge \eta^{-1}(1)\}, \qquad \bar d = \min\{d \ge 0 \mid \pi(d) \ge 0\},$$
+--   is optimal; both minima exist. The cost is lower semicontinuous with a well-posed agent problem, and some admissible transfer induces a positive precision.
+--
+--   Differences from the source:
+--   - correction: the cutoff transfer d* = min{d ≥ d̄ | λ(d)d ≥ η⁻¹(1)} is optimal (no restriction on the cost) → adds the hypothesis that some admissible transfer induces a positive precision; then d̄ and d* exist and d* is optimal; reason: the proof sets this case aside ('If there is no t such that λ(t) > 0, then the problem is trivial', p. 45, footnote 26); there the set defining d* can be empty: c(0) = 0 and c = 10 on (0, ∞) (lower semicontinuous, well posed) give λ(d) = 0 for every d, so λ(d)d = 0 < η⁻¹(1)
+--   - encoding: d* = min{d ≥ d̄ | λ(d)d ≥ η⁻¹(1)}, d̄ = min{d ≥ 0 | π(d) ≥ 0} ('this minimum is well defined', p. 17; 'd* is well defined', p. 49) → IsDstar ϕ c d*: both minima exist (IsLeast) and the second is d*; π(d) ≥ 0 is Participates; reason: the paper asserts both minima are attained; stating attainment keeps sInf of an empty set out of the statement
+--   - reading: 'every cost function', with λ(t) = max[argmax E(·; t) − c(·)] presupposed to exist (footnote 18, p. 12; p. 15) → costs with WellPosed ϕ c: for every admissible t, argmax_{λ ≥ 0} E(λ; t) − c(λ) has a largest element; reason: the paper's presupposition; read literally the result fails for c ≡ 0 and Gaussian ϕ (E(·; d) = 2Φ(λd) − 1 increases strictly to 1, so no transfer has an optimal precision and no transfer is optimal); it covers footnote 18's sufficient conditions and every test cost of the necessity proof (increasing, convex, C¹, tending to +∞)
+--   - encoding: lower semicontinuous cost c(λ) of the precision λ ∈ [0, ∞) (p. 8) → c : ℝ → ℝ with LowerSemicontinuousOn c [0, ∞); reason: precisions are nonnegative; the values of c at negative arguments are never used
+--   - encoding: transfers valued through a utility u, strictly increasing with u(0) = 0, u(1) = 1 (p. 9) → transfers paid in utils (u = id); reason: p. 10: equivalent and without loss of generality; the statement for a general u is this one after t ↦ u ∘ t
+--   - encoding: transfer t : ℝ → [0, 1] of θ − a with lim_{x→±∞} t(x) = 0 (p. 9) → IsAdmissible t: measurable, [0, 1]-valued, Tendsto t (cocompact ℝ) (𝓝 0); reason: measurability makes expected transfers integrals; the cocompact limit is the limit at ±∞
+--   - encoding: E(λ; t) = max_a ∫ t(θ′ − a) φ(θ′; s, λ) dθ′, E(0; t) = 0 (p. 10, footnote 12) → E ϕ λ t: supremum over report displacements b = a − s of ∫ t(x − b) φ(x; 0, λ) dx (a set in [0, 1]), 0 for λ ≤ 0; reason: the value does not depend on s (footnote 14) and the maximum is attained (Lemma 5), so it is the supremum
+--   - encoding: optimal transfer: solves problem (1) and induces truthful reporting (p. 12) → IsOptimal: admissible, λ(t′) ≤ λ(t) for every admissible t′, and the zero report displacement is optimal at λ(t); reason: problem (1) maximizes λ under IC and IR, with the principal's tie-break λ(t) = max argmax (p. 15); when no transfer induces positive precision every transfer is optimal (footnote 26, p. 45)
+-- source:
+--   F. Wu, Incentivizing Information Acquisition, arXiv:2410.13978v5, Theorem 2, p. 17; proof pp. 45–49
+
+import Mathlib
+import Definitions.hex_4e.hex_f4.Def_IncentInfoAcq_OptimalCutoff
+
+namespace IncentInfoAcq
+
+/-- **Theorem 2** (arXiv:2410.13978v5, p. 17; corrected: some transfer induces positive precision).
+If `ϕ` satisfies increasing elasticity above 1, the cutoff transfer
+`d* = min{d ≥ d̄ | λ(d) d ≥ η⁻¹(1)}`, with `d̄ = min{d ≥ 0 | π(d) ≥ 0}`, is optimal. Both minima
+exist.
+
+**Formalization Note** The hypothesis that some admissible transfer induces a positive precision
+excludes the trivial case of the proof (p. 45, footnote 26), where the set defining `d*` can be empty. -/
+theorem theorem_2 (ϕ : ℝ → ℝ) (hϕ : IsSignalDensity ϕ) (hIEA : IncreasingElasticityAbove ϕ 1)
+    (c : ℝ → ℝ) (hc : LowerSemicontinuousOn c (Set.Ici 0)) (hwp : WellPosed ϕ c)
+    (hpos : ∃ t, IsAdmissible t ∧ 0 < inducedPrecision ϕ c t) :
+    ∃ dstar, IsDstar ϕ c dstar ∧ IsOptimal ϕ c (cutoff dstar) := by sorry
+
+end IncentInfoAcq

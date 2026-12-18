@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bc.Thm_GlobalTheory_KDecayProof_kDecay_of_classicalTheorems
 -- name    : GlobalTheory.KDecayProof.kDecay_of_classicalTheorems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:35.064116+00:00
 -- url     : https://prove2.me/theorems/43bca4bb-1b72-54ca-863c-e22f815ad542

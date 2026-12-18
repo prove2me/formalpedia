@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_01.Thm_GlobalTheory_LevZero_StabMatch_facts
 -- name    : GlobalTheory.LevZero.StabMatch.facts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:57:49.950986+00:00
 -- url     : https://prove2.me/theorems/bb015ad9-92cd-5444-a0ae-d47e82c39fc6

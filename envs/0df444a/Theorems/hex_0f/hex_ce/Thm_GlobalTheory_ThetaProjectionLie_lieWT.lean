@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_ce.Thm_GlobalTheory_ThetaProjectionLie_lieWT
 -- name    : GlobalTheory.ThetaProjectionLie.lieWT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:23:26.47477+00:00
 -- url     : https://prove2.me/theorems/0fce1fd7-560a-5010-b70d-92bdd97ea838

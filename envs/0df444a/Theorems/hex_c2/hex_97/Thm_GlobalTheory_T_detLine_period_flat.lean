@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_97.Thm_GlobalTheory_T_detLine_period_flat
 -- name    : GlobalTheory.T.detLine_period_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:19:45.912909+00:00
 -- url     : https://prove2.me/theorems/c29794ac-15b1-5b08-b792-e92f7391df27

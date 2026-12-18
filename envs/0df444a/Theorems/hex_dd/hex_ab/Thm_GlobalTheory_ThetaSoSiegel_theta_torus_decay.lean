@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_ab.Thm_GlobalTheory_ThetaSoSiegel_theta_torus_decay
 -- name    : GlobalTheory.ThetaSoSiegel.theta_torus_decay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:25:08.117721+00:00
 -- url     : https://prove2.me/theorems/ddab67aa-ed4c-5582-985a-f93bedb579f3

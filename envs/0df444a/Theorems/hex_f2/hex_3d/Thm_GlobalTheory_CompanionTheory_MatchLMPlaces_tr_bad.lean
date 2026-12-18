@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_3d.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_tr_bad
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.tr_bad
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:55.014272+00:00
 -- url     : https://prove2.me/theorems/f23da5b2-ce79-52c3-8505-0739ef8a6357

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_37.Thm_FullNonlocality_theorem_3
 -- name    : FullNonlocality.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:40:24.490936+00:00
 -- url     : https://prove2.me/theorems/9737b003-c8aa-542f-9325-d271354d2cb9

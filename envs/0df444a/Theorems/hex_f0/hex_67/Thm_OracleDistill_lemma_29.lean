@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_67.Thm_OracleDistill_lemma_29
 -- name    : OracleDistill.lemma_29
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:48:30.483464+00:00
 -- url     : https://prove2.me/theorems/f067cd39-7b55-52d3-96f7-496fe4e4e447

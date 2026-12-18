@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_31.Thm_DepolGaussian_proposition_II_7
 -- name    : DepolGaussian.proposition_II_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:33.353617+00:00
 -- url     : https://prove2.me/theorems/6e3178cf-12c1-5749-b05e-3326d7e351b6

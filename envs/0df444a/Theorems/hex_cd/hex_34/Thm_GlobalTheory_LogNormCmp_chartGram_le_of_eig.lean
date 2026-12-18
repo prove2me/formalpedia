@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_34.Thm_GlobalTheory_LogNormCmp_chartGram_le_of_eig
 -- name    : GlobalTheory.LogNormCmp.chartGram_le_of_eig
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:49.311487+00:00
 -- url     : https://prove2.me/theorems/cd343d93-1844-5b7d-9bfa-9b79792448b3

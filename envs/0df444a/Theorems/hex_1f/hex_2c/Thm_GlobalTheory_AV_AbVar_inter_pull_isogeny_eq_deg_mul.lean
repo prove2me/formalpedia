@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_2c.Thm_GlobalTheory_AV_AbVar_inter_pull_isogeny_eq_deg_mul
 -- name    : GlobalTheory.AV.AbVar.inter_pull_isogeny_eq_deg_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:27:59.964174+00:00
 -- url     : https://prove2.me/theorems/1f2c2cca-d110-5d40-acbd-f6768b575817

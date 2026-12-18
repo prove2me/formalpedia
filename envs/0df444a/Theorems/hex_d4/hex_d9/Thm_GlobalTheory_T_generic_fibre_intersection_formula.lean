@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_d9.Thm_GlobalTheory_T_generic_fibre_intersection_formula
 -- name    : GlobalTheory.T.generic_fibre_intersection_formula
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:12.795516+00:00
 -- url     : https://prove2.me/theorems/d4d9c29f-4fa5-5f4e-b709-c69ca26a6a06

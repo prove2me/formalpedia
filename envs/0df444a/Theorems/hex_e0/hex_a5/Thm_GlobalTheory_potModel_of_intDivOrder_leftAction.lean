@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_a5.Thm_GlobalTheory_potModel_of_intDivOrder_leftAction
 -- name    : GlobalTheory.potModel_of_intDivOrder_leftAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:30:54.655753+00:00
 -- url     : https://prove2.me/theorems/e0a5c9cc-22d2-50b8-80a6-df89a59579a2

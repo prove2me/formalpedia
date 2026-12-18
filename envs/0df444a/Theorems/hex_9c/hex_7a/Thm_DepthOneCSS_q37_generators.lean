@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_7a.Thm_DepthOneCSS_q37_generators
 -- name    : DepthOneCSS.q37_generators
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:18:53.560052+00:00
 -- url     : https://prove2.me/theorems/9c7a9525-57e0-5979-bb03-d57680c4dc6c

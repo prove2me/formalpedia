@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6c.Thm_GlobalTheory_T_idele_power_integrable_compact
 -- name    : GlobalTheory.T.idele_power_integrable_compact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:42:53.731277+00:00
 -- url     : https://prove2.me/theorems/026c643b-2e64-54fd-b247-13270027e897

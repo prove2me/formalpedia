@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_90.hex_bc.Thm_RightEntanglement_proposition_1
 -- name    : RightEntanglement.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:36:44.640489+00:00
 -- url     : https://prove2.me/theorems/90bc505a-2b8d-5ab8-b0f0-4ff27bd1383b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_7d.Thm_BorsukRetracts_isAE_convex_normed
 -- name    : BorsukRetracts.isAE_convex_normed
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-16T23:19:24.70423+00:00
 -- url     : https://prove2.me/theorems/5a7dbb34-6f73-5814-8fa6-836f5e7865a0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e1.Thm_GlobalTheory_T_compactification_top_chern_eq_volume
 -- name    : GlobalTheory.T.compactification_top_chern_eq_volume
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:12.349666+00:00
 -- url     : https://prove2.me/theorems/f2e1739b-1150-541b-b5c9-700070ed25f0

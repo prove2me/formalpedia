@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c8.Thm_GlobalTheory_AdjMix_compare_of_adjacent
 -- name    : GlobalTheory.AdjMix.compare_of_adjacent
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:55:22.583416+00:00
 -- url     : https://prove2.me/theorems/80c81ae0-ed9c-5f35-b4b6-1717687488a4

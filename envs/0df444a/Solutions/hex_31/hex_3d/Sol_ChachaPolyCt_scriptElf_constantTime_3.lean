@@ -1,10 +1,8 @@
 -- Prove2me | solution 3 for ChachaPolyCt.scriptElf_constantTime
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @dbenbenn
 -- created : 2026-12-14T03:46:24.181006+00:00
 -- url     : https://prove2.me/submissions/ec0fe87e-140c-4dfc-b2fa-2e186b859b9c
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_44.hex_4c.Def_ChachaPolyCt_Sys
 import Definitions.hex_44.hex_d8.Def_ChachaPolyCt_Driver_v2

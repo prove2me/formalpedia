@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_86.Thm_GlobalTheory_CoreComp_witt_core_inclusion_maps_split_lattices
 -- name    : GlobalTheory.CoreComp.witt_core_inclusion_maps_split_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:59:39.62851+00:00
 -- url     : https://prove2.me/theorems/4a861d7a-5cba-5631-8325-670fa43491e8

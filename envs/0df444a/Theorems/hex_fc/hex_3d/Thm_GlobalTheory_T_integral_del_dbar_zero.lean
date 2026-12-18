@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_3d.Thm_GlobalTheory_T_integral_del_dbar_zero
 -- name    : GlobalTheory.T.integral_del_dbar_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:45.69772+00:00
 -- url     : https://prove2.me/theorems/fc3d126e-c44c-55ef-99bb-6320fc3d17d6

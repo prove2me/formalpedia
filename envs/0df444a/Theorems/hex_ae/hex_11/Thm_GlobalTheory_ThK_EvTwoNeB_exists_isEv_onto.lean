@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_11.Thm_GlobalTheory_ThK_EvTwoNeB_exists_isEv_onto
 -- name    : GlobalTheory.ThK.EvTwoNeB.exists_isEv_onto
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:32:40.552771+00:00
 -- url     : https://prove2.me/theorems/ae11e229-fdd1-51a7-abd0-023e66c1fa72

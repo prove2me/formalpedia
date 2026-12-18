@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_37.Thm_AdvFTQC_Codes_proposition_3_9
 -- name    : AdvFTQC.Codes.proposition_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T07:25:57.224811+00:00
 -- url     : https://prove2.me/theorems/9337072f-c957-5647-96c4-2f60fff60e5f

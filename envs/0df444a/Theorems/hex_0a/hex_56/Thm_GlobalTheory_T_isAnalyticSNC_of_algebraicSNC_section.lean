@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_56.Thm_GlobalTheory_T_isAnalyticSNC_of_algebraicSNC_section
 -- name    : GlobalTheory.T.isAnalyticSNC_of_algebraicSNC_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:24.935681+00:00
 -- url     : https://prove2.me/theorems/0a56d74f-2e1d-59aa-9bf3-d44aa51d1834

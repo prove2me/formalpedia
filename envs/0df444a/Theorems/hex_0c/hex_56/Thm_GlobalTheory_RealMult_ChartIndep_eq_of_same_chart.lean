@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0c.hex_56.Thm_GlobalTheory_RealMult_ChartIndep_eq_of_same_chart
 -- name    : GlobalTheory.RealMult.ChartIndep.eq_of_same_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:01:59.271819+00:00
 -- url     : https://prove2.me/theorems/0c5685c6-dfea-5f27-a325-0f2bc1647967

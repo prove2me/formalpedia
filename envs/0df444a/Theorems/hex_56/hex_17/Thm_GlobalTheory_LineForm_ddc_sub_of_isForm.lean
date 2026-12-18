@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_17.Thm_GlobalTheory_LineForm_ddc_sub_of_isForm
 -- name    : GlobalTheory.LineForm.ddc_sub_of_isForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:41:06.027965+00:00
 -- url     : https://prove2.me/theorems/56177386-9569-5c16-bafc-d6eb4bef0f3b

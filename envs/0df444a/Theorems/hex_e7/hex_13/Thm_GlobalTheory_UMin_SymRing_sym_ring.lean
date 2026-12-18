@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_13.Thm_GlobalTheory_UMin_SymRing_sym_ring
 -- name    : GlobalTheory.UMin.SymRing.sym_ring
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:39.40449+00:00
 -- url     : https://prove2.me/theorems/e713c57b-cf65-57ed-9032-b29619fe26af

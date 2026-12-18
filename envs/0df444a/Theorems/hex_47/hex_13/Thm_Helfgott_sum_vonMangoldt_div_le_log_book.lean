@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_13.Thm_Helfgott_sum_vonMangoldt_div_le_log_book
 -- name    : Helfgott.sum_vonMangoldt_div_le_log_book
--- status  : Open
+-- status  : Proved
 -- author  : @Barry_Wu
 -- created : 2026-12-12T10:57:47.837337+00:00
 -- url     : https://prove2.me/theorems/47135ad5-1b91-529d-bcd9-8ed9b6affa01

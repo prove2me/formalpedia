@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_41.Thm_GlobalTheory_T_config_B_stabilizer_local_eval
 -- name    : GlobalTheory.T.config_B_stabilizer_local_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:57:31.643218+00:00
 -- url     : https://prove2.me/theorems/98412f77-be07-5c3d-8f7e-1f9f1f83d2ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_7e.Thm_InteractionPictureSim_lemma_12
 -- name    : InteractionPictureSim.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:15:07.063662+00:00
 -- url     : https://prove2.me/theorems/c97e2d89-87cc-5687-8428-b4fa85816387

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_85.Thm_GlobalTheory_T_reciprocityFormula_le_semipositive
 -- name    : GlobalTheory.T.reciprocityFormula_le_semipositive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:54:40.215308+00:00
 -- url     : https://prove2.me/theorems/5785b1a3-9f62-5170-8285-bd6cd498de95

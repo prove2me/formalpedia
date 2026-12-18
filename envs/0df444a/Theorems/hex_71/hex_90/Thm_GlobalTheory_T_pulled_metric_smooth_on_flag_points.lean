@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_90.Thm_GlobalTheory_T_pulled_metric_smooth_on_flag_points
 -- name    : GlobalTheory.T.pulled_metric_smooth_on_flag_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:33:33.668467+00:00
 -- url     : https://prove2.me/theorems/7190beef-f2d1-5e18-849a-4d0d56977657

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_f6.Thm_GlobalTheory_CompanionTheory_Ar_HT_ModelSandwich_sandwich_of_htFree
 -- name    : GlobalTheory.CompanionTheory.Ar.HT.ModelSandwich.sandwich_of_htFree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:29:05.295038+00:00
 -- url     : https://prove2.me/theorems/35f6e6ac-e955-5ac9-a89d-f4b1701c1b32

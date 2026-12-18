@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8b.Thm_GlobalTheory_HTLocSim_exists_local_similitude
 -- name    : GlobalTheory.HTLocSim.exists_local_similitude
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T19:24:25.143003+00:00
 -- url     : https://prove2.me/theorems/e58b0cbe-c0dd-5b35-a6ba-4875032839b7

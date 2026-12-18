@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_5b.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_trace_at_S0_matches
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.trace_at_S0_matches
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:24.74534+00:00
 -- url     : https://prove2.me/theorems/395b25d4-74fc-5417-b1f1-0935c233ad11

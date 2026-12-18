@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_fb.Thm_GlobalTheory_FlatSplit_flat_at_of_split_covering
 -- name    : GlobalTheory.FlatSplit.flat_at_of_split_covering
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:44:44.522235+00:00
 -- url     : https://prove2.me/theorems/b5fbc01e-e413-5462-a43b-a68ab90a6247

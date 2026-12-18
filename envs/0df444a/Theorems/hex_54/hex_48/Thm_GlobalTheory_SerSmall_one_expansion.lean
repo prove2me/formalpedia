@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_48.Thm_GlobalTheory_SerSmall_one_expansion
 -- name    : GlobalTheory.SerSmall.one_expansion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:53:07.651306+00:00
 -- url     : https://prove2.me/theorems/54487cd8-3142-5645-b863-492fb53d18d3

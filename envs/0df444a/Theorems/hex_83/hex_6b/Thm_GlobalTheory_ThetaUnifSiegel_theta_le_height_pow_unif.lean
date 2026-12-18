@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_6b.Thm_GlobalTheory_ThetaUnifSiegel_theta_le_height_pow_unif
 -- name    : GlobalTheory.ThetaUnifSiegel.theta_le_height_pow_unif
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:21.170315+00:00
 -- url     : https://prove2.me/theorems/836bd9d0-6b6c-562b-881e-53157e370463

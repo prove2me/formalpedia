@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_db.Thm_GlobalTheory_T_root_divisor_sum_trivial
 -- name    : GlobalTheory.T.root_divisor_sum_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:29.138542+00:00
 -- url     : https://prove2.me/theorems/a2dbe5a3-a403-5ce7-b918-18e3987b6d47

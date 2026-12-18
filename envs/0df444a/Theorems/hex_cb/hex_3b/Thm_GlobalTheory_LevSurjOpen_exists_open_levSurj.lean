@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_3b.Thm_GlobalTheory_LevSurjOpen_exists_open_levSurj
 -- name    : GlobalTheory.LevSurjOpen.exists_open_levSurj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:09:48.589359+00:00
 -- url     : https://prove2.me/theorems/cb3b3b23-d2c8-5f25-b05e-518a59dae732

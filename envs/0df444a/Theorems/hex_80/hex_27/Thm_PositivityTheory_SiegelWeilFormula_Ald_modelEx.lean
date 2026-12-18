@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_27.Thm_PositivityTheory_SiegelWeilFormula_Ald_modelEx
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.modelEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:47.167844+00:00
 -- url     : https://prove2.me/theorems/8027a57d-6384-5f42-8139-18554d4c1de9

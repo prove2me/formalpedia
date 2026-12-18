@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_f2.Thm_GlobalTheory_CompanionTheory_Ar_Rec_exists_nonvanishing_of_toroidal
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.exists_nonvanishing_of_toroidal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:42:48.00378+00:00
 -- url     : https://prove2.me/theorems/eaf26182-1e39-54bc-ad66-8d857a11c259

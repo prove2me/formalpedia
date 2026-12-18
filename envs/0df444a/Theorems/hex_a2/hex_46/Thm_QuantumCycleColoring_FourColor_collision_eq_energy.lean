@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_46.Thm_QuantumCycleColoring_FourColor_collision_eq_energy
 -- name    : QuantumCycleColoring.FourColor.collision_eq_energy
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T18:01:10.343859+00:00
 -- url     : https://prove2.me/theorems/a246661a-6635-4953-8404-27b57c738f27

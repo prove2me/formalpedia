@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_48.Thm_GlobalTheory_T_isAbelianScheme_semiAbelian_dvr_noSpecialTorus
 -- name    : GlobalTheory.T.isAbelianScheme_semiAbelian_dvr_noSpecialTorus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:00:06.953146+00:00
 -- url     : https://prove2.me/theorems/52486039-74da-5353-a003-96eb169a6e99

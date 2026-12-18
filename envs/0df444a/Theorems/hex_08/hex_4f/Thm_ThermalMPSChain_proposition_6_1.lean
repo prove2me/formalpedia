@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_4f.Thm_ThermalMPSChain_proposition_6_1
 -- name    : ThermalMPSChain.proposition_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:48:15.983328+00:00
 -- url     : https://prove2.me/theorems/084fa5a6-c022-5166-9ce7-c6b1ec36e337

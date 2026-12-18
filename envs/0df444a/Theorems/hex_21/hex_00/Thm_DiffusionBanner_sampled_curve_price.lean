@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_00.Thm_DiffusionBanner_sampled_curve_price
 -- name    : DiffusionBanner.sampled_curve_price
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:36.181483+00:00
 -- url     : https://prove2.me/theorems/21005e99-2801-5841-96a4-ab4340cdee55

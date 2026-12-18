@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_58.Thm_PositivityTheory_Rg_BcB_F_LocOk_idem_of_lv
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.idem_of_lv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:30:54.006456+00:00
 -- url     : https://prove2.me/theorems/37583d81-6f42-56ba-8186-94fb62946d97

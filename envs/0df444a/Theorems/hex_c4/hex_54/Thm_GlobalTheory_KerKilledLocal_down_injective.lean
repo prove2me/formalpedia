@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_54.Thm_GlobalTheory_KerKilledLocal_down_injective
 -- name    : GlobalTheory.KerKilledLocal.down_injective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:22:48.158229+00:00
 -- url     : https://prove2.me/theorems/c454fbcf-d346-5c69-a2e2-e82de7dc5c21

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_c3.Thm_GlobalTheory_T_component_metric_from_section
 -- name    : GlobalTheory.T.component_metric_from_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:54:57.965672+00:00
 -- url     : https://prove2.me/theorems/e3c30d3b-3dd0-5243-aae3-feef6eed011f

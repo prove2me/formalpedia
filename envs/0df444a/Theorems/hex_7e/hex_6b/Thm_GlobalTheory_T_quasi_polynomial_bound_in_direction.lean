@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_6b.Thm_GlobalTheory_T_quasi_polynomial_bound_in_direction
 -- name    : GlobalTheory.T.quasi_polynomial_bound_in_direction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:20:27.197687+00:00
 -- url     : https://prove2.me/theorems/7e6b6df5-a3cd-50d3-bb4f-bbcaa08da5b6

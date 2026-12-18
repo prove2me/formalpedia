@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_5a.Thm_P2M_GlobalTheory_QVal_Inv_right_lev__31e81dae2edd
 -- name    : P2M_GlobalTheory_QVal_Inv_right_lev__31e81dae2edd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:05:16.423779+00:00
 -- url     : https://prove2.me/theorems/415ae59e-1a89-5364-8920-dea12a75fbed

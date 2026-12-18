@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_36.Thm_GlobalTheory_ThetaRegularizationComparison_exists_reg_at
 -- name    : GlobalTheory.ThetaRegularizationComparison.exists_reg_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:50:10.629871+00:00
 -- url     : https://prove2.me/theorems/9a362d22-265e-5da6-872c-607d123a8189

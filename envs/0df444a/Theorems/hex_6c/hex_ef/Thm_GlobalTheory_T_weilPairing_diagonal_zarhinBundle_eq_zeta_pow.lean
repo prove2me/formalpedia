@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_ef.Thm_GlobalTheory_T_weilPairing_diagonal_zarhinBundle_eq_zeta_pow
 -- name    : GlobalTheory.T.weilPairing_diagonal_zarhinBundle_eq_zeta_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:06:01.818866+00:00
 -- url     : https://prove2.me/theorems/6cefb1a1-44e8-5f20-8a37-92c27675417f

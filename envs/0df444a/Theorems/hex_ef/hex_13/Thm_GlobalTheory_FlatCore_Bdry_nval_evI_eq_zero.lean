@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_13.Thm_GlobalTheory_FlatCore_Bdry_nval_evI_eq_zero
 -- name    : GlobalTheory.FlatCore.Bdry.nval_evI_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:18:32.709932+00:00
 -- url     : https://prove2.me/theorems/ef13d64a-323e-55b1-9711-5079e3fe92a3

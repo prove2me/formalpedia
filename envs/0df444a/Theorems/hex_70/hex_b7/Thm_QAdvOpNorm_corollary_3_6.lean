@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_b7.Thm_QAdvOpNorm_corollary_3_6
 -- name    : QAdvOpNorm.corollary_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:34:01.343901+00:00
 -- url     : https://prove2.me/theorems/70b72df1-f483-5304-9ade-49b2bb623e94

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_78.Thm_SwapSchur_appendix_A4_young_symmetrizer
 -- name    : SwapSchur.appendix_A4_young_symmetrizer
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:20.763341+00:00
 -- url     : https://prove2.me/theorems/53785cd2-aec6-5f51-bd74-37cb95b86994

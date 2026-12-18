@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_c7.Thm_GlobalTheory_KeyValAny_key_unit_any
 -- name    : GlobalTheory.KeyValAny.key_unit_any
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:11:01.172073+00:00
 -- url     : https://prove2.me/theorems/09c76773-d8af-57fe-8ce1-3669c8fe1952

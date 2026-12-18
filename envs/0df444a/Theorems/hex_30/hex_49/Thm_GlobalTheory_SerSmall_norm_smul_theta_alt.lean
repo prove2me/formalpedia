@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_49.Thm_GlobalTheory_SerSmall_norm_smul_theta_alt
 -- name    : GlobalTheory.SerSmall.norm_smul_theta_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:58:46.656545+00:00
 -- url     : https://prove2.me/theorems/3049ab5a-ad81-5124-b04c-9acbed7447a2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_43.Thm_P2M_GlobalTheory_ValMultRun_stalkClosedPointTo_ger__20f01ea99426
 -- name    : P2M_GlobalTheory_ValMultRun_stalkClosedPointTo_ger__20f01ea99426
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:14:01.145155+00:00
 -- url     : https://prove2.me/theorems/984366e4-4dfb-5232-9d79-70e2c27e4f34

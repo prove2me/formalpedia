@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_75.Thm_GlobalTheory_T_primitive_h1_structure_abelian
 -- name    : GlobalTheory.T.primitive_h1_structure_abelian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:39:29.099606+00:00
 -- url     : https://prove2.me/theorems/69750e47-87c9-53af-ac0a-5a76aa248d21

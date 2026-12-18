@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_8a.Thm_GlobalTheory_ChDens_dens22_le
 -- name    : GlobalTheory.ChDens.dens22_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:37:15.581696+00:00
 -- url     : https://prove2.me/theorems/bf8a7fcc-cb07-5d9a-bb8c-b708433d214f

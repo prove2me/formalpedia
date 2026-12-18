@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_0f.Thm_GlobalTheory_T_exists_invertible_section_valuation_nonneg
 -- name    : GlobalTheory.T.exists_invertible_section_valuation_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:13:42.142487+00:00
 -- url     : https://prove2.me/theorems/290fa4de-703b-54e6-b3db-412854557493

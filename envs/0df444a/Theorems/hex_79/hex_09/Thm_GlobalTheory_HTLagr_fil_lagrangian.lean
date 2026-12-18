@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_09.Thm_GlobalTheory_HTLagr_fil_lagrangian
 -- name    : GlobalTheory.HTLagr.fil_lagrangian
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:28:52.573419+00:00
 -- url     : https://prove2.me/theorems/7909519e-6cc6-5e17-9afe-430294c29757

@@ -49494,7 +49494,7 @@
 {"parent": "GlobalTheory.T.stabilizer_levi_compatible", "child": "Development_AbelianVarietyTheory_Definitions_Divisors_SiegelWeilAnisotropicHermitian", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.stabilizer_levi_compatible", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabilizerLeviCompatible", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.T.stabilizer_levi_compatible", "child": "Development_AbelianVarietyTheory_Proofs_DivisorProofs_StabilizerLeviCompatibleStatement", "via": ["solution", "statement"]}
-{"parent": "Prove2MeWeltonCompleteFactorLowerGP.complete_factor_gap", "child": "Prove2MeWeltonCompleteFactorLowerGP", "via": ["statement"]}
+{"parent": "Prove2MeWeltonCompleteFactorLowerGP.complete_factor_gap", "child": "Prove2MeWeltonCompleteFactorLowerGP", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastVacPf.isHalf_adj", "child": "Development_AbelianVarietyTheory_Definitions_LatticeFrames_SmallPair", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastVacPf.isHalf_adj", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_LastSeeSawDatumOfVacuaIsVacuumBoth", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.LastVacPf.isHalf_adj", "child": "Formalism.FourierDecayAlt.P.LEx2.L2", "via": ["solution", "statement"]}
@@ -65338,7 +65338,7 @@
 {"parent": "GlobalTheory.FinPl.Inhab.ae_latO", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_HyperbolicZeroEmbeddingId", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.Inhab.ae_latO", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_ExistsSBExtFunEqHalfInd", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.FinPl.Inhab.ae_latO", "child": "Development_AbelianVarietyTheory_Proofs_DecoratedLatticeProofs_PZeroHyperbolicZeroEqOne", "via": ["solution", "statement"]}
-{"parent": "Prove2MeSimonStableInfimum.convex_order", "child": "Prove2MeSimonStableInfimum", "via": ["statement"]}
+{"parent": "Prove2MeSimonStableInfimum.convex_order", "child": "Prove2MeSimonStableInfimum", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_circle_extend__88e2ffc9973a", "child": "Formalism.BasicNotions.Loc.GoodCoef.mono", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_circle_extend__88e2ffc9973a", "child": "Formalism.L2.Ker.Cd.IntegralLatticeDensity.theta_norm_unitary_invariant_of_bounds", "via": ["solution", "statement"]}
 {"parent": "P2M_Formalism_L2_Ker_Cd_IntegralLatticeDensity_circle_extend__88e2ffc9973a", "child": "Formalism.MainNotions.GL3Theta.TwistedThetaTheorem.mono", "via": ["solution", "statement"]}

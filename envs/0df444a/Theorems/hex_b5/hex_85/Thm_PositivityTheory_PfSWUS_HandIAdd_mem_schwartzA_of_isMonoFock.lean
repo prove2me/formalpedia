@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_85.Thm_PositivityTheory_PfSWUS_HandIAdd_mem_schwartzA_of_isMonoFock
 -- name    : PositivityTheory.PfSWUS.HandIAdd.mem_schwartzA_of_isMonoFock
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:46:50.791719+00:00
 -- url     : https://prove2.me/theorems/b585705a-42d7-5235-b7d7-64e676d32761

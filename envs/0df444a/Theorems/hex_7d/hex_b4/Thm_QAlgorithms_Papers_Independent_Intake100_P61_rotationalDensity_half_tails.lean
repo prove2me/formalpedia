@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_b4.Thm_QAlgorithms_Papers_Independent_Intake100_P61_rotationalDensity_half_tails
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.rotationalDensity_half_tails
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:03:18.328161+00:00
 -- url     : https://prove2.me/theorems/7db4c341-0bb6-421e-9423-4fa55123e6b9

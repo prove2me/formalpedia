@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_99.Thm_GlobalTheory_T_evaluation_compact_set_bound
 -- name    : GlobalTheory.T.evaluation_compact_set_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:58:16.393581+00:00
 -- url     : https://prove2.me/theorems/9799b44b-9e04-5091-a869-d72d89e294fd

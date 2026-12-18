@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_d0.Thm_GlobalTheory_FibLog_wInt_log_one_sub
 -- name    : GlobalTheory.FibLog.wInt_log_one_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:33.030173+00:00
 -- url     : https://prove2.me/theorems/5cd0b42e-fe6d-57ab-bb26-e826895906a7

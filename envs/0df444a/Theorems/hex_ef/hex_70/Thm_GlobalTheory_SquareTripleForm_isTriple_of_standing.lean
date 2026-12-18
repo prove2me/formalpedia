@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_70.Thm_GlobalTheory_SquareTripleForm_isTriple_of_standing
 -- name    : GlobalTheory.SquareTripleForm.isTriple_of_standing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:52:58.423472+00:00
 -- url     : https://prove2.me/theorems/ef705360-92f4-5940-a1c3-a93f157e696e

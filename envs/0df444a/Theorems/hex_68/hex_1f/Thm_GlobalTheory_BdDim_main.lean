@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_1f.Thm_GlobalTheory_BdDim_main
 -- name    : GlobalTheory.BdDim.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:27:57.07105+00:00
 -- url     : https://prove2.me/theorems/681f8e8b-d826-5cfa-86cc-f38f65082a48

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_ce.Thm_GlobalTheory_T_depthLatticeGridRow_le_selfDualHomLatticeShift
 -- name    : GlobalTheory.T.depthLatticeGridRow_le_selfDualHomLatticeShift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:35:47.424485+00:00
 -- url     : https://prove2.me/theorems/40ceeed0-539a-5d1e-857b-494d42801933

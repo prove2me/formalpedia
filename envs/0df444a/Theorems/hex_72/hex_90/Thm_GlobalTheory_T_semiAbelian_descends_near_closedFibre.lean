@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_90.Thm_GlobalTheory_T_semiAbelian_descends_near_closedFibre
 -- name    : GlobalTheory.T.semiAbelian_descends_near_closedFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:03.975925+00:00
 -- url     : https://prove2.me/theorems/72902431-af19-50b8-947e-6bbd79d8f104

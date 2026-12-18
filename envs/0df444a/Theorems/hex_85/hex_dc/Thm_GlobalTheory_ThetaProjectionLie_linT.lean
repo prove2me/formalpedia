@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_85.hex_dc.Thm_GlobalTheory_ThetaProjectionLie_linT
 -- name    : GlobalTheory.ThetaProjectionLie.linT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:10:24.882149+00:00
 -- url     : https://prove2.me/theorems/85dc6a0e-3d9a-5e39-af8e-a34867390579

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_54.Thm_GlobalTheory_CompanionTheory_Ar_Plug_TraceRuleSec_chart_reg
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.TraceRuleSec.chart_reg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:47:22.785205+00:00
 -- url     : https://prove2.me/theorems/1754f979-7ac7-5d59-a860-32c2bb316318

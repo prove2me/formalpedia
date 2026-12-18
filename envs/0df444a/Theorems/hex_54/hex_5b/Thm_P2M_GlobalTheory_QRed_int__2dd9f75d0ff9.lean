@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_5b.Thm_P2M_GlobalTheory_QRed_int__2dd9f75d0ff9
 -- name    : P2M_GlobalTheory_QRed_int__2dd9f75d0ff9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:43:28.163294+00:00
 -- url     : https://prove2.me/theorems/545bddf1-d30f-57b6-8b4c-a979a2119345

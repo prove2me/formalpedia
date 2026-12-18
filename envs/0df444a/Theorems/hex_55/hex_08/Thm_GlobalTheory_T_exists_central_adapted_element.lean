@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_08.Thm_GlobalTheory_T_exists_central_adapted_element
 -- name    : GlobalTheory.T.exists_central_adapted_element
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:02:55.182912+00:00
 -- url     : https://prove2.me/theorems/5508a67f-8c3e-5ec9-868a-04265bb2f7f5

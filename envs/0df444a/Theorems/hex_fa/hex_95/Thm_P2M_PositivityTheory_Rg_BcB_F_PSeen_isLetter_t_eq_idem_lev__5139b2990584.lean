@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_95.Thm_P2M_PositivityTheory_Rg_BcB_F_PSeen_isLetter_t_eq_idem_lev__5139b2990584
 -- name    : P2M_PositivityTheory_Rg_BcB_F_PSeen_isLetter_t_eq_idem_lev__5139b2990584
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:01.267336+00:00
 -- url     : https://prove2.me/theorems/fa95a48e-f938-5563-84dd-ed40c33b617b

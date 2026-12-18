@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_44.Thm_GaussEITomo_proposition_15
 -- name    : GaussEITomo.proposition_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:57:02.677456+00:00
 -- url     : https://prove2.me/theorems/4d44fd78-c5bb-5367-ba97-2c34fbcebe80

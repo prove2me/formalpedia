@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_0d.Thm_GlobalTheory_CxFormStokesBoth_dbar_sum
 -- name    : GlobalTheory.CxFormStokesBoth.dbar_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:34:26.078484+00:00
 -- url     : https://prove2.me/theorems/770de256-faa3-55ff-b95b-fcb6e697d4de

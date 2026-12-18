@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_38.Thm_GlobalTheory_T_unipotent_integral_adapted_plane
 -- name    : GlobalTheory.T.unipotent_integral_adapted_plane
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:11:00.368353+00:00
 -- url     : https://prove2.me/theorems/2d3873d7-c4a1-525c-b9f1-f5794eb47df4

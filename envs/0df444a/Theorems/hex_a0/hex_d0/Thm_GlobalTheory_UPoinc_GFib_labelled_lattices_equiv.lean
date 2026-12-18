@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_d0.Thm_GlobalTheory_UPoinc_GFib_labelled_lattices_equiv
 -- name    : GlobalTheory.UPoinc.GFib.labelled_lattices_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:05:36.790289+00:00
 -- url     : https://prove2.me/theorems/a0d0c77a-bcaa-58c9-9530-a76fd67abd45

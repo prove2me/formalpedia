@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_50.Thm_GlobalTheory_T_root_of_monomial_quotient_integral
 -- name    : GlobalTheory.T.root_of_monomial_quotient_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:25:42.062793+00:00
 -- url     : https://prove2.me/theorems/45506d18-5e56-517c-bb78-3484f8242f79

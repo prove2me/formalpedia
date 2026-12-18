@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_30.Thm_SparseWinLose_lemma_6
 -- name    : SparseWinLose.lemma_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:45:59.483815+00:00
 -- url     : https://prove2.me/theorems/bb3017e4-0870-5af3-9bbd-df18d0267e8e

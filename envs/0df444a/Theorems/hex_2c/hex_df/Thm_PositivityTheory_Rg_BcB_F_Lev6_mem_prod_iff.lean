@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_df.Thm_PositivityTheory_Rg_BcB_F_Lev6_mem_prod_iff
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.mem_prod_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:35.233334+00:00
 -- url     : https://prove2.me/theorems/2cdfc03b-cd91-5fb1-a26e-2832de673870

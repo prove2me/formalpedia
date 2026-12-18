@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e5.Thm_GlobalTheory_T_abelian_structure_cohomology_statement
 -- name    : GlobalTheory.T.abelian_structure_cohomology_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:57.29338+00:00
 -- url     : https://prove2.me/theorems/c5e5abab-30f5-5d77-9fee-445c418f2fde

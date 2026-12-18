@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_33.Thm_GlobalTheory_RealAvg_avg_kernel_alg
 -- name    : GlobalTheory.RealAvg.avg_kernel_alg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:07:23.767105+00:00
 -- url     : https://prove2.me/theorems/0033bc2f-e1e4-5e5d-b880-e535bd2b274d

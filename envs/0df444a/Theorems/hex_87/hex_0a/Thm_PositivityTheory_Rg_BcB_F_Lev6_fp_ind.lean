@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_0a.Thm_PositivityTheory_Rg_BcB_F_Lev6_fp_ind
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.fp_ind
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:00.194016+00:00
 -- url     : https://prove2.me/theorems/870a0f42-22d5-5259-ac46-fba7c4b1b91e

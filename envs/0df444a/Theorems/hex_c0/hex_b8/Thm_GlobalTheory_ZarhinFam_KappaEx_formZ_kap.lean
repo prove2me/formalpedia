@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_b8.Thm_GlobalTheory_ZarhinFam_KappaEx_formZ_kap
 -- name    : GlobalTheory.ZarhinFam.KappaEx.formZ_kap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:03:37.572719+00:00
 -- url     : https://prove2.me/theorems/c0b823d8-72f9-563d-8439-a787a243f114

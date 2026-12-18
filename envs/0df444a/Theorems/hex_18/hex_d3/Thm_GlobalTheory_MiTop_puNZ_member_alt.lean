@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_d3.Thm_GlobalTheory_MiTop_puNZ_member_alt
 -- name    : GlobalTheory.MiTop.puNZ_member_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:49.503742+00:00
 -- url     : https://prove2.me/theorems/18d3d621-7d4c-56fb-87e4-670313208991

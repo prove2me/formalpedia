@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_ce.Thm_GlobalTheory_T_exists_sandwich_of_hodge_tate_free
 -- name    : GlobalTheory.T.exists_sandwich_of_hodge_tate_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:28:28.800551+00:00
 -- url     : https://prove2.me/theorems/a1ce7026-2641-53de-b2d7-25016d2c8f1f

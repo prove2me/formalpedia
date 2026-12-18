@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_c2.Thm_GlobalTheory_Poinc_Sep_conj_fibre_eighth_root
 -- name    : GlobalTheory.Poinc.Sep.conj_fibre_eighth_root
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:19:53.654267+00:00
 -- url     : https://prove2.me/theorems/c5c28f23-c8ff-57c4-bf19-e81cf41ad1aa

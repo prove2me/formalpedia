@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_db.Thm_GlobalTheory_HSAmp_finrank_ratF_eq_gdeg
 -- name    : GlobalTheory.HSAmp.finrank_ratF_eq_gdeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:50:00.122329+00:00
 -- url     : https://prove2.me/theorems/29db12c3-1fc7-5199-b093-bbe4bb77e912

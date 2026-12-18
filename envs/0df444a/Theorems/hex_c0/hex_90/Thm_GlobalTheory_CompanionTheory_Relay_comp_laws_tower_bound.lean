@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_90.Thm_GlobalTheory_CompanionTheory_Relay_comp_laws_tower_bound
 -- name    : GlobalTheory.CompanionTheory.Relay.comp_laws_tower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:41:29.364148+00:00
 -- url     : https://prove2.me/theorems/c090ebc7-4306-5b96-a1ab-c647c72f3b75

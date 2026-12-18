@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_76.Thm_beal_conjecture
 -- name    : beal_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-05-31T18:53:01.123055+00:00
 -- url     : https://prove2.me/theorems/7776b5c7-de04-40c1-88d7-aaecaeb86f9d

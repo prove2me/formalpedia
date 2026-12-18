@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_f7.Thm_ExplicitSuperadd_proposition_3
 -- name    : ExplicitSuperadd.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:02:34.309981+00:00
 -- url     : https://prove2.me/theorems/ecf7fd97-6f70-518a-ac0b-f1d02268836a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_fd.Thm_GlobalTheory_CompanionTheory_CtHecke_cMu_mul_left
 -- name    : GlobalTheory.CompanionTheory.CtHecke.cMu_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:58:17.127645+00:00
 -- url     : https://prove2.me/theorems/79fdca20-74f0-5c1c-8e33-5c34b118914a

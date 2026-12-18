@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ec.Thm_GlobalTheory_T_eigen_intertwiner_preserves_schwartz_space
 -- name    : GlobalTheory.T.eigen_intertwiner_preserves_schwartz_space
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T01:17:47.957509+00:00
 -- url     : https://prove2.me/theorems/9dec0be8-c79c-5761-9cfb-dc18b69e28b4

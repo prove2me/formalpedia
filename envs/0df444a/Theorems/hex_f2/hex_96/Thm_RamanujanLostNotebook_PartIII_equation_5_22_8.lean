@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_96.Thm_RamanujanLostNotebook_PartIII_equation_5_22_8
 -- name    : RamanujanLostNotebook.PartIII.equation_5_22_8
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-10-11T13:17:30.510955+00:00
 -- url     : https://prove2.me/theorems/f2965798-0af8-4a4b-9621-78a6a2f5d02a

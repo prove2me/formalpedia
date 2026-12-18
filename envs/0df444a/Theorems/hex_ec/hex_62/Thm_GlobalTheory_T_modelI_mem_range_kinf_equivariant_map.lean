@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_62.Thm_GlobalTheory_T_modelI_mem_range_kinf_equivariant_map
 -- name    : GlobalTheory.T.modelI_mem_range_kinf_equivariant_map
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:56:58.821106+00:00
 -- url     : https://prove2.me/theorems/ec62afe7-c7db-56f2-984a-939948410bbf

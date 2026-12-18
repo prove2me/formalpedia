@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_a6.Thm_FermiLindbladLearn_lemma_F_2
 -- name    : FermiLindbladLearn.lemma_F_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:16.956528+00:00
 -- url     : https://prove2.me/theorems/cca6e6db-60b2-50b7-8564-0b384717281b

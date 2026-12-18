@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_6a.Thm_Nemytskii_exists_contDiffOn_lp_superposition_affine
 -- name    : Nemytskii.exists_contDiffOn_lp_superposition_affine
--- status  : Open
+-- status  : Proved
 -- author  : @Mazecto
 -- created : 2026-12-15T23:22:47.199927+00:00
 -- url     : https://prove2.me/theorems/f36a28cd-2457-5834-939a-55f6ba5589d1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_27.Thm_GlobalTheory_T_hodge_bundle_isNef_isBig_of_weight
 -- name    : GlobalTheory.T.hodge_bundle_isNef_isBig_of_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:07:20.409332+00:00
 -- url     : https://prove2.me/theorems/ab275335-3e3d-5343-acd3-ac7f3f8b9eb5

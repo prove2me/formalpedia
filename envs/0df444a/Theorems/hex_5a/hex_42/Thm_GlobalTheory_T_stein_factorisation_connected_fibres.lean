@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_42.Thm_GlobalTheory_T_stein_factorisation_connected_fibres
 -- name    : GlobalTheory.T.stein_factorisation_connected_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:24:43.131488+00:00
 -- url     : https://prove2.me/theorems/5a429037-7887-5e7a-a1cb-76746e29671b

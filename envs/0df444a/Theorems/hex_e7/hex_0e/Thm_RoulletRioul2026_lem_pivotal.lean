@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_0e.Thm_RoulletRioul2026_lem_pivotal
 -- name    : RoulletRioul2026.lem_pivotal
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T16:51:03.650174+00:00
 -- url     : https://prove2.me/theorems/e70e1169-9d75-528a-a6b3-e96118968e13

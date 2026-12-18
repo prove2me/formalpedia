@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_18.Thm_SparseWinLose_theorem_6
 -- name    : SparseWinLose.theorem_6
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:50:28.997867+00:00
 -- url     : https://prove2.me/theorems/9e18b5bf-a58a-5637-b99d-7f114698ab1f

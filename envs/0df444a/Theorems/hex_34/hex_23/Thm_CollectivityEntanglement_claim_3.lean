@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_23.Thm_CollectivityEntanglement_claim_3
 -- name    : CollectivityEntanglement.claim_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:19:21.634822+00:00
 -- url     : https://prove2.me/theorems/342344f9-8427-5dca-940d-799ac81e9895

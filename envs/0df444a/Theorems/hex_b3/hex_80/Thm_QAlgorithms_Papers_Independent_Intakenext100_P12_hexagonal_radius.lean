@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_80.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_hexagonal_radius
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.hexagonal_radius
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T23:52:30.241206+00:00
 -- url     : https://prove2.me/theorems/b380dfda-4580-4e0b-9685-789b24c80f05

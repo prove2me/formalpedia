@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_9a.Thm_GlobalTheory_T_stronger_published_hypotheses_imply
 -- name    : GlobalTheory.T.stronger_published_hypotheses_imply
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:32:55.404691+00:00
 -- url     : https://prove2.me/theorems/ba9a4c62-6d7b-5eec-9773-a27433583589

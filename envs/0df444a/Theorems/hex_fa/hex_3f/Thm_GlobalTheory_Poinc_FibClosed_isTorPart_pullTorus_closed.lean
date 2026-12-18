@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_3f.Thm_GlobalTheory_Poinc_FibClosed_isTorPart_pullTorus_closed
 -- name    : GlobalTheory.Poinc.FibClosed.isTorPart_pullTorus_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:03:51.220669+00:00
 -- url     : https://prove2.me/theorems/fa3f3259-7156-5705-9d57-2948046b6e4d

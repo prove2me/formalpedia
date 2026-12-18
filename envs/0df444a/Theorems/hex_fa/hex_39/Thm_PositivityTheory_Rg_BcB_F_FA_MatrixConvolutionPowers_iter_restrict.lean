@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_39.Thm_PositivityTheory_Rg_BcB_F_FA_MatrixConvolutionPowers_iter_restrict
 -- name    : PositivityTheory.Rg.BcB.F.FA.MatrixConvolutionPowers.iter_restrict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:21.582593+00:00
 -- url     : https://prove2.me/theorems/fa39802a-8919-5f6e-8659-d7c8b98657ad

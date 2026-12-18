@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for SymQStab.Half.fullBounded
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @もち
 -- created : 2026-12-11T02:18:49.142424+00:00
 -- url     : https://prove2.me/submissions/79c26a4b-5876-4eca-9c34-a51fbaa59288
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_c7.hex_6a.Def_SymQStabSpec
 import Definitions.hex_6f.hex_fc.Def_SymQStabStructure

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_45.Thm_GlobalTheory_CovTop_DefLow_covering_low_defect
 -- name    : GlobalTheory.CovTop.DefLow.covering_low_defect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:45:56.164559+00:00
 -- url     : https://prove2.me/theorems/23454f43-3c64-5d42-8f11-6b227ad7486c

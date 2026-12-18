@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_81.hex_2e.Thm_P2M_ChowFormHeightComparison__CF_M_arch_pull_dc01ebe53488
 -- name    : P2M_ChowFormHeightComparison__CF_M_arch_pull_dc01ebe53488
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:49:43.085391+00:00
 -- url     : https://prove2.me/theorems/812ed377-f927-5add-8701-b0e1ead180ed

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_f2.Thm_DetConnSketch_Main_lemma_4_5
 -- name    : DetConnSketch.Main.lemma_4_5
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T06:41:23.443201+00:00
 -- url     : https://prove2.me/theorems/5df2deed-64cc-4e9a-ab3f-c1dd45b627c4

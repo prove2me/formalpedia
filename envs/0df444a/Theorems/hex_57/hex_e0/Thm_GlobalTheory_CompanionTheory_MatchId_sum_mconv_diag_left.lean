@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_e0.Thm_GlobalTheory_CompanionTheory_MatchId_sum_mconv_diag_left
 -- name    : GlobalTheory.CompanionTheory.MatchId.sum_mconv_diag_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:03.791557+00:00
 -- url     : https://prove2.me/theorems/57e02d34-fa69-595d-9f61-eae99a8c0809

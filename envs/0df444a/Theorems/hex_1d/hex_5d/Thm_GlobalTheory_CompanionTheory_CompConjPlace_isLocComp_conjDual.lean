@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_5d.Thm_GlobalTheory_CompanionTheory_CompConjPlace_isLocComp_conjDual
 -- name    : GlobalTheory.CompanionTheory.CompConjPlace.isLocComp_conjDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:28.475455+00:00
 -- url     : https://prove2.me/theorems/1d5d3eb4-451e-512a-84bf-4ad10a9e5a7f

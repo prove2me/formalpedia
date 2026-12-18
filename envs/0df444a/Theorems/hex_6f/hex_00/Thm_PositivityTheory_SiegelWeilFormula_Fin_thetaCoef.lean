@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_00.Thm_PositivityTheory_SiegelWeilFormula_Fin_thetaCoef
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.thetaCoef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:10:08.902196+00:00
 -- url     : https://prove2.me/theorems/6f00f2b4-ecf9-5a51-8430-a86471305fd8

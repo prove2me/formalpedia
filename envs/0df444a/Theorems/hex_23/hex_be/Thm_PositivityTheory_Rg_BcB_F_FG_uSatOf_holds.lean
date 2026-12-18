@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_be.Thm_PositivityTheory_Rg_BcB_F_FG_uSatOf_holds
 -- name    : PositivityTheory.Rg.BcB.F.FG.uSatOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:41.274635+00:00
 -- url     : https://prove2.me/theorems/23bebe1e-d724-5428-8c0f-22130bcf4548

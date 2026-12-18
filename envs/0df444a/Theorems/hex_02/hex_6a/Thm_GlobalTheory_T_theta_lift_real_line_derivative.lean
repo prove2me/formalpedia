@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_6a.Thm_GlobalTheory_T_theta_lift_real_line_derivative
 -- name    : GlobalTheory.T.theta_lift_real_line_derivative
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:51:25.261615+00:00
 -- url     : https://prove2.me/theorems/026a8275-c849-5650-a44c-9112efd88da7

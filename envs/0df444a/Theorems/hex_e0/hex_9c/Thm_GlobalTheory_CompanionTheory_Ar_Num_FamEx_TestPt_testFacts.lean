@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_9c.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_TestPt_testFacts
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.TestPt.testFacts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:54:21.234482+00:00
 -- url     : https://prove2.me/theorems/e09c89a4-8a96-5eb1-a1a9-eb391f5ff79a

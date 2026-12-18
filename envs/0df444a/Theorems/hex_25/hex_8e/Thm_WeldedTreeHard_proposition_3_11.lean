@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_8e.Thm_WeldedTreeHard_proposition_3_11
 -- name    : WeldedTreeHard.proposition_3_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:39:18.603766+00:00
 -- url     : https://prove2.me/theorems/258e20f7-82d8-5bdf-83cc-9e0f4c11a8a0

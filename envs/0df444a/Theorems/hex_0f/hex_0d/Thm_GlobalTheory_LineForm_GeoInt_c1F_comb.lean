@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_0d.Thm_GlobalTheory_LineForm_GeoInt_c1F_comb
 -- name    : GlobalTheory.LineForm.GeoInt.c1F_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:28.328109+00:00
 -- url     : https://prove2.me/theorems/0f0d845a-748d-524a-9dd3-79637b048a62

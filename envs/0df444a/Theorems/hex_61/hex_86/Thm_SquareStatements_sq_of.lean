@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_86.Thm_SquareStatements_sq_of
 -- name    : SquareStatements.sq_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:18.5638+00:00
 -- url     : https://prove2.me/theorems/6186e7b6-2f65-5d50-9eb4-6a43c1efc220

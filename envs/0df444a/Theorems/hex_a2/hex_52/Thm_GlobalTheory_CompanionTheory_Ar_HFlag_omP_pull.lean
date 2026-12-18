@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_52.Thm_GlobalTheory_CompanionTheory_Ar_HFlag_omP_pull
 -- name    : GlobalTheory.CompanionTheory.Ar.HFlag.omP_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:31:25.626007+00:00
 -- url     : https://prove2.me/theorems/a2520843-f942-5c5a-8fc3-724595f315d2

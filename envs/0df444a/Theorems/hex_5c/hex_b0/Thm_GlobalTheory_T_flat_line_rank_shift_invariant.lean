@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_b0.Thm_GlobalTheory_T_flat_line_rank_shift_invariant
 -- name    : GlobalTheory.T.flat_line_rank_shift_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:09:11.846736+00:00
 -- url     : https://prove2.me/theorems/5cb0fe27-63fc-548d-9bf1-0cedacaa28f3

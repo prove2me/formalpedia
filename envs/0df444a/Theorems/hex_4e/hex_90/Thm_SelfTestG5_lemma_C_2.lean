@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_90.Thm_SelfTestG5_lemma_C_2
 -- name    : SelfTestG5.lemma_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T03:38:24.982334+00:00
 -- url     : https://prove2.me/theorems/4e9011ba-ffc0-5a98-abbe-b9bb997034be

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e1.Thm_NoLowDegTest_proposition_3_24
 -- name    : NoLowDegTest.proposition_3_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:55:50.412103+00:00
 -- url     : https://prove2.me/theorems/f7e1968a-3680-5b61-9c13-e76312e8e4a7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_72.Thm_GlobalTheory_RowOneCos_grpOff_of_suppAt
 -- name    : GlobalTheory.RowOneCos.grpOff_of_suppAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:51.810574+00:00
 -- url     : https://prove2.me/theorems/0172caac-3ce4-514d-8470-baf5a14fc521

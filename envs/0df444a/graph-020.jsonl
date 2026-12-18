@@ -9097,15 +9097,15 @@
 {"parent": "LindbladQueryOptimal.Simulation.lemma_10", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_11", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_13", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_14", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_14", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_15", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_16", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.lemma_18", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_20", "child": "LindbladQueryOptimal_Simulation_Combined", "via": ["statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_3", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.lemma_8", "child": "LindbladQueryOptimal_Simulation_Reuse", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_20", "child": "LindbladQueryOptimal_Simulation_Combined", "via": ["solution", "statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_3", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.lemma_8", "child": "LindbladQueryOptimal_Simulation_Reuse", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.proposition_12", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["solution", "statement"]}
-{"parent": "LindbladQueryOptimal.Simulation.proposition_17", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["statement"]}
+{"parent": "LindbladQueryOptimal.Simulation.proposition_17", "child": "LindbladQueryOptimal_Simulation_Histories", "via": ["solution", "statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.theorem_19", "child": "LindbladQueryOptimal_Simulation_Circuits", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal.Simulation.theorem_19", "child": "LindbladQueryOptimal_Simulation_Local", "via": ["statement"]}
 {"parent": "LindbladQueryOptimal_Simulation_Circuits", "child": "LindbladQueryOptimal_Simulation_Core", "via": ["statement"]}
@@ -9130,21 +9130,21 @@
 {"parent": "LindbladShallow.Supplement.theorem_6_1", "child": "LindbladShallow_gen", "via": ["statement"]}
 {"parent": "LindbladShallow.Supplement.theorem_6_1", "child": "LindbladShallow_lam", "via": ["statement"]}
 {"parent": "LindbladShallow.corollary_3_5", "child": "LindbladShallow_localDecomp", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_2_2", "child": "LindbladShallow_dnorm", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_3_3", "child": "LindbladShallow_activity", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_3_6", "child": "LindbladShallow_occupation", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_4_1", "child": "LindbladShallow_dnorm", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_4_1", "child": "LindbladShallow_transducer", "via": ["statement"]}
+{"parent": "LindbladShallow.lemma_2_2", "child": "LindbladShallow_dnorm", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_3_3", "child": "LindbladShallow_activity", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_3_6", "child": "LindbladShallow_occupation", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_4_1", "child": "LindbladShallow_dnorm", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_4_1", "child": "LindbladShallow_transducer", "via": ["solution", "statement"]}
 {"parent": "LindbladShallow.lemma_4_10", "child": "LindbladShallow_smoothCoeff", "via": ["solution", "statement"]}
 {"parent": "LindbladShallow.lemma_4_2", "child": "LindbladShallow_dnorm", "via": ["solution", "statement"]}
 {"parent": "LindbladShallow.lemma_4_2", "child": "LindbladShallow_extendPriv", "via": ["solution", "statement"]}
-{"parent": "LindbladShallow.lemma_5_8", "child": "LindbladShallow_routing", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_A_1", "child": "LindbladShallow_gksl", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_A_2", "child": "LindbladShallow_gksl", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_A_3", "child": "LindbladShallow_gksl", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_A_4", "child": "LindbladShallow_collision", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_A_4", "child": "LindbladShallow_gen", "via": ["statement"]}
-{"parent": "LindbladShallow.lemma_A_4", "child": "LindbladShallow_lam", "via": ["statement"]}
+{"parent": "LindbladShallow.lemma_5_8", "child": "LindbladShallow_routing", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_A_1", "child": "LindbladShallow_gksl", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_A_2", "child": "LindbladShallow_gksl", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_A_3", "child": "LindbladShallow_gksl", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_A_4", "child": "LindbladShallow_collision", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_A_4", "child": "LindbladShallow_gen", "via": ["solution", "statement"]}
+{"parent": "LindbladShallow.lemma_A_4", "child": "LindbladShallow_lam", "via": ["solution", "statement"]}
 {"parent": "LindbladShallow.theorem_2_1", "child": "LindbladShallow_Circuit_channel", "via": ["statement"]}
 {"parent": "LindbladShallow.theorem_2_1", "child": "LindbladShallow_encInst", "via": ["statement"]}
 {"parent": "LindbladShallow.theorem_2_1", "child": "LindbladShallow_gen", "via": ["statement"]}
@@ -9152,7 +9152,7 @@
 {"parent": "LindbladShallow.theorem_3_4", "child": "LindbladShallow_activity", "via": ["statement"]}
 {"parent": "LindbladShallow.theorem_3_4", "child": "LindbladShallow_collision", "via": ["statement"]}
 {"parent": "LindbladShallow.theorem_3_4", "child": "LindbladShallow_lam", "via": ["statement"]}
-{"parent": "LindbladShallow.theorem_3_7", "child": "LindbladShallow_localDecomp", "via": ["statement"]}
+{"parent": "LindbladShallow.theorem_3_7", "child": "LindbladShallow_localDecomp", "via": ["solution", "statement"]}
 {"parent": "LindbladShallow_Circuit", "child": "LindbladShallow_Instance", "via": ["statement"]}
 {"parent": "LindbladShallow_Circuit_channel", "child": "LindbladShallow_Circuit", "via": ["statement"]}
 {"parent": "LindbladShallow_Instance", "child": "LindbladShallow_gksl", "via": ["statement"]}
@@ -15489,8 +15489,8 @@
 {"parent": "LinearChoresCLS.chores_ce_checkable", "child": "NetworkEquilibriumCLS_LinearNash_Complexity", "via": ["statement"]}
 {"parent": "LinearChoresCLS.chores_cls_reduction", "child": "LinearChoresCLS_ChoresSearch", "via": ["solution", "statement"]}
 {"parent": "LinearChoresCLS.chores_cls_reduction", "child": "NetworkEquilibriumCLS_LinearNash_Complexity", "via": ["solution", "statement"]}
-{"parent": "LinearChoresCLS.chores_cls_reduction_eventually", "child": "LinearChoresCLS_ChoresSearch", "via": ["statement"]}
-{"parent": "LinearChoresCLS.chores_cls_reduction_eventually", "child": "NetworkEquilibriumCLS_LinearNash_Complexity", "via": ["statement"]}
+{"parent": "LinearChoresCLS.chores_cls_reduction_eventually", "child": "LinearChoresCLS_ChoresSearch", "via": ["solution", "statement"]}
+{"parent": "LinearChoresCLS.chores_cls_reduction_eventually", "child": "NetworkEquilibriumCLS_LinearNash_Complexity", "via": ["solution", "statement"]}
 {"parent": "LinearChoresCLS.chores_short_rational_ce", "child": "LinearChoresCLS_ChoresSearch", "via": ["solution", "statement"]}
 {"parent": "LinearChoresCLS.chores_short_rational_ce", "child": "LinearChoresCLS_Psi", "via": ["solution"]}
 {"parent": "LinearChoresCLS.chores_short_rational_ce", "child": "LinearChoresCLS_RightDeriv", "via": ["solution"]}
@@ -25993,8 +25993,8 @@
 {"parent": "LonelyRunnerConjecture.four_runners", "child": "LonelyRunnerConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "LonelyRunnerConjecture.lacunary_speeds", "child": "LonelyRunnerConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "LonelyRunnerConjecture.lonely_runner_conjecture", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
-{"parent": "LonelyRunnerConjecture.mss_finite_checking", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
-{"parent": "LonelyRunnerConjecture.real_speeds_reduction", "child": "LonelyRunnerConjecture_Defs", "via": ["statement"]}
+{"parent": "LonelyRunnerConjecture.mss_finite_checking", "child": "LonelyRunnerConjecture_Defs", "via": ["solution", "statement"]}
+{"parent": "LonelyRunnerConjecture.real_speeds_reduction", "child": "LonelyRunnerConjecture_Defs", "via": ["solution", "statement"]}
 {"parent": "LonelyRunnerConjecture.rosenfeld_eight_runners", "child": "LefebvreVariations.lonely_runner_seven_small_gcd_sum", "via": ["solution"]}
 {"parent": "LonelyRunnerConjecture.rosenfeld_eight_runners", "child": "LonelyRunnerConjecture.classical_small_cases", "via": ["solution"]}
 {"parent": "LonelyRunnerConjecture.rosenfeld_eight_runners", "child": "LonelyRunnerConjecture.mss_finite_checking", "via": ["solution"]}

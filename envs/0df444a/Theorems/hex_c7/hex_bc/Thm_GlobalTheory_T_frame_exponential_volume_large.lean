@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_bc.Thm_GlobalTheory_T_frame_exponential_volume_large
 -- name    : GlobalTheory.T.frame_exponential_volume_large
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:09:28.729549+00:00
 -- url     : https://prove2.me/theorems/c7bc35bf-bb5a-598d-b0e4-9281bf417f90

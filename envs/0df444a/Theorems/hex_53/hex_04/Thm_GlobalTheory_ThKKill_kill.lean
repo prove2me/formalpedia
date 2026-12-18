@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_04.Thm_GlobalTheory_ThKKill_kill
 -- name    : GlobalTheory.ThKKill.kill
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:42.918556+00:00
 -- url     : https://prove2.me/theorems/530415ec-2792-5284-a5c9-917c69f4d5ca

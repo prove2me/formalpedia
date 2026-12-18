@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_7c.Thm_GlobalTheory_PairDarboux_exists_pair_darboux
 -- name    : GlobalTheory.PairDarboux.exists_pair_darboux
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:34:53.611435+00:00
 -- url     : https://prove2.me/theorems/147cf354-f78f-5d09-8994-9a93a1c3b5a4

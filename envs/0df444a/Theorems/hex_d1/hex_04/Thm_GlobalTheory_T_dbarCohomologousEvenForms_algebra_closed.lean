@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_04.Thm_GlobalTheory_T_dbarCohomologousEvenForms_algebra_closed
 -- name    : GlobalTheory.T.dbarCohomologousEvenForms_algebra_closed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:59.569298+00:00
 -- url     : https://prove2.me/theorems/d104e439-e203-598c-a21d-ea75a1a0501a

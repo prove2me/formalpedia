@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_db.Thm_GlobalTheory_PushDiv_fiber_sum
 -- name    : GlobalTheory.PushDiv.fiber_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:59.543791+00:00
 -- url     : https://prove2.me/theorems/aedb77bf-92a3-5070-9da3-a3506c58557c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_91.Thm_GlobalTheory_DefFlat_flatExistsAt_core
 -- name    : GlobalTheory.DefFlat.flatExistsAt_core
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:06:09.77837+00:00
 -- url     : https://prove2.me/theorems/c6916fcf-7875-5c00-8500-06c9081149a8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_b6.Thm_QNonlinSingle_lemma_S3
 -- name    : QNonlinSingle.lemma_S3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:17.68437+00:00
 -- url     : https://prove2.me/theorems/32b66a0f-a11d-5763-9b62-7e7f4c56e8df

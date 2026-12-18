@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b5.Thm_IdentifyControl_example_3_8
 -- name    : IdentifyControl.example_3_8
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:55:03.636556+00:00
 -- url     : https://prove2.me/theorems/16b50f55-5cae-53a7-ba52-99db02abfda1

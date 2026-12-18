@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_b0.Thm_NestedCollisionTS_lemma_8_4
 -- name    : NestedCollisionTS.lemma_8_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:14:18.864274+00:00
 -- url     : https://prove2.me/theorems/3db04e16-7267-5472-878c-2e32e3779358

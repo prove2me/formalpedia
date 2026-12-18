@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_37.Thm_ConstructiveMOE_proposition_4_2
 -- name    : ConstructiveMOE.proposition_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:35:31.138082+00:00
 -- url     : https://prove2.me/theorems/d0370572-83ef-5863-8b09-68214d48a9d4

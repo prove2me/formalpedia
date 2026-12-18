@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_c4.Thm_CoherentZThreshold_eq_70
 -- name    : CoherentZThreshold.eq_70
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:05.488748+00:00
 -- url     : https://prove2.me/theorems/b0c4073c-45ad-51f0-b45d-9ad1a3eac153

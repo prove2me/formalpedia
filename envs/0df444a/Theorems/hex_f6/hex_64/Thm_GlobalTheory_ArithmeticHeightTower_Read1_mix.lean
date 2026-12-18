@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_64.Thm_GlobalTheory_ArithmeticHeightTower_Read1_mix
 -- name    : GlobalTheory.ArithmeticHeightTower.Read1.mix
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:08:08.838599+00:00
 -- url     : https://prove2.me/theorems/f66402ba-9a98-586a-861b-36296f3d1688

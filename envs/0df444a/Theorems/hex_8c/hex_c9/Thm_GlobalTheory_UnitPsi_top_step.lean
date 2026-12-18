@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c9.Thm_GlobalTheory_UnitPsi_top_step
 -- name    : GlobalTheory.UnitPsi.top_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:19:59.400477+00:00
 -- url     : https://prove2.me/theorems/8cc9e2b5-4863-551a-bc5a-566f5671be40

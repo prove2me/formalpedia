@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_4f.Thm_GlobalTheory_ThKAutV_isAut_thetaIntegral
 -- name    : GlobalTheory.ThKAutV.isAut_thetaIntegral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:07:07.722089+00:00
 -- url     : https://prove2.me/theorems/984fb759-d022-56e3-a988-d3ae5da0e1e6

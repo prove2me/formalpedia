@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_90.Thm_PositivityTheory_Rg_BcB_F_MB_mb_clSum_mul
 -- name    : PositivityTheory.Rg.BcB.F.MB.mb_clSum_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:19:28.220321+00:00
 -- url     : https://prove2.me/theorems/8b907da1-0ab9-54c4-a4a1-a9eda40d4067

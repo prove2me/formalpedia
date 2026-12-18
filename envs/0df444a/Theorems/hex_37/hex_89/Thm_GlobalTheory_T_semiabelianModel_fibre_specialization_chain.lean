@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_89.Thm_GlobalTheory_T_semiabelianModel_fibre_specialization_chain
 -- name    : GlobalTheory.T.semiabelianModel_fibre_specialization_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:12.155865+00:00
 -- url     : https://prove2.me/theorems/3789fc91-de7e-52d3-b5d4-a0724cc217a7

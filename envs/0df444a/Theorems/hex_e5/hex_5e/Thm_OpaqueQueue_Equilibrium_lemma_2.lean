@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_5e.Thm_OpaqueQueue_Equilibrium_lemma_2
 -- name    : OpaqueQueue.Equilibrium.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T09:16:12.630912+00:00
 -- url     : https://prove2.me/theorems/e55ed6cb-77eb-4fc5-853c-a52db247f89b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_1e.Thm_GlobalTheory_CompEqVol_equal_volume_of_compactification
 -- name    : GlobalTheory.CompEqVol.equal_volume_of_compactification
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:44.125482+00:00
 -- url     : https://prove2.me/theorems/6b1e0a04-714a-5efb-b59f-0e87ce930210

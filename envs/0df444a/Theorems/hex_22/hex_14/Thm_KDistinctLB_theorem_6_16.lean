@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_14.Thm_KDistinctLB_theorem_6_16
 -- name    : KDistinctLB.theorem_6_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:35.610716+00:00
 -- url     : https://prove2.me/theorems/22148745-8944-5f59-a786-07927acb349e

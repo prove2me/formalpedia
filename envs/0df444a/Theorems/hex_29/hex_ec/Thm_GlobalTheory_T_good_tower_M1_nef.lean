@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_ec.Thm_GlobalTheory_T_good_tower_M1_nef
 -- name    : GlobalTheory.T.good_tower_M1_nef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:17:57.251395+00:00
 -- url     : https://prove2.me/theorems/29ec71e4-adb8-57e5-8d4d-886cfe6e919a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_62.hex_1b.Thm_KDistinctLB_section_6_6_success_bound
 -- name    : KDistinctLB.section_6_6_success_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:15:41.091733+00:00
 -- url     : https://prove2.me/theorems/621bb1f4-e0d2-5d22-ba27-b5564f5a07e5

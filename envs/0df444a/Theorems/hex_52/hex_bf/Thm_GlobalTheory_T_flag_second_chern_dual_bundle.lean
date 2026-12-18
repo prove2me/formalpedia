@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_bf.Thm_GlobalTheory_T_flag_second_chern_dual_bundle
 -- name    : GlobalTheory.T.flag_second_chern_dual_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:54.908107+00:00
 -- url     : https://prove2.me/theorems/52bf9f92-00a0-5f33-bbf9-c0e1a6e19c18

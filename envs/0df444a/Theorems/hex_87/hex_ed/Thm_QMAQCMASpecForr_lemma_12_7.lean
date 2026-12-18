@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_ed.Thm_QMAQCMASpecForr_lemma_12_7
 -- name    : QMAQCMASpecForr.lemma_12_7
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:50:15.524657+00:00
 -- url     : https://prove2.me/theorems/87eda2fd-97e3-52ca-8a7a-829ead9fb7d1

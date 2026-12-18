@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_e8.Thm_GlobalTheory_RingChain_MapDown_map_down
 -- name    : GlobalTheory.RingChain.MapDown.map_down
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:58.653758+00:00
 -- url     : https://prove2.me/theorems/97e88dee-7f04-50f9-b831-d88c6c3295f6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_02.Thm_GlobalTheory_T_exists_generator_algebraisation_reductions
 -- name    : GlobalTheory.T.exists_generator_algebraisation_reductions
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:28.170498+00:00
 -- url     : https://prove2.me/theorems/dd02bee6-b335-55cc-a5dc-b4cc0b94878a

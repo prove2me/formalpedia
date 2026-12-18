@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_6a.Thm_GlobalTheory_ArithmeticHeightTower_Read1_bridge3
 -- name    : GlobalTheory.ArithmeticHeightTower.Read1.bridge3
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:26:17.609252+00:00
 -- url     : https://prove2.me/theorems/716ae8cb-3d15-5f8a-bd63-8fc79b82c4a1

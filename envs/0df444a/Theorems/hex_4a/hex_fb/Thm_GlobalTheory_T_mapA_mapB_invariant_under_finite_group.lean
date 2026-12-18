@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_fb.Thm_GlobalTheory_T_mapA_mapB_invariant_under_finite_group
 -- name    : GlobalTheory.T.mapA_mapB_invariant_under_finite_group
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:59.637795+00:00
 -- url     : https://prove2.me/theorems/4afb1038-7842-5bc4-abd0-94aea40f5d0b

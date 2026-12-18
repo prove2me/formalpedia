@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ec.Thm_GlobalTheory_AscFin_DualParts_dual_parts
 -- name    : GlobalTheory.AscFin.DualParts.dual_parts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:59.464646+00:00
 -- url     : https://prove2.me/theorems/7fecef75-eaa2-53aa-9641-82b195387fa0

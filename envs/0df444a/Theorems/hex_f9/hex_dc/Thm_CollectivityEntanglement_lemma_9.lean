@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_dc.Thm_CollectivityEntanglement_lemma_9
 -- name    : CollectivityEntanglement.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:26:22.814562+00:00
 -- url     : https://prove2.me/theorems/f9dcf05f-0ee3-5323-86c7-38db364ca303

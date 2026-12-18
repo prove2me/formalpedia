@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0b.Thm_GlobalTheory_AdSpan_spanAt
 -- name    : GlobalTheory.AdSpan.spanAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:31:18.604283+00:00
 -- url     : https://prove2.me/theorems/a80b0b54-7a68-5eb2-8ea6-de68efb8d833

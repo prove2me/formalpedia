@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_e3.Thm_EulerMascheroni_P2_phase_compatible_primitive_saving
 -- name    : EulerMascheroni.P2.phase_compatible_primitive_saving
--- status  : Open
+-- status  : Disproved
 -- author  : @shivm
 -- created : 2026-09-12T19:44:20.525039+00:00
 -- url     : https://prove2.me/theorems/6ae3230f-7de8-4d31-bf3c-670f1f76b20e

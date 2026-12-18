@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_25.Thm_GlobalTheory_ZarhinFam_geom_levZ
 -- name    : GlobalTheory.ZarhinFam.geom_levZ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:22:02.338496+00:00
 -- url     : https://prove2.me/theorems/dd25b0a5-9e61-5ec9-9e52-70b9b0874ad2

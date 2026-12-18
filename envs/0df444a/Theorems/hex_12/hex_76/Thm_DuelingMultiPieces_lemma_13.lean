@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_76.Thm_DuelingMultiPieces_lemma_13
 -- name    : DuelingMultiPieces.lemma_13
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:44:54.117505+00:00
 -- url     : https://prove2.me/theorems/12767baa-b2e4-5468-8419-b7c5d9077bec

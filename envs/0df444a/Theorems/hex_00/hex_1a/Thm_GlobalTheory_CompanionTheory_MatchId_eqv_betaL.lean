@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_1a.Thm_GlobalTheory_CompanionTheory_MatchId_eqv_betaL
 -- name    : GlobalTheory.CompanionTheory.MatchId.eqv_betaL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:36:14.503365+00:00
 -- url     : https://prove2.me/theorems/001a5ab9-ccf0-5d66-985b-c30c9a8390f0

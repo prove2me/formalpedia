@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_77.Thm_GlobalTheory_HodgeDegSum_deg_eq
 -- name    : GlobalTheory.HodgeDegSum.deg_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:12.29751+00:00
 -- url     : https://prove2.me/theorems/66771898-9df0-5ea3-9327-eb3e4fcfd8c7

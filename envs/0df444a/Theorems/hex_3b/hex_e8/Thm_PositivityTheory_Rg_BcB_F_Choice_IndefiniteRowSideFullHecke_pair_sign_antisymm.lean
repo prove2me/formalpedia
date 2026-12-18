@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_e8.Thm_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_pair_sign_antisymm
 -- name    : PositivityTheory.Rg.BcB.F.Choice.IndefiniteRowSideFullHecke.pair_sign_antisymm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:19:51.834829+00:00
 -- url     : https://prove2.me/theorems/3be8bd61-454a-54c9-b302-2bf7df9a5f97

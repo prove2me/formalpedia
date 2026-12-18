@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_ef.Thm_GlobalTheory_T_covering_measure_reduction_bound
 -- name    : GlobalTheory.T.covering_measure_reduction_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:06:00.693458+00:00
 -- url     : https://prove2.me/theorems/b1efe2b0-fbfe-55fd-9bff-2227c0f0ce6e

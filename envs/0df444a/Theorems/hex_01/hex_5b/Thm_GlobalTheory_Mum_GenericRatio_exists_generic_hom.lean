@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_5b.Thm_GlobalTheory_Mum_GenericRatio_exists_generic_hom
 -- name    : GlobalTheory.Mum.GenericRatio.exists_generic_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:05:34.491793+00:00
 -- url     : https://prove2.me/theorems/015b14ce-d7d5-5f29-a51f-80d90087fecc

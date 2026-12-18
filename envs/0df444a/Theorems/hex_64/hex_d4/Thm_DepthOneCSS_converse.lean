@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_d4.Thm_DepthOneCSS_converse
 -- name    : DepthOneCSS.converse
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:12:32.784506+00:00
 -- url     : https://prove2.me/theorems/64d4679e-e574-5d4a-a832-8bba9d3e4276

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_8d.Thm_GlobalTheory_ThKAutSmallKFin_kfin
 -- name    : GlobalTheory.ThKAutSmallKFin.kfin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:58:48.514427+00:00
 -- url     : https://prove2.me/theorems/748d7fad-1519-5326-a2a9-6e65ecea508f

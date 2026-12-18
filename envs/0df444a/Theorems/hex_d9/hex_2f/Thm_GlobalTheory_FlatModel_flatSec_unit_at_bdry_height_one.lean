@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_2f.Thm_GlobalTheory_FlatModel_flatSec_unit_at_bdry_height_one
 -- name    : GlobalTheory.FlatModel.flatSec_unit_at_bdry_height_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:55:08.720803+00:00
 -- url     : https://prove2.me/theorems/d92fd0bb-8fbf-562f-bf49-6954f9c72b84

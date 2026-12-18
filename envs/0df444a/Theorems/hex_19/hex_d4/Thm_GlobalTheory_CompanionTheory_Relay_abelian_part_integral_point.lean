@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_d4.Thm_GlobalTheory_CompanionTheory_Relay_abelian_part_integral_point
 -- name    : GlobalTheory.CompanionTheory.Relay.abelian_part_integral_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:01:23.632702+00:00
 -- url     : https://prove2.me/theorems/19d470b6-de5d-517f-a84c-75a90cacb15d

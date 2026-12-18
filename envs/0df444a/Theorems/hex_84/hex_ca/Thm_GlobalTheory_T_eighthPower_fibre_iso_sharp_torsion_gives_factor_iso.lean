@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ca.Thm_GlobalTheory_T_eighthPower_fibre_iso_sharp_torsion_gives_factor_iso
 -- name    : GlobalTheory.T.eighthPower_fibre_iso_sharp_torsion_gives_factor_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:37:21.894909+00:00
 -- url     : https://prove2.me/theorems/84ca81f8-e22b-57f2-bc6a-ef2e44218277

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_f9.Thm_MittenQLDPC_theorem_14
 -- name    : MittenQLDPC.theorem_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:50:21.237873+00:00
 -- url     : https://prove2.me/theorems/75f93b27-3bf6-593c-88c9-8f3dff50cc71

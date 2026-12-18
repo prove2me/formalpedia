@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_73.Thm_AdvFTQC_Gadgets_lemma_3_30
 -- name    : AdvFTQC.Gadgets.lemma_3_30
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T06:40:40.581618+00:00
 -- url     : https://prove2.me/theorems/84733fea-149e-5eb0-a378-94ad001738ea

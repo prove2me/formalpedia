@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_0e.Thm_GlobalTheory_Mum_connectedSpace_pullback_closedFibre_field
 -- name    : GlobalTheory.Mum.connectedSpace_pullback_closedFibre_field
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:44:47.568781+00:00
 -- url     : https://prove2.me/theorems/140eea1d-8903-585c-b447-03631123ff3f

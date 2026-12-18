@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_3f.Thm_GlobalTheory_HSApp_hodge_bundle_sandwich_bound
 -- name    : GlobalTheory.HSApp.hodge_bundle_sandwich_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:36:19.756815+00:00
 -- url     : https://prove2.me/theorems/643f65f7-15fa-598e-8ce4-f81a8062020c

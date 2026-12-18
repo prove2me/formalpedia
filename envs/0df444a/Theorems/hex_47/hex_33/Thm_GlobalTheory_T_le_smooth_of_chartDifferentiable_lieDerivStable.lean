@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_33.Thm_GlobalTheory_T_le_smooth_of_chartDifferentiable_lieDerivStable
 -- name    : GlobalTheory.T.le_smooth_of_chartDifferentiable_lieDerivStable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:26:31.999202+00:00
 -- url     : https://prove2.me/theorems/4733a1b6-ecac-5268-962e-7bc7592f3a98

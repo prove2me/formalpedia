@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_f5.Thm_PositivityTheory_Rg_BcB_F_LocOk_isTestFunction_of
 -- name    : PositivityTheory.Rg.BcB.F.LocOk.isTestFunction_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:27.359208+00:00
 -- url     : https://prove2.me/theorems/6ef5bf57-1a14-5374-8016-37f6909fc176

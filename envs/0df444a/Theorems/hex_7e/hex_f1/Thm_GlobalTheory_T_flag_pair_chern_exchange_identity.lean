@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_f1.Thm_GlobalTheory_T_flag_pair_chern_exchange_identity
 -- name    : GlobalTheory.T.flag_pair_chern_exchange_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:23:33.026379+00:00
 -- url     : https://prove2.me/theorems/7ef10472-6b49-5a20-9eae-58505d853051

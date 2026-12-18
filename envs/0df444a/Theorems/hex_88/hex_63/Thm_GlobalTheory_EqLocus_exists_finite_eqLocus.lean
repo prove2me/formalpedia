@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_63.Thm_GlobalTheory_EqLocus_exists_finite_eqLocus
 -- name    : GlobalTheory.EqLocus.exists_finite_eqLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:31:47.399481+00:00
 -- url     : https://prove2.me/theorems/88636aa1-a742-55e5-aa90-ea967abb1232

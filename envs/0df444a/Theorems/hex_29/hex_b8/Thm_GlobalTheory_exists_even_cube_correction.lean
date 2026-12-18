@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_b8.Thm_GlobalTheory_exists_even_cube_correction
 -- name    : GlobalTheory.exists_even_cube_correction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:45:35.29642+00:00
 -- url     : https://prove2.me/theorems/29b86c77-d599-5b75-b04a-10b1f1ace625

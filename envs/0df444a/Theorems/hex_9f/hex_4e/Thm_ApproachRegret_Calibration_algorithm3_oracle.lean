@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_4e.Thm_ApproachRegret_Calibration_algorithm3_oracle
 -- name    : ApproachRegret.Calibration.algorithm3_oracle
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T15:45:41.808924+00:00
 -- url     : https://prove2.me/theorems/9f4ebe0c-59c2-409b-b403-89ab81d5d31a

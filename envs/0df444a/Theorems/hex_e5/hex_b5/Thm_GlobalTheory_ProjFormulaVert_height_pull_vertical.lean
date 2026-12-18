@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_b5.Thm_GlobalTheory_ProjFormulaVert_height_pull_vertical
 -- name    : GlobalTheory.ProjFormulaVert.height_pull_vertical
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:59.454701+00:00
 -- url     : https://prove2.me/theorems/e5b5306f-b946-546a-b28f-48685a305173

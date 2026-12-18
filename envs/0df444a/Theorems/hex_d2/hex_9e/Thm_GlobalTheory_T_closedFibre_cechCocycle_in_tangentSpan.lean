@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_9e.Thm_GlobalTheory_T_closedFibre_cechCocycle_in_tangentSpan
 -- name    : GlobalTheory.T.closedFibre_cechCocycle_in_tangentSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:00:07.560724+00:00
 -- url     : https://prove2.me/theorems/d29e6240-2622-50a9-ad58-43fbe193d9b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_ed.Thm_GlobalTheory_KerFin_bottom_kernel
 -- name    : GlobalTheory.KerFin.bottom_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:43:10.188562+00:00
 -- url     : https://prove2.me/theorems/feeddffc-8ca1-5283-a9ef-b3c37b1937e7

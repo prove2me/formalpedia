@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_bd.Thm_NoLowDegTest_lemma_3_9
 -- name    : NoLowDegTest.lemma_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:49:34.823484+00:00
 -- url     : https://prove2.me/theorems/43bd6a29-d217-531c-a6f3-d931ecdfadff

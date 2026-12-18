@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_f1.Thm_SmoothedPlanted_FFK_lemma_51
 -- name    : SmoothedPlanted.FFK.lemma_51
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-09T22:35:04.517505+00:00
 -- url     : https://prove2.me/theorems/4df13c46-bce5-49ef-9923-3cf74d30e231

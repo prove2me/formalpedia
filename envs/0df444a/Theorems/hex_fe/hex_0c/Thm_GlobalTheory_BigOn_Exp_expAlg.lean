@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_0c.Thm_GlobalTheory_BigOn_Exp_expAlg
 -- name    : GlobalTheory.BigOn.Exp.expAlg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:02:57.368237+00:00
 -- url     : https://prove2.me/theorems/fe0c6512-c22c-577d-8046-812bc23d6fc5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_a3.Thm_GlobalTheory_T_maximal_proper_thetaSub_unique
 -- name    : GlobalTheory.T.maximal_proper_thetaSub_unique
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:55:47.134417+00:00
 -- url     : https://prove2.me/theorems/d5a34c49-c56c-5864-9f6b-afd9c66ad800

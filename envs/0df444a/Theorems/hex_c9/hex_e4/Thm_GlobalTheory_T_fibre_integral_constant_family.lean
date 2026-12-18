@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e4.Thm_GlobalTheory_T_fibre_integral_constant_family
 -- name    : GlobalTheory.T.fibre_integral_constant_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:05:24.948313+00:00
 -- url     : https://prove2.me/theorems/c9e45b61-aa13-5951-8d89-310d9cc9a780

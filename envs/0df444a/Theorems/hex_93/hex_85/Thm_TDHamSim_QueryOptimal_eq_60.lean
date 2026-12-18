@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_85.Thm_TDHamSim_QueryOptimal_eq_60
 -- name    : TDHamSim.QueryOptimal.eq_60
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:23:14.41236+00:00
 -- url     : https://prove2.me/theorems/93853e84-bd34-4d9b-87e1-426d3dad8d10

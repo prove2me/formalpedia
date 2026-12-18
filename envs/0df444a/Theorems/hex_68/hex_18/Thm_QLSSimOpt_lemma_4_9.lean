@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_18.Thm_QLSSimOpt_lemma_4_9
 -- name    : QLSSimOpt.lemma_4_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:04.846411+00:00
 -- url     : https://prove2.me/theorems/6818795a-b343-55d9-a70f-076026bc4ced

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_7f.Thm_UpperTheory_Gal_FiniteEtaleModels_latB_holds
 -- name    : UpperTheory.Gal.FiniteEtaleModels.latB_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:10.782974+00:00
 -- url     : https://prove2.me/theorems/db7f4dcc-f585-5df8-9f21-c5ce9ef911e8

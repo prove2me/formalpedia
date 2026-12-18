@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_26.Thm_GlobalTheory_SquareDict_dict
 -- name    : GlobalTheory.SquareDict.dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:55:20.280062+00:00
 -- url     : https://prove2.me/theorems/c726d60b-5a4c-5961-b309-effa380f58e7

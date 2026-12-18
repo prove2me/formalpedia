@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_6f.Thm_GlobalTheory_T_constant_term_polynomial_datum_second
 -- name    : GlobalTheory.T.constant_term_polynomial_datum_second
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:38.586481+00:00
 -- url     : https://prove2.me/theorems/8e6f91d8-1fbe-578d-9bb1-e4c1ccc3f935

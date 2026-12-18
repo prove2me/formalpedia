@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_c0.Thm_GlobalTheory_ThKDblCore_main
 -- name    : GlobalTheory.ThKDblCore.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:48:04.954312+00:00
 -- url     : https://prove2.me/theorems/b7c00f3a-3223-5710-8c8e-e0f3f8e62260

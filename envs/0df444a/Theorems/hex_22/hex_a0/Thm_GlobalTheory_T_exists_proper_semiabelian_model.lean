@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_a0.Thm_GlobalTheory_T_exists_proper_semiabelian_model
 -- name    : GlobalTheory.T.exists_proper_semiabelian_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:35:14.78661+00:00
 -- url     : https://prove2.me/theorems/22a01a59-4028-5e30-aa56-67bded7b5822

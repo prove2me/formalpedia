@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_d1.Thm_SuperaddPerm_remark_4_14
 -- name    : SuperaddPerm.remark_4_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:09.398059+00:00
 -- url     : https://prove2.me/theorems/a5d113fc-1261-518d-b516-5a76b50e9b3d

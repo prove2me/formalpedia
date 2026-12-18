@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_c3.Thm_GlobalTheory_ConeCTFin_theta_bound
 -- name    : GlobalTheory.ConeCTFin.theta_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:53:13.39954+00:00
 -- url     : https://prove2.me/theorems/82c3c168-6e80-5a33-a530-1291f6823cf0

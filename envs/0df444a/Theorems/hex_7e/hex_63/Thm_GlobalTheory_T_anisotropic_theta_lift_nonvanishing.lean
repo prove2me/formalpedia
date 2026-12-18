@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_63.Thm_GlobalTheory_T_anisotropic_theta_lift_nonvanishing
 -- name    : GlobalTheory.T.anisotropic_theta_lift_nonvanishing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:25:19.044892+00:00
 -- url     : https://prove2.me/theorems/7e631224-d284-592b-8dca-da7527626197

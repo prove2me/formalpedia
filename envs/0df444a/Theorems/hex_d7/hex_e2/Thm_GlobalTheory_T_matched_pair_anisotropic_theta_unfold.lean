@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e2.Thm_GlobalTheory_T_matched_pair_anisotropic_theta_unfold
 -- name    : GlobalTheory.T.matched_pair_anisotropic_theta_unfold
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:38:36.378236+00:00
 -- url     : https://prove2.me/theorems/d7e20450-b8eb-5ddb-bea5-990c4d407965

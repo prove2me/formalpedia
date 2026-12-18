@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_d4.Thm_WilliamsonShmoys_disconnected_drawing_has_clear_connector__p2m_b040671a_9a8e_4ac4_8063_016043362478_a4
 -- name    : WilliamsonShmoys.disconnected_drawing_has_clear_connector__p2m_b040671a_9a8e_4ac4_8063_016043362478_a4
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-30T10:12:33.614282+00:00
 -- url     : https://prove2.me/theorems/c3d43a36-7dd4-4756-9298-41334f71d846

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_7d.Thm_GlobalTheory_HodgeLin_hodgeLine_ratLin
 -- name    : GlobalTheory.HodgeLin.hodgeLine_ratLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:24:37.126823+00:00
 -- url     : https://prove2.me/theorems/fa7d2c60-6bda-5897-a85e-adf04b66093d

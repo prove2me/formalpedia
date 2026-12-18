@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_b8.Thm_GlobalTheory_T_arith_variety_reciprocity_at_complex_embedding
 -- name    : GlobalTheory.T.arith_variety_reciprocity_at_complex_embedding
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:07.300633+00:00
 -- url     : https://prove2.me/theorems/e7b8ceeb-8034-545a-8a31-3030597c6a6b

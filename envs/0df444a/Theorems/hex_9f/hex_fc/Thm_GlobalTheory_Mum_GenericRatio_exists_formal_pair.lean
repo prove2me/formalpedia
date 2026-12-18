@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_fc.Thm_GlobalTheory_Mum_GenericRatio_exists_formal_pair
 -- name    : GlobalTheory.Mum.GenericRatio.exists_formal_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:57:33.736427+00:00
 -- url     : https://prove2.me/theorems/9ffcdac7-b4df-562d-959f-2df75652e0c9

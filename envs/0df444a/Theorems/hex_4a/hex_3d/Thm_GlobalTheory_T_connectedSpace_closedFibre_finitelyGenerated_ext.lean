@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_3d.Thm_GlobalTheory_T_connectedSpace_closedFibre_finitelyGenerated_ext
 -- name    : GlobalTheory.T.connectedSpace_closedFibre_finitelyGenerated_ext
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:41:03.687485+00:00
 -- url     : https://prove2.me/theorems/4a3dc5d0-7023-5260-8019-bea3b65beadb

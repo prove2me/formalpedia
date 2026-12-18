@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_51.Thm_GlobalTheory_SplitUpStd_int_up_mem_stdHom
 -- name    : GlobalTheory.SplitUpStd.int_up_mem_stdHom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:01:06.79048+00:00
 -- url     : https://prove2.me/theorems/74517e39-7f7f-50a6-a887-4be80911d61d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_23.Thm_GlobalTheory_T_additive_torsion_families_equal_locus_open
 -- name    : GlobalTheory.T.additive_torsion_families_equal_locus_open
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:17:20.61359+00:00
 -- url     : https://prove2.me/theorems/d1232fcb-416f-5d33-b146-c5a13a895e05

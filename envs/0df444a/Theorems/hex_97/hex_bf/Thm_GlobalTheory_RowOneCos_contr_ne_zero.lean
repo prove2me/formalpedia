@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_bf.Thm_GlobalTheory_RowOneCos_contr_ne_zero
 -- name    : GlobalTheory.RowOneCos.contr_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:51.020556+00:00
 -- url     : https://prove2.me/theorems/97bf0596-2ae9-51f4-a259-8b90452c468f

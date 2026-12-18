@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_89.Thm_GlobalTheory_CompanionTheory_Ar_Top_Link_goodOrigin_linked
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.Link.goodOrigin_linked
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:40:02.897925+00:00
 -- url     : https://prove2.me/theorems/0789a94e-6f7a-539a-a85b-0a790e762bca

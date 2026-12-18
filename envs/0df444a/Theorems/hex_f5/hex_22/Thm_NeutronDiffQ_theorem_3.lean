@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_22.Thm_NeutronDiffQ_theorem_3
 -- name    : NeutronDiffQ.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:16:05.40197+00:00
 -- url     : https://prove2.me/theorems/f5224d44-7df0-5335-aa72-4bf352fc0469

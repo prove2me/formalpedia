@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_02.hex_75.Thm_GlobalTheory_MumCmp_point_and_compare
 -- name    : GlobalTheory.MumCmp.point_and_compare
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:59:59.66649+00:00
 -- url     : https://prove2.me/theorems/02753e35-a774-5b6a-a7a6-d0979e98f9ea

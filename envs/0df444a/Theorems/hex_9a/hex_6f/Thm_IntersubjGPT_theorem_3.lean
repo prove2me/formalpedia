@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_6f.Thm_IntersubjGPT_theorem_3
 -- name    : IntersubjGPT.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:12.873794+00:00
 -- url     : https://prove2.me/theorems/9a6f62f2-eb7f-5c31-96f7-40b64820db97

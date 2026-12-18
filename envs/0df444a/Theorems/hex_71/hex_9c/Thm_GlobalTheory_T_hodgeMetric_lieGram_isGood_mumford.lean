@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_9c.Thm_GlobalTheory_T_hodgeMetric_lieGram_isGood_mumford
 -- name    : GlobalTheory.T.hodgeMetric_lieGram_isGood_mumford
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:59.057357+00:00
 -- url     : https://prove2.me/theorems/719c935f-93e5-59cf-b4c8-c00bad2f6cee

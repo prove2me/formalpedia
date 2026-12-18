@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_39.Thm_GlobalTheory_BigRow_exists_nsmul_latBig_mem_latRow
 -- name    : GlobalTheory.BigRow.exists_nsmul_latBig_mem_latRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:42:20.921537+00:00
 -- url     : https://prove2.me/theorems/0d3944c1-bd8e-5d3a-a1b3-d7040ea3210e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_06.Thm_QMACollapse_lemma_3_2
 -- name    : QMACollapse.lemma_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:52:17.617182+00:00
 -- url     : https://prove2.me/theorems/5a0625b8-333c-5f3d-b853-7652d203c45b

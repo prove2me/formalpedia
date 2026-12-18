@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_da.Thm_GlobalTheory_RelevantSpaceNonzero_nonZero_reG
 -- name    : GlobalTheory.RelevantSpaceNonzero.nonZero_reG
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:04:36.598328+00:00
 -- url     : https://prove2.me/theorems/d5dac455-b19c-5dac-b88c-224695164190

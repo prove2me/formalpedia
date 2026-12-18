@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a9.Thm_GlobalTheory_T_pair_cover_hodge_height
 -- name    : GlobalTheory.T.pair_cover_hodge_height
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:40:03.533507+00:00
 -- url     : https://prove2.me/theorems/0fa9eeff-7500-5e78-9ae2-1700233968a8

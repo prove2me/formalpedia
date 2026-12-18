@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_39.Thm_GlobalTheory_Mum_exists_labels_finExt_galEqN
 -- name    : GlobalTheory.Mum.exists_labels_finExt_galEqN
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:58:01.324711+00:00
 -- url     : https://prove2.me/theorems/7b39aea7-ff20-5c2a-b655-9f0341989688

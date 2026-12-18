@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_7f.Thm_GlobalTheory_MixFin_finite_and_intg
 -- name    : GlobalTheory.MixFin.finite_and_intg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:40:21.108536+00:00
 -- url     : https://prove2.me/theorems/847f6380-9e3f-524d-80c9-d148072ec25d

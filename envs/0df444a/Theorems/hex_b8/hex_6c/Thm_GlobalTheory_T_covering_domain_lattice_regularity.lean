@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_6c.Thm_GlobalTheory_T_covering_domain_lattice_regularity
 -- name    : GlobalTheory.T.covering_domain_lattice_regularity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:46.209974+00:00
 -- url     : https://prove2.me/theorems/b86c7af5-e79b-568a-b4e4-dd56b6a07b48

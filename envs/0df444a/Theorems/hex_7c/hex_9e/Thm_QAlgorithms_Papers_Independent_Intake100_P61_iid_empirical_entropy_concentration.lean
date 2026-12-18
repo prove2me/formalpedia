@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_9e.Thm_QAlgorithms_Papers_Independent_Intake100_P61_iid_empirical_entropy_concentration
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.iid_empirical_entropy_concentration
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:07:19.973834+00:00
 -- url     : https://prove2.me/theorems/7c9ee167-1c74-4780-9042-589653d05099

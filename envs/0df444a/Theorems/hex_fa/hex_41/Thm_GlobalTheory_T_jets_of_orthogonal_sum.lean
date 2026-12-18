@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_41.Thm_GlobalTheory_T_jets_of_orthogonal_sum
 -- name    : GlobalTheory.T.jets_of_orthogonal_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:30:34.267393+00:00
 -- url     : https://prove2.me/theorems/fa41b59e-4ec1-5128-bb5f-e96fa0cca8af

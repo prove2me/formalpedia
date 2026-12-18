@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_b5.Thm_LefebvreVariations_lonely_runner_tao_inductive_core
 -- name    : LefebvreVariations.lonely_runner_tao_inductive_core
--- status  : Open
+-- status  : Proved
 -- author  : @Secousses
 -- created : 2026-11-26T01:03:16.278818+00:00
 -- url     : https://prove2.me/theorems/54b535e0-3c1f-4bb6-930c-fb4614e21807

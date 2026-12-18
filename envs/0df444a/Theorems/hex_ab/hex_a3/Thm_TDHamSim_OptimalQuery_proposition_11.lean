@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_a3.Thm_TDHamSim_OptimalQuery_proposition_11
 -- name    : TDHamSim.OptimalQuery.proposition_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:08:16.297411+00:00
 -- url     : https://prove2.me/theorems/aba3000b-57a5-5991-8cf1-4ed8e671e4ba

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_7f.Thm_GlobalTheory_LineFB_line_mem
 -- name    : GlobalTheory.LineFB.line_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:50:46.194404+00:00
 -- url     : https://prove2.me/theorems/227f3210-bcdf-5441-85db-94bca9010821

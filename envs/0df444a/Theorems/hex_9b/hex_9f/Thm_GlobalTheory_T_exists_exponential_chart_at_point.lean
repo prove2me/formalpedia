@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_9f.Thm_GlobalTheory_T_exists_exponential_chart_at_point
 -- name    : GlobalTheory.T.exists_exponential_chart_at_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:00:08.254616+00:00
 -- url     : https://prove2.me/theorems/9b9f1772-2cd0-5fce-865e-c34281d31cc4

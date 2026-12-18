@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8f.hex_8a.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_root_pair
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.root_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:27.4941+00:00
 -- url     : https://prove2.me/theorems/8f8a46b2-ac03-59bd-be7a-384928c86449

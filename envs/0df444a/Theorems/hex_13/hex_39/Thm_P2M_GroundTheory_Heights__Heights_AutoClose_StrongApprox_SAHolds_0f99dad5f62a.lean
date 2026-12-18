@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_39.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_StrongApprox_SAHolds_0f99dad5f62a
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_StrongApprox_SAHolds_0f99dad5f62a
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:28:54.594512+00:00
 -- url     : https://prove2.me/theorems/133968cf-b47c-5db1-8ada-228eba508c57

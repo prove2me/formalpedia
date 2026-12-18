@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_77.Thm_GlobalTheory_CompanionTheory_Ar_GenFlag_exists_genericFlag
 -- name    : GlobalTheory.CompanionTheory.Ar.GenFlag.exists_genericFlag
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:41:50.424509+00:00
 -- url     : https://prove2.me/theorems/587794b6-240d-5e33-9c44-0632ed788836

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_7c.Thm_InfoCausalityGW_proposition_A3
 -- name    : InfoCausalityGW.proposition_A3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:55.831551+00:00
 -- url     : https://prove2.me/theorems/6e7cb7d2-4460-594d-9822-b8c11f0728fc

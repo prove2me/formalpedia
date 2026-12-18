@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_ee.Thm_sendov_conjecture
 -- name    : sendov_conjecture
--- status  : Open
+-- status  : Proved
 -- author  : @tianyipeng
 -- created : 2026-05-31T19:40:38.10625+00:00
 -- url     : https://prove2.me/theorems/27ee96f0-b474-419f-89d9-fbac73b08df2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_11.Thm_GlobalTheory_FlatValZero_twisted_section_flat_valuation
 -- name    : GlobalTheory.FlatValZero.twisted_section_flat_valuation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:39:02.353844+00:00
 -- url     : https://prove2.me/theorems/7d11c770-3cec-5135-811d-c99c2652a459

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_4e.Thm_GlobalTheory_T_unramified_local_theta_eigen
 -- name    : GlobalTheory.T.unramified_local_theta_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:39:51.507796+00:00
 -- url     : https://prove2.me/theorems/fd4e393f-fc8c-5be6-b614-5d434153822e

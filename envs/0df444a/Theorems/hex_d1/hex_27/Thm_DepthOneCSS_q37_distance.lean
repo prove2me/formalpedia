@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_27.Thm_DepthOneCSS_q37_distance
 -- name    : DepthOneCSS.q37_distance
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:17:00.621031+00:00
 -- url     : https://prove2.me/theorems/d127455d-8ba5-5bb4-bb9d-7d2e5796d12b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_1a.Thm_PositivityTheory_Tls2_Pl_poincareLelong_of_leaves
 -- name    : PositivityTheory.Tls2.Pl.poincareLelong_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:12:26.416556+00:00
 -- url     : https://prove2.me/theorems/c91a509c-51d8-519c-af29-7abe5dc558ab

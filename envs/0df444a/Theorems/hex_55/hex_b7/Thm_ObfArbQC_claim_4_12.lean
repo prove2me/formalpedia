@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_b7.Thm_ObfArbQC_claim_4_12
 -- name    : ObfArbQC.claim_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:24:58.037962+00:00
 -- url     : https://prove2.me/theorems/55b7e30b-40c9-5d44-93ac-b17d6c9dc1cb

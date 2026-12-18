@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_71.Thm_Prove2MeProjectiveBlockingPencil_logarithmic_order
 -- name    : Prove2MeProjectiveBlockingPencil.logarithmic_order
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:28:31.266481+00:00
 -- url     : https://prove2.me/theorems/0d716831-3820-518e-ac6e-980c6d7285bf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_3f.Thm_GlobalTheory_HSAmp_lc_exp_bounds
 -- name    : GlobalTheory.HSAmp.lc_exp_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:04.555591+00:00
 -- url     : https://prove2.me/theorems/923f3859-e412-5ba5-a6ba-0464a33f6302

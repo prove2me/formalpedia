@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ea.Thm_InvariantMeasures_symplectic_preserves_liouville
 -- name    : InvariantMeasures.symplectic_preserves_liouville
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T18:44:32.630361+00:00
 -- url     : https://prove2.me/theorems/e6ea64f1-971d-514f-bb04-0a460c5a4138

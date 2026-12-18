@@ -53798,7 +53798,7 @@
 {"parent": "GlobalTheory.ComatrixEigen.cof_eigen", "child": "Development_AbelianVarietyTheory_Proofs_JetHarmonics_CapelliComatrixPicksSplitCasimirEigencomponent", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ComatrixEigen.cof_eigen", "child": "Development_AbelianVarietyTheory_Definitions_Jets_SumIoPr", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.ComatrixEigen.cof_eigen", "child": "Formalism_RealPlaceAnalysis_ThirdArithmeticHolds", "via": ["solution", "statement"]}
-{"parent": "OpenProblems.QEDM121.claim", "child": "QED_M121", "via": ["statement"]}
+{"parent": "OpenProblems.QEDM121.claim", "child": "QED_M121", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.lie_eq", "child": "ReciprocityTheory_ReductiveGroups_ArithmeticGeometry_BirationalGeometry_InterNamed", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.lie_eq", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_RemainderTermSummableStatement", "via": ["solution", "statement"]}
 {"parent": "GlobalTheory.CompanionTheory.Ar.Top.TestRest.lie_eq", "child": "Development_AutomorphicSpectrum_Proofs_DivisibilityProofs_FlagDegreePowerSumMulZeroStatement", "via": ["solution", "statement"]}

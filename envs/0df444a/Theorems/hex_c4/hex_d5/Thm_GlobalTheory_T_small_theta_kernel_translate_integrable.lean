@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_d5.Thm_GlobalTheory_T_small_theta_kernel_translate_integrable
 -- name    : GlobalTheory.T.small_theta_kernel_translate_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:56:16.668569+00:00
 -- url     : https://prove2.me/theorems/c4d53d83-b7a1-5915-b67e-9a6329786e6c

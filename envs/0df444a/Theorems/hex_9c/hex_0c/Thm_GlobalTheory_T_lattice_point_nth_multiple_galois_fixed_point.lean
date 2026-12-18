@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_0c.Thm_GlobalTheory_T_lattice_point_nth_multiple_galois_fixed_point
 -- name    : GlobalTheory.T.lattice_point_nth_multiple_galois_fixed_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:04:31.898489+00:00
 -- url     : https://prove2.me/theorems/9c0cf48e-e9c6-5ccf-8045-eade1ba28d78

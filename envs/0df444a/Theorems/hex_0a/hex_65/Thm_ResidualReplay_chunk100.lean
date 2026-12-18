@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_65.Thm_ResidualReplay_chunk100
 -- name    : ResidualReplay.chunk100
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T15:52:47.824986+00:00
 -- url     : https://prove2.me/theorems/0a65cd0c-f2a0-52d2-9ae5-79c7a5c581dc

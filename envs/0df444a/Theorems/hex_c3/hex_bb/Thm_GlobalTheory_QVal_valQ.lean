@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_bb.Thm_GlobalTheory_QVal_valQ
 -- name    : GlobalTheory.QVal.valQ
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:43:00.191947+00:00
 -- url     : https://prove2.me/theorems/c3bbf693-6150-59c7-a35c-d4525312fced

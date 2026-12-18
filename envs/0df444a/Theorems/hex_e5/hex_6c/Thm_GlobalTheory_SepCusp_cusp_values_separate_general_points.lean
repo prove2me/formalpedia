@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_6c.Thm_GlobalTheory_SepCusp_cusp_values_separate_general_points
 -- name    : GlobalTheory.SepCusp.cusp_values_separate_general_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:00:53.672909+00:00
 -- url     : https://prove2.me/theorems/e56cf59b-1038-5f08-bc86-8e2375fb2b1b

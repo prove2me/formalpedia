@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_05.Thm_SFHeisGap_theorem_1
 -- name    : SFHeisGap.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:25:35.469171+00:00
 -- url     : https://prove2.me/theorems/06054367-b021-5559-bcce-662c6db57fd7

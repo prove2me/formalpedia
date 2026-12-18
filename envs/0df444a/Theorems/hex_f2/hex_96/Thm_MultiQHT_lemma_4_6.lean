@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_96.Thm_MultiQHT_lemma_4_6
 -- name    : MultiQHT.lemma_4_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:05:13.790994+00:00
 -- url     : https://prove2.me/theorems/f296ebeb-7b8d-5983-b561-b6ca6b12f7e4

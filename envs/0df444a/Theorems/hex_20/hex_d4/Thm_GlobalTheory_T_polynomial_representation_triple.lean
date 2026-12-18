@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_d4.Thm_GlobalTheory_T_polynomial_representation_triple
 -- name    : GlobalTheory.T.polynomial_representation_triple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:20:31.50688+00:00
 -- url     : https://prove2.me/theorems/20d41b74-b45e-5a90-8250-824df369aece

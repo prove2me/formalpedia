@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_c3.Thm_GlobalTheory_T_exists_nhd_thetaMap_on_normal_charZero_affine
 -- name    : GlobalTheory.T.exists_nhd_thetaMap_on_normal_charZero_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:58:45.919881+00:00
 -- url     : https://prove2.me/theorems/15c35792-0f42-59c2-a3e2-51da8f242f6e

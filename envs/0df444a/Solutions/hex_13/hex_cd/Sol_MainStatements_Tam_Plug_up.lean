@@ -1,0 +1,46 @@
+-- Prove2me | solution 1 for MainStatements.Tam.Plug.up
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T20:04:31.542351+00:00
+-- url     : https://prove2.me/submissions/6cc4e887-21f3-441c-af85-cca371c2b088
+
+import Definitions.hex_fc.hex_43.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ProductMapEquality_PiCdEqMap
+import Definitions.hex_40.hex_85.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_LevelStabilisers_MemStabOfLev
+import Definitions.hex_e9.hex_e8.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_UpperFactors_FactorUpper
+import Definitions.hex_13.hex_58.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_InverseMultiplication_IsKMInvMul
+import Definitions.hex_9c.hex_92.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ExponentialThreeBound_LeExpThree
+import Definitions.hex_b0.hex_60.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_BoxExistence_ExistsBox
+import Definitions.hex_7d.hex_15.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_MeasureSumBounds_SumMuFLe
+import Definitions.hex_d2.hex_f9.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_FormalDegreeRankTwo_FinrankEqTwoFdeg
+import Definitions.hex_cb.hex_83.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_Tube0
+import Definitions.hex_a9.hex_3f.Def_Development_WeilBound_RepresentationTheoryGL_TubeMeasures_DisjointTubes_ConstantSupremum_Imports
+import Theorems.hex_65.hex_67.Thm_Formalism_FourierDecayAlt_P_CapelliAbstractCharacter_IsPol_up
+import Theorems.hex_68.hex_88.Thm_Formalism_G0_AllButLESmithP_up
+import Theorems.hex_2c.hex_4f.Thm_Formalism_IndefR_CxPass_LevelOperators_Hyp_up
+import Theorems.hex_c3.hex_73.Thm_Formalism_InvariantFactorPaths_GelfandTsetlinBases_Pieri_up
+import Theorems.hex_59.hex_86.Thm_Formalism_L2_Forms_FormsTied_up
+import Theorems.hex_c6.hex_7e.Thm_Formalism_L2_GlobalTheoryTheory_IntegralLatticeDensity_SO_up
+import Theorems.hex_e6.hex_14.Thm_Formalism_LT_LTL_stab
+import Theorems.hex_86.hex_b0.Thm_Formalism_MainNotions_Lnk_up
+import Theorems.hex_57.hex_5b.Thm_GlobalTheory_CommonField_HomOf_up
+import Theorems.hex_19.hex_2e.Thm_GlobalTheory_Ex_OneGen_ThG_up
+import Theorems.hex_1a.hex_16.Thm_GlobalTheory_TateIsoFieldExt_up
+import Theorems.hex_4d.hex_51.Thm_GlobalTheory_TwU_KapLawLt_stab
+import Theorems.hex_ca.hex_11.Thm_MainStatements_Tam_num
+import Theorems.hex_25.hex_51.Thm_MainStatements_Tam_stab
+import Theorems.hex_39.hex_f0.Thm_MainStatements_Tam_up
+import Theorems.hex_5a.hex_9e.Thm_MainStatements_Tam_vol
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open MainStatements MainStatements.Tam MainStatements.Tam.Plug
+namespace MainStatements.Tam.Plug
+theorem _root_.solution : UpSt := MainStatements.Tam.up MainStatements.Tam.vol MainStatements.Tam.stab MainStatements.Tam.num
+end MainStatements.Tam.Plug

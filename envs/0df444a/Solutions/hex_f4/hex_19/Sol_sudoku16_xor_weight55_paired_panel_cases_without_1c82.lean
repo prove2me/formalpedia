@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for sudoku16_xor_weight55_paired_panel_cases_without_1c82
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T22:52:19.476214+00:00
 -- url     : https://prove2.me/submissions/863498a7-82a4-48d0-807f-93ab6511bd6d
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_08.hex_86.Def_sudoku16_xor_weight55_exterior_catalogue
 import Theorems.hex_b4.hex_ea.Thm_sudoku16_xor_weight55_first_deduction_block

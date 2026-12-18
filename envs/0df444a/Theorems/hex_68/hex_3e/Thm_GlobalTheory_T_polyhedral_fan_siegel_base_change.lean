@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_3e.Thm_GlobalTheory_T_polyhedral_fan_siegel_base_change
 -- name    : GlobalTheory.T.polyhedral_fan_siegel_base_change
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:09:50.53085+00:00
 -- url     : https://prove2.me/theorems/683e4c5a-db18-51c8-8ad9-2f78b5098a85

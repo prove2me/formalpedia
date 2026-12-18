@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_14.Thm_GlobalTheory_IndLine_fixed_eq_smul_pVac
 -- name    : GlobalTheory.IndLine.fixed_eq_smul_pVac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:02:07.679461+00:00
 -- url     : https://prove2.me/theorems/5c14f91b-0752-50da-9854-e9f89efaeea9

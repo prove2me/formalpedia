@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_9f.Thm_GlobalTheory_RealMult_ChartFun_exists_isChartFun
 -- name    : GlobalTheory.RealMult.ChartFun.exists_isChartFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:04:47.567623+00:00
 -- url     : https://prove2.me/theorems/569fe74c-efcc-5c79-a80b-b9aac9ff94d2

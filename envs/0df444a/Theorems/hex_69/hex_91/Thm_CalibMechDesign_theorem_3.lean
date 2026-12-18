@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_91.Thm_CalibMechDesign_theorem_3
 -- name    : CalibMechDesign.theorem_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:54:37.457184+00:00
 -- url     : https://prove2.me/theorems/69913665-9f98-559c-96ba-df573be8dc0f

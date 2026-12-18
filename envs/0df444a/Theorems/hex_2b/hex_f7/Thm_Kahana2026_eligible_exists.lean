@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_f7.Thm_Kahana2026_eligible_exists
 -- name    : Kahana2026.eligible_exists
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T21:29:39.076877+00:00
 -- url     : https://prove2.me/theorems/2bf7c56e-9747-5098-b3da-bcd560d2cd8c

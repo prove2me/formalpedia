@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_a2.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_mackey_powers_at_S0
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.mackey_powers_at_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:38:45.049988+00:00
 -- url     : https://prove2.me/theorems/7ba245f3-9d39-5e90-95e2-58f3a933c3ea

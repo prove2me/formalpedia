@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_f4.Thm_GlobalTheory_TorusSat_torusSaturated
 -- name    : GlobalTheory.TorusSat.torusSaturated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:55:51.491438+00:00
 -- url     : https://prove2.me/theorems/c7f4176d-e05e-53d4-8dc5-052a31fe33f8

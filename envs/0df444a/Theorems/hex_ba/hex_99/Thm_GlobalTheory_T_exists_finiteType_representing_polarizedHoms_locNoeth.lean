@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_99.Thm_GlobalTheory_T_exists_finiteType_representing_polarizedHoms_locNoeth
 -- name    : GlobalTheory.T.exists_finiteType_representing_polarizedHoms_locNoeth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:16.541725+00:00
 -- url     : https://prove2.me/theorems/ba9936a1-3bd6-56bf-8ac7-d8e39e4ec4ec

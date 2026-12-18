@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_e5.Thm_GlobalTheory_T_good_origin_model_component_bound
 -- name    : GlobalTheory.T.good_origin_model_component_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:59.508784+00:00
 -- url     : https://prove2.me/theorems/b9e5ee43-90ca-5e1d-880e-f7cdea4621ac

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_ce.Thm_GlobalTheory_T_line_bundle_thickening_square_theorem
 -- name    : GlobalTheory.T.line_bundle_thickening_square_theorem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:21:17.369091+00:00
 -- url     : https://prove2.me/theorems/f8ce1db7-8973-502e-ad90-033d76b70678

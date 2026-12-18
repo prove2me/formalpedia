@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_05.Thm_NLTMGauged_proposition_17
 -- name    : NLTMGauged.proposition_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:14.439641+00:00
 -- url     : https://prove2.me/theorems/5905ab37-abd8-5fd8-891c-cfb334f9880c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_a8.Thm_P2M_FubiniStudyChowHeightFormula__fubiniStudyChowHeight_of_559fbd736715
 -- name    : P2M_FubiniStudyChowHeightFormula__fubiniStudyChowHeight_of_559fbd736715
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:52:12.978237+00:00
 -- url     : https://prove2.me/theorems/14a8ae1c-8308-557f-b407-2ed0573cadd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_23.Thm_GlobalTheory_T_root_lines_weight_bound_of_free
 -- name    : GlobalTheory.T.root_lines_weight_bound_of_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:50.946077+00:00
 -- url     : https://prove2.me/theorems/d82306c2-9769-55d6-91cf-3ff69e0f6835

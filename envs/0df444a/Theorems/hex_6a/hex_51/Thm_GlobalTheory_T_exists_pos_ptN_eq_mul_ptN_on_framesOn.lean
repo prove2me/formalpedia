@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_51.Thm_GlobalTheory_T_exists_pos_ptN_eq_mul_ptN_on_framesOn
 -- name    : GlobalTheory.T.exists_pos_ptN_eq_mul_ptN_on_framesOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:36.660798+00:00
 -- url     : https://prove2.me/theorems/6a51efcf-21de-5304-b03e-8584a601a77d

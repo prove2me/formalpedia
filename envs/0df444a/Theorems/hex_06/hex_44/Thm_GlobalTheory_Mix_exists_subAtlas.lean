@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_44.Thm_GlobalTheory_Mix_exists_subAtlas
 -- name    : GlobalTheory.Mix.exists_subAtlas
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:18:58.770709+00:00
 -- url     : https://prove2.me/theorems/0644b2ae-4d2c-5cac-a17d-9f2fbb69dbdb

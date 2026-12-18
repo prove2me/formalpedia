@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_44.Thm_GlobalTheory_FamTrace_PairsFwd_smul_pair_eq
 -- name    : GlobalTheory.FamTrace.PairsFwd.smul_pair_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:18:43.348778+00:00
 -- url     : https://prove2.me/theorems/7844a2d7-139f-5193-ae60-56dd9dbc987e

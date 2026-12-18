@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_f6.Thm_GlobalTheory_T_pointClosureIntegral_update_tensor_additive
 -- name    : GlobalTheory.T.pointClosureIntegral_update_tensor_additive
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:02:23.375127+00:00
 -- url     : https://prove2.me/theorems/57f6d8aa-0976-555c-b53b-fa0b344d9478

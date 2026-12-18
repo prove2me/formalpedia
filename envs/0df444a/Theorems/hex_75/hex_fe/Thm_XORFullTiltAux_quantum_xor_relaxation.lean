@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_fe.Thm_XORFullTiltAux_quantum_xor_relaxation
 -- name    : XORFullTiltAux.quantum_xor_relaxation
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-16T17:25:52.551597+00:00
 -- url     : https://prove2.me/theorems/75feada7-512d-5050-821a-72f3f6de9af3

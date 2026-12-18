@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_9d.Thm_GlobalTheory_Vert_Model_trdeg_fnFld_eq_relDim_ofResidue
 -- name    : GlobalTheory.Vert.Model.trdeg_fnFld_eq_relDim_ofResidue
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:45.095871+00:00
 -- url     : https://prove2.me/theorems/cb9d814f-18b6-5386-a0a2-6a3aeab8df99

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_8c.Thm_ParSparseBlossom_lemma_S30
 -- name    : ParSparseBlossom.lemma_S30
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:24:41.559661+00:00
 -- url     : https://prove2.me/theorems/638cbeb1-3a08-511f-8ab9-af6b20e07a84

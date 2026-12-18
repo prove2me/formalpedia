@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bb.hex_0a.Thm_GaussConstCopies_theorem_3_4
 -- name    : GaussConstCopies.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:59:46.299794+00:00
 -- url     : https://prove2.me/theorems/bb0ab2e4-7749-5837-94f1-0d2c35c71854

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_28.Thm_DeFinettiAnyDist_theorem_4
 -- name    : DeFinettiAnyDist.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:57.667432+00:00
 -- url     : https://prove2.me/theorems/7a282884-85d9-5daa-840e-05814d80b9d9

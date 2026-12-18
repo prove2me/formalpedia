@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_ce.Thm_GlobalTheory_T_exists_matched_flip_theta_integral
 -- name    : GlobalTheory.T.exists_matched_flip_theta_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:30:28.174475+00:00
 -- url     : https://prove2.me/theorems/3ace6008-e5e9-5340-af78-e21c8973f832

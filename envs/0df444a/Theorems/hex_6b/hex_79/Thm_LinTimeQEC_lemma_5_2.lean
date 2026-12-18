@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_79.Thm_LinTimeQEC_lemma_5_2
 -- name    : LinTimeQEC.lemma_5_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:44.711927+00:00
 -- url     : https://prove2.me/theorems/6b7960b7-6679-5970-b1f5-eb2d5adf6dbd

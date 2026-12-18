@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_39.Thm_GlobalTheory_T_archimedean_section_integral_frame
 -- name    : GlobalTheory.T.archimedean_section_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:50:20.887787+00:00
 -- url     : https://prove2.me/theorems/3d39223b-4f53-5f2f-b748-2a29c5d924a8

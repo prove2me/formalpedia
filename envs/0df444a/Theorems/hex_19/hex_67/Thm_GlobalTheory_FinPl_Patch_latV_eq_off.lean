@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_67.Thm_GlobalTheory_FinPl_Patch_latV_eq_off
 -- name    : GlobalTheory.FinPl.Patch.latV_eq_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:36:11.052114+00:00
 -- url     : https://prove2.me/theorems/1967df4e-216f-548a-9085-803207b33ae8

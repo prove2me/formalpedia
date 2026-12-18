@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_24.hex_c3.Thm_FranklWang2026_prop_2_3_eq
 -- name    : FranklWang2026.prop_2_3_eq
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T07:53:37.902064+00:00
 -- url     : https://prove2.me/theorems/24c38074-248d-5ace-934f-a33529c6c419

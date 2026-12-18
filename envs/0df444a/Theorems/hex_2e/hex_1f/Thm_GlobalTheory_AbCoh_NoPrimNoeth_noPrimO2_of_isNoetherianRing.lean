@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_1f.Thm_GlobalTheory_AbCoh_NoPrimNoeth_noPrimO2_of_isNoetherianRing
 -- name    : GlobalTheory.AbCoh.NoPrimNoeth.noPrimO2_of_isNoetherianRing
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:52:36.763207+00:00
 -- url     : https://prove2.me/theorems/2e1f6426-d612-59bf-94d7-29aa3aea5f5b

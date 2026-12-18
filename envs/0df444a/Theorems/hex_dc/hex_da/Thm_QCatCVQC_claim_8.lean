@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_da.Thm_QCatCVQC_claim_8
 -- name    : QCatCVQC.claim_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:34:57.076847+00:00
 -- url     : https://prove2.me/theorems/dcdaf7fa-4ba3-5866-801e-c9a2cacd299d

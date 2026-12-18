@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_7e.Thm_GlobalTheory_T_exists_linearEquiv_labelledLattices_unitaryTraits
 -- name    : GlobalTheory.T.exists_linearEquiv_labelledLattices_unitaryTraits
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:10:37.957089+00:00
 -- url     : https://prove2.me/theorems/1e7e984d-9aee-5477-bc52-ce555044ad70

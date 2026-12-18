@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_0a.Thm_GlobalTheory_T_log_finrank_cusp_forms_le
 -- name    : GlobalTheory.T.log_finrank_cusp_forms_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:28:45.970578+00:00
 -- url     : https://prove2.me/theorems/070ad2c0-e3c6-53c8-ad8d-970020227dcb

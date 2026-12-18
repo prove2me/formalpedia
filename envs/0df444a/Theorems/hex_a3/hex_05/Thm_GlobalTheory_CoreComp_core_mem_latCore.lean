@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_05.Thm_GlobalTheory_CoreComp_core_mem_latCore
 -- name    : GlobalTheory.CoreComp.core_mem_latCore
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:05.957033+00:00
 -- url     : https://prove2.me/theorems/a305419a-ee75-59ce-b834-0168587ea11a

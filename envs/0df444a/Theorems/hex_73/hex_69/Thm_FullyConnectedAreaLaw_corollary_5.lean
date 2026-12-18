@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_69.Thm_FullyConnectedAreaLaw_corollary_5
 -- name    : FullyConnectedAreaLaw.corollary_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:28:20.603129+00:00
 -- url     : https://prove2.me/theorems/7369cf1e-7254-53a8-bf3d-aa2bb6e3038f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_1c.Thm_GlobalTheory_T_tendsto_bergmanMeasure_chernForm_pow
 -- name    : GlobalTheory.T.tendsto_bergmanMeasure_chernForm_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:29:21.98701+00:00
 -- url     : https://prove2.me/theorems/541cdeee-4191-5de6-8063-56cfdb01107c

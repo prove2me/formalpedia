@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_14.Thm_GlobalTheory_ThetaAgreeConv_thetaIntegralsAgree_of_integrable
 -- name    : GlobalTheory.ThetaAgreeConv.thetaIntegralsAgree_of_integrable
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:52:08.452392+00:00
 -- url     : https://prove2.me/theorems/d1145dcb-27db-5a91-8f13-0648fd67d837

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e5.Thm_NestedCollisionTS_theorem_6_4
 -- name    : NestedCollisionTS.theorem_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:10:39.334021+00:00
 -- url     : https://prove2.me/theorems/f9e56bce-7332-56cb-8d8a-3dfec6b53c44

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_24.Thm_GlobalTheory_LKGeo_actAf_tmul
 -- name    : GlobalTheory.LKGeo.actAf_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:36.840813+00:00
 -- url     : https://prove2.me/theorems/a62434e3-2362-5ce8-b808-40875121726a

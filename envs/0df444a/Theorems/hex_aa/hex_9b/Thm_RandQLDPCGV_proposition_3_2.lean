@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_9b.Thm_RandQLDPCGV_proposition_3_2
 -- name    : RandQLDPCGV.proposition_3_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:38:07.624971+00:00
 -- url     : https://prove2.me/theorems/aa9b2498-e65a-58a3-876e-4c885d976ac2

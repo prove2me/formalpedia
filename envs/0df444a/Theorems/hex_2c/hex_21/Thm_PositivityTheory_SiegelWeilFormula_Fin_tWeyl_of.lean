@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_21.Thm_PositivityTheory_SiegelWeilFormula_Fin_tWeyl_of
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.tWeyl_of
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:22:05.454203+00:00
 -- url     : https://prove2.me/theorems/2c21b6e8-934c-5327-baed-31431427ca1f

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_26.hex_86.Thm_GlobalTheory_GramJensen_berg_sum
 -- name    : GlobalTheory.GramJensen.berg_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:00:57.908068+00:00
 -- url     : https://prove2.me/theorems/2686cbf9-a8c5-554d-9d75-82359bf0351e

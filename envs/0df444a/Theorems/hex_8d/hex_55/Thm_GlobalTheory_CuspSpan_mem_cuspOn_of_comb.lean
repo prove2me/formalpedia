@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_55.Thm_GlobalTheory_CuspSpan_mem_cuspOn_of_comb
 -- name    : GlobalTheory.CuspSpan.mem_cuspOn_of_comb
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:55:21.195388+00:00
 -- url     : https://prove2.me/theorems/8d558bbb-6752-56f6-ac81-506a727d2239

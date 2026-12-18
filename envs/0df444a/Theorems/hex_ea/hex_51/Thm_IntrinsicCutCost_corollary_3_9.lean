@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_51.Thm_IntrinsicCutCost_corollary_3_9
 -- name    : IntrinsicCutCost.corollary_3_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:18:17.677963+00:00
 -- url     : https://prove2.me/theorems/ea5184ee-ba08-5a47-8647-de2161f2a563

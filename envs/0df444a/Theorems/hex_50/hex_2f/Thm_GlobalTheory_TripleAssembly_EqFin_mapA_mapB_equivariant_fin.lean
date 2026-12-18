@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_2f.Thm_GlobalTheory_TripleAssembly_EqFin_mapA_mapB_equivariant_fin
 -- name    : GlobalTheory.TripleAssembly.EqFin.mapA_mapB_equivariant_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:05:14.613604+00:00
 -- url     : https://prove2.me/theorems/502f7bfa-6496-5cda-be6b-98dcf2f6ba59

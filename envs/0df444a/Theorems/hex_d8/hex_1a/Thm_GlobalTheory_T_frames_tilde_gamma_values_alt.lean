@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_1a.Thm_GlobalTheory_T_frames_tilde_gamma_values_alt
 -- name    : GlobalTheory.T.frames_tilde_gamma_values_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:55:58.100247+00:00
 -- url     : https://prove2.me/theorems/d81a3d0e-94c0-5dd9-b2d2-08ddb0740437

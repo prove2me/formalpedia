@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for sudoku16_xor_weight55_projection_outside_eight_cell_branch
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-15T00:30:17.744072+00:00
 -- url     : https://prove2.me/submissions/cc9eefef-eabd-4dfa-8979-6390651f2786
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Definitions.hex_06.hex_5b.Def_sudoku16_xor_weight55_minimum_residual_pair_presentation
 import Theorems.hex_e3.hex_ba.Thm_sudoku16_xor_weight55_residual_pair_presentation_number

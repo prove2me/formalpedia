@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_60.Thm_FermiLindbladLearn_lemma_5_7
 -- name    : FermiLindbladLearn.lemma_5_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:38:15.358426+00:00
 -- url     : https://prove2.me/theorems/15601229-ea92-52e2-9598-a7e8fd7612f1

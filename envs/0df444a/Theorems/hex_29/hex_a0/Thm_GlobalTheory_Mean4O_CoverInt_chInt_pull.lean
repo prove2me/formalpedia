@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_a0.Thm_GlobalTheory_Mean4O_CoverInt_chInt_pull
 -- name    : GlobalTheory.Mean4O.CoverInt.chInt_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:30:32.211583+00:00
 -- url     : https://prove2.me/theorems/29a0b240-815f-56d5-a561-34fdd32c2570

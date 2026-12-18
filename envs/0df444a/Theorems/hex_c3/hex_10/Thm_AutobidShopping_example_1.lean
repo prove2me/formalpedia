@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_10.Thm_AutobidShopping_example_1
 -- name    : AutobidShopping.example_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:17:48.698485+00:00
 -- url     : https://prove2.me/theorems/c3103fb5-99fa-5fe3-8553-af367ecbea8e

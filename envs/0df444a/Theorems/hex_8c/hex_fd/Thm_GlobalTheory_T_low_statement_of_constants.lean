@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_fd.Thm_GlobalTheory_T_low_statement_of_constants
 -- name    : GlobalTheory.T.low_statement_of_constants
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:35.640579+00:00
 -- url     : https://prove2.me/theorems/8cfda13a-e916-5c41-8bbc-cf394027dd57

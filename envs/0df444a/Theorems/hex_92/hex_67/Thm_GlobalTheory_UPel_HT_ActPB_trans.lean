@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_67.Thm_GlobalTheory_UPel_HT_ActPB_trans
 -- name    : GlobalTheory.UPel.HT.ActPB.trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:01.285603+00:00
 -- url     : https://prove2.me/theorems/9267b811-bd31-5469-be8a-660df4c39d56

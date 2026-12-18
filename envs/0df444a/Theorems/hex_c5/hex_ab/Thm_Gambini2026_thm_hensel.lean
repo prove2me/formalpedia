@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ab.Thm_Gambini2026_thm_hensel
 -- name    : Gambini2026.thm_hensel
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:26:23.621862+00:00
 -- url     : https://prove2.me/theorems/c5ab1d8d-35f0-5441-a880-e827834609d3

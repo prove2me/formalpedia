@@ -77270,41 +77270,41 @@
 {"parent": "OnlineShadow.LogRate.Supplement.theorem_A_3", "child": "OnlineShadow_LogRate_Supplement_expectedRegret", "via": ["statement"]}
 {"parent": "OnlineShadow.LogRate.Supplement.theorem_A_3", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
 {"parent": "OnlineShadow.LogRate.Supplement.theorem_A_3", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_energy", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_liftObs", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_logistic", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_measChannel", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
+{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_energy", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_liftObs", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_logistic", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "OnlineShadow_LogRate_measChannel", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.corollary_4_6", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
 {"parent": "OnlineShadow.LogRate.eq_8", "child": "OnlineShadow_LogRate_measChannel", "via": ["solution", "statement"]}
 {"parent": "OnlineShadow.LogRate.eq_8", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "OnlineShadow_LogRate_energy", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "OnlineShadow_LogRate_spectralInd", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_3_5", "child": "OnlineShadow_LogRate_Xbar", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_3_5", "child": "OnlineShadow_LogRate_numberOp", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_3_5", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_4", "child": "OnlineShadow_LogRate_alg1Bad", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_4", "child": "OnlineShadow_LogRate_alg1Run", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_4", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_IsHighTest", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_IsLowTest", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_energy", "via": ["statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "OnlineShadow_LogRate_energy", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "OnlineShadow_LogRate_spectralInd", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_3_4", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_3_5", "child": "OnlineShadow_LogRate_Xbar", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_3_5", "child": "OnlineShadow_LogRate_numberOp", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_3_5", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_4", "child": "OnlineShadow_LogRate_alg1Bad", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_4", "child": "OnlineShadow_LogRate_alg1Run", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_4", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_IsHighTest", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_IsLowTest", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_energy", "via": ["solution", "statement"]}
 {"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_liftObs", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_logistic", "via": ["statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_logistic", "via": ["solution", "statement"]}
 {"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "OnlineShadow_LogRate_marginal", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_7", "child": "OnlineShadow_LogRate_alg1Bad", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_7", "child": "OnlineShadow_LogRate_alg1Prob", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_7", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "OnlineShadow_LogRate_liftObs", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "OnlineShadow_LogRate_measChannel", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "OnlineShadow_LogRate_numberOp", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.mmw_regret", "child": "OnlineShadow_LogRate_gibbs", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.mmw_regret", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.mmw_regret", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.theorem_1_2", "child": "OnlineShadow_LogRate_successProb", "via": ["statement"]}
-{"parent": "OnlineShadow.LogRate.theorem_1_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_5", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_7", "child": "OnlineShadow_LogRate_alg1Bad", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_7", "child": "OnlineShadow_LogRate_alg1Prob", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_7", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "OnlineShadow_LogRate_liftObs", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "OnlineShadow_LogRate_measChannel", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "OnlineShadow_LogRate_numberOp", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.lemma_4_9", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.mmw_regret", "child": "OnlineShadow_LogRate_gibbs", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.mmw_regret", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.mmw_regret", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.theorem_1_2", "child": "OnlineShadow_LogRate_successProb", "via": ["solution", "statement"]}
+{"parent": "OnlineShadow.LogRate.theorem_1_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "OnlineShadow_LogRate_Adversary", "child": "ShadowTomography_UpperBound_IsEffect", "via": ["statement"]}
 {"parent": "OnlineShadow_LogRate_Supplement_IsMeasurableAdversary", "child": "OnlineShadow_LogRate_Adversary", "via": ["statement"]}
 {"parent": "OnlineShadow_LogRate_Supplement_contSuccessProb", "child": "OnlineShadow_LogRate_Adversary", "via": ["statement"]}
@@ -77716,13 +77716,13 @@
 {"parent": "OpaqueQueue.Equilibrium.best_response_antitone", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
 {"parent": "OpaqueQueue.Equilibrium.best_response_at_zero", "child": "OpaqueQueue_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "OpaqueQueue.Equilibrium.best_response_continuous", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
-{"parent": "OpaqueQueue.Equilibrium.consistency_eq_8", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
+{"parent": "OpaqueQueue.Equilibrium.consistency_eq_8", "child": "OpaqueQueue_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "OpaqueQueue.Equilibrium.lemma_1", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
-{"parent": "OpaqueQueue.Equilibrium.lemma_2", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
+{"parent": "OpaqueQueue.Equilibrium.lemma_2", "child": "OpaqueQueue_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "OpaqueQueue.Equilibrium.phi_strictAnti", "child": "OpaqueQueue_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "OpaqueQueue.Equilibrium.stationary_well_defined", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
 {"parent": "OpaqueQueue.Equilibrium.theorem_1", "child": "OpaqueQueue_Equilibrium_Model", "via": ["solution", "statement"]}
-{"parent": "OpaqueQueue.Equilibrium.unique_maximizer", "child": "OpaqueQueue_Equilibrium_Model", "via": ["statement"]}
+{"parent": "OpaqueQueue.Equilibrium.unique_maximizer", "child": "OpaqueQueue_Equilibrium_Model", "via": ["solution", "statement"]}
 {"parent": "OpenCategoryPAC.alien_cdf_uniform_deviation", "child": "OpenCategoryPAC_Basic", "via": ["solution", "statement"]}
 {"parent": "OpenCategoryPAC.alien_deviation_split", "child": "OpenCategoryPAC_Basic", "via": ["solution", "statement"]}
 {"parent": "OpenCategoryPAC.corollary_1", "child": "OpenCategoryPAC_Basic", "via": ["solution", "statement"]}
@@ -79067,11 +79067,11 @@
 {"parent": "OptGaussTomo.corollary_C_6", "child": "OptGaussTomo_gaussVecs", "via": ["statement"]}
 {"parent": "OptGaussTomo.corollary_C_6", "child": "OptGaussTomo_hayashiLaw", "via": ["statement"]}
 {"parent": "OptGaussTomo.corollary_C_6", "child": "WildeQIT_Schumacher_tensorPow", "via": ["statement"]}
-{"parent": "OptGaussTomo.eq_A_5", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "OptGaussTomo.eq_A_5", "child": "WildeQIT_Schumacher_tensorPow", "via": ["statement"]}
-{"parent": "OptGaussTomo.fuchs_van_de_graaf", "child": "BosonicLearn_traceDist", "via": ["statement"]}
-{"parent": "OptGaussTomo.fuchs_van_de_graaf", "child": "OptGaussTomo_purifiedDist", "via": ["statement"]}
-{"parent": "OptGaussTomo.fuchs_van_de_graaf", "child": "QAlgorithms_Papers_Independent_Dependency50_P33", "via": ["statement"]}
+{"parent": "OptGaussTomo.eq_A_5", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "OptGaussTomo.eq_A_5", "child": "WildeQIT_Schumacher_tensorPow", "via": ["solution", "statement"]}
+{"parent": "OptGaussTomo.fuchs_van_de_graaf", "child": "BosonicLearn_traceDist", "via": ["solution", "statement"]}
+{"parent": "OptGaussTomo.fuchs_van_de_graaf", "child": "OptGaussTomo_purifiedDist", "via": ["solution", "statement"]}
+{"parent": "OptGaussTomo.fuchs_van_de_graaf", "child": "QAlgorithms_Papers_Independent_Dependency50_P33", "via": ["solution", "statement"]}
 {"parent": "OptGaussTomo.lemma_C_1", "child": "FermiCap_Gaussian_States", "via": ["statement"]}
 {"parent": "OptGaussTomo.lemma_C_1", "child": "OptGaussTomo_IsFermiGaussUnitary", "via": ["statement"]}
 {"parent": "OptGaussTomo.lemma_C_1", "child": "OptGaussTomo_gaussVecs", "via": ["statement"]}
@@ -79942,14 +79942,14 @@
 {"parent": "OptimalSpectrum.Entangled.Supplement.theorem_1_3", "child": "OptimalSpectrum_Entangled_spec", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.Supplement.theorem_1_3", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.Supplement.theorem_1_3", "child": "QAlgorithms_Papers_Independent_Support50_P38", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_IsCondUniformSample", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_cCoef", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_condUniformX", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_entVar", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_gPoly", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_phiPoly", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_psiPoly", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "QAlgorithms_Defs_GeneralPOVMs", "via": ["statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_IsCondUniformSample", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_cCoef", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_condUniformX", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_entVar", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_gPoly", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_phiPoly", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "OptimalSpectrum_Entangled_psiPoly", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.corollary_7_2", "child": "QAlgorithms_Defs_GeneralPOVMs", "via": ["solution", "statement"]}
 {"parent": "OptimalSpectrum.Entangled.lemma_6_3", "child": "OptimalSpectrum_Entangled_chebCoeff", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.lemma_6_4", "child": "OptimalSpectrum_Entangled_phiPoly", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.lemma_6_4", "child": "OptimalSpectrum_Entangled_psiPoly", "via": ["statement"]}
@@ -79981,14 +79981,14 @@
 {"parent": "OptimalSpectrum.Entangled.lemma_7_9", "child": "OptimalSpectrum_Entangled_kronFamily", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.lemma_7_9", "child": "OptimalSpectrum_Entangled_supNormDeriv", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.lemma_7_9", "child": "QAlgorithms_Defs_GradientMethods", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.lemma_A_1", "child": "OptimalSpectrum_Entangled_phiPoly", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.lemma_A_1", "child": "OptimalSpectrum_Entangled_psiPoly", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.lemma_A_1", "child": "OptimalSpectrum_Entangled_supNormDeriv", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "OptimalSpectrum_Entangled_Fobs", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "OptimalSpectrum_Entangled_momentObs", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "OptimalSpectrum_Entangled_permOp", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "QAlgorithms_Defs_GeneralPOVMs", "via": ["statement"]}
-{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "QAlgorithms_Defs_GradientMethods", "via": ["statement"]}
+{"parent": "OptimalSpectrum.Entangled.lemma_A_1", "child": "OptimalSpectrum_Entangled_phiPoly", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.lemma_A_1", "child": "OptimalSpectrum_Entangled_psiPoly", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.lemma_A_1", "child": "OptimalSpectrum_Entangled_supNormDeriv", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "OptimalSpectrum_Entangled_Fobs", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "OptimalSpectrum_Entangled_momentObs", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "OptimalSpectrum_Entangled_permOp", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "QAlgorithms_Defs_GeneralPOVMs", "via": ["solution", "statement"]}
+{"parent": "OptimalSpectrum.Entangled.moment_observables", "child": "QAlgorithms_Defs_GradientMethods", "via": ["solution", "statement"]}
 {"parent": "OptimalSpectrum.Entangled.proposition_5_2", "child": "OptimalSpectrum_Entangled_BucketOutcome", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.proposition_5_2", "child": "OptimalSpectrum_Entangled_bucketingSuccess", "via": ["statement"]}
 {"parent": "OptimalSpectrum.Entangled.proposition_5_2", "child": "OptimalSpectrum_Entangled_copiesLaw", "via": ["statement"]}

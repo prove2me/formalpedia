@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_b9.Thm_BorsukRetracts_isAR_of_isRetract
 -- name    : BorsukRetracts.isAR_of_isRetract
--- status  : Open
+-- status  : Proved
 -- author  : @wojtek_politarczyk
 -- created : 2026-12-17T10:58:11.81104+00:00
 -- url     : https://prove2.me/theorems/dab9bc2a-3d00-595e-930a-3aa3ffcbb46a

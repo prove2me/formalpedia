@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_bb.Thm_GlobalTheory_LineForm_GeoInt_dens_loc_eq
 -- name    : GlobalTheory.LineForm.GeoInt.dens_loc_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:38:19.439126+00:00
 -- url     : https://prove2.me/theorems/69bb1fcd-51cc-5d09-94a9-fcd1348a1add

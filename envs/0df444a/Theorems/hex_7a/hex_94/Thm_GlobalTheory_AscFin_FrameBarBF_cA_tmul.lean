@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_94.Thm_GlobalTheory_AscFin_FrameBarBF_cA_tmul
 -- name    : GlobalTheory.AscFin.FrameBarBF.cA_tmul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:57.02874+00:00
 -- url     : https://prove2.me/theorems/7a94795e-0c37-58ef-bb1b-658e2c9b9d15

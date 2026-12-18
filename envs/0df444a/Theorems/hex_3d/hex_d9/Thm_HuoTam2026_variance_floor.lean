@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_d9.Thm_HuoTam2026_variance_floor
 -- name    : HuoTam2026.variance_floor
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T17:17:21.414539+00:00
 -- url     : https://prove2.me/theorems/3dd9c044-7f77-5980-b714-de9d96ada6a3

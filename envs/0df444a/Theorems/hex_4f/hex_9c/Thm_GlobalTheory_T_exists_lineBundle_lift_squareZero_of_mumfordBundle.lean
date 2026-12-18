@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_9c.Thm_GlobalTheory_T_exists_lineBundle_lift_squareZero_of_mumfordBundle
 -- name    : GlobalTheory.T.exists_lineBundle_lift_squareZero_of_mumfordBundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:47:25.445478+00:00
 -- url     : https://prove2.me/theorems/4f9cea87-70a9-5588-9bd3-03d1ac0c5314

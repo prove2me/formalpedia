@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_c0.Thm_UnivCQCoding_lemma_S_2
 -- name    : UnivCQCoding.lemma_S_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:17:58.619462+00:00
 -- url     : https://prove2.me/theorems/1dc034fa-b0d3-58cb-bb0b-1d06ac5a14d6

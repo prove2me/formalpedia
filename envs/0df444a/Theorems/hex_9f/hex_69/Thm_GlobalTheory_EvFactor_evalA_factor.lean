@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_69.Thm_GlobalTheory_EvFactor_evalA_factor
 -- name    : GlobalTheory.EvFactor.evalA_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:56:40.749727+00:00
 -- url     : https://prove2.me/theorems/9f69e4e6-e70a-5b33-8f69-092b328f980f

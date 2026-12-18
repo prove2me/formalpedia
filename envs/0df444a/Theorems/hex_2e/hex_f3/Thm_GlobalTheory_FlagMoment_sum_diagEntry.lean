@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f3.Thm_GlobalTheory_FlagMoment_sum_diagEntry
 -- name    : GlobalTheory.FlagMoment.sum_diagEntry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:20.106986+00:00
 -- url     : https://prove2.me/theorems/2ef32fd0-79bb-53a6-b2d2-620bff6d9137

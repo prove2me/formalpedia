@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7a.hex_84.Thm_GlobalTheory_T_quasi_psh_potential_fundamental_weight
 -- name    : GlobalTheory.T.quasi_psh_potential_fundamental_weight
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:17:03.678085+00:00
 -- url     : https://prove2.me/theorems/7a84baee-4796-5213-8f16-6fd86e18ee96

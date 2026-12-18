@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_be.Thm_GlobalTheory_T_jets_constant_section_eq
 -- name    : GlobalTheory.T.jets_constant_section_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:14.663612+00:00
 -- url     : https://prove2.me/theorems/25be9789-7acb-5950-9982-3468b889aa99

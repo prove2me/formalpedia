@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0a.hex_e5.Thm_GlobalTheory_T_thetaSymmetricFunctions_mem_normalDomain
 -- name    : GlobalTheory.T.thetaSymmetricFunctions_mem_normalDomain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:24.137686+00:00
 -- url     : https://prove2.me/theorems/0ae584fa-cdf0-5448-a949-74481938b6e4

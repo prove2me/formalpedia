@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_aa.hex_81.Thm_GlobalTheory_T_halfPoint_mem_sum_translate_of_annihilator
 -- name    : GlobalTheory.T.halfPoint_mem_sum_translate_of_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:59:28.549361+00:00
 -- url     : https://prove2.me/theorems/aa81e612-6ba6-56d4-91db-150bada247c9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_80.Thm_GlobalTheory_CloseReg_geom
 -- name    : GlobalTheory.CloseReg.geom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:45.831201+00:00
 -- url     : https://prove2.me/theorems/27807051-3615-598a-ac7a-d6c7cc92767e

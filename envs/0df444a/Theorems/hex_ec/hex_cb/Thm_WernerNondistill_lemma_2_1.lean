@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_cb.Thm_WernerNondistill_lemma_2_1
 -- name    : WernerNondistill.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:40:15.956884+00:00
 -- url     : https://prove2.me/theorems/eccbff66-b282-529b-b2e4-2044d619afdd

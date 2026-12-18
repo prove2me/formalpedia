@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_73.Thm_GlobalTheory_AbCoh_baseChange_HH1_globForm
 -- name    : GlobalTheory.AbCoh.baseChange_HH1_globForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:57:20.546578+00:00
 -- url     : https://prove2.me/theorems/b2730672-609d-5f8f-9a7d-316ad74cc514

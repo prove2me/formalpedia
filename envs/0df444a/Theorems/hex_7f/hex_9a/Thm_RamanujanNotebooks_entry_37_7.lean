@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_9a.Thm_RamanujanNotebooks_entry_37_7
 -- name    : RamanujanNotebooks.entry_37_7
--- status  : Open
+-- status  : Proved
 -- author  : @FormallyCorrect
 -- created : 2026-10-07T07:02:27.612785+00:00
 -- url     : https://prove2.me/theorems/7f9ad279-3aa9-434e-952f-ade8ff6f4100

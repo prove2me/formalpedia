@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_b5.Thm_GlobalTheory_ColTypeLift_colLift_isTypeAt
 -- name    : GlobalTheory.ColTypeLift.colLift_isTypeAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:12:03.973912+00:00
 -- url     : https://prove2.me/theorems/6cb56e7b-0f8c-581c-94ee-ece2fccbdf2b

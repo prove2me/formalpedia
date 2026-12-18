@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a0.Thm_GlobalTheory_PullbackWeightZero_exists_comb_dlg_add_cob
 -- name    : GlobalTheory.PullbackWeightZero.exists_comb_dlg_add_cob
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:04:52.198939+00:00
 -- url     : https://prove2.me/theorems/9da07464-a09c-5cc1-bcd6-d67e4cb705cd

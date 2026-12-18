@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_93.Thm_GlobalTheory_Vert_Model_relDim_add_le_of_isClosedImmersion
 -- name    : GlobalTheory.Vert.Model.relDim_add_le_of_isClosedImmersion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:24:00.313692+00:00
 -- url     : https://prove2.me/theorems/88934528-a529-503a-a2fb-3a660ed1850b

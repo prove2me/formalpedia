@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_f5.Thm_GlobalTheory_FourierCell_exists_fourier_gauss_lattice
 -- name    : GlobalTheory.FourierCell.exists_fourier_gauss_lattice
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:02:27.587978+00:00
 -- url     : https://prove2.me/theorems/cff538c1-2431-5f0e-8be0-c5efe4d77033

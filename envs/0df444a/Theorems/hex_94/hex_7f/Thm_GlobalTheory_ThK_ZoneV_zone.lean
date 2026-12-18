@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_7f.Thm_GlobalTheory_ThK_ZoneV_zone
 -- name    : GlobalTheory.ThK.ZoneV.zone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:01:32.471898+00:00
 -- url     : https://prove2.me/theorems/947f45af-759a-577c-9677-773e3b1889a0

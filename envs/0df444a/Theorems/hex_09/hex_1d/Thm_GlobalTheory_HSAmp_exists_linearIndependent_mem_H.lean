@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_1d.Thm_GlobalTheory_HSAmp_exists_linearIndependent_mem_H
 -- name    : GlobalTheory.HSAmp.exists_linearIndependent_mem_H
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:07.725681+00:00
 -- url     : https://prove2.me/theorems/091db738-2119-5fd9-b0aa-2880f1c2d403

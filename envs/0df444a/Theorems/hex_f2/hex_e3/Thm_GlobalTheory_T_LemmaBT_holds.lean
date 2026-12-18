@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_e3.Thm_GlobalTheory_T_LemmaBT_holds
 -- name    : GlobalTheory.T.LemmaBT_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:17.431309+00:00
 -- url     : https://prove2.me/theorems/f2e35beb-9c33-5ac5-89c5-106f39005aa1

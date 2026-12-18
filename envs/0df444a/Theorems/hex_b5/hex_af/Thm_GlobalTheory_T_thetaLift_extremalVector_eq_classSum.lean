@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_af.Thm_GlobalTheory_T_thetaLift_extremalVector_eq_classSum
 -- name    : GlobalTheory.T.thetaLift_extremalVector_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:23:33.062366+00:00
 -- url     : https://prove2.me/theorems/b5af50fd-c2cb-53cf-b1fc-4926c98005ba

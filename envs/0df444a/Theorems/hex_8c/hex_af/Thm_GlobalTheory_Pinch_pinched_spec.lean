@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_af.Thm_GlobalTheory_Pinch_pinched_spec
 -- name    : GlobalTheory.Pinch.pinched_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:29.890453+00:00
 -- url     : https://prove2.me/theorems/8caf0f40-c247-5cd7-b4ec-90897d269a06

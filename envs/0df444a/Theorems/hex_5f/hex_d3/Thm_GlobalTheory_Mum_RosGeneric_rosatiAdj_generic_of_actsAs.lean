@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_d3.Thm_GlobalTheory_Mum_RosGeneric_rosatiAdj_generic_of_actsAs
 -- name    : GlobalTheory.Mum.RosGeneric.rosatiAdj_generic_of_actsAs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:07:35.00496+00:00
 -- url     : https://prove2.me/theorems/5fd3439f-77e6-5f62-bfe5-de70477a2fa5

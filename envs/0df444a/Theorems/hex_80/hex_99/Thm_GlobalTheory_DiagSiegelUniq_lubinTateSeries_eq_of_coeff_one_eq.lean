@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_99.Thm_GlobalTheory_DiagSiegelUniq_lubinTateSeries_eq_of_coeff_one_eq
 -- name    : GlobalTheory.DiagSiegelUniq.lubinTateSeries_eq_of_coeff_one_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:22:50.172359+00:00
 -- url     : https://prove2.me/theorems/80991be0-9791-529a-9b9f-22a4d08ef449

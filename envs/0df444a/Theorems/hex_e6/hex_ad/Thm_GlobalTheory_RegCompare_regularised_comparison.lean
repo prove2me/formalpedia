@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_ad.Thm_GlobalTheory_RegCompare_regularised_comparison
 -- name    : GlobalTheory.RegCompare.regularised_comparison
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:43:13.940144+00:00
 -- url     : https://prove2.me/theorems/e6ad7fe0-28f6-5589-bec3-878dd4632dd0

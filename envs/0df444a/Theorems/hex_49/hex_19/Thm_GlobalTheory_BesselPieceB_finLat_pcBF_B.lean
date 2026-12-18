@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_19.Thm_GlobalTheory_BesselPieceB_finLat_pcBF_B
 -- name    : GlobalTheory.BesselPieceB.finLat_pcBF_B
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:52.631541+00:00
 -- url     : https://prove2.me/theorems/49199d2b-0a4e-5654-b1d9-fc1cb5a36378

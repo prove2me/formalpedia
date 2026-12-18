@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_3d.Thm_GlobalTheory_KerKilledLocal_step
 -- name    : GlobalTheory.KerKilledLocal.step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:20:04.805669+00:00
 -- url     : https://prove2.me/theorems/a53da073-ae80-59e9-b18c-cf0947791b3f

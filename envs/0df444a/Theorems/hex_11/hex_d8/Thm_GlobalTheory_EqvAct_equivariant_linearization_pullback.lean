@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_d8.Thm_GlobalTheory_EqvAct_equivariant_linearization_pullback
 -- name    : GlobalTheory.EqvAct.equivariant_linearization_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:28:05.456484+00:00
 -- url     : https://prove2.me/theorems/11d819e4-a470-5e5b-84f5-c9e0a08d2850

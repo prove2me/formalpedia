@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_76.Thm_GlobalTheory_NormBigNe_normBig_ne
 -- name    : GlobalTheory.NormBigNe.normBig_ne
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:31:47.720105+00:00
 -- url     : https://prove2.me/theorems/0676d94f-2b07-51c8-bdaf-18761e39c337

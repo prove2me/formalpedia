@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_af.Thm_GlobalTheory_T_nonzero_dual_theta_lift_relevant
 -- name    : GlobalTheory.T.nonzero_dual_theta_lift_relevant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:02:05.177383+00:00
 -- url     : https://prove2.me/theorems/5eaf05c4-835b-5432-bf7c-6deef49f636a

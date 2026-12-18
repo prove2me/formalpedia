@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_01.Thm_GlobalTheory_T_flag_model_exists_of_given
 -- name    : GlobalTheory.T.flag_model_exists_of_given
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:22.70935+00:00
 -- url     : https://prove2.me/theorems/6e018f55-b6ac-5002-a178-79e2f632bf1b

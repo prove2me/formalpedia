@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_03.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_chowGroups_le
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.chowGroups_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:15:05.537403+00:00
 -- url     : https://prove2.me/theorems/95038754-74a2-5886-acd8-594519b494bf

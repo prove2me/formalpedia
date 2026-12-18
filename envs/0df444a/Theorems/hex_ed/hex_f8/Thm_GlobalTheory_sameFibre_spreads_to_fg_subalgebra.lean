@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_f8.Thm_GlobalTheory_sameFibre_spreads_to_fg_subalgebra
 -- name    : GlobalTheory.sameFibre_spreads_to_fg_subalgebra
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:14.55148+00:00
 -- url     : https://prove2.me/theorems/edf86bec-6b31-500e-8ac0-1df9be36cb1b

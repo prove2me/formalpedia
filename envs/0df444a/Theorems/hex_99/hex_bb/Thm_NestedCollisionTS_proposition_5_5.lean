@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_bb.Thm_NestedCollisionTS_proposition_5_5
 -- name    : NestedCollisionTS.proposition_5_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:09:50.976988+00:00
 -- url     : https://prove2.me/theorems/99bb9e5e-7076-5d99-a763-779751f97eaf

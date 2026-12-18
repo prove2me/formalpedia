@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_94.Thm_GlobalTheory_T_weighted_integral_chern_combination
 -- name    : GlobalTheory.T.weighted_integral_chern_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:46:09.437078+00:00
 -- url     : https://prove2.me/theorems/a8943580-789f-5dbd-8d4b-8e7ee28213a1

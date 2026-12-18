@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b8.hex_9b.Thm_MeasSmoothPA_lemma_12
 -- name    : MeasSmoothPA.lemma_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:18:51.224594+00:00
 -- url     : https://prove2.me/theorems/b89b0e8b-2ed7-50a6-8c7a-a4b15263fbd5

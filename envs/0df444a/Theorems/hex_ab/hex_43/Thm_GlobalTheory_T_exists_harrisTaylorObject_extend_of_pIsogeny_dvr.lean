@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_43.Thm_GlobalTheory_T_exists_harrisTaylorObject_extend_of_pIsogeny_dvr
 -- name    : GlobalTheory.T.exists_harrisTaylorObject_extend_of_pIsogeny_dvr
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:04:32.60574+00:00
 -- url     : https://prove2.me/theorems/ab43bea7-ce84-5761-924b-f25c349b8980

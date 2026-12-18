@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_55.Thm_GlobalTheory_LocExt_exists_cDvr_ext_of_finite
 -- name    : GlobalTheory.LocExt.exists_cDvr_ext_of_finite
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T11:10:51.310754+00:00
 -- url     : https://prove2.me/theorems/ae5538ca-b10f-5415-adb6-9e32569a8ac8

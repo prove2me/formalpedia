@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_a0.Thm_WilliamsonShmoys_planar_drawing_connected_augmentation_06232b3e
 -- name    : WilliamsonShmoys.planar_drawing_connected_augmentation_06232b3e
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-28T18:04:39.498979+00:00
 -- url     : https://prove2.me/theorems/a5a0d303-c713-4ca3-a58e-fe49402e8056

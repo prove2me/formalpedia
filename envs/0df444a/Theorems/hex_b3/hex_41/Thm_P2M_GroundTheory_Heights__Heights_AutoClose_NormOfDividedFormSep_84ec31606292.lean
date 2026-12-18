@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_41.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_NormOfDividedFormSep_84ec31606292
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_NormOfDividedFormSep_84ec31606292
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:32:55.486945+00:00
 -- url     : https://prove2.me/theorems/b3411ac5-c62a-5754-bd63-ac6fbffc20b7

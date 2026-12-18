@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_f7.Thm_GlobalTheory_DblInv_val_inv
 -- name    : GlobalTheory.DblInv.val_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T09:10:03.558621+00:00
 -- url     : https://prove2.me/theorems/2ef77c5d-a7e4-522f-a267-2d5a227b379e

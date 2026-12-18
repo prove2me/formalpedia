@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_d7.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_v_eq_one_of_ordL
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.v_eq_one_of_ordL
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:58:05.464197+00:00
 -- url     : https://prove2.me/theorems/f9d74f31-c919-5cd4-8cd1-50f380ad2357

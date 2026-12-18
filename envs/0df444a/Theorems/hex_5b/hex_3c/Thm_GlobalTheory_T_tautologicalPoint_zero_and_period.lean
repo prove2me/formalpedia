@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_3c.Thm_GlobalTheory_T_tautologicalPoint_zero_and_period
 -- name    : GlobalTheory.T.tautologicalPoint_zero_and_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:19:10.784795+00:00
 -- url     : https://prove2.me/theorems/5b3c8d4d-bd4f-5b22-bf84-dab5b9ad98e3

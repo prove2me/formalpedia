@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_a1.Thm_GlobalTheory_LocMod_ratDatum_comb_place
 -- name    : GlobalTheory.LocMod.ratDatum_comb_place
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:28:42.543553+00:00
 -- url     : https://prove2.me/theorems/a1a1bb10-f601-5cb8-a886-9b175737f5c9

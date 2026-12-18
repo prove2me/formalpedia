@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f6.hex_3d.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_RestCutRealSyzygy_c740719e8cb1
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_RestCutRealSyzygy_c740719e8cb1
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:30:55.922921+00:00
 -- url     : https://prove2.me/theorems/f63dfe50-3efc-56cf-807c-f9c3f981f6ff

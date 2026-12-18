@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bd.hex_d2.Thm_GlobalTheory_FlagFreeSmooth_exists_single_int
 -- name    : GlobalTheory.FlagFreeSmooth.exists_single_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:39.609164+00:00
 -- url     : https://prove2.me/theorems/bdd28b97-6ffe-5721-9359-8b2c3daed31d

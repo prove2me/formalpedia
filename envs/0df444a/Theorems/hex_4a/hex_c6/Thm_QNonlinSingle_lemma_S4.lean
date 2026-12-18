@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_c6.Thm_QNonlinSingle_lemma_S4
 -- name    : QNonlinSingle.lemma_S4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:40.893214+00:00
 -- url     : https://prove2.me/theorems/4ac62924-d043-51c6-aff8-6efca36e4a11

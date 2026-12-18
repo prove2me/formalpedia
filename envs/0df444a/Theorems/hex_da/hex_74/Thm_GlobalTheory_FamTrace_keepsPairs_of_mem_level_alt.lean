@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_74.Thm_GlobalTheory_FamTrace_keepsPairs_of_mem_level_alt
 -- name    : GlobalTheory.FamTrace.keepsPairs_of_mem_level_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:08:10.722514+00:00
 -- url     : https://prove2.me/theorems/da7405a1-b824-5afc-8aa1-1aa2ac881af1

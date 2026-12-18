@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_06.Thm_LaborFisherCE_theorem_7
 -- name    : LaborFisherCE.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:46:53.833356+00:00
 -- url     : https://prove2.me/theorems/0b065ba2-78d6-5e05-b0be-c6e159da6b0e

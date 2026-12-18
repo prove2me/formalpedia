@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_2c.Thm_InterdepComplexity_conflict_pair_formulas
 -- name    : InterdepComplexity.conflict_pair_formulas
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:21:15.078385+00:00
 -- url     : https://prove2.me/theorems/792c593d-d5f1-5b52-8529-79605ccfcd2e

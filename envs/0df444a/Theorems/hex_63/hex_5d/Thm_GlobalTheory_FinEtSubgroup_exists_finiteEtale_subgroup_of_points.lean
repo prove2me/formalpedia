@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_5d.Thm_GlobalTheory_FinEtSubgroup_exists_finiteEtale_subgroup_of_points
 -- name    : GlobalTheory.FinEtSubgroup.exists_finiteEtale_subgroup_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:29:09.103071+00:00
 -- url     : https://prove2.me/theorems/635d7b09-fd70-59d6-b79b-88f0f1f6b18e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_b2.Thm_GlobalTheory_T_bottom_triangle_nonzero_period
 -- name    : GlobalTheory.T.bottom_triangle_nonzero_period
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:40.763513+00:00
 -- url     : https://prove2.me/theorems/1fb24125-b4b0-5249-9e6d-d38e3110676b

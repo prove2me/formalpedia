@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_48.Thm_GlobalTheory_ThK_UnipIntSo_integrableOn_unip
 -- name    : GlobalTheory.ThK.UnipIntSo.integrableOn_unip
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:56:53.111265+00:00
 -- url     : https://prove2.me/theorems/3d48b51c-213a-5239-b565-2afbeba987d6

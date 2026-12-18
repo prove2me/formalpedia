@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_b4.Thm_CoherentZThreshold_theorem_1
 -- name    : CoherentZThreshold.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:25:18.801074+00:00
 -- url     : https://prove2.me/theorems/e0b47c34-a6c8-5297-9459-4aa8d9aebbb1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_db.Thm_MinimaxRegretRL_Bernstein_bernstein_random_count
 -- name    : MinimaxRegretRL.Bernstein.bernstein_random_count
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T16:44:48.565269+00:00
 -- url     : https://prove2.me/theorems/9adb59bf-4b95-4cfe-ad80-e6f7818ae2d7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_3e.Thm_Cao2026_thm12
 -- name    : Cao2026.thm12
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:48:06.692132+00:00
 -- url     : https://prove2.me/theorems/443edbd4-1abf-5ec0-84b2-e7cd57fa5293

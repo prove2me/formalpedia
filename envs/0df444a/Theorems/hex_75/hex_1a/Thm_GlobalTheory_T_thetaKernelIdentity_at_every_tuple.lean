@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_1a.Thm_GlobalTheory_T_thetaKernelIdentity_at_every_tuple
 -- name    : GlobalTheory.T.thetaKernelIdentity_at_every_tuple
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:36.573372+00:00
 -- url     : https://prove2.me/theorems/751a11cc-eb04-530b-bd06-b9da5f29715f

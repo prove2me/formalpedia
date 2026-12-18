@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_b1.Thm_P2M_GlobalTheory_RingChain_Examples__projective_tensor_37c83e5a2e92
 -- name    : P2M_GlobalTheory_RingChain_Examples__projective_tensor_37c83e5a2e92
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:46:26.44476+00:00
 -- url     : https://prove2.me/theorems/16b1c447-a5d7-5b88-b9c1-bb497d46b129

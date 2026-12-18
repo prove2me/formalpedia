@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_c1.Thm_GlobalTheory_MetFam_MixedCont_tendsto_isArFun
 -- name    : GlobalTheory.MetFam.MixedCont.tendsto_isArFun
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:27:20.201421+00:00
 -- url     : https://prove2.me/theorems/65c10b45-bcec-5117-a14f-b78476c0abdb

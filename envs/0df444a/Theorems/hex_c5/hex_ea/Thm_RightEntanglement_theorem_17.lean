@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ea.Thm_RightEntanglement_theorem_17
 -- name    : RightEntanglement.theorem_17
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:41.034913+00:00
 -- url     : https://prove2.me/theorems/c5eaf2f4-f278-52f5-93c6-b20d8f99f953

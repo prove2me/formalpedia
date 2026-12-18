@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_81.Thm_GlobalTheory_T_height_bound_torus_points
 -- name    : GlobalTheory.T.height_bound_torus_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:43:45.062681+00:00
 -- url     : https://prove2.me/theorems/c981cbde-ec23-5628-b150-5df8082f2136

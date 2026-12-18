@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_33.Thm_AnonPricingLarge_proposition_3
 -- name    : AnonPricingLarge.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:01:40.825536+00:00
 -- url     : https://prove2.me/theorems/7d3376c9-822d-5189-a03b-6370c9d8a15e

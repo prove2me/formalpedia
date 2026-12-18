@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_77.Thm_Prove2MeThreeDifferences_exact_density
 -- name    : Prove2MeThreeDifferences.exact_density
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T07:40:54.092483+00:00
 -- url     : https://prove2.me/theorems/13774713-c610-5be0-abe9-180b96d8c1e8

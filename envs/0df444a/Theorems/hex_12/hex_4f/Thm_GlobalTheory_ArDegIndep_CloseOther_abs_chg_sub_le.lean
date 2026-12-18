@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_4f.Thm_GlobalTheory_ArDegIndep_CloseOther_abs_chg_sub_le
 -- name    : GlobalTheory.ArDegIndep.CloseOther.abs_chg_sub_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:22:33.836133+00:00
 -- url     : https://prove2.me/theorems/124f0404-b31d-5c4f-9404-de0ab4028b43

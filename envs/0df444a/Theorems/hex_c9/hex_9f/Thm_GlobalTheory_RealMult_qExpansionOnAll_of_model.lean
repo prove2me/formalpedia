@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_9f.Thm_GlobalTheory_RealMult_qExpansionOnAll_of_model
 -- name    : GlobalTheory.RealMult.qExpansionOnAll_of_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:17:44.650484+00:00
 -- url     : https://prove2.me/theorems/c99fc8bb-03f6-50b4-b0ed-55d7f59713ba

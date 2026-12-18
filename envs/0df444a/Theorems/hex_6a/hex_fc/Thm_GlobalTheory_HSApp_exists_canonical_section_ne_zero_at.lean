@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fc.Thm_GlobalTheory_HSApp_exists_canonical_section_ne_zero_at
 -- name    : GlobalTheory.HSApp.exists_canonical_section_ne_zero_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:07.996579+00:00
 -- url     : https://prove2.me/theorems/6afc97f1-ea76-5e97-b58a-dc2480be85cb

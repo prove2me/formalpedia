@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_3a.Thm_GlobalTheory_HodgeSeqSheaf_exists_shortExact
 -- name    : GlobalTheory.HodgeSeqSheaf.exists_shortExact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T23:09:26.187481+00:00
 -- url     : https://prove2.me/theorems/cc3aed0b-b845-5f09-90a5-143a1a339bcf

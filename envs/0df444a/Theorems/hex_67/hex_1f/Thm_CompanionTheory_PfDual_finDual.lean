@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_1f.Thm_CompanionTheory_PfDual_finDual
 -- name    : CompanionTheory.PfDual.finDual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:54:42.704274+00:00
 -- url     : https://prove2.me/theorems/671fb887-5b26-5875-bed2-12178f2275e3

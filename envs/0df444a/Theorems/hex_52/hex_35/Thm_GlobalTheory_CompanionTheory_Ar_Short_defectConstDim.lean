@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_35.Thm_GlobalTheory_CompanionTheory_Ar_Short_defectConstDim
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.defectConstDim
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:28:32.721315+00:00
 -- url     : https://prove2.me/theorems/523564d5-847f-5294-bcac-8c1de6fe3feb

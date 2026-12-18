@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_b2.Thm_ChoiAlmostIID_proposition_4
 -- name    : ChoiAlmostIID.proposition_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:27:46.541012+00:00
 -- url     : https://prove2.me/theorems/e1b273ca-4031-5d12-a909-10ac8fc65090

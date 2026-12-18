@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_e1.Thm_GlobalTheory_StageGeo_const_on_pure
 -- name    : GlobalTheory.StageGeo.const_on_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:25:21.975342+00:00
 -- url     : https://prove2.me/theorems/09e1e3c9-f651-5d9f-bc6f-1e10460a6597

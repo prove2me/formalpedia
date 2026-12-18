@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_2d.Thm_GlobalTheory_RealDict_dict
 -- name    : GlobalTheory.RealDict.dict
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:41:45.974037+00:00
 -- url     : https://prove2.me/theorems/012d8cf0-e883-5f9e-bf23-f27df236b886

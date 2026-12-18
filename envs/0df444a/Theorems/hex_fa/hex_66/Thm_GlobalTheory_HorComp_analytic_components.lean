@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_66.Thm_GlobalTheory_HorComp_analytic_components
 -- name    : GlobalTheory.HorComp.analytic_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:29:21.741718+00:00
 -- url     : https://prove2.me/theorems/fa664c7e-3142-507d-a617-52b63365621b

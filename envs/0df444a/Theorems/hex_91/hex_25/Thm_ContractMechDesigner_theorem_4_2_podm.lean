@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_25.Thm_ContractMechDesigner_theorem_4_2_podm
 -- name    : ContractMechDesigner.theorem_4_2_podm
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-17T18:46:18.24083+00:00
 -- url     : https://prove2.me/theorems/91259251-3b51-58d7-84cd-503f4547c7a5

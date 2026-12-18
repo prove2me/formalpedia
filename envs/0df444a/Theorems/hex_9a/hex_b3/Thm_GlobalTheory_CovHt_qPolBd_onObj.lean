@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_b3.Thm_GlobalTheory_CovHt_qPolBd_onObj
 -- name    : GlobalTheory.CovHt.qPolBd_onObj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:06:40.427226+00:00
 -- url     : https://prove2.me/theorems/9ab37f21-c147-555f-a7d2-a761c0ae363e

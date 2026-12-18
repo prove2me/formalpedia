@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_0f.Thm_OptCorrEqEFG_theorem_1
 -- name    : OptCorrEqEFG.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:55:52.36984+00:00
 -- url     : https://prove2.me/theorems/280fe17a-3023-50c7-a6dd-016b64df42c4

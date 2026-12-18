@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_70.Thm_GlobalTheory_T_idempotent_image_nDividedPoint_galoisConj_equiv
 -- name    : GlobalTheory.T.idempotent_image_nDividedPoint_galoisConj_equiv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:51:21.041525+00:00
 -- url     : https://prove2.me/theorems/d1703191-5391-584d-a077-fa003dbacb57

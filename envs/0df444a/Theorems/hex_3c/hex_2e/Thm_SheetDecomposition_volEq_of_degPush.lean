@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_2e.Thm_SheetDecomposition_volEq_of_degPush
 -- name    : SheetDecomposition.volEq_of_degPush
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:07.308574+00:00
 -- url     : https://prove2.me/theorems/3c2e39f3-0e5a-5867-be26-1a30a6e466dc

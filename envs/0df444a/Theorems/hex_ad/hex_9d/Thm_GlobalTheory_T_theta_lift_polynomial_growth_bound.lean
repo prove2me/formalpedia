@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_9d.Thm_GlobalTheory_T_theta_lift_polynomial_growth_bound
 -- name    : GlobalTheory.T.theta_lift_polynomial_growth_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:48:11.789479+00:00
 -- url     : https://prove2.me/theorems/ad9d9e0b-71a3-5989-adba-283803deeb88

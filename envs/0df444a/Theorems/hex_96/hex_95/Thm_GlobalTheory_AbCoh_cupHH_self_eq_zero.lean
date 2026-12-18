@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_95.Thm_GlobalTheory_AbCoh_cupHH_self_eq_zero
 -- name    : GlobalTheory.AbCoh.cupHH_self_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:56:03.958325+00:00
 -- url     : https://prove2.me/theorems/96950701-b9e7-5396-a967-e6380f4ccc30

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_b8.Thm_CollectivityEntanglement_lemma_7
 -- name    : CollectivityEntanglement.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:09:58.649483+00:00
 -- url     : https://prove2.me/theorems/ccb8946c-7dcb-5212-abde-1d1e123fefe4

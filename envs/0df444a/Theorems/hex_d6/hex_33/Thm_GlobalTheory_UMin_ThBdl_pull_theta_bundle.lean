@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_33.Thm_GlobalTheory_UMin_ThBdl_pull_theta_bundle
 -- name    : GlobalTheory.UMin.ThBdl.pull_theta_bundle
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:08:19.428236+00:00
 -- url     : https://prove2.me/theorems/d6339f67-35a4-5bbf-bda7-eb70dd5e7ed7

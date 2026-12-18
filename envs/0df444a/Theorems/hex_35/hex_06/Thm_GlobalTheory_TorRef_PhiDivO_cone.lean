@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_06.Thm_GlobalTheory_TorRef_PhiDivO_cone
 -- name    : GlobalTheory.TorRef.PhiDivO.cone
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:30:43.788914+00:00
 -- url     : https://prove2.me/theorems/35064789-641b-50e1-93c9-29983b95fc54

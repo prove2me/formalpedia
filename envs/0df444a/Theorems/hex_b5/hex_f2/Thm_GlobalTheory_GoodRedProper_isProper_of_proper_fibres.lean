@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_f2.Thm_GlobalTheory_GoodRedProper_isProper_of_proper_fibres
 -- name    : GlobalTheory.GoodRedProper.isProper_of_proper_fibres
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:33:15.506225+00:00
 -- url     : https://prove2.me/theorems/b5f2a0c3-1e89-5e7d-b9f2-5bead4ea2eb1

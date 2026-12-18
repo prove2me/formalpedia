@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_5f.Thm_SimpleDynMech_lemma_2
 -- name    : SimpleDynMech.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:53.346632+00:00
 -- url     : https://prove2.me/theorems/9e5f880f-8b21-58f4-ab46-3a82e0735b57

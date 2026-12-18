@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_8c.Thm_PositivityTheory_SiegelWeilFormula_Fin_siegelWeilStd_pre
 -- name    : PositivityTheory.SiegelWeilFormula.Fin.siegelWeilStd_pre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:19:05.106474+00:00
 -- url     : https://prove2.me/theorems/378c43d1-34ad-596c-bae9-791d59112c97

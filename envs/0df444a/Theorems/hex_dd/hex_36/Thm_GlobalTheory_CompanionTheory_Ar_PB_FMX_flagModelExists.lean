@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_36.Thm_GlobalTheory_CompanionTheory_Ar_PB_FMX_flagModelExists
 -- name    : GlobalTheory.CompanionTheory.Ar.PB.FMX.flagModelExists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:11:38.542639+00:00
 -- url     : https://prove2.me/theorems/dd3625b9-eebd-562b-aa10-9fd9687df90a

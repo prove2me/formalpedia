@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_48.Thm_Gratzer2026_cor71_le
 -- name    : Gratzer2026.cor71_le
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:14.432348+00:00
 -- url     : https://prove2.me/theorems/cf48f748-decd-5eca-936e-79c5e104bc53

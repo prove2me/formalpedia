@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_00.Thm_GlobalTheory_ChernCalc_integral_evalF_of_dbarCoh
 -- name    : GlobalTheory.ChernCalc.integral_evalF_of_dbarCoh
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:00:13.280736+00:00
 -- url     : https://prove2.me/theorems/48002d14-00e8-58a4-909a-29bb78f60316

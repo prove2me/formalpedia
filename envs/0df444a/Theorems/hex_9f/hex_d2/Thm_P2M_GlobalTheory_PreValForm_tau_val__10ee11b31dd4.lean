@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_d2.Thm_P2M_GlobalTheory_PreValForm_tau_val__10ee11b31dd4
 -- name    : P2M_GlobalTheory_PreValForm_tau_val__10ee11b31dd4
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-10T21:53:34.620039+00:00
 -- url     : https://prove2.me/theorems/9fd21ead-4de1-5cef-a825-b1c83c2920be

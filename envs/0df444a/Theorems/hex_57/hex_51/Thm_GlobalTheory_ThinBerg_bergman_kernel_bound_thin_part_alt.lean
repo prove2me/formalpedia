@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_51.Thm_GlobalTheory_ThinBerg_bergman_kernel_bound_thin_part_alt
 -- name    : GlobalTheory.ThinBerg.bergman_kernel_bound_thin_part_alt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:14.802545+00:00
 -- url     : https://prove2.me/theorems/5751f82f-8173-5439-88f6-114fd8d9eac4

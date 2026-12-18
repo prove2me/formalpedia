@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_e8.Thm_ExecCompLP_Consistency_claimB_extremePoints_iff
 -- name    : ExecCompLP.Consistency.claimB_extremePoints_iff
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-06T05:25:37.750917+00:00
 -- url     : https://prove2.me/theorems/f7e8ca04-b1d7-4860-a30f-383948687a8b

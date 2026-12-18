@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_bd.Thm_GlobalTheory_CompanionTheory_Ar_Top_full_intersection_tower_I8_relation
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.full_intersection_tower_I8_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:57:44.485508+00:00
 -- url     : https://prove2.me/theorems/fabd32bf-fa53-554f-9311-287ec93abac1

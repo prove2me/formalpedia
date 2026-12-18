@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2a.hex_b7.Thm_sudoku16_xor_weight55_eight_panel_projection_covers_relaxation
 -- name    : sudoku16_xor_weight55_eight_panel_projection_covers_relaxation
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T23:34:45.849952+00:00
 -- url     : https://prove2.me/theorems/2ab7e938-48f5-5031-a1af-505b2076d3ae

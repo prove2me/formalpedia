@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_a5.Thm_DistMonogamy_theorem_10
 -- name    : DistMonogamy.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:48:42.850694+00:00
 -- url     : https://prove2.me/theorems/e3a5502c-b5f3-5eae-8ee0-85bedcab4a9e

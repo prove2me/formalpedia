@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_2e.Thm_GlobalTheory_VacRealPf_mem_GfC_of_idemSum
 -- name    : GlobalTheory.VacRealPf.mem_GfC_of_idemSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:30:27.576423+00:00
 -- url     : https://prove2.me/theorems/b22e74ca-2a65-5f48-8279-27bf7b5234da

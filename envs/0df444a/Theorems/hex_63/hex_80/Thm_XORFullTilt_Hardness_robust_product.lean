@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_80.Thm_XORFullTilt_Hardness_robust_product
 -- name    : XORFullTilt.Hardness.robust_product
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T14:52:34.418795+00:00
 -- url     : https://prove2.me/theorems/6380c011-b343-4e31-a6d5-a5c660004227

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_36.hex_73.Thm_GlobalTheory_CompanionTheory_Ar_Num_FamEx_Seq_seq_holds
 -- name    : GlobalTheory.CompanionTheory.Ar.Num.FamEx.Seq.seq_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:00:35.441655+00:00
 -- url     : https://prove2.me/theorems/3673b334-4d59-57e8-a7bb-0a31423855ad

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_ca.Thm_GlobalTheory_PeriodUniform_evalZ_const
 -- name    : GlobalTheory.PeriodUniform.evalZ_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:37:47.557306+00:00
 -- url     : https://prove2.me/theorems/56ca665d-9882-58d9-9f64-72978a9c9227

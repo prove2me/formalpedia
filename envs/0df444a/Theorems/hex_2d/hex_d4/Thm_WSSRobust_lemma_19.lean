@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_d4.Thm_WSSRobust_lemma_19
 -- name    : WSSRobust.lemma_19
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:09:06.718016+00:00
 -- url     : https://prove2.me/theorems/2dd4965a-4993-5a6b-b189-dcde121454f7

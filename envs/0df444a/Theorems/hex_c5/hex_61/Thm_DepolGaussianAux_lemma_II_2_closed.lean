@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_61.Thm_DepolGaussianAux_lemma_II_2_closed
 -- name    : DepolGaussianAux.lemma_II_2_closed
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-16T19:15:39.718639+00:00
 -- url     : https://prove2.me/theorems/c561c85e-ef7a-5c27-8305-9cae9b200a25

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_21.Thm_Gambini2026_bernoulli_284
 -- name    : Gambini2026.bernoulli_284
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T02:28:53.084411+00:00
 -- url     : https://prove2.me/theorems/ea21d918-f8e9-5944-836a-9eea65a36826

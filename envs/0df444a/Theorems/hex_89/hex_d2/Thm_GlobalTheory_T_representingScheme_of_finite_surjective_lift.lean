@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_d2.Thm_GlobalTheory_T_representingScheme_of_finite_surjective_lift
 -- name    : GlobalTheory.T.representingScheme_of_finite_surjective_lift
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:22.420261+00:00
 -- url     : https://prove2.me/theorems/89d21d98-660c-51a0-be85-699536dd2133

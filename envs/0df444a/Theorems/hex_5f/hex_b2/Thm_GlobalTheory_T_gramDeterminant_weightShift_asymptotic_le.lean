@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_b2.Thm_GlobalTheory_T_gramDeterminant_weightShift_asymptotic_le
 -- name    : GlobalTheory.T.gramDeterminant_weightShift_asymptotic_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:15:25.190198+00:00
 -- url     : https://prove2.me/theorems/5fb280c8-f672-57ad-affe-4fecca4343f7

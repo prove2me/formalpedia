@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_35.Thm_ChachaPolyCt_drvOk_of_families_v3
 -- name    : ChachaPolyCt.drvOk_of_families_v3
--- status  : Open
+-- status  : Proved
 -- author  : @dbenbenn
 -- created : 2026-12-14T02:24:02.421467+00:00
 -- url     : https://prove2.me/theorems/a2350266-fb32-5d5f-a2cf-399e3ac03967

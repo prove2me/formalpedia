@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_38.Thm_BPQMLDPC_lemma_21
 -- name    : BPQMLDPC.lemma_21
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:25:54.285471+00:00
 -- url     : https://prove2.me/theorems/ee38aaaa-fbf1-5f0b-b496-edce46240e80

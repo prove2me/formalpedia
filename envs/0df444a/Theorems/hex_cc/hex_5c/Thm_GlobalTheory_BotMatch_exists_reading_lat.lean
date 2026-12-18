@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_5c.Thm_GlobalTheory_BotMatch_exists_reading_lat
 -- name    : GlobalTheory.BotMatch.exists_reading_lat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:07:35.338582+00:00
 -- url     : https://prove2.me/theorems/cc5cbd71-d3e7-509d-b572-3915e73e8c39

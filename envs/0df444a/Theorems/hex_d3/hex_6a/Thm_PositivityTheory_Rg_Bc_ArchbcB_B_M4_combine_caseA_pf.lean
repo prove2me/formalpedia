@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d3.hex_6a.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_combine_caseA_pf
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.combine_caseA_pf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:57:26.628225+00:00
 -- url     : https://prove2.me/theorems/d36a9432-17e3-54ff-bd60-032c8c9b1681

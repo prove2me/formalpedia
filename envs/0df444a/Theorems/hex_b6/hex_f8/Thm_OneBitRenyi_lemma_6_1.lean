@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_f8.Thm_OneBitRenyi_lemma_6_1
 -- name    : OneBitRenyi.lemma_6_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:21:04.463025+00:00
 -- url     : https://prove2.me/theorems/b6f81e0b-969a-567e-a111-203b8a5b42fc

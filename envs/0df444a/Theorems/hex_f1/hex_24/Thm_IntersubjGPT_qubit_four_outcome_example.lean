@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f1.hex_24.Thm_IntersubjGPT_qubit_four_outcome_example
 -- name    : IntersubjGPT.qubit_four_outcome_example
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:45:56.129139+00:00
 -- url     : https://prove2.me/theorems/f1244723-58ee-564f-adb8-c0a8163aa126

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6e.hex_78.Thm_SharpQMix_eq_8
 -- name    : SharpQMix.eq_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:42:48.698482+00:00
 -- url     : https://prove2.me/theorems/6e780a7f-8510-5fd2-8c10-9d1adb7cf520

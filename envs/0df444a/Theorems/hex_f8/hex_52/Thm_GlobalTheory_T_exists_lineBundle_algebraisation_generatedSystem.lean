@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_52.Thm_GlobalTheory_T_exists_lineBundle_algebraisation_generatedSystem
 -- name    : GlobalTheory.T.exists_lineBundle_algebraisation_generatedSystem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:26.202237+00:00
 -- url     : https://prove2.me/theorems/f85262dd-ebb7-5c47-8eaa-be2e2d696fd2

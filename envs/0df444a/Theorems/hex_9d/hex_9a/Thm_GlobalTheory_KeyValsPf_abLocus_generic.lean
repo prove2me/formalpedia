@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_9a.Thm_GlobalTheory_KeyValsPf_abLocus_generic
 -- name    : GlobalTheory.KeyValsPf.abLocus_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:50:16.803269+00:00
 -- url     : https://prove2.me/theorems/9d9a4176-891c-5e24-b376-44b204bfe459

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_6c.Thm_BPQMLDPC_lemma_18
 -- name    : BPQMLDPC.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:18:25.814119+00:00
 -- url     : https://prove2.me/theorems/9f6c35c0-ec8c-51e9-9349-6cc7368b18d4

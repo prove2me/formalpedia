@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for LonelyRunnerConjecture.tao_finite_checking
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Secousses
 -- created : 2026-11-26T22:02:58.176993+00:00
 -- url     : https://prove2.me/submissions/933ec832-74a2-4838-b08e-1973c22a4167
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_fc.hex_55.Def_LonelyRunnerConjecture_Defs

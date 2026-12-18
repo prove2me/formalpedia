@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_33.Thm_GlobalTheory_ThKReV_nonZero_reV
 -- name    : GlobalTheory.ThKReV.nonZero_reV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:15:30.036267+00:00
 -- url     : https://prove2.me/theorems/a4332e2e-a100-507c-85ef-ab552c3a6f0c

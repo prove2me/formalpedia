@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_e1.Thm_GlobalTheory_TChart_AbLevel_exists_factor
 -- name    : GlobalTheory.TChart.AbLevel.exists_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:49:58.970558+00:00
 -- url     : https://prove2.me/theorems/64e12656-69b8-5e1e-b1e7-309dc11bf93c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_8a.Thm_GlobalTheory_ThK_ConeCover_enorm_coneTerm_unip_inv
 -- name    : GlobalTheory.ThK.ConeCover.enorm_coneTerm_unip_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:33:29.29956+00:00
 -- url     : https://prove2.me/theorems/118ab008-7bdc-5528-946d-06c04cbd707c

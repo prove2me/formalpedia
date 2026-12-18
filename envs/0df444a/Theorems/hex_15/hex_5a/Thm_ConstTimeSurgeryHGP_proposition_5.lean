@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_5a.Thm_ConstTimeSurgeryHGP_proposition_5
 -- name    : ConstTimeSurgeryHGP.proposition_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:12:23.669588+00:00
 -- url     : https://prove2.me/theorems/155a0d20-29a0-5140-8c44-ec76877f2875

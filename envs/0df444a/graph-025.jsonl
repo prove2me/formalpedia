@@ -2020,7 +2020,7 @@
 {"parent": "NetFeePlatform.InteropFee.diversion_logit", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropFee.foc_best_response", "child": "NetFeePlatform_Competition_Setting", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropFee.proposition_7a", "child": "NetFeePlatform_Competition_Setting", "via": ["statement"]}
-{"parent": "NetFeePlatform.InteropFee.proposition_7a", "child": "NetFeePlatform_InteropFee_Symmetric", "via": ["statement"]}
+{"parent": "NetFeePlatform.InteropFee.proposition_7a", "child": "NetFeePlatform_InteropFee_Symmetric", "via": ["solution", "statement"]}
 {"parent": "NetFeePlatform.InteropFee.proposition_7b", "child": "NetFeePlatform.InteropFee.xi_characterization", "via": ["solution"]}
 {"parent": "NetFeePlatform.InteropFee.proposition_7b", "child": "NetFeePlatform.InteropFee.xi_pos_below", "via": ["solution"]}
 {"parent": "NetFeePlatform.InteropFee.proposition_7b", "child": "NetFeePlatform.InteropFee.xi_sub", "via": ["solution"]}
@@ -5343,7 +5343,7 @@
 {"parent": "NicerEars.TSP.claim_p22", "child": "NicerEars_TSP_Earmuff", "via": ["statement"]}
 {"parent": "NicerEars.TSP.corollary_21", "child": "NicerEars_TSP_Earmuff", "via": ["statement"]}
 {"parent": "NicerEars.TSP.lemma_23", "child": "NicerEars_TSP_Earmuff", "via": ["statement"]}
-{"parent": "NicerEars.TSP.lemma_28", "child": "NicerEars_TSP_Ears", "via": ["statement"]}
+{"parent": "NicerEars.TSP.lemma_28", "child": "NicerEars_TSP_Ears", "via": ["solution", "statement"]}
 {"parent": "NicerEars.TSP.proposition_2", "child": "NicerEars_TSP_Setting", "via": ["solution", "statement"]}
 {"parent": "NicerEars.TSP.theorem_19", "child": "NicerEars_TSP_Earmuff", "via": ["statement"]}
 {"parent": "NicerEars.TSP.theorem_24", "child": "NicerEars_TSP_Earmuff", "via": ["statement"]}

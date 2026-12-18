@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_c3.Thm_GlobalTheory_KSInterior_exists_isKS_interior
 -- name    : GlobalTheory.KSInterior.exists_isKS_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:35:59.286096+00:00
 -- url     : https://prove2.me/theorems/80c37670-46bd-50be-a3fe-7c2e3c83508a

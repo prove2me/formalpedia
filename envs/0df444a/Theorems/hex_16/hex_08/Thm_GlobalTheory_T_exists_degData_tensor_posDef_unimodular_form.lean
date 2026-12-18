@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_08.Thm_GlobalTheory_T_exists_degData_tensor_posDef_unimodular_form
 -- name    : GlobalTheory.T.exists_degData_tensor_posDef_unimodular_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:41:34.672363+00:00
 -- url     : https://prove2.me/theorems/1608f150-5be0-59a4-9078-bbfcc889cdee

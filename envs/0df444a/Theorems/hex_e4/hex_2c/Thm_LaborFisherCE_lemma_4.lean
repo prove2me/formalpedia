@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_2c.Thm_LaborFisherCE_lemma_4
 -- name    : LaborFisherCE.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:47:29.914789+00:00
 -- url     : https://prove2.me/theorems/e42c062e-1722-571c-829e-c48c0a203ea2

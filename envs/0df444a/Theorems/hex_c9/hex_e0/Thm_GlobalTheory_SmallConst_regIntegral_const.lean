@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_e0.Thm_GlobalTheory_SmallConst_regIntegral_const
 -- name    : GlobalTheory.SmallConst.regIntegral_const
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T19:36:24.3891+00:00
 -- url     : https://prove2.me/theorems/c9e0d34a-1487-5467-ab02-f6d5e89b4ab3

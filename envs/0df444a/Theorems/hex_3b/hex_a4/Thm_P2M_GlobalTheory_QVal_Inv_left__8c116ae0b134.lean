@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3b.hex_a4.Thm_P2M_GlobalTheory_QVal_Inv_left__8c116ae0b134
 -- name    : P2M_GlobalTheory_QVal_Inv_left__8c116ae0b134
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T10:34:16.738158+00:00
 -- url     : https://prove2.me/theorems/3ba4add2-bf48-5cab-b056-896661111c6c

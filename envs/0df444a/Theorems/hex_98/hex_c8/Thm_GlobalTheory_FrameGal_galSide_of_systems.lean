@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_c8.Thm_GlobalTheory_FrameGal_galSide_of_systems
 -- name    : GlobalTheory.FrameGal.galSide_of_systems
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:54:22.370402+00:00
 -- url     : https://prove2.me/theorems/98c885d9-179c-5ce5-9b51-a4081ea81bb0

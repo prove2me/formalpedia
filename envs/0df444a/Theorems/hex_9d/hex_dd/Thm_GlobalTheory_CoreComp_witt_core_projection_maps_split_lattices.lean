@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_dd.Thm_GlobalTheory_CoreComp_witt_core_projection_maps_split_lattices
 -- name    : GlobalTheory.CoreComp.witt_core_projection_maps_split_lattices
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:10.465071+00:00
 -- url     : https://prove2.me/theorems/9ddd2898-f2fd-5d27-943b-be558fa40d58

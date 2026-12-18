@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_dd.Thm_QuantumCycleColoring_FourColor_Supplement_lemma_B_3
 -- name    : QuantumCycleColoring.FourColor.Supplement.lemma_B_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T19:32:49.357206+00:00
 -- url     : https://prove2.me/theorems/d4dd41f7-fd07-44b4-981f-dfc8ff96c324

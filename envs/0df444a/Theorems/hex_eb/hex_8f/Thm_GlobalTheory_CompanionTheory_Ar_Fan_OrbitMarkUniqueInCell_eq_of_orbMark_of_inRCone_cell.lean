@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_eb.hex_8f.Thm_GlobalTheory_CompanionTheory_Ar_Fan_OrbitMarkUniqueInCell_eq_of_orbMark_of_inRCone_cell
 -- name    : GlobalTheory.CompanionTheory.Ar.Fan.OrbitMarkUniqueInCell.eq_of_orbMark_of_inRCone_cell
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:56:56.562727+00:00
 -- url     : https://prove2.me/theorems/eb8f57e2-ac3d-5a49-90f2-375938e36bbd

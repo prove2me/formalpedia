@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_6c.Thm_GlobalTheory_T_eigen_lattice_dedekind_twist
 -- name    : GlobalTheory.T.eigen_lattice_dedekind_twist
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:06.149121+00:00
 -- url     : https://prove2.me/theorems/286c5070-b1b5-552c-a679-ce64d7b419c5

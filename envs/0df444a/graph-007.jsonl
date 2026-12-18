@@ -26502,7 +26502,7 @@
 {"parent": "ExactVacuumAtlas.sigPos_sigNeg_four", "child": "ExactVacuumAtlas.sigPos_sigNeg_of_isLorentzian", "via": ["solution"]}
 {"parent": "ExactVacuumAtlas.sigPos_sigNeg_of_isLorentzian", "child": "Atlas_Core_Basic", "via": ["solution", "statement"]}
 {"parent": "ExecCompLP.Consistency.claimA_linearIndependent_perturb", "child": "ExecCompLP_Consistency_Setting", "via": ["statement"]}
-{"parent": "ExecCompLP.Consistency.claimB_extremePoints_iff", "child": "ExecCompLP_Consistency_Setting", "via": ["statement"]}
+{"parent": "ExecCompLP.Consistency.claimB_extremePoints_iff", "child": "ExecCompLP_Consistency_Setting", "via": ["solution", "statement"]}
 {"parent": "ExecCompLP.Consistency.consistency", "child": "ExecCompLP_Consistency_Setting", "via": ["solution", "statement"]}
 {"parent": "ExecCompLP.Consistency.extremePoint_perturb", "child": "ExecCompLP_Consistency_Setting", "via": ["statement"]}
 {"parent": "ExecCompLP.Consistency.minimizer_stable", "child": "ExecCompLP_Consistency_Setting", "via": ["statement"]}
@@ -63456,11 +63456,11 @@
 {"parent": "Fin.natCast_val_eq_zmodFinEquiv", "child": "ForbiddenMatrix_Mathlib_Data_ZMod_Basic", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.lemma_1", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
 {"parent": "FinDisclosure.Threshold.lemma_3", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
-{"parent": "FinDisclosure.Threshold.lemma_4", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
-{"parent": "FinDisclosure.Threshold.lemma_5", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
+{"parent": "FinDisclosure.Threshold.lemma_4", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
+{"parent": "FinDisclosure.Threshold.lemma_5", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.lemma_6", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
 {"parent": "FinDisclosure.Threshold.proposition_1", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
-{"parent": "FinDisclosure.Threshold.proposition_7", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
+{"parent": "FinDisclosure.Threshold.proposition_7", "child": "FinDisclosure_Threshold_Model", "via": ["solution", "statement"]}
 {"parent": "FinDisclosure.Threshold.proposition_8", "child": "FinDisclosure_Threshold_Model", "via": ["statement"]}
 {"parent": "FinDisclosure_Threshold_Model", "child": "FinDisclosure_Threshold_BayesPlausible", "via": ["statement"]}
 {"parent": "FinFlatHopf.dualPoints_equiv_monoidHom", "child": "HopfAlgebra_CartierDual", "via": ["solution", "statement"]}

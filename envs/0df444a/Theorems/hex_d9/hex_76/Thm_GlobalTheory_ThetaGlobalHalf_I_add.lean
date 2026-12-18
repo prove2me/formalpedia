@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_76.Thm_GlobalTheory_ThetaGlobalHalf_I_add
 -- name    : GlobalTheory.ThetaGlobalHalf.I_add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:22:34.051188+00:00
 -- url     : https://prove2.me/theorems/d9767601-2641-5ea1-a1a2-1e4cc0176682

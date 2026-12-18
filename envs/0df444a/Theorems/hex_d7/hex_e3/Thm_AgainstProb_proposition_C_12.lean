@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_e3.Thm_AgainstProb_proposition_C_12
 -- name    : AgainstProb.proposition_C_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:20.13242+00:00
 -- url     : https://prove2.me/theorems/d7e375f3-70d5-5ff0-b56e-0a5130cb4eca

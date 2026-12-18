@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_29.Thm_GlobalTheory_SquareAgree_thetaIntegralsAgree
 -- name    : GlobalTheory.SquareAgree.thetaIntegralsAgree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:03:02.141627+00:00
 -- url     : https://prove2.me/theorems/802994ac-e1fc-5f40-9aab-7b495c70b09e

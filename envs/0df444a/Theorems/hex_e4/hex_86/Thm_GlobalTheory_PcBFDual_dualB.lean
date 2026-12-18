@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e4.hex_86.Thm_GlobalTheory_PcBFDual_dualB
 -- name    : GlobalTheory.PcBFDual.dualB
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:23.252615+00:00
 -- url     : https://prove2.me/theorems/e486e2de-47c7-5bf6-b9a2-df266492ca9a

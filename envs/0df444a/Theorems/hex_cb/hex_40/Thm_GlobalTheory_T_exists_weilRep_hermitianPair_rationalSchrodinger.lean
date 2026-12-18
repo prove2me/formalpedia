@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_40.Thm_GlobalTheory_T_exists_weilRep_hermitianPair_rationalSchrodinger
 -- name    : GlobalTheory.T.exists_weilRep_hermitianPair_rationalSchrodinger
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:49:31.090484+00:00
 -- url     : https://prove2.me/theorems/cb40b86b-3ebf-5925-b698-4eeb562a9705

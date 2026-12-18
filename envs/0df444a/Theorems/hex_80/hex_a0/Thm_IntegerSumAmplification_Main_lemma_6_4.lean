@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_a0.Thm_IntegerSumAmplification_Main_lemma_6_4
 -- name    : IntegerSumAmplification.Main.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-11-10T04:02:39.114138+00:00
 -- url     : https://prove2.me/theorems/80a09ebe-40aa-4824-8339-499e8dbceab3

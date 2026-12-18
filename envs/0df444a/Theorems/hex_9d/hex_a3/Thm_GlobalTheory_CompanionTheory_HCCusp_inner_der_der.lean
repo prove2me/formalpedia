@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_a3.Thm_GlobalTheory_CompanionTheory_HCCusp_inner_der_der
 -- name    : GlobalTheory.CompanionTheory.HCCusp.inner_der_der
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T09:13:59.94448+00:00
 -- url     : https://prove2.me/theorems/9da3b084-81f9-52e2-add3-054ddf641867

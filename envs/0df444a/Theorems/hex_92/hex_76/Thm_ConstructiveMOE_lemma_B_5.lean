@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_76.Thm_ConstructiveMOE_lemma_B_5
 -- name    : ConstructiveMOE.lemma_B_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:36:23.753405+00:00
 -- url     : https://prove2.me/theorems/92764c27-3e8c-5e96-95e9-9465cd07203a

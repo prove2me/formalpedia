@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_d4.Thm_GlobalTheory_NefWt_weight_line_bundle_isNef
 -- name    : GlobalTheory.NefWt.weight_line_bundle_isNef
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:09:48.847485+00:00
 -- url     : https://prove2.me/theorems/d0d44e92-2df4-5919-8964-f87a8b383d0d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_3c.Thm_GlobalTheory_CompanionTheory_Relay_uniform_all_root_origin_bound
 -- name    : GlobalTheory.CompanionTheory.Relay.uniform_all_root_origin_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:26:41.255012+00:00
 -- url     : https://prove2.me/theorems/0b3c5d4a-b1a3-5224-9c4f-95b0ee149a49

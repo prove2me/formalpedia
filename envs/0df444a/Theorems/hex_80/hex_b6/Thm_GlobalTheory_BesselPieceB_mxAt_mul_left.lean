@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_b6.Thm_GlobalTheory_BesselPieceB_mxAt_mul_left
 -- name    : GlobalTheory.BesselPieceB.mxAt_mul_left
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:19.549488+00:00
 -- url     : https://prove2.me/theorems/80b689ea-0866-51b2-9450-64e8663491ab

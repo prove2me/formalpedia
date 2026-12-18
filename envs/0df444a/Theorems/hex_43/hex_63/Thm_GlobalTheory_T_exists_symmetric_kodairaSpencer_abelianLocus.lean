@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_63.Thm_GlobalTheory_T_exists_symmetric_kodairaSpencer_abelianLocus
 -- name    : GlobalTheory.T.exists_symmetric_kodairaSpencer_abelianLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:48:03.681313+00:00
 -- url     : https://prove2.me/theorems/4363b85f-a394-578b-a64c-972016c35058

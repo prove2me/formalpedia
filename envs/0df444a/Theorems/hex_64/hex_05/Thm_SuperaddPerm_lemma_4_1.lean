@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_05.Thm_SuperaddPerm_lemma_4_1
 -- name    : SuperaddPerm.lemma_4_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:32:41.365754+00:00
 -- url     : https://prove2.me/theorems/640511a4-d968-573c-973f-b6f6d7be77bb

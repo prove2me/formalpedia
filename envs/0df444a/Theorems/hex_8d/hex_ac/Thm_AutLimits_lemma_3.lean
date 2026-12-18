@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_ac.Thm_AutLimits_lemma_3
 -- name    : AutLimits.lemma_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:24:21.315465+00:00
 -- url     : https://prove2.me/theorems/8daca454-3b09-5d03-b2e0-6e6de56a55d2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_d5.Thm_CoherentZThreshold_proposition_9
 -- name    : CoherentZThreshold.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:24:52.217095+00:00
 -- url     : https://prove2.me/theorems/67d51a1f-ec3e-557f-aec6-66bb4ec72ffb

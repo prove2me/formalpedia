@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e1.hex_3d.Thm_GlobalTheory_T_tendsto_mixed_integral_boundary
 -- name    : GlobalTheory.T.tendsto_mixed_integral_boundary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:57:38.679004+00:00
 -- url     : https://prove2.me/theorems/e13dc3ae-4da6-56fa-bef4-08b2c61233bc

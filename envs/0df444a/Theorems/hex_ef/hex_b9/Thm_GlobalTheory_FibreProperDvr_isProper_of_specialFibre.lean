@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b9.Thm_GlobalTheory_FibreProperDvr_isProper_of_specialFibre
 -- name    : GlobalTheory.FibreProperDvr.isProper_of_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:08:44.976836+00:00
 -- url     : https://prove2.me/theorems/efb91fef-9f9c-5477-b647-af2e179ab40c

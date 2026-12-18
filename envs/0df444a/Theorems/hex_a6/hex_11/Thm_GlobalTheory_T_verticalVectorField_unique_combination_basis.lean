@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_11.Thm_GlobalTheory_T_verticalVectorField_unique_combination_basis
 -- name    : GlobalTheory.T.verticalVectorField_unique_combination_basis
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:29:07.585561+00:00
 -- url     : https://prove2.me/theorems/a6118952-fa62-512b-bbce-5e2f6f1b9c1e

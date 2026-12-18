@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_cd.Thm_GlobalTheory_ThinBerg_bergman_kernel_bound_thin_part
 -- name    : GlobalTheory.ThinBerg.bergman_kernel_bound_thin_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:38.73941+00:00
 -- url     : https://prove2.me/theorems/e8cdddc1-b320-5385-9e4d-ba8adf1191a7

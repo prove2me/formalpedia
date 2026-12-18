@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_2e.Thm_GlobalTheory_T_arith_height_pullback_residue_degree
 -- name    : GlobalTheory.T.arith_height_pullback_residue_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:52.163485+00:00
 -- url     : https://prove2.me/theorems/ca2e3e6b-3c28-555d-bb2a-cd8194a0bc4f

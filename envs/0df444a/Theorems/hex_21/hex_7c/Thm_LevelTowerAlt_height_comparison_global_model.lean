@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_7c.Thm_LevelTowerAlt_height_comparison_global_model
 -- name    : LevelTowerAlt.height_comparison_global_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:57:59.416759+00:00
 -- url     : https://prove2.me/theorems/217c6c9d-9552-5112-8274-3ee6bf289909

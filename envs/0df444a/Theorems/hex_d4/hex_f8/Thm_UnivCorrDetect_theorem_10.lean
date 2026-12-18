@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_f8.Thm_UnivCorrDetect_theorem_10
 -- name    : UnivCorrDetect.theorem_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:19:12.478392+00:00
 -- url     : https://prove2.me/theorems/d4f85b2a-aa0c-5ccf-9313-65a3641eb7a2

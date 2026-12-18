@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3e.hex_5e.Thm_WeldedTreeHard_observation_3_1
 -- name    : WeldedTreeHard.observation_3_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:51.010149+00:00
 -- url     : https://prove2.me/theorems/3e5ecd33-76bd-5cc0-8d91-e63686c3b694

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_f1.Thm_GlobalTheory_T_blowup_divisor_line_bundle_trivial
 -- name    : GlobalTheory.T.blowup_divisor_line_bundle_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:19:00.44055+00:00
 -- url     : https://prove2.me/theorems/eef11ac7-6cef-51f2-9333-f7640a354d39

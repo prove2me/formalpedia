@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f4.Thm_GlobalTheory_T_closeness_statement
 -- name    : GlobalTheory.T.closeness_statement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:30:34.149455+00:00
 -- url     : https://prove2.me/theorems/6bf49eac-434e-5cb2-8eca-def62afb827a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_6d.Thm_GlobalTheory_UPel_HT_GTateGlue_sys_tower
 -- name    : GlobalTheory.UPel.HT.GTateGlue.sys_tower
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:06:47.861927+00:00
 -- url     : https://prove2.me/theorems/bc6d2297-7ff9-5032-8ffb-ab42a0c090a2

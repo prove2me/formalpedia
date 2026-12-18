@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_55.Thm_GlobalTheory_KeyInvInt_exists_inv_key_integral
 -- name    : GlobalTheory.KeyInvInt.exists_inv_key_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:29:25.176037+00:00
 -- url     : https://prove2.me/theorems/1d55ccf0-6176-570a-998e-8f394b06ff8e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_e7.Thm_GlobalTheory_T_theta_lift_linear_combination
 -- name    : GlobalTheory.T.theta_lift_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:54:14.310199+00:00
 -- url     : https://prove2.me/theorems/ece7f02b-79a4-5240-aecd-b13df159d2a3

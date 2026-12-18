@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_2d.Thm_GlobalTheory_T_flag_bundle_line_bundle_chern_relation
 -- name    : GlobalTheory.T.flag_bundle_line_bundle_chern_relation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:13:44.578585+00:00
 -- url     : https://prove2.me/theorems/972d0b69-60a1-5f05-916e-ebba01b97e7f

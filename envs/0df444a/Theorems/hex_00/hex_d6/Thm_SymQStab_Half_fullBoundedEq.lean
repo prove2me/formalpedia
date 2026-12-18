@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_d6.Thm_SymQStab_Half_fullBoundedEq
 -- name    : SymQStab.Half.fullBoundedEq
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:26:22.397465+00:00
 -- url     : https://prove2.me/theorems/00d6eb7a-3c4e-5274-ad19-08829e54e939

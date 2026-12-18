@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_6b.Thm_GlobalTheory_ReBase_const_eq
 -- name    : GlobalTheory.ReBase.const_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:53:16.480109+00:00
 -- url     : https://prove2.me/theorems/b26beded-3c6d-57ee-8eed-02f914691bac

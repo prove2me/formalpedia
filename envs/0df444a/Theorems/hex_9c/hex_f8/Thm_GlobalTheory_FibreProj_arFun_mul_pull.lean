@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9c.hex_f8.Thm_GlobalTheory_FibreProj_arFun_mul_pull
 -- name    : GlobalTheory.FibreProj.arFun_mul_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:00:41.701354+00:00
 -- url     : https://prove2.me/theorems/9cf8d372-77c1-58d5-9e16-94826f150950

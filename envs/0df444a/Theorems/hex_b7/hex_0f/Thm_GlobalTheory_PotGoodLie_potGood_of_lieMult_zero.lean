@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_0f.Thm_GlobalTheory_PotGoodLie_potGood_of_lieMult_zero
 -- name    : GlobalTheory.PotGoodLie.potGood_of_lieMult_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:57:52.766766+00:00
 -- url     : https://prove2.me/theorems/b70fa1a5-fa25-5915-b1cd-9d4a4cef3f71

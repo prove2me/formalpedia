@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_8e.Thm_GlobalTheory_T_zariskiConnectedness_isPreconnected_fibre_affine
 -- name    : GlobalTheory.T.zariskiConnectedness_isPreconnected_fibre_affine
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:56.694806+00:00
 -- url     : https://prove2.me/theorems/b98e7eff-ec22-56a4-962f-65a566e8bbc4

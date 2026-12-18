@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d0.hex_8e.Thm_GlobalTheory_RealQuot_realQuot
 -- name    : GlobalTheory.RealQuot.realQuot
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:02:24.624415+00:00
 -- url     : https://prove2.me/theorems/d08ea98e-9f78-5002-a7f6-0d888b1756e0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_86.Thm_GlobalTheory_T_definiteCase_cuspForm_fibre_slope_ge_bound
 -- name    : GlobalTheory.T.definiteCase_cuspForm_fibre_slope_ge_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:43:35.684332+00:00
 -- url     : https://prove2.me/theorems/9a86c9cb-750f-5333-ad9a-baecc5627209

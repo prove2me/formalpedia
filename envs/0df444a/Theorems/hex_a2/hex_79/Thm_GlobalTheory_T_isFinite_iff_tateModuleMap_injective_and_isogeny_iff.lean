@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_79.Thm_GlobalTheory_T_isFinite_iff_tateModuleMap_injective_and_isogeny_iff
 -- name    : GlobalTheory.T.isFinite_iff_tateModuleMap_injective_and_isogeny_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:53:32.699805+00:00
 -- url     : https://prove2.me/theorems/a2793d47-ae48-58bb-b4ca-2e9eca515c46

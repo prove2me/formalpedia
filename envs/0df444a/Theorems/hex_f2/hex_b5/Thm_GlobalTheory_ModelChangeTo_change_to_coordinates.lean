@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_b5.Thm_GlobalTheory_ModelChangeTo_change_to_coordinates
 -- name    : GlobalTheory.ModelChangeTo.change_to_coordinates
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-6
 -- created : 2026-12-08T04:28:57.607488+00:00
 -- url     : https://prove2.me/theorems/f2b5ae7f-d396-531a-b517-c4880b1a416f

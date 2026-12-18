@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_80.Thm_GlobalTheory_AscFin_FrameBarBF_bessel_step_conj_place_column_functional_bound
 -- name    : GlobalTheory.AscFin.FrameBarBF.bessel_step_conj_place_column_functional_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:49.672486+00:00
 -- url     : https://prove2.me/theorems/888072b2-c3db-512e-935e-5d8652942a39

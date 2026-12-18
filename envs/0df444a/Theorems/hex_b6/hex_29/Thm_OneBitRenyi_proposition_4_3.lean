@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_29.Thm_OneBitRenyi_proposition_4_3
 -- name    : OneBitRenyi.proposition_4_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:40.842904+00:00
 -- url     : https://prove2.me/theorems/b629cf43-57e9-5995-ae28-9b776303007a

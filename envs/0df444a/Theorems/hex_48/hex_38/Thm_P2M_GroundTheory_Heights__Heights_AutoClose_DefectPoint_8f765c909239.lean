@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_38.Thm_P2M_GroundTheory_Heights__Heights_AutoClose_DefectPoint_8f765c909239
 -- name    : P2M_GroundTheory_Heights__Heights_AutoClose_DefectPoint_8f765c909239
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-07T00:30:47.404218+00:00
 -- url     : https://prove2.me/theorems/4838e80c-f980-55ca-b2bc-e43e544e5e38

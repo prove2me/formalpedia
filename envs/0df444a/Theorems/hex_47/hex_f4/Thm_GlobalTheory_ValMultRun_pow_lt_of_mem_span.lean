@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_f4.Thm_GlobalTheory_ValMultRun_pow_lt_of_mem_span
 -- name    : GlobalTheory.ValMultRun.pow_lt_of_mem_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:14:59.70543+00:00
 -- url     : https://prove2.me/theorems/47f4aaf4-76f0-526f-8229-5e41c47b5d20

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_13.Thm_Lu2026OA_thm_oa
 -- name    : Lu2026OA.thm_oa
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-16T00:13:29.923972+00:00
 -- url     : https://prove2.me/theorems/6613c2df-14dd-5a9d-9e00-ca77dcea7b6a

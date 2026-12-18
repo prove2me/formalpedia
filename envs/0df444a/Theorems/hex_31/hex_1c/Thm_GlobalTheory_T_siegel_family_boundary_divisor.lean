@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_31.hex_1c.Thm_GlobalTheory_T_siegel_family_boundary_divisor
 -- name    : GlobalTheory.T.siegel_family_boundary_divisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:28:56.606491+00:00
 -- url     : https://prove2.me/theorems/311cc345-5c33-5f01-9774-0216dbbc1ee4

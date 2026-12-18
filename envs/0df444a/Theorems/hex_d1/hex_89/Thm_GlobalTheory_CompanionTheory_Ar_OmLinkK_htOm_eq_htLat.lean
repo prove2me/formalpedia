@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d1.hex_89.Thm_GlobalTheory_CompanionTheory_Ar_OmLinkK_htOm_eq_htLat
 -- name    : GlobalTheory.CompanionTheory.Ar.OmLinkK.htOm_eq_htLat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:43:33.611661+00:00
 -- url     : https://prove2.me/theorems/d1898ebc-4fd0-5b00-a5b5-58cbe84415b7

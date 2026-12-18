@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b3.hex_cc.Thm_GlobalTheory_HeatEx_exists_basic_heat_polyDefect
 -- name    : GlobalTheory.HeatEx.exists_basic_heat_polyDefect
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:25:49.258801+00:00
 -- url     : https://prove2.me/theorems/b3cc23d3-7900-5b1d-92c3-2ad10fa34210

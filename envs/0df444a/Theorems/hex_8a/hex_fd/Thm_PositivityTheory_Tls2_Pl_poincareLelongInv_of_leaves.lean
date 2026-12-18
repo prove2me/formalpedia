@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_fd.Thm_PositivityTheory_Tls2_Pl_poincareLelongInv_of_leaves
 -- name    : PositivityTheory.Tls2.Pl.poincareLelongInv_of_leaves
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:07:47.477063+00:00
 -- url     : https://prove2.me/theorems/8afdf18d-42ee-5420-91a3-fe18bbc31ae2

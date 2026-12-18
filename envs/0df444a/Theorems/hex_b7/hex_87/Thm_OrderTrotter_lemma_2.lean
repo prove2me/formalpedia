@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_87.Thm_OrderTrotter_lemma_2
 -- name    : OrderTrotter.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:33:10.942476+00:00
 -- url     : https://prove2.me/theorems/b787caac-57fa-5903-bc08-d2aa047df328

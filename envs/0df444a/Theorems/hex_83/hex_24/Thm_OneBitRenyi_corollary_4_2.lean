@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_24.Thm_OneBitRenyi_corollary_4_2
 -- name    : OneBitRenyi.corollary_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:20:16.713944+00:00
 -- url     : https://prove2.me/theorems/8324146e-4e0e-5e60-8b11-f1df7c07db3c

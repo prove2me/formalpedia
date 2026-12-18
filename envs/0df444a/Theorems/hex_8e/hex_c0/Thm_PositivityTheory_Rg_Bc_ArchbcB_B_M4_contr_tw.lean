@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8e.hex_c0.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_contr_tw
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.contr_tw
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:33:23.340287+00:00
 -- url     : https://prove2.me/theorems/8ec0fc9d-7513-5711-8d22-6fccc37add52

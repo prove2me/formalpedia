@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_54.Thm_Cao2026_thm31
 -- name    : Cao2026.thm31
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T19:47:43.441023+00:00
 -- url     : https://prove2.me/theorems/da5461b3-1136-5778-af01-63e442d1efb6

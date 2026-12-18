@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_23.Thm_RandQLDPCGV_lemma_3_3
 -- name    : RandQLDPCGV.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:37:08.7926+00:00
 -- url     : https://prove2.me/theorems/6a23b883-2b9f-565f-9cab-764165fc5c02

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_13.Thm_GlobalTheory_T_vacuumChangeAtSplitPlaces_proof
 -- name    : GlobalTheory.T.vacuumChangeAtSplitPlaces_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:10:53.845339+00:00
 -- url     : https://prove2.me/theorems/d513898b-d79c-520e-8dc2-83cdd0a27284

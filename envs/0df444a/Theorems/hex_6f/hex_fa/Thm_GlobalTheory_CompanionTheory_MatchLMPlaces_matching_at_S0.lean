@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6f.hex_fa.Thm_GlobalTheory_CompanionTheory_MatchLMPlaces_matching_at_S0
 -- name    : GlobalTheory.CompanionTheory.MatchLMPlaces.matching_at_S0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:39:24.957844+00:00
 -- url     : https://prove2.me/theorems/6ffa882c-4254-5540-a3b1-77c5749fb636

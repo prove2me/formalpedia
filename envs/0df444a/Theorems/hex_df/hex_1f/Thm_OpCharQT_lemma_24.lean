@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_1f.Thm_OpCharQT_lemma_24
 -- name    : OpCharQT.lemma_24
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:14.151489+00:00
 -- url     : https://prove2.me/theorems/df1fbf63-d422-572b-a3d8-a279f97b8ddc

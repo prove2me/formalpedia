@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_47.hex_a0.Thm_FairGuarantees_DivideChoose_theorem_of_4
 -- name    : FairGuarantees.DivideChoose.theorem_of_4
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T06:41:57.766154+00:00
 -- url     : https://prove2.me/theorems/47a020d2-22d9-4560-82b1-08091f91330e

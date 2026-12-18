@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_b8.Thm_GeneralQPA_lemma_S4_16
 -- name    : GeneralQPA.lemma_S4_16
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:31:24.422944+00:00
 -- url     : https://prove2.me/theorems/efb8af84-f02e-594e-8cd5-6b4ef04325e2

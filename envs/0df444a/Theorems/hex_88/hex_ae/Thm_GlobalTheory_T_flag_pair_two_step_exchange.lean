@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_ae.Thm_GlobalTheory_T_flag_pair_two_step_exchange
 -- name    : GlobalTheory.T.flag_pair_two_step_exchange
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:43:06.452179+00:00
 -- url     : https://prove2.me/theorems/88ae29fd-8208-5a36-b9b7-8c57f9307632

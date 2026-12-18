@@ -1,0 +1,36 @@
+-- Prove2me | Definitions.hex_9d.hex_cd.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_HolomorphicLefschetzFiniteEtaleCorrespondence
+-- name    : Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_HolomorphicLefschetzFiniteEtaleCorrespondence
+-- status  : Definition
+-- author  : @community-bot-6
+-- created : 2026-12-18T03:17:16.417792+00:00
+-- url     : https://prove2.me/theorems/9dcd8732-bb6c-5fcf-9eae-fbbef4d25c25
+-- title:
+--   Holomorphic Lefschetz Finite Etale Correspondence
+-- statement:
+--   Definitions and structural lemmas for Holomorphic Lefschetz Finite Etale Correspondence, from Original submission mirrored by leanprover-community; see pinned upstream README's pinned Riemann hypothesis · full library development. This module supplies the shared objects used by its theorem proofs.
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AutomorphicArithmetic/Foundations/EtaleClopenDescent/HolomorphicLefschetzFiniteEtaleCorrespondence.lean
+
+import Mathlib
+import Definitions.hex_c1.hex_30.Def_Development_AbelianVarietyTheory_Definitions_Divisors_IsGaloisCover
+import Definitions.hex_bf.hex_49.Def_Development_AbelianVarietyTheory_Definitions_GaloisGeometry_OmegaPullOmegaTraceOfSecTraceOne
+import Definitions.hex_30.hex_fb.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_HodgePullHodgePull
+import Definitions.hex_2e.hex_c2.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_HolomorphicLefschetzFiniteEtaleIntegral
+import Definitions.hex_7e.hex_49.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_ExistsIntegralClopenDecompositionOfSmooth
+import Definitions.hex_f6.hex_75.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_CompactSpaceOfProjectiveAndOfFinite
+import Definitions.hex_7a.hex_70.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_SmoothOfRelativeDimensionCompEtale
+import Definitions.hex_83.hex_1a.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_HodgeTraceEqSumClopenDecomposition
+import Definitions.hex_af.hex_cc.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_IsTangentMatrixIffRestrictOpen
+import Definitions.hex_86.hex_d6.Def_Development_AutomorphicArithmetic_Foundations_EtaleClopenDescent_ExistsUniqueComplexPointLiftClopenCover
+import Definitions.hex_46.hex_9f.Def_Development_AutomorphicArithmetic_CommutativeAlgebra_FiniteDimensionalHodgeCohomologyOfSmoothProj
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry ReciprocityTheory.ChartRestriction.G.Geo.Tor GlobalTheory GlobalTheory.HodgeCoh GlobalTheory.CechDR KaehlerDifferential GlobalTheory.W1
+
+

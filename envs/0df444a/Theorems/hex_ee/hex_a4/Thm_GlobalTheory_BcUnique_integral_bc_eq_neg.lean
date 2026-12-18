@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_a4.Thm_GlobalTheory_BcUnique_integral_bc_eq_neg
 -- name    : GlobalTheory.BcUnique.integral_bc_eq_neg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:18:40.54867+00:00
 -- url     : https://prove2.me/theorems/eea44e74-7c26-50cf-9995-a1cbaaa0b398

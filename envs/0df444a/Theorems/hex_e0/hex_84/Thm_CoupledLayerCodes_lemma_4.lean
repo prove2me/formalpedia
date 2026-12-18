@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_84.Thm_CoupledLayerCodes_lemma_4
 -- name    : CoupledLayerCodes.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:51.337484+00:00
 -- url     : https://prove2.me/theorems/e0843d39-4129-5596-9191-b392788cd13f

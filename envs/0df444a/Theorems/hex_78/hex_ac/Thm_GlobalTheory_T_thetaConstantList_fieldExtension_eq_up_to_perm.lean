@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_ac.Thm_GlobalTheory_T_thetaConstantList_fieldExtension_eq_up_to_perm
 -- name    : GlobalTheory.T.thetaConstantList_fieldExtension_eq_up_to_perm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:45:49.448815+00:00
 -- url     : https://prove2.me/theorems/78ac20af-1a8d-5b73-932a-3eac68f6da8f

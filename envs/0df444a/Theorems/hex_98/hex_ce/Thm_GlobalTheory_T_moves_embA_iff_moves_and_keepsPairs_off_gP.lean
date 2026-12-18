@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_ce.Thm_GlobalTheory_T_moves_embA_iff_moves_and_keepsPairs_off_gP
 -- name    : GlobalTheory.T.moves_embA_iff_moves_and_keepsPairs_off_gP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:54:01.129363+00:00
 -- url     : https://prove2.me/theorems/98ced62c-c281-5ecc-a44d-30a715b88e66

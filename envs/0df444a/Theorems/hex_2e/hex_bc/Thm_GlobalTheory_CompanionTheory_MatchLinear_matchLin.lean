@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2e.hex_bc.Thm_GlobalTheory_CompanionTheory_MatchLinear_matchLin
 -- name    : GlobalTheory.CompanionTheory.MatchLinear.matchLin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:52:14.276703+00:00
 -- url     : https://prove2.me/theorems/2ebc3db5-5b18-5232-974c-913ffdae1b70

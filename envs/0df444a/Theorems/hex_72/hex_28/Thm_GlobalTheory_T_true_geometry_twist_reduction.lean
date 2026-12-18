@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_28.Thm_GlobalTheory_T_true_geometry_twist_reduction
 -- name    : GlobalTheory.T.true_geometry_twist_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:02:55.794395+00:00
 -- url     : https://prove2.me/theorems/7228663b-0d06-5b60-a89e-b656ade0f937

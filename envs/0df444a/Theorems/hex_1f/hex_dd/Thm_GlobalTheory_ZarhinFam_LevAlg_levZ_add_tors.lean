@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_dd.Thm_GlobalTheory_ZarhinFam_LevAlg_levZ_add_tors
 -- name    : GlobalTheory.ZarhinFam.LevAlg.levZ_add_tors
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:54.534516+00:00
 -- url     : https://prove2.me/theorems/1fdd02bd-e5c9-5e7d-abb4-24ccb08acdc3

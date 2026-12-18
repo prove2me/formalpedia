@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_f0.Thm_GlobalTheory_T_divisor_multiple_nonneg_eventually
 -- name    : GlobalTheory.T.divisor_multiple_nonneg_eventually
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T17:08:51.902347+00:00
 -- url     : https://prove2.me/theorems/c9f00ef3-3d33-5f28-a449-176e0b6c56c2

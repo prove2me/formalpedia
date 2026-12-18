@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_48.Thm_GlobalTheory_PairCov_WholeFin_lg_whole_eq
 -- name    : GlobalTheory.PairCov.WholeFin.lg_whole_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:53:43.302746+00:00
 -- url     : https://prove2.me/theorems/f948fc02-2237-5efc-8f63-2e6dbab5a6cc

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_79.Thm_IntersubjGPT_quantum_inclusions
 -- name    : IntersubjGPT.quantum_inclusions
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:46:02.894519+00:00
 -- url     : https://prove2.me/theorems/c97984b6-d4e2-54fd-97bc-1e0b00e02292

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_87.Thm_EVSubsidy_Marginal_theorem_1
 -- name    : EVSubsidy.Marginal.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-20T12:51:33.811084+00:00
 -- url     : https://prove2.me/theorems/fd874677-1350-43e6-93d9-e07c40978014

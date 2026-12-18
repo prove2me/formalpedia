@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_a8.Thm_PositivityTheory_Xgn_TestOrderSections_ord_hopf
 -- name    : PositivityTheory.Xgn.TestOrderSections.ord_hopf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:00.023167+00:00
 -- url     : https://prove2.me/theorems/9ea80a73-c5b9-58bc-b880-3e6d7d952f13

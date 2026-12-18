@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_2a.Thm_GlobalTheory_LatChain_link_adapted_step
 -- name    : GlobalTheory.LatChain.link_adapted_step
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:27.452486+00:00
 -- url     : https://prove2.me/theorems/682a8477-d577-57ff-94b2-1066f7d40bb2

@@ -46020,74 +46020,74 @@
 {"parent": "DimCallCenters_Rationalized_staffCost", "child": "DimCallCenters_Rationalized_cost", "via": ["statement"]}
 {"parent": "DimCallCenters_Rationalized_staffCost", "child": "DimCallCenters_Rationalized_servers", "via": ["statement"]}
 {"parent": "DimCallCenters_Rationalized_waitCost", "child": "DimCallCenters_Rationalized_WaitModel", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_2_4", "child": "DimFreeShadow_Supplement_pgmEffect", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_2_4", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_2_4", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_2_4", "child": "DimFreeShadow_Supplement_pgmEffect", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_2_4", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_2_4", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_3_1", "child": "DimFreeShadow_Supplement_seqPGMLaw", "via": ["statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_3_1", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_3_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_3_2", "child": "DimFreeShadow_Supplement_seqPGMLaw", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_3_2", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_3_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_3_2", "child": "DimFreeShadow_Supplement_seqPGMLaw", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_3_2", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_3_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_5_4", "child": "DimFreeShadow_IsShadowStrategy", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_5_4", "child": "DimFreeShadow_gridValue", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_5_4", "child": "DimFreeShadow_traceDistance", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_5_4", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_5_4", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.Supplement.theorem_5_4", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_5_5", "child": "DimFreeShadow_IsShadowStrategy", "via": ["statement"]}
-{"parent": "DimFreeShadow.Supplement.theorem_5_5", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "DimFreeShadow_labelRecovery", "via": ["statement"]}
-{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
-{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
-{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "WildeQIT_Recover_spectralFun", "via": ["statement"]}
-{"parent": "DimFreeShadow.corollary_4_4", "child": "DimFreeShadow_outputKernel", "via": ["statement"]}
-{"parent": "DimFreeShadow.corollary_4_4", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.corollary_4_4", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.corollary_5_7", "child": "DimFreeShadow_IsShadowStrategy", "via": ["statement"]}
-{"parent": "DimFreeShadow.corollary_5_7", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_20", "child": "DimFreeShadow_labelRecovery", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_20", "child": "DimFreeShadow_recoveryEffect", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_20", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_20", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_34", "child": "DimFreeShadow_thresholdObs", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_34", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_34", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
-{"parent": "DimFreeShadow.eq_34", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_1", "child": "DimFreeShadow_outputKernel", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_1", "child": "DimFreeShadow_recoveryEffect", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_1", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_3", "child": "DimFreeShadow_outputKernel", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_3", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_4_3", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_5_5", "child": "DimFreeShadow_IsShadowStrategy", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.Supplement.theorem_5_5", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "DimFreeShadow_labelRecovery", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.app_b_2_label_recovery", "child": "WildeQIT_Recover_spectralFun", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.corollary_4_4", "child": "DimFreeShadow_outputKernel", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.corollary_4_4", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.corollary_4_4", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.corollary_5_7", "child": "DimFreeShadow_IsShadowStrategy", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.corollary_5_7", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_20", "child": "DimFreeShadow_labelRecovery", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_20", "child": "DimFreeShadow_recoveryEffect", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_20", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_20", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_34", "child": "DimFreeShadow_thresholdObs", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_34", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_34", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.eq_34", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_1", "child": "DimFreeShadow_outputKernel", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_1", "child": "DimFreeShadow_recoveryEffect", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_1", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_1", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_3", "child": "DimFreeShadow_outputKernel", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_3", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_4_3", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_3", "child": "DimFreeShadow_traceDistance", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_3", "child": "QAlgorithms_Defs_Ensemble", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_3", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_3", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_3", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
-{"parent": "DimFreeShadow.lemma_5_6", "child": "DimFreeShadow_gridValue", "via": ["statement"]}
+{"parent": "DimFreeShadow.lemma_5_6", "child": "DimFreeShadow_gridValue", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_6", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_5_6", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
+{"parent": "DimFreeShadow.lemma_5_6", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow.lemma_5_6", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
 {"parent": "DimFreeShadow.lemma_5_6", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_1", "child": "DimFreeShadow_traceDistance", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_1", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_1", "child": "QAlgorithms_Defs_Measurement", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_1", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_1", "child": "WildeQIT_Recover_spectralFun", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_1", "child": "WildeQIT_fidelity", "via": ["statement"]}
-{"parent": "DimFreeShadow.lemma_b_2", "child": "DimFreeShadow_labelEntropy", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_1_2", "child": "DimFreeShadow_IsShadowStrategy", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_1_2", "child": "QAlgorithms_Defs_Information", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_4_2", "child": "QAlgorithms_Defs_Channel", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_4_2", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_4_2", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_4_2", "child": "WildeQIT_Recover_spectralFun", "via": ["statement"]}
-{"parent": "DimFreeShadow.theorem_4_2", "child": "WildeQIT_fidelity", "via": ["statement"]}
+{"parent": "DimFreeShadow.lemma_b_1", "child": "DimFreeShadow_traceDistance", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_b_1", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_b_1", "child": "QAlgorithms_Defs_Measurement", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_b_1", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_b_1", "child": "WildeQIT_Recover_spectralFun", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_b_1", "child": "WildeQIT_fidelity", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.lemma_b_2", "child": "DimFreeShadow_labelEntropy", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_1_2", "child": "DimFreeShadow_IsShadowStrategy", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_1_2", "child": "QAlgorithms_Defs_Information", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_4_2", "child": "QAlgorithms_Defs_Channel", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_4_2", "child": "QAlgorithms_Papers_Independent_Dependency50_P21", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_4_2", "child": "WildeQIT_IsDensityOperator", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_4_2", "child": "WildeQIT_Recover_spectralFun", "via": ["solution", "statement"]}
+{"parent": "DimFreeShadow.theorem_4_2", "child": "WildeQIT_fidelity", "via": ["solution", "statement"]}
 {"parent": "DimFreeShadow_IsShadowStrategy", "child": "QAlgorithms_Defs_Ensemble", "via": ["statement"]}
 {"parent": "DimFreeShadow_IsShadowStrategy", "child": "ShadowTomography_UpperBound_tensorPow", "via": ["statement"]}
 {"parent": "DimFreeShadow_IsShadowStrategy", "child": "WildeQIT_IsDensityOperator", "via": ["statement"]}
@@ -57484,8 +57484,8 @@
 {"parent": "EDPMBandit.lemma_1", "child": "EDPMBandit_Model", "via": ["statement"]}
 {"parent": "EDPMBandit.lemma_1_distance_bound", "child": "EDPMBandit_Conditions", "via": ["statement"]}
 {"parent": "EDPMBandit.lemma_1_distance_bound", "child": "EDPMBandit_Model", "via": ["statement"]}
-{"parent": "EDPMBandit.lemma_2", "child": "EDPMBandit_Conditions", "via": ["statement"]}
-{"parent": "EDPMBandit.lemma_2", "child": "EDPMBandit_Model", "via": ["statement"]}
+{"parent": "EDPMBandit.lemma_2", "child": "EDPMBandit_Conditions", "via": ["solution", "statement"]}
+{"parent": "EDPMBandit.lemma_2", "child": "EDPMBandit_Model", "via": ["solution", "statement"]}
 {"parent": "EDPMBandit.lemma_6", "child": "EDPMBandit_Conditions", "via": ["statement"]}
 {"parent": "EDPMBandit.lemma_6", "child": "EDPMBandit_Model", "via": ["statement"]}
 {"parent": "EDPMBandit.theorem_2", "child": "EDPMBandit_Conditions", "via": ["statement"]}
@@ -57877,7 +57877,7 @@
 {"parent": "EVSubsidy.Marginal.beta_bound", "child": "EVSubsidy_Marginal_Model", "via": ["statement"]}
 {"parent": "EVSubsidy.Marginal.gamma_derivative", "child": "EVSubsidy_Marginal_Model", "via": ["solution", "statement"]}
 {"parent": "EVSubsidy.Marginal.gss_closed", "child": "EVSubsidy_Marginal_Model", "via": ["statement"]}
-{"parent": "EVSubsidy.Marginal.theorem_1", "child": "EVSubsidy_Marginal_Model", "via": ["statement"]}
+{"parent": "EVSubsidy.Marginal.theorem_1", "child": "EVSubsidy_Marginal_Model", "via": ["solution", "statement"]}
 {"parent": "EWILI2018.figure3_generators", "child": "EWILI2018_Generators", "via": ["solution", "statement"]}
 {"parent": "EWILI2018.figure5_table2_replay", "child": "EWILI2018_SchedulerSpec", "via": ["solution", "statement"]}
 {"parent": "EWILI2018.publishedThreadModel_languages_and_reachability", "child": "EWILI2018_SchedulerSpec", "via": ["solution", "statement"]}
@@ -85806,20 +85806,20 @@
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_3_4", "child": "EntAssistOneWay_Separation_Supplement_InteractiveEA", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_3_4", "child": "EntAssistOneWay_Separation_Supplement_OneWayEA", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_3_4", "child": "EntAssistOneWay_Separation_Supplement_RandomizedSMP", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.Supplement.theorem_4_2", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.Supplement.theorem_4_2", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.Supplement.theorem_4_2", "child": "EntAssistOneWay_Separation_Probability", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.Supplement.theorem_4_2", "child": "EntAssistOneWay_Separation_Analysis", "via": ["solution", "statement"]}
+{"parent": "EntAssistOneWay.Separation.Supplement.theorem_4_2", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["solution", "statement"]}
+{"parent": "EntAssistOneWay.Separation.Supplement.theorem_4_2", "child": "EntAssistOneWay_Separation_Probability", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_A_1", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_A_1", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_A_1", "child": "EntAssistOneWay_Separation_Probability", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.Supplement.theorem_A_1", "child": "EntAssistOneWay_Separation_Supplement_EntangledSMP", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.corollary_2_3", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.fact_2_2", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.corollary_2_3", "child": "EntAssistOneWay_Separation_Analysis", "via": ["solution", "statement"]}
+{"parent": "EntAssistOneWay.Separation.fact_2_2", "child": "EntAssistOneWay_Separation_Analysis", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_3_2", "child": "EntAssistOneWay_Separation_OptimalSuccess", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_5", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_6", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.lemma_5_7", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["solution", "statement"]}
-{"parent": "EntAssistOneWay.Separation.lemma_6_2", "child": "EntAssistOneWay_Separation_Heisenberg", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.lemma_6_2", "child": "EntAssistOneWay_Separation_Heisenberg", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_1_1", "child": "EntAssistOneWay_Separation_Analysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_1_1", "child": "EntAssistOneWay_Separation_EAProtocol", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_1_1", "child": "EntAssistOneWay_Separation_Probability", "via": ["statement"]}
@@ -85828,8 +85828,8 @@
 {"parent": "EntAssistOneWay.Separation.theorem_4_1", "child": "EntAssistOneWay_Separation_EAProtocol", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_4_1", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_4_1", "child": "EntAssistOneWay_Separation_Probability", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.theorem_4_3", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.theorem_4_3", "child": "EntAssistOneWay_Separation_SMPProtocol", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.theorem_4_3", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["solution", "statement"]}
+{"parent": "EntAssistOneWay.Separation.theorem_4_3", "child": "EntAssistOneWay_Separation_SMPProtocol", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_5_1", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_5_2", "child": "EntAssistOneWay_Separation_GroupProblems", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_5_2", "child": "EntAssistOneWay_Separation_Probability", "via": ["statement"]}
@@ -85837,7 +85837,7 @@
 {"parent": "EntAssistOneWay.Separation.theorem_5_3", "child": "EntAssistOneWay_Separation_Probability", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_5_4", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
 {"parent": "EntAssistOneWay.Separation.theorem_5_8", "child": "EntAssistOneWay_Separation_GroupAnalysis", "via": ["statement"]}
-{"parent": "EntAssistOneWay.Separation.theorem_6_1", "child": "EntAssistOneWay_Separation_Heisenberg", "via": ["statement"]}
+{"parent": "EntAssistOneWay.Separation.theorem_6_1", "child": "EntAssistOneWay_Separation_Heisenberg", "via": ["solution", "statement"]}
 {"parent": "EntAssistOneWay_Separation_Analysis", "child": "SYKEdge_MatrixNorms", "via": ["statement"]}
 {"parent": "EntAssistOneWay_Separation_Analysis", "child": "WildeQIT_traceNorm", "via": ["statement"]}
 {"parent": "EntAssistOneWay_Separation_EAProtocol", "child": "EntAssistOneWay_Separation_POVM", "via": ["statement"]}

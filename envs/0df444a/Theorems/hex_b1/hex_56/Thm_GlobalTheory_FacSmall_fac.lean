@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_56.Thm_GlobalTheory_FacSmall_fac
 -- name    : GlobalTheory.FacSmall.fac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:41:26.97178+00:00
 -- url     : https://prove2.me/theorems/b156beb7-7d01-564b-90f5-b0558439382e

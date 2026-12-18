@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_36.Thm_Han2026Stern_sternLike_product
 -- name    : Han2026Stern.sternLike_product
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:44:05.499679+00:00
 -- url     : https://prove2.me/theorems/b736daeb-1728-5937-a28a-92075420a595

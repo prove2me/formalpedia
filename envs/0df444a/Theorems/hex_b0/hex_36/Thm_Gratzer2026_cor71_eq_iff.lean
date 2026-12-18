@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_36.Thm_Gratzer2026_cor71_eq_iff
 -- name    : Gratzer2026.cor71_eq_iff
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-09T17:25:26.600727+00:00
 -- url     : https://prove2.me/theorems/b0363bb1-fc02-5bfc-999b-abaf1d8e12ad

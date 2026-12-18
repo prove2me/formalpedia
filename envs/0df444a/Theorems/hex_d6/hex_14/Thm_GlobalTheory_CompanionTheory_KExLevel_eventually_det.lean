@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_14.Thm_GlobalTheory_CompanionTheory_KExLevel_eventually_det
 -- name    : GlobalTheory.CompanionTheory.KExLevel.eventually_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:33:11.310657+00:00
 -- url     : https://prove2.me/theorems/d614fc50-8fef-5baf-93d9-27152ea405ab

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_67.Thm_GlobalTheory_DetLine_PeriodFlat_detLine_exists_horizontal_section
 -- name    : GlobalTheory.DetLine.PeriodFlat.detLine_exists_horizontal_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:15:10.845483+00:00
 -- url     : https://prove2.me/theorems/c867e34f-59da-5234-91c2-a5b4db68f76c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_6a.Thm_GlobalTheory_T_pairing_isPerfect_abelianSchemes_both_kernels_zero
 -- name    : GlobalTheory.T.pairing_isPerfect_abelianSchemes_both_kernels_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:57:42.768702+00:00
 -- url     : https://prove2.me/theorems/dd6a1856-2868-5868-a946-21e27e70af76

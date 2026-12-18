@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e9.hex_1c.Thm_GlobalTheory_T_exists_section_lowering_fibre_dimension
 -- name    : GlobalTheory.T.exists_section_lowering_fibre_dimension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:00.732123+00:00
 -- url     : https://prove2.me/theorems/e91cb2ce-606d-5065-9692-a4afce5b3b05

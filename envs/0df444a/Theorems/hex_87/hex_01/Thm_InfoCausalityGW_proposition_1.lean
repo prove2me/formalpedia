@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_01.Thm_InfoCausalityGW_proposition_1
 -- name    : InfoCausalityGW.proposition_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:39:10.419656+00:00
 -- url     : https://prove2.me/theorems/87010f1c-07f5-5a08-860f-b6cf1f8d0b0c

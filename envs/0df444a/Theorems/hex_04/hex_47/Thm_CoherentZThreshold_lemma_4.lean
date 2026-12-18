@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_47.Thm_CoherentZThreshold_lemma_4
 -- name    : CoherentZThreshold.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:23:58.040704+00:00
 -- url     : https://prove2.me/theorems/044787cf-3231-58fc-9aa8-1e051457cfa9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_08.Thm_GlobalTheory_KSFlatPer_isConstAlong_of_heat_flat
 -- name    : GlobalTheory.KSFlatPer.isConstAlong_of_heat_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:03.523007+00:00
 -- url     : https://prove2.me/theorems/3c08a9c7-de7f-5b42-8efb-254d3597e078

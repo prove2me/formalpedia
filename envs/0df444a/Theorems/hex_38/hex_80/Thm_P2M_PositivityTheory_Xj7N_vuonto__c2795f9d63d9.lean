@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_80.Thm_P2M_PositivityTheory_Xj7N_vuonto__c2795f9d63d9
 -- name    : P2M_PositivityTheory_Xj7N_vuonto__c2795f9d63d9
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:36:22.03607+00:00
 -- url     : https://prove2.me/theorems/388092ce-f973-5a6b-8ec4-dad4d6f5a66c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_6d.Thm_GlobalTheory_NormRatio_openOff_conj_hom
 -- name    : GlobalTheory.NormRatio.openOff_conj_hom
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:37.069298+00:00
 -- url     : https://prove2.me/theorems/c66d66a6-91dc-5e4a-874f-67833db152df

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_2c.Thm_GlobalTheory_ZarhinFam_AdjPf_pull_zCls
 -- name    : GlobalTheory.ZarhinFam.AdjPf.pull_zCls
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:07:20.976109+00:00
 -- url     : https://prove2.me/theorems/8b2c4227-1cff-53af-a1f5-5e5bd30467b4

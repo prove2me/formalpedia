@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_8c.Thm_QAlgorithms_Papers_Independent_Intake100_P61_haarReal_half_inner_interval
 -- name    : QAlgorithms.Papers.Independent.Intake100.P61.haarReal_half_inner_interval
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-30T11:02:31.310995+00:00
 -- url     : https://prove2.me/theorems/b78ccfbb-1e96-4c54-acdf-753e7566b0a4

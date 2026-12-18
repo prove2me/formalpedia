@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_22.hex_d8.Thm_GlobalTheory_T_standard_lattice_half_eq_double_annihilator
 -- name    : GlobalTheory.T.standard_lattice_half_eq_double_annihilator
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:38:59.223787+00:00
 -- url     : https://prove2.me/theorems/22d89d48-72d1-521d-880d-00a014209e2e

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_f7.Thm_GlobalTheory_HodgeChTwo_sum_chTwo_hodge
 -- name    : GlobalTheory.HodgeChTwo.sum_chTwo_hodge
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:36:34.529669+00:00
 -- url     : https://prove2.me/theorems/80f77602-7570-526f-9bd1-f88000124319

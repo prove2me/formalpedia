@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_36.Thm_GlobalTheory_BottomRealChar_exists_realChar
 -- name    : GlobalTheory.BottomRealChar.exists_realChar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:24:35.683462+00:00
 -- url     : https://prove2.me/theorems/f236693d-6258-5909-b68b-4577539ba084

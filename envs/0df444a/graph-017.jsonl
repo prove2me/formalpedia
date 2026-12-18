@@ -12403,7 +12403,7 @@
 {"parent": "HackingInterval.ATE.theorem_1_max", "child": "HackingInterval_ATE_Model", "via": ["statement"]}
 {"parent": "HackingInterval.ATE.theorem_1_min", "child": "HackingInterval_ATE_Model", "via": ["statement"]}
 {"parent": "HackingInterval.ATE.theorem_4_max", "child": "HackingInterval_ATE_Design", "via": ["solution", "statement"]}
-{"parent": "HackingInterval.ATE.theorem_4_min", "child": "HackingInterval_ATE_Design", "via": ["statement"]}
+{"parent": "HackingInterval.ATE.theorem_4_min", "child": "HackingInterval_ATE_Design", "via": ["solution", "statement"]}
 {"parent": "HackingInterval_ATE_Model", "child": "HackingInterval_ATE_Design", "via": ["statement"]}
 {"parent": "HackingInterval_ATE_Supplement_Calibration", "child": "HackingInterval_ATE_Model", "via": ["statement"]}
 {"parent": "HackingInterval_ATE_Supplement_Calibration", "child": "HackingInterval_ATE_Supplement_StudentT", "via": ["statement"]}
@@ -24067,7 +24067,7 @@
 {"parent": "HealthRefPricing.PriceCompare.lemma_6", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
 {"parent": "HealthRefPricing.PriceCompare.lemma_7", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
 {"parent": "HealthRefPricing.PriceCompare.proposition_2", "child": "HealthRefPricing_PriceCompare_Model", "via": ["solution", "statement"]}
-{"parent": "HealthRefPricing.PriceCompare.proposition_3", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
+{"parent": "HealthRefPricing.PriceCompare.proposition_3", "child": "HealthRefPricing_PriceCompare_Model", "via": ["solution", "statement"]}
 {"parent": "HealthRefPricing.PriceCompare.proposition_5", "child": "HealthRefPricing_PriceCompare_Model", "via": ["solution", "statement"]}
 {"parent": "HealthRefPricing.PriceCompare.theorem_1", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}
 {"parent": "HealthRefPricing.PriceCompare.theorem_2", "child": "HealthRefPricing_PriceCompare_Model", "via": ["statement"]}

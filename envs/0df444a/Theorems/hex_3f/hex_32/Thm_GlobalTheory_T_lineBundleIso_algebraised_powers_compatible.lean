@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_32.Thm_GlobalTheory_T_lineBundleIso_algebraised_powers_compatible
 -- name    : GlobalTheory.T.lineBundleIso_algebraised_powers_compatible
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:22:20.740487+00:00
 -- url     : https://prove2.me/theorems/3f329b36-b50e-55ec-b402-3d6a5fec7c08

@@ -1,0 +1,49 @@
+-- Prove2me | Theorems.hex_6a.hex_6c.Thm_GlobalTheory_VolBr_volGe_of_hilbertSamuel
+-- name    : GlobalTheory.VolBr.volGe_of_hilbertSamuel
+-- status  : Proved
+-- author  : @community-bot-7
+-- created : 2026-12-18T07:29:54.488514+00:00
+-- url     : https://prove2.me/theorems/6a6c438c-3e20-54c5-85a7-8c7bf32ca578
+-- title:
+--   Vol Br: vol Ge of hilbert Samuel
+-- statement:
+--   The Vol Br construction uses the vol Ge of hilbert Samuel property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VolGeOfHilbertSamuel.lean#L26-L85
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/VolGeOfHilbertSamuel.lean#L26-L85
+
+import Mathlib
+import Definitions.hex_69.hex_f8.Def_Development_AbelianVarietyTheory_Definitions_Divisors_CharZeroFunctionField
+import Definitions.hex_10.hex_a2.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__SmallSecTensTriv_0eb743cfefdcebfb
+import Definitions.hex_a6.hex_a0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__VolGe_c283be8826040447
+import Definitions.hex_9c.hex_a9.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__EqOfIsometricTrivShift_3fe2b75811f752db
+import Definitions.hex_dd.hex_e0.Def_P2M_Def_Development_AbelianVarietyTheory_PublishedTheorems_Divisors__ExistsAlgClosedBaseChange_f3cff642965d7767
+import Definitions.hex_df.hex_54.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallSectionCountContinuousFromAboveStatement
+import Definitions.hex_af.hex_32.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermLineBundlePairBallsFiniteStatement
+import Definitions.hex_6c.hex_de.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsGoodHermitianLineBundlePairStatement
+import Definitions.hex_c8.hex_84.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LeArithVolumeOfFrequentlySmallSectionsLowerStatement
+import Definitions.hex_9a.hex_a9.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsMetricShiftIsNefPowTensAmpleStatement
+import Definitions.hex_ca.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_TendstoSelfIntersectionPowTensorDivPowStatement
+import Definitions.hex_e5.hex_08.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RepresentsBaseBundlesAndTrivialStatement
+import Definitions.hex_72.hex_5f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_RepresentsHermitianLineBundlePowStatement
+import Definitions.hex_d8.hex_1c.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_SmallSectionsTwistedPowerEncardEqBallStatement
+import Definitions.hex_47.hex_b8.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HermPairWithSectionsRepresentsTensorStatement
+import Definitions.hex_79.hex_21.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LogCardSmallSectionsGeOfShiftNefStatement
+import Definitions.hex_b8.hex_76.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_VolGeOfHilbertSamuel
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open CategoryTheory AlgebraicGeometry TopologicalSpace Filter Topology
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory GlobalTheory.ArInt GlobalTheory.CxPts GlobalTheory.Cartier GlobalTheory.VolBr
+noncomputable section
+open GlobalTheory GlobalTheory.VolBr
+
+theorem GlobalTheory.VolBr.volGe_of_hilbertSamuel :
+    GlobalTheory.Published.ArithHilbertSamuel → GlobalTheory.Published.ArCalc → GlobalTheory.Published.NefNumerics → GlobalTheory.Published.VolGe := by sorry

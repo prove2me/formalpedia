@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_a4.Thm_GlobalTheory_CovHt_HtTopG_height_of_geom_multC_budget_meanAll
 -- name    : GlobalTheory.CovHt.HtTopG.height_of_geom_multC_budget_meanAll
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:04.461559+00:00
 -- url     : https://prove2.me/theorems/b7a40bb1-d2b8-5fcc-a8bf-6c8c299f5b51

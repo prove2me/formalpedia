@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_9b.Thm_GlobalTheory_ThetaRR_flagCh2_flat
 -- name    : GlobalTheory.ThetaRR.flagCh2_flat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:38.049213+00:00
 -- url     : https://prove2.me/theorems/cd9b4cbf-bd74-5040-8ba0-9cf140449cd8

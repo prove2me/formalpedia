@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_87.hex_4e.Thm_EntAssistOneWay_Separation_Supplement_theorem_4_2
 -- name    : EntAssistOneWay.Separation.Supplement.theorem_4_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T16:51:41.599211+00:00
 -- url     : https://prove2.me/theorems/874e9c7e-a8ce-4a37-8ca8-574ef16dc187

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_86.hex_27.Thm_DistMonogamy_theorem_11
 -- name    : DistMonogamy.theorem_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:49:09.267493+00:00
 -- url     : https://prove2.me/theorems/8627fbc7-9d2f-59bb-ab2e-3773d382da2d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_f1.Thm_GlobalTheory_T_constant_term_parabolic_finite_type
 -- name    : GlobalTheory.T.constant_term_parabolic_finite_type
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:49:09.767192+00:00
 -- url     : https://prove2.me/theorems/25f147ef-12d7-5642-986f-6243eaf45ecc

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for MultiunitProphetEVT.theorem_4_4
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-17T17:53:07.025505+00:00
 -- url     : https://prove2.me/submissions/02f11d12-981c-4d69-8b60-30f55178609a
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_4b.hex_f8.Def_BalkemaDeHaan_ExpDomain_Domains

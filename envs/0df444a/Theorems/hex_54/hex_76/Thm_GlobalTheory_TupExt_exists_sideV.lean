@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_76.Thm_GlobalTheory_TupExt_exists_sideV
 -- name    : GlobalTheory.TupExt.exists_sideV
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-10T14:12:20.80105+00:00
 -- url     : https://prove2.me/theorems/5476d9c2-8786-5a44-bbb2-d7ed2cae7820

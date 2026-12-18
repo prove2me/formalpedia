@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0f.hex_a0.Thm_GlobalTheory_T_seesaw_weil_archimedean_factor
 -- name    : GlobalTheory.T.seesaw_weil_archimedean_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:17.956899+00:00
 -- url     : https://prove2.me/theorems/0fa0c8c3-22f8-511c-b2c1-3457d27a1870

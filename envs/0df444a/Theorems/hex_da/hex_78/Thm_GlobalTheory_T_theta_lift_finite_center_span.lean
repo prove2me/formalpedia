@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_78.Thm_GlobalTheory_T_theta_lift_finite_center_span
 -- name    : GlobalTheory.T.theta_lift_finite_center_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:53:49.164062+00:00
 -- url     : https://prove2.me/theorems/da787c13-2a51-504f-b018-5b3a94c7209e

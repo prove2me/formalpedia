@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_fe.Thm_GlobalTheory_HodgeDegSum_exists_base
 -- name    : GlobalTheory.HodgeDegSum.exists_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:31:19.332838+00:00
 -- url     : https://prove2.me/theorems/72fe689f-aacc-56d8-9580-1488e173b065

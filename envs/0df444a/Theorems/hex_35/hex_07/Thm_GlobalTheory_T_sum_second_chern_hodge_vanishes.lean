@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_07.Thm_GlobalTheory_T_sum_second_chern_hodge_vanishes
 -- name    : GlobalTheory.T.sum_second_chern_hodge_vanishes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:56.400112+00:00
 -- url     : https://prove2.me/theorems/3507ad29-910b-5171-9cad-af5325c33264

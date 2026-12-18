@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_74.Thm_GlobalTheory_HSAmp_chInt_pow
 -- name    : GlobalTheory.HSAmp.chInt_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:13:03.673359+00:00
 -- url     : https://prove2.me/theorems/49749921-24db-56d5-9541-d15efec5af4c

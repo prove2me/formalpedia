@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5d.hex_4f.Thm_GlobalTheory_ThKTorusBound_major_bound
 -- name    : GlobalTheory.ThKTorusBound.major_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:16:11.526524+00:00
 -- url     : https://prove2.me/theorems/5d4f6713-5b81-567b-b6ae-b266ab8de1c6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4a.hex_8e.Thm_GlobalTheory_T_flag_pair_divisor_class_sum
 -- name    : GlobalTheory.T.flag_pair_divisor_class_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:41.957848+00:00
 -- url     : https://prove2.me/theorems/4a8e4454-58bc-5715-a929-3db5239bb664

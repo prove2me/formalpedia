@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fb.hex_37.Thm_PositivityTheory_Rg_BcB_F_Tail_PSc_lw_actP
 -- name    : PositivityTheory.Rg.BcB.F.Tail.PSc.lw_actP
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:18.765276+00:00
 -- url     : https://prove2.me/theorems/fb37af36-8d2c-5d4a-a411-c51901484909

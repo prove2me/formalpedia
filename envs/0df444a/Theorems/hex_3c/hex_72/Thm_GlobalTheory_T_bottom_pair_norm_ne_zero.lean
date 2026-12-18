@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_72.Thm_GlobalTheory_T_bottom_pair_norm_ne_zero
 -- name    : GlobalTheory.T.bottom_pair_norm_ne_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:27:09.51792+00:00
 -- url     : https://prove2.me/theorems/3c72dd1a-2cda-5007-a407-547fb9ee3956

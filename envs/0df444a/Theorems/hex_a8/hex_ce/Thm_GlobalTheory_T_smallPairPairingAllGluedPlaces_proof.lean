@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_ce.Thm_GlobalTheory_T_smallPairPairingAllGluedPlaces_proof
 -- name    : GlobalTheory.T.smallPairPairingAllGluedPlaces_proof
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:37:58.54401+00:00
 -- url     : https://prove2.me/theorems/a8ce1cf8-6eec-5a15-a477-b99894895582

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_be.Thm_GlobalTheory_NormExact_exact_dictionary
 -- name    : GlobalTheory.NormExact.exact_dictionary
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:15:39.90243+00:00
 -- url     : https://prove2.me/theorems/e6be6941-69c3-5e7d-8427-54c3ef25d529

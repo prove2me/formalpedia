@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cf.hex_c9.Thm_ClassicalSimQ_proposition_C_2
 -- name    : ClassicalSimQ.proposition_C_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:34.38053+00:00
 -- url     : https://prove2.me/theorems/cfc99fe0-632a-5db9-a4d6-67afe62011ed

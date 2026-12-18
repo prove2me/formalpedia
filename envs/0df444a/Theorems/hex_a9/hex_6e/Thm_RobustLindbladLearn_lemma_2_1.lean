@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_6e.Thm_RobustLindbladLearn_lemma_2_1
 -- name    : RobustLindbladLearn.lemma_2_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:34:27.508364+00:00
 -- url     : https://prove2.me/theorems/a96ed306-ceae-5955-a18b-bfc720934e5d

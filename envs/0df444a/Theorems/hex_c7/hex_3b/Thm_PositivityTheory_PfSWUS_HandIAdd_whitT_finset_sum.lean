@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c7.hex_3b.Thm_PositivityTheory_PfSWUS_HandIAdd_whitT_finset_sum
 -- name    : PositivityTheory.PfSWUS.HandIAdd.whitT_finset_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:48:02.987386+00:00
 -- url     : https://prove2.me/theorems/c73b7ff7-5f86-588a-b98d-28f41d874369

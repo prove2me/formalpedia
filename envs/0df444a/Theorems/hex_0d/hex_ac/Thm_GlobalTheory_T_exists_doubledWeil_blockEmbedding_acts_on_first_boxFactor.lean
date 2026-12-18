@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_ac.Thm_GlobalTheory_T_exists_doubledWeil_blockEmbedding_acts_on_first_boxFactor
 -- name    : GlobalTheory.T.exists_doubledWeil_blockEmbedding_acts_on_first_boxFactor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-14T06:04:59.190473+00:00
 -- url     : https://prove2.me/theorems/0dac8255-8564-592d-b1e7-0de6a4528c07

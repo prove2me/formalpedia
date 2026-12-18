@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_c9.Thm_GlobalTheory_MixXUW_twist_scalar_eq_one
 -- name    : GlobalTheory.MixXUW.twist_scalar_eq_one
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:51:50.77191+00:00
 -- url     : https://prove2.me/theorems/f8c98617-8a66-52a7-9eff-3642624c8b42

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_cd.Thm_GlobalTheory_T_integral_eq_of_exact_real_form_curve
 -- name    : GlobalTheory.T.integral_eq_of_exact_real_form_curve
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:59:07.794849+00:00
 -- url     : https://prove2.me/theorems/fecd8063-e0d4-5766-9b7a-4e5afa5ebfdc

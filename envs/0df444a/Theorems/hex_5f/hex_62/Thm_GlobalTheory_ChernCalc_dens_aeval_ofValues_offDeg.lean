@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_62.Thm_GlobalTheory_ChernCalc_dens_aeval_ofValues_offDeg
 -- name    : GlobalTheory.ChernCalc.dens_aeval_ofValues_offDeg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:11:36.885817+00:00
 -- url     : https://prove2.me/theorems/5f625488-930e-51cc-8483-757092de3a04

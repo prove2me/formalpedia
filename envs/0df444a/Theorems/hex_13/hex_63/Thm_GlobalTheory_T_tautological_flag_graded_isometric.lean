@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_63.Thm_GlobalTheory_T_tautological_flag_graded_isometric
 -- name    : GlobalTheory.T.tautological_flag_graded_isometric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:42:48.412288+00:00
 -- url     : https://prove2.me/theorems/1363a762-3f4b-561a-978c-82e812f50808

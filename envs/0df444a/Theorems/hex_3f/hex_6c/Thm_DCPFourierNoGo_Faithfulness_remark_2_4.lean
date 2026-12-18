@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_6c.Thm_DCPFourierNoGo_Faithfulness_remark_2_4
 -- name    : DCPFourierNoGo.Faithfulness.remark_2_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-14T22:17:35.439676+00:00
 -- url     : https://prove2.me/theorems/3f6c3ab9-fdb7-56cc-954d-bc0569339ede

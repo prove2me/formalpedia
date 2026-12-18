@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_aa.Thm_WernerNondistill_theorem_7_1
 -- name    : WernerNondistill.theorem_7_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T08:38:17.988303+00:00
 -- url     : https://prove2.me/theorems/75aa20db-55f6-5d63-b3de-76cb6b49a535

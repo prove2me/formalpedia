@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_6c.Thm_GlobalTheory_T_archInt_toZ_eq
 -- name    : GlobalTheory.T.archInt_toZ_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:33:53.787482+00:00
 -- url     : https://prove2.me/theorems/5f6c3c93-b484-511e-921c-3c7d2efc9651

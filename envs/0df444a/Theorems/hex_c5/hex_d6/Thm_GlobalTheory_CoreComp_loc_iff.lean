@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_d6.Thm_GlobalTheory_CoreComp_loc_iff
 -- name    : GlobalTheory.CoreComp.loc_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:56.943635+00:00
 -- url     : https://prove2.me/theorems/c5d693fe-9add-5527-911f-4a9fc0455ac3

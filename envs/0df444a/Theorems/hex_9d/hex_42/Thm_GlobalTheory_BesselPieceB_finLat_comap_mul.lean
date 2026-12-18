@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_42.Thm_GlobalTheory_BesselPieceB_finLat_comap_mul
 -- name    : GlobalTheory.BesselPieceB.finLat_comap_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:01:09.156466+00:00
 -- url     : https://prove2.me/theorems/9d42c5fb-88ca-55ef-9a05-ca9dc1bdfecf

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_1a.Thm_PositivityTheory_Rg_BcB_F_Choice_IndefiniteRowSideFullHecke_blocks
 -- name    : PositivityTheory.Rg.BcB.F.Choice.IndefiniteRowSideFullHecke.blocks
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:30:35.721828+00:00
 -- url     : https://prove2.me/theorems/ab1ad72c-f154-5783-bd83-e751def0fdd2

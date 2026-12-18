@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_15.Thm_GlobalTheory_CompanionTheory_Ar_Top_given_of_inputs
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.given_of_inputs
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:30:17.055498+00:00
 -- url     : https://prove2.me/theorems/1715a989-92c7-561c-a2ba-d39ad596e98c

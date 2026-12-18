@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ab.hex_41.Thm_GlobalTheory_T_weil_action_commutes_on_grid
 -- name    : GlobalTheory.T.weil_action_commutes_on_grid
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:44:44.797487+00:00
 -- url     : https://prove2.me/theorems/ab41ca0a-9385-584c-9e6f-9f9bcdf04975

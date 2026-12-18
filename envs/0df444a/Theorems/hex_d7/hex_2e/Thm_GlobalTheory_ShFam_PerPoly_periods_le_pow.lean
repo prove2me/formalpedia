@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d7.hex_2e.Thm_GlobalTheory_ShFam_PerPoly_periods_le_pow
 -- name    : GlobalTheory.ShFam.PerPoly.periods_le_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:05:28.698697+00:00
 -- url     : https://prove2.me/theorems/d72eb8ca-00b0-5af0-ab23-344a3c5b3a58

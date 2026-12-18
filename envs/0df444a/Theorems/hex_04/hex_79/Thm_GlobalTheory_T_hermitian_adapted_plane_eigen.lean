@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_04.hex_79.Thm_GlobalTheory_T_hermitian_adapted_plane_eigen
 -- name    : GlobalTheory.T.hermitian_adapted_plane_eigen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:58:21.368511+00:00
 -- url     : https://prove2.me/theorems/0479bd75-df03-5785-a629-e897743b00c7

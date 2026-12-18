@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_28.Thm_GlobalTheory_ThK_CtInt_exists_domain_integrableOn
 -- name    : GlobalTheory.ThK.CtInt.exists_domain_integrableOn
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:35:20.341099+00:00
 -- url     : https://prove2.me/theorems/25288f65-b755-5b9e-9d9d-542538a115d1

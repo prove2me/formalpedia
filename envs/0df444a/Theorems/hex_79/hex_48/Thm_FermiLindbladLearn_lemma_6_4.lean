@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_48.Thm_FermiLindbladLearn_lemma_6_4
 -- name    : FermiLindbladLearn.lemma_6_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:37:23.305364+00:00
 -- url     : https://prove2.me/theorems/7948cbd9-2001-516d-9b8d-ea902c78d251

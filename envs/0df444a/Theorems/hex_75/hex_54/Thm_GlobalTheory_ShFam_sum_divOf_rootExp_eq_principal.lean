@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_75.hex_54.Thm_GlobalTheory_ShFam_sum_divOf_rootExp_eq_principal
 -- name    : GlobalTheory.ShFam.sum_divOf_rootExp_eq_principal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:26:12.4288+00:00
 -- url     : https://prove2.me/theorems/755400fd-51a0-5a86-9c0d-80476dd69149

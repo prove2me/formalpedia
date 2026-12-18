@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_97.Thm_GlobalTheory_T_covering_meas_of_prints
 -- name    : GlobalTheory.T.covering_meas_of_prints
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:58.6792+00:00
 -- url     : https://prove2.me/theorems/fd9778b8-ba2c-588c-900a-301fff413476

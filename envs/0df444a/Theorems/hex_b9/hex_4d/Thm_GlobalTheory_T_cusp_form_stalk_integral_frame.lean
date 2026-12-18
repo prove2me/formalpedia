@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b9.hex_4d.Thm_GlobalTheory_T_cusp_form_stalk_integral_frame
 -- name    : GlobalTheory.T.cusp_form_stalk_integral_frame
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:32.410471+00:00
 -- url     : https://prove2.me/theorems/b94d10a7-313e-516d-adb8-8817c145ee9e

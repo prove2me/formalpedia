@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_9b.Thm_GlobalTheory_T_flag_component_projection_smooth
 -- name    : GlobalTheory.T.flag_component_projection_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:59:08.847639+00:00
 -- url     : https://prove2.me/theorems/259bb413-efe1-5a57-9d79-84fba7fc64e7

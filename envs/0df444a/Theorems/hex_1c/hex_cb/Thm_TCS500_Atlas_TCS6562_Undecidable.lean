@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_cb.Thm_TCS500_Atlas_TCS6562_Undecidable
 -- name    : TCS500.Atlas.TCS6562.Undecidable
--- status  : Open
+-- status  : Proved
 -- author  : @vasek rozhon
 -- created : 2026-12-15T09:00:46.107346+00:00
 -- url     : https://prove2.me/theorems/1ccb1b74-cabf-5118-83b8-c6fa432283dd

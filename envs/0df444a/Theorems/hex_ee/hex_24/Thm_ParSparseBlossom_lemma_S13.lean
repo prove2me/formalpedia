@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_24.Thm_ParSparseBlossom_lemma_S13
 -- name    : ParSparseBlossom.lemma_S13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:21:04.589873+00:00
 -- url     : https://prove2.me/theorems/ee2477ac-e5e7-5d3e-9b1b-4ebb58c7406e

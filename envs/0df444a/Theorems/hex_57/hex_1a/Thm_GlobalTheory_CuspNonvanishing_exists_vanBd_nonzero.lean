@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_1a.Thm_GlobalTheory_CuspNonvanishing_exists_vanBd_nonzero
 -- name    : GlobalTheory.CuspNonvanishing.exists_vanBd_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:34:53.394616+00:00
 -- url     : https://prove2.me/theorems/571a6d4f-bf20-5f0a-9899-34adcc9c2a9a

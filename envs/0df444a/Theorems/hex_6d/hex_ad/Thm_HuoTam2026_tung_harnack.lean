@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_ad.Thm_HuoTam2026_tung_harnack
 -- name    : HuoTam2026.tung_harnack
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-15T16:44:57.841415+00:00
 -- url     : https://prove2.me/theorems/6dadeceb-d8fb-55ed-9655-2d3d0db6638d

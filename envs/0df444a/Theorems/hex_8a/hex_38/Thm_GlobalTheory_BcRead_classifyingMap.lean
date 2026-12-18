@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_38.Thm_GlobalTheory_BcRead_classifyingMap
 -- name    : GlobalTheory.BcRead.classifyingMap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:35:21.992487+00:00
 -- url     : https://prove2.me/theorems/8a38ee7e-b4bf-5231-acdc-7a6dd84b3c9a

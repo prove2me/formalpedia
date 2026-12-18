@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_2c.Thm_GlobalTheory_T_arithmetic_variety_generic_fibre
 -- name    : GlobalTheory.T.arithmetic_variety_generic_fibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:34.126637+00:00
 -- url     : https://prove2.me/theorems/e32c7a4c-e40a-5a9d-9b48-47bdc18b9de2

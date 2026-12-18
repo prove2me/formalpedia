@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7c.Thm_GlobalTheory_FlagCell2_CellDens_dens_cellForm
 -- name    : GlobalTheory.FlagCell2.CellDens.dens_cellForm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:48.662257+00:00
 -- url     : https://prove2.me/theorems/397c671b-ac38-522d-b199-b69f1f17b505

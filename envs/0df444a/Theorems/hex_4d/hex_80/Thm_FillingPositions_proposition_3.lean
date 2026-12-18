@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_80.Thm_FillingPositions_proposition_3
 -- name    : FillingPositions.proposition_3
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:27:21.519457+00:00
 -- url     : https://prove2.me/theorems/4d802b92-447e-5223-bd09-da824021420e

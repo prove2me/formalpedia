@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_56.Thm_GlobalTheory_T_exists_orderTwo_section_translate_refinement
 -- name    : GlobalTheory.T.exists_orderTwo_section_translate_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:21.441887+00:00
 -- url     : https://prove2.me/theorems/70566120-7d07-5e6e-a9c3-27a42c055948

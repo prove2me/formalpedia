@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_25.hex_fd.Thm_EntAssistOneWay_Separation_corollary_2_3
 -- name    : EntAssistOneWay.Separation.corollary_2_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:44:14.683678+00:00
 -- url     : https://prove2.me/theorems/25fdea05-2a26-4cda-bd90-998374b15764

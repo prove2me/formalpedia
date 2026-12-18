@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_07.Thm_P2M_GlobalTheory_ThKAnisoAdd_I__add_70dc984f57e5
 -- name    : P2M_GlobalTheory_ThKAnisoAdd_I__add_70dc984f57e5
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:49:40.062571+00:00
 -- url     : https://prove2.me/theorems/1b07b424-c458-50a2-9ded-1c32b0833de2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_41.Thm_GlobalTheory_T_exists_projectiveSpace_morphism_of_generating_sections
 -- name    : GlobalTheory.T.exists_projectiveSpace_morphism_of_generating_sections
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:22:24.559916+00:00
 -- url     : https://prove2.me/theorems/cd410ff5-645e-5c81-8d98-af26dc2d04f2

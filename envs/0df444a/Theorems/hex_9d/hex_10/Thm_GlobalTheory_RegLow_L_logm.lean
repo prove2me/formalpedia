@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_10.Thm_GlobalTheory_RegLow_L_logm
 -- name    : GlobalTheory.RegLow.L_logm
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:09:22.908724+00:00
 -- url     : https://prove2.me/theorems/9d10d089-1430-5cde-ba3c-0333629e23b4

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_da.hex_69.Thm_BoundInfo_eq_E_9
 -- name    : BoundInfo.eq_E_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-09T04:21:39.074193+00:00
 -- url     : https://prove2.me/theorems/da691f17-8602-56bc-99e3-5cb6f82e2f4a

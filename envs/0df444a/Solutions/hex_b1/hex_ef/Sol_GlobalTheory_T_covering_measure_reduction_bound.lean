@@ -1,0 +1,35 @@
+-- Prove2me | solution 1 for GlobalTheory.T.covering_measure_reduction_bound
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-1
+-- created : 2026-12-17T21:19:53.573378+00:00
+-- url     : https://prove2.me/submissions/5b3373a6-c4e4-4319-b685-5acaf3f84be1
+
+import Definitions.hex_44.hex_9e.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_TamagawaNumberSpecialUnitary
+import Definitions.hex_81.hex_43.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasureBoundStatement
+import Definitions.hex_a2.hex_09.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_ToKnownTheoremsOf
+import Definitions.hex_3a.hex_f1.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_NormalizedCovolumeEqOne
+import Definitions.hex_e8.hex_cd.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_CovolumeLowerBoundOfCover
+import Definitions.hex_ac.hex_90.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_MeasureBoundStatementStatement
+import Definitions.hex_d7.hex_99.Def_Development_AutomorphicArithmetic_ThetaCorrespondence_ThetaPairLifts_HodgeBundleWeights_CoveringMeasureReductionBound
+import Theorems.hex_c8.hex_fd.Thm_GlobalTheory_CovTop_MeasRd_covering_measure_reduction
+import Theorems.hex_9e.hex_2c.Thm_Formalism_FourierDecayAlt_P_Qx6_HatData_Rep_apply
+import Theorems.hex_aa.hex_cf.Thm_Formalism_L2_Th1_A_Q1_first
+import Theorems.hex_f6.hex_83.Thm_GlobalTheory_AutMult_IsTensorMap_apply
+import Theorems.hex_fe.hex_90.Thm_GlobalTheory_CuspRep_CuspSub_HasCentral_apply
+import Theorems.hex_37.hex_f3.Thm_GlobalTheory_DimPartsCompare_DimPartsAny_first
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open GlobalTheory.CovTop GlobalTheory.BigTop
+set_option maxHeartbeats 1000000
+namespace _root_.GlobalTheory.T
+theorem _root_.solution : _root_.GlobalTheory.CovTop.PublishedHodgeBundleTheorems → Meas := by
+  first | exact @_root_.GlobalTheory.CovTop.MeasRd.covering_measure_reduction | exact _root_.GlobalTheory.CovTop.MeasRd.covering_measure_reduction | (intros; apply _root_.GlobalTheory.CovTop.MeasRd.covering_measure_reduction <;> assumption)
+end _root_.GlobalTheory.T

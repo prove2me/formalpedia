@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ce.hex_46.Thm_FTQLPhases_lemma_8
 -- name    : FTQLPhases.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:28:28.567636+00:00
 -- url     : https://prove2.me/theorems/ce46d3c7-7e7c-5616-b74a-d2bb1e565fbb

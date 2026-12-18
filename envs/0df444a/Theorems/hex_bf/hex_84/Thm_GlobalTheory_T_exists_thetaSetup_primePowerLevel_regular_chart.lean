@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_84.Thm_GlobalTheory_T_exists_thetaSetup_primePowerLevel_regular_chart
 -- name    : GlobalTheory.T.exists_thetaSetup_primePowerLevel_regular_chart
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:16:51.908644+00:00
 -- url     : https://prove2.me/theorems/bf84ac4a-dd41-529f-ba8a-bb4ab9ebab65

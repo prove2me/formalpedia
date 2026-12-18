@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6d.hex_a6.Thm_GlobalTheory_T_pol_data_theta_integral_continuous
 -- name    : GlobalTheory.T.pol_data_theta_integral_continuous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:39.188567+00:00
 -- url     : https://prove2.me/theorems/6da62e23-2467-5343-915c-6cbf5a180b7b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4f.hex_19.Thm_GlobalTheory_T_arithHilbertSamuel_upperBound_count_rank_ample
 -- name    : GlobalTheory.T.arithHilbertSamuel_upperBound_count_rank_ample
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:33:48.71647+00:00
 -- url     : https://prove2.me/theorems/4f19ecf7-b87f-5bbb-946c-18eca9b8c992

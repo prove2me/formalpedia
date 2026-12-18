@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c6.hex_27.Thm_GlobalTheory_potModel_of_divAlg_leftAction
 -- name    : GlobalTheory.potModel_of_divAlg_leftAction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:37:47.65649+00:00
 -- url     : https://prove2.me/theorems/c62797a9-8b93-515a-a596-8190272250ad

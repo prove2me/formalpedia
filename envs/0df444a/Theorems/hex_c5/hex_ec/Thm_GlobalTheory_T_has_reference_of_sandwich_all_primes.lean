@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_ec.Thm_GlobalTheory_T_has_reference_of_sandwich_all_primes
 -- name    : GlobalTheory.T.has_reference_of_sandwich_all_primes
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:13.313479+00:00
 -- url     : https://prove2.me/theorems/c5ec991c-d603-54d1-ad8f-3c02349be02b

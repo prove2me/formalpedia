@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_22.Thm_FullNonlocality_result_2
 -- name    : FullNonlocality.result_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:16:01.662002+00:00
 -- url     : https://prove2.me/theorems/4922cdac-c5c1-5a8e-8e1d-63e883302579

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_88.hex_a2.Thm_GlobalTheory_SquareAgree_exists_weil_of_oriented
 -- name    : GlobalTheory.SquareAgree.exists_weil_of_oriented
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:03:36.79432+00:00
 -- url     : https://prove2.me/theorems/88a2385f-8fbf-544e-bfff-e8e89079d0f9

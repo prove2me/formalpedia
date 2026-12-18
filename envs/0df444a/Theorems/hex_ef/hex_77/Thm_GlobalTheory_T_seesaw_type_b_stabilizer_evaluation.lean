@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_77.Thm_GlobalTheory_T_seesaw_type_b_stabilizer_evaluation
 -- name    : GlobalTheory.T.seesaw_type_b_stabilizer_evaluation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:36:53.581979+00:00
 -- url     : https://prove2.me/theorems/ef77cec8-4430-50d8-aec3-2b74fc72a15c

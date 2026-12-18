@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_88.Thm_DecCosetMoE_lemma_8
 -- name    : DecCosetMoE.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:07:51.641778+00:00
 -- url     : https://prove2.me/theorems/1a8897cd-0082-59e9-aa0f-89643801af14

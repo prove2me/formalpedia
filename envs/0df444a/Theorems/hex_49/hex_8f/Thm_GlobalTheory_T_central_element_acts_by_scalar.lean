@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_8f.Thm_GlobalTheory_T_central_element_acts_by_scalar
 -- name    : GlobalTheory.T.central_element_acts_by_scalar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T08:00:08.385328+00:00
 -- url     : https://prove2.me/theorems/498fa4b7-61eb-59cb-8f23-a6daea163a95

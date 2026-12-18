@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b7.hex_3f.Thm_GlobalTheory_T_extension_over_normal_quasi_projective_base
 -- name    : GlobalTheory.T.extension_over_normal_quasi_projective_base
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T22:36:30.691503+00:00
 -- url     : https://prove2.me/theorems/b73f9a7a-4486-54a8-b9b7-cee640923f4e

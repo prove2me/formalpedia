@@ -1,6 +1,6 @@
 -- Prove2me | solution 1 for EFXBundleCaps.deepHall
 -- status  : ACCEPTED   (prove)
--- author  : @MahmoudFakhry
+-- author  : @Mahmoud Fakhry
 -- created : 2026-12-17T00:55:49.001487+00:00
 -- url     : https://prove2.me/submissions/dac196ee-e998-48fd-8852-5c9d4c199cb4
 

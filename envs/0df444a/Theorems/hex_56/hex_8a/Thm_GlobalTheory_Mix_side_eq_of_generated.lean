@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_8a.Thm_GlobalTheory_Mix_side_eq_of_generated
 -- name    : GlobalTheory.Mix.side_eq_of_generated
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:15:27.714252+00:00
 -- url     : https://prove2.me/theorems/568a72ae-b084-50ea-ac2c-8003753d376d

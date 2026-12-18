@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_4c.Thm_GlobalTheory_TorsSpec_exists_valAt
 -- name    : GlobalTheory.TorsSpec.exists_valAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:26.387657+00:00
 -- url     : https://prove2.me/theorems/274cba8b-da9c-52c8-b727-4203ba7520e4

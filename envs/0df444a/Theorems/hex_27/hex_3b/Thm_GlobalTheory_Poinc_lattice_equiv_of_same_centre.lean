@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_27.hex_3b.Thm_GlobalTheory_Poinc_lattice_equiv_of_same_centre
 -- name    : GlobalTheory.Poinc.lattice_equiv_of_same_centre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:00:42.330839+00:00
 -- url     : https://prove2.me/theorems/273bbc4f-9e82-5fcc-84b6-dfda76997add

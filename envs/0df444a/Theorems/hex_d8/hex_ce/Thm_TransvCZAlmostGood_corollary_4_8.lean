@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_ce.Thm_TransvCZAlmostGood_corollary_4_8
 -- name    : TransvCZAlmostGood.corollary_4_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:30:29.519504+00:00
 -- url     : https://prove2.me/theorems/d8ce10ca-5f0c-5f21-83e0-eb2e8584d918

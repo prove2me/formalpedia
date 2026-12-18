@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_e2.Thm_GlobalTheory_HodgeDegSum_isHomogeneous_revPt
 -- name    : GlobalTheory.HodgeDegSum.isHomogeneous_revPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:37:54.874861+00:00
 -- url     : https://prove2.me/theorems/06e2319d-13ba-5bc6-9474-dccd1f5c120a

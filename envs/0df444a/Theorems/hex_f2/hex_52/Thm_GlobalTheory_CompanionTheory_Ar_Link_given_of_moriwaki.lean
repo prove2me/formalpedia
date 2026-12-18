@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f2.hex_52.Thm_GlobalTheory_CompanionTheory_Ar_Link_given_of_moriwaki
 -- name    : GlobalTheory.CompanionTheory.Ar.Link.given_of_moriwaki
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:39:25.475993+00:00
 -- url     : https://prove2.me/theorems/f2527e04-ad30-5364-9e7d-445873ebfbbd

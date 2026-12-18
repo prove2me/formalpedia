@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_bc.Thm_FullyConnectedAreaLaw_remark_S36
 -- name    : FullyConnectedAreaLaw.remark_S36
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:26:26.835971+00:00
 -- url     : https://prove2.me/theorems/03bca63b-b075-58c1-93ea-9fa50598926d

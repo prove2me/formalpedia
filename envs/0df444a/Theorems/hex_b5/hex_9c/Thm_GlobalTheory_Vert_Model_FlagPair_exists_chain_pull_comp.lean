@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_9c.Thm_GlobalTheory_Vert_Model_FlagPair_exists_chain_pull_comp
 -- name    : GlobalTheory.Vert.Model.FlagPair.exists_chain_pull_comp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:42:13.552349+00:00
 -- url     : https://prove2.me/theorems/b59ce0ee-1d49-5cec-a1d8-f59262010035

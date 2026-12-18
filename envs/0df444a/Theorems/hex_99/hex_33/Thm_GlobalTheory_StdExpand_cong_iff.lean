@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_33.Thm_GlobalTheory_StdExpand_cong_iff
 -- name    : GlobalTheory.StdExpand.cong_iff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:37:52.62065+00:00
 -- url     : https://prove2.me/theorems/99339fd3-c240-5a4a-9a0d-1393b5d402f0

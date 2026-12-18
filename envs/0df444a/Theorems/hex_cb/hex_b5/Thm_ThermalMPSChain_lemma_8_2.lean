@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cb.hex_b5.Thm_ThermalMPSChain_lemma_8_2
 -- name    : ThermalMPSChain.lemma_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:35.681372+00:00
 -- url     : https://prove2.me/theorems/cbb5a8a0-2ec5-53a3-96ea-0b168def5d11

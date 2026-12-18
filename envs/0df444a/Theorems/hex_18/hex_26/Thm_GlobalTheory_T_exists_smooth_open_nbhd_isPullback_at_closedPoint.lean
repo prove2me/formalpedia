@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_18.hex_26.Thm_GlobalTheory_T_exists_smooth_open_nbhd_isPullback_at_closedPoint
 -- name    : GlobalTheory.T.exists_smooth_open_nbhd_isPullback_at_closedPoint
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:31:58.141956+00:00
 -- url     : https://prove2.me/theorems/18264ed8-9da4-5ea1-ad6b-eeb3eb18be1a

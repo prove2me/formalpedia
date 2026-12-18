@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_48.Thm_GlobalTheory_T_jet_rank_complex_le
 -- name    : GlobalTheory.T.jet_rank_complex_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:02:32.197577+00:00
 -- url     : https://prove2.me/theorems/d848bbfb-f939-5ea5-a4a0-47c250f31908

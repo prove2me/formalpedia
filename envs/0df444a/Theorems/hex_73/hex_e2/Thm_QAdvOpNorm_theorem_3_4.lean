@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_73.hex_e2.Thm_QAdvOpNorm_theorem_3_4
 -- name    : QAdvOpNorm.theorem_3_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:33:37.896254+00:00
 -- url     : https://prove2.me/theorems/73e26430-9f93-55e7-8753-aeab40840686

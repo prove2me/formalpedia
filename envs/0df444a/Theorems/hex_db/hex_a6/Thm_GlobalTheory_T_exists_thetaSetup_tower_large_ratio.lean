@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_db.hex_a6.Thm_GlobalTheory_T_exists_thetaSetup_tower_large_ratio
 -- name    : GlobalTheory.T.exists_thetaSetup_tower_large_ratio
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:28:34.040483+00:00
 -- url     : https://prove2.me/theorems/dba609cf-a744-5223-814c-d0f6a4ce4994

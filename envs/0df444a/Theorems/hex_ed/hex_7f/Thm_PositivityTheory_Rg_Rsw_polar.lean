@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_7f.Thm_PositivityTheory_Rg_Rsw_polar
 -- name    : PositivityTheory.Rg.Rsw.polar
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:38:59.961483+00:00
 -- url     : https://prove2.me/theorems/ed7f60c2-d926-5d50-900c-4994dd5c3aaa

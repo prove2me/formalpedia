@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_2b.Thm_GlobalTheory_T_given_finite_representation_chain
 -- name    : GlobalTheory.T.given_finite_representation_chain
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:01:44.247989+00:00
 -- url     : https://prove2.me/theorems/232b08db-2cbe-53b8-9a28-b61b43431fd4

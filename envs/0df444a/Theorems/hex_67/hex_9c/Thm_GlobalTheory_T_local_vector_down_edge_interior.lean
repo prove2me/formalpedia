@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_67.hex_9c.Thm_GlobalTheory_T_local_vector_down_edge_interior
 -- name    : GlobalTheory.T.local_vector_down_edge_interior
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T14:44:25.580085+00:00
 -- url     : https://prove2.me/theorems/679c2db9-b491-5e12-8ee4-b8e9bcb4e659

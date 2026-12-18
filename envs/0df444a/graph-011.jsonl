@@ -43347,7 +43347,7 @@
 {"parent": "GaussTesting.Supplement.theorem_1_6", "child": "GaussTesting_Slater", "via": ["statement"]}
 {"parent": "GaussTesting.Supplement.theorem_1_6", "child": "GaussTesting_Supplement_IsCopyTester", "via": ["statement"]}
 {"parent": "GaussTesting.Supplement.theorem_5_12", "child": "GaussTesting_Supplement_slaterSwapOp", "via": ["statement"]}
-{"parent": "GaussTesting.Supplement.theorem_9_3", "child": "GaussTesting_Supplement_IsCopyTester", "via": ["statement"]}
+{"parent": "GaussTesting.Supplement.theorem_9_3", "child": "GaussTesting_Supplement_IsCopyTester", "via": ["solution", "statement"]}
 {"parent": "GaussTesting.lemma_2_14", "child": "GaussTesting_threshold", "via": ["solution", "statement"]}
 {"parent": "GaussTesting.lemma_6_4", "child": "GaussTesting_symSub", "via": ["statement"]}
 {"parent": "GaussTesting.lemma_6_4", "child": "GaussTesting_topIrrep", "via": ["statement"]}
@@ -43359,18 +43359,18 @@
 {"parent": "GaussTesting.proposition_5_5", "child": "GaussTesting_Slater", "via": ["statement"]}
 {"parent": "GaussTesting.proposition_5_5", "child": "GaussTesting_testSlater", "via": ["statement"]}
 {"parent": "GaussTesting.proposition_5_5", "child": "GaussTesting_tpow", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Coh", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Gb", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Gb0", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Gf", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_IsTester", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Slater", "via": ["statement"]}
+{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Coh", "via": ["solution", "statement"]}
+{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Gb", "via": ["solution", "statement"]}
+{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Gb0", "via": ["solution", "statement"]}
+{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Gf", "via": ["solution", "statement"]}
+{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_IsTester", "via": ["solution", "statement"]}
+{"parent": "GaussTesting.theorem_1_4_testing_upper_bounds", "child": "GaussTesting_Slater", "via": ["solution", "statement"]}
 {"parent": "GaussTesting.theorem_3_5", "child": "GaussTesting_HasGapAtLeast", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_3_5", "child": "GaussTesting_distTo", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_3_5", "child": "GaussTesting_rejProb", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_3_5", "child": "GaussTesting_xi", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_3_6", "child": "GaussTesting_IsTester", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_3_6", "child": "GaussTesting_algorithm1", "via": ["statement"]}
+{"parent": "GaussTesting.theorem_3_6", "child": "GaussTesting_IsTester", "via": ["solution", "statement"]}
+{"parent": "GaussTesting.theorem_3_6", "child": "GaussTesting_algorithm1", "via": ["solution", "statement"]}
 {"parent": "GaussTesting.theorem_4_1", "child": "GaussTesting_Gf", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_4_1", "child": "GaussTesting_IsTester", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_4_2", "child": "GaussTesting_testGf", "via": ["statement"]}
@@ -43387,7 +43387,7 @@
 {"parent": "GaussTesting.theorem_7_1", "child": "GaussTesting_IsTester", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_7_4", "child": "GaussTesting_testGb0", "via": ["statement"]}
 {"parent": "GaussTesting.theorem_7_4", "child": "GaussTesting_xi", "via": ["statement"]}
-{"parent": "GaussTesting.theorem_8_1", "child": "GaussTesting_Coh", "via": ["statement"]}
+{"parent": "GaussTesting.theorem_8_1", "child": "GaussTesting_Coh", "via": ["solution", "statement"]}
 {"parent": "GaussTesting.theorem_8_1", "child": "GaussTesting_IsTester", "via": ["statement"]}
 {"parent": "GaussTesting_BlockTester", "child": "GaussTesting_tpow", "via": ["statement"]}
 {"parent": "GaussTesting_Coh", "child": "GaussTesting_Ell2", "via": ["statement"]}

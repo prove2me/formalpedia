@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_92.Thm_MittenQLDPC_kunneth_collapse
 -- name    : MittenQLDPC.kunneth_collapse
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:45:03.873251+00:00
 -- url     : https://prove2.me/theorems/7192ff90-9fd9-5c6f-a18c-856e60d5475f

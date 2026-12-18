@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c0.hex_18.Thm_GlobalTheory_ZarhinKerA_zarhinBundle_kernel
 -- name    : GlobalTheory.ZarhinKerA.zarhinBundle_kernel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:35:54.858778+00:00
 -- url     : https://prove2.me/theorems/c0181977-f5cb-5c77-837b-3c1db8d9a148

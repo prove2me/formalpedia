@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4e.hex_42.Thm_GlobalTheory_SiegelTheta_theta_le_seminorm_height_torus
 -- name    : GlobalTheory.SiegelTheta.theta_le_seminorm_height_torus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:47:48.067827+00:00
 -- url     : https://prove2.me/theorems/4e4213f0-6ff8-5be2-b1d7-12fb3a18571d

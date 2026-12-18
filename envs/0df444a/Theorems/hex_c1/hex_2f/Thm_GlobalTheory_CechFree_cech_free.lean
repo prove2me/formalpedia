@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c1.hex_2f.Thm_GlobalTheory_CechFree_cech_free
 -- name    : GlobalTheory.CechFree.cech_free
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:52:27.364964+00:00
 -- url     : https://prove2.me/theorems/c12f1bf5-4839-5821-9293-12813e620fd8

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_5b.Thm_GlobalTheory_CuspNonvanishing_exists_vanBd_section_nonzero_of_canonical_twist_nonzero
 -- name    : GlobalTheory.CuspNonvanishing.exists_vanBd_section_nonzero_of_canonical_twist_nonzero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:39:47.807839+00:00
 -- url     : https://prove2.me/theorems/4b5b31e6-6143-5d34-9268-1e50922eeff4

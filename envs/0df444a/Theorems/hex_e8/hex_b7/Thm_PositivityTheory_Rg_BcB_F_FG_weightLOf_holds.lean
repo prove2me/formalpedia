@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e8.hex_b7.Thm_PositivityTheory_Rg_BcB_F_FG_weightLOf_holds
 -- name    : PositivityTheory.Rg.BcB.F.FG.weightLOf_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:43:37.457472+00:00
 -- url     : https://prove2.me/theorems/e8b733cb-d238-5159-b80e-9a3aa5aa0f6b

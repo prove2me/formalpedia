@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_49.hex_a4.Thm_GlobalTheory_T_shortExact_pullback_compatible_sub
 -- name    : GlobalTheory.T.shortExact_pullback_compatible_sub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:43:56.372912+00:00
 -- url     : https://prove2.me/theorems/49a4d833-7804-5a83-9da2-362efccef1a1

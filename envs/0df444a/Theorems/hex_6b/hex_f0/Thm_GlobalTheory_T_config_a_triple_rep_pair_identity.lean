@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6b.hex_f0.Thm_GlobalTheory_T_config_a_triple_rep_pair_identity
 -- name    : GlobalTheory.T.config_a_triple_rep_pair_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:44:44.717284+00:00
 -- url     : https://prove2.me/theorems/6bf01937-5c85-5b22-a2a9-d3dd63a88567

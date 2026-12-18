@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_c0.Thm_Prove2MeAndrasfai_weighted_bipartification
 -- name    : Prove2MeAndrasfai.weighted_bipartification
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-01T21:27:33.701081+00:00
 -- url     : https://prove2.me/theorems/8cc036e0-5c5f-5e46-a2be-e5b8e53b7a62

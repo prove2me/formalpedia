@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_31.Thm_GlobalTheory_CurvInterp_HodgeGood_hodgeLocal_good
 -- name    : GlobalTheory.CurvInterp.HodgeGood.hodgeLocal_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T08:46:29.591485+00:00
 -- url     : https://prove2.me/theorems/fd31d364-a0a4-56c7-b28f-9fb645a8aa5a

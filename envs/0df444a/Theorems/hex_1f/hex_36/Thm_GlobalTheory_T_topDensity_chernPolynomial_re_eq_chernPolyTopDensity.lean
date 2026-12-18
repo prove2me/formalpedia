@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1f.hex_36.Thm_GlobalTheory_T_topDensity_chernPolynomial_re_eq_chernPolyTopDensity
 -- name    : GlobalTheory.T.topDensity_chernPolynomial_re_eq_chernPolyTopDensity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:46.580589+00:00
 -- url     : https://prove2.me/theorems/1f36699e-3c5b-532d-b980-755ba0cc7a2c

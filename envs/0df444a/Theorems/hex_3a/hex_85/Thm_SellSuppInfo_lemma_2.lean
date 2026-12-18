@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3a.hex_85.Thm_SellSuppInfo_lemma_2
 -- name    : SellSuppInfo.lemma_2
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T21:30:06.093023+00:00
 -- url     : https://prove2.me/theorems/3a853514-88b3-5c78-8949-622c68103e70

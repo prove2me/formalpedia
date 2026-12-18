@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_e0.Thm_GlobalTheory_RecSec_side_update_tens
 -- name    : GlobalTheory.RecSec.side_update_tens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:15.564131+00:00
 -- url     : https://prove2.me/theorems/c5e0c836-56e8-5bb2-a7b6-58759d9e1dc2

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_08.Thm_GlobalTheory_T_exists_placed_bessel_points
 -- name    : GlobalTheory.T.exists_placed_bessel_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:32:43.76692+00:00
 -- url     : https://prove2.me/theorems/3308ed8a-b8ac-5269-8433-62b411d0e269

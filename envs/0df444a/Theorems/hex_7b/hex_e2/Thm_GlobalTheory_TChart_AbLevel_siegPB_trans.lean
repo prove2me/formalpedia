@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7b.hex_e2.Thm_GlobalTheory_TChart_AbLevel_siegPB_trans
 -- name    : GlobalTheory.TChart.AbLevel.siegPB_trans
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:50:45.693642+00:00
 -- url     : https://prove2.me/theorems/7be23a9f-4b93-565d-9772-92e4ba47601f

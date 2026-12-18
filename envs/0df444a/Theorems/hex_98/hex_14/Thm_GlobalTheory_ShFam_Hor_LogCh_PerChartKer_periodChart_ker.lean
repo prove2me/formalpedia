@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_14.Thm_GlobalTheory_ShFam_Hor_LogCh_PerChartKer_periodChart_ker
 -- name    : GlobalTheory.ShFam.Hor.LogCh.PerChartKer.periodChart_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:37.101521+00:00
 -- url     : https://prove2.me/theorems/9814bceb-d366-5572-8aeb-caa784f76ed8

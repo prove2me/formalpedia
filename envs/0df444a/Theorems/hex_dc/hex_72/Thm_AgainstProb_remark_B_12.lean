@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_72.Thm_AgainstProb_remark_B_12
 -- name    : AgainstProb.remark_B_12
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:38.19543+00:00
 -- url     : https://prove2.me/theorems/dc72caee-962e-5c80-b57f-5198c41d2509

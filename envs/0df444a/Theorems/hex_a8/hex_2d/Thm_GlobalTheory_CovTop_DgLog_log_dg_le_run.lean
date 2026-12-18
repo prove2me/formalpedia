@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_2d.Thm_GlobalTheory_CovTop_DgLog_log_dg_le_run
 -- name    : GlobalTheory.CovTop.DgLog.log_dg_le_run
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:40:36.788376+00:00
 -- url     : https://prove2.me/theorems/a82d8dbc-ee07-5f1d-bea6-bd8ecf72dfbd

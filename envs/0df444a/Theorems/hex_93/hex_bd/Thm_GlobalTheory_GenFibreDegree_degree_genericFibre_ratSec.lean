@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_bd.Thm_GlobalTheory_GenFibreDegree_degree_genericFibre_ratSec
 -- name    : GlobalTheory.GenFibreDegree.degree_genericFibre_ratSec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:14:39.966109+00:00
 -- url     : https://prove2.me/theorems/93bdd396-c6f7-55a0-9bed-744e815594d2

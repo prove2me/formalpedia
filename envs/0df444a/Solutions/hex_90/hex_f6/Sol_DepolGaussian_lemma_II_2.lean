@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for DepolGaussian.lemma_II_2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Brian Carpenter
 -- created : 2026-12-16T19:17:50.846941+00:00
 -- url     : https://prove2.me/submissions/1b262e29-849f-4989-b619-3b8c40513ac5
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_bd.hex_55.Def_DepolGaussian_Operators

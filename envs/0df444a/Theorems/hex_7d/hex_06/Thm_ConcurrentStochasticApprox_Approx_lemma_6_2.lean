@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7d.hex_06.Thm_ConcurrentStochasticApprox_Approx_lemma_6_2
 -- name    : ConcurrentStochasticApprox.Approx.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:45:06.619665+00:00
 -- url     : https://prove2.me/theorems/7d0640bd-7f72-4818-9818-9e7cb3582b61

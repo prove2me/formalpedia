@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_54.Thm_GlobalTheory_Mum_exists_finExt_lbExt_of_factor
 -- name    : GlobalTheory.Mum.exists_finExt_lbExt_of_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:25:45.342147+00:00
 -- url     : https://prove2.me/theorems/b6545639-e5d2-5a49-9221-6e08c92518f2

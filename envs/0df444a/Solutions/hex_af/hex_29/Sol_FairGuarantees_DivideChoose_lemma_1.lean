@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for FairGuarantees.DivideChoose.lemma_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @tianyipeng
 -- created : 2026-10-23T19:03:19.738686+00:00
 -- url     : https://prove2.me/submissions/648ae869-7c1b-4949-be73-48c436c4a8f6
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Mathlib
 import Definitions.hex_53.hex_b8.Def_FairGuarantees_DivideChoose_Setting

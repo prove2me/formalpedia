@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5f.hex_35.Thm_AutLimits_theorem_13
 -- name    : AutLimits.theorem_13
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:48:34.26109+00:00
 -- url     : https://prove2.me/theorems/5f35437a-b7fb-5204-b9ec-7e0e0e7a0c0e

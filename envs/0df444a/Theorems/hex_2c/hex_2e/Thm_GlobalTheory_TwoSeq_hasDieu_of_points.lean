@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2e.Thm_GlobalTheory_TwoSeq_hasDieu_of_points
 -- name    : GlobalTheory.TwoSeq.hasDieu_of_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:01:30.366621+00:00
 -- url     : https://prove2.me/theorems/2c2eb2be-5eb6-5f66-a3f0-0c2f2c703f08

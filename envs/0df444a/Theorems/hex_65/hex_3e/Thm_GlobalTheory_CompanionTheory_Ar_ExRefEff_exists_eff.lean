@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_65.hex_3e.Thm_GlobalTheory_CompanionTheory_Ar_ExRefEff_exists_eff
 -- name    : GlobalTheory.CompanionTheory.Ar.ExRefEff.exists_eff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:45:37.499712+00:00
 -- url     : https://prove2.me/theorems/653eb6aa-d9a3-5673-ae1c-e6a1ca28b2f0

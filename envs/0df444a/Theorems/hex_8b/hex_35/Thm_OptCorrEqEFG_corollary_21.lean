@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_35.Thm_OptCorrEqEFG_corollary_21
 -- name    : OptCorrEqEFG.corollary_21
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:56:40.854284+00:00
 -- url     : https://prove2.me/theorems/8b35f077-a2db-5ab5-a077-d7c0b4cf78e5

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_ee.Thm_AutLimits_lemma_18
 -- name    : AutLimits.lemma_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:45:06.308606+00:00
 -- url     : https://prove2.me/theorems/72ee6aa7-a2a9-5dcc-b6e4-33ccf050aacd

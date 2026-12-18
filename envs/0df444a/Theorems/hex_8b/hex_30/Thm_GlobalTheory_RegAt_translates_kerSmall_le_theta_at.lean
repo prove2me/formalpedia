@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_30.Thm_GlobalTheory_RegAt_translates_kerSmall_le_theta_at
 -- name    : GlobalTheory.RegAt.translates_kerSmall_le_theta_at
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:47:17.813675+00:00
 -- url     : https://prove2.me/theorems/8b3073a9-d125-51dd-bc6f-3bafc42491da

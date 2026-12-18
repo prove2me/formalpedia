@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_82.Thm_GlobalTheory_HodgeLogBd_abs_ph_le_log
 -- name    : GlobalTheory.HodgeLogBd.abs_ph_le_log
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:45:24.334581+00:00
 -- url     : https://prove2.me/theorems/7882f178-8f77-5642-a23e-16e4a469dca8

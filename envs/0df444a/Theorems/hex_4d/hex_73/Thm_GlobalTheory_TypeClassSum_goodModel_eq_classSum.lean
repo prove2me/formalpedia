@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_73.Thm_GlobalTheory_TypeClassSum_goodModel_eq_classSum
 -- name    : GlobalTheory.TypeClassSum.goodModel_eq_classSum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:12:42.178235+00:00
 -- url     : https://prove2.me/theorems/4d73edc7-e71f-5356-a2ee-5bde6f58c396

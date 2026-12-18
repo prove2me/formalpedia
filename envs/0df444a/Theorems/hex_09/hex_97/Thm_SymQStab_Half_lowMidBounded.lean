@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_97.Thm_SymQStab_Half_lowMidBounded
 -- name    : SymQStab.Half.lowMidBounded
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-10T00:24:48.299588+00:00
 -- url     : https://prove2.me/theorems/0997b25b-36e1-50ca-909d-0a8de52dbddd

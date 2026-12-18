@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_f1.Thm_OrderTrotter_eq57_trotter_bound
 -- name    : OrderTrotter.eq57_trotter_bound
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:40.670418+00:00
 -- url     : https://prove2.me/theorems/d2f126c0-5390-58dc-a043-42ccac3bd65f

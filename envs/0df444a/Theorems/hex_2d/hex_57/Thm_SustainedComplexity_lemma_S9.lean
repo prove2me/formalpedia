@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_57.Thm_SustainedComplexity_lemma_S9
 -- name    : SustainedComplexity.lemma_S9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:35:13.69542+00:00
 -- url     : https://prove2.me/theorems/2d5756d3-4304-5a34-8139-a7376d013971

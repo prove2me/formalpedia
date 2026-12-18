@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_97.hex_11.Thm_FermiLeeYang_table_1
 -- name    : FermiLeeYang.table_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:35:04.539853+00:00
 -- url     : https://prove2.me/theorems/9711a23e-fa50-5361-9fcb-9688ad2399f7

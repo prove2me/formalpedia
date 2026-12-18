@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_bb.Thm_DistMonogamy_lemma_15
 -- name    : DistMonogamy.lemma_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:44:10.915418+00:00
 -- url     : https://prove2.me/theorems/06bb9723-e55f-5869-ae7b-1e2411b4b795

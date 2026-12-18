@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_17.Thm_GlobalTheory_ThKSpanAut_isAut_of_mem_thetaSpan_sup
 -- name    : GlobalTheory.ThKSpanAut.isAut_of_mem_thetaSpan_sup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:21:34.005596+00:00
 -- url     : https://prove2.me/theorems/c2173779-ec8c-5eef-8797-c71dbbd98ae6

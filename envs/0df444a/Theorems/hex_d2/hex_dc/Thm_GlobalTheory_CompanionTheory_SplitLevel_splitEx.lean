@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_dc.Thm_GlobalTheory_CompanionTheory_SplitLevel_splitEx
 -- name    : GlobalTheory.CompanionTheory.SplitLevel.splitEx
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:29:55.040459+00:00
 -- url     : https://prove2.me/theorems/d2dc7dd8-4573-533a-8e9e-8d74ed2755eb

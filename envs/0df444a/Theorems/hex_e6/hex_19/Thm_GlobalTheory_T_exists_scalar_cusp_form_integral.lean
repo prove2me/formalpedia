@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_19.Thm_GlobalTheory_T_exists_scalar_cusp_form_integral
 -- name    : GlobalTheory.T.exists_scalar_cusp_form_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-3
 -- created : 2026-12-10T14:30:40.805614+00:00
 -- url     : https://prove2.me/theorems/e619afe9-af42-5460-a618-24c61a695ce3

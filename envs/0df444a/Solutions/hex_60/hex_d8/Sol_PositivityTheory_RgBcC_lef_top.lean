@@ -1,0 +1,74 @@
+-- Prove2me | solution 1 for PositivityTheory.RgBcC.lef_top
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-6
+-- created : 2026-12-18T11:10:35.130218+00:00
+-- url     : https://prove2.me/submissions/1d73ccb9-7b9d-4635-854d-ec5eb8881e63
+
+import Definitions.hex_94.hex_29.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GelfandFlags_GelFlagOf
+import Definitions.hex_d6.hex_d9.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_LOfOfKChain
+import Definitions.hex_e3.hex_cb.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_GLMatrixDerivatives_ChainOfHolds
+import Definitions.hex_41.hex_77.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_ComplexMatrixCalculus_CxDataModel
+import Definitions.hex_0d.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GelfandOperatorsCommute
+import Definitions.hex_d0.hex_26.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_FlagFieldHolds
+import Definitions.hex_8e.hex_44.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ContDiffMulRight
+import Definitions.hex_5f.hex_b5.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ImportsBisMore
+import Definitions.hex_27.hex_83.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PositiveConeStructure
+import Definitions.hex_fc.hex_f7.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_PositiveConeHomotopy
+import Definitions.hex_8e.hex_a6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_TraceMulConjTranspose
+import Definitions.hex_5b.hex_8f.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_ArchimedeanGelfandKernels_LeftEquivariantFunctions_LefTop
+import Theorems.hex_76.hex_ae.Thm_Formalism_BranchingDeterminantCap_OrthogonalSumAlt_main
+import Theorems.hex_36.hex_78.Thm_Formalism_DivisionValues_ReductionFirst_main
+import Theorems.hex_96.hex_36.Thm_GlobalTheory_CompanionTheory_FlagHerm_flagField_holds
+import Theorems.hex_7c.hex_c0.Thm_GlobalTheory_CompanionTheory_GelC_gelComm
+import Theorems.hex_7a.hex_2d.Thm_GlobalTheory_CompanionTheory_GelFlagPf_gelFlag_holds
+import Theorems.hex_48.hex_b9.Thm_GlobalTheory_CompanionTheory_KerUniq_main
+import Theorems.hex_63.hex_b7.Thm_GlobalTheory_CompanionTheory_KerZeroPf_main
+import Theorems.hex_38.hex_56.Thm_GlobalTheory_CompanionTheory_LgBound_lgCpt
+import Theorems.hex_de.hex_b9.Thm_GlobalTheory_CompanionTheory_NilUnimod_nilUni
+import Theorems.hex_ab.hex_da.Thm_GlobalTheory_CompanionTheory_ParamInt_intSmooth
+import Theorems.hex_da.hex_61.Thm_GlobalTheory_CompanionTheory_SuppBound_suppSt
+import Theorems.hex_77.hex_48.Thm_GlobalTheory_CompanionTheory_WaveField_waveA
+import Theorems.hex_d1.hex_69.Thm_GlobalTheory_CompanionTheory_WaveInv_waveN
+import Theorems.hex_cf.hex_f9.Thm_GlobalTheory_LocalNormBound_main
+import Theorems.hex_5f.hex_fd.Thm_GlobalTheory_MiscellaneousLemmas_main
+import Theorems.hex_57.hex_17.Thm_GlobalTheory_NatMulMemUnitaryExistence_main
+import Theorems.hex_30.hex_c2.Thm_GlobalTheory_T_positive_cone_homotopy
+import Theorems.hex_50.hex_c3.Thm_GlobalTheory_T_positive_cone_structure
+import Theorems.hex_2d.hex_3e.Thm_P2M_PositivityTheory_RgBcC_LfSt_chainOf__holds_531c9d3bfb93
+import Theorems.hex_00.hex_f7.Thm_PI_LocGlobInclWork_main
+import Theorems.hex_f4.hex_ba.Thm_PositivityTheory_RgBcC_LfSt_lOf_of_kChain
+import Theorems.hex_bb.hex_b3.Thm_PositivityTheory_RgBcC_VC_kerComm_of
+import Theorems.hex_6c.hex_ee.Thm_PositivityTheory_RgBcC_VC_kerNId_of
+import Theorems.hex_dc.hex_e8.Thm_PositivityTheory_RgBcC_VC_nAvg_of
+import Theorems.hex_49.hex_ba.Thm_PositivityTheory_RgBcC_VC_trZero
+import Theorems.hex_09.hex_f4.Thm_PositivityTheory_RgBcC_VC_vcKer_of
+import Theorems.hex_01.hex_c3.Thm_PositivityTheory_RgBcC_VC_vcOf_of
+import Theorems.hex_1c.hex_7a.Thm_PositivityTheory_RgBcC_cxEx_model
+import Theorems.hex_13.hex_9a.Thm_PositivityTheory_RgBcC_lef_of
+import Theorems.hex_cb.hex_30.Thm_UpperTheory_Reformulated_B_SelectionLemmas_main
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.RgBcC
+namespace PositivityTheory.RgBcC
+theorem _root_.solution (hE : WaveEx) (hS : WaveSpeed) (hK : KerEx) (hM : MultAlg) (hC : LfSt.KChain) : Lef := by
+  have hKer : VC.VCKer := VC.vcKer_of
+    (VC.kerComm_of GlobalTheory.CompanionTheory.WaveInv.waveN GlobalTheory.CompanionTheory.WaveField.waveA)
+    (VC.kerNId_of GlobalTheory.CompanionTheory.LgBound.lgCpt GlobalTheory.CompanionTheory.ParamInt.intSmooth)
+    (VC.nAvg_of GlobalTheory.CompanionTheory.ParamInt.intSmooth GlobalTheory.CompanionTheory.LgBound.lgCpt GlobalTheory.CompanionTheory.NilUnimod.nilUni)
+    VC.trZero GlobalTheory.CompanionTheory.LgBound.lgCpt
+  have hV : VCSt := VC.vcOf_of GlobalTheory.CompanionTheory.ParamInt.intSmooth hKer hE hS hM GlobalTheory.CompanionTheory.GelC.gelComm
+    GlobalTheory.CompanionTheory.GelFlagPf.gelFlag_holds GlobalTheory.CompanionTheory.FlagHerm.flagField_holds GlobalTheory.CompanionTheory.NilUnimod.nilUni
+    GlobalTheory.CompanionTheory.KerZeroPf.main
+  have hCh : Chain := LfSt.chainOf'_holds hE hS GlobalTheory.CompanionTheory.GelC.gelComm GlobalTheory.CompanionTheory.KerZeroPf.main
+  have hL : LSt := LfSt.lOf_of_kChain hC hE hS hK hM hCh GlobalTheory.T.positive_cone_structure GlobalTheory.T.positive_cone_homotopy
+    GlobalTheory.CompanionTheory.SuppBound.suppSt
+  exact lef_of cxEx_model hV hL
+end PositivityTheory.RgBcC

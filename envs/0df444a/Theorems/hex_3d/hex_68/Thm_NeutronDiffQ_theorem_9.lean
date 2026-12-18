@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_68.Thm_NeutronDiffQ_theorem_9
 -- name    : NeutronDiffQ.theorem_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:17:31.459555+00:00
 -- url     : https://prove2.me/theorems/3d68a7c0-ee55-5d6b-9797-8a529f84af2e

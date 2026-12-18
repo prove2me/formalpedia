@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_82.hex_fa.Thm_GlobalTheory_T_mixedChernMeasure_finite_integrable_projective
 -- name    : GlobalTheory.T.mixedChernMeasure_finite_integrable_projective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:02:51.294954+00:00
 -- url     : https://prove2.me/theorems/82facb91-ab74-5712-936a-af416df81ae4

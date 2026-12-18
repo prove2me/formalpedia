@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dd.hex_f4.Thm_GlobalTheory_T_polynomial_theta_kernel_gl_exponents
 -- name    : GlobalTheory.T.polynomial_theta_kernel_gl_exponents
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:12:06.080378+00:00
 -- url     : https://prove2.me/theorems/ddf485cd-fe0d-5ac4-a72a-5549be62b767

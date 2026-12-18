@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_a6.Thm_QMAQCMASpecForr_theorem_6_2
 -- name    : QMAQCMASpecForr.theorem_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:52:51.708336+00:00
 -- url     : https://prove2.me/theorems/77a6986b-6f4f-5025-a444-0daf20e722f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_44.Thm_Han2026Stern_coro_parity
 -- name    : Han2026Stern.coro_parity
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:22:00.558509+00:00
 -- url     : https://prove2.me/theorems/e744b1de-7523-5ffa-a250-d961e25e6cd3

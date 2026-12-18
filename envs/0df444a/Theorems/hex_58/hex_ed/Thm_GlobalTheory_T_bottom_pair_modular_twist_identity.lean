@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_58.hex_ed.Thm_GlobalTheory_T_bottom_pair_modular_twist_identity
 -- name    : GlobalTheory.T.bottom_pair_modular_twist_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:09:16.082205+00:00
 -- url     : https://prove2.me/theorems/58ed3d3e-39a8-5a4e-b709-b076ca461c5b

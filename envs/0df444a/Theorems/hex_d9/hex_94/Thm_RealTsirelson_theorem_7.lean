@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d9.hex_94.Thm_RealTsirelson_theorem_7
 -- name    : RealTsirelson.theorem_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:32:51.911016+00:00
 -- url     : https://prove2.me/theorems/d994c76e-aa71-5490-b49a-acf34b698def

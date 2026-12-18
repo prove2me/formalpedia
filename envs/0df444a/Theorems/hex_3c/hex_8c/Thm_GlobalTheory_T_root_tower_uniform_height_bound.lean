@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_8c.Thm_GlobalTheory_T_root_tower_uniform_height_bound
 -- name    : GlobalTheory.T.root_tower_uniform_height_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:38:53.513482+00:00
 -- url     : https://prove2.me/theorems/3c8c059b-e582-5742-8fbc-0f1923e6e49d

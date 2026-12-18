@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_13.hex_bb.Thm_GlobalTheory_EvenTransl_sym_mul_weil
 -- name    : GlobalTheory.EvenTransl.sym_mul_weil
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:18:29.797816+00:00
 -- url     : https://prove2.me/theorems/13bb832d-a95b-513a-b05e-232b941d0894

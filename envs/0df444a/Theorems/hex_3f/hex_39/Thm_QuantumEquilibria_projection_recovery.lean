@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3f.hex_39.Thm_QuantumEquilibria_projection_recovery
 -- name    : QuantumEquilibria.projection_recovery
--- status  : Open
+-- status  : Proved
 -- author  : @LG
 -- created : 2026-12-16T17:52:44.401825+00:00
 -- url     : https://prove2.me/theorems/3f39f203-2d24-5804-b18b-3cfcdaab51c6

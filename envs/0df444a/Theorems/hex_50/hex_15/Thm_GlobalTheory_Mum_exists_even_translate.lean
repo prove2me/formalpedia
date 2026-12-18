@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_15.Thm_GlobalTheory_Mum_exists_even_translate
 -- name    : GlobalTheory.Mum.exists_even_translate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:36:07.269591+00:00
 -- url     : https://prove2.me/theorems/501573d5-b332-5bc1-8078-d5aadd49f636

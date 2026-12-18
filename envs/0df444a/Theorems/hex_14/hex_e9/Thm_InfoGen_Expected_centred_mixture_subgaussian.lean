@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_14.hex_e9.Thm_InfoGen_Expected_centred_mixture_subgaussian
 -- name    : InfoGen.Expected.centred_mixture_subgaussian
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-08T00:26:25.885961+00:00
 -- url     : https://prove2.me/theorems/14e9659c-39e7-4384-bfa5-67b3d98246d1

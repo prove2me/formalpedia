@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_e4.Thm_GlobalTheory_HSApp_geometric_hypothesis_of_components
 -- name    : GlobalTheory.HSApp.geometric_hypothesis_of_components
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:15:13.943852+00:00
 -- url     : https://prove2.me/theorems/56e408d3-24e7-5af2-a483-c9e6dc632048

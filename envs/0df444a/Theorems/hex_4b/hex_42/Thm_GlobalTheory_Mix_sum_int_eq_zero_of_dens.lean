@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_42.Thm_GlobalTheory_Mix_sum_int_eq_zero_of_dens
 -- name    : GlobalTheory.Mix.sum_int_eq_zero_of_dens
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:29:28.915949+00:00
 -- url     : https://prove2.me/theorems/4b429ab0-07a7-518b-aebd-7ae7c1500822

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a9.hex_09.Thm_GlobalTheory_KerStabW_kerStab
 -- name    : GlobalTheory.KerStabW.kerStab
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:33.603327+00:00
 -- url     : https://prove2.me/theorems/a9092499-b90f-5e4e-8390-42e808c5ba7e

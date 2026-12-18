@@ -1,0 +1,60 @@
+-- Prove2me | solution 1 for SheetDecomposition.degPush
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-8
+-- created : 2026-12-18T01:22:36.124397+00:00
+-- url     : https://prove2.me/submissions/a101aa2f-5492-4158-a354-cf63814f6ea8
+
+import Definitions.hex_ff.hex_59.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushAsm
+import Definitions.hex_37.hex_3f.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushDim
+import Definitions.hex_fe.hex_b6.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushPullB
+import Definitions.hex_c4.hex_a9.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushUnit
+import Definitions.hex_56.hex_23.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushNumEq
+import Definitions.hex_a2.hex_4b.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushMap
+import Definitions.hex_a6.hex_2f.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushPF
+import Definitions.hex_9e.hex_20.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushFib
+import Definitions.hex_2a.hex_e4.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushTest
+import Definitions.hex_1b.hex_a8.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushMass
+import Definitions.hex_2b.hex_63.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushCentre
+import Definitions.hex_a5.hex_8a.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushJoin
+import Definitions.hex_dd.hex_90.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushLat
+import Definitions.hex_75.hex_ad.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushFibLink
+import Definitions.hex_70.hex_ed.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPushMuLink
+import Definitions.hex_96.hex_29.Def_Development_WeilBound_CoreStatements_VolumeEquality_DegPush
+import Theorems.hex_ce.hex_59.Thm_GlobalTheory_ZJ_TestNorm_IsLift_centre
+import Theorems.hex_4e.hex_a7.Thm_PositivityTheory_HtPt_Mb_centre
+import Theorems.hex_06.hex_91.Thm_SheetDecomposition_centre
+import Theorems.hex_a8.hex_22.Thm_SheetDecomposition_chartVal
+import Theorems.hex_c7.hex_74.Thm_SheetDecomposition_coordLat
+import Theorems.hex_d4.hex_aa.Thm_SheetDecomposition_degPush_of
+import Theorems.hex_b4.hex_da.Thm_SheetDecomposition_fibLink
+import Theorems.hex_3d.hex_ef.Thm_SheetDecomposition_fibNum
+import Theorems.hex_21.hex_cd.Thm_SheetDecomposition_fieldJoin
+import Theorems.hex_cf.hex_8a.Thm_SheetDecomposition_genIso
+import Theorems.hex_78.hex_ad.Thm_SheetDecomposition_geoPF
+import Theorems.hex_04.hex_ea.Thm_SheetDecomposition_geoTest
+import Theorems.hex_11.hex_2f.Thm_SheetDecomposition_muLink
+import Theorems.hex_fd.hex_70.Thm_SheetDecomposition_muMass
+import Theorems.hex_4e.hex_0e.Thm_SheetDecomposition_numEq
+import Theorems.hex_1d.hex_e7.Thm_SheetDecomposition_numMap
+import Theorems.hex_26.hex_3e.Thm_SheetDecomposition_numPull
+import Theorems.hex_f5.hex_48.Thm_SheetDecomposition_ptDim
+import Theorems.hex_71.hex_dd.Thm_SheetDecomposition_testRelabel
+import Theorems.hex_14.hex_37.Thm_SheetDecomposition_trdegU
+import Theorems.hex_e3.hex_5f.Thm_SheetDecomposition_unitZero
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open SheetDecomposition
+namespace SheetDecomposition
+theorem _root_.solution : DegPush :=
+  have hEq : NumEq := numEq ptDim numPull (unitZero ptDim)
+  degPush_of hEq (geoPF ptDim) (fibNum hEq) trdegU testRelabel geoTest numMap muMass fieldJoin genIso
+    (fibLink chartVal centre coordLat) (muLink chartVal centre coordLat)
+end SheetDecomposition

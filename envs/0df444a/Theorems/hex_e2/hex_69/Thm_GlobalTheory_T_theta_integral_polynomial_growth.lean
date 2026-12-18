@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e2.hex_69.Thm_GlobalTheory_T_theta_integral_polynomial_growth
 -- name    : GlobalTheory.T.theta_integral_polynomial_growth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:52:24.985569+00:00
 -- url     : https://prove2.me/theorems/e2697acc-4bed-5d56-a447-3bc8a86dab96

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d6.hex_9a.Thm_GlobalTheory_T_exists_local_symplecticSimilitude_classifyingMaps
 -- name    : GlobalTheory.T.exists_local_symplecticSimilitude_classifyingMaps
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-15T23:01:45.703547+00:00
 -- url     : https://prove2.me/theorems/d69a25a8-dc2a-530c-9933-16c6debf8c52

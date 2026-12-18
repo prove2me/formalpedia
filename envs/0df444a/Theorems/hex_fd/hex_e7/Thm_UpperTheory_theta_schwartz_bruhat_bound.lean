@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_e7.Thm_UpperTheory_theta_schwartz_bruhat_bound
 -- name    : UpperTheory.theta_schwartz_bruhat_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:31:24.581147+00:00
 -- url     : https://prove2.me/theorems/fde75075-2374-5939-a537-4ed63f4f3949

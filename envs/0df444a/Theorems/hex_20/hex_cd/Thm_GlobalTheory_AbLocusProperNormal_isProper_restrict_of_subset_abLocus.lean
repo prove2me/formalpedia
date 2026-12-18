@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_cd.Thm_GlobalTheory_AbLocusProperNormal_isProper_restrict_of_subset_abLocus
 -- name    : GlobalTheory.AbLocusProperNormal.isProper_restrict_of_subset_abLocus
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:35:23.259052+00:00
 -- url     : https://prove2.me/theorems/20cd727f-3b8d-5c80-9a7d-f1ed8760a353

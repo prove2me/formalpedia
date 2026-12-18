@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_35.Thm_GlobalTheory_T_conj_map_part_right_equivariant
 -- name    : GlobalTheory.T.conj_map_part_right_equivariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-06T10:11:24.388617+00:00
 -- url     : https://prove2.me/theorems/ba35531a-5c88-5359-b086-c92a88c9f59a

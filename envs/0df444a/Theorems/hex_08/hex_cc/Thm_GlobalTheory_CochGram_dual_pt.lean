@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_cc.Thm_GlobalTheory_CochGram_dual_pt
 -- name    : GlobalTheory.CochGram.dual_pt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:36:57.951925+00:00
 -- url     : https://prove2.me/theorems/08cc9cef-469b-503c-a643-82462dd3ba14

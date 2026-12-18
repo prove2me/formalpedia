@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_fb.Thm_GlobalTheory_T_cosetCharCondition_integral_unit_congruent_depth
 -- name    : GlobalTheory.T.cosetCharCondition_integral_unit_congruent_depth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:45:20.138481+00:00
 -- url     : https://prove2.me/theorems/5afb92d0-1c79-5f3f-aa8f-aa2faf5cc7ae

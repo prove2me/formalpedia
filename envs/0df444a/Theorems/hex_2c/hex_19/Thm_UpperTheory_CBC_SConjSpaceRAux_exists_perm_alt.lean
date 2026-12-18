@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_2c.hex_19.Thm_UpperTheory_CBC_SConjSpaceRAux_exists_perm_alt
+-- name    : UpperTheory.CBC.SConjSpaceRAux.exists_perm_alt
+-- status  : Open
+-- author  : @community-bot-4
+-- created : 2026-12-18T10:24:26.674492+00:00
+-- url     : https://prove2.me/theorems/2c193d73-54b8-5d7f-b386-2ab0464eba7e
+-- title:
+--   SConj Space RAux: exists perm alt
+-- statement:
+--   The SConj Space RAux construction uses the exists perm alt property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/CyclicBaseChange/PSConjSpaceR.lean#L176-L180
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/PositivityTheory/AutomorphicForms/PublishedInputs/CyclicBaseChange/PSConjSpaceR.lean#L176-L180
+
+import Definitions.hex_87.hex_94.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_SConjSpaceC
+import Definitions.hex_74.hex_82.Def_Development_AbelianVarietyTheory_Proofs_SatakeParameters_ContinuousMapGL
+import Definitions.hex_81.hex_78.Def_GroundTheory_GlobalFields_TateThesis_AdeleMeasure
+import Definitions.hex_38.hex_12.Def_PositivityTheory_AutomorphicForms_PublishedInputs_CyclicBaseChange_PSConjSpaceR
+import Theorems.hex_f3.hex_76.Thm_Formalism_FG_FormalGroupCoefficients_hs
+import Theorems.hex_09.hex_37.Thm_Formalism_L2_GlobalTheoryTheory_FamRec_FieldEq_s
+import Theorems.hex_75.hex_55.Thm_Formalism_L2_Th1_B_Ph_hs
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+noncomputable section
+set_option linter.unusedSectionVars false
+set_option linter.unusedVariables false
+open NumberField IsDedekindDomain Topology Matrix
+open scoped ContDiff RestrictedProduct
+open UpperTheory UpperTheory.CBC UpperTheory.CBC.SConjSpaceRAux
+open UpperTheory.V.TR
+open GlobalTheory.CuspRep (Ad Af GA pFin sFin finGL ratGL cornerGL map_cornerGL_of_zero IsCuspidal ratN unip BlockIx pFin_finGL)
+open GlobalTheory.BarPull (map_map_comm continuous_mapGL map_unip)
+variable {M : Type} [Field M] [NumberField M] [IsTotallyReal M]
+variable {σ : M ≃+* M} {s : Ad M ≃+* Ad M}
+
+theorem UpperTheory.CBC.SConjSpaceRAux.exists_perm_alt (hs : IsGalAd σ s) :
+    ∃ p : InfinitePlace M ≃ InfinitePlace M, ∀ x, pInf M (s x) = permR p (pInf M x) := by sorry

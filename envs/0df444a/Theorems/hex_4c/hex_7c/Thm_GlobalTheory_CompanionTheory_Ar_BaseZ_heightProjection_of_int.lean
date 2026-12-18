@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_7c.Thm_GlobalTheory_CompanionTheory_Ar_BaseZ_heightProjection_of_int
 -- name    : GlobalTheory.CompanionTheory.Ar.BaseZ.heightProjection_of_int
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:53:57.524597+00:00
 -- url     : https://prove2.me/theorems/4c7cdfe3-10c1-5fd1-a1c2-fe2f54f087e4

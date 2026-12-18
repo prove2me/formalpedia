@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0d.hex_56.Thm_GlobalTheory_RingChain_MatFrob_univ_of_mat
 -- name    : GlobalTheory.RingChain.MatFrob.univ_of_mat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:12:01.116483+00:00
 -- url     : https://prove2.me/theorems/0d564108-78e2-5f48-8150-2eca3aa3ed1f

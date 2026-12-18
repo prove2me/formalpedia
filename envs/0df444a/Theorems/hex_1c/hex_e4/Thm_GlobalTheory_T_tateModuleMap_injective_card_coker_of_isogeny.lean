@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_e4.Thm_GlobalTheory_T_tateModuleMap_injective_card_coker_of_isogeny
 -- name    : GlobalTheory.T.tateModuleMap_injective_card_coker_of_isogeny
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:51.034484+00:00
 -- url     : https://prove2.me/theorems/1ce4305a-404f-566c-b444-134c0c6a5707

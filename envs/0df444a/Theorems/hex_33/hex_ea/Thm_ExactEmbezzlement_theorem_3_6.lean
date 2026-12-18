@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_33.hex_ea.Thm_ExactEmbezzlement_theorem_3_6
 -- name    : ExactEmbezzlement.theorem_3_6
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:26:14.620407+00:00
 -- url     : https://prove2.me/theorems/33eadc4a-71ed-5f05-a0b4-3bd9f95a0caa

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_55.Thm_GlobalTheory_ConjSeq_conjugate_sequence
 -- name    : GlobalTheory.ConjSeq.conjugate_sequence
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:05:44.091455+00:00
 -- url     : https://prove2.me/theorems/e755ba4b-ba80-5305-a645-4c7b87d3d302

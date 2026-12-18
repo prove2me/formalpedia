@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fa.hex_63.Thm_RobustQAC0_lemma_7
 -- name    : RobustQAC0.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:20:22.016483+00:00
 -- url     : https://prove2.me/theorems/fa6370b9-6fab-5872-a6e2-8f027dce951d

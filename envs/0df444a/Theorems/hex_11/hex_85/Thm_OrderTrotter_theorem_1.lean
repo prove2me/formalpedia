@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_11.hex_85.Thm_OrderTrotter_theorem_1
 -- name    : OrderTrotter.theorem_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:35:25.620476+00:00
 -- url     : https://prove2.me/theorems/1185a5d9-fafe-568d-8b30-2465009f1cc9

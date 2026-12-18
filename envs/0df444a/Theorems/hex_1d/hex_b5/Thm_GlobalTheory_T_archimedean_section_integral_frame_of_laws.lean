@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1d.hex_b5.Thm_GlobalTheory_T_archimedean_section_integral_frame_of_laws
 -- name    : GlobalTheory.T.archimedean_section_integral_frame_of_laws
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:39:59.741368+00:00
 -- url     : https://prove2.me/theorems/1db5916c-2bb1-5a8f-803f-d4c16026dcff

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9e.hex_27.Thm_Prove2MeBollobasErdosTuzaTransversals_induced_biclique_upper_bound
 -- name    : Prove2MeBollobasErdosTuzaTransversals.induced_biclique_upper_bound
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T05:30:17.209503+00:00
 -- url     : https://prove2.me/theorems/9e27cd1e-1101-523d-b511-dc50b2e1fd45

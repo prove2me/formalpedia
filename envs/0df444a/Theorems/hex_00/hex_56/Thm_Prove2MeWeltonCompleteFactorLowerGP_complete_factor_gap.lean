@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_56.Thm_Prove2MeWeltonCompleteFactorLowerGP_complete_factor_gap
 -- name    : Prove2MeWeltonCompleteFactorLowerGP.complete_factor_gap
--- status  : Open
+-- status  : Proved
 -- author  : @cinna-davis
 -- created : 2026-12-08T03:37:54.722574+00:00
 -- url     : https://prove2.me/theorems/00561af1-a4b0-58eb-a994-39ee180a121b

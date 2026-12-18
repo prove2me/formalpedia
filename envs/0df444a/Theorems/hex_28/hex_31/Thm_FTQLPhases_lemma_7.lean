@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_28.hex_31.Thm_FTQLPhases_lemma_7
 -- name    : FTQLPhases.lemma_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:05.645746+00:00
 -- url     : https://prove2.me/theorems/2831d0df-2209-50fa-9e38-563f70d20b80

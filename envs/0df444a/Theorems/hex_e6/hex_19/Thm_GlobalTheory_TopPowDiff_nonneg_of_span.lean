@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e6.hex_19.Thm_GlobalTheory_TopPowDiff_nonneg_of_span
 -- name    : GlobalTheory.TopPowDiff.nonneg_of_span
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:54:50.867412+00:00
 -- url     : https://prove2.me/theorems/e619f255-4dc1-50bb-b8eb-fa6d8a514f4b

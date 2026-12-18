@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_50.Thm_GlobalTheory_CovHt_KeySection_cover_height_section_bound
 -- name    : GlobalTheory.CovHt.KeySection.cover_height_section_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:32:49.367481+00:00
 -- url     : https://prove2.me/theorems/5750f1cf-92bf-5c67-9f7a-aab108f01de7

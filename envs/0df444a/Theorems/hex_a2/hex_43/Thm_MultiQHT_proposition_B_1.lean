@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a2.hex_43.Thm_MultiQHT_proposition_B_1
 -- name    : MultiQHT.proposition_B_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:04:53.515618+00:00
 -- url     : https://prove2.me/theorems/a243d569-f5b1-52bc-9787-64a42fdc9b6f

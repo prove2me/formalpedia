@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_b4.Thm_GlobalTheory_LineForm_ChernFibre_evalF_C
 -- name    : GlobalTheory.LineForm.ChernFibre.evalF_C
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:55.5949+00:00
 -- url     : https://prove2.me/theorems/8bb46600-85b7-56aa-9ca5-8150dd4aaeb2

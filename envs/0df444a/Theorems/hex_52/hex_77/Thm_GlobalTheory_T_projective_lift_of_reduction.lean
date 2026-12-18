@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_77.Thm_GlobalTheory_T_projective_lift_of_reduction
 -- name    : GlobalTheory.T.projective_lift_of_reduction
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:22:48.568754+00:00
 -- url     : https://prove2.me/theorems/527778d8-5273-56a8-be97-940e8445b6fe

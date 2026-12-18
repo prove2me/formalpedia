@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_f3.Thm_RealQT_theorem_C_1
 -- name    : RealQT.theorem_C_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:28:02.587489+00:00
 -- url     : https://prove2.me/theorems/caf3df26-2555-5817-9164-155a2e7e232b

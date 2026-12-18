@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_49.Thm_GlobalTheory_TwPlaces_ratDatum_add_twist_places
 -- name    : GlobalTheory.TwPlaces.ratDatum_add_twist_places
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:20:51.469296+00:00
 -- url     : https://prove2.me/theorems/6c49cf68-c5ba-5cce-8744-3ec4fc0ac9e6

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_91.hex_f2.Thm_GlobalTheory_ThK_ThetaLin_I_lin
 -- name    : GlobalTheory.ThK.ThetaLin.I_lin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:42:04.941337+00:00
 -- url     : https://prove2.me/theorems/91f23393-c7d0-5cab-9926-aa9a6c6ad3fe

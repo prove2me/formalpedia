@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_d9.Thm_SFHeisGap_eq_15
 -- name    : SFHeisGap.eq_15
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:43.224388+00:00
 -- url     : https://prove2.me/theorems/50d97c59-35c3-5250-a7d3-e5d79d9e56c7

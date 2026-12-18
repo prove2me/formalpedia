@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_dc.hex_73.Thm_PositivityTheory_Rg_BcB_F_TorusMatching_matchTOf2
 -- name    : PositivityTheory.Rg.BcB.F.TorusMatching.matchTOf2
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:16.345033+00:00
 -- url     : https://prove2.me/theorems/dc733a15-3990-5d96-82bd-a04c81d6134d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_d6.Thm_GlobalTheory_T_seesaw_weil_unramified_factor
 -- name    : GlobalTheory.T.seesaw_weil_unramified_factor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T05:12:50.166486+00:00
 -- url     : https://prove2.me/theorems/32d6e036-c670-5274-977a-2c4f8a565d69

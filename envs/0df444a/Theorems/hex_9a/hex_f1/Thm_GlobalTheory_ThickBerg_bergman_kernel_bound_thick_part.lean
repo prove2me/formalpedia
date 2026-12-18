@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_f1.Thm_GlobalTheory_ThickBerg_bergman_kernel_bound_thick_part
 -- name    : GlobalTheory.ThickBerg.bergman_kernel_bound_thick_part
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:52:50.898605+00:00
 -- url     : https://prove2.me/theorems/9af13789-9c68-5666-9b7e-2e65f4eb144a

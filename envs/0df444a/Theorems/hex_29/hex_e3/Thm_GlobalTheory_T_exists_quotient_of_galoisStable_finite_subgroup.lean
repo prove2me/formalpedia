@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_29.hex_e3.Thm_GlobalTheory_T_exists_quotient_of_galoisStable_finite_subgroup
 -- name    : GlobalTheory.T.exists_quotient_of_galoisStable_finite_subgroup
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:48:15.596548+00:00
 -- url     : https://prove2.me/theorems/29e36fd7-5ac2-5746-a019-824479492a1c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2d.hex_37.Thm_GlobalTheory_KeyPowTw_exists_twSec_keyPow
 -- name    : GlobalTheory.KeyPowTw.exists_twSec_keyPow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:53:31.202495+00:00
 -- url     : https://prove2.me/theorems/2d37820b-ffff-5b12-8c41-debfeaa7a66c

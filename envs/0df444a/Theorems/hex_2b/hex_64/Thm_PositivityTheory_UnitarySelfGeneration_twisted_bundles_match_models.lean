@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_64.Thm_PositivityTheory_UnitarySelfGeneration_twisted_bundles_match_models
 -- name    : PositivityTheory.UnitarySelfGeneration.twisted_bundles_match_models
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:01:18.690134+00:00
 -- url     : https://prove2.me/theorems/2b64ec4e-c514-5746-b7d1-4de4dde33ebf

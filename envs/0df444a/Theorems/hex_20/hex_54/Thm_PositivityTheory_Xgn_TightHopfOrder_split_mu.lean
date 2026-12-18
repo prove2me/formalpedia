@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_54.Thm_PositivityTheory_Xgn_TightHopfOrder_split_mu
 -- name    : PositivityTheory.Xgn.TightHopfOrder.split_mu
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:10.025648+00:00
 -- url     : https://prove2.me/theorems/2054a4c0-c1eb-5e5b-823d-c7498d622aac

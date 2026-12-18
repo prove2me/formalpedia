@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_e2.Thm_GlobalTheory_ProjCurveZero_projection_degree_zero
 -- name    : GlobalTheory.ProjCurveZero.projection_degree_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:14:18.841578+00:00
 -- url     : https://prove2.me/theorems/5ce2812e-0c93-5dfb-8e8b-d85bc37e16bd

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_a6.Thm_GlobalTheory_FlipMatch_flip_match
 -- name    : GlobalTheory.FlipMatch.flip_match
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:00:40.050688+00:00
 -- url     : https://prove2.me/theorems/92a60e53-42a9-51d9-932d-c6e137194ebe

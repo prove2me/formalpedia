@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_75.Thm_GlobalTheory_HSAmp_tendsto_logCount_sub_up
 -- name    : GlobalTheory.HSAmp.tendsto_logCount_sub_up
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:10:26.551729+00:00
 -- url     : https://prove2.me/theorems/d5758c03-93f3-5e81-8586-05ba4647f28d

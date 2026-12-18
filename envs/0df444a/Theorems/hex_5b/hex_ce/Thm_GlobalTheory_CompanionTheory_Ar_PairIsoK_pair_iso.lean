@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5b.hex_ce.Thm_GlobalTheory_CompanionTheory_Ar_PairIsoK_pair_iso
 -- name    : GlobalTheory.CompanionTheory.Ar.PairIsoK.pair_iso
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T22:24:50.452655+00:00
 -- url     : https://prove2.me/theorems/5bce651f-e4d9-551d-a7a4-33b46550de79

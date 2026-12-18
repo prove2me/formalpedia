@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4c.hex_43.Thm_GlobalTheory_T_weight_principalisation_bound
 -- name    : GlobalTheory.T.weight_principalisation_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:27:46.545802+00:00
 -- url     : https://prove2.me/theorems/4c4378fa-8d86-5f07-bf29-e47b57c98acf

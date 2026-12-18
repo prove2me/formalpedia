@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_d6.Thm_GlobalTheory_SphLine_fixed_eq_smul_vac
 -- name    : GlobalTheory.SphLine.fixed_eq_smul_vac
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:50:32.115487+00:00
 -- url     : https://prove2.me/theorems/06d6d721-2010-53c3-9d2a-dae71c86f93a

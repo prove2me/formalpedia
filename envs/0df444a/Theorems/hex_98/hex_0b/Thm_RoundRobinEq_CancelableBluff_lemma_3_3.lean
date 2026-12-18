@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_98.hex_0b.Thm_RoundRobinEq_CancelableBluff_lemma_3_3
 -- name    : RoundRobinEq.CancelableBluff.lemma_3_3
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-13T23:28:13.322704+00:00
 -- url     : https://prove2.me/theorems/980b6fe8-7a8e-427e-966c-053bc461f8fd

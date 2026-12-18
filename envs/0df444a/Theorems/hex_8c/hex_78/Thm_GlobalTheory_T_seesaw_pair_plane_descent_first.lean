@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_78.Thm_GlobalTheory_T_seesaw_pair_plane_descent_first
 -- name    : GlobalTheory.T.seesaw_pair_plane_descent_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:56:39.859015+00:00
 -- url     : https://prove2.me/theorems/8c780145-c91b-54d5-8bee-669a555a4ea1

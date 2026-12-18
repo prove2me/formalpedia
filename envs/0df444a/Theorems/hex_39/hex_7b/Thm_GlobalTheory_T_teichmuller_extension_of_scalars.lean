@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_7b.Thm_GlobalTheory_T_teichmuller_extension_of_scalars
 -- name    : GlobalTheory.T.teichmuller_extension_of_scalars
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:23:59.400777+00:00
 -- url     : https://prove2.me/theorems/397b11b9-e690-5a9e-80df-4ad0ebdde964

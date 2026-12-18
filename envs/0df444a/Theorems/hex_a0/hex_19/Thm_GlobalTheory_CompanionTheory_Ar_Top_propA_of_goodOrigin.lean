@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a0.hex_19.Thm_GlobalTheory_CompanionTheory_Ar_Top_propA_of_goodOrigin
 -- name    : GlobalTheory.CompanionTheory.Ar.Top.propA_of_goodOrigin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:47:53.728576+00:00
 -- url     : https://prove2.me/theorems/a019e36a-690e-53ab-a63b-9ac0a81b3dce

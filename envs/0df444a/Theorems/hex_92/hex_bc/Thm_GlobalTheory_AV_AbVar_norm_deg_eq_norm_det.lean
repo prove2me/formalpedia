@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_92.hex_bc.Thm_GlobalTheory_AV_AbVar_norm_deg_eq_norm_det
 -- name    : GlobalTheory.AV.AbVar.norm_deg_eq_norm_det
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:13:36.228397+00:00
 -- url     : https://prove2.me/theorems/92bcf372-7e2d-50b3-959a-c817f74bb6b8

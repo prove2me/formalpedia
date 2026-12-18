@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_0a.Thm_GlobalTheory_CompProport_proport_good
 -- name    : GlobalTheory.CompProport.proport_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:58:02.42399+00:00
 -- url     : https://prove2.me/theorems/840ac87a-6e9f-52b8-9f61-b837628bcaa8

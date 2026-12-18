@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8d.hex_7d.Thm_GlobalTheory_CompanionTheory_MuOpen_muEx_of_exists
 -- name    : GlobalTheory.CompanionTheory.MuOpen.muEx_of_exists
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:17:23.131021+00:00
 -- url     : https://prove2.me/theorems/8d7d9795-bca8-5805-983b-66bf399f9779

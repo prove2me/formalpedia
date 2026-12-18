@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8c.hex_1b.Thm_PositivityTheory_Rg_BcB_F_Lev6_lev_spec
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.lev_spec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:42:20.652725+00:00
 -- url     : https://prove2.me/theorems/8c1b5256-5568-53b3-9775-145ffe0b343c

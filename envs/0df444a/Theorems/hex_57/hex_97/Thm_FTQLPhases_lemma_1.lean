@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_57.hex_97.Thm_FTQLPhases_lemma_1
 -- name    : FTQLPhases.lemma_1
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:29:49.229343+00:00
 -- url     : https://prove2.me/theorems/5797b423-b1f3-5c49-8997-81b21aeafc9e

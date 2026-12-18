@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_41.hex_b2.Thm_GlobalTheory_T_reciprocity_sections_generatedBundles
 -- name    : GlobalTheory.T.reciprocity_sections_generatedBundles
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:00:08.01677+00:00
 -- url     : https://prove2.me/theorems/41b25242-a256-5bcb-bbb7-ae2f6048c234

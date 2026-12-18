@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c3.hex_ce.Thm_GlobalTheory_T_cusp_form_bounded_on_frames
 -- name    : GlobalTheory.T.cusp_form_bounded_on_frames
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:58:32.603056+00:00
 -- url     : https://prove2.me/theorems/c3cece11-58c5-5032-a777-70e89f04f4c8

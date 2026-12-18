@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_66.Thm_GlobalTheory_PolFan_exists_smooth_refinement
 -- name    : GlobalTheory.PolFan.exists_smooth_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:49:14.158185+00:00
 -- url     : https://prove2.me/theorems/166657d3-c93a-54c1-be6a-1dbf4c434367

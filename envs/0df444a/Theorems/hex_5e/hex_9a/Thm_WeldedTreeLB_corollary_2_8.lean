@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5e.hex_9a.Thm_WeldedTreeLB_corollary_2_8
 -- name    : WeldedTreeLB.corollary_2_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:27:55.386502+00:00
 -- url     : https://prove2.me/theorems/5e9ad942-4e40-521b-b618-9c20c3d425ca

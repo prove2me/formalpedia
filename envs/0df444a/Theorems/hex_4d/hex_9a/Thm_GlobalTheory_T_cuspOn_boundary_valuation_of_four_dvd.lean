@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4d.hex_9a.Thm_GlobalTheory_T_cuspOn_boundary_valuation_of_four_dvd
 -- name    : GlobalTheory.T.cuspOn_boundary_valuation_of_four_dvd
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:52:56.587785+00:00
 -- url     : https://prove2.me/theorems/4d9ad74f-54d8-5ebc-be7c-7a0efd628ee5

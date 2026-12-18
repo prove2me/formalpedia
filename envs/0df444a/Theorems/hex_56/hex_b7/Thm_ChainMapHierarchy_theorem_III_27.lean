@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_b7.Thm_ChainMapHierarchy_theorem_III_27
 -- name    : ChainMapHierarchy.theorem_III_27
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:38:56.397889+00:00
 -- url     : https://prove2.me/theorems/56b7d560-ed71-5bcc-9775-8d33006023a6

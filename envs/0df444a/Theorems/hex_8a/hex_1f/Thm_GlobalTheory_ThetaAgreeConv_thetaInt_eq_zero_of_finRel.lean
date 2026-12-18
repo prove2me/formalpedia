@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8a.hex_1f.Thm_GlobalTheory_ThetaAgreeConv_thetaInt_eq_zero_of_finRel
 -- name    : GlobalTheory.ThetaAgreeConv.thetaInt_eq_zero_of_finRel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:27:18.341789+00:00
 -- url     : https://prove2.me/theorems/8a1fd67a-c172-59f1-b423-e76590963a10

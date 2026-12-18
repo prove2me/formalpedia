@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_05.Thm_PositivityTheory_SiegelWeilFormula_Ald_model_existence_of_siegel
 -- name    : PositivityTheory.SiegelWeilFormula.Ald.model_existence_of_siegel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:58:22.166961+00:00
 -- url     : https://prove2.me/theorems/2305c629-05a3-554a-9549-4686ac3f5ba9

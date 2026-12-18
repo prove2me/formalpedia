@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_75.Thm_GlobalTheory_ThKAutV_Smooth_contDiff_lines
 -- name    : GlobalTheory.ThKAutV.Smooth.contDiff_lines
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:03:17.601722+00:00
 -- url     : https://prove2.me/theorems/3d75cb13-2763-56aa-b859-3c81ca9e0949

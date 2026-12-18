@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_7c.Thm_GlobalTheory_Pinch_pinched
 -- name    : GlobalTheory.Pinch.pinched
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:35:58.640682+00:00
 -- url     : https://prove2.me/theorems/bc7c424d-d125-5c4d-9204-151f925ff7dc

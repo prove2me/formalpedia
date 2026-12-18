@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3c.hex_61.Thm_GlobalTheory_T_de_rham_to_structure_h1_surjective
 -- name    : GlobalTheory.T.de_rham_to_structure_h1_surjective
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T07:56:57.555712+00:00
 -- url     : https://prove2.me/theorems/3c614e93-12cd-57f8-bc84-8ead096041de

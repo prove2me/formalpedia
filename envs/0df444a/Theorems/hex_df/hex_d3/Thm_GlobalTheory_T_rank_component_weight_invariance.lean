@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_d3.Thm_GlobalTheory_T_rank_component_weight_invariance
 -- name    : GlobalTheory.T.rank_component_weight_invariance
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:55:29.91159+00:00
 -- url     : https://prove2.me/theorems/dfd3ec93-4c20-5bf8-aa8c-063f5ba5d5df

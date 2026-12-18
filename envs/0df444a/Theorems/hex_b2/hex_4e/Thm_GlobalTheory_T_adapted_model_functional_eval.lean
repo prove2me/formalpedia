@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_4e.Thm_GlobalTheory_T_adapted_model_functional_eval
 -- name    : GlobalTheory.T.adapted_model_functional_eval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:27:07.675753+00:00
 -- url     : https://prove2.me/theorems/b24eaaf3-3f9f-5c16-af78-af4017c06978

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_cd.Thm_GlobalTheory_T_exists_affine_scalar_torusInvariant_heatOperators
 -- name    : GlobalTheory.T.exists_affine_scalar_torusInvariant_heatOperators
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:54:25.929485+00:00
 -- url     : https://prove2.me/theorems/68cd9fb7-9218-5d57-a7f1-cc5ce5735493

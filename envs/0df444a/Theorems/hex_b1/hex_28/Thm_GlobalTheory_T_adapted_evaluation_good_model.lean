@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b1.hex_28.Thm_GlobalTheory_T_adapted_evaluation_good_model
 -- name    : GlobalTheory.T.adapted_evaluation_good_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:29:04.264416+00:00
 -- url     : https://prove2.me/theorems/b128b7fc-c425-5eaa-a9d5-32472adec84d

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cd.hex_77.Thm_GlobalTheory_T_finite_datum_law_under_two_chart_levels
 -- name    : GlobalTheory.T.finite_datum_law_under_two_chart_levels
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:54:31.435552+00:00
 -- url     : https://prove2.me/theorems/cd77a95b-80b2-50c5-a28d-625b34676054

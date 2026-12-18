@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_63.hex_84.Thm_GlobalTheory_T_sobolev_bound_finite_family
 -- name    : GlobalTheory.T.sobolev_bound_finite_family
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:38:28.710224+00:00
 -- url     : https://prove2.me/theorems/6384ac66-b143-5845-b473-722f6065ed5a

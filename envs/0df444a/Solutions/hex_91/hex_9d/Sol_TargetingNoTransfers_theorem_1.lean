@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for TargetingNoTransfers.theorem_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-17T18:45:29.541621+00:00
 -- url     : https://prove2.me/submissions/3002a244-8eac-48b8-95d1-0f45c46de48b
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_a1.hex_48.Thm_TargetingNoTransfers_proposition_8
 import Theorems.hex_be.hex_86.Thm_TargetingNoTransfers_lemma_3

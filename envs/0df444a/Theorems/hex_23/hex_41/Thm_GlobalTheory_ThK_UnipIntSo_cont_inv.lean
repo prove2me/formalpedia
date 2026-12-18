@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_41.Thm_GlobalTheory_ThK_UnipIntSo_cont_inv
 -- name    : GlobalTheory.ThK.UnipIntSo.cont_inv
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:30.015641+00:00
 -- url     : https://prove2.me/theorems/2341e3db-5c2e-5d44-a41c-827b34e72523

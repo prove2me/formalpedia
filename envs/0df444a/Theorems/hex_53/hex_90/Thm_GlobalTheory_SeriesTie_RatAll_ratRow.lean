@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_90.Thm_GlobalTheory_SeriesTie_RatAll_ratRow
 -- name    : GlobalTheory.SeriesTie.RatAll.ratRow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T01:55:22.585916+00:00
 -- url     : https://prove2.me/theorems/539062aa-ac89-544f-907c-b10644d63029

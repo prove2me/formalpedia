@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_00.Thm_GlobalTheory_CompanionTheory_KExLevel_invT_mem_congSub
 -- name    : GlobalTheory.CompanionTheory.KExLevel.invT_mem_congSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:20:49.564526+00:00
 -- url     : https://prove2.me/theorems/9f007af0-1121-5120-bc67-b402436908ec

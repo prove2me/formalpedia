@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_71.hex_58.Thm_DimFreeShadow_lemma_b_1
 -- name    : DimFreeShadow.lemma_b_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-11-06T16:02:52.771218+00:00
 -- url     : https://prove2.me/theorems/71584f8b-b54f-40e6-bc3b-7ed9acf02bc0

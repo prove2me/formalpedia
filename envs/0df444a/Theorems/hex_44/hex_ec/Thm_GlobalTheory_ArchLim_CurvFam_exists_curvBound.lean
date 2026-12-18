@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_44.hex_ec.Thm_GlobalTheory_ArchLim_CurvFam_exists_curvBound
 -- name    : GlobalTheory.ArchLim.CurvFam.exists_curvBound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:02:07.440651+00:00
 -- url     : https://prove2.me/theorems/44ec5dd5-7b37-54f4-a1cf-2d8fab1ffa50

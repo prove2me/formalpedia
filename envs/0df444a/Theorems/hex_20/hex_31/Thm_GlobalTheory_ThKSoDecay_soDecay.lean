@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_20.hex_31.Thm_GlobalTheory_ThKSoDecay_soDecay
 -- name    : GlobalTheory.ThKSoDecay.soDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T05:44:52.462153+00:00
 -- url     : https://prove2.me/theorems/20316942-1563-5a80-95e9-3f9119792669

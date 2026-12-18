@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_ee.Thm_GlobalTheory_CovTop_DimLogTop_log_dim_top_le
 -- name    : GlobalTheory.CovTop.DimLogTop.log_dim_top_le
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:39:49.59007+00:00
 -- url     : https://prove2.me/theorems/48ee1058-00c7-58d4-ab88-8079472996bf

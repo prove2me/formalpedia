@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_54.hex_87.Thm_PositivityTheory_Rg_BcB_F_LocComm_hecke_beta
 -- name    : PositivityTheory.Rg.BcB.F.LocComm.hecke_beta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:11:15.778165+00:00
 -- url     : https://prove2.me/theorems/5487e6ab-8baa-582f-b261-222c563729f7

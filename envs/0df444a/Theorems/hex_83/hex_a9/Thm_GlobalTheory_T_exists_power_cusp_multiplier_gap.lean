@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_a9.Thm_GlobalTheory_T_exists_power_cusp_multiplier_gap
 -- name    : GlobalTheory.T.exists_power_cusp_multiplier_gap
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:57:28.944316+00:00
 -- url     : https://prove2.me/theorems/83a91175-3e1e-545d-981a-e3c356f7a15b

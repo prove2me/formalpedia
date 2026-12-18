@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_e7.Thm_GlobalTheory_T_exists_rationalHeckeOperators_adelicReading
 -- name    : GlobalTheory.T.exists_rationalHeckeOperators_adelicReading
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T10:35:43.535916+00:00
 -- url     : https://prove2.me/theorems/dfe787d9-d675-5597-b416-e46e9bb43f15

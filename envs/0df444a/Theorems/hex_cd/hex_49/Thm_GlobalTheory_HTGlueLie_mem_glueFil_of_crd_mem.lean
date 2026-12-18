@@ -1,0 +1,45 @@
+-- Prove2me | Theorems.hex_cd.hex_49.Thm_GlobalTheory_HTGlueLie_mem_glueFil_of_crd_mem
+-- name    : GlobalTheory.HTGlueLie.mem_glueFil_of_crd_mem
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-18T01:30:30.159767+00:00
+-- url     : https://prove2.me/theorems/cd4929e0-77ab-58f5-84c7-aaee98d528dd
+-- title:
+--   HTGlue Lie: mem glue Fil of crd mem
+-- statement:
+--   The HTGlue Lie construction uses the mem glue Fil of crd mem property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CrystalGluedHodgeGraphFiltrationLieCondition.lean#L166-L170
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/CrystalGluedHodgeGraphFiltrationLieCondition.lean#L166-L170
+
+import Mathlib
+import Definitions.hex_56.hex_b4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrysActApply
+import Definitions.hex_5e.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IsArtinianRingTsze
+import Definitions.hex_28.hex_af.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_GroupObjectLiftDividedPowers
+import Definitions.hex_16.hex_c6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystalGluedHodgeGraphFiltrationOrderStable
+import Definitions.hex_d7.hex_0f.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_HarrisTaylorLieConditionModHodgeFiltrationStatement
+import Definitions.hex_a4.hex_50.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CrystalGluedHodgeGraphFiltrationLieCondition
+import Theorems.hex_b6.hex_0d.Thm_Formalism_MainNotions_Lnk_Mod_hf
+import Theorems.hex_02.hex_ef.Thm_ReciprocityTheory_L2DbarEstimates_Ck_d
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory MonObj NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Geo.Tor
+open GlobalTheory.UPel.Sm GlobalTheory.Cris GlobalTheory.DeRham
+noncomputable section
+noncomputable section
+open GlobalTheory GlobalTheory.HTGlueLie
+variable {k : Type} [Field k] {d : ℕ} (A₀ : Over (Sp k)) [GrpObj A₀]
+
+theorem GlobalTheory.HTGlueLie.mem_glueFil_of_crd_mem (f : Fin d → (HdR A₀ →ₗ[k] HdR A₀)) (Z : Submodule k (HdR A₀)) (hZ : Z ≤ Fil A₀)
+    (hf : ∀ j, ∀ x ∈ Z, f j x ∈ Fil A₀) (u : CrysC k d A₀)
+    (hu : ∀ π : TrivSqZeroExt k (Fin d → k) →ₗ[k] k, crd A₀ π u ∈ Z) :
+    u ∈ GlobalTheory.HTGlue.glueFil A₀ f := by sorry

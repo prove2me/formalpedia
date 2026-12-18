@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_13.Thm_OneGateComplexity_theorem_4
 -- name    : OneGateComplexity.theorem_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:36:21.445371+00:00
 -- url     : https://prove2.me/theorems/1c13bad8-240d-55b1-b26a-de7072ee3f4b

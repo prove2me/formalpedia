@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ba.hex_8e.Thm_GlobalTheory_T_integral_realPoly_eq_of_dbarCohomologous
 -- name    : GlobalTheory.T.integral_realPoly_eq_of_dbarCohomologous
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:26:49.855189+00:00
 -- url     : https://prove2.me/theorems/ba8e722f-9ed8-5e68-bfb4-5925e8489cd3

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9a.hex_32.Thm_GlobalTheory_SepCusp_cusp_separate_general_points
 -- name    : GlobalTheory.SepCusp.cusp_separate_general_points
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:40:08.736922+00:00
 -- url     : https://prove2.me/theorems/9a3243ee-703c-5bd6-b598-31f80c795a56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ac.hex_d2.Thm_GlobalTheory_ThKCentreSmall_exists_monic
 -- name    : GlobalTheory.ThKCentreSmall.exists_monic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:00:19.186874+00:00
 -- url     : https://prove2.me/theorems/acd26211-c095-5b83-83df-6f6dcfd64524

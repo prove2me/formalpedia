@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ff.hex_36.Thm_HamSimOptLB_lemma_4
 -- name    : HamSimOptLB.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:34.009741+00:00
 -- url     : https://prove2.me/theorems/ff36c0d8-267f-5057-958f-bf7c3f523185

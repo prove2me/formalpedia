@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_38.hex_ef.Thm_TTIDecodePTAS_lemma_10
 -- name    : TTIDecodePTAS.lemma_10
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:20:41.98002+00:00
 -- url     : https://prove2.me/theorems/38efd283-0531-5e3a-b43c-dfc0a7981c1c

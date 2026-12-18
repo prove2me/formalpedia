@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_3e.Thm_GlobalTheory_AdForm_RatLaw_law_rat
 -- name    : GlobalTheory.AdForm.RatLaw.law_rat
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:50:55.842004+00:00
 -- url     : https://prove2.me/theorems/b03eed89-7e85-54f4-b88d-2137f4448b19

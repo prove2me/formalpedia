@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_e5.Thm_GlobalTheory_T_triv_flag_on_hodge_of_fargues
 -- name    : GlobalTheory.T.triv_flag_on_hodge_of_fargues
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:45:06.32969+00:00
 -- url     : https://prove2.me/theorems/9be5b646-ac83-529e-afa3-f5a97a98c22c

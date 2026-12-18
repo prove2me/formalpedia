@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ec.hex_b3.Thm_GlobalTheory_ValMultRun_eq_zero_of_evalPt
 -- name    : GlobalTheory.ValMultRun.eq_zero_of_evalPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:05:05.283112+00:00
 -- url     : https://prove2.me/theorems/ecb358b5-04fa-5e7f-aaef-8249b95a9df7

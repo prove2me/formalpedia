@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_06.hex_6e.Thm_GlobalTheory_T_norm_log_bound_prime_weights
 -- name    : GlobalTheory.T.norm_log_bound_prime_weights
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:24.629424+00:00
 -- url     : https://prove2.me/theorems/066ed766-8448-54db-b9b8-6a5b5db8f329

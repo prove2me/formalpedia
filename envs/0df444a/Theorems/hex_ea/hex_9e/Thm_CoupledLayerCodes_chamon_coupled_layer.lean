@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ea.hex_9e.Thm_CoupledLayerCodes_chamon_coupled_layer
 -- name    : CoupledLayerCodes.chamon_coupled_layer
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:41:31.759817+00:00
 -- url     : https://prove2.me/theorems/ea9eb29f-c6cb-531c-b7d5-cfe651dbe163

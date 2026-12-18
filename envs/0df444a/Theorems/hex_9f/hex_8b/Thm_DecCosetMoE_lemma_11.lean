@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_8b.Thm_DecCosetMoE_lemma_11
 -- name    : DecCosetMoE.lemma_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:44:16.658635+00:00
 -- url     : https://prove2.me/theorems/9f8b1241-5c35-5450-8bd6-89a2f11000d5

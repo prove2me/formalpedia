@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b8.Thm_GlobalTheory_BcUnique_integral_fn_mul_ddc_mul
 -- name    : GlobalTheory.BcUnique.integral_fn_mul_ddc_mul
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:08:47.936427+00:00
 -- url     : https://prove2.me/theorems/f9b8c0de-1a70-55dd-b272-ac3ebeea24ea

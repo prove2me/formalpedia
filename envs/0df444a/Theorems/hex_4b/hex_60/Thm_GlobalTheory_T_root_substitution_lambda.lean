@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_60.Thm_GlobalTheory_T_root_substitution_lambda
 -- name    : GlobalTheory.T.root_substitution_lambda
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:50.932778+00:00
 -- url     : https://prove2.me/theorems/4b601a4b-b878-559d-966e-a13f839da421

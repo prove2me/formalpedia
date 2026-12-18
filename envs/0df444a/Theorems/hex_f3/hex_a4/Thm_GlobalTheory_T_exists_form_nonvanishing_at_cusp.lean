@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f3.hex_a4.Thm_GlobalTheory_T_exists_form_nonvanishing_at_cusp
 -- name    : GlobalTheory.T.exists_form_nonvanishing_at_cusp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:59:29.355517+00:00
 -- url     : https://prove2.me/theorems/f3a4d008-ac40-5de2-9d24-7fa5e14448de

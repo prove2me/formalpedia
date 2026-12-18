@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d4.hex_94.Thm_GlobalTheory_ThKTorus_torusDecay
 -- name    : GlobalTheory.ThKTorus.torusDecay
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T17:21:49.867498+00:00
 -- url     : https://prove2.me/theorems/d494dca5-4a71-536a-b574-c7dc3291da3f

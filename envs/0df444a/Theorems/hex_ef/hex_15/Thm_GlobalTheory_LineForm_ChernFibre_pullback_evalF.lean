@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ef.hex_15.Thm_GlobalTheory_LineForm_ChernFibre_pullback_evalF
 -- name    : GlobalTheory.LineForm.ChernFibre.pullback_evalF
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:56:40.266492+00:00
 -- url     : https://prove2.me/theorems/ef15c18f-f8e9-538d-9285-5633ac91d0f5

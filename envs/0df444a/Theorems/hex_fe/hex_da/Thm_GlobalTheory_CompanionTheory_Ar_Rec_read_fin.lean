@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fe.hex_da.Thm_GlobalTheory_CompanionTheory_Ar_Rec_read_fin
 -- name    : GlobalTheory.CompanionTheory.Ar.Rec.read_fin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:03:23.23055+00:00
 -- url     : https://prove2.me/theorems/fedae028-f4e6-56c2-bd7a-d316457f5843

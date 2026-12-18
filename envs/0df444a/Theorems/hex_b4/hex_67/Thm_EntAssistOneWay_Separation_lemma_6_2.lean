@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b4.hex_67.Thm_EntAssistOneWay_Separation_lemma_6_2
 -- name    : EntAssistOneWay.Separation.lemma_6_2
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T20:46:57.971817+00:00
 -- url     : https://prove2.me/theorems/b467a476-808e-479b-8936-fa926caffa11

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_ac.Thm_GlobalTheory_T_continuous_left_invariant_dual
 -- name    : GlobalTheory.T.continuous_left_invariant_dual
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T06:58:43.708797+00:00
 -- url     : https://prove2.me/theorems/84ac62ae-5d92-56b0-96f5-ca7189f49f50

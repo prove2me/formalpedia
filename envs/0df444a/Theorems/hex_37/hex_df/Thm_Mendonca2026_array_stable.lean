@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_37.hex_df.Thm_Mendonca2026_array_stable
 -- name    : Mendonca2026.array_stable
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T06:29:45.739564+00:00
 -- url     : https://prove2.me/theorems/37df3e46-1014-5a06-94f7-9c2c4eda8517

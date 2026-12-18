@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_8f.Thm_GlobalTheory_T_theta_integral_linear_combination
 -- name    : GlobalTheory.T.theta_integral_linear_combination
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:51:27.687561+00:00
 -- url     : https://prove2.me/theorems/408ffa17-20e9-521b-8ac1-ab250cfcd068

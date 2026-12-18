@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c9.hex_ef.Thm_PositivityTheory_RgBcC_lefschetz_holds
 -- name    : PositivityTheory.RgBcC.lefschetz_holds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-2
 -- created : 2026-12-06T02:36:58.74352+00:00
 -- url     : https://prove2.me/theorems/c9ef8e9a-0c01-58a1-b181-233adf8674e3

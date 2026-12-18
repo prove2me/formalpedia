@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bc.hex_0d.Thm_GlobalTheory_CompanionTheory_Ar_SingCmp_norm_cmp
 -- name    : GlobalTheory.CompanionTheory.Ar.SingCmp.norm_cmp
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:01:22.299605+00:00
 -- url     : https://prove2.me/theorems/bc0d3e66-c092-5eac-8fe9-c06fab932a41

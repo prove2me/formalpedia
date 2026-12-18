@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_55.hex_67.Thm_GlobalTheory_HalfDoubleAnn_mem_of_ann_ann
 -- name    : GlobalTheory.HalfDoubleAnn.mem_of_ann_ann
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-11T17:23:12.124532+00:00
 -- url     : https://prove2.me/theorems/556774ec-8600-5282-bfb1-529fd79908cc

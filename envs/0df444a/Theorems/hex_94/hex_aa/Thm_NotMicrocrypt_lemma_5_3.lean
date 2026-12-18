@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_94.hex_aa.Thm_NotMicrocrypt_lemma_5_3
 -- name    : NotMicrocrypt.lemma_5_3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:31:16.631951+00:00
 -- url     : https://prove2.me/theorems/94aa46aa-255d-51ac-941a-ec897edf19fd

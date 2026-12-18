@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_41.Thm_PositivityTheory_Rg_BcB_F_Lev6_index_eq
 -- name    : PositivityTheory.Rg.BcB.F.Lev6.index_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:41:13.977495+00:00
 -- url     : https://prove2.me/theorems/52417fc0-07a7-5f0a-a821-78f65711967b

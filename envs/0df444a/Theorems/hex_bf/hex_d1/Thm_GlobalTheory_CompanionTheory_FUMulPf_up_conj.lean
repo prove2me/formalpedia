@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_d1.Thm_GlobalTheory_CompanionTheory_FUMulPf_up_conj
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.up_conj
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:28:58.067789+00:00
 -- url     : https://prove2.me/theorems/bfd190de-404c-5fe0-a672-36bd63e720f9

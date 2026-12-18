@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d2.hex_8d.Thm_ExpSchoolChoice_section_3_1_da_example
 -- name    : ExpSchoolChoice.section_3_1_da_example
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T20:21:26.133955+00:00
 -- url     : https://prove2.me/theorems/d28d3789-bba2-59aa-8ed7-689b4c09cb8b

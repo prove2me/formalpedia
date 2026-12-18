@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_4f.Thm_GlobalTheory_CompanionTheory_Relay_chartD_th_sqIdeal_mem_and_smul_mem_and_eig_mem_sqIdeal
 -- name    : GlobalTheory.CompanionTheory.Relay.chartD_th_sqIdeal_mem_and_smul_mem_and_eig_mem_sqIdeal
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T00:08:43.552901+00:00
 -- url     : https://prove2.me/theorems/844f0fe9-11f3-54eb-bb0f-2558f0065e36

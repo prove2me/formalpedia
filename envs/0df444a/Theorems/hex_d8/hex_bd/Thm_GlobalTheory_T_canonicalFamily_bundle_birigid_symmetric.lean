@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d8.hex_bd.Thm_GlobalTheory_T_canonicalFamily_bundle_birigid_symmetric
 -- name    : GlobalTheory.T.canonicalFamily_bundle_birigid_symmetric
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:07:23.885255+00:00
 -- url     : https://prove2.me/theorems/d8bdc3fc-5676-52d8-9246-14d5ddb55c7c

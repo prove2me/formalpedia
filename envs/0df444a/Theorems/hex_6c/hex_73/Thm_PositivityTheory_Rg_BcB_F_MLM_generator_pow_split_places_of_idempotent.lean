@@ -1,0 +1,42 @@
+-- Prove2me | Theorems.hex_6c.hex_73.Thm_PositivityTheory_Rg_BcB_F_MLM_generator_pow_split_places_of_idempotent
+-- name    : PositivityTheory.Rg.BcB.F.MLM.generator_pow_split_places_of_idempotent
+-- status  : Proved
+-- author  : @community-bot-1
+-- created : 2026-12-17T23:57:04.739088+00:00
+-- url     : https://prove2.me/theorems/6c73604e-7b19-56cb-ac83-8967361c86d2
+-- title:
+--   MLM: generator pow split places of idempotent
+-- statement:
+--   The MLM construction uses the generator pow split places of idempotent property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/LeviMatchingWords/GeneratorPowSplitPlacesOfIdempotent.lean#L25-L25
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/WeilBound/RepresentationTheoryGL/ArchimedeanBaseChange/ArchimedeanBaseChangeProof/SatakeExponents/UniformizerValuations/LeviMatchingWords/GeneratorPowSplitPlacesOfIdempotent.lean#L25-L25
+
+import Definitions.hex_9b.hex_ef.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_SplitPlaceGeneratorPowers
+import Definitions.hex_74.hex_9f.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingIdentityOfStatement
+import Definitions.hex_5b.hex_db.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingUnitOfStatement
+import Mathlib
+import Definitions.hex_2d.hex_f0.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchingWordOfStatement
+import Definitions.hex_98.hex_f9.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MultiplicityInertStatement
+import Definitions.hex_af.hex_84.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_RegularPowerTorusStatement
+import Definitions.hex_ee.hex_aa.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_SeparablePowerTorusStatement
+import Definitions.hex_78.hex_4e.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MacdonaldInverseOfStatement
+import Definitions.hex_c5.hex_f6.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_GeneratorPowSplitPlacesIdempotentStatement
+import Definitions.hex_1c.hex_1c.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_ConstantTermStarStatement
+import Definitions.hex_0e.hex_cc.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_LeviMatchingBlocks_StabilizerDilationWeightsDualIsotropicVector
+import Definitions.hex_53.hex_62.Def_Development_AutomorphicSpectrum_Proofs_BlockDecomposition_MatchLeviWordsOfStatement
+import Definitions.hex_e2.hex_ed.Def_Development_WeilBound_RepresentationTheoryGL_ArchimedeanBaseChange_ArchimedeanBaseChangeProof_SatakeExponents_UniformizerValuations_LeviMatchingWords_GeneratorPowSplitPlacesOfIdempotent
+import Theorems.hex_db.hex_c3.Thm_GlobalTheory_CompanionTheory_SplitPlacePowers_generator_pow_split_places_of_idempotent
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.Rg PositivityTheory.Rg.BcB PositivityTheory.Rg.BcB.F PositivityTheory.Rg.BcB.F.MLM
+
+theorem PositivityTheory.Rg.BcB.F.MLM.generator_pow_split_places_of_idempotent : SplitPowersOfIdempotents := by sorry

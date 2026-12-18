@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f7.hex_fc.Thm_GlobalTheory_T_additiveFamily_trivial_of_quotient_pullback_trivial
 -- name    : GlobalTheory.T.additiveFamily_trivial_of_quotient_pullback_trivial
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:40:24.723734+00:00
 -- url     : https://prove2.me/theorems/f7fc9689-a6fa-5121-ae63-4d9734ca8739

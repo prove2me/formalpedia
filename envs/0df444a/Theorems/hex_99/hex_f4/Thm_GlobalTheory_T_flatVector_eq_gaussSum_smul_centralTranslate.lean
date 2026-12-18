@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_99.hex_f4.Thm_GlobalTheory_T_flatVector_eq_gaussSum_smul_centralTranslate
 -- name    : GlobalTheory.T.flatVector_eq_gaussSum_smul_centralTranslate
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:54:11.853246+00:00
 -- url     : https://prove2.me/theorems/99f466db-2df6-5d3f-98be-b4904b7a8ad4

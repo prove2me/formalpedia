@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e3.hex_be.Thm_SimpleDynMech_lemma_4
 -- name    : SimpleDynMech.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Shuze Chen
 -- created : 2026-12-16T19:45:47.319932+00:00
 -- url     : https://prove2.me/theorems/e3bead29-f579-53fe-a30b-cdf2310193ce

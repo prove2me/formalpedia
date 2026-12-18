@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_21.Thm_GlobalTheory_AdjMix_sum_eq
 -- name    : GlobalTheory.AdjMix.sum_eq
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:56:06.142416+00:00
 -- url     : https://prove2.me/theorems/1021856c-709b-5b7f-ae5f-1af5fc4abc61

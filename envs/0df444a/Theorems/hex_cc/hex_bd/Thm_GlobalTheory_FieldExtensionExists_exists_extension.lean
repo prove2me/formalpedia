@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_cc.hex_bd.Thm_GlobalTheory_FieldExtensionExists_exists_extension
 -- name    : GlobalTheory.FieldExtensionExists.exists_extension
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:25:12.263789+00:00
 -- url     : https://prove2.me/theorems/ccbde3f8-630d-5fb7-9d05-905dfb82044d

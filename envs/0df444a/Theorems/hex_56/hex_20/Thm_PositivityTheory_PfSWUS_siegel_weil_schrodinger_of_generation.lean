@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_56.hex_20.Thm_PositivityTheory_PfSWUS_siegel_weil_schrodinger_of_generation
 -- name    : PositivityTheory.PfSWUS.siegel_weil_schrodinger_of_generation
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:27:22.805153+00:00
 -- url     : https://prove2.me/theorems/56200e9c-8568-5182-8cfa-72ec01aa1c76

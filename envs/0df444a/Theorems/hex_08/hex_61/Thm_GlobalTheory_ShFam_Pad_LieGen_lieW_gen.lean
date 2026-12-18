@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_08.hex_61.Thm_GlobalTheory_ShFam_Pad_LieGen_lieW_gen
 -- name    : GlobalTheory.ShFam.Pad.LieGen.lieW_gen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:32:29.620057+00:00
 -- url     : https://prove2.me/theorems/08611ef6-9c31-59dc-b6bb-b2bc3644c9e7

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_fa.Thm_GlobalTheory_T_green_correction_converges_locally
 -- name    : GlobalTheory.T.green_correction_converges_locally
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:15:22.93093+00:00
 -- url     : https://prove2.me/theorems/6afaafe2-4d1c-5aa7-89fa-9c5fbaa317ec

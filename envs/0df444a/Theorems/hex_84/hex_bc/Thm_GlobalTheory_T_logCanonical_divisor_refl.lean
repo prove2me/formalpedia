@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_84.hex_bc.Thm_GlobalTheory_T_logCanonical_divisor_refl
 -- name    : GlobalTheory.T.logCanonical_divisor_refl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:22:44.814208+00:00
 -- url     : https://prove2.me/theorems/84bc44d5-5925-53d6-b34f-901a5420d962

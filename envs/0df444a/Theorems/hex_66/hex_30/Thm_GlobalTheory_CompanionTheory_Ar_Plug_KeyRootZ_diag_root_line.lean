@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_66.hex_30.Thm_GlobalTheory_CompanionTheory_Ar_Plug_KeyRootZ_diag_root_line
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.KeyRootZ.diag_root_line
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:53:37.501478+00:00
 -- url     : https://prove2.me/theorems/663088f6-d879-545d-bd94-703409f94a9a

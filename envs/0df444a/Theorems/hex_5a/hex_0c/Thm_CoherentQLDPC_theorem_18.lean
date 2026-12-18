@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5a.hex_0c.Thm_CoherentQLDPC_theorem_18
 -- name    : CoherentQLDPC.theorem_18
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:25:24.09268+00:00
 -- url     : https://prove2.me/theorems/5a0c69ba-4a3d-536e-a769-2e7923e86cf3

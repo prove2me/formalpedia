@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_5c.hex_fa.Thm_GlobalTheory_FieldTraitExt_exists_finite_extension_of_trait
 -- name    : GlobalTheory.FieldTraitExt.exists_finite_extension_of_trait
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:27:08.380361+00:00
 -- url     : https://prove2.me/theorems/5cfa3ece-113e-518f-9487-4eb9a22e2129

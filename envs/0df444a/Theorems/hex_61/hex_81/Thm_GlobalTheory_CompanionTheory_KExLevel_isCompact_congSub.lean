@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_61.hex_81.Thm_GlobalTheory_CompanionTheory_KExLevel_isCompact_congSub
 -- name    : GlobalTheory.CompanionTheory.KExLevel.isCompact_congSub
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:24:36.467063+00:00
 -- url     : https://prove2.me/theorems/618180b0-8bff-5235-a380-6999a25e7d6e

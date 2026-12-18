@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_15.hex_32.Thm_HamSimOptLB_lemma_9
 -- name    : HamSimOptLB.lemma_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:42:38.444246+00:00
 -- url     : https://prove2.me/theorems/153214e2-8fa0-50f6-815c-4ba6e518fa95

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_80.hex_aa.Thm_P2M_GlobalTheory_HSApp_birOn_u__u__alt_a05516965216
 -- name    : P2M_GlobalTheory_HSApp_birOn_u__u__alt_a05516965216
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:04:31.054021+00:00
 -- url     : https://prove2.me/theorems/80aa96c9-e564-5a50-9134-a23c5e8aed4d

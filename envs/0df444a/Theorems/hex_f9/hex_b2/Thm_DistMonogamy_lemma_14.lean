@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_b2.Thm_DistMonogamy_lemma_14
 -- name    : DistMonogamy.lemma_14
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:44:09.307411+00:00
 -- url     : https://prove2.me/theorems/f9b2df18-d9e2-5021-a5eb-b771590f55cf

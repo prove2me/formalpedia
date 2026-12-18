@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_79.hex_8e.Thm_GlobalTheory_RingChain_functional_mem_range
 -- name    : GlobalTheory.RingChain.functional_mem_range
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:37:26.958809+00:00
 -- url     : https://prove2.me/theorems/798e1f24-7278-5913-8eca-221cb7f61de9

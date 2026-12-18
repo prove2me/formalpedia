@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_45.hex_fd.Thm_GlobalTheory_AbCohFibre_mem_smul_top_of_pull_eq_zero
 -- name    : GlobalTheory.AbCohFibre.mem_smul_top_of_pull_eq_zero
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:12:21.072124+00:00
 -- url     : https://prove2.me/theorems/45fdcf2b-3ce5-580b-8eb2-eb8b2d79edf8

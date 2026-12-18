@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ae.hex_ce.Thm_GlobalTheory_CharXFB_OffPl_psi_pair_trivial_off
 -- name    : GlobalTheory.CharXFB.OffPl.psi_pair_trivial_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:58:22.543472+00:00
 -- url     : https://prove2.me/theorems/aece1334-a151-59d7-b8ba-2898f60ca0e4

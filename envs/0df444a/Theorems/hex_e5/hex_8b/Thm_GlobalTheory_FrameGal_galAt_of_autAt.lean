@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e5.hex_8b.Thm_GlobalTheory_FrameGal_galAt_of_autAt
 -- name    : GlobalTheory.FrameGal.galAt_of_autAt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:51:02.877485+00:00
 -- url     : https://prove2.me/theorems/e58b8592-35bb-520d-941b-7be4b05ea1ec

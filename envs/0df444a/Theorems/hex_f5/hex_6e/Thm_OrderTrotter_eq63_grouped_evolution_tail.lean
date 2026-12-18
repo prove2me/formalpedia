@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_6e.Thm_OrderTrotter_eq63_grouped_evolution_tail
 -- name    : OrderTrotter.eq63_grouped_evolution_tail
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:38.785732+00:00
 -- url     : https://prove2.me/theorems/f56ecb21-2c66-56b6-b2e4-0b22c9cce6ad

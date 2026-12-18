@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c2.hex_9c.Thm_GlobalTheory_FinPl_Patch_patch
 -- name    : GlobalTheory.FinPl.Patch.patch
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-12T12:30:31.80028+00:00
 -- url     : https://prove2.me/theorems/c29c6568-2263-54d6-a036-3e4cf73c0064

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e7.hex_a6.Thm_DistMonogamy_proposition_9
 -- name    : DistMonogamy.proposition_9
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:46:27.465498+00:00
 -- url     : https://prove2.me/theorems/e7a65417-3ec4-5211-a5b4-693a00ef5cfc

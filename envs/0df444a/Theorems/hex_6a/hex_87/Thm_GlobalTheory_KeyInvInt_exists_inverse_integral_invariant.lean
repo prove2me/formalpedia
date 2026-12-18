@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6a.hex_87.Thm_GlobalTheory_KeyInvInt_exists_inverse_integral_invariant
 -- name    : GlobalTheory.KeyInvInt.exists_inverse_integral_invariant
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T20:00:34.67558+00:00
 -- url     : https://prove2.me/theorems/6a87a571-c77a-5059-97c7-75d5756de031

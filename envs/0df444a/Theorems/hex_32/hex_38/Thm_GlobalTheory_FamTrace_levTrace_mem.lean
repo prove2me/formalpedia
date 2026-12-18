@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_32.hex_38.Thm_GlobalTheory_FamTrace_levTrace_mem
 -- name    : GlobalTheory.FamTrace.levTrace_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:56:02.328976+00:00
 -- url     : https://prove2.me/theorems/3238efdf-c1d1-5f97-8c16-6ba5f7900667

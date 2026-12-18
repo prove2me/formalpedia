@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_d5.hex_09.Thm_P2M_ChowFormHeightComparison__chow_form_height_comparison_cea13137b4ed
 -- name    : P2M_ChowFormHeightComparison__chow_form_height_comparison_cea13137b4ed
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:20.747972+00:00
 -- url     : https://prove2.me/theorems/d509c504-dc89-5730-89b4-23bfb513e7eb

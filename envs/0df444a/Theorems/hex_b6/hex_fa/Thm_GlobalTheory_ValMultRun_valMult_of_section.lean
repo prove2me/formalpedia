@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b6.hex_fa.Thm_GlobalTheory_ValMultRun_valMult_of_section
 -- name    : GlobalTheory.ValMultRun.valMult_of_section
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:12:28.593606+00:00
 -- url     : https://prove2.me/theorems/b6faf5e1-9bea-5d34-b68b-e10433096aab

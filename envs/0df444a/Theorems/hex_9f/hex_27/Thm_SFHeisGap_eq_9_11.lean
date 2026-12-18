@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9f.hex_27.Thm_SFHeisGap_eq_9_11
 -- name    : SFHeisGap.eq_9_11
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:24:41.81583+00:00
 -- url     : https://prove2.me/theorems/9f2799f6-8878-573b-b99c-49bfec2dbc38

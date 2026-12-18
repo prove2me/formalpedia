@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_48.hex_e0.Thm_GlobalTheory_T_hecke_l_function_bottom_pair
 -- name    : GlobalTheory.T.hecke_l_function_bottom_pair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:27:22.945655+00:00
 -- url     : https://prove2.me/theorems/48e042d6-374f-56df-be23-1dcf40d3fc47

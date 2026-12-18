@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_16.hex_22.Thm_GlobalTheory_CompanionTheory_CtHecke_isHecke_ctT
 -- name    : GlobalTheory.CompanionTheory.CtHecke.isHecke_ctT
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:08:45.848702+00:00
 -- url     : https://prove2.me/theorems/1622e97a-dd32-5ece-a85e-49f3e8e71672

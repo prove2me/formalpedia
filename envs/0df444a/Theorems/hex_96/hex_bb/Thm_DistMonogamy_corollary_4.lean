@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_96.hex_bb.Thm_DistMonogamy_corollary_4
 -- name    : DistMonogamy.corollary_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:18.325674+00:00
 -- url     : https://prove2.me/theorems/96bb677a-9611-56eb-870f-6ebd6ae3a8b1

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_cf.Thm_GlobalTheory_FlatConj_flatVec_factored_form
 -- name    : GlobalTheory.FlatConj.flatVec_factored_form
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:03:34.83628+00:00
 -- url     : https://prove2.me/theorems/10cf1482-da4f-5aa0-bcc5-b9d5be25cbf8

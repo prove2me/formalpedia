@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_be.hex_ee.Thm_SharpQCap_proposition_7
 -- name    : SharpQCap.proposition_7
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:12:29.821819+00:00
 -- url     : https://prove2.me/theorems/beeef0b3-3776-59ec-8089-1595eb5e316e

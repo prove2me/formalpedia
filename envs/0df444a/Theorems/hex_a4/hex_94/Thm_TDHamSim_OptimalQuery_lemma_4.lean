@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a4.hex_94.Thm_TDHamSim_OptimalQuery_lemma_4
 -- name    : TDHamSim.OptimalQuery.lemma_4
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:05:10.192587+00:00
 -- url     : https://prove2.me/theorems/a494d10a-aa15-5195-a0f5-aa0c2457d83c

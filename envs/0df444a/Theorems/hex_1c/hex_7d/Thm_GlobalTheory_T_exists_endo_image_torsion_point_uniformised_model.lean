@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1c.hex_7d.Thm_GlobalTheory_T_exists_endo_image_torsion_point_uniformised_model
 -- name    : GlobalTheory.T.exists_endo_image_torsion_point_uniformised_model
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T13:06:33.929569+00:00
 -- url     : https://prove2.me/theorems/1c7d07e3-7aa2-56df-8e37-b1ccc7c0693a

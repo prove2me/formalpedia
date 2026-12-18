@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_fe.Thm_GlobalTheory_T_expAlg_of_cusp_decay_and_reciprocity
 -- name    : GlobalTheory.T.expAlg_of_cusp_decay_and_reciprocity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:45:46.765757+00:00
 -- url     : https://prove2.me/theorems/fcfe39a4-72eb-5075-ba2f-4888b3d043f4

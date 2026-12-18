@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_3d.hex_df.Thm_GlobalTheory_ThK_DescB_isCT_add_thetaSpan
 -- name    : GlobalTheory.ThK.DescB.isCT_add_thetaSpan
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:37:20.494587+00:00
 -- url     : https://prove2.me/theorems/3ddff227-b10f-59de-831c-7ecbd06e45a1

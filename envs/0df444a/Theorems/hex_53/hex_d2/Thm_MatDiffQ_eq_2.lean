@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_d2.Thm_MatDiffQ_eq_2
 -- name    : MatDiffQ.eq_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T06:52:44.383331+00:00
 -- url     : https://prove2.me/theorems/53d2872c-7416-5e15-b3bb-1856d2619024

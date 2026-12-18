@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_12.hex_c6.Thm_GlobalTheory_CompanionTheory_FUMulPf_gl_fact
 -- name    : GlobalTheory.CompanionTheory.FUMulPf.gl_fact
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:34:29.332769+00:00
 -- url     : https://prove2.me/theorems/12c6bca9-9cb9-567b-80ca-082c61d17160

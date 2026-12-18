@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_df.Thm_TriangleMagic_theorem_5
 -- name    : TriangleMagic.theorem_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:29:42.70421+00:00
 -- url     : https://prove2.me/theorems/dfdfbf9d-ba1d-5d79-8fa1-7b9ee2bb8c6a

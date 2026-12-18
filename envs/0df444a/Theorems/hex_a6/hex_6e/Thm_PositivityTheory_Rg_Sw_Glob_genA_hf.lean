@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_6e.Thm_PositivityTheory_Rg_Sw_Glob_genA_hf
 -- name    : PositivityTheory.Rg.Sw.Glob.genA_hf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:51:47.445282+00:00
 -- url     : https://prove2.me/theorems/a66ef932-c2a3-5117-b33c-ff8c477ae426

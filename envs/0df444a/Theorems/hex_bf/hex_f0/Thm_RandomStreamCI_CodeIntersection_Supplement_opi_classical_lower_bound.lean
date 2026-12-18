@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_f0.Thm_RandomStreamCI_CodeIntersection_Supplement_opi_classical_lower_bound
 -- name    : RandomStreamCI.CodeIntersection.Supplement.opi_classical_lower_bound
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-15T20:52:21.91995+00:00
 -- url     : https://prove2.me/theorems/bff07a15-26c5-4d04-a8fe-13d293c30d2d

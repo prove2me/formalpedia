@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_6c.hex_e8.Thm_ShortPathDequant_theorem_B_2
 -- name    : ShortPathDequant.theorem_B_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:39.400651+00:00
 -- url     : https://prove2.me/theorems/6ce81f11-f876-53df-be43-da30316af79d

@@ -1,10 +1,8 @@
 -- Prove2me | solution 1 for SubmodGAPRandOrder.theorem_3_1
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @Shuze Chen
 -- created : 2026-12-17T19:40:05.926399+00:00
 -- url     : https://prove2.me/submissions/df0c9229-b031-4495-adcc-67c9c6447885
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_61.hex_9b.Thm_SubmodGAPRandOrder_lemma_3_5
 open SubmodGAPRandOrder Filter Topology Finset

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_76.hex_98.Thm_GlobalTheory_CompanionTheory_Ar_Short_Crofton_defect_eq_of_linForm_notMem
 -- name    : GlobalTheory.CompanionTheory.Ar.Short.Crofton.defect_eq_of_linForm_notMem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:34:14.301741+00:00
 -- url     : https://prove2.me/theorems/76986e1e-c51d-58a0-82b5-9746b227656c

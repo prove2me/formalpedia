@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_10.hex_ad.Thm_GlobalTheory_T_covering_low_defect_bound
 -- name    : GlobalTheory.T.covering_low_defect_bound
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:10:51.512704+00:00
 -- url     : https://prove2.me/theorems/10ad89d2-d365-5d52-887a-3625f207ff16

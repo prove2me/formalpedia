@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_00.hex_0e.Thm_GlobalTheory_T_exists_projSpace_map_of_tuple_hasDivisor
 -- name    : GlobalTheory.T.exists_projSpace_map_of_tuple_hasDivisor
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:10:50.476403+00:00
 -- url     : https://prove2.me/theorems/000e7ab6-6d34-51f3-9515-1dbff9eed3d2

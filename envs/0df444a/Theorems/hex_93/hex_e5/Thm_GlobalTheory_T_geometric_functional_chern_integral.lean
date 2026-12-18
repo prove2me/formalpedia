@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_93.hex_e5.Thm_GlobalTheory_T_geometric_functional_chern_integral
 -- name    : GlobalTheory.T.geometric_functional_chern_integral
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:11:49.098481+00:00
 -- url     : https://prove2.me/theorems/93e52869-bd00-5e4a-873d-1a2eaadd91cf

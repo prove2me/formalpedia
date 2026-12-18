@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ed.hex_01.Thm_GlobalTheory_T_refW_of_prints_size_flatDeg_refTheta
 -- name    : GlobalTheory.T.refW_of_prints_size_flatDeg_refTheta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:15:22.447094+00:00
 -- url     : https://prove2.me/theorems/ed01e606-80e7-56b6-a0aa-2857cbdc0f5b

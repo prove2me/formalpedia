@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_df.hex_3e.Thm_GlobalTheory_TopVol_main
 -- name    : GlobalTheory.TopVol.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:06:53.442479+00:00
 -- url     : https://prove2.me/theorems/df3e9766-0944-5db6-92ac-683155ece713

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a5.hex_bb.Thm_BPQMLDPC_eq_24
 -- name    : BPQMLDPC.eq_24
--- status  : Open
+-- status  : Disproved
 -- author  : @Iris Ye
 -- created : 2026-12-08T09:19:41.076666+00:00
 -- url     : https://prove2.me/theorems/a5bb9351-dd9e-5a3e-92e5-7d5a1e39a4c8

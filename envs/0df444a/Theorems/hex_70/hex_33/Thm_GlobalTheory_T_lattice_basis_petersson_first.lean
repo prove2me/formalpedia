@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_70.hex_33.Thm_GlobalTheory_T_lattice_basis_petersson_first
 -- name    : GlobalTheory.T.lattice_basis_petersson_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:24:20.228695+00:00
 -- url     : https://prove2.me/theorems/70339d1a-bcd5-510d-87ce-35002fb389f7

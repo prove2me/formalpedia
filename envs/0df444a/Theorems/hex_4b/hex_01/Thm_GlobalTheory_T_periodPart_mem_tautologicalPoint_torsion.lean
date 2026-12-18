@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_4b.hex_01.Thm_GlobalTheory_T_periodPart_mem_tautologicalPoint_torsion
 -- name    : GlobalTheory.T.periodPart_mem_tautologicalPoint_torsion
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:56:23.461496+00:00
 -- url     : https://prove2.me/theorems/4b016d64-72b6-5617-bb2c-05a356b0c1a9

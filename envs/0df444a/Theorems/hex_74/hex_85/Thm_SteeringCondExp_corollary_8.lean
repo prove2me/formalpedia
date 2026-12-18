@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_85.Thm_SteeringCondExp_corollary_8
 -- name    : SteeringCondExp.corollary_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:35:22.236255+00:00
 -- url     : https://prove2.me/theorems/7485a7e9-d0b4-553d-955b-9b9711314948

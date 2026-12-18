@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_2b.Thm_GlobalTheory_HodgeDegSum_degFl_revPt
 -- name    : GlobalTheory.HodgeDegSum.degFl_revPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:35:51.568368+00:00
 -- url     : https://prove2.me/theorems/892b9648-0318-55a1-bbaa-c0749379eaf9

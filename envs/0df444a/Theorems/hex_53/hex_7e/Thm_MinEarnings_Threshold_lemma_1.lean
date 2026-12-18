@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_7e.Thm_MinEarnings_Threshold_lemma_1
 -- name    : MinEarnings.Threshold.lemma_1
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-15T04:30:15.16158+00:00
 -- url     : https://prove2.me/theorems/537e259a-ad4d-493c-b962-b9d9692026c5

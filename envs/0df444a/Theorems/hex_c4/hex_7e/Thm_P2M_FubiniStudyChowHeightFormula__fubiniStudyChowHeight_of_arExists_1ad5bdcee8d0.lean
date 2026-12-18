@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c4.hex_7e.Thm_P2M_FubiniStudyChowHeightFormula__fubiniStudyChowHeight_of_arExists_1ad5bdcee8d0
 -- name    : P2M_FubiniStudyChowHeightFormula__fubiniStudyChowHeight_of_arExists_1ad5bdcee8d0
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:55:42.60855+00:00
 -- url     : https://prove2.me/theorems/c47e26c2-6952-5122-a5e0-1dbcd3c4a06e

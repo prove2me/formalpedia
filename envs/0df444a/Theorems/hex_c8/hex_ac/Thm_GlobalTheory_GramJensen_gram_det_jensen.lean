@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c8.hex_ac.Thm_GlobalTheory_GramJensen_gram_det_jensen
 -- name    : GlobalTheory.GramJensen.gram_det_jensen
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:48:32.369741+00:00
 -- url     : https://prove2.me/theorems/c8ac9e13-1bbd-53ac-a7c8-b276bde58027

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_7c.Thm_GlobalTheory_T_hermitian_lattice_sections_good
 -- name    : GlobalTheory.T.hermitian_lattice_sections_good
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:19:56.506604+00:00
 -- url     : https://prove2.me/theorems/1a7c7905-9884-51aa-979d-801826496d5c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_20.Thm_sudoku16_xor_weight55_trace_cnf_unsat
 -- name    : sudoku16_xor_weight55_trace_cnf_unsat
--- status  : Open
+-- status  : Proved
 -- author  : @Brian Carpenter
 -- created : 2026-12-14T20:37:26.693699+00:00
 -- url     : https://prove2.me/theorems/74201945-6980-5646-8864-230bd7b986fc

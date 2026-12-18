@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_43.hex_98.Thm_GlobalTheory_UnitPsi_exists_rescale_even_bimult_top
 -- name    : GlobalTheory.UnitPsi.exists_rescale_even_bimult_top
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:19:20.409588+00:00
 -- url     : https://prove2.me/theorems/4398ffa7-813d-5861-8b48-b646ef67d7f9

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_19.hex_61.Thm_GlobalTheory_TInj_exists_cDvr_two_embeddings
 -- name    : GlobalTheory.TInj.exists_cDvr_two_embeddings
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:31:32.784839+00:00
 -- url     : https://prove2.me/theorems/19618129-bff8-5ec0-9b9e-680660cdf56c

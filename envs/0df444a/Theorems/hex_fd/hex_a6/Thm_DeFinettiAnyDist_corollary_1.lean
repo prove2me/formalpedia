@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_a6.Thm_DeFinettiAnyDist_corollary_1
 -- name    : DeFinettiAnyDist.corollary_1
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T07:26:58.923139+00:00
 -- url     : https://prove2.me/theorems/fda6ba81-039b-56d0-ba55-9f53beff2c38

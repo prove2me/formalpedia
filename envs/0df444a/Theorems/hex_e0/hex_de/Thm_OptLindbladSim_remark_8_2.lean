@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_e0.hex_de.Thm_OptLindbladSim_remark_8_2
 -- name    : OptLindbladSim.remark_8_2
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T10:47:43.84689+00:00
 -- url     : https://prove2.me/theorems/e0dec06c-d122-53e5-9926-ddb2efa85bcf

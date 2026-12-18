@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_21.hex_72.Thm_Han2026Stern_psi_spec
 -- name    : Han2026Stern.psi_spec
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T07:18:16.023754+00:00
 -- url     : https://prove2.me/theorems/2172a919-d85f-564a-a7d5-25427ee2236f

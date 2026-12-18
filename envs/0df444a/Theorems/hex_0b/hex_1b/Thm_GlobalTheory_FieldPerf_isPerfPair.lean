@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_0b.hex_1b.Thm_GlobalTheory_FieldPerf_isPerfPair
 -- name    : GlobalTheory.FieldPerf.isPerfPair
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:03:25.673936+00:00
 -- url     : https://prove2.me/theorems/0b1b71e0-bd1f-5935-9eb2-fa172ff92398

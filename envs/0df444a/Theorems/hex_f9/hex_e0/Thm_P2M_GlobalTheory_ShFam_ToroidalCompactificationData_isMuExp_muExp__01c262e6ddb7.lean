@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_e0.Thm_P2M_GlobalTheory_ShFam_ToroidalCompactificationData_isMuExp_muExp__01c262e6ddb7
 -- name    : P2M_GlobalTheory_ShFam_ToroidalCompactificationData_isMuExp_muExp__01c262e6ddb7
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:23:49.943295+00:00
 -- url     : https://prove2.me/theorems/f9e0901e-3d5f-5e28-8df2-b26f5d8f73b2

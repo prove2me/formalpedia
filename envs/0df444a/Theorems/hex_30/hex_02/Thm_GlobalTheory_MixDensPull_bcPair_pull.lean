@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_30.hex_02.Thm_GlobalTheory_MixDensPull_bcPair_pull
 -- name    : GlobalTheory.MixDensPull.bcPair_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T09:35:41.366576+00:00
 -- url     : https://prove2.me/theorems/30027f37-ca45-5aa0-bc1d-acb30209fef7

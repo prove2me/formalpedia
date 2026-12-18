@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fc.hex_9f.Thm_CortildKetels2026_thm_GD
 -- name    : CortildKetels2026.thm_GD
--- status  : Open
+-- status  : Proved
 -- author  : @Meshaal Alenezi
 -- created : 2026-12-17T08:14:50.724099+00:00
 -- url     : https://prove2.me/theorems/fc9f17e9-138f-59ff-a9b2-fc69aedc49f3

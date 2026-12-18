@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_8b.hex_c5.Thm_GlobalTheory_T_thetaLiftFiniteVector_eq_translate_levelDatum
 -- name    : GlobalTheory.T.thetaLiftFiniteVector_eq_translate_levelDatum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:46:50.865106+00:00
 -- url     : https://prove2.me/theorems/8bc51076-e0c6-58ed-8907-7117ecfdeb7f

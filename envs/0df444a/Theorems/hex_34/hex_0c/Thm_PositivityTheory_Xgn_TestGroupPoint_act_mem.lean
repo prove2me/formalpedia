@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_34.hex_0c.Thm_PositivityTheory_Xgn_TestGroupPoint_act_mem
 -- name    : PositivityTheory.Xgn.TestGroupPoint.act_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:03:15.152008+00:00
 -- url     : https://prove2.me/theorems/340c73b9-e25e-5a3e-8ee1-cb5b2c78519d

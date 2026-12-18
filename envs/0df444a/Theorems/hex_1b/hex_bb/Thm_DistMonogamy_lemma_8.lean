@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1b.hex_bb.Thm_DistMonogamy_lemma_8
 -- name    : DistMonogamy.lemma_8
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T04:51:50.396206+00:00
 -- url     : https://prove2.me/theorems/1bbb9727-f5d2-5b65-8cd9-7f88de7e935d

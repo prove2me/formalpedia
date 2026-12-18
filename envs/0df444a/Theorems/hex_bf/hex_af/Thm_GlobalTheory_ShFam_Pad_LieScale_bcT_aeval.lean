@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_bf.hex_af.Thm_GlobalTheory_ShFam_Pad_LieScale_bcT_aeval
 -- name    : GlobalTheory.ShFam.Pad.LieScale.bcT_aeval
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:05:02.703486+00:00
 -- url     : https://prove2.me/theorems/bfaf7001-3b50-52af-b8b3-efc770a902e9

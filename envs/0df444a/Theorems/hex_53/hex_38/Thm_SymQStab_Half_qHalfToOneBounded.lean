@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_53.hex_38.Thm_SymQStab_Half_qHalfToOneBounded
 -- name    : SymQStab.Half.qHalfToOneBounded
--- status  : Open
+-- status  : Proved
 -- author  : @pageman
 -- created : 2026-12-11T09:04:13.83924+00:00
 -- url     : https://prove2.me/theorems/5338df61-7bfd-51b1-845d-88e1f761e737

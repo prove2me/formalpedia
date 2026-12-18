@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_83.hex_ec.Thm_GlobalTheory_T_torus_closed_immersion_special_of_generic
 -- name    : GlobalTheory.T.torus_closed_immersion_special_of_generic
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:45:41.579479+00:00
 -- url     : https://prove2.me/theorems/83ec0d9c-9322-557d-bb60-65221ae01c08

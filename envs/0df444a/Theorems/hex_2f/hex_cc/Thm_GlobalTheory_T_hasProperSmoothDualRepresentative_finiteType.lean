@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2f.hex_cc.Thm_GlobalTheory_T_hasProperSmoothDualRepresentative_finiteType
 -- name    : GlobalTheory.T.hasProperSmoothDualRepresentative_finiteType
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:52:32.611338+00:00
 -- url     : https://prove2.me/theorems/2fccc129-bd75-5028-a859-c44f5a490984

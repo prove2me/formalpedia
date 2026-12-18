@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f5.hex_d2.Thm_StabPolytopeMagic_eq_E3
 -- name    : StabPolytopeMagic.eq_E3
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:38:07.880111+00:00
 -- url     : https://prove2.me/theorems/f5d24bca-5f01-581b-85e6-d6676b79452b

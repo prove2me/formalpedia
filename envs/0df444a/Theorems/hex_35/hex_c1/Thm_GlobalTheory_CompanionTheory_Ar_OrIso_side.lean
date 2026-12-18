@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_35.hex_c1.Thm_GlobalTheory_CompanionTheory_Ar_OrIso_side
 -- name    : GlobalTheory.CompanionTheory.Ar.OrIso.side
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T11:00:26.874368+00:00
 -- url     : https://prove2.me/theorems/35c123bc-062f-5d03-aa5c-a6b50c5c3e4c

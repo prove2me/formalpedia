@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b2.hex_3f.Thm_GlobalTheory_NormRatio_norm_transl
 -- name    : GlobalTheory.NormRatio.norm_transl
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:23:19.12751+00:00
 -- url     : https://prove2.me/theorems/b23fbeb4-8388-5825-90b3-88d3e038688a

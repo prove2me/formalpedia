@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9d.hex_ce.Thm_GlobalTheory_RecSec_reciprocity_sec
 -- name    : GlobalTheory.RecSec.reciprocity_sec
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T17:45:25.811305+00:00
 -- url     : https://prove2.me/theorems/9dceee4d-e4dc-5c9d-a13f-5fc650073bb0

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a1.hex_31.Thm_GlobalTheory_ShareOn_exists_transp_all
 -- name    : GlobalTheory.ShareOn.exists_transp_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:35:46.076495+00:00
 -- url     : https://prove2.me/theorems/a131b830-e287-5567-8c06-c8b2f99f5dd3

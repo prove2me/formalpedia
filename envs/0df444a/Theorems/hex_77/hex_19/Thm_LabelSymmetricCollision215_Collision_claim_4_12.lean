@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_77.hex_19.Thm_LabelSymmetricCollision215_Collision_claim_4_12
 -- name    : LabelSymmetricCollision215.Collision.claim_4_12
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-11-10T07:57:52.970576+00:00
 -- url     : https://prove2.me/theorems/7719737f-e994-4936-bfbd-b7da5a98023d

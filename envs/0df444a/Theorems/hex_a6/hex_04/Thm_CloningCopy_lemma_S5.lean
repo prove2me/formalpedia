@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_04.Thm_CloningCopy_lemma_S5
 -- name    : CloningCopy.lemma_S5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:24:03.551772+00:00
 -- url     : https://prove2.me/theorems/a604ca4c-bf0d-5b32-bdbc-18b24f6d2d39

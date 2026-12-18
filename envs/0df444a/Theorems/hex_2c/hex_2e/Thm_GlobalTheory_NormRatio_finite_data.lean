@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2c.hex_2e.Thm_GlobalTheory_NormRatio_finite_data
 -- name    : GlobalTheory.NormRatio.finite_data
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:42:14.235482+00:00
 -- url     : https://prove2.me/theorems/2c2eca3a-33b6-5495-9a41-75956dbb5a89

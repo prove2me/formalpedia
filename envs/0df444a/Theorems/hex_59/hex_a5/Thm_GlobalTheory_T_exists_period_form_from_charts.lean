@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_59.hex_a5.Thm_GlobalTheory_T_exists_period_form_from_charts
 -- name    : GlobalTheory.T.exists_period_form_from_charts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:14:30.584523+00:00
 -- url     : https://prove2.me/theorems/59a5b9f0-4852-5068-8163-6129ce55da39

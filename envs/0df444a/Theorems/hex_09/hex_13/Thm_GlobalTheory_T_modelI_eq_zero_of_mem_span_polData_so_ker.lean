@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_09.hex_13.Thm_GlobalTheory_T_modelI_eq_zero_of_mem_span_polData_so_ker
 -- name    : GlobalTheory.T.modelI_eq_zero_of_mem_span_polData_so_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T07:58:59.406986+00:00
 -- url     : https://prove2.me/theorems/09132de6-6fff-5bf4-a398-6faba5f540e0

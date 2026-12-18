@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_97.Thm_GlobalTheory_CompanionTheory_Ar_htLat_exists_lifts
 -- name    : GlobalTheory.CompanionTheory.Ar.htLat_exists_lifts
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T21:41:12.502687+00:00
 -- url     : https://prove2.me/theorems/1a978a51-ce86-5039-b87a-88fb015b6157

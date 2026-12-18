@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_17.hex_33.Thm_GlobalTheory_T_placed_p_of_true_geometry
 -- name    : GlobalTheory.T.placed_p_of_true_geometry
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:56:24.796144+00:00
 -- url     : https://prove2.me/theorems/1733a325-810b-5bcf-90c3-5cb511c70970

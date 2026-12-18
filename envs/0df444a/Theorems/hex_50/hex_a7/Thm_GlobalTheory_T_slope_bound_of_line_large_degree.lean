@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_50.hex_a7.Thm_GlobalTheory_T_slope_bound_of_line_large_degree
 -- name    : GlobalTheory.T.slope_bound_of_line_large_degree
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T03:16:19.413453+00:00
 -- url     : https://prove2.me/theorems/50a7c5fb-bc18-552b-9163-bbd5fb43142a

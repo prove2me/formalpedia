@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7c.hex_aa.Thm_PositivityTheory_Rg_Bc_ArchbcB_B_M4_tl_iw_goodT_two
 -- name    : PositivityTheory.Rg.Bc.ArchbcB.B.M4.tl_iw_goodT_two
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:00:21.489455+00:00
 -- url     : https://prove2.me/theorems/7caa74fa-d88a-5ace-aeef-92947344d46c

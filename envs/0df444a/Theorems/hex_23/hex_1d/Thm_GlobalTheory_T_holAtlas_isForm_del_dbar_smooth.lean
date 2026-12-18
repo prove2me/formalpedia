@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_23.hex_1d.Thm_GlobalTheory_T_holAtlas_isForm_del_dbar_smooth
 -- name    : GlobalTheory.T.holAtlas_isForm_del_dbar_smooth
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:03:51.447292+00:00
 -- url     : https://prove2.me/theorems/231dce8d-148e-5cb4-ba97-b3b5a7ee730c

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a7.hex_ee.Thm_WilliamsonShmoys_planar_drawing_edge_growth_step__p2m_c5002bd9_287e_4c4a_8f25_d9d45db0800d_a2
 -- name    : WilliamsonShmoys.planar_drawing_edge_growth_step__p2m_c5002bd9_287e_4c4a_8f25_d9d45db0800d_a2
--- status  : Open
+-- status  : Disproved
 -- author  : @Eyal1990
 -- created : 2026-10-30T01:02:40.955826+00:00
 -- url     : https://prove2.me/theorems/a7eeae48-7b6c-4687-bee4-8c8c70dfa864

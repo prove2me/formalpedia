@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_0f.Thm_GlobalTheory_T_flag_bundle_hermitian_line_degree_identity
 -- name    : GlobalTheory.T.flag_bundle_hermitian_line_degree_identity
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:10:20.137099+00:00
 -- url     : https://prove2.me/theorems/a80fb2da-41ee-5984-a00b-6906c123200b

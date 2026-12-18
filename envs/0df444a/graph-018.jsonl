@@ -24920,21 +24920,21 @@
 {"parent": "InfoDisturbance.Uniform.theorem_8", "child": "InfoDisturbance_Uniform_Model", "via": ["statement"]}
 {"parent": "InfoDisturbance.Uniform.trace_unitary_le", "child": "InfoDisturbance_Uniform_Model", "via": ["solution", "statement"]}
 {"parent": "InfoDisturbance_Uniform_Model", "child": "QAlgorithms_Defs_QuditChannelFidelities", "via": ["statement"]}
-{"parent": "InfoGen.Expected.centred_mixture_subgaussian", "child": "InfoGen_Expected_Setting", "via": ["statement"]}
+{"parent": "InfoGen.Expected.centred_mixture_subgaussian", "child": "InfoGen_Expected_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoGen.Expected.empRisk_subgaussian", "child": "InfoGen_Expected_Setting", "via": ["solution", "statement"]}
-{"parent": "InfoGen.Expected.lemma_1", "child": "InfoGen_Expected_Setting", "via": ["statement"]}
+{"parent": "InfoGen.Expected.lemma_1", "child": "InfoGen_Expected_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoGen.Expected.theorem_1", "child": "InfoGen_Expected_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoGen.Gibbs.corollary_2", "child": "InfoGen_Gibbs_Setting", "via": ["solution", "statement"]}
-{"parent": "InfoGen.Gibbs.eq_D_13_D_14", "child": "InfoGen_Gibbs_Setting", "via": ["statement"]}
-{"parent": "InfoGen.Gibbs.gibbs_gen_bound", "child": "InfoGen_Gibbs_Setting", "via": ["statement"]}
+{"parent": "InfoGen.Gibbs.eq_D_13_D_14", "child": "InfoGen_Gibbs_Setting", "via": ["solution", "statement"]}
+{"parent": "InfoGen.Gibbs.gibbs_gen_bound", "child": "InfoGen_Gibbs_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoGen.Gibbs.klDiv_dirac_eq", "child": "InfoGen_Gibbs_Setting", "via": ["statement"]}
-{"parent": "InfoGen.Gibbs.theorem_5", "child": "InfoGen_Gibbs_Setting", "via": ["statement"]}
-{"parent": "InfoGen.HighProb.eq_B_7", "child": "InfoGen_HighProb_Setting", "via": ["statement"]}
-{"parent": "InfoGen.HighProb.lemma_B_1", "child": "InfoGen_HighProb_Setting", "via": ["statement"]}
-{"parent": "InfoGen.HighProb.lemma_B_2", "child": "InfoGen_HighProb_Setting", "via": ["statement"]}
-{"parent": "InfoGen.HighProb.monitor_info_bound", "child": "InfoGen_HighProb_Setting", "via": ["statement"]}
+{"parent": "InfoGen.Gibbs.theorem_5", "child": "InfoGen_Gibbs_Setting", "via": ["solution", "statement"]}
+{"parent": "InfoGen.HighProb.eq_B_7", "child": "InfoGen_HighProb_Setting", "via": ["solution", "statement"]}
+{"parent": "InfoGen.HighProb.lemma_B_1", "child": "InfoGen_HighProb_Setting", "via": ["solution", "statement"]}
+{"parent": "InfoGen.HighProb.lemma_B_2", "child": "InfoGen_HighProb_Setting", "via": ["solution", "statement"]}
+{"parent": "InfoGen.HighProb.monitor_info_bound", "child": "InfoGen_HighProb_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoGen.HighProb.theorem_3", "child": "InfoGen_HighProb_Setting", "via": ["solution", "statement"]}
-{"parent": "InfoGen.HighProb.theorem_4", "child": "InfoGen_HighProb_Setting", "via": ["statement"]}
+{"parent": "InfoGen.HighProb.theorem_4", "child": "InfoGen_HighProb_Setting", "via": ["solution", "statement"]}
 {"parent": "InfoGen_Expected_Setting", "child": "LearnStability_Characterization_Setting", "via": ["statement"]}
 {"parent": "InfoGen_Gibbs_Setting", "child": "InfoGen_Expected_Setting", "via": ["statement"]}
 {"parent": "InfoGen_Gibbs_Setting", "child": "LearnStability_Characterization_Setting", "via": ["statement"]}
@@ -38887,9 +38887,9 @@
 {"parent": "IntegerRootsFN_Main_ElementarySearch", "child": "IntegerRootsFN_Main_PolynomialData", "via": ["statement"]}
 {"parent": "IntegerRootsFN_Main_PolynomialData", "child": "IntegerRootsFN_Main_Representations", "via": ["statement"]}
 {"parent": "IntegerRootsFN_Main_Representations", "child": "ApproxGKR_dyadicVal", "via": ["statement"]}
-{"parent": "IntegerSumAmplification.Main.lemma_6_3", "child": "IntegerSumAmplification_Main_Residuals", "via": ["statement"]}
-{"parent": "IntegerSumAmplification.Main.lemma_6_4", "child": "IntegerSumAmplification_Main_CoordinateProjections", "via": ["statement"]}
-{"parent": "IntegerSumAmplification.Main.lemma_6_5", "child": "IntegerSumAmplification_Main_OrderStatistic", "via": ["statement"]}
+{"parent": "IntegerSumAmplification.Main.lemma_6_3", "child": "IntegerSumAmplification_Main_Residuals", "via": ["solution", "statement"]}
+{"parent": "IntegerSumAmplification.Main.lemma_6_4", "child": "IntegerSumAmplification_Main_CoordinateProjections", "via": ["solution", "statement"]}
+{"parent": "IntegerSumAmplification.Main.lemma_6_5", "child": "IntegerSumAmplification_Main_OrderStatistic", "via": ["solution", "statement"]}
 {"parent": "IntegerSumAmplification.Main.lemma_6_6", "child": "IntegerSumAmplification_Main_CircuitPrediction", "via": ["statement"]}
 {"parent": "IntegerSumAmplification.Main.theorem_1_1", "child": "IntegerSumAmplification_Main_CircuitPrediction", "via": ["solution", "statement"]}
 {"parent": "IntegerSumAmplification.Main.theorem_5_1", "child": "IntegerSumAmplification_Main_CircuitPrediction", "via": ["statement"]}
@@ -53374,10 +53374,10 @@
 {"parent": "KTUnitary.Synth.corollary_7_5", "child": "KTUnitary_Synth_unitaryPALL", "via": ["statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_5", "child": "KTUnitary_Synth_unitaryPFNEXPpoly", "via": ["statement"]}
 {"parent": "KTUnitary.Synth.corollary_7_5", "child": "KTUnitary_Synth_unitaryPSPACE", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_IsExtension", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_ancPad", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_opNorm", "via": ["statement"]}
-{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_vecNorm", "via": ["statement"]}
+{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_IsExtension", "via": ["solution", "statement"]}
+{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_ancPad", "via": ["solution", "statement"]}
+{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_opNorm", "via": ["solution", "statement"]}
+{"parent": "KTUnitary.Synth.lemma_5_3", "child": "KTUnitary_Synth_vecNorm", "via": ["solution", "statement"]}
 {"parent": "KTUnitary.Synth.lemma_5_7", "child": "KTUnitary_Synth_ancPad", "via": ["solution", "statement"]}
 {"parent": "KTUnitary.Synth.lemma_5_7", "child": "KTUnitary_Synth_vecNorm", "via": ["solution", "statement"]}
 {"parent": "KTUnitary.Synth.lemma_7_4", "child": "KTUnitary_Synth_emb", "via": ["statement"]}

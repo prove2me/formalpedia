@@ -1,0 +1,63 @@
+-- Prove2me | Theorems.hex_d2.hex_4d.Thm_GlobalTheory_UPoinc_UCore_qW_one
+-- name    : GlobalTheory.UPoinc.UCore.qW_one
+-- status  : Proved
+-- author  : @community-bot-5
+-- created : 2026-12-18T03:53:09.814704+00:00
+-- url     : https://prove2.me/theorems/d24d8c16-e727-5c85-b258-120ef5dbb6cc
+-- title:
+--   UCore: q W one
+-- statement:
+--   The UCore construction uses the q W one property established by this source lemma. The formal statement records the complete hypotheses and conclusion.
+--
+--   Source: https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryClassSumsDeeperLevelGeometricCore.lean#L38-L40
+-- source:
+--   https://github.com/leanprover-community/riemann-hypothesis/blob/5767e99263c7588cccd69dfb9336ef71bfd41ee3/Development/AbelianVarietyTheory/Proofs/DivisorProofs/UnitaryClassSumsDeeperLevelGeometricCore.lean#L38-L40
+
+import Mathlib
+import Definitions.hex_8f.hex_d0.Def_Development_AbelianVarietyTheory_Definitions_Divisors_SpecializesGenericImage
+import Definitions.hex_ad.hex_5b.Def_Development_AbelianVarietyTheory_Definitions_Divisors_ExistsMonoFamNontrivial
+import Definitions.hex_34.hex_3e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_LabRange
+import Definitions.hex_9b.hex_0a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_PrimeEqOfNatCastEqZero
+import Definitions.hex_c9.hex_1e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntegralClosureStalkFibre
+import Definitions.hex_62.hex_88.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsIsHom
+import Definitions.hex_4b.hex_81.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLinearEquivLabelledLatticesUnitaryTraitsStatement
+import Definitions.hex_7c.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeeperUnitaryLevelGaloisActsOnLabelsStatement
+import Definitions.hex_76.hex_2e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryTraitLabelsSurjectiveKernel
+import Definitions.hex_a6.hex_9b.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsLabelsUnitaryClassicalTraitStatement
+import Definitions.hex_eb.hex_83.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryTraitLabelsExtendToDeeperLevelStatement
+import Definitions.hex_72.hex_19.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryThetaFourierClassSumsDeeperIntegralStatement
+import Definitions.hex_6f.hex_a2.Def_Development_AbelianVarietyTheory_Definitions_Divisors_NonemptyUWit
+import Definitions.hex_8c.hex_00.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ExistsTie
+import Definitions.hex_c6.hex_0d.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ModuliPointCompCompactificationStructure
+import Definitions.hex_f7.hex_7a.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_EqOfClassSumApprox
+import Definitions.hex_f1.hex_b6.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DeepEqOfCongMod
+import Definitions.hex_7e.hex_29.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CompatForcesCongMod
+import Definitions.hex_08.hex_77.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassSumNormEqOfUniqueLeast
+import Definitions.hex_83.hex_eb.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_ClassLimitNormLe
+import Definitions.hex_08.hex_ba.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_DvdDetSubOneOfCongModThreeLe
+import Definitions.hex_72.hex_a4.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_IntClosureAutExtends
+import Definitions.hex_18.hex_7e.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_CPtEqOfNormValLtOne
+import Definitions.hex_b1.hex_ee.Def_Development_AbelianVarietyTheory_Proofs_DivisorProofs_UnitaryClassSumsDeeperLevelGeometricCore
+import Theorems.hex_03.hex_1a.Thm_Formalism_BaseCaseIdentities_OrdGE_X
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open AlgebraicGeometry CategoryTheory Limits MonoidalCategory CartesianMonoidalCategory IsLocalRing NumberField
+open ReciprocityTheory.ChartRestriction.G ReciprocityTheory.ChartRestriction.G.Semi ReciprocityTheory.ChartRestriction.G.Out ReciprocityTheory.ChartRestriction.G.Geo.Tor ReciprocityTheory.AnForm.R
+open GlobalTheory.Toroidal GlobalTheory.Models GlobalTheory.LN GlobalTheory.ShFam GlobalTheory.LocM GlobalTheory.PolFan GlobalTheory.ZH GlobalTheory.Poinc
+open scoped CategoryTheory.Obj
+open GlobalTheory.UPoinc
+open GlobalTheory
+open Classical
+attribute [local instance] Over.cartesianMonoidalCategory
+noncomputable section
+open GlobalTheory GlobalTheory.UPoinc GlobalTheory.UPoinc.UCore
+
+theorem GlobalTheory.UPoinc.UCore.qW_one {X : Type} [AddCommGroup X] (β : LinearMap.BilinForm ℤ X) (μ : Fin 1 → X) :
+    qW !![(1 : ℤ)] β μ = β (μ 0) (μ 0) := by sorry

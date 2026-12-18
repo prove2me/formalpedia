@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_52.hex_c7.Thm_GlobalTheory_TwV_DelA_polDel_realises
 -- name    : GlobalTheory.TwV.DelA.polDel_realises
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:44:39.509487+00:00
 -- url     : https://prove2.me/theorems/52c76555-8184-5817-bcae-8ac09b2db571

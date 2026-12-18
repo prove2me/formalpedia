@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_72.hex_f3.Thm_GlobalTheory_ThK_DescB_LevAutSup_lev_isAut_all
 -- name    : GlobalTheory.ThK.DescB.LevAutSup.lev_isAut_all
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:49:56.107059+00:00
 -- url     : https://prove2.me/theorems/72f32d4b-50a1-50db-8075-bc1db5cb003a

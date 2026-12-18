@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_74.hex_fb.Thm_GlobalTheory_LiftClassSum_exists_projected_thetaLift_eq_sum
 -- name    : GlobalTheory.LiftClassSum.exists_projected_thetaLift_eq_sum
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T04:06:11.719921+00:00
 -- url     : https://prove2.me/theorems/74fbb35a-cb83-58e6-aa85-13e22bcb4391

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_68.hex_31.Thm_GlobalTheory_T_arith_variety_hodge_prime_total
 -- name    : GlobalTheory.T.arith_variety_hodge_prime_total
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:22:15.998348+00:00
 -- url     : https://prove2.me/theorems/6831e1cb-1089-52e5-962a-08fce977dd55

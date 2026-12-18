@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ca.hex_32.Thm_GlobalTheory_CompanionTheory_MatchUnit_matchLMUnitOf
 -- name    : GlobalTheory.CompanionTheory.MatchUnit.matchLMUnitOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:45:09.506865+00:00
 -- url     : https://prove2.me/theorems/ca32c1c2-22dd-511b-8ec2-1d824b819948

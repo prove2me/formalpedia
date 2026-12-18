@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b5.hex_78.Thm_GlobalTheory_BoxFB_core_mem
 -- name    : GlobalTheory.BoxFB.core_mem
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T18:26:01.516007+00:00
 -- url     : https://prove2.me/theorems/b5789fb3-104b-5cbb-94f1-d7e4f6a45257

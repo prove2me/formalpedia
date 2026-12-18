@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_07.hex_99.Thm_TTIDecodePTAS_property_8_toric
 -- name    : TTIDecodePTAS.property_8_toric
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-07T09:21:59.269042+00:00
 -- url     : https://prove2.me/theorems/0799903d-28f0-559c-adbd-c0acd35b78ec

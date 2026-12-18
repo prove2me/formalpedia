@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_40.hex_50.Thm_GlobalTheory_FlatCore_frameDeg_of_cmDiff
 -- name    : GlobalTheory.FlatCore.frameDeg_of_cmDiff
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T03:23:35.242453+00:00
 -- url     : https://prove2.me/theorems/4050f657-3d11-5466-8d81-a6d5595266ad

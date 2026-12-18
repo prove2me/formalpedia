@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_b0.hex_be.Thm_GlobalTheory_T_log_metric_ratio_differentiable_nonneg
 -- name    : GlobalTheory.T.log_metric_ratio_differentiable_nonneg
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:20:58.824707+00:00
 -- url     : https://prove2.me/theorems/b0be0c39-910c-53af-8a3a-a2d32d8a3ddb

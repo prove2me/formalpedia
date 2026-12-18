@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ee.hex_28.Thm_GlobalTheory_RelabDR_antisymm_fibPt
 -- name    : GlobalTheory.RelabDR.antisymm_fibPt
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:15.744685+00:00
 -- url     : https://prove2.me/theorems/ee2815c6-56bb-5c56-a2e4-fc87a599b99b

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_69.hex_1b.Thm_UpperTheory_exists_geo_of_signature_rank_bounds
 -- name    : UpperTheory.exists_geo_of_signature_rank_bounds
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T12:07:01.089401+00:00
 -- url     : https://prove2.me/theorems/691bca62-d365-5be6-b340-4fbf5c300fc4

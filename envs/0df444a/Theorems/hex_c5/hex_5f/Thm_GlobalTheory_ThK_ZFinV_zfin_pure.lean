@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_5f.Thm_GlobalTheory_ThK_ZFinV_zfin_pure
 -- name    : GlobalTheory.ThK.ZFinV.zfin_pure
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:48:40.444083+00:00
 -- url     : https://prove2.me/theorems/c55f8434-44f7-5e3b-ad0e-29632e9fcaca

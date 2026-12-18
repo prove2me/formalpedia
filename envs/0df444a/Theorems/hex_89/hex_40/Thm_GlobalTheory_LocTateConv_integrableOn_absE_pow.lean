@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_89.hex_40.Thm_GlobalTheory_LocTateConv_integrableOn_absE_pow
 -- name    : GlobalTheory.LocTateConv.integrableOn_absE_pow
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T04:27:10.370749+00:00
 -- url     : https://prove2.me/theorems/89402a22-f731-5d4e-91ee-fade36e2a089

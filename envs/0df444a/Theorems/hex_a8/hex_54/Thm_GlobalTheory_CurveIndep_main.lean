@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a8.hex_54.Thm_GlobalTheory_CurveIndep_main
 -- name    : GlobalTheory.CurveIndep.main
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:42:37.164652+00:00
 -- url     : https://prove2.me/theorems/a85496ba-8a50-594a-9a51-a5df47877033

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_c5.hex_85.Thm_DynApproxIdx_Main_native_measured_query_replay
 -- name    : DynApproxIdx.Main.native_measured_query_replay
--- status  : Open
+-- status  : Proved
 -- author  : @jonas
 -- created : 2026-12-14T14:54:51.914003+00:00
 -- url     : https://prove2.me/theorems/c58519a5-146a-531a-befe-109843fb6272

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_95.hex_76.Thm_GlobalTheory_MSpanDecay_Good_add
 -- name    : GlobalTheory.MSpanDecay.Good.add
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T02:49:30.123486+00:00
 -- url     : https://prove2.me/theorems/9576cdc3-1b60-57c1-8955-a0354a6d7d56

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f8.hex_64.Thm_GlobalTheory_LogNormCmp_psd_of_span_forms
 -- name    : GlobalTheory.LogNormCmp.psd_of_span_forms
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T12:20:20.570343+00:00
 -- url     : https://prove2.me/theorems/f864ff00-4a02-5b50-b6d4-4b0b65a23024

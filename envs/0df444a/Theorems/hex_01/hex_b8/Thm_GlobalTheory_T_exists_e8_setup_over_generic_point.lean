@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_01.hex_b8.Thm_GlobalTheory_T_exists_e8_setup_over_generic_point
 -- name    : GlobalTheory.T.exists_e8_setup_over_generic_point
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:41:10.502249+00:00
 -- url     : https://prove2.me/theorems/01b8b655-b54d-5ab0-baf8-1b032e92b620

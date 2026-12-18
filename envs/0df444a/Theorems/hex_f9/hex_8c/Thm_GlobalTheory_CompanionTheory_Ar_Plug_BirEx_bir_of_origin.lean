@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f9.hex_8c.Thm_GlobalTheory_CompanionTheory_Ar_Plug_BirEx_bir_of_origin
 -- name    : GlobalTheory.CompanionTheory.Ar.Plug.BirEx.bir_of_origin
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T10:43:07.696779+00:00
 -- url     : https://prove2.me/theorems/f98ccb30-bf3c-5ce9-8886-9794f7997a47

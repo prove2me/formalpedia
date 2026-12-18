@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a6.hex_f1.Thm_P2M_GlobalTheory_RingChain_FrobLin_iff_univ__49389b3eb088
 -- name    : P2M_GlobalTheory_RingChain_FrobLin_iff_univ__49389b3eb088
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:07:59.465094+00:00
 -- url     : https://prove2.me/theorems/a6f1cac3-882a-5345-b5f7-cf6d8c616061

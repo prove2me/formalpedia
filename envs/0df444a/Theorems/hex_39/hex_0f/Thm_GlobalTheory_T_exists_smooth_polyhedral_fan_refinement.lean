@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_39.hex_0f.Thm_GlobalTheory_T_exists_smooth_polyhedral_fan_refinement
 -- name    : GlobalTheory.T.exists_smooth_polyhedral_fan_refinement
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T02:47:42.502565+00:00
 -- url     : https://prove2.me/theorems/390ff0b7-a961-5baa-95a5-6aeaa355d35e

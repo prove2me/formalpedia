@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_a3.hex_36.Thm_WitnessExpansion_lemma_5
 -- name    : WitnessExpansion.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T11:53:07.485622+00:00
 -- url     : https://prove2.me/theorems/a3362c43-837e-5040-8166-fe2ee5930d5b

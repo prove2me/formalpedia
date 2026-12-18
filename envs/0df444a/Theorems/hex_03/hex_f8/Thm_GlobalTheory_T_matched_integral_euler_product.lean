@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_03.hex_f8.Thm_GlobalTheory_T_matched_integral_euler_product
 -- name    : GlobalTheory.T.matched_integral_euler_product
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T18:47:15.796814+00:00
 -- url     : https://prove2.me/theorems/03f8b81f-d01f-5248-80c8-9b5548fea38d

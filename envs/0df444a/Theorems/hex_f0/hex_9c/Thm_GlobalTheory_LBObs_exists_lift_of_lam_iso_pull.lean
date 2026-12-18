@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_f0.hex_9c.Thm_GlobalTheory_LBObs_exists_lift_of_lam_iso_pull
 -- name    : GlobalTheory.LBObs.exists_lift_of_lam_iso_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T06:18:24.657579+00:00
 -- url     : https://prove2.me/theorems/f09c060d-cd1c-5472-85d4-65367d031cac

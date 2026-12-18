@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1e.hex_43.Thm_GlobalTheory_T_sum_first_chern_graded_pullback
 -- name    : GlobalTheory.T.sum_first_chern_graded_pullback
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T14:42:33.035191+00:00
 -- url     : https://prove2.me/theorems/1e43deb3-714b-5c1c-81d6-6df842d97685

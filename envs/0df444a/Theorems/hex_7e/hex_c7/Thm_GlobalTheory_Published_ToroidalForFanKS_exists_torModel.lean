@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7e.hex_c7.Thm_GlobalTheory_Published_ToroidalForFanKS_exists_torModel
 -- name    : GlobalTheory.Published.ToroidalForFanKS.exists_torModel
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T16:39:11.263053+00:00
 -- url     : https://prove2.me/theorems/7ec7fa3d-e694-5024-bd4b-0ba985c5ea06

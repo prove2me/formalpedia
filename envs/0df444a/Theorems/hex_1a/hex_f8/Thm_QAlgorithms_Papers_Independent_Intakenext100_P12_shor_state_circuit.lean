@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_1a.hex_f8.Thm_QAlgorithms_Papers_Independent_Intakenext100_P12_shor_state_circuit
 -- name    : QAlgorithms.Papers.Independent.Intakenext100.P12.shor_state_circuit
--- status  : Open
+-- status  : Proved
 -- author  : @Gohan
 -- created : 2026-10-31T00:15:49.694212+00:00
 -- url     : https://prove2.me/theorems/1af80103-2091-42ec-932c-254d93d8954c

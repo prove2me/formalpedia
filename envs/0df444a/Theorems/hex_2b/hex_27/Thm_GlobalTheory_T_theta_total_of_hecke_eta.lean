@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_2b.hex_27.Thm_GlobalTheory_T_theta_total_of_hecke_eta
 -- name    : GlobalTheory.T.theta_total_of_hecke_eta
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T15:49:21.548645+00:00
 -- url     : https://prove2.me/theorems/2b27013a-f27b-57d8-a2ab-868c10ae9ce0

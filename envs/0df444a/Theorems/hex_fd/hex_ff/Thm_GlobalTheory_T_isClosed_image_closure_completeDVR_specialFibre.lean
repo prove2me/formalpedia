@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_fd.hex_ff.Thm_GlobalTheory_T_isClosed_image_closure_completeDVR_specialFibre
 -- name    : GlobalTheory.T.isClosed_image_closure_completeDVR_specialFibre
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:47:17.345526+00:00
 -- url     : https://prove2.me/theorems/fdff58a9-288a-52b8-a3f1-8a1fb2b4206a

@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_3e.Thm_GlobalTheory_ShFam_Hor_LogCh_PerChartKer_exists_period_chart_lattice_ker
 -- name    : GlobalTheory.ShFam.Hor.LogCh.PerChartKer.exists_period_chart_lattice_ker
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T13:36:08.031802+00:00
 -- url     : https://prove2.me/theorems/9b3e1e9d-f38f-5e09-84f7-759d37ed5d01

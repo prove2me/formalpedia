@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_78.hex_a4.Thm_GlobalTheory_SiegLoc_TraitOrd_isPhiDiv_pull
 -- name    : GlobalTheory.SiegLoc.TraitOrd.isPhiDiv_pull
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T11:46:27.576239+00:00
 -- url     : https://prove2.me/theorems/78a4f1eb-d1e9-5f4e-93b4-1b4ba87c1811

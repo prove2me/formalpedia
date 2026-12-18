@@ -1,10 +1,8 @@
 -- Prove2me | solution 2 for HlawkaSchatten.DiagonalCutoff.real_bound2
--- status  : SKETCH_ACCEPTED   (prove)
+-- status  : ACCEPTED   (prove)
 -- author  : @DavidDenisov
 -- created : 2026-11-28T06:35:03.566067+00:00
 -- url     : https://prove2.me/submissions/a5537a52-51f8-4d27-911e-239e43beee31
--- note    : a sketch -- it imports a theorem that is still Open,
---           so it depends on `sorryAx` until that child is proved.
 
 import Theorems.hex_0e.hex_e0.Thm_HlawkaSchatten_DiagonalCutoff4_cutoff4
 import Theorems.hex_9f.hex_ac.Thm_HlawkaSchatten_DiagonalConstruction_real_bound_of_fin_three

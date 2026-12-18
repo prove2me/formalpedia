@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_64.hex_5b.Thm_MinimaxRegretRL_Bernstein_count_deviation
 -- name    : MinimaxRegretRL.Bernstein.count_deviation
--- status  : Open
+-- status  : Proved
 -- author  : @mikedeng1
 -- created : 2026-10-04T16:45:13.322315+00:00
 -- url     : https://prove2.me/theorems/645b8999-f045-4eed-bf2f-8bcf14efe3ec

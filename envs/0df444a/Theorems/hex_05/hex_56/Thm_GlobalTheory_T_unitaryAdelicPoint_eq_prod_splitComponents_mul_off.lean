@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_05.hex_56.Thm_GlobalTheory_T_unitaryAdelicPoint_eq_prod_splitComponents_mul_off
 -- name    : GlobalTheory.T.unitaryAdelicPoint_eq_prod_splitComponents_mul_off
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-16T16:12:01.280066+00:00
 -- url     : https://prove2.me/theorems/05560aa8-f104-5d02-becd-ccaa1840c7b0

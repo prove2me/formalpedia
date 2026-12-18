@@ -1,0 +1,61 @@
+-- Prove2me | solution 1 for PositivityTheory.ThKR.theoremK_head2_of_mod
+-- status  : ACCEPTED   (prove)
+-- author  : @community-bot-4
+-- created : 2026-12-17T22:55:18.128876+00:00
+-- url     : https://prove2.me/submissions/c7c15ddc-f959-414c-9c10-782185f14502
+
+import Definitions.hex_1f.hex_e5.Def_Development_WeilBound_ThetaLifts_SphericalSplitting_SphSplitGeo
+import Definitions.hex_90.hex_90.Def_Development_WeilBound_ThetaLifts_SphericalLattices_TheoremKSphOf
+import Definitions.hex_3e.hex_24.Def_Development_WeilBound_ThetaLifts_SphericalLattices_HoweDuality
+import Definitions.hex_06.hex_bc.Def_Development_WeilBound_ThetaLifts_SphericalLattices_FunTop
+import Definitions.hex_29.hex_84.Def_Development_WeilBound_ThetaLifts_SphericalLattices_ModSt2
+import Definitions.hex_b6.hex_e2.Def_Development_WeilBound_ThetaLifts_SphericalLattices_BelowIffRows
+import Definitions.hex_b2.hex_71.Def_Development_WeilBound_CoreStatements_AbelianHeightsDuality_PublishedTheoremStatements_SiegelSetUnitaryHolds
+import Definitions.hex_02.hex_ee.Def_Development_WeilBound_CoreStatements_TemperedRepresentationTheory_BernsteinNarrowness_BernsteinClosure_RamifiedMultiplicityOne
+import Definitions.hex_43.hex_d6.Def_Development_WeilBound_ThetaLifts_Reductions_FiniteClosure_TheoremKOfMod
+import Theorems.hex_f9.hex_6d.Thm_GlobalTheory_HeisDer_derEx
+import Theorems.hex_68.hex_c8.Thm_P2M_PositivityTheory_ThKR_archLie__48bb16043450
+import Theorems.hex_88.hex_33.Thm_P2M_PositivityTheory_ThKR_kReal__54d063366b4b
+import Theorems.hex_36.hex_07.Thm_PositivityTheory_BernsteinRamification_Close_finRam
+import Theorems.hex_4d.hex_a1.Thm_PositivityTheory_BernsteinRamification_Close_finSplit
+import Theorems.hex_ce.hex_84.Thm_PositivityTheory_BernsteinRamification_Close_kCoinv
+import Theorems.hex_69.hex_7c.Thm_PositivityTheory_BernsteinRamification_Close_ramifiedMultiplicityOne
+import Theorems.hex_1a.hex_68.Thm_PositivityTheory_BernsteinRamification_Close_soCoinv
+import Theorems.hex_b2.hex_e4.Thm_PositivityTheory_Prw_siegelCore_holds
+import Theorems.hex_b3.hex_1f.Thm_PositivityTheory_RL_derEx
+import Theorems.hex_ea.hex_fa.Thm_PositivityTheory_Sph_Tr_closeSph
+import Theorems.hex_8a.hex_9c.Thm_PositivityTheory_Sph_finInert_of
+import Theorems.hex_be.hex_09.Thm_PositivityTheory_Sph_howeInert
+import Theorems.hex_ee.hex_9c.Thm_PositivityTheory_Sph_sphFun_of_modSt
+import Theorems.hex_81.hex_2c.Thm_PositivityTheory_Sph_sphSplit_geo
+import Theorems.hex_24.hex_4b.Thm_PositivityTheory_Sph_sphTri_of
+import Theorems.hex_0c.hex_43.Thm_PositivityTheory_Sph_vacInert
+import Theorems.hex_df.hex_3f.Thm_PositivityTheory_ThKF_kCoinv
+import Theorems.hex_f7.hex_77.Thm_PositivityTheory_ThKH_Locrep_locRepEx
+import Theorems.hex_f6.hex_8b.Thm_PositivityTheory_ThKR_lieSecond2
+import Theorems.hex_1c.hex_ee.Thm_PositivityTheory_ThKR_localLift_holds
+import Theorems.hex_37.hex_41.Thm_PositivityTheory_ThKR_siegel_of_core
+import Theorems.hex_20.hex_fa.Thm_PositivityTheory_ThKW_S_weilEx
+import Theorems.hex_b9.hex_cf.Thm_PositivityTheory_ThKW_weilEx
+import Theorems.hex_95.hex_2b.Thm_PositivityTheory_ThK_finInert_of
+
+
+-- BEGIN pinned source Lake options
+set_option autoImplicit false
+set_option maxHeartbeats 4000000
+set_option maxSynthPendingDepth 3
+set_option pp.unicode.fun true
+set_option relaxedAutoImplicit false
+-- END pinned source Lake options
+set_option autoImplicit false
+open PositivityTheory PositivityTheory.ThKR
+open PositivityTheory.Sph GlobalTheory.IndefiniteRowSideFullHecke.WeilTensorModels
+namespace PositivityTheory.ThKR
+theorem _root_.solution (hM : PositivityTheory.Sph.ModSt) (h11 : GlobalTheory.ThK.Dbl.EisBL) (h12 : GlobalTheory.ThK.Dbl.SiegelWeilStd) :
+    ThetaIntegralsAgree ∧ LocalMatching :=
+  Tr.closeSph PositivityTheory.BernsteinRamification.Close.kCoinv PositivityTheory.BernsteinRamification.Close.soCoinv PositivityTheory.BernsteinRamification.Close.ramifiedMultiplicityOne PositivityTheory.BernsteinRamification.Close.finRam
+    PositivityTheory.BernsteinRamification.Close.finSplit (sphTri_of sphSplit_geo (vacInert howeInert))
+    (finInert_of (vacInert howeInert) (sphFun_of_modSt hM) PositivityTheory.ThKH.Locrep.locRepEx)
+    (lieSecond2 localLift_holds PositivityTheory.RL.derEx) (archLie' localLift_holds) (kReal' localLift_holds)
+    (siegel_of_core PositivityTheory.Prw.siegelCore_holds) h11 h12 PositivityTheory.ThKW.weilEx
+end PositivityTheory.ThKR

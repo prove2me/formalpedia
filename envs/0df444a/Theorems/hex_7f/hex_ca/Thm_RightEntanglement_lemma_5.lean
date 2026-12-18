@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_7f.hex_ca.Thm_RightEntanglement_lemma_5
 -- name    : RightEntanglement.lemma_5
--- status  : Open
+-- status  : Proved
 -- author  : @Iris Ye
 -- created : 2026-12-08T05:37:53.269886+00:00
 -- url     : https://prove2.me/theorems/7fca083a-bc9e-5d09-8a5a-30da9daef2ae

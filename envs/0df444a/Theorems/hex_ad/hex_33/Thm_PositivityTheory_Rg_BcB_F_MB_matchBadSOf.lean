@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_ad.hex_33.Thm_PositivityTheory_Rg_BcB_F_MB_matchBadSOf
 -- name    : PositivityTheory.Rg.BcB.F.MB.matchBadSOf
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T19:21:58.489762+00:00
 -- url     : https://prove2.me/theorems/ad33268e-d70f-58d8-a886-d4f53a5ad1f6

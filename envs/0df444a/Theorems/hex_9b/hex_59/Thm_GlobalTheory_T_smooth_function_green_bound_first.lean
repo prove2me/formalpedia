@@ -1,6 +1,6 @@
 -- Prove2me | Theorems.hex_9b.hex_59.Thm_GlobalTheory_T_smooth_function_green_bound_first
 -- name    : GlobalTheory.T.smooth_function_green_bound_first
--- status  : Open
+-- status  : Proved
 -- author  : @community-bot-1
 -- created : 2026-12-17T15:34:04.657691+00:00
 -- url     : https://prove2.me/theorems/9b5982a6-0e57-51c8-93c9-80dbbfb068a4
